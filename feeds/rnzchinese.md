@@ -1,4 +1,34 @@
-## Ellerslie谋杀案主犯被判终身监禁，26年不得假释
+## 央行加息25个基点，OCR升至3%
+
+*2026-12-09*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QYAy01nw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+央行在年内最后一次议息会议中决定将官方现金利率提高25个基点至3%，并表示未来将有进一步加息。
+
+货币政策委员会表示，需要进行加息来打击高通胀，并控制其逐步回落至目标区间。
+
+央行预计明年年初还需要至少再加息一次才能在保经济和降通胀之间找到平衡。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
+
+> 原文出處：[央行加息25个基点，OCR升至3%](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年
 
 *2026-12-09*
 
@@ -22,17 +52,17 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
 
-> 原文出處：[Ellerslie谋杀案主犯被判终身监禁，26年不得假释](https://www.rnz.co.nz/news/chinese/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年](https://www.rnz.co.nz/news/chinese/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -70,11 +100,11 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
@@ -170,11 +200,11 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
@@ -190,7 +220,9 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 年底大假近在眼前，但关于在"假期期间请假"的规定，你了解多少？
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3081160
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75)
 
@@ -238,17 +270,17 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3081160
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
-> 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese-featured/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -342,13 +374,13 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -414,13 +446,13 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
@@ -537,76 +569,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
 > 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese-featured/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 新政府、国会组建时间线：换届过渡期什么时候才算结束？
-
-*2026-12-01*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
-
-![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
-
-现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
-
-不过对于国家党候选人Mike Butterick和Ryan Hamilton来说，时间已经不多了--他们以微弱劣势丢掉选区，可能会考虑重新计票。
-
-选举委员会表示，任何司法验票申请都必须在周三之前向地方法院申请。
-
-Butterick在Wairarapa选区的劣势仅有81票；而Hamilton在Hamilton East选区也仅落后173票。因为差距太小，可能确实值得重新计票--如果计票后能够取胜，那么右翼联盟就足够在没有机遇党的情况下组建政府。
-
-Butterick对RNZ表示，他目前还未作出是否计票的决定；Hamilton则无法取得联系。
-
-这是一项正式国会程序，"令状返回"即将选举结果返回给国会书记官，它实际上赋予了胜选议员们正式担任议员的权利。
-
-不过如果有计票申请，该日期将由变动--只有在计票结果出现后才能返回令状。
-
-无法继续留任的部长必须在令状返回后离任。
-
-鉴于国家党三位高级部长（Nicola Willis、Chris Bishop和Paul Goldsmith）即将离任，总理Christopher Luxon面临的是看守政府的补缺人选。
-
-Luxon办公室表示，总理有意将相关职务交由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
-
-一名发言人周日表示，Luxon将在"未来几天"做出人事调整。
-
-即将调整的职务包括：财政部、经济增长和社会投资部长（均由Willis担任）；总检察长、住房、基础设施、资源管理法改革、交通部以及财政部副部长（均由Bishop担任）；艺术、文化和遗产、国防、政府通信安全局和新西兰安全情报局、司法、媒体与通信、太平洋岛民、公共服务和政府数字化转型、太空、怀唐伊条约谈判和退伍军人事务部长（均由Goldsmith担任）。
-
-新一届国会必须在令状返回后六周内完成准备工作，所以假设令状会在12月3日返回。
-
-在令状返回后直至1月14日前，国会可以在这期间任何时间正式开幕。
-
-三名皇家专员（通常是首席大法官和另外两位高级法官）将代表总督宣布国会开幕，并告知议员们总督将于次日亲自出席。
-
-专员退场后，国会议员继续留在议事厅宣誓就职。此外，新国会也将选出新议长。
-
-议长通常是主要执政党成员，但需要经过国会大多数投票同意。
-
-这方面没有什么办法，全国上下能做的只有等。
-
-谈判各党党魁表示，他们希望尽快让新西兰民众获得确定性，但同时也必须达成一项能够长期有效的协议。仓促行事可能会导致协议在任期内崩溃，从而迫使选民再次举行大选。
-
-考虑到距离圣诞节还有不到四周的时间，预计圣诞节前不太可能签署任何一份或多份协议。
-
-2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
-
-> 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese-featured/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -798,101 +760,187 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 
 ---
-## 分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦
+## 执政谈判进程预计本周加速
 
-*2026-12-01*
+*2026-12-07*
 
-RNZ / News / 中文 / 精选新闻
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LUEN_1fJ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
+在经历了此前速度缓慢的开局后，组建下一届政府的谈判预计将在本周加快步伐。
 
-![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+看守总理Christopher Luxon在12月6日公布了22个空缺的正副部长级职位的人选。
 
-分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
+相关空缺是由于大选后一些高级议员以及行动党前任副党魁离职而产生的。
 
-代表新西兰全国94个毛利部落实体的部落主席论坛（Iwi Chairs Forum）报告称，论坛呼吁优先党与工党及其左翼盟友展开对话，而与此同时，Chris Hipkins也开始考虑自己在党内的去留。
+Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职位已根据2023年联合执政协议重新分配给了国家党议员。
 
-工党党团于12月1日上午在国会召开党团会议，虽然Hipkins已经承诺将留任至政府组建完成，但他本人继续坐在党魁位置上可能本身就是工党在最后一刻翻盘执政的关键绊脚石。
+国家党和行动党发言人均向RNZ确认，上周末并没有进行任何正式谈判，不过党派之间仍然互动频繁。
 
-![Labour leader Chris Hipkins.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75)
+不过有消息向RNZ透露，随着重新计票工作的完成，最终大选结果将随令状返回国会而正式确认，因此谈判进程将会加快。
 
-RNZ / Samuel Rillstone
-
-优先党在传统上是由来自偏远地区的、移居到偏远地区的中产阶级和工薪阶层的老年新西兰人组成的政党。
-
-这部分群体中有许多人是国家党选民，虽然优先党在2017年与工党联合执政时遭到了强烈反对，但也有一部分核心选民认为，日益壮大的行动党正在削弱国家党的影响力，并让联盟的政治立场进一步右倾--这是这部分核心选民不希望看到的。
-
-优先党最强大的地方在于其能够"左右"党派自身的立场，并且该党向来以能够控制这两个极端之间的平衡而自豪。
-
-现在优先党内出现了一种新的担忧，即过于右倾的联盟将对其未来产生长期的负面影响--尤其是在Peters卸任党魁之后。在这种担忧下，如果中左翼阵营仍然为合作留有空间，并且有其他人推波助澜，这对优先党来说没有坏处。
-
-而部落主席论坛就扮演了这个角色--该论坛呼吁优先党与工党和绿党展开对话。更关键的是，这些党派的高级议员似乎都对对话持开放态度。
-
-![NZ First leader Winston Peters at an MMA gym.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zFMvFUo7--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGPV52_Media_79_jpg&q=75)
-
-优先党党魁Winston Peters。
-
-过去四年多以来，Peters多次表态不与工党合作--主要原因是Hipkins在疫情期间的任职表现，以及他认为在与工党联合执政期间，自己和优先党不断被政府高层中的工党成员排挤和故意误导。
-
-这种印象并没有改变，不过由于Hipkins上周五曾考虑辞职（工党党内高层呼吁他留任），工党有可能在新党魁的领导下与优先党展开对话。
-
-而几乎可以肯定，能够接替Hipkins的潜在人选不是Barbara Edmonds就是Carmel Sepuloni，因为这两人和Peters和优先党副党魁Shane Jones的关系都不错。
-
-如果工党采取不够老练的冒险策略，可能会选择Arena Williams或者Cushla Tangaere-Manuel出任党魁，并任命Wairarapa选区议员Kieran McAnulty出任副党魁，用这套班子配置来体现工党在选区、城乡以及阶级上的代表组合。
-
-如果Hipkins出于稳定大局的考虑继续留任，那么可能面临与优先党谈判时被对方索要更高谈判筹码的局面。
-
-虽然由工党、优先党、绿党和毛利党的部长组成的全面联合政府似乎不太可能，但各方都能接受一些不同的方案。
-
-优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
-
-![Rueben Taipari deliver sign petitions to parliament](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75)
-
-工党毛利竞选主席Willie Jackson。
-
-工党的毛利竞选主席Willie Jackson将主导与优先党的谈判，他将首先与自己的老朋友--优先党副党魁Shane Jones进行接洽，并经由Jones再与Peters本人建立联系。
-
-此外，Ikaroa-Rawhiti选区议员Tangaere-Manuel也与Jones关系密切。
-
-而绿党方面，联合党魁Chlöe Swarbrick似乎也正在幕后为该党争取话语权--本届大选中，绿党取得了历史性胜利，共有17名国会议员。
-
-Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
-
-![Green Party stand up - Chlöe Swarbrick and Marama Davidson](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYsXZWYY--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIO4J_0H2A2954_jpg&q=75)
-
-Green Party co-leader 绿党联合党魁Chlöe Swarbrick。
-
-RNZ / Cole Eastham-Farrelly
-
-至于国家党的Christopher Luxon和行动党的David Seymour，至少从目前来看，Peters正故意将二人排除在外。由于本周一没有内阁会期，因此三方尚没有一个可以坐下来直接对话的机会。
-
-Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
-
-![Election 2026: Composite of Christopher Luxon and David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75)
-
-国家党党魁 Christopher Luxon、行动党党魁David Seymour。
-
-这将让Luxon和Seymour之间的关系产生严重后果，此前Luxon无视行动党反对，以政府政策强行推进社交媒体禁令，已经令两党关系产生裂隙。
-
-近期有报道称，Peters曾私下表示，自己在大选结果公布后仍然留有"后手"。
-
-如果工党和绿党真的认真考虑与优先党合作，这可能是自Luxon排除与机遇党合作可能性以来，迄今为止本届大选中最大的政治翻盘。
+内阁在12月7日没有会议，而行动党和国家党在本周也都没有线下党团会议安排。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
-> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[执政谈判进程预计本周加速](https://www.rnz.co.nz/news/chinese/3067225/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 令状返回被推迟，更多时间意味着Luxon有更多选择吗？
+
+*2026-12-04*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
+
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YnDCN5x4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
+
+时评： 特殊选票计票结果公布至今已经一周，没有什么明确证据能够显示四个党派正在进行任何组建政府的谈判。
+
+机遇党一名发言人上周日时表示，谈判团队已经为"接下来一周的谈判进展做好了准备"，并且将随时向外界公布消息。
+
+David Seymour和Winston Peters在本周二时进行了短暂会面，Christopher Luxon则与Peters在周三进行接洽。
+
+但没有任何消息表明这些联合执政伙伴之间有什么接触，或者进行任何谈判。
+
+压力最大的首席谈判代表是Luxon--他不仅需要在残酷的竞选之后修复与Seymour和Peters的关系，还要尝试与他曾说永远不会合作的政党达成新的协议。
+
+Luxon似乎已经让Seymour和Peters感到不快--在最终结果尚未揭晓之前，Luxon就提前与机遇党党魁Qiulae Wong通气，此举向其联盟伙伴释放出一个信号：在未来的任何谈判中，她都是重要人物。
+
+Luxon此前称行动党和优先党是一群"愣头青"和"老顽固"，并表示如果有得选，他宁愿不希望在内阁看到这些人--而现在，这些评价让他在两党前尤其被动。
+
+但真正得罪盟友的还不仅于此--此前，Luxon故意无视行动党和优先党的反对意见，在工党的支持下以政府政策形式强行推动了16岁以下未成年人社交媒体禁令。
+
+然后是另一个"小问题"：他将如何协调各方对部长职位重新调整的预期，以及国家党党内的预期。
+
+按照选举章程，令状返回后24小时内必须进行内阁改组，卸任议员的部长任期也随之终止。
+
+由于国家党直到周三最后一刻才确认将寻求对Wairarapa和Hamilton East两个选区的重新计票，令状返回已被推迟--按规定，验票申请必须在本周三结束前提交。
+
+国家党可能会被指责有意拖延时间--该党今年曾多次表示不满选举委员会的工作效率太低，但自己却花了五天时间才作出申请验票的决定。
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--iAF46hE4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+
+Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让党内其他现任部长们接手这些空缺（作为奖励）；也可以回应执政盟友的要求，让包括Seymour、Peters和Jones在内的其他资深部长分担这些要职。
+
+也许，正是这种进退两难的处境让Luxon无法出席周五早上在奥克兰举行的"2026美国商业峰会"。
+
+外交部长和贸易部长都会在峰会上发表讲话，Luxon本人的朋友、前白宫副幕僚长Chris Liddell以及美国大使Jared Novelly也会发表讲话。
+
+而Luxon宁愿通过提前录制好的视频致辞庆祝峰会开幕，也不选择直接从他在奥克兰的住处前往现场。
+
+目前，Luxon、Seymour和Peters都在奥克兰，三人的幕僚长则都在惠灵顿--这些高级幕僚本周都在惠灵顿开会，但具体开会频率尚不明确。
+
+2017年大选后谈判到现在这个阶段时，Peters曾同时收到了来自国家党和工党抛出的橄榄枝。
+
+鉴于下一届新西兰政府的走势尚不明朗，新西兰人也不敢放心消费，而企业界也感到压力。
+
+这种对未来的不确定性可能会持续到下一年。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
+
+> 原文出處：[令状返回被推迟，更多时间意味着Luxon有更多选择吗？](https://www.rnz.co.nz/news/chinese/2995672/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
+
+*2026-12-04*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75)
+
+![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cYbXtAA--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
+
+尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
+
+RNZ在一份声明中表示，在满足法律要求的情况下，审计结果可以在2027年3月公布。
+
+这份12月4日公布的审计方向显示，审计组的工作是查明导致出现财务问题的关键决策、行动或疏漏，包括有谁在当时知道这些问题以及采取了哪些应对措施。
+
+不过，此次审计工作不会决定或建议具体行为人是否应该面临纪律处分、解职或承担法律责任。
+
+任何可能需要进一步调查的问题都将以非公开形式单独向RNZ董事会提交，以便相关行为人有机会进行回应。
+
+RNZ表示，预计将于12月11日（周五）确认审计组成员构成，之后将尽快开始工作。
+
+财政部副部长David Seymour以及媒体事务部长Paul Goldsmith此前要求采取更严格的审计标准，严查具体责任人和每笔支出。
+
+Seymour上个月对RNZ表示："我们收到的总体反馈是要严查。我希望在圣诞节之前得到结论。"
+
+Goldsmith也希望能在圣诞节前得出结论。
+
+作为一家公共媒体，RNZ在截至6月的一年间预期亏损为47万纽元，但实际亏损1180万纽元，是预期规模的25倍。
+
+RNZ错误地将出售土地所得的200万纽元计入为预算收入；员工成本超支320万纽元；其他运营成本超支640万纽元。
+
+董事会表示，此前的内部财务报告未能如实反映RNZ的财务状况。直到10月份对其年度账目进行审计时，相关问题才被暴露。
+
+根据职权范围，本次审计将至少追溯到2024/25财年，如有必要，还将追溯更长时间。
+
+审计组将审查2025/26年的账目和2026/27年的预算，以及相关的错误报表是如何传达给管理人员、董事会和主管部长的。
+
+此外，审计组还会向高级职员和董事会成员了解情况，看相关人员对这些财务数据是否进行过仔细核验、是否有任何问题、以及是否进行跟进处理。
+
+另外，国库部的监督方面的工作也在审查范围内，包括对高层人员的任命建议，以及基于RNZ的汇报材料是否在适当时间内提出了正确的质疑。
+
+其他审计内容还包括：奥克兰办公室搬迁以及其他固定资产相关的成本；RNZ在预算减少的情况下如何规范人员配备和开支情况；未经部长批准就设立500万纽元透支额度的决定，以及将其信用卡额度提高到100万纽元的原因；RNZ出售设备后再回租的有关交易。
+
+此次调查将就未来如何降低类似失败的风险提出建议，但不会调查RNZ整体的财务可持续性，也不会对避免未来亏损给出建议。
+
+调查将由三名董事会成员组成的小组负责，包括Paula Browning、Angela Busby和Ciara McGuigan。三人均于2026年7月1 日或之后加入董事会，此时相关财政年度已经结束，下一年度的预算也已编制完成，因此不涉及利益冲突。
+
+在审查报告完成前，任何受到批评的人都将有机会做出回应。
+
+由于前任财务主管Hilary Parker在10月初意外辞职，本周，RNZ也开始公开招聘新财务主管。
+
+目前该职务由董事会成员Richard Dellabarca临时受命担任。
+
+RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决于"强大、可靠的财务领导"，同时其自身也在努力应对资金紧张问题。
+
+广告中称，成功的申请人需要加强RNZ的财务系统和控制，支持"成本效益计划"，并对财务报表的完整性负责。
+
+"你将确保RNZ有能力为其战略目标提供充足资金，并确保所有决策都基于准确、及时且清晰的财务信息。"
+
+招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
+
+> 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -1024,13 +1072,13 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -1220,6 +1268,94 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 
 ---
+## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
+
+*2026-12-03*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
+
+"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
+
+"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
+
+![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=70)
+
+随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
+
+大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
+
+"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
+
+Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
+
+"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
+
+![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+
+Reverend Dr Vaione Pennie Togiatama。
+
+Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
+
+"我一直对收到礼物心存感激，但我不认为这是应得的。"
+
+"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
+
+中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
+
+"我25年教书生涯中收到的所有卡片都依然保留着。"
+
+Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
+
+"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
+
+"你永远不会知道自己将对这些孩子有怎样的影响。"
+
+Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
+
+贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
+
+我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
+
+不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
+
+手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
+
+不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
+
+与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
+
+惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
+
+前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
+
+不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
+
+"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## China extends 30-day visa-free policy for two years
 
 *2026-12-02*
@@ -1366,278 +1502,6 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 
 ---
-## 执政谈判进程预计本周加速
-
-*2026-12-07*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LUEN_1fJ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
-
-在经历了此前速度缓慢的开局后，组建下一届政府的谈判预计将在本周加快步伐。
-
-看守总理Christopher Luxon在12月6日公布了22个空缺的正副部长级职位的人选。
-
-相关空缺是由于大选后一些高级议员以及行动党前任副党魁离职而产生的。
-
-Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职位已根据2023年联合执政协议重新分配给了国家党议员。
-
-国家党和行动党发言人均向RNZ确认，上周末并没有进行任何正式谈判，不过党派之间仍然互动频繁。
-
-不过有消息向RNZ透露，随着重新计票工作的完成，最终大选结果将随令状返回国会而正式确认，因此谈判进程将会加快。
-
-内阁在12月7日没有会议，而行动党和国家党在本周也都没有线下党团会议安排。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
-
-> 原文出處：[执政谈判进程预计本周加速](https://www.rnz.co.nz/news/chinese/3067225/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 令状返回被推迟，更多时间意味着Luxon有更多选择吗？
-
-*2026-12-04*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
-
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YnDCN5x4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-时评： 特殊选票计票结果公布至今已经一周，没有什么明确证据能够显示四个党派正在进行任何组建政府的谈判。
-
-机遇党一名发言人上周日时表示，谈判团队已经为"接下来一周的谈判进展做好了准备"，并且将随时向外界公布消息。
-
-David Seymour和Winston Peters在本周二时进行了短暂会面，Christopher Luxon则与Peters在周三进行接洽。
-
-但没有任何消息表明这些联合执政伙伴之间有什么接触，或者进行任何谈判。
-
-压力最大的首席谈判代表是Luxon--他不仅需要在残酷的竞选之后修复与Seymour和Peters的关系，还要尝试与他曾说永远不会合作的政党达成新的协议。
-
-Luxon似乎已经让Seymour和Peters感到不快--在最终结果尚未揭晓之前，Luxon就提前与机遇党党魁Qiulae Wong通气，此举向其联盟伙伴释放出一个信号：在未来的任何谈判中，她都是重要人物。
-
-Luxon此前称行动党和优先党是一群"愣头青"和"老顽固"，并表示如果有得选，他宁愿不希望在内阁看到这些人--而现在，这些评价让他在两党前尤其被动。
-
-但真正得罪盟友的还不仅于此--此前，Luxon故意无视行动党和优先党的反对意见，在工党的支持下以政府政策形式强行推动了16岁以下未成年人社交媒体禁令。
-
-然后是另一个"小问题"：他将如何协调各方对部长职位重新调整的预期，以及国家党党内的预期。
-
-按照选举章程，令状返回后24小时内必须进行内阁改组，卸任议员的部长任期也随之终止。
-
-由于国家党直到周三最后一刻才确认将寻求对Wairarapa和Hamilton East两个选区的重新计票，令状返回已被推迟--按规定，验票申请必须在本周三结束前提交。
-
-国家党可能会被指责有意拖延时间--该党今年曾多次表示不满选举委员会的工作效率太低，但自己却花了五天时间才作出申请验票的决定。
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--iAF46hE4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
-
-Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让党内其他现任部长们接手这些空缺（作为奖励）；也可以回应执政盟友的要求，让包括Seymour、Peters和Jones在内的其他资深部长分担这些要职。
-
-也许，正是这种进退两难的处境让Luxon无法出席周五早上在奥克兰举行的"2026美国商业峰会"。
-
-外交部长和贸易部长都会在峰会上发表讲话，Luxon本人的朋友、前白宫副幕僚长Chris Liddell以及美国大使Jared Novelly也会发表讲话。
-
-而Luxon宁愿通过提前录制好的视频致辞庆祝峰会开幕，也不选择直接从他在奥克兰的住处前往现场。
-
-目前，Luxon、Seymour和Peters都在奥克兰，三人的幕僚长则都在惠灵顿--这些高级幕僚本周都在惠灵顿开会，但具体开会频率尚不明确。
-
-2017年大选后谈判到现在这个阶段时，Peters曾同时收到了来自国家党和工党抛出的橄榄枝。
-
-鉴于下一届新西兰政府的走势尚不明朗，新西兰人也不敢放心消费，而企业界也感到压力。
-
-这种对未来的不确定性可能会持续到下一年。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-> 原文出處：[令状返回被推迟，更多时间意味着Luxon有更多选择吗？](https://www.rnz.co.nz/news/chinese/2995672/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
-
-*2026-12-04*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75)
-
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cYbXtAA--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
-
-尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
-
-RNZ在一份声明中表示，在满足法律要求的情况下，审计结果可以在2027年3月公布。
-
-这份12月4日公布的审计方向显示，审计组的工作是查明导致出现财务问题的关键决策、行动或疏漏，包括有谁在当时知道这些问题以及采取了哪些应对措施。
-
-不过，此次审计工作不会决定或建议具体行为人是否应该面临纪律处分、解职或承担法律责任。
-
-任何可能需要进一步调查的问题都将以非公开形式单独向RNZ董事会提交，以便相关行为人有机会进行回应。
-
-RNZ表示，预计将于12月11日（周五）确认审计组成员构成，之后将尽快开始工作。
-
-财政部副部长David Seymour以及媒体事务部长Paul Goldsmith此前要求采取更严格的审计标准，严查具体责任人和每笔支出。
-
-Seymour上个月对RNZ表示："我们收到的总体反馈是要严查。我希望在圣诞节之前得到结论。"
-
-Goldsmith也希望能在圣诞节前得出结论。
-
-作为一家公共媒体，RNZ在截至6月的一年间预期亏损为47万纽元，但实际亏损1180万纽元，是预期规模的25倍。
-
-RNZ错误地将出售土地所得的200万纽元计入为预算收入；员工成本超支320万纽元；其他运营成本超支640万纽元。
-
-董事会表示，此前的内部财务报告未能如实反映RNZ的财务状况。直到10月份对其年度账目进行审计时，相关问题才被暴露。
-
-根据职权范围，本次审计将至少追溯到2024/25财年，如有必要，还将追溯更长时间。
-
-审计组将审查2025/26年的账目和2026/27年的预算，以及相关的错误报表是如何传达给管理人员、董事会和主管部长的。
-
-此外，审计组还会向高级职员和董事会成员了解情况，看相关人员对这些财务数据是否进行过仔细核验、是否有任何问题、以及是否进行跟进处理。
-
-另外，国库部的监督方面的工作也在审查范围内，包括对高层人员的任命建议，以及基于RNZ的汇报材料是否在适当时间内提出了正确的质疑。
-
-其他审计内容还包括：奥克兰办公室搬迁以及其他固定资产相关的成本；RNZ在预算减少的情况下如何规范人员配备和开支情况；未经部长批准就设立500万纽元透支额度的决定，以及将其信用卡额度提高到100万纽元的原因；RNZ出售设备后再回租的有关交易。
-
-此次调查将就未来如何降低类似失败的风险提出建议，但不会调查RNZ整体的财务可持续性，也不会对避免未来亏损给出建议。
-
-调查将由三名董事会成员组成的小组负责，包括Paula Browning、Angela Busby和Ciara McGuigan。三人均于2026年7月1 日或之后加入董事会，此时相关财政年度已经结束，下一年度的预算也已编制完成，因此不涉及利益冲突。
-
-在审查报告完成前，任何受到批评的人都将有机会做出回应。
-
-由于前任财务主管Hilary Parker在10月初意外辞职，本周，RNZ也开始公开招聘新财务主管。
-
-目前该职务由董事会成员Richard Dellabarca临时受命担任。
-
-RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决于"强大、可靠的财务领导"，同时其自身也在努力应对资金紧张问题。
-
-广告中称，成功的申请人需要加强RNZ的财务系统和控制，支持"成本效益计划"，并对财务报表的完整性负责。
-
-"你将确保RNZ有能力为其战略目标提供充足资金，并确保所有决策都基于准确、及时且清晰的财务信息。"
-
-招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-> 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
-
-*2026-12-03*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
-
-"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
-
-"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
-
-![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=70)
-
-随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
-
-大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
-
-"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
-
-Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
-
-"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
-
-![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
-
-Reverend Dr Vaione Pennie Togiatama。
-
-Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
-
-"我一直对收到礼物心存感激，但我不认为这是应得的。"
-
-"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
-
-中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
-
-"我25年教书生涯中收到的所有卡片都依然保留着。"
-
-Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
-
-"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
-
-"你永远不会知道自己将对这些孩子有怎样的影响。"
-
-Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
-
-贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
-
-我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
-
-不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
-
-手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
-
-不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
-
-与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
-
-惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
-
-前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
-
-不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
-
-"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
-
-> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
 ## Peters的沉默无声胜有声，优先党与工党合作本身就是幻想
 
 *2026-12-02*
@@ -1726,13 +1590,13 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -1806,13 +1670,13 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
@@ -1842,13 +1706,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
 
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -1952,211 +1816,63 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 
 ---
-## 新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金
+## 新政府、国会组建时间线：换届过渡期什么时候才算结束？
 
 *2026-12-01*
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--C_6p57rw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_1_Copy_png&q=75)
-
-日前，警方表示捣毁了一个海外有组织犯罪团伙，该团伙利用虚假公司和以假身份开设的银行账户将数亿纽元转移到海外。
-
-上周，警方下属的打击有组织犯罪小组（NOCG）在奥克兰执行了五次突击搜查，并对四名涉案男性提出洗钱、欺诈以及参与有组织犯罪的罪名。
-
-Greg Williams警司称，警方在行动中共收缴14本护照、现金以及公司账目。
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OyywDajP--%2Fw_405%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_4_Copy_png&q=75)
-
-Supplied / NZ Police
-
-他说，该团伙使用中国护照注册多家公司，并使用逾期居留者的驾照和伪造的签证信息申请了多个银行账户。
-
-"据了解，该团伙设立公司和银行账户，然后将其出售给洗钱者和有组织犯罪集团。"Williams说，"警方估计该团伙已经运作多年，涉嫌逃税和洗钱的资金规模高达数亿纽元。"
-
-此次行动代号为"Wainwright"，是打击现金工资逃税小组（CWWG）大范围行动的一环，该小组旨在发现并打击现金避税行为，参与机构包括警方、公司注册处、移民局、海关和税务局。
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--pt0yOqQL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_2_Copy_png&q=75)
-
-Supplied / NZ Police
-
-海关情报与调查主管助理Terry Brown表示，严重的、跨国以及有组织犯罪的形式层出不穷，要彻底瓦解其背后的利益网络，需要各部门密切合作和及时的情报共享。
-
-"海关的调查始于业内人士举报，该举报发现，一家新西兰空壳公司与一起境外冰毒查获案有关。"Brown说，"通过共享我们国际执法网络获得的情报，并与国内部门合作，我们能够把最初看似无关的信息联系起来，并且识别出涉嫌的专业团伙组织者。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
-
-> 原文出處：[新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金](https://www.rnz.co.nz/news/chinese/2929440/14)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题
-
-*2026-11-30*
-
-时评：Christopher Luxon需要一种新"打法"。
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
-
-![Prime Minister Christopher Luxon.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JzQZfX7c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJYKME_Image_13_jfif&q=75)
-
-时评： Christopher Luxon需要一种新"打法"。
-
-与本次联合执政谈判相比，Luxon三年前主导的那次谈判已经算小巫见大巫，并且如今与他打交道的David Seymour和Winston Peters不仅更老练，某种情况下甚至更难攻克。
-
-此前，Luxon决定绕过行动党和优先党，不走议员提案通道，而是用政府立法程序发布并推动社交媒体禁令，并以此展示强硬姿态--这一决定恐怕在未来几个月会给他带来麻烦。
-
-"二等公民"只是用来形容Luxon过去三年来对待其执政联盟伙伴的一种说法。
-
-在接下来的几周甚至几个月时间里，对话的语气和尊重的态度对谈判能否取得成功至关重要。因此，在进行任何实质性对话之前，Luxon的安排中都还需要有一些安抚盟友情绪和修复关系的事情要做。
-
-如果联合政府三个党派要想与机遇党达成一个不至于让自身做出重大妥协的协议，那么三位党魁之间的关系必须要修复到能够冰释前嫌的程度。
-
-Peters采取了他一贯以来的应对策略--这位优先党党魁当前基本上淡出了公共视野。
-
-无论是在奥克兰还是在他位于北地Whananaki的大本营，Peters都在用行动表明自己不会按照别人的时间表做事--他甚至还刻意营造一种自己有其他选择的假象。
-
-他的"其他选择"包括--在机遇党的对话进程中从中作梗，使合作协议流产并重新大选；或者现与其他当前的合作伙伴对话，再看是否有与工党和绿党合作的可能性。
-
-绿党联合党魁Chloe Swarbrick和Winston Peters虽然在激烈的大选辩论中充满敌意，但二人在国会的日常工作中其实要缓和很多。
-
-就像与Shane Jones一样，Swarbrick和Peters二人之间的关系"表面上还过得去"，不过绿党另一位联合党魁Marama Davidson则与优先党这两位一号、二号人物的关系则好很多，因为Davidson与二人有亲族关系。
-
-虽然一些与优先党关系密切的人认为该党与中左翼达成协议的可能性极小，但只要一直不排除这种可能性，就能给国家党和行动党造成压力，进而让Luxon和Seymour在谈判桌上作出一些政策让步。
-
-尽管Peters至今为止仍然保持回避和沉默的态度，但行动党党魁David Seymour已经明确表达了自己的一些期望。
-
-Seymour希望包括机遇党在内的四个党派签署同一份协议，这样能够给公众"更多确定性"。并且并希望在下届国会任期期间，任何政府事务或立法都由执政的多数派签署，而不是只有在得到反对党的帮助下才能通过。
-
-随着三个联合执政党艰难地开始制定协议，谈判团队的成员可能会很快发现，下届政府更注重完成此前未完成的事务，而不是开展任何新的改革。
-
-国家党和优先党都曾致力于KiwiSaver强制储蓄改革和打破超市行业双头垄断局面的政策，不过要想获得行动党在这两方面的支持，其代价可能远超两党的承受范围。
-
-目前自上周五以来，各方的接洽仅限于幕僚长级别，但这并不罕见，并且也是党派谈判中的最佳实践--要把党魁对话留给真正难以解决的分歧点。
-
-Luxon眼前有更为紧迫的问题需要处理，其他事务可以留给党内同僚去解决。
-
-上周二时，国家党曾召开党团会议，一个重要议程是推选新任副党魁。
-
-Nicola Willis正式卸任看守财长职务的时间最快可能在本周五，不过具体取要决于是否需要重新计票--这将把最终的选举结果公布推迟到下周。
-
-国家党内部普遍认为，资深议员兼部长Louise Upston将担任副党魁一职。
-
-她不仅有丰富的从政经验，同时也是Luxon的忠诚支持者之一。此外，她牢牢掌握陶坡选区，这也让她与根基在奥克兰的党魁相比能够带来一些选区上的多样性。
-
-此后，随着Willis、Paul Goldsmith以及Chris Bishop的即将离任，Luxon还需要重新安排这些部长职务的人选。
-
-Luxon办公室回复RNZ称，相关职务将由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
-
-由于本周一没有内阁会议，且距离上周五公布大选结果也已经过去了近三天，目前没有任何可预计的日程安排让Luxon、Seymour和Peters三人共同坐下来交换意见。
-
-Luxon在上周日与机遇党党魁Qiulae Wong进行了会面，其办公室称这是一次"建设性会面"。
-
-对于Luxon来说，至少从目前来看，与任何人接洽都比与Peters和Seymour更容易。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
-
-> 原文出處：[安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题](https://www.rnz.co.nz/news/chinese/2901435/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始
-
-*2026-11-30*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zNgz3Wpa--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
-
-国家党、行动党、优先党以及机遇党之间正在就组建新一届政府进行对话。
-
-上周日，国家党党魁Christopher Luxon与机遇党党魁Qiulae Wong进行会面。
-
-此外，国家党幕僚长也分别与行动党和优先党的幕僚长进行了沟通。
-
-敬请通过RNZ的英文实时博客关注后续报道：
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
-
-> 原文出處：[选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始](https://www.rnz.co.nz/news/chinese/2896902/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员
-
-*2026-11-27*
-
 RNZ / News / 中文 / 精选新闻
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--U4kfIzz1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXC0_261124_RNZ_generics_16_jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
 
-新西兰公共广播机构RNZ又有三个团队收到结构调整的提案，相关工作岗位将受到影响。
+![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
 
-据新西兰公共服务协会（Public Service Association，PSA）和 E tū工会透露，继农业新闻团队之后， 专注于为新西兰多元亚裔社区提供新闻报道和内容服务的RNZ Asia、商业新闻团队以及技术团队也收到了调整提案。
+现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
 
-两家工会在周四发出的一封联合信函中披露，随着RNZ着手解决其财务困境，即此前曝光的近1200万纽元的财政赤字，以上团队均已收到调整提案。
+不过对于国家党候选人Mike Butterick和Ryan Hamilton来说，时间已经不多了--他们以微弱劣势丢掉选区，可能会考虑重新计票。
 
-在这封内容详尽的五页信件中，提出了大约20点意见，对针对相关失误提出的应对方案提出质疑，而这些失误将接受独立审查。
+选举委员会表示，任何司法验票申请都必须在周三之前向地方法院申请。
 
-除了质疑提案的实质内容及相关程序外，工会还特别指出，调整提案中有一段"令人震惊的表述"，称其"麻木冷漠，令人反感"。
+Butterick在Wairarapa选区的劣势仅有81票；而Hamilton在Hamilton East选区也仅落后173票。因为差距太小，可能确实值得重新计票--如果计票后能够取胜，那么右翼联盟就足够在没有机遇党的情况下组建政府。
 
-提案中的一段话写道："即使进行了良好的规划，（变革）也可能引发疑问和不确定性。这完全正常。重要的是，我们保持沟通，共同解决问题。"
+Butterick对RNZ表示，他目前还未作出是否计票的决定；Hamilton则无法取得联系。
 
-工会在这封联合信函中表示，这番话 "麻木冷漠，令人反感" ，因为RNZ此前"完全缺乏良好的规划，现在却要求员工承担后果"。
+这是一项正式国会程序，"令状返回"即将选举结果返回给国会书记官，它实际上赋予了胜选议员们正式担任议员的权利。
 
-这包括员工"在尚未从独立审查中得到任何答案的时候，就可能失去赖以维生的工作"。
+不过如果有计票申请，该日期将由变动--只有在计票结果出现后才能返回令状。
 
-"此外，所谓'保持沟通'的建议，与RNZ在此次协商期间采取的做法完全相反。协商期短得令人失望，根本无法让任何人'保持沟通'。"
+无法继续留任的部长必须在令状返回后离任。
 
-针对工会的言论，RNZ的一位发言人表示："RNZ将直接向工会回应他们提出的问题。"
+鉴于国家党三位高级部长（Nicola Willis、Chris Bishop和Paul Goldsmith）即将离任，总理Christopher Luxon面临的是看守政府的补缺人选。
 
-"RNZ正在遵循完整的协商程序，并履行【雇佣关系法】及集体雇佣协议规定的对员工和工会所承担的义务。"
+Luxon办公室表示，总理有意将相关职务交由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
 
-RNZ表示，根据针对RNZ Asia的调整提案，该团队的人员配置将从8个全职等效岗位（FTE）缩减至5个。
+一名发言人周日表示，Luxon将在"未来几天"做出人事调整。
 
-RNZ发言人表示："RNZ目前面临的挑战是，运营成本已经超过我们获得的资金，我们需要解决这个问题。"
+即将调整的职务包括：财政部、经济增长和社会投资部长（均由Willis担任）；总检察长、住房、基础设施、资源管理法改革、交通部以及财政部副部长（均由Bishop担任）；艺术、文化和遗产、国防、政府通信安全局和新西兰安全情报局、司法、媒体与通信、太平洋岛民、公共服务和政府数字化转型、太空、怀唐伊条约谈判和退伍军人事务部长（均由Goldsmith担任）。
 
-"我们已经向受影响的员工分享了提案，在等待他们提供反馈的期间，我们不会就该提案发表进一步评论。"
+新一届国会必须在令状返回后六周内完成准备工作，所以假设令状会在12月3日返回。
 
-RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译服务，并提议将RNZ Asia整合至现有的新闻部。"
+在令状返回后直至1月14日前，国会可以在这期间任何时间正式开幕。
 
-"这项提案一方面平衡了RNZ削减成本的需要，一方面继续专注于为亚裔社区提供原创英文新闻报道，这体现了对这些社群对奥克兰乃至整个新西兰的重要性的认可。"
+三名皇家专员（通常是首席大法官和另外两位高级法官）将代表总督宣布国会开幕，并告知议员们总督将于次日亲自出席。
 
-您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
+专员退场后，国会议员继续留在议事厅宣誓就职。此外，新国会也将选出新议长。
+
+议长通常是主要执政党成员，但需要经过国会大多数投票同意。
+
+这方面没有什么办法，全国上下能做的只有等。
+
+谈判各党党魁表示，他们希望尽快让新西兰民众获得确定性，但同时也必须达成一项能够长期有效的协议。仓促行事可能会导致协议在任期内崩溃，从而迫使选民再次举行大选。
+
+考虑到距离圣诞节还有不到四周的时间，预计圣诞节前不太可能签署任何一份或多份协议。
+
+2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
@@ -2164,209 +1880,9 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
-
-> 原文出處：[财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员](https://www.rnz.co.nz/news/chinese/2816188/rnz-asia)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 遭肯德基反对，亚裔少年再次放弃注册“YFC”商标
-
-*2026-11-27*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
-
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ttIUerO8--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
-
-一名年轻创业者表示，在他第二次申请注册其炸鸡生意商标后，再次遭到快餐巨头肯德基（KFC）的反对，这让他感到很无助。
-
-刚满19岁的Ben Yang在基督城Riccarton经营Yang's Fried Chicken，通过两辆餐车售卖韩式炸鸡和汉堡。
-
-去年，在肯德基要求他更换标志后， 他在社交媒体上为新商标征求创意 。他最初的标志是一个卡通画，画中的Yang身穿红色西装，背景为红色，并配有白色字体的“YFC”。
-
-当时，肯德基要求Yang停止使用“YFC”，包括相关图标设计。
-
-Yang同意撤回针对包含“YFC”的图标的申请，但告诉肯德基，他希望继续使用“YFC”这一首字母缩写。
-
-Yang表示，他当时询问这家快餐巨头能否承担部分他炸鸡品牌的重塑费用，之后，便再没有收到来自肯德基的信息。
-
-今年1月，Yang申请将“YFC”这一首字母缩写注册为商标。新西兰知识产权局（Intellectual Property Office）于6月确认接受该申请后，他在9月底收到了肯德基提出的异议通知。
-
-这名少年表示，他曾申请将生意的全名“Yang's Fried Chicken”以及其首字母缩写“YFC”注册为商标，但全名的申请因与另一家企业的名称相似而被拒绝。
-
-“虽然肯德基之前对YFC有所顾虑，但上一次的争议让我觉得，他们很大一部分的顾虑在于我们旧的商标图和他们的图看上去太相似。”Yang说。
-
-“由于这次申请的只是‘YFC’这几个字母，我觉得值得一试。”
-
-![Exteriors of shopping brands](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AdDFMcV3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M4HS5P_Takeaways-1&q=75)
-
-然而，肯德基在提交给商标专员（Commissioner of Trade Marks）的异议函中表示，这项申请是“试图注册申请人此前未能注册的内容”。
-
-肯德基表示，拟申请的商标与肯德基的商标相似，使用该商标可能会造成误导或欺骗，并违反1986年【公平交易法】（Fair Trading Act 1986）。
-
-肯德基还表示，该商标会对肯德基造成损害，包括削弱肯德基商标的辨识度。
-
-肯德基称，Yang's Fried Chicken提出这项申请并非出于诚信。
-
-Yang表示，由于可能产生的法律费用，他已决定不再抗辩肯德基对其“YFC”商标申请提出的异议。
-
-“法律费用非常昂贵，”他说，“以我们目前的生意规模来说，花这笔钱去抗辩这项异议并不值得。”
-
-Yang的生意已经从最初的一辆餐车发展到两辆。
-
-“这给我们带来了非常大的风险，尤其是在知识产权方面，因为我们的生意正在发展……这相当困难。”他说。
-
-“考虑到过去两年我们为建立自己的品牌所付出的努力，这确实让我感到有点……无助，因为[我们]没有足够的预算去和他们抗争。”他说。
-
-“归根结底，Yang's是我和家人投入了大量心血打造起来的，我只是希望随着生意发展，尽力保护我们一直在使用的这个名字。”
-
-新西兰肯德基和该公司的全球团队均未能就RNZ的置评请求作出回应。
-
-知识产权局商标及地理标志经理Rebecca James表示，一项获接受的商标申请并不等同于已经注册的商标。
-
-James表示，知识产权局接受一项商标申请，意味着该局已经对申请进行审查，并确定其符合2002年【商标法】（Trade Marks Act 2002）规定的接受要求。
-
-James表示，一旦申请获接受，就会予以公告，让认为自身权利可能受到影响的第三方有机会对商标注册提出异议。
-
-James表示，如果没有人提出异议，或者提出的异议未获支持，申请之后就可以进入注册程序。
-
-![Professor Jessica Lai.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ISaQPA2O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NB1DF5_35892_REC001_jpg&q=75)
-
-惠灵顿维多利亚大学教授Jessica Lai
-
-Supplied / Robert Cross
-
-专攻知识产权的惠灵顿维多利亚大学教授Jessica Lai表示，在商标专员审理的程序中，在合理的情况下可以判付费用。
-
-“这可能涉及胜诉一方的律师费。”Lai说。
-
-“如果申请人因未就异议提交答辩书（counterstatement）而放弃申请，也可能被判付费用。”
-
-Lai表示，放弃商标申请意味着该商标将不会获得注册。
-
-她表示，Yang的企业仍然可以继续使用该商标，但异议方也有可能通过其他途径来进行阻止。
-
-Lai表示，例如，消费者法禁止商业活动中的误导和欺骗行为。此外，关于仿冒侵权（passing off）的法律规定则可以阻止他人使用与已经建立商誉或声誉的实体相似的商标和“整体外观”（get-up）。
-
-她表示，这类诉讼将通过法院系统，而不是通过知识产权局进行。
-
-Lai还表示，由于费用问题，小企业往往会放弃商标争议。
-
-“法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
-
-> 原文出處：[遭肯德基反对，亚裔少年再次放弃注册“YFC”商标](https://www.rnz.co.nz/news/chinese/2814442/yfc)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 天气预报分级：新西兰的气象预警体系是如何运作的？
-
-*2025-05-01*
-
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75)
-
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
-
-不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
-
-当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
-
-天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
-
-世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
-
-![The Waiho River sitting above 8m as rain hits the West Coast.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75)
-
-随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
-
-当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
-
-一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
-
-在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
-
-当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
-
-降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
-
-![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75)
-
-Supplied/Stewart Glasson
-
-风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
-
-如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
-
-MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
-
-"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
-
-MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
-
-这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
-
-适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
-
-MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
-
-"公众也应该做好准备，听从官方机构和应急部门的建议。"
-
-![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75)
-
-在气象地图中，红色警报的图标用三角形表示。
-
-红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
-
-上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
-
-大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
-
-严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
-
-严重风暴警报没有橙色和红色的区别，只有红色。
-
-实时信息可以在MetService的 警报/预警网页 上查到。
-
-您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
-
-此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
-
-国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
-
-RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2454,17 +1970,275 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
-> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese-featured/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金
+
+*2026-12-01*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
+
+![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--C_6p57rw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_1_Copy_png&q=75)
+
+日前，警方表示捣毁了一个海外有组织犯罪团伙，该团伙利用虚假公司和以假身份开设的银行账户将数亿纽元转移到海外。
+
+上周，警方下属的打击有组织犯罪小组（NOCG）在奥克兰执行了五次突击搜查，并对四名涉案男性提出洗钱、欺诈以及参与有组织犯罪的罪名。
+
+Greg Williams警司称，警方在行动中共收缴14本护照、现金以及公司账目。
+
+![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OyywDajP--%2Fw_405%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_4_Copy_png&q=75)
+
+Supplied / NZ Police
+
+他说，该团伙使用中国护照注册多家公司，并使用逾期居留者的驾照和伪造的签证信息申请了多个银行账户。
+
+"据了解，该团伙设立公司和银行账户，然后将其出售给洗钱者和有组织犯罪集团。"Williams说，"警方估计该团伙已经运作多年，涉嫌逃税和洗钱的资金规模高达数亿纽元。"
+
+此次行动代号为"Wainwright"，是打击现金工资逃税小组（CWWG）大范围行动的一环，该小组旨在发现并打击现金避税行为，参与机构包括警方、公司注册处、移民局、海关和税务局。
+
+![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--pt0yOqQL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEB0FV_EXT_Wainwright_2_Copy_png&q=75)
+
+Supplied / NZ Police
+
+海关情报与调查主管助理Terry Brown表示，严重的、跨国以及有组织犯罪的形式层出不穷，要彻底瓦解其背后的利益网络，需要各部门密切合作和及时的情报共享。
+
+"海关的调查始于业内人士举报，该举报发现，一家新西兰空壳公司与一起境外冰毒查获案有关。"Brown说，"通过共享我们国际执法网络获得的情报，并与国内部门合作，我们能够把最初看似无关的信息联系起来，并且识别出涉嫌的专业团伙组织者。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
+
+> 原文出處：[新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金](https://www.rnz.co.nz/news/chinese/2929440/14)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题
+
+*2026-11-30*
+
+时评：Christopher Luxon需要一种新"打法"。
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
+
+![Prime Minister Christopher Luxon.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JzQZfX7c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJYKME_Image_13_jfif&q=75)
+
+时评： Christopher Luxon需要一种新"打法"。
+
+与本次联合执政谈判相比，Luxon三年前主导的那次谈判已经算小巫见大巫，并且如今与他打交道的David Seymour和Winston Peters不仅更老练，某种情况下甚至更难攻克。
+
+此前，Luxon决定绕过行动党和优先党，不走议员提案通道，而是用政府立法程序发布并推动社交媒体禁令，并以此展示强硬姿态--这一决定恐怕在未来几个月会给他带来麻烦。
+
+"二等公民"只是用来形容Luxon过去三年来对待其执政联盟伙伴的一种说法。
+
+在接下来的几周甚至几个月时间里，对话的语气和尊重的态度对谈判能否取得成功至关重要。因此，在进行任何实质性对话之前，Luxon的安排中都还需要有一些安抚盟友情绪和修复关系的事情要做。
+
+如果联合政府三个党派要想与机遇党达成一个不至于让自身做出重大妥协的协议，那么三位党魁之间的关系必须要修复到能够冰释前嫌的程度。
+
+Peters采取了他一贯以来的应对策略--这位优先党党魁当前基本上淡出了公共视野。
+
+无论是在奥克兰还是在他位于北地Whananaki的大本营，Peters都在用行动表明自己不会按照别人的时间表做事--他甚至还刻意营造一种自己有其他选择的假象。
+
+他的"其他选择"包括--在机遇党的对话进程中从中作梗，使合作协议流产并重新大选；或者现与其他当前的合作伙伴对话，再看是否有与工党和绿党合作的可能性。
+
+绿党联合党魁Chloe Swarbrick和Winston Peters虽然在激烈的大选辩论中充满敌意，但二人在国会的日常工作中其实要缓和很多。
+
+就像与Shane Jones一样，Swarbrick和Peters二人之间的关系"表面上还过得去"，不过绿党另一位联合党魁Marama Davidson则与优先党这两位一号、二号人物的关系则好很多，因为Davidson与二人有亲族关系。
+
+虽然一些与优先党关系密切的人认为该党与中左翼达成协议的可能性极小，但只要一直不排除这种可能性，就能给国家党和行动党造成压力，进而让Luxon和Seymour在谈判桌上作出一些政策让步。
+
+尽管Peters至今为止仍然保持回避和沉默的态度，但行动党党魁David Seymour已经明确表达了自己的一些期望。
+
+Seymour希望包括机遇党在内的四个党派签署同一份协议，这样能够给公众"更多确定性"。并且并希望在下届国会任期期间，任何政府事务或立法都由执政的多数派签署，而不是只有在得到反对党的帮助下才能通过。
+
+随着三个联合执政党艰难地开始制定协议，谈判团队的成员可能会很快发现，下届政府更注重完成此前未完成的事务，而不是开展任何新的改革。
+
+国家党和优先党都曾致力于KiwiSaver强制储蓄改革和打破超市行业双头垄断局面的政策，不过要想获得行动党在这两方面的支持，其代价可能远超两党的承受范围。
+
+目前自上周五以来，各方的接洽仅限于幕僚长级别，但这并不罕见，并且也是党派谈判中的最佳实践--要把党魁对话留给真正难以解决的分歧点。
+
+Luxon眼前有更为紧迫的问题需要处理，其他事务可以留给党内同僚去解决。
+
+上周二时，国家党曾召开党团会议，一个重要议程是推选新任副党魁。
+
+Nicola Willis正式卸任看守财长职务的时间最快可能在本周五，不过具体取要决于是否需要重新计票--这将把最终的选举结果公布推迟到下周。
+
+国家党内部普遍认为，资深议员兼部长Louise Upston将担任副党魁一职。
+
+她不仅有丰富的从政经验，同时也是Luxon的忠诚支持者之一。此外，她牢牢掌握陶坡选区，这也让她与根基在奥克兰的党魁相比能够带来一些选区上的多样性。
+
+此后，随着Willis、Paul Goldsmith以及Chris Bishop的即将离任，Luxon还需要重新安排这些部长职务的人选。
+
+Luxon办公室回复RNZ称，相关职务将由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
+
+由于本周一没有内阁会议，且距离上周五公布大选结果也已经过去了近三天，目前没有任何可预计的日程安排让Luxon、Seymour和Peters三人共同坐下来交换意见。
+
+Luxon在上周日与机遇党党魁Qiulae Wong进行了会面，其办公室称这是一次"建设性会面"。
+
+对于Luxon来说，至少从目前来看，与任何人接洽都比与Peters和Seymour更容易。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
+
+> 原文出處：[安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题](https://www.rnz.co.nz/news/chinese/2901435/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始
+
+*2026-11-30*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zNgz3Wpa--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+
+国家党、行动党、优先党以及机遇党之间正在就组建新一届政府进行对话。
+
+上周日，国家党党魁Christopher Luxon与机遇党党魁Qiulae Wong进行会面。
+
+此外，国家党幕僚长也分别与行动党和优先党的幕僚长进行了沟通。
+
+敬请通过RNZ的英文实时博客关注后续报道：
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
+
+> 原文出處：[选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始](https://www.rnz.co.nz/news/chinese/2896902/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 天气预报分级：新西兰的气象预警体系是如何运作的？
+
+*2025-05-01*
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75)
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
+
+当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
+
+天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
+
+世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
+
+![The Waiho River sitting above 8m as rain hits the West Coast.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75)
+
+随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
+
+当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
+
+一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
+
+在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
+
+当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
+
+降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
+
+![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75)
+
+Supplied/Stewart Glasson
+
+风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
+
+如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
+
+MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
+
+"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
+
+MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
+
+这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
+
+适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
+
+MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
+
+"公众也应该做好准备，听从官方机构和应急部门的建议。"
+
+![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75)
+
+在气象地图中，红色警报的图标用三角形表示。
+
+红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
+
+上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
+
+大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
+
+严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
+
+严重风暴警报没有橙色和红色的区别，只有红色。
+
+实时信息可以在MetService的 警报/预警网页 上查到。
+
+您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
+
+此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
+
+国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
+
+RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2596,17 +2370,105 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
 > 原文出處：[下届国会中华裔议员数量减少引发代表性不足担忧](https://www.rnz.co.nz/news/chinese-featured/3006322/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
+
+*2026-12-03*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
+
+"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
+
+"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
+
+![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=70)
+
+随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
+
+大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
+
+"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
+
+Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
+
+"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
+
+![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+
+Reverend Dr Vaione Pennie Togiatama。
+
+Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
+
+"我一直对收到礼物心存感激，但我不认为这是应得的。"
+
+"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
+
+中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
+
+"我25年教书生涯中收到的所有卡片都依然保留着。"
+
+Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
+
+"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
+
+"你永远不会知道自己将对这些孩子有怎样的影响。"
+
+Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
+
+贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
+
+我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
+
+不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
+
+手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
+
+不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
+
+与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
+
+惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
+
+前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
+
+不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
+
+"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2704,13 +2566,13 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -2718,79 +2580,63 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 
 ---
-## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
+## 新政府、国会组建时间线：换届过渡期什么时候才算结束？
 
-*2026-12-03*
+*2026-12-01*
 
 RNZ / News / 中文 / 精选新闻
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
 
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
 
-在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
+现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
 
-"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
+不过对于国家党候选人Mike Butterick和Ryan Hamilton来说，时间已经不多了--他们以微弱劣势丢掉选区，可能会考虑重新计票。
 
-"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
+选举委员会表示，任何司法验票申请都必须在周三之前向地方法院申请。
 
-![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=70)
+Butterick在Wairarapa选区的劣势仅有81票；而Hamilton在Hamilton East选区也仅落后173票。因为差距太小，可能确实值得重新计票--如果计票后能够取胜，那么右翼联盟就足够在没有机遇党的情况下组建政府。
 
-随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
+Butterick对RNZ表示，他目前还未作出是否计票的决定；Hamilton则无法取得联系。
 
-大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
+这是一项正式国会程序，"令状返回"即将选举结果返回给国会书记官，它实际上赋予了胜选议员们正式担任议员的权利。
 
-"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
+不过如果有计票申请，该日期将由变动--只有在计票结果出现后才能返回令状。
 
-Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
+无法继续留任的部长必须在令状返回后离任。
 
-"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
+鉴于国家党三位高级部长（Nicola Willis、Chris Bishop和Paul Goldsmith）即将离任，总理Christopher Luxon面临的是看守政府的补缺人选。
 
-![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+Luxon办公室表示，总理有意将相关职务交由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
 
-Reverend Dr Vaione Pennie Togiatama。
+一名发言人周日表示，Luxon将在"未来几天"做出人事调整。
 
-Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
+即将调整的职务包括：财政部、经济增长和社会投资部长（均由Willis担任）；总检察长、住房、基础设施、资源管理法改革、交通部以及财政部副部长（均由Bishop担任）；艺术、文化和遗产、国防、政府通信安全局和新西兰安全情报局、司法、媒体与通信、太平洋岛民、公共服务和政府数字化转型、太空、怀唐伊条约谈判和退伍军人事务部长（均由Goldsmith担任）。
 
-"我一直对收到礼物心存感激，但我不认为这是应得的。"
+新一届国会必须在令状返回后六周内完成准备工作，所以假设令状会在12月3日返回。
 
-"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
+在令状返回后直至1月14日前，国会可以在这期间任何时间正式开幕。
 
-中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
+三名皇家专员（通常是首席大法官和另外两位高级法官）将代表总督宣布国会开幕，并告知议员们总督将于次日亲自出席。
 
-"我25年教书生涯中收到的所有卡片都依然保留着。"
+专员退场后，国会议员继续留在议事厅宣誓就职。此外，新国会也将选出新议长。
 
-Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
+议长通常是主要执政党成员，但需要经过国会大多数投票同意。
 
-"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
+这方面没有什么办法，全国上下能做的只有等。
 
-"你永远不会知道自己将对这些孩子有怎样的影响。"
+谈判各党党魁表示，他们希望尽快让新西兰民众获得确定性，但同时也必须达成一项能够长期有效的协议。仓促行事可能会导致协议在任期内崩溃，从而迫使选民再次举行大选。
 
-Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
+考虑到距离圣诞节还有不到四周的时间，预计圣诞节前不太可能签署任何一份或多份协议。
 
-贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
-
-我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
-
-不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
-
-手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
-
-不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
-
-与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
-
-惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
-
-前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
-
-不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
-
-"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
+2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
@@ -2798,11 +2644,107 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+> 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese-featured/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
-> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+---
+## 分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦
+
+*2026-12-01*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
+
+![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+
+分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
+
+代表新西兰全国94个毛利部落实体的部落主席论坛（Iwi Chairs Forum）报告称，论坛呼吁优先党与工党及其左翼盟友展开对话，而与此同时，Chris Hipkins也开始考虑自己在党内的去留。
+
+工党党团于12月1日上午在国会召开党团会议，虽然Hipkins已经承诺将留任至政府组建完成，但他本人继续坐在党魁位置上可能本身就是工党在最后一刻翻盘执政的关键绊脚石。
+
+![Labour leader Chris Hipkins.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75)
+
+RNZ / Samuel Rillstone
+
+优先党在传统上是由来自偏远地区的、移居到偏远地区的中产阶级和工薪阶层的老年新西兰人组成的政党。
+
+这部分群体中有许多人是国家党选民，虽然优先党在2017年与工党联合执政时遭到了强烈反对，但也有一部分核心选民认为，日益壮大的行动党正在削弱国家党的影响力，并让联盟的政治立场进一步右倾--这是这部分核心选民不希望看到的。
+
+优先党最强大的地方在于其能够"左右"党派自身的立场，并且该党向来以能够控制这两个极端之间的平衡而自豪。
+
+现在优先党内出现了一种新的担忧，即过于右倾的联盟将对其未来产生长期的负面影响--尤其是在Peters卸任党魁之后。在这种担忧下，如果中左翼阵营仍然为合作留有空间，并且有其他人推波助澜，这对优先党来说没有坏处。
+
+而部落主席论坛就扮演了这个角色--该论坛呼吁优先党与工党和绿党展开对话。更关键的是，这些党派的高级议员似乎都对对话持开放态度。
+
+![NZ First leader Winston Peters at an MMA gym.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zFMvFUo7--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGPV52_Media_79_jpg&q=75)
+
+优先党党魁Winston Peters。
+
+过去四年多以来，Peters多次表态不与工党合作--主要原因是Hipkins在疫情期间的任职表现，以及他认为在与工党联合执政期间，自己和优先党不断被政府高层中的工党成员排挤和故意误导。
+
+这种印象并没有改变，不过由于Hipkins上周五曾考虑辞职（工党党内高层呼吁他留任），工党有可能在新党魁的领导下与优先党展开对话。
+
+而几乎可以肯定，能够接替Hipkins的潜在人选不是Barbara Edmonds就是Carmel Sepuloni，因为这两人和Peters和优先党副党魁Shane Jones的关系都不错。
+
+如果工党采取不够老练的冒险策略，可能会选择Arena Williams或者Cushla Tangaere-Manuel出任党魁，并任命Wairarapa选区议员Kieran McAnulty出任副党魁，用这套班子配置来体现工党在选区、城乡以及阶级上的代表组合。
+
+如果Hipkins出于稳定大局的考虑继续留任，那么可能面临与优先党谈判时被对方索要更高谈判筹码的局面。
+
+虽然由工党、优先党、绿党和毛利党的部长组成的全面联合政府似乎不太可能，但各方都能接受一些不同的方案。
+
+优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
+
+![Rueben Taipari deliver sign petitions to parliament](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75)
+
+工党毛利竞选主席Willie Jackson。
+
+工党的毛利竞选主席Willie Jackson将主导与优先党的谈判，他将首先与自己的老朋友--优先党副党魁Shane Jones进行接洽，并经由Jones再与Peters本人建立联系。
+
+此外，Ikaroa-Rawhiti选区议员Tangaere-Manuel也与Jones关系密切。
+
+而绿党方面，联合党魁Chlöe Swarbrick似乎也正在幕后为该党争取话语权--本届大选中，绿党取得了历史性胜利，共有17名国会议员。
+
+Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
+
+![Green Party stand up - Chlöe Swarbrick and Marama Davidson](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYsXZWYY--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIO4J_0H2A2954_jpg&q=75)
+
+Green Party co-leader 绿党联合党魁Chlöe Swarbrick。
+
+RNZ / Cole Eastham-Farrelly
+
+至于国家党的Christopher Luxon和行动党的David Seymour，至少从目前来看，Peters正故意将二人排除在外。由于本周一没有内阁会期，因此三方尚没有一个可以坐下来直接对话的机会。
+
+Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
+
+![Election 2026: Composite of Christopher Luxon and David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75)
+
+国家党党魁 Christopher Luxon、行动党党魁David Seymour。
+
+这将让Luxon和Seymour之间的关系产生严重后果，此前Luxon无视行动党反对，以政府政策强行推进社交媒体禁令，已经令两党关系产生裂隙。
+
+近期有报道称，Peters曾私下表示，自己在大选结果公布后仍然留有"后手"。
+
+如果工党和绿党真的认真考虑与优先党合作，这可能是自Luxon排除与机遇党合作可能性以来，迄今为止本届大选中最大的政治翻盘。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
+
+> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese-featured/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2850,13 +2792,13 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -3852,13 +3794,13 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
@@ -4413,97 +4355,3 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2575297
 
 > 原文出處：[遗憾、反思与公信力的崩塌：大选后各党派的政治得失与信任危机](https://www.rnz.co.nz/news/chinese-featured/2575297/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 移民局出现“技术故障”，数百人的父母居民签证意向书选取受到影响
-
-*2026-11-12*
-
-本周二（11月10日），数百名申请人因为移民局的"技术故障"受到影响，导致父母居民签证（Parent Resident Visa）移民意向书 （Expression of Interest，EOI）的选取程序发生延误。
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2556675
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
-
-![Turanga resident Lonneke Egersdorfer with her family. They're applying for a Parent Resident Visa for Egersdorfer's mother.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JN2466Cf--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFAAFP_Lonneke_Egersdorfer_s_family_jfif&q=75)
-
-本周二（11月10日），数百名申请人因为移民局的"技术故障"受到影响，导致父母居民签证（Parent Resident Visa）移民意向书 （Expression of Interest，EOI）的选取程序发生延误。
-
-这是移民政策调整后，首次按照递交时间先后顺序选取该签证的移民意向书，约有600名申请人受到影响。
-
-新西兰移民局（Immigration New Zealand）就延误表示道歉，并称相关问题正在解决之中，工作人员正致力于尽快完成此次选取。
-
-今年8月，移民部长Erica Stanford 宣布 ，从11月起，该类别的大部分意向书将按照时间顺序进行抽选，取代此前的随机抽签制度。
-
-上个月，意向书池中的申请人收到了新西兰移民局的电子邮件，确认他们进入候选队列的日期，并告知预计获选的时间范围。
-
-然而，一些被告知将在11月被选中的申请人，并没有收到正式递交签证申请的邀请（Invitation to Apply, ITA）。
-
-与此同时，其他一些已经在意向池中等待多年的申请人表示，他们没有收到有关自己队列位置的电子邮件。
-
-父母居民签证--区别于父母签证增强版（Parent Boost Visa）--可以让符合要求的新西兰公民和居民，担保其父母取得新西兰居民身份。
-
-奥克兰居民Christina Yu于2022年10月为父母提交了意向书。
-
-当Stanford宣布新政策时，她感到很激动，因为在此前的抽签制度下，经历了数十轮抽选，她父母的意向书 仍未被选中 。
-
-Yu说，根据新西兰移民局提供的预计队列位置，她父母的意向书这次本应被选中。
-
-然而，她没有收到任何确认被选中的电子邮件。
-
-"我不知道我们有什么理由不被选中，因为我很早就提交了意向书。"
-
-Tauranga居民Lonneke Egersdorfer说，她没有收到新西兰移民局的邮件，确认其母亲的意向书进入队列的日期，以及预计被选中时间。
-
-Egersdorfer说，她是从其他申请人那里得知预计时间范围的。她母亲的意向书于2023年7月提交，预计会在明年2月被选中。
-
-"不只是我们，还有很多人都没有收到新西兰移民局的确认邮件，确认他们最初提交意向书的日期，或者确认他们已经开始排队。"Egersdorfer说。
-
-Egersdorfer一直在通过社交媒体群组与其他父母居民签证申请人交流信息。
-
-"大家一直都在等，然后到了10月30日，他们（新西兰移民局）发出了这些邮件，但并不是每个人都收到了。"
-
-新西兰移民局签证事务主管Emily Sanders表示，该部门已经注意到，一次技术故障对周二的选取产生了影响。
-
-"我们知道人们一直在急切等待，我们对此事给人们造成的压力表示歉意。"Sanders说。
-
-"这一问题正在解决当中，我们正努力尽快完成选取。没有人会因此受到不利影响，队列排序也不会受到影响。
-
-"于2022年末和2023年初提交意向书的人可以放心，他们肯定会被选中。"
-
-Sanders表示，已经发出的申请邀请仍然有效，收到邀请的人可以开始为递交申请做准备。
-
-"一旦初步资格审查完成，所有申请邀请都将在未来一周内发出。"Sanders说。
-
-移民意向书池中的大多数申请人此前已经收到邮件，获知自己在队列中的排队位置，相关信息也已公布在 移民局网站 上。
-
-Sanders表示，在最新一轮选取工作最终完成后，网站上的信息也将随之更新。
-
-她说，目前约有250人没有收到告知其队列位置的邮件。移民局需要先核实相关信息，之后将在本周发送邮件，向这些申请人说明他们在队列中的具体位置。
-
-她说，每个财政年度最多可批准2500个父母居民签证。每个财年会进行四次选取，而每次选取的意向书数量可能会有所不同，以确保受邀申请的人数与可提供的签证名额相符。
-
-此外，最近提交意向书的人也反映，他们收到的信息已经过时，其中称他们的意向书每三个月通过随机抽签的方式进行抽选，并会在两年后失效。
-
-然而，根据新规，意向书不会在两年后自动失效，申请人只需每两年再次确认，希望自己的意向书继续保留，以供抽选。
-
-"我们已经注意到，人们提交意向书后收到的自动确认邮件并未进行及时更新以反映这一变化，我们对由此造成的任何困惑深表歉意。"Sanders说。
-
-根据新制度，90%的意向书将从队列中选取，其余则通过随机抽签选取。
-
-新西兰移民局提供的预计队列位置和相应抽选轮次信息显示，2026年10月提交意向书的人预计将在2032年5月被选中。
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2556675
-
-> 原文出處：[移民局出现“技术故障”，数百人的父母居民签证意向书选取受到影响](https://www.rnz.co.nz/news/chinese-featured/2556675/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用

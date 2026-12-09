@@ -1,3 +1,13 @@
+## https://www.facebook.com/share/v/1fiof1KCdp/
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1fiof1KCdp/
+
+> 原文出處：[https://www.facebook.com/share/v/1fiof1KCdp/](https://cofacts.tw/article/3va6waixcwqu6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/rYcR1_Ee-Pw?si=asVeptnOgBT1-QmK
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1337,13 +1347,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 自己的錢還不能有存取的自由了
 
 > 原文出處：[自己的錢還不能有存取的自由了](https://cofacts.tw/article/3aq1zz9k61jex)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 現在的銀行都這樣嗎
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-現在的銀行都這樣嗎
-
-> 原文出處：[現在的銀行都這樣嗎](https://cofacts.tw/article/33sxqxbmc33aj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

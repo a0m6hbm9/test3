@@ -1,3 +1,47 @@
+## 车资透明不等于收入改善 私召车司机更关注平台抽佣及生计
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flta_1_0.jpg%3Fitok%3DOKMhSIFt&q=75)
+
+有本地电召车平台提高车资透明度及加强司机保障，虽然获得受访司机的欢迎，但对他们而言，更迫切需要解决的仍是车资偏低、平台抽佣过高，以及收入减少所带来的生计压力。有司机指出，为了赚取足够收入，司机得延长工作时间，进而引发道路安全及健康问题。
+
+康福德高旗下电召车平台“劲”(Zig)，在 11月27日与全国私人出租车司机协会及全国德士师傅协会签署本地首批集体协议 ，承诺向司机协会分享司机的工作数据，让协会能够依据数据，更有效地代表司机争取权益，提高司机收入的透明度，并加强对司机的保障，预计惠及超过1万5000名德士及私召车司机。
+
+根据协议，“劲”将为司机提供每趟车程的详细收入明细，包括附加费、奖励金及平台佣金，并承诺除紧急情况外，在对平台作出重大调整前先咨询协会，以及在调整车资或应用程序前提前两周通知司机。
+
+不过，多名接受亚洲新闻台CNA访问的司机指出，相比车资明细，他们更关心车资及实际收入。
+
+在“劲”及TADA平台任兼职司机的John Lau认为，目前的车资比几年前低，虽然市场需求难以控制，但平台应该降低抽佣。他指出，平台抽佣侵蚀司机收入，迫使他们延长工作时间，造成安全和健康问题。
+
+53岁的全职Grab司机BT Lee也认为，签署集体协议是好的举措，但建立公平的车资结构更为重要。他发现部分车程的平台抽佣超过20%，认为佣金过高。
+
+全国私人出租车司机协会会长Benny Lee Wee Beng指出，收入减少是司机反映的主要问题，为了维持生计，司机每班的工作时间已从过去的8至12小时，增加至如今的12至16小时。
+
+研究零工经济的美国加州大学圣迭戈分校博士生Shamil Zainuddin指出，了解车资的组成，并不等于了解车资是如何制定的，司机仍不清楚为何自己获得某个车资，或为何订单被分配给其他司机。
+
+除了收入问题，司机也希望平台改善通知及申诉机制。
+
+50岁的TADA司机James Ng说，他曾因坚持遵守交通及平台规定，包括要求乘客系安全带、使用儿童增高座椅等，而遭乘客给予不合理的低评分，影响他获得订单的机会，却无法提出申诉。
+
+根据新协议，“劲”的司机若是上述两个协会的会员，可通过协会针对账户遭暂停提出申诉，并获得附有理由的书面答复。
+
+全国职工总会秘书长黄志明早前也呼吁其他电召车平台效仿“劲”的做法。
+
+Grab、Gojek及TADA回应询问时均强调，平台已有车资明细、司机沟通或申诉等措施，但没有直接回应是否正着手与协会签署类似集体协议。
+
+“劲”首次承诺与两个协会共享司机收入、上线时数及完成订单数量等汇总数据。
+
+Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司机面对的问题是否反映整个行业的系统性问题。
+
+例如，司机的收入表面上可能维持稳定，但如果他们必须花更多时间上线才能赚取相同收入，就可能意味着工作条件正在恶化。掌握这些数据将有助协会及时发现问题，并与平台协商改善司机的工作条件。
+
+根据人力部的初步数据，今年约有7万4600人从事平台工作，比去年的7万1600人增加了3000人。
+
+> 原文出處：[车资透明不等于收入改善 私召车司机更关注平台抽佣及生计](https://www.8world.com/singapore/private-hire-drivers-more-concerned-about-platform-commissions-and-3364026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 四人涉洗钱及无牌支付服务被捕 警方扣押逾1100万元现金及加密货币
 
 *2026-12-09*
@@ -302,37 +346,37 @@ Singapore Police Force
 
 
 ---
-## 组屋楼下非礼女子 21岁男同天被捕明面控
+## 路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F15%2Fsingapore-police-arresting-handcuffs-2_0.png%3Fitok%3DSOGNdoOL&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t173456z_3_lynxmpemb71ez_rtroptp_4_singapore-gic.jpg%3Fitok%3DR1XOdhXs&q=75)
 
-逮捕示意档案照。（图：亚洲新闻台CNA/Hanidah Amin）
+2023年7月13日，新加坡主权财富基金新加坡政府投资公司（GIC）办公室的标志。（图：路透社档案照）
 
-一名21岁男子涉嫌在义顺一座组屋底层非礼陌生女子，在干案同天被逮捕。
+据报道，GIC预计将成为Oyo母公司PRISM首次公开售股的最大锚定投资者之一。
 
-警方透露，是在昨天凌晨12点30分左右接获求助电话。初步调查显示，一名女子在义顺环路第141座组屋底层被陌生男嫌犯非礼。
+PRISM计划向锚定投资者筹集约150亿7000万印度卢比；GIC、Oyo和印度人寿保险公司未置评。
 
-涉嫌男子昨天被捕，明天将在非礼罪名下被控上法庭。
+PRISM定11日公开售股，18日在印度两大交易所挂牌，估值最高25亿美元。
 
-一名21岁男子涉嫌在义顺一座组屋底层非礼陌生女子，在干案当天被逮捕。警方今天（8日）发文告透露，昨天（7日）凌晨12点30分左右接获求助电话。初步调查显示，一名女子在义顺环路第141座组屋底层被陌生男子非礼。来自兀兰警署及警方行动指挥中心（Police Operations Command Centre）的警员通过后续跟进及警方电眼录到的影像确定男嫌犯的身份，并在同一天将他逮捕。这名21岁男子将在明天（9日）以非礼罪被控上法庭。非礼罪名一旦成立，男子可面对最长三年监禁、罚款或鞭刑，或这三类惩罚的任一组合。警方重申，对威胁社区个人安全的性罪犯采取零容忍的态度。违法者必定会依法严惩。“公众务必保持警惕。一旦发现性犯罪或得知有人被非礼，应立即向警方报案。”
+GIC reportedly set to be among key anchor investors in Oyo parent's India listing
 
-组屋楼下非礼女子 21岁男同天被捕明面控
+GIC is expected to be among the largest anchor investors in Oyo parent PRISM's initial public offering, according to reports. PRISM plans to raise about 15.07 billion Indian rupees from anchor investors. GIC, Oyo and the Life Insurance Corporation of India did not comment. PRISM is set to launch its public offering on Nov 11 and list on India's two main exchanges on Nov 18, at a valuation of up to US$2.5 billion.
 
-F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
+据报道，新加坡政府投资公司GIC预计将成为印度经济型连锁酒店Oyo母公司首次公开售股的最大锚定投资者（anchor investor）之一。
 
-![F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141843.jpg%3Fitok%3DM9jELvRL&q=75)
+这项上市计划已延宕多时。《路透社》引述银行业消息人士的话说，Oyo母公司PRISM计划向锚定投资者筹集150亿7000万印度卢比，约相等于2亿1000多万新元。
 
-迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家
+Oyo、GIC和另一家潜在锚定投资者印度人寿保险公司，都还没有对报道置评。
 
-![迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F27%2Fmolest.jpg%3Fitok%3D73G39CuX&q=75)
+PRISM定后天（11日）正式公开售股，为期五天。锚定投资者可从明天（10日）起认购股票。
 
-超市内非礼12岁女童臀部 商品陈列员被判坐牢五周
+公司计划通过首次公开售股，总共筹集3亿6千零25万美元，使公司估值最高可达25亿美元，远低于《路透社》早前报道、公司在2021年寻求高达120亿美元的估值。
 
-![超市内非礼12岁女童臀部 商品陈列员被判坐牢五周](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fistock-637755688.jpg%3Fitok%3DjM1Wswj5&q=75)
+公司计划下个星期五（18日）在印度国家证券交易所和孟买证券交易所挂牌上市。
 
-> 原文出處：[组屋楼下非礼女子 21岁男同天被捕明面控](https://www.8world.com/singapore/man-arrested-for-alleged-outrage-of-modesty-hdb-void-deck-3363776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一](https://www.8world.com/world/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-3363986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -668,36 +712,6 @@ Australia Post has suffered a cybersecurity incident that exposed the personal d
 
 
 ---
-## 巴基斯坦证实夜间空袭阿富汗 击毙30多名涉铜金矿袭击“恐怖分子”
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_185057.png%3Fitok%3Df352xH9r&q=75)
-
-巴方的空袭造成三名阿富汗安全人员死亡。。（图：美联社）
-
-巴基斯坦证实夜间空袭阿富汗尼姆鲁兹省，称击毙30多名涉俾路支省铜金矿袭击的“恐怖分子”。
-
-巴基斯坦称打击目标是“恐怖活动策划及支援中心”；阿富汗塔利班政府称空袭造成3名阿富汗安全人员死亡。
-
-巴基斯坦此前指阿富汗境内人员策划矿场袭击，造成8人死亡；俾路支解放阵线宣称负责。
-
-Pakistan confirms overnight strike in Afghanistan, says more than 30 'terrorists' linked to copper-gold mine attack killed
-
-Pakistan confirmed an overnight air strike in Afghanistan's Nimruz province, saying it killed more than 30 "terrorists" linked to the attack on a copper-gold mine in Balochistan. Pakistan said the target was a "terrorist activity planning and support centre"; the Taliban government in Afghanistan said the strike killed three Afghan security personnel. Pakistan had earlier accused people in Afghanistan of planning the mine attack, which killed eight people; the Baloch Liberation Front claimed responsibility.
-
-巴基斯坦证实，在夜间对阿富汗发动空袭，击毙30多名同俾路支省铜金矿袭击事件有关的“恐怖分子”。
-
-巴基斯坦新闻部长塔拉尔（Attaullah Tarar）表示，巴方对阿富汗西南部边境省份尼姆鲁兹省（Nimroz）展开了一次“精准打击”，目标是一处被巴方形容为“恐怖活动策划及支援中心”的设施。
-
-阿富汗塔利班政府则表示，巴方的空袭造成三名阿富汗安全人员死亡。
-
-较早前，巴基斯坦指责阿富汗境内人员策划矿场袭击事件，造成八人死亡，包括三名外国公民。俾路支解放阵线宣称对袭击负责。
-
-> 原文出處：[巴基斯坦证实夜间空袭阿富汗 击毙30多名涉铜金矿袭击“恐怖分子”](https://www.8world.com/world/afghanistan-pakistan-airstrike-southwestern-nimroz-province-3363686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚
 
 *2026-12-09*
@@ -986,91 +1000,39 @@ English Premier League
 
 
 ---
-## 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+## 传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+右为艺人使用AI生成图。（图：艺人社交媒体）
 
-颜天发（左）出道早于李荣达。（图：发型师社交媒体）
+（综合讯） 台湾34岁男星沈建宏近日卷入与前同事的行李箱纠纷，又遭爆料因态度不佳、不尊重他人，被新加坡驻唱酒吧开除。对此，沈建宏在社交媒体发表严正声明，并公开与酒吧负责人的对话截图反击。
 
-本地明星御用发型师颜天发（David Gan）日前宣布将 结束经营多年的高级发廊Passion Hair Salon ，引发演艺与时尚圈高度关注。令人暖心的是，向来在外界眼中与他“王不见王”的另一位本地资深发型师李荣达（Addy Lee），今天（8日）下午也在社媒上发文送上诚挚祝福。
+沈建宏晒出的对话截图显示，新加坡酒吧Zing负责人表示，“你的离职是我跟你协商好的”，并解释由于沈建宏每月的工作时间太短，公司无法接受，双方才决定结束合作。对方也强调：“这个也是你自己选择离开的。”
 
-在本地美发与时尚圈，颜天发与李荣达同样执掌明星造型江山，多年来常被外界拿来比较，甚至一度传出两人水火不容。
+沈建宏指出，相关不实言论已严重损害他的名誉及演艺工作权益。他澄清，离开Zing是出于个人生涯规划，双方结束合作涉及工作安排、出勤时间及休息安排等方面的协调，并非因不尊重他人而遭开除。
 
-然而，在颜天发宣布卸下重担的这一刻，李荣达却选择以一位同样在美发界打拼多年的同行身份，给予他最温暖的肯定与祝福。
+此外，他也强调，离开酒吧与前同事凯凯之间的私人纠纷无关，并指酒吧负责人已明确表示，公司并未参与，也无从评判双方的私人事务。
 
-李荣达写道，两人虽只是在秀场结识的同行，但他打从心底敬佩这位优秀的造型师：“64岁退休，想过自己喜欢、自由自在的生活，我非常为你开心。做一个明星发型师，要放掉一切真的不容易，David也是为新加坡打出国际知名度的明星造型师。”
+沈建宏无奈感叹：“造谣一张嘴，辟谣跑断腿。”他感谢所有关心及信任他的朋友和粉丝，并表示将继续专注于演艺事业及音乐作品。
 
-深知行业甘苦的李荣达，字里行间流露出对同行的体恤。他感慨，发型师是一份既不容易又非常劳累的工作，很容易把身体搞垮，因此他非常尊重全世界的发型师，更盛赞颜天发“是新加坡的一个Icon（标志性人物），非常棒、值得被尊重的发型师”。
+沈建宏与凯凯的行李箱纠纷发生于11月底。凯凯指控，沈建宏未经同意擅自拿走行李箱，还将行李箱转借给友人，导致箱内5万台币（约1900新元）现金不翼而飞。
 
-文末，李荣达不仅祝愿颜天发身体健康、幸福快乐，更霸气护航，劝他不必理会外界的流言蜚语：“不用care（在意）一些乱七八糟的人讲的难听话，有些人就是不喜欢人家过得比他好。开心做自己喜欢做的事情，开开心心、快快乐乐、健康地生活。David，祝你永远年轻开心、身体健康，真心的祝福和尊重您。”
+沈建宏此前则发表声明，强调行李箱的借用及归还方式均经过双方同意，反控对方扭曲事实，并表示已搜证，不排除提告。
 
-从昔日外界眼中的“既生瑜，何生亮”，到如今在人生转折点上的温柔致意，两位新加坡美发界重量级人物用行动证明：唯有真正走过巅峰与艰辛的人，才最懂得彼此的不易。卸下光环后的颜天发，带着同行的敬意与祝福，正准备开启属于自己的自在人生。
+面对接连而来的爆料，沈建宏接受台湾《壹苹新闻网》专访时透露：“对的，目前已经交由律师处理，寄律师函／存证信函。”
 
-![红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DG50VhxE2&q=75)
+据台媒报道， 沈建宏在新加坡酒吧驻唱一年多，目前已离职返台休养。外界担心他失去收入来源，不过，他透露自己投资的医美诊所及普拉提教室仍在营运，身为股东的他仍有收入进账。
 
----
+至于演艺事业，沈建宏坦言已近4年没戏拍。他认为，近年来开拍的戏剧项目减少，加上人工智能（AI）带来的冲击，真人演员的演出机会也相对减少。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+目前，他主要忙于处理投资事业，闲暇时则陪伴家人及与老朋友叙旧。
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+沈建宏也感叹，今年特别不顺遂，年初便因阑尾炎动手术，住院及休养近一个月，之后又在新加坡驻唱期间遇到公司制度问题，返台后更接连卷入行李箱纠纷及爆料风波。
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+“回到台湾又遇到新闻事件，行李箱啊、又被造谣，唉，不知不觉就12月了。”他也透露，近日特地到台北行天宫走走。
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬](https://www.8world.com/e-news/addy-lee-pays-tribute-to-david-gan-3363636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-*2026-12-08*
-
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
-
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
-
-One remark by Diana Yang led Bobby Chen and Chyi Chin to fight in a restaurant
-
-In an interview, Bobby Chen recalled that before his debut, he had produced albums including Diana Yang's Glass Heart and Chyi Chin's Wolf, and also spoke for the first time about the inside story behind his early conflict with Chyi Chin. Back then, Yang thanked Chyi Chin on a programme as the “producer” of Glass Heart, without mentioning Bobby Chen, who had actually overseen the production, leaving him feeling deeply slighted. Bobby Chen later brought up the matter while drinking with Chyi Chin, and the argument escalated into a physical fight at a restaurant before Chen Hsiao-hsia stepped in to break it up; after years of not speaking, the two publicly reconciled because of arrangements made by a Hunan TV programme, and still keep in touch occasionally now.
-
-陈升受访回忆出道前曾制作杨林《玻璃心》、齐秦《狼》等专辑，也首度谈及自己与齐秦早年的冲突内幕。
-
-当年杨林在节目中感谢齐秦是《玻璃心》“制作老师”，未提真正操刀制作的陈升，让陈升深感受冷落。
-
-陈升后来与齐秦喝酒谈及此事，两人在餐厅争执升级并动手，最终由陈小霞劝开；双方冷战多年后，因湖南卫视节目安排公开和解，如今偶尔仍有联系。
-
-（综合讯）陈升近日接受访问，回忆出道当歌手前曾担任杨林《玻璃心》、齐秦《狼》等专辑制作人的往事，也揭开了他与齐秦曾在餐厅大打出手的内幕。
-
-虽然轰动一时的《玻》是齐秦的词曲创作，当年杨林上电视节目时，却公开感谢齐秦是她最感激的“制作老师”，却没有提到真正负责《玻》制作的陈升。
-
-陈升当时刚好在母亲面前夸耀自己的制作成果，看到节目后顿时觉得受到冷落，甚至气得哭了，心里有种被兄弟出卖的感觉。
-
-后来齐秦约陈升喝酒，两人谈起此事发生争执。陈升当面质问齐秦：“兄弟是这样当的？”齐秦也不甘示弱，两人一言不合便动手互殴，打到鼻子流血、餐厅玻璃瓶碎落一地，最后靠陈小霞出面劝架才平息。
-
-事后两人冷战多年，直到多年后齐秦邀请陈升上湖南卫视节目，安排机会公开和解，两人才重新找回昔日兄弟情谊。
-
-两人如今偶尔仍有联系，也回到了从前的感觉。 觉。
-
-66岁陈升传乌龙死讯！恬娃紧急撤回悼念文
-
-![66岁陈升传乌龙死讯！恬娃紧急撤回悼念文](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F07%2F20250307_ent_bobby-chen_01.jpg%3Fitok%3DKUnOU6Q-&q=75)
-
-经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！
-
-![经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ent_mbs_concert_01.jpg%3Fitok%3DuHZzgtmp&q=75)
-
-与齐秦分手后单身至今！王祖贤坦言：情债已经还完
-
-![与齐秦分手后单身至今！王祖贤坦言：情债已经还完](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ent_joey-wong.jpg%3Fitok%3DkuHRfNUa&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+过去曾自认是“恋爱脑”的沈建宏，近几年屡因感情风波登上新闻版面，如今对感情也变得更加谨慎。他透露自己已单身近3年，更无奈苦笑：“不敢恋爱了。”
 
 ---
 
@@ -1082,45 +1044,27 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[因为杨林的一句话，陈升和齐秦在餐厅打起来了！](https://www.8world.com/e-news/diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin-3363211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事](https://www.8world.com/e-news/taiwan-actor-denies-fired-by-singapore-bar-hits-back-former-colleague-3364016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-*2026-12-08*
+*2026-12-09*
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
 
-Golden Globe nominations out: Jeon Do-yeon becomes first Korean actor nominated for Best Actress, Drama
+王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
 
-The nominations for the 84th Golden Globe Awards have been announced, with Jeon Do-yeon in the running for Best Actress in a Motion Picture, Drama for “If Love Has a Tomorrow”, making her the first Korean actor to be nominated in that category; “If Love Has a Tomorrow” received four nominations in total. Christopher Nolan’s “The Odyssey” picked up nine nominations, making it this year’s most nominated film and setting a personal record for the most nominations for a single film by the director; Anne Hathaway is up for Best Supporting Actress in a Motion Picture for the film. Zendaya received nominations for leading actress in the film and television categories for “The Drama” and “Euphoria” respectively; Taylor Swift was nominated for Best Original Song for the end-credits track of “Toy Story 5”, while “Black Ball” and “Open Invitation” received seven nominations each.
+涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
 
-第84届金球奖入围名单出炉，全道嬿凭《假如爱有如果》角逐“最佳剧情片女主角”，成为首位获该奖项提名的韩国演员；《假如爱有如果》共入围4项。
+另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
 
-Christopher Nolan执导的“The Odyssey”拿下9项提名，成今年提名最多电影，也刷新他个人单片入围纪录；Anne Hathaway凭该片竞逐“最佳电影女配角”。
-
-Zendaya分别以“The Drama”和“Euphoria”入围电影、电视类女主角；Taylor Swift凭“Toy Story 5”片尾曲获“最佳原创歌曲”提名，“Black Ball”和“Open Invitation”各得7项提名。
-
-（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。
-
-Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。
-
-Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。
-
-Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
-
-“Black Ball”和“Open Invitation”则各获得7项提名。
-
-84th Golden Globe Awards
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
 
 ---
 
@@ -1132,7 +1076,45 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+*2026-12-09*
+
+Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
+
+（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
+
+Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
+
+然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
+
+短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
+
+2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
+
+![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
+
+![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
+
+![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
+
+![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1384,80 +1366,6 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
-## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3D--WNEBf5&q=75)
-
-（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
-
-据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
-
-截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
-
-王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
-
-涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
-
-另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
-
-至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_simuliu_robertdowneyjr.jpg%3Fitok%3DK-tmQrAC&q=75)
-
-Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
-
-（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
-
-Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
-
-然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
-
-短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
-
-2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
-
-![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
-
-![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
-
-![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
-
-![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！
 
 *2026-12-08*
@@ -1638,11 +1546,11 @@ Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：�
 
 *2026-12-08*
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_liu-yifei-donates-to-new-york-slain-chef-family.jpeg%3Fitok%3D3LmBWM_j&q=75)
 
@@ -1736,11 +1644,11 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 *2026-12-08*
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_king-kong-moves-to-guangzhou.png%3Fitok%3D50VanJFQ&q=75)
 
@@ -1782,11 +1690,11 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 *2026-12-08*
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_01.png%3Fitok%3DdbKsz6pK&q=75)
 
@@ -1835,176 +1743,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[江华夫妇家有喜事，大儿子迎娶相恋多年中学同学](https://www.8world.com/e-news/kwong-wa-son-marries-his-school-sweetheart-3363741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道
-
-*2026-12-08*
-
-一碗药材汤，可以承载多少回忆？从1946年在街头卖汤，到如今进驻商场，新加坡老字号陈生成药材汤（Tan Ser Seng Herbal Soup）走过80个年头，终于迎来创立以来的首次扩张，在Great World开设首家分店！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-11.jpeg%3Fitok%3DIZXzuVvB&q=75)
-
-第3代老板陈静芬、陈崇禄（摄影：李俊磊）
-
-从1946年在街头卖汤，到如今进驻商场，新加坡老字号陈生成药材汤（Tan Ser Seng Herbal Soup）走过80个年头，终于迎来创立以来的首次扩张，在Great World开设首家分店！
-
-对不少熟客来说，陈生成药材汤是芽笼的熟悉味道；对年轻一代而言，这家老字号或许还有些陌生。不过，随着新店开张，除了经典甲鱼汤、人参乌鸡汤及虫草花樱花鸡汤，你还能品尝到多款适合一家大小共享的家常料理。
-
-80年才迈出开分店的第一步，究竟是什么让这个家族品牌决定走出芽笼？第3代接班人又如何让传统药材汤吸引年轻人的味蕾？
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_1.jpg%3Fitok%3D1zzFac5C&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-1.jpg%3Fitok%3DJZrSGFbO&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_2.jpg%3Fitok%3D9UWQfz9N&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_LS_Tan-Ser-Seng--%285%29.jpg%3Fitok%3D6V46yamB&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_4.jpg%3Fitok%3D1ouV7K5e&q=75)
-
-陈生成药材汤创立于1946年，由第一代创办人陈亚柿（Tan Ah Sai）创办。当年，他以一碗碗现煮药材汤，为战后参与重建新加坡的工人提供热腾腾的食物。
-
-1973年，第2代陈巧成（Tan Khar Seng）接手家族生意，并与妻子郑雅荔（Tay Ah Lek）共同经营。1986年，他更以砂锅呈现甲鱼汤，为传统汤品带来新变化。餐馆后来于1992年落户芽笼Lorong Bachok，成为不少老饕熟悉的觅食地点。
-
-如今，家族生意传至第3代，由陈崇禄（Allan Tan）、姐姐陈静芬（Vivian Tan）及姐夫李必勇（Derrick Lee）共同打理。
-
-谈到为何等了80年才决定开设第2家店，陈崇禄受访时坦言，其实家族早已有扩张的念头，只是过去一直担心经验不足，也不断思考市场是否已经准备好。
-
-与其继续等待所谓的最佳时机，他们最终决定在品牌迎来80周年之际，勇敢踏出第一步。
-
-不过，从熟悉的芽笼老店走进购物商场，挑战远比想象中多。
-
-陈静芬透露芽笼老店的厨房空间较大，来到Great World后，团队必须适应面积较小的厨房，连员工的工作方式也得重新调整。
-
-此外，芽笼老店的顾客大多是专程前来用餐的熟客，购物商场却有截然不同的消费群。对他们来说，新店不只是复制老店的味道，更要重新建立顾客群，让更多人认识这个老字号。
-
-虽然开了新店，陈生成药材汤对传统煲汤工艺依然讲究。
-
-根据品牌介绍，厨房每天凌晨3am便开始准备，使用超过20种传统中药材，包括当归、党参、黄芪、玉竹、淮山、陈皮、红枣及枸杞等。
-
-汤底经过超过12小时的慢熬，每盅汤还需至少隔水炖煮2小时，让食材与药材的风味慢慢融合。
-
-不过，传承80年的秘方并非完全一成不变。
-
-陈崇禄透露，祖父传下来的配方一直保留至今，但家族也会随着时代和顾客口味，适度调整汤的咸度与浓淡。
-
-陈静芬忆述，祖父当年的汤底比较清澈，像肉骨茶一样，盛在小碗里售卖。到了父亲这一代，开始以砂锅呈现汤品；如今第3代则更重视顾客反馈，逐渐朝浓郁、少油、少盐及少糖的方向调整。
-
-最有趣的是，即使家族生意已经交棒给第3代，父亲仍然没有完全放手！
-
-陈静芬透露，父亲几乎每天都会到Great World新店，亲自试汤，确保味道符合老店的标准。
-
-从厨房到餐桌，一碗汤不仅有代代相传的秘方，还有上一代对品质的坚持。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-2.jpeg%3Fitok%3DKTNDtz77&q=75)
-
-来到陈生成药材汤，当然不能错过传承多年的招牌汤品。
-
-经典甲鱼汤（Double Boiled Turtle Soup，$16） 是品牌最具代表性的料理之一，也是创办人当年创业时便开始售卖的汤品。
-
-汤品以淡水甲鱼搭配传统中药材炖煮，并加入少量家族自制药酒提味。
-
-对于从未吃过甲鱼的年轻人来说，光听名字可能就有些却步。
-
-陈静芬却认为不妨先从喝汤开始，再慢慢认识甲鱼肉的口感。她形容甲鱼肉的质地与鸡肉有些相似，裙边则带有类似猪脚皮的口感。
-
-她也强调不会勉强顾客尝试，毕竟接受一种不熟悉的食材需要时间，或许经过朋友推荐，食客便会愿意踏出第一步。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-3.jpg%3Fitok%3DE0kwnbUc&q=75)
-
-如果对甲鱼汤仍有顾虑，不妨从接受度较高的鸡汤入门。
-
-人参乌鸡汤（Ginseng Black Chicken Soup，$15） 是第2代郑雅荔研发的招牌汤品，以乌鸡搭配中药材隔水炖煮。特别的是，每份汤都加入一整支人参，而不是使用人参粉，让食客能看见实实在在的用料。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-4.jpg%3Fitok%3D8eSp40OC&q=75)
-
-另一款 虫草花樱花鸡汤（Cordyceps Flower Sakura Chicken Soup，$15） 则由陈静芬研发，以樱花鸡、虫草花及中药材入汤。
-
-所使用的樱花鸡来自本地供应商Kee Song，这些鸡只采用无抗生素饲养方式，农场甚至会播放莫扎特音乐。
-
-陈静芬笑说不少朋友都好奇，为何他们家的鸡肉煮过后依然鲜嫩、不容易变柴。除了食材本身的特点，厨房的处理方式也是关键。
-
-对于想尝试药材汤，却不习惯浓重药材味的年轻食客来说，鸡汤或许是比较容易接受的第一步。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-5.jpg%3Fitok%3DEtiWtGem&q=75)
-
-除了药材汤，Great World新店也提供多款适合搭配汤品享用的家常菜。
-
-其中， 柿子咕噜肉（Persimmon Sweet & Sour Pork，$14.90） 不只是创意料理，更藏着向第一代创办人致敬的巧思。
-
-炸至香脆的猪肉裹上柚子酸甜酱汁，再搭配柔软的柿饼，结合酸、甜与不同层次的口感。
-
-这道菜之所以选用柿子，是因为创办人陈亚柿的名字中带有“柿”字。菜名同时取自“柿柿如意”的谐音，寓意“事事如意”，也寄托着家族对未来发展的美好祝愿。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-6.jpg%3Fitok%3DB1F2WjWi&q=75)
-
-喜欢鱼料理的话，可以试试 黄辣椒蒸鲈鱼（Steamed Seabass with Yellow Chilli Sauce，$16.90） 。鲈鱼铺在金针菇上蒸熟，再淋上以黄辣椒、蒜头和姜调制的酱汁，带出鲜香与微辣风味。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-7.jpg%3Fitok%3Ds8F52Nma&q=75)
-
-另一款 潮州橄榄菜蒸鲈鱼（Steamed Seabass with Teochew Olive Vegetable，$16.90） 则结合橄榄菜的咸香、猪油渣的香脆，以及姜丝、葱丝和红辣椒，呈现带有潮州风味的家常料理。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-8.jpg%3Fitok%3DEptDDnhx&q=70)
-
-想来点清爽的配菜，也可以选择 翡翠豆腐（Jade Tofu，$10.90） 。豆腐每天以新鲜豆浆制作，而非使用豆腐粉，再搭配青菜，口感细嫩。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-9.jpg%3Fitok%3DB_s-rmRU&q=75)
-
-至于 香菇虾米芋头饭（Yam Rice with Mushroom & Dried Shrimp，$2.50） ，则以芋头、香菇及虾米增添香气，搭配一盅热汤，就是一顿简单又有满足感的餐食。
-
-提到药材汤，许多年轻人可能会联想到长辈、进补，甚至认为只有身体不舒服时才需要喝。不过，陈崇禄观察到，2019冠状病毒疫情之后，人们对健康和日常饮食越来越重视，年轻消费者对药材及中式养生食品的接受度也有所提高。
-
-为了吸引年轻人，他希望先通过比较容易接受的鸡汤等产品，让顾客认识品牌，再逐步尝试其他传统汤品。
-
-陈静芬则正在修读为期2年的药膳课程，希望进一步了解食材与药材的搭配，并将所学运用在未来的菜品研发上。
-
-她认为除了让食客知道汤好喝，也应该让他们更清楚每款汤使用什么食材，以及传统药膳的饮食理念。
-
-为此，团队也重视员工培训，希望服务人员能够正确介绍产品，而不是只懂得推荐菜品。
-
-对于这个传承3代的家族来说，创新不一定意味着抛弃传统，而是让熟悉的味道，以更贴近现代生活的方式继续流传。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-10.jpg%3Fitok%3DBLg1SCzd&q=75)
-
-第三代老板陈崇禄（Allan Tan）（图：商家提供）
-
-虽然Great World新店才刚起步，但外界难免好奇，陈生成药材汤未来是否还会继续扩张。对此，陈崇禄并不急着谈下一家分店。
-
-他认为现阶段最重要的是先把新店经营稳定，维持品牌80年来建立的口碑，再考虑下一步的发展。
-
-至于家族生意是否会继续传给第4代，陈静芬坦言不会强求孩子接班。
-
-她透露女儿最近也开始到店里帮忙，希望让孩子亲身体会餐饮工作的辛苦，明白家族80年的事业得来不易，再决定是否有兴趣延续这份传承。
-
-对陈崇禄和陈静芬而言，药材汤早已融入日常生活。
-
-陈崇禄回忆小时候一家人住在芽笼餐馆楼上，父母忙着做生意，放学后便直接到店里吃饭。对他来说，从小喝汤是再平常不过的事。
-
-陈静芬也记得小时候上学前，父母常常简单地盛一碗饭，再加入热汤，就成了一顿温暖的早餐。
-
-从祖父当年卖出的一碗汤，到父亲守护的砂锅滋味，再到如今第3代将品牌带进购物商场，80年间改变的是环境与经营方式，不变的则是家人围坐一起喝汤的温度。
-
-或许，一碗好汤最珍贵的，从来不只是用了多少名贵药材，而是那份愿意花时间慢慢熬煮、代代相传的心意。
-
-Great World新店 地址：Great World, 1 Kim Seng Promenade, #B1-106/107，Singapore 237994 时间：11am-10pm
-
-芽笼老店 地址：29 Lorong Bachok，Singapore 387791 时间：11am-8.30pm
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道](https://www.8world.com/food/tan-ser-seng-herbal-soup-celebrates-80-years-with-first-ever-expansion-3363681)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2262,6 +2000,58 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+*2026-12-08*
+
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_movies_84th-golden-globe-nominations-jeon-do-yeon-makes-history.jpeg%3Fitok%3DPt0uhrNU&q=75)
+
+Golden Globe nominations out: Jeon Do-yeon becomes first Korean actor nominated for Best Actress, Drama
+
+The nominations for the 84th Golden Globe Awards have been announced, with Jeon Do-yeon in the running for Best Actress in a Motion Picture, Drama for “If Love Has a Tomorrow”, making her the first Korean actor to be nominated in that category; “If Love Has a Tomorrow” received four nominations in total. Christopher Nolan’s “The Odyssey” picked up nine nominations, making it this year’s most nominated film and setting a personal record for the most nominations for a single film by the director; Anne Hathaway is up for Best Supporting Actress in a Motion Picture for the film. Zendaya received nominations for leading actress in the film and television categories for “The Drama” and “Euphoria” respectively; Taylor Swift was nominated for Best Original Song for the end-credits track of “Toy Story 5”, while “Black Ball” and “Open Invitation” received seven nominations each.
+
+第84届金球奖入围名单出炉，全道嬿凭《假如爱有如果》角逐“最佳剧情片女主角”，成为首位获该奖项提名的韩国演员；《假如爱有如果》共入围4项。
+
+Christopher Nolan执导的“The Odyssey”拿下9项提名，成今年提名最多电影，也刷新他个人单片入围纪录；Anne Hathaway凭该片竞逐“最佳电影女配角”。
+
+Zendaya分别以“The Drama”和“Euphoria”入围电影、电视类女主角；Taylor Swift凭“Toy Story 5”片尾曲获“最佳原创歌曲”提名，“Black Ball”和“Open Invitation”各得7项提名。
+
+（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。
+
+Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。
+
+Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。
+
+Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
+
+“Black Ball”和“Open Invitation”则各获得7项提名。
+
+84th Golden Globe Awards
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
 
 *2026-12-07*
@@ -2324,38 +2114,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 新片上映：Zero A.D.: The Birth of Christ
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_01.jpg%3Fitok%3DPSBa0hpq&q=75)
-
-筹备12年、豪华卡士阵容携手“ Sound of Freedom ” 亿万导演Alejandro Monteverde打造的史诗电影“Zero A.D.: The Birth of Christ”改编自《圣经》中的《马太福音》，集结Deva Cassel、Sam Worthington及Ben Mendelsohn主演。
-
-剧情讲述残暴多疑的希律王（Jim Caviezel饰）听闻预言，将有一位改变历史的婴孩降生，未来将夺走他的王位。为了保住权力，希律王下令屠杀伯利恒所有的男婴。
-
-年轻的玛利亚（Deva Cassel饰）与约瑟只能带着刚出生的孩子逃亡，在希律王的血腥追杀下，守护这个被寄予救世希望的生命……
-
-谈及拍摄过程，导演Alejandro Monteverde透露，他曾告诉剧组，光是做到百分之百还不够，必须付出百分之两百的努力。他也分享如何善用自然环境，将电影打造为一幅“会动的画作”，并透露全片近95%的画面皆采实景拍摄。历经长达77天的拍摄，他形容每天都是最艰难的一天。
-
-其中，一场长达7分钟的长镜头更成为拍摄过程中的一大挑战。此外，他也谈到自己心目中圣诞节真正的意义，希望透过这部电影，让观众对圣诞节有更深刻的理解，甚至在电影结束后，才真正开始思考作品所传达的讯息。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_02.jpeg%3Fitok%3DDyukmxAC&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新片上映：Zero A.D.: The Birth of Christ](https://www.8world.com/movies-shows/zero-ad-3362481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
 *2026-12-07*
@@ -2404,11 +2162,11 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
 
@@ -2459,6 +2217,176 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道
+
+*2026-12-08*
+
+一碗药材汤，可以承载多少回忆？从1946年在街头卖汤，到如今进驻商场，新加坡老字号陈生成药材汤（Tan Ser Seng Herbal Soup）走过80个年头，终于迎来创立以来的首次扩张，在Great World开设首家分店！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-11.jpeg%3Fitok%3DIZXzuVvB&q=75)
+
+第3代老板陈静芬、陈崇禄（摄影：李俊磊）
+
+从1946年在街头卖汤，到如今进驻商场，新加坡老字号陈生成药材汤（Tan Ser Seng Herbal Soup）走过80个年头，终于迎来创立以来的首次扩张，在Great World开设首家分店！
+
+对不少熟客来说，陈生成药材汤是芽笼的熟悉味道；对年轻一代而言，这家老字号或许还有些陌生。不过，随着新店开张，除了经典甲鱼汤、人参乌鸡汤及虫草花樱花鸡汤，你还能品尝到多款适合一家大小共享的家常料理。
+
+80年才迈出开分店的第一步，究竟是什么让这个家族品牌决定走出芽笼？第3代接班人又如何让传统药材汤吸引年轻人的味蕾？
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_1.jpg%3Fitok%3D1zzFac5C&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-1.jpg%3Fitok%3DJZrSGFbO&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_2.jpg%3Fitok%3D9UWQfz9N&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_LS_Tan-Ser-Seng--%285%29.jpg%3Fitok%3D6V46yamB&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-_4.jpg%3Fitok%3D1ouV7K5e&q=75)
+
+陈生成药材汤创立于1946年，由第一代创办人陈亚柿（Tan Ah Sai）创办。当年，他以一碗碗现煮药材汤，为战后参与重建新加坡的工人提供热腾腾的食物。
+
+1973年，第2代陈巧成（Tan Khar Seng）接手家族生意，并与妻子郑雅荔（Tay Ah Lek）共同经营。1986年，他更以砂锅呈现甲鱼汤，为传统汤品带来新变化。餐馆后来于1992年落户芽笼Lorong Bachok，成为不少老饕熟悉的觅食地点。
+
+如今，家族生意传至第3代，由陈崇禄（Allan Tan）、姐姐陈静芬（Vivian Tan）及姐夫李必勇（Derrick Lee）共同打理。
+
+谈到为何等了80年才决定开设第2家店，陈崇禄受访时坦言，其实家族早已有扩张的念头，只是过去一直担心经验不足，也不断思考市场是否已经准备好。
+
+与其继续等待所谓的最佳时机，他们最终决定在品牌迎来80周年之际，勇敢踏出第一步。
+
+不过，从熟悉的芽笼老店走进购物商场，挑战远比想象中多。
+
+陈静芬透露芽笼老店的厨房空间较大，来到Great World后，团队必须适应面积较小的厨房，连员工的工作方式也得重新调整。
+
+此外，芽笼老店的顾客大多是专程前来用餐的熟客，购物商场却有截然不同的消费群。对他们来说，新店不只是复制老店的味道，更要重新建立顾客群，让更多人认识这个老字号。
+
+虽然开了新店，陈生成药材汤对传统煲汤工艺依然讲究。
+
+根据品牌介绍，厨房每天凌晨3am便开始准备，使用超过20种传统中药材，包括当归、党参、黄芪、玉竹、淮山、陈皮、红枣及枸杞等。
+
+汤底经过超过12小时的慢熬，每盅汤还需至少隔水炖煮2小时，让食材与药材的风味慢慢融合。
+
+不过，传承80年的秘方并非完全一成不变。
+
+陈崇禄透露，祖父传下来的配方一直保留至今，但家族也会随着时代和顾客口味，适度调整汤的咸度与浓淡。
+
+陈静芬忆述，祖父当年的汤底比较清澈，像肉骨茶一样，盛在小碗里售卖。到了父亲这一代，开始以砂锅呈现汤品；如今第3代则更重视顾客反馈，逐渐朝浓郁、少油、少盐及少糖的方向调整。
+
+最有趣的是，即使家族生意已经交棒给第3代，父亲仍然没有完全放手！
+
+陈静芬透露，父亲几乎每天都会到Great World新店，亲自试汤，确保味道符合老店的标准。
+
+从厨房到餐桌，一碗汤不仅有代代相传的秘方，还有上一代对品质的坚持。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-2.jpeg%3Fitok%3DKTNDtz77&q=75)
+
+来到陈生成药材汤，当然不能错过传承多年的招牌汤品。
+
+经典甲鱼汤（Double Boiled Turtle Soup，$16） 是品牌最具代表性的料理之一，也是创办人当年创业时便开始售卖的汤品。
+
+汤品以淡水甲鱼搭配传统中药材炖煮，并加入少量家族自制药酒提味。
+
+对于从未吃过甲鱼的年轻人来说，光听名字可能就有些却步。
+
+陈静芬却认为不妨先从喝汤开始，再慢慢认识甲鱼肉的口感。她形容甲鱼肉的质地与鸡肉有些相似，裙边则带有类似猪脚皮的口感。
+
+她也强调不会勉强顾客尝试，毕竟接受一种不熟悉的食材需要时间，或许经过朋友推荐，食客便会愿意踏出第一步。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-3.jpg%3Fitok%3DE0kwnbUc&q=75)
+
+如果对甲鱼汤仍有顾虑，不妨从接受度较高的鸡汤入门。
+
+人参乌鸡汤（Ginseng Black Chicken Soup，$15） 是第2代郑雅荔研发的招牌汤品，以乌鸡搭配中药材隔水炖煮。特别的是，每份汤都加入一整支人参，而不是使用人参粉，让食客能看见实实在在的用料。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-4.jpg%3Fitok%3D8eSp40OC&q=75)
+
+另一款 虫草花樱花鸡汤（Cordyceps Flower Sakura Chicken Soup，$15） 则由陈静芬研发，以樱花鸡、虫草花及中药材入汤。
+
+所使用的樱花鸡来自本地供应商Kee Song，这些鸡只采用无抗生素饲养方式，农场甚至会播放莫扎特音乐。
+
+陈静芬笑说不少朋友都好奇，为何他们家的鸡肉煮过后依然鲜嫩、不容易变柴。除了食材本身的特点，厨房的处理方式也是关键。
+
+对于想尝试药材汤，却不习惯浓重药材味的年轻食客来说，鸡汤或许是比较容易接受的第一步。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-5.jpg%3Fitok%3DEtiWtGem&q=75)
+
+除了药材汤，Great World新店也提供多款适合搭配汤品享用的家常菜。
+
+其中， 柿子咕噜肉（Persimmon Sweet & Sour Pork，$14.90） 不只是创意料理，更藏着向第一代创办人致敬的巧思。
+
+炸至香脆的猪肉裹上柚子酸甜酱汁，再搭配柔软的柿饼，结合酸、甜与不同层次的口感。
+
+这道菜之所以选用柿子，是因为创办人陈亚柿的名字中带有“柿”字。菜名同时取自“柿柿如意”的谐音，寓意“事事如意”，也寄托着家族对未来发展的美好祝愿。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-6.jpg%3Fitok%3DB1F2WjWi&q=75)
+
+喜欢鱼料理的话，可以试试 黄辣椒蒸鲈鱼（Steamed Seabass with Yellow Chilli Sauce，$16.90） 。鲈鱼铺在金针菇上蒸熟，再淋上以黄辣椒、蒜头和姜调制的酱汁，带出鲜香与微辣风味。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-7.jpg%3Fitok%3Ds8F52Nma&q=75)
+
+另一款 潮州橄榄菜蒸鲈鱼（Steamed Seabass with Teochew Olive Vegetable，$16.90） 则结合橄榄菜的咸香、猪油渣的香脆，以及姜丝、葱丝和红辣椒，呈现带有潮州风味的家常料理。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-8.jpg%3Fitok%3DEptDDnhx&q=70)
+
+想来点清爽的配菜，也可以选择 翡翠豆腐（Jade Tofu，$10.90） 。豆腐每天以新鲜豆浆制作，而非使用豆腐粉，再搭配青菜，口感细嫩。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-9.jpg%3Fitok%3DB_s-rmRU&q=75)
+
+至于 香菇虾米芋头饭（Yam Rice with Mushroom & Dried Shrimp，$2.50） ，则以芋头、香菇及虾米增添香气，搭配一盅热汤，就是一顿简单又有满足感的餐食。
+
+提到药材汤，许多年轻人可能会联想到长辈、进补，甚至认为只有身体不舒服时才需要喝。不过，陈崇禄观察到，2019冠状病毒疫情之后，人们对健康和日常饮食越来越重视，年轻消费者对药材及中式养生食品的接受度也有所提高。
+
+为了吸引年轻人，他希望先通过比较容易接受的鸡汤等产品，让顾客认识品牌，再逐步尝试其他传统汤品。
+
+陈静芬则正在修读为期2年的药膳课程，希望进一步了解食材与药材的搭配，并将所学运用在未来的菜品研发上。
+
+她认为除了让食客知道汤好喝，也应该让他们更清楚每款汤使用什么食材，以及传统药膳的饮食理念。
+
+为此，团队也重视员工培训，希望服务人员能够正确介绍产品，而不是只懂得推荐菜品。
+
+对于这个传承3代的家族来说，创新不一定意味着抛弃传统，而是让熟悉的味道，以更贴近现代生活的方式继续流传。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-10.jpg%3Fitok%3DBLg1SCzd&q=75)
+
+第三代老板陈崇禄（Allan Tan）（图：商家提供）
+
+虽然Great World新店才刚起步，但外界难免好奇，陈生成药材汤未来是否还会继续扩张。对此，陈崇禄并不急着谈下一家分店。
+
+他认为现阶段最重要的是先把新店经营稳定，维持品牌80年来建立的口碑，再考虑下一步的发展。
+
+至于家族生意是否会继续传给第4代，陈静芬坦言不会强求孩子接班。
+
+她透露女儿最近也开始到店里帮忙，希望让孩子亲身体会餐饮工作的辛苦，明白家族80年的事业得来不易，再决定是否有兴趣延续这份传承。
+
+对陈崇禄和陈静芬而言，药材汤早已融入日常生活。
+
+陈崇禄回忆小时候一家人住在芽笼餐馆楼上，父母忙着做生意，放学后便直接到店里吃饭。对他来说，从小喝汤是再平常不过的事。
+
+陈静芬也记得小时候上学前，父母常常简单地盛一碗饭，再加入热汤，就成了一顿温暖的早餐。
+
+从祖父当年卖出的一碗汤，到父亲守护的砂锅滋味，再到如今第3代将品牌带进购物商场，80年间改变的是环境与经营方式，不变的则是家人围坐一起喝汤的温度。
+
+或许，一碗好汤最珍贵的，从来不只是用了多少名贵药材，而是那份愿意花时间慢慢熬煮、代代相传的心意。
+
+Great World新店 地址：Great World, 1 Kim Seng Promenade, #B1-106/107，Singapore 237994 时间：11am-10pm
+
+芽笼老店 地址：29 Lorong Bachok，Singapore 387791 时间：11am-8.30pm
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道](https://www.8world.com/food/tan-ser-seng-herbal-soup-celebrates-80-years-with-first-ever-expansion-3363681)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3422,11 +3350,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

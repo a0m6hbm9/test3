@@ -12,7 +12,7 @@
 
 *2026-12-09*
 
-前香港立法會議員、澳洲律師許智峯證實，澳洲聯邦警察 (AFP) 在 12 月 8 日公布拘捕消息前，曾與他聯絡。又表示聯邦警察提供的資料有限，作為一名律師，在案件進入司法程序期間，不會就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
+前香港立法會議員、澳洲律師許智峯證實，澳洲聯邦警察 (AFP) 在 12 月 8 日公布拘捕消息前，曾與他聯絡。他透露聯邦警察提供的資料有限，作為一名律師，在案件進入司法程序期間，不會就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tedhui-09122026/ygg5384ei)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 

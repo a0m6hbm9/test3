@@ -18,13 +18,13 @@ Sadie says the law failed her when a man in his 30s was allowed to argue she had
 
 
 ---
-## Thousands involved in online drug rape networks, says National Crime Agency
+## E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
-*2026-12-08*
+*2026-12-09*
 
-The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+Water pollution tests carried out along the Thames show E.coli spikes over the last year.
 
-> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,6 +48,16 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
+## Thousands involved in online drug rape networks, says National Crime Agency
+
+*2026-12-08*
+
+The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+
+> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## How AfD made history in Germany after election win
 
 *2026-12-08*
@@ -65,16 +75,6 @@ The former air freshener salesman became the first state premier from a far-righ
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Batman and Daredevil comic book author Frank Miller dies at 69
-
-*2026-12-08*
-
-Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
-
-> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ The Prince of Wales handed out pints during a visit to the city's Frankfurt Chri
 
 
 ---
+## Batman and Daredevil comic book author Frank Miller dies at 69
+
+*2026-12-08*
+
+Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
+
+> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## MPs approve initial £3bn to begin revamp of Parliament
 
 *2026-12-08*
@@ -245,16 +255,6 @@ The restrictions for under-16s will come into force in May and affect a host of 
 Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
 
 > 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Household levy being considered for BBC funding, minister confirms
-
-*2026-12-08*
-
-The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
-
-> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

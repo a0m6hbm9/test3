@@ -2,7 +2,7 @@
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
@@ -118,11 +118,13 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
 
 米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
 
@@ -172,8 +174,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社记者报道，国家和社会活动家米哈伊尔·米亚斯尼科维奇在与工会干部会晤“全白俄罗斯人民大会30年：劳动者在国家发展中的声音”上表示，全白俄罗斯人民大会是民主原则的典范，这些原则不仅被宣告，而且写入宪法。
@@ -206,6 +206,8 @@ Tuesday, 8 December 2026
 
 noindex /noindex /noindex
 
+卢卡申科：白罗斯愿推动加强全球水资源合作
+
 档案：别洛韦日协议签署与独联体成立 35 周年
 
 水作为国际资源：联合国为何在阿布扎比召集世界领导人
@@ -232,11 +234,15 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
 
 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
 
@@ -284,10 +290,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社从白俄罗斯外交部新闻处获悉，白俄罗斯外交部长马克西姆·雷任科夫在阿布扎比联合国水资源会议期间举行了一系列会晤。
@@ -320,7 +322,11 @@ Tuesday, 8 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -348,11 +354,17 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
 
 白俄工商会期待白中互派商务代表团数量进一步增长
 
@@ -398,12 +410,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社记者报道，白俄罗斯工商会副主席叶莲娜·马利诺夫斯卡娅在中国企业协会“丝绸之路指路明灯—2026”年度会议上向记者表示，白俄罗斯工商会通过组织商务代表团和商务论坛以及展览活动，为发展同中国在商界层面的合作作贡献。
@@ -420,6 +426,8 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
@@ -430,11 +438,13 @@ Tuesday, 8 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727792_49873_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -458,15 +468,29 @@ noindex /noindex /noindex
 
 
 ---
-## 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+## https://chn.belta.by/economics/view/100-49890-2026/
+
+> 原文出處：[https://chn.belta.by/economics/view/100-49890-2026/](https://chn.belta.by/economics/view/100-49890-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
 
 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
 
@@ -509,126 +533,6 @@ Tuesday, 8 December 2026
 乌克兰、白俄罗斯和俄罗斯之间的友好小组：议员谈如何恢复与邻国关
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
-
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_big.jpg&q=75)
-
-白通社明斯克12月8日电 白通社记者报道，中华人民共和国驻白俄罗斯特命全权大使张汶川在中国企业协会“丝绸之路指路明灯—2026”年度会议上表示，白俄罗斯与中国贸易额今年有望突破100亿美元，创历史新高。
-
-张汶川说：“中白关系处于历史最高水平，合作动力不断增强，企业互动日益有效和密集。”
-
-他强调，中国仍是白俄罗斯第二大贸易伙伴和第三大投资来源。他列举了中白工业园“巨石”、别尔吉汽车生产等标志性合作项目。他认为，两国务实合作潜力远未耗尽，双方将继续寻找新增长点、扩大协作、解决复杂问题。这位大使确信：“我认为，在双方共同努力下，中白经贸合作能够克服困难、解决出现的问题并取得更辉煌成就。”
-
-中国企业协会发挥重要纽带作用：团结企业、支持企业、促进交流并参与社会倡议。这位大使强调：“协会成员继续前进，为两国经济合作高质量发展作出积极贡献。协会是连接两国政府和企业的的重要桥梁。我相信它能发挥更重要作用。”
-
-这位大使呼吁协会更积极地与两国主管部门互动，帮助中国企业遵守白俄罗斯法律和市场规则，塑造中国企业的正面形象，不断提高企业工作质量，支持市场竞争，寻找互利解决方案，保障两国务实合作长期可持续发展。
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727792_49873_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796724786_49871_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-档案：别洛韦日协议签署与独联体成立 35 周年
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
-
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Tuesday, 8 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
-
-专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
-
-名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
-
-白俄罗斯代表团参加在香港举行的国家奥委会协会大会
-
-布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
-
-伊帕托夫：代际传承是维系认同、保障国家稳定的机制
-
-国家银行谈白俄罗斯中小企业十年成就及其对国家的作用
-
-白俄罗斯与巴拿马讨论双边和多边形式发展关系前景
-
-外交官：白俄罗斯和阿曼应利用彼此机会进入第三国市场
-
-获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
-
-2027年白俄罗斯GDP增长和通胀将如何？欧亚开发银行发布新预测
-
-大使：发展白俄罗斯-阿曼合作的制度基础已经建立
-
-双边合作与国际议程：卢卡申科与阿联酋总统会晤详情
-
-白俄罗斯代表团参加在香港举行的国家和地区奥委会协会大会
-
-"阿曼和卡塔尔商业指南"论坛在戈梅利汇聚120多名参与者
-
-白俄罗斯疗养院年初以来接待80多个国家的游客
-
-跆拳道选手斯特鲁涅茨和普雷舍夫斯基在欧洲青年大奖赛决赛中夺冠
-
-白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制
-
-乌克兰、白俄罗斯和俄罗斯之间的友好小组：议员谈如何恢复与邻国关
-
-卢卡申科呼吁终止非法制裁、不把水变成政治的人质
-
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_big.jpg&q=75)
 
@@ -676,6 +580,8 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
@@ -686,11 +592,13 @@ Tuesday, 8 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796735327_49881_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -718,11 +626,23 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
 
 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
 
@@ -762,18 +682,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
-
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社从外交部新闻处获悉，白俄罗斯与蒙古讨论了增加白俄罗斯药品供应和简化其在蒙古认证程序的问题。这一问题在白俄罗斯驻蒙古特命全权大使米哈伊尔·奥尔达会见蒙古卫生部长恩赫巴亚尔·巴特舒加尔时谈到。
@@ -784,6 +692,10 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
@@ -792,13 +704,13 @@ Tuesday, 8 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796735327_49881_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796729225_49872_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -814,8 +726,6 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
@@ -828,11 +738,23 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
 
 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
 
@@ -871,18 +793,6 @@ Tuesday, 8 December 2026
 乌克兰、白俄罗斯和俄罗斯之间的友好小组：议员谈如何恢复与邻国关
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
-
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
-
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_big.jpg&q=75)
 
@@ -910,21 +820,25 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727792_49873_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796724786_49871_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796721106_49867_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -940,8 +854,6 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
@@ -950,15 +862,35 @@ noindex /noindex /noindex
 
 
 ---
-## 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+## https://chn.belta.by/politics/view/-49886-2026/
+
+> 原文出處：[https://chn.belta.by/politics/view/-49886-2026/](https://chn.belta.by/politics/view/-49886-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 白俄罗斯代表团参加在香港举行的国家奥委会协会大会
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
 
 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
 
@@ -996,57 +928,41 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_big.jpg&q=75)
 
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+白通社明斯克12月8日电 白通社从国家奥委会新闻处获悉，白俄罗斯代表团参加在香港举行的第28届国家奥林匹克委员会协会大会。
 
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
+这一国际论坛汇聚了来自206个国家奥委会以及国际奥委会和体育联合会的1000多名代表。白俄罗斯代表团由国家奥委会主席维克托·卢卡申科率领。
 
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Fphoto_2026-12-08_11-19-03_rezultat03.jpg&q=75)
 
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
+国际奥委会主席柯丝蒂·考文垂强调：“今天世界是分裂的，体育是少数仍然让来自地球各个角落的人们聚集在一起、相互尊重地竞争的地方之一。我们的使命是保护这一空间。一些政治决定使运动员无法参加比赛。我们必须就公平和一致的体育规则达成一致，即使各国政府处于冲突之中。这并不意味着我们同意这些政府的行动。”
 
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Fphoto_2026-12-08_10-30-51_rezultat51.jpg&q=75)
 
-卢卡申科在联合国大会间隙的谈判日程从与阿联酋总统会见开始
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_big.jpg&q=75)
-
-白通社戈梅利12月8日电 白通社记者报道，白俄罗斯驻阿曼名誉领事阿卜杜拉·阿里-哈尔蒂在向戈梅利“阿曼和卡塔尔商业指南”国际论坛参与者发表的视频讲话中介绍了两国合作前景。
-
-这位名誉领事指出，论坛是在白俄罗斯总统不久前访问阿曼苏丹国之后举行的。阿卜杜拉·阿里-哈尔蒂列举说：“我们两国领导人商定发展两国经济、商业和投资。我们想邀请白俄罗斯企业来我们这里，了解关键行业的广泛机会和优惠，包括粮食安全、能源、采矿业、教育、医疗、技术和电信以及旅游。”
-
-去年，“白俄罗斯航空”开通了明斯克与塞拉莱之间的直航包机。这位名誉领事强调：“我们对即将到来的冬季寄予厚望，预计接待约6000名白俄罗斯游客。我们相信这一成功经验将成为进一步加强旅游联系的坚实基础。”
-
-阿卜杜拉·阿里-哈尔蒂指出，阿曼在世界主要贸易路线交汇处占据特殊战略位置。他指出：“我国的主要物流优势是三个大型深水港。从这里可直接进入人口超过20亿的市场。飞往那里约需两小时，海路到印度只需几天。”他建议白俄罗斯企业把阿曼视为向亚洲和非洲国家有效转出口商品的战略中心。
-
-“阿曼和卡塔尔商业指南”论坛在戈梅利汇聚了120多名参与者，包括来自不同国家的专家、白俄罗斯公司代表、商界和政权代表。
-
-议程聚焦国际活动四个关键方面：构建物流链、管理金融风险（结算、保险）、当地立法细节（从存在结构到税务后果）以及经商文化特点。论坛开幕后，工作继续在两场会议中进行。
-
-12月9日，为商界代表计划了商务日程，参观“戈梅利-拉通”自由经济区和企业。
+大会的核心事件是选举2030年前国家奥委会协会领导层。该组织新任主席为阿尔及利亚的非洲国家奥委会协会主席穆斯塔法·贝拉夫。香港论坛将持续至12月10日。
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716208_49858_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716516_49859_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796715717_49857_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796655377_49848_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
 
-雷任科夫披露卢卡申科访问阿联酋的谈判议程细节
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796655493_49849_medium.jpg&q=75)
-
-雷任科夫：白俄罗斯的经验将引起联合国水资源会议与会者兴趣
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -1062,19 +978,11 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
-> 原文出處：[名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心](https://chn.belta.by/politics/view/-49886-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49885-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49885-2026/](https://chn.belta.by/society/view/-49885-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -1082,11 +990,29 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
+
+名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+
+白俄罗斯代表团参加在香港举行的国家奥委会协会大会
 
 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
 
@@ -1119,24 +1045,6 @@ Tuesday, 8 December 2026
 乌克兰、白俄罗斯和俄罗斯之间的友好小组：议员谈如何恢复与邻国关
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
-
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
-
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
-
-卢卡申科在联合国大会间隙的谈判日程从与阿联酋总统会见开始
-
-卢卡申科祝贺独联体各国领导人独联体成立 35 周年
-
-卢卡申科抵达阿布扎比出席联合国水资源大会
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_big.jpg&q=75)
 
@@ -1162,21 +1070,25 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796735327_49881_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796729225_49872_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723447_49869_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723873_49868_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
 
 档案：别洛韦日协议签署与独联体成立 35 周年
 
@@ -1192,10 +1104,6 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
@@ -1204,21 +1112,33 @@ noindex /noindex /noindex
 
 
 ---
-## https://chn.belta.by/society/view/-49883-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49883-2026/](https://chn.belta.by/society/view/-49883-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
+## 家长应何时首次带孩子看正畸医生？
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
+
+名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+
+白俄罗斯代表团参加在香港举行的国家奥委会协会大会
 
 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
 
@@ -1252,107 +1172,47 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_big.jpg&q=75)
 
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+白通社明斯克12月8日电 白通社报道，什么影响儿童咬合形成、过早拔除乳牙有何危害、什么年龄应首次带孩子看正畸医生？正畸医生、教授、医学博士尤利娅·杰尼索娃在《主题·健康》项目中回答了这些问题及其他问题。
 
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
+问：正确的咬合是比美容更好的替代方案，这是真的吗？
 
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
+答：必须区分这两个概念，因为美容更多负责软组织、皮肤，而正畸是医学中处理牙颌系统的一部分。我们矫正面部骨架，即硬组织：牙齿、颌骨。矫正后，人们许多美容方面的需求消失，不需要严肃的侵入性程序。当咬合改善时，面部下三分之一自然改善，外观焕然一新。还有所谓面部牙科提升的概念：通过矫正牙齿位置、咬合、面部下三分之一高度，我们可以让脸显得更年轻。
 
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
+答：儿童首先是不良习惯。孩子有时吮手指、咬指甲、咬铅笔，做一些与咀嚼无关的副功能动作，这些都有负面影响。如果孩子用嘴呼吸，尤其是夜间，舌头位置不正确，就会形成牙颌畸形。此外，咀嚼无力是当今一代的通病。需要给孩子坚果、面包干、苹果，有负荷时颌骨才能良好发育。此外，龋齿和过早拔除乳牙也会导致牙颌系统发育障碍。还可以提到外伤以及遗传。遗传当然有影响，但我们现在也有能力改善这一方向。
 
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
+问：许多家长这样想：乳牙何必治，拔掉就行了？这可能导致什么？
 
-卢卡申科在联合国大会间隙的谈判日程从与阿联酋总统会见开始
+答：过早拔除乳牙后一个月内需要安装间隙保持器，在恒牙开始萌出时取下。但如果说龋齿，就必须尽一切努力让孩子不得龋齿：每天刷牙两次，不给他太多碳水化合物食物。
 
-卢卡申科祝贺独联体各国领导人独联体成立 35 周年
+答：如果看到有异常，当上下颌四颗恒切牙萌出时。五六岁是需要关注的时期。也许不是立即看正畸医生，而是先看牙科医生，如果发现异常，会转诊正畸医生，以矫正功能和影响儿童发育的因素。
 
-卢卡申科抵达阿布扎比出席联合国水资源大会
-
-档案：别洛韦日协议签署与独联体成立 35 周年
-
-奥希梅尼亚：白俄罗斯外汇证券交易所准备保障绿色金融工具在白俄罗斯的全流通周期
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_big.jpg&q=75)
-
-白通社平斯克12月8日电 白通社记者报道，国家旅游署为期两天的外出研讨会“平斯克的旅游密码：天主教和犹太遗产作为吸引力”正在布列斯特州举行。
-
-活动目的是了解历史文化、宗教建筑古迹、地区基础设施，并分析游览项目。国家旅游署国内旅游发展和服务质量处副处长安娜·沃辛丘克指出，白俄罗斯是不同文化和教派数百年来和平共处的国家。在圣诞节前夕和光明节庆祝期间，该署决定将研讨会献给宗教旅游主题。这种旅游的特点是不像生态旅游那样受季节性影响，可以在一年任何时候安排朝圣和游览。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0978_result.jpg&q=75)
-
-安娜·沃辛丘克指出：“天主教和犹太遗产对象历来吸引外国游客。研讨会期间我们展示可能让客人感兴趣的吸引力。这是伊什科尔季、新梅什、洛吉申的教堂，平斯克本身则是白俄罗斯保存建筑古迹数量仅次于格罗德诺的城市。”
-
-路线的第一站是伊什科尔季村550多年前祝圣的圣三一天主教堂，从未彻底改建。教堂兼具宏伟与匀称比例，带彩绘玻璃的尖拱窗、带装饰壁龛的异形山墙引人注目。据向研讨会参与者介绍，几个世纪以来这座建筑曾是天主教堂、加尔文宗大教堂和东正教堂。有趣的细节是：这个地方几乎连接了三个州，即布列斯特州、格罗德诺州和明斯克州。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1535_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0092_result.jpg&q=75)
-
-几百年前墙上绘有壁画，后来失传。据推测，厚厚一层灰泥和粉刷下隐藏着壁画残片。今天内部外观不同，装饰着新哥特式木制祭坛、拱形三分结构和管风琴。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0920_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1078_result.jpg&q=75)
-
-这座宗教圣地被纳入从明斯克出发的一日团体和个性化游览路线。据神父说，更多是自助游客。教堂在使用中，开放取决于礼拜时间。但如果信徒和旅行者想进教堂，会为他们开门，需事先打电话。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0818_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0335_result.jpg&q=75)
-
-研讨会参与者还参观了新梅什村的主显容天主教堂。这座古典主义建筑古迹建于1825年，建筑本身去年满200年，但内部装饰古老得多。内饰装饰着珍贵工艺美术品，三个木雕祭坛、巴洛克和洛可可风格布道台、管风琴从涅斯维日教堂迁来，特点是镂空雕刻和大量镀金，形成统一艺术整体。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2002_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3498_result.jpg&q=75)
-
-教堂方面介绍，来教堂的不仅有新梅什的教区居民，还有热姆丘日内和米尔农业城镇的居民，春夏还有旅游大巴。布道台、祭坛已修复。施工时发现了古老的别雷尼奇圣母像，有人推测这是失传数百年的圣像原件，但未进行鉴定。周日和节日这里响起管风琴音乐。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2984_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2967_result.jpg&q=75)
-
-洛吉申的圣使徒彼得和保罗天主教堂是该地区另一座标志性教堂。内部主祭坛带镀金天使雕像。教堂保存着全国最受尊崇的天主教圣像之一，即“波列西耶女王”圣母像。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3316_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3366_result.jpg&q=75)
-
-每年组织朝圣，包括8月圣像主保节日。徒步朝圣者从平斯克、巴拉诺维奇、别廖扎前往洛吉申，跋涉数十公里。圣像显灵。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3843_result.jpg&q=75)
-
-教堂步行可达处有19世纪下半叶按复古俄罗斯风格建造的东正教堂，旅游团也来此参观。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3899_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4021_result.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4126_result.jpg&q=75)
-
-下午，研讨会参与者将参观平斯克的天主教和犹太遗产对象，并举行“天主教和犹太对象作为旅游驱动力”对话平台。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4818_result.jpg&q=75)
+答：不正确咬合首先影响人咀嚼变差，从而吞下未加工食物，胃肠道负担加重，做不属于它的事。此外，呼吸功能受损，人呼吸变差，因为舌头后位使呼吸道变窄。不正确咬合可能引起打鼾甚至呼吸暂停。例如，当人有反颌或其他类型咬合时，会影响身体在空间中的位置和姿态。当然还有美观。人笑得不自信，看到自己有美学缺陷时感觉不够好、不够幸福。
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796735327_49881_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796729225_49872_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723447_49869_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723873_49868_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796718882_49862_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796717861_49861_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
+
+档案：别洛韦日协议签署与独联体成立 35 周年
 
 水作为国际资源：联合国为何在阿布扎比召集世界领导人
 
@@ -1366,15 +1226,17 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
-> 原文出處：[布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发](https://chn.belta.by/society/view/-49882-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[家长应何时首次带孩子看正畸医生？](https://chn.belta.by/society/view/-49883-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## https://chn.belta.by/society/view/-49882-2026/
+
+> 原文出處：[https://chn.belta.by/society/view/-49882-2026/](https://chn.belta.by/society/view/-49882-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -1382,11 +1244,31 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
+
+名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+
+白俄罗斯代表团参加在香港举行的国家奥委会协会大会
+
+布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
 
 伊帕托夫：代际传承是维系认同、保障国家稳定的机制
 
@@ -1418,30 +1300,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
-
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
-
-卢卡申科在联合国大会间隙的谈判日程从与阿联酋总统会见开始
-
-卢卡申科祝贺独联体各国领导人独联体成立 35 周年
-
-卢卡申科抵达阿布扎比出席联合国水资源大会
-
-档案：别洛韦日协议签署与独联体成立 35 周年
-
-奥希梅尼亚：白俄罗斯外汇证券交易所准备保障绿色金融工具在白俄罗斯的全流通周期
-
-应与明斯克和莫斯科站成统一战线:乌克兰议员谈国家未来
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796735327_49881_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社记者报道，众议院副议长瓦季姆·伊帕托夫在“代际传承是共和国主权与稳定的基础”共和国会议上表示，代际传承不是形式，而是至关重要的机制，能够保持民族认同、保障稳定并将国家传给后代。
@@ -1464,21 +1322,27 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796729225_49872_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723447_49869_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796723873_49868_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796718882_49862_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796717861_49861_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796716618_49860_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
+
+档案：别洛韦日协议签署与独联体成立 35 周年
 
 水作为国际资源：联合国为何在阿布扎比召集世界领导人
 
@@ -1492,10 +1356,6 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
@@ -1508,11 +1368,33 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Tuesday, 8 December 2026
+Wednesday, 9 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
+
+名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+
+白俄罗斯代表团参加在香港举行的国家奥委会协会大会
+
+布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
+
+伊帕托夫：代际传承是维系认同、保障国家稳定的机制
 
 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用
 
@@ -1542,32 +1424,6 @@ Tuesday, 8 December 2026
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
-
-卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-发白俄罗斯开启机器人移植时代：已完成七例肾移植手术
-
-塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
-
-联合国秘书长在水资源大会上呼吁从承诺转向具体行动
-
-卢卡申科在联合国大会间隙的谈判日程从与阿联酋总统会见开始
-
-卢卡申科祝贺独联体各国领导人独联体成立 35 周年
-
-卢卡申科抵达阿布扎比出席联合国水资源大会
-
-档案：别洛韦日协议签署与独联体成立 35 周年
-
-奥希梅尼亚：白俄罗斯外汇证券交易所准备保障绿色金融工具在白俄罗斯的全流通周期
-
-应与明斯克和莫斯科站成统一战线:乌克兰议员谈国家未来
-
-白俄罗斯核电站与国家环保立法获高度国际评价
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社报道，国家银行董事会第一副主席亚历山大·叶戈罗夫在白俄罗斯电视台“第一信息”频道节目中表示，对国家而言重要的不仅是大型工厂，还有中小企业。
@@ -1584,21 +1440,27 @@ Tuesday, 8 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727792_49873_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796724786_49871_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796721106_49867_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796721153_49865_medium.jpg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
 noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
+
+档案：别洛韦日协议签署与独联体成立 35 周年
 
 水作为国际资源：联合国为何在阿布扎比召集世界领导人
 
@@ -1612,12 +1474,6 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
@@ -1626,9 +1482,121 @@ noindex /noindex /noindex
 
 
 ---
-## https://chn.belta.by/politics/view/-49877-2026/
+## 白俄罗斯与巴拿马讨论双边和多边形式发展关系前景
 
-> 原文出處：[https://chn.belta.by/politics/view/-49877-2026/](https://chn.belta.by/politics/view/-49877-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Wednesday, 9 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+从贸易走向联合高技术生产：白中合作走过怎样的历程
+
+米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
+
+雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
+
+白俄工商会期待白中互派商务代表团数量进一步增长
+
+中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元
+
+白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
+
+专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
+
+名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心
+
+白俄罗斯代表团参加在香港举行的国家奥委会协会大会
+
+布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
+
+伊帕托夫：代际传承是维系认同、保障国家稳定的机制
+
+国家银行谈白俄罗斯中小企业十年成就及其对国家的作用
+
+白俄罗斯与巴拿马讨论双边和多边形式发展关系前景
+
+外交官：白俄罗斯和阿曼应利用彼此机会进入第三国市场
+
+获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
+
+2027年白俄罗斯GDP增长和通胀将如何？欧亚开发银行发布新预测
+
+大使：发展白俄罗斯-阿曼合作的制度基础已经建立
+
+双边合作与国际议程：卢卡申科与阿联酋总统会晤详情
+
+白俄罗斯代表团参加在香港举行的国家和地区奥委会协会大会
+
+"阿曼和卡塔尔商业指南"论坛在戈梅利汇聚120多名参与者
+
+白俄罗斯疗养院年初以来接待80多个国家的游客
+
+跆拳道选手斯特鲁涅茨和普雷舍夫斯基在欧洲青年大奖赛决赛中夺冠
+
+白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制
+
+乌克兰、白俄罗斯和俄罗斯之间的友好小组：议员谈如何恢复与邻国关
+
+卢卡申科呼吁终止非法制裁、不把水变成政治的人质
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_big.jpg&q=75)
+
+白通社明斯克12月8日电 白通社援引白俄罗斯外交部门消息报道。白俄罗斯驻委内瑞拉兼驻巴拿马特命全权大使德米特里·杰列温斯基向巴拿马外交部长哈维尔·爱德华多·马丁内斯-阿查·巴斯克斯递交了国书副本。
+
+双方讨论了白俄罗斯-巴拿马关系在双边和多边形式下的主要发展方向和前景，以及地区局势和国际议程。
+
+双方特别关注在两国外交部门协助下活跃接触、加强机构间互动以及在近期落实联合倡议。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716208_49858_medium.jpg&q=75)
+
+塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716516_49859_medium.jpg&q=75)
+
+联合国秘书长在水资源大会上呼吁从承诺转向具体行动
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796715717_49857_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796655377_49848_medium.jpg&q=75)
+
+雷任科夫披露卢卡申科访问阿联酋的谈判议程细节
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
+
+"时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
+
+noindex /noindex /noindex
+
+卢卡申科：白罗斯愿推动加强全球水资源合作
+
+档案：别洛韦日协议签署与独联体成立 35 周年
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[白俄罗斯与巴拿马讨论双边和多边形式发展关系前景](https://chn.belta.by/politics/view/-49877-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---

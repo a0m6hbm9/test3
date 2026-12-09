@@ -316,6 +316,178 @@
 
 
 ---
+## 台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+台股早盤跌近400點 台積電最低2105元
+
+![台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_26432278251401_202612080049000000.jpg&q=70)
+
+台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）
+
+（中央社記者台北9日電）投資人等待美國聯邦準備理事會（Fed）利率決策之際，輝達（NVIDIA）股價連5黑，台股今天開低下跌超過399點，最低觸及38577.17點，電子及金融類股浮現賣壓、跌逾1%，資金轉進傳產族群的塑膠類股、上揚逾1%。
+
+電子權值股台積電早盤最低2105元、下跌25元或1.17%，力守2100元之上；聯發科下跌35元至3740元；台達電早盤最低1045元，下跌2.79%。（編輯：林家嫻）1151209
+
+11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高
+
+市調估AI晶片2027年出貨增2位數 產業邁入埃米世代
+
+日月光砸7.4億元購加州建物 擴AI高階晶片測試
+
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 黃國芳 嘉義市9日電）張姓男子等5人被控與陳姓男子等人於去年11月間僅因口角後，又在KTV前狹路相逢，雙方演變砸車、械鬥，張男駕車衝撞陳男致斷腿未痊癒，嘉檢偵結，依重傷害等罪嫌起訴5人。
+
+據嘉義地檢署起訴書，雲林縣26歲張姓男子與同鄉4名友人於去年11月20日凌晨至嘉義市友忠路一家餐廳消費，與陳姓男子等3人（所涉罪嫌均另為不起訴處分）發生口角，雙方不歡而散，同日凌晨又於一家KTV前狹路相逢。
+
+嘉檢表示，當時張男等人則持棍棒砸毀陳男2名友人的汽車，陳男等人不甘示弱，分持刀械、棍棒準備教訓張男等人，張男見狀，則開車直接衝撞陳男，致其撞上KTV的階梯，陳男當場倒地不起，張男還下車狠踹，隨後，張男等5人一哄而散。事後，警方陸續逮捕行凶的張男等5人到案。
+
+嘉檢說明，陳男受有四肢擦傷及右側股骨幹骨折的重傷害，大腿骨嚴重斷裂、分離，送醫急救一度須截肢，經醫院多次緊急手術搶救保住，雙腳行走功能是否恢復，須持續觀察，事發逾1年仍須靠輪椅代步。
+
+至於張男是否涉及殺人未遂罪嫌，嘉檢說明，張男駕車撞擊並踢踹陳男後離去，張男見陳男試圖坐起仍未再駕車撞擊至死，顯見張男應無殺害陳男犯意。全案偵結，張男被依重傷害等罪嫌起訴，另張男友人曾男等4人，均依毀損器物罪嫌起訴。（編輯：張銘坤）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 吳柏緯 布魯塞爾8日專電）歐洲投資銀行今天宣布投入2500萬歐元（約新台幣9億元），協助烏克蘭的學校、醫院及其他公共設施興建現代化民防避難所，以保護平民並維持基本公共服務運作。
+
+據歐盟執委會發布的新聞稿，歐洲投資銀行（EIB）副總裁內哈默（Karl Nehammer）與歐盟執委會執行副主席維爾庫南（Henna Virkkunen），8日在「烏克蘭民防避難所聯盟領袖峰會」上共同宣布這項消息。
+
+這筆2500萬歐元資金源自歐盟執委會的「歐盟烏克蘭投資架構」，由歐洲投資銀行負責管理，將用於支持透過歐洲投資銀行現有復原計畫進行重建或升級的學校、醫院及其他公共設施興建避難所。
+
+同時，歐盟執委會也宣布提供500萬歐元的人道援助，專門用於修繕學校避難所並將其改建為安全空間，以支持實體與線上教學持續進行。
+
+維爾庫南表示，隨著俄羅斯持續無情攻擊民用基礎設施，當地的具體防護措施相當重要。這筆由歐洲投資銀行管理的資金，將在現有復原計畫下，在重建中的學校、醫院和重要公共建築區域興建避難所，確保孩童能夠安全學習、重要公共服務得以持續運作，尤其是在前線與脆弱社區，這正是烏克蘭韌性的核心所在。
+
+內哈默表示，在訪問烏克蘭期間，親身經歷了在空襲警報響起時尋找掩護的處境，對數百萬烏克蘭人而言，這就是日常生活。
+
+他強調，沒有任何孩子應該在安全與教育之間被迫做出選擇，也沒有任何病患應該失去醫療照護。這些支持是為了保護生命，並幫助烏克蘭人在戰爭下依然能繼續生活。
+
+這筆資金預計可以在烏克蘭建設多達10座避難所，具體的設置地點則以烏克蘭各地方政府的需求以及「民防避難所聯盟」的標準為主。
+
+「民防避難所聯盟」於2025年11月成立，由烏克蘭與芬蘭共同主持，聚集歐盟、歐洲各國及國際合作夥伴，共同協助烏克蘭在全國各地興建現代化避難所，歐洲投資銀行自聯盟成立以來即為成員。
+
+據統計，自2022年俄羅斯全面入侵烏克蘭以來，歐洲投資銀行持續加強對烏克蘭的財政支持，截至目前融資總額已超過45億歐元。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶1.1分。1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台股開盤跌220.15點 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北股市今天開盤跌220.15點，加權股價指數為38756.66點，成交金額新台幣78.09億元。1151209
+
+台股早盤跌近400點 台積電最低2105元
+
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
+
+台股震盪千點 外資提款249億元買賣聚焦ETF
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股開盤跌220.15點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA
 
 *2026-12-09*
@@ -351,62 +523,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社台北9日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶1.1分。1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台股開盤跌220.15點 | 證券 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社台北9日電）台北股市今天開盤跌220.15點，加權股價指數為38756.66點，成交金額新台幣78.09億元。1151209
-
-輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
-
-台股震盪千點 外資提款249億元買賣聚焦ETF
-
-傳產股強勢 台股收漲90.53點量縮至6000億元
-
-台積電下跌10元 台股上漲90.53點收38976.81點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台股開盤跌220.15點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -502,126 +618,6 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 
 ---
-## 吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA
-
-*2026-12-09*
-
-![台北市信義區街頭可見民眾穿著外套禦寒。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1450_wmky_05692231807345_202611190016000000.jpg&q=75)
-
-（中央社記者 張雄風 台北9日電）氣象專家吳德榮表示，今天至12日鋒面及東北季風南下，北部及東半部有雨轉涼；13日短暫回溫後，14、15日及17日晚間起又有東北季風接力。
-
-中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天至12日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉雨、氣溫漸降，10日至12日北台灣明顯轉涼，達東北季風強度。
-
-吳德榮表示，最新歐洲模式模擬顯示，13日白天有短暫空檔、氣溫回升。14、15日另一波東北季風南下，北部及東半部轉雨、氣溫下降，且這波冷空氣勢力較前一波略強。
-
-吳德榮提到，16日東北季風減弱，氣溫回升；預估17日晚間起再一波東北季風南下。（編輯：張銘坤）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090023.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![三星電子辦公大樓外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmky_3302410038_202102070002000000.jpg&q=75)
-
-（中央社首爾9日綜合外電報導）韓國科技巨擘三星電子今天表示，將以約145億美元現金收購美國冷卻系統製造商Modexus Solutions，盼藉此擴大其在快速成長的人工智慧（AI）資料中心冷卻市場版圖。
-
-綜合路透社與美國財經媒體CNBC報導，雙方已達成協議，三星電子（Samsung Electronics）同意以每股267.35美元現金收購Modexus。收購完成後，三星將取得Modexus百分之百股權，Modexus則將以獨立子公司的模式運作。
-
-三星提出的收購價格，較消息曝光前、Modexus本月4日的收盤價溢價約87.5%。
-
-這筆交易是三星在拓展全球暖氣、通風與空調（HVAC）業務方面迄今邁出的最大一步，使其得以在資料中心冷卻領域站穩腳跟。資料中心冷卻是熱管理市場成長最快的領域之一。
-
-三星計劃以自有現金支付收購款項，預計2027年年中完成交易，但須先取得Modexus 2/3股東同意，並獲得美國反壟斷主管機關核准及通過美國外來投資審查委員會（CFIUS）審查。
-
-三星電子共同執行長盧泰文（TM Roh）在聲明中說：「AI基礎設施領域預計將持續擴張，因此強化我們在AI資料中心冷卻領域的布局，對推動三星未來成長至關重要。」
-
-根據倫敦證券交易所集團（LSEG）資料，Modexus業務版圖遍及北美、歐洲及亞洲，在10個國家設有29座製造設施，目前市值達108.8億美元。三星收購Modexus消息一出，激勵Modexus股價在美股盤後大漲23.18%。（編譯： 劉文瑜 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![韓國產業通商部通商交涉本部長朴貞誠（圖）8日出席外媒記者座談會，就韓美關稅協議及對美投資等議題說明韓方立場。中央社記者楊啟芳首爾攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1041x1200_wmky_0_C20261209000003.jpg&q=75)
-
-（中央社記者 楊啟芳 首爾9日專電）面對美方持續施加投資及關稅壓力，韓國產業通商部通商交涉本部長朴貞誠表示，韓國一定會信守對美投資承諾，對於關稅可能調升至25%並不過度擔憂。他也指出，對美投資政府應給企業自主判斷空間。
-
-韓美去年達成貿易協議，美國將對韓國商品課徵的關稅稅率為15%，韓國則承諾對美投資3500億美元。不過美國總統川普（Donald Trump）仍持續對韓國施加投資壓力，韓國政府今年之前已就首項對美投資計畫、德州天然氣發電廠建設匯出24億美元。
-
-韓國財政經濟部昨天表示，美方要求韓方於22日前追加匯款76億美元，韓方預計於本月底決定是否匯款。
-
-韓國產業通商部舉辦外媒座談時，通商交涉本部長朴貞誠表示，對於對美投資計劃，韓國一直以來都信守承諾，而且未來也一定會信守承諾。他強調，「可以用A deal is a deal is a deal來表達，代表我們在投資這部分，抱持著以兩國互惠方案來落實的意志」。
-
-朴貞誠也指出，在投資速度方面，韓國正以法治國家難以想像的速度、以極快的速度在推動，「無論是韓美戰略投資公社的立法過程，還是在國會跨黨派制定特別法，建構這套體制的速度，我們一直都是以極為罕見的速度在推動著」。
-
-美國貿易代表署（USTR）上個月25日公布依據301條款針對結構性產能過剩的調查結果，將韓國半導體產業聚落建設計畫等產業扶植政策，列為造成產能過剩及不公平競爭的因素。
-
-對此朴貞誠表示，針對「產能過剩」進行單方面規範化、對此進行措施，無助於解決問題。至於產能過剩的定義、衡量的方法，以及對此採取的措施，朴貞誠提出，是需要在多邊架構下進行更多討論的部分。
-
-雖然美方不排除將關稅從15%調升至25%的可能性，不過朴貞誠說：「美方確實有提到25%，但主要提到的還是15%，而且我們也多次確認了對方遵守協議，我對此並不怎麼擔心」。
-
-針對台積電持續擴充在美國的設施，韓國如何看待美方要求擴大半導體投資，朴貞誠回應中央社記者提問時表示，已多次透過不同管道得知，美方確實希望半導體企業赴美投資，但美方一方面提出半導體產能過剩問題，另一方面又提及投資不足，「我認為這似乎有些矛盾」。
-
-至於美方要求擴大半導體投資，朴貞誠強調，這是攸關企業生死存亡的戰略性決策，政府應給予企業自主判斷的空間。（編輯：田瑞華）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 梵蒂岡馬槽展開幕　教宗驚喜現身、駐足參觀台灣作品 | 政治 | 中央社 CNA
 
 *2026-12-09*
@@ -647,6 +643,8 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 今年馬槽展作品琳瑯滿目，一部分主打傳統精緻路線，以擬真模型將2000多年前耶穌降生馬槽的場景做得維妙維肖。另有一大部分則是天馬行空創意類，有以義大利麵製作的馬槽，以舊靴子開口設計的馬槽，還有時鐘造型馬槽、公車馬槽，以及大理石雕刻的掌上馬槽，讓許多參觀者搶著拍照留念。（編輯：田瑞華）1151209
 
 ![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，台灣參展作品由台灣主教團提供，名為「竹報平安，平安從主來」，作者是神父張世杰。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1458x900_wmky_0_C20261209000002.jpg&q=75)
+
+![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，呼應教廷2027年將在韓國盛大舉行「首爾世界青年日」，2026年馬槽展開幕由韓國音樂家表演。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x1200_wmky_0_C20261209000005.jpg&q=75)
 
 ---
 
@@ -748,9 +746,11 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 
 ---
-## 沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA
+## 沈伯洋選後直播首秀　觀看人數最高衝破14萬人、捐款金額逾200萬元 | 政治 | 中央社 CNA
 
 *2026-12-08*
+
+![立法院程序委員會8日中午開會，審定下次院會議程，民進黨立委沈伯洋（前）手提午餐步入會議室，準備出席會議。中央社記者鄭清元攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1414_wmky_20901260062939_202612080057000000.jpg&q=75)
 
 （中央社記者 林敬殷 台北8日電）九合一大選結束，民進黨立委沈伯洋挑戰台北市長蔣萬安未能成功。沈伯洋今晚推出直播節目「HAPPY ㄅ'S DAY」，與網友交流，推廣兒童民主教育繪本，更親自開箱PS5暢玩本土遊戲「阿雷塔」，觀看人數最高衝破14萬人，直播抖內（捐款）超過新台幣200萬元。
 
@@ -786,7 +786,7 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[沈伯洋選後直播首秀　觀看人數最高衝破14萬人、捐款金額逾200萬元 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -883,6 +883,92 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[消防署副署長馮俊益訪菲律賓　深化消防及救災合作 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080317.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![三星電子辦公大樓外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmky_3302410038_202102070002000000.jpg&q=75)
+
+（中央社首爾9日綜合外電報導）韓國科技巨擘三星電子今天表示，將以約145億美元現金收購美國冷卻系統製造商Modexus Solutions，盼藉此擴大其在快速成長的人工智慧（AI）資料中心冷卻市場版圖。
+
+綜合路透社與美國財經媒體CNBC報導，雙方已達成協議，三星電子（Samsung Electronics）同意以每股267.35美元現金收購Modexus。收購完成後，三星將取得Modexus百分之百股權，Modexus則將以獨立子公司的模式運作。
+
+三星提出的收購價格，較消息曝光前、Modexus本月4日的收盤價溢價約87.5%。
+
+這筆交易是三星在拓展全球暖氣、通風與空調（HVAC）業務方面迄今邁出的最大一步，使其得以在資料中心冷卻領域站穩腳跟。資料中心冷卻是熱管理市場成長最快的領域之一。
+
+三星計劃以自有現金支付收購款項，預計2027年年中完成交易，但須先取得Modexus 2/3股東同意，並獲得美國反壟斷主管機關核准及通過美國外來投資審查委員會（CFIUS）審查。
+
+三星電子共同執行長盧泰文（TM Roh）在聲明中說：「AI基礎設施領域預計將持續擴張，因此強化我們在AI資料中心冷卻領域的布局，對推動三星未來成長至關重要。」
+
+根據倫敦證券交易所集團（LSEG）資料，Modexus業務版圖遍及北美、歐洲及亞洲，在10個國家設有29座製造設施，目前市值達108.8億美元。三星收購Modexus消息一出，激勵Modexus股價在美股盤後大漲23.18%。（編譯： 劉文瑜 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![韓國產業通商部通商交涉本部長朴貞誠（圖）8日出席外媒記者座談會，就韓美關稅協議及對美投資等議題說明韓方立場。中央社記者楊啟芳首爾攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1041x1200_wmky_0_C20261209000003.jpg&q=75)
+
+（中央社記者 楊啟芳 首爾9日專電）面對美方持續施加投資及關稅壓力，韓國產業通商部通商交涉本部長朴貞誠表示，韓國一定會信守對美投資承諾，對於關稅可能調升至25%並不過度擔憂。他也指出，對美投資政府應給企業自主判斷空間。
+
+韓美去年達成貿易協議，美國將對韓國商品課徵的關稅稅率為15%，韓國則承諾對美投資3500億美元。不過美國總統川普（Donald Trump）仍持續對韓國施加投資壓力，韓國政府今年之前已就首項對美投資計畫、德州天然氣發電廠建設匯出24億美元。
+
+韓國財政經濟部昨天表示，美方要求韓方於22日前追加匯款76億美元，韓方預計於本月底決定是否匯款。
+
+韓國產業通商部舉辦外媒座談時，通商交涉本部長朴貞誠表示，對於對美投資計劃，韓國一直以來都信守承諾，而且未來也一定會信守承諾。他強調，「可以用A deal is a deal is a deal來表達，代表我們在投資這部分，抱持著以兩國互惠方案來落實的意志」。
+
+朴貞誠也指出，在投資速度方面，韓國正以法治國家難以想像的速度、以極快的速度在推動，「無論是韓美戰略投資公社的立法過程，還是在國會跨黨派制定特別法，建構這套體制的速度，我們一直都是以極為罕見的速度在推動著」。
+
+美國貿易代表署（USTR）上個月25日公布依據301條款針對結構性產能過剩的調查結果，將韓國半導體產業聚落建設計畫等產業扶植政策，列為造成產能過剩及不公平競爭的因素。
+
+對此朴貞誠表示，針對「產能過剩」進行單方面規範化、對此進行措施，無助於解決問題。至於產能過剩的定義、衡量的方法，以及對此採取的措施，朴貞誠提出，是需要在多邊架構下進行更多討論的部分。
+
+雖然美方不排除將關稅從15%調升至25%的可能性，不過朴貞誠說：「美方確實有提到25%，但主要提到的還是15%，而且我們也多次確認了對方遵守協議，我對此並不怎麼擔心」。
+
+針對台積電持續擴充在美國的設施，韓國如何看待美方要求擴大半導體投資，朴貞誠回應中央社記者提問時表示，已多次透過不同管道得知，美方確實希望半導體企業赴美投資，但美方一方面提出半導體產能過剩問題，另一方面又提及投資不足，「我認為這似乎有些矛盾」。
+
+至於美方要求擴大半導體投資，朴貞誠強調，這是攸關企業生死存亡的戰略性決策，政府應給予企業自主判斷的空間。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1119,48 +1205,6 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[G20峰會前　美副總統范斯將向企業領袖發表演說 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 中國廚師紐約地鐵站遇襲喪命　全美各地12日集會聲援亞裔 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，全美各地將於12日舉行集會，聲援在美亞裔族群。圖為一名男子高舉標語聲援梁傑財。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1024x682_wmkn_755312115291_0.jpg&q=75)
-
-（中央社記者 侯姿瑩 華盛頓8日專電）中國移民廚師梁傑財日前在紐約地鐵站遭攻擊死亡，美國總統川普痛批被控謀殺的青少年是「畜生」。這起命案再度引起美國社會關注種族仇恨犯罪、青少年教育與都市治安等問題，全美各地將於12日舉行集會，聲援在美亞裔族群。
-
-美媒報導，42歲的梁傑財（Liang Jie Cai）11月25日深夜於紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，9天後傷重不治，紐約亞裔社群12月5日發起遊行，吸引數千人上街參與。
-
-隨著這起事件受到越來越多關注，本週末在全美多個城市將發起多場集會，聲援在美亞裔族群。根據美國華人聯盟（United Chinese Americans）網站資訊，12日將舉行National Jacky Liang Day活動（Jacky為梁傑財英文名字），當天在至少近40個城市將舉行集會，包括華府、紐約、芝加哥、費城、舊金山、洛杉磯、休士頓等。
-
-3名涉案青少年案發時分別為17歲、15歲及12歲，均已遭到起訴。
-
-據美媒報導，13歲青少年在案發當時為12歲，被控二級謀殺罪與過失殺人罪；15歲的少女被控意圖攻擊罪、1項盜用服務罪（未支付車資）與威脅罪。
-
-另外，涉案17歲青少年的起訴罪名則包括謀殺、過失殺人和攻擊。
-
-梁傑財親人在募款平台GoFundMe發起捐款活動，目前已募得超過800萬美元。
-
-除了華裔人士聲援，韓裔美國人也紛紛挺身表達支持，包括韓裔的民主黨籍聯邦參議員金安迪（Andy Kim），以及韓裔美籍演員金大賢（Daniel Dae Kim）、韓裔美國喜劇演員鄭肯（Ken Jeong）等。（編輯：洪啓原）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國廚師紐約地鐵站遇襲喪命　全美各地12日集會聲援亞裔 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2116,40 +2160,6 @@ AI伺服器方面，緯創表示，目前AI產品占整體營收比重相當高�
 
 
 ---
-## 遠傳攜手博弘雲端　加速企業AI落地 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-![遠傳電信深化企業AI布局，攜手旗下博弘雲端啟動戰略，結合AI實戰與多雲優勢，拓展企業資通訊（ICT）商機。（遠傳提供） 中央社記者江明晏傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1599x900_wmkn_0_C20261208000190.jpg&q=75)
-
-（中央社記者 江明晏 台北8日電）遠傳電信深化企業AI布局，攜手旗下博弘雲端啟動戰略，結合AI實戰與多雲優勢，拓展企業ICT商機。遠傳總經理暨博弘董事長井琪表示，隨著全球轉型趨勢與需求與日俱增，遠傳與博弘能協助企業加速AI落地。
-
-遠傳電信深化企業AI市場布局，旗下博弘雲端今天攜手子公司宏庭科技舉辦Next AI Day，鎖定企業AI應用落地、投資效益及安全治理需求，擴大企業級AI解決方案與高附加價值專業服務布局，掌握企業轉型商機。
-
-井琪表示，AI發展一日千里，從企業導入AI以求降本增效，很快會發展到AI成為企業維持競爭力的關鍵，遠傳「內服外用」從自身營運場景累積AI實戰經驗，再將應用成果延伸至企業客戶。
-
-博弘雲端總經理陳仲儒表示，AI開始替企業做事之後，老闆該問的不再是要不要導入，而是花了多少、管不管得住。企業需要的不只是AI工具，更是能真正解決營運問題的整合服務，博弘雲端將透過Next AI戰略，擴大高附加價值服務與自有解決方案布局，深化既有客戶服務、拓展新市場，作為下一階段營收成長的重要方向。（編輯：楊凱翔）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[遠傳攜手博弘雲端　加速企業AI落地 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080303.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 為緩AI發展 OpenAI、Anthropic揭各自計速指標 | 科技 | 中央社 CNA
 
 *2026-12-08*
@@ -2527,6 +2537,40 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA
+
+*2026-12-09*
+
+![台北市信義區街頭可見民眾穿著外套禦寒。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1450_wmky_05692231807345_202611190016000000.jpg&q=75)
+
+（中央社記者 張雄風 台北9日電）氣象專家吳德榮表示，今天至12日鋒面及東北季風南下，北部及東半部有雨轉涼；13日短暫回溫後，14、15日及17日晚間起又有東北季風接力。
+
+中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天至12日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉雨、氣溫漸降，10日至12日北台灣明顯轉涼，達東北季風強度。
+
+吳德榮表示，最新歐洲模式模擬顯示，13日白天有短暫空檔、氣溫回升。14、15日另一波東北季風南下，北部及東半部轉雨、氣溫下降，且這波冷空氣勢力較前一波略強。
+
+吳德榮提到，16日東北季風減弱，氣溫回升；預估17日晚間起再一波東北季風南下。（編輯：張銘坤）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090023.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3095,52 +3139,6 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[透明晶質獎7機關獲獎　鄭銘謙盼深化廉政治理 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612080219.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 傷害直系血親尊親屬罪加重刑度　聲請釋憲不受理 | 社會 | 中央社 CNA
-
-*2026-12-08*
-
-![圖為憲法法庭。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20230602%2F1200x832_wmky_819646182418_201104290075000000.jpg&q=75)
-
-（中央社記者 劉世怡 台北8日電）黃姓男子不滿母親播放佛號音量大而施暴，一審依傷害直系血親尊親屬罪加重其刑，判刑4月。二審認加重刑度規定有違憲疑義，聲請釋憲。憲法法庭裁定不受理，但3名大法官主張應受理。
-
-根據憲法法庭裁定資料，黃男於民國112年3月18日上午，因母親在房內播放佛號音量過大，數度企圖關上房門，但遭母親阻擋。黃男趁母親欲打開房門時，徒手拉扯母親右手、緊扣右手腕，並作勢關閉房門。
-
-黃母為掙脫而以左手掌撐住牆壁後退，黃男再抓住母親右手前臂，導致母親向後倒下，右手上臂碰撞物品，造成右手多處紅腫、瘀青等傷害，黃母提出告訴。
-
-檢察官偵查起訴後，一審台北地方法院依傷害直系血親尊親屬罪，並依刑法第280條規定加重其刑至二分之一，判處黃男有期徒刑4月。黃男不服，提起上訴。
-
-二審由台灣高等法院法官吳志強審理，認為刑法第280條加重刑度規定有違憲疑義，且是否違憲對案件裁判結果有直接影響，因此裁定停止訴訟程序，聲請法規範憲法審查。
-
-吳志強指出，刑法第280條規定加重其刑至二分之一，立法初始目的應為「權威性孝道」，但隨著時空環境變遷，難認此一目的仍具正當性，不僅悖於當代自由民主社會思潮，也難認仍有作為法益加以保護的必要。
-
-此外，相關規定必然加重刑度，並非有效達成立法目的且侵害較小的手段，欠缺手段必要性。依司法實務，普通傷害罪的法定刑經加重後，將造成不得易科罰金的情形，徒增短期自由刑的流弊。
-
-吳志強也指出，加重後的法定最高刑度，已與殺人罪法定刑中有期徒刑的刑度範圍重合，在沒有量刑準則的前提下，難以避免量刑失衡，與所欲維護的「權威性孝道」重要性不符比例。
-
-憲法法庭8名大法官審理後，呂太郎、楊惠欽、蔡宗珍、蔡彩貞及朱富美等5名大法官認為，綜觀聲請意旨，尚難認聲請人已提出客觀上形成合理確信相關規定違憲的具體理由，與憲法訴訟法所定要件不合，裁定不受理。
-
-不過，司法院代理院長謝銘洋及大法官陳忠五、尤伯祥等3人認為，相關加重刑度規定有違憲疑義，實有從憲法角度重新檢視的必要，具有憲法上重要性及受理審查的價值，主張應予受理。（編輯：李錫璋）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[傷害直系血親尊親屬罪加重刑度　聲請釋憲不受理 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612080216.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

@@ -1,3 +1,23 @@
+## Supercars champ Feeney announces major US move for 2027 season
+
+*2026-12-09*
+
+Triple Eight champion Broc Feeney announces he will join NASCAR in 2027 while juggling his Supercars title defence.
+
+> 原文出處：[Supercars champ Feeney announces major US move for 2027 season](https://www.abc.net.au/news/2026-12-09/supercars-champ-broc-feeney-to-join-nascar-in-2027/107478814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woolworths hack follows Australia's worst-ever month for cyber attacks
+
+*2026-12-09｜Cam Wilson*
+
+Australia has just had its worst ever months for cyber-attacks, according to data compiled by third party service CyberSecurity Hunter.
+
+> 原文出處：[Woolworths hack follows Australia's worst-ever month for cyber attacks](https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## NSW Police allegedly find 360,000 valium tablets in truck
 
 *2026-12-09｜Samuel O'Brien*
@@ -8,23 +28,23 @@ A truck driver has been charged after police allegedly found up to $7.2 million 
 
 
 ---
-## Sindarov moves closer to chess crown with stunning queen sacrifice
+## World chess champion thwarted by 'Terminator' move
 
 *2026-12-09｜James Coventry*
 
 Javokhir Sindarov is celebrating a memorable 21st birthday after sacrificing his queen to beat defending champion Gukesh Dommaraju in Game 12 and lead the World Chess Championship 7-5.
 
-> 原文出處：[Sindarov moves closer to chess crown with stunning queen sacrifice](https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[World chess champion thwarted by 'Terminator' move](https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## A Sydney cafe worker questioned her pay. She was then fired over text
+## Cafe worker who asked for her correct pay got fired instead
 
 *2026-12-09｜Amy Greenbank*
 
 The cafe has previously been investigated by the regulator over the alleged underpayment of another former staff member.
 
-> 原文出處：[A Sydney cafe worker questioned her pay. She was then fired over text](https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cafe worker who asked for her correct pay got fired instead](https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A female paramedic in her 30s is in a critical condition after the ambulance she
 Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.
 
 > 原文出處：[Frank Miller, comic writer of Batman and Daredevil, dies aged 69](https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Government holds emergency meeting with supermarkets after cyber attacks
-
-*2026-12-08｜Joshua Boscaini*
-
-Tony Burke has convened an emergency meeting with supermarket retailers following a cyber attack on Woolworths. Follow live.
-
-> 原文出處：[Live: Government holds emergency meeting with supermarkets after cyber attacks](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Australia Post CEO says no ransom demands made for data breach
-
-*2026-12-08｜Brianna Morris-Grant, Stephen Letts, and Stephanie Chalmers*
-
-Woolworths is dealing with the fallout from a cyber attack, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
-
-> 原文出處：[Live: Australia Post CEO says no ransom demands made for data breach](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
