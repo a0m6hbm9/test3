@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/HKhCT-n3Zso?si=Y-NrHJ3dOuKXy1Lk
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/HKhCT-n3Zso?si=Y-NrHJ3dOuKXy1Lk
+
+> 原文出處：[https://youtube.com/shorts/HKhCT-n3Zso?si=Y-NrHJ3dOuKXy1Lk](https://cofacts.tw/article/3bolmvqlaleck)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## Apple 支援團隊通知⚠️
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*

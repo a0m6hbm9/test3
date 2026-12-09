@@ -230,26 +230,6 @@ Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan 
 
 
 ---
-## Pinjaman RM150 juta daripada Singapura untuk pembangunan Sabah, Sarawak tidak pernah dibuat – Mustapha - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FJNC_8339.jpg&q=75)
-
-KUALA LUMPUR, 8 Dis: Kerajaan Malaysia tidak pernah membuat pinjaman berjumlah RM150 juta daripada Kerajaan Singapura bagi tujuan pembangunan di Sabah dan Sarawak seperti yang diperuntukkan di bawah Perenggan 9, Lampiran J, Perjanjian Malaysia 1963 (MA63).
-
-Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak) Datuk Mustapha Sakmud berkata perkara itu disahkan berdasarkan semakan dengan Kementerian Kewangan (MoF).
-
-Beliau berkata berdasarkan Penyata Rasmi (Hansard) Dewan Rakyat bertarikh 9 Ogos 1965, Perdana Menteri pertama Malaysia, Almarhum Tunku Abdul Rahman Putra Al-Haj, ketika membentangkan usul pemisahan Singapura daripada Malaysia, menyatakan bahawa pinjaman berjumlah S$150 juta itu tidak pernah dibuat.
-
-“Artikel VII dalam Triti Pertubuhan Bangsa-Bangsa Bersatu No. 8206, iaitu perjanjian berkaitan pemisahan Singapura daripada Malaysia sebagai sebuah negara merdeka dan berdaulat yang ditandatangani di Kuala Lumpur pada 7 Ogos 1965, turut membatalkan kewajipan atau tanggungjawab Singapura untuk mematuhi Perenggan 9, Lampiran J, MA63,” katanya menerusi jawapan bertulis yang disiarkan di laman sesawang Parlimen hari ini.
-
-Mustapha menjawab soalan Senator Robert Lau Hui Yew yang meminta penjelasan sama ada pinjaman berjumlah RM150 juta yang sepatutnya disediakan oleh Kerajaan Singapura kepada Kerajaan Persekutuan telah disalurkan sepenuhnya, sebahagiannya atau tidak disalurkan langsung, serta status komitmen pinjaman berkenaan. -TVS
-
-> 原文出處：[Pinjaman RM150 juta daripada Singapura untuk pembangunan Sabah, Sarawak tidak pernah dibuat – Mustapha - TVS](https://www.tvsarawak.my/2026/12/08/pinjaman-rm150-juta-daripada-singapura-untuk-pembangunan-sabah-sarawak-tidak-pernah-dibuat-mustapha/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk - TVS
 
 *2026-12-08*
@@ -327,3 +307,29 @@ Sehubungan itu, beliau menggalakkan masyarakat setempat, khususnya golongan beli
 Katanya, kawasan tanah tinggi itu juga pernah menjadi lokasi penanaman buah-buahan seperti epal dan strawberi, didorong keadaan cuaca yang sesuai untuk tanaman berkenaan. -TVS
 
 > 原文出處：[Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’ - TVS](https://www.tvsarawak.my/2026/12/08/kaji-potensi-bakelalan-sebagai-cameron-of-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot_20261208_181730.png&q=75)
+
+SARATOK, 8 Dis: Kerajaan Sarawak memperuntukkan RM397 juta untuk menaik taraf Loji Rawatan Air Kaki Wong dan Loji Rawatan Air Lubau, sekali gus menggandakan kapasiti pengeluaran air terawat kedua-dua loji daripada 60 juta kepada 120 juta liter sehari apabila projek siap.
+
+Menteri Utiliti dan Telekomunikasi Sarawak, Dato Sri Julaihi Narawi, berkata RM234 juta diperuntukkan bagi projek di Kaki Wong untuk memenuhi keperluan bekalan air yang semakin meningkat di Saratok, Debak, Pusa dan Beladin.
+
+“Usaha untuk menggandakan kapasiti loji ini memerlukan kos RM234 juta, maknanya loji itu akan dapat membekalkan 60 juta liter air sehari,” katanya ketika berucap pada majlis pecah tanah projek menaik taraf Loji Rawatan Air Kaki Wong dan Lubau serta Bekalan Air Betong di sini, hari ini.
+
+Projek di Kaki Wong merangkumi pembinaan loji baharu berkapasiti 30 juta liter sehari, berserta kemudahan sokongan dan kuarters kakitangan. Loji baharu itu akan menambah kapasiti pengeluaran sedia ada sebanyak 30 juta liter sehari.
+
+Projek itu turut meliputi kerja menaik taraf Stesen Pam Penggalak Melupa dan Tenggalat, pembinaan takungan baharu berkapasiti tujuh juta liter di Bajau serta pemasangan saluran paip dari Stesen Pam Penggalak Tenggalat ke takungan berkenaan.
+
+Julaihi berkata, projek menaik taraf Loji Rawatan Air Lubau bernilai RM163 juta pula akan meningkatkan kapasiti pengeluaran daripada 30 juta kepada 60 juta liter sehari bagi menampung keperluan penduduk di Betong dan Spaoh.
+
+Projek yang mempunyai tempoh pelaksanaan 30 bulan itu turut merangkumi pembinaan muka sauk air mentah baharu dan takungan pengimbang berkapasiti 23 juta liter.
+
+“Jadi Betong sebagai sebahagian dari wilayah selatan, kita ada loji Lubau yang sekarang ini kapasitinya 30 juta liter air sehari, tetapi kita menambah Loji Rawatan Air Lubau itu supaya ditingkatkan kepada 60 juta liter air sehari dengan kos RM163 juta, dan sekarang berada hampir 60 peratus siap dari segi fizikalnya,” katanya. – TVS
+
+> 原文出處：[RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong - TVS](https://www.tvsarawak.my/2026/12/08/rm397-juta-naik-taraf-loji-kaki-wong-dan-lubau-perkukuh-bekalan-air-di-bahagian-betong/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

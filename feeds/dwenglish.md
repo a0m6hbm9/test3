@@ -1,3 +1,23 @@
+## Germany: Merz faces questions after Ulrich Siegmund's victory
+
+*2026-12-09*
+
+Chancellor Friedrich Merz is set to address questions from lawmakers as the AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
+
+> 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India boasts growth in 2026 report card, but who benefits?
+
+*2026-12-09*
+
+The government's year-end review highlighted strong economic growth and green energy advances, but critics said progress on paper still does not trickle down to many households.
+
+> 原文出處：[India boasts growth in 2026 report card, but who benefits?](https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Meta loses appeal against EU's ban on targeted advertising
 
 *2026-12-09*
@@ -45,16 +65,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.
 
 > 原文出處：[Deadly attacks against journalists declined in 2026 — RSF report shows](https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany: Merz faces questions after Ulrich Siegmund's victory
-
-*2026-12-09*
-
-Chancellor Friedrich Merz is set to address questions from lawmakers as the AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
-
-> 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -118,13 +128,13 @@ A Russian social media channel has leaked documents on Senegal's military cooper
 
 
 ---
-## Is the Russia-North Korea alliance on the rocks?
+## Are Russia and North Korea no longer partners?
 
 *2026-12-08*
 
-Reports of a complete rift between Russia and North Korea may be overblown, but changes on the battlefield in Ukraine mean the alliance may hold less appeal.
+Reports of a complete breakdown in the Russia-North Korea relationship may be overblown, but changes on the battlefield in Ukraine mean the alliance might hold less appeal.
 
-> 原文出處：[Is the Russia-North Korea alliance on the rocks?](https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Are Russia and North Korea no longer partners?](https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ It once struggled to get simple sums right. But AI is now tackling tough mathema
 In a landmark ruling, judges in Cologne found the Catholic Church responsible for abuse committed by clergy members. Victims could now be entitled to more compensation.
 
 > 原文出處：[German Catholic Church abuse victims may receive higher compensation](https://www.dw.com/en/german-catholic-church-abuse-victims-may-receive-higher-compensation/a-80071917?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Freigang banned — Germany star to miss 2027 World Cup
-
-*2026-11-26*
-
-Germany forward Laura Freigang has been suspended until October 2027 after missing three doping tests, ruling her out of next year's Women's World Cup in Brazil. Freigang has denied any intention to evade controls.
-
-> 原文出處：[Freigang banned — Germany star to miss 2027 World Cup](https://www.dw.com/en/freigang-banned-germany-star-to-miss-2027-world-cup/a-80063930?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

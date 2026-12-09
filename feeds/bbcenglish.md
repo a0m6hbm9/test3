@@ -18,16 +18,6 @@ It is alleged the taxi driver carried out surveillance on Foreign Office staff f
 
 
 ---
-## TikTok first company to be fined under Australia's social media ban
-
-*2026-12-09*
-
-The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.
-
-> 原文出處：[TikTok first company to be fined under Australia's social media ban](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Three charged with murder of woman hit by brick on bus
 
 *2026-12-09*
@@ -38,23 +28,13 @@ Three teenagers are charged with murder after a woman was killed by a brick thro
 
 
 ---
-## Anthropic tries to block Claude AI from being used to crack security systems
+## TikTok first company to be fined under Australia's social media ban
 
 *2026-12-09*
 
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.
 
-> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two charged after girl, 11, dies crossing Channel
-
-*2026-12-09*
-
-The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.
-
-> 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[TikTok first company to be fined under Australia's social media ban](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,23 +58,23 @@ A review finds bodies do not always work as closely as they should in dealing wi
 
 
 ---
-## Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+## Anthropic tries to block Claude AI from being used to crack security systems
 
 *2026-12-09*
 
-A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
 
-> 原文出處：[Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Hacking suspects face online curbs in UK cyber crime action plan
+## Footballer Christian Eriksen retires five years after on-field cardiac arrest
 
 *2026-12-09*
 
-Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
+Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
 
-> 原文出處：[Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Footballer Christian Eriksen retires five years after on-field cardiac arrest](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,6 +88,26 @@ It comes ahead of the government-commissioned review into the adult care sector,
 
 
 ---
+## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+
+*2026-12-09*
+
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+
+> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two charged after girl, 11, dies crossing Channel
+
+*2026-12-09*
+
+The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.
+
+> 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## 'It took over my brain': The hidden impact of neighbour noise
 
 *2026-12-09*
@@ -115,6 +115,16 @@ It comes ahead of the government-commissioned review into the adult care sector,
 More than 340 people are prosecuted for noise offences in last five years, an investigation finds.
 
 > 原文出處：['It took over my brain': The hidden impact of neighbour noise](https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+
+*2026-12-09*
+
+A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+
+> 原文出處：[Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,13 +148,13 @@ Nearly 19 million people will receive a small amount of free money from the gove
 
 
 ---
-## AOC puts White House ambitions on hold with safer bet on Senate run
+## What we know about Burnham's meetings with Man City
 
 *2026-12-08*
 
-A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations.
+The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
 
-> 原文出處：[AOC puts White House ambitions on hold with safer bet on Senate run](https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,16 +168,6 @@ President Trump has posted several AI-generated images of a proposed promenade i
 
 
 ---
-## What we know about Burnham's meetings with Man City
-
-*2026-12-08*
-
-The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
-
-> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Weddings at Stonehenge - exciting or disrespectful?
 
 *2026-12-09*
@@ -175,16 +175,6 @@ The number of meetings Andy Burnham had with the scandal-hit club may be about t
 English Heritage will allow couples to book legal civil ceremonies at the site from 1January.
 
 > 原文出處：[Weddings at Stonehenge - exciting or disrespectful?](https://www.bbc.co.uk/news/articles/c85y1rwwv3p0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
-
-*2026-12-09*
-
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
-
-> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,16 +188,6 @@ Some 14,000 travellers in Japan's airports were affected by the outages linked t
 
 
 ---
-## Raducanu set for Grand Slam return in Australia
-
-*2026-12-09*
-
-Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.
-
-> 原文出處：[Raducanu set for Grand Slam return in Australia](https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## More universities at risk of going bust, report says
 
 *2026-12-09*
@@ -218,6 +198,16 @@ The National Audit Office says 44,000 students are at institutions that could fo
 
 
 ---
+## Raducanu set for Grand Slam return in Australia
+
+*2026-12-09*
+
+Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.
+
+> 原文出處：[Raducanu set for Grand Slam return in Australia](https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 *2026-12-09*
@@ -225,6 +215,16 @@ The National Audit Office says 44,000 students are at institutions that could fo
 Water pollution tests carried out along the Thames show E.coli spikes over the last year.
 
 > 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Hacking suspects face online curbs in UK cyber crime action plan
+
+*2026-12-09*
+
+Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
+
+> 原文出處：[Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -285,16 +285,6 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.
 
 > 原文出處：[Boos for Australia captain Cummins as Clayton makes century on debut](https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Denmark midfielder Eriksen retires aged 34
-
-*2026-12-09*
-
-Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
-
-> 原文出處：[Denmark midfielder Eriksen retires aged 34](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
