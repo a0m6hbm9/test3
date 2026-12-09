@@ -8,16 +8,6 @@ Miles Franklin adaptation My Brilliant Career led the AACTAs television nominati
 
 
 ---
-## Questions remain over Meanjin's axing as literary journal returns home
-
-*2026-12-09｜Nicola Heath*
-
-QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-year-old magazine. What does the future hold for the literary journal as it begins a new chapter in Brisbane?
-
-> 原文出處：[Questions remain over Meanjin's axing as literary journal returns home](https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ## Music quiz: Test your knowledge of 2026 in music
 
 *2026-12-09｜Dan Condon*
@@ -25,6 +15,16 @@ QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-y
 Ten questions on the biggest music stories of 2026. How many can you get right?
 
 > 原文出處：[Music quiz: Test your knowledge of 2026 in music](https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Questions remain over Meanjin's axing as literary journal returns home
+
+*2026-12-09｜Nicola Heath*
+
+QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-year-old magazine. What does the future hold for the literary journal as it begins a new chapter in Brisbane?
+
+> 原文出處：[Questions remain over Meanjin's axing as literary journal returns home](https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -48,13 +48,13 @@ Research finds rising office vacancies and high residential rents in Melbourne a
 
 
 ---
-## Diesel credits, home battery rebate under scrutiny
+## Green and fossil subsidies face scrutiny as Treasury swings the axe
 
 *2026-12-09｜Charlotte King and Tim Leslie*
 
 Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.
 
-> 原文出處：[Diesel credits, home battery rebate under scrutiny](https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Green and fossil subsidies face scrutiny as Treasury swings the axe](https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ A think tank has crunched the numbers on performance in national and internation
 
 
 ---
-## New allegations of fraud in solar home battery program as complaints surge
+## New allegations of fraud, dodgy work hit home battery scheme
 
 *2026-12-09｜Michael Atkin and Loretta Florance*
 
 Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
 
-> 原文出處：[New allegations of fraud in solar home battery program as complaints surge](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[New allegations of fraud, dodgy work hit home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

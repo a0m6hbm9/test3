@@ -1,3 +1,13 @@
+## Former ICC judge Pillay to collect Nobel Peace Prize in Oslo
+
+*2026-12-09*
+
+South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.
+
+> 原文出處：[Former ICC judge Pillay to collect Nobel Peace Prize in Oslo](https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Azerbaijan opposition leader Karimli sentenced to 17 years in prison
 
 *2026-12-09*
@@ -185,16 +195,6 @@ Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it woul
 As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
 
 > 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?
-
-*2026-12-08*
-
-The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?
-
-> 原文出處：[Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?](https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
