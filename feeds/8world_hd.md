@@ -52,7 +52,7 @@
 ---
 ## 生前热心公益 本地企业家王金发博士逝世
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--fYLZK6AY--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/20261209_felix_ong.jpg?itok=nYP_iuwo)
 
@@ -90,7 +90,7 @@
 ---
 ## 公然开桌聚赌 11人涉非法赌博被捕
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--DFoSbDpw--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/screenshot_2026-12-09_231358.png?itok=1F5UmogT)
 
@@ -112,7 +112,7 @@
 ---
 ## 本地酒店在夜店办招聘活动 96职位吸引约700人申请
 
-*2026-12-09*
+*2026-12-10*
 
 本地酒店业者采用创新招聘方式，并通过提供额外假期和改善员工设施，吸引和留住人才。求职网站Indeed的数据显示，今年8月到10月，酒店业的招聘活动减少近12%。 即将开业的克拉码头Moxy酒店打破传统招聘模式，把招聘活动搬到夜店举行，96个职位吸引约700人申请，求职者来自不同行业。 一名求职者受访时说，自己虽然没有酒店业的工作经验，但曾在银行业和旅游业工作。 另一名求职者则曾从事房地产投资，因为对酒店业仍抱有热忱，决定重返这个行业。 为了留住员工，酒店也提供额外福利，包括考试假和入职周年假等。 酒店销售和营销总监张燕受访时说表示，他们酒店的核心理念就是享受乐趣、贴心服务。 “我们希望招聘一些年轻人加入团队，有相同的兴趣、相同的爱好。”
 
@@ -152,7 +152,7 @@
 ---
 ## Komala's Foods中央厨房发现活蟑螂 被令暂停营业
 
-*2026-12-09*
+*2026-12-10*
 
 新加坡食品局在印度素食餐饮业者Komala's Foods & Services的中央厨房发现严重虫害问题，场所的卫生和维护状况也欠佳。当局因此下令中央厨房暂停营业，直至另行通知。据亚洲新闻台CNA了解，涉事中央厨房为Komala's Restaurants在本地的分店供货。根据品牌官网，连锁餐厅在本地有五家分店，分别位于马场路、义顺、樟宜村、盛港和裕廊东。食品局今天（9日）发文告说，Komala's Foods & Services位于国际路的中央厨房已从昨天（8日）起暂停营业。当局这个月7日和8日对中央厨房进行例行检查时，发现活蟑螂，地板和天花板也有破损。食品局指出，破损之处可能让害虫藏匿或进入场所，也会妨碍有效的清洁和消毒工作，增加食物受污染的风险。为了保障公众健康，食品局已指示业者纠正违规之处，并采取必要措施，改善食品安全作业程序及场所的卫生状况。在中央厨房工作的所有食品处理人员，也必须重新参加一级食品安全课程，并通过考核。食品局强调，食品安全是各方的共同责任，食物在供应链的任何环节都有可能受到污染，因此业者和消费者都必须尽一份力。CNA已联系Komala's Restaurants了解更多详情。
 
@@ -232,7 +232,7 @@ Bao Guangqing则被控在明知Bao Jie无牌提供境内汇款服务的情况下
 ---
 ## 企业常年晚宴预算缩水 人工智能制作服务受青睐
 
-*2026-12-09*
+*2026-12-10*
 
 年底是企业举办常年晚宴、慰劳员工的旺季。受访活动策划公司表示，经济前景不明朗，约七成企业削减晚宴预算，平均减幅达两成。不过人工智能技术的应用，为业者带来了新商机。
 
@@ -262,7 +262,7 @@ Bao Guangqing则被控在明知Bao Jie无牌提供境内汇款服务的情况下
 ---
 ## 碧山杂货店无人收银 店主：半年未发现偷窃
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--fsQ6TGY7--/c_fill,g_auto,h_780,w_1390/fl_relative,g_north_east,l_one-cms:core:watermark:8world-horizontal_REVWH_watermark,w_0.1/f_auto,q_auto/v1/8world/images/2026/12/09/bishan_mama_shop.jpg?itok=dW6wgM8H)
 
@@ -318,7 +318,7 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 ---
 ## 新传媒原创动画进军亚太市场
 
-*2026-12-09*
+*2026-12-10*
 
 毛绒玩具摇身一变，成为拥有机械力量的英雄，带领孩童在一场场精彩的冒险中克服生活中的烦恼。新传媒携手国际媒体与娱乐公司Skydance，将联合制作的原创儿童动画推向亚太市场。
 
@@ -370,7 +370,7 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 ---
 ## 曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--wAuVNr11--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0912koreahan.jpg?itok=VIhjNPHN)
 
@@ -414,7 +414,7 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 ---
 ## 美国国防法案拟进一步限制中国获取AI晶片
 
-*2026-12-09*
+*2026-12-10*
 
 美国众议院拟议修改国防法案，包括进一步限制中国获取人工智能晶片，并通过立法禁止中国汽车进入美国市场。中国外交部表示，反对美国国防法案纳入涉华消极内容，并强调中方将维护国家主权，安全和发展利益。
 
@@ -434,7 +434,7 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 ---
 ## 欧盟提出新贸易防御措施 以更迅速应对贸易冲突
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--llEgsCsr--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/01/17/2026-01-17_22h03_18.png?itok=BAs-DtjO)
 
@@ -468,7 +468,7 @@ Some European critics accuse China of gaining an unfair competitive advantage th
 ---
 ## 韩国电子旅行许可豁免延至明年底 我国公民继续受惠
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--vxSVqt8F--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0912korea.jpg?itok=gYGYt8kq)
 
@@ -494,7 +494,7 @@ Singapore citizens travelling to South Korea next year will continue to be exemp
 ---
 ## 美国俄州小学外两少女遭枪杀 涉案女子当场被捕
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--gCeX2Og3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0e2f7a90-fc13-4c99-b3cf-a5a97d5191a1.png?itok=yitdVtGV)
 
@@ -520,7 +520,7 @@ Singapore citizens travelling to South Korea next year will continue to be exemp
 ---
 ## 朝鲜向东部海域发射至少一枚不明飞行物
 
-*2026-12-09*
+*2026-12-10*
 
 朝鲜向东部海域发射至少一枚不明飞行物。《韩联社》报道，韩国联合参谋本部表示，军方侦测到有关发射活动，正在分析具体情况。这是朝鲜继11月4日从咸镜南道宣德一带试射多枚导弹后，时隔约一个月再次发射导弹。朝鲜随后表示，当时试射了新型防空导弹系统，并使用远程战略巡航导弹进行打击演习。
 
@@ -554,7 +554,7 @@ North Korea had said the earlier tests involved a new air defence missile system
 ---
 ## Spotify宣布将裁减5%员工
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--NNzgf8Jl--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-24t121232z_520968724_rc2eq4agwvap_rtrmadp_3_spotify-outages.jpg?itok=FCpr5uqX)
 
@@ -584,7 +584,7 @@ Spotify发表声明说，公司也计划在部分国家进行业务调整，但�
 ---
 ## WhatsApp推防诈骗新功能 可识别并标记可疑讯息
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--YMVSYgAK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0912alert.jpg?itok=uAMioD6P)
 
@@ -616,7 +616,7 @@ WhatsApp强调，诈骗警示功能是平台为保障用户安全而增设的另
 ---
 ## 亚洲多国稻米产量料减少 基准米价创两年新高
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--TunF-LcI--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-18t120421z_979086859_rc2nfmapo4qp_rtrmadp_3_india-rice.jpg?itok=pfj3eVwi)
 
@@ -652,7 +652,7 @@ The International Rice Research Institute warned that intensifying El Nino, insu
 ---
 ## 日本多座机场登机系统故障 超过80趟航班取消
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--eX3p4N4S--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/airline.jpg?itok=yrTkgL-C)
 
@@ -686,7 +686,7 @@ A boarding system outage hit multiple airports in Japan on the 9th, affecting To
 ---
 ## 伊朗宣布今天为公共假日 以节省燃料遏制流感传播
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--nNp4mhVQ--/c_crop,h_1687,w_3000,x_0,y_313/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-20t111157z_1982061155_rc2kroa0z8yc_rtrmadp_3_iran-crisis.jpg?itok=8SEMrmlS)
 
@@ -722,7 +722,7 @@ Authorities stressed the need to control natural gas consumption, particularly i
 ---
 ## 台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子
 
-*2026-12-09*
+*2026-12-10*
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--UoNImHwA--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/cb2dfff8-6388-4412-87f4-3b21be56e47e.png?itok=2Hj-CuxW)
 
@@ -744,9 +744,31 @@ Authorities stressed the need to control natural gas consumption, particularly i
 
 
 ---
+## 欧冠：西班牙皇家马德里队提前报到16强
+
+*2026-12-10*
+
+欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
+
+> 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 西甲： 巴列卡诺惨败毕尔巴鄂
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--Ot4Wc5QN--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/01/14/istock-1417647975.jpg?itok=z59WaTI0)
+
+西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+> 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 羽联年终总决赛：周天成逆转击败男单头号种子波波夫
 
-*2026-12-09*
+*2026-12-10*
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的丹麦选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
@@ -842,7 +864,7 @@ UEFA Champions League
 ---
 ## 意甲：菲奥伦蒂那击退卡利亚里
 
-*2026-12-09*
+*2026-12-10*
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
@@ -856,7 +878,7 @@ UEFA Champions League
 ---
 ## 西甲：塞维利亚轻取马拉加
 
-*2026-12-09*
+*2026-12-10*
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
@@ -900,7 +922,7 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 ---
 ## 英超：纽卡斯尔败给桑德兰
 
-*2026-12-09*
+*2026-12-10*
 
 英格兰超级足球联赛消息：纽卡斯尔以0比1，败给桑德兰。埃弗顿以2比2，踢和富勒姆。托特纳姆以1比1，逼和阿申纳。
 
@@ -916,7 +938,7 @@ English Premier League
 ---
 ## 意甲：拉齐奥憾平亚特兰大
 
-*2026-12-09*
+*2026-12-10*
 
 意大利甲组足球联赛消息：拉齐奥遭亚特兰大以2比2逼和。热那亚也以2比2，踢和都灵。尤文图斯以4比0，轻取乌迪内。体育米兰以1比0，险胜帕尔马。
 
@@ -962,7 +984,7 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ---
 ## 德甲：沙尔克不敌多特蒙德
 
-*2026-12-09*
+*2026-12-10*
 
 德国甲组足球联赛消息：升班马埃弗斯堡以5比2，力挫斯图加特。沙尔克以0比1，不敌多特蒙德。
 
@@ -971,74 +993,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军
-
-*2026-12-06*
-
-新加坡国际马拉松赛今天（6日）落下帷幕。我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠，并赢得3万元冠军奖金。
-
-女子组的桂冠则被卫冕冠军施文丽收入囊中。这也是她连续第四次赢得这个项目的冠军。
-
-专业组方面，埃塞俄比亚选手阿莱穆和白罗斯选手马祖罗纳克分别获得男女组冠军。
-
-Singapore Marathon ends with Soh Rui Yong and Shi Wenli winning men's and women's titles
-
-The Singapore Marathon concluded today (Dec 6). Singapore distance-running star Soh Rui Yong won the men's title, claimed a seventh straight victory and took home the S$30,000 winner's prize.
-
-Defending champion Rachel See retained the women's crown, making it her fourth consecutive title in the event.
-
-In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won the men's and women's titles respectively.
-
-新加坡国际马拉松赛（Singapore International Marathon）今天（6日）落下帷幕。
-
-我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠。
-
-苏睿勇的夺冠成绩是2小时3分33秒。他赢得了3万元的冠军奖金。这个金额也是上一届赛事冠军奖金的三倍。
-
-女子组的桂冠，则被卫冕冠军施文丽收入囊中。她以3小时1分58秒的成绩第一个冲过重点线。
-
-这不但是她连续第四次赢得这个项目的冠军，也是她职业生涯第六次赢得这个项目的冠军。
-
-专业组方面，埃塞俄比亚选手阿莱穆（Dechasa Alemu）和白罗斯选手马祖罗纳克（Volha Mazuronak）则分别获得男女组的冠军。
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--Mebiffb---/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/06/rachel_see_byd_singapore_intl_marathon_day_3.jpg?itok=mxP7fzcA)
-
-女子组的桂冠被卫冕冠军施文丽收入囊中，连续第四次赢得这个项目的冠军，也是职业生涯第六次赢得这个项目的冠军。（图：比亚迪新加坡国际马拉松）
-
-Singapore International Marathon
-
-> 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/sports/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 傅雪鏵成为新加坡首位赛艇世界冠军
-
-*2026-12-06*
-
-新加坡赛艇选手傅雪鏵在英国伯明翰室内赛艇世界锦标赛夺得女子轻量级500米冠军，成为新加坡首位赛艇世界冠军。
-
-35岁的傅雪鏵以1分37.7秒击败8名选手夺冠。
-
-新加坡赛艇协会祝贺她创下历史，并称她克服身体状况欠佳的挑战，展现坚韧精神。
-
-Fu Xuehua becomes Singapore's first world rowing champion
-
-Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Rowing Indoor Championships in Birmingham, England, becoming Singapore's first world rowing champion. The 35-year-old beat eight other competitors to take gold in 1 minute 37.7 seconds. The Singapore Rowing Association congratulated her on making history and said she had shown resilience by overcoming the challenge of being in poor physical condition.
-
-新加坡赛艇选手傅雪鏵在英国伯明翰举行的室内赛艇世界锦标赛中，夺得女子轻量级500米冠军，成为新加坡首位赛艇世界冠军。
-
-35岁的傅雪鏵以1分37.7秒的成绩击败其他八名选手，成功夺冠。
-
-赛后，新加坡赛艇协会在社交媒体平台Instagram发文祝贺傅雪鏵，赞扬她为新加坡赛艇运动写下历史性的一页。
-
-协会也指出，运动员的伟大不仅在于取得胜利，更在于能从失败中再次站起来。傅雪鏵克服身体状况欠佳的挑战，登上领奖台，展现了坚韧不拔的精神。
-
-View this post on Instagram
-
-> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

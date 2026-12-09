@@ -172,28 +172,6 @@ Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan 
 
 
 ---
-## 郑志国团队派素食 倡导选举和平理性 - TVS
-
-*2026-12-09*
-
-![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg)
-
-（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
-
-郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
-
-他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
-
-“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
-
-同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
-
-他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
-
-> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
 
 *2026-12-09*
@@ -219,6 +197,62 @@ Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari
 Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
 
 > 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 郑志国团队派素食 倡导选举和平理性 - TVS
+
+*2026-12-09*
+
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg)
+
+（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
+
+郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
+
+他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
+
+“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
+
+同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
+
+他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
+
+> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS
+
+*2026-12-09*
+
+KOTA KINABALU, 9 Dis: Polis sedang mendapatkan pengesahan daripada kerajaan Filipina bagi menentukan kesahihan dakwaan tujuh individu yang ditahan selepas dikesan memasuki perairan negara di Lahad Datu, malam tadi. Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
+
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg)
+
+Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
+
+Menurutnya, siasatan turut menjurus kepada motif sebenar mereka memasuki perairan negara dengan membawa senjata api.
+
+“Kita masih menjalankan siasatan terhadap semua individu yang ditahan bagi mengenal pasti sama ada mereka benar-benar anggota pasukan keselamatan atau sebaliknya.
+
+“Siasatan lanjut turut dijalankan bagi mengenal pasti motif sebenar mereka memasuki perairan negara,” katanya ketika dihubungi, sebentar tadi.
+
+Sehubungan itu, Victor meminta orang ramai supaya bertenang dan tidak bimbang berhubung insiden berkenaan kerana tahap keselamatan di sempadan Sabah masih terkawal.
+
+Katanya, kawasan sempadan negara terus dikawal rapi oleh Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM) bersama pasukan keselamatan berkaitan.
+
+“Apa yang penting, orang ramai tidak perlu gusar kerana kawalan keselamatan di sempadan Sabah sentiasa dipantau rapi pihak berkuasa negara,” ujarnya.
+
+Terdahulu, tujuh warga Filipina ditahan anggota Tentera Darat Malaysia (TDM) selepas bot yang dinaiki mereka dikesan di pesisir pantai Tanjung Labian, Lahad Datu, malam tadi.
+
+Dua daripada mereka didapati memakai pakaian menyerupai seragam polis Filipina, manakala pemeriksaan lanjut membawa kepada rampasan beberapa senjata api dan peralatan lain.
+
+Difahamkan, hasil soal siasat awal mendapati semua individu terbabit mengaku sebagai anggota polis Filipina yang sedang menjalankan rondaan di kawasan sempadan.
+
+Bagaimanapun, mereka mendakwa bot yang dinaiki mengalami kerosakan dan kehabisan minyak sebelum dihanyutkan arus ke pesisir pantai Tanjung Labian.-TVS
+
+> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -285,37 +319,3 @@ Bagi pelajar SMK Belaga, pendidikan bukan sekadar laluan untuk memperoleh kelaya
 Mereka berharap peluang melanjutkan pengajian menerusi FTES dapat melahirkan lebih ramai generasi berpendidikan dari kawasan pedalaman yang bukan sahaja mampu meningkatkan taraf sosioekonomi keluarga, malah berupaya menyumbang semula kepada pembangunan masyarakat setempat.-TVS
 
 > 原文出處：[Pendidikan percuma, impian besar enam pelajar Belaga - TVS](https://www.tvsarawak.my/2026/12/09/pendidikan-percuma-impian-besar-enam-pelajar-belaga/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS
-
-*2026-12-09*
-
-KOTA KINABALU, 9 Dis: Polis sedang mendapatkan pengesahan daripada kerajaan Filipina bagi menentukan kesahihan dakwaan tujuh individu yang ditahan selepas dikesan memasuki perairan negara di Lahad Datu, malam tadi. Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
-
-![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg)
-
-Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
-
-Menurutnya, siasatan turut menjurus kepada motif sebenar mereka memasuki perairan negara dengan membawa senjata api.
-
-“Kita masih menjalankan siasatan terhadap semua individu yang ditahan bagi mengenal pasti sama ada mereka benar-benar anggota pasukan keselamatan atau sebaliknya.
-
-“Siasatan lanjut turut dijalankan bagi mengenal pasti motif sebenar mereka memasuki perairan negara,” katanya ketika dihubungi, sebentar tadi.
-
-Sehubungan itu, Victor meminta orang ramai supaya bertenang dan tidak bimbang berhubung insiden berkenaan kerana tahap keselamatan di sempadan Sabah masih terkawal.
-
-Katanya, kawasan sempadan negara terus dikawal rapi oleh Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM) bersama pasukan keselamatan berkaitan.
-
-“Apa yang penting, orang ramai tidak perlu gusar kerana kawalan keselamatan di sempadan Sabah sentiasa dipantau rapi pihak berkuasa negara,” ujarnya.
-
-Terdahulu, tujuh warga Filipina ditahan anggota Tentera Darat Malaysia (TDM) selepas bot yang dinaiki mereka dikesan di pesisir pantai Tanjung Labian, Lahad Datu, malam tadi.
-
-Dua daripada mereka didapati memakai pakaian menyerupai seragam polis Filipina, manakala pemeriksaan lanjut membawa kepada rampasan beberapa senjata api dan peralatan lain.
-
-Difahamkan, hasil soal siasat awal mendapati semua individu terbabit mengaku sebagai anggota polis Filipina yang sedang menjalankan rondaan di kawasan sempadan.
-
-Bagaimanapun, mereka mendakwa bot yang dinaiki mengalami kerosakan dan kehabisan minyak sebelum dihanyutkan arus ke pesisir pantai Tanjung Labian.-TVS
-
-> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

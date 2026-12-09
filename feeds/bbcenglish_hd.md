@@ -38,23 +38,23 @@ It comes after Trump called higher interest rates "very unfair" and said lower r
 
 
 ---
-## Businesses told to patch systems over vulnerability in Microsoft software
+## Named midwife for every woman in maternity overhaul
 
 *2026-12-09*
 
-The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
+After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.
 
-> 原文出處：[Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Named midwife for every woman in maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'
+## 'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut
 
 *2026-12-09*
 
-The actor told the BBC it was "beyond my imagination" to be going from playing Batman to James Bond.
+He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.
 
-> 原文出處：[Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'](https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut](https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,16 +68,6 @@ The late princess wore the evening dress to a dinner after then-Prince Charles p
 
 
 ---
-## National Insurance numbers stolen in Hargreaves Lansdown cyber-attack
-
-*2026-12-09*
-
-Other personal information including names and dates of birth was compromised in the incident.
-
-> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boy, 4, found dead in pond named by police
 
 *2026-12-09*
@@ -88,13 +78,13 @@ A man and a woman arrested on suspicion of neglect are to be held for longer by 
 
 
 ---
-## Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison
+## Businesses told to patch systems over vulnerability in Microsoft software
 
 *2026-12-09*
 
-Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts of sex abuse against two women when they were children
+The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
 
-> 原文出處：[Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,6 +95,16 @@ Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts o
 In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
 
 > 原文出處：[Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## National Insurance numbers stolen in Hargreaves Lansdown cyber-attack
+
+*2026-12-09*
+
+Other personal information including names and dates of birth was compromised in the incident.
+
+> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,16 @@ The opposition leader needs a simple majority in a confidence vote currently sch
 
 
 ---
+## Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison
+
+*2026-12-09*
+
+Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts of sex abuse against two women when they were children
+
+> 原文出處：[Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Elephant grave offers rare glimpse into life of early humans
 
 *2026-12-09*
@@ -205,16 +215,6 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
 
 > 原文出處：[Mother of Henry Nowak's killer refused bail](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham holds cross-party talks on social care ahead of review
-
-*2026-12-09*
-
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
-
-> 原文出處：[Burnham holds cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,10 +288,10 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 
 
 ---
-## The 'Scottish Messi' on verge of leading team to MLS Cup final
+## Real Madrid beat Arsenal in six-goal Champions League thriller
 
 *2026-12-09*
 
-Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?
+Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.
 
-> 原文出處：[The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Real Madrid beat Arsenal in six-goal Champions League thriller](https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

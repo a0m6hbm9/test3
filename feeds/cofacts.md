@@ -1,3 +1,13 @@
+## https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
+
+> 原文出處：[https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv](https://cofacts.tw/article/3ebhgent01vnt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1855,23 +1865,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 助理提醒我這樣加錯賴會被當成詐騙集團，是真的？
 
 > 原文出處：[助理提醒我這樣加錯賴會被當成詐騙集團，是真的？](https://cofacts.tw/article/35nn7t987pm6q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 哈哈😆
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-哈哈😆
-
-小老弟！好了！不用這麼老實、還跟我講星座、這不重要
-
-因爲我不認識你
-
-我很難再跟你說什麼？
-
-只希望彼此都有自己的幸福小天地
-
-透過這個line誤會而認識雖有緣但也怪怪的
-
-> 原文出處：[哈哈😆](https://cofacts.tw/article/2gmz05u07o7pz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

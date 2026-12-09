@@ -1,10 +1,60 @@
-## Commercial fishers struggling after marine park changes
+## Three centuries in three debuts shows Clayton's cricketing calibre
+
+*2026-12-09｜Kyle Pollard*
+
+Jack Clayton's Test century was just another chapter in the Queenslander's stunning run of big scores in debut games.
+
+> 原文出處：[Three centuries in three debuts shows Clayton's cricketing calibre](https://www.abc.net.au/news/2026-12-10/australia-vs-newzealand-first-test-jack-clayton-explainer/107482528)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Danger signs for New Zealand as paceman Henry left sore
+
+*2026-12-09*
+
+New Zealand attack leader Matt Henry faces a crucial fitness test after failing to return from a back issue on day one of the trans-Tasman Test in Perth.
+
+> 原文出處：[Danger signs for New Zealand as paceman Henry left sore](https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Posties join fight to stop march of fire ants
+
+*2026-12-09｜Aisling Brennan*
+
+How posties are delivering on protecting Aussies from fire ants.
+
+> 原文出處：[Posties join fight to stop march of fire ants](https://www.abc.net.au/news/2026-12-10/australia-post-workers-fire-ants-qld/107481038)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## FBI agents wearing cyber taskforce uniforms raid house in Victoria's east
+
+*2026-12-09｜Bec Symons and Madeleine Stuchbery*
+
+Australian police and the FBI spent several hours searching the home but did not reveal the purpose or whether anyone was arrested.
+
+> 原文出處：[FBI agents wearing cyber taskforce uniforms raid house in Victoria's east](https://www.abc.net.au/news/2026-12-10/fbi-raid-in-morwell-victoria-police-cyber-taskforce/107479554)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs
+
+*2026-12-09｜Michael Doyle*
+
+Melbourne Storm great Cameron Munster will leave the club at the end of next season, heading to the South Sydney Rabbitohs in 2028.
+
+> 原文出處：[Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs](https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Marine park changes force dozens of commercial fishers to leave industry
 
 *2026-12-09｜Jess Baker*
 
 Scores of licences have been surrendered in the wake of WA's fishing zone changes, but fishers who have opted to stay in the industry are still waiting for compensation.
 
-> 原文出處：[Commercial fishers struggling after marine park changes](https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Marine park changes force dozens of commercial fishers to leave industry](https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -42,7 +92,7 @@ Farmers in favour of VNI West say they are willing to sacrifice their land for "
 
 *2026-12-09｜Lucy Murray*
 
-A teenager who broke into a crocodile enclosure receives a suspended sentence for taunting the reptile, as details of the boy's "disgraceful" treatment by welfare authorities are revealed.
+A teenager who broke into a crocodile enclosure and taunted the reptile is given a suspended sentence, with the case exposing details of the boy's "disgraceful" treatment by child welfare authorities.
 
 > 原文出處：[Judge slams treatment of boy who taunted Perth Zoo crocodile as 'appalling'](https://www.abc.net.au/news/2026-12-10/teen-sentenced-for-croc-attack-at-perth-zoo/107481370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -80,7 +130,7 @@ A man accused of attacking a federal MP has been moved into forensic mental heal
 ---
 ## Live: Woolworths investigation ongoing as cyber attacks continue
 
-*2026-12-09｜Brianna Morris-Grant*
+*2026-12-09｜Brianna Morris-Grant, Tessa Flemming, and Rudi Maxwell*
 
 Woolworths is still investigating the two cyber attacks that forced it to take its platforms offline as NAB announces it has also been targeted. Follow live.
 
@@ -195,53 +245,3 @@ After a smattering of boos accompanied Test captain Pat Cummins on his way to th
 Classrooms are tackling racism and discrimination as Australia's social cohesion comes under ongoing strain.
 
 > 原文出處：['Never too young': Social cohesion programs ramp up in NSW schools](https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Rubio rejects talk of State Department exit to prepare presidential run
-
-*2026-12-09*
-
-After the Republicans' brutal defeat in the US midterms, reports have been circulating that the US Secretary of State was mulling a 2028 presidential bid.
-
-> 原文出處：[Rubio rejects talk of State Department exit to prepare presidential run](https://www.abc.net.au/news/2026-12-10/marco-rubio-year-end-press-conference/107482074)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## $9m bailout for Australia's last grower-owned sugar mill
-
-*2026-12-09｜Tayla Larsen*
-
-Isis Central Sugar Mill has secured a three-year loan from the Queensland government to remain operational.
-
-> 原文出處：[$9m bailout for Australia's last grower-owned sugar mill](https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## US Federal Reserve raises rates by a quarter of a percentage point
-
-*2026-12-09*
-
-An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.
-
-> 原文出處：[US Federal Reserve raises rates by a quarter of a percentage point](https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Art addresses question no-one should be asked: what were you wearing
-
-*2026-12-09｜Isabella Carbone*
-
-A South Australian artist is using the experiences of sexual violence victim-survivors to create colourful and gripping artworks to challenge common stereotypes and misconceptions.
-
-> 原文出處：[Art addresses question no-one should be asked: what were you wearing](https://www.abc.net.au/news/2026-12-10/sa-exhibition-tackles-myths-around-sexual-violence/107479066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fishers worry about being 'kicked out' as salmon industry readies to use antibiotics
-
-*2026-12-09｜Adam Holmes*
-
-A compensation package remains a long way off for Tasmanian fisheries impacted by shutdowns caused by the farmed salmon industry's use of the antibiotic florfenicol.
-
-> 原文出處：[Fishers worry about being 'kicked out' as salmon industry readies to use antibiotics](https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430)｜授權：版權屬澳洲廣播公司（ABC）及公眾

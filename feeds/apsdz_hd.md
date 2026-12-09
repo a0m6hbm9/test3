@@ -2,6 +2,8 @@
 
 *2026-12-09*
 
+![圖片](https://www.aps.dz/cn/assets/article/0de69fceeeb3d1c488f7efa38eb3b716.webp)
+
 共和国总统会见美国“西方石油公司”首席执行官
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生今日（周三）会见了美国“西方石油公司”（Oxy Petroleum）首席执行官理查德·杰克逊（Richard Jackson）及其随行代表团。
@@ -106,6 +108,8 @@
 
 *2026-12-09*
 
+![圖片](https://www.aps.dz/cn/assets/article/8bb5e782c8c387d3d181eef60399eb48.webp)
+
 阿尔及尔——据阿尔及利亚新闻部发布的一份公报显示，新闻部长穆罕默德·布斯利马尼（Mohamed Bouslimani）先生于周三会见了黎巴嫩共和国驻阿尔及利亚大使阿里·穆拉（Ali Al Moula）先生。
 
 > 原文出處：[新闻部长会见黎巴嫩驻阿尔及利亚大使](https://www.aps.dz/cn/algerie/actualite-nationale/mxgge05n-新闻部长会见黎巴嫩驻阿尔及利亚大使)｜授權：版權屬阿爾及利亞新聞社（APS）所有
@@ -115,6 +119,8 @@
 ## 沙伊卜出席非洲同行审议机制联络点委员会第42届常会
 
 *2026-12-09*
+
+![圖片](https://www.aps.dz/cn/assets/article/8486ec8edff4b2c1a31cab1ec9c8f24f.webp)
 
 沙伊卜出席非洲同行审议机制联络点委员会第42届常会
 

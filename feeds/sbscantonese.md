@@ -1,3 +1,23 @@
+## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？
+
+*2026-12-10*
+
+美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。美國會否相隔短短數年，再次迎來 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-10122026/0qp7ifpju)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 10 日)
+
+*2026-12-10*
+
+2026 年 12 月 10 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 10 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-10122026/1tpwdzt71)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS 晚間新聞 (2026 年 12 月 9 日)
 
 *2026-12-09*
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 27 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-27112026/y6lxrs9hn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 國會通過天然氣出口兩成留供國內 民眾能否真正受惠？
-
-*2026-11-27*
-
-國會參議院昨晚 (11 月 26 日) 在兩黨聯盟決定不阻撓政府提出的「國內天然氣保留機制」(domestic gas reservation scheme) 後，通過相關法案。預計法案亦會在眾議院今天加開的會議上獲得通過。
-
-> 原文出處：[國會通過天然氣出口兩成留供國內 民眾能否真正受惠？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/will-australians-benefit-from-governments-gas-reservation-scheme/dzdvhigyr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 《Every Woman》關於更年期前期及更年期的坦誠對話
-
-*2026-11-27*
-
-每個人更年期前期、更年期經歷都不一樣。有實證支持資料，可以幫助你了解這人生階段，等你有信心面對。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[《Every Woman》關於更年期前期及更年期的坦誠對話](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/every-woman-an-open-conversation-about-perimenopause-and-menopause/47vbj0y8f)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

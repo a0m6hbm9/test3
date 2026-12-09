@@ -1,3 +1,91 @@
+## 奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷
+
+*2026-12-10*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+
+![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
+
+随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
+
+银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。
+
+奥克兰居民Jamie Qi曾于"黑色星期五"（Black Friday）当天在Westgate购物，第二天，她发现自己的银行卡被冻结。
+
+Qi通过网上银行查看账户后发现，11月27日和28日，她的账户发生了七笔现金提款交易，总金额达4850纽币。
+
+"我看下网银发现有很多笔（取款），然后又不是我，我那时候才意识到，可能（出了问题）。"Qi说。
+
+Kiwibank告诉Qi，银行在检测到可疑交易活动后，冻结了她的账户。
+
+Qi随后向警方报案，并联系了银行的反欺诈团队。几天后，她被盗取的款项被退还回来。
+
+Kiwibank向RNZ证实，这起事件涉及银行卡侧录盗刷（card skimming）。
+
+该行一名发言人表示，调查发现，Qi的银行卡信息被用于未经授权的现金提款交易。
+
+"我们采取了措施保障账户安全，并向客户退还了损失的款项。"发言人说。
+
+发言人表示，犯罪分子正不断使用愈加复杂的手段来获取人们的银行卡信息和个人识别码（PIN）。
+
+其中一种手段就是银行卡侧录盗刷。犯罪分子利用设备窃取银行卡信息和密码，随后伪造银行卡，进行未经授权的交易。
+
+"黑色星期五等大型购物促销活动可能为犯罪分子创造可乘之机，因为这段时间交易量增加，消费者也可能更频繁地在不同零售商和场所使用银行卡。"发言人说。
+
+发言人建议消费者，在付款或提取现金时遮挡密码，留意自动取款机和支付终端是否有任何异常或可疑之处，定期检查银行账户交易记录，并在发现可疑交易时立即联系银行。
+
+Qi表示，她过去没有在输入银行卡密码时用手遮挡的习惯，但以后会这样做。
+
+"觉得就是大家都警惕一下.....以前觉得还是不太可能会发生这种事，但现在看的话，确实有的时候你也不知道为什么会发生......所以还是得小心。"Qi说。
+
+Waitematā地区刑事调查经理、高级侦缉警长Adam Lough表示，警方已对Qi的案件进行评估，但没有发现任何能够推动调查进展的线索。
+
+Lough表示，警方还接获了其他涉及同一家银行客户的类似报案。
+
+"警方建议，无论在哪里使用银行卡，包括自动取款机和停车缴费机，都应始终用手遮挡，防止他人看到密码。"Lough说。
+
+![Black Friday sales Auckland](https://media.rnztools.nz/rnz/image/upload/s--xJ3XReae--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEIG0C_Black_Friday_5_jpg)
+
+奥克兰一处"黑色星期五"促销活动的标志。
+
+Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网友留言表示，自己最近也遭遇了类似的银行卡信息被盗刷及未经授权的网上购物交易，这些事件也涉及其他银行。
+
+但尼丁居民Jasmine Huang表示，在自己之前的银行卡被他人用于网上购物后，她开始用贴纸遮住新银行卡上的安全码（CVV）。
+
+10月晚些时候，Huang发现自己的银行账户被一家她从未使用过的澳大利亚订阅服务扣除了十几纽元。
+
+她立即冻结了银行卡，并在联系银行和那家澳大利亚公司后，成功追回了这笔钱。
+
+由于担心旧银行卡的信息已经泄露，Huang还申请了一张新银行卡。
+
+"[我担心]又有钱被人盗刷了。"她说。她还表示，自己到现在也不知道银行卡的信息是如何泄露的。
+
+![New Zealand Banking Association chief executive Roger Beaumont](https://media.rnztools.nz/rnz/image/upload/s--hQ5AXMyR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGEOWR_Roger_Beaumont_outside_1_jpeg)
+
+新西兰银行业协会首席执行官Roger Beaumont。
+
+新西兰银行业协会（New Zealand Banking Association）首席执行官Roger Beaumont表示，犯罪分子通常会在自动取款机和EFTPOS刷卡终端的读卡器上安装设备，窃取银行卡信息，随后通过偷窥他人输入密码，或使用隐藏摄像头拍摄的方式获取密码。
+
+他建议消费者妥善保管银行卡，保护个人密码，在输入密码时遮挡键盘，并定期检查银行交易记录，以便及时发现任何未经授权的交易。
+
+谈及未经授权的网上购物，Beaumont表示，黑客可能通过入侵零售商的线上客户账户，而获取相关信息。
+
+"我们建议消费者在网上购物时，选择值得信赖的零售商。"他说。
+
+"检查网站的安全性。在提供个人信息之前，确保对方会妥善保护这些信息。"
+
+Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
+
+> 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese-featured/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
 
 *2026-12-10*
@@ -10,7 +98,7 @@ By Xiaoning Mo 和 Echo Hui
 
 据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为"Fernando"。
 
-这名40岁的悉尼男子昨天（12月8日）被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
+这名40岁的悉尼男子12月8日被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
 
 一个以"Fernando Shen"为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
 
@@ -70,6 +158,10 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 ![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
@@ -120,9 +212,11 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
@@ -204,9 +298,11 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
 
@@ -218,7 +314,9 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 *2026-12-09*
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114760
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--fgaqBv7T--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
 
@@ -248,11 +346,9 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114760
-
-> 原文出處：[政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预](https://www.rnz.co.nz/news/chinese/3114760/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预](https://www.rnz.co.nz/news/chinese-featured/3114760/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -344,8 +440,6 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
 > 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -408,11 +502,215 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
 > 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese-featured/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 2027年拼假指南及公共假期提醒
+
+*2026-12-07*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925)
+
+通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
+
+由于圣诞节、节礼日以及新年法定公假都赶上周五和周六，因此节礼日公假将延休至12月28日周一，而1月2日的假期将延休至2027年1月4日。
+
+如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
+
+![A person with cupped hands full of foil-wrapped Easter eggs.](https://media.rnztools.nz/rnz/image/upload/s--Exr2do5D--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg)
+
+Cybèle and Bevan / Unsplash
+
+复活节公共假期是3月26日和29日，如果从3月30日至4月2日请4天年假，就可以获得总计10天的连休长假。
+
+2027年全国公共假期和地方纪念日假期都有哪些？
+
+新年翌日：1月2日周六（顺延至1月4日周一）；
+
+怀唐伊日：2月6日周六（延休至2月8日周一）；
+
+Taranaki 纪念日：3月8日周一；
+
+澳新军团日：4月25日（延休至4月26日周一）；
+
+Marlborough 纪念日：11月1日周一；
+
+Westland 纪念日：11月29日周一；
+
+圣诞节：12月25日周六（延休至12月27日周一）；
+
+节礼日：12月26日周日（延休至12月28日周二）；
+
+虽然各学校的具体开学日期有所不同，但第一学期最迟将于1月28日周四至2月3日周三之间开学。
+
+第二学期于4月27日周二开始，到7月2日周五结束。这期间包括两个公共假期--澳新军团日（延休至4月27日）和6月7日的国王生日。
+
+第三学期于7月19日周一开始，到9月24日周五结束，在此期间没有全国性公假。
+
+第四学期于10月11日周一开始，最晚不得晚于12月17日周五结束，其中包括10月25日的劳动节假期。
+
+第一学期假期（秋假）为4月10日至26日；
+
+第二学期假期（寒假）为7月3日至18日；
+
+第三学期假期（春假）为9月25日至10月10日；
+
+第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
+
+> 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 天气预报分级：新西兰的气象预警体系是如何运作的？
+
+*2025-05-01*
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG)
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
+
+当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
+
+天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
+
+世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
+
+![The Waiho River sitting above 8m as rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png)
+
+随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
+
+当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
+
+一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
+
+在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
+
+当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
+
+降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
+
+![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png)
+
+Supplied/Stewart Glasson
+
+风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
+
+如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
+
+MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
+
+"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
+
+MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
+
+这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
+
+适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
+
+MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
+
+"公众也应该做好准备，听从官方机构和应急部门的建议。"
+
+![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG)
+
+在气象地图中，红色警报的图标用三角形表示。
+
+红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
+
+上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
+
+大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
+
+严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
+
+严重风暴警报没有橙色和红色的区别，只有红色。
+
+实时信息可以在MetService的 警报/预警网页 上查到。
+
+您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
+
+此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
+
+国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
+
+RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
+
+*2023-07-28*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+
+![RNZ Chinese screenshot of homepage on launch day, 19 July 2023.](https://media.rnztools.nz/rnz/image/upload/s--jtLwOofj--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L5N0N5_RNZAsia1_jpg)
+
+从今天开始，各位读者将发现我们rnz.co.nz 的网页发生了变化，包括新增两个刚刚推出的亚洲频道：RNZ中文和IndoNZ，旨在为华人社区和印度社区提供新闻报道与相关资讯。
+
+当您访问新西兰广播电台(RNZ, Radio New Zealand)的主页RNZ.co.nz时，在网页顶部的导航栏，您会看到我们共有四个栏目，体现RNZ关注新西兰多元文化族裔社区的不断发展与需求。 这四个栏目的名称及其对应服务的社区分别为：Te Ao Māori（毛利裔社区）, Pacific（太平洋岛裔社区）, IndoNZ（印度社区）以及中文（华人社区）。
+
+通过这些最新的升级，我们强化了一直以来提供毛利与太平洋岛裔社区新闻的版块Te Ao Māori 和Pacific。同时，这次我们还为新西兰华人社区和印度社区推出两个全新的版块，请点击：
+
+（您也可以在我们主页顶部的导航栏找到它们）
+
+RNZ推出这两个全新频道，希望与新西兰不断增长的亚洲多元文化社区增进沟通和加强相关新闻报道。
+
+其中，新设的印度社区版块主要推送由RNZ的专业记者所撰写的英文原创报道。
+
+华语社区版块目前为简体中文版，华语读者将可以在此版块阅读华人社区感兴趣的原创报道以及 RNZ 英文新闻的中文翻译版本。
+
+RNZ中文频道将首先使用简体中文，之后探讨使用繁体中文的需求与可行性。
+
+上述几项举措是对 NZ On Air 一项研究调查的回应，该调查发现，新西兰的印度社区和华人社区在语言和新闻获取方式上各有自己的需求与特点。
+
+这同时也是 RNZ 进入每日新闻翻译领域的第一步。在此次推出最新版块之前，我们针对翻译的准确性已经建立相应的工作体系，我们的报道经过双重、三重审校。同时，RNZ还寻求读者反馈，以确保我们对报道内容的理解正确，此外，我们还将对翻译工作定期开展独立审核。我们热切希望得到您的宝贵意见。
+
+此次最新发布的印度社区版块与华人社区版块，是我们与 NZ On Air开展两年合作的工作成果。计划启动的第一年，记者和翻译团队的资金来自公共利益新闻基金（Public Interest Journalism Fund），计划的第二年，由RNZ提供有关资金，并拥有续期运营权。
+
+RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和太平洋地区40多家媒体机构使用发布。
+
+我们相信，RNZ向新西兰多元文化社区提供新闻内容具有重要意义。
+
+新西兰的亚裔人口正在快速增长，尤以奥克兰最为突出。
+
+2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+
+> 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -506,215 +804,9 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese-featured/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 2027年拼假指南及公共假期提醒
-
-*2026-12-07*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925)
-
-通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
-
-由于圣诞节、节礼日以及新年法定公假都赶上周五和周六，因此节礼日公假将延休至12月28日周一，而1月2日的假期将延休至2027年1月4日。
-
-如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
-
-![A person with cupped hands full of foil-wrapped Easter eggs.](https://media.rnztools.nz/rnz/image/upload/s--Exr2do5D--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg)
-
-Cybèle and Bevan / Unsplash
-
-复活节公共假期是3月26日和29日，如果从3月30日至4月2日请4天年假，就可以获得总计10天的连休长假。
-
-2027年全国公共假期和地方纪念日假期都有哪些？
-
-新年翌日：1月2日周六（顺延至1月4日周一）；
-
-怀唐伊日：2月6日周六（延休至2月8日周一）；
-
-Taranaki 纪念日：3月8日周一；
-
-澳新军团日：4月25日（延休至4月26日周一）；
-
-Marlborough 纪念日：11月1日周一；
-
-Westland 纪念日：11月29日周一；
-
-圣诞节：12月25日周六（延休至12月27日周一）；
-
-节礼日：12月26日周日（延休至12月28日周二）；
-
-虽然各学校的具体开学日期有所不同，但第一学期最迟将于1月28日周四至2月3日周三之间开学。
-
-第二学期于4月27日周二开始，到7月2日周五结束。这期间包括两个公共假期--澳新军团日（延休至4月27日）和6月7日的国王生日。
-
-第三学期于7月19日周一开始，到9月24日周五结束，在此期间没有全国性公假。
-
-第四学期于10月11日周一开始，最晚不得晚于12月17日周五结束，其中包括10月25日的劳动节假期。
-
-第一学期假期（秋假）为4月10日至26日；
-
-第二学期假期（寒假）为7月3日至18日；
-
-第三学期假期（春假）为9月25日至10月10日；
-
-第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
-
-> 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 天气预报分级：新西兰的气象预警体系是如何运作的？
-
-*2025-05-01*
-
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG)
-
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
-
-不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
-
-当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
-
-天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
-
-世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
-
-![The Waiho River sitting above 8m as rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png)
-
-随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
-
-当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
-
-一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
-
-在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
-
-当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
-
-降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
-
-![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png)
-
-Supplied/Stewart Glasson
-
-风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
-
-如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
-
-MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
-
-"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
-
-MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
-
-这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
-
-适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
-
-MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
-
-"公众也应该做好准备，听从官方机构和应急部门的建议。"
-
-![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG)
-
-在气象地图中，红色警报的图标用三角形表示。
-
-红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
-
-上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
-
-大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
-
-严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
-
-严重风暴警报没有橙色和红色的区别，只有红色。
-
-实时信息可以在MetService的 警报/预警网页 上查到。
-
-您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
-
-此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
-
-国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
-
-RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
-
-*2023-07-28*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
-
-![RNZ Chinese screenshot of homepage on launch day, 19 July 2023.](https://media.rnztools.nz/rnz/image/upload/s--jtLwOofj--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L5N0N5_RNZAsia1_jpg)
-
-从今天开始，各位读者将发现我们rnz.co.nz 的网页发生了变化，包括新增两个刚刚推出的亚洲频道：RNZ中文和IndoNZ，旨在为华人社区和印度社区提供新闻报道与相关资讯。
-
-当您访问新西兰广播电台(RNZ, Radio New Zealand)的主页RNZ.co.nz时，在网页顶部的导航栏，您会看到我们共有四个栏目，体现RNZ关注新西兰多元文化族裔社区的不断发展与需求。 这四个栏目的名称及其对应服务的社区分别为：Te Ao Māori（毛利裔社区）, Pacific（太平洋岛裔社区）, IndoNZ（印度社区）以及中文（华人社区）。
-
-通过这些最新的升级，我们强化了一直以来提供毛利与太平洋岛裔社区新闻的版块Te Ao Māori 和Pacific。同时，这次我们还为新西兰华人社区和印度社区推出两个全新的版块，请点击：
-
-（您也可以在我们主页顶部的导航栏找到它们）
-
-RNZ推出这两个全新频道，希望与新西兰不断增长的亚洲多元文化社区增进沟通和加强相关新闻报道。
-
-其中，新设的印度社区版块主要推送由RNZ的专业记者所撰写的英文原创报道。
-
-华语社区版块目前为简体中文版，华语读者将可以在此版块阅读华人社区感兴趣的原创报道以及 RNZ 英文新闻的中文翻译版本。
-
-RNZ中文频道将首先使用简体中文，之后探讨使用繁体中文的需求与可行性。
-
-上述几项举措是对 NZ On Air 一项研究调查的回应，该调查发现，新西兰的印度社区和华人社区在语言和新闻获取方式上各有自己的需求与特点。
-
-这同时也是 RNZ 进入每日新闻翻译领域的第一步。在此次推出最新版块之前，我们针对翻译的准确性已经建立相应的工作体系，我们的报道经过双重、三重审校。同时，RNZ还寻求读者反馈，以确保我们对报道内容的理解正确，此外，我们还将对翻译工作定期开展独立审核。我们热切希望得到您的宝贵意见。
-
-此次最新发布的印度社区版块与华人社区版块，是我们与 NZ On Air开展两年合作的工作成果。计划启动的第一年，记者和翻译团队的资金来自公共利益新闻基金（Public Interest Journalism Fund），计划的第二年，由RNZ提供有关资金，并拥有续期运营权。
-
-RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和太平洋地区40多家媒体机构使用发布。
-
-我们相信，RNZ向新西兰多元文化社区提供新闻内容具有重要意义。
-
-新西兰的亚裔人口正在快速增长，尤以奥克兰最为突出。
-
-2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
-
-> 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -742,7 +834,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![RNZ](https://media.rnztools.nz/rnz/image/upload/s--4Y0IZrdr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -774,7 +870,9 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -836,7 +934,11 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -908,7 +1010,9 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1125,8 +1229,6 @@ Rental companies in New Zealand are required to keep records of their cars and i
 If you believe a notice has been issued incorrectly, it's better to follow the relevant dispute process rather than simply ignore it.
 
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
-
-![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
@@ -1438,8 +1540,6 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 "Most importantly I will advocate for the benefits that come from the diverse cultures and perspectives that make up modern New Zealand. I believe it is one of our country's greatest strengths."
 
-![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
-
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
@@ -1528,6 +1628,38 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 
 ---
+## 中国对新西兰的30天免签政策再延长两年
+
+*2026-12-02*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
+
+![Terracotta warriors in Xi'an, China](https://media.rnztools.nz/rnz/image/upload/s--03Tolz86--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg)
+
+中国已将对包括新西兰在内的49个国家实行的单方面免签政策延长至2028年底。
+
+周二（12月1日）， 中国外交部发言人毛宁在例行记者会上确认了这一延期决定。
+
+“为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。”她说。
+
+2024年，在中国国务院总理李强访问新西兰后，中国首次推出了针对新西兰护照持有者的 免签政策 。
+
+当时，这一举措受到了旅游业者及其他商业领域的欢迎。他们表示，这一政策有助于促进两国之间的交流。
+
+根据该政策，49个国家的护照持有者赴华经商、旅游观光、探亲访友、交流访问及过境，且停留不超过30天，可免办签证入境。
+
+中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
+
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
+
+> 原文出處：[中国对新西兰的30天免签政策再延长两年](https://www.rnz.co.nz/news/chinese/2942458/30)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## China extends 30-day visa-free policy for two years
 
 *2026-12-02*
@@ -1551,8 +1683,6 @@ The move was welcomed by tourism operators and other businesses , saying it coul
 Under the policy, passport holders of 49 countries travelling to China for business, tourism, family/friend visits, exchange and transit, and staying not more than 30 days, may enter China without a visa.
 
 People who do not meet the visa-free entry conditions will need to apply for a visa before entry, according to China's Ministry of Foreign Affairs.
-
-![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
 
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
@@ -1750,7 +1880,9 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -1824,41 +1956,13 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
 > 原文出處：[移民局四成认证雇主申请无人工介入，中介行业担心应用 AI 存在隐患](https://www.rnz.co.nz/news/chinese/2955707/ai)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 中国对新西兰的30天免签政策再延长两年
-
-*2026-12-02*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
-
-![Terracotta warriors in Xi'an, China](https://media.rnztools.nz/rnz/image/upload/s--03Tolz86--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg)
-
-中国已将对包括新西兰在内的49个国家实行的单方面免签政策延长至2028年底。
-
-周二（12月1日）， 中国外交部发言人毛宁在例行记者会上确认了这一延期决定。
-
-“为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。”她说。
-
-2024年，在中国国务院总理李强访问新西兰后，中国首次推出了针对新西兰护照持有者的 免签政策 。
-
-当时，这一举措受到了旅游业者及其他商业领域的欢迎。他们表示，这一政策有助于促进两国之间的交流。
-
-根据该政策，49个国家的护照持有者赴华经商、旅游观光、探亲访友、交流访问及过境，且停留不超过30天，可免办签证入境。
-
-中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
-
-> 原文出處：[中国对新西兰的30天免签政策再延长两年](https://www.rnz.co.nz/news/chinese/2942458/30)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -1944,7 +2048,9 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 
@@ -2104,48 +2210,6 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 
 ---
-## 新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金
-
-*2026-12-01*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://media.rnztools.nz/rnz/image/upload/s--C_6p57rw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEB0FV_EXT_Wainwright_1_Copy_png)
-
-日前，警方表示捣毁了一个海外有组织犯罪团伙，该团伙利用虚假公司和以假身份开设的银行账户将数亿纽元转移到海外。
-
-上周，警方下属的打击有组织犯罪小组（NOCG）在奥克兰执行了五次突击搜查，并对四名涉案男性提出洗钱、欺诈以及参与有组织犯罪的罪名。
-
-Greg Williams警司称，警方在行动中共收缴14本护照、现金以及公司账目。
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://media.rnztools.nz/rnz/image/upload/s--OyywDajP--/w_405/f_auto/q_auto:eco/4JEB0FV_EXT_Wainwright_4_Copy_png)
-
-Supplied / NZ Police
-
-他说，该团伙使用中国护照注册多家公司，并使用逾期居留者的驾照和伪造的签证信息申请了多个银行账户。
-
-"据了解，该团伙设立公司和银行账户，然后将其出售给洗钱者和有组织犯罪集团。"Williams说，"警方估计该团伙已经运作多年，涉嫌逃税和洗钱的资金规模高达数亿纽元。"
-
-此次行动代号为"Wainwright"，是打击现金工资逃税小组（CWWG）大范围行动的一环，该小组旨在发现并打击现金避税行为，参与机构包括警方、公司注册处、移民局、海关和税务局。
-
-![A Police-led multi-agency investigation has smashed an elaborate transnational organised crime syndicate allegedly undermining New Zealand’s company and banking systems and enabling large-scale money laundering, tax evasion and other offending.](https://media.rnztools.nz/rnz/image/upload/s--pt0yOqQL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEB0FV_EXT_Wainwright_2_Copy_png)
-
-Supplied / NZ Police
-
-海关情报与调查主管助理Terry Brown表示，严重的、跨国以及有组织犯罪的形式层出不穷，要彻底瓦解其背后的利益网络，需要各部门密切合作和及时的情报共享。
-
-"海关的调查始于业内人士举报，该举报发现，一家新西兰空壳公司与一起境外冰毒查获案有关。"Brown说，"通过共享我们国际执法网络获得的情报，并与国内部门合作，我们能够把最初看似无关的信息联系起来，并且识别出涉嫌的专业团伙组织者。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
-
-> 原文出處：[新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金](https://www.rnz.co.nz/news/chinese/2929440/14)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
 ## 天气预报分级：新西兰的气象预警体系是如何运作的？
 
 *2025-05-01*
@@ -2228,11 +2292,111 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 > 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？
+
+*2026-12-07*
+
+新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
+
+新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
+
+此外，移民局还对黄金签证申请人的资金来源方式进行收紧，严格限制"贷款投资"或成人娱乐业的利润作为资金来源。
+
+一些移民专家表示，大部分客户背景合规性较高，可以通过现有的警方和安全审查。
+
+商业、创新及就业部MBIE的边境与投资移民政策主管Stacey O'Dowd说，高级活跃投资者签证（AIPV）的政策中发现了一个可能带来不可接受的风险的"微小纰漏"。
+
+"增补版细则赋予移民局更高的拒签权限，因为如果批准（某些群体的）居留权，可能会对新西兰移民系统造成不可接受的风险。"
+
+她说，签证申请人符合移民局的品行标准，但可能引发更广泛的风险担忧的情况很少见。
+
+"纰漏之处在于，申请人可能符合现有品行要求，但如果批准该人居留权，仍然可能存在对新西兰移民系统构成不可接受风险的担忧。" O'Dowd说，"增补细则是为了给评估这些罕见案例提供更清晰的依据，移民局为期一年的政策审查参考了一些实际案例来做出相关政策增补。"
+
+移民局并没有提供在政策更新之前有多少申请人符合风险阈值范围内的数据。
+
+"新西兰移民局目前没有根据增补细则对此前已经获批的申请进行追溯性评估，因此即便存在这类情况，我们也无法确定有多少已获批申请人属于新标准下'不可接受风险'的范围内。"O'Dowd说，"由于我们只评估了极个别案例，所以无法提供相关案例的详情或审批意见等进一步细节，因为这样做可能泄露申请人隐私。"
+
+新版投资移民签证自去年4月实施以来已经吸引了超1000份申请，总承诺投资规模已达55亿纽元。
+
+大多数申请人选择的是"增长型"投资类别，即三年内在新西兰投资500万纽元以上，同时满足最低21天境内居留记录要求。
+
+Queen City Law律所董事总经理Marcus Beveridge说，移民局已经有关于申请人收入合法性与背景合规的核查步骤。
+
+"即便目前这个类别的拒签率非常低，我们也不认为制定这样的补充条款是明智之举，因为我们已经有保护新西兰声誉的措施了。"他说，"作为签证流程的一部分，我们必须证明他们的收入是合法的，我们需要证明资金来源清晰明确，并且符合适用于所有此类事项的反洗钱规定。"
+
+Beveridge表示，核查内容包括取得其原籍国的无犯罪记录证明，以及过去10年中居住超过一年的任何国家的无犯罪记录证明。
+
+"我们大多数客户都有英国、美国的无犯罪记录证明。"
+
+他表示，需要额外工作才能获批的疑难案例只占极少数。
+
+"大多数申请人背景较为合规。这些年来，我们确实代理过一两个需要办理所谓'品行豁免'、或者需要高级移民官介入的特殊申请人，不过最终都成功获批。"
+
+移民公司NZ Immigration Partners首席执行官David Cooper认为，移民局对其风险规则的调整似乎只是行政上的。
+
+"我认为加上这些补充规定是为了移民局内部流程更方便。其他商务签证也有这项内容，而且确实有必要加进去，以避免未来可能出现的任何潜在的损害我们声誉的申请。"
+
+他不清楚是否有已经获批的投资移民对移民法规构成了更广泛风险。
+
+"移民局在批准申请前会对申请人进行全方位审查，我不知道谁能把所有检查都混过去。"
+
+此次对黄金签证规则的补充中还进一步明确了有关使用借贷等资金来源的规则：即只有在签证申请人因不可抗力导致其资产变现成本过高或不切实际时，才可以使用借贷资金。
+
+规则中还提到，签证申请人必须有实际打算清算、转移和投资其制定资产的想法。
+
+O'Dowd说，移民局在审理过程中总结发现，有必要对使用借贷资金申请黄金签证的条件做出明确限定。
+
+"这些补充强化了最初的政策意图，即借贷条款仅适用于真实情况--申请人因不可抗力导致无法变现其指定的资产。"她说，"除非在获得原则性批准（AIP）后出现特殊情况，否则申请人应在拿到AIP后开始投资申请时承诺的资产。"
+
+自去年4月起，移民局共收到1021份黄金签证申请，其中超过319份来自美国，197份来自中国内地，另有131份来自香港。
+
+Beveridge表示，他已经看到了政策变化对中国客户的影响。
+
+"这周和上个月的两次细则调整让中国内地的客户更难清算其资产，并将现金转移至香港后汇往新西兰。"
+
+他预计，可能会有50个家庭面临被拒签或主动撤签。
+
+"这段时间中国政府也在收紧政策，防止人们向海外汇款，同时加大对向境外汇款者的税收力度，确实是难上加难。"
+
+Cooper说，这将影响那些想要避免在本国缴纳高额税款的人。
+
+他表示，尽管申请仍占到倒数，但是"我认为他们（新西兰移民局）正在收紧黄金签证，因为越来越多的客户要求走贷款渠道。"
+
+"这种情况通常是因为在某些司法管辖区，资金以某种实体形式被固化，将这些资产变现并转移到海外会产生高额税务。"
+
+Cooper表示，另一种可能性是资产价值下跌导致的。
+
+"（黄金）签证的设置初衷就是为了让高净值人群把自己的资金带到新西兰，而不是通过第三方才能把钱带到新西兰。"他说，"归根结底，这取决于他们移民新西兰的动机是什么，如果这些人的意愿非常强，有些人愿意付出一些代价。"
+
+Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高净值客户的咨询。
+
+政府还引入了一个通过管理基金统筹的租转售房产开发政策，该政策于12月7日生效。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
+
+> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese-featured/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -4019,177 +4183,3 @@ Supplied / Consumer NZ
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2631403
 
 > 原文出處：[“黑五大促”倒计时，消协提醒消费者切勿被虚假优惠迷惑](https://www.rnz.co.nz/news/chinese-featured/2631403/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 人权问题专家：呼吁新西兰政府从不同角度关注对华经济关系
-
-*2026-11-16*
-
-在中国已经强大到可以利用经济影响力惩罚他国政治表态的当下，包括新西兰在内的民主国家还能在中国的人权问题发声方面做些什么？
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2628840
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--W5xim_AM--/w_32/f_auto/q_auto:eco/4JG24KX_AnnaFifield_jpg)
-
-![Christopher Luxon and China President Xi Jinping.](https://media.rnztools.nz/rnz/image/upload/s--dqvQwBIq--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KGMB49_Image_jfif)
-
-中国共产党为巩固其统治并消除异见声音采取过各种手段，在人权侵犯方面的行为已广为人知。
-
-中共长期以来对西藏、新疆等边疆地区少数民族以及香港民主运动人士、律师、艺术家、记者、LGBTQ+群体实施打压政策，而普通民众如果就新冠疫情封城这类问题发表意见，也会受到惩罚。
-
-尽管全球各国对这一现状越来越了解，但包括新西兰在内的各国却越来越不愿意批评北京--即使表达不满，其措辞通常也非常谨慎。
-
-这些国家担心的是中国政府利用经济手段来制裁政治表态。
-
-本周，中国人权领域问题活动家、中国人权捍卫者网络（CHRD）联合负责人Sophie Richardson做客The Detail节目，建议新西兰在该领域可以（并且应该）做些什么。
-
-"在改善这个国家（中国）内部的人权状况方面，我不认为有哪个民主国家采取了足够的行动。"Richardson说。
-
-Richardson曾是斯坦福大学民主、发展与法治研究中心的访问学者，并在国际人权组织人权观察（HRW）担任中国部主任长达17年。她也因其人权倡导活动而受到北京的制裁。
-
-Richardson表示，中国的镇压政策直接影响其他国家的人，并以武汉的医生为例--2019年底，一些武汉医生在新冠疫情爆发前夕试图对当时这种不明原因的呼吸道疾病发出预警，结果遭到当局噤声。
-
-"中国内部发生的情况是会造成全球影响的。"她说，"想想气候变化。中国现在是全球最大的温室气体排放国，这个国家在气候问题上的选择将对世界各地的人造成影响，无论他们有没有踏足中国。"
-
-她还表示，新西兰在"经济上极其依赖中国"，这也是为什么历届新西兰政府都不愿意在中国的人权表现方面正面发声的原因。
-
-"新西兰政府在中国的人权问题领域的批评流于表面。"她说。
-
-在就中国打压新疆地区维吾尔族穆斯林的议题上，新西兰加入过多个多国联合声明。
-
-11月6日，新西兰还与其他9个国家共同发表了一份措辞平淡的声明，就香港民主运动人士黄之锋被追刑10年予以谴责。
-
-"说实话，这是一种在北京预期范围内的、并且不会引起他们强烈不满的回应。"她说。
-
-包括Jacinda Ardern、Christopher Luxon在内的历任新西兰总理都表示自己曾在与中国首脑的会晤中私下表达过对其人权问题的担忧。
-
-"比如，如果有人告诉我，Luxon总理提出了人权问题，或者说他在近期与中国领导层的闭门会晤中提出了这个问题，我不会感到惊讶。"她说，"北京现在已经习以为常了，这都在他们的预期内……所以我觉得，各国政府有义务停下来想想，他们做的事够不够，或者是否起到了任何威慑作用。"
-
-中国是新西兰最大的贸易伙伴，我们去年向中国出口了200亿纽元的商品，并且我们也见识到了其他国家因为政治表态而遭到中国"经济惩罚"的情况。
-
-在挪威将诺贝尔和平奖颁发给中国异见人士刘晓波后，北京方面对挪威三文鱼实施了长达6年的禁止进口政策；而当澳大利亚呼吁调查新冠疫情起源时，北京又对澳大利亚牛肉、红酒、大麦和龙虾实施了进口限制。
-
-Richardson说，人们需要以不同的方式看待经济关系。
-
-"我们必须停下来反思一下，究竟是什么样的经济活动让中国政府如此富有，以至于它可以利用经济影响力来左右其他国家政府、企业或行业，并犯下反人类罪行而不受惩罚？"她说。
-
-她还表示，新西兰无法独自解决这个问题，但志同道合的、关注人权问题的各国政府可以携手合作，并努力认识到一点--从长远来看，保障人权是实现可预期且健康的经济互动的基础。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2628840
-
-> 原文出處：[人权问题专家：呼吁新西兰政府从不同角度关注对华经济关系](https://www.rnz.co.nz/news/chinese-featured/2628840/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 这次大选后国会又有可能出现悬峙局面，它到底是怎么回事？
-
-*2026-11-13*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2579408
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--QlR6LaFZ--/w_32/f_auto/q_auto:eco/4JMUDN7_nik_dirga_profile_photo_june_2026_png)
-
-![What happens if Parliament is split between blocs?](https://media.rnztools.nz/rnz/image/upload/s--atZR4CBR--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JFA12X_Split_parliament_png)
-
-解释性报道： 如果各党派在最终结果公布后未能达成合作共识，下届政府将是什么局面？
-
-目前的初步计票结果显示工党和国家党之间仅有几千票的差距，这种极为接近的支持率引发了人们对"悬峙国会"局面的担忧--这将让下届政府成立的时间更为滞后，甚至还存在重新大选的"理论可能"。
-
-现在所有人都在等11月27日特殊选票机票结果的公布，但与此同时，也有人会好奇，如果最终结果还是两方分庭抗礼的局面怎么办。
-
-简单来说就是国会中没有任何一方阵营获得足够上台执政的多数席。
-
-通常来说，这意味着一个执政联盟必须要取得国会中的多数席地位（就像2017年和2023年大选时曾出现过的那样），但如果各党派未能达成共识呢？这时候情况就会有些微妙了。
-
-在不考虑任何超额席位的前提下，新西兰国会的基准席位是120席，这意味着左右阵营各占一半席位的情况是有可能出现的。
-
-如果计入超额席位后仍然没能分出胜负，那么问题会更加微妙。
-
-根据RNZ目前的初步计票结果显示，国会席位达到131席，其中超额席位有11席。
-
-在11月27日最终结果公布之前，我们无法确定最终席位数量是奇数还是偶数。鉴于目前选情胶着，偶数席位则意味着出现悬峙国会的可能性大大增加。
-
-今年是新西兰采用MMP制度30周年整，在这种制度下出现悬峙国会并不罕见。
-
-在实施简单多数制的时期，1922年和1928年大选中也曾出现过没有任何单一多数优势的局面，随后的政府都是在其他议员和其他党派的支持下得以组建的。
-
-![National Party leader Christopher Luxon applauds supporters at the National Party 2026 election night event at the Viaduct Events Centre in Auckland on November 7, 2026. New Zealand Prime Minister Christopher Luxon said November 8 his right-wing coalition had a path back to office, while conceding the vote remained "too close to call" after a hard-fought campaign dominated by cost of living issues. (Photo by Michael Bradley / AFP)](https://media.rnztools.nz/rnz/image/upload/s--dW8d5TkO--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFHYRW_AFP__20261107__D6QR2EV__v1__HighRes__NzealandVotePolitics_jpg)
-
-技术上说，新西兰目前处于看守政府治下。看守总理Christopher Luxon只有在等到最终结果确定后才能知道自己的未来。
-
-MICHAEL BRADLEY / AFP
-
-你可能已经知道，目前我们处于一个"看守政府"的状态下，如果出现悬峙国会，那么这个"看守期"还会更久。
-
-正如政治学者Grant Duncan近期撰文所示，这意味着直至最终结果出现以前，联合政府都将处于执政状态，不过"任何重大决策都将推迟或以较为温和的方式处理"。
-
-联合执政谈判旨在组建下一届政府，谈判时间从一周多到近两个月不等。
-
-此外，2018年的【选举法（廉正）修正案】（Electoral (Integrity) Amendment Act 2018）--即俗称的"跳党法"中也规定了议员不得擅自通过转投其他党派来改变国会平衡。
-
-惠灵顿维多利亚大学宪法学专家Deam Knight说："我们这个特别棒的看守政府模式为谈判提供了达成结果所需要的时间和空间，无论要等多久。"
-
-![Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Luxon](https://media.rnztools.nz/rnz/image/upload/s--CKxi7Le2--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFHX64_RNZ_5_png)
-
-Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Luxon
-
-奥塔哥大学法学教授Andrew Geddis表示，总督有资格"温和地敦促各方及其领导人，他们有义务从国家角度出发，努力达成某种谈判解决方案"。
-
-"但是总督没有权力强制任何一方作出任何决定，并且总督必须绝对中立，不能对任何一种特定结果表现出支持。"
-
-如果一位看守总理阻挠下届政府组阁进程，则其所在党派内部可以对其予以罢免。
-
-"总理任期取决于其本人能否继续获得内阁同僚、党团，以及最终代表全体选民的国会的信任。"Knight说。
-
-"信任"这一核心要素，在国会过渡期及政府组建过程中同样至关重要。
-
-"如果总理的固执得不到同僚支持，他们仍然可能会被罢免，换上一个更有能力协调过渡的人选，或者重新大选。"
-
-![Governor-General Dame Cindy Kiro at the Waitangi Day dawn ceremony 2026.](https://media.rnztools.nz/rnz/image/upload/s--a9lDPndN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JTN7DI_dawn_service_1_14_jpg)
-
-如果重新大选，必须要向总督Cindy Kiro女爵递交正式申请。
-
-总督Cindy Kiro女爵在今年3月的一次讲话中表示，"如果（结果）显示……无法组建任何政府，则可能需要重新大选"。
-
-如果国会的悬峙局面持续下去，虽然确实有重新选举的机制，但不要指望这种情况会发生。
-
-Knight解释道，这类举动将受看守政府惯例的约束，并且需要获得国会多数支持。总理要求重选的请求将在获得国会支持后提交给总督。
-
-"如果希望重选，看守总理需要与其他党派协商并获得大多数支持。"Cindy女爵表示，"在那种情况下，国会议员有义务确保总督永远不必在没有部长建议的情况下考虑重新大选。"
-
-Knight说："除非总理能证明即将上任的国会议员中多数支持重选，否则总督不会接受在看守期内重新大选的请求。"
-
-几乎所有人对此的共识都是--这将是解决国会悬峙的最后手段。
-
-"没有必要重选。"Duncan表示，"现在就看各党派如何争取多数席位了。他们有很强的动力这样做，没有哪个党派愿意背负迫使国家再次举行大选的骂名。"
-
-此外，总督也拥有多项保留权利，比如罢免总理、强制解散国会并重新大选、拒绝总理的选举请求以及拒绝批准立法--但实际情况下，没有人希望这种情况发生。
-
-按照【内阁手册】中的规定，"议员们有责任解决问题，这样总督就不必在没有部长建议的情况下考虑解散国会和举行重选。"
-
-总督办公室指出："这类无需部长建议、甚至违背部长建议也可采取行动的权力仅在最罕见的极端情况下才会发生。除了大选后任命总理之外，新西兰总督此前从未有过需要使用上述权力的先例。"
-
-比如以色列目前也在进行大选，反对党党魁Gadi Eisenkot被委任进行新政府的组建。
-
-由于 2019 年 4 月的大选多次未能产生联合政府，以色列不得不两次举行复选。
-
-保加利亚、西班牙和希腊也曾在组建政府失败后也举行过多次大选。
-
-"从比利时和北爱尔兰等国的先例来看，就算是天塌下来，我们也可能需要在很长一段时间内处于这种前景不明的状态。"Knight说，"值得注意的是，尽管我们长期以来（甚至在新国会首次会议之后）并未动用过'看守政府惯例'，但该惯例完全能够应对政府长期处于'低限度运作'状态的情况，且其运作方式始终忠于民主原则。"
-
-全世界来看，比利时是"无政府状态"的冠军，该国曾在横跨2010年、2011年期间出现过500 余天无法组阁的权力真空。
-
-虽然没有人能确定最终结果出来后会发生什么，以及正式谈判会如何展开，但有一个目标很明确--没有谁想步比利时的后尘。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2579408
-
-> 原文出處：[这次大选后国会又有可能出现悬峙局面，它到底是怎么回事？](https://www.rnz.co.nz/news/chinese-featured/2579408/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用

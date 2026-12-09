@@ -5352,41 +5352,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-Tas fishers alarmed by salmon antibiotic permit
+Businesses face unprecedented AI threat
 
-![lobsters on board a grey metal boat and in nets being measured and tagged](https://live-production.wcms.abc-cdn.net.au/0c91f6ff0c8028e1474688b33302ff2b?impolicy=wcms_crop_resize&cropH=3630&cropW=6453&xPos=0&yPos=336&width=862&height=485)
+![A person sits in front of a computer monitor.](https://live-production.wcms.abc-cdn.net.au/34e9c63d5f5045cf9ca72146da393362?impolicy=wcms_crop_resize&cropH=191&cropW=339&xPos=1&yPos=0&width=862&height=485)
 
-Has Audio Duration: 4 minutes 23 seconds .
+Has Audio Duration: 20 minutes 14 seconds .
 
-Ocasio-Cortez announces Senate bid
+The argument for collecting less data as cyber attacks mount
 
-![Photo shows woman with dark hair and big smile with hand in the air.](https://live-production.wcms.abc-cdn.net.au/95b41342eccb07e2009c486244944272?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=339&width=862&height=485)
+![An IGA supermarket in suburban Brisbane.](https://live-production.wcms.abc-cdn.net.au/bc3c1da0a6d327d853650676c1943263?impolicy=wcms_crop_resize&cropH=472&cropW=840&xPos=0&yPos=0&width=862&height=485)
 
-Has Audio Duration: 4 minutes 46 seconds .
+Has Audio Duration: 20 minutes 11 seconds .
 
-Vic Royal Commission gets new powers
+Living in a disadvanged area lowers life expectancy
 
-![A graphic of a silhouette of a person against a crane background with a cfmeu flag hanging off it](https://live-production.wcms.abc-cdn.net.au/7f0f6f9f734eb35ef4be2708b0c3c94c?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485)
+![Magda Szubanski and unknown woman sit at laptop computer in front of very large digital wall showing a map](https://live-production.wcms.abc-cdn.net.au/a9ddc860d5ad38516a10c374197cf186?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485)
 
-Has Audio Duration: 4 minutes 30 seconds .
+Has Audio Duration: 3 minutes 8 seconds .
 
-Simon Carman trial continues in Thailand
+Cyberattackers strike more companies
 
-![A middle aged man with a solemn expression stars at the camera through thick bars and wire mesh.](https://live-production.wcms.abc-cdn.net.au/ee20327ab91362054e44ac56b9e88fd9?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485)
+![A view of a National Australia Bank logo in Sydney](https://live-production.wcms.abc-cdn.net.au/d94376187b1df133e82bcd8df1e02500?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485)
 
-Has Audio Duration: 3 minutes 13 seconds .
+Has Audio Duration: 20 minutes 5 seconds .
 
-Should you prepare for a cyber disaster?
+Woolworths' supply chain impacted by cyber attack
 
-![A man looks at the power outages on his phone during a blackout.](https://live-production.wcms.abc-cdn.net.au/73dde8152dbd5c5614868e0ca5636943?impolicy=wcms_crop_resize&cropH=1689&cropW=3000&xPos=0&yPos=171&width=862&height=485)
+![People walking into Woolies Town Hall store](https://live-production.wcms.abc-cdn.net.au/8e56b4407069238195157395ab5c1968?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=79&width=862&height=485)
 
-Has Audio Duration: 4 minutes 41 seconds .
+Has Audio Duration: 20 minutes 8 seconds .
 
-Federal Government reassures Australians after cyber breaches
+Texan Bondi survivor returns to Sydney
 
-![Tony Burke standing in front of his office](https://live-production.wcms.abc-cdn.net.au/60a3097b04c7029a0399d7a5600afd8f?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485)
+![Leibel Lazaroff, Bondi attack survivor](https://live-production.wcms.abc-cdn.net.au/7fe83976bfa1e71413fa0185b2c875db?impolicy=wcms_crop_resize&cropH=2394&cropW=4256&xPos=0&yPos=227&width=862&height=485)
 
-Has Audio Duration: 6 minutes 2 seconds .
+Has Audio Duration: 20 minutes 17 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
