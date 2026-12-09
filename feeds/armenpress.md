@@ -1,3 +1,41 @@
+## 亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性
+
+亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性
+
+![亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FB4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp&q=75)
+
+在访问斯德哥尔摩期间，亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬会见了瑞典新任外交国务秘书卡琳.奥洛夫斯多特。
+
+亚美尼亚外交部新闻稿称，会晤强调了亚美尼亚与瑞典政治对话的积极势头以及深化双边关系的机会。双方重申愿意继续作出持续努力，进一步扩大两国之间的合作议程。双方特别强调了发展贸易和经济联系、扩大经济合作以及在共同关心领域促进务实合作新机遇的重要性。
+
+双方还就瑞典对推进亚美尼亚改革议程的支持交换了意见。
+
+官员们高度评价亚美尼亚与瑞典在双边和多边平台上建立的有效合作，特别强调实施亚美尼亚-欧盟伙伴关系战略议程和扩大合作领域的重要性。
+
+双方还讨论了进一步深化亚美尼亚与北欧-波罗的海八国合作的机会。会晤还讨论了最新地区事态发展。
+
+> 原文出處：[亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性](https://armenpress.am/zh/article/1267808)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
+
+
+---
+## 2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元
+
+亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。帕波扬在其脸书页面发布的视频中宣布了这些数据。“2025年同期，类似投资约为7.07亿美元。这意味着今年前六个月，我们的外国投资净流入量是去年同期的三倍，”部长强调。
+
+2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元
+
+![2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75)
+
+亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。
+
+帕波扬在其脸书页面发布的视频中宣布了这些数据。
+
+“2025年同期，类似投资约为7.07亿美元。这意味着今年前六个月，我们的外国投资净流入量是去年同期的三倍，”部长强调。
+
+> 原文出處：[2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元](https://armenpress.am/zh/article/1267866)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
+
+
+---
 ## 鲁比奥与菲丹讨论了推动南高加索和平的努力
 
 美国国务卿马尔科.鲁比奥与土耳其外交部长哈坎.菲丹通了电话。国务院在会谈纪要中表示，国务卿和外长讨论了地区动态以及美土继续合作支持和平与稳定的重要性。“他们还讨论了即将举行的G20峰会的筹备工作，并强调加强美土关系的重要性。国务卿重申美国支持推进南高加索地区持久和平、稳定和区域互联互通的努力，”国务院补充说。
@@ -522,7 +560,7 @@
 ---
 ## 莫斯科的帕什尼扬-普京会晤
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Ffgem033DD0XdhoC8tglEcmzWfLnjGAHhEtSvrUp2.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2ON4ujwtxNQ%2Fhqdefault.jpg&q=75)
 
 > 原文出處：[莫斯科的帕什尼扬-普京会晤](https://armenpress.am/zh/article/1267236)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -590,7 +628,7 @@
 ---
 ## 帕什尼扬总理已抵达莫斯科
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2F1a5BUgnjJtU5EvbqQuXdWJXa6OGILu3JW0wSbI73.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdyeqvLdSmto%2Fhqdefault.jpg&q=75)
 
 > 原文出處：[帕什尼扬总理已抵达莫斯科](https://armenpress.am/zh/article/1267191)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -609,22 +647,6 @@
 “这标志着在改善亚美尼亚与中国之间旅客出行体验方面又迈出了重要一步。自2024年开通以来，埃里温-乌鲁木齐航线的旅客需求稳步增长，已成为亚美尼亚与中国之间的重要空中桥梁，”他说。
 
 > 原文出處：[中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://armenpress.am/zh/article/1267186)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-## 德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程
-
-德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程
-
-![德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FlFXj2Rz8TblZ9Xzmxq70ciSuK3tyjc69af62rVrn.webp&q=75)
-
-俄罗斯总统新闻秘书德米特里.佩斯科夫详细介绍了亚美尼亚总理尼科尔.帕什尼扬与俄罗斯总统弗拉基米尔.普京12月2日会晤的议程。
-
-佩斯科夫告诉记者，会谈将包括亚美尼亚在欧盟和欧亚经济联盟之间做选择的问题。
-
-“我们预计与帕什尼扬的会谈将在下午3：00（埃里温时间下午4：00）之后举行。至于议程，相当明确。首先，涉及双边关系，这种关系是多方面的且非常充实。其次，存在在寻求加入欧盟与继续作为欧亚经济联盟成员之间做选择的问题。还有其他与地区和国际形势相关的当前问题，”德米特里·佩斯科夫说。
-
-> 原文出處：[德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程](https://armenpress.am/zh/article/1267185)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
 
 ---
@@ -978,7 +1000,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 亚美尼亚总理与罗马尼亚总统的单独会晤已经举行
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FfO1HJYhnuYsznWx1j34vMwdbZC3jhfPs7sBndvjE.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfaKhOoT5TfI%2Fhqdefault.jpg&q=75)
 
 亚美尼亚总理与罗马尼亚总统的单独会晤已经举行
 
@@ -988,7 +1010,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 罗马尼亚总统府举行欢迎亚美尼亚总理的仪式
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FEaDSBaay3lICXw5qFLw2CTUCzTcV3MtjEm88bwhu.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7ZsIznOc_FU%2Fhqdefault.jpg&q=75)
 
 罗马尼亚总统府举行欢迎亚美尼亚总理的仪式
 

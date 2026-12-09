@@ -1292,7 +1292,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2F117d%2Flive%2F3d158fb0-f381-11f1-a094-5fdc692f3e33.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75)
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1314,7 +1314,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Fe5ce%2Flive%2F4c64ade0-f3b6-11f1-99b6-a35a62fa4264.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps8brs.jpg&q=75)
 
 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」
 
@@ -1330,7 +1330,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Ff486%2Flive%2F90e5e4d0-f2d4-11f1-a094-5fdc692f3e33.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps1sxg.jpg&q=75)
 
 誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。
 
@@ -1344,7 +1344,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Fc90f%2Flive%2F4009a8d0-f2c5-11f1-99b6-a35a62fa4264.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75)
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1362,7 +1362,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Fce8d%2Flive%2F0b88c220-efbf-11f1-a094-5fdc692f3e33.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prfrln.jpg&q=75)
 
 輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。
 
@@ -1978,7 +1978,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2F0dd6%2Flive%2F7bfeb2f0-e860-11f1-99b6-a35a62fa4264.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ppqr8t.jpg&q=75)
 
 香港宏福苑大火一周年，BBC中文專訪多位遇難者家屬，紀錄他們災後如何走過一年。2025年11月26日，大埔宏福苑發生香港數十年以最致命火災，奪去168條性命，1984戶失去家園。
 

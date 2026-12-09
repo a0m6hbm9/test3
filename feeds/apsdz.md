@@ -56,15 +56,13 @@
 
 
 ---
-## 阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神
+## 审议国家氢能战略以及有关发动机油生产的行动计划
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa0c2aed139de008016e7d8143fbcb462.webp&q=75)
+审议国家氢能战略以及有关发动机油生产的行动计划
 
-阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神
+阿尔及尔——总理西菲·格里耶布（Sifi Ghrieb）先生于周三主持召开政府会议。会议听取了有关更新国家氢能产业发展战略及其第一阶段实施成果的报告，并审议了有关国内发动机油生产的行动计划。以下为总理府发布的公报全文：
 
-安曼——国务部长、外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）先生周一强调，当前形势要求各方从单纯表达关切转向采取协调一致的国际行动，其核心在于强化政治承诺、落实集体责任并确保国际人道法规则得到切实、平等的执行；在面对武装冲突惨状的背景下，迫切需要重振国际人道法精神，高扬人道主义的声音。
-
-> 原文出處：[阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神](https://www.aps.dz/cn/algerie/actualite-nationale/mxdj9w4l-阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[审议国家氢能战略以及有关发动机油生产的行动计划](https://www.aps.dz/cn/algerie/actualite-nationale/mxg4nhwt-审议国家氢能战略以及有关发动机油生产的行动计划)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
@@ -82,27 +80,31 @@
 
 
 ---
-## 纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
+## 阿尔及利亚新闻社
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd1d267f68f78405d170f9b3c93a557ec.webp&q=75)
+啊新社实时报道阿尔及利亚及全球的最新动态，涵盖经济，政治，文化和体育等领域.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Flogo-a.png&q=75)
 
 纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
 
 阿尔及尔——阿尔及利亚民族院（议会上院）发表公报称，民族院议长阿祖兹·纳斯里（Azouz Nasri）先生于本周二在民族院总部接见了透明度、预防和打击腐败高级权力机构代理主席穆罕默德·杰拉维（M'hamed Djellaoui）先生。
 
-> 原文出處：[纳斯里接见透明度、预防和打击腐败高级权力机构代理主席](https://www.aps.dz/cn/algerie/actualite-nationale/mxev0jtx-纳斯里接见透明度-预防和打击腐败高级权力机构代理主席)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[阿尔及利亚新闻社](https://www.aps.dz/cn/algerie/actualite-nationale/mxev0jtx-纳斯里接见透明度-预防和打击腐败高级权力机构代理主席)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
-## 布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会
+## 阿尔及利亚新闻社
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fae933c42f1e1801edb926b91bc3cff55.webp&q=75)
+啊新社实时报道阿尔及利亚及全球的最新动态，涵盖经济，政治，文化和体育等领域.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Flogo-a.png&q=75)
 
 布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会
 
 阿尔及尔——阿尔及利亚国民议会主席哈莉达·布夫德什（Khalida Boufedeche）于周二晚间启程，开始对利比里亚共和国进行访问。访问期间，她将出席非洲议会议长及立法机构主席会议（CoSPAL）第四届大会。据议会下议院发布的公报称。
 
-> 原文出處：[布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会](https://www.aps.dz/cn/algerie/actualite-nationale/mxfvg6p3-布夫德什女士访问利比里亚-参加第四届非洲议会主权联盟大会)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[阿尔及利亚新闻社](https://www.aps.dz/cn/algerie/actualite-nationale/mxfvg6p3-布夫德什女士访问利比里亚-参加第四届非洲议会主权联盟大会)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---

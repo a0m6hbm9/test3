@@ -160,8 +160,6 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
-
 > 原文出處：[太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -274,12 +272,6 @@
 
 韩国军方此前表示，朝鲜向朝鲜半岛东部海域发射了一枚型号不明的导弹。朝鲜则宣布，试验了一种新型防空系统，并使用远程战略巡航导弹进行了攻击演习。
 
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -291,6 +283,16 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 > 原文出處：[韩国在朝鲜向东海发射导弹后召开紧急会议](https://www.trtzhongwen.com/article/7225e2cbabd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -484,6 +486,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -632,7 +638,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -756,8 +764,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 印度时常报告尼帕病毒疫情。南部喀拉拉邦被认为是全球感染该病毒风险最高的地区之一，但当地媒体称，这次疫情是特伦甘纳邦报告的首起尼帕病毒疫情。
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
 > 原文出處：[印度南部全力防范尼帕病毒传播](https://www.trtzhongwen.com/article/095ace743572)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -814,6 +820,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 此次故障影响了安全检查、行李托运和登机等多个环节。目前，故障原因仍在调查中。
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
@@ -827,10 +837,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -908,6 +914,8 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 报道认为，中央情报局此举与禁止将该局及其他情报机构收集的信息转交给美国私营企业的政策相抵触。
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
@@ -923,8 +931,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
 > 原文出處：[《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://www.trtzhongwen.com/article/48943c8462de)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -992,6 +998,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 声明还称，位于文尼察市和切尔尼戈夫州涅任市的两座变电站也在袭击中被列为目标，并指出这两座变电站为军工设施运行提供电力。
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -1003,12 +1015,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 > 原文出處：[俄罗斯：“继续袭击乌克兰能源设施”](https://www.trtzhongwen.com/article/7bd9aa41b144)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1074,8 +1080,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 史密斯强调，人类失去对人工智能系统的控制已不再只是理论上的风险，并认为这一情况已演变为现实问题。
 
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -1088,9 +1092,15 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
 凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 > 原文出處：[微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://www.trtzhongwen.com/article/0dac1f93c377)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1114,6 +1124,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 埃尔多安表示，土耳其赞赏叙利亚为重振国家所作的努力，并强调面对挑衅保持理性的重要性。
 
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -1126,11 +1138,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
 > 原文出處：[埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1190,6 +1204,8 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
@@ -1205,8 +1221,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
 > 原文出處：[加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1238,6 +1252,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
@@ -1253,8 +1269,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
 > 原文出處：[英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://www.trtzhongwen.com/article/ea6c6c5e9d60)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1334,8 +1348,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1378,8 +1390,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 土耳其总统雷杰普·塔伊普·埃尔多安为已故的贝基尔·博兹达发表了吊唁声明。
 
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
-
 土耳其共和国总统雷杰普·塔伊普·埃尔多安（TRT新闻） / TRT Haber
 
 土耳其总统雷杰普·塔伊普·埃尔多安在社交媒体上对贝基尔·博兹达的逝世表示哀悼。
@@ -1392,6 +1402,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 愿真主使他安息于天堂，赐予他崇高的地位。”
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -1403,12 +1417,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 > 原文出處：[埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1444,6 +1452,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 南海是世界上最繁忙的贸易航道之一，每年有数万亿美元的贸易往来经过该地区。
 
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
@@ -1455,12 +1467,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 > 原文出處：[中国就南海局势紧张问题对菲律宾发出严厉警告](https://www.trtzhongwen.com/article/91c0b881166b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1489,8 +1495,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 双方还讨论了地区当前局势。阿梅迪总统强调，有必要汇聚国际社会的努力、加强协调，以缓和紧张局势并阻止局势升级。
 
 阿梅迪表示，在解决当前危机时以对话为基础，对于寻求持久、可持续的解决方案至关重要，这将有助于巩固地区安全与稳定。
-
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
 
 > 原文出處：[伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://www.trtzhongwen.com/article/662199154d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1526,7 +1530,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
 凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
@@ -1638,6 +1646,8 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 声明说：“安理会成员重申，任何恐怖主义行为都是犯罪行为，都不可辩解，无论其动机如何，无论在何时、何地、由何人实施。”
 
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 NASA公开其下一代太空望远镜的首批"神奇"图像
@@ -1648,11 +1658,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
 > 原文出處：[联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://www.trtzhongwen.com/article/164fff45518b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1714,6 +1726,10 @@ NASA官员期待罗曼望远镜可能带来的新知识。
 
 NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天我心中充满了喜悦。”
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
 > 原文出處：[NASA公开其下一代太空望远镜的首批"神奇"图像](https://www.trtzhongwen.com/article/aea032b73ff5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1749,8 +1765,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 日本警察厅此前已允许警察在猎捕熊的过程中使用步枪开火。
 
 首相高市早苗也表示，政府计划为地方政府提出追加预算方案，以应对国内日益增多的熊袭击事件。
-
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
 
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
@@ -1797,8 +1811,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
 
 苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
-
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
 
 > 原文出處：[拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1864,6 +1876,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 国际法院11月19日裁定，缅甸对若开邦穆斯林犯下种族灭绝罪，并应赔偿受害者所遭受的损失。
 
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 > 原文出處：[马来西亚将遣返约1500名缅甸公民](https://www.trtzhongwen.com/article/7149eedfe141)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1898,65 +1916,17 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 网络安全专家警告称，勒索软件可能通过内部网络传播，导致服务器和生产设备瘫痪、敏感数据泄露，并可能对工厂运营造成影响。
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
+中国就南海局势紧张问题对菲律宾发出严厉警告
 
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
-![11个月国防工业出口收入达93亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F07%2F6a4cc7b777ae194ae6330284%2Foriginal%2F8f22e123-ccb3-4407-b8a7-c5ba0df47b46-1783416759464.jpg&q=75)
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
-![间歇性禁食：从科学角度来看真的有益吗？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e66d1e3c66f9d2584cce1%2Foriginal%2F2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg&q=65)
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
-![土耳其今年前10个半月鸡蛋出口额达4.69亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F13%2F6a2d10d8f0d756597bc1bbde%2Foriginal%2F907e3fe7-bc2e-4c6f-9661-4f1dd66e994a-1781338328437.jpg&q=75)
+拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
-土耳其今年前10个半月鸡蛋出口额达4.69亿美元
-
-![福特就在土耳其制造的车辆政策警告欧盟](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F04%2F02%2F69ceb89965be6c270301a5d5%2Foriginal%2F690ed7f2-7ded-4a8f-845c-4e74f608e200-1775155353105.jpg&q=75)
-
-![Gazprom对华新增天然气供应线路建设进入收尾阶段](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F06%2F6ac4fb6cba5734bc36337db3%2Foriginal%2F874f223a-4145-48de-b9e1-27a821e3329a-1791294316461.JPG&q=75)
-
-Gazprom对华新增天然气供应线路建设进入收尾阶段
-
-![音乐如何改变我们的大脑？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F23%2F6b03f49f82b670fa7c7af3a9%2Foriginal%2F83655085-78b2-4d9f-9415-91083a78b08c-1795421343410.jpg&q=75)
-
-![贸易部长博拉特：过去六个月打破所有月度出口纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F19%2F6a8578b2e623456a97628ddd%2Foriginal%2F0c487399-6e33-4652-a1f5-750d49ab96c4-1787132082800.jpg&q=75)
-
-贸易部长博拉特：过去六个月打破所有月度出口纪录
-
-![Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F11%2F6a2ac75cdfc13daf3615ac4d%2Foriginal%2F5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg&q=75)
-
-Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景
-
-![IMF宣布与乌克兰的16亿美元协议取得进展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F09%2F6a4fc964e1320003caf0e9c2%2Foriginal%2Fe67d3a8c-6bfe-4de6-990a-89572b8c0ee8-1783613796239.jpg&q=75)
-
-IMF宣布与乌克兰的16亿美元协议取得进展
-
-![为什么1小时是60分钟？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab9537a357088dedf733e%2Foriginal%2F4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg&q=50)
-
-![加密货币平台币安遭遇网络攻击；逾25亿美元资产被冻结](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F10%2F6a28af915654cfa958a80e2d%2Foriginal%2F5b11cf24-b508-415a-8348-562385536826-1781051281419.jpg&q=75)
-
-加密货币平台币安遭遇网络攻击；逾25亿美元资产被冻结
-
-![我们该如何预防阿尔茨海默病？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F27%2F6ae03fd422ab3d39aba8500d%2Foriginal%2F1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg&q=75)
-
-![黄金走弱 石油和天然气价格上涨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbddce670994e193ce6133%2Foriginal%2F39263439-a8c5-4505-8925-ad2555bd2334-1774968270963.jpg&q=75)
-
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
-
-算法性的“煽动”：人工智能在医疗保健中的隐藏危害
-
-![好病毒|](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F15%2F6ad0a4b5aec7084b937d2a3a%2Foriginal%2F908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg&q=75)
-
-![一种在抗击癌症方面具有革命性意义的疫苗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F20%2F6ad723737cd993a97f44ed24%2Foriginal%2Ff9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg&q=65)
-
-![柴油如何成为新的地缘政治战场，以及这对世界意味着什么](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F09%2F07%2F6a9f2c445aceb916e5d47ea8%2Foriginal%2F8cb9b2fe-73d4-447a-8182-ec17cb7a1c32-1788816452381.jpg&q=75)
-
-柴油如何成为新的地缘政治战场，以及这对世界意味着什么
-
-![人工智能、数字主权与新闻伦理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F12%2F6accbd1e990c7acc29139259%2Foriginal%2F402461ad-a13b-486a-94e0-66b59994b14a-1791802654684.jpg&q=75)
-
-![第一夫人埃米内·埃尔多安呼吁各国领导人配偶共同建立保障儿童网络安全的平台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F9%2F30%2Fcropped%2Fimage%2F11acfa3a-3b19-450b-9749-2548511538b9-1790771247977_MAIN.jpg&q=75)
-
-第一夫人埃米内·埃尔多安呼吁各国领导人配偶共同建立保障儿童网络安全的平台
+美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
 > 原文出處：[LG新能源遭网络攻击暂停全球生产](https://www.trtzhongwen.com/article/4e1d73949dd3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2006,21 +1976,15 @@ IMF宣布与乌克兰的16亿美元协议取得进展
 
 声明称，战机坠毁时，飞行员使用弹射座椅逃离飞机，随后获救。
 
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-日本各机场发生的系统故障导致航班延误和取消
-
 《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 五角大楼发言人肖恩·帕内尔在社交媒体上就此表示，五角大楼今后将不再使用“友军火力”（friendly fire）一词，来描述美军或盟军部队遭己方部队攻击的事件。
 
 帕内尔表示，此类事件今后将被称为“错误锁定目标”（incorrect targeting）。
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
@@ -2031,6 +1995,18 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 > 原文出處：[美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://www.trtzhongwen.com/article/0c5fcb5bff72)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2064,6 +2040,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
@@ -2077,10 +2057,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
