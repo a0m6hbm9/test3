@@ -1,6 +1,22 @@
-## HK urged to offer better experiences for Mice visitors
+## Burst water pipe floods To Kwa Wan streets
 
-HK urged to offer better experiences for Mice visitors
+Burst water pipe floods To Kwa Wan streets
+
+2026-12-09 HKT 23:06
+
+![The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880942_1_20261209230318.jpg&q=75)
+
+The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK
+
+A number of streets in To Kwa Wan were flooded on Wednesday after a water pipe burst on Chatham Road North. In a social media post, the Water Supplies Department said the pipe was a fresh water supply main with a diameter of 300 millimetres. It said fresh water supply was not affected following water supply dispatch. The department said its staff members had rushed to the scene to shut off the water valve and clear the site. All lanes of Chatham Road North towards Kowloon City – between San Lau Street and Chi Kiang Street – had been closed to traffic due to the water pipe burst. The Transport Department said affected bus routes had to be diverted and urged motorists to use alternative routes.
+
+> 原文出處：[Burst water pipe floods To Kwa Wan streets](https://news.rthk.hk/rthk/en/component/k2/1880942-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## 'HK can offer better experiences for Mice visitors'
+
+'HK can offer better experiences for Mice visitors'
 
 2026-12-09 HKT 22:28
 
@@ -8,9 +24,9 @@ HK urged to offer better experiences for Mice visitors
 
 Racing tour organiser Tony Perry (right) says tours to Hong Kong have been popular among Australian tourists. Photo: RTHK
 
-Lawmaker Kenneth Fok on Wednesday said Hong Kong should better cater to visitors coming to Hong Kong for Meetings, Incentives, Conferences and Exhibitions (Mice). He made the call as about 160 global sports leaders attending the Association of National Olympic Committees General Assembly in the city visited the Happy Valley Racecourse. Speaking to reporters, Fok, who's also the chairman of the steering committee for the general assembly, said Mice activities could boost the city's event economy. "Mice is important. As an event economy, we encourage more meetings to be held in Hong Kong," he said. "Most delegates come from the serious part of the meeting, but at the same time they want to relax. "So I think as an organiser, it's our responsibility not just to make sure the event goes well, but on the extra activities, how we could do the extra mile to make them enjoy themselves." Fok said many delegates visiting the SAR for the general assembly brought their families, who will visit the city’s other attractions such as Victoria Harbour and Disneyland. Organisers of mega events in the city should work with different sectors to offer diversified tourism experiences, he added. According to the Hong Kong Jockey Club, more than 2,000 Mice tourists have visited the city's two racecourses since the current racing season began in September. It said the guests came from various places around the world, including the United Kingdom, the United States, France, Singapore and India. The HKJC added its International Races Week this month attracted more than 1,300 visitors from overseas racing tours. Tony Perry, managing director of an Australian racing tour organiser World Racing Tours, said most of his clients are professionals or those who own their businesses. "To come on our tours, they're spending about HK$50,000 to join the tour," he said. "On top of that, they probably spend another HK$50,000 to HK$100,000 on other things that they do while they're in Hong Kong." Perry said the racing tours to Hong Kong have been popular among tourists. "The demand is extraordinary. Our tours sold out in 10 days," he said. "I think it's the attraction of not just the racing, but everything Hong Kong has to offer. It's an extraordinary city, it's an exciting city."
+Lawmaker Kenneth Fok on Wednesday said Hong Kong can better cater to visitors coming to Hong Kong for Meetings, Incentives, Conferences and Exhibitions (Mice). He made the call as about 160 global sports leaders attending the Association of National Olympic Committees General Assembly in the city visited the Happy Valley Racecourse. Speaking to reporters, Fok, who's also the chairman of the steering committee for the general assembly, said Mice activities could boost the city's event economy. "Mice is important. As an event economy, we encourage more meetings to be held in Hong Kong," he said. "Most delegates come from the serious part of the meeting, but at the same time they want to relax. "So I think as an organiser, it's our responsibility not just to make sure the event goes well, but on the extra activities, how we could do the extra mile to make them enjoy themselves." Fok said many delegates visiting the SAR for the general assembly brought their families, who will visit the city’s other attractions such as Victoria Harbour and Disneyland. Organisers of mega events in the city should work with different sectors to offer diversified tourism experiences, he added. According to the Hong Kong Jockey Club, more than 2,000 Mice tourists have visited the city's two racecourses since the current racing season began in September. It said the guests came from various places around the world, including the United Kingdom, the United States, France, Singapore and India. The HKJC added its International Races Week this month attracted more than 1,300 visitors from overseas racing tours. Tony Perry, managing director of an Australian racing tour organiser World Racing Tours, said most of his clients are professionals or those who own their businesses. "To come on our tours, they're spending about HK$50,000 to join the tour," he said. "On top of that, they probably spend another HK$50,000 to HK$100,000 on other things that they do while they're in Hong Kong." Perry said the racing tours to Hong Kong have been popular among tourists. "The demand is extraordinary. Our tours sold out in 10 days," he said. "I think it's the attraction of not just the racing, but everything Hong Kong has to offer. It's an extraordinary city, it's an exciting city."
 
-> 原文出處：[HK urged to offer better experiences for Mice visitors](https://news.rthk.hk/rthk/en/component/k2/1880937-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['HK can offer better experiences for Mice visitors'](https://news.rthk.hk/rthk/en/component/k2/1880937-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1759,21 +1775,3 @@ A shark attacked a surfer Sunday off a beach in eastern Australia, with police s
 Edited by Robert Kemp
 
 > 原文出處：[Human remains found after shark attack in NSW](https://news.rthk.hk/rthk/en/component/k2/1880465-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Water Supplies Department suffers data leak
-
-Water Supplies Department suffers data leak
-
-2026-12-06 HKT 09:18
-
-![The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880464_2_20261206092230.jpg&q=75)
-
-The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.
-
-The Water Supplies Department says hackers accessed its e-Application System via email. It said affected users are corporate or organisation accounts, and not individuals. In a statement late on Saturday, it said hackers had accessed five applications: Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers and Filters), General Acceptance of Pipes and Fittings, Quality Water Supply for Buildings (Fresh water and Flushing Water), and conducting activities in waterworks areas/buildings. All have now been suspended. The department said, as a result of the hack, its system might have sent emails containing verification codes to affected users. It also confirmed that two had received such emails. The e-Application System contains data on about 1,400 users. This includes company names, contact persons' names, contact telephone numbers, correspondence addresses, fax numbers, and email addresses. The department said the incident took place on Thursday. It said it had contacted the police, the Office of the Privacy Commissioner for Personal Data, and the Digital Policy Office.
-
-Edited by Robert Kemp
-
-> 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

@@ -1212,7 +1212,7 @@ A Labour spokesperson said the party was proud of the diversity of its caucus an
 
 "We recognise the importance of Chinese New Zealanders seeing themselves reflected in Parliament, and we will continue to value and champion their contribution to our communities and our country."
 
-![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75)
+![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--JrB1Krs6--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_1_jpg)
 
 Opportunity's Qiulae Wong is the first Asian leader of a political party to have a shot at securing a seat in Parliament.
 
@@ -1226,9 +1226,9 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-![Terracotta warriors in Xi'an, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--i5g2QYd8--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg&q=75)
+![Terracotta warriors in Xi'an, China](https://media.rnztools.nz/rnz/image/upload/s--i5g2QYd8--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg)
 
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--StaVOWmp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
+![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://media.rnztools.nz/rnz/image/upload/s--StaVOWmp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
@@ -1388,7 +1388,7 @@ RNZ/Samuel Rillstone
 
 但在该领域他几乎无能为力，无论怎么反对都无济于事。
 
-![ACT leader David Seymour speaks after the final election results were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--V7yK5oVK--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHVYF_Image_11_jfif&q=75)
+![ACT leader David Seymour speaks after the final election results were announced.](https://media.rnztools.nz/rnz/image/upload/s--V7yK5oVK--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEHVYF_Image_11_jfif)
 
 David Seymour在计票结果公布后发表讲话。
 
@@ -1422,7 +1422,7 @@ RNZ/Nosiphi Mapukata
 
 如果在这个政策领域进行妥协，优先党肯定会要求巨大回报；行动党的政策可能会被视为一个折中方案。
 
-![NZ First deputy leader Shane Jones.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6CDbjhXL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIW9Y_Image_2026_11_07T193654_266_jpg&q=75)
+![NZ First deputy leader Shane Jones.](https://media.rnztools.nz/rnz/image/upload/s--6CDbjhXL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIW9Y_Image_2026_11_07T193654_266_jpg)
 
 政府在8月时推行的16岁以下未成年人社交媒体禁令并没有得到优先党和行动党的支持，事实上，这项法案激怒了两党，因为国家党在两个执政盟友的反对下其作为政府事务强行通过。
 
@@ -1430,7 +1430,7 @@ RNZ/Nosiphi Mapukata
 
 这在右翼阵营内部埋下了怨恨的种子，Seymour希望保类似事件不再发生。他可能会力求在任何协议中都加入这样一条：各执政党必须在政府事务上保持一致。
 
-![Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MM6GNcMR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGIRI9_Image_2_jfif&q=75)
+![Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.](https://media.rnztools.nz/rnz/image/upload/s--MM6GNcMR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGIRI9_Image_2_jfif)
 
 工党在10月时承诺，如果胜选，将在100天内禁止16岁以下青少年使用社交媒体。
 
@@ -1742,7 +1742,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
 
-![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
+![Wellington Beehive](https://media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg)
 
 现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
 
@@ -1804,7 +1804,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
 
-![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+![Election 2026: Composite of NZ First leaders](https://media.rnztools.nz/rnz/image/upload/s--IOeF-4qt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHSYZB_election_2026_nz_first_leaders_jpg)
 
 分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
 
@@ -1844,7 +1844,7 @@ RNZ / Samuel Rillstone
 
 优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
 
-![Rueben Taipari deliver sign petitions to parliament](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75)
+![Rueben Taipari deliver sign petitions to parliament](https://media.rnztools.nz/rnz/image/upload/s--Hqq9sv2e--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JZG8L0_Willie_Jackson_1_jpg)
 
 工党毛利竞选主席Willie Jackson。
 
@@ -1866,7 +1866,7 @@ RNZ / Cole Eastham-Farrelly
 
 Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
 
-![Election 2026: Composite of Christopher Luxon and David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75)
+![Election 2026: Composite of Christopher Luxon and David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--osoCgpNz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JH4X7R_election_2026_luxon_seymour_jpg)
 
 国家党党魁 Christopher Luxon、行动党党魁David Seymour。
 
@@ -1934,7 +1934,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
 
-![Prime Minister Christopher Luxon.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JzQZfX7c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJYKME_Image_13_jfif&q=75)
+![Prime Minister Christopher Luxon.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JzQZfX7c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJYKME_Image_13_jfif&q=1)
 
 时评： Christopher Luxon需要一种新"打法"。
 
@@ -2228,7 +2228,7 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 
 "如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
 
-![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75)
+![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--JrB1Krs6--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_1_jpg)
 
 机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。
 
@@ -2254,9 +2254,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png)
 
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+![Christmas cards from kids.](https://media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg)
 
 在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
 
@@ -2264,7 +2264,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 "我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
 
-![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KC79FC_shirleyserban_jpg&q=70)
+![Author Shirley Serban.](https://media.rnztools.nz/rnz/image/upload/s--Q5pbY186--/w_292/f_auto/q_auto:eco/4KC79FC_shirleyserban_jpg)
 
 随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
 
@@ -2276,7 +2276,7 @@ Serban自1990年以来大部分时间都在教育行业，她主要教三年级�
 
 "在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
 
-![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+![Reverend Dr Vaione Pennie Togiatama.](https://media.rnztools.nz/rnz/image/upload/s--OloFa80T--/w_292/f_auto/q_auto:eco/4KCRRD0_Penz_profile_pic_jpg)
 
 Reverend Dr Vaione Pennie Togiatama。
 
@@ -2352,7 +2352,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 但行动党不同意这项改革，不但完全反对强制参缴，甚至还希望取消对KiwiSaver收益扣税。
 
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--goXJQtIL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--goXJQtIL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif)
 
 RNZ/Samuel Rillstone
 
@@ -2364,7 +2364,7 @@ RNZ/Samuel Rillstone
 
 但在该领域他几乎无能为力，无论怎么反对都无济于事。
 
-![ACT leader David Seymour speaks after the final election results were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--V7yK5oVK--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHVYF_Image_11_jfif&q=75)
+![ACT leader David Seymour speaks after the final election results were announced.](https://media.rnztools.nz/rnz/image/upload/s--V7yK5oVK--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEHVYF_Image_11_jfif)
 
 David Seymour在计票结果公布后发表讲话。
 
@@ -2378,7 +2378,7 @@ RNZ/Nosiphi Mapukata
 
 但另一边，国家党和机遇党则表示继续兑现气候承诺是一条底线。此外，保住气候变化委员会是机遇党没有协商空间的硬性底线，国家党也无意解散该委员会。
 
-![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MbYP_H8O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_3_jpg&q=75)
+![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--MbYP_H8O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_3_jpg)
 
 在Qiulae Wong（中）的带领下，机遇党首次实现进入国会的成绩。
 
@@ -2388,7 +2388,7 @@ RNZ/Nosiphi Mapukata
 
 机遇党的态度尚不明确。该党政策底线当中说，"【怀唐伊条约】关系的维护无法靠单一政策来实现，但我们将在谈判桌上探讨这个议题。"
 
-![NZ First leader Winston Peters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ziq4AVBB--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFINYR_Image_2026_11_07T223636_259_jpg&q=75)
+![NZ First leader Winston Peters](https://media.rnztools.nz/rnz/image/upload/s--ziq4AVBB--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFINYR_Image_2026_11_07T223636_259_jpg)
 
 优先党党魁Winston Peters。
 
@@ -2398,7 +2398,7 @@ RNZ/Nosiphi Mapukata
 
 如果在这个政策领域进行妥协，优先党肯定会要求巨大回报；行动党的政策可能会被视为一个折中方案。
 
-![NZ First deputy leader Shane Jones.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6CDbjhXL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIW9Y_Image_2026_11_07T193654_266_jpg&q=75)
+![NZ First deputy leader Shane Jones.](https://media.rnztools.nz/rnz/image/upload/s--6CDbjhXL--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIW9Y_Image_2026_11_07T193654_266_jpg)
 
 政府在8月时推行的16岁以下未成年人社交媒体禁令并没有得到优先党和行动党的支持，事实上，这项法案激怒了两党，因为国家党在两个执政盟友的反对下其作为政府事务强行通过。
 
@@ -2406,7 +2406,7 @@ RNZ/Nosiphi Mapukata
 
 这在右翼阵营内部埋下了怨恨的种子，Seymour希望保类似事件不再发生。他可能会力求在任何协议中都加入这样一条：各执政党必须在政府事务上保持一致。
 
-![Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MM6GNcMR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGIRI9_Image_2_jfif&q=75)
+![Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.](https://media.rnztools.nz/rnz/image/upload/s--MM6GNcMR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGIRI9_Image_2_jfif)
 
 工党在10月时承诺，如果胜选，将在100天内禁止16岁以下青少年使用社交媒体。
 
@@ -2434,9 +2434,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
 
-![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
+![Wellington Beehive](https://media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg)
 
 现在随着最终大选结果已经出炉，许多截止日期迫在眉睫，与此同时，国家党、行动党、优先党和机遇党之间的谈判也已开始。
 
@@ -2496,9 +2496,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
 
-![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+![Election 2026: Composite of NZ First leaders](https://media.rnztools.nz/rnz/image/upload/s--IOeF-4qt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHSYZB_election_2026_nz_first_leaders_jpg)
 
 分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
 
@@ -2506,7 +2506,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 工党党团于12月1日上午在国会召开党团会议，虽然Hipkins已经承诺将留任至政府组建完成，但他本人继续坐在党魁位置上可能本身就是工党在最后一刻翻盘执政的关键绊脚石。
 
-![Labour leader Chris Hipkins.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75)
+![Labour leader Chris Hipkins.](https://media.rnztools.nz/rnz/image/upload/s--fYSQm4xA--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI395_Image_jfif)
 
 RNZ / Samuel Rillstone
 
@@ -2520,7 +2520,7 @@ RNZ / Samuel Rillstone
 
 而部落主席论坛就扮演了这个角色--该论坛呼吁优先党与工党和绿党展开对话。更关键的是，这些党派的高级议员似乎都对对话持开放态度。
 
-![NZ First leader Winston Peters at an MMA gym.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zFMvFUo7--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGPV52_Media_79_jpg&q=75)
+![NZ First leader Winston Peters at an MMA gym.](https://media.rnztools.nz/rnz/image/upload/s--zFMvFUo7--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGPV52_Media_79_jpg)
 
 优先党党魁Winston Peters。
 
@@ -2538,7 +2538,7 @@ RNZ / Samuel Rillstone
 
 优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
 
-![Rueben Taipari deliver sign petitions to parliament](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75)
+![Rueben Taipari deliver sign petitions to parliament](https://media.rnztools.nz/rnz/image/upload/s--Hqq9sv2e--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JZG8L0_Willie_Jackson_1_jpg)
 
 工党毛利竞选主席Willie Jackson。
 
@@ -2550,7 +2550,7 @@ RNZ / Samuel Rillstone
 
 Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
 
-![Green Party stand up - Chlöe Swarbrick and Marama Davidson](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYsXZWYY--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIO4J_0H2A2954_jpg&q=75)
+![Green Party stand up - Chlöe Swarbrick and Marama Davidson](https://media.rnztools.nz/rnz/image/upload/s--fYsXZWYY--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIO4J_0H2A2954_jpg)
 
 Green Party co-leader 绿党联合党魁Chlöe Swarbrick。
 
@@ -2560,7 +2560,7 @@ RNZ / Cole Eastham-Farrelly
 
 Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
 
-![Election 2026: Composite of Christopher Luxon and David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75)
+![Election 2026: Composite of Christopher Luxon and David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--osoCgpNz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JH4X7R_election_2026_luxon_seymour_jpg)
 
 国家党党魁 Christopher Luxon、行动党党魁David Seymour。
 
@@ -2586,7 +2586,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--U4kfIzz1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXC0_261124_RNZ_generics_16_jpg&q=75)
+![RNZ](https://media.rnztools.nz/rnz/image/upload/s--U4kfIzz1--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXC0_261124_RNZ_generics_16_jpg)
 
 新西兰公共广播机构RNZ又有三个团队收到结构调整的提案，相关工作岗位将受到影响。
 
@@ -2638,7 +2638,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
 
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ttIUerO8--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
+![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://media.rnztools.nz/rnz/image/upload/s--ttIUerO8--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg)
 
 一名年轻创业者表示，在他第二次申请注册其炸鸡生意商标后，再次遭到快餐巨头肯德基（KFC）的反对，这让他感到很无助。
 
@@ -2660,7 +2660,7 @@ Yang表示，他当时询问这家快餐巨头能否承担部分他炸鸡品牌�
 
 “由于这次申请的只是‘YFC’这几个字母，我觉得值得一试。”
 
-![Exteriors of shopping brands](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AdDFMcV3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M4HS5P_Takeaways-1&q=75)
+![Exteriors of shopping brands](https://media.rnztools.nz/rnz/image/upload/s--AdDFMcV3--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4M4HS5P_Takeaways-1)
 
 然而，肯德基在提交给商标专员（Commissioner of Trade Marks）的异议函中表示，这项申请是“试图注册申请人此前未能注册的内容”。
 
@@ -2692,7 +2692,7 @@ James表示，一旦申请获接受，就会予以公告，让认为自身权利
 
 James表示，如果没有人提出异议，或者提出的异议未获支持，申请之后就可以进入注册程序。
 
-![Professor Jessica Lai.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ISaQPA2O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NB1DF5_35892_REC001_jpg&q=75)
+![Professor Jessica Lai.](https://media.rnztools.nz/rnz/image/upload/s--ISaQPA2O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4NB1DF5_35892_REC001_jpg)
 
 惠灵顿维多利亚大学教授Jessica Lai
 
@@ -2732,7 +2732,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
 
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2Pw8G99s--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_10_jfif&q=75)
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif)
 
 时评： 大选最终结果已经出炉，虽然最终只会有一个Chris成为总理，但两个Chris却都宣称自己获得了胜利。
 
@@ -2766,7 +2766,7 @@ RNZ / Samuel Rillstone
 
 国家党的支持率已经在28%出头，而行动党和优先党加起来的支持率也已经达到了20%。
 
-![Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEI4Q1_Image_1_jpg&q=75)
+![Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed.](https://media.rnztools.nz/rnz/image/upload/s--9kfpnr-G--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI4Q1_Image_1_jpg)
 
 如果国家党、行动党、优先党和机遇党没能达成协议，新西兰将重新大选。
 
@@ -2800,7 +2800,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
 
-![Browns Bay Senior Citizens Association English class senior Chinese](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p84Eyqse--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF04G7_20261117_0S8A9097_jpg&q=75)
+![Browns Bay Senior Citizens Association English class senior Chinese](https://media.rnztools.nz/rnz/image/upload/s--p84Eyqse--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF04G7_20261117_0S8A9097_jpg)
 
 60多岁、70多岁时再学一门新的语言，并非一件易事。
 
@@ -2828,7 +2828,7 @@ Video player removed for printing
 
 “但现在，我今天读了，明天就忘记，现在这个问题越来越严重。”
 
-![Lu Qingyuan](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eMDJVzrU--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF0159_20261118_0S8A9124_jpg&q=75)
+![Lu Qingyuan](https://media.rnztools.nz/rnz/image/upload/s--eMDJVzrU--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF0159_20261118_0S8A9124_jpg)
 
 尽管如此，陆青原表示，每周的英语课已经成为他生活中重要的一部分。这些课程不仅为他提供了一个社交圈，也让她的日常生活变得更轻松。
 
@@ -2840,7 +2840,7 @@ Video player removed for printing
 
 刚开始学习时，她几乎连英文字母都不认识。如今，她已经能够自信地用英语介绍自己以及家庭成员。
 
-![Liu Junrong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--go8MgvI0--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF01C2_20261118_0S8A9119_jpg&q=75)
+![Liu Junrong](https://media.rnztools.nz/rnz/image/upload/s--go8MgvI0--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF01C2_20261118_0S8A9119_jpg)
 
 经过六年的英语学习，70岁的刘俊荣如今已经可以用英文自信地介绍自己的家庭成员。
 
@@ -2860,7 +2860,7 @@ Video player removed for printing
 
 她也经常在课堂上使用图片来教学，帮助学生理解和记住新的单词。
 
-![Bronwyn Young](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LDCTTO9u--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF05G4_20261117_0S8A9070_jpg&q=75)
+![Bronwyn Young](https://media.rnztools.nz/rnz/image/upload/s--LDCTTO9u--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF05G4_20261117_0S8A9070_jpg)
 
 杨丽云已经教华人长者英语超过17年，她很欣慰看到学生从一开始只认识几个单词，到如今可以用英文自信地与当地人交流。
 
@@ -2874,7 +2874,7 @@ Video player removed for printing
 
 同样是在奥克兰北岸，每周三和周五早上7点半到8点半，30名年龄在60岁至75岁之间的华人长者，也会不定期参加由北岸华人协会（North Shore Chinese Association）开设的清晨线上英语课。
 
-![Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---e23qfUz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JELTJH_early_bird_english_class_jpg&q=75)
+![Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.](https://media.rnztools.nz/rnz/image/upload/s---e23qfUz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JELTJH_early_bird_english_class_jpg)
 
 华人长者每周三和周五早上参加清晨线上英语课。
 
@@ -2888,7 +2888,7 @@ Video player removed for printing
 
 “这个过程中，他们的自信在建立。不会因为语言，开会总是坐到角落里去。”
 
-![Lu Qingyuan](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9INmF6XR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF04YY_20261117_0S8A9088_jpg&q=75)
+![Lu Qingyuan](https://media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg)
 
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。
 
@@ -2904,7 +2904,7 @@ Dudgeon说，一些移民在申请签证时需要支付英语语言培训费用�
 
 “每位移民可以获得的英语课程学习专款金额，取决于他们申请签证时的英语水平，以及他们当时向新西兰移民局缴纳的金额。”Dudgeon说。
 
-![Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--27fn5x2y--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KQX43H_GillianDx2_jpg&q=75)
+![Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.](https://media.rnztools.nz/rnz/image/upload/s--27fn5x2y--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KQX43H_GillianDx2_jpg)
 
 新西兰高等教育委员会副首席执行官Gillian Dudgeon。
 
@@ -2916,7 +2916,7 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者群体中，这一增长则更加明显。同期，华人学习者人数增加了20.9%，总体课时数则增长了8.4%。
 
-![Browns Bay Senior Citizens Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Qeo91l0r--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF00TV_20261118_0S8A9139_jpg&q=75)
+![Browns Bay Senior Citizens Association](https://media.rnztools.nz/rnz/image/upload/s--Qeo91l0r--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF00TV_20261118_0S8A9139_jpg)
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
@@ -2934,7 +2934,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
-![Fisheries are currently reviewing Auckland’s shellfish harvesting rules.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NLcH8L00--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JN1TX1_PXL_20260613_231835620_MP_1_jpg&q=75)
+![Fisheries are currently reviewing Auckland’s shellfish harvesting rules.](https://media.rnztools.nz/rnz/image/upload/s--NLcH8L00--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JN1TX1_PXL_20260613_231835620_MP_1_jpg)
 
 无视赶海禁令在奥克兰至Coromandel部分海岸线违规捡捞受保护海洋生物的人现在可以被处以250纽元罚金。
 
@@ -2970,9 +2970,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NSuAkL-Q--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JQECDT_morning_report_internal_cover_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png)
 
-![A selection of tiki ready for their journey to China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QsNliTPr--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEM1_POU_2601028_0004_jpg&q=75)
+![A selection of tiki ready for their journey to China.](https://media.rnztools.nz/rnz/image/upload/s--QsNliTPr--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JFYEM1_POU_2601028_0004_jpg)
 
 超过280件新西兰碧玉（毛利玉）艺术品将被送往中国，参加湖南博物院举办的一个国际展览。
 
@@ -2980,7 +2980,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 坎特伯雷博物馆副馆长Sarah Murray在RNZ的早间新闻节目中表示，这是一个探索新西兰、中国和中美洲的玉石和碧玉传统有哪些共同之处，以及它们各自的独特之处的绝佳机会。
 
-![Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--63BQe4Lu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEDQ_20180202_120340_jpg&q=75)
+![Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.](https://media.rnztools.nz/rnz/image/upload/s--63BQe4Lu--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFYEDQ_20180202_120340_jpg)
 
 坎特伯雷博物馆藏品助理Emma Boyce在工作中。
 
@@ -2998,7 +2998,7 @@ Murray说，坎特伯雷博物馆中的馆藏碧玉有数万件，此次前往�
 
 "我们想完整地呈现我们的碧玉文化，因此选出的藏品中还包括从南岛西海岸开采的碧玉原石。这些原石重达好几吨，还有一些是经过粗加工的石料、传统工具、装饰品和当代玉雕。"
 
-![Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---E-_PTDv--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEHJ_POU_2601028_0110_jpg&q=75)
+![Canterbury Museum Senior Curator Human History Julia Bradshaw with a pounamu boulder.](https://media.rnztools.nz/rnz/image/upload/s---E-_PTDv--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFYEHJ_POU_2601028_0110_jpg)
 
 坎特伯雷博物馆人类史高级策展人Julia Bradshaw在检查一块碧玉原石。
 
@@ -3028,9 +3028,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--udIlBEn9--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUGM4_lillian_hanly_profile_photo_june_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--udIlBEn9--/w_32/f_auto/q_auto:eco/4JMUGM4_lillian_hanly_profile_photo_june_2026_png)
 
-![Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEUYWH_FOCUS_ON_POLITICS_november_png&q=75)
+![Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.](https://media.rnztools.nz/rnz/image/upload/s--1pZqOjVo--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEUYWH_FOCUS_ON_POLITICS_november_png)
 
 随着今年参与大选投票的选民数量创下历史第二低的最差表现，舆论也出现了大量关于负面竞选策略的批评声音。新西兰人已经开始厌倦民主政治了吗？
 
@@ -3054,7 +3054,7 @@ RNZ在大选竞选期间的报道中探讨了国会议员受到的威胁日益�
 
 曾任新西兰总理首席科学顾问的Peter Gluckman爵士将这一现象描述为政治领域里的"中间派空心化"现象，这是传统自由民主国家所面临的一系列问题之一。
 
-![Sir Peter Gluckman](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--GcwMFnEi--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L4FZRL_Sir_Peter_Gluckman_jpg&q=75)
+![Sir Peter Gluckman](https://media.rnztools.nz/rnz/image/upload/s--GcwMFnEi--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4L4FZRL_Sir_Peter_Gluckman_jpg)
 
 前首席科学顾问Peter Gluckman爵士。
 
@@ -3076,7 +3076,7 @@ Steff认为新西兰的情况也符合这个趋势。
 
 "民众的孤独感和疏离感日益加强。我不是在危言耸听，（民主）政体可能正在面临合法性危机。"他对RNZ说。
 
-![Dr Reuben Steff](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9ZKklH0S--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NK3NB0_copyright_image_179857&q=75)
+![Dr Reuben Steff](https://media.rnztools.nz/rnz/image/upload/s--9ZKklH0S--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4NK3NB0_copyright_image_179857)
 
 Gluckman曾在2023年警告候任的胜选总理Luxon，称新西兰也无法免受其他自由民主国家所面临的压力，他形容这些压力可能会"压倒"民主体制。
 
@@ -3098,7 +3098,7 @@ Gluckman在提到中间派的"空心化现象"时表示，传统的MMP制度无�
 
 奥克兰大学媒体与影视研究学教授Neal Curtis把注意力经济描述为一种信息总量过载、但人们能够保持专注的能力却"不断下降"的局面。
 
-![Auckland University arts professor Neal Curtis](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lQdFxGtX--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4L0UIC3_neal_jpg&q=75)
+![Auckland University arts professor Neal Curtis](https://media.rnztools.nz/rnz/image/upload/s--lQdFxGtX--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4L0UIC3_neal_jpg)
 
 Curtis表示，之所以称之为注意力经济，是因为企业依靠吸引顾客的注意力来销售产品。
 
@@ -3138,7 +3138,7 @@ McLauchlan今年早些时候在【听众】杂志刊发的一篇文章中提到�
 
 他认为，政客们数十年来对短期政治胜利的过度关注，导致了民主政体和经济的失能。
 
-![Danyl McLauchlan.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--HoBgBH-O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp&q=75)
+![Danyl McLauchlan.](https://media.rnztools.nz/rnz/image/upload/s--HoBgBH-O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp)
 
 时政专栏作家Danyl McLauchlan。
 
@@ -3152,7 +3152,7 @@ Gluckman在大选后接受RNZ采访时表示，这次结果印证了他此前的
 
 他认为，这类"大难题"不应该在"三年一届的政治周期中"用短期手段干预。"我们新西兰迫切地需要一些具备长远眼光的思考。"
 
-![Veronica Tawhai.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gf3MwHkt--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JEUEYP_Veronica_Tawhai_webp&q=75)
+![Veronica Tawhai.](https://media.rnztools.nz/rnz/image/upload/s--gf3MwHkt--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4JEUEYP_Veronica_Tawhai_webp)
 
 Supplied / Huia Publishers
 
@@ -3188,7 +3188,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
 
-![An empty primary school classroom.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--92A6iRp0--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NGCMQB_image_crop_75112&q=75)
+![An empty primary school classroom.](https://media.rnztools.nz/rnz/image/upload/s--92A6iRp0--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NGCMQB_image_crop_75112)
 
 奥克兰一所特许学校（Charter School）近日发生一起涉嫌教师拍打学生的投诉事件。这一事件也引发相应讨论，在法律允许的范围内，教师究竟在何种情况下被允许与学生发生身体接触。
 
@@ -3240,7 +3240,7 @@ Hurst表示，在日常校园生活中，教师及其他学校的教职工人员
 
 这些规定适用于包括特许学校在内的学校，早教机构则受另一套独立监管制度的约束。
 
-![Sean Teddy, chief executive of Charter School Agency.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1uccT0h---%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M3L2M9_SeanTedd_jpg&q=75)
+![Sean Teddy, chief executive of Charter School Agency.](https://media.rnztools.nz/rnz/image/upload/s--1uccT0h---/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4M3L2M9_SeanTedd_jpg)
 
 特许学校管理局首席执行官Sean Teddy。
 
@@ -3262,7 +3262,7 @@ Teddy说："我们会定期监督特许学校办学机构是否遵守合同规�
 
 教育部的Hurst则表示，学校有责任处理涉及教职员工行为的投诉，并可在适当情况下将有关事件转交警方、新西兰儿童事务机构Oranga Tamariki，或教师委员会。
 
-![Patrick Walsh, chair of the Teaching Council](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Z3dIbeis--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEX7VI_Patrick_Walsh_photo_png&q=75)
+![Patrick Walsh, chair of the Teaching Council](https://media.rnztools.nz/rnz/image/upload/s--Z3dIbeis--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEX7VI_Patrick_Walsh_photo_png)
 
 新西兰教师委员会主席Patrick Walsh。
 
@@ -3298,9 +3298,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
-![Employment Relations Authority](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4OSLD4L_image_crop_13846&q=75)
+![Employment Relations Authority](https://media.rnztools.nz/rnz/image/upload/s--2b0LmYUn--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4OSLD4L_image_crop_13846)
 
 十多年来，华人农民Jun Niu曾断断续续住在Levin的一处菜园，并在那里干了一些农活。
 
@@ -3388,7 +3388,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
-![Auckland mayor Wayne Brown during his interview with CGTN in China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jiBA1r3b--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEXAWL_Screenshot_2026_11_19_112813_png&q=75)
+![Auckland mayor Wayne Brown during his interview with CGTN in China.](https://media.rnztools.nz/rnz/image/upload/s--jiBA1r3b--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEXAWL_Screenshot_2026_11_19_112813_png)
 
 奥克兰市长Wayne Brown接受中国官方电视媒体的长时专访的节目日前播出，他在节目中称，惠灵顿方面虽然与美国结盟，但奥克兰支持中国。
 
@@ -3416,7 +3416,7 @@ Brown在采访中几乎忘记了自己的公职身份。
 
 "我之前几任市长都当过政客。"他说， "（但）我不一样，我是从基层干起来的总理--呃不，最大城市的市长。"
 
-![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Klto-Mi4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_160_jpg&q=75)
+![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://media.rnztools.nz/rnz/image/upload/s--Klto-Mi4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JOND4B_Image_160_jpg)
 
 RNZ / Marika Khabazi
 
@@ -3470,9 +3470,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vuhVplnd--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_russell_palmer_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--SzASk6B9--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEZAQH_IMG_0984_JPG_16x10_jpg&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--SzASk6B9--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEZAQH_IMG_0984_JPG_16x10_jpg)
 
 46名专家学者日前公开呼吁政界人士对混合成员比例选举制度（MMP）进行紧急改革，避免未来出现不符合民主原则的大选。
 
@@ -3490,7 +3490,7 @@ Geddis说，毛利党带来的4个超额席位，是竞选期间通过有意引�
 
 "民主制度真的不应该这样运作，也绝对不是MMP制度应有的运作方式。"
 
-![Andrew Geddis is a law professor at University of Otago.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Or8Reecl--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JWMKWX_Andrew_Geddis_website_photo_1300x760_png&q=75)
+![Andrew Geddis is a law professor at University of Otago.](https://media.rnztools.nz/rnz/image/upload/s--Or8Reecl--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JWMKWX_Andrew_Geddis_website_photo_1300x760_png)
 
 Rashbrooke警告称，今年大选这种情况在未来可能会变得常态化。
 
@@ -3506,7 +3506,7 @@ Geddis表示，有些人可能会认为，政客本身不应该亲自设计选�
 
 今年大选期间，亿万富翁Harry Mowbray就发起了一场明确表示要削弱MMP制度的活动。他说这个选举制度"糟糕透顶"，因为它确保了少数派在国会的政治权力。
 
-![Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--yiNgATA1--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFN04J_harry_mowbray_scaled_webp&q=75)
+![Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied](https://media.rnztools.nz/rnz/image/upload/s--yiNgATA1--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFN04J_harry_mowbray_scaled_webp)
 
 不过，Mowbray本人更倾向于一种类似并立制（Supplementary Member System）的选举制度。但这种制度的民意代表性较低，并且地方选区对国会产生过大的影响。
 
@@ -3526,7 +3526,7 @@ Rashbrooke说，不应因为MMP制度存在缺陷就因噎废食。
 
 "这就有点像--比如说你有一栋非常坚固的房子，屋况整体很好，但你刚刚发现它存在一个很小的缺陷……有些地方需要补一补，有些地方需要修一修，但房子整体地基仍然是相当坚固的。"
 
-![Writer and researcher Max Rashbrooke](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--viz3vgaF--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JMVUT5_Max_Rashbrooke_4F0A0111_jpg&q=75)
+![Writer and researcher Max Rashbrooke](https://media.rnztools.nz/rnz/image/upload/s--viz3vgaF--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JMVUT5_Max_Rashbrooke_4F0A0111_jpg)
 
 RNZ / Cole Eastham-Farrelly
 
@@ -3560,7 +3560,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
-![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--CG-9E1E4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_159_jpg&q=75)
+![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://media.rnztools.nz/rnz/image/upload/s--CG-9E1E4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JOND4B_Image_159_jpg)
 
 奥克兰市长Wayne Brown日前称，新西兰的MMP选举制度已经行不通，是时候"考虑新出路了"。
 
@@ -3624,9 +3624,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png)
 
-![Nvidia CEO Jensen Huang attends the Q&A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant's CEO Jensen Huang.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ina6EsNX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg&q=75)
+![Nvidia CEO Jensen Huang attends the Q&A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant's CEO Jensen Huang.](https://media.rnztools.nz/rnz/image/upload/s--ina6EsNX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg)
 
 新西兰一位公关领域专家日前表示，全世界对成功人士"格外宽容"，这对于黄仁勋来说可能比较有利。
 
@@ -3674,9 +3674,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TvM0daYW--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JL2MDH_gyles_beckford_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--TvM0daYW--/w_32/f_auto/q_auto:eco/4JL2MDH_gyles_beckford_profile_tight_2026_png)
 
-![Composite of hand pumping fuel, money and cars.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vh8b_oGt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JR7QUQ_fuel_pump_price_jpg&q=75)
+![Composite of hand pumping fuel, money and cars.](https://media.rnztools.nz/rnz/image/upload/s--vh8b_oGt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JR7QUQ_fuel_pump_price_jpg)
 
 最新数据显示，尽管10月份食品价格有所下降，但上涨的油价冲抵了这部分价格回落，继续对新西兰居民生活成本构成压力。
 
@@ -3720,7 +3720,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2631403
 
-![shopping and shoppers generic on Queen Street in downtown Auckland Black Friday 29 November 2024 .](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--n1sBaUnU--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KFYM5P_Image_7_jpg&q=75)
+![shopping and shoppers generic on Queen Street in downtown Auckland Black Friday 29 November 2024 .](https://media.rnztools.nz/rnz/image/upload/s--n1sBaUnU--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KFYM5P_Image_7_jpg)
 
 随着大选的结束和"黑五"的临近，人们的焦点也从政治转向了购物--零售业希望能够借着黑五大促的势头弥补过去几个月以来惨淡的销售颓势。
 
@@ -3734,7 +3734,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 "我们认为这种做法有点不厚道，不太对。"
 
-![Black Friday sales Sylvia park mall in Auckland](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XB2plnb3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4LHRNBD_Black_Friday_sale_in_Sylvia_park_3_jpg&q=75)
+![Black Friday sales Sylvia park mall in Auckland](https://media.rnztools.nz/rnz/image/upload/s--XB2plnb3--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4LHRNBD_Black_Friday_sale_in_Sylvia_park_3_jpg)
 
 RNZ / Marika Khabazi
 
@@ -3764,7 +3764,7 @@ PriceMe和PriceSpy这类比价网站可以查到商品的历史价格。比如�
 
 "除非这个RRP是真正的建议零售价，并且商家能够证明相关产品在其他地方确实是以建议零售价来销售，否则商家将自己的实际售价与其比较可能会产生误导。"
 
-![Consumer NZ head of advocacy Gemma Rasmussen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0FGw779s--%2Ft_kt-crop-16x10%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JKAV05_1785729190_gemma_rasmussen_png&q=75)
+![Consumer NZ head of advocacy Gemma Rasmussen.](https://media.rnztools.nz/rnz/image/upload/s--0FGw779s--/t_kt-crop-16x10/w_292/f_auto/q_auto:eco/4JKAV05_1785729190_gemma_rasmussen_png)
 
 新西兰消协Gemma Rasmussen。
 
@@ -3804,9 +3804,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2628840
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--W5xim_AM--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JG24KX_AnnaFifield_jpg&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--W5xim_AM--/w_32/f_auto/q_auto:eco/4JG24KX_AnnaFifield_jpg)
 
-![Christopher Luxon and China President Xi Jinping.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KGMB49_Image_jfif&q=75)
+![Christopher Luxon and China President Xi Jinping.](https://media.rnztools.nz/rnz/image/upload/s--dqvQwBIq--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KGMB49_Image_jfif)
 
 中国共产党为巩固其统治并消除异见声音采取过各种手段，在人权侵犯方面的行为已广为人知。
 
@@ -3866,9 +3866,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2579408
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QlR6LaFZ--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUDN7_nik_dirga_profile_photo_june_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--QlR6LaFZ--/w_32/f_auto/q_auto:eco/4JMUDN7_nik_dirga_profile_photo_june_2026_png)
 
-![What happens if Parliament is split between blocs?](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--atZR4CBR--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFA12X_Split_parliament_png&q=75)
+![What happens if Parliament is split between blocs?](https://media.rnztools.nz/rnz/image/upload/s--atZR4CBR--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JFA12X_Split_parliament_png)
 
 解释性报道： 如果各党派在最终结果公布后未能达成合作共识，下届政府将是什么局面？
 
@@ -3892,7 +3892,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 在实施简单多数制的时期，1922年和1928年大选中也曾出现过没有任何单一多数优势的局面，随后的政府都是在其他议员和其他党派的支持下得以组建的。
 
-![National Party leader Christopher Luxon applauds supporters at the National Party 2026 election night event at the Viaduct Events Centre in Auckland on November 7, 2026. New Zealand Prime Minister Christopher Luxon said November 8 his right-wing coalition had a path back to office, while conceding the vote remained "too close to call" after a hard-fought campaign dominated by cost of living issues. (Photo by Michael Bradley / AFP)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--dW8d5TkO--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFHYRW_AFP__20261107__D6QR2EV__v1__HighRes__NzealandVotePolitics_jpg&q=75)
+![National Party leader Christopher Luxon applauds supporters at the National Party 2026 election night event at the Viaduct Events Centre in Auckland on November 7, 2026. New Zealand Prime Minister Christopher Luxon said November 8 his right-wing coalition had a path back to office, while conceding the vote remained "too close to call" after a hard-fought campaign dominated by cost of living issues. (Photo by Michael Bradley / AFP)](https://media.rnztools.nz/rnz/image/upload/s--dW8d5TkO--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFHYRW_AFP__20261107__D6QR2EV__v1__HighRes__NzealandVotePolitics_jpg)
 
 技术上说，新西兰目前处于看守政府治下。看守总理Christopher Luxon只有在等到最终结果确定后才能知道自己的未来。
 
@@ -3908,7 +3908,7 @@ MICHAEL BRADLEY / AFP
 
 惠灵顿维多利亚大学宪法学专家Deam Knight说："我们这个特别棒的看守政府模式为谈判提供了达成结果所需要的时间和空间，无论要等多久。"
 
-![Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Luxon](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JFHX64_RNZ_5_png&q=75)
+![Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Luxon](https://media.rnztools.nz/rnz/image/upload/s--CKxi7Le2--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFHX64_RNZ_5_png)
 
 Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Luxon
 
@@ -3924,7 +3924,7 @@ Labour's Chris Hipkins, Opportunity's Qiulae Wong and Nationals's Christopher Lu
 
 "如果总理的固执得不到同僚支持，他们仍然可能会被罢免，换上一个更有能力协调过渡的人选，或者重新大选。"
 
-![Governor-General Dame Cindy Kiro at the Waitangi Day dawn ceremony 2026.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a9lDPndN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JTN7DI_dawn_service_1_14_jpg&q=75)
+![Governor-General Dame Cindy Kiro at the Waitangi Day dawn ceremony 2026.](https://media.rnztools.nz/rnz/image/upload/s--a9lDPndN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JTN7DI_dawn_service_1_14_jpg)
 
 如果重新大选，必须要向总督Cindy Kiro女爵递交正式申请。
 
@@ -3976,9 +3976,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2575297
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--peE2j5tT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JL4HUG_tim_watkin_profile_tight_2026_png&q=75)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--peE2j5tT--/w_32/f_auto/q_auto:eco/4JL4HUG_tim_watkin_profile_tight_2026_png)
 
-![Composite of political party leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4K9TUCD_poll_party_leaders_jpg&q=75)
+![Composite of political party leaders](https://media.rnztools.nz/rnz/image/upload/s--yYu078OZ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K9TUCD_poll_party_leaders_jpg)
 
 时评： 美国老牌巨星Frank Sinatra在其代表作【我自己的路】（My Way）的歌词中唱到："遗憾总是存在，细细回想却不值一提"-- 但在等待近40万张特殊选票清点完毕期间，各党派党魁以及智囊和幕僚们却有很多遗憾需要反思。
 

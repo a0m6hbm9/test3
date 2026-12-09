@@ -480,8 +480,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -724,8 +722,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 解决爱琴海争端需要基于相关国际文书和当事方法律立场的一致评估。雅典需要停止围绕虚构边界制造紧张，否则即便是长期来看，爱琴海也无法建立起真正的对话基础。
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
 > 原文出處：[希腊所谓的“侵犯”言论，实际上是在维护一条并不存在的领空边界](https://www.trtzhongwen.com/article/365ba6605ec3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -801,10 +797,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 自以色列于2023年10月对加沙发动战争以来，以色列军队和非法以色列定居者在被占领的约旦河西岸针对巴勒斯坦人及其财产的袭击有所加剧。
 
 根据巴勒斯坦方面的数据，在此期间，已有超过1220名巴勒斯坦人死亡、约14230人受伤，拘捕人次超过26000。
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
 
 > 原文出處：[以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://www.trtzhongwen.com/article/9fa1fff7b631)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -988,6 +980,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
@@ -1003,8 +997,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 > 原文出處：[英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://www.trtzhongwen.com/article/1dd70324d7b6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1096,8 +1088,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 该部门表示，自2025年10月以来，已寻获遗体的巴勒斯坦人总数为859人。
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
 > 原文出處：[逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://www.trtzhongwen.com/article/be88b738512c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1124,6 +1114,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 声明还称，位于文尼察市和切尔尼戈夫州涅任市的两座变电站也在袭击中被列为目标，并指出这两座变电站为军工设施运行提供电力。
 
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
@@ -1139,12 +1131,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
 > 原文出處：[俄罗斯：“继续袭击乌克兰能源设施”](https://www.trtzhongwen.com/article/7bd9aa41b144)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1210,6 +1196,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 史密斯强调，人类失去对人工智能系统的控制已不再只是理论上的风险，并认为这一情况已演变为现实问题。
 
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
@@ -1225,12 +1213,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
 > 原文出處：[微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://www.trtzhongwen.com/article/0dac1f93c377)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1312,6 +1294,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1336,6 +1320,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 > 原文出處：[中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1357,6 +1343,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 沙拉强调，过去被当作危机讨论的叙利亚问题，如今在国际上被视为一个机遇。他说：“几天前传出了唐纳德·特朗普总统解除针对叙利亚禁令的消息，这是所能达到的最高成果之一。”
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1398,6 +1386,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 > 原文出處：[埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1421,10 +1411,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 这部由法国、德国、土耳其和拉脱维亚合拍的影片曾在2025年12 Punto活动中获得TRT国际联合制作奖。影片在第79届戛纳电影节举行全球首映，并获得评审团大奖（Grand Prix），此后在多个国际电影节与观众见面。该片将在第99届奥斯卡金像奖最佳国际影片类别中代表法国参选。
 
 第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
 
 > 原文出處：[TRT合拍电影在金球奖中获得六项提名](https://www.trtzhongwen.com/article/edc9fb9d27f4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1472,6 +1458,14 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
+美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
+
 > 原文出處：[加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1502,6 +1496,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 公司表示正密切关注事态发展，员工安全、环境保护和资产安全是其最重要的优先事项。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
 > 原文出處：[卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://www.trtzhongwen.com/article/885dcdb76970)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1526,6 +1526,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 愿真主使他安息于天堂，赐予他崇高的地位。”
 
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
@@ -1539,12 +1541,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
 
 > 原文出處：[埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1694,7 +1690,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 这笔交易是土耳其规模最大的海外投资项目之一，彰显了土耳其私营部门的雄厚财力。随着人工智能数据中心和工业基础设施领域需求不断增长，Koç集团正借此扩大其在制冷技术领域的业务布局。
 
-![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b169cd7be91838f6fddacee%2Foriginal%2F9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75)
+![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b169cd7be91838f6fddacee/original/9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png?width=1440&format=webp&quality=80)
 
 土耳其Koç控股公司已同意收购德国制冷技术企业Guntner 集团 75%的股权，该公司的总估值为16.9亿欧元（约合18.3亿美元）。这是土耳其规模最大的海外投资之一。
 
@@ -1846,16 +1842,6 @@ NASA官员期待罗曼望远镜可能带来的新知识。
 
 NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天我心中充满了喜悦。”
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
 > 原文出處：[NASA公开其下一代太空望远镜的首批"神奇"图像](https://www.trtzhongwen.com/article/aea032b73ff5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1937,6 +1923,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
 
 苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 > 原文出處：[拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

@@ -124,6 +124,22 @@
 
 
 ---
+## 越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
+
+*2026-12-09*
+
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif&q=75)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://zh.vietnamplus.vn/article-post272359.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
 
 *2026-12-09*
@@ -188,22 +204,6 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 老挝与越南加快解决双方战略项目中存在的问题和障碍
-
-*2026-12-09*
-
-12月8日，老挝副总理兼财政部部长、老越合作委员会主席桑提帕·丰威汉主持召开会议，就预计于2027年初举行的老越双边合作政府间联合委员会第49次会议文件草案征求意见。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif&q=75)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[老挝与越南加快解决双方战略项目中存在的问题和障碍](https://zh.vietnamplus.vn/article-post272354.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -265,6 +265,22 @@ APEC 2027：越南提出三大重点优先事项
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 老挝与越南加快解决双方战略项目中存在的问题和障碍
+
+*2026-12-09*
+
+12月8日，老挝副总理兼财政部部长、老越合作委员会主席桑提帕·丰威汉主持召开会议，就预计于2027年初举行的老越双边合作政府间联合委员会第49次会议文件草案征求意见。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif&q=75)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[老挝与越南加快解决双方战略项目中存在的问题和障碍](https://zh.vietnamplus.vn/article-post272354.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -373,22 +389,6 @@ APEC 2027：越南提出三大重点优先事项
 越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
 
 > 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://zh.vietnamplus.vn/article-post272343.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☕️ 越通社新闻下午茶（2026.12.9）
-
-*2026-12-09*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif&q=75)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.9）](https://zh.vietnamplus.vn/article-post272339.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

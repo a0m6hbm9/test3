@@ -1,3 +1,23 @@
+## Turkish Cypriot election result boosts federal camp ahead of UN talks
+
+*2026-12-09*
+
+What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
+
+> 原文出處：[Turkish Cypriot election result boosts federal camp ahead of UN talks](https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What disappears when US winters warm
+
+*2026-12-09*
+
+Winter is now the fastest-warming season across much of the US, and in most major cities it's getting shorter. As snow and ice give way, US-Americans are losing more than cold weather.
+
+> 原文出處：[What disappears when US winters warm](https://www.dw.com/en/what-disappears-when-us-winters-warm/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Bayern Munich reeling as problems pile up
 
 *2026-12-09*
@@ -975,23 +995,3 @@ Sahra Wagenknecht's BSW party is set to disrupt German politics yet again. Espou
 As European countries challenge Russia's sporting return, Ukrainian Olympian Vladyslav Heraskevych believes the IOC is facing a "very big crisis."
 
 > 原文出處：[Russia sports ban: Ukraine's Heraskevych hails EU pushback](https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## AI goes from math dunce to genius
-
-*2026-11-27*
-
-It once struggled to get simple sums right. But AI is now tackling tough mathematical problems like the Riemann hypothesis. How AI made this extraordinary leap — and why mathematicians should be "deeply worried."
-
-> 原文出處：[AI goes from math dunce to genius](https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## German Catholic Church abuse victims may receive higher compensation
-
-*2026-11-27*
-
-In a landmark ruling, judges in Cologne found the Catholic Church responsible for abuse committed by clergy members. Victims could now be entitled to more compensation.
-
-> 原文出處：[German Catholic Church abuse victims may receive higher compensation](https://www.dw.com/en/german-catholic-church-abuse-victims-may-receive-higher-compensation/a-80071917?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

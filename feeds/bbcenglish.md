@@ -38,16 +38,6 @@ It is alleged the taxi driver carried out surveillance on Foreign Office staff f
 
 
 ---
-## Iran in public shutdown over flu outbreak and gas shortages
-
-*2026-12-09*
-
-Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
-
-> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boy, 14, denied mental health support before committing murder
 
 *2026-12-09*
@@ -58,13 +48,23 @@ A review finds bodies do not always work as closely as they should in dealing wi
 
 
 ---
-## Watch: Engineers blow up 300-tonne boulder above Rest and Be Thankful road
+## Iran in public shutdown over flu outbreak and gas shortages
+
+*2026-12-09*
+
+Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
+
+> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Boulder blown up above Rest and Be Thankful road
 
 *2026-12-09*
 
 Bear Scotland carried out the controlled blast after the rock was left in a "perilous position" following landslides.
 
-> 原文出處：[Watch: Engineers blow up 300-tonne boulder above Rest and Be Thankful road](https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boulder blown up above Rest and Be Thankful road](https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,23 +78,23 @@ Concerns that some of the PM's dealings with the club were still missing has del
 
 
 ---
-## Three charged with murder of woman hit by brick on bus
+## Boys accused of murdering woman in bus attack
 
 *2026-12-09*
 
-Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.
+Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
 
-> 原文出處：[Three charged with murder of woman hit by brick on bus](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boys accused of murdering woman in bus attack](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Anthropic tries to block Claude AI from being used to crack security systems
+## Watch: Riyadh skyscraper hit by Houthi projectile
 
 *2026-12-09*
 
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.
 
-> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Riyadh skyscraper hit by Houthi projectile](https://www.bbc.co.uk/news/videos/cklyeppjgjzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,6 +138,26 @@ Jude Bellingham is developing a commercial identity that is becoming almost as s
 
 
 ---
+## US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means
+
+*2026-12-09*
+
+The Federal Reserve's interest rate decisions affect everything from mortgages to car loans
+
+> 原文出處：[US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means](https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
+
+*2026-12-09*
+
+Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.
+
+> 原文出處：[Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
 
 *2026-12-09*
@@ -145,36 +165,6 @@ Jude Bellingham is developing a commercial identity that is becoming almost as s
 A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
 
 > 原文出處：[Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More sprints and engine tweaks - what's new in F1 in 2027?
-
-*2026-12-09*
-
-With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.
-
-> 原文出處：[More sprints and engine tweaks - what's new in F1 in 2027?](https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'It took over my brain': The hidden impact of neighbour noise
-
-*2026-12-09*
-
-More than 340 people are prosecuted for noise offences in last five years, an investigation finds.
-
-> 原文出處：['It took over my brain': The hidden impact of neighbour noise](https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
-
-*2026-12-08*
-
-President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
-
-> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,13 +188,13 @@ Mike Humphreys had been in an induced coma after being hit by a motorbike while 
 
 
 ---
-## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+## Anthropic tries to block Claude AI from being used to crack security systems
 
 *2026-12-09*
 
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
 
-> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -218,13 +208,13 @@ It comes ahead of the government-commissioned review into the adult care sector,
 
 
 ---
-## Thousands of families to receive £10 per week in Welsh government trial
+## Thousands of families to receive £10 a week in Welsh government trial
 
 *2026-12-09*
 
 The Welsh government wants to offer the money to the parents of 15,000 children aged under six.
 
-> 原文出處：[Thousands of families to receive £10 per week in Welsh government trial](https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Thousands of families to receive £10 a week in Welsh government trial](https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,13 +238,13 @@ Some 14,000 travellers in Japan's airports were affected by outages linked to th
 
 
 ---
-## Martinez says Birmingham is 'ugly' and like a 'cemetery'
+## Ex-Aston Villa goalkeeper Martinez says Birmingham is 'ugly' and like a 'cemetery'
 
 *2026-12-09*
 
 Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a "cemetery" as he compares the city to London.
 
-> 原文出處：[Martinez says Birmingham is 'ugly' and like a 'cemetery'](https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ex-Aston Villa goalkeeper Martinez says Birmingham is 'ugly' and like a 'cemetery'](https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -325,16 +315,6 @@ Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the y
 Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.
 
 > 原文出處：[What xG tells us about how well Premier League teams are playing](https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The friends who risked a house deposit on radio rights after sandpapergate
-
-*2026-12-09*
-
-How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
-
-> 原文出處：[The friends who risked a house deposit on radio rights after sandpapergate](https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
