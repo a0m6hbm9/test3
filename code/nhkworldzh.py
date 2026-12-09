@@ -1114,6 +1114,7 @@ async def fetch_items(client):
         ranked = list(posts.items())
     links = [url for url, _ in ranked]
     log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
+    fallback_pub = {}
     if not links and FEED_URL:
         log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{FEED_URL}")
         try:
@@ -1129,10 +1130,13 @@ async def fetch_items(client):
                 url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
                 if _is_post_url(url) and url not in links:
                     links.append(url)
+                    pm = re.search(r"<pubDate>\s*([^<]+?)\s*</pubDate>", block, re.I)
+                    fallback_pub[url] = pm.group(1).strip() if pm else ""
             log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
         except Exception as exc:
             log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
     by_url = dict(ranked)
+    by_url.update(fallback_pub)
     return [_item("", url, _parse_date(by_url.get(url, ""))) for url in links[:MAX_ITEMS]]
 
 

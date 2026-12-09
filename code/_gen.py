@@ -1112,6 +1112,8 @@ WPJSON_FETCH_ITEMS = '''async def fetch_items(client):
     items = []
     seen = set()
     for node in posts:
+        if not isinstance(node, dict):
+            continue
         link = (node.get("link") or "").strip()
         if not link or link in seen:
             continue
@@ -1142,7 +1144,7 @@ async def fetch_items(client):
     log("📡", f"GraphQL 回傳 {len(edges)} 篇紀錄")
     items = []
     for edge in edges:
-        node = edge.get("node", {}) or {}
+        node = (edge or {}).get("node", {}) or {} if isinstance(edge, dict) else {}
         article_id = node.get("id", "")
         text = (node.get("text") or "").strip()
         if not article_id or not text:
@@ -1311,6 +1313,7 @@ async def fetch_items(client):
         ranked = list(posts.items())
     links = [url for url, _ in ranked]
     log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
+    fallback_pub = {}
     if not links and FEED_URL:
         log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{FEED_URL}")
         try:
@@ -1326,10 +1329,13 @@ async def fetch_items(client):
                 url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
                 if _is_post_url(url) and url not in links:
                     links.append(url)
+                    pm = re.search(r"<pubDate>\\s*([^<]+?)\\s*</pubDate>", block, re.I)
+                    fallback_pub[url] = pm.group(1).strip() if pm else ""
             log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
         except Exception as exc:
             log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
     by_url = dict(ranked)
+    by_url.update(fallback_pub)
     return [_item("", url, _parse_date(by_url.get(url, ""))) for url in links[:MAX_ITEMS]]
 '''
 
@@ -1451,8 +1457,8 @@ async def fetch_items(client):
             published = _extract_published(soup, url)
             return _item(title, url, published, "沃草 Watchout", body, description)
 
-    results = await asyncio.gather(*[detail(url) for url in links])
-    return [item for item in results if item]
+    results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
+    return [item for item in results if isinstance(item, dict)]
 '''
 
 LIST_FETCH_ITEMS = '''LIST_URLS = @@LIST_URLS@@

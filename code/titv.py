@@ -1037,6 +1037,8 @@ async def fetch_items(client):
     items = []
     seen = set()
     for node in posts:
+        if not isinstance(node, dict):
+            continue
         link = (node.get("link") or "").strip()
         if not link or link in seen:
             continue

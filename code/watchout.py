@@ -1088,8 +1088,8 @@ async def fetch_items(client):
             published = _extract_published(soup, url)
             return _item(title, url, published, "沃草 Watchout", body, description)
 
-    results = await asyncio.gather(*[detail(url) for url in links])
-    return [item for item in results if item]
+    results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
+    return [item for item in results if isinstance(item, dict)]
 
 
 

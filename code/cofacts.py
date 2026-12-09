@@ -1049,7 +1049,7 @@ async def fetch_items(client):
     log("📡", f"GraphQL 回傳 {len(edges)} 篇紀錄")
     items = []
     for edge in edges:
-        node = edge.get("node", {}) or {}
+        node = (edge or {}).get("node", {}) or {} if isinstance(edge, dict) else {}
         article_id = node.get("id", "")
         text = (node.get("text") or "").strip()
         if not article_id or not text:
