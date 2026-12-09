@@ -149,6 +149,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B main 2>/dev/null || true
+          git fetch --depth 1 origin main || true
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "Stale round skipped: checkout $(git rev-parse --short HEAD) != origin/main $(git rev-parse --short origin/main); newer code will handle this round"
+            exit 0
+          fi
 
           commit_and_push() {
             label="$1"
@@ -168,9 +173,10 @@ jobs:
               echo "::warning::push failed (attempt $attempt) for $label; re-syncing with origin/main"
               git rebase --abort 2>/dev/null || true
               git fetch --depth 1 origin main || true
-              git reset origin/main || true
-              git add -A feeds code/output || true
-              git commit -m "refresh: $label ($(date -u +%FT%TZ))" || true
+              if ! git rebase origin/main; then
+                git rebase --abort 2>/dev/null || true
+                git reset --hard origin/main
+              fi
               sleep 10
             done
             echo "::warning::push failed after 3 attempts for $label; changes kept locally for next batch"
