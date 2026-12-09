@@ -541,7 +541,7 @@ async def fetch_fulltext_html(client, url):
     except Exception as exc:
         log("⚠️", f"抓取全文失敗 {url}（{type(exc).__name__}: {exc}），改用 feed 內容")
         return ""
-    soup = BeautifulSoup(resp.text, "lxml")
+    soup = BeautifulSoup(resp.content, "lxml")
     full = _extract_content_html(soup)
     if len(full) < 400:
         return ""
@@ -574,7 +574,7 @@ async def fetch_article_page(client, url):
     except Exception as exc:
         log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
         return None
-    soup = BeautifulSoup(resp.text, "lxml")
+    soup = BeautifulSoup(resp.content, "lxml")
     title = _og_text(soup, "og:title")
     if not title:
         h1_tag = soup.find("h1")
@@ -620,6 +620,12 @@ async def process_item(client, item):
         full = await fetch_fulltext_html(client, item["link"])
         if full:
             item["content_html"] = full
+    if len(item["content_html"] or "") < 400 and "<" in (item.get("summary") or ""):
+        # 有啲 feed 冇 content:encoded，全文 HTML 放喺 description（summary）：
+        # 提升做正文先行清理同圖片優化，唔好等到組 feed 後備路徑先原封塞入去
+        promoted = clean_article_html('bbcsimp', item["summary"])
+        if len(promoted) > len(item["content_html"] or ""):
+            item["content_html"] = promoted
     await optimize_item_images(client, item)
 
 
@@ -644,6 +650,7 @@ async def optimize_item_images(client, item):
     seen_image_ids = set()
 
     async def process_img(img, src):
+        dead = False
         async with semaphore:
             original = normalize_original_url(src)
             chosen = await optimize_image_quality(
@@ -663,14 +670,34 @@ async def optimize_item_images(client, item):
                     failures=IMAGE_FAILURES,
                     lock=stats_lock,
                 )
+                if chosen is None:
+                    # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
+                    # 先剔除張圖；403／連唔到／405 保留原圖（可能只係對機房 IP 唔友善）。
+                    # 爆發式請求可能觸發來源限流回非 404，加 UA 同一次重試避開誤判。
+                    for attempt in range(2):
+                        try:
+                            resp = await client.head(
+                                original, timeout=15, follow_redirects=True,
+                                headers={"User-Agent": USER_AGENTS[attempt % len(USER_AGENTS)]},
+                            )
+                            if resp.status_code == 404:
+                                dead = True
+                            break
+                        except Exception:
+                            if attempt == 0:
+                                await asyncio.sleep(2)
         with stats_lock:
-            if chosen:
+            if dead:
+                img.decompose()
+                COUNTERS["dead_dropped"] = COUNTERS.get("dead_dropped", 0) + 1
+            elif chosen:
                 img["src"] = chosen
                 img["loading"] = "lazy"
                 COUNTERS["changed"] += 1
-            for attr in ("srcset", "sizes"):
-                if attr in img.attrs:
-                    del img.attrs[attr]
+            if not dead:
+                for attr in ("srcset", "sizes"):
+                    if img.attrs and attr in img.attrs:
+                        del img.attrs[attr]
             COUNTERS["total"] += 1
 
     for img in soup.find_all("img"):
@@ -902,6 +929,16 @@ def _fetch_all_items():
     return asyncio.run(_run())
 
 
+def _has_substance(it):
+    # 空殼文章定義：內文冇文字、冇圖、連摘要都冇（通常係文章頁抓取失敗或
+    # 提取唔到內文，標題退化做 URL、留返一個殼），唔應該出 feed。
+    body = it.get("content_html") or ""
+    text = re.sub(r"<[^>]+>", " ", body).strip()
+    if len(text) >= 20 or "<img" in body:
+        return True
+    return len((it.get("summary") or "").strip()) >= 20
+
+
 def _spawn_and_join(chunks):
     threads = [
         threading.Thread(target=_thread_worker, args=(index, chunk), name=f"rss-worker-{index}")
@@ -922,6 +959,12 @@ def main():
     try:
         log("🚀", f"{SOURCE} 轉載器啟動（最多 {MAX_ITEMS} 篇，逾時 {TIMEOUT:.0f} 秒）")
         items = _fetch_all_items()
+        deduped = {}
+        for it in items:
+            deduped.setdefault(it["link"], it)
+        if len(deduped) != len(items):
+            log("🧹", f"剔除 {len(items) - len(deduped)} 篇重複連結文章（同一 URL 只保留第一篇）")
+        items = list(deduped.values())
         if not items:
             log("❌", "完全抓唔到任何文章，不寫出檔案")
             return 2
@@ -941,7 +984,16 @@ def main():
         else:
             log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
         _spawn_and_join([items[i::workers] for i in range(workers)])
+        kept = [it for it in items if _has_substance(it)]
+        if len(kept) != len(items):
+            log("🧹", f"剔除 {len(items) - len(kept)} 篇冇實質內容嘅空殼文章（抓取失敗／提取唔到內文）")
+        items = kept
+        if not items:
+            log("❌", "全部文章都係空殼，不寫出檔案（保留上輪 feed）")
+            return 2
         log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+        if COUNTERS.get("dead_dropped"):
+            log("🧹", f"剔除 {COUNTERS['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
         items = dedup_items('bbcsimp', items)
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")

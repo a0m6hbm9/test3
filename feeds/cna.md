@@ -28,6 +28,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中選會：尊重雲林花蓮法院驗票　縣長當選證書擇日致送、不影響交接 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070219.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -65,6 +66,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070144.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -105,6 +107,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[13投開票所何欣純江啟臣同票　台中市選委會澄清無不法情事 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070094.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -148,6 +151,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[雲林縣長選票重新計票　逾35萬張選票逐張確認 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -185,6 +189,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台中市長選舉13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -230,6 +235,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[就職典禮規劃中  何欣純：幫助台中市政的人都會邀請 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -263,6 +269,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[民進黨指中國介選3大階段　盼政府民間共築國安防線 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060098.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -304,6 +311,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[雲林縣長選舉驗票12/7展開　藍綠陣營盼公平公正公開 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060089.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -344,6 +352,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[花蓮縣長選舉驗票第2天　完成59票箱查驗 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070257.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -379,6 +388,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[金融與保險業占GDP比例逾7%　彭金隆盼打造護國群山 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070265.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -422,6 +432,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[歐盟通過共同原則　德國明春啟動國家級AI監管沙盒 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070264.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -453,6 +464,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[某私幼教保員疑施暴幼童遭革職　中市府調查 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070263.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -492,6 +504,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[行動電源冒煙起火頻傳　大眾運輸需通報運安會 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070262.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -526,6 +539,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台股11月有交易戶數683萬戶　歷史次高 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070261.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -559,6 +573,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[高雄桃源區長驗票結果出爐　陳德福仍以2票勝出 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070260.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -598,6 +613,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[日本訂單挹注　望隼11月營收創高、晶碩次高 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070259.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -634,6 +650,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[民進黨新媒體中心主任阮俊達請辭獲准　盼充電重開機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070249.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -667,6 +684,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[行政院核定　駐泰國代表藍夏禮將接任外交部常次 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070236.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -710,6 +728,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[總統接見日本李登輝之友會　盼提升台日產業合作創造福祉 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070221.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -745,6 +764,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[宜蘭大同鄉長選舉重新計票　各增2張無效票賴正蘭勝出 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070181.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -788,6 +808,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[阿帕契模擬器維護預算超支　審計部：行文國防部查明 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -823,6 +844,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[新竹縣正副議長選戰　藍營推王炳漢、張良印角逐 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070154.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -865,6 +887,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[黃國昌拋總統人選比民調　藍：任何合作形式都可討論 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070153.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -916,6 +939,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[美越關稅談判關鍵時刻  河內拍板使館區建86層「川普大樓」 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070231.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -951,6 +975,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[德國10月工業訂單意外大幅下滑　復甦前景蒙塵 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070254.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1002,6 +1027,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[歐盟鬆綁企業合併規範　力拚打造龍頭抗衡美中 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070250.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1046,6 +1072,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[日相高市擬降消費稅　首提外匯特會賸餘金當財源 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070234.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1088,6 +1115,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[韓媒：美韓情報共享限制大致解除　青瓦台否認與人事改組有關 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070224.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1125,6 +1153,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[日女大生遭推落軌亡　中國外交部：無仇日教育 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070194.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1169,6 +1198,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[那霸馬拉松因異常炎熱首度停賽　25人疑中暑送醫 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1218,6 +1248,7 @@ Anthropic與競爭對手OpenAI的總部都設於舊金山，兩家公司在AI技
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中國若參與　Anthropic執行長支持全球暫停AI發展 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1253,6 +1284,7 @@ Anthropic與競爭對手OpenAI的總部都設於舊金山，兩家公司在AI技
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[陳吉寧落馬　中國副總理張國清兼任上海市委書記 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070246.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1292,6 +1324,7 @@ Anthropic與競爭對手OpenAI的總部都設於舊金山，兩家公司在AI技
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中國海警釣魚台海域驅離日船後　再赴周邊巡航 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070258.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1325,6 +1358,7 @@ Anthropic與競爭對手OpenAI的總部都設於舊金山，兩家公司在AI技
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[港交所擬推人民幣黃金期貨　上海黃金所提供實物支持 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070241.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1369,6 +1403,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[智庫：中國軍工企業走過肅貪衝擊營收反彈　軍事現代化加速推進 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070230.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1416,6 +1451,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[邱垂正：國人可委託合法旅行社出團赴陸 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070171.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1449,6 +1485,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[習近平談中國經濟：2027年國際國內環境仍複雜嚴峻 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1494,6 +1531,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中共政治局會議談2027經濟　強調擴大內需、就業優先 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070140.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1525,6 +1563,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[中國籍廚師遇襲身亡　中國駐紐約總領事館呼籲嚴懲 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070133.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1576,6 +1615,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中國官媒為2027年房地產負面訊息消毒 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1611,6 +1651,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[研調：電視品牌第4季面板採購減幅擴大　12月價格持平 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070233.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1648,6 +1689,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[AI需求變數未影響擴廠步調　經部：將續助廠商尋地 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070255.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1682,6 +1724,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[抗癌新藥遭美暫停臨床　漢康：拚明年上半年獲准重啟 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070245.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1715,6 +1758,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[經部：沙拉油廠商全力出貨　每桶出廠價均未逾1100元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070238.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1751,6 +1795,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台股重摔2077點　新台幣逆勢小升收32.955元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070228.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1791,6 +1836,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[經部：工業用化學製品前9月產值年增17%　全年可望創新高 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070227.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1836,6 +1882,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[金管會：明年金檢重點資安　網銀非約轉OTP第1季底逐步退場 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070226.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1865,6 +1912,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[AI資料中心需求成長　智邦11月營收創高年增106% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070244.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1904,6 +1952,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[美股延長交易首日　輝達夜盤成交值近9億美元居冠 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612073007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1939,6 +1988,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[力成穎崴矽格11月營收創高　AI和HPC晶片需求強勁 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070248.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1976,6 +2026,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[AI需求強勁　研華11月營收創新高、樺漢年增逾21% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070243.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2009,6 +2060,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[東陽11月營收創今年高點　時碩AI液冷續接單量產 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070239.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2045,6 +2097,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[仁寶擬取得宏葉99.97%股權　分兩階段處分華元股權 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070237.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2084,6 +2137,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[外資賣超107億調節主動ETF　台指期淨空單跌破10萬口 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070229.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2117,6 +2171,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[奇鋐11月營收連5個月創高　今年累積已衝破2000億 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070222.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2182,6 +2237,7 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[泰國力拚太空自主　研議太空港發展、盼與台灣探索合作【專訪】 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070203.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2219,6 +2275,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2259,6 +2316,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[NASA將公布羅曼太空望遠鏡首批影像　揭探索宇宙全新視野 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070190.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2310,6 +2368,7 @@ OpenAI與競爭對手Anthropic昨天罕見發布聯合聲明，表示目前並�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070045.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2356,6 +2415,7 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2392,6 +2452,7 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612060006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2425,6 +2486,7 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[AI進展飛快威脅資安　義大利要求對加密系統進行盤點升級 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612050205.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2472,6 +2534,7 @@ AI新創MirWork創辦人謝凱文則認為，開放與封閉模型各有優勢�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[黃仁勳風波牽動AI路線　矽谷掀開放權重模型保衛戰 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612050160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2518,6 +2581,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[AI威脅加密技術　Google、Mozilla擬淘汰舊標準 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612050092.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2562,6 +2626,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[衛福部9日開會　了解空審中心救護協調官勞保爭議 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070256.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2604,6 +2669,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[未來一週2波東北季風接力　8日午後北、東部轉雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070225.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2641,6 +2707,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[合利他命是藥品非保健食品　藥師：不建議長期服用 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070209.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2682,6 +2749,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台北站午後31.1度  12月連3天逾30度明可能連4天紀錄 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070206.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2721,6 +2789,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[健康台灣委員會聚焦兒童照護　5年估投入157億元 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070193.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2772,6 +2841,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[北市年均2000起蛇類通報　日常遇蛇、遭蛇吻如何處理？ | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612075003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2814,6 +2884,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[罕見血液疾病PNH好發青壯年　醫評籲健保給付放寬 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070173.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2851,6 +2922,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[馬來西亞留台校友擴大族群交流  匹克球成新催化劑 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2898,6 +2970,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[警專聯合頒獎大典 傑出校友宜蘭警局長陳金城獲獎 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070204.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2933,6 +3006,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[涉低價旅遊賄選　基隆議員候選人李昀靜1家3口遭訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070232.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2972,6 +3046,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[屏東掃黑打詐全面出擊　半年查緝治平目標21人 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070196.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3005,6 +3080,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[高雄彌陀木材工廠火警冒濃煙　4區空品恐受影響 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3060,6 +3136,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[全國安居緝毒專案　共查獲2124嫌、毒品2869公斤 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3093,6 +3170,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台中工人右腳遭挖土機壓傷　業者安全缺失挨罰 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070180.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3136,6 +3214,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[柯建銘涉過失傷害徐巧芯 出庭辯稱拐杖彈飛為偶然 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070158.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3175,6 +3254,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[4男射殺梅花鹿判無罪　屏檢：未盡調查職責將上訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070109.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3224,6 +3304,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中共人士涉以假車禍傷害黃逸豪　主嫌稱未交代斷手腳、否認重傷犯意 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3257,6 +3338,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[新北三重安芯聯合服務中心啟用　整合43項業務 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070253.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3296,6 +3378,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[「美麗基隆」創作比賽頒獎　得獎作品微風東岸展出 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070252.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3331,6 +3414,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[澎湖查緝隊執行安居緝毒專案　跨海查獲毒品原料 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070251.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3378,6 +3462,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[與台灣共鳴的廣播時代特展　10日起台北228紀念館登場 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070247.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3411,6 +3496,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[林國漳首談宜蘭小內閣　擬增青年與女性比例 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070200.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3446,6 +3532,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[新竹市公幼職員、廚工116年調薪　最高12.58% | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070198.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3479,6 +3566,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[許淑華爭取台中捷運延伸南投　盼不因政黨輪替生變 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070195.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3526,6 +3614,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[天主教來台400年特展登場　排灣族聖母像亮相 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070240.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3561,6 +3650,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[故宮2027年迎第4次文物盤點  本週進行首次試盤 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070235.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3599,6 +3689,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[阿里山「森之鐵」新書　400張影像揭開車輛演進故事 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070082.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3642,6 +3733,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[擴大表演藝術全球影響力  文化部推國際經紀合作補助 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070069.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3683,6 +3775,7 @@ Mozilla表示，目前正與憑證機構合作，尋找P-256的替代方案，�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070042.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3752,6 +3845,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[英國台灣社群倫敦匯演　台日變裝皇后、台英樂團展現自由多元 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3796,6 +3890,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3831,6 +3926,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[國寶藝師齊聚「歲末敘暖」 老幹新枝同台作綵 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612060145.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3872,6 +3968,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[傳承逾85年客庄盤花與花包　屏縣府攜手走進校園扎根 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612060077.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3912,6 +4009,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[林泓育、凃壯勳領軍訓練營26日登場　為捕手人才扎根 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3943,6 +4041,7 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[WTT年終總決賽　林昀儒男單首輪對決張本智和 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070223.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3981,5 +4080,6 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[威力盃林子偉姪子林迦得關鍵好投　壓制桃園助高雄晉級 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

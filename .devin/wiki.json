@@ -1,13 +1,13 @@
 {
   "repo_notes": [
     {
-      "content": "This repository is a Chinese-language media RSS pipeline. It contains 30 standalone Python scraper scripts in code/, one per media source, all generated from a single generator code/_gen.py (TEMPLATE string + CONFIGS list; run 'python3 code/_gen.py' to regenerate). Each script fetches articles from a sitemap/RSS/list page, extracts full-text content, then writes feeds/<slug>.xml (RSS 2.0) and feeds/<slug>.md (Markdown digest), max 50 items per feed. Every script imports shared helpers from code/feed_clean.py (content cleaning rules: junk/ad/keep classification, cross-article duplicate image and boilerplate-text removal, XML CDATA post-processing via unescape_feed_xml) using same-directory import. Images are proxied through wsrv.nl CDN (w=800, webp, q=75 start, decreasing to keep each image <=100 KB). Per-source SQLite state DBs live in code/output/<slug>.state.sqlite3 tracking processed articles. GitHub Actions workflow .github/workflows/refresh.yml runs every 10 minutes on a concurrency group, executes the 30 scripts in batches of 4 parallel workers (a single script's non-zero exit or timeout only logs a warning, it must not kill the whole round), and commits updated feeds/*.xml and feeds/*.md directly back to main. The feeds on main are regenerated outputs; do not hand-edit them. Content cleaning rules live only in code/feed_clean.py and must stay in sync across the generated scripts, code/clean_feeds.py (one-off migration tool that rewrites committed feeds) and the _gen.py TEMPLATE. XML output must NOT HTML-entity-escape article titles/descriptions/content: readable text wrapped in <![CDATA[...]]> instead (unescape_feed_xml)."
+      "content": "This repository is a Chinese-language media RSS pipeline. It contains 61 standalone Python scraper scripts in code/, one per media source, all generated from a single generator code/_gen.py (TEMPLATE string + CONFIGS list; run 'python3 code/_gen.py' to regenerate). Each script fetches articles from a sitemap/RSS/list page, extracts full-text content, then writes feeds/<slug>.xml (RSS 2.0) and feeds/<slug>.md (Markdown digest), max 100 items per feed. Every script imports shared helpers from code/feed_clean.py (content cleaning rules: junk/ad/keep classification, cross-article duplicate image and boilerplate-text removal, XML CDATA post-processing via unescape_feed_xml) using same-directory import. Images are proxied through wsrv.nl CDN (w=800, webp, q=75 start, decreasing to keep each image <=100 KB). Per-source SQLite state DBs live in code/output/<slug>.state.sqlite3 tracking processed articles. GitHub Actions workflow .github/workflows/refresh.yml runs every 5 minutes on a concurrency group, executes the 61 scripts in batches of 8 parallel workers (a single script's non-zero exit or timeout only logs a warning, it must not kill the whole round), and commits updated feeds/*.xml and feeds/*.md directly back to main. The feeds on main are regenerated outputs; do not hand-edit them. Content cleaning rules live only in code/feed_clean.py and must stay in sync across the generated scripts, code/clean_feeds.py (one-off migration tool that rewrites committed feeds) and the _gen.py TEMPLATE. XML output must NOT HTML-entity-escape article titles/descriptions/content: readable text wrapped in <![CDATA[...]]> instead (unescape_feed_xml)."
     }
   ],
   "pages": [
     {
       "title": "Architecture Overview",
-      "purpose": "High-level architecture: generator (_gen.py TEMPLATE+CONFIGS) producing 30 per-source scripts, shared cleaning module feed_clean.py, feeds/ output artifacts, SQLite state, and the 10-minute GitHub Actions refresh loop that commits results back to main."
+      "purpose": "High-level architecture: generator (_gen.py TEMPLATE+CONFIGS) producing 61 per-source scripts, shared cleaning module feed_clean.py, feeds/ output artifacts, SQLite state, and the 5-minute GitHub Actions refresh loop that commits results back to main."
     },
     {
       "title": "Source Script Generator",
@@ -23,7 +23,7 @@
     },
     {
       "title": "CI/CD Refresh Workflow",
-      "purpose": "Document .github/workflows/refresh.yml: 10-minute schedule, concurrency group rss-refresh, batch of 4 parallel scripts with timeout, the wait/rc handling that prevents one failed script from killing the round, and commit_and_push back to main including race handling."
+      "purpose": "Document .github/workflows/refresh.yml: 5-minute schedule, concurrency group rss-refresh, batch of 8 parallel scripts with timeout, the wait/rc handling that prevents one failed script from killing the round, and commit_and_push back to main including race handling."
     },
     {
       "title": "State Management and Idempotency",

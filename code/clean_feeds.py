@@ -29,7 +29,9 @@ from feed_clean import (  # noqa: E402
     clean_text_line,
     crossdup_srcs,
     crossdup_texts,
+    img_identity,
     real_src,
+    repair_malformed_url,
     unescape_feed_xml,
     unescape_text_deep,
 )
@@ -41,6 +43,8 @@ META_LINE_RE = re.compile(r"^\*([^*]+)\*$")
 IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)$")
 ATTR_LINE_RE = re.compile(r"^> 原文出處：")
 CONTENT_RE = re.compile(r"(<content:encoded>)(.*?)(</content:encoded>)", re.S)
+ITEM_BLOCK_RE = re.compile(r"<item>.*?</item>", re.S)
+ITEM_LINK_RE = re.compile(r"<link>([^<]+)</link>")
 IMAGE_LINE_PREFIX = "!["
 
 
@@ -109,6 +113,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     tail = lines[body_end:]
     out = []
     ads = []
+    seen_img_ids = set()
     for line in body:
         if not line.strip():
             out.append(line)
@@ -116,7 +121,12 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         if line.startswith(IMAGE_LINE_PREFIX):
             m = IMG_LINE_RE.match(line)
             if m:
+                line = "![" + m.group(1) + "](" + repair_malformed_url(m.group(2)) + ")"
                 src = real_src(m.group(2))
+                ident = img_identity(m.group(2))
+                if ident in seen_img_ids:
+                    continue
+                seen_img_ids.add(ident)
                 verdict = classify(slug, "img", m.group(2)) if src else "keep"
                 if src and (verdict == "junk" or src in drop_srcs):
                     continue
@@ -165,6 +175,87 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     return result + tail
 
 
+def _article_link(lines):
+    for line in lines:
+        if ATTR_LINE_RE.match(line):
+            m = re.search(r"\(([^)]+)\)", line)
+            return m.group(1).strip() if m else ""
+    return ""
+
+
+def _article_has_substance(lines):
+    # lines[0] 係 ## 標題；跳過 meta 行（*...*）、空行、--- 分隔，原文出處尾註起唔計
+    for line in lines[1:]:
+        s = line.strip()
+        if not s or s == "---":
+            continue
+        if ATTR_LINE_RE.match(s):
+            break
+        if META_LINE_RE.match(s):
+            continue
+        return True
+    return False
+
+
+def _drop_bad_articles(articles):
+    """剔走空殼文章（標題得 URL、正文空）同重複連結文章，只保留第一篇。"""
+    seen = set()
+    kept = []
+    dropped = 0
+    for art in articles:
+        link = _article_link(art["lines"])
+        if not _article_has_substance(art["lines"]) or (link and link in seen):
+            dropped += 1
+            continue
+        if link:
+            seen.add(link)
+        kept.append(art)
+    if dropped:
+        print(f"  dropped {dropped} empty/duplicate articles")
+    return kept
+
+
+def _drop_bad_items(raw):
+    """XML 版：剔走 <item> 空殼（內文得「請到原文閱讀全文」佔位）同重複連結。"""
+    seen = set()
+    out = []
+    pos = 0
+    dropped = 0
+    for m in ITEM_BLOCK_RE.finditer(raw):
+        block = m.group(0)
+        lm = ITEM_LINK_RE.search(block)
+        link = html_mod.unescape(lm.group(1).strip()) if lm else ""
+        cm = CONTENT_RE.search(block)
+        content = cm.group(2) if cm else ""
+        if not content:
+            # 有啲源嘅 feedgen 冇寫 content:encoded（得 description），用 description 判 substance
+            dm = re.search(r"<description>(.*?)</description>", block, re.S)
+            content = dm.group(1) if dm else ""
+        stripped = content.strip()
+        if stripped.startswith("<![CDATA["):
+            content = stripped[len("<![CDATA["):]
+            if content.endswith("]]>"):
+                content = content[:-3]
+            content = content.replace("]]]]><![CDATA[>", "]]>")
+        before_footer = content.split("<hr")[0]
+        text = re.sub(r"<[^>]+>", " ", before_footer).strip()
+        substance = len(text) >= 20 or "<img" in before_footer
+        if text == "請到原文閱讀全文。":
+            substance = False
+        out.append(raw[pos:m.start()])
+        pos = m.end()
+        if not substance or (link and link in seen):
+            dropped += 1
+            continue
+        if link:
+            seen.add(link)
+        out.append(block)
+    out.append(raw[pos:])
+    if dropped:
+        print(f"  dropped {dropped} empty/duplicate XML items")
+    return "".join(out)
+
+
 def _clean_markdown(slug, path):
     with open(path, encoding="utf-8") as handle:
         text = handle.read()
@@ -187,6 +278,7 @@ def _clean_markdown(slug, path):
             cur["lines"].append(line)
     if cur is not None:
         articles.append(cur)
+    articles = _drop_bad_articles(articles)
     drop_srcs = _crossdup_drop(slug, articles) if slug in CROSSDUP_SLUGS else frozenset()
     drop_texts = _crossdup_texts(slug, articles) if slug in TEXT_CROSSDUP_SLUGS else frozenset()
     out = list(header)
@@ -221,6 +313,7 @@ def _clean_rss(slug, path):
         items_html.append(text)
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
+    raw = _drop_bad_items(raw)
     raw = CONTENT_RE.sub(_grab, raw)
     pseudo_items = [{"content_html": h} for h in items_html]
     drop_srcs = crossdup_srcs(slug, pseudo_items)
@@ -252,6 +345,7 @@ def _clean_rss(slug, path):
 
     raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
     raw = unescape_feed_xml(raw)
+    raw = raw.replace("\ufffd", "")
     ET.fromstring(raw)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(raw)

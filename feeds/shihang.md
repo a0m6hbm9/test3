@@ -4,8 +4,6 @@
 
 发展中国家外债激增至9.4万亿美元再创新高
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.shihang.org%2Fdefault-meta-image.png&q=75)
-
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/en/news
@@ -36,8 +34,6 @@ https://www.shihang.org/ext/zh/en/news
 ---
 ## 因全球冲击加剧预计大宗商品价格2026年上涨23%
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.shihang.org%2Fdefault-meta-image.png&q=75)
-
 https://www.shihang.org/
 
 https://www.shihang.org/ext/zh/news
@@ -67,8 +63,6 @@ https://www.shihang.org/ext/zh/news
 ## 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
 *2026-10-16*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.shihang.org%2Fdefault-meta-image.png&q=75)
 
 https://www.shihang.org/
 
@@ -232,8 +226,6 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.shihang.org%2Fdefault-meta-image.png&q=75)
-
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/news
@@ -275,8 +267,6 @@ https://www.shihang.org/zh/news/press-release/2026/08/04/ai-offers-lifeline-to-d
 ## 世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源
 
 *2026-10-12*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.shihang.org%2Fdefault-meta-image.png&q=75)
 
 https://www.shihang.org/ext/zh/home
 

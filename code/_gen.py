@@ -502,7 +502,7 @@ async def fetch_fulltext_html(client, url):
     except Exception as exc:
         log("⚠️", f"抓取全文失敗 {url}（{type(exc).__name__}: {exc}），改用 feed 內容")
         return ""
-    soup = BeautifulSoup(resp.text, "lxml")
+    soup = BeautifulSoup(resp.content, "lxml")
     full = _extract_content_html(soup)
     if len(full) < 400:
         return ""
@@ -535,7 +535,7 @@ async def fetch_article_page(client, url):
     except Exception as exc:
         log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
         return None
-    soup = BeautifulSoup(resp.text, "lxml")
+    soup = BeautifulSoup(resp.content, "lxml")
     title = _og_text(soup, "og:title")
     if not title:
         h1_tag = soup.find("h1")
@@ -581,6 +581,12 @@ async def process_item(client, item):
         full = await fetch_fulltext_html(client, item["link"])
         if full:
             item["content_html"] = full
+    if len(item["content_html"] or "") < 400 and "<" in (item.get("summary") or ""):
+        # 有啲 feed 冇 content:encoded，全文 HTML 放喺 description（summary）：
+        # 提升做正文先行清理同圖片優化，唔好等到組 feed 後備路徑先原封塞入去
+        promoted = clean_article_html(@@SLUG@@, item["summary"])
+        if len(promoted) > len(item["content_html"] or ""):
+            item["content_html"] = promoted
     await optimize_item_images(client, item)
 
 
@@ -605,6 +611,7 @@ async def optimize_item_images(client, item):
     seen_image_ids = set()
 
     async def process_img(img, src):
+        dead = False
         async with semaphore:
             original = normalize_original_url(src)
             chosen = await optimize_image_quality(
@@ -624,14 +631,34 @@ async def optimize_item_images(client, item):
                     failures=IMAGE_FAILURES,
                     lock=stats_lock,
                 )
+                if chosen is None:
+                    # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
+                    # 先剔除張圖；403／連唔到／405 保留原圖（可能只係對機房 IP 唔友善）。
+                    # 爆發式請求可能觸發來源限流回非 404，加 UA 同一次重試避開誤判。
+                    for attempt in range(2):
+                        try:
+                            resp = await client.head(
+                                original, timeout=15, follow_redirects=True,
+                                headers={"User-Agent": USER_AGENTS[attempt % len(USER_AGENTS)]},
+                            )
+                            if resp.status_code == 404:
+                                dead = True
+                            break
+                        except Exception:
+                            if attempt == 0:
+                                await asyncio.sleep(2)
         with stats_lock:
-            if chosen:
+            if dead:
+                img.decompose()
+                COUNTERS["dead_dropped"] = COUNTERS.get("dead_dropped", 0) + 1
+            elif chosen:
                 img["src"] = chosen
                 img["loading"] = "lazy"
                 COUNTERS["changed"] += 1
-            for attr in ("srcset", "sizes"):
-                if attr in img.attrs:
-                    del img.attrs[attr]
+            if not dead:
+                for attr in ("srcset", "sizes"):
+                    if img.attrs and attr in img.attrs:
+                        del img.attrs[attr]
             COUNTERS["total"] += 1
 
     for img in soup.find_all("img"):
@@ -856,6 +883,16 @@ def _fetch_all_items():
     return asyncio.run(_run())
 
 
+def _has_substance(it):
+    # 空殼文章定義：內文冇文字、冇圖、連摘要都冇（通常係文章頁抓取失敗或
+    # 提取唔到內文，標題退化做 URL、留返一個殼），唔應該出 feed。
+    body = it.get("content_html") or ""
+    text = re.sub(r"<[^>]+>", " ", body).strip()
+    if len(text) >= 20 or "<img" in body:
+        return True
+    return len((it.get("summary") or "").strip()) >= 20
+
+
 def _spawn_and_join(chunks):
     threads = [
         threading.Thread(target=_thread_worker, args=(index, chunk), name=f"rss-worker-{index}")
@@ -876,6 +913,12 @@ def main():
     try:
         log("🚀", f"{SOURCE} 轉載器啟動（最多 {MAX_ITEMS} 篇，逾時 {TIMEOUT:.0f} 秒）")
         items = _fetch_all_items()
+        deduped = {}
+        for it in items:
+            deduped.setdefault(it["link"], it)
+        if len(deduped) != len(items):
+            log("🧹", f"剔除 {len(items) - len(deduped)} 篇重複連結文章（同一 URL 只保留第一篇）")
+        items = list(deduped.values())
         if not items:
             log("❌", "完全抓唔到任何文章，不寫出檔案")
             return 2
@@ -895,7 +938,16 @@ def main():
         else:
             log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
         _spawn_and_join([items[i::workers] for i in range(workers)])
+        kept = [it for it in items if _has_substance(it)]
+        if len(kept) != len(items):
+            log("🧹", f"剔除 {len(items) - len(kept)} 篇冇實質內容嘅空殼文章（抓取失敗／提取唔到內文）")
+        items = kept
+        if not items:
+            log("❌", "全部文章都係空殼，不寫出檔案（保留上輪 feed）")
+            return 2
         log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+        if COUNTERS.get("dead_dropped"):
+            log("🧹", f"剔除 {COUNTERS['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
         items = dedup_items(@@SLUG@@, items)
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")
@@ -1086,7 +1138,7 @@ def _is_post_url(url):
 async def _load_sitemap(client, url):
     resp = await fetch_with_retry(client, url)
     resp.raise_for_status()
-    return _extract_sitemap_entries(resp.text)
+    return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
 
 
 async def fetch_items(client):
@@ -1150,7 +1202,7 @@ async def fetch_items(client):
         try:
             resp = await fetch_with_retry(client, FEED_URL)
             resp.raise_for_status()
-            for match in re.finditer(r"<item\\b[^>]*>(.*?)</item>", resp.text, re.S | re.I):
+            for match in re.finditer(r"<item\\b[^>]*>(.*?)</item>", resp.content.decode("utf-8", "replace"), re.S | re.I):
                 block = match.group(1)
                 m = re.search(r"<link>\\s*([^<]+?)\\s*</link>", block, re.I)
                 if not m:
@@ -1216,7 +1268,7 @@ async def fetch_items(client):
         except Exception as exc:
             log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
             continue
-        links = _collect_list_links(BeautifulSoup(resp.text, "lxml"), page_url)
+        links = _collect_list_links(BeautifulSoup(resp.content, "lxml"), page_url)
         fresh = [link for link in links if link not in seen]
         for link in fresh:
             seen.add(link)
@@ -1238,7 +1290,7 @@ def _og_text(soup, prop):
 async def fetch_items(client):
     resp = await fetch_with_retry(client, NEWS_URL)
     resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "lxml")
+    soup = BeautifulSoup(resp.content, "lxml")
     links = []
     seen = set()
     for anchor in soup.find_all("a", href=True):
@@ -1258,7 +1310,7 @@ async def fetch_items(client):
             except Exception as exc:
                 log("⚠️", f"抓取文章失敗 {url}（{type(exc).__name__}: {exc}）")
                 return None
-            soup = BeautifulSoup(resp.text, "lxml")
+            soup = BeautifulSoup(resp.content, "lxml")
             title = _og_text(soup, "og:title") or url
             description = _og_text(soup, "og:description")
             node = soup.find("article") or soup.find("main") or soup.body
@@ -1327,7 +1379,7 @@ async def fetch_items(client):
             log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
             continue
         links = []
-        for anchor in BeautifulSoup(resp.text, "lxml").find_all("a", href=True):
+        for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True):
             href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
             if not href.startswith("http"):
                 continue
@@ -1631,10 +1683,11 @@ CONFIGS = [
         public_fund_note='UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
+        no_images=True,
         default_items=100,
         mode='list',
         list_urls=['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/'],
-        link_pattern='news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
+        link_pattern='^https://news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
         exclude_keywords=[],
     ),
     dict(

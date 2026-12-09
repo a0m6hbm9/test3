@@ -838,8 +838,6 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 網傳圖片為AI生成影片截圖，並非真實影像。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片｜Factcheck Lab](https://www.factchecklab.org/20261020-4/)｜授權：CC BY-ND 4.0
 
 
@@ -902,8 +900,6 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 經查核，網傳影片源自一段2026年5月2日發佈的抖音影片，影片中女子當時在火車上扮演喪屍，與10月的鼠疫事件無關。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片｜Factcheck Lab](https://www.factchecklab.org/20261020/)｜授權：CC BY-ND 4.0
 
 
@@ -947,8 +943,6 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
 
 太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)｜授權：CC BY-ND 4.0
 
@@ -1001,8 +995,6 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
 
 經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)｜授權：CC BY-ND 4.0
 
@@ -1074,8 +1066,6 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 
 經查核，網傳影片源自2026年10月5日發佈的Instagram影片，拍攝於俄航航班「AFL273」，出發地為泰國曼谷而非伊爾庫茨克。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班](https://www.factchecklab.org/20261019/)｜授權：CC BY-ND 4.0
 
 
@@ -1129,8 +1119,6 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 根據完整新聞影片，特朗普和梅拉尼婭跟習近平和彭麗媛分別握手，網傳影片僅顯示其後畫面。
 
 網傳片段略去早前雙方互相握手的畫面，抽離原有脈絡，令人認為梅拉尼婭拒絕與習近平握手，屬誤導內容。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面](https://www.factchecklab.org/20261018/)｜授權：CC BY-ND 4.0
 
@@ -1286,8 +1274,6 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 搜尋帖文關鍵字並無任何相關報導，網傳說法屬虛構故事。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)｜授權：CC BY-ND 4.0
 
 
@@ -1442,8 +1428,6 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 綜合以上資料判斷，無證據顯示網傳影片為真實課堂記錄，而且影片或為行銷影片。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[無證據顯示網傳「教授不滿學生用AI答問題大叫」影片為真實課堂記錄](https://www.factchecklab.org/20260920-5/)｜授權：CC BY-ND 4.0
 
 
@@ -1506,8 +1490,6 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 「Dr. K 保健專科」錯誤解讀研究，以及未有考慮劑量而誇大風險，影片屬錯誤內容。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[保健品網店錯誤宣稱維他命B12為「劇毒」，惟錯誤解讀研究及未考慮劑量](https://www.factchecklab.org/20260920-3/)｜授權：CC BY-ND 4.0
 
 
@@ -1567,8 +1549,6 @@ Factcheck Lab亦向CBP電郵求證，截稿前暫未獲回覆。
 《世界日報》向美國當局查詢事件並獲回覆，指社交媒體流傳訊息錯誤，影片中為與網傳說法無關的行動。
 
 綜合以上資料判斷，網傳帖文挪用另一事件舊片。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文稱「中國男子機上打人，全家被取消簽證遣返」惟挪用另一事件舊片](https://www.factchecklab.org/20260920/)｜授權：CC BY-ND 4.0
 
@@ -1729,8 +1709,6 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 詹森亦提到「流產率82%」的說法，然而這是在2021年已流傳的錯誤訊息，當年已有多家事實查核機構指出有關數據錯誤。
 
 該項研究分析美國CDC收集曾接種疫苗的孕婦之數據，然而因為屬早期研究，數據收集時間不足，沒有足以推算流產比率的資訊。其後有研究分析更完整的數據，並未發現接種疫苗增加流產風險，而且有關比率遠低於82%。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息](https://www.factchecklab.org/20260901/)｜授權：CC BY-ND 4.0
 
@@ -1908,8 +1886,6 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 有關研究並未證實兩種藥物有效治療癌症，網傳帖文缺乏完整脈絡，容易引起誤解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳帖文引述服用杜蟲藥治癌論文結果，惟未提研究方法限制｜Factcheck Lab](https://www.factchecklab.org/20260827/)｜授權：CC BY-ND 4.0
 
 
@@ -1966,8 +1942,6 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 在Google和百度搜尋相關字眼，並未發現相同事件報導或其他角度拍攝的影像。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「中國兩名男子在醫院樓頂扮演黑白無常」圖片改自英國照片](https://www.factchecklab.org/20260819-2/)｜授權：CC BY-ND 4.0
 
 
@@ -2018,8 +1992,6 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 網傳「UCLA中國學生劉立軍被ICE遣返」的說法源自較早前流傳的類似訊息，惟同樣沒有證據。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)｜授權：CC BY-ND 4.0
 
 
@@ -2059,8 +2031,6 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 經查核，網傳影片編輯自《法新社》2022年4月26日的新聞影片。按字幕對比同一段落，《法新社》影片中並沒有網傳影片中電話響的畫面，金正恩繼續發言。
 
 綜合以上資料判斷，網傳影片經編輯，軍官電話響的部分為AI生成。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「金正恩演講時軍官電話響」影片經AI修改｜Factcheck Lab](https://www.factchecklab.org/20260818/)｜授權：CC BY-ND 4.0
 
@@ -2196,8 +2166,6 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 翻查資料，日本國會於2026年7月25日休會，影片流傳時已休會逾一星期。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「日本參議院女子」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260815/)｜授權：CC BY-ND 4.0
 
 
@@ -2255,8 +2223,6 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 有關說法於2023年已經流傳，當時亦有多家事實查核機構發表報告，指出其錯誤。
 
 有研究顯示，大學運動員心臟驟停猝死的個案在20年間下降，沒有證據顯示接種疫苗後有關個案增加。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「2021年運動員猝死人數高於之前50年總和」說法並無根據，數據源頭有若干錯處](https://www.factchecklab.org/20260731/)｜授權：CC BY-ND 4.0
 
@@ -2486,8 +2452,6 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 網傳圖片純屬虛構，陳穎欣並無發表相關言論。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260719/)｜授權：CC BY-ND 4.0
 
 
@@ -2543,8 +2507,6 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 網傳影片中夏蘭特穿著球衣的若干設計細節與實際情況不符。
 
 原始片段源自抖音用戶「小四！」2026年6月16日的影片，片中主角實為另一男子。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段｜Factcheck Lab](https://www.factchecklab.org/20260718/)｜授權：CC BY-ND 4.0
 
@@ -2676,8 +2638,6 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 網傳影片亦曾被用作錯誤宣稱顯示「以色列上空出現不明物體，伊朗可能藏有秘密武器」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「天上現紅激光」影片於委內瑞拉地震前流傳，源自大量發佈類似片段TikTok用戶](https://www.factchecklab.org/20260713/)｜授權：CC BY-ND 4.0
 
 
@@ -2770,8 +2730,6 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 網傳說法最早可見於一則X帖文，惟並無任何出處。搜尋相關字眼，並無發現任何報導顯示萊維特曾發表類似言論。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260630-2/)｜授權：CC BY-ND 4.0
 
 
@@ -2815,8 +2773,6 @@ CCLA曾就《打擊仇恨法案》發表聲明，表示多個公民團體擔心�
 有關帖文提及的法案為加拿大《打擊仇恨法案》，這項法案修訂仇恨犯罪相關條文，其中移除「出於善意」表達「基於相信宗教經典而形成的意見」的豁免引起宗教及公民團體關注。
 
 翻查法案內容，該法案並未把《聖經》「定為犯罪」，單純引用《聖經》亦不屬於法案定義的仇恨言論。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符｜Factcheck Lab](https://www.factchecklab.org/20260630/)｜授權：CC BY-ND 4.0
 
@@ -2938,8 +2894,6 @@ Facebook用戶「蔣終政」於5月26日亦發佈類似說法，宣稱蓋茨基
 
 多家事實查核機構亦曾查核相關說法，並判斷為錯誤。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab](https://www.factchecklab.org/20260620-2/)｜授權：CC BY-ND 4.0
 
 
@@ -3003,8 +2957,6 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 其後網上流傳一段大量人群在街道聚集的影片，帖文聲稱李在明政府選舉舞弊，引發韓國民眾示威抗議。
 
 網傳片段實際顯示2019年10月9日，韓國民眾在首爾光化門舉行大規模集會，呼籲罷免時任法務部長官曹國並要求總統文在寅辭職。影片與2026年韓國地方選舉後的事件無關。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck Lab](https://www.factchecklab.org/20260620/)｜授權：CC BY-ND 4.0
 
@@ -3157,8 +3109,6 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 經查證，影片拍攝於2024年12月，為時任總統尹錫悅宣佈戒嚴期間，當時在野黨發言人阻止軍隊進入國會的片段。
 
 影片與2026年韓國地方選舉後的事件無關。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件](https://www.factchecklab.org/20260615/)｜授權：CC BY-ND 4.0
 
@@ -4142,8 +4092,6 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 綜合以上資料判斷，網傳影片中的「男子接住墮樓嬰兒」片段為AI生成，審訊畫面亦可能由AI模型挪用真實片段生成。網傳影片內容並非真實發生過的事件。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「男子接住墮樓嬰兒反被告」影片使用AI生成片段，挪用無關審訊畫面](https://www.factchecklab.org/20260420/)｜授權：CC BY-ND 4.0
 
 
@@ -4432,8 +4380,6 @@ EFE Verifica另外指出，卡斯提洛因家庭問題而受當地政府監護�
 
 綜合以上資料，網傳說法並無根據，與她受訪提及的說法以及有關記錄不符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault過去一段時間並不穩定，未必能提供備份網頁。在本文發表後十日，Factcheck Lab才收到其中一段 YouTube影片已備份的通知。資料來源第21項補上MediaVault備份網頁連結。（更新時間：2026-04-13 12:22）
 
 > 原文出處：[西班牙25歲女子安樂死，網傳「2022年受未成年移民性侵」與其親身說法不符](https://www.factchecklab.org/20260401/)｜授權：CC BY-ND 4.0
@@ -4489,8 +4435,6 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 翻查相關報導，並無任何資料顯示通貝里曾表示會登上援助船隊。
 
 綜合以上資料判斷，網傳截圖及相關帖文部分錯誤。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault過去一段時間並不穩定，未必能提供備份網頁。在本文發表後十日，Factcheck Lab才收到其中一段 YouTube影片已備份的通知。資料來源第13項補上MediaVault備份網頁連結。（更新時間：2026-04-13 12:26）
 
@@ -4551,8 +4495,6 @@ Factcheck Lab檢視兩段影片相應段落中德維韋迪的口型並發現當�
 《法新社》（AFP）的事實查核報告將網傳片段判定為經AI篡改的深偽影片。
 
 網傳片段中的發言與原始影片不符，並非真實影像。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 使用 Google Gemini 輸入[11]中的YouTube連結及指令「提供這部影片帶有標點符號的完整英文逐字稿」，以下為生成結果。注意人工智能生成內容可能出錯，僅用作參考。
 
@@ -5642,8 +5584,6 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2020%2F06%2FLight-White-Horizontal-FB.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
 > 原文出處：[網傳「上海外灘無人機表演出現中華民國旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260213/)｜授權：CC BY-ND 4.0
 
 
@@ -5881,8 +5821,6 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 經查證，網傳圖片與現場橫額中的文字不同，多間本地媒體報導圖片及影片均顯示橫額上的文字為「有汗出無糧出」。
 
 綜合證據判斷，網傳橫額圖片經修改，並非真實畫面。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳碧瑤灣工人抗議追薪圖片經修改，橫額上文字與原照片不符](https://www.factchecklab.org/20260129-2/)｜授權：CC BY-ND 4.0
 

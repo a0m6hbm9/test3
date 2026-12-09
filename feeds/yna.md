@@ -16,8 +16,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
 SM娱乐控告两名涉嫌擅闯艺人宿舍外籍“私生粉”
@@ -44,8 +42,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[韩文体部长官人选：“韩流”有望进一步拓展中国市场 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -67,8 +63,6 @@ lizhengyun@yna.co.kr
 资料图片：12月7日，在大邱庆北女子高中的一年级教室，一位教师正在利用金属探测器检查眼镜。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 > 原文出處：[韩政府发布公共机构招聘考试防AI作弊指南 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -100,8 +94,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[2026年12月7日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -126,8 +118,6 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[首尔中央地方法院法官集体反对弹劾最高院院长 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -149,8 +139,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 资料图片：LG新能源瑞草研发园区 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源部分工厂复工 在华工厂尚待复产 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -178,8 +166,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[李在明：要以五大地方机场为依托提振地方旅游 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -199,8 +185,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 ![资料图片：青瓦台 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F02%2F02%2F10%2FPCM20260202000210990_P4.jpg&q=75)
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 > 原文出處：[韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -224,8 +208,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[李在明执政以来首次从青瓦台官邸上班 | 韩联社](https://cn.yna.co.kr/view/ACK20261207001900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -237,8 +219,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 KOSDAQ收盘报707.27点，较前一交易日下跌4.12点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
@@ -254,8 +234,6 @@ KOSPI收盘报5223.94点，较前一交易日下跌17.61点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
 > 原文出處：[股市收盘:KOSPI▼17.61 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
@@ -269,8 +247,6 @@ KOSPI收盘报5223.94点，较前一交易日下跌17.61点。
 韩元对美元汇率报1314.4，较前一交易日上升8.3韩元。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
@@ -297,8 +273,6 @@ KOSPI收盘报5223.94点，较前一交易日下跌17.61点。
 据悉，美方就未来联合司的垂直指挥体系表达了抵触立场，并表示有意改变既有协议。有观点指出，美方可能提出双方各自对本国军队行使指挥权的“并列型指挥体系”方案。韩方也认为，有关问题可协商沟通，但应在维持现有的联合司令部框架的基础上寻求折中方案。（完）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 > 原文出處：[韩国防部：韩美战权移交后特定联合指挥体系尚无定论 | 韩联社](https://cn.yna.co.kr/view/ACK20261207001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -329,8 +303,6 @@ LG新能源波兰弗罗茨瓦夫工厂 LG新能源供图（图片严禁转载复
 韩政府内部围绕应对朝鲜地雷爆炸事故现分歧
 
 韩政府与美AI企业Anthropic签合作谅解备忘录
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
@@ -368,8 +340,6 @@ LG新能源波兰弗罗茨瓦夫工厂 LG新能源供图（图片严禁转载复
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王 | 韩联社](https://cn.yna.co.kr/view/ACK20261207001600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -389,8 +359,6 @@ LG新能源波兰弗罗茨瓦夫工厂 LG新能源供图（图片严禁转载复
 资料图片：12月7日，在首尔冠岳区的一所小学附近，韩国警方、教育部门负责人开展风险排查工作。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
@@ -418,8 +386,6 @@ LG新能源波兰弗罗茨瓦夫工厂 LG新能源供图（图片严禁转载复
 
 朴轸永、TWICE和Stray Kids入选格莱美评委
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
 JYP朴轸永为弱势群体患儿捐款10亿韩元
@@ -441,8 +407,6 @@ JYP朴轸永为弱势群体患儿捐款10亿韩元
 ![资料图片：产业通商部标志 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F06%2F17%2FPCM20260106000117990_P4.jpg&q=75)
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 韩总统府：美方部分解除与韩共享涉朝情报限制
 
@@ -482,8 +446,6 @@ JYP朴轸永为弱势群体患儿捐款10亿韩元
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
 > 原文出處：[韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
 
@@ -503,7 +465,5 @@ JYP朴轸永为弱势群体患儿捐款10亿韩元
 Tiffany Young个人巡演“Edge of Calm”首尔站宣传海报 韩联社/PACIFIC MUSIC GROUP供图（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
 
 > 原文出處：[少女时代Tiffany Young取消首尔个人演唱会 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

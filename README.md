@@ -166,20 +166,20 @@ python code/<slug>.py          # 逐個跑
 
 ## GitHub Actions worker（`.github/workflows/refresh.yml`）
 
-- cron 每 10 分鐘觸發＋手動 `workflow_dispatch`＋`push` 觸發（只當 `code/**` 或 `refresh.yml` 有變更；排除 `code/output/**`，免得 worker 自己推快取／狀態 DB 又觸發自己變無限 loop）
+- cron 每 5 分鐘觸發（註冊咗三組等價 cron 行做冗餘，防一組註冊失敗）＋手動 `workflow_dispatch`＋`push` 觸發（只當 `code/**` 或 `refresh.yml` 有變更；排除 `code/output/**`，免得 worker 自己推狀態 DB 又觸發自己變無限 loop）
 - `concurrency: rss-refresh`（`cancel-in-progress: false`）保證全 repo 同一時間只有一個 worker 行緊；新觸發嘅會排隊（GitHub 最多留一個候補，再多會自動略過），所以唔會斬斷行到一半嗰輪
-- 三層 timeout 層層包住：worker 層 `timeout-minutes: 70`（wide）→ 成輪 step `timeout-minutes: 60`（中）→ 每個腳本 `timeout 600`（窄），邊層卡死都 kill 得返，一定唔會無限 loop
+- 三層 timeout 層層包住：worker 層 `timeout-minutes: 120`（wide）→ 成輪 step `timeout-minutes: 90`（中）→ 每個腳本 `timeout 600`（窄），邊層卡死都 kill 得返，一定唔會無限 loop
 
 - `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
-- 每個腳本 `timeout 600`；**每個腳本跑完即時 commit＋push**（唔係成輪最後先 commit），就算中途出事都已落嘅進度唔會流失；push 失敗會自動 `fetch`＋`reset --soft origin/main` 重新 commit 再試（最多 3 次）
+- 每個腳本 `timeout 600`；全部腳本跑完＋`build_index.py` 行完之後先**一次過 commit＋push**（label：`refresh: single upload (all feeds, one per run)`）；push 失敗會自動 `fetch`＋`reset origin/main` 重新 commit 再試（最多 3 次）
 - sitemap mode 腳本如果 sitemap 抓唔到文（例如出口 IP 被目標站 Cloudflare 擋），會自動 fallback 用 RSS 攞文單（事實查核實驗室已實測生效）
-- 每輪跑晒 29 個腳本（**4 個一批平行執行**提速；每個腳本單次執行 `timeout 600`，一輪為止）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB＋每源文章狀態 DB 一併上 repo，下一個 worker clone 就有暖快取＋狀態記錄，慳頻寬兼提速）
-- 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
+- 每輪跑晒 61 個腳本（**8 個一批平行執行**提速；每個腳本單次執行 `timeout 600`，一輪為止；任一腳本失敗只出 warning，唔殺成輪）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（每源文章狀態 DB 上 repo；hishel HTTP 快取 DB 已 gitignore，唔入 repo）
+- 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，驗證 step（`warp=on`＋MASQUE）失敗會令成個 job 失敗，唔會直連照跑
 - Python 優先用 free-threaded `3.14t`
 
 ## 睇 feeds 變化（新文章／內容變更）
 
-- Worker 係**逐腳本 commit**：每一個 `refresh: <source>` commit 嘅 diff 就係嗰個源嗰一輪嘅變化 — 綠色 `+` 係新文章／新內容，紅色 `-` 係俾擠出 50 篇上限或者改咗內容嘅文章。喺 repo 嘅 [Commits 頁](https://github.com/a0m6hbm9/test3/commits/main/) 點任何一個 commit 就睇到，或者喺單一檔案度睇 [歷史](https://github.com/a0m6hbm9/test3/commits/main/feeds)。
+- Worker 每輪係**一個 commit**（`refresh: single upload (all feeds, one per run)`）：該 commit 嘅 diff 就係嗰輪全部變化 — 綠色 `+` 係新文章／新內容，紅色 `-` 係俾擠出 100 篇上限或者改咗內容嘅文章。喺 repo 嘅 [Commits 頁](https://github.com/a0m6hbm9/test3/commits/main/) 點任何一個 commit 就睇到，或者喺單一檔案度睇 [歷史](https://github.com/a0m6hbm9/test3/commits/main/feeds)。
 - 輸出係**確定性**嘅：XML `lastBuildDate` 同 MD「最新文章時間」用最新一篇文章嘅發布時間（唔係生成嗰刻），所以冇新文章又冇內容變更嘅話，檔案一個 byte 都唔會變 → **diff 只會顯示真正嘅變化**，唔會有時間戳噪音。
 - rebase 只係搬 commit 嘅歷史位置，唔會產生／消滅 diff；diff 一直都記錄喺每個 commit 入面。
 
@@ -194,13 +194,13 @@ python code/<slug>.py          # 逐個跑
 
 - 法庭線首頁間歇 403（hybrid 模式照樣出 10 篇）
 - 報導者 34 篇、莽莽 82 篇、沃草 2 篇（sitemap／列表本身存量）
-- Cofacts 同 inmediahk 無圖
-- Annie Lab 部分原圖 gif 404
+- Cofacts 無圖；inmediahk 嘅 `column_images` 俾來源對機房 IP 回 403（經 wsrv／DDG／wp.com 代理都攞唔到，保留原圖連結），其餘圖片已正常經 wsrv 壓縮
+- Annie Lab 部分原圖 gif 曾出現 404（2026-12-09 實測：現時 feed 內圖片全部可達）
 - RFA 同 NHK 係純文字 feed（RFA 條款嚴禁圖片；NHK 縮圖被 wsrv.nl 代理 404）
-- CNA 嘅 aall.aspx 列表頁一次過畀晒 130＋篇，所以 feed 由最新嗰 50 篇組成
+- CNA 嘅 aall.aspx 列表頁一次過畀晒 130＋篇，所以 feed 由最新嗰 100 篇組成
 - 澳廣視 TDM 已改用官方 JSON API 接入（`/api/v1.0/news`，全文＋圖片＋日期齊）；RCI 加拿大國際廣播電台中文（React SPA 無 SSR 內容，需 headless browser）、VOA 粵語（403）、RFI／RTI／法國 24 中文（403 WAF）暫時未能接入
 - RFA 粵語組已於 2025-06-30 停播（官方告別文），冇得接入
 - Cofacts 用 GraphQL POST，RFC 9111 規定 POST 唔 cacheable，所以無 revalidation 統計
 - 第十九階段擴展（2026-12）：新增 25 個公帑源（yna、titv、hakkanews、zaobao、redants、bernama、tvsarawak、vietnamplus、nhandan、sggp、vovworld、akp、appchinese、rnzchinese、montsame、kabar、uza、armenpress、belta、trtchinese、apsdz、shihang、rri、swissinfo、deutschland），全部改為**抓網站實際文章頁／站方 API 取全文**，每源上限 100 篇；各列表頁／sitemap 每輪只提供少量最新文章嘅源（yna 20、zaobao／vietnamplus／sggp 依列表存量、redants 約 3、akp 19、bernama 18、appchinese 8、tvsarawak 10、apsdz 10、shihang 7、swissinfo 27）就取該站每輪提供嘅最新文章
-- BelTA 白通社：沙盒內首次大量抓取後 chn.belta.by 對出口 IP 暫時全站 503（限流），state DB 已記錄進度，worker 下輪會自動補返
+- BelTA 白通社：沙盒內首次大量抓取後 chn.belta.by 對出口 IP 暫時全站 503（限流），state DB 已記錄進度，worker 下輪會自動補返；主流程已加空殼過濾，抓取失敗／提取唔到內文嘅文章（標題得 URL、正文空）會剔除，唔會再出垃圾 feed 項，狀態 DB 亦唔會標記已處理，下輪自動重試
 - 未接入嘅公帑源及原因：客家電視台 hakkaTV（Vue SPA 無 SSR，config.js 嘅 apibase 為空、挖唔到可用 JSON API）、哈通社 Kazinform 中文（SPA，bundle 內搵唔到 REST 端點）、CTS 華視（403 CloudFront）、RTI 央廣（403 CloudFront）、UNDP（403 Akamai）、AZERTAC 阿新社（403 Cloudflare）、UNESCO（SPA＋API 404）、早報校園 ZBSchools（SPA shell 無 SSR）、RCI 加拿大國際廣播（React SPA 無 SSR）

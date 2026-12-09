@@ -1,3 +1,27 @@
+## 首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+柬埔寨王国首相洪玛奈亲王鼓励柬埔寨人民充满自信和自豪地穿着传统高棉服饰，并强调柬埔寨文化遗产在获得国际认可之前，已经过联合国教科文组织（UNESCO）专家及成员国的全面审查。 周二，洪玛奈亲王在金边出席日本大型电子及机械零部件制造商美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时，再次对2026年12月2日柬埔寨传统婚礼被列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺。 首相强调，柬埔寨文化专家为支持申遗工作开展了大量研究和资料整理工作，并指出，申报文件已经由联合国教科文组织专家及成员国代表进行审查。他补充说，在整个审查过程中，其他成员国均未提出异议。 他强调，柬埔寨没有必要挪用其他国家的文化，因为王国拥有充分的历史证据和大量研究资料，能够证明其文化传统的历史渊源，其中包括保存在古代寺庙建筑结构上的相关图像和雕刻。 洪玛奈亲王还鼓励所有柬埔寨人民，包括居住在海外的柬埔寨同胞，自豪地穿着传统高棉服饰，因为这是祖先世代传承下来的宝贵遗产。他呼吁公众积极保护和传承这一文化瑰宝，让其能够延续至子孙后代。 柬埔寨传统婚礼通过其独特的仪式，体现了柬埔寨悠久的历史、信仰、宗教价值观及家庭习俗，其中包括“Sompeas Ptem”（敬拜仪式）和“Preah Thong Toang Sbai”（披戴纱笼仪式），以及传统音乐、舞蹈、服饰和美食。 柬埔寨传统婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，标志着柬埔寨在国际上推广本国文化认同以及加强保护和传承祖先文化遗产、使其延续至后代的努力迈出了重要一步。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+> 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
+柬埔寨王国首相洪玛奈亲王表示，日本企业美蓓亚（Minebea）持续扩大在柬埔寨的投资，体现了投资者对柬埔寨稳健投资环境的信心。这一投资环境建立在和平、政治稳定、安全以及有利于企业发展的营商环境基础之上。 周二，洪玛奈亲王在金边皇家集团特别经济区出席美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时表示，该公司持续增加投资，是国际投资者对柬埔寨长期商业发展潜力充满信心的重要体现。 他指出，一家大型国际企业不断扩大投资，向全球投资者传递了一个重要信号，即柬埔寨具备足够安全的环境、必要的发展条件以及适当的激励措施，能够支持企业不断发展壮大。 他说：“当一家大型企业扩大投资时，这向世界各地的投资者传递了一个重要信息，即柬埔寨拥有足够的安全保障、必要的条件以及适当的激励措施，能够让企业持续发展。” 洪玛奈亲王强调，如果一个国家缺乏稳定与安全，或者没有充分关注投资者的需求，就不可能吸引长期投资。他希望美蓓亚继续扩大在柬埔寨的业务，并重申王国政府将继续为该公司提供支持。 首相表示，美蓓亚在柬埔寨取得15年成功，主要归功于柬埔寨实现并坚定致力于维护的和平、政治稳定以及宏观经济稳定。 他还强调了柬埔寨工业生产能力不断增强的情况，并透露，截至2026年10月，柬埔寨共有3,452家正常运营的工厂，雇用员工近140万人。这些数据反映出柬埔寨工业领域持续扩大，以及该国作为区域制造业和投资中心的发展潜力不断提升。 他进一步指出，柬埔寨生产的高科技产品出口迅速增长，其中包括微型滚珠轴承、直流电机、风扇电机、LED背光模组、传感器、印刷电路板组件（PCBAs）以及医疗设备零部件等。这些产品出口至25个以上的国家和地区，包括日本、中国、美国、欧盟成员国、澳大利亚以及拉丁美洲国家。 美蓓亚于1951年在日本成立，并于2010年11月开始在柬埔寨投资，最初仅在金边设立一家工厂。随后，该公司进一步扩大业务，在菩萨省设立第二家工厂，并于2025年正式投入运营。 目前，美蓓亚在柬埔寨的业务共雇用约8,578名员工，成为在柬埔寨雇用员工人数最多的日本企业。 此外，该公司还通过其于2015年启动的智慧城市项目，为城市发展作出贡献。该项目已在金边和暹粒安装约12,000盏节能LED公共路灯。该照明系统还整合了无线网络和传感器技术。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+> 原文出處：[首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心](https://cn.akp.gov.kh/post/detail/366)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
 ## 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
@@ -5,18 +29,6 @@
 柬新社，金边2026年12月4日 多个友好伙伴国家驻柬埔寨使馆对柬埔寨传统高棉婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺，并高度肯定这一延续数百年的传统习俗所具有的文化价值。 法国驻柬埔寨大使馆于2026年12月3日发表祝贺，祝贺柬埔寨传统高棉婚礼于2026年12月2日获得一致通过，成功列入该名录，并赞扬柬埔寨为保护和推广本国文化遗产所作出的努力。 法国长期以来与柬埔寨携手合作，共同推动文化遗产的保护与推广。法方高度赞赏柬埔寨为获得这一国际认可所展现出的坚定承诺和不懈努力。 同样，德国驻金边大使馆也向柬埔寨表示热烈祝贺，祝贺“高棉传统婚礼”成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，并称这是保护和弘扬柬埔寨传统文化的重要成就。 与此同时，中国驻柬埔寨大使王文天阁下也就柬埔寨传统高棉婚礼在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议期间成功列入名录，向柬埔寨致以最热烈的祝贺。 各国外交使团发来的贺信和祝贺信息，充分体现了国际社会对柬埔寨保护传统文化习俗、并在国际舞台上推广丰富文化遗产所作努力的高度认可。 此次列入联合国教科文组织名录，是保护高棉传统婚礼习俗的重要里程碑，也有助于提升国际社会对柬埔寨文化认同和文化遗产的认识。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录](https://cn.akp.gov.kh/post/detail/365)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -29,18 +41,6 @@
 柬新社，金边2026年12月4日 AKP金边，2026年12月4日——班迭棉吉省诗梳风市（Serey Sophorn）共有420户受洪灾影响的家庭获得了由中华人民共和国通过东盟与中日韩大米紧急储备机制（APTERR）捐赠的紧急粮食援助，以减轻灾民的生活困难，满足其当前迫切的粮食需求。 此次粮食援助于今天上午在班迭棉吉省省长乌姆·列特雷阁下（H.E. Oum Reatrey）的主持下发放，旨在为受灾家庭提供基本粮食供应，帮助他们应对洪灾带来的影响。 活动期间，乌姆·列特雷阁下对中华人民共和国人民和政府慷慨提供援助，并在柬埔寨面临威胁民众生计和粮食安全的自然灾害等困难时期持续给予支持与声援，表示衷心感谢。 他强调，此次援助不仅为紧急情况下有需要的民众提供了基本粮食保障，也充分体现了两国及两国人民之间长期以来的友好关系、团结精神和密切合作。双方始终在各种情况下相互支持。 省长进一步指出，中国提供的紧急援助意义重大，有助于减轻受灾家庭的经济负担，特别是在洪灾期间及灾后，帮助他们满足日常食品需求。 他还表示，通过东盟与中日韩大米紧急储备机制提供援助，充分彰显了东盟与中日韩区域合作的重要性。该机制有助于调动和利用紧急粮食储备，应对自然灾害、支持受灾成员国，并加强整个地区的粮食安全。 乌姆·列特雷阁下重申，省政府将继续致力于保障受洪灾影响居民的福祉，并与相关部门、机构、地方政府及有关力量密切合作，持续监测灾情，确保民众的紧急需求得到及时解决。 中国向诗梳风市受洪灾影响家庭提供粮食援助，体现了国际及区域合作在灾害应对和人道主义援助方面的团结精神，同时也帮助受灾社区克服困难，逐步恢复正常生活和生计。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援](https://cn.akp.gov.kh/post/detail/364)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -65,18 +65,6 @@
 柬埔寨重申，将继续坚持通过和平方式解决与泰国及其他邻国之间的一切边界争端，严格遵循国际法及现有双边协议，同时坚定维护边界不得以武力改变的原则。
 
 中文编译: 英淑萍（Im Sopheap）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式](https://cn.akp.gov.kh/post/detail/363)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -107,18 +95,6 @@
 调查共确认5,411处受污染地点，受影响总面积超过386,000公顷，污染物包括集束弹药、航空炸弹及未爆炸弹药（UXO），影响84,889户家庭。
 
 中文编译: 英淑萍（Im Sopheap）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[特佐和平博物馆将保护柬埔寨历史并弘扬和平文化](https://cn.akp.gov.kh/post/detail/362)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -166,18 +142,6 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
 > 原文出處：[洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁保护和传承文化遗产](https://cn.akp.gov.kh/post/detail/361)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
@@ -187,18 +151,6 @@
 柬新社，金边2026年12月2日 12月2日，"高棉传统婚礼"正式列入联合国教科文组织人类非物质文化遗产代表作名录。这不仅是柬埔寨文化遗产保护的重要成果，也是高棉文化走向世界舞台的里程碑。这一深受柬埔寨人民珍视的传统习俗获得国际认可，让世界有机会进一步了解高棉文化的独特魅力与深厚底蕴。 长期以来，吴哥古迹一直是国际社会认识柬埔寨历史文明的重要窗口。 宏伟的寺庙建筑、精美的石刻艺术和深厚的宗教文化，共同构成了柬埔寨鲜明的文化标识。然而，高棉文明的魅力不仅体现在历史遗迹之中，也延续于世代相传的传统艺术、民俗仪式、手工技艺以及日常生活习俗里。这些鲜活的实践，展现了高棉文明历久弥新的生命力。 此前，柬埔寨已有七项非物质文化遗产列入该组织相关名录，涵盖古典舞蹈、传统音乐、戏剧表演、民俗仪式、传统武术及纺织技艺等领域。高棉传统婚礼的成功列入，进一步丰富了柬埔寨的非遗项目，也让国际社会得以从更多维度了解高棉文化。 在国际舞台上推广本国文化遗产的同时，柬埔寨在国际非遗保护领域的参与也不断深化。柬埔寨已当选联合国教科文组织保护非物质文化遗产政府间委员会2026—2030年任期委员国。未来，柬埔寨将参与国际非遗保护相关议题的讨论与合作，互鉴非遗保护实践，并推动与其他国家的文化交流。 此次列入名录不仅是对高棉传统婚礼文化价值的认可，也为柬埔寨进一步保护和推广传统文化提供了新的契机。随着社会生活方式不断变化，如何延续传统婚礼中的仪式、服饰、音乐及相关技艺，并吸引年轻一代参与传承，是这一传统延续发展的关键课题。同时，与婚礼相关的服饰制作、传统音乐、手工艺和饮食文化，也为文化旅游和特色产业发展提供了空间，有望在保护传统文化的同时，为传统艺人及相关从业者创造更多发展机会。 厦门会议也为柬埔寨与中国及其他国家深化文化交流提供了契机。中柬两国均拥有悠久的历史文化传统，在文化遗产保护、传统技艺传承和文化教育等领域积累了丰富经验。未来，双方可加强文化机构、研究人员和传统文化传承人之间的交流与合作，分享文化遗产保护经验，探索传统文化保护与当代发展的更多可能。 随着此次列入名录，高棉传统婚礼正式登上世界舞台——这既是柬埔寨的荣誉，也是一份承诺：让这一鲜活的传统生生不息、代代相传。
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[申遗成功！高棉传统婚礼走向国际舞台](https://cn.akp.gov.kh/post/detail/360)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -223,18 +175,6 @@
 截至目前，柬埔寨已有八项文化遗产被列入联合国教科文组织《人类非物质文化遗产名录》， 分别为： Preah Reach Troap舞蹈（皇家芭蕾舞） ，于2003年11月7日列入； Lkhon Sbek Thom（大型皮影戏） ，于2005年11月25日列入； Tean Prot（拔河） ，于2015年12月2日列入； Chapei Dang Veng（柬埔寨双弦长颈琴） ，于2016年11月30日列入； Lkhon Khol Wat Svay Andet（传统假面戏剧） ，于2018年11月28日列入； Kun Lbokator（传统武术） ，于2022年11月29日列入； Krama Khmer（柬埔寨传统格罗麻围巾） ，于2024年12月4日列入； 传统高棉婚礼 ，于2026年12月2日列入。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[柬埔寨传统高棉婚礼获联合国教科文组织非物质文化遗产认可](https://cn.akp.gov.kh/post/detail/359)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -278,99 +218,7 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
 > 原文出處：[高棉婚礼传统：代代相传的活态文化遗产](https://cn.akp.gov.kh/post/detail/358)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础
-
-参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础
-
-柬新社 金边， 2026 年 12 月 2 日
-
-每一位柬埔寨人民都清楚地认识到，如果没有12月2日阵线的成立和1月7日胜利，柬埔寨就不可能取得今天的发展成就。
-
-柬埔寨参议院主席、柬埔寨人民党（CPP）主席洪森亲王于周三在其社交媒体账号发表上述讲话，以纪念柬埔寨祖国发展团结阵线（SFDCM）成立48周年。该组织此前称为柬埔寨民族救国团结阵线（KUFNS）。
-
-曾在建立民族运动、带领国家摆脱红色高棉政权过程中发挥关键作用的洪森亲王强调：“这是历史的真相。”
-
-柬埔寨民族救国团结阵线由国内外爱国人士团结组建，其中包括现任国王最高顾问委员会名誉主席韩桑林亲王、已故参议院主席谢辛亲王、洪森亲王以及众多其他爱国人士。他们共同努力，于1979年1月7日成功推翻了红色高棉种族灭绝政权。
-
-1978年12月2日，柬埔寨民族救国团结阵线在桔井省斯努尔县皮特努乡（12月2日乡）乔恩克洛村的解放区成立。此后，该组织更名为“柬埔寨祖国发展团结阵线”，并成为执政党柬埔寨人民党的重要群众组织。
-
-洪森亲王继续表示：“响应阵线的号召，全国各地的柬埔寨人民纷纷奋起，团结成为一股民族力量，在越南志愿军以及世界各地众多友好人士的大力支持下，推翻了民主柬埔寨（红色高棉）政权，最终取得了1979年1月7日的伟大胜利。”
-
-1979年1月7日的伟大胜利结束了柬埔寨历史上最黑暗的篇章，开启了一个新时代，使人民重新获得权利、自由以及重建国家的机会。
-
-洪森亲王还呼吁全体同胞继续发扬团结精神，珍惜并捍卫来之不易的和平，确保国家实现进一步发展与繁荣。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
-> 原文出處：[参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础](https://cn.akp.gov.kh/post/detail/357)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民
-
-洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民
-
-柬新社 金边， 2026 年 12 月 2 日
-
-柬埔寨王国政府首相洪玛奈亲王已下令政府紧急采取干预措施，营救被招聘网络欺骗并被诱骗至海外工作的柬埔寨公民，其中包括据报被迫在乌克兰服役、参与战斗的人员。
-
-洪玛奈总理于周三上午在其社交媒体账号发布的信息中表示，部分柬埔寨公民成为虚假招聘计划的受害者。这些招聘计划以高薪为诱饵，实际上却将他们带往海外从事非法工作，甚至在某些情况下，强迫他们加入军队，为武装冲突中的相关方作战。
-
-他表示，已指派外交与国际合作部以及内政部立即采取行动，营救受影响的柬埔寨公民，其中包括据报被迫前往乌克兰战场作战的人员。
-
-总理还指示移民总局及相关部委和机构，加强对出境柬埔寨公民的审查，特别是计划前往高风险国家或尚未与柬埔寨王国政府签署劳工协议的国家就业的人员。政府必须采取严格措施，防止公民成为海外虚假招聘网络的受害者。
-
-与此同时，劳动与职业培训部受命对招聘柬埔寨劳工赴海外就业的公司进行全面检查，确保其遵守相关法律法规及协议，并对任何被发现存在违规行为的公司采取严厉措施。
-
-洪玛奈亲王呼吁有意赴海外就业的柬埔寨公民保持警惕，谨慎对待承诺提供高薪或诱人就业机会的广告、招聘活动及其他招揽信息。对于无法确定工作机会真实性的人员，建议向有关主管部门寻求核实或咨询，尤其是劳动与职业培训部。
-
-他还敦促在海外遇到困难的柬埔寨公民，及时联系所在国的柬埔寨大使馆或领事馆寻求协助。外交与国际合作部也已设立热线电话，为身处海外的柬埔寨公民提供求助渠道。
-
-他强调，柬埔寨王国政府始终致力于为身处海外的柬埔寨公民提供帮助，绝不会抛弃任何一位需要援助的柬埔寨国民。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
-> 原文出處：[洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民](https://cn.akp.gov.kh/post/detail/356)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
 ---
@@ -392,18 +240,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
 > 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
@@ -414,45 +250,17 @@ Single Featured Post
 
 汪文斌大使向2108户流离失所家庭提供援助物资
 
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i1.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i5.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i6.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg)
-
-![圖片](https://akp.gov.khhttps://cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg)
-
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -478,27 +286,15 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -530,27 +326,15 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -560,45 +344,17 @@ Single Featured Post
 
 Single Featured Post
 
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_24.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_25.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_26.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_27.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_28.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_29.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_30.jpg)
-
-![圖片](https://www.akp.gov.khhttps://cloud.vdootech.com/cn/2026/March/9/M_31.jpg)
-
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -624,27 +380,15 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -668,27 +412,15 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -716,27 +448,15 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -762,32 +482,18 @@ Single Featured Post
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v11.jpg)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75)
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有

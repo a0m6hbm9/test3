@@ -130,7 +130,7 @@
 - 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 - 轉載條件：文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。
 - 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：未知（尚未生成）
+- 最新文章時間：2026-12-08 12:22 UTC
 - 訂閱：[XML](unnews.xml)｜[MD](unnews.md)
 
 ## 香港獨立媒體網 inmediahk.net
@@ -138,7 +138,7 @@
 - 官方網站：https://www.inmediahk.net/
 - 授權條款：未見公開授權條款（預設版權保留）
 - 轉載條件：香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。
-- 最新文章時間：2026-12-06 08:09 UTC
+- 最新文章時間：2026-12-09 01:51 UTC
 - 訂閱：[XML](inmediahk.xml)｜[MD](inmediahk.md)
 
 ## 香港電台 RTHK 中文新聞
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 11:46 UTC
+- 最新文章時間：2026-12-09 10:20 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -525,7 +525,7 @@
 - 授權條款：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 08:50 UTC
+- 最新文章時間：2026-12-09 08:30 UTC
 - 訂閱：[XML](swissinfo.xml)｜[MD](swissinfo.md)
 
 ## deutschland.de 中文版（德國聯邦外交部資助）

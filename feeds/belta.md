@@ -1,12 +1,6 @@
 ## 保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
 
@@ -74,8 +68,6 @@ Monday, 7 December 2026
 
 伊戈尔·谢尔盖延科称爱国主义和保存历史记忆是联盟国家另一重要方向。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796639402_49836_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796638710_49834_medium.jpg&q=75)
@@ -87,8 +79,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796628974_49829_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796626854_49825_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
 
@@ -108,23 +98,13 @@ noindex /noindex /noindex
 
 拟赦免近 800 人，以纪念白俄罗斯妇女年
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务](https://chn.belta.by/society/view/-49840-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 白俄罗斯1至10月商品对外贸易额增至近869亿美元
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 白俄罗斯1至10月商品对外贸易额增至近869亿美元
 
@@ -188,8 +168,6 @@ Monday, 7 December 2026
 
 按当前价格计算，商品对外贸易额相当于2025年1至10月的120%（出口为121.6%，进口为118.5%）。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
@@ -203,8 +181,6 @@ Monday, 7 December 2026
 卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796503528_49793_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -222,23 +198,13 @@ noindex /noindex /noindex
 
 拟赦免近 800 人，以纪念白俄罗斯妇女年
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[白俄罗斯1至10月商品对外贸易额增至近869亿美元](https://chn.belta.by/economics/view/110869-49839-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 议会大会通过2027年联盟国家预算草案
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
@@ -308,8 +274,6 @@ Monday, 7 December 2026
 
 联盟国家国务秘书谢尔盖·格拉济耶夫向议员介绍预算时表示，2027年70%的拨款将用于资助联盟国家计划、项目和活动。预算盈余将由部长会议与议会大会协商，用于资助2026年第四季度和截至2027年10月1日批准的联盟国家计划、项目和活动。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
@@ -325,8 +289,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796502888_49792_medium.jpg&q=75)
 
 转基因山羊、农艺无人机与实验室：白俄罗斯现代农业工业综合体一览
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -346,23 +308,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[议会大会通过2027年联盟国家预算草案](https://chn.belta.by/economics/view/2027-49838-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
@@ -428,8 +380,6 @@ Monday, 7 December 2026
 
 他回顾说，西方对俄罗斯和白俄罗斯实施了超过3.7万项非法制裁。这位俄罗斯国家杜马主席强调："集体西方想摧毁我们两国的经济，阻止俄罗斯联邦和白俄罗斯共和国发展，但这些计划没有得逞，也永远不会得逞。而那些发起这些计划的人，自己反而被抛到了历史的边缘。"
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636550_49833_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
@@ -443,8 +393,6 @@ Monday, 7 December 2026
 白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
 
 白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -462,23 +410,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权](https://chn.belta.by/politics/view/-49837-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
 
@@ -546,8 +484,6 @@ Monday, 7 December 2026
 
 联盟国家国际论坛"伟大遗产——共同未来"于2025年4月在伏尔加格勒首次举行。第二届论坛于2026年6月20日至22日在布列斯特举行。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796638710_49834_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
@@ -559,8 +495,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796626854_49825_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -580,23 +514,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年](https://chn.belta.by/society/view/85-49836-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
 
@@ -662,8 +586,6 @@ Monday, 7 December 2026
 
 这位俄罗斯国家杜马主席强调："目前，白俄罗斯与中华人民共和国、印度并列，是俄罗斯联邦三大主要贸易伙伴之一。这就是工作成果。"
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796572958_49811_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796561219_49807_medium.jpg&q=75)
@@ -682,8 +604,6 @@ Monday, 7 December 2026
 
 克拉斯诺亚尔斯克企业在白俄大宗用商品交易所 11 个月交易额增长 12 倍
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
 noindex /noindex /noindex
 
 疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
@@ -700,23 +620,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一](https://chn.belta.by/economics/view/-49835-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
 
@@ -784,8 +694,6 @@ Monday, 7 December 2026
 
 伊戈尔·谢尔盖延科指出："这项工作是在我们优先方向之一，即保存历史记忆的框架内开展的。我们在布列斯特举办了一场标志性活动，即第二届联盟国家国际论坛'伟大遗产，共同未来'，来自16个国家的代表参加了论坛。"
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
@@ -797,8 +705,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -816,23 +722,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆](https://chn.belta.by/society/view/-49834-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
@@ -898,8 +794,6 @@ Monday, 7 December 2026
 
 议会大会由白俄罗斯国民会议共和国院和众议院、俄罗斯联邦会议联邦委员会和国家杜马分别组建的代表团组成。议会代表团包括人数相等的代表：每个参与国议会各36名。向议会大会派驻代表、召回代表以及代表任期的程序，由各国议会两院自行决定。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796640958_49837_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
@@ -913,8 +807,6 @@ Monday, 7 December 2026
 白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
 
 白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -930,47 +822,13 @@ noindex /noindex /noindex
 
 拟赦免近 800 人，以纪念白俄罗斯妇女年
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席](https://chn.belta.by/politics/view/-49833-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49832-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49832-2026/](https://chn.belta.by/politics/view/-49832-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49831-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49831-2026/](https://chn.belta.by/society/view/-49831-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/u23-49830-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/u23-49830-2026/](https://chn.belta.by/society/view/u23-49830-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49829-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49829-2026/](https://chn.belta.by/society/view/-49829-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
 
@@ -1034,8 +892,6 @@ Monday, 7 December 2026
 
 冰舞项目共有17对选手参赛。安德烈耶娃和布利诺夫在节奏舞和自由滑中合计得到169.81分，继乌克兰选手之后位列第二。中国组合获得第三名。白俄罗斯花样滑冰选手的下一场比赛将是12月24日至27日在明斯克举行的全国锦标赛。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_medium.jpg&q=75)
@@ -1047,8 +903,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796583107_49815_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796581983_49814_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -1064,23 +918,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军](https://chn.belta.by/society/view/-49825-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 最高拉达议员：乌克兰人无人可依靠，也无处获得保护
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 最高拉达议员：乌克兰人无人可依靠，也无处获得保护
 
@@ -1148,8 +992,6 @@ Monday, 7 December 2026
 
 这位议员说，国内选出合法总统的问题很现实，但近期不会解决。他认为：“这不可能。按今天已有的形式以及可能随之而来的形式举行选举，肯定不是近期能解决的问题。应当从乌克兰存在的建设性现实和实际问题出发。”
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624675_49818_medium.jpg&q=75)
@@ -1161,8 +1003,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796581983_49814_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796580849_49813_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -1176,23 +1016,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[最高拉达议员：乌克兰人无人可依靠，也无处获得保护](https://chn.belta.by/society/view/-49817-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 水作为国际资源：联合国为何在阿布扎比召集世界领导人
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 最高拉达议员：乌克兰人无人可依靠，也无处获得保护
 
@@ -1328,8 +1158,6 @@ Monday, 7 December 2026
 
 对白俄罗斯而言，参与这一议程意味着有机会介绍本国水资源管理经验、标明国家优先方向，并在科学、监测和跨界水体保护领域发展合作。归根结底，水是不承认国界的资源，因此其保护和合理利用需要所有利益相关方的责任和协调行动。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796468814_49789_medium.jpg&q=75)
@@ -1350,8 +1178,6 @@ Monday, 7 December 2026
 
 外交部：北约向白俄罗斯边境集结兵力是通往欧洲更大冲突之路
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
 noindex /noindex /noindex
 
 卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
@@ -1362,23 +1188,13 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[水作为国际资源：联合国为何在阿布扎比召集世界领导人](https://chn.belta.by/politics/view/-49826-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 速滑运动员米格达列夫连续两站U23世界杯夺得三金
 
@@ -1442,8 +1258,6 @@ Monday, 7 December 2026
 
 共有150名棋手参加快棋比赛。拉扎维克赢下八局、三局弈和，在11轮可能得分中得到9.5分，排名第一。另一位白俄罗斯选手阿尔乔姆·斯特里布克进入前25名。马克西姆·察鲁克和维亚切斯拉夫·扎鲁比茨基也代表白俄罗斯在葡萄牙参赛。12月7日，参赛者将争夺超快棋（闪电战）奖牌。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
@@ -1455,8 +1269,6 @@ Monday, 7 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624675_49818_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -1474,146 +1286,7 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会主席如何选举产生及其职权
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军](https://chn.belta.by/society/view/-49819-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
-## https://chn.belta.by/society/view/wdsf-49818-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/wdsf-49818-2026/](https://chn.belta.by/society/view/wdsf-49818-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49816-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49816-2026/](https://chn.belta.by/society/view/-49816-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/2027-49815-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/2027-49815-2026/](https://chn.belta.by/society/view/2027-49815-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/wta-125-49814-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/wta-125-49814-2026/](https://chn.belta.by/society/view/wta-125-49814-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/2028-49813-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/2028-49813-2026/](https://chn.belta.by/society/view/2028-49813-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49812-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49812-2026/](https://chn.belta.by/president/view/-49812-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49811-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49811-2026/](https://chn.belta.by/economics/view/-49811-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49809-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49809-2026/](https://chn.belta.by/society/view/-49809-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49810-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49810-2026/](https://chn.belta.by/president/view/-49810-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49808-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49808-2026/](https://chn.belta.by/society/view/-49808-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49807-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49807-2026/](https://chn.belta.by/economics/view/-49807-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49806-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49806-2026/](https://chn.belta.by/society/view/-49806-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49805-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49805-2026/](https://chn.belta.by/society/view/-49805-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/71-49804-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/71-49804-2026/](https://chn.belta.by/politics/view/71-49804-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49803-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49803-2026/](https://chn.belta.by/president/view/-49803-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49794-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49794-2026/](https://chn.belta.by/society/view/-49794-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49785-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49785-2026/](https://chn.belta.by/president/view/-49785-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49790-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49790-2026/](https://chn.belta.by/society/view/-49790-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/3000-49799-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/3000-49799-2026/](https://chn.belta.by/society/view/3000-49799-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49786-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49786-2026/](https://chn.belta.by/society/view/-49786-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49787-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49787-2026/](https://chn.belta.by/politics/view/-49787-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49775-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49775-2026/](https://chn.belta.by/society/view/-49775-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/800-49774-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/800-49774-2026/](https://chn.belta.by/society/view/800-49774-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有

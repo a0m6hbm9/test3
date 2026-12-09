@@ -39,6 +39,7 @@ def is_wsrv_url(url):
 
 _TRANSFORM_QUERY_KEYS = {
     # 通用 resize／crop／壓縮參數（imgix、Fastly IO、KeyCDN、Bunny、Sirv、Cloudimage、ImageKit 等）
+    "w", "h", "mw", "mh", "tw", "th",
     "width", "maxwidth", "maxw", "max-w", "height", "maxheight", "maxh", "max-h",
     "minwidth", "minw", "minheight", "minh",
     "fit", "fitmax", "fitname", "fitcrop",
@@ -81,6 +82,8 @@ _SPATIE_FILE_RE = re.compile(r"^(.+?)-[a-z][a-z0-9_]*(\.(?:jpe?g|png|webp|gif|av
 _BBC_ACE_RE = re.compile(r"/ace/[^/]+/\d+/")
 _BBC_IC_RE = re.compile(r"/images/ic/\d+xn/")
 _WAGTAIL_OPS_FILE_RE = re.compile(r"\.(?:fill|width|height|scale|max|min)[\w.-]*\.(\w+)$", re.IGNORECASE)
+_RTHK_SIZE_MID_RE = re.compile(r"_(?:L|M|S)_(?=\d{10,}\.)")
+_RTHK_SIZE_END_RE = re.compile(r"_(?:L|M|S)(\.[a-z0-9]+)$", re.IGNORECASE)
 _TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\w.:+-]+$", re.IGNORECASE)
 _TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar", "bo", "cs", "d", "if", "l", "p", "pg", "u", "vs"}
 
@@ -97,9 +100,47 @@ def _unwrap_proxies(url):
             for key in ("url", "u"):
                 if key in query:
                     target = urllib.parse.unquote(query[key][0])
-        elif path.startswith("/_next/image") or path.startswith("/.netlify/images"):
+                    if target.startswith("ssl:"):
+                        target = "https://" + target[4:]
+                    elif target.startswith("//"):
+                        target = "https:" + target
+        elif re.match(r"^i\d+\.wp\.com$", host):
+            # WordPress Photon：iN.wp.com/<原 host>/<path>（query 參數全部係 transform）
+            rest = path.lstrip("/")
+            if rest:
+                target = "https://" + rest
+        elif path.startswith("/_next/image") or path.startswith("/_vercel/image") or path.startswith("/.netlify/images"):
             if "url" in query:
                 target = urllib.parse.unquote(query["url"][0])
+        elif "/image/fetch/" in path:
+            # Cloudinary fetch／Substack 等：transform 段之後係遠端 URL（原始或全編碼）
+            tail = path.split("/image/fetch/", 1)[1]
+            segs = [s for s in tail.split("/") if s]
+            k = 0
+            while k < len(segs):
+                dec = urllib.parse.unquote(segs[k])
+                if dec.lower().startswith(("http://", "https://")) or segs[k].lower() in ("http:", "https:"):
+                    break
+                seg_tokens = segs[k].split(",")
+                if all(re.match(r"^[a-z]{1,3}_[\w.:+-]+$", t) for t in seg_tokens) or re.match(r"^v\d+$", segs[k]):
+                    k += 1
+                    continue
+                break
+            if k < len(segs):
+                if segs[k].lower() in ("http:", "https:"):
+                    dec = segs[k] + "//" + "/".join(segs[k + 1:])
+                else:
+                    dec = urllib.parse.unquote("/".join(segs[k:]))
+                if dec.lower().startswith(("http://", "https://")):
+                    target = dec
+        elif host == "cdn.statically.io" and path.startswith("/img/"):
+            # Statically img：/img/<domain>/<w=..,h=.. 段>/<原 path>
+            segs = [s for s in path.split("/") if s]
+            if len(segs) >= 3:
+                k = 2
+                while k < len(segs) and "=" in segs[k] and segs[k].split("=", 1)[0].lower() in _TRANSFORM_QUERY_KEYS:
+                    k += 1
+                target = "https://" + segs[1] + "/" + "/".join(segs[k:])
         elif "/cdn-cgi/image/" in path:
             tail = path.split("/cdn-cgi/image/", 1)[1]
             segs = tail.split("/")
@@ -113,7 +154,7 @@ def _unwrap_proxies(url):
                     target = dec
                 else:
                     return urllib.parse.urlunsplit((parts.scheme or "https", parts.netloc, "/" + rest, "", ""))
-        elif "/unsafe/" in path or "/smart/" in path or host.endswith("cloudimg.io"):
+        elif "/unsafe/" in path or "/smart/" in path or host.endswith("cloudimg.io") or (re.search(r"/\d{1,5}x\d{1,5}/", path) and "://" in path):
             low_path = path.lower()
             for scheme in ("https://", "http://"):
                 idx = low_path.rfind(scheme)
@@ -136,6 +177,8 @@ def _unwrap_proxies(url):
                     target = dec
         elif host == "montsame.mn" and path.rstrip("/").endswith("share-image") and "src" in query:
             target = urllib.parse.unquote(query["src"][0])
+        if target and target.startswith("/"):
+            target = urllib.parse.urlunsplit(((parts.scheme or "https"), parts.netloc, target, "", ""))
         if not target:
             return url
         url = target
@@ -159,6 +202,7 @@ def strip_image_transforms(url):
     is_ucare = host.endswith("ucarecdn.com")
     is_cna = host == "imgcdn.cna.com.tw"
     is_kabar = host == "cn.kabar.kg"
+    is_rthk = host.endswith("newsstatic.rthk.hk")
     spatie = "/conversions/" in path
     drupal = "/sites/" in path
 
@@ -212,6 +256,13 @@ def strip_image_transforms(url):
             new_seg = _WAGTAIL_OPS_FILE_RE.sub(r".original.\1", seg)
             if new_seg != seg:
                 seg = new_seg
+        if is_rthk:
+            # RTHK 圖片尺寸標記 _L_／_M_／_S_：剝走攞原圖（實測剝走後檔案大幾倍）
+            seg = _RTHK_SIZE_END_RE.sub(r"\1", _RTHK_SIZE_MID_RE.sub("_", seg))
+        if low.startswith("tr:"):
+            # ImageKit 轉換段 tr:w-800,h-600
+            i += 1
+            continue
         tokens = seg.split(",")
         if all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens) and (len(tokens) >= 2 or cloudinary_style):
             i += 1
@@ -252,12 +303,40 @@ def wsrv_base_url_raw(original_url):
 _WP_PROXY_RE = re.compile(r"^https?://i\d\.wp\.com/([^/?#]+)(/[^?#]*)")
 
 
+_DOUBLE_SCHEME_RE = re.compile(r"^https?://[^/\s\"']+?(https?://\S+)$")
+_PORT_443_RE = re.compile(r"^http://([^/\s\"']+):443(/.*)$")
+_PORT_80_RE = re.compile(r"^https://([^/\s\"']+):80(/.*)$")
+
+
+def repair_malformed_url(url):
+    """修復來源 HTML 嘅畸形絕對 URL（雙 scheme 黐連、scheme/port 對調）。
+
+    同 feed_clean.repair_malformed_url 一套規則，兩邊保持同步。
+    """
+    u = (url or "").strip()
+    for _ in range(2):
+        m = _DOUBLE_SCHEME_RE.match(u)
+        if m:
+            u = m.group(1)
+            continue
+        m = _PORT_443_RE.match(u)
+        if m:
+            u = "https://" + m.group(1) + m.group(2)
+            continue
+        m = _PORT_80_RE.match(u)
+        if m:
+            u = "http://" + m.group(1) + m.group(2)
+            continue
+        break
+    return u
+
+
 def normalize_original_url(url):
     # wsrv.nl 政策封鎖 iN.wp.com 代理網域，先還原做原始網域 URL
     match = _WP_PROXY_RE.match(url)
     if match:
         return "https://" + match.group(1) + match.group(2)
-    return url
+    return repair_malformed_url(url)
 
 
 DDG_IMAGE_PREFIX = "https://external-content.duckduckgo.com/iu/?u="
@@ -281,9 +360,11 @@ def candidate_wsrv_bases(wsrv_base):
 
 
 def base_label(wsrv_base):
-    if "external-content.duckduckgo.com" in wsrv_base:
+    # DDG／wp.com 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
+    decoded = urllib.parse.unquote(wsrv_base)
+    if "external-content.duckduckgo.com" in decoded:
         return "wsrv+DDG"
-    if WP_PROXY_HOST in wsrv_base:
+    if WP_PROXY_HOST in decoded:
         return "wsrv+" + WP_PROXY_HOST
     return "wsrv"
 

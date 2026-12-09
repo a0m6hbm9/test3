@@ -16,10 +16,43 @@ _TAG_RE = re.compile(r"<[^>]+>")
 _TAGLIKE_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?>")
 _BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<img\b[^>]*/?>", re.S)
 _WSRV_HOSTS = ("wsrv.nl", "images.weserv.nl")
+_SRC_ATTR_RE = re.compile(r"(src\s*=\s*[\"'])([^\"']*)([\"'])", re.I)
+_DOUBLE_SCHEME_RE = re.compile(r"^https?://[^/\s\"']+?(https?://\S+)$")
+_PORT_443_RE = re.compile(r"^http://([^/\s\"']+):443(/.*)$")
+_PORT_80_RE = re.compile(r"^https://([^/\s\"']+):80(/.*)$")
+_IDENT_RTHK_RE = re.compile(r"_(?:L|M|S)_(?=\d{10,}\.)", re.I)
+_IDENT_RTHK_END_RE = re.compile(r"_(?:L|M|S)(\.[a-z0-9]+)$", re.I)
+_IDENT_WP_SIZE_RE = re.compile(r"-\d{2,5}x\d{2,5}(\.[a-z]+)$", re.I)
 
 
 def _is_wsrv(src):
     return any(host in src for host in _WSRV_HOSTS)
+
+
+def repair_malformed_url(url):
+    """修復來源 HTML 入面嘅畸形絕對 URL。
+
+    實測兩類：雙 scheme 黐連（``https://akp.gov.khhttps://cloud...``，來源站
+    自己啲 HTML 已經壞咗）、scheme 同 port 對調（``http://host:443/...``）。
+    只喺 host 之後直黐第二個 scheme 先當畸形，正常 path 含 ``https://``
+    （如 i3.wp.com 包裝）唔會誤傷。
+    """
+    u = (url or "").strip()
+    for _ in range(2):
+        m = _DOUBLE_SCHEME_RE.match(u)
+        if m:
+            u = m.group(1)
+            continue
+        m = _PORT_443_RE.match(u)
+        if m:
+            u = "https://" + m.group(1) + m.group(2)
+            continue
+        m = _PORT_80_RE.match(u)
+        if m:
+            u = "http://" + m.group(1) + m.group(2)
+            continue
+        break
+    return u
 
 
 def real_src(src):
@@ -30,10 +63,28 @@ def real_src(src):
             qs = parse_qs(urlparse(src).query)
             url = qs.get("url", [""])[0]
             if url:
-                return unquote(url).strip()
+                return repair_malformed_url(unquote(url).strip())
         except Exception:
             pass
-    return src
+    return repair_malformed_url(src)
+
+
+def img_identity(src):
+    """圖片身份（去重用）：解包裝＋修畸形 URL＋剝走尺寸變體標記，淨返 host+path。
+
+    同一張相嘅唔同尺寸／裁剪版本（RTHK ``_L_/_M_/_S_``、WP ``-800x450`` 後綴、
+    wsrv 包裝）會歸一做同一身份；query 參數唔計入身份。
+    """
+    u = repair_malformed_url(real_src(src))
+    try:
+        p = urlparse(u)
+    except Exception:
+        return u
+    path = p.path.lower()
+    path = _IDENT_RTHK_RE.sub("_", path)
+    path = _IDENT_RTHK_END_RE.sub(r"\1", path)
+    path = _IDENT_WP_SIZE_RE.sub(r"\1", path)
+    return p.netloc.lower() + path
 
 
 def _compile_all(patterns):
@@ -193,6 +244,15 @@ JUNK_IMG = {
     "belta": (
         r"informer\.yandex\.ru",
     ),
+    "kabar": (
+        r"/static/images/banner_kg\.png$",
+    ),
+    "rri": (
+        r"RRI-logo-banner",
+        r"logo-rri-fundal",
+        r"stiri-chineza",
+        r"themes/rri/images/foto-default",
+    ),
 }
 
 # 廣告／宣傳圖片（屬於廣告，保留但搬到文章末尾）
@@ -206,7 +266,7 @@ AD_IMG = {
         r"membership-promo",
     ),
     "thecollectivehk": (
-        r"/Payme-",
+        r"/Payme(?:-|\.|_)",
     ),
     "kbschinese": (
         r"worldimg\.kbs\.co\.kr/src/images/tmusic/",
@@ -223,6 +283,23 @@ CROSSDUP_SLUGS = frozenset({
     "globalvoices",
     "annielab",
     "8world",
+    # 以下係逐源實測：同一張圖喺 ≥30% 文章重複出現（站方橫額／主題圖／
+    # 預設圖漏入正文），先擴充入嚟；廣告圖由 classify 豁免，唔會被誤剔。
+    "akp",
+    "appchinese",
+    "belta",
+    "bernama",
+    "cna",
+    "factchecklab",
+    "hakkanews",
+    "kbschinese",
+    "rnzchinese",
+    "shihang",
+    "swissinfo",
+    "thecollectivehk",
+    "trtchinese",
+    "twreporter",
+    "yna",
 })
 CROSSDUP_MIN_COUNT = 5
 CROSSDUP_MIN_RATIO = 0.3
@@ -260,14 +337,19 @@ def _match_any(patterns, value):
 
 
 def unescape_text_deep(text):
-    """反覆解碼 HTML entities 至收斂（站方雙重編碼 &amp;amp;ldquo; 嗰類）。"""
+    """反覆解碼 HTML entities 至收斂（站方雙重編碼 &amp;amp;ldquo; 嗰類）。
+
+    順手剝走 U+FFFD：有啲來源嘅 meta description／lead 段落喺站方 CMS
+    已經按 bytes 截斷到半個 UTF-8 字元，解碼後會留低 �，原字救唔返，
+    剝走好過留低亂碼符號。
+    """
     prev = text
     for _ in range(6):
         new = html_mod.unescape(prev)
         if new == prev:
             break
         prev = new
-    return prev
+    return prev.replace("\ufffd", "")
 
 
 def clean_text_line(text):
@@ -326,9 +408,13 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     prefix = suffix = ""
     if wrapper:
         prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
+    body = _SRC_ATTR_RE.sub(
+        lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
+    )
     out = []
     ads = []
     pos = 0
+    seen_img_ids = set()
     for m in _BLOCK_RE.finditer(body):
         out.append(body[pos:m.start()])
         block = m.group(0)
@@ -336,6 +422,11 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
             text = _text_of(block)
             srcs = _img_srcs(block)
             if srcs and not text:
+                ids = [img_identity(s) for s in srcs]
+                if all(i in seen_img_ids for i in ids):
+                    pos = m.end()
+                    continue
+                seen_img_ids.update(ids)
                 verdicts = [classify(slug, "img", s) for s in srcs]
                 if all(v == "junk" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)):
                     pos = m.end()
@@ -346,6 +437,18 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                     ads.append(block)
                     pos = m.end()
                     continue
+            if srcs and text:
+                def _dedup_img_tag(mm):
+                    sm = _ATTR_RE.search(mm.group(0))
+                    if not sm:
+                        return mm.group(0)
+                    ident = img_identity(sm.group(1))
+                    if ident in seen_img_ids:
+                        return ""
+                    seen_img_ids.add(ident)
+                    return mm.group(0)
+
+                block = re.sub(r"<img\b[^>]*/?>", _dedup_img_tag, block)
             verdict = classify(slug, "text", text) if text else "keep"
             if verdict == "junk" or (drop_texts and text in drop_texts):
                 pos = m.end()
@@ -357,6 +460,12 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         else:
             src = _ATTR_RE.search(block)
             src = src.group(1) if src else ""
+            if src:
+                ident = img_identity(src)
+                if ident in seen_img_ids:
+                    pos = m.end()
+                    continue
+                seen_img_ids.add(ident)
             verdict = classify(slug, "img", src) if src else "keep"
             if verdict == "junk" or (src and real_src(src) in drop_srcs):
                 pos = m.end()

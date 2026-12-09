@@ -2620,7 +2620,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 胡志明市近期推出了三大数字技术应用模式，涵盖公共交通互联、医疗数据整合以及居家死亡登记等多个方面，体现了以民为本的理念。这不仅是技术应用领域的一大进步，也体现了治理理念的转变，即建设更贴近民众、更好服务民众的现代政府。
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-11/23-29.11-vncds-anh_1_0.jpg)
+![圖片](https://vovworld.vn/sites/default/files/styles/og_image/public/2026-11/23-29.11-vncds-anh_1_0.jpg)
 
 数字化转型正成为全球社会经济发展的重要驱动力。但数字化转型的价值不仅在于现代化技术平台或在线服务的数量，更重要的是其解决实际问题的能力，帮助人们节省时间、降低成本，并更便捷地获取公共服务。
 
