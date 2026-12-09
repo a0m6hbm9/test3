@@ -1201,27 +1201,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[德国外长呼吁中国 施压普丁来结束俄乌战争](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%96%e9%95%bf%e5%91%bc%e5%90%81%e4%b8%ad%e5%9b%bd-%e6%96%bd%e5%8e%8b%e6%99%ae%e4%b8%81%e6%9d%a5%e7%bb%93%e6%9d%9f%e4%bf%84%e4%b9%8c%e6%88%98%e4%ba%89/92502292)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科
-
-*2026-12-07*
-
-泽伦斯基称俄军战场处境「数年来最弱」 吁华府施压莫斯科
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92501319.jpg%3Fver%3D1129c8b3&q=75)
-
-（法新社伦敦7日电） 目前正在英国访问的乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，俄罗斯目前在战场上的处境是「数年来最弱」，并敦促华府向莫斯科施压。
-
-泽伦斯基在伦敦举行的「克里米亚平台」（Crimea Platform）会议上指出：「只要对侵略者施压，美国就能停止这场战争。」
-
-他并警告，与俄罗斯总统普丁（Vladimir Putin）靠拢的政治人物「正在失去公众信任，也正在输掉选举」。
-
-泽伦斯基昨天抵达英国访问，寻求「深化」与伦敦的合作，预计今天与英国首相柏南（Andy Burnham）会晤。?
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e7%a7%b0%e4%bf%84%e5%86%9b%e6%88%98%e5%9c%ba%e5%a4%84%e5%a2%83%e3%80%8c%e6%95%b0%e5%b9%b4%e6%9d%a5%e6%9c%80%e5%bc%b1%e3%80%8d%e3%80%80%e5%90%81%e5%8d%8e%e5%ba%9c%e6%96%bd%e5%8e%8b%e8%8e%ab%e6%96%af%e7%a7%91/92501332)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

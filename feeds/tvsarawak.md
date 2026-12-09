@@ -1,3 +1,71 @@
+## 程明智：阿邦佐盼诗巫未来五年焕然一新
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg&q=75)
+
+（诗巫9日讯）砂盟柏拉旺区候选人拿督程明智表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里已听取诗巫人民对发展的诉求，并希望通过推动大型发展计划，让诗巫未来五年展现不一样的面貌。
+
+他今晚出席诗巫中央市场小贩中心会员联欢晚会时指出，诗巫人民希望城市发展能够追上美里、民都鲁及古晋，因此阿邦佐哈里已关注当地人民的声音，并有意推动诗巫转型与发展。
+
+他说，诗巫5个砂盟候选人将代表砂盟团队，配合砂政府推动各项发展计划，确保阿邦佐哈里为诗巫规划的改革与发展方向能够顺利落实。
+
+他希望，有关发展计划能够从明年开始逐步落实，让诗巫在未来五年迎来新的发展与改变。
+
+对此，程明智呼吁选民于12月12日投票日踊跃投票，并表示诗巫未来的发展方向，需要各方共同努力。
+
+> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 刘可杰：经济与基建并进 推动诗巫持续发展
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-21.25.28.jpeg&q=75)
+
+（诗巫9日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年将继续以人民需求为优先，推动峇旺阿山经济发展与基础设施建设同步进行，让当地更好地融入诗巫整体发展。
+
+他今晚出席诗巫中央市场小贩中心会员联欢晚会时指出，过去一直秉持脚踏实地的态度服务人民，未来也将继续努力，为诗巫及峇旺阿山争取更多发展机会。
+
+刘可杰表示，未来将专注于3个方向，包括积极为人民争取发展机会、贴近民众协助解决生活问题，以及在人民面对问题或政府部门服务不足时，扮演人民的代议士。
+
+他也希望把人民的心声带入砂拉越立法议会，争取更多资源，推动诗巫持续发展。
+
+他指出，未来5年对诗巫的发展非常重要，经济与基础设施必须同步提升，才能为当地带来更多发展机会。
+
+他也呼吁峇旺阿山选民于12月12日投票日履行公民责任，并表示每一张选票都是推动诗巫发展的重要力量。
+
+刘可杰感谢出席者的支持，并希望与人民携手合作，共同推动诗巫迈向更好的未来。
+
+> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂政府秉持“色盲”原则 钱进一：各族一视同仁
+
+*2026-12-09*
+
+砂盟武吉阿瑟区候选人钱进一指出，砂拉越政府在砂总理拿督巴丁宜丹斯里阿邦佐哈里领导下，落实各项惠民政策时秉持不分种族原则，确保马来族、马兰诺族、伊班族及华族等各族砂子民，都能公平享有政府提供的福利与援助。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-21.28.28.jpeg&q=75)
+
+他说，砂政府与联邦政府在政策执行方面有所不同，砂政府强调不以种族作为援助与政策受惠的区分标准，而是希望所有砂子民都能获得公平对待。
+
+钱进一今晚出席诗巫中央市场小贩中心会员联欢晚会时表示，过去5年，砂政府推行多项惠民政策，包括砂基本需求援助计划、肯雅兰金卡，以及乐龄人士健康福利计划等。
+
+他也指出，砂政府于2026年推出免费高等教育计划，涵盖砂拉越4所大学的64个科系，让符合资格的砂子民能够免费接受高等教育，相关费用由砂拉越政府承担。
+
+此外，符合条件的学生每年也可获得1万5000令吉援助，进一步减轻家庭的教育负担。
+
+钱进一强调，砂拉越的发展成果应由各族人民共同分享，政府推行政策的核心理念，是不分种族背景，让所有砂子民都能享有平等机会。
+
+他表示，砂未来5年仍有进一步发展的空间，并希望人民继续团结，在阿邦佐哈里领导的团队带领下，推动砂拉越迈向更高的发展水平。
+
+> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民
 
 *2026-12-09*
@@ -57,156 +125,6 @@
 莫哈末卡立表示，7名嫌犯已被军方扣留，并移交警方作进一步调查及采取后续行动。
 
 > 原文出處：[拿笃海域截可疑快艇 军方扣7人起获6枪](https://www.tvsarawak.my/2026/12/09/%e6%8b%bf%e7%ac%83%e6%b5%b7%e5%9f%9f%e6%88%aa%e5%8f%af%e7%96%91%e5%bf%ab%e8%89%87-%e5%86%9b%e6%96%b9%e6%89%a37%e4%ba%ba%e8%b5%b7%e8%8e%b76%e6%9e%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 黄鸿圣：竞选交锋须讲事实 政治指控应凭证据
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-4.57.55-PM-4.jpeg&q=75)
-
-（古晋9日讯）针对政治对手就国际美食大会开销及门牌税调涨所提出的质疑，砂盟朋岭选区候选人拿督黄鸿圣强调，政治监督必须建立在事实与证据之上，任何涉及公共资金及民生政策的指控，都应经过查证。
-
-他说，选举是让候选人阐述施政理念、服务表现及未来发展规划的平台，因此，候选人必须对本身在竞选期间发表的言论负责，在提出质疑与批评时，也有责任提供相关证据。
-
-黄鸿圣今日在砂人联党召开记者会时，针对政治对手近日在竞选讲座上提出的多项质疑，逐一作出回应。
-
-“政治演说可以有不同表达方式，包括表演及歌唱，但涉及公共政策、公共资金及民生课题言论，必须秉持负责任态度，避免未经查证的消息引起民众不必要的忧虑。”
-
-针对古晋美食协会及国际美食大会的拨款争议，黄鸿圣澄清，第三届联合国教科文组织国际美食之都大会的实际开销为60万令吉，而非政治对手所指的90万令吉。
-
-他解释，古晋美食协会于2022年5月成立，旨在配合古晋于2021年获得联合国教科文组织创意美食之都殊荣，负责协调及落实各项美食相关活动。
-
-他说，该协会汇集政府机构、厨师、小贩、农民、食品生产商及企业家，共同推动古晋美食产业发展，并非为了获取特定活动拨款而成立。
-
-“市政局与该协会保持密切合作，是为了履行古晋作为联合国教科文组织创意美食之都的相关承诺，而担任委员会成员，并不意味着有关人士从中获取个人经济利益。”
-
-黄鸿圣表示，有关大会吸引来自26个国家、40个美食之都约200名代表齐聚古晋，同时配合举办国际烹饪赛事，吸引多名国际知名厨师参与。
-
-他说，古晋在获得创意美食之都殊荣短短4年内，便成功争取主办这项国际盛会，实属难得。
-
-他认为，举办国际美食活动不仅有助于提升古晋的国际知名度，也为本地餐饮业者及相关产业创造更多交流与发展机会。
-
-针对有关大会的财务报告，黄鸿圣解释，根据相关程序，财务账目须在财政年度结束后完成审计，目前有关工作正按计划进行。
-
-“最终财务报告完成后，将先提交市政局，随后呈交砂政府进行审计。”
-
-他强调，最终财务报告尚未完成，并不意味着缺乏问责机制，每一笔开销均有正式发票、付款凭单、银行记录及委员会批准文件作为依据。
-
-他指出，有关多层审批机制旨在确保公共资金使用及决策过程具备透明度与问责性。
-
-质疑门牌税调涨说法 黄鸿圣促对手出示证据
-
-另一方面，针对政治对手在竞选讲座上声称明年门牌税将调涨的言论，黄鸿圣质疑有关说法的依据，并促请对方出示相关主管部门的正式文件或决定。
-
-“门牌税是否调整，涉及主管部门权限及相关行政程序，并非单凭个人言论便能确定。”
-
-他认为，任何涉及民生及公共政策的消息，都应事先向相关主管部门查证，而非在竞选期间发表未经证实言论，引起民众不必要的担忧。
-
-黄鸿圣也批评政治对手在选举期间抛出类似民生课题，可能让选民误以为未来生活负担将进一步加重。
-
-他强调，候选人有责任向人民传达准确资讯，若对公共政策存有疑问，应通过事实与证据提出质疑。
-
-此外，黄鸿圣也促请政治对手公布过去的服务成绩单，向民众交代服务表现，以及未来拟落实的发展计划。
-
-他强调，政治监督是民主制度的重要一环，但必须建立在事实与证据之上。候选人应以负责任态度回应公共议题，让选民能依据准确资讯、服务表现及发展规划作出判断。
-
-> 原文出處：[黄鸿圣：竞选交锋须讲事实 政治指控应凭证据](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e9%b8%bf%e5%9c%a3%ef%bc%9a%e7%ab%9e%e9%80%89%e4%ba%a4%e9%94%8b%e9%a1%bb%e8%ae%b2%e4%ba%8b%e5%ae%9e-%e6%94%bf%e6%b2%bb%e6%8c%87%e6%8e%a7%e5%ba%94%e5%87%ad%e8%af%81%e6%8d%ae/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂门牌税明年不涨 沈桂贤斥火箭误导
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-4.57.55-PM-3.jpeg&q=75)
-
-（古晋9日讯）砂副总理兼砂公共卫生、房屋及地方政府部长拿督阿玛沈桂贤驳斥反对党在竞选期间有关砂门牌税即将调涨的言论，指有关说法误导民众，并强调全砂27个地方议会2027年门牌税税率将维持不变。
-
-他透露，自己已于11月25日签署全砂27个地方议会2027年门牌税税率文件，目前正等待部门完成宪报公布程序，以便有关税率于明年1月正式生效。
-
-也是砂盟石角区候选人的沈桂贤今日在砂人联党总部召开记者会时，如是表示。
-
-“我早在11月25日便通过脸书公布有关消息，但仍有人在未经查证情况下发表门牌税即将调涨的言论，误导民众。”
-
-他强调，即使砂政府目前处于看守政府阶段，各项行政工作仍必须如常运作，包括签署地方议会门牌税税率文件，以确保相关政策能在明年顺利落实。
-
-他指出，一旦有关税率正式通过宪报公布，即使明年地方政府部长的人选有所变动，已公布的税率仍将依法生效。
-
-沈桂贤表示，砂地方议会的门牌税税率自1970年代以来一直维持不变，与西马许多地方议会多次调涨门牌税情况形成对比。
-
-“西马部分地方议会调涨门牌税，主要是受到员工薪资、割草服务及街道照明电费等营运成本上涨影响。”
-
-他指出，在马来西亚，沙巴及砂拉越在地方政府事务方面享有自主权，而砂门牌税也处于全国较低水平。
-
-此外，已故前砂首长丕显斯里阿德南于2016年推行的门牌税减免政策，也在现任砂总理拿督巴丁宜丹斯里阿邦佐哈里领导下延续至今。
-
-沈桂贤指出，砂政府根据不同年度门牌税金额，提供不同幅度减免，其中部分住户甚至可享有全额豁免。
-
-50令吉及以下（100%） 50令吉01仙至100令吉（90%） 100令吉01仙至150令吉（80%） 150令吉01仙至200令吉（70%） 200令吉01仙至250令吉（60%） 250令吉01仙至700令吉（从50%逐级递减至10%）
-
-其中，年度门牌税为50令吉及以下的合资格住户，不仅可享有全额豁免，过去所累积的相关欠款也获得豁免。
-
-他解释，门牌税金额因房屋估值等因素而有所不同，并以石角人民房屋计划（RPR Batu Kawa）的单层排屋为例，有关房屋原本每年须缴付96令吉80仙门牌税，在享有90%减免后，每年仅需缴付9令吉68仙。
-
-另一方面，沈桂贤指出，过去10年来，他作为石角区民选代议士，已为石角人民房屋计划争取约2500万令吉拨款，用于提升当地1445间房屋的前后排水系统。
-
-他说，当地排水系统已有逾40年、近50年未曾进行提升工程，因此有必要通过基础设施建设，改善居民的居住环境。
-
-按照有关拨款金额计算，平均每间房屋获得约1万7300令吉排水系统提升工程投入。
-
-> 原文出處：[砂门牌税明年不涨 沈桂贤斥火箭误导](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e9%97%a8%e7%89%8c%e7%a8%8e%e6%98%8e%e5%b9%b4%e4%b8%8d%e6%b6%a8-%e6%b2%88%e6%a1%82%e8%b4%a4%e6%96%a5%e7%81%ab%e7%ae%ad%e8%af%af%e5%af%bc/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## MA63三大核心事项未解 沈桂贤：砂坚定争取权益
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-10.jpg&q=75)
-
-（古晋9日讯）砂人联党主席拿督阿玛沈桂贤指出，《1963年大马建国契约》旗下多项权益诉求虽已取得进展，但医疗自主权、教育自主权及财政拨款公式等三大核心事项仍未获得最终解决，有待砂政府与联邦政府进一步协商。
-
-他表示，尽管联邦政府近年来已提高给予砂拨款，但砂仍有应得财政权益尚待落实，以让人民从中受惠，并进一步推动砂发展。
-
-也是砂盟石角区候选人的沈桂贤今日在砂人联党总部召开记者会时，如是指出。
-
-“砂在争取MA63权益过程中，已陆续解决部分相对容易处理的事项，但剩余核心课题仍具有一定挑战，需要持续推动及跟进。”
-
-他认为，砂政府若获得强有力的民意授权，将有助于强化砂在与联邦政府协商时的地位，并加快尚未解决的权益诉求取得进展。
-
-回顾砂争取MA63权益历程，沈桂贤指出，已故前砂首长丕显斯里阿德南在推动砂人民认识MA63，以及争取砂应有权益方面，扮演着重要角色。
-
-他忆述，已故沙巴MA63权益倡议人士Zainnal Ajamain于2016年联系他，并于同年7月9日在砂人联党总部举行《The Grand Design》新书推介礼。
-
-他说，该书引起阿德南关注，随后阿德南要求他查阅砂人联党历史档案，寻找与马来西亚成立有关的历史文件及往来书信。
-
-“其中包括新加坡前总理李光耀当年致函时任砂人联党主席丹斯里王其辉，寻求砂人联党支持成立马来西亚的历史书信。”
-
-同时，刘会耀上议员也自费从英国档案馆取得相关历史文件，并将资料交予阿德南，作为研究及争取砂权益的参考。
-
-沈桂贤表示，阿德南不仅唤起砂人民对MA63的认识，也通过实际行动提高人民对砂历史及权益意识。
-
-“其中，阿德南于2016年宣布将每年7月22日列为砂公共假期，以纪念砂取得自治的历史时刻，并加强人民对砂历史地位的认识。”
-
-谈及联邦宪法修正案，沈桂贤指出，希盟政府于2019年提出涉及沙砂地位的修宪法案，但砂盟国会议员当时认为修正内容并不完善，因此选择弃权，最终法案未能获得三分之二多数支持。
-
-直到2021年，时任首相署部长（国会及法律事务）、现任砂元首敦旺朱乃迪推动MA63相关联邦宪法修正案，并成功获得国会三分之二多数支持。
-
-有关修宪法案于2021年12月14日获得国会下议院通过，并于同月23日获得上议院通过，随后于2022年2月11日正式生效。
-
-沈桂贤认为，此次修宪进一步明确砂在马来西亚联邦中的地位，也为砂持续争取MA63旗下权益奠定更明确的宪法基础。
-
-“尽管修宪取得重要进展，但砂争取MA63权益工作尚未结束，尤其是医疗、教育及财政方面，仍有多项课题有待落实。”
-
-另一方面，沈桂贤认为，国内部分地区面临政治分歧与社会两极化挑战，而砂团结、稳定与社会和谐，则是推动地方发展及吸引国际投资的重要因素。
-
-他也以日本软银集团（SoftBank）参与砂人工智能基础设施发展计划为例，说明砂在吸引国际投资方面所具备的发展潜力。
-
-沈桂贤也呼吁砂华社及各族人民继续维护团结、和谐与包容精神，共同推动砂长远发展。
-
-> 原文出處：[MA63三大核心事项未解 沈桂贤：砂坚定争取权益](https://www.tvsarawak.my/2026/12/09/ma63%e4%b8%89%e5%a4%a7%e6%a0%b8%e5%bf%83%e4%ba%8b%e9%a1%b9%e6%9c%aa%e8%a7%a3-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%a0%82%e5%9d%9a%e5%ae%9a%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -286,50 +204,54 @@ Katanya, sokongan kepada calon GPS pada Pilihan Raya Umum (PRU) DUN Sarawak ke-1
 
 
 ---
-## Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’
+## Annuar hargai kehadiran pemimpin PBB bantu jentera GPS di Sibu
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T212551.938.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T223307.322.jpg&q=75)
 
-BA’KELALAN, 8 Dis: Potensi Ba’kelalan sebagai destinasi agropelancongan wajar dikaji secara menyeluruh bagi membangunkan kawasan tanah tinggi itu sebagai destinasi pelancongan berasaskan pertanian, seumpama Tanah Tinggi Cameron di Pahang.
+SIBU, 8 Dis: Semangat setiakawan dan perpaduan dalam kalangan pemimpin serta ahli Parti Pesaka Bumiputera Bersatu (PBB) menjadi kekuatan penting dalam usaha Gabungan Parti Sarawak (GPS) meraih kemenangan besar di kerusi Dewan Undangan Negeri (DUN) Nangka pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
 
-Calon Gabungan Parti Sarawak (GPS) DUN Ba’kelalan, Baru Bian berkata cadangan tersebut pernah disampaikan kepada Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah sebelum ini.
+Calon GPS bagi kerusi DUN Nangka, Datuk Dr. Annuar Rapaee yang juga Naib Presiden PBB, menghargai kesudian rakan seperjuangan yang turun padang secara sukarela membantu jentera parti di Sibu.
 
-“Saya berkata kepada beliau saya percaya Ba’kelalan mampu menjadi ‘Cameron of Sarawak’ dan menteri yang bertanggungjawab, Abdul Karim berkata mereka akan ke kawasan ini untuk mengkaji,” katanya pada Program Pemimpin Bersama Rakyat di Buduk Nur di sini, hari ini.
+Menurutnya, kehadiran pemimpin dan ahli parti dari kawasan lain membuktikan keutuhan perpaduan PBB, khususnya ketika rakan seperjuangan memerlukan sokongan.
 
-Menurut beliau, Ba’kelalan mempunyai kelebihan dari segi kesuburan tanah yang menyumbang kepada penghasilan produk pertanian tempatan berkualiti tinggi, termasuk beras Adan dan kopi Arabica.
+Beliau berkata, kemenangan dengan majoriti besar penting bagi mengukuhkan kedudukan PBB sebagai parti tonggak GPS, selain memperlihatkan kekuatan kerjasama bersama komponen lain, Parti Rakyat Bersatu Sarawak (SUPP) dan Parti Demokratik Progresif (PDP).
 
-Sehubungan itu, beliau menggalakkan masyarakat setempat, khususnya golongan belia agar merebut peluang untuk meneroka potensi hasil pertanian tempatan sebagai sumber ekonomi.
+“Jadi orang akan hormat dengan kita apabila orang hormat dengan kita senang kita hendak bekerjasama dengan mana-mana pihak sebab inilah hakikatnya kemenangan bukan untuk saya bukan untuk kemenangan peribadi tetapi ia adalah merupakan suatu kemenangan untuk perjuangan parti PBB di bandar Sibu.
 
-“Anak muda, ini sesuatu yang sangat unik, malah boleh bertanam bunga juga,” katanya.
+“Satu-satunya kerusi yang di bawah PBB di Sibu sebab itu kita bukan sahaja perlu mempertahankan tetapi kita harus memenangkan parti ini sebagai parti tunggak dalam pilihan raya ini,” katanya ketika berucap pada Program BBQ Pemuda PBB DUN Nangka di sini, malam ini.
 
-Katanya, kawasan tanah tinggi itu juga pernah menjadi lokasi penanaman buah-buahan seperti epal dan strawberi, didorong keadaan cuaca yang sesuai untuk tanaman berkenaan. -TVS
+Dalam pada itu, Annuar turut merakamkan penghargaan kepada seluruh jentera GPS DUN Nangka yang telah bekerja keras sepanjang tempoh kempen dan berharap mereka terus mengekalkan komitmen serta fokus menjelang hari pengundian pada 12 Disember ini.
 
-> 原文出處：[Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’](https://www.tvsarawak.my/2026/12/08/kaji-potensi-bakelalan-sebagai-cameron-of-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Katanya, setiap jentera perlu memastikan ahli keluarga dan penyokong terdekat keluar mengundi bagi membantu mencapai kemenangan yang disasarkan.
+
+Program itu turut dihadiri Penolong Bendahari Agung PBB, Datuk Dr. Ripin Lamat; Ahli Majlis Kerja Tertinggi (MKT) PBB, Datuk Mohammad Razi Sitam; Ahli Majlis Tertinggi PBB merangkap Penolong Setiausaha Pemuda PBB Sarawak, Mohamad Shafizan Kepli; Ketua Penerangan Pergerakan Pemuda PBB Sarawak, Royston Valentine; serta Exco Pergerakan Pemuda PBB, Awang Nashfarini Awang Sarbini yang memenangi kerusi DUN Beting Maro.-TVS
+
+> 原文出處：[Annuar hargai kehadiran pemimpin PBB bantu jentera GPS di Sibu](https://www.tvsarawak.my/2026/12/08/annuar-hargai-kehadiran-pemimpin-pbb-bantu-jentera-gps-di-sibu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong
+## Projek RTP tingkat keselesaan penduduk kampung data Kakus
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot_20261208_181730.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png&q=75)
 
-SARATOK, 8 Dis: Kerajaan Sarawak memperuntukkan RM397 juta untuk menaik taraf Loji Rawatan Air Kaki Wong dan Loji Rawatan Air Lubau, sekali gus menggandakan kapasiti pengeluaran air terawat kedua-dua loji daripada 60 juta kepada 120 juta liter sehari apabila projek siap.
+BELAGA, 9 Dis: Pelaksanaan projek Program Transformasi Luar Bandar (RTP) memberi peluang kepada penduduk Kampung Data Kakus menikmati kediaman lebih selesa menerusi pembinaan rumah panjang baharu.
 
-Menteri Utiliti dan Telekomunikasi Sarawak, Dato Sri Julaihi Narawi, berkata RM234 juta diperuntukkan bagi projek di Kaki Wong untuk memenuhi keperluan bekalan air yang semakin meningkat di Saratok, Debak, Pusa dan Beladin.
+Uyang Rejun berkata, bantuan kerajaan berupa bahan binaan seperti batu bata, simen dan pasir membantu mengurangkan beban kewangan penduduk, terutama di kawasan pedalaman yang berdepan cabaran pengangkutan.
 
-“Usaha untuk menggandakan kapasiti loji ini memerlukan kos RM234 juta, maknanya loji itu akan dapat membekalkan 60 juta liter air sehari,” katanya ketika berucap pada majlis pecah tanah projek menaik taraf Loji Rawatan Air Kaki Wong dan Lubau serta Bekalan Air Betong di sini, hari ini.
+Katanya, kemudahan penghantaran bahan binaan oleh kontraktor turut memudahkan proses pembinaan.
 
-Projek di Kaki Wong merangkumi pembinaan loji baharu berkapasiti 30 juta liter sehari, berserta kemudahan sokongan dan kuarters kakitangan. Loji baharu itu akan menambah kapasiti pengeluaran sedia ada sebanyak 30 juta liter sehari.
+Nomi Rejun pula berkata, rumah baharu itu memberi ruang lebih selesa kepada keluarganya yang mempunyai ramai ahli, sekali gus membolehkan kehidupan seharian lebih teratur.
 
-Projek itu turut meliputi kerja menaik taraf Stesen Pam Penggalak Melupa dan Tenggalat, pembinaan takungan baharu berkapasiti tujuh juta liter di Bajau serta pemasangan saluran paip dari Stesen Pam Penggalak Tenggalat ke takungan berkenaan.
+Sementara itu, Otam Liling menyifatkan bantuan berkenaan sebagai peluang menyediakan kediaman untuk keluarga dan generasi akan datang.
 
-Julaihi berkata, projek menaik taraf Loji Rawatan Air Lubau bernilai RM163 juta pula akan meningkatkan kapasiti pengeluaran daripada 30 juta kepada 60 juta liter sehari bagi menampung keperluan penduduk di Betong dan Spaoh.
+Beliau turut menzahirkan penghargaan atas bantuan yang diterima, khususnya sebagai penduduk berusia yang memerlukan sokongan dalam membina rumah.
 
-Projek yang mempunyai tempoh pelaksanaan 30 bulan itu turut merangkumi pembinaan muka sauk air mentah baharu dan takungan pengimbang berkapasiti 23 juta liter.
+Ketiga-tiga penduduk itu ditemui pada Majlis Simbolik Perasmian Tapak dan Struktur Projek Rumah Panjang Baharu Rumah Pelasan Fasa 1 (Long Kabuk), Kampung Data Kakus.
 
-“Jadi Betong sebagai sebahagian dari wilayah selatan, kita ada loji Lubau yang sekarang ini kapasitinya 30 juta liter air sehari, tetapi kita menambah Loji Rawatan Air Lubau itu supaya ditingkatkan kepada 60 juta liter air sehari dengan kos RM163 juta, dan sekarang berada hampir 60 peratus siap dari segi fizikalnya,” katanya. – TVS
+Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan kesejahteraan penduduk luar bandar menerusi penyediaan kediaman lebih selesa dan kemudahan asas. -TVS
 
-> 原文出處：[RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong](https://www.tvsarawak.my/2026/12/08/rm397-juta-naik-taraf-loji-kaki-wong-dan-lubau-perkukuh-bekalan-air-di-bahagian-betong/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
