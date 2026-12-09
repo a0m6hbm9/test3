@@ -288,6 +288,16 @@ Manchester United's Champions League game passes off without incident but they a
 
 
 ---
+## Loss to Barca shows how Man City have fallen behind - and they could fall further
+
+*2026-12-09*
+
+Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.
+
+> 原文出處：[Loss to Barca shows how Man City have fallen behind - and they could fall further](https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Klitschko predicts victory for 'powerhouse' Joshua
 
 *2026-12-08*

@@ -1,3 +1,31 @@
+## 美财长称伊朗若攻击美军或盟友　将招致毁灭性回应
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509330.jpg%3Fver%3D1c8385ab&q=75)
+
+（法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
+
+贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
+
+这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
+
+财政部发表声明说，这项新制裁主要针对与乌克兰前国会议员巴伦丝基（Viktor Baranskyi）有关的一系列空壳公司及航运仲介网络，此网络据说曾协助运送与伊朗伊斯兰革命卫队（IRGC）有关的石油货物。
+
+声明指出，遭财政部制裁的所谓「巴兰斯基网络」（Baranskyi Network）据称透过多名俄罗斯籍及「亲俄」乌克兰籍人士运作，涵盖设于摩尔多瓦和香港的企业，以及至少8家位于英国的公司。
+
+贝森特表示：「随着（伊朗）影子舰队遭受重创、经济命脉被切断，加上美国战争部在伊朗家门口成功实施封锁，伊朗如今已无计可施。在『经济放逐行动』（Operation Economic Outcast）之下，我们将继续追查伊朗政权的网络，确保它一滴石油也卖不出去。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美财长称伊朗若攻击美军或盟友　将招致毁灭性回应](https://www.swissinfo.ch/chi/%e7%be%8e%e8%b4%a2%e9%95%bf%e7%a7%b0%e4%bc%8a%e6%9c%97%e8%8b%a5%e6%94%bb%e5%87%bb%e7%be%8e%e5%86%9b%e6%88%96%e7%9b%9f%e5%8f%8b%e3%80%80%e5%b0%86%e6%8b%9b%e8%87%b4%e6%af%81%e7%81%ad%e6%80%a7%e5%9b%9e%e5%ba%94/92509343)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力
 
 *2026-12-08*
@@ -1613,29 +1641,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[美军打击加勒比海船只　击毙两名毒品恐怖分子](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e6%89%93%e5%87%bb%e5%8a%a0%e5%8b%92%e6%af%94%e6%b5%b7%e8%88%b9%e5%8f%aa%e3%80%80%e5%87%bb%e6%af%99%e4%b8%a4%e5%90%8d%e6%af%92%e5%93%81%e6%81%90%e6%80%96%e5%88%86%e5%ad%90/92497523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 甘比亚大选　现任总统巴罗赢得第3任期
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497464.jpg%3Fver%3Df52e94cb&q=75)
-
-（法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
-
-独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

@@ -320,7 +320,7 @@ F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 
 
 ---
-## france
+## 法国政府绕过国会表决通过部分预算案 面对不信任动议
 
 *2026-12-09*
 
@@ -350,7 +350,7 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 
 不过，在法国下议院拥有最多议席的极右翼国民联盟则表示，可能会有条件地支持政府继续执政。目前在法国总统选举处于领先地位的国民联盟领袖勒庞（Marine Le Pen）说，比起完全没有预算案，他们宁愿接受一份糟糕、但可以在她上台后，就能修改的预算案。
 
-> 原文出處：[france](https://www.8world.com/world/french-govt-faces-no-confidence-vote-after-forcing-through-partial-budget-3363991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[法国政府绕过国会表决通过部分预算案 面对不信任动议](https://www.8world.com/world/french-govt-faces-no-confidence-vote-after-forcing-through-partial-budget-3363991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -375,6 +375,10 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 今年以来，已有十人在纽约市地铁系统发生的罪案和袭击事件丧命，去年全年则只有四人。
 
 尽管如此，当地警方指出，不包括冠病疫情期间，截至目前，今年是纽约市地铁系统过去15年来、治安第二好的一年。
+
+![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
+
+![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
 
 > 原文出處：[中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://www.8world.com/world/new-york-police-dept-sends-more-officers-to-patrol-subway-after-deadly-3363981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1364,6 +1368,46 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
+## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_simuliu_robertdowneyjr.jpg%3Fitok%3DK-tmQrAC&q=75)
+
+Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
+
+（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
+
+Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
+
+然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
+
+短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
+
+2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
+
+![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
+
+![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
+
+![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
+
+![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！
 
 *2026-12-08*
@@ -1914,110 +1958,6 @@ Great World新店 地址：Great World, 1 Kim Seng Promenade, #B1-106/107，Sing
 
 
 ---
-## 不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3Dv33ikl8A&q=65)
-
-想念曼谷街头的打抛猪肉饭、泰式炒粿条、咖喱饭和炸鸡？以后不必飞泰国，在乌节路就能过过瘾！
-
-新加坡首个泰式美食街Soi Stories将于明天（9日）在The Centrepoint正式开张，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个由泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）参与策划和研发的原创餐饮品牌。从早餐、街头小吃到家常料理和传统甜点，一站式探索泰国人的日常饮食。
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_2.jpg%3Fitok%3DaTjIFUqT&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_1.jpg%3Fitok%3DfAhq9aDe&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_3.jpg%3Fitok%3D0FePDYTF&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_4.jpg%3Fitok%3Dj6bVEE2U&q=75)
-
-“Soi”在泰语中意指街巷，Soi Stories的空间设计便以曼谷大街小巷的街边食肆为灵感，错落有致的店面、带有岁月痕迹的装潢、复古色调和绿植，营造出曼谷街头的烟火气。
-
-美食街设有270个座位，包括可容纳多达10人的泰式凉亭用餐区，适合一家大小或三五好友聚餐。现场也设有专属表演舞台，为用餐体验增添泰国风情。
-
-这里虽然走的是街头美食路线，点餐方式却相当现代化，只需坐在座位上扫描QR码，即可选点不同摊位的美食，无须逐一排队。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DtBMnb-wg&q=75)
-
-为Soi Stories掌舵的Chef Ton，是泰国餐饮界的代表人物之一。他在曼谷主理的Le Du和Nusara，双双在《2026泰国米其林指南》中摘下一星。
-
-土生土长的曼谷人，Chef Ton从小深受母亲和祖母的家常料理熏陶，后来赴美国修读厨艺，曾在纽约知名米其林星级餐厅Eleven Madison Park、The Modern及Jean-Georges工作。他也是泰国电视美食节目的熟面孔，曾担任“Top Chef Thailand”等节目的评审和导师。
-
-这次，他将目光投向泰国人百吃不厌的平民美食。
-
-在Chef Ton看来，泰国街头美食不只关乎食物和食谱，更反映当地人的故事、文化与生活方式。他希望通过Soi Stories能让食客认识曼谷街头美食背后的饮食传统，因为每个摊位背后，都有一个值得诉说的故事。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-1.jpeg%3Fitok%3DmMzXdFM6&q=75)
-
-喜欢打抛肉饭的话，可以留意来自曼谷的Khun Chui Kaprow，这也是Chef Ton私心喜爱的品牌。
-
-专攻泰国国民美食Pad Kaprow的Khun Chui Kaprow，讲究大火快炒、现点现做，以辣椒、咸香调味和圣罗勒（holy basil）炒出标志性的香气。招牌美食包括打抛猪肉碎饭配煎蛋、打抛脆皮猪肉及打抛牛肉。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
-
-另一家来自曼谷的获奖品牌Kua Kai Ai Khao，主打本地食客或许比较陌生的泰式香脆炒粿条（Guay Tiew Kua Gai）。
-
-这道带有华人饮食文化色彩的泰国街头美食，和大家熟悉的Pad Thai不同，以宽粿条搭配鸡肉和鸡蛋大火翻炒，讲究镬气、微焦的边缘及香脆口感，十分考验厨师掌控火候的功力。
-
-品牌由拥有国际餐饮厨房工作经验的Chef Oat创立，这次带来经典版、香脆版和传统版3种炒粿条，让你探索同一道街头美食的不同风味。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
-
-9个原创餐饮品牌中，颇有意思的是主打泰式咖喱饭的Mor Khao Mor Gaeng。
-
-这个设于美食街内的迷你餐厅，概念有点类似新加坡人熟悉的“菜饭”，却更着重呈现泰国家常饭桌上的丰富滋味，灵感源自主厨母亲和祖母当年为他烹煮的家常菜。
-
-你可按个人喜好搭配不同咖喱和配菜，包括泰式青咖喱、红咖喱鸭肉及马沙曼咖喱（Massaman Curry）等，感受泰国家庭料理的魅力。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-4.jpeg%3Fitok%3DXnW9eWPO&q=75)
-
-Talad Guay Jub（图：商家提供）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-5.jpeg%3Fitok%3DKJuBOqxi&q=75)
-
-Heng Dee Fishball（图：商家提供）
-
-爱吃面食的人，可到Siam Beef Co.品尝从泰式船面汲取灵感的牛肉面，主打浓郁汤底和软嫩牛肉；或到Phad Thai Arai来一份由Chef Ton调配酸、甜、咸滋味的经典泰式炒河粉。
-
-想尝试不一样的泰式面食，不妨试试Talad Guay Jub的泰式粿汁，以卷状粿条搭配胡椒味浓郁的汤底。Heng Dee Fishball则主打手工泰式鱼丸和面食，也带来色泽鲜明的泰式红汤面Yen Ta Fo。
-
-少不了的还有BKK Fried Chicken的泰式蒜香炸鸡，主打外皮香脆、肉质多汁，适合点上一份与亲友分享。
-
-Soi Stories每天7.30am就开始营业，想换换早餐口味，也有不少选择。
-
-Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Chef Ton秘方制作的手工猪肉丸。Khao Chao则为新加坡人熟悉的咖啡配吐司早餐组合注入泰国风味。
-
-餐后想来点甜的，可到Mae Ka-nom寻找泰国传统市集里色彩缤纷的甜点和小吃，部分甜点会在你面前新鲜制作。
-
-除了美食，Soi Stories也设有自家泰式饮料吧Nam Jai，供应泰式饮料、创意茶饮及啤酒。
-
-此外，这里引进新加坡首个设有6个出啤酒龙头（beertap）的Chang啤酒系统。除了经典的Chang Classic，还能喝到首次在本地以生啤形式推出、由Soi Stories独家供应的Chang Espresso和Chang Cold Brew。
-
-吃饱喝足后，还能到泰式快闪零售店Sarapad Thai逛逛。开业初期将带来约20至30款由泰国设计及制造的手工、小批量生产生活用品，另有泰国干货及特色纪念品，让你在享受泰国美食之余，也能把泰式生活风情带回家。
-
-配合12月9日开幕，Soi Stories将联手Chang Beer及F&N推出一系列优惠，包括招牌美食与饮料搭配优惠、生啤特价及赠品活动。
-
-你也可参与Soi Stories与F&N推出的美食集章活动，集齐11个美食印章，即可获得联名限定礼品。开幕庆祝活动还将送出Sarsi汽水搭配Magnolia冰淇淋float。
-
-地址：The Centrepoint, 176 Orchard Road, #01-33 C/D/E/F/G/H/M & #01-K5, Singapore 238843 时间：7.30am - 10pm
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint](https://www.8world.com/food/singapores-first-thai-food-street-soi-stories-opens-at-the-centrepoint-3363606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 *2026-12-07*
@@ -2469,6 +2409,110 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3Dv33ikl8A&q=65)
+
+想念曼谷街头的打抛猪肉饭、泰式炒粿条、咖喱饭和炸鸡？以后不必飞泰国，在乌节路就能过过瘾！
+
+新加坡首个泰式美食街Soi Stories将于明天（9日）在The Centrepoint正式开张，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个由泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）参与策划和研发的原创餐饮品牌。从早餐、街头小吃到家常料理和传统甜点，一站式探索泰国人的日常饮食。
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_2.jpg%3Fitok%3DaTjIFUqT&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_1.jpg%3Fitok%3DfAhq9aDe&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_3.jpg%3Fitok%3D0FePDYTF&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_4.jpg%3Fitok%3Dj6bVEE2U&q=75)
+
+“Soi”在泰语中意指街巷，Soi Stories的空间设计便以曼谷大街小巷的街边食肆为灵感，错落有致的店面、带有岁月痕迹的装潢、复古色调和绿植，营造出曼谷街头的烟火气。
+
+美食街设有270个座位，包括可容纳多达10人的泰式凉亭用餐区，适合一家大小或三五好友聚餐。现场也设有专属表演舞台，为用餐体验增添泰国风情。
+
+这里虽然走的是街头美食路线，点餐方式却相当现代化，只需坐在座位上扫描QR码，即可选点不同摊位的美食，无须逐一排队。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DtBMnb-wg&q=75)
+
+为Soi Stories掌舵的Chef Ton，是泰国餐饮界的代表人物之一。他在曼谷主理的Le Du和Nusara，双双在《2026泰国米其林指南》中摘下一星。
+
+土生土长的曼谷人，Chef Ton从小深受母亲和祖母的家常料理熏陶，后来赴美国修读厨艺，曾在纽约知名米其林星级餐厅Eleven Madison Park、The Modern及Jean-Georges工作。他也是泰国电视美食节目的熟面孔，曾担任“Top Chef Thailand”等节目的评审和导师。
+
+这次，他将目光投向泰国人百吃不厌的平民美食。
+
+在Chef Ton看来，泰国街头美食不只关乎食物和食谱，更反映当地人的故事、文化与生活方式。他希望通过Soi Stories能让食客认识曼谷街头美食背后的饮食传统，因为每个摊位背后，都有一个值得诉说的故事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-1.jpeg%3Fitok%3DmMzXdFM6&q=75)
+
+喜欢打抛肉饭的话，可以留意来自曼谷的Khun Chui Kaprow，这也是Chef Ton私心喜爱的品牌。
+
+专攻泰国国民美食Pad Kaprow的Khun Chui Kaprow，讲究大火快炒、现点现做，以辣椒、咸香调味和圣罗勒（holy basil）炒出标志性的香气。招牌美食包括打抛猪肉碎饭配煎蛋、打抛脆皮猪肉及打抛牛肉。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
+
+另一家来自曼谷的获奖品牌Kua Kai Ai Khao，主打本地食客或许比较陌生的泰式香脆炒粿条（Guay Tiew Kua Gai）。
+
+这道带有华人饮食文化色彩的泰国街头美食，和大家熟悉的Pad Thai不同，以宽粿条搭配鸡肉和鸡蛋大火翻炒，讲究镬气、微焦的边缘及香脆口感，十分考验厨师掌控火候的功力。
+
+品牌由拥有国际餐饮厨房工作经验的Chef Oat创立，这次带来经典版、香脆版和传统版3种炒粿条，让你探索同一道街头美食的不同风味。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
+
+9个原创餐饮品牌中，颇有意思的是主打泰式咖喱饭的Mor Khao Mor Gaeng。
+
+这个设于美食街内的迷你餐厅，概念有点类似新加坡人熟悉的“菜饭”，却更着重呈现泰国家常饭桌上的丰富滋味，灵感源自主厨母亲和祖母当年为他烹煮的家常菜。
+
+你可按个人喜好搭配不同咖喱和配菜，包括泰式青咖喱、红咖喱鸭肉及马沙曼咖喱（Massaman Curry）等，感受泰国家庭料理的魅力。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-4.jpeg%3Fitok%3DXnW9eWPO&q=75)
+
+Talad Guay Jub（图：商家提供）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-5.jpeg%3Fitok%3DKJuBOqxi&q=75)
+
+Heng Dee Fishball（图：商家提供）
+
+爱吃面食的人，可到Siam Beef Co.品尝从泰式船面汲取灵感的牛肉面，主打浓郁汤底和软嫩牛肉；或到Phad Thai Arai来一份由Chef Ton调配酸、甜、咸滋味的经典泰式炒河粉。
+
+想尝试不一样的泰式面食，不妨试试Talad Guay Jub的泰式粿汁，以卷状粿条搭配胡椒味浓郁的汤底。Heng Dee Fishball则主打手工泰式鱼丸和面食，也带来色泽鲜明的泰式红汤面Yen Ta Fo。
+
+少不了的还有BKK Fried Chicken的泰式蒜香炸鸡，主打外皮香脆、肉质多汁，适合点上一份与亲友分享。
+
+Soi Stories每天7.30am就开始营业，想换换早餐口味，也有不少选择。
+
+Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Chef Ton秘方制作的手工猪肉丸。Khao Chao则为新加坡人熟悉的咖啡配吐司早餐组合注入泰国风味。
+
+餐后想来点甜的，可到Mae Ka-nom寻找泰国传统市集里色彩缤纷的甜点和小吃，部分甜点会在你面前新鲜制作。
+
+除了美食，Soi Stories也设有自家泰式饮料吧Nam Jai，供应泰式饮料、创意茶饮及啤酒。
+
+此外，这里引进新加坡首个设有6个出啤酒龙头（beertap）的Chang啤酒系统。除了经典的Chang Classic，还能喝到首次在本地以生啤形式推出、由Soi Stories独家供应的Chang Espresso和Chang Cold Brew。
+
+吃饱喝足后，还能到泰式快闪零售店Sarapad Thai逛逛。开业初期将带来约20至30款由泰国设计及制造的手工、小批量生产生活用品，另有泰国干货及特色纪念品，让你在享受泰国美食之余，也能把泰式生活风情带回家。
+
+配合12月9日开幕，Soi Stories将联手Chang Beer及F&N推出一系列优惠，包括招牌美食与饮料搭配优惠、生啤特价及赠品活动。
+
+你也可参与Soi Stories与F&N推出的美食集章活动，集齐11个美食印章，即可获得联名限定礼品。开幕庆祝活动还将送出Sarsi汽水搭配Magnolia冰淇淋float。
+
+地址：The Centrepoint, 176 Orchard Road, #01-33 C/D/E/F/G/H/M & #01-K5, Singapore 238843 时间：7.30am - 10pm
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint](https://www.8world.com/food/singapores-first-thai-food-street-soi-stories-opens-at-the-centrepoint-3363606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

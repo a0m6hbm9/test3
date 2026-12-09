@@ -1,3 +1,23 @@
+## Breaking: Suppression bid flagged in Chinese spying case, court told
+
+*2026-12-09｜Sarah Gerathy*
+
+Shen Yixin was allegedly being paid to spy on figures, including senior government officials and high office holders.
+
+> 原文出處：[Breaking: Suppression bid flagged in Chinese spying case, court told](https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Research links pokies closures with fall in suicides
+
+*2026-12-09｜Elise Kinsella*
+
+The Monash University study finds the closure of a single poker machine venue "predicted" a fall in suicides in an area by up to 10 per cent.
+
+> 原文出處：[Research links pokies closures with fall in suicides](https://www.abc.net.au/news/2026-12-09/pokies-research-suicide-risk-monash-university/107477972)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Second commissioner to be appointed to Big Build royal commission
 
 *2026-12-08｜Rachel Eddie*
@@ -120,7 +140,7 @@ The race to hear the whispers of the early universe before the roar of AI data c
 ---
 ## Recovering water 'never the end goal' says Murray-Darling plan boss
 
-*2026-12-08｜Justine Longmore*
+*2026-12-08｜Justine Longmore and Selina Green*
 
 The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.
 
@@ -225,23 +245,3 @@ Victoria faces a gas shortfall by 2030, and environmental groups say gas is not 
 Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.
 
 > 原文出處：[Shoppers 'feel very vulnerable' online after Woolworths hack](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How China's spy agency turns everyday people into overseas informants
-
-*2026-12-08｜Allyson Horn, Girish Sawlani, and Phoebe Hosier*
-
-One of the world's largest spy networks has been thrust into the spotlight after being linked to several high-profile incidents. So what is China's Ministry of State Security?
-
-> 原文出處：[How China's spy agency turns everyday people into overseas informants](https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Body adapts during pregnancy without extra food or exercise, study shows
-
-*2026-12-08｜Natarsha Kallios*
-
-Adelaide University research reveals a pregnant woman's metabolism increases as the body burns more energy to support a growing baby.
-
-> 原文出處：[Body adapts during pregnancy without extra food or exercise, study shows](https://www.abc.net.au/news/2026-12-09/adelaide-research-finds-pregnancy-boosts-metabolism/107452492)｜授權：版權屬澳洲廣播公司（ABC）及公眾

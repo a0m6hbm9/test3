@@ -1,3 +1,23 @@
+## 【派對小食之選】越式炸春卷
+
+*2026-12-09*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【派對小食之選】越式炸春卷](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-vietnamese-fried-spring-rolls/yy2r3igzw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS廣東話新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-09122026/24v7iftzb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## Woolworths 及澳洲郵政網站均遭黑客入侵 近2000萬民眾資料外洩
 
 *2026-12-09*
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 不少人認識功夫，可能是透過香港電影中飛簷走壁的場面。對在雪梨教授功夫的謝智銓 (Angus) 而言，功夫是一種身體鍛鍊、品格修養，以及承載文化的傳統。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-kungfu-performance/a5irqq67z)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 維州選舉工黨面臨重大考驗 結果會否牽動新州政局？
-
-*2026-11-26*
-
-根據一項民調顯示，工黨在維州議會選舉中將會慘敗。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[維州選舉工黨面臨重大考驗 結果會否牽動新州政局？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/will-the-labor-party-suffer-a-landslide-defeat-in-the-upcoming-victorian-election/tyr5t6k8t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-2026 年 11 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-26112026/3ggt9x9qb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -1,3 +1,21 @@
+## Alisson willing to extend Liverpool stay
+
+Alisson willing to extend Liverpool stay
+
+2026-12-09 HKT 08:05
+
+![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880822_1_L_20261209073831.jpg&q=75)
+
+Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters
+
+Alisson Becker insisted he is willing to extend his stay with Liverpool as speculation whirls about the Brazilian's future. Alisson was linked with Juventus earlier this year and could sign a pre-contract agreement with a foreign club in January. The 34-year-old, whose current deal expires at the end of this season, would have no shortage of suitors if he signalled his intention to leave Anfield. But the Reds goalkeeper is adamant he would happily prolong his spell on Merseyside. "Nothing changed to me since the last time I spoke about that," Alisson told reporters on the eve of Wednesday's Champions League tie against Porto. "My will is the same, so far as I know the club thinks the same and we are talking about having something for the future. "I don't know how long it is going to take, it can take time, we can reach an agreement, we can get to a point where we cannot reach an agreement. It is football, those things happen." Alisson has made some unusually careless mistakes this season, including one that led to a goal for Sunderland in last week's win over the Black Cats. His wayward pass nearly led to a Chelsea goal in the Reds' dismal 3-0 defeat at Stamford Bridge on Saturday. But Alisson is confident his form will not be affected by the rumours about his future. "The important thing is that my will is to stay and the club is showing they want me to stay and I am very focused on keep doing my job," he said. "I don't want this to affect, to worry me, about any kind of situation because I want to deliver my best for the team and the supporters." Liverpool head into matchday six of the Champions League in fifth place and on course for the top-eight finish which would avoid an extra play-off round to reach the knockout stage. Dutch forward Cody Gakpo could be included in the squad after missing five matches with a calf problem. Liverpool and Porto will pay tribute to their former player Diogo Jota prior to the match. Jota and his brother Andre Silva, who both played for the Portuguese club, were killed in a car crash in July 2025. It is the first time the two clubs have met since the tragedy. The occasion will be marked by both team captains presenting commemorative shirts featuring Jota's image and signed by their respective squads to the forward's widow Rute Cardoso. Porto also planned to pay their own tribute at the Jota memorial outside Anfield before training at the ground on Tuesday. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Alisson willing to extend Liverpool stay](https://news.rthk.hk/rthk/en/component/k2/1880822-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Bayern stunned in Champions League as Barca beat City
 
 Bayern stunned in Champions League as Barca beat City
@@ -22,7 +40,7 @@ Edited by Cecil Wong
 ---
 ## Afghan strikes target Pakistan intelligence site
 
-Afghanistan's Defense Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan p...
+Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan p...
 
 Afghan strikes target Pakistan intelligence site
 
@@ -32,7 +50,7 @@ Afghan strikes target Pakistan intelligence site
 
 Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters
 
-Afghanistan's Defense Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes on Monday night, killing or wounding 24 Pakistani intelligence officers and military personnel. The ministry said the strikes, carried out at about 10.30 pm local time, targeted a facility linked to Pakistan's Inter-Services Intelligence agency in the Nushki area of Balochistan province. The agency is the country's main military intelligence arm. The Afghan ministry accused the targets of being involved in training Islamic State militants intent on destabilising Afghanistan and supporting exile Afghan groups that aim to return to the country and create insecurity. "According to preliminary reports, the operation left 24 Pakistani intelligence and military officers, who had been repeatedly involved in conspiracies and plots against Afghanistan, killed or wounded," Afghanistan's Defense Ministry said in English on X, adding that Pakistani military facilities sustained significant damage. Afghanistan said if Pakistani forces "once again attempt to violate Afghanistan's territory, they will face an even stronger response." Reuters could not independently confirm the details of the latest strikes, which have reignited tensions between the neighbours after repeated cross-border skirmishes since early last year. Pakistan's military did not immediately respond to a request for comment early on Wednesday. The latest strikes followed Saturday's attack on the Reko Diq copper-gold mine project in Pakistan's Balochistan province, operated by Canada's Barrick Mining, which killed eight people, including two South Africans and an Australian. The separatist Baloch Liberation Front claimed responsibility. Pakistan said its airstrikes on Afghanistan killed more than three dozen militants linked to the attack. Pakistani Information Minister Attaullah Tarar said in a statement on Tuesday those killed included Sudais Baloch, whom he accused of acting as a liaison between India's external intelligence agency and Afghanistan's Taliban rulers. India denied the allegations and urged Pakistan to address its internal problems rather than blame others. New Delhi also condemned the Pakistani airstrikes. India's Foreign Ministry did not immediately respond to a request for comment early on Wednesday. Pakistan, which like India is a nuclear-armed nation, helped establish the Afghan Taliban in the early 1990s and initially welcomed its return to power in 2021. But relations have deteriorated over Islamabad's accusations that Kabul provides safe haven to militants responsible for attacks inside Pakistan. Islamabad has repeatedly accused Kabul of harbouring Pakistani Taliban and Baloch separatist militants. Afghanistan denies the allegations and accuses Pakistan of sheltering Islamic State militants, a charge Islamabad rejects. The neighbours have engaged in repeated cross-border clashes since October 2025, with fighting escalating earlier this year and killing hundreds. (Reuters)
+Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes on Monday night, killing or wounding 24 Pakistani intelligence officers and military personnel. The ministry said the strikes, carried out at about 10.30 pm local time, targeted a facility linked to Pakistan's Inter-Services Intelligence agency in the Nushki area of Balochistan province. The agency is the country's main military intelligence arm. The Afghan ministry accused the targets of being involved in training Islamic State militants intent on destabilising Afghanistan and supporting exile Afghan groups that aim to return to the country and create insecurity. "According to preliminary reports, the operation left 24 Pakistani intelligence and military officers, who had been repeatedly involved in conspiracies and plots against Afghanistan, killed or wounded," Afghanistan's Defence Ministry said in English on X, adding that Pakistani military facilities sustained significant damage. Afghanistan said if Pakistani forces "once again attempt to violate Afghanistan's territory, they will face an even stronger response." Reuters could not independently confirm the details of the latest strikes, which have reignited tensions between the neighbours after repeated cross-border skirmishes since early last year. Pakistan's military did not immediately respond to a request for comment early on Wednesday. The latest strikes followed Saturday's attack on the Reko Diq copper-gold mine project in Pakistan's Balochistan province, operated by Canada's Barrick Mining, which killed eight people, including two South Africans and an Australian. The separatist Baloch Liberation Front claimed responsibility. Pakistan said its airstrikes on Afghanistan killed more than three dozen militants linked to the attack. Pakistani Information Minister Attaullah Tarar said in a statement on Tuesday those killed included Sudais Baloch, whom he accused of acting as a liaison between India's external intelligence agency and Afghanistan's Taliban rulers. India denied the allegations and urged Pakistan to address its internal problems rather than blame others. New Delhi also condemned the Pakistani airstrikes. India's Foreign Ministry did not immediately respond to a request for comment early on Wednesday. Pakistan, which like India is a nuclear-armed nation, helped establish the Afghan Taliban in the early 1990s and initially welcomed its return to power in 2021. But relations have deteriorated over Islamabad's accusations that Kabul provides safe haven to militants responsible for attacks inside Pakistan. Islamabad has repeatedly accused Kabul of harbouring Pakistani Taliban and Baloch separatist militants. Afghanistan denies the allegations and accuses Pakistan of sheltering Islamic State militants, a charge Islamabad rejects. The neighbours have engaged in repeated cross-border clashes since October 2025, with fighting escalating earlier this year and killing hundreds. (Reuters)
 
 Edited by Cecil Wong
 
@@ -1747,19 +1765,3 @@ The US Supreme Court has declined to halt the execution of Nidal Hasan, clearing
 Edited by Robert Kemp
 
 > 原文出處：[Top court clears way for execution of Fort Hood killer](https://news.rthk.hk/rthk/en/component/k2/1880398-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Twenty-six killed in Fujian expressway tunnel fire
-
-Twenty-six killed in Fujian expressway tunnel fire
-
-2026-12-05 HKT 11:01
-
-![Twenty-six killed in Fujian expressway tunnel fire](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880402_1_L_20261205105711.jpg&q=75)
-
-A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a truck caught fire, mainland media reported on Saturday. Around 11.50 pm on Friday, "a heavy duty semi-trailer truck caught fire, trapping vehicles and people" in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province, broadcaster CCTV reported. It said that 26 people were found trapped on site, with 22 showing "no signs of life". Four people were taken to hospital for treatment, CCTV reported citing "relevant departments". Xinhua news agency later said the death toll in the tunnel incident had risen to 26. (AFP)
-
-Edited by Robert Kemp
-
-> 原文出處：[Twenty-six killed in Fujian expressway tunnel fire](https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
