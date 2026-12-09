@@ -217,6 +217,8 @@ def _parse_date(raw):
         return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
     except Exception:
         pass
+    raw = re.sub(r"(\\d)\\s+(年|月|日)", r"\\1\\2", raw)
+    raw = re.sub(r"(年|月)\\s+(\\d)", r"\\1\\2", raw)
     m_cn = re.search(r"((?:19|20)\\d\\d)年([一二三四五六七八九十]{1,3})月(\\d{1,2})日", raw)
     if m_cn:
         cn_months = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
@@ -510,7 +512,9 @@ def _extract_published(soup, url):
             if parsed:
                 return parsed
     # 正文開頭嘅撰稿日期線（例如「金边2026年12月8日」）
-    head_text = " ".join(p.get_text(" ", strip=True) for p in soup.find_all("p")[:3])
+    head_text = " ".join(p.get_text(" ", strip=True) for p in soup.find_all("p")[:8])
+    head_text = re.sub(r"(\\d)\\s+(年|月|日)", r"\\1\\2", head_text)
+    head_text = re.sub(r"(年|月)\\s+(\\d)", r"\\1\\2", head_text)
     m = re.search(r"((?:19|20)\\d\\d)年(\\d{1,2})月(\\d{1,2})日", head_text)
     if m:
         try:
@@ -520,6 +524,8 @@ def _extract_published(soup, url):
     h1_tag = soup.find("h1")
     if h1_tag and h1_tag.parent:
         scope_text = h1_tag.parent.get_text(" ", strip=True)[:800]
+        scope_text = re.sub(r"(\\d)\\s+(年|月|日)", r"\\1\\2", scope_text)
+        scope_text = re.sub(r"(年|月)\\s+(\\d)", r"\\1\\2", scope_text)
         for cand in re.findall(r"\\d{4}年[一二三四五六七八九十]{1,3}月\\d{1,2}日(?:\\s*\\d{1,2}:\\d{2})?|\\d{1,2}/\\d{1,2}/\\d{4}(?:\\s+\\d{1,2}:\\d{2})?|\\d{4}[-/]\\d{1,2}[-/]\\d{1,2}(?:[ T]\\d{1,2}:\\d{2})?", scope_text):
             parsed = _parse_date(cand)
             if parsed:
