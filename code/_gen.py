@@ -477,11 +477,22 @@ async def fetch_fulltext_html(client, url):
     return full
 
 
-def _video_thumbnail_html(soup):
+def _video_thumbnail_html(soup, page_url=""):
     for iframe in soup.find_all("iframe"):
         mm = re.search(r"(?:youtube(?:-nocookie)?\\.com/embed/|youtu\\.be/)([\\w-]{6,20})", iframe.get("src") or "")
         if mm:
             return '<p><img src="https://i.ytimg.com/vi/' + mm.group(1) + '/hqdefault.jpg" /></p>'
+    video_tag = soup.find("video", attrs={"poster": True})
+    if video_tag:
+        poster = (video_tag.get("poster") or "").strip()
+        if poster:
+            if page_url:
+                poster = urljoin(page_url, poster)
+            if poster.startswith("http"):
+                return '<p><img src="' + html_mod.escape(poster, quote=True) + '" /></p>'
+    og_video_thumb = _og_text(soup, "og:video:image")
+    if og_video_thumb.startswith("http"):
+        return '<p><img src="' + html_mod.escape(og_video_thumb, quote=True) + '" /></p>'
     for script in soup.find_all("script", type="application/ld+json"):
         try:
             data = json_mod.loads(script.string or "")
@@ -515,14 +526,16 @@ async def fetch_article_page(client, url):
     description = _og_text(soup, "og:description")
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
-    vt_html = "" if NO_IMAGES else _video_thumbnail_html(soup)
+    vt_html = "" if NO_IMAGES else _video_thumbnail_html(soup, url)
     body = _extract_content_html(soup)
     if not NO_IMAGES and "<img" not in body:
-        og_image = _og_text(soup, "og:image")
-        if og_image:
-            body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
-        elif vt_html:
+        # 文章有片、有片縮圖、正文冇圖 → 用片縮圖做文章圖（優先過 og:image）
+        if vt_html:
             body = vt_html + body
+        else:
+            og_image = _og_text(soup, "og:image")
+            if og_image:
+                body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
     summary = re.sub(r"\\s+", " ", description or "").strip()
     if summary and len(summary) >= 20 and not _is_junk_text(summary):
         summary_probe = re.sub(r"\\s+", "", summary)[:40]
@@ -1289,13 +1302,13 @@ async def fetch_items(client):
                         paras.append("<p>" + html_mod.escape(text) + "</p>")
             body = "\\n".join(paras)
             if "<img" not in body:
-                og_image = _og_text(soup, "og:image")
-                if og_image:
-                    body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+                vt_html = _video_thumbnail_html(soup, url)
+                if vt_html:
+                    body = vt_html + body
                 else:
-                    vt_html = _video_thumbnail_html(soup)
-                    if vt_html:
-                        body = vt_html + body
+                    og_image = _og_text(soup, "og:image")
+                    if og_image:
+                        body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
             published = None
             time_tag = soup.find("time")
             if time_tag:

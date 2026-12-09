@@ -202,7 +202,7 @@ python code/<slug>.py          # 逐個跑
 - 文章內重複圖片：同一篇文章入面同一張圖（剝走 transform 後同一 origin，包括唔同尺寸版本）只留第一次出現；生成時（`clean_article_html`）同遷移工具（`clean_feeds`）兩邊都做。
 - 標題去源名：`feed_clean.clean_title` 剝走標題入面嘅源名／媒體名同分類殘留段（例如 CNA 嘅 `| 政治 | 中央社 CNA`、`| annie lab`、`TRT 中文 - ` 前綴），生成同遷移兩邊共用同一套。
 - 空殼／重複文章：主流程同 `clean_feeds` 都會剔走冇實質內容（冇正文、冇圖、冇摘要）同重複連結嘅文章；全部剔晒就唔寫新檔（exit 2）保留上輪 feed，狀態 DB 唔標記已處理，下輪自動重試。
-- 廣告／追蹤圖片：分類器處理唔到嘅廣告圖，另有 `code/scan_blocked_urls.py` 用 braveblock（adblock-rust binding）＋EasyList／EasyPrivacy 規則掃描全部 feed 圖片 URL，`--apply` 剔走被 block 嘅廣告／追蹤圖片（文章原文連結唔郁）；需 Python 3.11 環境行，見腳本頂部說明。
+- 廣告／追蹤圖片：分類器處理唔到嘅廣告圖，另有 `code/scan_blocked_urls.py` 用 braveblock（adblock-rust binding）＋指定隱私清單（EasyPrivacy、AdGuard Tracking/URL Tracking/Mail Tracking、uBlock Privacy、AdGuard/uBO URL Tracking Protection、Legitimate URL Shortener，已停用其內置預設清單）掃描全部 feed 圖片 URL，`--apply` 剔走被 block 嘅廣告／追蹤圖片（文章原文連結唔郁）；需 Python 3.11 環境行，見腳本頂部說明。現時全部 feeds 掃描結果係 0。
 
 ## 注意事項
 

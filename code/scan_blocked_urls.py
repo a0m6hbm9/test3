@@ -2,8 +2,15 @@
 # -*- coding: utf-8 -*-
 """用 braveblock（adblock-rust binding）掃描 feeds 入面嘅廣告／追蹤圖片 URL。
 
-規則來源：EasyList + EasyPrivacy（+ EasyList China，如有），下載快取喺
-/tmp/braveblock-scan-cache 或 $SCAN_RULES_CACHE。預設淨報告：
+規則來源（明確指定，停用 braveblock 內置預設清單 include_easylist/include_easyprivacy）：
+- EasyPrivacy
+- AdGuard/uBO – URL Tracking Protection（adguard-spyware-url，uAssets privacy-removeparam）
+- AdGuard Tracking Protection filter（adtidy ID 3）
+- AdGuard URL Tracking filter（adtidy ID 17）
+- uBlock filters – Privacy（uAssets privacy.txt）
+- AdGuard Mail Tracking Protection filter（adtidy ID 25）
+- Legitimate URL Shortener（adtidy ID 251）
+下載快取喺 /tmp/braveblock-scan-cache 或 $SCAN_RULES_CACHE。預設淨報告：
   python3 code/scan_blocked_urls.py [slug ...]
 加 --apply 先真係剔走被 block 嘅圖片（MD 刪圖片行；XML 刪 <img> 標籤同空 <p>），
 文章原文連結一律唔郁。braveblock 冇 Python 3.12+ wheel，請用 Python 3.11 環境行：
@@ -27,9 +34,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS_DIR = os.path.join(ROOT, "feeds")
 CACHE_DIR = os.environ.get("SCAN_RULES_CACHE", "/tmp/braveblock-scan-cache")
 RULE_URLS = [
-    ("easylist.txt", "https://easylist.to/easylist/easylist.txt"),
     ("easyprivacy.txt", "https://easylist.to/easylist/easyprivacy.txt"),
-    ("easylistchina.txt", "https://easylist.to/easylistchina/easylistchina.txt"),
+    ("adguard-spyware-url.txt", "https://ublockorigin.github.io/uAssets/filters/privacy-removeparam.txt"),
+    ("adguard-tracking-protection.txt", "https://filters.adtidy.org/extension/ublock/filters/3.txt"),
+    ("adguard-url-tracking.txt", "https://filters.adtidy.org/extension/ublock/filters/17.txt"),
+    ("ublock-privacy.txt", "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy.txt"),
+    ("adguard-mail-tracking.txt", "https://filters.adtidy.org/extension/ublock/filters/25.txt"),
+    ("legitimate-url-shortener.txt", "https://filters.adtidy.org/extension/ublock/filters/251.txt"),
 ]
 MD_IMG_RE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 ATTR_LINK_RE = re.compile(r"^> 原文出處：\[[^\]]*\]\(([^)]+)\)")
@@ -170,7 +181,13 @@ def main():
         return 2
     rules = load_rules(extra)
     print(f"rules: {len(rules)} lines, apply={apply}", flush=True)
-    engine = braveblock.Adblocker(rules=rules)
+    try:
+        # 停用 braveblock 內置預設清單（include_easylist/include_easyprivacy 預設 True），
+        # 只用上面明確指定嘅 7 條 list（EasyPrivacy 用我哋下載嗰份，唔用內置版）
+        engine = braveblock.Adblocker(rules=rules, include_easylist=False, include_easyprivacy=False)
+    except TypeError:
+        print("warning: braveblock 版本唔支援停用預設清單參數，fallback 淨用 rules", flush=True)
+        engine = braveblock.Adblocker(rules=rules)
     slugs = set(args)
     md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
     if slugs:
