@@ -1,10 +1,24 @@
+## Komala's Foods中央厨房发现活蟑螂 被令暂停营业
+
+*2026-12-09*
+
+新加坡食品局在印度素食餐饮业者Komala's Foods & Services的中央厨房发现严重虫害问题，场所的卫生和维护状况也欠佳。当局因此下令中央厨房暂停营业，直至另行通知。据亚洲新闻台CNA了解，涉事中央厨房为Komala's Restaurants在本地的分店供货。根据品牌官网，连锁餐厅在本地有五家分店，分别位于马场路、义顺、樟宜村、盛港和裕廊东。食品局今天（9日）发文告说，Komala's Foods & Services位于国际路的中央厨房已从昨天（8日）起暂停营业。当局这个月7日和8日对中央厨房进行例行检查时，发现活蟑螂，地板和天花板也有破损。食品局指出，破损之处可能让害虫藏匿或进入场所，也会妨碍有效的清洁和消毒工作，增加食物受污染的风险。为了保障公众健康，食品局已指示业者纠正违规之处，并采取必要措施，改善食品安全作业程序及场所的卫生状况。在中央厨房工作的所有食品处理人员，也必须重新参加一级食品安全课程，并通过考核。食品局强调，食品安全是各方的共同责任，食物在供应链的任何环节都有可能受到污染，因此业者和消费者都必须尽一份力。CNA已联系Komala's Restaurants了解更多详情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F29%2Fwhatsapp_image_2025-08-29_at_4.45.58_pm_1.jpeg%3Fitok%3DSoTJzFS5&q=75)
+
+新加坡食品局在印度素食餐饮业者Komala's Foods & Services的中央厨房发现严重虫害问题，场所的卫生和维护状况也欠佳。当局因此下令中央厨房暂停营业，直至另行通知。 据亚洲新闻台CNA了解，涉事中央厨房为Komala's Restaurants在本地的分店供货。 根据品牌官网，连锁餐厅在本地有五家分店，分别位于马场路、义顺、樟宜村、盛港和裕廊东。 食品局今天（9日）发文告说，Komala's Foods & Services位于国际路的中央厨房已从昨天（8日）起暂停营业。 当局这个月7日和8日对中央厨房进行例行检查时，发现活蟑螂，地板和天花板也有破损。 食品局指出，破损之处可能让害虫藏匿或进入场所，也会妨碍有效的清洁和消毒工作，增加食物受污染的风险。 为了保障公众健康，食品局已指示业者纠正违规之处，并采取必要措施，改善食品安全作业程序及场所的卫生状况。 在中央厨房工作的所有食品处理人员，也必须重新参加一级食品安全课程，并通过考核。 食品局强调，食品安全是各方的共同责任，食物在供应链的任何环节都有可能受到污染，因此业者和消费者都必须尽一份力。 CNA已联系Komala's Restaurants了解更多详情。
+
+> 原文出處：[Komala's Foods中央厨房发现活蟑螂 被令暂停营业](https://www.8world.com/singapore/suspension-of-komalas-foods-services-pte-ltds-central-kitchen-3365421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 三男涉洗钱等罪被控 赌场经理遭停职 执照被暂停
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3DXmb4KOLK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fedited_money_laundering_image.jpg%3Fitok%3DYflQGZWn&q=75)
 
-三名涉嫌洗钱及无牌提供支付服务的男子今天（9日）被控上庭，其中一人是圣淘沙名胜世界赌场的客户关系经理。（图：CNA/Koh Wan Ting）
+警方在执法行动中扣押各国货币现金、价值约700万元的加密货币、押名表、金条和电子设备，并冻结涉案人士的相关银行账户。（图：新加坡警察部队）
 
 三名涉嫌洗钱及无牌提供支付服务的男子今天（9日）被控上庭，其中一人是圣淘沙名胜世界赌场的客户关系经理。他因涉嫌协助他人掌控127万元的犯罪所得，目前已被公司暂停职务，赌博管制局也已暂停他的特别雇员执照。
 
@@ -32,6 +46,10 @@ Bao Guangqing则被控在明知Bao Jie无牌提供境内汇款服务的情况下
 
 法庭文件显示，Bao Jie当时并未持有经营这类业务的有效执照，也不符合《2019年支付服务法令》规定的豁免持牌条件。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fspf_suspected_money_laundering_and_unlicensed_payment_services.png%3Fitok%3Dp_nJ65mB&q=75)
+
+警方在执法行动中扣押的资产。（图：新加坡警察部队）
+
 《8视界新闻网》早前报道 ，警方在调查海外诈骗集团成员涉嫌在我国清洗犯罪所得的案件时，于星期一（7日）展开执法行动，逮捕年龄介于34至57岁的三男一女。
 
 警方初步调查显示，Zhou Huange涉嫌通过Bao Jie，协助赌场顾客将加密货币兑换成新元。
@@ -53,6 +71,8 @@ Bao Guangqing则被控在明知Bao Jie无牌提供境内汇款服务的情况下
 而获取、持有、使用、隐瞒或转移犯罪所得罪名一旦成立，可被判处罚款最高50万元，或监禁最长10年，或两者兼施。
 
 根据《支付服务法令》，教唆他人经营无牌境内汇款业务，一旦罪成，可被判罚款最高12万5000元、监禁最长三年，或两者兼施。
+
+![涉洗钱及无牌提供支付服务 警方逮捕三男一女](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F1796796924-image.jpg%3Fitok%3Dpcjv0gnm&q=75)
 
 > 原文出處：[三男涉洗钱等罪被控 赌场经理遭停职 执照被暂停](https://www.8world.com/singapore/follow-up-rws-casino-manager-charged-money-laundering-3365586)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -390,47 +410,37 @@ BTS主题车资卡开卖引粉丝抢购，二手平台叫价翻倍。（图：�
 
 
 ---
-## 任仕达：明年企业招聘更谨慎 有意跳槽员工比例却增近一倍
+## 欧盟提出新贸易防御措施 以更迅速应对贸易冲突
 
 *2026-12-09*
 
-尽管企业面对经济压力，在招聘和预算方面保持谨慎，但本地专业人士的跳槽意愿不减反增。人力资源公司任仕达（Randstad）的最新调查指出，超过四成受访本地专业人士计划在明年积极寻找新工作，比例几乎是今年的两倍。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2F2026-01-17_22h03_18.png%3Fitok%3DBAs-DtjO&q=75)
 
-任仕达新加坡在今年9月至10月间开展《2027年劳动力展望调查》，访问本地雇主和专业人士共306名。
+欧盟提出新的贸易防御措施，包括建立紧急进口限制机制，以便在贸易冲突发生时迅速禁止进口或加征关税，可能影响中欧贸易休战关系。
 
-调查显示，42%的受访专业人士计划在明年积极寻找新的就业机会，高于今年的22%。
+欧盟去年对中国的贸易逆差扩大至约3650亿欧元。法国、德国等国一直要求加强贸易防御措施，以保护欧洲制造业和就业。
 
-三成受访专业人士表示，无论明年获得多少年终花红或加薪，他们都会寻找新工作，显示如果企业无法满足员工更广泛的职业发展期望，单靠薪酬不足以留住人才。
+欧洲部分人士指责中国通过政府补贴、低价倾销及操纵汇率取得竞争优势，中方则否认有关指控。
 
-任仕达新加坡董事总经理David Blasco说：“2027年企业将继续采取谨慎的招聘策略，但专业人士仍愿意探索新的工作机会。在注重成本控制的环境下，企业要吸引和留住优秀人才，不能只依赖基本薪金。”
+EU proposes new trade defence measures to respond faster to disputes
 
-调查也指出，企业明年的招聘预算将主要集中在先进制造、金融服务和绿色数码基础设施等高价值领域。
+The EU has proposed new trade defence measures, including an emergency mechanism to swiftly ban imports or impose tariffs during trade disputes. Although not specifically targeting China, the measures could threaten the fragile EU-China trade truce.
 
-半导体、可持续数据中心和财富管理领域的持续投资，将继续推动市场对专业人才的需求，包括工程师、关键设施机电及管道工程专才，以及私人银行家等。
+The EU's trade deficit with China widened to around €365 billion last year, putting pressure on European manufacturing and jobs. Countries including France and Germany have called for stronger trade protections.
 
-在这同时，企业还将优先招聘网络安全主管和企业人工智能专才，对一般营运岗位的招聘需求则有所放缓。
+Some European critics accuse China of gaining an unfair competitive advantage through government subsidies, low-price dumping and currency manipulation. Beijing has denied the allegations.
 
-调查发现，随着预算紧缩，企业难以大幅增加全职员工人数，越来越多本地企业依靠合约员工，以确保项目能够持续推进。
+欧洲联盟提出一系列新的贸易防御措施，包括建立紧急进口限制机制，以便在发生贸易冲突时，更迅速地禁止进口或加征关税。
 
-两成受访雇主已将聘用合约员工纳入核心人力资源策略，38%的雇主则会根据需要聘请合约员工。
+《法新社》报道，虽然有关措施并非直接针对中国，但可能影响欧盟和中国之间脆弱的贸易休战关系。
 
-不过，48%受访专业人士仍倾向寻找长期职位，以保障财务稳定和长期就业保障。
+欧盟去年对中国的贸易逆差扩大到平均每天约10亿欧元，相当于全年约3650亿欧元。大量中国进口商品进入欧洲市场，对欧洲制造业和就业造成压力。
 
-David Blasco指出，在生活费高涨的情况下，如果员工必须放弃全面的医疗福利和年度花红，转而接受前景不明朗的短期合约工作，将面临不小的风险。
+法国、德国等欧洲制造业大国一直要求欧盟加强贸易防御工具，以应对它们所认为的中国企业不公平竞争。
 
-如果企业冻结长期职位的招聘，就必须设法提高合约职位的吸引力。
+欧洲部分人士指责中国通过大规模政府补贴、低价倾销和操纵汇率，为本国企业取得竞争优势。中国则否认这些指控。
 
-调查显示，48%的受访雇主表示，人工智能有助加快处理日常例行工作，但并未改变员工的整体工作职责。
-
-近78%的受访专业人士估计，人工智能工具可简化多达四成的日常工作。
-
-超过七成的受访专业人士和雇主都认同，掌握人工智能和自动化工具的重要性，但双方对批判性思维和解决问题能力的重视程度却有所不同。
-
-59%的受访雇主重视这两项技能，但持相同看法的专业人士比例只有36%。
-
-此外，四成受访雇主指出，员工缺乏时间是弥补技能差距的最大障碍。
-
-> 原文出處：[任仕达：明年企业招聘更谨慎 有意跳槽员工比例却增近一倍](https://www.8world.com/singapore/randstad-2027-market-outlook-and-salary-guide-report-3365211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[欧盟提出新贸易防御措施 以更迅速应对贸易冲突](https://www.8world.com/world/eu-unveils-tools-to-fight-back-in-case-of-china-trade-war-3365651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -769,22 +779,6 @@ The Pentagon estimated the renaming would cost nearly US$52 million, while the C
 少女目前未被控谋杀罪，也尚未作出答辩和认罪。法官另下令媒体不得公开少女姓名或刊登足以辨认她身份的照片。
 
 > 原文出處：[纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者](https://www.8world.com/world/moms-despicable-antics-after-girl-charged-over-chef-stomped-to-death-3365181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 联合国警告AI数据中心用水需求加剧全球水资源压力
-
-*2026-12-09*
-
-联合国秘书长古特雷斯警告，人工智能数据中心的用水需求，令全球面对的水资源压力加剧，气候变化、污染和战乱，也让供水问题雪上加霜。他敦促各国加快行动，让更多人获得安全的饮用水。
-
-即将卸任的古特雷斯星期二，在阿拉伯联合酋长国首都阿布扎比举行的联合国水事会议上表示，全球目前还有大约21亿人，无法获得安全的饮用水，另外34亿人缺乏安全管理的卫生设施。随着气候变化加剧干旱和洪水，战乱摧毁水利基础设施，加上人工智能数据中心用水需求，令原本就吃紧的水资源更不堪负荷。古特雷斯也指出，要实现全民都能获得安全饮用水和设施，全球每年面临超过1300亿美元的资金缺口。
-
-古特雷斯说：“没有任何国家能独自保障自身的水资源未来水资源连接各个社区、经济体和国家这场会议必须把合作转化为具体成果。”
-
-欧盟负责环境和水资源事务的专员，在会议上强调，在地缘政治分歧日益加剧的背景下，水资源安全对促进和平稳定，以及可持续发展至关重要。丹麦和德国也敦促各国，加强在水资源领域上的合作。法国则计划推动后续议决，以建立监督机制来跟进各国做出的承诺。
-
-> 原文出處：[联合国警告AI数据中心用水需求加剧全球水资源压力](https://www.8world.com/world/un-water-conference-3365051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2074,58 +2068,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_03.jpeg%3Fitok%3DYrmao_Hf&q=75)
-
-一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
-
-本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
-
-两首八竿子打不着的作品跨越半世纪隔空交会，并非刻意致敬，而是制作团队事前根本没听过凤飞飞这首歌。面对这份意外的音乐缘分，作曲人曲班长和编曲人林思彤和vibes分享了幕后趣事。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_02.png%3Fitok%3D8ecVlmGe&q=75)
-
-（左起）Jean Danker、林思彤和曲班长。（图：曲班长提供）
-
-听说两首歌“撞前奏”后，作曲人曲班长特地找来《半》一探究竟。他笑言，自己之前从未听过这首歌，但听到前奏第一、二小节时确实吓了一跳，直呼奇妙！
-
-在他看来，新歌前奏一响起，当代听众就能秒懂其中的圣诞氛围，没想到这股浓浓的佳节感，早在半个多世纪前就已出现在一首描写晴雨的华语流行曲中。
-
-曲班长对“What Is A Merry Christmas”的编曲赞不绝口。他透露，当初收到林思彤交来的编曲初稿时，不仅零修改直接过关，成品甚至比预期更理想，完美烘托出圣诞气息，让团队迅速拍板进棚录音。
-
-相比于曲班长的惊讶，被指“撞前奏”的编曲人林思彤坦言制作前确实没听过《半》，不存在模仿之说。在流行音乐中，经典的和弦走向、旋律组合与节奏形态，本就容易让不同世代的音乐人在毫无预谋的情况下不约而同地使用。“如果新歌能勾起听众对50多年前的音乐回忆，反而证明了音乐的迷人与趣味。”
-
-在林思彤眼中，时代、审美与制作技术虽然不断演变，但音乐作为共通语言，某些旋律带给人的感动不会随时间褪色，反而能跨越年代引发共鸣。
-
-至于“What Is A Merry Christmas”的编曲灵感，林思彤揭秘，曲班长最初提供了两首圣诞神曲让它参考——一首是Mariah Carey的“All I Want for Christmas Is You”，另一首则是英国乐团Wizzard的“I Wish It Could Be Christmas Everyday”。
-
-不过她强调，这两首歌仅作为氛围参考，而非编曲蓝本。团队希望在热闹之外，营造出更温暖、令人心情愉悦的幸福感，因此从乐器配置、和声到节奏层次，全都围绕旋律本身与Jean Danker的声线特质量身打造。“编曲始终是为歌曲服务，把作品原本的情感放大，听众才能感受到温度。”
-
-短短两个小节的相似，虽不代表两首歌有任何创作关联，却成功让新旧乐迷有了共同话题，也让年轻听众有机会重新认识凤飞飞的经典。
-
-今年圣诞节，当“What Is A Merry Christmas”的前奏响起时，大家不妨也顺道点开《半山飘雨半山晴》对比一番。一首唱圣诞，一首唱风雨，这份不期而遇的缘分，不正是乐坛提前送来的最佳圣诞彩蛋吗？
-
-![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## “Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头
 
 *2026-12-03*
@@ -2363,6 +2305,58 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_03.jpeg%3Fitok%3DYrmao_Hf&q=75)
+
+一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
+
+本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
+
+两首八竿子打不着的作品跨越半世纪隔空交会，并非刻意致敬，而是制作团队事前根本没听过凤飞飞这首歌。面对这份意外的音乐缘分，作曲人曲班长和编曲人林思彤和vibes分享了幕后趣事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_02.png%3Fitok%3D8ecVlmGe&q=75)
+
+（左起）Jean Danker、林思彤和曲班长。（图：曲班长提供）
+
+听说两首歌“撞前奏”后，作曲人曲班长特地找来《半》一探究竟。他笑言，自己之前从未听过这首歌，但听到前奏第一、二小节时确实吓了一跳，直呼奇妙！
+
+在他看来，新歌前奏一响起，当代听众就能秒懂其中的圣诞氛围，没想到这股浓浓的佳节感，早在半个多世纪前就已出现在一首描写晴雨的华语流行曲中。
+
+曲班长对“What Is A Merry Christmas”的编曲赞不绝口。他透露，当初收到林思彤交来的编曲初稿时，不仅零修改直接过关，成品甚至比预期更理想，完美烘托出圣诞气息，让团队迅速拍板进棚录音。
+
+相比于曲班长的惊讶，被指“撞前奏”的编曲人林思彤坦言制作前确实没听过《半》，不存在模仿之说。在流行音乐中，经典的和弦走向、旋律组合与节奏形态，本就容易让不同世代的音乐人在毫无预谋的情况下不约而同地使用。“如果新歌能勾起听众对50多年前的音乐回忆，反而证明了音乐的迷人与趣味。”
+
+在林思彤眼中，时代、审美与制作技术虽然不断演变，但音乐作为共通语言，某些旋律带给人的感动不会随时间褪色，反而能跨越年代引发共鸣。
+
+至于“What Is A Merry Christmas”的编曲灵感，林思彤揭秘，曲班长最初提供了两首圣诞神曲让它参考——一首是Mariah Carey的“All I Want for Christmas Is You”，另一首则是英国乐团Wizzard的“I Wish It Could Be Christmas Everyday”。
+
+不过她强调，这两首歌仅作为氛围参考，而非编曲蓝本。团队希望在热闹之外，营造出更温暖、令人心情愉悦的幸福感，因此从乐器配置、和声到节奏层次，全都围绕旋律本身与Jean Danker的声线特质量身打造。“编曲始终是为歌曲服务，把作品原本的情感放大，听众才能感受到温度。”
+
+短短两个小节的相似，虽不代表两首歌有任何创作关联，却成功让新旧乐迷有了共同话题，也让年轻听众有机会重新认识凤飞飞的经典。
+
+今年圣诞节，当“What Is A Merry Christmas”的前奏响起时，大家不妨也顺道点开《半山飘雨半山晴》对比一番。一首唱圣诞，一首唱风雨，这份不期而遇的缘分，不正是乐坛提前送来的最佳圣诞彩蛋吗？
+
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

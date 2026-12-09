@@ -1,10 +1,30 @@
-## Germany: Merz faces questions after Ulrich Siegmund's victory
+## Bayern Munich reeling as problems pile up
 
 *2026-12-09*
 
-Chancellor Friedrich Merz is set to address questions from lawmakers as the AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
+Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.
 
-> 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Bayern Munich reeling as problems pile up](https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Rohingya fear return to Myanmar as Malaysia ramps up deportations
+
+*2026-12-09*
+
+Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.
+
+> 原文出處：[Rohingya fear return to Myanmar as Malaysia ramps up deportations](https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany: Merz vows to protect rights of everyone, including minorities
+
+*2026-12-09*
+
+Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt. Follow DW for more.
+
+> 原文出處：[Germany: Merz vows to protect rights of everyone, including minorities](https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -12,7 +32,7 @@ Chancellor Friedrich Merz is set to address questions from lawmakers as the AfD'
 
 *2026-12-09*
 
-The government's year-end review highlighted strong economic growth and green energy advances, but critics said progress on paper still does not trickle down to many households.
+The government's year-end review highlighted strong economic growth and advances in green energy, but critics said progress on paper still does not trickle down to many households.
 
 > 原文出處：[India boasts growth in 2026 report card, but who benefits?](https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +205,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
 
 > 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Pakistan attacks Afghan site after terror attack on mine project
-
-*2026-12-08*
-
-Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.
-
-> 原文出處：[Pakistan attacks Afghan site after terror attack on mine project](https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -895,16 +905,6 @@ Azerbaijani opposition leader Ali Karimli has been in prison since November 2025
 Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
 
 > 原文出處：[Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## As Spain votes, what could change for Europe?
-
-*2026-11-28*
-
-Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.
-
-> 原文出處：[As Spain votes, what could change for Europe?](https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

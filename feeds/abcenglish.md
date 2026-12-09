@@ -1,3 +1,23 @@
+## Iran declares one-day shutdown as war strains energy supplies
+
+*2026-12-09*
+
+Iran has shutdown its government amid energy supply concerns, as the US claims their campaign of "economic asphyxiation" is working.
+
+> 原文出處：[Iran declares one-day shutdown as war strains energy supplies](https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot
+
+*2026-12-09*
+
+The support of the United Torah Judaism faction lends extra support to Gadi Eisenkot in his bid to oust Benjamin Netanyahu from the prime ministership.
+
+> 原文出處：[Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot](https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Military joins search for escaped tiger that has closed Indian villages
 
 *2026-12-09*
@@ -100,7 +120,7 @@ Ahead of the expected signing of the Hobart stadium construction contract by the
 ---
 ## Cyber attack behind NAB online banking outage
 
-*2026-12-09｜Emilia Terzon and Ange Lavoipierre*
+*2026-12-09｜Emilia Terzon, Ange Lavoipierre, and Jason Dasey*
 
 A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.
 
@@ -225,23 +245,3 @@ One Nation headed into the Victorian election wanting to govern. It has since se
 Humanity is living on "borrowed time" without urgent action on artificial intelligence, Microsoft president Brad Smith has warned.
 
 > 原文出處：[Frontier AI companies 'losing control', Microsoft president warns](https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Key domino falls as Popovic closes in on Socceroos extension
-
-*2026-12-09*
-
-The path is clear for Tony Popovic to claim a contract extension with the Socceroos with Kevin Muscat choosing to stay with Chinese club Shanghai Port.
-
-> 原文出處：[Key domino falls as Popovic closes in on Socceroos extension](https://www.abc.net.au/news/2026-12-09/tony-popovic-kevin-muscat-socceroos-manager/107480196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary
-
-*2026-12-09｜Dan McCray*
-
-Police stations near Wieambilla are the first in Queensland to receive satellite communication-equipped vehicles ahead of the fourth anniversary of the shootings.
-
-> 原文出處：[Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary](https://www.abc.net.au/news/2026-12-09/police-car-with-starlink-arrives-ahead-of-wieambilla-anniversary/107479176)｜授權：版權屬澳洲廣播公司（ABC）及公眾

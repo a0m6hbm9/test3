@@ -1,3 +1,35 @@
+## HK urged to offer better experiences for Mice visitors
+
+HK urged to offer better experiences for Mice visitors
+
+2026-12-09 HKT 22:28
+
+![Racing tour organiser Tony Perry (right) says tours to Hong Kong have been popular among Australian tourists. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880937_1_20261209221117.jpg&q=75)
+
+Racing tour organiser Tony Perry (right) says tours to Hong Kong have been popular among Australian tourists. Photo: RTHK
+
+Lawmaker Kenneth Fok on Wednesday said Hong Kong should better cater to visitors coming to Hong Kong for Meetings, Incentives, Conferences and Exhibitions (Mice). He made the call as about 160 global sports leaders attending the Association of National Olympic Committees General Assembly in the city visited the Happy Valley Racecourse. Speaking to reporters, Fok, who's also the chairman of the steering committee for the general assembly, said Mice activities could boost the city's event economy. "Mice is important. As an event economy, we encourage more meetings to be held in Hong Kong," he said. "Most delegates come from the serious part of the meeting, but at the same time they want to relax. "So I think as an organiser, it's our responsibility not just to make sure the event goes well, but on the extra activities, how we could do the extra mile to make them enjoy themselves." Fok said many delegates visiting the SAR for the general assembly brought their families, who will visit the city’s other attractions such as Victoria Harbour and Disneyland. Organisers of mega events in the city should work with different sectors to offer diversified tourism experiences, he added. According to the Hong Kong Jockey Club, more than 2,000 Mice tourists have visited the city's two racecourses since the current racing season began in September. It said the guests came from various places around the world, including the United Kingdom, the United States, France, Singapore and India. The HKJC added its International Races Week this month attracted more than 1,300 visitors from overseas racing tours. Tony Perry, managing director of an Australian racing tour organiser World Racing Tours, said most of his clients are professionals or those who own their businesses. "To come on our tours, they're spending about HK$50,000 to join the tour," he said. "On top of that, they probably spend another HK$50,000 to HK$100,000 on other things that they do while they're in Hong Kong." Perry said the racing tours to Hong Kong have been popular among tourists. "The demand is extraordinary. Our tours sold out in 10 days," he said. "I think it's the attraction of not just the racing, but everything Hong Kong has to offer. It's an extraordinary city, it's an exciting city."
+
+> 原文出處：[HK urged to offer better experiences for Mice visitors](https://news.rthk.hk/rthk/en/component/k2/1880937-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Evening News on TV32 - Dec 9
+
+Top stories for Wednesday, Dec 9, 2026 ...
+
+Evening News on TV32 - Dec 9
+
+2026-12-09 HKT 21:18
+
+- Hong Kong sees its first-ever thunderstorm warning in December. - A system malfunction disrupts check-in procedures at the airport. - Ocean Park's money woes get a bit worse.
+
+Top stories for Wednesday, Dec 9, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 9](https://news.rthk.hk/rthk/en/component/k2/1880933-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Seminar to promote spirit of Fifth Plenary Session
 
 Seminar to promote spirit of Fifth Plenary Session
@@ -1745,39 +1777,3 @@ The Water Supplies Department says hackers accessed its e-Application System via
 Edited by Robert Kemp
 
 > 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Central Kowloon Bypass opens to traffic
-
-Central Kowloon Bypass opens to traffic
-
-2026-12-06 HKT 08:57
-
-![The new Kowloon Bay section completes the bypass and Route 6. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880461_2_20261207134609.jpg&q=75)
-
-The new Kowloon Bay section completes the bypass and Route 6. Photo: RTHK
-
-The final section of the Central Kowloon Bypass opened to traffic at 7 o'clock this morning. The Kowloon Bay section completes the bypass and Route 6, which connects Yau Ma Tei with Tseung Kwan O. It also links up the West Kowloon High-Speed ​​Rail Station, Kai Tak, and Kowloon East. The toll is a flat HK$8 for all vehicles. From Sunday, three franchised bus routes will operate along Route 6. The government has said at least 20 bus services will use at least part of the route by the end of the year.
-
-Edited by Robert Kemp
-
-> 原文出處：[Central Kowloon Bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## US Army executes Fort Hood shooter Nidal Hasan
-
-US Army executes Fort Hood shooter Nidal Hasan
-
-2026-12-06 HKT 07:51
-
-![Fort Hood ahead of the execution by firing squad of former Major Nidal Hasan. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880458_2_20261206075148.jpg&q=75)
-
-Fort Hood ahead of the execution by firing squad of former Major Nidal Hasan. Photo: Reuters
-
-A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years. The execution, the Army’s first by firing squad since World War Two, followed the former military psychiatrist’s failed last-minute appeal to the US Supreme Court and was carried out at the sprawling Texas base where he killed 13 people in the worst shooting ever at a US military facility. He was seated in an "execution chair," and the charges against him were read, the Army said. A hood was placed over his head before the order was given to fire. The firing squad consisted of 14 soldiers who volunteered for the duty — 4 firing live ammunition, 9 firing blanks and 1 officer in charge, according to the Army. Some 55 survivors and family members of the victims were in attendance, along with witnesses from two media organisations, Fox News and Reuters, the Army said. The event had taken on political overtones after US Defence Secretary Pete Hegseth initially sought to livestream the execution to the world. US President Donald Trump eventually vetoed the broadcast after a widespread public outcry but approved Hasan's death by firing squad, a plan advanced by Hegseth. Hasan, born in the US to Palestinian parents, expressed no remorse over the 2009 attack, when he shouted "Allahu Akbar" — which in Arabic means "God is greatest" — and opened fire on fellow soldiers. In addition to those killed, 31 were wounded. Military police shot Hasan during the attack, leaving him partially paralysed and confined to a wheelchair. According to court documents, Hasan had warned a co-worker after being informed of his planned deployment to Afghanistan: "They've got another thing coming if they think they are going to deploy me." Hegseth said in October it was a "no-brainer" that Hasan would die by firing squad, asserting that the former Army major was a “radical Islamist” and his death should mirror the time, place and manner of his attack. Critics of the firing squad execution, including some legal experts, say it risks making a martyr of Hasan. Hasan, who was convicted by a military court in 2013 and sentenced to death, represented himself during his trial and admitted at the outset that he was the killer. The judge did not allow the former Army major to pursue his planned defence that the killings were justified ⁠because he was defending the Taliban in Afghanistan from the US military. Hasan, 56, had staged a last-minute court effort to win a legal reprieve. But the Supreme Court on Friday denied his request to postpone his execution while he mounted a challenge to his conviction and sentence. A federal court judge, an appeals court and finally the Supreme Court rejected last-minute appeals on Saturday. Hundreds of soldiers were executed by firing squad during the US Civil War from 1861 to 1865, often for desertion, but it has been rare in modern US history. The military's last firing squad execution was in 1945. The last time it put a soldier to death was by hanging in 1961. The idea of using firing squads is making a comeback in both federal and state court systems, driven by high-profile botched lethal injections and difficulties obtaining lethal injection drugs. South Carolina executed three people by firing squad in 2025. (Reuters)
-
-Edited by Robert Kemp
-
-> 原文出處：[US Army executes Fort Hood shooter Nidal Hasan](https://news.rthk.hk/rthk/en/component/k2/1880458-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
