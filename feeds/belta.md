@@ -1,5 +1,7 @@
 ## 部长会议紧急情况委员会会议讨论火灾预防措施
 
+*2026-12-09*
+
 Wednesday, 9 December 2026
 
 部长会议紧急情况委员会会议讨论火灾预防措施
@@ -94,6 +96,8 @@ noindex /noindex /noindex
 ---
 ## 联盟国家议员将审议搜索运动国家支持措施
 
+*2026-12-09*
+
 Wednesday, 9 December 2026
 
 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图
@@ -184,6 +188,8 @@ noindex /noindex /noindex
 ---
 ## 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图
 
+*2026-12-09*
+
 Wednesday, 9 December 2026
 
 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图
@@ -271,6 +277,8 @@ noindex /noindex /noindex
 
 ---
 ## 明斯克讨论独联体国家法院适用国际法规范问题
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -370,6 +378,8 @@ noindex /noindex /noindex
 ---
 ## 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一
 
+*2026-12-09*
+
 Wednesday, 9 December 2026
 
 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一
@@ -466,6 +476,8 @@ noindex /noindex /noindex
 ---
 ## "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护
 
+*2026-12-09*
+
 Wednesday, 9 December 2026
 
 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护
@@ -559,6 +571,8 @@ noindex /noindex /noindex
 
 ---
 ## 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -661,6 +675,8 @@ noindex /noindex /noindex
 
 ---
 ## 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -767,6 +783,8 @@ noindex /noindex /noindex
 
 ---
 ## 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -889,6 +907,8 @@ noindex /noindex /noindex
 
 ---
 ## 欧亚宪章首轮谈判在明斯克启动
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -1015,6 +1035,8 @@ noindex /noindex /noindex
 
 ---
 ## 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
@@ -1165,6 +1187,8 @@ noindex /noindex /noindex
 
 ---
 ## 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作
+
+*2026-12-09*
 
 Wednesday, 9 December 2026
 
