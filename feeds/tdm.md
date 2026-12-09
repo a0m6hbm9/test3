@@ -46,23 +46,15 @@
 
 
 ---
-## 中學上午停課  小幼特教全日停課
-
-*2026-12-09｜澳廣視 TDM（澳門廣播電視）*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5d7eafacc41e5abb7bf20280b07ac9c.jpg&q=75)
-
-(澳門電台消息) 教育及青年發展局表示，因暴雨關係，按規定，中學教育上午停課，小、幼及特殊教育全日停課，校方應確保校舍開放及安排人員照顧已返抵學校的學生，直至情況適宜學生安全回家為止。 (梁舒婷 歐婉姍)
-
-> 原文出處：[中學上午停課  小幼特教全日停課](https://www.tdm.com.mo/zh-hant/news/1270614)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
 ## 本澳今早紅雨破多項紀錄
 
 *2026-12-09｜澳廣視 TDM（澳門廣播電視）*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff00d927d4b51e51fc2a87fc020395e87.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07c967b8836e817694c710917297f99f.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1158ec1c5a103c34e9a0919d5b369800.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e02719889cc7d976c3ecc6d485b0972.jpg&q=75)
 
 (澳門電台消息) 氣象局在今早發出本年度第 10次的紅色暴雨警告，打破多項紀錄，為自 2020年 9月現行分級制暴雨警告訊號系統生效以來，創下年內最遲發出紅色暴雨警告、年內發出最多暴雨警告和年內發出最多紅色暴雨警告的紀錄。
 
@@ -763,6 +755,18 @@ NBA盃 4強，波士頓塞爾特人作客 111:97擊敗阿特蘭大鷹隊，率�
 俄羅斯聯邦安全會議秘書紹伊古稱，面對國際信任赤字，強化三方合作非常及時必要。俄方願同中蒙密切協調配合，防止外部勢力的軍事滲透和安全威脅；蒙古國家安全委員會秘書賓巴扎爾格勒稱，蒙古願繼續奉行“兩鄰優先”外交政策，不參與針對中俄的各種圖謀和行動。 (梁舒婷 歐婉姍)
 
 > 原文出處：[中俄蒙舉行安全事務高級代表會晤](https://www.tdm.com.mo/zh-hant/news/1270617)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 中學上午停課  小幼特教全日停課
+
+*2026-12-09｜澳廣視 TDM（澳門廣播電視）*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5d7eafacc41e5abb7bf20280b07ac9c.jpg&q=75)
+
+(澳門電台消息) 教育及青年發展局表示，因暴雨關係，按規定，中學教育上午停課，小、幼及特殊教育全日停課，校方應確保校舍開放及安排人員照顧已返抵學校的學生，直至情況適宜學生安全回家為止。 (梁舒婷 歐婉姍)
+
+> 原文出處：[中學上午停課  小幼特教全日停課](https://www.tdm.com.mo/zh-hant/news/1270614)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---

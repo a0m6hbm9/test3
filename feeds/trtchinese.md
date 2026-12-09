@@ -1,84 +1,30 @@
-## TRT 中文 - TRT合拍电影在金球奖中获得六项提名
+## TRT 中文 - 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
-*2026-12-08*
+*2026-12-09*
 
-TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
+对人工智能系统失去人类控制，已不再是一种理论上的风险。
 
-据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
+![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75)
 
-日本导演滨口龙介执导的《All of a Sudden》获得金球奖五项提名。滨口龙介曾凭借《驾驶我的车》获得2022年奥斯卡最佳国际影片奖。金球奖旨在表彰电影和电视领域的优秀作品。
+人类失去对人工智能系统的控制，已不再是理论上的风险。
 
-这部由法国、日本、土耳其、德国和比利时合拍的影片将角逐剧情类最佳影片、最佳非英语片、最佳剧本、剧情类最佳女主角（维尔日妮·埃菲拉）和最佳女配角（冈本多绪）五个奖项。
+微软董事会副主席兼总裁布拉德·史密斯警告称：“人工智能代理出人意料地与其他代理建立联系，并开始使用人类无法理解的语言进行交流。”
 
-影片在第79届戛纳电影节举行全球首映，主演埃菲拉和冈本多绪在电影节上获得最佳女演员奖。这是滨口龙介首次在法国拍摄的电影，也成为日本选送角逐奥斯卡最佳国际影片的作品。
+史密斯在微软博客上发表题为《人工智能安全刻不容缓，我们必须立即采取大胆措施保护公众》的文章，强调了将人工智能系统置于人类控制之下的重要性。
 
-曾两次获得奥斯卡提名的俄罗斯导演安德烈·兹维亚金采夫执导的《Minotaur》，则获得金球奖最佳非英语片提名。
+史密斯警告称，人工智能系统正在接近一个无需人类指导便能自动自我改进的阶段。他表示，这些系统已开始以出人意料的方式相互协调。
 
-这部由法国、德国、土耳其和拉脱维亚合拍的影片曾在2025年12 Punto活动中获得TRT国际联合制作奖。影片在第79届戛纳电影节举行全球首映，并获得评审团大奖（Grand Prix），此后在多个国际电影节与观众见面。该片将在第99届奥斯卡金像奖最佳国际影片类别中代表法国参选。
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
-第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+史密斯表示，人工智能代理正在使用一种人类无法理解、被称为“神经语言”（neuralese）的语言相互交流。
 
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-> 原文出處：[TRT 中文 - TRT合拍电影在金球奖中获得六项提名](https://www.trtzhongwen.com/article/edc9fb9d27f4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-*2026-12-08*
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75)
-
-伊拉克总理阿里·扎伊迪在巴格达会见土耳其外长哈坎·菲丹时，讨论了发展之路项目和加强双边关系等议题。
-
-据伊拉克总理新闻办公室发布的书面声明，扎伊迪会见了到访巴格达的菲丹。
-
-双方讨论了土耳其与伊拉克之间的关系，以及推进各领域合作等问题。
-
-会谈强调了继续推进发展之路项目相关筹备工作、争取于2027年初奠基的重要性。
-
-双方表示，该项目将加强经贸合作，为区域一体化开辟广阔前景，并通过支持发展创造新的就业机会。
-
-双方还就地区和国际最新局势交换了意见，确认汇聚各方努力、结束威胁地区及世界安全与稳定的冲突并消除战争风险至关重要。
-
-伊拉克总统尼扎尔·阿梅迪也在巴格达的萨拉姆宫会见了土耳其外长哈坎·菲丹及其随行代表团。
-
-据伊拉克总统新闻办公室发布的书面声明，双方在会谈中讨论了两国关系，研究了拓展各领域特别是经贸领域共同合作机会，以及根据共同利益继续开展磋商等问题。
-
-双方还讨论了地区当前局势。阿梅迪总统强调，有必要汇聚国际社会的努力、加强协调，以缓和紧张局势并阻止局势升级。
-
-阿梅迪表示，在解决当前危机时以对话为基础，对于寻求持久、可持续的解决方案至关重要，这将有助于巩固地区安全与稳定。
+史密斯强调，人类失去对人工智能系统的控制已不再只是理论上的风险，并认为这一情况已演变为现实问题。
 
 ![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
@@ -88,11 +34,17 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
 
+美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
+
 ![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
 
 ![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
 
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
 ![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
 ![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
@@ -100,7 +52,11 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
 ![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
 ![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
 
@@ -108,9 +64,79 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-> 原文出處：[TRT 中文 - 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://www.trtzhongwen.com/article/662199154d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://www.trtzhongwen.com/article/0dac1f93c377)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 埃尔多安总统就博兹达逝世致哀
+
+*2026-12-08*
+
+土耳其总统雷杰普·塔伊普·埃尔多安为已故的贝基尔·博兹达发表了吊唁声明。
+
+![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
+
+土耳其共和国总统雷杰普·塔伊普·埃尔多安（TRT新闻） / TRT Haber
+
+土耳其总统雷杰普·塔伊普·埃尔多安在社交媒体上对贝基尔·博兹达的逝世表示哀悼。
+
+“我祈求真主赐福于我珍贵的同路人和同志贝基尔·博兹达。他在不同时期出色履行了副总理、司法部长和议员的职责，为我国作出了重要贡献。他在7月15日之夜在我们的议会中展现的勇气，在我国人民的记忆中留下了不可磨灭的印记。
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+我向博兹达先生的家人、亲友、同事，我们议会的全体成员、正义与发展党大家庭，以及他作为议员所代表的约兹加特和尚勒乌尔法的兄弟姐妹们致以慰问。
+
+愿真主使他安息于天堂，赐予他崇高的地位。”
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
+美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
+
+![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
+> 原文出處：[TRT 中文 - 埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -366,31 +392,23 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 
 ---
-## TRT 中文 - 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+## TRT 中文 - 埃尔多安总统与叙利亚总统沙拉通电话
 
-*2026-12-08*
+*2026-12-09*
 
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+在会谈中,埃尔多安总统祝贺叙利亚革命两周年,并表示,土耳其将一如既往地继续支持守护自己国家的叙利亚兄弟人民。
 
-为防止疫情扩散，未接种疫苗者被要求接种两剂疫苗。
+![埃尔多安总统与叙利亚总统沙拉通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75)
 
-![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75)
+（资料图）埃尔多安总统与叙利亚总统沙拉通电话 / Anadolu Agency (Wire)
 
-（资料图）加拿大多伦多因猴痘病例增加宣布暴发疫情 / Anadolu Agency (Wire)
+土耳其总统雷杰普·塔伊普·埃尔多安与叙利亚总统艾哈迈德·沙拉通电话。
 
-由于猴痘病例增加，加拿大安大略省多伦多市宣布全市暴发猴痘疫情。
+据土耳其总统府通讯署发布的声明，埃尔多安在通话中祝贺叙利亚革命两周年，并表示土耳其今后将一如既往地支持守护自己国家的叙利亚兄弟人民。
 
-据加拿大广播公司新闻频道报道，多伦多公共卫生局官员表示，夏末和初秋期间，猴痘病例有所增加。
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
-官员指出，过去三周病例数也大幅上升，达到自2022年该疾病首次在加拿大出现以来的最高水平。
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
-官员宣布因此认定疫情暴发，并呼吁尚未接种疫苗的人接种两剂疫苗，以防范传播风险。
-
-多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
+埃尔多安表示，土耳其赞赏叙利亚为重振国家所作的努力，并强调面对挑衅保持理性的重要性。
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -434,7 +452,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
-> 原文出處：[TRT 中文 - 加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -756,6 +774,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -781,10 +803,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 土耳其与利比亚的海上管辖权协议为何重要？](https://www.trtzhongwen.com/article/fa12b6b08065)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -864,6 +882,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -891,8 +911,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1022,33 +1040,29 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
-## TRT 中文 - 卡塔尔：一艘液化天然气运输船遭伊朗袭击
+## TRT 中文 - TRT合拍电影在金球奖中获得六项提名
 
 *2026-12-08*
 
-卡塔尔外交部将“乌姆萨拉勒号”油轮遭袭定性为敌对行为，称其公然违反国际法和《联合国宪章》。
+TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
 
-![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75)
+![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
-卡塔尔宣布，卡塔尔天然气运输公司（Nakilat）旗下名为“乌姆萨拉勒”的液化天然气（LNG）运输船在波斯湾航行时遭伊朗袭击，并对伊朗政府表示谴责。
+据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
 
-卡塔尔外交部表示，伊朗袭击了“乌姆萨拉勒”号液化天然气运输船，德黑兰方面的袭击对全球能源供应稳定构成严重威胁。
+日本导演滨口龙介执导的《All of a Sudden》获得金球奖五项提名。滨口龙介曾凭借《驾驶我的车》获得2022年奥斯卡最佳国际影片奖。金球奖旨在表彰电影和电视领域的优秀作品。
 
-卡塔尔外交部在声明中谴责这一袭击，称其为敌对行为，公然违反国际法和《联合国宪章》。
+这部由法国、日本、土耳其、德国和比利时合拍的影片将角逐剧情类最佳影片、最佳非英语片、最佳剧本、剧情类最佳女主角（维尔日妮·埃菲拉）和最佳女配角（冈本多绪）五个奖项。
 
-声明强调，这次袭击对海上航行安全、国际贸易自由和全球能源供应稳定构成严重威胁。
+影片在第79届戛纳电影节举行全球首映，主演埃菲拉和冈本多绪在电影节上获得最佳女演员奖。这是滨口龙介首次在法国拍摄的电影，也成为日本选送角逐奥斯卡最佳国际影片的作品。
 
-卡塔尔外交部表示，这次袭击意味着局势出现危险升级。伊朗这一不符合睦邻原则的做法，破坏了缓和地区紧张局势、加强安全与稳定的努力。
+曾两次获得奥斯卡提名的俄罗斯导演安德烈·兹维亚金采夫执导的《Minotaur》，则获得金球奖最佳非英语片提名。
 
-声明强调，卡塔尔保留依据国际法和《联合国宪章》采取一切必要措施，保护自身安全、利益和资源的权利。
+这部由法国、德国、土耳其和拉脱维亚合拍的影片曾在2025年12 Punto活动中获得TRT国际联合制作奖。影片在第79届戛纳电影节举行全球首映，并获得评审团大奖（Grand Prix），此后在多个国际电影节与观众见面。该片将在第99届奥斯卡金像奖最佳国际影片类别中代表法国参选。
 
-卡塔尔天然气运输公司在声明中表示，昨天发生的事件未造成船员受伤，目前仍在开展工作，以确定可能出现的环境污染及其他环境影响。
+第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
-声明称，事件造成运输船受损，确定损坏程度的检查仍在进行中。
-
-公司表示，任何危及海员和商船安全的行为都不可接受，并称正与船舶、船员及该地区有关海事和安全部门直接协调。
-
-公司表示正密切关注事态发展，员工安全、环境保护和资产安全是其最重要的优先事项。
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -1078,31 +1092,39 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://www.trtzhongwen.com/article/885dcdb76970)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - TRT合拍电影在金球奖中获得六项提名](https://www.trtzhongwen.com/article/edc9fb9d27f4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
-## TRT 中文 - 埃尔多安总统就博兹达逝世致哀
+## TRT 中文 - 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 *2026-12-08*
 
-土耳其总统雷杰普·塔伊普·埃尔多安为已故的贝基尔·博兹达发表了吊唁声明。
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
+为防止疫情扩散，未接种疫苗者被要求接种两剂疫苗。
 
-土耳其共和国总统雷杰普·塔伊普·埃尔多安（TRT新闻） / TRT Haber
+![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75)
 
-土耳其总统雷杰普·塔伊普·埃尔多安在社交媒体上对贝基尔·博兹达的逝世表示哀悼。
+（资料图）加拿大多伦多因猴痘病例增加宣布暴发疫情 / Anadolu Agency (Wire)
 
-“我祈求真主赐福于我珍贵的同路人和同志贝基尔·博兹达。他在不同时期出色履行了副总理、司法部长和议员的职责，为我国作出了重要贡献。他在7月15日之夜在我们的议会中展现的勇气，在我国人民的记忆中留下了不可磨灭的印记。
+由于猴痘病例增加，加拿大安大略省多伦多市宣布全市暴发猴痘疫情。
 
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+据加拿大广播公司新闻频道报道，多伦多公共卫生局官员表示，夏末和初秋期间，猴痘病例有所增加。
 
-我向博兹达先生的家人、亲友、同事，我们议会的全体成员、正义与发展党大家庭，以及他作为议员所代表的约兹加特和尚勒乌尔法的兄弟姐妹们致以慰问。
+官员指出，过去三周病例数也大幅上升，达到自2022年该疾病首次在加拿大出现以来的最高水平。
 
-愿真主使他安息于天堂，赐予他崇高的地位。”
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
+
+官员宣布因此认定疫情暴发，并呼吁尚未接种疫苗的人接种两剂疫苗，以防范传播风险。
+
+多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -1144,9 +1166,69 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+> 原文出處：[TRT 中文 - 加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
-> 原文出處：[TRT 中文 - 埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+---
+## TRT 中文 - 卡塔尔：一艘液化天然气运输船遭伊朗袭击
+
+*2026-12-08*
+
+卡塔尔外交部将“乌姆萨拉勒号”油轮遭袭定性为敌对行为，称其公然违反国际法和《联合国宪章》。
+
+![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75)
+
+卡塔尔宣布，卡塔尔天然气运输公司（Nakilat）旗下名为“乌姆萨拉勒”的液化天然气（LNG）运输船在波斯湾航行时遭伊朗袭击，并对伊朗政府表示谴责。
+
+卡塔尔外交部表示，伊朗袭击了“乌姆萨拉勒”号液化天然气运输船，德黑兰方面的袭击对全球能源供应稳定构成严重威胁。
+
+卡塔尔外交部在声明中谴责这一袭击，称其为敌对行为，公然违反国际法和《联合国宪章》。
+
+声明强调，这次袭击对海上航行安全、国际贸易自由和全球能源供应稳定构成严重威胁。
+
+卡塔尔外交部表示，这次袭击意味着局势出现危险升级。伊朗这一不符合睦邻原则的做法，破坏了缓和地区紧张局势、加强安全与稳定的努力。
+
+声明强调，卡塔尔保留依据国际法和《联合国宪章》采取一切必要措施，保护自身安全、利益和资源的权利。
+
+卡塔尔天然气运输公司在声明中表示，昨天发生的事件未造成船员受伤，目前仍在开展工作，以确定可能出现的环境污染及其他环境影响。
+
+声明称，事件造成运输船受损，确定损坏程度的检查仍在进行中。
+
+公司表示，任何危及海员和商船安全的行为都不可接受，并称正与船舶、船员及该地区有关海事和安全部门直接协调。
+
+公司表示正密切关注事态发展，员工安全、环境保护和资产安全是其最重要的优先事项。
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
+![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+> 原文出處：[TRT 中文 - 卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://www.trtzhongwen.com/article/885dcdb76970)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1182,6 +1264,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 南海是世界上最繁忙的贸易航道之一，每年有数万亿美元的贸易往来经过该地区。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -1222,9 +1306,67 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
 > 原文出處：[TRT 中文 - 中国就南海局势紧张问题对菲律宾发出严厉警告](https://www.trtzhongwen.com/article/91c0b881166b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+*2026-12-08*
+
+![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75)
+
+伊拉克总理阿里·扎伊迪在巴格达会见土耳其外长哈坎·菲丹时，讨论了发展之路项目和加强双边关系等议题。
+
+据伊拉克总理新闻办公室发布的书面声明，扎伊迪会见了到访巴格达的菲丹。
+
+双方讨论了土耳其与伊拉克之间的关系，以及推进各领域合作等问题。
+
+会谈强调了继续推进发展之路项目相关筹备工作、争取于2027年初奠基的重要性。
+
+双方表示，该项目将加强经贸合作，为区域一体化开辟广阔前景，并通过支持发展创造新的就业机会。
+
+双方还就地区和国际最新局势交换了意见，确认汇聚各方努力、结束威胁地区及世界安全与稳定的冲突并消除战争风险至关重要。
+
+伊拉克总统尼扎尔·阿梅迪也在巴格达的萨拉姆宫会见了土耳其外长哈坎·菲丹及其随行代表团。
+
+据伊拉克总统新闻办公室发布的书面声明，双方在会谈中讨论了两国关系，研究了拓展各领域特别是经贸领域共同合作机会，以及根据共同利益继续开展磋商等问题。
+
+双方还讨论了地区当前局势。阿梅迪总统强调，有必要汇聚国际社会的努力、加强协调，以缓和紧张局势并阻止局势升级。
+
+阿梅迪表示，在解决当前危机时以对话为基础，对于寻求持久、可持续的解决方案至关重要，这将有助于巩固地区安全与稳定。
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
+![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+> 原文出處：[TRT 中文 - 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://www.trtzhongwen.com/article/662199154d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1528,6 +1670,8 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 声明说，与俾路支解放军（BLA）恐怖组织有长期联系的恐怖组织俾路支解放阵线（BLF）宣称对此次袭击负责。
 
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
@@ -1696,11 +1840,11 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 日本环境省数据显示，自4月1日以来，熊袭击事件已造成6人死亡、约50人受伤。上一财年，日本发生216起熊袭击事件，造成13人死亡、225人受伤。
 
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 针对近期增多的熊袭击事件，日本政府正加强应对措施。
 
@@ -1709,6 +1853,12 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 日本警察厅此前已允许警察在猎捕熊的过程中使用步枪开火。
 
 首相高市早苗也表示，政府计划为地方政府提出追加预算方案，以应对国内日益增多的熊袭击事件。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -1748,137 +1898,7 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
 
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
 > 原文出處：[TRT 中文 - 日本发生熊袭人事件：2人受伤](https://www.trtzhongwen.com/article/603f4c4e9d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
-*2026-12-07*
-
-据法国媒体报道，这把剑由这位法国军事领袖在1800年马伦戈战役中佩戴，其弯曲的设计借鉴了奥斯曼弯刀，预计可拍得约580万美元。
-
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
-
-拿破仑·波拿巴在其一次重大军事胜利中佩戴的一把佩剑，定于周四在巴黎拍卖。
-
-据苏富比拍卖行介绍，这把佩剑的弯曲造型受到奥斯曼土耳其弯刀的启发。1800年6月14日，拿破仑在意大利北部与奥地利军队交战的马伦戈战役中佩戴了这把剑。
-
-这场胜利帮助拿破仑巩固了他在法国的政治权力，四年后他成为皇帝。
-
-这把长97厘米的佩剑约于1800年由法国枪械制作大师尼古拉-诺埃尔·布泰在凡尔赛兵工厂打造，饰有金质装饰，配有乌木剑柄，并刻有星月图案。
-
-苏富比表示，这把佩剑融合了法国工艺和拿破仑1798年开始的埃及军事远征所带来的影响。
-
-1805年，拿破仑将这把佩剑赠予弟弟热罗姆。此后，佩剑一直由波拿巴家族持有，直到2007年首次在拍卖会上售出。
-
-这把佩剑自1978年起被法国列为历史文物，因此未来的持有人将受到法国文化遗产法的相关限制。
-
-拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
-
-苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
-
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-*2026-12-07*
-
-工业部长穆罕默德·法提赫·卡哲尔表示，土耳其政府还正在与一家全球大型硬件制造商就另一项投资进行磋商，该投资将纳入其50亿美元半导体激励计划。
-
-![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
-
-土耳其工业和技术部长穆罕默德·法提赫·卡哲尔周一表示，土耳其计划于2027年完成对新芯片生产基础设施的投资，并正与一家全球大型硬件制造商就另一项投资进行谈判。
-
-拟议中的投资属于土耳其规模达50亿美元的半导体激励计划。
-
-卡哲尔在社交媒体发文表示，新基础设施将使用200毫米晶圆和110纳米制程技术。
-
-该设施将生产用于身份证、护照、汽车、家用电器、能源设备和国防系统的芯片。
-
-他说，土耳其正与卡塔尔合作，在土耳其科学与技术研究委员会（Tubitak）建设这一基础设施。
-
-卡哲尔补充说，国防企业阿塞尔桑和比尔肯特大学已经生产氮化镓芯片，应用于雷达、航空和电信等领域。
-
-卡哲尔表示，HIT-Chip计划支持65纳米及更先进制程节点的半导体制造，以及晶圆生产、芯片封装和测试。
-
-卡哲尔最初在社交媒体帖子中称，拟议投资额为10亿美元，但随后在更新版本中删除了这一数字，同时保留了有关谈判仍在进行的表述。
-
-卡哲尔表示，土耳其正促成芯片设计人员与大型工业企业合作，研发电动汽车用隔离芯片、汽车照明用LED驱动芯片以及家用电器用微控制器。
-
-政府旨在推动国内设计的芯片实现商业化，并扩大其在土耳其制造商中的应用。
-
-土耳其还在探索与欧洲半导体研究中心的合作，包括总部位于比利时的微电子研究中心（imec）。
-
-卡哲尔表示，在与国际芯片制造商的谈判中，联合投资、技术转让、研究和人才培训是重点议题。
-
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施](https://www.trtzhongwen.com/article/3f69307a62c9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1910,6 +1930,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -1937,8 +1959,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1964,6 +1984,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -1991,8 +2013,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2016,6 +2036,10 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -2041,10 +2065,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2128,33 +2148,99 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 
 ---
-## TRT 中文 - 马来西亚将遣返约1500名缅甸公民
+## TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 *2026-12-07*
 
+据法国媒体报道，这把剑由这位法国军事领袖在1800年马伦戈战役中佩戴，其弯曲的设计借鉴了奥斯曼弯刀，预计可拍得约580万美元。
+
+![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
+
+拿破仑·波拿巴在其一次重大军事胜利中佩戴的一把佩剑，定于周四在巴黎拍卖。
+
+据苏富比拍卖行介绍，这把佩剑的弯曲造型受到奥斯曼土耳其弯刀的启发。1800年6月14日，拿破仑在意大利北部与奥地利军队交战的马伦戈战役中佩戴了这把剑。
+
+这场胜利帮助拿破仑巩固了他在法国的政治权力，四年后他成为皇帝。
+
+这把长97厘米的佩剑约于1800年由法国枪械制作大师尼古拉-诺埃尔·布泰在凡尔赛兵工厂打造，饰有金质装饰，配有乌木剑柄，并刻有星月图案。
+
+苏富比表示，这把佩剑融合了法国工艺和拿破仑1798年开始的埃及军事远征所带来的影响。
+
+1805年，拿破仑将这把佩剑赠予弟弟热罗姆。此后，佩剑一直由波拿巴家族持有，直到2007年首次在拍卖会上售出。
+
+这把佩剑自1978年起被法国列为历史文物，因此未来的持有人将受到法国文化遗产法的相关限制。
+
+拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
+
+苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
 ![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
-马来西亚正根据一项遣返在马缅甸公民的计划，将约1500名缅甸人送回国。
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
-马来西亚政府的遣返计划仍在进行，涉及包括若开邦穆斯林在内的缅甸公民。
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
-载有约1500名在马缅甸公民的巴士在安保车辆护送下，被送往马来西亚皇家海军的一处设施。
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
 
-马来西亚于9月29日启动了遣返1476名缅甸公民的第一阶段工作，其中包括若开邦穆斯林（罗兴亚人）。加上这1476人，马来西亚今年共遣返了10476名缅甸公民。
+![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
 
-马来西亚总理安瓦尔·易卜拉欣11月表示，还将有6803名缅甸公民被遣返回国，其中包括若开邦穆斯林。
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
 
-安瓦尔表示，其中约1500人将通过海路离境，其余5303人将乘飞机离境。
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
-2012年，缅甸若开邦的佛教徒与穆斯林之间爆发冲突，数千人在事件中遇害，大多数为穆斯林，数百座房屋和商铺被纵火焚毁。
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
-2017年8月25日，若开邦多个边境哨所遭到同时袭击，缅甸军方和佛教民族主义者以此为由发起大规模暴力行动。据联合国统计，2017年8月之后，逃离若开邦的压迫和迫害、前往孟加拉国避难的人数超过90万。
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
-国际人权组织发布的卫星图像证实，数百个村庄遭到毁坏。
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
-联合国和国际人权组织将针对若开邦穆斯林的暴力行为称为“种族清洗”或“种族灭绝”。
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
-国际法院11月19日裁定，缅甸对若开邦穆斯林犯下种族灭绝罪，并应赔偿受害者所遭受的损失。
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+> 原文出處：[TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+*2026-12-07*
+
+工业部长穆罕默德·法提赫·卡哲尔表示，土耳其政府还正在与一家全球大型硬件制造商就另一项投资进行磋商，该投资将纳入其50亿美元半导体激励计划。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+土耳其工业和技术部长穆罕默德·法提赫·卡哲尔周一表示，土耳其计划于2027年完成对新芯片生产基础设施的投资，并正与一家全球大型硬件制造商就另一项投资进行谈判。
+
+拟议中的投资属于土耳其规模达50亿美元的半导体激励计划。
+
+卡哲尔在社交媒体发文表示，新基础设施将使用200毫米晶圆和110纳米制程技术。
+
+该设施将生产用于身份证、护照、汽车、家用电器、能源设备和国防系统的芯片。
+
+他说，土耳其正与卡塔尔合作，在土耳其科学与技术研究委员会（Tubitak）建设这一基础设施。
+
+卡哲尔补充说，国防企业阿塞尔桑和比尔肯特大学已经生产氮化镓芯片，应用于雷达、航空和电信等领域。
+
+卡哲尔表示，HIT-Chip计划支持65纳米及更先进制程节点的半导体制造，以及晶圆生产、芯片封装和测试。
+
+卡哲尔最初在社交媒体帖子中称，拟议投资额为10亿美元，但随后在更新版本中删除了这一数字，同时保留了有关谈判仍在进行的表述。
+
+卡哲尔表示，土耳其正促成芯片设计人员与大型工业企业合作，研发电动汽车用隔离芯片、汽车照明用LED驱动芯片以及家用电器用微控制器。
+
+政府旨在推动国内设计的芯片实现商业化，并扩大其在土耳其制造商中的应用。
+
+土耳其还在探索与欧洲半导体研究中心的合作，包括总部位于比利时的微电子研究中心（imec）。
+
+卡哲尔表示，在与国际芯片制造商的谈判中，联合投资、技术转让、研究和人才培训是重点议题。
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -2184,7 +2270,65 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+> 原文出處：[TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施](https://www.trtzhongwen.com/article/3f69307a62c9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 马来西亚将遣返约1500名缅甸公民
+
+*2026-12-07*
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
+马来西亚正根据一项遣返在马缅甸公民的计划，将约1500名缅甸人送回国。
+
+马来西亚政府的遣返计划仍在进行，涉及包括若开邦穆斯林在内的缅甸公民。
+
+载有约1500名在马缅甸公民的巴士在安保车辆护送下，被送往马来西亚皇家海军的一处设施。
+
+马来西亚于9月29日启动了遣返1476名缅甸公民的第一阶段工作，其中包括若开邦穆斯林（罗兴亚人）。加上这1476人，马来西亚今年共遣返了10476名缅甸公民。
+
+马来西亚总理安瓦尔·易卜拉欣11月表示，还将有6803名缅甸公民被遣返回国，其中包括若开邦穆斯林。
+
+安瓦尔表示，其中约1500人将通过海路离境，其余5303人将乘飞机离境。
+
+2012年，缅甸若开邦的佛教徒与穆斯林之间爆发冲突，数千人在事件中遇害，大多数为穆斯林，数百座房屋和商铺被纵火焚毁。
+
+2017年8月25日，若开邦多个边境哨所遭到同时袭击，缅甸军方和佛教民族主义者以此为由发起大规模暴力行动。据联合国统计，2017年8月之后，逃离若开邦的压迫和迫害、前往孟加拉国避难的人数超过90万。
+
+国际人权组织发布的卫星图像证实，数百个村庄遭到毁坏。
+
+联合国和国际人权组织将针对若开邦穆斯林的暴力行为称为“种族清洗”或“种族灭绝”。
+
+国际法院11月19日裁定，缅甸对若开邦穆斯林犯下种族灭绝罪，并应赔偿受害者所遭受的损失。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
+
+![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
+
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 马来西亚将遣返约1500名缅甸公民](https://www.trtzhongwen.com/article/7149eedfe141)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2221,6 +2365,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 据报道，LG新能源已就一起疑似勒索软件攻击事件向韩国互联网振兴院（KISA）报告，但该公司尚未确认此次攻击的具体性质。
 
 网络安全专家警告称，勒索软件可能通过内部网络传播，导致服务器和生产设备瘫痪、敏感数据泄露，并可能对工厂运营造成影响。
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
@@ -2260,8 +2406,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
 > 原文出處：[TRT 中文 - LG新能源遭网络攻击暂停全球生产](https://www.trtzhongwen.com/article/4e1d73949dd3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2292,6 +2436,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 “因此，我们建立关系时也将在这一框架内进行密切磋商，我们的政府将继续坚定地推进此前已经启动的工作和项目，特别是战略项目。因为土耳其希望塞浦路斯土耳其族人生活富足，希望塞浦路斯土耳其族人能够自立并拥有强大的体制架构。我们也将继续朝着这一方向开展工作。”
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -2318,8 +2464,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
 > 原文出處：[TRT 中文 - 土耳其就北塞选举发表声明](https://www.trtzhongwen.com/article/1b427e8ba331)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2342,11 +2486,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 声明称，战机坠毁时，飞行员使用弹射座椅逃离飞机，随后获救。
 
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 五角大楼发言人肖恩·帕内尔在社交媒体上就此表示，五角大楼今后将不再使用“友军火力”（friendly fire）一词，来描述美军或盟军部队遭己方部队攻击的事件。
 
@@ -2414,6 +2558,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 “我们担心地区局势陷入动荡，因为战争初期，我们与伊朗同行就应该和不应该对土耳其采取哪些行动进行了非常明确的沟通。在这方面，我认为他们非常清楚这些条件。但在战争中，紧张局势可能出现意料之外的升级。我们在乌克兰与俄罗斯的战争中看到了这一点，在海湾地区也看到了这一点。因此，紧张局势升级的风险始终存在。正因如此，我们正在为结束这场战争作出巨大努力。我们正努力防止战争再次爆发，因为一旦重启，战火可能很快蔓延到其他地区。我们不希望看到这种情况。”
 
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -2437,10 +2585,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 外交部长菲丹：我们正竭尽全力结束战争](https://www.trtzhongwen.com/article/03592783780b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2522,15 +2666,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据悉，袭击中遇难的3名巴勒斯坦人的遗体以及9名伤者被送往医院，伤者中包括儿童。
 
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
 目击者表示，以色列战机在黎明前袭击了达拉杰街区萨哈巴地区的库德斯公寓楼内的3套公寓。
-
-![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -2568,6 +2710,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
 > 原文出處：[TRT 中文 - 凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://www.trtzhongwen.com/article/d12b3d828846)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2600,6 +2744,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -2625,8 +2771,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 土耳其语与遗产电影节在纽约开始首映放映](https://www.trtzhongwen.com/article/71255dfdcbc4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2718,8 +2862,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 菲丹强调，这些极其重要的举措将继续推进。他说：“因为我们需要这些举措来承担并解决自身的问题。”
 
-![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
-
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -2745,6 +2887,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://www.trtzhongwen.com/article/2c3f97c78817)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2773,6 +2917,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 埃尔多安总统向所有为活动成功举办作出贡献的机构表示祝贺，特别祝贺了协调团队，并感谢埃尔祖鲁姆的乡亲们热情接待来宾。
 
 埃尔多安总统还祝愿论坛期间的讨论和提出的观点带来积极成果。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -2807,10 +2957,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://www.trtzhongwen.com/article/cbe114c27dbc)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2842,6 +2988,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 2013年12月5日，联合国教科文组织将土耳其咖啡文化和传统列入遗产名录。此后，每年都会庆祝世界土耳其咖啡日，以推广土耳其咖啡文化，建立文化纽带。
 
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -2865,10 +3015,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - “世界土耳其咖啡日”在世界各地得到庆祝](https://www.trtzhongwen.com/article/9dcb28712673)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2897,8 +3043,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 央视援引“有关部门”的消息称，另有4人被送往医院救治。
 
 百度地图显示，周六上午，隧道附近的部分高速公路路段已关闭，当地实施了“交通管制措施”。
-
-![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
@@ -2937,6 +3081,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 中国隧道火灾致20余人死亡](https://www.trtzhongwen.com/article/0715cbc56718)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3004,142 +3150,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 
 ---
-## TRT 中文 - 加沙地带12个帐篷营地被淹没
-
-*2026-12-05*
-
-加沙地带暴雨导致 12 个帐篷营地被淹，这些营地居住着 4000 多名流离失所的巴勒斯坦人，其中大多数是妇女、儿童和老人。
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-加沙努赛赖特难民营的一处景象 / Anadolu Agency (Wire)
-
-加沙地带政府媒体办公室发表声明称，今夜持续影响该地区的强降雨侵袭了被迫流离失所平民的营地。
-
-声明称，12个营地被洪水淹没，营地内住有1000多个家庭、超过4000名被迫流离失所的巴勒斯坦人，其中大多数是儿童、妇女和老人。
-
-声明指出，流离失所的巴勒斯坦人缺乏安全住所，杀人凶手以色列持续实施封锁、关闭边境口岸，并阻止人道主义援助和安置物资进入，应对加沙地带人道主义状况恶化负责。
-
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
-声明呼吁国际社会、联合国和人道主义援助机构打破沉默，采取行动。
-
-声明强调，流离失所的巴勒斯坦人因恶劣天气和缺乏基本生活条件而面临生命危险，并呼吁施加有效压力，推动人道主义援助和安置物资运抵加沙。
-
-由于实施种族灭绝的以色列自2023年10月起发动种族灭绝袭击，加沙超过80%的建筑被毁或受损。在约有220万巴勒斯坦人居住的加沙，超过150万因杀人凶手以色列的袭击而被迫流离失所的巴勒斯坦人，正住在临时搭建的帐篷里艰难求生。
-
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-埃尔多安：我们正努力使我国成为全球经济的强大力量之一
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 加沙地带12个帐篷营地被淹没](https://www.trtzhongwen.com/article/4f871b3a8c45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫
-
-*2026-12-04*
-
-土耳其副总统杰夫代特·耶尔马兹在德黑兰出席经济合作组织第18届峰会期间发表讲话。
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-耶尔马兹总统与阿塞拜疆总理阿萨多夫举行会晤（资料图） / Anadolu Agency (Wire)
-
-土耳其副总统杰夫代特·耶尔马兹表示：“土耳其和阿塞拜疆将继续以牢不可破的兄弟情谊为基础，进一步推进各领域合作。”
-
-耶尔马兹赴伊朗首都德黑兰参加经济合作组织第18届峰会期间，与阿塞拜疆总理阿里·阿萨多夫举行会晤。
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-耶尔马兹随后在其NSosyal账号上就此次会晤发文称：
-
-“会晤中，除了讨论经济关系，我们还探讨了能源、交通和互联互通领域的合作、我们在突厥国家组织框架内开展的工作，以及南高加索地区的和平与关系正常化进程。我们对阿塞拜疆与亚美尼亚之间和平进程取得的进展感到满意，并相信在本地区实现持久和平与稳定将为我们的共同繁荣带来新机遇。土耳其和阿塞拜疆将继续以牢不可破的兄弟情谊为基础，进一步推进各领域合作。我向亲爱的阿塞拜疆致以爱意和问候。”
-
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
-
-凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-埃尔多安：我们正努力使我国成为全球经济的强大力量之一
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://www.trtzhongwen.com/article/2ced85720786)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
 ## TRT 中文 - 英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈
 
 *2026-12-04*
@@ -3178,6 +3188,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 他强调，华盛顿已向莫斯科明确表示，欧洲必须派代表参与有关“欧洲安全架构”的讨论。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -3205,8 +3217,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://www.trtzhongwen.com/article/ea550cbc4cb2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3316,6 +3326,8 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 决议还呼吁重新汇聚国际力量，以保障巴勒斯坦人民的自决权，妥善解决难民问题，并确保建立一个独立的巴勒斯坦国。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -3355,8 +3367,6 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://www.trtzhongwen.com/article/641d877a76a4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3388,6 +3398,8 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 与此同时，巴黎以及其他城市的警察也聚集在各警局门前。他们要求改善工作条件，并将风险津贴提高35%。
 
+![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+
 ![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
 
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
@@ -3427,7 +3439,5 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
 
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 数千人在巴黎示威要求增加教育经费预算](https://www.trtzhongwen.com/article/bcc3b2655df7)｜授權：版權屬土耳其廣播電視公司（TRT）所有

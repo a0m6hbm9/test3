@@ -28,16 +28,6 @@ Tech giants have urged organisations to beef up cyber-security measures over fea
 
 
 ---
-## AI warning from doctors as families blame ChatGPT for sons' deaths
-
-*2026-12-08*
-
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
-
-> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 *2026-12-09*
@@ -45,6 +35,16 @@ Families of two teenagers want more awareness of what young people may face if t
 Water pollution tests carried out along the Thames show E.coli spikes over the last year.
 
 > 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI warning from doctors as families blame ChatGPT for sons' deaths
+
+*2026-12-09*
+
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+
+> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,16 +58,6 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## More universities at risk of going bust, report says
-
-*2026-12-09*
-
-The National Audit Office says 44,000 students are at institutions that could fold within a year
-
-> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Louise Minchin says she had toe amputations after Arctic challenge
 
 *2026-12-08*
@@ -75,6 +65,16 @@ The National Audit Office says 44,000 students are at institutions that could fo
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More universities at risk of going bust, report says
+
+*2026-12-09*
+
+The National Audit Office says 44,000 students are at institutions that could fold within a year
+
+> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -132,7 +132,7 @@ A Senate campaign is a gamble nonetheless, one that offers a window into her pol
 
 *2026-12-09*
 
-Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.
+Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
 
 > 原文出處：[Millions of people will get a £10 Christmas bonus - who gets it and when?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -182,7 +182,7 @@ The boy accused of stomping on the victim's neck could walk free long before his
 
 *2026-12-08*
 
-Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
+Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
 
 > 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -282,7 +282,7 @@ A school inspector's plans go awry when he is kicked in the head by a donkey and
 
 *2026-12-08*
 
-Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
+Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
 
 > 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -295,6 +295,16 @@ Manchester United's Champions League game passes off without incident but they a
 Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.
 
 > 原文出處：[Loss to Barca shows how Man City have fallen behind - and they could fall further](https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## How friends risked a house deposit on radio rights after sandpapergate
+
+*2026-12-09*
+
+How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
+
+> 原文出處：[How friends risked a house deposit on radio rights after sandpapergate](https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -315,16 +325,6 @@ Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-an
 BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
 
 > 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ethiopian athlete Gesese killed and body hidden under bed
-
-*2026-12-08*
-
-Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
-
-> 原文出處：[Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

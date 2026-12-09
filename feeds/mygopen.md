@@ -1,3 +1,47 @@
+## 【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出
+
+*2026-12-01*
+
+網傳英法領導人密謀將烏俄戰爭拖到 2029 年？傳言源自匿名帳號張貼的日文通聯紀錄，未見錄音檔；文件有多處語法疑點，英法已發布聯合聲明否認。
+
+原始謠傳版本： 主要流傳這些影片： 並在社群平台流傳： 查證解釋： 資料來源：Wayback Machine - The Ministry of Foreign Affairs of the Russian Federation - GOV.UK - Élysée - 延伸閱讀：
+
+（1）傳言把匿名帳號貼出的日文文字說成英法領導人的絕密錄音，但未見錄音檔流出。（2）網傳通聯紀錄有多處不自然的日文用詞與語法，沒有證據顯示內容為真。（3）英法兩國已於 12 月 4 日發布聯合聲明，否認有這通電話。
+
+網傳「英法領導人絕密錄音」的訊息，內容聲稱法國總統馬克宏與英國首相柏南在 10 月份時，曾針對烏俄議題交換意見，通聯紀錄顯示，兩國想把戰事拖到 2029 年，藉此拖垮俄羅斯。經查證，傳言出自訂閱平台 Medium 一位匿名用戶發表的文章，原始通聯紀錄是以日文書寫，但卻有許多不符合日文語法的地方，更像是以其他文字書寫，再轉譯成日文。英國與法國於 2026 年 12 月 4 日發布聯合聲明，否認雙方進行過這項通話，截至本次查核報告上架前，沒有任何證據顯示這份通聯紀錄為真實內容，網傳訊息不正確。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg7yEpWd3aWZMiKqbuwdFraLypP0OTHq8Qi5XuaQ7Sb6xHBrXHtvKWBCrYOT0oDW5hAmYwrps-9gvNmFLuG0fwWoydA3COiLFGfyN_neQj92nIIml5-wVI5t9uJUVVPyTbZmpp7faCpC3JfhyphenhyphenowRQUcRaXEA2G6XhVOaLB4tgSfqgYyOvT_2gnS-sfs_5I%2Fs1600%2Fsocial-cover-1796798864895.png&q=75)
+
+英法領導人密謀將烏俄戰爭拖至 2029 年？
+
+歐洲瞬間啞火! 俄羅斯核武威脅英法德: 我管你真假, 美國敢下場核戰?[閱讀全文: https://is.gd/FFa4SF]一場英法領導人通話拱火俄烏衝突，拖延戰爭到2029年的錄音把整個歐洲架在火上烤了！現在事情鬧大了，英法都不敢承認真假，俄羅斯暴怒，從梅德韋傑夫的發言來看，老毛子才不管你真的假的，直接核武威脅拱火最積極的英法德，就算用核武炸了英法德又如何？美國敢下場與俄羅斯打一場核戰？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEimCHnZh8Oxk4UeXa0-IRkdTYbYmCNZpqTUcLWqIxB33GuF-ibUtyVlWopt5NnMd6d_xPvdCOkQF5_vfvxp-qm9glgWxBPUyhRsqtNWG10rD7tMrQZdKzuZlOTlQZLtd60XdKT02I-v3beYEfOWAErhNUJgENib5P14A9Cma32fyypHULbNYoM3Yh4sUVI%2Fs1600%2Fmerged-images-stamped%2520%25281%2529.png&q=75)
+
+![社群流傳的英法領導人通話貼文截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjbxh-Ncq4eXTnEvsa7wqAoDRPCW47iXI5I5F85SN-JDLd6cvvFBdSdKK_tSHG4W85RV6t2dpAn6ZO6GnyXSlReVzSBzEwAzsE3jrfFug2VdeK_KB2B5qP2B_whItcCZ_fySnToIdQxsuO1Y1FLquKlyC7iLdhiGB-YHLyd-PSvdwTCzI3EMWNjfiUe_e0%2Fs1600%2Fclipboard.jpeg&q=75)
+
+MyGoPen 檢視網傳訊息所附連結，可以找到「超越新聞網」於 2026 年 12 月 6 日發布的文章，提到有匿名用戶於 12 月 1 日在美國付費訂閱平台「Medium」發布一段通聯紀錄，聲稱是法國總統馬克宏與英國首相柏南（Andy Burnham）的對話，顯示兩國想讓烏俄戰爭延長到 2029 年，藉此削弱俄羅斯的國力。以「France、England、2029」等關鍵字進行搜尋，發現在 Medium 上確實有一篇相關文章，不過該帳號已經消失；。原始文章的作者是「」，這是個無人追蹤也沒有頭像的帳號，通聯紀錄是日文，該用戶將其翻譯成英文。根據通聯紀錄顯示，這段對話的日期為令和 8 年 10 月 16 日（2026/10/16），通聯內容則與傳言提到的大致相同。不過如果檢查原始的日文版通聯紀錄，會發現有諸多語意不通或是用詞錯誤的地方，例如日文標題「フランスのマクロン大統領と英国のバーナム首相電話会話」，日文正式用法應為「電話会談（でんわかいだん）」或「電話協議」，不是「電話会話」。此外，在「首相」與「電話」之間漏了助詞「の」，應為「」。其次，英國首相柏南的名字，日文通常使用音譯的「アンディ・バーナム」（Andy Burnham），文章中馬克宏卻是使用「エンジ」（Enji）稱呼對方，類似用俄文發音再轉成日文時會出現的錯誤。通聯紀錄還顯示，柏南提到「ドイツの金なしに影響しがたい」，這段話的文法與語意皆不正確，原文可能類似於英文的文句「Without German money, it's hard to have influence」（沒有德國的資金很難發揮影響力），推測是翻譯軟體把發揮影響力「have influence」簡化成動詞「influence」，轉譯成日文時才會出現錯誤。上述可知，原始日文通聯紀錄破綻百出，並非日文母語使用者撰寫的內容，而更像是以其他文字書寫後，透過翻譯軟體轉譯而成的文字。補充：。不過，俄羅斯仍於 2026 年 12 月 3 日召見英法兩國駐俄大使，針對通聯紀錄表達關切，事後也發布，聲稱該份紀錄就是歐洲國家的真實想法，且符合西方一直以來利用烏克蘭作為代理人的反俄計畫。與則於 12 月 4 日發布聯合聲明，強烈否認有這項通話，重申英法立場是烏俄應立即停火，避免局勢進一步升級，並呼籲俄羅斯停止使用拖延戰術，認真參與和平談判。總結來說，傳言出自一份未經證實的通聯紀錄，該份文件以日文書寫，卻有許多語意與文法上的錯誤，沒有任何證據可以證實這項文件的真實性，網傳訊息不正確。
+
+以網頁存檔工具「」搜尋網址，可以還原當時的文章內容
+
+![網傳日文通聯紀錄與原稿標註的語法疑點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiN4X03MDrM9KBy1hrnRTKmyvGQzPwwY8huR_JcVCP37FxrMX2A6qfk8emrWlRQviyU-nx9wYfPIo6JmOOv3e5ePb_pCLvg_IdJ3MIBJonzqTGWjR-U6ouT3NoUmnVF-J7AQDGougP0Cs_SkfXGVfy7eNW5De3Gyw5FI7uYwS6qIj8_ZWLtt-PfFO0eB20%2Fs1600%2Fclipboard.jpeg&q=75)
+
+原始文章是以通聯紀錄方式呈現，不過截至 12 月 8 日為止，沒有任何關於這份通聯紀錄的錄音檔流出
+
+UK and France offer blundering justifications for leaking Burnham’s conversation with Macron
+
+A joint statement from Downing Street and the Élysée Palace: 4 December 2026
+
+Déclaration conjointe de Downing Street et du Palais de l’Élysée.
+
+【錯誤】俄羅斯聲稱法國將派兩千名士兵支援烏克蘭？未經證實說法！法國防部澄清
+
+【錯誤】網傳歐洲七巨頭排排坐照片？等候川普召見？非真實影像！實為AI生成圖片
+
+> 原文出處：[【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://www.mygopen.com/2026/12/2029.html)｜授權：公益目的無償授權（非標準 CC 條款）
+
+
+---
 ## 【查證】網傳鋁箔紙烤雞翅擠檸檬汁會溶出鋁的AI短劇？食藥署提醒：烤熟移除再調味
 
 *2026-12-01*
@@ -4171,61 +4215,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 【易誤解】今年重陽敬老金發2萬？沒領就充公？過度簡化內容！各縣市發放計畫皆不同
 
 > 原文出處：[【易誤解】台北重陽敬老禮金9月7日開始靠卡？只有12天可領？僅為領取方式之一！9月1日即自動匯款入帳](https://www.mygopen.com/2026/09/99card.html)｜授權：公益目的無償授權（非標準 CC 條款）
-
-
----
-## 【錯誤】網傳南部花了8000多億治水還是淹大水？數據誇大！缺乏公開數據佐證
-
-*2026-09-01*
-
-原始謠傳版本： 主要在社群平台流傳這樣的影片： 查證解釋： 資料來源：YouTube - 行政院 - ETtoday 新聞雲 - 行政院主計總處 -行政院 -經濟部水利署 - 經濟部 - 前瞻基礎建設計畫 - 延伸閱讀：
-
-根據所有公開資訊，沒有足夠的客觀證據可以證實「南部花 8,000 多億治水」這個說法。
-
-網傳「治水 8000 億白花」的影片及訊息，內容聲稱南部地區連日大雨造成大淹水，治水花了 8,000 多億沒有用。經查證，前瞻計畫實際編列預算約 8,400 億，其中「水環境建設」約 2,025 億，但「治水」只是「水環境建設」的一部分，並非全部，且根據經濟部於 2026 年 6 月公布的數據，前瞻計畫加上「流域綜合治理計畫」（2014 年至 2019 年），台南市治水預算為 295.45 億，高雄 175.96 億，無論何者都沒有達到千億規模，網傳「南部 8,000 億治水」的說法，並沒有足夠證據可以佐證。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhLzJZ9ymeue2p3FW8j_-GmilE48EqEvUYkZOFvT98UDkJBPDlFLndc0h3uTKZiJuMHskTVW7pkp_kB6ErB5WXNUUrgVCnKp1h3O-za16eo2DFfaiX8zpddGX4TRRAoIJ5Bo4S_rPB-J0AK1xHc6oW-rx1bnC4fnD03fNTfAJNU0OwnbI5P8Ceutk3IIO8%2Fs1600%2Fsocial-cover-1788520127223.jpg&q=75)
-
-治水8000億白花？#中廣新聞網 #張延廷 #shorts #shortsvideo
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEic3as8_V0KpU5kj6qOeMEHkDuP3gi07-dheEHTyToXn57EcJESKvcGaJTsGi28mESl-PeytHZjjFg6c149Xcyd2ugfaPfyul0M5rMSyWvnnLSNnmyqhrEmV3p4F0n-1yRs2iny1RY64hbfLciSxD-Xwv3_amJnrALREtzDuKqfXu2vXfDo4WyUN1aij4M&q=75)
-
-MyGoPen 以「張延廷、中廣」等關鍵字進行搜索，可以找到中廣新聞網官方 YouTube 頻道於 2026 年 8 月 26 日的，37：04 秒開始，即為網傳影片原始出處。記者實際聽完整段直播節目，與治水相關的內容有兩處，28：00 秒開始提到「這幾天南部下大雨，不管是屏東、高雄、台南都下大雨，淹水淹的還蠻嚴重的，大家從電視上都能看得到，治水的錢到哪裡去了？幾百億、上千億，前瞻計畫的 8,800 多億到哪裡去了，怎麼會這樣。」另一處即為網傳片段，提到「你看看南部的治水案子，花了 8,000 多億結果還治成這個樣子，一下大雨淹大水，泡水車，高雄還有淹死過人。」首先，依照節目的語序脈絡，可以分為幾個重點：（1） 前瞻計畫預算有多少？（2） 前瞻計畫有多少預算用於治水？（3） 前瞻計畫治水預算有多少用於台南、高雄？「前瞻計畫預算 8,800 億」這個說法並不準確，在 2017 年公布「瞻基礎建設計畫 106-113 年特別預算經費統計表」時，確實編列總和為 8,824.9 億元的預算，但最終在立法院時，已調整為 4 年上限 4,200 億，期滿後可續編。所以正確來說，前瞻計畫預算應為「8 年 8,400 億」。至於計畫到底編列多少錢，可以從行政院主計總處「」來看，「歲出預算數」為 1,070 億 7,085 萬元， 2,229 億 5,405 萬元， 2,298 億 3,046 萬元， 2,098 億 3,256 萬元， 701 億 4,775 萬元，加總共 8,398 億 3,567 萬元。補充：前瞻計畫第 1 期為 106 至 107 年度，第 2 期為 108 至 109 年度，第 3 期為 110 至 111 年度，第 4 期為 112 至 113 年度，第 5 期為 114 年度。整個前瞻計畫包括許多不同項目，如綠能建設、數位建設、水環境建設、軌道建設、城鄉建設等，治水即屬於「水環境建設」。透過決算書，可以得知「水環境建設」第 1 期「歲出預算數」為 251 億 1,800 萬元，第 2 期為 581 億 5,577 萬元，第 3 期為 523 億 8,200 萬元，第 4 期為 450 億 6,430 萬元，第 5 期為 217 億 9,410 萬元，加總共 2,025 億 1,417 萬元。每一年的決算報告，都有列出「水環境建設」成果，以前瞻計畫為例，與大眾認知的「治水」相關工程，有辦理縣市管河川及區域排水治理工程，縣市管河川、排水、海岸防護堤防護岸及排水路改善 226 公里等。不過，其餘像是完成曾文南化聯通管、完成無自來水地區自來水延管工程、辦理離島地區供水改善或是離島海水淡化廠等，這些也屬於「水環境建設」，但並非一般大眾認知的防洪領域。由此可知，2,025 億 1,417 萬元的「水環境建設」經費，治水（防洪、抗淹）僅為其中一部分，並非全部，穩定供水、水質改善或親水景觀營造等，也都含括在內。前瞻計畫決算書並沒有「單獨」列出每個縣市拿到多少預算，不過行政院有公布「」各縣市的補助金額與執行情形。根據整理，台南市在前瞻計畫中獲得 12 項補助計畫，涵蓋中央 5 個部會署之專案，補助金額達 140 億 1,487.6 萬元；高雄市獲得 15 項補助計畫，補助金額達 107 億 8,775.5 萬元。但第（2）點說明「水環境建設」時，。較為準確的數據，可以參考水利署於 2024 年 8 月 14 日的，「前瞻治水經費」截至 2024 年 6 月，包括經濟部、內政部及農業部相關治水預算合計，分別為台南市的 150.1 億元，高雄市 72.2 億元，屏東縣 46.1 億元。而於 2026 年 6 月 29 日在官方 Facebook 粉專發布的圖表，除了前瞻計畫的經費，若是再加上「流域綜合治理計畫」（2014 年至 2019 年），台南市治水預算達 295.45 億，高雄 175.96 億。上述可知，。補充：有關前瞻計畫各縣市治水成效，可至「」的「水與安全」專區，搜索各項補助計畫。總結來說，網傳「南部花了 8,000 多億治水」的說法，並沒有足夠證據可以佐證。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhUYvGdPwAdSryszXEbTJIOAD3q-N54xNejkvoNeXxTiON209U06jFILhCuAguDX6KdQISXDegxAHFeL6wxCjDAAvpD5SpMiNXvRPh9l_JNNsLtABbCpJqac3ujPGrsbUZnfsg5TjuwjgJ7jAVEOvzXS3y_guhjXhUEwzyQmCi68d6eqs1JalnGEPtYkCQ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEibLsdPgqcf565kZ11KX1ika9kSCMSsjR2bD_Gxgh2b6eOofDnxIWV-QHURnYAQIUo4JmzY99ahYUmiW-usdVCQURE7TwPWiDkMykQiohSU-d6gGJgDiOAM_8hTlptxII0tqnij9P1rM7q4D84_oKQKL2NijtHSBLZ7mTTJwn0L5lWOZLtluZ5YmWdvzJc&q=75)
-
-（3） 前瞻計畫治水預算有多少用於台南、高雄？
-
-前瞻基礎建設計畫第 1 期至第 5 期補助
-
-已提過前瞻計畫的水環境建設，並不完全等於「治水」，因此不能直接把上述金額當成南部縣市拿到的治水經費
-
-無論有沒有加上其他治水計畫的經費，「南部治水花了 8,000 億」的說法，都沒有任何客觀證據可以支持
-
-【中廣論壇】民進黨大貪小貪？｜張延廷｜8.26.26
-
-前瞻基礎建設計畫 106-113年特別預算經費統計表
-
-前瞻條例終於三讀！ 4年4200億做8大基礎建設可續編
-
-中央政府前瞻基礎建設計畫第 2 期特別決算
-
-中央政府前瞻基礎建設計畫第 3 期特別決算
-
-中央政府前瞻基礎建設計畫第 4 期特別決算
-
-中央政府前瞻基礎建設計畫第 5 期特別決算
-
-前瞻基礎建設計畫第1期至第5期補助 計畫名稱、金額及執行情形
-
-前瞻要20億給200億？ 請李前部長提出證據 否則應該道歉
-
-網傳「台南治水預算比台北還多」？事實上是📖 1982年至2013年期間，治水預算較集中於北部
-
-【易誤解】115年國防預算9495億？長照預算8.2倍？誤導式描述！社福支出大於國防支出
-
-【錯誤】Deepseek 1.8億、點麵線系統超過200億？傳言說法並非事實
-
-> 原文出處：[【錯誤】網傳南部花了8000多億治水還是淹大水？數據誇大！缺乏公開數據佐證](https://www.mygopen.com/2026/09/8000.html)｜授權：公益目的無償授權（非標準 CC 條款）

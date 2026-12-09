@@ -1,3 +1,33 @@
+## 師姐吉祥
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+師姐吉祥
+
+> 原文出處：[師姐吉祥](https://cofacts.tw/article/3pvj24n21o7uk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.tw-sweetss.vip/index.html
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.tw-sweetss.vip/index.html
+
+> 原文出處：[https://www.tw-sweetss.vip/index.html](https://cofacts.tw/article/1g1t2nbt7uibo)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 高市早苗對女大學生被推落鐵軌事件正面發聲、怒斥中國？
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+高市早苗對女大學生被推落鐵軌事件正面發聲、怒斥中國？
+
+> 原文出處：[高市早苗對女大學生被推落鐵軌事件正面發聲、怒斥中國？](https://cofacts.tw/article/3hzdfgxggp1be)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://tyenews.com/2026/12/1438847/?fbclid=IwdGRzaAWFy8BjbGNrBYXLqGV4dG4DYWVtAj…
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1409,33 +1439,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 一定要我交待資金用途才可以領
 
 > 原文出處：[一定要我交待資金用途才可以領](https://cofacts.tw/article/23rlymceoywjp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 最后是警察到場才處理好
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-最后是警察到場才處理好
-
-> 原文出處：[最后是警察到場才處理好](https://cofacts.tw/article/35glzk4s38let)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 哈哈哈😄
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-哈哈哈😄
-
-> 原文出處：[哈哈哈😄](https://cofacts.tw/article/3ldeq8rn2m8kg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 她們也是用這個理由
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-她們也是用這個理由
-
-> 原文出處：[她們也是用這個理由](https://cofacts.tw/article/h23hb3dsgw3d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

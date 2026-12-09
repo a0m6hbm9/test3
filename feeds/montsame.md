@@ -1,24 +1,50 @@
-## 蒙古国在全球182个国家和地区的腐败感知指数中排名第124位
+## 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
 
-*2026-12-09*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtByEn0Hv95imufSWyqrrkScreenshot+2026-12-09+121923.png&q=75)
+蒙通社乌兰巴托12月8日电，目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
 
-蒙通社乌兰巴托12月9日电， 12月9日是国际反腐败日。根据国际透明组织公布的2025年腐败感知指数（CPI），蒙古国获得31分（满分100分），在全球182个国家和地区中排名第124位。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMCEkaPq7RmSUwTta0CvRQ%D0%B2%D0%B8%D0%B7.png&q=75)
 
-过去五年，蒙古国的腐败感知指数总体呈下降趋势。具体来看，2021年蒙古国得分为35分，2022年下降至33分。2023年和2024年均维持在33分，但2025年再次下降2分，降至31分。
+蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
 
-这意味着，五年来蒙古国的腐败感知指数累计下降了4分。在国际排名方面，蒙古国从2021年的第110位下降至2025年的第124位，排名下滑了14位。
+目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
 
-目前，全球腐败感知指数平均分为42分，亚太地区平均分为45分。蒙古国的得分比亚太地区平均水平低14分。
+在蒙古国聘用外籍人员，须遵守《劳动力迁移法》《外国公民法律地位法》以及相关法律法规和规章制度。
 
-在该指数排名中，新加坡获得84分，不丹和日本均获得71分，韩国获得63分。在亚太地区与蒙古国情况较为接近的国家中，泰国获得32分，老挝获得34分。
+教育机构聘用外籍人员时，雇主须向有关部门申请并取得以下许可及证明：
 
-腐败感知指数（CPI）是根据专家和企业经营者的评价，对各国公共部门的腐败程度进行衡量的指标。其中，0分代表腐败程度非常高，100分则代表腐败程度非常低。
+向蒙古国教育总局提交申请，以确认拟聘人员是否具备担任教师或在教育培训机构任职的专业资格。对于政府间合作办学的学校，则须向教育部提出申请。
 
-据了解，根据联合国大会决议，国际反腐败日定于每年12月9日举行。
+向蒙古国劳动与社会保障服务总局提交申请，办理外国公民就业许可。
 
-> 原文出處：[蒙古国在全球182个国家和地区的腐败感知指数中排名第124位](https://montsame.mn/cn/article/DAlrcCzyQHPKjoPXLyHiP)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+向蒙古国移民局提交申请，办理签证许可及居留许可。
+
+有关部门提醒各教育机构，在聘用外籍人员时，应通过可靠渠道核实相关信息，并确保完全符合蒙古国法律法规规定的各项要求。
+
+> 原文出處：[蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规](https://montsame.mn/cn/article/2nGI6xRQwM5mrIz6s6WG2)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙中将进一步加强旅游业合作
+
+*2026-12-07*
+
+蒙通社乌兰巴托12月7日电，据职业旅游协会消息，以进一步扩展蒙古国与中国旅游合作、增加游客客流、创办旅游新产品为目的，于12 月4日签署了三方合作备忘录。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F5pl60HZzHX2oRw8DsvXl5Untitled.png&q=75)
+
+据职业旅游协会消息，以进一步扩展蒙古国与中国旅游合作、增加游客客流、创办旅游新产品为目的，于12 月4日签署了三方合作备忘录。
+
+在此背景下，蒙古国旅游组织、中国张家口市旅游协会与北京市旅游与商务厅共同确定合作方针并达成共识。其中包括，发展蒙中边境旅游新线、联手创作“万里茶道”文化与旅游品牌、增加双方游客交流、交换信息、进行共同经商和宣传工作、创建定期合作与交流的机制。
+
+此外，中国张家口市文化、广播电视与旅游局代表团前来蒙古国会见旅游领域的国家和职业组织代表并就合作机遇进行探讨。
+
+据业内专家透露，经此次交往探讨在哈拉呼林市组织文化交流和展览以及张家口市博物馆与哈拉呼林市间建立友好合作，是对拓展历史与文化旅游业具有重要意义。
+
+此次合作针对进一步巩固猛涨旅游业商务伙伴、增加两国客流、向国外推介“茶道”旅游业的价值。
+
+> 原文出處：[蒙中将进一步加强旅游业合作](https://montsame.mn/cn/article/HB0n4qX9rgvMWrFR6YL1I)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -46,25 +72,13 @@
 
 
 ---
-## 蒙古国将与白俄罗斯签署卫生领域合作协定
+## 蒙通社 — 蒙古国家通讯社
 
-*2026-12-09*
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FcRJG4tXO7diwDmTC9lixkUntitled.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-蒙通社乌兰巴托12月9日电， 蒙古国卫生部长恩·巴特舒格尔于本月8日会见了白俄罗斯驻蒙古国大使米哈伊尔·奥尔达，就进一步扩大两国卫生领域合作交换了意见。
-
-会见中，卫生部长恩·巴特舒格尔指出，蒙古国与白俄罗斯间传统友好合作关系不断深化，两国关系在政治、经贸、教育、科学、文化及人道主义等多个领域向前发展。他还强调，两国高层互访对巩固双边关系具有重要意义，今年10月蒙古国国家大呼拉尔批准了2024年签署的《蒙古国与白俄罗斯友好合作关系条约》。
-
-双方就推动卫生领域合作迈上新台阶，以及实施取得实际成效的项目和计划的可能性进行了讨论。恩·巴特舒格尔部长表示，双方已就《蒙古国与白俄罗斯卫生领域合作协定》草案的内容及条款原则上达成一致，并提议于2027年正式缔结并签署该协定。
-
-在该协定草案中反映了卫生政策、法律法规及药品供应领域法律监管方面的信息与经验交流、医师及医疗专业人员互派、专业能力提升和专项培训，以及支持两国医疗卫生机构建立直接合作关系等合作领域。
-
-此外，恩·巴特舒格尔部长表示愿使蒙古医师及医疗专业人员赴白俄罗斯医疗卫生机构参加短期和长期培训，发展两国专科医院之间的合作，并引进先进的诊断和治疗方法及技术。
-
-白俄罗斯驻蒙古国大使米哈伊尔·奥尔达表示愿积极扩大两国卫生领域合作，并推动相关合作协定的缔结与签署。
-
-> 原文出處：[蒙古国将与白俄罗斯签署卫生领域合作协定](https://montsame.mn/cn/article/_X45qQNIuyjl3iZnNUVGr)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/BaCvqoyhFgKQpPQznQnKk)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -74,7 +88,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/OrEhwXiHTyD1cgsMZZX7S)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/wUY-TmD_bmKbp-jXB1GZz)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -84,7 +98,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/bCzk9NHjfGwDWc5_3c7-n)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/pUOzYNDJ7WfFBIq-wSswv)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -94,7 +108,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/zxkKwTzUSeUunnL3zLBdh)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/eyH8J_MKusv6ti-bQbA9V)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -104,7 +118,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/CvyHDK_1-kLOe9vL0tnwl)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/sVBPFeshwBNX8He5bY2D0)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -114,7 +128,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/SPIDRXXAF6Ar7c5maJIEO)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/SBq-XwZPRG83iv3GZ4za_)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -124,7 +138,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/tAeUwJ5miOZ9AxHUYpccH)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9XtR5PducvQN9anb-IH1U)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -134,7 +148,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/onsttd_-ru7lp4W4fyt9o)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/63GGguR43jFHZxeSh9o4d)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -144,7 +158,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/nvT7LV3PnjHeNgadfcUPH)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/i0sAhiIsFNEUWNPckgpv5)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -154,7 +168,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/dbeRTWaByuTBUGsHVwZlc)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/2oEi-dBfrjavJgNoq1aq1)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -164,7 +178,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qAw6-9aC7j5dDJPPQNj7m)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9SboIwAPiVC_Nl8-90aB3)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -174,7 +188,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/iggfpdTFROdFS8EUHheUR)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qBJn3wNF7ByqxRKUo01BG)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -184,7 +198,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/_hYEyBEJcF_2-bbo19oPT)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/TmXtMfuACcmikwrF0U7fX)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -194,7 +208,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/q7zmtj8_K5NcrZhZl-sCl)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/AaTjgZZ04_3QgCUMU8s8X)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -204,7 +218,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/_XH96RJyCBFLFYn2uGS0C)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/Szf_P4LsYKqCjrryHeDm4)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -214,17 +228,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/hHiBrtZr8tBtbKTlQe6Ex)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/xgsVS6o2iQvMQCP9B8t5N)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/EJKLMiSNdJ0WCWkNTwc-n)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -262,13 +266,21 @@
 
 
 ---
-## 蒙通社 — 蒙古国家通讯社
+## 蒙古国对外贸易总额达329亿美元
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+蒙通社乌兰巴托12月8日电，据海关总署消息，今年前11个月，蒙古国对外贸易总额达329亿美元。
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/tDCTDGfo0sx1pPkHC6lY-)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjeZjaGYK9rAONFO0JSt9media.jpg&q=75)
+
+据海关总署消息，今年前11个月，蒙古国对外贸易总额达329亿美元。
+
+其中，出口商品及原材料总额为200.151亿美元，进口商品总额为122.878亿美元。出口额高于进口额77.278亿美元，外贸实现顺差。
+
+与去年同期相比，出口额增长45.6%，达到201亿美元；进口额增长20.3%，达到128亿美元；对外贸易总额增长34.9%，达到329亿美元。
+
+> 原文出處：[蒙古国对外贸易总额达329亿美元](https://montsame.mn/cn/article/tDCTDGfo0sx1pPkHC6lY-)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -309,6 +321,52 @@
 此外，双方还签署了三项谅解备忘录，内容涉及连接蒙古国与日本资本市场的商业合作伙伴关系、在东京设立蒙古国工商会下属经济走廊与自由贸易区商会代表处，以及在乌兰巴托实施国际五星级酒店建设项目。
 
 > 原文出處：[蒙日联合举办“房地产领域投资机遇”论坛](https://montsame.mn/cn/article/Yejeu6O-Pzt_aR0VzYzGa)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙古国将与白俄罗斯签署卫生领域合作协定
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FcRJG4tXO7diwDmTC9lixkUntitled.png&q=75)
+
+蒙通社乌兰巴托12月9日电， 蒙古国卫生部长恩·巴特舒格尔于本月8日会见了白俄罗斯驻蒙古国大使米哈伊尔·奥尔达，就进一步扩大两国卫生领域合作交换了意见。
+
+会见中，卫生部长恩·巴特舒格尔指出，蒙古国与白俄罗斯间传统友好合作关系不断深化，两国关系在政治、经贸、教育、科学、文化及人道主义等多个领域向前发展。他还强调，两国高层互访对巩固双边关系具有重要意义，今年10月蒙古国国家大呼拉尔批准了2024年签署的《蒙古国与白俄罗斯友好合作关系条约》。
+
+双方就推动卫生领域合作迈上新台阶，以及实施取得实际成效的项目和计划的可能性进行了讨论。恩·巴特舒格尔部长表示，双方已就《蒙古国与白俄罗斯卫生领域合作协定》草案的内容及条款原则上达成一致，并提议于2027年正式缔结并签署该协定。
+
+在该协定草案中反映了卫生政策、法律法规及药品供应领域法律监管方面的信息与经验交流、医师及医疗专业人员互派、专业能力提升和专项培训，以及支持两国医疗卫生机构建立直接合作关系等合作领域。
+
+此外，恩·巴特舒格尔部长表示愿使蒙古医师及医疗专业人员赴白俄罗斯医疗卫生机构参加短期和长期培训，发展两国专科医院之间的合作，并引进先进的诊断和治疗方法及技术。
+
+白俄罗斯驻蒙古国大使米哈伊尔·奥尔达表示愿积极扩大两国卫生领域合作，并推动相关合作协定的缔结与签署。
+
+> 原文出處：[蒙古国将与白俄罗斯签署卫生领域合作协定](https://montsame.mn/cn/article/_X45qQNIuyjl3iZnNUVGr)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙古国在全球182个国家和地区的腐败感知指数中排名第124位
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtByEn0Hv95imufSWyqrrkScreenshot+2026-12-09+121923.png&q=75)
+
+蒙通社乌兰巴托12月9日电， 12月9日是国际反腐败日。根据国际透明组织公布的2025年腐败感知指数（CPI），蒙古国获得31分（满分100分），在全球182个国家和地区中排名第124位。
+
+过去五年，蒙古国的腐败感知指数总体呈下降趋势。具体来看，2021年蒙古国得分为35分，2022年下降至33分。2023年和2024年均维持在33分，但2025年再次下降2分，降至31分。
+
+这意味着，五年来蒙古国的腐败感知指数累计下降了4分。在国际排名方面，蒙古国从2021年的第110位下降至2025年的第124位，排名下滑了14位。
+
+目前，全球腐败感知指数平均分为42分，亚太地区平均分为45分。蒙古国的得分比亚太地区平均水平低14分。
+
+在该指数排名中，新加坡获得84分，不丹和日本均获得71分，韩国获得63分。在亚太地区与蒙古国情况较为接近的国家中，泰国获得32分，老挝获得34分。
+
+腐败感知指数（CPI）是根据专家和企业经营者的评价，对各国公共部门的腐败程度进行衡量的指标。其中，0分代表腐败程度非常高，100分则代表腐败程度非常低。
+
+据了解，根据联合国大会决议，国际反腐败日定于每年12月9日举行。
+
+> 原文出處：[蒙古国在全球182个国家和地区的腐败感知指数中排名第124位](https://montsame.mn/cn/article/DAlrcCzyQHPKjoPXLyHiP)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -1288,8 +1346,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托4月14日电，据政府决议，在各区召开区域委员会会议。在此决议框架内，杭盖地区委员会”首次会议于2025 年 4 月 14 日在后杭盖省“Ara Arena”综合体举行。 与会者包括从该地区被选任的国家大呼拉尔议员、政府成员以及国家行政机构、杭盖地区各省、县领导、私营部门、国际组织、专业协会、科学家、研究人员以及公民代表。
 
-区域委员会首届会议将从杭盖地区开始 | 蒙通社
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67fc9a2d31aa7.png&q=75)
 
 据政府决议，在各区召开区域委员会会议。在此决议框架内，杭盖地区委员会”首次会议于
@@ -1303,34 +1359,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 “杭盖地区委员会”首次会议将围绕五个议题举行分会，向当地居民和投资商推介未来四年可实施的区域投资项目，并将讨论他们的意见和结论。
 
 > 原文出處：[区域委员会首届会议将从杭盖地区开始](https://montsame.mn/cn/article/mpost-366616)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
-
-*2026-12-08*
-
-蒙通社乌兰巴托12月8日电，目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMCEkaPq7RmSUwTta0CvRQ%D0%B2%D0%B8%D0%B7.png&q=75)
-
-蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
-
-目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
-
-在蒙古国聘用外籍人员，须遵守《劳动力迁移法》《外国公民法律地位法》以及相关法律法规和规章制度。
-
-教育机构聘用外籍人员时，雇主须向有关部门申请并取得以下许可及证明：
-
-向蒙古国教育总局提交申请，以确认拟聘人员是否具备担任教师或在教育培训机构任职的专业资格。对于政府间合作办学的学校，则须向教育部提出申请。
-
-向蒙古国劳动与社会保障服务总局提交申请，办理外国公民就业许可。
-
-向蒙古国移民局提交申请，办理签证许可及居留许可。
-
-有关部门提醒各教育机构，在聘用外籍人员时，应通过可靠渠道核实相关信息，并确保完全符合蒙古国法律法规规定的各项要求。
-
-> 原文出處：[蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规](https://montsame.mn/cn/article/2nGI6xRQwM5mrIz6s6WG2)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -1544,6 +1572,20 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
+## 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
+
+*2026-11-06*
+
+芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演 | 蒙通社
+
+芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
+
+![6aed8f6a467f0.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6aed8f6a467f0.jpeg&q=75)
+
+> 原文出處：[芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演](https://montsame.mn/cn/article/mpost-414869)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
 ## 全球女性议员大会圆满结束
 
 *2026-10-13*
@@ -1563,15 +1605,3 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ![6ab9bfac9a609.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75)
 
 > 原文出處：[蒙古国记者团参访中国四川之行](https://montsame.mn/cn/article/mpost-410835)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
-
-*2026-09-24*
-
-“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
-
-![6ab4ca9c22f71.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab4ca9c22f71.jpeg&q=75)
-
-> 原文出處：[“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱](https://montsame.mn/cn/article/mpost-410668)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有

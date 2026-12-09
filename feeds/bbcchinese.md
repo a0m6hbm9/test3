@@ -332,6 +332,8 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
 
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
+
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
 這座新天文台於8月30日從地球發射升空，能夠拍攝廣闊的太空全景影像。
@@ -425,6 +427,8 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 「辣堡」將郵件截圖發佈在社交平台Threads上，並附上了自己對學生的兩次回覆。她在第一封回覆寫道：「你能做什麼呢？郵件裡既沒有簡歷也沒有體現你的能力：文字功底？你專業給你帶來的學術背景？」學生隨後在回信中附上簡歷，並多次為沒有簡述自己的背景道歉。
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
+
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
@@ -637,6 +641,8 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 *2026-12-08*
 
 Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。
+
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他才得知黃仁勳（Jensen Huang）與一名被指為中國間諜女子的婚外情，而這樣「很不好」。
 
@@ -881,6 +887,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
+
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -1902,6 +1910,8 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
+
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
 案情指，三人在2023年2月21日在大埔龍尾村一村屋住宅單位謀殺蔡天鳳，並於2月21 日至23日期間，阻止其屍體被合法埋葬。
@@ -2081,6 +2091,8 @@ Christy問女兒：「那你現在在哪裡？」
 邦德系列遊戲自上世紀80年代起便一直在推出，但在2012年令人失望的《007：傳奇》（007 Legends）之後，家用主機平台竟如此長久地沒有迎來新作，這多少有些奇怪。
 
 經過14年的等待，我們終於迎來了由熱門系列《殺手》（Hitman）幕後團隊打造的《007：初露鋒芒》。
+
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 ![這是《007：初露鋒芒》的一張截圖。畫面中，邦德正對著鏡頭外微笑。他很年輕，有著濃密的棕色頭髮，右臉頰上有一道疤痕。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdde8%2Flive%2Fb0be2e30-ee64-11f1-aca5-a54ec43fd11f.png.webp&q=75)
 
@@ -2299,6 +2311,8 @@ Christy問女兒：「那你現在在哪裡？」
 多位接受BBC中文採訪的白紙親歷者、研究中國社會運動的學者不約而同地提到同一個變化：城市裡供年輕人聚集、交談的空間，以及陌生人之間建立安全連結的場所，正在一個個消失。
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
+
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 ![一些電瓶車經過烏魯木齊中路，附近有圍欄，一些青年準備過馬路。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 

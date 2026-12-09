@@ -1,3 +1,33 @@
+## New poll shows majority of Tasmanians believe stadium unaffordable
+
+*2026-12-09｜Paddy Manning*
+
+Ahead of the expected signing of the Hobart stadium construction contract by the end of next week, new polling shows that 63 per cent of Tasmanians believe the state cannot afford the build.
+
+> 原文出處：[New poll shows majority of Tasmanians believe stadium unaffordable](https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: NAB races to restore services after online banking goes down
+
+*2026-12-09｜Emilia Terzon*
+
+NAB customers are reporting difficulty accessing the bank's online banking services.
+
+> 原文出處：[Breaking: NAB races to restore services after online banking goes down](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Australian company set to be named as preferred Whyalla steelworks buyer
+
+*2026-12-09*
+
+The future of the Whyalla's steelworks has moved a step closer, with sources telling the ABC the identity of the government's preferred buyer.
+
+> 原文出處：[Breaking: Australian company set to be named as preferred Whyalla steelworks buyer](https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests
 
 *2026-12-09｜Natasya Salim and Erin Handley*
@@ -18,13 +48,13 @@ Carla Fay Mead is charged with misuse of public office, trafficking in a control
 
 
 ---
-## Breaking: Woolworths CEO says cyber investigation in 'very early stages'
+## Woolworths CEO says cyber investigation in 'very early stages'
 
 *2026-12-09｜Nassim Khadem*
 
 Amanda Bardwell has fronted the media over the latest cyber incidents causing massive disruption to its operations.
 
-> 原文出處：[Breaking: Woolworths CEO says cyber investigation in 'very early stages'](https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Woolworths CEO says cyber investigation in 'very early stages'](https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ Former Tasmanian doctor Michael Welch was found guilty of indecently assaulting 
 Residents have been told to seek shelter in a solid structure such as a house, and to protect themselves from the approaching fire.
 
 > 原文出處：[Residents told it's too late to leave as bushfire burns in Sydney's south-west](https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alan Jones trial shown dozens of explicit texts sent to alleged victim
-
-*2026-12-09｜Isobel Roe*
-
-The Crown has revealed more than 30 text messages sent by the broadcaster to one of the complainants in its closing address of Mr Jones's indecent assault and sexual touching trial.
-
-> 原文出處：[Alan Jones trial shown dozens of explicit texts sent to alleged victim](https://www.abc.net.au/news/2026-12-09/nsw-sydney-alan-jones-trial-shown-explicit-messages-/107478728)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man allegedly attacks two WA police officers, leaving one unconscious
-
-*2026-12-09｜Esse Deves*
-
-Selwyn Murray, 34, is charged with two counts of aggravated assault on public officers and has been remanded in custody.
-
-> 原文出處：[Man allegedly attacks two WA police officers, leaving one unconscious](https://www.abc.net.au/news/2026-12-09/wa-man-fitzroy-crossing-alleged-assault-police-officers/107479056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Subway security ramped up in NYC after fatal attack on chef
-
-*2026-12-09*
-
-New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Liang Jie Cai.
-
-> 原文出處：[Subway security ramped up in NYC after fatal attack on chef](https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294)｜授權：版權屬澳洲廣播公司（ABC）及公眾

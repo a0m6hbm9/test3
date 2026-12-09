@@ -2,10 +2,6 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fgrab_20261209_121724_1938.jpg%3Fitok%3D_joUZkPQ&q=75)
-
-韩国人气男团防弹少年团（BTS）即将在新加坡开唱。
-
 韩国人气男团防弹少年团（BTS）即将在新加坡开唱，但部分演唱会门票因涉及未经授权的转售和黄牛炒票行为，被主办方宣布作废，引发关注。受访专家提醒，通过二手渠道购票的公众，可能面对门票无效、无法入场，甚至无法取回购票款项的风险。
 
 演唱会主办方Live Nation上星期一（11月30日）宣布，将涉及未经授权转售和炒票活动的门票作废，并在隔天中午重新发售这些门票。
@@ -276,10 +272,6 @@ Praelum Wine Bistro葡萄酒餐酒馆经理陈勰元观察到，近期越来越�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fisetd_gan_siow_huang.jpg%3Fitok%3DPUfgsZVc&q=75)
-
-颜晓芳在首届能源转型与脱碳国际研讨会上致辞。
-
 随着我国明年将担任亚细安轮值主席国。能源、贸易及工业部兼外交部政务部长颜晓芳表示，期待同其他成员国紧密合作，推动区域能源转型。
 
 颜晓芳今天（9日）在首届能源转型与脱碳国际研讨会（International Symposium on Energy Transition and Decarbonisation）致辞时说，亚细安各国可通过相互学习和共同提升能力，加强区域能源转型进程。
@@ -397,6 +389,46 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 警方回复《8视界新闻网》询问时证实，接到报案，调查正在进行中。
 
 > 原文出處：[四青年疑企图偷摩托车现金卡 遭居民喝止后逃离](https://www.8world.com/singapore/teenagers-suspected-of-stealing-obu-cash-cards-from-motorbikes-3363491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fe11cc2c2-7f3a-4605-ac58-e8130a63a6be.png%3Fitok%3D9SHYE2Y8&q=75)
+
+涉案少女母亲离开法庭时涉挥拳袭击记者。（图：每日邮报）
+
+纽约华裔厨师梁杰财（Jei Cai Liang）遭袭身亡案再受关注，涉案15岁少女的母亲离开法庭时，涉嫌挥拳袭击英国《每日邮报》(Daily Mail)摄影记者，还爆粗要求对方停止拍摄。
+
+据英国《每日邮报》报道，少女母亲玛丽·安·盖伊（Mary Ann Gay）星期一（7日）离开布鲁克林家庭法院(Brooklyn Family Court)时，突然向摄影记者挥拳，并大声辱骂对方。她当时戴着口罩和毛线帽，身上还挂着一条粗金属链。
+
+据报道，盖伊的15岁女儿当天因涉及袭击、逃票及恐吓等罪名出庭。盖伊在开庭前，多次在法院外高声反复说：“他们必须知道事实！”
+
+报道说，盖伊此前曾为女儿辩护，声称女儿只是用脚碰到梁杰财。
+
+这名少女与一名13岁男孩及一名17岁男孩，涉嫌涉及11月25日发生在纽约日落公园地铁站（Sunset Park subway station）的命案。42岁的梁杰财当时遭人袭击，最终被其他少年踩踏致死。
+
+少女目前未被控谋杀罪，也尚未作出答辩和认罪。法官另下令媒体不得公开少女姓名或刊登足以辨认她身份的照片。
+
+> 原文出處：[纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者](https://www.8world.com/world/moms-despicable-antics-after-girl-charged-over-chef-stomped-to-death-3365181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 联合国警告AI数据中心用水需求加剧全球水资源压力
+
+*2026-12-09*
+
+联合国秘书长古特雷斯警告，人工智能数据中心的用水需求，令全球面对的水资源压力加剧，气候变化、污染和战乱，也让供水问题雪上加霜。他敦促各国加快行动，让更多人获得安全的饮用水。
+
+即将卸任的古特雷斯星期二，在阿拉伯联合酋长国首都阿布扎比举行的联合国水事会议上表示，全球目前还有大约21亿人，无法获得安全的饮用水，另外34亿人缺乏安全管理的卫生设施。随着气候变化加剧干旱和洪水，战乱摧毁水利基础设施，加上人工智能数据中心用水需求，令原本就吃紧的水资源更不堪负荷。古特雷斯也指出，要实现全民都能获得安全饮用水和设施，全球每年面临超过1300亿美元的资金缺口。
+
+古特雷斯说：“没有任何国家能独自保障自身的水资源未来水资源连接各个社区、经济体和国家这场会议必须把合作转化为具体成果。”
+
+欧盟负责环境和水资源事务的专员，在会议上强调，在地缘政治分歧日益加剧的背景下，水资源安全对促进和平稳定，以及可持续发展至关重要。丹麦和德国也敦促各国，加强在水资源领域上的合作。法国则计划推动后续议决，以建立监督机制来跟进各国做出的承诺。
+
+> 原文出處：[联合国警告AI数据中心用水需求加剧全球水资源压力](https://www.8world.com/world/un-water-conference-3365051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -695,56 +727,6 @@ After Chinese chef Liang Jiecai was beaten to death in a New York subway station
 ![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
 
 > 原文出處：[中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://www.8world.com/world/new-york-police-dept-sends-more-officers-to-patrol-subway-after-deadly-3363981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国
-
-*2026-12-09*
-
-美国司法部指控一名中国籍商人同总部设在新加坡的云计算服务公司超速国际（Megaspeed）联手，将采用晶片巨头英伟达技术的电脑伺服器转运到中国，涉嫌违反美国出口管制规定。
-
-根据提交曼哈顿联邦法院的新控状，这名中国籍商人邵树伟（Shao Shuwei）涉嫌资助超速国际和公司客户采购装有英伟达晶片的电脑伺服器，并协调将这些价值超过25亿美元的伺服器运往中国。
-
-诉状指，邵树伟名下的电子公司同超速国际和中国军方有关联。
-
-邵树伟也被指同另外两人串谋，包括在今年3月被美方起诉、总部位于加利福尼亚州的超微电脑（Super Micro Computer）共同创办人廖益贤，以及公司台湾区销售经理张瑞沧。三人被控串谋违反美国的出口管制规定、走私货物，以及欺诈美国政府。
-
-根据诉状，邵树伟和廖益贤在讨论转运伺服器的聊天记录中，曾提到英伟达首席执行官黄仁勋的婚外情对象黄乐（Alice Huang）。起诉书并没有直接提及黄乐的名字。不过，一名知情人士告诉《路透社》，起诉书中出现的超速国际“一号持有人”，指的就是黄乐。
-
-据了解，邵树伟相信身在中国，没有被美国当局拘留。廖益贤早前在美国被捕后，表示不认罪，目前正在候审。张瑞沧则在逃。
-
-案件中的另一名被告是超微电脑承包商孙廷伟。他已在今年10月认罪。
-
-> 原文出處：[美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国](https://www.8world.com/world/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-3363976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 纽约商场一岁女童遭挥拳打脸 涉案男子被捕面控
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F5640b8c7-912a-4876-bcb2-95267fe2b812.png%3Fitok%3Dq9Zf4VGg&q=75)
-
-一岁女童商场内遭黑衣男子挥拳打脸受伤。（视频截图：News12)
-
-美国纽约一名一岁女童日前在购物中心内遭陌生男子挥拳打脸受伤，涉案32岁男子已被捕，并被控袭击、恐吓、骚扰及危害儿童等罪名。
-
-综合美国媒体ABC27和NY1报道，纽约警方昨天（7日）证实，涉案男子米克恩斯特·路易圣（Mickernst Louissaint）已落网。
-
-据早前报道，路易圣星期六（5日）下午涉嫌在纽约布鲁克林的国王广场购物中心（Kings Plaza Shopping Center）挥拳打向一岁女童的脸部，导致她向后倒地。他随后若无其事地离开现场。
-
-女童的嘴唇和头部受伤，被送院接受治疗，情况稳定。
-
-警方事后公布事发时的闭路电视画面及嫌犯的照片，呼吁公众提供线索。
-
-事件引起当地民众愤怒，多名顾客谴责男子的行为，并呼吁当局加强商场的警力部署。
-
-一名顾客说：“不管你有多生气，都不应该挥拳打一岁孩子的脸。”
-
-购物中心发言人也谴责这起毫无道理的暴力行为，并表示正与纽约警方密切合作，协助调查。
-
-> 原文出處：[纽约商场一岁女童遭挥拳打脸 涉案男子被捕面控](https://www.8world.com/world/man-arrested-for-punching-one-year-old-in-new-york-3363931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1336,6 +1318,112 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 
 ---
+## 美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒
+
+*2026-12-09*
+
+（综合讯）42岁华裔厨师梁杰财（Jacky Liang）日前在美国纽约地铁遭3名青少年袭击身亡，事件引发国际社会关注。正当各界纷纷伸出援手之际，美国饶舌女歌手Azealia Banks却在社交媒体发表涉及种族歧视的争议言论，声称死者是非法移民，引发大批网民不满。Azealia Banks接连在社交平台X发表长文，以“非法移民”、“冰毒成瘾的中国炒锅奴隶”等侮辱性字眼形容梁杰财，更在未提出证据的情况下，揣测死者曾在地铁上对涉案青少年作出不当举动，才引发冲突。她甚至质疑死者及其家属的身份与经济状况，声称梁杰财并非厨师，并指控他利用中餐馆从事洗钱活动。相关言论曝光后，随即引发舆论反弹。该则贴文也被加上X平台的“社群备注”（Community Notes），澄清梁杰财拥有合法身份，且查无涉及人口贩运或毒品的犯罪记录。Azealia Banks目前仍未删除相关贴文或公开道歉。
+
+“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
+
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3Di77Go85O&q=75)
+
+US singer sparks outrage with racist remarks insulting slain Chinese chef Liang Jiecai
+
+The death of 42-year-old Chinese chef Liang Jiecai, who was attacked by three teenagers on a New York subway in the United States, has continued to draw attention. Azealia Banks later posted racially charged remarks on X, using insulting language to attack Liang and questioning his identity, occupation and the circumstances of the incident without evidence. The comments swiftly triggered a backlash online, and X added a community note clarifying that Liang had legal status and no record of human trafficking or drug offences. Azealia Banks has yet to delete the post or apologise.
+
+42岁华裔厨师梁杰财在美国纽约地铁遭3名青少年袭击身亡后，事件持续受关注。
+
+Azealia Banks随后在X发布带有种族歧视色彩的贴文，以侮辱性字眼攻击梁杰财，并无证据质疑其身份、职业及案发经过。
+
+相关言论迅速引发网民反弹，X平台加上“社群备注”澄清梁杰财拥有合法身份，且无人口贩运或毒品犯罪记录；Azealia Banks至今未删文或道歉。
+
+42岁华裔厨师梁杰财（Jacky Liang）日前在美国纽约地铁遭3名青少年袭击身亡，事件引发国际社会关注。
+
+，美国饶舌女歌手Azealia Banks却在社交媒体发表涉及种族歧视的争议言论，声称死者是非法移民，引发大批网民不满。
+
+Azealia Banks接连在社交平台X发表长文，以“非法移民”、“冰毒成瘾的中国炒锅奴隶”等侮辱性字眼形容梁杰财，更在未提出证据的情况下，揣测死者曾在地铁上对涉案青少年作出不当举动，才引发冲突。
+
+她甚至质疑死者及其家属的身份与经济状况，声称梁杰财并非厨师，并指控他利用中餐馆从事洗钱活动。
+
+相关言论曝光后，随即引发舆论反弹。该则贴文也被加上X平台的“社群备注”（Community Notes），澄清梁杰财拥有合法身份，且查无涉及人口贩运或毒品的犯罪记录。
+
+Azealia Banks目前仍未删除相关贴文或公开道歉。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_3.jpg%3Fitok%3D6kCcXL44&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks.jpg%3Fitok%3Dpa68_Yev&q=75)
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://www.8world.com/e-news/us-singer-azealia-banks-sparks-fury-racist-remarks-chinese-chef-jacky-3365166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 公共场合避免招惹是非，3道防线助你躲过无妄之灾
+
+*2026-12-09*
+
+公共场合人流复杂，很多冲突往往源于一个眼神、一句无心之言或轻微的肢体碰撞。出门在外，人身安全远比一时输赢重要。真正的自我保护不是软弱退让，而是懂得识别风险、管理情绪，不让无谓的摩擦演变成危险。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3Ds7kfoMCs&q=75)
+
+公共场合人流复杂，很多冲突往往源于一个眼神、一句无心之言或轻微的肢体碰撞。
+
+出门在外，人身安全远比一时输赢重要。真正的自我保护不是软弱退让，而是懂得识别风险、管理情绪，不让无谓的摩擦演变成危险。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_01.jpg%3Fitok%3DnIdjZgXi&q=75)
+
+在地铁、街道或餐厅保持目光自然。若不慎对视对方，平稳移开即可，切忌瞪眼、流露不屑或进行“眼神较量”，尤其是面对神情激动、醉酒或行为异常者。
+
+遇到街头争吵或喧哗，迅速绕行。情绪失控者极易将旁人的注视、指点或手机拍摄视为挑衅与嘲笑，从而转移攻击目标。
+
+上下车、进出电梯留意周围，减少碰撞。若发生轻微摩擦，先说一句“不好意思，没注意到”，用简单的礼貌化解对立，不必急于争辩责任归属。
+
+发生摩擦时，切忌双手叉腰、用手指点或主动逼近。保持适当距离，双手自然放松，身体微侧，确保身后随时有撤离空间。
+
+遇到外放音乐、说话粗鲁等行为，只要未威胁自身安全，能绕则绕、能忍则忍。你没有义务在街头教育每一个不守规矩的人。
+
+看到插队或乱扔垃圾，若对方情绪不稳或成群结队，切勿用“你有没有素质”等话语指责。确需处理，交由工作人员或保安出面。
+
+面对恶意挑衅，克制反击冲动，用平和短句结束对话（如“抱歉”、“没事”），禁用“你想怎么样”、“你凭什么”等反问句火上浇油。礼貌不代表认错，若对方持续纠缠，无需反复道歉，直接离开。
+
+一旦发现对方提高音量、不断逼近或有同伴围拢，立刻停止辩解，快速前往商场服务台、地铁警务室等人员密集且有安保的区域；若遭尾随威胁，直接报警。
+
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://www.8world.com/life/3-ways-to-avoid-trouble-in-public-3365176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 三岁定八十？孩子有暴力倾向的5个高危信号！
 
 *2026-12-09*
@@ -1839,40 +1927,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DAEn89ZNd&q=75)
-
-（综合讯）曾参演多部本地电视剧的台湾男星李博翔， 近日遭台湾媒体直击载神秘女子前往汽车旅馆 ，两人还被拍到在车内亲吻，掀起劈腿疑云。
-
-对此，李博翔今天（9日）透过IG限时动态发声，透露自己与交往近5年的歌手王欣晨早已分手，并反击：“全世界都知道我们分手了，就你不知道。”
-
-李博翔稍早发了黑底白字贴文，写道：“不需证明什么……我们还是朋友……”接着直言：“全世界都知道我们分手了，就你不知道……写跟小三一样。”他还附上多个小丑及笑哭表情符号，反击台媒报道。
-
-据台湾《镜周刊》报道，李博翔11月27日被拍到先与王欣晨见面，随后开车接送另一名神秘女子，并前往汽车旅馆停留约68分钟。两人离开后，还被直击在车内亲吻。当天晚些时候，李博翔又现身台北内湖陪王欣晨吃晚餐，一天之内先后与两名女子见面，引发外界对其感情状况的揣测。
-
-据早前媒体报道， 王欣晨于2022年被媒体拍到与李博翔约会后，双方透过经纪人正式认爱，之后也曾一同接受媒体访问。
-
-交往满3周年时，两人还曾计划合资创业，开设甜点咖啡厅及推出保养品牌。李博翔更一度承诺，若创业有成便会向王欣晨求婚，当时让不少人看好这段恋情。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_3.jpg%3Fitok%3DOPivlS_-&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2427,38 +2481,6 @@ Great World新店 地址：Great World, 1 Kim Seng Promenade, #B1-106/107，Sing
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[街头突遇恶意袭击，该如何防身与脱险？](https://www.8world.com/life/how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street-3363821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 《新谣，我们的歌，我们的故事》呈现15首本地原创歌曲
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_culture_xinyao-our-songs-our-story.jpeg%3Fitok%3D3aLiVNZo&q=75)
-
-由新加坡华文教育学会及锡山文艺中心联合主办，新加坡作家协会、新加坡文艺协会及大士文艺协办，并获推广华文学习委员会与德馨学堂支持的《新谣，我们的歌，我们的故事》，将于2027年1月24日（星期日）下午1.30pm至4.30pm，在国家图书馆16楼观景阁举行。届时，外交部兼能源、贸易及工业部政务部长颜晓芳将担任主宾。
-
-这场演出以新谣为起点，汇聚诗人、作家、音乐人、歌手及师生共同参与，呈现15首风格各异的本地原创歌曲，借由文学与音乐的跨界碰撞，推动新谣文化的传承与发展。15首曲目创作来源丰富，其中包括新加坡文化贡献奖得主陈志锐副教授的诗作，并由张耀天谱曲、演唱；作曲家兼指挥家郭永秀、音乐人曲班长及作家陈帅等人的作品也将一一呈现，展现本地艺文界多元的创作面貌。此外，歌手张玉华等也将参与演出。
-
-节目策划及发起人林义平早年也是新谣创作人及歌手，参与过新谣专辑《新的起步》与相关演出；投身教育界之后，他也积极在校园推广新谣。此次演出特别邀请2026年“新空下”校园新谣比赛创意组与公开组冠军得主登台，演绎各自的原创作品，实现资深音乐人与年轻学子的跨代交流。
-
-《新谣，我们的歌，我们的故事》入场免费。欢迎点击 此 报名出席。
-
-![38年前旧作遇上27岁新声，林义平携手张嘉思唱响《情诗》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_music_chris-lim-new-xinyao-song-mv-launched_01.png%3Fitok%3DUWurxVAX&q=75)
-
-![蔡淳佳的第一位音乐伯乐，是他！林义平让新谣在新时代继续发光](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F12%2Fwhatsapp_image_2026-07-12_at_11.31.58_1.jpeg%3Fitok%3D9ggRFbEC&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[《新谣，我们的歌，我们的故事》呈现15首本地原创歌曲](https://www.8world.com/arts-culture/xinyao-our-songs-our-story-3363286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
