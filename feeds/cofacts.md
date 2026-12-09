@@ -628,7 +628,7 @@ https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
 
 
 ---
-## 您好，依您目前的需求，為您試算以下貸款方案：
+## 您好，依您目前的需求，為您試算以下貸款方案
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
 
@@ -650,7 +650,7 @@ https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
 
 綁約期滿 3 年後提前清償，則免收提前清償違約金。
 
-> 原文出處：[您好，依您目前的需求，為您試算以下貸款方案：](https://cofacts.tw/article/kjy7a7udvp0y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[您好，依您目前的需求，為您試算以下貸款方案](https://cofacts.tw/article/kjy7a7udvp0y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1154,13 +1154,13 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 抱歉，18-2的房子不是你們家的嗎？  水悅灣社區這邊
+## 抱歉，18-2的房子不是你們家的嗎？ 水悅灣社區這邊
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
 
 抱歉，18-2的房子不是你們家的嗎？ 水悅灣社區這邊
 
-> 原文出處：[抱歉，18-2的房子不是你們家的嗎？  水悅灣社區這邊](https://cofacts.tw/article/8ub1o5kq470l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[抱歉，18-2的房子不是你們家的嗎？ 水悅灣社區這邊](https://cofacts.tw/article/8ub1o5kq470l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---

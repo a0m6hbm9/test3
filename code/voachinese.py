@@ -78,7 +78,8 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
-from feed_clean import clean_article_html, clean_text_line, clean_title, dedup_items, unescape_feed_xml, unescape_text_deep
+from feed_clean import clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, unescape_feed_xml, unescape_text_deep
+from _concurrency import detect_cpu_cores, worker_count
 
 SOURCE = '美國之音中文網 VOA Chinese'
 SITE_NAME = 'voachinese.com'
@@ -131,37 +132,7 @@ def log(icon, message):
         pass
 
 
-def detect_free_threading():
-    # 同 rthk.py 一致嘅官方 free-threaded 偵測（PEP 703／PEP 779，python3.14t）
-    try:
-        return sysconfig.get_config_var("Py_GIL_DISABLED") == 1 and not sys._is_gil_enabled()
-    except Exception:
-        return False
-
-
-def detect_cpu_cores():
-    # 自動偵測真正可用核心：container／cgroup／taskset 限制下 cpu_count() 會報 host 數值
-    try:
-        return max(1, len(os.sched_getaffinity(0)))
-    except (AttributeError, OSError):
-        pass
-    try:
-        return max(1, len(os.process_cpu_count() or 0))
-    except AttributeError:
-        pass
-    return max(1, os.cpu_count() or 4)
-
-
-def worker_count(total):
-    override = os.environ.get("RSS_WORKERS", "").strip()
-    if override.isdigit() and int(override) >= 1:
-        return max(1, min(int(override), max(total, 1)))
-    if total <= 1:
-        return 1
-    if detect_free_threading():
-        return min(8, max(2, total // 10))
-    # GIL 已啟用（lxml 等未宣告 free-threading safe）：threads 自動對齊可用核心，I/O 等待照樣釋放 GIL
-    return max(1, min(detect_cpu_cores(), total))
+# worker 數偵測（detect_free_threading／detect_cpu_cores／worker_count）已抽去 _concurrency 模組
 
 
 def _handle_sigterm(signum, frame):
@@ -962,16 +933,6 @@ def _fetch_all_items():
     return asyncio.run(_run())
 
 
-def _has_substance(it):
-    # 空殼文章定義：內文冇文字、冇圖、連摘要都冇（通常係文章頁抓取失敗或
-    # 提取唔到內文，標題退化做 URL、留返一個殼），唔應該出 feed。
-    body = it.get("content_html") or ""
-    text = re.sub(r"<[^>]+>", " ", body).strip()
-    if len(text) >= 20 or "<img" in body:
-        return True
-    return len((it.get("summary") or "").strip()) >= 20
-
-
 def _spawn_and_join(chunks):
     threads = [
         threading.Thread(target=_thread_worker, args=(index, chunk), name=f"rss-worker-{index}")
@@ -992,12 +953,10 @@ def main():
     try:
         log("🚀", f"{SOURCE} 轉載器啟動（最多 {MAX_ITEMS} 篇，逾時 {TIMEOUT:.0f} 秒）")
         items = _fetch_all_items()
-        deduped = {}
-        for it in items:
-            deduped.setdefault(it["link"], it)
+        deduped = dedupe_by_link(items)
         if len(deduped) != len(items):
             log("🧹", f"剔除 {len(items) - len(deduped)} 篇重複連結文章（同一 URL 只保留第一篇）")
-        items = list(deduped.values())
+        items = deduped
         if not items:
             log("❌", "完全抓唔到任何文章，不寫出檔案")
             return 2
@@ -1017,7 +976,7 @@ def main():
         else:
             log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
         _spawn_and_join([items[i::workers] for i in range(workers)])
-        kept = [it for it in items if _has_substance(it)]
+        kept = filter_substance(items)
         if len(kept) != len(items):
             log("🧹", f"剔除 {len(items) - len(kept)} 篇冇實質內容嘅空殼文章（抓取失敗／提取唔到內文）")
         items = kept

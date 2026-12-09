@@ -624,6 +624,28 @@ def dedup_items(slug, items):
     return items
 
 
+def has_substance(it):
+    """空殼判斷：內文冇文字、冇圖、連摘要都冇（通常係抓取失敗／提取唔到內文）。"""
+    body = it.get("content_html") or ""
+    text = re.sub(r"<[^>]+>", " ", body).strip()
+    if len(text) >= 20 or "<img" in body:
+        return True
+    return len((it.get("summary") or "").strip()) >= 20
+
+
+def filter_substance(items):
+    """剔走空殼文章，只留有實質內容嘅。"""
+    return [it for it in items if has_substance(it)]
+
+
+def dedupe_by_link(items):
+    """同一 URL 只留第一篇（保持原順序）。"""
+    seen = {}
+    for it in items:
+        seen.setdefault(it.get("link"), it)
+    return list(seen.values())
+
+
 _ENTITY_RE = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#\d{1,7}|#[xX][0-9a-fA-F]{1,6});")
 _CDATA_TARGETS_RE = re.compile(r"<(content:encoded|description|title)>(.*?)</\1>", re.S)
 

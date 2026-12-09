@@ -38,6 +38,46 @@ Three teenagers are charged with murder after a woman was killed by a brick thro
 
 
 ---
+## TikTok first company to be fined under Australia's social media ban
+
+*2026-12-09*
+
+The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.
+
+> 原文出處：[TikTok first company to be fined under Australia's social media ban](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two charged after girl, 11, dies crossing Channel
+
+*2026-12-09*
+
+The men are expected to appear at Margate Magistrates' Court on Wednesday.
+
+> 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Burnham's Man City disclosures held up by fears of missing meetings
+
+*2026-12-09*
+
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
+
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Boy, 14, denied mental health support before committing murder
+
+*2026-12-09*
+
+A review finds bodies do not always work as closely as they should in dealing with violent children.
+
+> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
 
 *2026-12-09*
@@ -55,46 +95,6 @@ A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and r
 Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
 
 > 原文出處：[Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham's Man City disclosures held up by fears of missing meetings
-
-*2026-12-09*
-
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
-
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Boy, 14, denied mental health support before murder
-
-*2026-12-09*
-
-A review finds bodies do not always work as closely as they should in dealing with violent children.
-
-> 原文出處：[Boy, 14, denied mental health support before murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More universities at risk of going bust, report says
-
-*2026-12-09*
-
-The National Audit Office says 44,000 students are at institutions that could fold within a year
-
-> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Louise Minchin says she had toe amputations after Arctic challenge
-
-*2026-12-08*
-
-The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
-
-> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +178,36 @@ English Heritage will allow couples to book legal civil ceremonies at the site f
 
 
 ---
+## AI warning from doctors as families blame ChatGPT for sons' deaths
+
+*2026-12-09*
+
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+
+> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Flights cancelled across Japan after outage hits travel software firm Amadeus
+
+*2026-12-09*
+
+Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.
+
+> 原文出處：[Flights cancelled across Japan after outage hits travel software firm Amadeus](https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More universities at risk of going bust, report says
+
+*2026-12-09*
+
+The National Audit Office says 44,000 students are at institutions that could fold within a year
+
+> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Burnham to hold cross-party talks on social care ahead of review
 
 *2026-12-09*
@@ -195,16 +225,6 @@ It comes ahead of the government-commissioned review into the adult care sector,
 Water pollution tests carried out along the Thames show E.coli spikes over the last year.
 
 > 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## AI warning from doctors as families blame ChatGPT for sons' deaths
-
-*2026-12-09*
-
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
-
-> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,26 +248,6 @@ The Climate Change Committee says progress is being made but not quickly enough 
 
 
 ---
-## Councils say local government shake-up has cost millions and delayed decisions
-
-*2026-12-09*
-
-Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.
-
-> 原文出處：[Councils say local government shake-up has cost millions and delayed decisions](https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## AI revision adverts aimed at students banned after making misleading claims
-
-*2026-12-09*
-
-The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.
-
-> 原文出處：[AI revision adverts aimed at students banned after making misleading claims](https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30*
@@ -268,13 +268,13 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## A donkey kick turns Christmas upside down
+## Comedy road trip chaos brings together an unlikely duo
 
-*2026-11-01*
+*2026-12-05*
 
-A school inspector's plans go awry when he is kicked in the head by a donkey and loses his memory
+Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for the hols
 
-> 原文出處：[A donkey kick turns Christmas upside down](https://www.bbc.co.uk/iplayer/episode/m0033t3j?at_mid=ISUOrOFTYU&at_campaign=Nativity_3_Dude_Wheres_My_Donkey&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033t3j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Nativity_3_Dude_Wheres_My_Donkey&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Comedy road trip chaos brings together an unlikely duo](https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

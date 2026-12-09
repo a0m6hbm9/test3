@@ -3258,7 +3258,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 
 ---
-## 日本獨自用餐的藝術  為何值得一個人細細品味？
+## 日本獨自用餐的藝術 為何值得一個人細細品味？
 
 *2026-12-06*
 
@@ -3332,7 +3332,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
-> 原文出處：[日本獨自用餐的藝術  為何值得一個人細細品味？](https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[日本獨自用餐的藝術 為何值得一個人細細品味？](https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
