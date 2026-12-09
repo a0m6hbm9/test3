@@ -288,7 +288,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国安高官魏圣洛：将力推韩美安全磋商获进展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209005900038_P1.jpg&q=75)
+![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月9日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -372,9 +372,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国安高官魏圣洛：将力推韩美安全磋商获进展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209005900038_P1.jpg&q=75)
+![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
 
-韩国安高官魏圣洛：将力推韩美安全磋商获进展
+NewJeans谐潾惠仁明年上半年以两人组回归
 
 韩国国家安保室长访美 或与美磋商安全经贸议题
 
@@ -438,7 +438,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国安高官魏圣洛：将力推韩美安全磋商获进展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209005900038_P1.jpg&q=75)
+![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
 
 > 原文出處：[韩国国际地面军防卫展K-DEX开幕 亚洲规模最大 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -492,9 +492,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国安高官魏圣洛：将力推韩美安全磋商获进展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209005900038_P1.jpg&q=75)
+![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
 
-韩国安高官魏圣洛：将力推韩美安全磋商获进展
+NewJeans谐潾惠仁明年上半年以两人组回归
 
 > 原文出處：[韩国防部提出军事力量建设发展方向 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 

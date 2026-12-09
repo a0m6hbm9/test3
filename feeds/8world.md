@@ -1,3 +1,31 @@
+## 巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DU3UoEP66&q=75)
+
+一辆跨境巴士发生故障。（图：Facebook/Wee Chee Ong )
+
+一辆从马来西亚新山入境的跨境巴士，今早（9日）在兀兰关卡的入境巴士通关区发生故障，导致所有入境巴士车道受阻，有受影响乘客表示他们被迫步行越过长堤过关。目前，抛锚的巴士已被移走，入境交通在约1个半小时后恢复正常。
+
+移民与关卡局今早7点29分在社交媒体Facebook贴文表示，一辆巴士在兀兰关卡入境巴士通关区发生故障，导致所有入境巴士车道受阻。
+
+当局呼吁计划入境新加坡的旅客做好通关时间延长的准备，已抵达关卡的旅客则须遵从现场执勤人员的指示。当局也吁请驾车人士留意移民与关卡局的Facebook专页，掌握最新交通情况。
+
+在帖文下留言的网民也分享照片，显示一边是长长的巴士车龙，另一边则是长长的步行人龙。
+
+网民Ah Moshi今早7点22分就在社交媒体上发布视频说有巴士抛锚，导致许多乘客下车走路。其他网民也纷纷申诉受困巴士车上动弹不得，上班迟到。
+
+署名Hui Chi的用户则说她上巴士一个小时了，但人还在马来西亚。其他网友则说受困巴士车龙中，被“罚站”了一个多小时，上班已然迟到。
+
+根据Checkpoint.sg应用，早上8点半左右，通过兀兰关卡从新山入境我国需时90到130分钟。
+
+移民与关卡局随后在早上9点06分更新帖文表示，发生故障的巴士已被移走，受影响的巴士车道也已全部恢复通车。
+
+> 原文出處：[巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时](https://www.8world.com/singapore/bus-breakdown-at-woodlands-checkpoint-arrival-bus-concourse-3364971)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 颜晓芳：我国期待加强亚细安能源转型合作
 
 *2026-12-09*
@@ -332,13 +360,27 @@ Singapore Police Force
 
 
 ---
-## 阿曼在区域贸易中或扮演更重要角色 本地企业可从中觅得新商机
+## 日本广岛牙医诊所疑发生枪击案 两人死亡
 
-*2026-12-08*
+*2026-12-09*
 
-尚达曼总统表示，霍尔木兹海峡局势不明朗，可能促使阿曼在区域贸易中扮演更重要的角色，而这可能为本地企业带来新机遇，例如在物流和基础设施开发方面。 约15家企业加入了这次随行的商务考察团。 阿曼正在打造一座智慧城市，苏丹海赛姆城预计可容纳至少10万名居民。它的总体规划出自一家总部位于我国的工程公司。 工程公司Meinhardt总裁沙赫扎德表示：“这是阿曼以苏丹命名的旗舰项目，也是当地的重点发展项目。这座高度智能化、宜居的城市，将吸引企业、不同社群以及外籍人士来到阿曼。” 这座城市将有一条“新加坡街”，可为本地企业带来商机，不过要在当地站稳脚步，还需要做好功课。 企业发展局中东与非洲区总监拉胡尔说：“许多新加坡企业认为中东各国都一样，但其实并非如此。阿曼有自己的特点，企业必须花时间了解当地的法规、政策以及经商方式等。企业必须投入时间去了解当地市场。” 企发局表示，商业关系也很重要，企业还必须愿意花时间去建立和经营。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fdownload_2.jpg%3Fitok%3D1aNDqG_I&q=75)
 
-> 原文出處：[阿曼在区域贸易中或扮演更重要角色 本地企业可从中觅得新商机](https://www.8world.com/singapore/sg-business-in-oman-3363826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+日本广岛市一家牙医诊所疑似发生枪击案，导致两人死亡。（图：日本时报）
+
+日本广岛市一家牙医诊所9日疑似发生枪击案，造成2人死亡。
+
+警方早上9点15分左右接获有人称遭手枪击中的通报，并在现场查获疑似手枪物品。
+
+警方已将案件列为谋杀案调查，并正确认死者身份。
+
+Suspected shooting at Hiroshima dental clinic leaves 2 dead
+
+Two people died in a suspected shooting at a dental clinic in Hiroshima, Japan, on the 9th. Police received a report at about 9.15am that someone had been shot with a handgun, and found an item believed to be a handgun at the scene. They are investigating the case as murder and are working to confirm the identities of the dead.
+
+日本广岛市（Hiroshima）一家牙医诊所疑似发生枪击案，导致两人死亡。《每日新闻》报道，当地警方表示在今天（9日）早上9点15分左右接到通报，有人声称遭手枪击中。警方表示，他们在案发现场查获一把疑似手枪的物品。警方已经将案件列为谋杀案展开调查，并正设法确认死者身份。
+
+> 原文出處：[日本广岛牙医诊所疑发生枪击案 两人死亡](https://www.8world.com/world/two-dead-at-japan-dental-clinic-after-reports-of-gunfire-3364966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -653,30 +695,6 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 世卫组织担忧，如果防疫工作无法尽快恢复，疫情可能进一步扩散到刚果他地区，甚至蔓延到邻国。
 
 > 原文出處：[刚果东部武装冲突阻碍伊波拉防控 世卫警告疫情恐再度恶化](https://www.8world.com/world/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting-3363926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 希腊和巴林成立航行自由之友小组 联手20多国护重要航道安全
-
-*2026-12-08*
-
-希腊和巴林在联合国宣布成立“航行自由之友”小组。
-
-小组将联合20多个国家，加强重要航道通航安全合作。
-
-平台聚焦红海至霍尔木兹海峡航行自由，缓解地区冲突对全球能源和粮食供应链的冲击。
-
-Greece and Bahrain launch Friends of Freedom of Navigation group to safeguard key shipping routes with more than 20 nations
-
-Greece and Bahrain announced at the United Nations the launch of the Friends of Freedom of Navigation group. The group will work with more than 20 countries to strengthen cooperation on the safe passage of key shipping routes. The platform focuses on freedom of navigation from the Red Sea to the Strait of Hormuz, and aims to ease the impact of regional conflicts on global energy and food supply chains.
-
-希腊和巴林在联合国宣布成立航行自由之友小组，小组将联手20多个国家，加强在重要航道通航安全的合作。
-
-航行自由之友小组成员包括法国、印度、日本、西班牙、阿拉伯联合酋长国、巴拿马、英国等。
-
-这个跨区域非正式国际合作平台的目标是推动从红海到霍尔木兹海峡重要航道的航行自由与通航安全，缓解地区冲突对全球能源与粮食供应链的冲击。
-
-> 原文出處：[希腊和巴林成立航行自由之友小组 联手20多国护重要航道安全](https://www.8world.com/world/at-un-bahrain-and-greece-launch-maritime-security-initiative-3363851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

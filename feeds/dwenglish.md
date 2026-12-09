@@ -1,3 +1,13 @@
+## Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported
+
+*2026-12-09*
+
+The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.
+
+> 原文出處：[Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported](https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Nigeria allows states to form own police forces amid rising attacks
 
 *2026-12-09*
@@ -185,16 +195,6 @@ Under 16-year-olds in the UK will be banned from using several social media plat
 AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
 
 > 原文出處：[Why Fields Medal winner Peter Scholze refuses to use AI](https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Trump threatens Ukraine aid cuts if US government shuts down
-
-*2026-12-08*
-
-US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.
-
-> 原文出處：[Trump threatens Ukraine aid cuts if US government shuts down](https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

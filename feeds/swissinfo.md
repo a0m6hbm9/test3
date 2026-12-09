@@ -64,8 +64,6 @@
 
 现年37岁的联邦众议员欧加修－寇蒂兹（Alexandria Ocasio-Cortez）是民主党所谓「进步派」阵营中最具知名度的人物之一。她在竞选影片中承诺，将「对抗寡头势力」，为美国劳工阶级发声。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 76岁的舒默6日宣布不再寻求连任后，她随即做出这项决定，为纽约州联邦参议员席次的世代交替铺路。
 
 被外界昵称为AOC的欧加修－寇蒂兹2018年当选联邦众议员时，成为美国史上最年轻的女性众议员，此后逐渐成为自由派理念的重要发声者。
@@ -98,8 +96,6 @@
 
 范斯办公室指出，范斯将在美国总统川普（Donald Trump）位于迈阿密的多罗高尔夫度假村（Doral golf resort）发表演说；这里也是14日、15日登场的G20领袖峰会会场。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 彭博（Bloomberg News）报导，范斯的演说将聚焦于协助美国企业与劳工取得成功的愿景。范斯办公室并未证实预计出席的企业执行长名单。
 
 范斯普遍被视为2028年美国总统大选的共和党潜在候选人。自共和党在11月期中选举失利以来，范斯已在多场演说中阐述自己的经济政策主张。
@@ -129,6 +125,8 @@
 （法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
 
 贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
 
@@ -1587,3 +1585,149 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[泽伦斯基抵英寻求加强合作 将拜会英相并参与峰会](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e6%8a%b5%e8%8b%b1%e5%af%bb%e6%b1%82%e5%8a%a0%e5%bc%ba%e5%90%88%e4%bd%9c-%e5%b0%86%e6%8b%9c%e4%bc%9a%e8%8b%b1%e7%9b%b8%e5%b9%b6%e5%8f%82%e4%b8%8e%e5%b3%b0%e4%bc%9a/92497853)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 巴黎将以1986年遭警察打死的学生命名街道
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497692.jpg%3Fver%3D89370195&q=75)
+
+（法新社巴黎6日电） 巴黎市长葛瑞格华今天表示，将以40年前遭警察殴打致死的阿尔及利亚裔学生乌塞金命名一条大道。
+
+1986年12月6日晚间，乌塞金（Malik Oussekine）在巴黎拉丁区（Latin Quarter）听完爵士音乐会后返家，途中遭2名骑机车的警察追赶并殴打，警方显然误以为他是附近学生抗议活动的示威者。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+这名22岁青年遇害后，法国陷入数周动荡，他也成为法国警察暴力对待少数族裔的象徵。
+
+葛瑞格华（Emmanuel Gregoire）在事件40周年之际，于乌塞金遭殴打致死的建筑物外举行仪式悼念，表示法国必须对抗「系统性种族歧视」，并保证「不会再有人20多岁就在巴黎街头丧命」。
+
+这位社会党籍市长谴责「维持殖民秩序的遗绪，腐蚀了有色人种与警方之间的关系」。
+
+今年3月当选的葛瑞格华计划请巴黎市议会将第12区的拉莫里希尔大道（Avenue Lamoriciere）改名，纪念乌塞金；这条大道是以一名协助殖民阿尔及利亚的将军命名。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[巴黎将以1986年遭警察打死的学生命名街道](https://www.swissinfo.ch/chi/%e5%b7%b4%e9%bb%8e%e5%b0%86%e4%bb%a51986%e5%b9%b4%e9%81%ad%e8%ad%a6%e5%af%9f%e6%89%93%e6%ad%bb%e7%9a%84%e5%ad%a6%e7%94%9f%e5%91%bd%e5%90%8d%e8%a1%97%e9%81%93/92497705)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 真主党支持者封锁贝鲁特机场道路　抗议持续升温
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497734.jpg%3Fver%3D217cb1a2&q=75)
+
+（法新社贝鲁特6日电） 黎巴嫩真主党（Hezbollah）支持者今天升高抗议行动，反对政府打压这个伊朗撑腰的组织，并封锁通往贝鲁特机场的主要道路，无视总统奥恩呼吁避免局势进一步升级。
+
+根据官方和真主党媒体报导，抗议今天已连续第6天爆发，示威者用卡车、瓦砾堆和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+真主党旗下的玛纳电视台（Al-Manar）报导，真主党国会议员哈山（Hussein Hajj Hassan）表示，机场道路上的抗议行动「不会撤退」，真主党「正在重新部署当地的抗议行动」。
+
+根据政府说法，当局罕见地起诉一起真主党炸药遭查扣的案件，随后6天的冲突中，已有超过80名军人和安全部队人员受伤。
+
+奥恩（Joseph Aoun）在声明中表示：「虽然表达意见的权利正当，但不能以牺牲国家安全与稳定为代价。」
+
+他说：「因此，我呼吁所有相关人士停止任何可能使紧张局势升高的行为。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[真主党支持者封锁贝鲁特机场道路　抗议持续升温](https://www.swissinfo.ch/chi/%e7%9c%9f%e4%b8%bb%e5%85%9a%e6%94%af%e6%8c%81%e8%80%85%e5%b0%81%e9%94%81%e8%b4%9d%e9%b2%81%e7%89%b9%e6%9c%ba%e5%9c%ba%e9%81%93%e8%b7%af%e3%80%80%e6%8a%97%e8%ae%ae%e6%8c%81%e7%bb%ad%e5%8d%87%e6%b8%a9/92497747)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 中国寻求庇护者忧遭北京太平洋友邦诺鲁遣返
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497706.jpg%3Fver%3Da6a7c198&q=75)
+
+（法新社雪梨7日电） 搭船赴澳洲寻求庇护的中国籍人士，在申请遭负责审理的太平洋岛国诺鲁驳回后，恐面临强制遣返风险。诺鲁2024年与北京建交，外界担心两国关系左右难民审查。
+
+澳洲数十年来为遏阻人口走私，将搭船前来寻求庇护者送往诺鲁，由诺鲁处理庇护申请并向诺鲁支付相关费用。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+然而，首批中国船民抵达诺鲁的时间点，恰好是北京2024年与诺鲁建交的时候，这是中国扩大太平洋影响力布局的一环。
+
+北京军方今年7月朝太平洋试射1枚洲际弹道飞弹，太平洋岛国领袖群起抗议，诺鲁却是唯一持不同意见的岛国，凸显诺鲁不愿得罪中国的立场。
+
+这让外界担忧，中诺双边关系可能影响诺鲁对难民的审查。诺鲁不仅不允许独立媒体存在，也未批准联合国「公民与政治权利国际公约」。
+
+诺鲁的难民审议庭并未公布庇护核准率数据，也未揭露寻求庇护者的国籍资料。
+
+不过，法新社检视今年5月至11月间的法院判决显示，至少有4名中国籍寻求庇护者已针对诺鲁驳回的申请提出上诉。
+
+在其中2起案件中，诺鲁官员宣称，寻求庇护者在社群媒体上发表的反政府政治言论，即使遭强制遣返，也不会引起中国当局注意。
+
+诺鲁最高法院认定这些说法有误，并将这2起案件发回重审。
+
+诺鲁是联合国难民公约的缔约国，这项公约禁止将人强制遣返至有遭迫害风险的国家，但诺鲁官员的立场仍引发外界质疑中国籍申请人的处境。
+
+一名要求匿名的寻求庇护者告诉法新社，他担心自己可能被遣返中国。
+
+他表示，当初与他同船的中国籍人士，仅剩2人仍留在诺鲁继续申请难民身分，其余的人因难以忍受岛上艰困的生活条件，都已返回中国。
+
+他表示，在这座面积仅21平方公里的岛上，与中国大使馆人员不期而遇，已让他们产生寒蝉效应。
+
+他说：「我们几个人走在街上时，大使馆的人开车经过，拿手机对着我们，我猜他们是在拍我们的照片…他们在的时候，我觉得很不自在。」
+
+一名与这些寻求庇护者接触的消息人士说，即使部分中国籍人士获得难民身分，也得在诺鲁生活多年，因为澳洲不接受搭船抵达者定居，目前也没有和第三国达成协议，以接收在诺鲁的难民。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[中国寻求庇护者忧遭北京太平洋友邦诺鲁遣返](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e5%af%bb%e6%b1%82%e5%ba%87%e6%8a%a4%e8%80%85%e5%bf%a7%e9%81%ad%e5%8c%97%e4%ba%ac%e5%a4%aa%e5%b9%b3%e6%b4%8b%e5%8f%8b%e9%82%a6%e8%af%ba%e9%b2%81%e9%81%a3%e8%bf%94/92497719)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 川普挺约翰韦恩　南加州国家森林与山峰将改名
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497720.jpg%3Fver%3Df9e7891a&q=75)
+
+（法新社洛杉矶6日电） 美国总统川普（Donald Trump）已签署行政命令，将加州一座国家森林更名为「约翰韦恩」，以纪念这位已故西部片代表性男星。
+
+此前，加州官员曾因约翰韦恩（John Wayne）的白人至上主义观点，决定将他的名字从一座机场名称中移除。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+川普4日说：「有人喜欢那个主意吗？我不喜欢。我喜欢约翰韦恩。我不认识他，也从没见过他。我喜欢他。他是个真汉子。」
+
+这位共和党籍总统签署命令，将洛杉矶以东的圣伯纳地诺国家森林（San Bernardino National Forest）更名为约翰韦恩国家森林（John Wayne National Forest），签署时约翰韦恩的家属也一同站上台见证。
+
+川普还表示，他将指示内政部，把南加州的圣地牙哥峰（Santiago Peak）更名为约翰韦恩峰（John Wayne Peak）。
+
+长期抨击所谓「取消文化」（cancel culture）的川普也宣布，联邦政府将以约翰韦恩的名字，为加州橘郡（Orange County）这座机场周边空域的导航代码命名。
+
+在此之前，美国运输部长达菲（Sean Duffy）已先行宣布，联邦航空总署（FAA）不会更改联邦航空图表或地图上的「约翰韦恩机场」名称。
+
+达菲发布声明指出：「我们不会向激进左派低头，更不会为了迎合他们荒谬的政治主张而抹去历史。」
+
+约翰韦恩于1979年辞世，享寿72岁。他在数十部西部片中塑造了最经典的美国牛仔形象，但近年来，他过去对种族与政治的言论屡遭外界检视。
+
+他在1971年接受「花花公子」（Playboy）杂志访问时，曾表示自己信奉白人至上主义。他说：「我不会因为这些人的祖先在5代或10代以前是奴隶的事实而感到内疚。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[川普挺约翰韦恩　南加州国家森林与山峰将改名](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8c%ba%e7%ba%a6%e7%bf%b0%e9%9f%a6%e6%81%a9%e3%80%80%e5%8d%97%e5%8a%a0%e5%b7%9e%e5%9b%bd%e5%ae%b6%e6%a3%ae%e6%9e%97%e4%b8%8e%e5%b1%b1%e5%b3%b0%e5%b0%86%e6%94%b9%e5%90%8d/92497733)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
