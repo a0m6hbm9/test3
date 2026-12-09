@@ -96,7 +96,7 @@ def _unwrap_proxies(url):
         path = parts.path or "/"
         query = urllib.parse.parse_qs(parts.query)
         target = None
-        if host in (WSRV_HOST, "images.weserv.nl") or "duckduckgo.com" in host:
+        if host in (WSRV_HOST, "images.weserv.nl") or host == "external-content.duckduckgo.com" or host.endswith(".duckduckgo.com"):
             for key in ("url", "u"):
                 if key in query:
                     target = urllib.parse.unquote(query[key][0])
@@ -351,11 +351,13 @@ def candidate_wsrv_bases(wsrv_base):
         return bases
     original = urllib.parse.unquote(match.group(1))
     ddg_url = DDG_IMAGE_PREFIX + urllib.parse.quote(original, safe="")
-    bases.append(wsrv_base_url(ddg_url))
+    # 注意：呢度要用 raw 版（唔經 strip），否則 strip 會將 DDG／Photon 包裝拆返做原圖，
+    # 候選鏈會塌縮做同一條 wsrv URL，後備永遠試唔到
+    bases.append(wsrv_base_url_raw(ddg_url))
     parsed = urllib.parse.urlsplit(original)
     if parsed.netloc and parsed.path:
         wp_url = "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path
-        bases.append(wsrv_base_url(wp_url))
+        bases.append(wsrv_base_url_raw(wp_url))
     return bases
 
 
@@ -378,6 +380,13 @@ def modify_image_url(imageUrl, new_quality):
     new_url = urllib.parse.urlunparse(parsed_url._replace(query=new_query))
     new_url = new_url.replace("n=-1&w=800", "n=-1&we&w=800")  # 修正特定參數
     return new_url
+
+
+def _safe_int(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return 0
 
 
 async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None):
@@ -435,8 +444,8 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 })
             return None
 
-        content_length = int(response.headers.get("content-length", 0))
-        upstream = int(response.headers.get("x-upstream-response-length", 0))
+        content_length = _safe_int(response.headers.get("content-length", 0))
+        upstream = _safe_int(response.headers.get("x-upstream-response-length", 0))
 
         if not original_size:
             original_size = upstream or content_length

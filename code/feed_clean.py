@@ -423,7 +423,7 @@ def fix_fragment_entities(fragment):
 
 def _text_of(fragment):
     text = _TAG_RE.sub(" ", fragment)
-    text = html_mod.unescape(text)
+    text = unescape_text_deep(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -451,7 +451,8 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     if not html_text:
         return html_text
     footer = ""
-    idx = html_text.find("<hr/>")
+    # 只將「署名尾註」嗰個 <hr/> 當文末分界；正文中間嘅 <hr> 唔好誤判（生成時未加尾註就唔分）
+    idx = html_text.find("<hr/><p>📄")
     if idx >= 0:
         footer = html_text[idx:]
         body = html_text[:idx]
@@ -487,7 +488,8 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                 if any(v == "ad" for v in verdicts) and all(
                     v == "ad" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)
                 ):
-                    ads.append(block)
+                    if block not in ads:
+                        ads.append(block)
                     pos = m.end()
                     continue
             if srcs and text:
@@ -507,7 +509,8 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                 pos = m.end()
                 continue
             if verdict == "ad":
-                ads.append(block)
+                if block not in ads:
+                    ads.append(block)
                 pos = m.end()
                 continue
         else:
@@ -524,7 +527,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                 pos = m.end()
                 continue
             if verdict == "ad":
-                ads.append("<p>" + block + "</p>")
+                ad_block = "<p>" + block + "</p>"
+                if ad_block not in ads:
+                    ads.append(ad_block)
                 pos = m.end()
                 continue
         out.append(block)
@@ -556,8 +561,12 @@ def _iter_item_srcs(items):
                 src = _ATTR_RE.search(m.group(0))
                 src = real_src(src.group(1)) if src else ""
             else:
-                srcs = [real_src(s) for s in _img_srcs(m.group(0))]
-                src = srcs[0] if srcs else ""
+                for s in _img_srcs(m.group(0)):
+                    r = real_src(s)
+                    if r and r not in seen:
+                        seen.add(r)
+                        yield r
+                continue
             if src and src not in seen:
                 seen.add(src)
                 yield src
@@ -639,11 +648,17 @@ def filter_substance(items):
 
 
 def dedupe_by_link(items):
-    """同一 URL 只留第一篇（保持原順序）。"""
-    seen = {}
+    """同一 URL 只留第一篇（保持原順序）；空連結唔當重複，逐個保留。"""
+    seen = set()
+    out = []
     for it in items:
-        seen.setdefault(it.get("link"), it)
-    return list(seen.values())
+        link = it.get("link")
+        if link and link in seen:
+            continue
+        if link:
+            seen.add(link)
+        out.append(it)
+    return out
 
 
 _ENTITY_RE = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#\d{1,7}|#[xX][0-9a-fA-F]{1,6});")

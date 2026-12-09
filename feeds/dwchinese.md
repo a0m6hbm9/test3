@@ -54,6 +54,7 @@
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德國選擇黨西格蒙德：首位極右翼州長如何營銷自己的網路形象，有哪些政治主張](https://www.dw.com/zh-hant/從銷售員到首位德國選擇黨州長西格蒙德何許人也/a-80178784)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -93,6 +94,7 @@ AfD聯邦黨主席魏德爾（Alice Weidel）則向薩安州議會不屬於AfD�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[西格蒙德獲得多數當選薩安州長 成德國首位AfD州長](https://www.dw.com/zh-hant/德國首位afd州長西格蒙德宣誓就職/a-80170976)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -148,6 +150,7 @@ AfD在所有人口群體中都取得了 顯著進展 ，尤其是在藍領工人
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[什麼讓德國選擇黨在薩安州如此成功？](https://www.dw.com/zh-hant/什麼讓德國選擇黨在薩安州如此成功/a-79144305)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -190,6 +193,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[逆差擴大、出口萎縮、競爭加劇——德國對華貿易失衡1035億歐元創新高，經濟學家警告結構性危機](https://www.dw.com/zh-hant/對華貿易逆差破千億-德國出口連續下滑敲響警鐘/a-80180650)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -225,6 +229,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[金正恩訪華剛結束即發射導彈——北韓40天來首次試射，韓日美緊急聯動應對](https://www.dw.com/zh-hant/金正恩訪華剛結束-北韓發射多枚彈道導彈/a-80178741)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -269,6 +274,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[英偉達國安風波升級：美司法部起訴3人，涉透過新加坡公司秘密轉運AI晶片至中國](https://www.dw.com/zh-hant/涉違反美國出口管制-中國商人遭起訴/a-80177382)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -316,6 +322,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[歐盟擬推「斷電開關」可更快禁止進口，北京：將堅決維護自身正當權益](https://www.dw.com/zh-hant/不點名劍指中國-歐盟今推斷電開關貿易工具/a-80180562)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -362,6 +369,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[澳洲逮捕疑似為中國國安部效力的會計師——指控其監控香港民主活動人士及澳洲官员](https://www.dw.com/zh-hant/澳洲逮捕涉嫌為中國情報機構效力的會計師/a-80169605)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -407,6 +415,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。](https://www.dw.com/zh-hant/消息人士大眾公司高層就在歐洲使用中國軟體一事爆發嚴重分歧/a-80169405)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -466,6 +475,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[華裔廚師紐約地鐵遇害 17歲嫌疑人被控謀殺 13歲嫌疑人在家庭法院受審](https://www.dw.com/zh-hant/華裔廚師紐約地鐵遭毆打致死案件17歲嫌疑人被控謀殺/a-80167890)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -507,6 +517,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[雷根研究所民調：74%美國人視中國為敵，七成重視保台，但派兵直接參戰支持度跌至44%](https://www.dw.com/zh-hant/民調74美國人視中國為敵七成重視保台/a-80167130)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -576,6 +587,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[出身移民後裔，兒子在加薩戰爭中陣亡——有望成為下一任以色列總理的加迪‧艾森科特何許人也？](https://www.dw.com/zh-hant/加迪艾森科特從將軍到下一任以色列總理/a-80162033)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -609,6 +621,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德國商會最新問卷 德企希望加大投資中國 不單是為銷售市場 更是為保持全球競爭力](https://www.dw.com/zh-hant/逆風而上德企加大投資中國/a-80157440)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -686,6 +699,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[時隔一年再次訪華，瓦德富爾期待取得哪些成果？](https://www.dw.com/zh-hant/德外長時隔一年再訪華老問題-新挑戰/a-80152778)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -762,6 +776,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[原子彈爆炸81年後，日本擬研究核動力潛艇：是自衛所需還是邁向核武裝？](https://www.dw.com/zh-hant/日本考慮引進核潛艇反核人士違背和平憲法/a-80132420)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -808,6 +823,7 @@ AfD的諸多政策主張並非都能順利落實，尤其是一些頗具爭議�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德國選擇黨能否首次執掌州政府？政治「防火牆」面臨考驗](https://www.dw.com/zh-hant/德國選擇黨能否首次執掌州政府誰會為它打開大門/a-80150237)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -847,6 +863,7 @@ China.Table記者問及，為何自2022年起，非洲年輕人對中國的關�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -896,6 +913,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德語媒體：從無人機到作戰機器人 - 珠海航展上的中國軍事技術](https://www.dw.com/zh-hant/德語媒體從珠海航展看中國軍力/a-80169973)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -940,6 +958,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德語媒體：華盛頓對華鷹派重佔上風](https://www.dw.com/zh-hant/德語媒體英偉達醜聞壯大了華盛頓對華鷹派/a-80161343)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -977,6 +996,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[牆外文摘：國民黨守住雙北卻失掉中台灣，北京的地方協力網路已難以為繼](https://www.dw.com/zh-hant/牆外文摘以經促統為什麼失靈了/a-80151861)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -1023,6 +1043,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -1082,6 +1103,7 @@ AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -1129,6 +1151,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

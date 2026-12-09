@@ -38,16 +38,6 @@ Apple 支援團隊通知⚠️
 
 
 ---
-## 台灣趨勢研究
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-台灣趨勢研究
-
-> 原文出處：[台灣趨勢研究](https://cofacts.tw/article/7dux7cch0lmi)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## https://www.facebook.com/share/r/1GumPKkJaJ/
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -608,16 +598,6 @@ https://youtu.be/k86qI84Gx34?feature=shared
 
 
 ---
-## 師姐吉祥
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-師姐吉祥
-
-> 原文出處：[師姐吉祥](https://cofacts.tw/article/3pvj24n21o7uk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## https://www.tw-sweetss.vip/index.html
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -697,16 +677,6 @@ ARTISTS
 SHIP
 
 > 原文出處：[台灣公司網](https://cofacts.tw/article/SzkQWaIBEY7yIwhpMXfS)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 快檢查LINE！
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-快檢查LINE！
-
-> 原文出處：[快檢查LINE！](https://cofacts.tw/article/1u10hh8sqhvaj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1609,16 +1579,6 @@ https://youtube.com/shorts/0g48IFOqqnw?si=d8yiYO1yIWh3nJb5
 https://vt.tiktok.com/ZSsKKqdHe/
 
 > 原文出處：[https://vt.tiktok.com/ZSsKKqdHe/](https://cofacts.tw/article/1exdyo1een9xz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 3:38
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-3:38
-
-> 原文出處：[3:38](https://cofacts.tw/article/XzmXVKIBEY7yIwhpoG5D)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---

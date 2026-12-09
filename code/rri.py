@@ -48,12 +48,10 @@ import asyncio
 import html as html_mod
 import json as json_mod
 import os
-import random
 import re
 import signal
 import sqlite3
 import sys
-import sysconfig
 import threading
 import warnings as warnings_mod
 import xml.etree.ElementTree as ET
@@ -68,7 +66,7 @@ import hashlib
 import httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
-from urllib.parse import parse_qs, unquote, urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit
 
 try:
     import hishel
@@ -77,7 +75,7 @@ try:
 except Exception:
     HESHEL_AVAILABLE = False
 
-from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
+from rss_imageopt import normalize_original_url, optimize_image_quality, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
 from feed_clean import clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, unescape_feed_xml, unescape_text_deep
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -333,8 +331,8 @@ def parse_feed(raw_bytes):
                 if lnk.get("rel") in (None, "alternate"):
                     link = lnk.get("href", "")
                     break
-            content = entry.findtext("atom:content", "", ns)
-            summary = entry.findtext("atom:summary", "", ns)
+            content = entry.findtext("atom:content", "", ns) or ""
+            summary = entry.findtext("atom:summary", "", ns) or ""
             published = _parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
             author_el = entry.find("atom:author/atom:name", ns)
             author = author_el.text.strip() if author_el is not None and author_el.text else ""
@@ -601,7 +599,7 @@ async def process_item(client, item):
         full = await fetch_fulltext_html(client, item["link"])
         if full:
             item["content_html"] = full
-    if len(item["content_html"] or "") < 400 and "<" in (item.get("summary") or ""):
+    if len(item["content_html"] or "") < 400 and ("<p" in (item.get("summary") or "") or "<img" in (item.get("summary") or "")):
         # 有啲 feed 冇 content:encoded，全文 HTML 放喺 description（summary）：
         # 提升做正文先行清理同圖片優化，唔好等到組 feed 後備路徑先原封塞入去
         promoted = clean_article_html('rri', item["summary"])
@@ -694,7 +692,10 @@ async def optimize_item_images(client, item):
         seen_image_ids.add(identity)
         tasks.append(process_img(img, src))
     if tasks:
-        await asyncio.gather(*tasks)
+        results = await asyncio.gather(*tasks, return_exceptions=True)
+        for r in results:
+            if isinstance(r, Exception):
+                log("⚠️", f"圖片處理異常（{type(r).__name__}: {r}）")
         item["content_html"] = str(soup)
 
 
@@ -822,7 +823,9 @@ def build_markdown(items):
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")
+            emitted = 0
             for el in soup.find_all(["p", "img", "hr"]):
+                emitted += 1
                 if getattr(el, "name", "") == "hr":
                     lines.append("")
                     lines.append("---")
@@ -839,6 +842,12 @@ def build_markdown(items):
                     if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
+            if not emitted:
+                # 正文冇 <p>/<img>/<hr>（例如只有 <br/> 分行嘅裸文字）→ 直接出文字行，唔好丟失
+                bare = clean_text_line(soup.get_text(" "))
+                if bare and not _is_junk_text(bare):
+                    lines.append("")
+                    lines.append(bare)
         lines.append("")
         lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
         lines.append("")
@@ -895,13 +904,6 @@ def state_mark_processed(pairs):
 LIST_URLS = ['https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e7%bd%97%e4%b8%ad%e5%85%b3%e7%b3%bb', 'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%96%b0%e9%97%bb%e6%97%b6%e4%ba%8b', 'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%96%b0%e9%97%bb%e6%97%b6%e4%ba%8b/page/2/', 'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%97%b6%e4%ba%8b%e8%bf%b0%e8%af%84', 'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e4%b8%80%e5%91%a8%e8%a6%81%e9%97%bb%e5%9b%9e%e9%a1%be']
 LIST_LINK_PATTERN = '-id\\d+\\.html'
 EXCLUDE_KEYWORDS = []
-
-
-def _og_text(soup, prop):
-    tag = soup.find("meta", attrs={"property": prop})
-    if tag is None:
-        tag = soup.find("meta", attrs={"name": prop})
-    return (tag.get("content") or "").strip() if tag else ""
 
 
 def _absolutize(href, page_url):

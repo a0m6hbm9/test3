@@ -1,4 +1,4 @@
-## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS
+## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民
 
 *2026-12-09*
 
@@ -36,11 +36,11 @@
 
 他重申，砂选举与全国大选性质不同，国会议员与砂议员应专注各自职责，以实际行动推动地方发展及解决人民所面对的民生问题。
 
-> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 拿笃海域截可疑快艇 军方扣7人起获6枪 - TVS
+## 拿笃海域截可疑快艇 军方扣7人起获6枪
 
 *2026-12-09*
 
@@ -56,11 +56,11 @@
 
 莫哈末卡立表示，7名嫌犯已被军方扣留，并移交警方作进一步调查及采取后续行动。
 
-> 原文出處：[拿笃海域截可疑快艇 军方扣7人起获6枪 - TVS](https://www.tvsarawak.my/2026/12/09/%e6%8b%bf%e7%ac%83%e6%b5%b7%e5%9f%9f%e6%88%aa%e5%8f%af%e7%96%91%e5%bf%ab%e8%89%87-%e5%86%9b%e6%96%b9%e6%89%a37%e4%ba%ba%e8%b5%b7%e8%8e%b76%e6%9e%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[拿笃海域截可疑快艇 军方扣7人起获6枪](https://www.tvsarawak.my/2026/12/09/%e6%8b%bf%e7%ac%83%e6%b5%b7%e5%9f%9f%e6%88%aa%e5%8f%af%e7%96%91%e5%bf%ab%e8%89%87-%e5%86%9b%e6%96%b9%e6%89%a37%e4%ba%ba%e8%b5%b7%e8%8e%b76%e6%9e%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 黄鸿圣：竞选交锋须讲事实 政治指控应凭证据 - TVS
+## 黄鸿圣：竞选交锋须讲事实 政治指控应凭证据
 
 *2026-12-09*
 
@@ -112,11 +112,11 @@
 
 他强调，政治监督是民主制度的重要一环，但必须建立在事实与证据之上。候选人应以负责任态度回应公共议题，让选民能依据准确资讯、服务表现及发展规划作出判断。
 
-> 原文出處：[黄鸿圣：竞选交锋须讲事实 政治指控应凭证据 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e9%b8%bf%e5%9c%a3%ef%bc%9a%e7%ab%9e%e9%80%89%e4%ba%a4%e9%94%8b%e9%a1%bb%e8%ae%b2%e4%ba%8b%e5%ae%9e-%e6%94%bf%e6%b2%bb%e6%8c%87%e6%8e%a7%e5%ba%94%e5%87%ad%e8%af%81%e6%8d%ae/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[黄鸿圣：竞选交锋须讲事实 政治指控应凭证据](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e9%b8%bf%e5%9c%a3%ef%bc%9a%e7%ab%9e%e9%80%89%e4%ba%a4%e9%94%8b%e9%a1%bb%e8%ae%b2%e4%ba%8b%e5%ae%9e-%e6%94%bf%e6%b2%bb%e6%8c%87%e6%8e%a7%e5%ba%94%e5%87%ad%e8%af%81%e6%8d%ae/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂门牌税明年不涨 沈桂贤斥火箭误导 - TVS
+## 砂门牌税明年不涨 沈桂贤斥火箭误导
 
 *2026-12-09*
 
@@ -156,11 +156,11 @@
 
 按照有关拨款金额计算，平均每间房屋获得约1万7300令吉排水系统提升工程投入。
 
-> 原文出處：[砂门牌税明年不涨 沈桂贤斥火箭误导 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e9%97%a8%e7%89%8c%e7%a8%8e%e6%98%8e%e5%b9%b4%e4%b8%8d%e6%b6%a8-%e6%b2%88%e6%a1%82%e8%b4%a4%e6%96%a5%e7%81%ab%e7%ae%ad%e8%af%af%e5%af%bc/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂门牌税明年不涨 沈桂贤斥火箭误导](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e9%97%a8%e7%89%8c%e7%a8%8e%e6%98%8e%e5%b9%b4%e4%b8%8d%e6%b6%a8-%e6%b2%88%e6%a1%82%e8%b4%a4%e6%96%a5%e7%81%ab%e7%ae%ad%e8%af%af%e5%af%bc/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## MA63三大核心事项未解 沈桂贤：砂坚定争取权益 - TVS
+## MA63三大核心事项未解 沈桂贤：砂坚定争取权益
 
 *2026-12-09*
 
@@ -206,11 +206,11 @@
 
 沈桂贤也呼吁砂华社及各族人民继续维护团结、和谐与包容精神，共同推动砂长远发展。
 
-> 原文出處：[MA63三大核心事项未解 沈桂贤：砂坚定争取权益 - TVS](https://www.tvsarawak.my/2026/12/09/ma63%e4%b8%89%e5%a4%a7%e6%a0%b8%e5%bf%83%e4%ba%8b%e9%a1%b9%e6%9c%aa%e8%a7%a3-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%a0%82%e5%9d%9a%e5%ae%9a%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[MA63三大核心事项未解 沈桂贤：砂坚定争取权益](https://www.tvsarawak.my/2026/12/09/ma63%e4%b8%89%e5%a4%a7%e6%a0%b8%e5%bf%83%e4%ba%8b%e9%a1%b9%e6%9c%aa%e8%a7%a3-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%a0%82%e5%9d%9a%e5%ae%9a%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS
+## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy
 
 *2026-12-08*
 
@@ -226,11 +226,11 @@ Lima juri terbabit ialah Thawuth Pluemsamran, Samantha Bulner, Daniel Van de Wie
 
 Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan dengan pemarkahan panel bebas berkenaan, sekali gus menghasilkan keputusan akhir 57.44 mata untuk Kilat Boy berbanding 56.56 mata bagi Rivaldo.
 
-> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk - TVS
+## Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk
 
 *2026-12-08*
 
@@ -258,11 +258,11 @@ Seterusnya kata Leonard, pembangunan pelancongan berasaskan komuniti turut menja
 
 Beliau menegaskan bahawa pandangan penduduk perlu diambil kira dalam setiap perancangan pembangunan bagi memastikan keperluan masyarakat setempat terus diberi perhatian. – TVS
 
-> 原文出處：[Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk - TVS](https://www.tvsarawak.my/2026/12/08/manifesto-leonard-tekankan-kesejahteraan-dan-masa-depan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk](https://www.tvsarawak.my/2026/12/08/manifesto-leonard-tekankan-kesejahteraan-dan-masa-depan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang - TVS
+## Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang
 
 *2026-12-08*
 
@@ -282,11 +282,11 @@ Dalam pada itu, Razi berkata, kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri
 
 Katanya, sokongan kepada calon GPS pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 mencerminkan kepercayaan masyarakat terhadap kepimpinan Premier Sarawak memastikan agenda pembangunan negeri menerusi Strategi Pembangunan Pasca COVID-19 (PCDS) 2030 dapat diteruskan.-TVS
 
-> 原文出處：[Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang - TVS](https://www.tvsarawak.my/2026/12/08/annuar-rapaee-mampu-menang-besar-berdasarkan-rekod-prestasi-cemerlang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang](https://www.tvsarawak.my/2026/12/08/annuar-rapaee-mampu-menang-besar-berdasarkan-rekod-prestasi-cemerlang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’ - TVS
+## Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’
 
 *2026-12-08*
 
@@ -306,11 +306,11 @@ Sehubungan itu, beliau menggalakkan masyarakat setempat, khususnya golongan beli
 
 Katanya, kawasan tanah tinggi itu juga pernah menjadi lokasi penanaman buah-buahan seperti epal dan strawberi, didorong keadaan cuaca yang sesuai untuk tanaman berkenaan. -TVS
 
-> 原文出處：[Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’ - TVS](https://www.tvsarawak.my/2026/12/08/kaji-potensi-bakelalan-sebagai-cameron-of-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’](https://www.tvsarawak.my/2026/12/08/kaji-potensi-bakelalan-sebagai-cameron-of-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong - TVS
+## RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong
 
 *2026-12-08*
 
@@ -332,4 +332,4 @@ Projek yang mempunyai tempoh pelaksanaan 30 bulan itu turut merangkumi pembinaan
 
 “Jadi Betong sebagai sebahagian dari wilayah selatan, kita ada loji Lubau yang sekarang ini kapasitinya 30 juta liter air sehari, tetapi kita menambah Loji Rawatan Air Lubau itu supaya ditingkatkan kepada 60 juta liter air sehari dengan kos RM163 juta, dan sekarang berada hampir 60 peratus siap dari segi fizikalnya,” katanya. – TVS
 
-> 原文出處：[RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong - TVS](https://www.tvsarawak.my/2026/12/08/rm397-juta-naik-taraf-loji-kaki-wong-dan-lubau-perkukuh-bekalan-air-di-bahagian-betong/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[RM397 juta naik taraf Loji Kaki Wong dan Lubau, perkukuh bekalan air di Bahagian Betong](https://www.tvsarawak.my/2026/12/08/rm397-juta-naik-taraf-loji-kaki-wong-dan-lubau-perkukuh-bekalan-air-di-bahagian-betong/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

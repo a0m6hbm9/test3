@@ -278,8 +278,9 @@ def _drop_bad_items(raw):
         substance = len(text) >= 20 or "<img" in before_footer
         if text == "請到原文閱讀全文。":
             substance = False
-        if not substance:
-            # 對齊 template：摘要（description）有實質內容亦算有 substance
+        if not substance and cm is None:
+            # 冇 content:encoded 嗰陣先用 description 判 substance（belta/appchinese/tdm 嗰類）；
+            # 有 content:encoded 得佔位符就唔好用 description 救援（會同 MD 判斷不一致）
             dm = re.search(r"<description>(.*?)</description>", block, re.S)
             if dm:
                 d = dm.group(1).strip()
