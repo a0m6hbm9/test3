@@ -1,10 +1,60 @@
-## Breaking: Suppression bid flagged in Chinese spying case, court told
+## NSW Police allegedly find 360,000 valium tablets in truck
+
+*2026-12-09｜Samuel O'Brien*
+
+A truck driver has been charged after police allegedly found up to $7.2 million worth of valium when they stopped his vehicle on the NSW Mid North Coast.
+
+> 原文出處：[NSW Police allegedly find 360,000 valium tablets in truck](https://www.abc.net.au/news/2026-12-09/nsw-police-allegedly-find-valium-in-truck/107477814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Sindarov moves closer to chess crown with stunning queen sacrifice
+
+*2026-12-09｜James Coventry*
+
+Javokhir Sindarov is celebrating a memorable 21st birthday after sacrificing his queen to beat defending champion Gukesh Dommaraju in Game 12 and lead the World Chess Championship 7-5.
+
+> 原文出處：[Sindarov moves closer to chess crown with stunning queen sacrifice](https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## A Sydney cafe worker questioned her pay. She was then fired over text
+
+*2026-12-09｜Amy Greenbank*
+
+The cafe has previously been investigated by the regulator over the alleged underpayment of another former staff member.
+
+> 原文出處：[A Sydney cafe worker questioned her pay. She was then fired over text](https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New SA Governor's 'pinch me' moment ahead of swearing-in
+
+*2026-12-09｜Josephine Lim*
+
+In an official swearing-in ceremony on Wednesday morning, Grant Stevens formally takes on the role as South Australia's 37th Governor.
+
+> 原文出處：[New SA Governor's 'pinch me' moment ahead of swearing-in](https://www.abc.net.au/news/2026-12-09/grant-stevens-sworn-in-as-new-sa-governor/107478130)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woolworths distribution centres move to manual systems in wake of hack
+
+*2026-12-09*
+
+The transport union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.
+
+> 原文出處：[Woolworths distribution centres move to manual systems in wake of hack](https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Suppression bid flagged in Chinese spying case, court told
 
 *2026-12-09｜Sarah Gerathy*
 
 Shen Yixin was allegedly being paid to spy on figures, including senior government officials and high office holders.
 
-> 原文出處：[Breaking: Suppression bid flagged in Chinese spying case, court told](https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Suppression bid flagged in Chinese spying case, court told](https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -32,7 +82,7 @@ The royal commission into corruption in Victoria's Big Build will be broadened t
 
 *2026-12-08｜Velvet Winter*
 
-The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.
+The Mad Max director says the Australian Film Institute in its current state is not "effective" or "viable".
 
 > 原文出處：[Mad Max director George Miller quits AFI to create new film body](https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -48,13 +98,13 @@ New data from the Bureau of Health Information shows patients in Greater Western
 
 
 ---
-## Breaking: Transperth bus driver charged over fatal crash in Perth's north
+## Transperth bus driver charged over fatal crash in Perth's north
 
 *2026-12-08*
 
 Police charge a 56-year-old Perth bus driver over a crash in Wanneroo that left a 61-year-old passenger dead and six others injured earlier this year.
 
-> 原文出處：[Breaking: Transperth bus driver charged over fatal crash in Perth's north](https://www.abc.net.au/news/2026-12-09/transperth-bus-driver-charged-over-fatal-crash-in-wanneroo/107478300)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Transperth bus driver charged over fatal crash in Perth's north](https://www.abc.net.au/news/2026-12-09/transperth-bus-driver-charged-over-fatal-crash-in-wanneroo/107478300)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -178,70 +228,20 @@ Frank Miller was the prolific and influential comic book artist and filmmaker be
 
 
 ---
-## Live: Accused spy had 'broad range' of targets, attorney-general says
+## Live: Government holds emergency meeting with supermarkets after cyber attacks
 
 *2026-12-08｜Joshua Boscaini*
 
-The attorney-general says charges levelled against a Sydney man accused of spying for China are "very serious". Follow live.
+Tony Burke has convened an emergency meeting with supermarket retailers following a cyber attack on Woolworths. Follow live.
 
-> 原文出處：[Live: Accused spy had 'broad range' of targets, attorney-general says](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Government holds emergency meeting with supermarkets after cyber attacks](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Live: AI may have played role in Woolworths cyber attack, expert says
+## Live: Australia Post CEO says no ransom demands made for data breach
 
 *2026-12-08｜Brianna Morris-Grant, Stephen Letts, and Stephanie Chalmers*
 
 Woolworths is dealing with the fallout from a cyber attack, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
 
-> 原文出處：[Live: AI may have played role in Woolworths cyber attack, expert says](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nurse sends angry essay to politicians after child removed from waitlist
-
-*2026-12-08｜Jade Toomey*
-
-The mother says she was forced to use her knowledge of the public health system to get her daughter seen by a paediatric immunologist after the child was culled from a years-long waitlist.
-
-> 原文出處：[Nurse sends angry essay to politicians after child removed from waitlist](https://www.abc.net.au/news/2026-12-09/canberra-nurse-essay-paediatric-allergy-waitlist/107475868)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Apprentice jockey's death triggers Racing NSW policy changes
-
-*2026-12-08｜Lily Plass*
-
-The death of a French apprentice jockey has triggered a review of Racing NSW rules surrounding injured horses returning to work.
-
-> 原文出處：[Apprentice jockey's death triggers Racing NSW policy changes](https://www.abc.net.au/news/2026-12-09/racing-nsw-announces-changes-after-jockey-death-inquest/107471302)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police lock down Gold Coast streets after car ploughs into unit
-
-*2026-12-08｜Ciara Jones*
-
-Emergency services were called at about 4am after a vehicle reportedly crashed into a home on Coolangatta Road, setting it alight.
-
-> 原文出處：[Police lock down Gold Coast streets after car ploughs into unit](https://www.abc.net.au/news/2026-12-09/gold-coast-lockdown-car-crash-unit-fire/107477800)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Farmers and environmental groups raise concerns about Coalition's gas plan
-
-*2026-12-08｜Jean Bell*
-
-Victoria faces a gas shortfall by 2030, and environmental groups say gas is not the answer to the state's energy woes.
-
-> 原文出處：[Farmers and environmental groups raise concerns about Coalition's gas plan](https://www.abc.net.au/news/2026-12-09/environment-and-farming-groups-raise-concerns-with-gas-policy/107442058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Shoppers 'feel very vulnerable' online after Woolworths hack
-
-*2026-12-08*
-
-Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.
-
-> 原文出處：[Shoppers 'feel very vulnerable' online after Woolworths hack](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Australia Post CEO says no ransom demands made for data breach](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾

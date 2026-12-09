@@ -1,3 +1,59 @@
+## 韩中版权政府间工作会谈暨研讨会在沪举行 | 韩联社
+
+*2026-12-09*
+
+韩联社首尔12月9日电 第18届韩中版权政府间工作会谈暨第20届韩中版权研讨会将于9日在上海举行。
+
+此次会议由韩国文化体育观光部、韩国著作权委员会和中国国家版权局联合主办。在政府间工作会谈上，韩中双方将就著作权相关法律和制度、产业和保护领域的主要议题进行讨论。双方还将了解两国在人工智能（AI）时代下实施的版权制度和政策动向，并共享对非法流通的应对政策。
+
+![资料图片：文化体育观光部标识 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2020%2F12%2F23%2F63%2FPCM20201223000063990_P4.jpg&q=75)
+
+此次研讨会主题为“生成式AI时代，韩中著作权的新价值和未来”，与会人士将就AI出现之后凸显的版权争议焦点及版权产业的可持续发展方案进行讨论。
+
+在2024年举行的第16届韩中版权司局级政府间会谈上，双方讨论了版权法制动向、版权侵犯应对、版权集中管理、其他合作课题共四项议题。（完）
+
+![资料图片：2024年7月16日，2024韩中版权政府间会谈在北京举行。 文化体育观光部供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F09%2FACK20261209000800881_01_i_P4.jpg&q=75)
+
+资料图片：2024年7月16日，2024韩中版权政府间会谈在北京举行。 文化体育观光部供图（图片严禁转载复制）
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
+
+> 原文出處：[韩中版权政府间工作会谈暨研讨会在沪举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
+## 三星电子将收购美冷却设备商摩丁制造 | 韩联社
+
+*2026-12-09*
+
+韩联社首尔12月9日电 据三星电子9日发布的公告，公司决定通过美国分公司以144.6亿美元收购美国数据中心冷却设备企业摩丁制造（Modexus Solutions）100%股权，将以现金支付收购款。
+
+这是三星电子迄今规模最大收购合并案，收购金额远超公司2017年收购美国汽车电子企业哈曼时支付的80亿美元。
+
+摩丁制造是一家位于威斯康星州的暖通空调（HVAC）公司，为北美地区大型数据中心提供冷却设备。最近一期会计年度销售额为4.1838万亿韩元（约合人民币211.47亿元），当期净利润为1598亿韩元。
+
+三星电子预计，将经摩丁制造股东大会审批和各国企业合并审查之后，明年第三季度内可完成收购。（完）
+
+![资料图片：三星电子 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F29%2FPYH2026102911180006100_P4.jpg&q=75)
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+三星电子发布高管人事任免 两大部门总裁留任
+
+三星携手谷歌推首款AI眼镜 12日开放预约
+
+详讯：三星电子最终核实三季度营业利润同比增783.1%
+
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
+
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
+
+> 原文出處：[三星电子将收购美冷却设备商摩丁制造 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## 详讯：韩2026年三季度GDP增速初步核实为1.1% | 韩联社
 
 *2026-12-09*
@@ -18,7 +74,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[详讯：韩2026年三季度GDP增速初步核实为1.1% | 韩联社](https://cn.yna.co.kr/view/ACK20261209000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -54,9 +110,9 @@
 
 2026年12月8日韩国主要报纸头条新闻
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 2026年12月9日韩国主要报纸头条新闻
 
@@ -72,9 +128,9 @@ KOSPI开盘报5241.31点，较前一交易日下跌87.10点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 > 原文出處：[股市开盘:KOSPI▼87.10 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -88,9 +144,9 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 > 原文出處：[股市开盘:KOSDAQ▼7.75 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -116,7 +172,7 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[韩国安高官魏圣洛：将力推韩美安全磋商获进展 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -130,9 +186,9 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 快讯：韩国2026年三季度GDP增速为1.1%
 
@@ -184,7 +240,7 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月9日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -212,9 +268,7 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 韩国近月来共37家金融公司逾47万条信息遭泄
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
-
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
@@ -244,7 +298,7 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[韩国和波兰签署关于相互后勤支援备忘录 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -268,9 +322,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 韩国国家安保室长访美 或与美磋商安全经贸议题
 
@@ -302,7 +356,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -334,7 +388,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[韩国国际地面军防卫展K-DEX开幕 亚洲规模最大 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -364,9 +418,9 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 报告：韩国30处服务器及域名成朝鲜关联黑客组织攻击目标
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 韩快捷支付服务PAYCO约570万用户信息泄露
 
@@ -388,9 +442,9 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 > 原文出處：[韩国防部提出军事力量建设发展方向 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -418,7 +472,7 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
 > 原文出處：[极氪宣布明年在韩推出三款新车型 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -432,9 +486,9 @@ KOSDAQ收盘报729.53点，较前一交易日上升22.26点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 > 原文出處：[股市收盘:KOSDAQ▲22.26 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -448,9 +502,9 @@ KOSPI收盘报5328.41点，较前一交易日上升104.47点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 > 原文出處：[股市收盘:KOSPI▲104.47 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -464,64 +518,10 @@ KOSPI收盘报5328.41点，较前一交易日上升104.47点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+![韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208019800038_P1.jpg&q=75)
 
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
 15：30外汇汇率:1美元=1320.2韩元
 
 > 原文出處：[15：30外汇汇率:1美元=1320.2韩元 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## NewJeans谐潾惠仁明年上半年以两人组回归 | 韩联社
-
-*2026-12-08*
-
-韩联社首尔12月8日电 经纪公司ADOR于8日通过粉丝社区平台Weverse表示，旗下女团NewJeans将于明年上半年发布新辑回归，成员仅谐潾和惠仁参加组合活动。
-
-ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技，HANNI（范玉欣）将作为个人歌手开展活动。但ADOR表示，4名成员将在加强个人能力的同时，对今后作为NewJeans开展组合活动的可能性持开放态度。
-
-这将是NewJeans自2024年6月发布日文出道单曲《Supernatural》之后，时隔3年携新辑回归。（完）
-
-![资料图片：NewJeans 韩联社/ADOR供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208001900881_01_i_P4.jpg&q=75)
-
-资料图片：NewJeans 韩联社/ADOR供图（图片严禁转载复制）
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-NewJeans成员HANNI将回归东家 DANIELLE解约
-
-闵熙珍：愿放弃收款换HYBE停诉NewJeans
-
-NewJeans东家降低向闵熙珍和成员DANIELLE索赔金额
-
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
-
-韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
-
-NewJeans谐潾惠仁明年上半年以两人组回归
-
-> 原文出處：[NewJeans谐潾惠仁明年上半年以两人组回归 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 韩智库：AI促经济保持扩张 消费复苏势头减弱 | 韩联社
-
-*2026-12-08*
-
-韩联社世宗12月8日电 韩国开发研究院（KDI）8日发布的《经济动向》12月刊表示，虽然韩国经济凭借人工智能（AI）基础设施相关投资保持扩张，但消费复苏势头减弱。
-
-KDI表示，在AI基础设施投资扩大的助推下，韩国经济保持扩张，但实际工资增速放缓、家庭金融负担加重，导致消费低迷不振，进而影响到服务业生产和20～29岁年龄段人群的就业。
-
-10月工业生产指数同比增加8.3%，增幅高于9月同比增幅（1.2%）。分产业看，规模以上工业总产值（16.1%）、建筑业（15.3%）和服务业（4.5%）增幅均高。KDI指出，出口和设备投资以AI基础设施相关投资为中心保持强劲势头，为相关制造业生产稳健提供后盾。10月设备投资同比增加23.6%，11月出口以信息通信技术（ICT）为中心增加100.2%。
-
-但KDI同时指出，在物价高企的情况下，消费复苏势头减弱。虽然石油类价格涨幅从14.9%收窄至11.1%，但11月居民消费价格指数同比上涨2.7%，与10月同比涨幅（2.8%）几乎持平。与此同时，今年前9个月实际工资增长率仅为0.6%，叠加股市波动性扩大、家庭贷款利息上升，拖累消费复苏。（完）
-
-![资料图片：首尔一家大型超市 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112007900001300_P4.jpg&q=70)
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
-
-> 原文出處：[韩智库：AI促经济保持扩张 消费复苏势头减弱 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

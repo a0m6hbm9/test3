@@ -654,7 +654,7 @@ RelatedNews Recommended
 
 
 ---
-## 首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工
+## 首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】
 
 *BERNAMA*
 
@@ -696,7 +696,7 @@ RelatedNews Recommended
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb80f9fabb8728785b0ec59ea5770b76c6b17e16a95f4e-medium&q=75)
 
-> 原文出處：[首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工](https://bernama.com/man/news.php?id=2645465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】](https://bernama.com/man/news.php?id=2645465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---

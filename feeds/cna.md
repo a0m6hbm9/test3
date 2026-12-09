@@ -316,6 +316,312 @@
 
 
 ---
+## 世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA
+
+*2026-12-09*
+
+![參加「2026年世界中學生運動會」的台灣代表團帕拉田徑隊，賽後與前往里約熱內盧加油打氣的僑界人士合影留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmkn_0_C20261209003001.jpg&q=75)
+
+（中央社記者 唐雅陵 聖保羅8日專電）2026年世界中學生運動會（含帕拉運動種類）7日在巴西里約熱內盧落幕，台灣代表團於賽事最後一天再添帕拉田徑1金1銀、柔道2金及角力1銀，總計以12金、14銀、32銅作收，在國際賽場展現青年選手競爭力。
+
+本屆賽會匯聚來自世界各地的中學生運動員，透過多項運動賽事進行競技交流。由中華民國高級中學體育總會與運動部共同組成的台灣代表團，在各項賽事中表現穩定，多名選手站上頒獎台，累積豐富國際競賽經驗。
+
+閉幕日賽事中，台灣選手在帕拉田徑項目摘下1金1銀，柔道項目進帳2面金牌，角力項目則獲得1面銀牌，為代表團獎牌數再添進帳，最終以12金、14銀、32銅結束本屆賽事。
+
+賽會7日晚間舉行閉幕典禮，來自各國的代表團齊聚一堂，為這項青年體育盛會畫下句點。駐聖保羅辦事處處長朱怡靜、聖保羅僑教中心主任尤正才及當地僑界人士也前往賽場為台灣選手加油，並出席閉幕典禮。
+
+駐聖保羅辦事處表示，台灣選手在賽會期間展現運動家精神與拚戰態度，不僅為國爭光，也透過與各國選手交流，深化國際體育互動與友誼。辦事處期盼未來持續透過體育交流增進台灣與巴西間的友好關係，讓更多台灣青年在國際舞台發揮實力。（編輯：田瑞華）1151209
+
+![駐聖保羅辦事處致贈巴西巧克力慰勞參加「2026年世界中學生運動會」的台灣代表隊。左起為中華民國高級中等學校體育總會秘書長朱彩鳳、駐聖保羅辦事處處長朱怡靜及運動部競技運動司科長林奎宇。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1118x900_wmkn_0_C20261209003002.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶1.1分。1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台股開盤跌220.15點 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北股市今天開盤跌220.15點，加權股價指數為38756.66點，成交金額新台幣78.09億元。1151209
+
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
+
+台股震盪千點 外資提款249億元買賣聚焦ETF
+
+傳產股強勢 台股收漲90.53點量縮至6000億元
+
+台積電下跌10元 台股上漲90.53點收38976.81點
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股開盤跌220.15點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國AI公司Anthropic今天宣布，將禁止用戶以旗下Claude開發全新或改良的密碼破解技術；各界正加緊防堵相關技術擴散，以防威脅支撐數位世界的加密協定。
+
+綜合路透社與法新社報導，Anthropic表示，限制範圍將涵蓋針對現行標準演算法的密碼破解研究，也包括針對未來用來保護電腦、更先進的「後量子加密」（post-quantum encryption）演算法。
+
+Anthropic指出，相關禁令也將涵蓋試圖破解密碼學所仰賴底層數學難題的行為；這項規定甚至適用於Anthropic為經過審核的資安專業人員所設「網路驗證計畫」（cyber verification program）的成員。
+
+Anthropic估計，新規定僅會影響旗下最先進模型極少比例的對話。
+
+這項政策並未限制其他類型的資安工作，例如在產品中加入加密協定、找出軟體漏洞，以及其他與量子相關的研究。
+
+Anthropic共同創辦人麥坎德利什（Sam McCandlish）在社群平台X發文表示：「AI在數學與密碼學方面的能力正迅速提升，我們的防護機制也必須跟上。我們的目標是讓Claude盡可能難以遭到濫用，同時將愈來愈強大的AI交到防禦者手中。」
+
+Anthropic公布這項消息的2天前，路透社才剛報導美國國家安全局（NSA）已與多家AI企業分享擬議規範；國安局考慮中的限制至少有3項，除了限制客戶進行進階密碼學研究，還包括涉及AI的敏感密碼學工作須取得美國政府核發的安全許可，以及讓國安局優先審閱任何與密碼學相關的重大發現。
+
+不過，Anthropic向法新社澄清，公司並未接獲美國國安局禁止破解加密行為的要求。
+
+OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼學領域的研究，同樣引起政府關注。
+
+上週，國安局和一群科技公司宣布，AI模型已發現某些未具名的加密形式面臨「重大威脅」，並呼籲全球加速採用後量子加密技術，以保護裝置和資料免受強大量子電腦威脅。
+
+微軟（Microsoft）總裁史密斯（Brad Smith）今天在部落格文章中寫道，有鑑於最新發展，是時候把部分AI能力從私人手中收回了，「民間各方部署專門用來破解加密的AI應用程式的能力，應受到明確限制」。
+
+然而，路透社訪問的1名議員、2名律師，以及多名運動人士和研究人員表示，儘管民營企業通常可以自行決定客戶在平台上能做什麼，但若要正式禁止進階密碼學研究，將面臨極大阻礙；部分受訪者認為，即便是採取非正式手段壓制這類研究，也會適得其反。
+
+美國俄勒岡州（Oregon）聯邦參議員魏登（Ron Wyden）在聲明中表示：「如果頂尖AI企業停止密碼學研究，或允許美國國安局掌控加密技術，美國人並不會因此更安全。讓多方力量共同尋找漏洞、評估加密技術，是我們國家的強項之一。」（編譯： 張茗喧 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 花蓮縣長選舉驗票　校園拾獲2張空白票與用餘票短少數量相同 | 政治 | 中央社 CNA
+
+*2026-12-09*
+
+![花蓮縣長選舉驗票進入第4個工作天，截至8日晚間已完成175個投開票所重新計票；預計11日將完成全縣344處投開票所、近17萬張選票查驗。中央社記者李先鳳攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1532_wmky_31021165436015_202612090004000000.jpg&q=75)
+
+（中央社記者 李先鳳 花蓮縣9日電）花蓮縣長選舉驗票截至昨晚已完成175個投開票所重新計票；查驗到中原國小投開票所票箱時，核對用餘票袋內短少2張選票，與日前在校內拾獲送交選委會的2張空白選票數量吻合。
+
+中原國小投開票所主任管理員與主任監察員在票袋彌封前，簽字確認「詳細清點選票」無誤。對此，聲請驗票的無黨籍花蓮縣長候選人張峻陣營表示，顯見選務人員在清點與封存作業上的嚴謹度存在重大瑕疵，選務過程中充斥各種人為疏漏。
+
+無黨籍花蓮縣長候選人張峻以357票之差，敗給國民黨候選人游淑貞，向花蓮地方法院聲請驗票。法院4日展開重新計票，由法官、書記官、縣選委會人員及律師共48人執行，今天為第4個工作天，預計11日完成全縣344處投開票所、近17萬張選票查驗。
+
+花蓮地方法院表示，持續辦理花蓮縣長選舉重新計票作業，昨天共完成花蓮市64個投開票所重新計票（第一天52個、第二天59個，第三天64個，累計175個）。
+
+花蓮地院說明，昨天重新計票過程中，發現部分選務資料及選票封存情形有誤置公民投票投票權人名冊、選舉人名冊所載領票人數與實際清點的選票數不符、選票封袋封口或彌封印章不完整、用餘票短少及有效票數量不符等情形。
+
+其中，花蓮市中原國小第49號投開票所的用餘票，經清點發現封袋內選票較封袋所載數量短少2張。也就是與日前在中原國小拾獲並送交縣選委會的2張空白選票數量吻合，在雙方律師同意後，歸位至用餘票封袋內。
+
+另外，在查驗花蓮市某處投開票所時，在用餘票袋內清點出2張已明確圈選投給張峻的有效選票，經雙方代理人表示無意見、現場法官認定後，張峻也因此追回2票。
+
+張峻委任律師魏辰州指出，昨天查驗過程中，還發現某個投開票所，報告表上所記載的領票人數、選舉人名冊上面蓋章的人數，以及最終清點實際的領票人數，這3個數字完全不符，都相差1票，詳細原因須待法院進一步釐清。（編輯：李錫璋）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[花蓮縣長選舉驗票　校園拾獲2張空白票與用餘票短少數量相同 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090024.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA
+
+*2026-12-09*
+
+![台北市信義區街頭可見民眾穿著外套禦寒。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1450_wmky_05692231807345_202611190016000000.jpg&q=75)
+
+（中央社記者 張雄風 台北9日電）氣象專家吳德榮表示，今天至12日鋒面及東北季風南下，北部及東半部有雨轉涼；13日短暫回溫後，14、15日及17日晚間起又有東北季風接力。
+
+中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天至12日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉雨、氣溫漸降，10日至12日北台灣明顯轉涼，達東北季風強度。
+
+吳德榮表示，最新歐洲模式模擬顯示，13日白天有短暫空檔、氣溫回升。14、15日另一波東北季風南下，北部及東半部轉雨、氣溫下降，且這波冷空氣勢力較前一波略強。
+
+吳德榮提到，16日東北季風減弱，氣溫回升；預估17日晚間起再一波東北季風南下。（編輯：張銘坤）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[吳德榮：東北季風接力報到　北、東部轉濕涼有雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090023.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![三星電子辦公大樓外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmky_3302410038_202102070002000000.jpg&q=75)
+
+（中央社首爾9日綜合外電報導）韓國科技巨擘三星電子今天表示，將以約145億美元現金收購美國冷卻系統製造商Modexus Solutions，盼藉此擴大其在快速成長的人工智慧（AI）資料中心冷卻市場版圖。
+
+綜合路透社與美國財經媒體CNBC報導，雙方已達成協議，三星電子（Samsung Electronics）同意以每股267.35美元現金收購Modexus。收購完成後，三星將取得Modexus百分之百股權，Modexus則將以獨立子公司的模式運作。
+
+三星提出的收購價格，較消息曝光前、Modexus本月4日的收盤價溢價約87.5%。
+
+這筆交易是三星在拓展全球暖氣、通風與空調（HVAC）業務方面迄今邁出的最大一步，使其得以在資料中心冷卻領域站穩腳跟。資料中心冷卻是熱管理市場成長最快的領域之一。
+
+三星計劃以自有現金支付收購款項，預計2027年年中完成交易，但須先取得Modexus 2/3股東同意，並獲得美國反壟斷主管機關核准及通過美國外來投資審查委員會（CFIUS）審查。
+
+三星電子共同執行長盧泰文（TM Roh）在聲明中說：「AI基礎設施領域預計將持續擴張，因此強化我們在AI資料中心冷卻領域的布局，對推動三星未來成長至關重要。」
+
+根據倫敦證券交易所集團（LSEG）資料，Modexus業務版圖遍及北美、歐洲及亞洲，在10個國家設有29座製造設施，目前市值達108.8億美元。三星收購Modexus消息一出，激勵Modexus股價在美股盤後大漲23.18%。（編譯： 劉文瑜 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![韓國產業通商部通商交涉本部長朴貞誠（圖）8日出席外媒記者座談會，就韓美關稅協議及對美投資等議題說明韓方立場。中央社記者楊啟芳首爾攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1041x1200_wmky_0_C20261209000003.jpg&q=75)
+
+（中央社記者 楊啟芳 首爾9日專電）面對美方持續施加投資及關稅壓力，韓國產業通商部通商交涉本部長朴貞誠表示，韓國一定會信守對美投資承諾，對於關稅可能調升至25%並不過度擔憂。他也指出，對美投資政府應給企業自主判斷空間。
+
+韓美去年達成貿易協議，美國將對韓國商品課徵的關稅稅率為15%，韓國則承諾對美投資3500億美元。不過美國總統川普（Donald Trump）仍持續對韓國施加投資壓力，韓國政府今年之前已就首項對美投資計畫、德州天然氣發電廠建設匯出24億美元。
+
+韓國財政經濟部昨天表示，美方要求韓方於22日前追加匯款76億美元，韓方預計於本月底決定是否匯款。
+
+韓國產業通商部舉辦外媒座談時，通商交涉本部長朴貞誠表示，對於對美投資計劃，韓國一直以來都信守承諾，而且未來也一定會信守承諾。他強調，「可以用A deal is a deal is a deal來表達，代表我們在投資這部分，抱持著以兩國互惠方案來落實的意志」。
+
+朴貞誠也指出，在投資速度方面，韓國正以法治國家難以想像的速度、以極快的速度在推動，「無論是韓美戰略投資公社的立法過程，還是在國會跨黨派制定特別法，建構這套體制的速度，我們一直都是以極為罕見的速度在推動著」。
+
+美國貿易代表署（USTR）上個月25日公布依據301條款針對結構性產能過剩的調查結果，將韓國半導體產業聚落建設計畫等產業扶植政策，列為造成產能過剩及不公平競爭的因素。
+
+對此朴貞誠表示，針對「產能過剩」進行單方面規範化、對此進行措施，無助於解決問題。至於產能過剩的定義、衡量的方法，以及對此採取的措施，朴貞誠提出，是需要在多邊架構下進行更多討論的部分。
+
+雖然美方不排除將關稅從15%調升至25%的可能性，不過朴貞誠說：「美方確實有提到25%，但主要提到的還是15%，而且我們也多次確認了對方遵守協議，我對此並不怎麼擔心」。
+
+針對台積電持續擴充在美國的設施，韓國如何看待美方要求擴大半導體投資，朴貞誠回應中央社記者提問時表示，已多次透過不同管道得知，美方確實希望半導體企業赴美投資，但美方一方面提出半導體產能過剩問題，另一方面又提及投資不足，「我認為這似乎有些矛盾」。
+
+至於美方要求擴大半導體投資，朴貞誠強調，這是攸關企業生死存亡的戰略性決策，政府應給予企業自主判斷的空間。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[韓通商部：一直信守對美投資承諾　不擔憂關稅調至25% | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 梵蒂岡馬槽展開幕　教宗驚喜現身、駐足參觀台灣作品 | 政治 | 中央社 CNA
 
 *2026-12-09*
@@ -362,178 +668,6 @@
 
 
 ---
-## 美民主黨眾議員AOC布局2028參議員　白宮之戰先缺席 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社華盛頓8日綜合外電報導）美國左派代表人物歐加修－寇蒂茲今天宣布，將參選2028年紐約州聯邦參議員，爭取接替即將退休的民主黨參議院領袖舒默（Chuck Schumer），而非投入白宮選戰。
-
-法新社報導，現年37歲的聯邦眾議員歐加修－寇蒂茲（Alexandria Ocasio-Cortez）是民主黨所謂「進步派」陣營中最具知名度的人物之一。她在競選影片中承諾，將「對抗寡頭勢力」，為美國勞工階級發聲。
-
-76歲的舒默6日宣布不再尋求連任後，她隨即做出這項決定，為紐約州聯邦參議員席次的世代交替鋪路。
-
-被外界暱稱為AOC的歐加修－寇蒂茲2018年當選聯邦眾議員時，成為美國史上最年輕的女性眾議員，此後逐漸成為自由派理念的重要發聲者。
-
-歐加修－寇蒂茲宣布參選後，迅速獲得同為民主社會主義者的紐約市長曼達尼（Zohran Mamdani）的支持。
-
-曼達尼在社群平台X轉發她的參選影片並寫道：「紐約州下一任聯邦參議員。一起加油吧！」
-
-歐加修－寇蒂茲表示，當初進入國會時，她所抱持的施政理念「首要之務是為美國勞工階級發聲，拒絕政治受到金錢勢力腐化。」
-
-她說，自己「並非輕率做出這項決定」，也「不會將任何一份支持視為理所當然」。
-
-她決定參選聯邦參議員，意味著民主黨左派將出現一個重要空缺，而民主黨預料將有多人角逐2028年總統提名，競爭相當激烈。（編譯： 陳昱婷 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美民主黨眾議員AOC布局2028參議員　白宮之戰先缺席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達連5黑　法人：台股成交量續減、回探支撐壓力仍在 | 證券 | 中央社 CNA
-
-*2026-12-09*
-
-![投顧法人表示，台股多方心態保守，日成交量續減，指數無力站回年線約40022點及月線約40259點，回探支撐壓力仍在。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x747_wmky_516449835308_0.jpg&q=75)
-
-（中央社記者 吳家豪 台北9日電）美國聯邦準備理事會（Fed）8日起召開為期2天的利率決策會議，美股多數收紅，輝達因財報延遲股價收跌0.77%、連5黑，台積電美國存託憑證（ADR）跌0.93%。投顧法人表示，台股多方心態保守，日成交量續減，指數無力站回年線約40022點及月線約40259點，回探支撐壓力仍在。
-
-市場預估聯準會將升息1碼（0.25個百分點）以對抗居高不下的通膨，許多大型科技股反彈走高，道瓊工業指數8日上漲318.19點或0.63%，收報50738.80點；標普500指數小幅上漲34.54點或0.48%，收在7257.08點；以科技股為主的那斯達克指數揚升200.07點或0.84%，收24026.11點；費城半導體指數下跌58.02點或0.65%，收8933.82點。
-
-台股8日震盪走高，收盤漲90.53點，收在38976.81點，成交值萎縮至新台幣6077.08億元；傳統產業股多數收漲，電子權值股止跌回穩，是支撐台股回升的一大動力。三大法人合計賣超281.84億元，其中自營商買超18.16億元，投信賣超50.54億元，外資及陸資賣超249.46億元。
-
-國內外產業訊息方面，美國司法部8日指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達（NVIDIA）晶片的伺服器轉運中國。
-
-受惠人工智慧（AI）伺服器需求持續增溫，代工廠緯創11月合併營收新台幣5608.67億元，月增39.31%、年增99.86%，創單月歷史新高。廣達11月合併營收3702.44億元，月增4.8%、年增91.9%，寫下歷年同期新高。
-
-記憶體控制晶片廠群聯自結11月營收302.16億元，創歷年同期新高。群聯執行長潘健成表示，明年企業級固態硬碟（SSD）仍將供不應求，群聯將適時審慎提升庫存水位。
-
-被動元件大廠國巨11月自結合併營收180.31億元，月增2.5%、年增47%，續創單月新高，連續9個月寫新猷。（編輯：林家嫻）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達連5黑　法人：台股成交量續減、回探支撐壓力仍在 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090016.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 早安世界》國安基金：全力維持台股穩定　沒有縮手 | 生活 | 中央社 CNA
-
-*2026-12-09*
-
-![美股持續重挫影響，台股受到波及，市場關注國安基金動態。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261123%2F2000x1333_wmky_76534281095378_202610060009000000.jpg&q=75)
-
-台股 8日震盪走高，收盤漲90.53點，收在38976.81點，成交值萎縮至新台幣6077.08億元。國安基金自11月6日召開臨時委員會議後進場，外界關注動態，國安基金8日回應，受到美股持續重挫影響，台股受到波及，仍會全力維持股市穩定，並無媒體報導「縮手」等情形。朝野立委提案擴大國安基金規模，行政院長 卓榮泰 8日指出，國安基金要增加到什麼程度，只要朝野黨團談妥、徵詢過政院意見，大家形成共識後，行政院就沒有不副署的條件。（ 看完整報導 ）
-
-中國「民族團結進步促進法」今年7月1日生效，將原本針對維吾爾人、蒙古族、西藏人與其他少數民族的嚴重侵犯人權鎮壓手段擴展到全國。美國、日本及英國等13個國家就中國人權狀況共同發布聲明示警，該法的域外適用條款恐加劇跨國鎮壓，恫嚇海外僑民社群，且侵犯其他國家主權，呼籲中國在海內外尊重人權與基本自由。13國同時敦促所有聯合國會員國向中國施壓，要求北京確實承擔責任，允許人民在無須擔心鎮壓和報復的情況下，行使人權與基本自由。（ 看完整報導 ）
-
-主計總處8日公布11月 消費者物價指數 （CPI）年增率2.53%，漲幅擴大，且連續7個月超過2%的通膨警戒線。扣除蔬果、能源後的核心CPI年增2.31%，同樣高於10月水準。交通及通訊類漲4.68%，增幅最顯著，主因是國際油價相較去年同月仍高；機票也因國際航線燃油附加費及機場服務費調漲，上漲14.34%，創5年來最大漲幅。此外，外食費連續6個月漲幅超過3%，是因為近期商家反映食材、工資等營運成本上升而宣布漲價，由於部分業者習慣在年初調整售價，短期內外食費漲幅將維持在相對高檔。（ 看完整報導 ）
-
-立法院所提「你是否支持政府使用『核電』振興經濟，以廢除『非核家園』的能源政策？」公民投票案，28日投票通過，行政院長卓榮泰表示，後續會提出包括修法等因應，針對核二、核三的再運轉計畫，已進行自主安全檢查；若自主安全檢查通過，預估2個機組同時發電，每月共可提供1GW電力。不過未來修法仍要考慮核能政策是要維持現有傳統，或是進入新式核能，並同時考慮現有火力發電、多元綠能發電和未來核能發電的配比等。（ 看完整報導 ）
-
-金管會 8日表示，近期國內外金融業資安事件頻傳，預計明年第1季底網路銀行及行動銀行非約定轉帳的簡訊一次性密碼（OTP）逐步退場，採用生物辨識等多元方式進行身分驗證。若手機不支援生物辨識，銀行公會正在研議，使用OTP搭配搖動手機來增加驗證強度。（ 看完整報導 ）
-
-![加入好友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75)
-
-美國國會議員7日公布 輝達法務長泰特 2日向眾議院作證逐字稿，揭露川普政府曾考慮對輝達銷往中國的 H200晶片 抽成最高25%，但遭執行長黃仁勳勸退。泰特與黃仁勳對於何時得知公司於2025年10月停止向Megaspeed銷售半導體晶片的證詞出現矛盾。根據中國企業與政府文件顯示，輝達2020年曾與中國政府達成「 秘密協議 」，協助中國國營企業規避美國出口管制，並購入數千枚輝達晶片。英國媒體報導，美國強力掃蕩經由東南亞走私高階晶片的非法貿易行為，迫使 中國走私商 改道歐洲轉運AI晶片。隨著輝達醜聞延燒，美國國會本週研議通過3項 法案 ，進一步限制中國取得先進半導體，此舉恐再度引發美中貿易摩擦。（ 看完整報導 ）
-
-富比世雜誌7日公布2026年度「全球百大最具權勢女性」，日本首相高市早苗從去年第3躍居榜首，富比世描述高市「創造歷史，成為日本第一位女首相」，並提到她在今年2月帶領自民黨在眾議院選舉取得壓倒性勝利。第2至5名分別是歐盟執委會主席范德賴恩、義大利總理梅洛尼、墨西哥總統薛恩鮑姆及花旗集團執行長佛瑞塞。超微董事長暨執行長蘇姿丰排名第6，富比世形容，「蘇姿丰今年2月與Meta達成一筆價值600億美元的晶片供應協議，並在最近幾季帶動公司營收屢創新高。」（ 看完整報導 ）
-
-南非國稅局今年7月起實施旅客海關申報新制，入境旅客須事先完成填寫線上海關申報表，但旅客資訊的旅行文件核發國以及國籍欄位皆錯列Taiwan, China（中國台灣）。南非政府自2024年10月起數度致函要求台灣駐處遷離首都，並在官網擅自將台灣代表處名稱片面改為台北商務辦事處。外交部已指示駐處向南非表達抗議，要求儘速更正，絕不接受任何矮化台灣主權地位的作法。（ 看完整報導 ）
-
-新北市交通局8日表示，新北市將與台北市、基隆市自116年4月1日零時起同步調整計程車運價，起程1.25公里由新台幣85元調整為100元，續程維持每200公尺5元。延滯計時維持車速每小時5公里以下，累計每60秒5元；夜間11時至翌晨6時，每趟次加收金額由20元調整為30元。交通局指出，調整後計程車平均每趟5公里車程調幅約7.5%；此外，春節加成運價由每趟次30元調整為50元，加價期間維持國定春節連假起始日前3日起至連假最後一日止，並自116年2月1日至2月10日先行實施，共計10天。（ 看完整報導 ）
-
-衛福部次長莊人祥表示，近11年國高中學齡兒少輕生死亡人數呈上升趨勢，且輕生通報人次中，家庭成員問題是共同的困擾；約3成有脆弱家庭註記，憂鬱或精神疾病從國中階段起成為主要通報原因。兒少心理健康促進及自殺防治策略，需全面性支持。現行心理諮商補助方案僅提供15至45歲民眾每人每年3次，衛福部明年擬投入新台幣4.3億元，補助對象下修至12歲國中階段，加強家庭支持醫療轉介。此外，教育部表示，明年 教師心理諮商輔導經費 將調升至1億元，若老師涉及紛爭，教育部提供每個案例3萬元法律諮詢支持。（ 看完整報導 ）
-
-1980年代，台灣向美國爭取購買新型戰機受阻，蔣經國總統提出「沒有空防，就沒有國防」的方針，決定推動自製防禦戰機研發計畫。蔣經國於1988年1月逝世，同年12月10日，台灣自主研發的IDF戰機首架原型機正式亮相，時任總統李登輝親自將「經國」二字貼上機首，正式命名為「經國號」。經國號於1992年開始移交空軍，1997年正式成軍，主要執行空對空、空對地作戰任務，配備自製天劍一型、天劍二型飛彈，當年成為捍衛台海安全的重要戰力。（ 看完整報導 ）
-
-繼「父後七日」拿下金馬獎最佳改編劇本獎後，劉梓潔今年以「再生」勇奪2026臺灣文學獎金典獎年度大獎，創下首度由短篇小說集奪得大獎的紀錄，也完成隔16年「回到文學」的自我交代。 收聽本集「文化普拉斯」，聽劉梓潔暢談得獎心路歷程與創作幕後，感受「再生」的文字魅力。 （ 收聽Podcast ）
-
-以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[早安世界》國安基金：全力維持台股穩定　沒有縮手 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612095001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![美國共和黨籍聯邦參議員班克斯。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1560_wmky_533312069989_202603040003000000.jpg&q=75)
-
-（中央社記者 廖漢原 華盛頓8日專電）美國網路媒體Axios今天報導，共和黨籍聯邦參議員班克斯將接任國會參議院台灣連線共同主席。他希望定期率團訪台。
-
-Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年初退休的參議員提里斯（Thom Tillis），出任國會參議院台灣連線共同主席；民主黨籍的共同主席為參議員絲拉金（Elissa Slotkin）。
-
-47歲、印第安納州選出的班克斯為美國海軍預備役軍官，曾短暫派駐阿富汗，2025年進入參院，為軍事、銀行等委員會成員。
-
-班克斯曾在4月訪台，近期在參院銀行委員會聽證會中，質疑輝達（NVIDIA）執行長黃仁勳的輕率行徑導致晶片落入美國最大敵人手中。
-
-他也在2026「雷根國防論壇」（Reagan National Defense Forum）指出，中國如果攻台，美國應介入防衛。台灣是美國的民主夥伴，與美國共享相同價值，戰略意義超越半導體產業。
-
-班克斯希望就任後定期率國會訪團訪問台灣。（編輯：田瑞華）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 美參議員致函戰爭部長及國務卿　G20峰會前推進對台撥款計畫 | 政治 | 中央社 CNA
 
 *2026-12-09*
@@ -573,88 +707,6 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美參議員致函戰爭部長及國務卿　G20峰會前推進對台撥款計畫 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090014.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-韓第3季GDP年增率上修至3.5% 製造業成長帶動擴張
-
-（中央社首爾9日綜合外電報導）韓國第3季經濟成長優於初步估計。韓國中央銀行韓國銀行（BOK）今天公布修正數據顯示，第3季國內生產毛額（GDP）季增1.1%，較之前公布的初步估計高出0.1個百分點；年增幅度則由原先估計的3.4%上修至3.5%。
-
-彭博（Bloomberg）報導，以產業來看，製造業表現最為突出，第3季產值季增2.6%，年增7.6%，成為推動經濟擴張的重要動力。
-
-建築業方面，第3季產值季增3.3%，年減0.1%，顯示產業復甦表現仍有差異。
-
-服務業則相對平穩，第3季產值與上一季持平，年增2.2%。
-
-整體而言，韓國第3季經濟成長數據獲得上修，主要受製造業強勁帶動。（編譯：徐睿承）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612093001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 開箱老照片》自己的戰機自己造　經國號首架原型機亮相 | 生活 | 中央社 CNA
-
-*2026-12-09*
-
-![李總統登輝（右）登上「經國號」戰機駕駛艙，連聲稱讚，左為國防部參謀總長郝柏村上將。中央社記者吳國輝攝 77年12月10日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_995340009645_0.jpg&q=75)
-
-（中央社網站）1980年代，台灣向美國爭取購買新型戰機受阻，蔣經國總統提出「沒有空防，就沒有國防」的方針，決定推動自製防禦戰機研發計畫。蔣經國於1988年1月逝世，同年12月10日，台灣自主研發的IDF戰機首架原型機正式亮相。
-
-編號10001號的經國號，由試飛官吳康明上校駕駛，緩緩滑行進入典禮現場。時任總統李登輝親自將蔣經國手書的「經國」二字貼上機首，正式命名為「經國號」。參謀總長郝柏村報告研製歷程時，激動落淚。
-
-經國號於1992年開始移交空軍，1997年正式成軍，主要執行空對空、空對地作戰任務，配備自製天劍一型、天劍二型飛彈，成為捍衛台海安全的重要戰力。
-
-1990年代台灣轉向採購美製F-16及法製幻象2000，經國號生產規模隨之縮減，民國88年底完成130架量產機。
-
-經國號量產結束後，台灣國產戰機研發一度停滯。2016年國防部舉辦國機國造論壇，重新宣示自主研發決心；2019年9月24日，首架勇鷹新式高教機正式出廠，象徵台灣航空工業重新累積自主研發能量，延續國防自主的重要使命。
-
-想看更多經國號的照片，立即到 中央社影像空間 。1151209
-
-![空軍IDF經國號戰機第四二七聯隊在空軍清泉崗基地舉行成軍典禮，新聯隊共有三個中隊70架戰機，為空軍中最早換裝二代戰機的聯隊。中央社記者張良一攝 86年4月15日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_897240301068_0.jpg&q=75)
-
-![國軍100年春節巡弋空軍四四三聯隊參訪活動，在台南空軍基地舉行，2架經國號戰機升空，準備執行台海防空任務。中央社記者施宗暉攝 100年1月20日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_84943913118_0.jpg&q=75)
-
-![「經國號」戰機試飛員吳康明上校。中央社記者吳國輝攝 77年12月10日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_568156781202_0.jpg&q=75)
-
-![空軍427戰術戰鬥機聯隊慶祝IDF型戰機接機25週年活動，在台中清泉崗基地舉行，首位IDF試飛官吳康明將軍（圖）回顧當初克服萬難的艱辛歷程。中央社記者謝佳璋攝 106年7月14日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_802543855965_0.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[開箱老照片》自己的戰機自己造　經國號首架原型機亮相 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612085003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -834,25 +886,65 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 
 
 ---
-## 台日論壇專家建議推動經貿協議　促建立常設協調機制 | 政治 | 中央社 CNA
+## 美行政專機3天2度赴俄　外界疑高層來往但雙方未證實 | 國際 | 中央社 CNA
 
-*2026-12-08*
+*2026-12-09*
 
-![台南市台日文化友好交流基金會12月8日在台大校友會館舉辦「2026亞太風雲：台日關係的下一步」論壇，邀請政治、外交與產業領域專家學者，從供應鏈、經貿協議、美國期中選舉影響及地方交流等面向，探討台日合作的方向，論壇由基金會董事長李退之（右1）主持。中央社記者黎婧攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_0_C20261208000151.jpg&q=75)
+（中央社倫敦8日綜合外電報導）美國司法部一架行政專機，飛抵俄羅斯後今天返回倫敦，這架飛機3天內來往莫斯科2次，不過美俄均未說明行程內容。克里姆林宮僅表示，美國特使魏科夫近日應無訪俄計畫。
 
-（中央社記者 黎婧 台北8日電）隨著美國期中選舉與台灣九合一大選落幕，多位專家學者指出，台灣與日本已從買賣關係走向共同研發與供應鏈相互依賴，建議推動經貿協議、建立常設協調機制，並由地方先行試辦法規「沙盒」。
+綜合路透社與法新社報導，這架在美國註冊的波音（Boeing）757-200客機，從拉脫維亞首都里加（Riga）飛抵莫斯科停留約1小時後，再轉往聖彼得堡。據俄羅斯新聞社（RIA Novosti）報導，這架飛機隨後返航，並於今天稍晚降落英國倫敦盧頓（Luton）機場。
 
-台南市台日文化友好交流基金會今天舉辦「2026亞太風雲：台日關係的下一步」論壇，邀請政治、外交與產業領域專家學者，從供應鏈、經貿協議、美國期中選舉影響及地方交流等面向，探討台日合作的方向，論壇由基金會董事長李退之主持。
+航班追蹤網站ASD-B Exchange的資料，證實此一飛行路線。
 
-政治大學安倍晉三研究中心主任李世暉表示，日本首相高市早苗推動經濟安保，需要在供應鏈重組中找到合作夥伴，而在亞洲，具備科技製造能力又與日本互補的對象是台灣，並提出「台灣有利就是日本有利」，認為台日未來應從安保夥伴關係，走向科技與經濟同盟。
+這架飛機先前曾在6日飛往莫斯科，這是它3天內第2度來回俄羅斯。
 
-台灣新東向全球產學研聯盟協進會秘書長鄭宗宜指出，日本已與24個國家簽署社會保障協定，台日之間卻沒有，台灣派駐日本的工作者須在兩地同時繳納年金保險。他建議經貿協議納入人才流動、專業資格互相認定、共同研發與專利歸屬、法規互相承認及關鍵礦物合作，並設立常設協調機制。
+外界揣測美方高層可能走訪俄羅斯，但俄美官方均未證實。克里姆林宮發言人培斯科夫（Dmitry Peskov）對航班不予置評，但表示美國特使魏科夫（Steve Witkoff）最近應不會訪問俄羅斯。
 
-東吳大學政治系副教授陳方隅說，美國兩黨對台灣與日本的支持共識很高，但選後新科議員逾百位，平均年齡較上一屆年輕約10歲，台日都須加強與新議員的聯繫。
+自2022年俄羅斯對烏克蘭發動戰爭以來，魏科夫是搭乘美國政府航班赴俄羅斯最頻繁的人士。過去5年間，美國註冊的飛機曾飛往俄羅斯約10餘次，主要搭載魏科夫等特使，也曾用於囚犯釋放行動。
 
-台灣韜略策進協會副理事長張宇韶認為，中國對台統戰重心可能轉向立法院，對日本則可能拉攏親中派人士，牽制日本首相高市早苗的外交。他建議參考美國「台灣旅行法」（Taiwan Travel Act）與「台灣關係法」（Taiwan Relations Act），先從海事通報、緊急聯繫、供應鏈安全等非傳統安全議題，以及漁業與海巡合作做起；經貿方面，則在既有租稅減讓、數位對話的基礎上推進。
+這架飛機在兩次俄羅斯行程之間，曾在7日於倫敦停留。烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）7日也正在倫敦，不過一名烏克蘭官員表示，澤倫斯基與機上任何人均未會面。
 
-台南市前觀光旅遊局長郭貞慧建議，由友好城市先行試辦法規「沙盒」，處理農特產品標示、專業人才簽證、勞健保認定及防災標準作業程序不一致等問題，若成效顯著再向中央推動。（編輯：蘇龍麒）1151208
+根據航班追蹤網站資料，今年8月曾有一架美國空軍運輸機從拉脫維亞飛抵莫斯科，克里姆林宮事後宣布，美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）曾赴俄進行「情報機構」會談。（編譯： 屈享平 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美行政專機3天2度赴俄　外界疑高層來往但雙方未證實 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 沙烏地利雅德傳爆炸聲　青年運動曾揚言攻擊地標 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社利雅德9日綜合外電報導）沙烏地阿拉伯首都利雅德（Riyadh）今天傳出巨大爆炸聲。路透社記者目擊一枚飛彈劃過天際，朝市中心一座地標大樓所在區域飛去。與伊朗結盟的葉門叛軍青年運動（Houthis）先前曾揚言攻擊這座大樓。
+
+路透社記者表示，爆炸發生後，現場升起濃煙。
+
+利雅德市中心的奧拉亞區（Olaya）可見警車與救護車，王國中心（Kingdom Centre）摩天大樓附近部分街道遭到封鎖。
+
+沙烏地當局在巨響傳出前不久發布警報，事後表示危險已解除，但未進一步說明。
+
+路透社無法確認是否有任何損失或人員傷亡。
+
+葉門青年運動昨天對利雅德的王國中心大樓發布撤離警告，稱這座沙烏地阿拉伯第6高樓是「正當目標」。
+
+本週稍早，青年運動攻擊費薩利亞塔（Faisaliah Tower），是這個組織自11月以來第5度攻擊利雅德的辦公大樓。
+
+青年運動軍事發言人薩里（Yahya Saree）呼籲民眾為了自身安全，遠離王國中心大樓。他在通訊軟體Telegram發文表示：「為了回應沙烏地敵人對我們摯愛的葉門人民犯下的罪行，這座大樓已成為我方部隊的正當目標。」（編譯： 蔡佳敏 ）1151209
 
 ---
 
@@ -870,7 +962,123 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[台日論壇專家建議推動經貿協議　促建立常設協調機制 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080245.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[沙烏地利雅德傳爆炸聲　青年運動曾揚言攻擊地標 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美民主黨眾議員AOC布局2028參議員　白宮之戰先缺席 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國左派代表人物歐加修－寇蒂茲今天宣布，將參選2028年紐約州聯邦參議員，爭取接替即將退休的民主黨參議院領袖舒默（Chuck Schumer），而非投入白宮選戰。
+
+法新社報導，現年37歲的聯邦眾議員歐加修－寇蒂茲（Alexandria Ocasio-Cortez）是民主黨所謂「進步派」陣營中最具知名度的人物之一。她在競選影片中承諾，將「對抗寡頭勢力」，為美國勞工階級發聲。
+
+76歲的舒默6日宣布不再尋求連任後，她隨即做出這項決定，為紐約州聯邦參議員席次的世代交替鋪路。
+
+被外界暱稱為AOC的歐加修－寇蒂茲2018年當選聯邦眾議員時，成為美國史上最年輕的女性眾議員，此後逐漸成為自由派理念的重要發聲者。
+
+歐加修－寇蒂茲宣布參選後，迅速獲得同為民主社會主義者的紐約市長曼達尼（Zohran Mamdani）的支持。
+
+曼達尼在社群平台X轉發她的參選影片並寫道：「紐約州下一任聯邦參議員。一起加油吧！」
+
+歐加修－寇蒂茲表示，當初進入國會時，她所抱持的施政理念「首要之務是為美國勞工階級發聲，拒絕政治受到金錢勢力腐化。」
+
+她說，自己「並非輕率做出這項決定」，也「不會將任何一份支持視為理所當然」。
+
+她決定參選聯邦參議員，意味著民主黨左派將出現一個重要空缺，而民主黨預料將有多人角逐2028年總統提名，競爭相當激烈。（編譯： 陳昱婷 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美民主黨眾議員AOC布局2028參議員　白宮之戰先缺席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![美國共和黨籍聯邦參議員班克斯。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1560_wmky_533312069989_202603040003000000.jpg&q=75)
+
+（中央社記者 廖漢原 華盛頓8日專電）美國網路媒體Axios今天報導，共和黨籍聯邦參議員班克斯將接任國會參議院台灣連線共同主席。他希望定期率團訪台。
+
+Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年初退休的參議員提里斯（Thom Tillis），出任國會參議院台灣連線共同主席；民主黨籍的共同主席為參議員絲拉金（Elissa Slotkin）。
+
+47歲、印第安納州選出的班克斯為美國海軍預備役軍官，曾短暫派駐阿富汗，2025年進入參院，為軍事、銀行等委員會成員。
+
+班克斯曾在4月訪台，近期在參院銀行委員會聽證會中，質疑輝達（NVIDIA）執行長黃仁勳的輕率行徑導致晶片落入美國最大敵人手中。
+
+他也在2026「雷根國防論壇」（Reagan National Defense Forum）指出，中國如果攻台，美國應介入防衛。台灣是美國的民主夥伴，與美國共享相同價值，戰略意義超越半導體產業。
+
+班克斯希望就任後定期率國會訪團訪問台灣。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+韓第3季GDP年增率上修至3.5% 製造業成長帶動擴張
+
+（中央社首爾9日綜合外電報導）韓國第3季經濟成長優於初步估計。韓國中央銀行韓國銀行（BOK）今天公布修正數據顯示，第3季國內生產毛額（GDP）季增1.1%，較之前公布的初步估計高出0.1個百分點；年增幅度則由原先估計的3.4%上修至3.5%。
+
+彭博（Bloomberg）報導，以產業來看，製造業表現最為突出，第3季產值季增2.6%，年增7.6%，成為推動經濟擴張的重要動力。
+
+建築業方面，第3季產值季增3.3%，年減0.1%，顯示產業復甦表現仍有差異。
+
+服務業則相對平穩，第3季產值與上一季持平，年增2.2%。
+
+整體而言，韓國第3季經濟成長數據獲得上修，主要受製造業強勁帶動。（編譯：徐睿承）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612093001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -953,170 +1161,6 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中國廚師紐約地鐵站遇襲喪命　全美各地12日集會聲援亞裔 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國國安局稱與AI業者合作　防範外國間諜 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![示意圖。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260204%2F1280x985_wmkn_663335151639_0.jpg&q=75)
-
-（中央社華盛頓8日綜合外電報導）美國國家安全局（NSA）今天表示，該局與人工智慧（AI）公司合作，協助防範「正積極鎖定」這些公司技術與人員的外國間諜。
-
-路透社報導，國安局在聲明中表示，有別於媒體報導所述，國安局並未「放慢科技進展」，而是與相關企業合作，保護它們免受敵對勢力侵害，「同時推進有助提升國家安全的研究」。
-
-聲明指出：「這些公司正在打造這個時代最具影響力的科技。」聲明並補充，與國安局合作「能確保美國企業打造的科技維持安全，並能充滿信心地全速發展」。
-
-國安局這份聲明似乎是針對包括路透社在內的媒體報導做出回應。相關報導指出，國安局正考慮對密碼學研究祭出全面限制，而AI實驗室因國安局施壓，已暫停在這個敏感領域的研究。
-
-路透社6日報導，國安局可能採取的規範包括要求AI產業界人員從事敏感的密碼學研究時，須取得美國政府核發的安全許可，並採取措施限制商用AI使用者找出加密演算法漏洞的能力。
-
-報導指出，美國國安局正考慮制定一項規定，要求在AI輔助破解密碼的研究中，一旦有重大發現，必須優先交由國安局審閱。
-
-國安局未立即回覆路透社尋求進一步置評的訊息。（編譯： 劉淑琴 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國國安局稱與AI業者合作　防範外國間諜 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_094937591427_0.jpg&q=75)
-
-（中央社記者 廖漢原 華盛頓8日專電）中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，全案進入法庭審訊。梁傑財的表弟Jimmy Wu在媒體專訪表示，死者努力賺錢清償債務，生活已見改善，卻被人奪去生命。他向有相同生活處境的人哽咽說道：「努力賺錢，但也要好好照顧自己。」
-
-梁傑財的表弟Jimmy Wu，7日在哥倫比亞廣播公司（CBS）新聞訪問回憶得知梁傑財遇襲時說：「我叫著他的名字，不知道發生什麼，不知道他們為何如此對待他。」
-
-他表示，梁傑財當晚工作結束回家。他為了更好的生活來到美國，賺錢償還向親人的借款，努力工作2、3年後終於清償債務。他的生活開始改善不久，就遇到那樣的事。
-
-他哭著說：「沒人願意接受這種現實，他的生活比較好了，但卻被人奪去生命。他無法回中國探視母親。他是個乖兒子，我們無法接受這個事實。」
-
-Jimmy Wu回憶，梁傑財搬來美國時感到很開心，終於有家人能在一起。那時大部分時間孤獨一人，梁是廚師，很早起床做早餐。他會敲門說：「麵煮好了，來吃。」
-
-Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解路人街上談話時，有人會詛咒你。人們會不喜歡彼此，但有時根本沒有理由。
-
-對於美國司法制度，他指出，整個系統有許多需要改進之處，包括教育。雖不知道結果，但不想恨他們，因為仇恨只會製造更多問題，只希望下個世代情況可能會有改善。
-
-記者問道，對不認識梁傑財的人有什麼想說的。Jimmy Wu哽咽說：「想告訴所有的梁傑財，請好好照顧自己。賺錢，但也在自己身上花一點，不要全部都給家裡。照顧自己，為自己存點，買想要的，吃想吃的。想唱歌時，就在街上開口吧。」
-
-梁傑財家人委任律師Jennifer Wu在有線電視新聞網（CNN）表示，梁傑財是Jimmy Wu最好的朋友，兩人計劃做餐車生意，他們都有美國夢。事發後一週，家屬知道悲傷的不只有他們，全世界都有相同感受。
-
-她說，梁傑財家屬之後接到大量電話、網上募款湧入，有人親自拜訪，他們感謝各界支持。（編輯：洪啓原）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![美國司法部8日指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達晶片的伺服器轉運中國。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_821213588007_0.jpg&q=75)
-
-（中央社華盛頓8日綜合外電報導）美國司法部今天指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達（Nvidia）晶片的伺服器轉運中國。
-
-路透社報導，這份在曼哈頓聯邦法院提出的最新起訴書指控，中國籍商人邵書偉（Shuwei Shao，音譯）提供資金，為Megaspeed及其客戶採購搭載輝達晶片的電腦伺服器，並協調將伺服器運往中國。
-
-起訴書指出，邵書偉與美超微（Super Micro Computer）一名共同創辦人，以及另一名與這家總部位於加州的伺服器公司有關的被告共謀參與一項計畫，非法將價值逾25億美元、內含輝達晶片的美超微伺服器轉運至中國。
-
-起訴書將邵書偉列為被告，與1993年共同創辦美超微的廖益賢，以及美超微銷售經理張瑞滄一同列為被告。廖益賢與張瑞滄今年3月已遭起訴。
-
-曼哈頓聯邦檢察官麥唐納（Jamie McDonald）表示，這群被告「代表Megaspeed及其客戶（包括與中國軍方有關聯的對象）採購整合輝達敏感技術的伺服器，並將伺服器轉運至中國」。
-
-他並強調：「這些非法轉運計畫對我們的國家安全構成重大威脅，必須予以遏止。」
-
-司法部新聞稿指出，Megaspeed「聲稱提供合法雲端運算服務，但同時也協助將受出口管制的技術轉移至中國」。
-
-司法部指出，52歲的邵書偉「利用自己的公司作為掩護，以隱瞞他代表Megaspeed及中國客戶下的伺服器訂單，其中包括一家與中國軍方有關的科技集團」。
-
-司法部聲明指出，廖益賢已表示不認罪，目前正等待審判；張瑞滄與邵書偉目前仍未被羈押。
-
-眾議院委員會8日公布的證詞顯示，輝達法務長泰特（Tim Teter）表示，輝達將Megaspeed列為潛在客戶進行審查時，該公司營收資料欠缺或股權結構不明等情況，並未引發嚴重疑慮。（編譯： 劉淑琴 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社華盛頓8日綜合外電報導）美國特使庫許納今天表示，來自美國、烏克蘭、歐洲主要國家及北大西洋公約組織（NATO）的軍事代表，預計「未來數日」齊聚布魯塞爾，就烏克蘭戰爭舉行會談。
-
-法新社報導，庫許納（Jared Kushner）在社群媒體X平台發文說，此行主要是「規劃對烏克蘭的戰後安全安排與支持」，並表示與會的歐洲代表來自英國、法國、德國、義大利、波蘭以及歐洲聯盟（EU）。
-
-庫許納近日剛與另一位美國特使魏科夫（Steve Witkoff）在華府會晤來自法國、英國及德國的國家安全顧問，商討推動俄烏終戰及歐洲的戰後安全架構。
-
-美國總統川普（Donald Trump）女婿庫許納表示，他與魏科夫今天上午已與克里姆林宮幕僚鄂夏柯夫（Yuri Ushakov）通電話，「討論敲定俄羅斯與烏克蘭大規模換俘的努力，我們期盼能在耶誕節前完成」。（編譯： 洪啓原 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1800,19 +1844,25 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 
 ---
-## 中電明年基層平均調薪3%　月薪未滿4萬調升5% | 產經 | 中央社 CNA
+## 輝達連5黑　法人：台股成交量續減、回探支撐壓力仍在 | 證券 | 中央社 CNA
 
-*2026-12-08*
+*2026-12-09*
 
-![圖為中國電器總經理吳一麟。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_514058684681_202606160193000000.jpg&q=75)
+![投顧法人表示，台股多方心態保守，日成交量續減，指數無力站回年線約40022點及月線約40259點，回探支撐壓力仍在。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x747_wmky_516449835308_0.jpg&q=75)
 
-（中央社記者 何秀玲 台北8日電）中電今天宣布，明年1月1日起調升基層員工薪資，月薪未滿新台幣4萬9000元的員工均納入調薪範圍，平均調幅3%，其中月薪未滿4萬元者調薪5%。
+（中央社記者 吳家豪 台北9日電）美國聯邦準備理事會（Fed）8日起召開為期2天的利率決策會議，美股多數收紅，輝達因財報延遲股價收跌0.77%、連5黑，台積電美國存託憑證（ADR）跌0.93%。投顧法人表示，台股多方心態保守，日成交量續減，指數無力站回年線約40022點及月線約40259點，回探支撐壓力仍在。
 
-中電今天發布新聞稿指出，近年人力、原物料及營運成本持續攀升，市場競爭日趨激烈，公司面臨成本控管與市場變化的挑戰，考量每月薪資關係到員工及其家庭生計，決定將基層員工調薪納入新年度預算。
+市場預估聯準會將升息1碼（0.25個百分點）以對抗居高不下的通膨，許多大型科技股反彈走高，道瓊工業指數8日上漲318.19點或0.63%，收報50738.80點；標普500指數小幅上漲34.54點或0.48%，收在7257.08點；以科技股為主的那斯達克指數揚升200.07點或0.84%，收24026.11點；費城半導體指數下跌58.02點或0.65%，收8933.82點。
 
-中電表示，旗下「東亞照明」品牌從傳統燈具發展至發光二極體（LED）照明，仰賴員工累積經驗與傳承專業，希望透過調薪，讓員工的付出反映在薪資待遇上。
+台股8日震盪走高，收盤漲90.53點，收在38976.81點，成交值萎縮至新台幣6077.08億元；傳統產業股多數收漲，電子權值股止跌回穩，是支撐台股回升的一大動力。三大法人合計賣超281.84億元，其中自營商買超18.16億元，投信賣超50.54億元，外資及陸資賣超249.46億元。
 
-育兒支持方面，中電表示，檢視育嬰留職停薪申請、職務代理及復職銜接流程，鼓勵男性員工依家庭需求提出申請，透過主管支持與人力安排，降低員工請假及復職的顧慮。（編輯：楊蘭軒）1151208
+國內外產業訊息方面，美國司法部8日指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達（NVIDIA）晶片的伺服器轉運中國。
+
+受惠人工智慧（AI）伺服器需求持續增溫，代工廠緯創11月合併營收新台幣5608.67億元，月增39.31%、年增99.86%，創單月歷史新高。廣達11月合併營收3702.44億元，月增4.8%、年增91.9%，寫下歷年同期新高。
+
+記憶體控制晶片廠群聯自結11月營收302.16億元，創歷年同期新高。群聯執行長潘健成表示，明年企業級固態硬碟（SSD）仍將供不應求，群聯將適時審慎提升庫存水位。
+
+被動元件大廠國巨11月自結合併營收180.31億元，月增2.5%、年增47%，續創單月新高，連續9個月寫新猷。（編輯：林家嫻）1151209
 
 ---
 
@@ -1820,7 +1870,7 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1830,7 +1880,7 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[中電明年基層平均調薪3%　月薪未滿4萬調升5% | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080297.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[輝達連5黑　法人：台股成交量續減、回探支撐壓力仍在 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090016.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2097,36 +2147,6 @@ AI伺服器方面，緯創表示，目前AI產品占整體營收比重相當高�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[遠傳攜手博弘雲端　加速企業AI落地 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080303.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 東協財經／臻鼎子公司泰國購地　斥資1.35億泰銖 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北8日電）臻鼎-KY子公司Peng Shen Technology （Thailand） Co., Ltd.今天公告，向合資方Saha Pathana Inter-Holding PCL取得泰國巴真府SAHA工業園區土地，面積約6萬1761.2平方公尺，交易總金額為1億3510萬2625泰銖。
-
-對於泰國巴真府SAHA工業園區土地，臻鼎-KY表示，地點符合營運需求。
-
-臻鼎-KY是鴻海集團旗下的全球最大印刷電路板（PCB）製造集團，在台股掛牌上市，近年正積極從過去以蘋果手機軟板為主的消費電子大廠，轉型為AI伺服器與高階運算基礎設施供應商。1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[東協財經／臻鼎子公司泰國購地　斥資1.35億泰銖 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612083008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2510,29 +2530,45 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
-## 密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA
+## 早安世界》國安基金：全力維持台股穩定　沒有縮手 | 生活 | 中央社 CNA
 
-*2026-12-06*
+*2026-12-09*
 
-![OpenAI企業標誌。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x733_wmkn_536417951609_0.jpg&q=75)
+![美股持續重挫影響，台股受到波及，市場關注國安基金動態。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261123%2F2000x1333_wmky_76534281095378_202610060009000000.jpg&q=75)
 
-（中央社5日綜合外電報導）人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。
+台股 8日震盪走高，收盤漲90.53點，收在38976.81點，成交值萎縮至新台幣6077.08億元。國安基金自11月6日召開臨時委員會議後進場，外界關注動態，國安基金8日回應，受到美股持續重挫影響，台股受到波及，仍會全力維持股市穩定，並無媒體報導「縮手」等情形。朝野立委提案擴大國安基金規模，行政院長 卓榮泰 8日指出，國安基金要增加到什麼程度，只要朝野黨團談妥、徵詢過政院意見，大家形成共識後，行政院就沒有不副署的條件。（ 看完整報導 ）
 
-這兩家公司在聯合聲明中表示，依循美國政府指引，他們強力支持轉向稱為「後量子密碼學」（Post-Quantum Cryptography）的新密碼技術標準。這類標準採用不同的數學原理，並無上述弱點。他們表示，這些弱點目前不會立即對大眾構成威脅。
+中國「民族團結進步促進法」今年7月1日生效，將原本針對維吾爾人、蒙古族、西藏人與其他少數民族的嚴重侵犯人權鎮壓手段擴展到全國。美國、日本及英國等13個國家就中國人權狀況共同發布聲明示警，該法的域外適用條款恐加劇跨國鎮壓，恫嚇海外僑民社群，且侵犯其他國家主權，呼籲中國在海內外尊重人權與基本自由。13國同時敦促所有聯合國會員國向中國施壓，要求北京確實承擔責任，允許人民在無須擔心鎮壓和報復的情況下，行使人權與基本自由。（ 看完整報導 ）
 
-Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，從原本的數年後提前至2027年上半年，其中關鍵系統將更早完成轉換」。
+主計總處8日公布11月 消費者物價指數 （CPI）年增率2.53%，漲幅擴大，且連續7個月超過2%的通膨警戒線。扣除蔬果、能源後的核心CPI年增2.31%，同樣高於10月水準。交通及通訊類漲4.68%，增幅最顯著，主因是國際油價相較去年同月仍高；機票也因國際航線燃油附加費及機場服務費調漲，上漲14.34%，創5年來最大漲幅。此外，外食費連續6個月漲幅超過3%，是因為近期商家反映食材、工資等營運成本上升而宣布漲價，由於部分業者習慣在年初調整售價，短期內外食費漲幅將維持在相對高檔。（ 看完整報導 ）
 
-美國國家安全局（National Security Agency，NSA）本週稍早警告，頂尖AI公司近期的發現，對保護各類數位服務敏感資訊的密碼系統構成「重大威脅」。
+立法院所提「你是否支持政府使用『核電』振興經濟，以廢除『非核家園』的能源政策？」公民投票案，28日投票通過，行政院長卓榮泰表示，後續會提出包括修法等因應，針對核二、核三的再運轉計畫，已進行自主安全檢查；若自主安全檢查通過，預估2個機組同時發電，每月共可提供1GW電力。不過未來修法仍要考慮核能政策是要維持現有傳統，或是進入新式核能，並同時考慮現有火力發電、多元綠能發電和未來核能發電的配比等。（ 看完整報導 ）
 
-由OpenAI、Anthropic、蘋果（Apple）、谷歌（Google）、甲骨文（Oracle）及Cloudflare等美國大型科技公司組成的聯盟先前已呼籲，加速採用用來抵禦未來量子電腦攻擊的先進加密技術。（編譯： 徐崇哲 ）1151206
+金管會 8日表示，近期國內外金融業資安事件頻傳，預計明年第1季底網路銀行及行動銀行非約定轉帳的簡訊一次性密碼（OTP）逐步退場，採用生物辨識等多元方式進行身分驗證。若手機不支援生物辨識，銀行公會正在研議，使用OTP搭配搖動手機來增加驗證強度。（ 看完整報導 ）
+
+![加入好友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75)
+
+美國國會議員7日公布 輝達法務長泰特 2日向眾議院作證逐字稿，揭露川普政府曾考慮對輝達銷往中國的 H200晶片 抽成最高25%，但遭執行長黃仁勳勸退。泰特與黃仁勳對於何時得知公司於2025年10月停止向Megaspeed銷售半導體晶片的證詞出現矛盾。根據中國企業與政府文件顯示，輝達2020年曾與中國政府達成「 秘密協議 」，協助中國國營企業規避美國出口管制，並購入數千枚輝達晶片。英國媒體報導，美國強力掃蕩經由東南亞走私高階晶片的非法貿易行為，迫使 中國走私商 改道歐洲轉運AI晶片。隨著輝達醜聞延燒，美國國會本週研議通過3項 法案 ，進一步限制中國取得先進半導體，此舉恐再度引發美中貿易摩擦。（ 看完整報導 ）
+
+富比世雜誌7日公布2026年度「全球百大最具權勢女性」，日本首相高市早苗從去年第3躍居榜首，富比世描述高市「創造歷史，成為日本第一位女首相」，並提到她在今年2月帶領自民黨在眾議院選舉取得壓倒性勝利。第2至5名分別是歐盟執委會主席范德賴恩、義大利總理梅洛尼、墨西哥總統薛恩鮑姆及花旗集團執行長佛瑞塞。超微董事長暨執行長蘇姿丰排名第6，富比世形容，「蘇姿丰今年2月與Meta達成一筆價值600億美元的晶片供應協議，並在最近幾季帶動公司營收屢創新高。」（ 看完整報導 ）
+
+南非國稅局今年7月起實施旅客海關申報新制，入境旅客須事先完成填寫線上海關申報表，但旅客資訊的旅行文件核發國以及國籍欄位皆錯列Taiwan, China（中國台灣）。南非政府自2024年10月起數度致函要求台灣駐處遷離首都，並在官網擅自將台灣代表處名稱片面改為台北商務辦事處。外交部已指示駐處向南非表達抗議，要求儘速更正，絕不接受任何矮化台灣主權地位的作法。（ 看完整報導 ）
+
+新北市交通局8日表示，新北市將與台北市、基隆市自116年4月1日零時起同步調整計程車運價，起程1.25公里由新台幣85元調整為100元，續程維持每200公尺5元。延滯計時維持車速每小時5公里以下，累計每60秒5元；夜間11時至翌晨6時，每趟次加收金額由20元調整為30元。交通局指出，調整後計程車平均每趟5公里車程調幅約7.5%；此外，春節加成運價由每趟次30元調整為50元，加價期間維持國定春節連假起始日前3日起至連假最後一日止，並自116年2月1日至2月10日先行實施，共計10天。（ 看完整報導 ）
+
+衛福部次長莊人祥表示，近11年國高中學齡兒少輕生死亡人數呈上升趨勢，且輕生通報人次中，家庭成員問題是共同的困擾；約3成有脆弱家庭註記，憂鬱或精神疾病從國中階段起成為主要通報原因。兒少心理健康促進及自殺防治策略，需全面性支持。現行心理諮商補助方案僅提供15至45歲民眾每人每年3次，衛福部明年擬投入新台幣4.3億元，補助對象下修至12歲國中階段，加強家庭支持醫療轉介。此外，教育部表示，明年 教師心理諮商輔導經費 將調升至1億元，若老師涉及紛爭，教育部提供每個案例3萬元法律諮詢支持。（ 看完整報導 ）
+
+1980年代，台灣向美國爭取購買新型戰機受阻，蔣經國總統提出「沒有空防，就沒有國防」的方針，決定推動自製防禦戰機研發計畫。蔣經國於1988年1月逝世，同年12月10日，台灣自主研發的IDF戰機首架原型機正式亮相，時任總統李登輝親自將「經國」二字貼上機首，正式命名為「經國號」。經國號於1992年開始移交空軍，1997年正式成軍，主要執行空對空、空對地作戰任務，配備自製天劍一型、天劍二型飛彈，當年成為捍衛台海安全的重要戰力。（ 看完整報導 ）
+
+繼「父後七日」拿下金馬獎最佳改編劇本獎後，劉梓潔今年以「再生」勇奪2026臺灣文學獎金典獎年度大獎，創下首度由短篇小說集奪得大獎的紀錄，也完成隔16年「回到文學」的自我交代。 收聽本集「文化普拉斯」，聽劉梓潔暢談得獎心路歷程與創作幕後，感受「再生」的文字魅力。 （ 收聽Podcast ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2542,7 +2578,53 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612060006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[早安世界》國安基金：全力維持台股穩定　沒有縮手 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612095001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 開箱老照片》自己的戰機自己造　經國號首架原型機亮相 | 生活 | 中央社 CNA
+
+*2026-12-09*
+
+![李總統登輝（右）登上「經國號」戰機駕駛艙，連聲稱讚，左為國防部參謀總長郝柏村上將。中央社記者吳國輝攝 77年12月10日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_995340009645_0.jpg&q=75)
+
+（中央社網站）1980年代，台灣向美國爭取購買新型戰機受阻，蔣經國總統提出「沒有空防，就沒有國防」的方針，決定推動自製防禦戰機研發計畫。蔣經國於1988年1月逝世，同年12月10日，台灣自主研發的IDF戰機首架原型機正式亮相。
+
+編號10001號的經國號，由試飛官吳康明上校駕駛，緩緩滑行進入典禮現場。時任總統李登輝親自將蔣經國手書的「經國」二字貼上機首，正式命名為「經國號」。參謀總長郝柏村報告研製歷程時，激動落淚。
+
+經國號於1992年開始移交空軍，1997年正式成軍，主要執行空對空、空對地作戰任務，配備自製天劍一型、天劍二型飛彈，成為捍衛台海安全的重要戰力。
+
+1990年代台灣轉向採購美製F-16及法製幻象2000，經國號生產規模隨之縮減，民國88年底完成130架量產機。
+
+經國號量產結束後，台灣國產戰機研發一度停滯。2016年國防部舉辦國機國造論壇，重新宣示自主研發決心；2019年9月24日，首架勇鷹新式高教機正式出廠，象徵台灣航空工業重新累積自主研發能量，延續國防自主的重要使命。
+
+想看更多經國號的照片，立即到 中央社影像空間 。1151209
+
+![空軍IDF經國號戰機第四二七聯隊在空軍清泉崗基地舉行成軍典禮，新聯隊共有三個中隊70架戰機，為空軍中最早換裝二代戰機的聯隊。中央社記者張良一攝 86年4月15日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_897240301068_0.jpg&q=75)
+
+![國軍100年春節巡弋空軍四四三聯隊參訪活動，在台南空軍基地舉行，2架經國號戰機升空，準備執行台海防空任務。中央社記者施宗暉攝 100年1月20日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_84943913118_0.jpg&q=75)
+
+![「經國號」戰機試飛員吳康明上校。中央社記者吳國輝攝 77年12月10日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_568156781202_0.jpg&q=75)
+
+![空軍427戰術戰鬥機聯隊慶祝IDF型戰機接機25週年活動，在台中清泉崗基地舉行，首位IDF試飛官吳康明將軍（圖）回顧當初克服萬難的艱辛歷程。中央社記者謝佳璋攝 106年7月14日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_802543855965_0.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[開箱老照片》自己的戰機自己造　經國號首架原型機亮相 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612085003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2729,44 +2811,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[高鐵新世代列車N700ST　首次全線測試成功 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612080299.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 長榮航空推會員共享帳戶　機票兌換及升等更靈活 | 生活 | 中央社 CNA
-
-*2026-12-08*
-
-![長榮航空股份有限公司8日推出「長榮共享帳戶」服務，最多可由6名無限萬哩遊會員共享，兌換長榮航空及立榮航空股份有限公司國際線酬賓機票及艙位升等。中央社記者黃名璽攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmky_0_C20261208000178.jpg&q=75)
-
-（中央社記者 黃巧雯 台北8日電）長榮航空今天推出「長榮共享帳戶」服務，最多可由6位無限萬哩遊會員共享，兌換長榮航空及立榮航空國際線酬賓機票及艙位升等，並可藉由共享哩程更有效運用哩程資源。
-
-長榮航空發布新聞稿指出，此次推出的共享帳戶以「哩程共享、共享無限」為核心概念，讓會員在管理及運用哩程上更加便利，並透過哩程共享機制集中運用，使每一哩都發揮最大價值。
-
-長榮航空指出，「長榮共享帳戶」最多可由6位無限萬哩遊會員共享，僅需1位年滿18歲的主要會員建立，邀請最多5位成員加入，成員加入共享帳戶滿48小時後，即可將符合規定的哩程轉入。
-
-長榮航空表示，除了包含長榮航空/立榮航空國際線航班，以及星空聯盟與航空合作夥伴航班、長榮航空聯名卡消費累計哩程、生日月搭機額外贈哩等，獲得授權成員也可於前述48小時屆滿後下一個整點（例如上午9時45分屆滿48小時，於上午10時生效），便可以使用該共享帳戶內已生效的哩程，兌換長榮航空及立榮航空國際線酬賓機票及艙位升等。
-
-長榮航空指出，成員哩程轉入後，享有24小時緩衝期，期間內可隨時取消，並將原轉入哩程全數返還至個人帳戶；成功轉入哩程屆滿24小時後，則會在下一個整點正式生效並納入共享帳戶供成員間使用。
-
-長榮航空持續優化無限萬哩遊酬賓方案，會員可透過「長榮共享帳戶」提升會員哩程運用，長榮航空表示，無論是規劃夢想中的旅程，或享受更舒適的飛行體驗，皆可藉由共享哩程更有效運用哩程資源，並更快達成目標。（編輯：李亨山）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[長榮航空推會員共享帳戶　機票兌換及升等更靈活 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612080284.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3824,40 +3868,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 
 ---
-## 許皓鋐棋王賽5連霸　離周俊勛50冠紀錄僅差一步 | 運動 | 中央社 CNA
-
-*2026-12-08*
-
-![台灣圍棋名將許皓鋐（圖）8日在棋王賽第4局持白中盤戰勝挑戰者賴均輔，連續5年稱霸棋王頭銜，同時獲得職業生涯第49座冠軍，距離「紅面棋王」周俊勛的50冠歷史紀錄僅差一步。（海峰棋院提供）中央社記者陳容琛傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1363x900_wmkn_0_C20261208003010.jpg&q=75)
-
-（中央社記者 陳容琛 台北8日電）在海峰棋院舉行的棋王賽，台灣圍棋名將許皓鋐今天在第4局持白中盤戰勝挑戰者賴均輔，連續5年稱霸棋王頭銜，同時距離「紅面棋王」周俊勛的50冠歷史紀錄僅有一步之遙。
-
-堪稱目前台灣男子圍棋第一人的許皓鋐，昨天才在中環國手賽力退賴均輔奪冠，今天兩人再度於棋王賽正面交鋒，已手握聽牌優勢的許皓鋐，從開局就穩紮穩打，最後如願取得勝利，不僅贏得新台幣120萬元的冠軍獎金，還寫下連兩天奪冠紀錄。
-
-此役開局後，兩人在下方角上短兵相接，不過許皓鋐在戰鬥中占得先機，加上中央一塊棋安然連回，提前鎖定戰果。許皓鋐賽後接受採訪時透露，很開心順利完成比賽，並分析開局下方角的戰鬥占到一些便宜，但不確定差距多大，「直到中間這塊棋連回去，才比較確定。」
-
-本季許皓鋐依舊維持絕佳狀態，目前累積5座職業賽冠軍，幫助他的生涯冠軍數衝上49座，距離周俊勛的50冠歷史紀錄僅差一步之遙。接下來許皓鋐將轉戰快棋賽事，他表示，「最近下的都是3小時慢棋，接下來比賽用時比較快，需要調整下棋節奏。」（編輯：張雅淨）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[許皓鋐棋王賽5連霸　離周俊勛50冠紀錄僅差一步 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 洛杉磯奧運舉重資格賽　陳王衡男子65公斤B組抓舉第1 | 運動 | 中央社 CNA
 
 *2026-12-08*
@@ -3895,6 +3905,40 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[洛杉磯奧運舉重資格賽　陳王衡男子65公斤B組抓舉第1 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080327.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 許皓鋐棋王賽5連霸　離周俊勛50冠紀錄僅差一步 | 運動 | 中央社 CNA
+
+*2026-12-08*
+
+![台灣圍棋名將許皓鋐（圖）8日在棋王賽第4局持白中盤戰勝挑戰者賴均輔，連續5年稱霸棋王頭銜，同時獲得職業生涯第49座冠軍，距離「紅面棋王」周俊勛的50冠歷史紀錄僅差一步。（海峰棋院提供）中央社記者陳容琛傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1363x900_wmkn_0_C20261208003010.jpg&q=75)
+
+（中央社記者 陳容琛 台北8日電）在海峰棋院舉行的棋王賽，台灣圍棋名將許皓鋐今天在第4局持白中盤戰勝挑戰者賴均輔，連續5年稱霸棋王頭銜，同時距離「紅面棋王」周俊勛的50冠歷史紀錄僅有一步之遙。
+
+堪稱目前台灣男子圍棋第一人的許皓鋐，昨天才在中環國手賽力退賴均輔奪冠，今天兩人再度於棋王賽正面交鋒，已手握聽牌優勢的許皓鋐，從開局就穩紮穩打，最後如願取得勝利，不僅贏得新台幣120萬元的冠軍獎金，還寫下連兩天奪冠紀錄。
+
+此役開局後，兩人在下方角上短兵相接，不過許皓鋐在戰鬥中占得先機，加上中央一塊棋安然連回，提前鎖定戰果。許皓鋐賽後接受採訪時透露，很開心順利完成比賽，並分析開局下方角的戰鬥占到一些便宜，但不確定差距多大，「直到中間這塊棋連回去，才比較確定。」
+
+本季許皓鋐依舊維持絕佳狀態，目前累積5座職業賽冠軍，幫助他的生涯冠軍數衝上49座，距離周俊勛的50冠歷史紀錄僅差一步之遙。接下來許皓鋐將轉戰快棋賽事，他表示，「最近下的都是3小時慢棋，接下來比賽用時比較快，需要調整下棋節奏。」（編輯：張雅淨）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[許皓鋐棋王賽5連霸　離周俊勛50冠紀錄僅差一步 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3939,43 +3983,3 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[印尼帕拉羽球賽台灣摘1銀1銅　方振宇盼帕運再突破 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080286.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 高中鋁棒聯賽鄭秉淵安打帶動7分大局　善化突破僵局勝美和 | 運動 | 中央社 CNA
-
-*2026-12-08*
-
-![115學年度高中鋁棒聯賽第二階段賽事善化高中8日與美和高中交手，兩隊鏖戰至突破僵局制分勝負，善化靠隊長鄭秉淵（圖）關鍵一擊帶動攻勢，攻下7分大局，最終以11比8搶勝。（學生棒球運動聯盟提供）中央社記者謝靜雯傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1292x900_wmkn_0_C20261208000191.jpg&q=75)
-
-（中央社記者 謝靜雯 台北8日電）高中鋁棒聯賽第2階段賽事善化高中今天與美和中學交手，兩隊鏖戰至突破僵局制分勝負，善化靠隊長鄭秉淵關鍵一擊帶動，攻下7分大局、奠定勝基，終場以11比8搶勝。
-
-115學年度高中棒球聯賽（鋁棒組）第2階段賽事今天開打，善化高中首戰與美和中學交手，兩隊勢均力敵。打完4局美和以2比1領先，善化5局上利用接連4安打攻下3分，美和6局下再將比分扳平為4比4，打完6局因時間到達大會規定限制，雙方直接進入突破僵局制。
-
-善化7局上以觸擊方式點出內野安打，接著保送擠回分數，鄭秉淵、陳頌恩、松杰宇、黃柏恩、陳育璿都敲出安打，攻勢串聯讓善化一口氣進帳7分，美和7局下雖追回4分也無力改變結果。
-
-善化總教練陳舜松表示，美和高一球員多，不過擊球能力跟守備穩定性不錯，能夠贏球關鍵在第7局，球員兩次暗號執行成功，才能打下大局，先拿下第1場有穩定軍心的作用。
-
-善化3棒打者鄭秉淵單場敲出2支安打，包括7局上關鍵一擊帶動打線，陳舜松說，鄭秉淵的長打能力本來就不錯，因守備位置重疊，所以高三讓他在鋁棒組較有空間，也擔任隊長角色，他還有個小1歲的弟弟鄭秉雄在鶯歌工商打球。
-
-除了鄭秉淵外，第7棒黃柏恩單場也有3安好表現、獲得陳舜松肯定，陳舜松透露，先前立德盃一開始黃柏恩並未先發，因隊友受傷頂替先發後表現越來越好，也帶動打擊狀況。
-
-由於A組3隊將取2隊晉級，善化先過頭關，陳舜松認為很重要，後續壓力會小一點，今年陣容以高二球員居多，高三球員則有3名，希望突破隊史紀錄前進8強。 （編輯：龍柏安）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[高中鋁棒聯賽鄭秉淵安打帶動7分大局　善化突破僵局勝美和 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080277.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

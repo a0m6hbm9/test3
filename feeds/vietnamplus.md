@@ -1,3 +1,31 @@
+## 越南国会主席陈青敏会见在哈萨克斯坦越南人社群代表
+
+*2026-12-08*
+
+在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
+
+![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
+
+12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
+
+> 原文出處：[越南国会主席陈青敏会见在哈萨克斯坦越南人社群代表](https://zh.vietnamplus.vn/article-post272284.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林会见斯洛伐克副总理兼国防部长卡利尼亚克
+
+*2026-12-08*
+
+12月8日下午，越共中央总书记、国家主席苏林会见了赴越南出席2026年越南国际防务展的斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克（Robert Kaliňák）。
+
+![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
+
+12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
+
+> 原文出處：[越共中央总书记、国家主席苏林会见斯洛伐克副总理兼国防部长卡利尼亚克](https://zh.vietnamplus.vn/article-post272282.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 为越南与塔吉克斯坦经济合作注入新动力
 
 *2026-12-08*
@@ -14,33 +42,61 @@
 
 
 ---
-## 越南政府总理黎明兴：充分发挥全球越南人的智慧、才华和创造力
+## 归仁：国际旅游版图上的“新星”
 
-*2026-12-08*
+*2026-12-09*
 
-12月8日下午，越南政府总理黎明兴在政府驻地会见了回国出席第五届全球海外越南人大会的海外越南人代表。
+拥有诗意海滩和丰富的自然潜力，归仁正迅速崛起成为国内外旅游版图上的“新星”。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFDxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越南政府总理黎明兴：充分发挥全球越南人的智慧、才华和创造力](https://zh.vietnamplus.vn/article-post272277.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[归仁：国际旅游版图上的“新星”](https://zh.vietnamplus.vn/article-post272251.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会
+## 炉火不熄，蒸鱼飘香——归仁渔村的文化坚守
 
-*2026-12-08*
+*2025-10-05*
 
-12月8日下午，越南外交部与有关部门和地方在河内联合举行第五届全球海外越南人大会开幕式。越共中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
+天刚破晓，在含子码头，嘉莱省归仁坊的居民便开始一天的蒸鱼作业。这一沿袭多年的传统保鲜方式，能够最大程度保留鱼肉的天然鲜味，早已融入当地百姓的日常生活。蒸鱼不仅是一门谋生技艺，更是归仁沿海居民特有的劳动文化印记。
 
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
 
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-> 原文出處：[苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会](https://zh.vietnamplus.vn/article-post272267.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[炉火不熄，蒸鱼飘香——归仁渔村的文化坚守](https://zh.vietnamplus.vn/article-post248775.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 探索平定省龙鳞角：原始奇幻的自然魅力吸引游客纷至沓来
+
+*2025-05-11*
+
+位于平定省芙美县美寿乡新凤村的龙鳞角（Mũi Vi Rồng），距离归仁市以北约70公里，是一处由大自然鬼斧神工雕琢而成的原始奇幻美景。这里正逐渐成为热门旅游打卡地，吸引大量游客前来观光与体验。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[探索平定省龙鳞角：原始奇幻的自然魅力吸引游客纷至沓来](https://zh.vietnamplus.vn/article-post241539.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2027年APEC非正式高官会：2027年越南APEC年的开场活动
+
+*2026-12-09*
+
+2027年亚太经合组织非正式高官会（ISOM）于2026年12月7日至9日在嘉莱省举行，其间开展了多项对外交往、投资促进和文化旅游推介活动。这是越南主办的2027年APEC年的开场活动。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[2027年APEC非正式高官会：2027年越南APEC年的开场活动](https://zh.vietnamplus.vn/article-post272253.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -55,48 +111,6 @@
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[越南国会主席陈青敏与哈萨克斯坦议会议长艾别克·达杰拜举行会谈](https://zh.vietnamplus.vn/article-post272286.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏会见在哈萨克斯坦越南人社群代表
-
-*2026-12-08*
-
-在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[越南国会主席陈青敏会见在哈萨克斯坦越南人社群代表](https://zh.vietnamplus.vn/article-post272284.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问
-
-*2026-12-08*
-
-当地时间12月8日中午，越南国会主席陈青敏和夫人阮氏清娥率领的越南高级代表团已抵达哈萨克斯坦首都阿斯塔纳努尔苏丹·纳扎尔巴耶夫国际机场，开始应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜的邀请对哈萨克斯坦共和国进行正式访问。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问](https://zh.vietnamplus.vn/article-post272257.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林会见斯洛伐克副总理兼国防部长卡利尼亚克
-
-*2026-12-08*
-
-12月8日下午，越共中央总书记、国家主席苏林会见了赴越南出席2026年越南国际防务展的斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克（Robert Kaliňák）。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[越共中央总书记、国家主席苏林会见斯洛伐克副总理兼国防部长卡利尼亚克](https://zh.vietnamplus.vn/article-post272282.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -187,20 +201,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南-捷克战略伙伴关系
-
-*2026-12-08*
-
-应越南政府总理黎明兴的邀请，捷克总理安德烈·巴比什于12月6日至9日对越南进行正式访问。
-
-![越南与瑞士良好合作关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD38XIDeMy9zVZagoO2NKG4bMRSppmA6el9dBvbFom_KuWzMzfv-el15-MJXTZhbJrA%2Fava-viet-nam-thuy-sy-2791.png.avif&q=75)
-
-应波兰总理唐纳德·图斯克、捷克总理佩特尔·菲亚拉、世界经济论坛创始人克劳斯·施瓦布的邀请，越南政府总理范明政和夫人率领越南高级代表团于2025年1月21日至22日出席在瑞士达沃斯举行的第55届世界经济论坛年会，并在瑞士开展双边活动。经过半个多世纪的携手同行，越南与瑞士的关系在多个领域日益强劲发展，从政治外交、贸易投资到发展合作、文化教育以及民间交流等方面均取得了显著成就。
-
-> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post272194.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -543,20 +543,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
 
 > 原文出處：[捷克总理安德烈·巴比什漫步河内古街，品尝河内美食](https://zh.vietnamplus.vn/article-post272164.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南青板瑶传统服饰的绚丽色彩
-
-*2026-12-06*
-
-青板瑶的传统服饰以黑色为主色调，辅以精美的刺绣和丰富多样的纹样，生动展现了当地自然环境与社区生活的文化印记。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[越南青板瑶传统服饰的绚丽色彩](https://zh.vietnamplus.vn/article-post271979.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

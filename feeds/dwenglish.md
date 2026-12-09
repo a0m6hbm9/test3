@@ -152,7 +152,7 @@ A Sydney man has been arrested for allegedly spying for China's intelligence age
 
 *2026-12-08*
 
-Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers. DW has the latest.
+Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers.
 
 > 原文出處：[Ukraine updates: Zelenskyy, Finnish PM host civil defense summit](https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

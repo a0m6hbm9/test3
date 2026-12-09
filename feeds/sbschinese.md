@@ -1,3 +1,41 @@
+## 全澳新冠感染急升 11月確診個案增至逾9千宗
+
+*2026-12-09*
+
+全澳新冠病毒感染出現回升跡象。根據本星期公布的數據，澳洲疾病控制中心 (Centre for Disease Control; CDC) 最新監測報告顯示，全國新冠確診個案在上月急升超過五成。
+
+![Covid-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&q=75)
+
+Published 9 December 2026 11:39 am
+
+澳洲疾病控制中心最新監測報告指出，全國新冠個案由 10 月約 6,000 宗，增加至 11 月接近 9,200 宗，按月上升 51.3%。雖然出現明顯反彈，但與過去數年相比，今年整體疫情仍然處於較低水平。
+
+數據顯示，全澳 2026 年至今錄得約 90,000 宗新冠病毒確診個案，較 2025 年超過 176,000 宗大幅減少。疾病控制中心表示，與近年相比，新冠確診個案數字在 2026 年大致維持低位及相對穩定。
+
+不過公共衛生專家認為，新冠確診個案按月上升超過五成，升幅相當大，這也提醒民眾，新冠病毒成為持續在社區流行的疾病，預計未來仍會出現周期性個案反彈，呼籲民眾保持良好衛生習慣，包括勤洗手、在人多擠迫或通風欠佳的地方佩戴口罩，以及在身體不適時接受檢測。
+
+報告同時顯示，75 歲或以上人士是今年受疫情影響最嚴重的年齡組別，錄得超過 20,000 宗確診個案。其次是零至 4 歲幼童，感染個案約有 12,300宗。
+
+報告提到，全國在今年 8 月底及上月均錄得輕微升幅，主要與新州、昆州、南澳、塔州、維州及西澳錄得個案增加有關。不過，有別於過往幾年，今年並未出現明顯的全國冬季疫情高峰。
+
+疫苗接種方面，過去 12 個月只有 7.9% 成年人接種新冠疫苗，低於 2025 年的 10.1%。各年齡組別的疫苗接種率均有所下降，其中 75 歲或以上長者跌幅最大，由 35.5 % 下跌至不足 30%。
+
+另外，疾病控制中心指出，今年 10 月與流感相關的死亡個案，數目多於與新冠病毒或呼吸道合胞病毒 (respiratory syncytial virus；RSV) 相關的死亡個案，反映流感仍然是全澳公共衛生的重要威脅之一。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[全澳新冠感染急升 11月確診個案增至逾9千宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## Nvidia晶片流向中國再受關注 美起訴涉案中國商人
 
 *2026-12-08*
@@ -50,54 +88,6 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-## 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
-
-*2026-12-08*
-
-一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
-
-![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75)
-
-Published 8 December 2026 5:26 pm
-
-澳洲聯邦警察 (AFP) 今日 (12 月 8 日) 在雪梨市中心拘捕 40 歲華裔男子 Yixin Shen，為澳洲公民，中國出生，職業為會計師。
-
-他被指為中國國家安全部在澳洲收集情報，預計將被起訴蓄意外國干預和明知故犯協助外國情報機構兩項罪名。兩項罪名分別最高可判處 20 年和 15 年監禁。
-
-聯邦警察負責國家安全的副警務處長西雷克 (Hilda Sirec) 在新聞發布會上透露，被告於 2025 年 3 月赴華，據報是主動安排與中國國安部官員建立聯繫。
-
-返回澳洲後，被指利用公開資訊，整理並向中方提供有關香港民主活動人士、高級宗教領袖、澳洲高級公職人員和其他政府官員的檔案資料。
-
-案件是由澳洲安全情報組織 (ASIO) 於 2025 年 8 月轉介，警方參與的反外國干預特別工作小組隨後展開調查，在今年 5 月和 9 月兩度搜查其物業。被告之後繼續來往中國。被捕前兩天他最後一次返澳時，被邊防人員沒收手機。
-
-據澳洲廣播公司及九號台報道，被告為經營投資公司的商人沈易欣，洋名 Fernando，在 2006 年來澳留學，並於 2015 年入籍。
-
-西雷克說：「我們指控此人以協助中國國家安全部的情報收集為目的而進行活動。外國干預是一種陰險的犯罪行為，我們將與合作夥伴攜手，利用法律和能力查明要為此負上責任的人士。」
-
-警方未有透露據稱被監視人士身份，強調目前沒任何證據顯示相關人士面臨任何威脅。而被告與外國機構透過微信聯繫的具體細節，有待進一步調查，將在庭審中披露。
-
-中國外交部發言人毛寧在當天的例行記者會，回應澳廣提問時表示不了解相關情況，但「中方一貫反對以間諜活動為由抹黑中國」。
-
-現居阿德雷德的香港民主派前立法會議員許智峯，接受 SBS 廣東話訪問時表示，對於同類事件不感到意外。他未有透露聯邦警察有否就今次事件與他聯絡。
-
-「作為流亡者，或在澳洲境內倡議香港民主自由的人士，我認為今次事件證實了我們的憂慮是確實存在。以往我經常聽到有關自己的公開聲明，亦曾面對懸紅通緝及財產凍結令等。過去一年，相關情況相對減少，可能是既有的手段已用得七七八八，亦可能是對方已轉換方式，不再有太多公開動作，反而私下聘請其他人士進行調查。」
-
-自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
 ## 新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾
 
 *2026-12-07*
@@ -133,6 +123,50 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
+
+*2026-12-08*
+
+一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
+
+![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75)
+
+Published 8 December 2026 5:26 pm
+
+澳洲聯邦警察 (AFP) 今日 (12 月 8 日) 在雪梨市中心拘捕 40 歲華裔男子 Yixin Shen，為澳洲公民，中國出生，職業為會計師。
+
+他被指為中國國家安全部在澳洲收集情報，預計將被起訴蓄意外國干預和明知故犯協助外國情報機構兩項罪名。兩項罪名分別最高可判處 20 年和 15 年監禁。
+
+聯邦警察負責國家安全的副警務處長西雷克 (Hilda Sirec) 在新聞發布會上透露，被告於 2025 年 3 月赴華，據報是主動安排與中國國安部官員建立聯繫。
+
+返回澳洲後，被指利用公開資訊，整理並向中方提供有關香港民主活動人士、高級宗教領袖、澳洲高級公職人員和其他政府官員的檔案資料。
+
+案件是由澳洲安全情報組織 (ASIO) 於 2025 年 8 月轉介，警方參與的反外國干預特別工作小組隨後展開調查，在今年 5 月和 9 月兩度搜查其物業。被告之後繼續來往中國。被捕前兩天他最後一次返澳時，被邊防人員沒收手機。
+
+據澳洲廣播公司及九號台報道，被告為經營投資公司的商人沈易欣，洋名 Fernando，在 2006 年來澳留學，並於 2015 年入籍。
+
+西雷克說：「我們指控此人以協助中國國家安全部的情報收集為目的而進行活動。外國干預是一種陰險的犯罪行為，我們將與合作夥伴攜手，利用法律和能力查明要為此負上責任的人士。」
+
+警方未有透露據稱被監視人士身份，強調目前沒任何證據顯示相關人士面臨任何威脅。而被告與外國機構透過微信聯繫的具體細節，有待進一步調查，將在庭審中披露。
+
+中國外交部發言人毛寧在當天的例行記者會，回應澳廣提問時表示不了解相關情況，但「中方一貫反對以間諜活動為由抹黑中國」。
+
+自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -661,114 +695,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 暗網兜售Woolworths資料 黑客稱涉逾千萬客戶
-
-*2026-12-07*
-
-超市巨頭 Woolworths 遭網絡攻擊，客戶資料發現正在暗網兜售。
-
-![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbe%2F81%2F65d215524b1a8d8ad2d00b8f2423%2Fpeople-1.png&q=75)
-
-Published 7 December 2026 3:53 pm
-
-Updated 2 days ago, 7:16 pm
-
-Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
-
-被盜資料包括：姓名、住址、電郵地址、電話號碼、出生日期及 Everyday Rewards 獎賞計劃會員卡號碼。不包含信用卡、銀行戶口、密碼、購物交易紀錄或政府簽發的身份證明文件。
-
-Woolworths 表示，出於謹慎考慮，已關閉 Everyday Rewards 應用程式。顧客嘗試登入時，會被強制登出，顯示「伺服器錯誤，無法載入獎勵」訊息。
-
-澳洲廣播公司 (ABC) 報道，一位名叫 KrimCo 用戶今日 (12 月 7 日) 將上述資料在暗網掛牌出售，售價介乎 10 萬至 20 萬美元。
-
-該用戶在帖文中表示，掌握 1,030 萬名客戶資訊：「澳洲總人口不足 2,800 萬，這是澳洲史上最嚴重的數據外洩事件之一。現在這些數據正在放售。」
-
-KrimCo 是網絡犯罪市場的慣犯，之前亦曾非法出售資料。
-
-Woolworths 發言人表示，直至澳廣就此聯絡他們，才知悉客戶資料被兜售。公司今日發聲明表示，正調查暗網上帖文，目前尚未核實數據的真確性，但不會支付任何贖金。「我們正在外部網絡安全專家支持下，繼續應對這次網絡安全事件，亦正在與相關政府部門合作。」
-
-上星期，雪梨、墨爾本 SEA LIFE 水族館，及黃金海岸 Village Roadshow 主題公園等，因全球票務技術供應商 accesso 受網絡攻擊，大批遊客資訊被盜。
-
-11 月，大型旅遊社 Flight Centre 因第三方住宿預訂系統受攻擊，令資料外洩。9 月公寓式酒店 Quest Apartment Hotels 資料庫系統遭攻擊。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[暗網兜售Woolworths資料 黑客稱涉逾千萬客戶](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-customer-data-for-sale-on-dark-web-after-hack/8r89b5ifk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低
-
-*2026-12-07*
-
-總理艾巴尼斯 (Anthony Albanese) 表明，角逐 2028 年聯邦大選。而最新民調顯示，工黨民望跌至本屆任期最低。
-
-![Anthony Albanese wearing a suit with red and black poppy tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F15%2F43d450c44536b9c342e374c81dbe%2F20261203137616091567-original.jpg&q=75)
-
-Published 7 December 2026 12:53 pm
-
-艾巴尼斯星期日 (12 月 6 日) 早上接受澳洲廣播公司 ABC 時事節目《Insiders》訪問，再次確認有意留任總理。
-
-他表示自己每天都享受這份工作，並會參加 2028 年聯邦大選。又說出任總理是莫大的榮譽，自己絕不會視為理所當然，又指有責任令澳洲變得更強大。
-
-他強調決定再次參選，是希望確保政府施政保持連貫穩定。
-
-雪梨晨鋒報 (Sydney Morning Herald) 星期一報道民調顯示，聯邦工黨首選票 (primary vote) 跌至 25%，較上月下跌 3 個百份點，是本屆國會任期最低水平。
-
-聯邦兩黨聯盟支持率升至 26%，首次領先工黨。
-
-韓珍 (Pauline Hanson) 領導的一國黨，支持率同樣是 26%
-
-艾巴尼斯近日面對黨內批評，有工黨議員指，內部存在「恐懼文化」，艾巴尼斯否認。
-
-來自維州工黨右派參議員安南達拉賈 (Michelle Ananda-Rajah) 早前促請政府，在本月公布的預算更新中，大幅調整政策，應付通脹問題。她警告在艾巴尼斯領導下，聯邦工黨黨團已變得「過份順從」，情況令人憂慮。
-
-來自雪梨西區、工黨後排議員胡錫克 (Ed Husic) 亦批評黨內不斷強調紀律和團結，令部份國會議員理解為不應公開發表不同意見。
-
-艾巴尼斯星期日回應時表示，工黨會繼續專注施政，不受外界評論影響。強調每次選舉都會面對各種猜測和批評，政府會在有需要時作出調整，並形容現屆政府施政穩定、內部團結，執政以來沒有重大醜聞。
-
-對於外界猜測會否改組內閣，艾巴尼斯表示無意大幅換班。強調內閣人事變動會自然出現，個別官員會自行決定未來去向。
-
-至於政府被批評未能有效應付通脹和生活開支上升，艾巴尼斯表示，政府難以預計全球通脹等外圍因素，強調已透過預算案節省開支，妥善處理燃油供應，減輕伊朗戰爭帶來影響。他指目前汽油供應較今年 2 月底充裕，有助減低油價上升對運輸及物價的衝擊。
-
-對於自由黨批評，修改負扣稅及資本增值稅的安排推高通脹，艾巴尼斯為政策辯護，指稅制改革不容易，部份人利用信託基金避稅，結果令一般打工仔承擔更多稅務負擔，做法不公平。
-
-![Woman in a light blue blazer stands among supporters and media at an election event, with cameras, large screens and a crowd visible in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F81%2Fad%2Ffdcf31904b83a504985340e67133%2F20261128129900406471-original.jpg&q=75)
-
-談到維州選舉結果，艾巴尼斯承認工黨遭受沉重打擊，認為工黨需要從中汲取教訓。
-
-維州工黨上星期在州選舉中遭遇重挫，下議院 56 席中，大跌至僅保住 3 席。兩黨聯盟取得勝利，威爾遜 (Jess Wilson) 成為維州歷來首位自由黨女州長。
-
-艾巴尼斯形容，這是工黨非常沉痛的一日，反映維州選民已不再支持維州工黨。
-
-至於獲聯邦政府大力支持的墨爾本郊區鐵路環線計劃，被新上任維州政府暫停，艾巴尼斯表示已與威爾遜討論有關問題，尊重維州政府在檢討期間暫停工程的決定。
-
-艾巴尼斯在 2022 年 5 月當選總理，帶領工黨結束兩黨聯盟近十年執政。並於 2025 年大選成功連任。
-
-現年 63 歲的艾巴尼斯，1996 年起代表雪梨 Grayndler 選區，出任聯邦國會議員，曾擔任多個重要部長職務，並於 2013 年出任副總理。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低](https://www.sbs.com.au/language/chinese/zh-hant/article/albanese-2028-australian-federal-election-labor-leader/3h3y7z340)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

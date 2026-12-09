@@ -1,3 +1,33 @@
+## 四人涉洗钱及无牌支付服务被捕 警方扣押逾1100万元现金及加密货币
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fspf_suspected_money_laundering_and_unlicensed_payment_services.png%3Fitok%3DhhRjLViu&q=75)
+
+警方在执法行动中扣押的资产。（图：新加坡警察部队）
+
+警方前天（7日）展开执法行动，并逮捕了四名涉嫌参与洗钱和无牌提供支付服务活动的男女，同时扣押总值超过1100万元的现金和加密货币。
+
+警方今天（9日）凌晨发文告表示，刑事侦查局在执法行动中逮捕的四人包括三男一女，他们年龄介于34到57岁。警方是在调查有人涉嫌在我国清洗海外诈骗集团成员犯罪所得的案件时，逮捕这四人的。
+
+初步调查显示，一名在圣淘沙名胜世界赌场担任客户关系经理的42岁男子，通过一名34岁男子，协助赌场顾客将加密货币兑换成新元。警方相信，34岁男子经营加密货币兑换法定货币及其他货币兑换服务。
+
+其中一笔交易涉及约100万个泰达币（USDT），并兑换成约127万新元现金。调查显示，34岁男子收到泰达币后，一名57岁男子将等值现金交给42岁男子。这名客户关系经理再将现金兑换成赌场筹码，并交给一名赌场顾客。
+
+在另一笔交易中，一名赌场顾客相信也曾通过42岁男子，将价值约800万新元的泰达币兑换成新元。
+
+警方进一步的调查发现，涉案人士也涉嫌无牌进行外币兑换新元的活动。57岁男子和一名56岁女子相信曾协助34岁男子进行这类活动。
+
+警方也在执法行动中搜查了同被捕人士有关的多个住宅和其他场所，并冻结相关银行户头。
+
+警方也扣押总值大约444万新元的不同币种现金，以及截至昨天（8日）总值约700万元的多种加密货币，包括比特币、以太币、波场币（TRON）和泰达币。此外，警方也扣押了电子设备、名表和金条。
+
+三名男子今天被控上法庭。其中，42岁和34岁男子将分别面对涉及犯罪所得的控状，57岁男子则将面对教唆和协助经营无牌支付业务的控状。警方仍在调查56岁女子。
+
+> 原文出處：[四人涉洗钱及无牌支付服务被捕 警方扣押逾1100万元现金及加密货币](https://www.8world.com/singapore/money-laundering-and-unlicensed-payment-service-activities-3364006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 四青年疑企图偷摩托车现金卡 遭居民喝止后逃离
 
 *2026-12-08*
@@ -303,20 +333,6 @@ F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 ![超市内非礼12岁女童臀部 商品陈列员被判坐牢五周](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fistock-637755688.jpg%3Fitok%3DjM1Wswj5&q=75)
 
 > 原文出處：[组屋楼下非礼女子 21岁男同天被捕明面控](https://www.8world.com/singapore/man-arrested-for-alleged-outrage-of-modesty-hdb-void-deck-3363776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 滨海湾金沙夜店传打人事件 男子被指边笑边挥拳打人
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fmbs_attack.jpg%3Fitok%3D1PMlcCJW&q=75)
-
-滨海湾金沙一家夜店周末发生打人事件。(视频截图：Wake Up, Singapore)
-
-滨海湾金沙一家夜店周末发生打人事件，一名男子被指无故袭击另一名男顾客。网上流传的视频显示，男子疑似一边发笑，一边多次挥拳打向对方。 警方答复《8视界新闻网》询问时证实接获报案，正在调查事件。 涉事夜店为滨海湾金沙的Avenue Lounge。 网友在社交媒体Facebook专页Wake Up Singapore发布的视频显示，一名身穿蓝色衬衫的男子多次挥拳打向另一名男子。 根据帖文，提供视频的目击者指出，受害男子遭人挥拳猛打头部，随后向后倒地，头部猛烈撞击地面，手机也被摔得粉碎。 目击者声称，受害男子当时只是站在那里，既没有说话，也没有同对方发生争执，却突然遭到袭击。 目击者还形容，更令人不安的是，男子在施暴过程中竟发出近乎疯狂的笑声。事件令他深感恐惧，也对公共场所的安全感到担忧。 夜店发言人星期一（7日）回复亚洲新闻台CNA询问时表示，知悉星期天（6日）凌晨发生的一起涉及数名顾客的事件，目前正协助警方调查。
-
-> 原文出處：[滨海湾金沙夜店传打人事件 男子被指边笑边挥拳打人](https://www.8world.com/singapore/man-allegedly-attacks-another-patron-3363691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1365,6 +1381,40 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3D--WNEBf5&q=75)
+
+（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
+
+据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
+
+截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
+
+王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
+
+涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
+
+另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
+
+至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

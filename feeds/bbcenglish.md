@@ -28,6 +28,26 @@ The operation has led to hundreds of global online networks being identified and
 
 
 ---
+## AI warning from doctors as families blame ChatGPT for sons' deaths
+
+*2026-12-08*
+
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+
+> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Councils say local government shake-up has cost millions and delayed decisions
+
+*2026-12-09*
+
+Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.
+
+> 原文出處：[Councils say local government shake-up has cost millions and delayed decisions](https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## How AfD made history in Germany after election win
 
 *2026-12-08*
@@ -35,26 +55,6 @@ The operation has led to hundreds of global online networks being identified and
 The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.
 
 > 原文出處：[How AfD made history in Germany after election win](https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Batman and Daredevil comic book author Frank Miller dies at 69
-
-*2026-12-08*
-
-Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
-
-> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Prince William serves beers at Christmas market in Birmingham
-
-*2026-12-08*
-
-The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
-
-> 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,6 +68,16 @@ The broadcaster says the procedure due to frostbite meant for weeks she could no
 
 
 ---
+## Batman and Daredevil comic book author Frank Miller dies at 69
+
+*2026-12-08*
+
+Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
+
+> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Burnham's Man City disclosures held up by fears of missing meetings
 
 *2026-12-08*
@@ -78,13 +88,23 @@ Concerns that some of the PM's dealings with the club were still missing has del
 
 
 ---
-## Neglect arrests after child's body found in pond
+## More universities at risk of going bust, report says
 
-*2026-12-08*
+*2026-12-09*
 
-A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
+The National Audit Office says 44,000 students are at institutions that could fold within a year
 
-> 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI revision adverts aimed at students banned after making misleading claims
+
+*2026-12-09*
+
+The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.
+
+> 原文出處：[AI revision adverts aimed at students banned after making misleading claims](https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,26 +115,6 @@ A man and a woman are arrested on suspicion of neglect after a child's body was 
 The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 
 > 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## MPs approve initial £3bn to begin revamp of Parliament
-
-*2026-12-08*
-
-A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.
-
-> 原文出處：[MPs approve initial £3bn to begin revamp of Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Lauren Laverne to step down as Desert Island Discs host
-
-*2026-12-08*
-
-After eight years as presenter, she is due to host her last edition on 20 December.
-
-> 原文出處：[Lauren Laverne to step down as Desert Island Discs host](https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +138,6 @@ The boy accused of stomping on the victim's neck could walk free long before his
 
 
 ---
-## French right-winger Lisnard shakes up presidential race and challenges front-runners
-
-*2026-12-08*
-
-David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
-
-> 原文出處：[French right-winger Lisnard shakes up presidential race and challenges front-runners](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
 
 *2026-12-08*
@@ -155,6 +145,36 @@ David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the
 President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
 
 > 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Millions of people will get a £10 Christmas bonus - who gets it and when?
+
+*2026-12-09*
+
+Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.
+
+> 原文出處：[Millions of people will get a £10 Christmas bonus - who gets it and when?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The Papers: 'BBC poll tax' and 'Dame Helen's pride'
+
+*2026-12-09*
+
+Several front pages discuss BBC funding and many have pictures of Dame Helen Mirren being honoured.
+
+> 原文出處：[The Papers: 'BBC poll tax' and 'Dame Helen's pride'](https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## French right-winger Lisnard shakes up presidential race and challenges front-runners
+
+*2026-12-08*
+
+David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
+
+> 原文出處：[French right-winger Lisnard shakes up presidential race and challenges front-runners](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,23 +188,43 @@ Estonia's defence minister has questioned whether Nato would be ready to fend of
 
 
 ---
-## We earn $290,000 - how our seesaw marriage has helped our careers
+## Prince William serves beers at Christmas market in Birmingham
 
 *2026-12-08*
 
-So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
+The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
 
-> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## A conversion practices ban is long awaited - why is there debate over what it should cover?
+## MPs approve initial £3bn to begin revamp of Parliament
 
 *2026-12-08*
 
-If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
+A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.
 
-> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[MPs approve initial £3bn to begin revamp of Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Neglect arrests after child's body found in pond
+
+*2026-12-08*
+
+A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
+
+> 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Lauren Laverne to step down as Desert Island Discs host
+
+*2026-12-08*
+
+After eight years as presenter, she is due to host her last edition on 20 December.
+
+> 原文出處：[Lauren Laverne to step down as Desert Island Discs host](https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,16 +248,6 @@ Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding 
 
 
 ---
-## Girl says Southport attack bravery medal is 'bittersweet'
-
-*2026-12-08*
-
-A girl who helped others to safety during the Southport attack says all the survivors deserve recognition.
-
-> 原文出處：[Girl says Southport attack bravery medal is 'bittersweet'](https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Household levy being considered for BBC funding, minister confirms
 
 *2026-12-08*
@@ -225,36 +255,6 @@ A girl who helped others to safety during the Southport attack says all the surv
 The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
 
 > 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mother of Nowak killer detained under immigration powers after early prison sentence release
-
-*2026-12-08*
-
-Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
-
-> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Boy, 14, found guilty of murdering teenager stabbed multiple times
-
-*2026-12-08*
-
-The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.
-
-> 原文出處：[Boy, 14, found guilty of murdering teenager stabbed multiple times](https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ofsted school inspections to be changed after union criticism
-
-*2026-12-08*
-
-Education unions said they had no confidence in the system introduced in 2025.
-
-> 原文出處：[Ofsted school inspections to be changed after union criticism](https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

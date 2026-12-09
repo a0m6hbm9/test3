@@ -1,3 +1,23 @@
+## 黑斑出現點算?
+
+*2026-12-09*
+
+對於許多人士，特別是女士而言，面上長有黑斑或雀斑， 都覺得會影響儀容，其實市面上亦有不少美白產品指能夠退斑，但是，是否適合不同的皮膚？
+
+> 原文出處：[黑斑出現點算?](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
+
+*2026-12-09*
+
+前香港立法會議員、澳洲律師許智峯證實，澳洲聯邦警察 (AFP) 在 12 月 8 日公布拘捕消息前，曾與他聯絡。又表示聯邦警察提供的資料有限，作為一名律師，在案件進入司法程序期間，不會就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tedhui-09122026/ygg5384ei)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【派對小食之選】越式炸春卷
 
 *2026-12-09*
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 27 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS九點半新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-27112026/h7vvyly4c)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261126-sbs-cantonese-nightly-news/hig1zqoot)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承
-
-*2026-11-26*
-
-不少人認識功夫，可能是透過香港電影中飛簷走壁的場面。對在雪梨教授功夫的謝智銓 (Angus) 而言，功夫是一種身體鍛鍊、品格修養，以及承載文化的傳統。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-kungfu-performance/a5irqq67z)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
