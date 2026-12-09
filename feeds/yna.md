@@ -1,3 +1,29 @@
+## 防弹少年团今年世巡累计票房居全球歌手之首 | 韩联社
+
+*2026-12-09*
+
+韩联社首尔12月9日电 据美国公告牌当地时间8日发布的消息，韩国男团防弹少年团（BTS）今年世界巡演累计票房达到5.863亿美元，位居全球歌手之首。
+
+公告牌称，防弹少年团累计票房收入超过碧昂斯2023年创下的5.705亿美元纪录，刷新公告牌开始统计演出票房以来的最高纪录。但公告牌指出，此次统计不含泰勒·斯威夫特历时两年的巡演“The Eras Tour”相关资料。据悉，斯威夫特的该巡演票房超过20亿美元。
+
+公告牌对全球歌手从去年10月1日至今年9月30日举行的巡演进行统计，并排列名次。防弹少年团2019年排名该榜单第三，而此次首次登顶榜单。
+
+![防弹少年团 BIGHIT MUSIC（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F09%2FACK20261209001800881_03_i_P4.jpg&q=75)
+
+防弹少年团 BIGHIT MUSIC（图片严禁转载复制）
+
+防弹少年团今年3月发行第五张正规专辑《阿里郎》，并于4月启动世巡“阿里郎”。在统计期间，他们共举办48场演唱会，每场平均票房达1220万美元，吸引观众6.18万人次。
+
+公告牌指出，防弹每一站巡演都至少举行2场演出，而且每站票房均超过1000万美元。不过令人意外的是，票房收入最低的是韩国。这可能是因为韩国演唱会票价远低于北美和欧洲。票房最高的是美国洛杉矶和拉斯维加斯。（完）
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
+
+> 原文出處：[防弹少年团今年世巡累计票房居全球歌手之首 | 韩联社](https://cn.yna.co.kr/view/ACK20261209001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## 韩外长人选：韩美和韩中关系可并行发展 | 韩联社
 
 *2026-12-09*
@@ -16,7 +42,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[韩外长人选：韩美和韩中关系可并行发展 | 韩联社](https://cn.yna.co.kr/view/ACK20261209001700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -38,9 +64,9 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 > 原文出處：[宋康昊与李敏镐将搭档出演新片《鬼影》 | 韩联社](https://cn.yna.co.kr/view/ACK20261209001600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -66,7 +92,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[韩中版权政府间工作会谈暨研讨会在沪举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -94,9 +120,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 详讯：三星电子最终核实三季度营业利润同比增783.1%
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 > 原文出處：[三星电子将收购美冷却设备商摩丁制造 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -122,7 +148,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[详讯：韩2026年三季度GDP增速初步核实为1.1% | 韩联社](https://cn.yna.co.kr/view/ACK20261209000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -158,9 +184,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 2026年12月8日韩国主要报纸头条新闻
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 2026年12月9日韩国主要报纸头条新闻
 
@@ -176,9 +202,9 @@ KOSPI开盘报5241.31点，较前一交易日下跌87.10点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 > 原文出處：[股市开盘:KOSPI▼87.10 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -192,9 +218,9 @@ KOSDAQ开盘报721.78点，较前一交易日下跌7.75点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 > 原文出處：[股市开盘:KOSDAQ▼7.75 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -220,7 +246,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[韩国安高官魏圣洛：将力推韩美安全磋商获进展 | 韩联社](https://cn.yna.co.kr/view/ACK20261209000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -234,9 +260,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 快讯：韩国2026年三季度GDP增速为1.1%
 
@@ -316,9 +342,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 韩国近月来共37家金融公司逾47万条信息遭泄
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
@@ -348,7 +374,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[韩国和波兰签署关于相互后勤支援备忘录 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -372,9 +398,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 韩国国家安保室长访美 或与美磋商安全经贸议题
 
@@ -406,7 +432,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -438,7 +464,7 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[韩国国际地面军防卫展K-DEX开幕 亚洲规模最大 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -468,9 +494,7 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 报告：韩国30处服务器及域名成朝鲜关联黑客组织攻击目标
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
-
-NewJeans谐潾惠仁明年上半年以两人组回归
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 韩快捷支付服务PAYCO约570万用户信息泄露
 
@@ -492,9 +516,9 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
-NewJeans谐潾惠仁明年上半年以两人组回归
+韩快捷支付服务PAYCO约570万用户信息泄露
 
 > 原文出處：[韩国防部提出军事力量建设发展方向 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -522,22 +546,6 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
+![韩快捷支付服务PAYCO约570万用户信息泄露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209002000038_P1.jpg&q=75)
 
 > 原文出處：[极氪宣布明年在韩推出三款新车型 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 股市收盘:KOSDAQ▲22.26 | 韩联社
-
-*2026-12-08*
-
-KOSDAQ收盘报729.53点，较前一交易日上升22.26点。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![NewJeans谐潾惠仁明年上半年以两人组回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209000700038_P1.jpg&q=75)
-
-NewJeans谐潾惠仁明年上半年以两人组回归
-
-> 原文出處：[股市收盘:KOSDAQ▲22.26 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

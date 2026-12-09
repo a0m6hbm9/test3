@@ -1,3 +1,63 @@
+## Lawyer 'admits he misappropriated money' in missing deposits court case
+
+*2026-12-09｜Jamie McKinnell*
+
+Developer Landmark has alleged that in excess of $19 million has gone missing in relation to works at Dee Why and Blacktown.
+
+> 原文出處：[Lawyer 'admits he misappropriated money' in missing deposits court case](https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Murder inquest witness denies abruptly moving to SA after girl's abduction
+
+*2026-12-09｜Bryn Wakefield*
+
+The brother of murdered Mackay schoolgirl Marilyn Wallman asks a witness if he left town in a hurry after the girl's abduction in Queensland in 1972.
+
+> 原文出處：[Murder inquest witness denies abruptly moving to SA after girl's abduction](https://www.abc.net.au/news/2026-12-09/marilyn-wallman-inquest-witness-denies-leaving-town-in-a-hurry/107479098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ryan Bayldon-Lumsden's Triple Zero call played in murder trial
+
+*2026-12-09｜Nicholas McElroy*
+
+The former Gold Coast councillor told emergency services he "choked" his stepfather Robert Lumsden in a Triple Zero call and police body cam vision played to the jury in his murder trial.
+
+> 原文出處：[Ryan Bayldon-Lumsden's Triple Zero call played in murder trial](https://www.abc.net.au/news/2026-12-09/ryan-bayldon-lumsden-trial-hears-triple-zero-police-video/107478610)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woolworths shoppers distressed with accessibility options cut off after hack
+
+*2026-12-09｜Zena Chamas, Elissa Fitzgerald, and Hanan Dervisevic*
+
+The Woolworths data breach leaves survivors of domestic violence and mobility-impaired customers scrambling in the lead-up to Christmas, after the supermarket halted its online services following a cyber attack.
+
+> 原文出處：[Woolworths shoppers distressed with accessibility options cut off after hack](https://www.abc.net.au/news/2026-12-09/australians-caught-fallout-woolworths-cyber-hack-online-shopping/107478938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## One Nation scraps for Victoria's final seats after wanting to govern
+
+*2026-12-09｜Coco Veldkamp*
+
+One Nation headed into the Victorian election wanting to govern. It has since secured one seat and leads in the race for two others.
+
+> 原文出處：[One Nation scraps for Victoria's final seats after wanting to govern](https://www.abc.net.au/news/2026-12-09/one-nation-eureka-candidate-victorian-election/107478560)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Frontier AI companies 'losing control', Microsoft president warns
+
+*2026-12-09｜Rudi Maxwell*
+
+Humanity is living on "borrowed time" without urgent action on artificial intelligence, Microsoft president Brad Smith has warned.
+
+> 原文出處：[Frontier AI companies 'losing control', Microsoft president warns](https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Key domino falls as Popovic closes in on Socceroos extension
 
 *2026-12-09*
@@ -168,13 +228,13 @@ Australian documentaries, true crime fodder, inclusive comedy, and more are stre
 
 
 ---
-## Live: Aussie debutant Clayton leads recovery after early NZ double-strike
+## Live: Smith falls straight after lunch as debutant Clayton leads Australia's recovery
 
 *2026-12-09｜Chris De Silva, Simon Smale, and Henry Hanson*
 
-Jack Clayton impresses on debut alongside Steve Smith as Australia rebuilds after losing both openers early. Follow live.
+Jack Clayton impresses on debut, but Steve Smith has fallen to a wild shot as Australia is forced to rebuild after losing both openers early. Follow live.
 
-> 原文出處：[Live: Aussie debutant Clayton leads recovery after early NZ double-strike](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Smith falls straight after lunch as debutant Clayton leads Australia's recovery](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -185,63 +245,3 @@ Jack Clayton impresses on debut alongside Steve Smith as Australia rebuilds afte
 Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with suspicious transactions appearing on their credit cards.
 
 > 原文出處：[People caught in AusPost cyber attack report suspicious credit card activity](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Supercars champ Feeney announces major US move for 2027 season
-
-*2026-12-09*
-
-Triple Eight champion Broc Feeney announces he will join NASCAR in 2027 while juggling his Supercars title defence.
-
-> 原文出處：[Supercars champ Feeney announces major US move for 2027 season](https://www.abc.net.au/news/2026-12-09/supercars-champ-broc-feeney-to-join-nascar-in-2027/107478814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What we know about AI's role in growing number of cyber incidents
-
-*2026-12-09｜Cam Wilson*
-
-Australia has just had its worst-ever month for cyber attacks, according to data compiled by third-party service CyberSecurity Hunter.
-
-> 原文出處：[What we know about AI's role in growing number of cyber incidents](https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police allegedly seize Valium haul worth up to $7.2m in roadside stop
-
-*2026-12-09｜Samuel O'Brien*
-
-A man will remain in jail after police allegedly found up to $7.2 million worth of Valium when they stopped his vehicle on the NSW Mid North Coast.
-
-> 原文出處：[Police allegedly seize Valium haul worth up to $7.2m in roadside stop](https://www.abc.net.au/news/2026-12-09/nsw-police-allegedly-find-valium-in-truck/107477814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## World chess champion thwarted by 'Terminator' move
-
-*2026-12-09｜James Coventry*
-
-Javokhir Sindarov is celebrating a memorable 21st birthday after sacrificing his queen to beat defending champion Gukesh Dommaraju in Game 12 and lead the World Chess Championship 7-5.
-
-> 原文出處：[World chess champion thwarted by 'Terminator' move](https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cafe worker who asked for her correct pay got fired instead
-
-*2026-12-09｜Amy Greenbank*
-
-The cafe has previously been investigated by the regulator over the alleged underpayment of another former staff member.
-
-> 原文出處：[Cafe worker who asked for her correct pay got fired instead](https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New SA Governor's nod to son Charlie's memory in maiden speech
-
-*2026-12-09｜Josephine Lim*
-
-In an official swearing-in ceremony on Wednesday morning, Grant Stevens formally takes on the role as South Australia's 37th Governor.
-
-> 原文出處：[New SA Governor's nod to son Charlie's memory in maiden speech](https://www.abc.net.au/news/2026-12-09/grant-stevens-sworn-in-as-new-sa-governor/107478130)｜授權：版權屬澳洲廣播公司（ABC）及公眾

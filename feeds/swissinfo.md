@@ -1,3 +1,201 @@
+## 利雅德王国塔遭袭　玻璃震碎13人受伤
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510099.jpg%3Fver%3D8104ab96&q=75)
+
+（法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
+
+法新社驻利雅德记者表示，市内最高摩天大楼之一的王国塔（Kingdom Tower），今天凌晨疑似遭到攻击。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+这名记者目击，当地先传出至少两次爆炸，接着在今天凌晨1时20分左右，一枚飞行物疑似击中大楼下半部，现场冒出烟柱，直窜天际。
+
+沙乌地民防单位在社群平台X发文表示，青年运动这次攻击造成13人受伤，其中包括6名外籍人士，贴文并附上王国塔照片。
+
+目击者告诉法新社，这座99层摩天大楼附近商店的橱窗遭爆炸震碎，但大楼外墙的灯光装置似乎未受损。
+
+驻首都的西方外交官形容，锁定主要高塔攻击，代表冲突升级至「另一个层次」。其中一人表示，青年运动已「证明他们能轻易击中（利雅德市中心）…而且那里到处都是玻璃，即使是一架小型无人机，也会造成严重破坏」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[利雅德王国塔遭袭　玻璃震碎13人受伤](https://www.swissinfo.ch/chi/%e5%88%a9%e9%9b%85%e5%be%b7%e7%8e%8b%e5%9b%bd%e5%a1%94%e9%81%ad%e8%a2%ad%e3%80%80%e7%8e%bb%e7%92%83%e9%9c%87%e7%a2%8e13%e4%ba%ba%e5%8f%97%e4%bc%a4/92510112)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美政府专机3天2度赴俄 外界揣测美高层密访
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510056.jpg%3Fver%3Db2ab0cbf&q=75)
+
+（法新社莫斯科8日电） 俄罗斯多家新闻社报导，美国政府一架专机今天在3天内第2度飞往俄罗斯，引发外界揣测美方高层可能走访俄罗斯。
+
+国营媒体引述未具名航空消息人士说法报导，这架隶属美国司法部的波音（Boeing）757客机，从拉脱维亚飞抵莫斯科伏努科沃（Vnukovo）机场，停留90分钟后，再飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+俄罗斯新闻社（RIA Novosti）报导，这架飞机随后起飞，并于周二稍晚降落英国伦敦卢顿（Luton）机场。
+
+航班追踪网站ASD-B Exchange的资料，证实了这条飞行路线。
+
+6日，同一架飞机曾在莫斯科短暂停留1小时，之后返回拉脱维亚首都里加（Riga）。
+
+目前并无关于这架飞机的官方资讯，美方也未公布任何美国官员访俄行程。
+
+克里姆林宫发言人培斯科夫（Dmitry Peskov）面对媒体询问时，均不予置评。
+
+根据航班追踪网站资料，今年8月曾有一架美国空军货机从拉脱维亚飞抵莫斯科，克里姆林宫事后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾赴俄进行「情报机构」会谈。
+
+美国总统川普当时称雷克里夫的访问属于「半例行性」行程。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美政府专机3天2度赴俄 外界揣测美高层密访](https://www.swissinfo.ch/chi/%e7%be%8e%e6%94%bf%e5%ba%9c%e4%b8%93%e6%9c%ba3%e5%a4%a92%e5%ba%a6%e8%b5%b4%e4%bf%84-%e5%a4%96%e7%95%8c%e6%8f%a3%e6%b5%8b%e7%be%8e%e9%ab%98%e5%b1%82%e5%af%86%e8%ae%bf/92510069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 中国移民厨师纽约地铁遭杀害 引发愤怒与反抗声浪
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510070.jpg%3Fver%3D817aab9a&q=75)
+
+（法新社纽约8日电） 纽约市一名市议员今天誓言，在中国籍厨师梁杰财遭杀害后，居住在纽约的亚裔将不再任人欺凌。随着这起致命殴打事件引发的怒火持续升高，社区不满情绪也日益加深。
+
+梁杰财在地铁月台遭人攻击，数天后于4日伤重身亡，引发民众愤怒及抗议活动。目前已有两名青少年遭控谋杀罪。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+代表梁杰财生前居住地、南布鲁克林选区的市议员庄文怡（Susan Zhuang）告诉法新社：「很多时候，人们认为亚裔通常是被攻击的目标。但我们不会保持沉默，也不会再任人欺凌。我们会抗争到底，直到这类犯罪行为停止。」
+
+她说：「如果犯下这种骇人听闻的罪行，却没有受到惩罚…那就不是正义。」
+
+一张记录这起激烈攻击事件的照片显示，两名谋杀案嫌犯中年纪较小的一人跳起，似乎准备朝倒卧在地的梁杰财踩下去。
+
+美籍华裔自由式滑雪选手谷爱凌形容，梁杰财遭杀害是「令人发指的事件」。
+
+她在Instagram发文写道：「他和我们社区中的许多人一样，默默透过工作努力打拚，为自己所爱的人建立生活。」这则贴文获得超过8万9000人按赞。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[中国移民厨师纽约地铁遭杀害 引发愤怒与反抗声浪](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%a7%bb%e6%b0%91%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e5%9c%b0%e9%93%81%e9%81%ad%e6%9d%80%e5%ae%b3-%e5%bc%95%e5%8f%91%e6%84%a4%e6%80%92%e4%b8%8e%e5%8f%8d%e6%8a%97%e5%a3%b0%e6%b5%aa/92510083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 裴洛西告别国会近40年生涯　吁推动改革改善劳工家庭生活
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510021.jpg%3Fver%3D87bc6c0a&q=75)
+
+（法新社华盛顿8日电） 美国联邦众议院史上唯一女性议长裴洛西今天在国会发表告别演说，结束近40年的国会生涯。她呼吁国会议员推动具变革性的改革，改善劳工家庭生活，让一般美国民众不仅能维持生计，更能取得成功。
+
+现年86岁、民主党籍的裴洛西（Nancy Pelosi）在众议院议场发表最后一次演说时说：「我们有责任满足劳工家庭的需求，我们不只是要帮助他们维持生活，更希望协助他们取得成功。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+她表示，要实现这个目标，政府的行动必须带来根本性的改变，呼吁国会议员运用手中的权力，改变国家的运作方式，让一般美国民众受惠。
+
+裴洛西说：「这就是我向本院发出的强烈呼吁。」演说期间，民主党议员多次报以欢呼与掌声，现场只有少数共和党议员出席。
+
+裴洛西告别国会之际，民主党在期中选举大胜，将于明年1月重新取得众议院控制权。接替她担任民主党领袖的杰福瑞斯（Hakeem Jeffries），预料将成为美国史上首位非裔众议院议长。
+
+裴洛西1987年首次当选，代表加州旧金山选区进入国会。2007年，她创造历史，成为美国首位女性众议院议长，前后两度出任议长，任期合计8年。
+
+她在演说中回忆，自己刚当选时，众议院内只有12名民主党女性议员。「因此，从我任职第一天起，增加女性议员人数就是我的使命」。
+
+她指出，今年11月，美国选民选出创纪录的120名民主党女性众议员。「但你们知道吗？我们仍然希望有更多女性加入」。
+
+裴洛西以精于掌握国会议员投票动向闻名，领导众议院民主党团长达20年。她曾协助前总统欧巴马「平价医疗法」（Affordable Care Act）在国会闯关成功，也协助前总统拜登推动重大基础建设立法。
+
+拜登在社群平台X发文赞扬她的政治手腕，表示「历史将记住南西．裴洛西是美国历来最杰出的众议院议长之一」。
+
+另一方面，裴洛西也是总统川普最强硬的政治对手之一。她曾在担任议长期间主持对川普的两次弹劾程序，并曾在2020年川普发表国情咨文演说后，当众撕毁演说稿副本。
+
+裴洛西去年宣布不再竞选连任，任期将于明年1月届满。
+
+就在裴洛西告别国会前几天，另一名民主党资深领袖、纽约州联邦参议员舒默（Chuck Schumer）也宣布将于2028年任期结束时退休，凸显民主党正面临世代交替。（编译：徐睿承）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[裴洛西告别国会近40年生涯　吁推动改革改善劳工家庭生活](https://www.swissinfo.ch/chi/%e8%a3%b4%e6%b4%9b%e8%a5%bf%e5%91%8a%e5%88%ab%e5%9b%bd%e4%bc%9a%e8%bf%9140%e5%b9%b4%e7%94%9f%e6%b6%af%e3%80%80%e5%90%81%e6%8e%a8%e5%8a%a8%e6%94%b9%e9%9d%a9%e6%94%b9%e5%96%84%e5%8a%b3%e5%b7%a5%e5%ae%b6%e5%ba%ad%e7%94%9f%e6%b4%bb/92510034)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509886.jpg%3Fver%3De9a3b98e&q=75)
+
+（法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
+
+共和党内部对如何维持政府运作所需的经费意见分歧，民主党则要求将限制对伊朗发动攻势的军事行动，纳入任何协议之中。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+若美国联邦政府经费在11日午夜跨入12日之际到期，政府将陷入停摆，恐导致数十万名联邦雇员被迫放无薪假或无薪工作，并中断公共服务及延误假期交通运输。
+
+川普昨天进一步加大施压力道，在自家社群平台「真实社群」（Truth Social）警告：「如果民主党人强行让政府停摆，我们将被迫把军队撤出亚洲、欧洲（包括乌克兰与北约）、非洲以及世界其他地区。」
+
+他也威胁将停止对乌克兰进一步援助，不过自他重返白宫以来，基辅就未再获得美国出资的新一批武器援助，目前仰赖美国提供的情报，以及北约盟国购买的美制武器。 「华尔街日报」（The Wall Street Journal）报导，美国战争部长赫格塞斯（Pete Hegseth）已拟定一项命令，若联邦政府停摆，将停止五角大厦对乌克兰的支援，包括情报分享，并开始从欧洲撤军。 川普多次扬言要缩减美国在欧洲及亚洲的驻军规模，要求北大西洋公约组织（NATO）及亚洲盟友增加国防支出，并分担更多美军驻扎当地的费用。
+
+不过，大规模撤军可能需要数年时间。即使联邦政府因预算问题停摆，美军仍会持续执行勤务，且国会已设下限制，规定美军在欧洲的驻军人数不得低于7万6000人。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%89%ac%e8%a8%80%e6%92%a4%e6%b5%b7%e5%a4%96%e7%be%8e%e5%86%9b%e5%b9%b6%e6%96%ad%e6%8f%b4%e4%b9%8c-%e7%be%8e%e5%9b%bd%e4%bc%9a%e5%8a%a0%e7%b4%a7%e5%8d%8f%e5%95%86%e9%98%b2%e6%94%bf%e5%ba%9c%e5%85%b3%e9%97%a8/92509899)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 法新社：利雅德地标大楼王国塔遭飞行物击中
+
+*2026-12-09*
+
+法新社：利雅德地标大楼王国塔遭飞行物击中
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509827.jpg%3Fver%3D44f2e0cc&q=75)
+
+（法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
+
+一枚高速飞行物击中大楼低楼层，现场冒出一道烟柱，直窜天际。大楼外墙的灯光装置看来并未受损。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[法新社：利雅德地标大楼王国塔遭飞行物击中](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%e7%a4%be%ef%bc%9a%e5%88%a9%e9%9b%85%e5%be%b7%e5%9c%b0%e6%a0%87%e5%a4%a7%e6%a5%bc%e7%8e%8b%e5%9b%bd%e5%a1%94%e9%81%ad%e9%a3%9e%e8%a1%8c%e7%89%a9%e5%87%bb%e4%b8%ad/92509840)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 美民主党众议员AOC宣布2028角逐参议员 无意问鼎白宫
 
 *2026-12-09*
@@ -1401,281 +1599,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[马来西亚启动新一轮遣返行动　人权团体忧移民人身安全](https://www.swissinfo.ch/chi/%e9%a9%ac%e6%9d%a5%e8%a5%bf%e4%ba%9a%e5%90%af%e5%8a%a8%e6%96%b0%e4%b8%80%e8%bd%ae%e9%81%a3%e8%bf%94%e8%a1%8c%e5%8a%a8%e3%80%80%e4%ba%ba%e6%9d%83%e5%9b%a2%e4%bd%93%e5%bf%a7%e7%a7%bb%e6%b0%91%e4%ba%ba%e8%ba%ab%e5%ae%89%e5%85%a8/92497811)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 耶诞旺季防宵小 法警方海空巡逻守护生蚝
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497826.jpg%3Fver%3D1003fdbc&q=75)
-
-（法新社拉尔莫巴登6日电） 耶诞节将至，法国一名警察乘船拿着双筒望远镜巡视海岸线沿线的生蚝养殖场，同时也有直升机在海域上空盘旋搜寻，严防宵小偷窃贝类海产。
-
-生蚝养殖户欧布瑞（Pierre-Henri Aubry）表示，很高兴布列塔尼（Brittany）警方在节庆前加强监控，确保他能顺利将海鲜出货给巴黎的顾客。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-他在沿海村庄拉尔莫巴登（Larmor-Baden）接受法新社访问时说：「我可承担不起耶诞节出任何差错。」这波节庆旺季占了他全年营业额近20%。
-
-他说：「被迫得这样保护生蚝有点无奈，但显然很有必要，因为各地不断传出偷窃与破坏事件。」
-
-根据法国国家贝类养殖委员会（National Shellfish Farming Committee）数据，法国是欧洲最大的生蚝生产国、出口国与消费国，生蚝年产量达8万1383公吨，年营业额4亿760万欧元（约新台币146.7亿元）。
-
-近几个月燃油价格上涨推升营运成本，加上民众购买力下滑威胁销路，生蚝养殖户都指望靠耶诞节档期的营收撑场面。
-
-欧布瑞表示：「现在经济情势非常吃紧。因此对我们来说，哪怕只有一点点短少、偷窃或损失，影响都非常重大。」
-
-当地警方表示，自从10年前建立吓阻巡逻机制、包括派出员警骑机车沿海岸线巡逻以来，当地就再也没有发生过生蚝窃案。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[耶诞旺季防宵小 法警方海空巡逻守护生蚝](https://www.swissinfo.ch/chi/%e8%80%b6%e8%af%9e%e6%97%ba%e5%ad%a3%e9%98%b2%e5%ae%b5%e5%b0%8f-%e6%b3%95%e8%ad%a6%e6%96%b9%e6%b5%b7%e7%a9%ba%e5%b7%a1%e9%80%bb%e5%ae%88%e6%8a%a4%e7%94%9f%e8%9a%9d/92497839)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 从军旅生涯走向总理大位　艾森科特低调务实形象获选民青睐
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497812.jpg%3Fver%3D99014a6b&q=75)
-
-（法新社耶路撒冷6日电） 作风低调的以色列前参谋总长艾森科特可望取代执政多年的尼坦雅胡出任总理，相较于尼坦雅胡鲜明强势的执政风格，艾森科特以直率、务实的形象，获得选民青睐。
-
-艾森科特表示已掌握足够支持，将出任以色列总理，并承诺将致力化解社会深刻分歧。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-以色列大选结果陷入僵局后，艾森科特（Gadi Eisenkot）坚持立场，成功组成少数政府，拒绝尼坦雅胡（Benjamin Netanyahu）多次邀请共组联合政府，也不愿支持尼坦雅胡重启对伊朗战争。
-
-现年66岁的艾森科特出身平凡、作风直率，以强硬的国家安全立场着称，认为伊朗若拥有核武，将对以色列构成生存威胁。不过，相较于尼坦雅胡，他对可能再次对伊朗采取军事行动的急迫性及方式抱持较审慎态度。
-
-艾森科特出身摩洛哥移民的劳工阶级家庭，在军中低调一路晋升。他之所以深得民心，部分原因在于他的家庭自2023年以来付出沉重的代价，他的儿子加尔（Gal）及两名侄甥在加萨（Gaza）作战期间阵亡。 艾森科特个性严谨、不擅英语，相较于经常发表煽动性言论、擅长以带有美式口音的英语在美国电视上发表吸睛谈话的尼坦雅胡，他务实低调的形象反而赢得部分选民支持。
-
-艾森科特承诺扭转尼坦雅胡执政期间国家急遽右倾、社会分裂加剧的局面，重新团结以色列民众，矢言将严厉打击在约旦河西岸肆无忌惮攻击巴勒斯坦人的极端屯垦者，并将近期相关暴力事件斥为「犹太恐怖主义」，指控尼坦雅胡政府纵容与助长这类行为。
-
-不过，艾森科特并非和平主义者，他反对建立巴勒斯坦国，并矢言将终结哈玛斯（Hamas）在加萨的统治及摧毁这个伊斯兰主义组织的军事力量。
-
-艾森科特于2015年至2019年间担任国防军参谋总长，被视为「达希亚教条」（Dahiya Doctrine）的主要推动者之一。该教条以真主党（Hezbollah）据点所在之贝鲁特郊区达希亚（Dahiya）命名。
-
-这项教条建立在真主党将武装人员与武器隐匿于平民住宅及基础设施中的前提下，主张当以色列社区遭受远程打击时，对敌方人口聚集区采取毁灭性军事回应。
-
-尽管美国总统川普支持尼坦雅胡，艾森科特在双方首次通话时仍称川普是以色列最好的朋友。
-
-艾森科特也承诺将致力修复以色列与国际社会的关系。这些关系在尼坦雅胡执政期间严重受损，尤其是以色列为回应哈玛斯2023年10月7日发动史无前例的攻击，持续在加萨地区展开军事行动，引发国际批评。
-
-与出身精英家庭、父亲曾在美国担任知名教授的尼坦雅胡不同，艾森科特在以色列偏远的南部城市埃拉特（Eilat）长大，移居以色列富裕的科技重镇赫兹利亚（Herzliya）后仍维持一贯低调作风，平时穿着简单的黑色衬衫与长裤。他曾透露自己喜欢不加酱料、口感干爽的熏牛肉三明治。
-
-若顺利通过国会信任投票，艾森科特将成为以色列史上首位出身米兹拉希犹太人（Mizrahi）社群的总理。这个族群的祖源可追溯至中东及北非，也是以色列社会中有时处于弱势的群体。
-
-竞选期间，艾森科特积极争取不同政治立场的选民支持。他向自由派选民喊话，承诺将给予以色列LGBTQ（同性恋、双性恋、跨性别及酷儿）社群更多保障，同时也向犹太教徒保证，将维持以色列对被占领的约旦河西岸地区的控制。
-
-不过，他明确反对直接并吞约旦河西岸，也反对设立未经授权的屯垦前哨据点。尼坦雅胡政府曾允许建立的这类据点，助长了近期针对巴勒斯坦人的暴力事件。
-
-历经多年战争后，免服兵役问题成为以色列民众心生不满的根源之一。艾森科特竞选时承诺，将限制神学院学生免服兵役的待遇，然而，为了与极端正统派政党「联合律法犹太教党」（United Torah Judaism）达成协议、组成稳定联合政府，他不得不做出让步。
-
-在新当选的国会中，艾森科特领导阵营掌握主导权，并推动立法废除尼坦雅胡任内通过、极具争议的司法改革。这项改革2023年曾引发数以万计民众上街抗议，随后因哈玛斯攻击事件而使相关议题失焦。
-
-巴伊兰大学（Bar-Ilan University）贝京─沙达特战略研究中心（Begin-Sadat Center for Strategic Studies）主任谢米尔（Eitan Shamir）表示：「他很讨人喜欢，不像政治人物，就是个平凡人。他没有太多城府算计，让人觉得很有亲切感。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[从军旅生涯走向总理大位　艾森科特低调务实形象获选民青睐](https://www.swissinfo.ch/chi/%e4%bb%8e%e5%86%9b%e6%97%85%e7%94%9f%e6%b6%af%e8%b5%b0%e5%90%91%e6%80%bb%e7%90%86%e5%a4%a7%e4%bd%8d%e3%80%80%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e4%bd%8e%e8%b0%83%e5%8a%a1%e5%ae%9e%e5%bd%a2%e8%b1%a1%e8%8e%b7%e9%80%89%e6%b0%91%e9%9d%92%e7%9d%90/92497825)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 泽伦斯基抵英寻求加强合作 将拜会英相并参与峰会
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497840.jpg%3Fver%3D34e8c130&q=75)
-
-（法新社伦敦6日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天抵达英国，展开旨在「强化」与伦敦合作的访问行程，期间将前往唐宁街与首相柏南（Andy Burnham）会晤。
-
-泽伦斯基在伦敦西北方的布莱兹诺顿（Brize Norton）皇家空军（RAF）基地降落后，在停机坪上受到英国国防大臣斯特里廷（Wes Streeting）及其他英国高层官员迎接。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-这位乌克兰领袖在脸书贴文中表示：「我们正致力强化合作，并准备做出非常重要的决策。」
-
-他说，他也会与「在这里与英国、加拿大和美国进行第一阶段联合飞行训练」的乌克兰飞官会面。
-
-这趟未事先公布的访问成行之际，基辅及其欧洲盟友正寻求针对俄罗斯对乌克兰近5年的军事攻击，施加进一步压力。
-
-随着战事持续推进，俄罗斯与乌克兰都加强了长程攻击，越来越常打击基础设施与经济目标。
-
-在周一与柏南会晤前，泽伦斯基与斯特里廷一同向乌克兰飞官致意，这些飞官正接受英国军方飞官与教官协助，学习驾驶战机与直升机。
-
-斯特里廷向记者表示：「看到皇家空军提供的支援、看到这为那些飞官带来的改变，以及看到他们总统与他们会面时脸上的骄傲…真是个非常特别的时刻。」
-
-根据英国国防部说法，两人与其他官员视察了部分参与的航空器与组员，这是一项由英国主导、针对乌克兰武装部队的训练计画。
-
-国防部表示，自2022年6月以来，该计画已训练6万7000名乌克兰人员，这也是英国对乌克兰355亿英镑承诺的一部分，其中包含165亿英镑的军事支援。
-
-国防部指出，这项计画如今正从步兵训练，转向航空、医疗与工程等更专业的技能领域。
-
-斯特里廷在声明中补充说：「我们将继续为乌克兰提供至关重要的支持，包括这项专业航空训练。」
-
-他说，英国及其他西方盟友「也正从乌克兰的战场经验」及其「国防创新」中学习。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[泽伦斯基抵英寻求加强合作 将拜会英相并参与峰会](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e6%8a%b5%e8%8b%b1%e5%af%bb%e6%b1%82%e5%8a%a0%e5%bc%ba%e5%90%88%e4%bd%9c-%e5%b0%86%e6%8b%9c%e4%bc%9a%e8%8b%b1%e7%9b%b8%e5%b9%b6%e5%8f%82%e4%b8%8e%e5%b3%b0%e4%bc%9a/92497853)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 巴黎将以1986年遭警察打死的学生命名街道
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497692.jpg%3Fver%3D89370195&q=75)
-
-（法新社巴黎6日电） 巴黎市长葛瑞格华今天表示，将以40年前遭警察殴打致死的阿尔及利亚裔学生乌塞金命名一条大道。
-
-1986年12月6日晚间，乌塞金（Malik Oussekine）在巴黎拉丁区（Latin Quarter）听完爵士音乐会后返家，途中遭2名骑机车的警察追赶并殴打，警方显然误以为他是附近学生抗议活动的示威者。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-这名22岁青年遇害后，法国陷入数周动荡，他也成为法国警察暴力对待少数族裔的象徵。
-
-葛瑞格华（Emmanuel Gregoire）在事件40周年之际，于乌塞金遭殴打致死的建筑物外举行仪式悼念，表示法国必须对抗「系统性种族歧视」，并保证「不会再有人20多岁就在巴黎街头丧命」。
-
-这位社会党籍市长谴责「维持殖民秩序的遗绪，腐蚀了有色人种与警方之间的关系」。
-
-今年3月当选的葛瑞格华计划请巴黎市议会将第12区的拉莫里希尔大道（Avenue Lamoriciere）改名，纪念乌塞金；这条大道是以一名协助殖民阿尔及利亚的将军命名。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[巴黎将以1986年遭警察打死的学生命名街道](https://www.swissinfo.ch/chi/%e5%b7%b4%e9%bb%8e%e5%b0%86%e4%bb%a51986%e5%b9%b4%e9%81%ad%e8%ad%a6%e5%af%9f%e6%89%93%e6%ad%bb%e7%9a%84%e5%ad%a6%e7%94%9f%e5%91%bd%e5%90%8d%e8%a1%97%e9%81%93/92497705)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 真主党支持者封锁贝鲁特机场道路　抗议持续升温
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497734.jpg%3Fver%3D217cb1a2&q=75)
-
-（法新社贝鲁特6日电） 黎巴嫩真主党（Hezbollah）支持者今天升高抗议行动，反对政府打压这个伊朗撑腰的组织，并封锁通往贝鲁特机场的主要道路，无视总统奥恩呼吁避免局势进一步升级。
-
-根据官方和真主党媒体报导，抗议今天已连续第6天爆发，示威者用卡车、瓦砾堆和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-真主党旗下的玛纳电视台（Al-Manar）报导，真主党国会议员哈山（Hussein Hajj Hassan）表示，机场道路上的抗议行动「不会撤退」，真主党「正在重新部署当地的抗议行动」。
-
-根据政府说法，当局罕见地起诉一起真主党炸药遭查扣的案件，随后6天的冲突中，已有超过80名军人和安全部队人员受伤。
-
-奥恩（Joseph Aoun）在声明中表示：「虽然表达意见的权利正当，但不能以牺牲国家安全与稳定为代价。」
-
-他说：「因此，我呼吁所有相关人士停止任何可能使紧张局势升高的行为。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[真主党支持者封锁贝鲁特机场道路　抗议持续升温](https://www.swissinfo.ch/chi/%e7%9c%9f%e4%b8%bb%e5%85%9a%e6%94%af%e6%8c%81%e8%80%85%e5%b0%81%e9%94%81%e8%b4%9d%e9%b2%81%e7%89%b9%e6%9c%ba%e5%9c%ba%e9%81%93%e8%b7%af%e3%80%80%e6%8a%97%e8%ae%ae%e6%8c%81%e7%bb%ad%e5%8d%87%e6%b8%a9/92497747)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国寻求庇护者忧遭北京太平洋友邦诺鲁遣返
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497706.jpg%3Fver%3Da6a7c198&q=75)
-
-（法新社雪梨7日电） 搭船赴澳洲寻求庇护的中国籍人士，在申请遭负责审理的太平洋岛国诺鲁驳回后，恐面临强制遣返风险。诺鲁2024年与北京建交，外界担心两国关系左右难民审查。
-
-澳洲数十年来为遏阻人口走私，将搭船前来寻求庇护者送往诺鲁，由诺鲁处理庇护申请并向诺鲁支付相关费用。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-然而，首批中国船民抵达诺鲁的时间点，恰好是北京2024年与诺鲁建交的时候，这是中国扩大太平洋影响力布局的一环。
-
-北京军方今年7月朝太平洋试射1枚洲际弹道飞弹，太平洋岛国领袖群起抗议，诺鲁却是唯一持不同意见的岛国，凸显诺鲁不愿得罪中国的立场。
-
-这让外界担忧，中诺双边关系可能影响诺鲁对难民的审查。诺鲁不仅不允许独立媒体存在，也未批准联合国「公民与政治权利国际公约」。
-
-诺鲁的难民审议庭并未公布庇护核准率数据，也未揭露寻求庇护者的国籍资料。
-
-不过，法新社检视今年5月至11月间的法院判决显示，至少有4名中国籍寻求庇护者已针对诺鲁驳回的申请提出上诉。
-
-在其中2起案件中，诺鲁官员宣称，寻求庇护者在社群媒体上发表的反政府政治言论，即使遭强制遣返，也不会引起中国当局注意。
-
-诺鲁最高法院认定这些说法有误，并将这2起案件发回重审。
-
-诺鲁是联合国难民公约的缔约国，这项公约禁止将人强制遣返至有遭迫害风险的国家，但诺鲁官员的立场仍引发外界质疑中国籍申请人的处境。
-
-一名要求匿名的寻求庇护者告诉法新社，他担心自己可能被遣返中国。
-
-他表示，当初与他同船的中国籍人士，仅剩2人仍留在诺鲁继续申请难民身分，其余的人因难以忍受岛上艰困的生活条件，都已返回中国。
-
-他表示，在这座面积仅21平方公里的岛上，与中国大使馆人员不期而遇，已让他们产生寒蝉效应。
-
-他说：「我们几个人走在街上时，大使馆的人开车经过，拿手机对着我们，我猜他们是在拍我们的照片…他们在的时候，我觉得很不自在。」
-
-一名与这些寻求庇护者接触的消息人士说，即使部分中国籍人士获得难民身分，也得在诺鲁生活多年，因为澳洲不接受搭船抵达者定居，目前也没有和第三国达成协议，以接收在诺鲁的难民。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[中国寻求庇护者忧遭北京太平洋友邦诺鲁遣返](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e5%af%bb%e6%b1%82%e5%ba%87%e6%8a%a4%e8%80%85%e5%bf%a7%e9%81%ad%e5%8c%97%e4%ba%ac%e5%a4%aa%e5%b9%b3%e6%b4%8b%e5%8f%8b%e9%82%a6%e8%af%ba%e9%b2%81%e9%81%a3%e8%bf%94/92497719)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 川普挺约翰韦恩　南加州国家森林与山峰将改名
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497720.jpg%3Fver%3Df9e7891a&q=75)
-
-（法新社洛杉矶6日电） 美国总统川普（Donald Trump）已签署行政命令，将加州一座国家森林更名为「约翰韦恩」，以纪念这位已故西部片代表性男星。
-
-此前，加州官员曾因约翰韦恩（John Wayne）的白人至上主义观点，决定将他的名字从一座机场名称中移除。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-川普4日说：「有人喜欢那个主意吗？我不喜欢。我喜欢约翰韦恩。我不认识他，也从没见过他。我喜欢他。他是个真汉子。」
-
-这位共和党籍总统签署命令，将洛杉矶以东的圣伯纳地诺国家森林（San Bernardino National Forest）更名为约翰韦恩国家森林（John Wayne National Forest），签署时约翰韦恩的家属也一同站上台见证。
-
-川普还表示，他将指示内政部，把南加州的圣地牙哥峰（Santiago Peak）更名为约翰韦恩峰（John Wayne Peak）。
-
-长期抨击所谓「取消文化」（cancel culture）的川普也宣布，联邦政府将以约翰韦恩的名字，为加州橘郡（Orange County）这座机场周边空域的导航代码命名。
-
-在此之前，美国运输部长达菲（Sean Duffy）已先行宣布，联邦航空总署（FAA）不会更改联邦航空图表或地图上的「约翰韦恩机场」名称。
-
-达菲发布声明指出：「我们不会向激进左派低头，更不会为了迎合他们荒谬的政治主张而抹去历史。」
-
-约翰韦恩于1979年辞世，享寿72岁。他在数十部西部片中塑造了最经典的美国牛仔形象，但近年来，他过去对种族与政治的言论屡遭外界检视。
-
-他在1971年接受「花花公子」（Playboy）杂志访问时，曾表示自己信奉白人至上主义。他说：「我不会因为这些人的祖先在5代或10代以前是奴隶的事实而感到内疚。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普挺约翰韦恩　南加州国家森林与山峰将改名](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8c%ba%e7%ba%a6%e7%bf%b0%e9%9f%a6%e6%81%a9%e3%80%80%e5%8d%97%e5%8a%a0%e5%b7%9e%e5%9b%bd%e5%ae%b6%e6%a3%ae%e6%9e%97%e4%b8%8e%e5%b1%b1%e5%b3%b0%e5%b0%86%e6%94%b9%e5%90%8d/92497733)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

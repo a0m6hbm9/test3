@@ -18,16 +18,6 @@ Tech giants have urged organisations to beef up cyber-security measures over fea
 
 
 ---
-## E.coli levels cast doubt on River Thames super sewer's clean-up claims
-
-*2026-12-09*
-
-Water pollution tests carried out along the Thames show E.coli spikes over the last year.
-
-> 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## AI warning from doctors as families blame ChatGPT for sons' deaths
 
 *2026-12-08*
@@ -35,6 +25,16 @@ Water pollution tests carried out along the Thames show E.coli spikes over the l
 Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
 
 > 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## E.coli levels cast doubt on River Thames super sewer's clean-up claims
+
+*2026-12-09*
+
+Water pollution tests carried out along the Thames show E.coli spikes over the last year.
+
+> 原文出處：[E.coli levels cast doubt on River Thames super sewer's clean-up claims](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,13 +48,13 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## Burnham to hold cross-party talks on social care ahead of review
+## More universities at risk of going bust, report says
 
 *2026-12-09*
 
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+The National Audit Office says 44,000 students are at institutions that could fold within a year
 
-> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,23 +78,13 @@ President Trump has posted several AI-generated images of a proposed promenade i
 
 
 ---
-## Burnham's Man City disclosures held up by fears of missing meetings
-
-*2026-12-08*
-
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
-
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More universities at risk of going bust, report says
+## Burnham to hold cross-party talks on social care ahead of review
 
 *2026-12-09*
 
-The National Audit Office says 44,000 students are at institutions that could fold within a year
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
 
-> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,6 +95,16 @@ The National Audit Office says 44,000 students are at institutions that could fo
 The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.
 
 > 原文出處：[AI revision adverts aimed at students banned after making misleading claims](https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Burnham's Man City disclosures held up by fears of missing meetings
+
+*2026-12-08*
+
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
+
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,26 @@ Manchester United's Champions League game passes off without incident but they a
 
 
 ---
+## Ferrari boss says controversial EV was launched in wrong colour
+
+*2026-12-09*
+
+The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.
+
+> 原文出處：[Ferrari boss says controversial EV was launched in wrong colour](https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Grammy-winning singer James Taylor's Massachusetts home destroyed by fire
+
+*2026-12-08*
+
+The musician was not home at the time of the blaze, according to his representatives.
+
+> 原文出處：[Grammy-winning singer James Taylor's Massachusetts home destroyed by fire](https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
 
 *2026-12-08*
@@ -228,16 +248,6 @@ A decision on plans for a longer-term, more expensive restoration of Parliament 
 
 
 ---
-## Batman and Daredevil comic book author Frank Miller dies at 69
-
-*2026-12-08*
-
-Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
-
-> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Neglect arrests after child's body found in pond
 
 *2026-12-08*
@@ -245,16 +255,6 @@ Best known for his acclaimed comic book series, including Sin City and 300, Mill
 A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
 
 > 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Estonia questions whether Nato ready to fend off Russian threat by 2030
-
-*2026-12-08*
-
-Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.
-
-> 原文出處：[Estonia questions whether Nato ready to fend off Russian threat by 2030](https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -1,3 +1,67 @@
+## 韩国法务部拟将触法少年年龄标准由14岁下调至13岁 推动修法“永久隔离”凶恶罪犯
+
+韩国国际广播电台报道：韩国法务部正推动立法，将可追究刑事责任的触法少年年龄标准由现行的14岁下调至13岁。 法务部9日上午10时在京畿道的政府果川办公大楼举行新闻发布会，公布了包含上述内容的刑事法制整顿方案。 法务部长官李镕喆在发布会上表示，在接受保护处分的触法少年中，1 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[韩国法务部拟将触法少年年龄标准由14岁下调至13岁 推动修法“永久隔离”凶恶罪犯](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91491)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 韩国食品医药品安全处批准口服终止妊娠药物上市
+
+韩国国际广播电台报道：韩国国内即将可以使用口服终止妊娠药物。韩国食品医药品安全处宣布，已对口服进口药品米非吉米索片（Mifegymiso）颁发品种许可。此次获批，是自2019年韩国宪法裁判所（宪法法院）作出堕胎罪宪法不合致裁定以来，时隔七年，口服终止妊娠药物的引进得以实现 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[韩国食品医药品安全处批准口服终止妊娠药物上市](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91490)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 韩国央行：第三季度GDP环比增长1.1%，实际国民总收入增长3.8%
+
+韩国国际广播电台报道：据韩国银行（央行）12月9日公布的第三季度国民收入初步统计数据显示，今年第三季度韩国经济环比增长1.1%，较10月公布的速报值上调0.1个百分点，同比增长3.5%。其中，设备投资以半导体制造设备等为主，增长4.6%；建筑投资因土木工程增加，增长1.2%；出口 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[韩国央行：第三季度GDP环比增长1.1%，实际国民总收入增长3.8%](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91489)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 韩国国防部：以AI、太空、有人/无人协同作战为核心 建设未来军力
+
+韩国国际广播电台报道：8日，韩国国防部在京畿道高阳市韩国国际会展中心（KINTEX）召开未来国防战略委员会全体会议。会上发布《自主防卫军事力量建设方向》，提出以人工智能（AI）、太空、有人/无人协同作战体系为核心，推进未来军力建设。该构想旨在将以人类指挥官为核心的决策机制，转型为 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[韩国国防部：以AI、太空、有人/无人协同作战为核心 建设未来军力](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91488)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 亚行上调韩国今年经济增长预期至3.8% 明年为3.2%
 
 韩国国际广播电台报道：亚洲开发银行（ADB，简称“亚行”）预测韩国今年经济增速为3.8%，为年内连续第三次上调。亚行9日发布了包含上述内容的《亚洲发展展望》补充报告。此次预测较今年9月（3.2%）上调0.6个百分点。亚行评价称，韩国国内生产总值（GDP）今年前三季度累计增 ...
@@ -91,70 +155,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[仁川国际机场连续10年荣获“亚洲最佳机场奖”](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91482)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 羽坛“女王”安洗莹首获国际羽联“年度女子运动员”四连冠
-
-韩国国际广播电台报道：韩国羽毛球明星选手安洗莹（三星生命）成为世界上首位连续四年荣膺世界羽联（BWF）年度女子运动员的选手。7日，在中国杭州举行的世界羽联颁奖盛典上，安洗莹力压日本的山口茜（排名第2）、中国的王祉怡（排名第3）和陈雨菲（排名第4）等对手，获得年度女子单打运动员奖。 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[羽坛“女王”安洗莹首获国际羽联“年度女子运动员”四连冠](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91481)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## NHN PAYCO遭黑客攻击 约570万条个人信息外泄 部分涉及身份证号码及复印件
-
-韩国国际广播电台报道：韩国简易数字支付服务平台NHN PAYCO遭外部黑客攻击，约570万名会员的个人信息外泄。NHN PAYCO于8日发布公告称，公司于本月5日遭到外部人员未经授权访问并植入恶意代码，导致个人信息外泄，次日确认了这一事实。此次受影响对象包括约570万名个 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[NHN PAYCO遭黑客攻击 约570万条个人信息外泄 部分涉及身份证号码及复印件](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91480)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国公正委：“掌门人家族规避责任”现象加剧 董事会沦为“举手机器”
-
-韩国国际广播电台报道：韩国大企业集团旗下上市公司中，由“掌门人家族”担任未登记高管的公司占比逐年上升。据韩国公正交易委员会（简称“公正委”）今年的分析，在有“掌门人”（集团实际控制人）的大型企业集团中，所属上市公司共344家。其中，有104家公司，即30.2%的公司，由掌门人家族 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[韩国公正委：“掌门人家族规避责任”现象加剧 董事会沦为“举手机器”](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91478)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 加入OECD 30年期间 韩国经济创新能力排名由第17位升至第7位 升幅居首
-
-韩国国际广播电台报道：分析显示，自加入经济合作与发展组织（OECD）以来的30年期间，韩国在经济和创新能力方面的排名升幅为所有成员国中最大。 根据韩国经济人协会发布的分析资料显示，韩国经济创新综合排名由1996年加入OECD时的第17位升至近期的第7位，上升10位，升幅居OECD ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[加入OECD 30年期间 韩国经济创新能力排名由第17位升至第7位 升幅居首](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91477)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

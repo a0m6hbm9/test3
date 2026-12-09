@@ -1,3 +1,181 @@
+## 裕廊创新区人行天桥暴雨期间积水 裕廊集团与公用事业局调查原因
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fjid_link_bridge_flooded.jpg%3Fitok%3D9e9KaLK8&q=75)
+
+裕廊创新区人行天桥这个月3日下大雨时出现积水。（图：Facebook/Complaint Singapore）
+
+裕廊西一座连接到裕廊创新区（Jurong Innovation District）的人行天桥，日前在大雨后出现大范围积水。裕廊集团表示，已清理受影响的走道，并正同公用事业局合作，调查积水的原因。
+
+有网民上星期四（3日）在Facebook群组Complaint Singapore投诉说，下大雨时，连接裕廊创新区的人行天桥出现积水，几乎整条天桥都被水淹没。
+
+裕廊集团答复《8视界新闻网》的询问时证实，上个星期四的一场大雨后，裕廊创新区一段有盖走道出现局部积水的情况。
+
+“裕廊集团已经清理受影响的走道，目前正同公用事业局合作，查明事发原因，并探讨可采取哪些措施，以改善暴雨期间排水系统的排水能力。”
+
+裕廊集团也提醒公众在雨天多加小心。如果发现集团旗下园区内的设施出现故障或有任何维修问题，可通过网上的故障通报表格或拨打热线1800 568 7000通报。
+
+《8视界新闻网》曾报道，这座桥在去年2月投入使用。天桥由裕廊集团建造，全长110米，宽8米，是我国唯一允许脚踏车骑行、横跨泛岛高速公路的人行天桥。这座桥将裕廊西步行到裕廊创新区的时间缩短了约35分钟，极大地方便了通勤者。
+
+![裕廊西首座可骑行脚踏车天桥今天开通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F15%2Fscreenshot_2025-02-15_101035.png%3Fitok%3Dc3UbLk6V&q=75)
+
+> 原文出處：[裕廊创新区人行天桥暴雨期间积水 裕廊集团与公用事业局调查原因](https://www.8world.com/singapore/jid-link-bridge-flooded-3365011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 餐饮营运平台遭入侵资料外泄 已有诈骗分子利用订单骗订金
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_130023.png%3Fitok%3DWFP7zY2S&q=75)
+
+顾客通过手机订餐。（示意图：iStock）
+
+餐饮营运平台Atlas Kitchen遭黑客入侵，导致本地至少四家餐饮业者的顾客个人资料及订单详情外泄。已有诈骗分子利用订单资料冒充商家，通过WhatsApp向顾客索取订金，还扬言若不付款就会取消订单。
+
+据亚洲新闻台CNA报道，目前已知受影响的四家餐饮业者分别是Khao、Jett Barbecue、Epikebabs及Dame Museum Cafe。
+
+根据Atlas Kitchen的网站信息，有数百个餐饮品牌使用其平台，目前尚不清楚这起网络攻击事件的影响范围，以及究竟有多少餐饮业者及顾客受到影响。
+
+Atlas Kitchen今天（9日）发电邮通知顾客，指公司的系统于11月27日至28日遭网络攻击，期间有未经授权的人士获取或复制顾客的个人资料。
+
+受影响的资料包括顾客姓名、电邮地址、是否以访客身份下单，以及订单日期、时间、订单详情、金额、备注及折扣等。
+
+顾客支付的小费、退款及付款方式标签，例如银行卡品牌等资料也受到影响。顾客在订单备注中填写的其他资料，包括饮食要求，也可能遭外泄。
+
+不过，Atlas Kitchen在发给Khao顾客的电邮中强调，顾客的住址、银行卡号码、银行户头资料及密码等敏感资料并未受到影响，仍然安全，尚未履行的订单也不受影响。
+
+Atlas Kitchen表示，公司于12月2日接近午夜时发现顾客资料可能遭未经授权的人士盗取，随后封堵有关入侵渠道，并采取多项措施加强网络安全。
+
+公司目前正与网络安全合作伙伴、受影响的餐饮业者及个人资料保护委员会合作调查事件。
+
+居家烧烤餐饮业者Jett Barbecue上周也通过WhatsApp通知顾客，指顾客的姓名、电话号码、电邮地址及订单详情遭未经授权的人士获取。商家已报警，并通知个人资料保护委员会。
+
+Jett Barbecue还透露，已接获顾客通报，指他们收到诈骗分子发来的WhatsApp信息，要求支付200欧元（约281新元）的订金，否则将取消他们的订单。
+
+商家提醒顾客，切勿通过有关信息付款或输入银行卡资料。
+
+Jett Barbecue随后进一步通知顾客，指网站的安全漏洞已修补，而诈骗分子使用的是11月27日获取的资料。
+
+商家也警告，顾客可能陆续收到更多诈骗信息，部分顾客已收到注册账户的电邮及其他WhatsApp信息。
+
+Atlas Kitchen也证实，已接获诈骗分子利用真实订单详情冒充商家行骗的通报。
+
+公司提醒顾客，若收到任何付款要求，应通过商家的官方网站或原本订单确认通知上的联络方式，直接向商家核实。公司提醒顾客切勿点击可疑信息中的链接、付款或使用信息中提供的电话号码。若已付款或提供银行卡资料，应立即联络银行并报警。
+
+Atlas Kitchen表示，公司认真看待保护顾客资料的责任，并就事件及由此引起的担忧向顾客道歉。
+
+《8视界新闻网》已向个人资料保护委员会及新加坡网络安全局发出询问，以了解更多详情。
+
+> 原文出處：[餐饮营运平台遭入侵资料外泄 已有诈骗分子利用订单骗订金](https://www.8world.com/singapore/restaurant-platform-atlas-kitchen-hit-by-cyberattack-3365031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 酒驾标准收紧 代驾生意料更旺 酒吧业者推无酒精饮料
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fwhatsapp_image_2026-12-09_at_11.57.26_am.jpeg%3Fitok%3DKPgn9AYk&q=75)
+
+新加坡夜间商业协会表示，酒驾新标准为夜生活业者提供机会，增加饮料选择。
+
+明年3月起，酒驾标准将大幅收紧。受访代驾业者指出，年底佳节期间的订单通常增加四到六成，预计新标准实施后，需求可能进一步上升。
+
+酒吧业者也开始调整经营策略，除了研发更多无酒精饮料，还与代驾公司合作，协助顾客安全回家。
+
+代驾公司Hi Valet联合创办人哈吉克（Haziq）受访时表示，每逢年底佳节，代驾预订量通常增加40%至60%。
+
+随着新酒驾标准明年3月起实施，他预计更多人会选择代驾服务。公司目前有约15名司机，计划再增聘10人，以应付可能增加的订单。
+
+“大部分顾客都是临时预订代驾服务，他们原本没有计划喝酒，却在聚会结束后发现自己不适合开车，决定找代驾司机。”
+
+哈吉克指出，平日的代驾订单一般从晚上9点到10点开始增加，星期五和星期六接到的订单则会持续到凌晨2到4点。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fwhatsapp_image_2026-12-09_at_12.43.45_pm.jpeg%3Fitok%3D2TLN0CpB&q=75)
+
+代驾公司Hi Valet预计新酒驾标准明年3月起实施后，更多人会选择代驾服务。
+
+酒驾标准收紧，也让酒吧业者开始思考如何应对顾客饮酒习惯的改变。
+
+位于达士敦山（Duxton Hill）的Coolies' Union酒吧经理马龙（Marlon）坦言，新规定可能在一定程度上影响生意，但他认为，从长远来看，这有助提高公众对酒驾风险的意识。
+
+“几年前，有些比较固执的人喝了酒还开车，即使喝了超过六瓶酒，还是认为自己能够开车。但现在，他们会更加谨慎。因为新的法律规定，他们更有意识，会考虑请朋友帮忙开车、联系代驾服务，或者直接选择无酒精饮料。”
+
+为了迎合顾客需求，酒吧正研发更多口味接近传统鸡尾酒的无酒精饮料，让顾客即使不喝酒，也能享受聚会的乐趣。
+
+除了增加饮料选项，业者也与四家代驾公司合作。
+
+“如果有顾客开车前来，却在聚会期间喝了酒，我们的员工就会协助联系代驾司机。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fwhatsapp_image_2026-12-09_at_12.01.46_pm.jpeg%3Fitok%3D5MpNT_zH&q=75)
+
+位于达士敦山的Coolies' Union酒吧正研发更多无酒精鸡尾酒，以应对顾客饮酒习惯的变化。
+
+不过，并非所有餐饮业者都认为，新规定会影响酒吧生意。
+
+Praelum Wine Bistro葡萄酒餐酒馆经理陈勰元观察到，近期越来越多顾客索性不开车出门，直接搭乘私召车往返。
+
+“顾客未必因为新规定而减少喝酒，而是改变了出行方式。”
+
+陈勰元也指出，无酒精及低酒精饮料近年来逐渐成为消费趋势，但这不完全是受到新酒驾标准影响。他观察到，年轻一代的饮酒习惯正在改变，部分顾客更倾向选择无酒精或低酒精饮料。
+
+对于即将实施的新酒驾标准，受访公众认为，道路安全比节省交通费用更重要。
+
+一名拥车的公众表示，自己喝酒后通常会选择搭德士或私召车回家。“我不要被罚款，不值得冒这个险。”
+
+另一名受访公众则表示：“驾车对我来说是很重要的一件事，我不能失去执照。”
+
+也有公众认为，条例是更严格了，但是人命比较重要，钱还可以再赚。
+
+新加坡夜间商业协会 （SNBA）表示，随着酒驾标准收紧，预计顾客会更谨慎地规划饮酒和出行安排。虽然酒精饮料消费可能受到影响，但这也为业者提供机会，增加饮料选项，改善顾客的夜生活体验。
+
+协会鼓励会员在菜单上清楚列出无酒精饮料，方便顾客选择。不过，协会指出，目前仍缺乏足够数据，无法确定整个夜生活行业对无酒精饮料的需求是否普遍增加。
+
+协会也表示，过去几年一直支持警方的反酒驾宣传活动，并将继续鼓励会员加强员工培训、设置提醒告示，以及协助顾客安排代驾或私召车服务。
+
+协会强调，蓬勃发展的夜生活经济与负责任的饮酒文化可以并存
+
+> 原文出處：[酒驾标准收紧 代驾生意料更旺 酒吧业者推无酒精饮料](https://www.8world.com/singapore/drink-driving-limits-reactions-3365021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 警方部分电话热线进行系统工程 服务明后两天或间歇性中断
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Famk_5.jpg%3Fitok%3D3r_Hr1HC&q=75)
+
+宏茂桥警署的调查组电话服务中心热线，是受系统工程影响的热线之一。（图：谷歌地图）
+
+新加坡警察部队部分电话热线将在明天（10日）和后天（11日）进行系统工程，公众拨打受影响的热线时，可能遇到间歇性服务中断的情况。 警方今天（9日）在Facebook表示，系统工程将在这两天的上午8点至晚上10点进行。 其中，商业事务局的热线1800 325 0000将在明天（10日）受到影响。 后天（11日）受影响的则包括中央警署、金文泰警署、东陵警署、宏茂桥警署、勿洛警署、裕廊警署和兀兰警署的调查组电话服务中心热线，以及交通警察调查组电话服务中心热线。 受影响的电话号码如下： 中央警署：6557 5076 金文泰警署：6872 7683 东陵警署：6391 4762 宏茂桥警署：6218 1343 勿洛警署：6244 7200 裕廊警署：6316 7508 兀兰警署：6364 7559 交通警察：6547 6391 警方表示，公众如果无法拨通有关热线，可以通过警方反馈网站（https://www.police.gov.sg/feedback）寻求协助。 警方也对工程可能造成的不便表示歉意，并吁请公众谅解。
+
+> 原文出處：[警方部分电话热线进行系统工程 服务明后两天或间歇性中断](https://www.8world.com/singapore/scheduled-works-affecting-selected-spf-telephone-lines-3365001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 裕廊东展开安行街道工程 预计明年第三季竣工
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_124803.png%3Fitok%3DTTyraW_9&q=75)
+
+裕廊东24街将展开道路改善工程，包括增设更安全的行人过道、优化步行路线和调低车速限制等。（图：Facebook/傅海燕）
+
+为提升行人安全并改善社区步行环境，裕廊东24街将展开道路改善工程，包括增设更安全的行人过道、优化步行路线和调低车速限制等。工程将从本月中旬开始，预计明年第三季完工。
+
+也是裕廊东—武吉巴督集选区议员的永续发展与环境部长傅海燕今天（9日）在Facebook发文宣布这项消息时说，裕廊东24街是居民日常往返的重要道路，连接裕华村巴刹与熟食中心、裕华小学、裕峰中学（Crest Secondary School）及附近宗教场所等设施。
+
+这次的道路改善工程将在陆路交通管理局的“安行街道”计划下展开，着重提升行人安全，并优化道路及步行设施。
+
+工程内容包括增设更安全的行人过道和道路设施，以及打造更便利、更无障碍的步行路线，方便年长者、带着年幼孩童的家长，以及行动不便者出行。车速限制也将降低到每小时40公里。
+
+傅海燕提醒，施工期间可能会给居民造成不便，盼居民能谅解并配合。
+
+> 原文出處：[裕廊东展开安行街道工程 预计明年第三季竣工](https://www.8world.com/singapore/jurong-east-street-24-friendly-streets-3364086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时
 
 *2026-12-09*
@@ -210,153 +388,39 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 
 
 ---
-## 71岁老翁失踪 最后现身大巴窑一带
+## 佩洛西告别近40年国会生涯 呼吁民主党推动深远改革
 
-*2026-12-08*
+*2026-12-09*
 
-一名71岁老翁失踪，警方今天（8日）晚间发布寻人启事，呼吁公众提供线索。警方表示，失踪老翁是Khong Yew Khin。他最后一次被人看见是在昨天中午12点左右，地点是大巴窑5巷第37座组屋一带。警方呼吁知情公众拨打热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fus.jpg%3Fitok%3D_AGyheSM&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fmissing_71yo_man.png%3Fitok%3DArU9qNnQ&q=75)
+美国众议院首位女议长南希·佩洛西（Nancy Pelosi）在众议院议事厅发表告别演说。（图：路透社）
 
-失踪老翁是71岁的Khong Yew Khin。（图：新加坡警察部队）
+美国众议院首位女议长南希·佩洛西（Nancy Pelosi）发表告别演说，为近40年的国会生涯画下句点。她呼吁民主党同僚取得历史性多数议席后，推动具有深远影响的改革。
 
-一名71岁老翁Khong Yew Khin失踪，警方发布寻人启事，呼吁公众提供线索。
+美联社报道，86岁的佩洛西在众议院议事厅发表演讲时，形容众议院是“美国民主的心脏“，称议员来自全国各地和不同社会背景，聚集一起讨论如何让国家更加完善。她敦促议员善用选民赋予的权力，让政府更好地为人民服务。
 
-老翁最后一次被人看见是在昨天（7日）中午12点左右，地点是大巴窑5巷第37座组屋一带。
+佩洛西回顾众议院在废除奴隶制和扩大投票权方面的作用，并呼吁来自各地、背景各异的议员携手推动实质改革。
 
-知情公众可拨打警方热线1800-255-0000，或通过警方网站（）提供线索，所有资料将严格保密。
+佩洛西在演说中也回顾了2006年协助民主党夺回众议院多数席位的经历，并将当年的形势与当前局势相联系。民主党如今正准备在新的一年重掌众议院。
 
-www.police.gov.sg/i-witness
+佩洛西在1987年出任众议员。2002年选举后，佩洛西成为众议院民主党领袖。
 
-71-year-old man missing, last seen in Toa Payoh area
+民主党在2006年选举中夺回众议院控制权后，她当选美国史上首位众议院女议长，并在总统继任顺序中位列第二。
 
-A 71-year-old man, Khong Yew Khin, is missing, and police have issued an appeal for information.
+她任内推动通过俗称“奥巴马医保“的《平价医疗法案》，并协助推动2008年金融危机后的金融监管改革。在民主党2018年重掌众议院后，佩洛西再度当选议长。
 
-He was last seen at about 12pm yesterday (Jul 7) near Block 37, Lorong 5 Toa Payoh.
+佩洛西也曾两度推动众议院弹劾特朗普，分别涉及特朗普暂扣对乌克兰的军事援助，以及涉嫌煽动国会大厦骚乱。不过，参议院两次都裁定特朗普无罪。
 
-Anyone with information can call the police hotline at 1800-255-0000 or submit it through the police website at www.police.gov.sg/i-witness. All information will be kept strictly confidential.
+2021年1月6日国会大厦遭冲击后，佩洛西推动国会当天复会，确认拜登当选总统。
 
-一名71岁老翁失踪，警方今天（8日）晚间发布寻人启事，呼吁公众提供线索。
+民主党在2022年中期选举失去众议院控制权后，佩洛西宣布卸下民主党领导职务，但继续以普通议员身份留在国会，并保留荣誉议长头衔。
 
-警方表示，失踪老翁是Khong Yew Khin。他最后一次被人看见是在昨天中午12点左右，地点是大巴窑5巷第37座组屋一带。
+今年，民主党籍加州州议员斯科特·威纳（Scott Wiener）击败佩洛西支持的同党候选人陈诗敏（Connie Chan），赢得她留下的众议院席位。
 
-警方呼吁知情公众拨打热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+佩洛西明年将到加州大学伯克利分校任教。以她命名的代议民主研究所定明年1月启用。
 
-Singapore Police Force
-
-> 原文出處：[71岁老翁失踪 最后现身大巴窑一带](https://www.8world.com/singapore/appeal-for-missing-71-year-old-man-3363896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 衬衫口袋藏四只鸟 七旬翁走私入境罚7500元
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fman_smuggled_bird.png%3Fitok%3DlmgW7N4_&q=75)
-
-被告抵达国家法院以及他将鸟藏在衬衫内侧口袋的方式。（图：CNA/Raydza Rahman、法庭文件）
-
-因为妻子反对在家养鸟，一名77岁印度尼西亚籍男子竟将四只鸟藏在衬衫内侧口袋，从峇淡岛搭渡轮走私入境我国，打算交由妹妹暂时饲养，再转售牟利。
-
-不料，他的衬衫左胸处鼓起，引起关卡人员注意，走私行为当场被揭发。
-
-根据亚洲新闻台CNA报道，男子今天（8日）被判罚款7500元。他表示无力缴付罚款，将坐牢八天代替。
-
-被告Judiyanto面对多项抵触动物与飞禽法令的控状。他承认三项无执照进口活鸟的罪名，其余五项控状交由法官下判时一并考虑。
-
-案情显示，被告今年9月16日从印尼峇淡岛搭渡轮抵达我国。
-
-当天中午12点15分左右，移民与关卡局人员在新加坡游轮中心入境处对被告进行检查时，发现他的衬衫左胸位置隆起。
-
-执行人员进一步检查后，在被告的衬衫内侧口袋发现四个扎有透气孔的纸盒，每个纸盒内各装有一只绣眼鸟（mata putih）。
-
-根据控状，四只鸟被关在狭窄且通风不良的纸盒内，活动受限，也没有食物和水。
-
-案件随后交由国家公园局属下的动物与兽医事务组处理。
-
-被告接受问话时透露，四只鸟是在印尼丹戎槟榔购买的。由于妻子反对他在家养鸟，夫妻俩为此屡次发生争执。
-
-被告因此决定将鸟带到住在新加坡的妹妹家，等到鸟儿的状态改善后，再卖给本地养鸟爱好者。
-
-被告透露，这些鸟在印尼的售价每只约7元至10元，但经过悉心饲养后，在新加坡每只可卖到200元至300元。
-
-被告没有在两国申请相关准证，入境我国时也没有申报。他承认知道将鸟带入我国须接受检疫，但为了省时省钱，决定铤而走险。
-
-国家公园局主控官要求法官判被告罚款9000元，指出这类罪行不易被侦查，走私动物也可能将疾病带入我国，因此有必要起到阻遏作用。
-
-不过，调查未发现这些鸟已有确定的买家，控方也澄清，本案按个人用途进口动物的案件处理。
-
-被告通过福建话通译员求情时表示，自己长期服药，并患有多种健康问题，希望法官从轻发落。
-
-法官指出，这类罪行涉及公共卫生和安全问题，而被告是当场被逮，最终判他罚款7500元。
-
-> 原文出處：[衬衫口袋藏四只鸟 七旬翁走私入境罚7500元](https://www.8world.com/singapore/man-smuggled-four-birds-from-batam-to-singapore-in-pocket-3363921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 高文熟食中心餐桌上惊现死老鼠 市镇会未确定原因
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fdead_rat_kovan_hawker.png%3Fitok%3D22tlAD77&q=75)
-
-高文熟食中心惊现死老鼠，市镇理事会未能确定原因。（图：读者提供）
-
-高文第209座巴刹与熟食中心一张餐桌在晚餐高峰时段惊现死老鼠。市镇理事会展开调查并调阅闭路电视画面后，仍无法确定死老鼠是如何出现在餐桌上的。
-
-根据读者提供给《8视界新闻网》的照片，一只死老鼠躺在熟食中心的餐桌上，旁边一大袋饮料看似压在老鼠尾巴上。读者透露，是在上个29日傍晚6点15分左右拍到这张照片。
-
-阿裕尼—后港市镇理事会回复《8视界新闻网》询问时表示，接获通报后展开调查，并调阅该区域的闭路电视画面，但未能确定老鼠是如何在晚餐高峰时段出现在餐桌上的。
-
-市镇会也透露，在负责环境清洁与维护的团队抵达现场处理事件之前，死老鼠已被移走。
-
-市镇理事会表示，他们高度重视社区环境卫生及害虫防治工作，熟食中心及周边公共区域均定期进行清洁和害虫防治工作。
-
-“虽然目前尚未发现其他与这起事件相关的老鼠活动迹象，但我们将继续监察熟食中心的情况，并在必要时采取适当的害虫防治措施。”
-
-《8视界新闻网》已联系国家环境局和熟食中心，以了解更多详情。
-
-> 原文出處：[高文熟食中心餐桌上惊现死老鼠 市镇会未确定原因](https://www.8world.com/singapore/kovan-hawker-dead-rat-on-table-3363806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 樟宜机场推出行李直送酒店服务 游客无需自行领取既能离开
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20221229_ili_changi_airport_baggage_luggage_collection.jpg%3Fitok%3DO93nrDRi&q=75)
-
-资料画面：搭客在入境后，在樟宜机场第三搭客大厦等候领取托运行李。（图：亚洲新闻台CNA/Ili Mansor）
-
-樟宜机场推出新服务，乘搭班机抵达我国的旅客将能预订托运行李直送酒店服务。旅客通关后就能离开机场，无需自行领取托运行李。 名为“Arrive & Go”的行李直送服务，目前只供清晨5点到下午1点30分之间抵境的旅客预订。旅客也必须入住机场预订网站上列出的酒店之一。 与现有行李直送服务不同的是，旅客无需前往行李带领取托运行李，再带到相关柜台办理运送手续。 要使用新服务，旅客可在航班飞往我国最早14天，最迟24小时前，上网进行预订。 航班在上午10点30分之前抵境的行李将在同天下午3点之前送到指定酒店，随后抵达的行李则会在同天傍晚6点之前送达住宿。搭客将能通过服务平台及时查看行李的运送状态。 根据网站列明的服务价位，正常托运大小的行李的运输费为首件42元、三件100元、非常规行李的运输费则是每件60元。
-
-樟宜机场集团（CAG）在答复亚洲新闻台CNA的询问时指出，公司是从今年10月起开始试推行这项行李直送服务，目的是为旅客提供更大便利、弹性及更多选项。 集团表示，会持续评估这项服务，包括探讨是否延长符合条件的航班抵境时间，以及为更多地点提供行李直送服务。
-
-> 原文出處：[樟宜机场推出行李直送酒店服务 游客无需自行领取既能离开](https://www.8world.com/singapore/changi-airport-launches-new-luggage-delivery-service-pilot-3363846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 尚达曼总统：我国和阿曼坚守外交原则 赢得国际社会信任
-
-*2026-12-08*
-
-随着地缘政治局势日益不明朗，信任对新加坡和阿曼这样的小国来说越加重要。尚达曼总统表示，两国坚守自身的外交政策原则，而不是在冲突中选边站，因此赢得国际社会的尊重。
-
-尚达曼总统参观了阿曼著名地标苏丹卡布斯大回教堂，为期三天的国事访问也接近尾声。
-
-总统这次访问阿曼同当地领导人的会谈重点之一，就是中东局势以及阿曼在缓解区域各国紧张关系方面所扮演的角色。总统形容，阿曼发挥的作用虽然低调，却十分重要。
-
-他表示：“我们两国也有一个共同点，就是在国际事务中始终坚持原则，并逐渐赢得大多数有关各方的信任。对小国来说，信任是非常宝贵的资产。
-
-尚达曼总统也表说，维护国际法比过去几十年来任何时候都来得重要。霍尔木兹海峡航行自由问题至今未获解决，正凸显了这一点。
-
-对于是否应向往来船只收费，总统说阿曼已明确表明立场。
-
-“阿曼决心确保收费符合国际法，而且必须是自愿缴付的。这可以借鉴马六甲海峡的做法。当地的合作机制多年来运作良好，也获得东南亚三个沿海国家的支持。
-
-总统指出这个问题如何解决，可能对国际水道的航行自由产生更广泛的影响。
-
-> 原文出處：[尚达曼总统：我国和阿曼坚守外交原则 赢得国际社会信任](https://www.8world.com/singapore/tharman-oman-wrap-3363831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[佩洛西告别近40年国会生涯 呼吁民主党推动深远改革](https://www.8world.com/world/pelosis-farewell-address-caps-nearly-40-years-in-congress-3365006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -665,36 +729,6 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 购物中心发言人也谴责这起毫无道理的暴力行为，并表示正与纽约警方密切合作，协助调查。
 
 > 原文出處：[纽约商场一岁女童遭挥拳打脸 涉案男子被捕面控](https://www.8world.com/world/man-arrested-for-punching-one-year-old-in-new-york-3363931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 刚果东部武装冲突阻碍伊波拉防控 世卫警告疫情恐再度恶化
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_232200.png%3Fitok%3DH73aKmYs&q=75)
-
-世界卫生组织警告，刚果民主共和国东部近期爆发的武装冲突，严重阻碍伊波拉疫情防控工作，原本疫情已逐渐受控的部分地区，感染病例预计将再度激增。
-
-世卫组织伊波拉疫情应对负责人斯莫尔伍德（Catherine Smallwood）在记者会上表示，东部伊图里省（Ituri）近期爆发武装冲突，导致医疗人员撤离，七个卫生区约两星期无法获得医疗物资和外部援助。
-
-此外，超过1000名伊波拉患者的接触者也已经无法追踪。
-
-伊图里省是刚果今年5月宣布爆发新一波伊波拉疫情后，这几个月来的疫情中心。
-
-过去几个月，当地感染病例持续减少，一度让卫生官员对疫情防控进展感到乐观。
-
-斯莫尔伍德上星期到访伊图里省的尼齐（Nizi）和利塔（Lita）卫生区。
-
-她表示，当地一座伊波拉治疗中心只有十名医护人员坚守岗位。由于安全局势恶化，他们被迫在医院内埋葬染疫死亡的患者，有时甚至要冒着枪火进行工作。
-
-斯莫尔伍德表示，武装冲突导致尼齐地区另外18所医疗设施完全停止运作，约八成的当地居民被迫离开家园。
-
-斯莫尔伍德呼吁有关各方尽快停止暴力活动，允许人道救援人员及伊波拉防疫人员进入受影响地区，并确保他们能够在安全、稳定的环境下开展工作。
-
-世卫组织担忧，如果防疫工作无法尽快恢复，疫情可能进一步扩散到刚果他地区，甚至蔓延到邻国。
-
-> 原文出處：[刚果东部武装冲突阻碍伊波拉防控 世卫警告疫情恐再度恶化](https://www.8world.com/world/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting-3363926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1212,6 +1246,118 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 
 ---
+## 食谱：传统绿豆爽
+
+*2026-12-09*
+
+材料：去壳绿豆瓣（peeled split mung beans）/200g清水/1200ml斑斓叶（打结）/4片冰糖/90g薯粉/3汤匙清水/4汤匙油条（切段）/适量做法：1. 将去壳绿豆瓣放入大碗中，加入清水淘洗2、3次，洗去表面的杂质，沥干。加入清水浸泡2小时，让豆瓣充分吸水。2. 锅中加入1000ml清水，放入斑斓叶。以大火煮至水滚后，倒入浸泡好的绿豆瓣，再次煮滚后转中小火，继续煮约20分钟。期间轻轻搅拌，避免豆瓣黏底，同时撇去表面的浮沫。煮至绿豆瓣熟透、口感软糯，但依然保持颗粒形状即可。3. 取出斑斓叶，加入冰糖，再倒入剩余的200ml清水，轻轻搅拌至糖完全融化。继续以小火煮几分钟，让绿豆瓣充分吸收糖水的甜味。4. 准备一个小碗，加入薯粉和清水，搅拌均匀至没有粉粒。将火力调小，一边缓缓倒入薯粉水（分次加入），一边轻轻搅拌。可根据自己喜欢的浓稠度调整，煮至糖水呈现清亮、微稠、滑顺的状态，即可关火。5. 将煮好的绿豆爽盛入碗中，趁热搭配油条享用。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DzdxT41q5&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+去壳绿豆瓣（peeled split mung beans）/200g 清水/1200ml 斑斓叶（打结）/4片 冰糖/90g 薯粉/3汤匙 清水/4汤匙 油条（切段）/适量
+
+1. 将去壳绿豆瓣放入大碗中，加入清水淘洗2、3次，洗去表面的杂质，沥干。加入清水浸泡2小时，让豆瓣充分吸水。 2. 锅中加入1000ml清水，放入斑斓叶。以大火煮至水滚后，倒入浸泡好的绿豆瓣，再次煮滚后转中小火，继续煮约20分钟。期间轻轻搅拌，避免豆瓣黏底，同时撇去表面的浮沫。煮至绿豆瓣熟透、口感软糯，但依然保持颗粒形状即可。 3. 取出斑斓叶，加入冰糖，再倒入剩余的200ml清水，轻轻搅拌至糖完全融化。继续以小火煮几分钟，让绿豆瓣充分吸收糖水的甜味。 4. 准备一个小碗，加入薯粉和清水，搅拌均匀至没有粉粒。将火力调小，一边缓缓倒入薯粉水（分次加入），一边轻轻搅拌。可根据自己喜欢的浓稠度调整，煮至糖水呈现清亮、微稠、滑顺的状态，即可关火。 5. 将煮好的绿豆爽盛入碗中，趁热搭配油条享用。
+
+![食谱：海底椰龙眼雪耳莲子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75)
+
+![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+
+![食谱：莲子白果龙眼糖水](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F30%2F20260530_ls_food_longan-lotus-seed-gingko-dessert-recipe.jpeg%3Fitok%3DSPbBZrDn&q=75)
+
+![食谱：番薯糖水](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_food_sweet-potato-dessert-soup-recipe.jpg%3Fitok%3DXG8hT4EA&q=75)
+
+![食谱：甘蔗雪梨汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F23%2F20240823_ls_food_sugarcane-pear-soup-recipe.jpg%3Fitok%3DdtpGsmMg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：传统绿豆爽](https://www.8world.com/food/traditional-mung-bean-dessert-recipe-3365056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## “Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
+
+*2026-12-09*
+
+13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_charlenehuang.jpg%3Fitok%3DuX4Yz7jE&q=75)
+
+'Ah Girls Go Army' influencer Charlene Huang suffers miscarriage, tells unborn baby: Come back to us anytime
+
+Local content creator and host Charlene Huang shared a video on social media on Dec 8, revealing that she had suffered a miscarriage. She said the journey from the joy of learning she was pregnant to losing the baby had become an unforgettable experience in her 41st year. Quoting her doctor, Charlene Huang said it was nobody's fault. She also gave a gentle farewell to the baby she never got to meet, saying that if fate allows, the baby is always welcome to come back to the family. After learning that the baby would soon be gone, her son reminded her to ask the doctor to take one last photo of the baby as a keepsake. Charlene Huang is active in online content creation and hosting, and previously appeared in Jack Neo's film 'Ah Girls Go Army'. She and her engineer husband Alan have an eight-year-old son.
+
+本地内容创作者兼主持人Charlene黄湘淋8日在社交媒体发视频，透露自己经历流产，坦言从得知怀孕的喜悦到失去宝宝，成为41岁这一年难忘的经历。
+
+Charlene黄湘淋引述医生说，此事不是谁的错；她也向未能见面的宝宝温柔告别，表示若有缘分，仍欢迎宝宝回来找家人。
+
+Charlene黄湘淋8岁的儿子在得知宝宝即将离开后，提醒妈妈请医生为宝宝拍下最后一张照片，留下纪念。
+
+Charlene黄湘淋活跃于网络内容创作与主持，曾参演梁志强电影《女兵外传》；她与工程师丈夫Alan育有一名8岁儿子。
+
+本地内容创作者兼主持人Charlene黄湘淋昨天（8日）在社交媒体上传视频，透露自己经历流产之痛。
+
+黄湘淋通过视频对流失的宝宝说道：“41岁的这一年，你突然到来，又悄悄走了。医生说，这不是谁的错，或许一开始你就没有打算留下。”
+
+从得知怀孕的喜悦，到面对失去宝宝的遗憾，黄湘淋感叹，人生又多了一个难忘的篇章。她形容，宝宝离开的那一天，出奇地平静。
+
+令人动容的是，黄湘淋今年8岁的儿子得知宝宝即将离开后，还不忘提醒妈妈，请医生为宝宝拍下最后一张照片，留下纪念。
+
+黄湘淋也向未能见面的宝宝温柔喊话：“虽然这一次没能见面，但如果这辈子还有缘，随时欢迎你回来找我们，不然，就下辈子见咯。”
+
+网红黄湘淋曾参与梁志强电影《女兵外传》（Ah Girls Go Army），也参演电视剧和微短剧，同时主持网络节目，并活跃于创作网络内容。她和工程师老公Alan育有8岁儿子。据早前报道，一家三口与黄湘淋的父母同住。
+
+View this post on Instagram
+
+自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……
+
+![自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F24%2F20251224_ent_charlene_01.jpg%3Fitok%3DlqdSsHiN&q=75)
+
+自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！
+
+![自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F23%2F20251223_ent_charlene.jpg%3Fitok%3DCQU2szZR&q=75)
+
+称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！
+
+![称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F16%2F20250616_ent_mayiduo_01.jpg%3Fitok%3DGc80KNgu&q=75)
+
+不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！
+
+![不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F05%2F20241105_ent_charlenehuang_01.jpg%3Fitok%3D3NtiBKUl&q=75)
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们](https://www.8world.com/e-news/ah-girls-go-army-charlene-huang-41-year-old-suffers-miscarriage-3365036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友
 
 *2026-12-09*
@@ -1351,58 +1497,6 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
-
-（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
-
-据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
-
-这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
-
-歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
-
-新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
-
-如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
-
-谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
-
-Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
-
-身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
-
-至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
-
-Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
-
-老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
-
-![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
-
-![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
-
-![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
-
-![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1654,80 +1748,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3D--WNEBf5&q=75)
-
-（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
-
-据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
-
-截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
-
-王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
-
-涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
-
-另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
-
-至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_simuliu_robertdowneyjr.jpg%3Fitok%3DK-tmQrAC&q=75)
-
-Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
-
-（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
-
-Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
-
-然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
-
-短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
-
-2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
-
-![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
-
-![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
-
-![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
-
-![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
 *2026-12-08*
@@ -1839,6 +1859,58 @@ Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
+
+（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
+
+据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
+
+这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
+
+歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
+
+新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
+
+如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
+
+谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
+
+Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
+
+身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
+
+至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
+
+Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
+
+老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
+
+![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
+
+![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
+
+![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
+
+![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2159,110 +2231,6 @@ Great World新店 地址：Great World, 1 Kim Seng Promenade, #B1-106/107，Sing
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道](https://www.8world.com/food/tan-ser-seng-herbal-soup-celebrates-80-years-with-first-ever-expansion-3363681)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3Dv33ikl8A&q=65)
-
-想念曼谷街头的打抛猪肉饭、泰式炒粿条、咖喱饭和炸鸡？以后不必飞泰国，在乌节路就能过过瘾！
-
-新加坡首个泰式美食街Soi Stories将于明天（9日）在The Centrepoint正式开张，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个由泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）参与策划和研发的原创餐饮品牌。从早餐、街头小吃到家常料理和传统甜点，一站式探索泰国人的日常饮食。
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_2.jpg%3Fitok%3DaTjIFUqT&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_1.jpg%3Fitok%3DfAhq9aDe&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_3.jpg%3Fitok%3D0FePDYTF&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_4.jpg%3Fitok%3Dj6bVEE2U&q=75)
-
-“Soi”在泰语中意指街巷，Soi Stories的空间设计便以曼谷大街小巷的街边食肆为灵感，错落有致的店面、带有岁月痕迹的装潢、复古色调和绿植，营造出曼谷街头的烟火气。
-
-美食街设有270个座位，包括可容纳多达10人的泰式凉亭用餐区，适合一家大小或三五好友聚餐。现场也设有专属表演舞台，为用餐体验增添泰国风情。
-
-这里虽然走的是街头美食路线，点餐方式却相当现代化，只需坐在座位上扫描QR码，即可选点不同摊位的美食，无须逐一排队。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DtBMnb-wg&q=75)
-
-为Soi Stories掌舵的Chef Ton，是泰国餐饮界的代表人物之一。他在曼谷主理的Le Du和Nusara，双双在《2026泰国米其林指南》中摘下一星。
-
-土生土长的曼谷人，Chef Ton从小深受母亲和祖母的家常料理熏陶，后来赴美国修读厨艺，曾在纽约知名米其林星级餐厅Eleven Madison Park、The Modern及Jean-Georges工作。他也是泰国电视美食节目的熟面孔，曾担任“Top Chef Thailand”等节目的评审和导师。
-
-这次，他将目光投向泰国人百吃不厌的平民美食。
-
-在Chef Ton看来，泰国街头美食不只关乎食物和食谱，更反映当地人的故事、文化与生活方式。他希望通过Soi Stories能让食客认识曼谷街头美食背后的饮食传统，因为每个摊位背后，都有一个值得诉说的故事。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-1.jpeg%3Fitok%3DmMzXdFM6&q=75)
-
-喜欢打抛肉饭的话，可以留意来自曼谷的Khun Chui Kaprow，这也是Chef Ton私心喜爱的品牌。
-
-专攻泰国国民美食Pad Kaprow的Khun Chui Kaprow，讲究大火快炒、现点现做，以辣椒、咸香调味和圣罗勒（holy basil）炒出标志性的香气。招牌美食包括打抛猪肉碎饭配煎蛋、打抛脆皮猪肉及打抛牛肉。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
-
-另一家来自曼谷的获奖品牌Kua Kai Ai Khao，主打本地食客或许比较陌生的泰式香脆炒粿条（Guay Tiew Kua Gai）。
-
-这道带有华人饮食文化色彩的泰国街头美食，和大家熟悉的Pad Thai不同，以宽粿条搭配鸡肉和鸡蛋大火翻炒，讲究镬气、微焦的边缘及香脆口感，十分考验厨师掌控火候的功力。
-
-品牌由拥有国际餐饮厨房工作经验的Chef Oat创立，这次带来经典版、香脆版和传统版3种炒粿条，让你探索同一道街头美食的不同风味。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
-
-9个原创餐饮品牌中，颇有意思的是主打泰式咖喱饭的Mor Khao Mor Gaeng。
-
-这个设于美食街内的迷你餐厅，概念有点类似新加坡人熟悉的“菜饭”，却更着重呈现泰国家常饭桌上的丰富滋味，灵感源自主厨母亲和祖母当年为他烹煮的家常菜。
-
-你可按个人喜好搭配不同咖喱和配菜，包括泰式青咖喱、红咖喱鸭肉及马沙曼咖喱（Massaman Curry）等，感受泰国家庭料理的魅力。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-4.jpeg%3Fitok%3DXnW9eWPO&q=75)
-
-Talad Guay Jub（图：商家提供）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-5.jpeg%3Fitok%3DKJuBOqxi&q=75)
-
-Heng Dee Fishball（图：商家提供）
-
-爱吃面食的人，可到Siam Beef Co.品尝从泰式船面汲取灵感的牛肉面，主打浓郁汤底和软嫩牛肉；或到Phad Thai Arai来一份由Chef Ton调配酸、甜、咸滋味的经典泰式炒河粉。
-
-想尝试不一样的泰式面食，不妨试试Talad Guay Jub的泰式粿汁，以卷状粿条搭配胡椒味浓郁的汤底。Heng Dee Fishball则主打手工泰式鱼丸和面食，也带来色泽鲜明的泰式红汤面Yen Ta Fo。
-
-少不了的还有BKK Fried Chicken的泰式蒜香炸鸡，主打外皮香脆、肉质多汁，适合点上一份与亲友分享。
-
-Soi Stories每天7.30am就开始营业，想换换早餐口味，也有不少选择。
-
-Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Chef Ton秘方制作的手工猪肉丸。Khao Chao则为新加坡人熟悉的咖啡配吐司早餐组合注入泰国风味。
-
-餐后想来点甜的，可到Mae Ka-nom寻找泰国传统市集里色彩缤纷的甜点和小吃，部分甜点会在你面前新鲜制作。
-
-除了美食，Soi Stories也设有自家泰式饮料吧Nam Jai，供应泰式饮料、创意茶饮及啤酒。
-
-此外，这里引进新加坡首个设有6个出啤酒龙头（beertap）的Chang啤酒系统。除了经典的Chang Classic，还能喝到首次在本地以生啤形式推出、由Soi Stories独家供应的Chang Espresso和Chang Cold Brew。
-
-吃饱喝足后，还能到泰式快闪零售店Sarapad Thai逛逛。开业初期将带来约20至30款由泰国设计及制造的手工、小批量生产生活用品，另有泰国干货及特色纪念品，让你在享受泰国美食之余，也能把泰式生活风情带回家。
-
-配合12月9日开幕，Soi Stories将联手Chang Beer及F&N推出一系列优惠，包括招牌美食与饮料搭配优惠、生啤特价及赠品活动。
-
-你也可参与Soi Stories与F&N推出的美食集章活动，集齐11个美食印章，即可获得联名限定礼品。开幕庆祝活动还将送出Sarsi汽水搭配Magnolia冰淇淋float。
-
-地址：The Centrepoint, 176 Orchard Road, #01-33 C/D/E/F/G/H/M & #01-K5, Singapore 238843 时间：7.30am - 10pm
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint](https://www.8world.com/food/singapores-first-thai-food-street-soi-stories-opens-at-the-centrepoint-3363606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
