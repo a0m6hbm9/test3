@@ -1,3 +1,23 @@
+## Former ICC judge Pillay to collect Nobel Peace Prize in Oslo
+
+*2026-12-09*
+
+South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.
+
+> 原文出處：[Former ICC judge Pillay to collect Nobel Peace Prize in Oslo](https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Azerbaijan opposition leader Karimli sentenced to 17 years in prison
+
+*2026-12-09*
+
+Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.
+
+> 原文出處：[Azerbaijan opposition leader Karimli sentenced to 17 years in prison](https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## EU announces economic protection measures
 
 *2026-12-09*
@@ -175,26 +195,6 @@ Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it woul
 As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
 
 > 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?
-
-*2026-12-08*
-
-The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?
-
-> 原文出處：[Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?](https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Senegal: Is Russia intentionally forging a political crisis in Dakar?
-
-*2026-12-08*
-
-A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.
-
-> 原文出處：[Senegal: Is Russia intentionally forging a political crisis in Dakar?](https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -918,13 +918,13 @@ German courts are being overwhelmed by AI-generated lawsuits, many riddled with 
 
 
 ---
-## Azerbaijan's opposition leader Ali Karimli: A year behind bars
+## Ukraine's expertise comes in handy for international drone alliances
 
 *2026-11-28*
 
-Azerbaijani opposition leader Ali Karimli has been in prison since November 2025. Authorities accuse him of attempting to seize power by force, but human rights groups say his prosecution is politically motivated.
+Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
 
-> 原文出處：[Azerbaijan's opposition leader Ali Karimli: A year behind bars](https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

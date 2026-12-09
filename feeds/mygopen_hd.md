@@ -3504,7 +3504,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk%2Fs1600%2Fimage.png&q=75)
 
 【錯誤】網傳沈伯洋名下三公司遭中國官方懲戒？與事實不符的虛構內容
 
@@ -3648,7 +3648,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 網傳「皇家空軍基地附近被捕的五名男子的照片」的照片和訊息，描述英國美軍基地附近出現爆裂物，被捕五名男子的公開照片。經查證，該案雖確實發生於 2026 年 9 月下旬，英國警方至今至少逮捕 7 名涉嫌恐攻與爆裂物犯罪的男子，但網傳清晰照片經 AI 工具分析帶有 SynthID 隱形浮水印，證實為透過生成式 AI 技術變造或生成的影像，新聞媒體報導使用的原始畫面人臉均已打碼且畫質較低，網傳照片為經 AI 變造的影像，不是真實的嫌犯被捕照片。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg_Xk_QRLb_TMWmIfsxy_Ds5MOEwIcA0OJpcfW9BgObEVnQN4Klu1f5k5EAbgSSHd6HiizHDWyyM76TmchD8iWP00Vbf355t5M69WbDy9E05O8mMfJdV3Bk13iqJXvau4k5gnPIZkgHzydEH9CKPAU8m4B3GJOj4U1N1jIZ6-KyC56_1tz50mQwJx3QHMQ%2Fs1600%2Fsocial-cover-1791874770821.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg_Xk_QRLb_TMWmIfsxy_Ds5MOEwIcA0OJpcfW9BgObEVnQN4Klu1f5k5EAbgSSHd6HiizHDWyyM76TmchD8iWP00Vbf355t5M69WbDy9E05O8mMfJdV3Bk13iqJXvau4k5gnPIZkgHzydEH9CKPAU8m4B3GJOj4U1N1jIZ6-KyC56_1tz50mQwJx3QHMQ%2Fs1600%2Fsocial-cover-1791874770821.png&q=75)
 
 英國美軍基地附近現爆裂物？被捕的五名男子照片已公開？
 
@@ -3656,9 +3656,9 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 #英國 #美軍基地 附近現爆裂物 當局查 #伊朗 是否涉案
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=65)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo%2Fs1600%2Fimage.png&q=75)
 
 （一）將網傳照片以 Google 反搜，可查找到英國媒體《BBC》的相關報導中有使用相似畫面，但不同的是，其畫質較低、人臉也被打上馬賽克，因此網傳版本有可能是經過編輯或修改。先以 AI 檢測工具 Hive Moderation 進行偵測，結果顯示，其有可能含有 AI 生成或深偽（deepfake）內容；再透過「SynthID 檢測工具」檢查，。以關鍵字進行搜尋，綜合《BBC》、《路透社》（Reuters）等媒體報導，當地時間 2026 年 9 月 27 日凌晨，英國皇家空軍費爾福基地（RAF Fairford）附近因重大事故疏散數十戶居民。英國警方指出，有三輛「可疑車輛」駛向英國皇家空軍基地，隨後有 5 名男子因涉嫌準備實施恐怖攻擊和爆裂物犯罪而被捕。美軍自 2026 年 3 月以來將此基地用為對伊朗進行防禦性打擊的中轉站，對此，美國總統川普稱被逮捕者「企圖造成巨大破壞」。至本篇查核報告截稿前，此案已至少逮捕了 7 名男子，其中一名擁有英國和伊朗雙重國籍，目前仍在調查中；美國官員告訴路透社，擔心伊朗密謀對該基地發動無人機攻擊，美國決定將其 B-1 轟炸機撤離，但伊朗方面否認有參與任何攻擊英國皇家空軍基地的陰謀。英國皇家空軍費爾福基地附近確實於 2026 年 9 月底發生警方逮捕涉嫌恐攻與爆裂物犯罪嫌疑犯的事件，但社群平台流傳的清晰男子照片並非真實畫面，是透過 AI 工具二次變造的影像，網傳照片為「錯誤」訊息。
 
@@ -3666,9 +3666,9 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 網傳圖片有 SynthID 浮水印，代表有使用 AI 的工具
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjkq65_yjYj_BFm9TojfLny2AQi9UBlJ6UkXY2tV22BYa4IQ3MZQcTU9ceIkojiq14O55GvjJX1_qdIyNnARXZCpHNWHK5SqSK7iDzt9n5Difoh_ue9iFKuM7zysV06J8fm6J5qaFVZXB04lKz9zjpaDG-xUwnfxatxpLvHZiFWVZND59yDl6FLI623OWM%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjkq65_yjYj_BFm9TojfLny2AQi9UBlJ6UkXY2tV22BYa4IQ3MZQcTU9ceIkojiq14O55GvjJX1_qdIyNnARXZCpHNWHK5SqSK7iDzt9n5Difoh_ue9iFKuM7zysV06J8fm6J5qaFVZXB04lKz9zjpaDG-xUwnfxatxpLvHZiFWVZND59yDl6FLI623OWM%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjr3Uh6PDVtXgIXwG_sZjiSRE_ey0Vacwcx7tqYxKLjjhK8MDmOSBSiLk4ZaU2RuEo50HNL4jC9qG-zCSTwsL5KVf3otE3C_nMAPDgEfkaDkvmxv4MD4CexudNhU6-nPk1f9S67ujgBmfXuhXh5xwfD74nKb9Q4QTwassIKD59tT1SEVYSDwjfSui3Z5Og%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjr3Uh6PDVtXgIXwG_sZjiSRE_ey0Vacwcx7tqYxKLjjhK8MDmOSBSiLk4ZaU2RuEo50HNL4jC9qG-zCSTwsL5KVf3otE3C_nMAPDgEfkaDkvmxv4MD4CexudNhU6-nPk1f9S67ujgBmfXuhXh5xwfD74nKb9Q4QTwassIKD59tT1SEVYSDwjfSui3Z5Og%2Fs1600%2Fimage.png&q=75)
 
 Five arrested as counter-terror police investigate major incident near RAF Fairford
 
@@ -3724,11 +3724,11 @@ UK police make further arrest over suspected Fairford airbase plot
 
 網傳「俄羅斯鼠疫壓不住」的影片及訊息，畫面顯示一名檢疫人員持熱像儀，在機上掃瞄有無乘客發燒，聲稱是因為俄羅斯鼠疫已擴散，因此須對所有乘客量測體溫。經查證，網傳影片中的飛機，並非從俄羅斯飛往其他國家的班機，而是泰國飛抵莫斯科謝列梅捷沃國際機場（Sheremetyevo Airport）的俄航「SU273」班機。俄國一座鼠疫實驗室近期確實出現 1 例不明肺炎死亡案例，但網傳影片背景是泰國自 2026 年以來，新冠肺炎確診人數約 14 萬例，謝列梅捷沃國際機場近期開始針對泰國回來的班機進行體溫檢測，沒有證據顯示此舉與疑似鼠疫不明肺炎死亡案例有關，網傳訊息容易造成民眾誤解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh1BFi7UZf5NNJtpvsdYLAdzGWr7ma0kX7M5rN-8jOqC8ydm-W7abXuBSMxl76SLNYtz7ulr1U4y943TeaacYx_gcrUcElPZoG4y23jjZYaH4rBba1A8wxnG0ZldnthHlZ8pXVn9jVk652BO0DnbGtPKMWH47wzgIV2T3Z8Bv7iXsnLV9yTfYUBOgDiUkE%2Fs1600%2Fsocial-cover-1791508103405.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh1BFi7UZf5NNJtpvsdYLAdzGWr7ma0kX7M5rN-8jOqC8ydm-W7abXuBSMxl76SLNYtz7ulr1U4y943TeaacYx_gcrUcElPZoG4y23jjZYaH4rBba1A8wxnG0ZldnthHlZ8pXVn9jVk652BO0DnbGtPKMWH47wzgIV2T3Z8Bv7iXsnLV9yTfYUBOgDiUkE%2Fs1600%2Fsocial-cover-1791508103405.png&q=75)
 
 俄羅斯的鼠疫疫情有點紙里包不住火了，民航客機已開始測體溫。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75)
 
 根據於 2026 年 10 月 7 日的報導，俄羅斯一座鼠疫實驗室月初發生 1 名工作人員不明肺炎死亡，俄國隔離約 200 名密切接觸者，其後又傳出有第 2 名實驗室員工同樣罹患不明肺炎。世界衛生組織（WHO）6日已向俄國當局要求提供相關資訊，社群平台則流傳俄國擔心肺炎已經擴散，開始對班機乘客量測體溫。MyGoPen 將網傳影片擷圖，利用圖片反搜工具「Google Lens」進行搜索，可以找到 Facebook 粉專「」於 2026 年 10 月 7 日發布的貼文，經檢視後，確認與網傳畫面相同。該則貼文提到，位於俄羅斯莫斯科的謝列梅捷沃國際機場（Sheremetyevo Airport），有民眾拍到衛生檢疫人員持熱像儀上機，直接在機艙內檢視是否有發燒的乘客，不過貼文。檢視清楚版本的影片畫面，發現座位螢幕上有顯示航班資訊「BKK → SVO」，SVO 是謝列梅捷沃國際機場的簡寫，BKK 則是泰國曼谷機場；另一個螢幕有出現待機畫面，經反搜後，確認是（Aeroflot）的班機，透過航班追蹤網站 Flightradar 24 進一步搜尋，可以確認影片中的班機是俄航「」（AFL273）。上述可知，。以「From Russia with Love」發布的影片進一步反搜，可以找到 Instagram 用戶「」於 10 月 5 日的影片，而檢視他過去發布的貼文，會發現在 10 月 5 日前，貼文內容與地點都是在泰國。而在他發布網傳影片後，另一則提到他們在機上滯留 10 分鐘，所幸沒人被帶到隔離區，可以得知「romchik0101」即為網傳影片原始作者。根據、、 等俄國當地媒體報導，泰國自 2026 年初以來，新冠肺炎確診案例近 14 萬例，謝列梅捷沃國際機場近期開始針對自泰國抵達的旅客進行體溫篩檢，機場新聞處向媒體透露，這項工作由羅斯聯邦消費者權益保護和福利監督局（Rospotrebnadzor）管轄。總結來說，俄羅斯近期確實出現 1 例不明肺炎死亡案例，現有公開證據還無法確認是否與鼠疫有關，而網傳影片是泰國飛抵俄羅斯的班機，機上篩檢的原因是新冠肺炎，沒有直接證據顯示兩起事件有關聯，網傳訊息容易造成民眾誤解。
 
@@ -3784,7 +3784,7 @@ Flight history for Aeroflot flight SU273
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75)
 
 "حقن في الزحام".. هجمات غامضة تربك مهرجان الموسيقى الفرنسي
 
@@ -3816,11 +3816,11 @@ Live Updates: Students Rally in France for Second Day of Mass Protests in a Week
 
 網傳「銀行不會告訴你的 3 項資訊」的影片及訊息，內容聲稱民眾遇到家人重病或失智時，往往因為法規問題，無法直接提領存款，可以藉由簽訂「指定身故受益人授權書」，跳過繁雜程序，也可以申請「聯名帳戶」，讓父母與子女名字出現在同一本存摺上。經查證，網傳影片出自 YouTube 農場頻道，並非優良的資訊獲取管道。台灣各家銀行並沒有提供「指定身故受益人授權書」，親人過世後，存款會立即成為遺產，需經過各項申報才能進行財產分配，「指定身故受益人授權書」大多只會出現在保單上，可以不受遺產法規限制；目前台灣也沒有銀行推出「聯名帳戶」，僅有類似 LINE Bank「友感帳戶」，或是「正卡與附卡」的功能，因此不可能出現一份存摺上有兩個名字的情況，網傳訊息有諸多錯誤資訊，與實際情況不符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75)
 
 銀行絕對不會先告訴你的3項資訊｜如果你已滿65歲，請今天立刻做好準備
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平靜」於 2025 年 11 月 25 日發布的影片，經檢視後，確認即為網傳影片原始出處。「心境平靜」屬於典型的農場頻道，自 2025 年 10 月 3 日創立以來，發布過 59 部影片，主題以飛航規定，或是與台灣相關的議題，不過影片都使用來源不明的畫面，。 實際檢視網傳影片，內容提到多項台灣與銀行相關的規定，例如重病或失智時，如果沒有事先授權，兒女無法領錢等，但資訊有許多與現行法規不符之處。舉例來說，影片聲稱台灣在 1993 年實施金融實名制（2：38 秒開始），實際上是南韓而非台灣。根據報導，南韓總統金泳三於 1993 年 8 月 12 日宣布「金融實名制和保密條例」，當天晚上 8 時開始實行，南韓民眾應使用真實姓名而非假名或他人名義進行交易。影片提到民眾可以盡早到銀行，辦理「指定身故受益人授權書」，但台灣各大銀行並沒有這項服務。當一人因病或因故過世時，他的銀行存款會成為遺產，即使子女持有銀行卡、存摺，甚至知道提領密碼，也不可擅自將錢領出來，因為這些遺產屬於全體繼承人「」。根據，親人過世後，有 4 大面向須處理：除戶、財產、稅務、保險，各自都有不同的負責單位，財產部分涉及地政事務所、保險公司、國稅局、金融機構等；稅務（遺產稅、所得稅）則須到亡者戶籍的稅捐稽徵處，以及國稅局或地方稅徵機關辦理，不是生前簽下「指定身故受益人授權書」，就能省略這些步驟。補充：「指定身故受益人授權書」大多是在亡者生前時，可以確認是否指定受益人。根據規定「保險金額約定於被保險人死亡時給付於其所指定之受益人者，其金額不得作為被保險人之遺產。」只有保險可以指定身故受益人，不行（有特留分限制）。至於重病或是失智的，子女必須要向法院聲請監護宣告，通過後才可以使用父母親的存款。由於監護宣告鑑定時間長短不一，若是有醫療費、看護費等需求，可以在聲請監護宣告同時，視情況向法院聲請「暫時處分」。影片還提到家人可以開立「聯名帳戶」，類似一個存摺上面同時有媽媽跟女兒的名字，未來若是發生事故，另一人可以動用帳戶內的錢。如果以「聯名帳戶、台灣」等關鍵字搜索，，只有類似 LINE Bank 推出的「」，可以邀請好友加入將錢轉入共同帳戶，但只有持有人才能提領或轉帳，其他成員只能看交易紀錄。另外就是銀行提供的「」，讓家人可以使用附卡消費，帳單則會匯到正卡。總結來說，網傳訊息出自 YouTube 內容農場頻道，內容有諸多虛構或是錯誤之處，提到有關生前財產規劃部分，也與台灣現行法規不符，不是優良的資訊獲取管道，建議民眾對於財產運用與分配有任何問題，仍應直接洽詢銀行或是保險公司。
 
@@ -3896,11 +3896,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網路流傳「沒想到發黴的爛橘子還能派上這麼大用場」影片，片中將發黴橘子搗碎、加入烈酒和水發酵二天。專家表示，光是發黴的橘子上可能就有上億、上兆顆黴菌孢子，搗碎過程會高度污染空氣。臺灣環境高溫高濕，不管是食物發黴、環境物品發黴都很常見，千萬別因來路不明的影片而誤以為發黴的東西還能有用處，青黴菌產生青黴素、再製成盤尼西林的例子是科學製藥的過程，不是民眾辦家家酒就可以仿效的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ%2Fs1600%2Fsocial-cover-1791293303883.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ%2Fs1600%2Fsocial-cover-1791293303883.png&q=75)
 
 我是萬萬沒想到，橘子竟然越爛越值錢，真的驚呆我了，沒想到發黴的爛橘子還能拍上這麼大的用場！！！ #爛橘子 #發黴橘子
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-06%2520%25E6%2599%259A%25E4%25B8%258A9.29.32-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-06%2520%25E6%2599%259A%25E4%25B8%258A9.29.32-stamped.png&q=75)
 
 傳言提到「用發黴的橘子、加入兩滴烈酒和水，用保鮮膜密封兩天」。MyGoPen 致電諮詢曾任中興大學植物病理學系主任，目前為該系名譽教授的曾德賜，他表示影片中的橘子發黴的部位，上面長的黴菌根本不知道有多少種，哪些是好菌、哪些是壞菌，最後誰會變成優勢菌，整體的變數太多。曾德賜指出，黴菌是需要空氣的「好氧性」微生物、並非厭氧性，傳言說要用保鮮膜密封，這樣黴菌就會長不好，而其它喜歡酸性的細菌反而就在裡面繁殖、分解橘子的果肉和果汁，也就是說，那一團被搗碎的腐爛發黴橘子裡，可能什麼樣的菌都有，例如黴菌可能被後來長出來的厭氧菌分解掉，但也可能還留有一些黴菌。如果運氣好長出來的是酵母類的微生物，它們喜歡這樣偏酸性的環境、能適應厭氧環境，就有可能發酵、生長得比較好，拿這樣的酵母水去澆花沒什麼大問題。但如果是其它各式各樣的壞菌，天曉得會出什麼問題，沒人知道、也找不到人負責，曾德賜強調，黴菌的問題很複雜，發黴橘子水裡就像「垃圾場」一樣，學傳言影片依樣畫葫蘆只能說「願打願挨、風險自負」。。傳言提到「加入兩滴烈酒和水，用保鮮膜密封兩天，兩天後打開發酵橙水」。曾德賜強調，傳言的配方說要加一點點烈酒，主要作用只是想利用厭氧細菌怕高濃度酒精的特性來防止發臭，但實際上只加兩滴烈酒，根本無法達到壓制效果。曾德賜補充表示，如果發黴的東西本身是屬於澱粉類，像花生、米、黃豆等，則會長出屬於黴菌類的黃麴黴菌、產生民眾熟知的「黃麴毒素」，不但有肝毒性還會致命；而咖啡在高溫高濕的環境下也很容易產生具有腎毒性的「赭麴毒素」；橘子雖然沒有什麼澱粉，主要就是橘子汁裡有一些酸性成分、沒多少東西可分解，所以可以看到影片中的黴菌是先長在表皮上，往裡面爛掉時只會把裡面的果肉果汁爛成水。曾德賜指出，黴菌剛開始長的時候會變白，然後慢慢變得比較淺綠色，甚至再濃綠一點，最後會變黑色，黑色的黴菌是非常不好的。曾德賜強調，大家都知道抗生素盤尼西林是從「青黴菌」發現的，但是大家卻不知道青黴菌有好的、有壞的，青黴菌分泌青黴素，除了被做成盤尼西林抗生素的特定青黴素是萬中選一以外，青黴菌還會產生很多不明的有毒物質，這些物質成千上萬，無法一一釐清、通常也沒必要釐清；「青黴菌」不等於「青黴素」，而青黴素的特殊菌株選株、純化、量產，製藥變成「盤尼西林抗生素」又是另外一件事，千萬不能把這些事情混為一談。曾德賜提醒，光是影片中拿過發黴橘子水噴瓶的手、事後都要馬上徹底洗手，嚴禁直接摸口鼻或是食物，更遑論影片中發黴橘子上可能有上億、上兆顆黴菌孢子，傳言竟拿去搗碎，黴菌孢子早就散逸到空氣中、弄得到處都是。他強調植病系是接觸黴菌最多的科系，但都是在實驗箱、戴防護用具的情況下操作；曾德賜說他看到傳言影片中長滿黴菌的橘子時，下意識就想伸手拿口罩戴上，可見黴菌的危害對專業族群而言多麼深植人心；他建議民眾，。傳言影片示範拿「發酵橙水」去噴植物，宣稱「可以幫助植物更茂盛的生長、還可以防止根腐病」。曾德賜強調，拿這樣菌種、有毒物質不明的水去澆花、噴植物，把觀賞性植物弄死了也許無所謂，但是絕對不能拿去澆菜、澆果樹，這樣種出來的蔬果有可能殘留這些不明的有毒物質。曾德賜以一個「春蘭」外銷的南投花農為例，一直依照著過去經驗種植都沒事，但後來卻突然發生「蘭花長不起來」的問題。曾德賜到了現場發現，花農過去慣用花生殼發酵後當植料的基質，既透氣又保水，但正在用的花生殼卻黑黑軟軟的、看起來就不太正常。花農也自述以前買到的花生殼比較乾淨，近期因為雨量太多導致供應商賣的花生殼變差。曾德賜因此提醒花農如果花生殼本身已經長黴，又堆積發酵拿去種春蘭，黴菌與有毒物質混雜在一起，到底有什麼不好的東西也無法確定，要檢驗的項目太多、根本不划算，導致實務上不會去鑑定，建議花農去買乾淨一點的花生殼，後來果然就解決了。曾德賜提醒，觀賞用的蘭花況且都因為花生殼帶黴而受影響，更遑論民眾要吃進肚子裡的穀物、蔬菜、水果等作物，過去曾有人因為某些特定的「鐮刀菌」會產生有助植物生長的「勃激素」而想要走這條研發途徑，但這種真菌也可能會產生嘔吐毒素等各種不明的有毒物質，根本不是那麼簡單容易的事。曾德賜強調，對植物有益的不管是酵母類也好、勃激素也罷，實驗室尚且無法完全控制，操作過程中也充滿不可預知的變數；傳言竟然隨便拿一顆發黴的橘子就宣稱能有益植物生長，就算真的有效，也純屬運氣好、碰巧優勢菌是無害的而已。傳言將機率的結果講成普遍的情況，傳言錯誤。總結而言，傳言宣稱將發黴橘子製成發酵水拿去噴植物能有益生長。不過專家表示，這樣的做法變數極多且極具危險性，就算運氣好培養出無害的菌種，也只是機率的結果。但如果培養出壞菌與有毒物質，不僅可能傷害植物，更有可能被作物吸收而殘留；更遑論在一開始的製作過程中，黴菌孢子早就在空氣中四處散逸，直接危害到人體的呼吸道健康。
 
@@ -3982,13 +3982,13 @@ Angus Dalgleish 的重要經歷
 
 網傳「台灣離婚比率超過 9 成」的圖片及訊息，內容聲稱 2026 年 8 月台灣的結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，並列出各縣市的詳細數據，當月離婚比率達 92.6%。經查證，傳言確實與內政部戶政司公布的數據相同，但是各縣市的詳細數據皆錯誤，與實際數字不符。一般來說，8 月登記結婚的夫妻，有明確的時間區段（8 月 1 日至 31 日）；登記離婚的夫妻，結婚時間確有可能 1 年、5 年、10 年甚至 30 年等，並非 8 月結婚又馬上離婚，兩者比較基準不同，所謂「當月離婚比率」，並不具統計意義。此外，結婚會受到月份長短（2 月天數少）、特殊紀念日（5 月 20 日）、傳統習俗（鬼月）等因素影響，只以單月數據計算離婚比率，只會得出錯誤結論，無法反映台灣婚姻市場現況，網傳訊息不正確。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75)
 
 網傳圖卡：台灣 8 月份結離婚比率超過 9 成？
 
 內政部統計數據 115年8月 全台結婚與離婚登記對數表暨比率分析 統計時間:民國115年8月 當月比率：92.6%
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 TikTok 用戶「best.buy5907」於 2026 年 9 月 27 日發布的短片，經檢視後確認即為網傳訊息原始出處。該圖表顯示根據內政部戶政司統計，2026 年 8 月全台結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，當月比例達 92.6%。實際檢視內政部戶政司在「」公布的數據，第二項「歷月人口統計資料」的《05. 縣市出生死亡結婚離婚(按登記)(8701)》，有列出自民國 87 年 1 月以來，台灣的結婚對數與離婚／終止對數。根據 115 年公布的資料顯示，8 月份結婚對數為 4,452 對，離婚／終止對數為 4,122 對，與網傳圖表提供的資訊相同。 雖然傳言提到的結婚與離婚總數，與內政部戶政司公布的數據相同，但圖表列出的各縣市數據，例如新北市 8 月份結婚對數為 796 對，離婚／終止對數為 684 對，網傳圖表卻顯示865 對與 780 對。。 傳言提到 8 月份結婚與離婚比率達 92.6%，這是人口統計學理上的謬誤，因為單月結婚對數屬於特定時間（8 月 1 日至 31 日）新增流量，但單月前往戶政機關登記離婚的夫妻，不可能全部都是 8 月結婚又離婚，他們的結婚時間可能分散於過去 1 年、5 年、10 年甚至 30 年等，兩者之間並無法簡單化為分子與分母的關係，因此所謂「8 月份結婚、離婚比率 92.6%」的說法，在統計學上並不具備意義。舉例來說，以戶政司公布的真實數據來看，8 月份桃園市結婚對數 494 對，離婚對數 517 對，如果以簡單分子、分母相除，便會得出「桃園市離婚率超過 100%」的錯誤結論。此外，今年農曆 7 月始於國曆 8 月 13 日，這意味 8 月份有超過一半以上的日子都在農曆 7 月，傳統民俗觀念中，鬼月不適合結婚，離婚則沒有這類禁忌，因此部分縣市才會呈現離婚對數大於結婚對數的情況。事實上，如果逐月檢視 2026 年的數據，會發現，因此，只看單月的結婚與離婚數，並無法反映台灣的婚姻情況。舉例來說，2 月天數最少，加上遇到春節，結婚與離婚的數量皆最少。5 月則應「520」音近「我愛你」，不少新人會選在這天登記，例如 2026 年 5 月 20 日當天就有 657 對新人登記，創下 4 年來紀錄。 總結來說，網傳圖表只有結婚與離婚總數正確，其餘各縣市詳細數據皆錯誤；結婚會受到月份天數、紀念日、傳統民俗等影響，結婚與離婚比率，並無法以單一個月進行計算，網傳訊息不正確。
 
@@ -4000,7 +4000,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社�
 
 除了 8 月以外，每個月的結婚登記對數皆大於離婚登記對數，不過數量多寡，仍會受到月份長短、紀念日等影響
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75)
 
 520結婚人數爆棚！台中昨657對新人結婚 台港跨海、隔50年初戀重逢
 
@@ -4158,27 +4158,27 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 英雄謝幕 張忠謀的告別信 我已經九十四歲了，這些年身體的訊號，越來越清楚地告訴我時間不多了，五年內我做了三次心臟手術，糖尿病讓我學會節制，也讓我明白人能留下的不是財富而是選擇。 ------～ ----- ～---- 我留給台灣的最後禮物我的自傳，不是關於成功的故事，而是關於「責任」與「選擇」的記錄，為這片土地再做一次貢獻，願每位仍在努力的“台灣人”，都能在這本書裡，看見屬於自己的信念。 ～近日影片中看到他坐著輪椅，滿臉歲月鑿出來的滄桑，此刻「金錢」顯得一如塵埃，與我輩凡人何別？～ 老話中肯「當下」才是自己真正擁有的！人生最大的公平，第一項就是每個人都會死，第二項就是沒有可以帶走，任何一切自己所擁有的東西，每個人都會經歷生老病死，唯一可以留存的就是自己的思想。 天地雖闊，但不留我身，宇宙雖大，我如微塵，我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。 我最近聽到一個很有意思的觀點。有人說：「黃仁勳可能是用另一種方式在保護台灣。」 一開始我覺得有點誇張。後來想想，好像也不完全沒道理。過去大家都說台積電是護國神山，因為全世界都需要台灣的晶片。 但現在進入 AI 時代後，台灣的重要性已經不只是晶片。從台積電、鴻海、廣達、緯創、緯穎到台達電，幾乎整條 AI 供應鏈都有台灣的身影。 而把這些企業串起來的人，正是黃仁勳。他沒有喊口號，也沒有談政治，沒跟各級政府首長碰面。但他讓全世界最熱門的產業，越來越離不開台灣。 所以我突然想到一件事，真正提升一個國家安全感的，不一定是武器。有時候是讓全世界都需要你。因為當你的存在跟全球經濟、科技和產業發展綁在一起時，你的價值自然會被看見。 當然黃仁勳首先是商人，我們不知道他是否真的把保護台灣當成使命。但有件事很現實，如果他不相信台灣的未來，就不會持續把研發資源、人才和投資放在這裡。嘴巴上的支持很容易，願意把數千億美元市值的未來押在台灣身上，才是最昂貴的表態。 有時候我甚至覺得，黃仁勳送給台灣最大的禮物，不是 AI，而是讓全世界再次看見台灣的重要性。 年輕時總以為，招商廣告要在大會議廳，招開記者說明會，生意要在酒店談，合約要在包廂簽，成功人士都要左手洋酒、右手雪茄。看見黃仁勳後才發現，真正的大老闆逛台灣庶民夜市吃小吃，坐在板凳喝台啤，談上億生意，用台啤決定世界的未來。 畢竟有實力的人，到哪裡都是會議室。沒實力的人，就算坐在總統套房打算盤，或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。 蔣萬安送了一把 「打不開門的鑰匙」、 一幅藏著玄機的書法，硬是讓黃仁勳當眾說出那句：「台灣，永遠是我的家」這短短幾分鐘的同框，外行人看的是熱鬧，內行人看的是蔣萬安那份藏都藏不住的高情商。 一個是臺北市長，一個是被全世界尊稱為「AI 教父」的黃仁勳。兩個人站在一起，你會發現，蔣萬安幾乎每一個動作，都是衝著黃仁勳這個人、量身設計的。 先說一個小細節，那天他特地用英文致詞。這不只是客套，而是一種「我願意走進你的世界、跟你站在同一個頻率上」的尊重。 兩人一見面就來了個大擁抱。但真正見真章的，是送禮。蔣萬安先遞上象徵城市最高禮遇的「臺北市市鑰」，意思是——歡迎輝達深耕臺北，也歡迎臺北成為輝達的另一個家。 黃仁勳接過手，幽默地回了一句：「那門在哪裡？」全場瞬間笑翻，換作一般人，大概就跟著乾笑帶過了。但蔣萬安想都沒想，立刻接住這顆球——他說，這可不是普通鑰匙，它是「Powered by accelerated computing」，由加速運算驅動，能開啟所有機會的大門。短短一句，把輝達最核心的 AI 精神，神不知鬼不覺地，縫進了這份禮物裡。黃仁勳秒接梗： 「那我以後，可以開啟任何一扇門了。」 你一句我一句，那節奏，漂亮得像一場排練過千百遍的對手戲。而真正的殺手鐧，是第二份禮物，一幅他親手寫的書法，上頭八個字： 「日月同輝，飛黃騰達。」「日月同輝」，是說輝達像日月一樣，照亮全世界。「飛黃騰達」，除了祝企業一飛沖天，那個「黃」，正好對上黃仁勳的姓；而「輝達」兩個字，也悄悄藏在最後。 名字、企業、祝福， 全揉進這短短八個字裡，而且，是一筆一畫，親手寫下的。一個站在世界科技頂端、什麼大場面沒見過的人，接過這份禮物時，眼神，是真的被打動了。 黃仁勳一個勁地稱讚：太美了，非常有意義，也非常令我感動。 接著，他說了那句讓無數台灣人聽了會鼻酸又驕傲的話「台灣，永遠是我的家。」蔣萬安幾乎是立刻接話：「歡迎回家，恭喜。」 短短四個字剛剛好。沒有多餘的客套，卻把那份「這裡，始終等你回來」的心意，穩穩接住。你會發現，蔣萬安真正厲害的是：讓一個世界級的人物，在眾人面前卸下身段，認認真真地說出那句：台灣是我的家。說到底，能讓人記住你的，從來不是你講了多少漂亮話，而是對方有沒有真切地感覺到— 你，是真的有把他放在心上。 換作是你，蔣萬安這次的應對，最打動你的是哪一個瞬間 ？
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY/s1600/%E6%88%AA%E5%9C%96%202026-10-01%20%E4%B8%8B%E5%8D%882.04.22.png)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-01%2520%25E4%25B8%258B%25E5%258D%25882.04.22.png&q=75)
 
 （一）檢視網傳文章，以關鍵字反搜後可知，內容大致可以分成 3 個段落，在不同時期出現在網路上，首先，第一段是「英雄謝幕 張忠謀的告別信......我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。」這段 MyGoPen 在 2026 年 2 月就已經查證過，，只不過這次重新排列再加上一小段新的內容。（二）第二段是「我最近聽到一個很有意思的觀點......或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。」，像是 6 月 3 日就已經出現在 ，6 月 5 日再被轉傳到 。而其中最後兩段是挪用自 6 月 4 日的 Facebook 貼文。（三）第三段是「蔣萬安送了一把『打不開門的鑰匙』......蔣萬安這次的應對，最打動你的是哪一個瞬間 ？」描述台北市長蔣萬安 2026 年 5 月出席輝達（NVIDIA）台灣員工大會和黃仁勳的真實互動。根據「Cofacts 真的假的」的資料庫紀錄，這段的，開始流傳完全相同的版本；，Facebook 上出現 AI 生成的圖卡。（四），「Cofacts 真的假的」的資料庫紀錄顯示，出現了將前述一、二段結合在一起的文章；直到 9 月29 日，再度變形成一、二、三段通通混在一起的此次網傳版本。網傳文章為跨時期拼湊的虛構內容，集結了過去流傳的社群貼文與詐騙文案，並非張忠謀的告別信或公開信。其中關於「張忠謀自傳」的段落，更已被證實為假借贈書名義誘騙民眾個人資料的詐騙手法，請民眾切勿輕信或轉傳。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
 
 最早至少在 2025 年 11 月 18 日就已經開始流傳，是以贈書為名義誘騙民眾個資的冠名文案
 
 主要敘述黃仁勳和台灣，相同內容最早至少在 2026 的 6 月就出現在社群平台
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=75)
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0&q=75)
 
 相似版本至少在 2026 年就出現在網路上
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84&q=75)
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc&q=75)
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs&q=75)
 
 【錯誤】網傳台積電英雄張忠謀的告別信？留給台灣的最後禮物？假借冠名的虛構文章
 

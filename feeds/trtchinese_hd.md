@@ -628,10 +628,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
-
-![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
-
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
