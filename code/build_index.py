@@ -40,26 +40,28 @@ def latest_pub(slug):
 
 def main():
     lines = [
-        "# 公共媒體轉載 Feeds 索引",
+        "# 公共媒體轉載 Feeds 索引 · Public-media repost feeds index",
         "",
-        "每個源嘅來源資訊（官方網站、授權條款、轉載條件、公帑資助聲明、最新文章時間）集中喺呢度；",
-        "各 feed 嘅 Markdown 檔（`<slug>.md`）淨係收文章內容。RSS 訂閱用 `<slug>.xml`。",
+        "每個來源的資訊（官方網站、授權條款、轉載條件、公帑資助聲明、最新文章時間）集中在此；",
+        "各 feed 的 Markdown 檔（`<slug>.md`）只收文章內容，RSS 訂閱使用 `<slug>.xml`。",
+        "",
+        "Per-source details (official site, license, reuse terms, public-funding statement, latest article time) are collected here; each Markdown digest (`<slug>.md`) contains articles only — subscribe via `<slug>.xml`.",
         "",
     ]
     for cfg in _gen.CONFIGS:
         slug = cfg["slug"]
         lines.append("## " + cfg["source"])
         lines.append("")
-        lines.append("- 官方網站：" + cfg["source_url"])
-        lines.append("- 授權條款：" + cfg["license"])
+        lines.append("- 官方網站 Official site：" + cfg["source_url"])
+        lines.append("- 授權條款 License：" + cfg["license"])
         if cfg.get("license_note"):
-            lines.append("- 轉載條件：" + cfg["license_note"])
+            lines.append("- 轉載條件 Reuse terms：" + cfg["license_note"])
         if cfg.get("public_fund_note"):
-            lines.append("- 公帑資助聲明：" + cfg["public_fund_note"])
+            lines.append("- 公帑資助聲明 Public-funding statement：" + cfg["public_fund_note"])
         dt = latest_pub(slug)
-        lines.append("- 最新文章時間：" + (dt.strftime("%Y-%m-%d %H:%M UTC") if dt else "未知（尚未生成）"))
+        lines.append("- 最新文章時間 Latest article：" + (dt.strftime("%Y-%m-%d %H:%M UTC") if dt else "未知（尚未生成）unknown (not generated yet)"))
         if os.path.exists(os.path.join(FEEDS_DIR, slug + ".xml")):
-            lines.append("- 訂閱：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)")
+            lines.append("- 訂閱 Subscribe：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)")
         lines.append("")
     out = os.path.join(FEEDS_DIR, "README.md")
     io.open(out, "w", encoding="utf-8").write("\n".join(lines).rstrip() + "\n")
