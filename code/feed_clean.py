@@ -359,6 +359,59 @@ def clean_text_line(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+# 標題入面嘅源名／分類殘留（實測各源標題格式）：規則逐源對照置於此處共用，
+# 生成腳本（template）同 clean_feeds 遷移工具用同一套。
+_TITLE_RULES = {
+    "cna": (r"(?:[\s　]+[^\s|]{1,10})?\s*\|\s*中央社\s*CNA\s*$",),
+    "annielab": (r"\s*\|\s*annie\s*lab\s*$",),
+    "factchecklab": (r"\s*[｜|]\s*(?:factcheck\s*lab|事實查核實驗室)\s*$",),
+    "hakkanews": (r"\s*-\s*客新聞\s*HakkaNews\s*$",),
+    "tvsarawak": (r"\s*-\s*TVS\s*$",),
+    "trtchinese": (r"^TRT\s*中文\s*-\s*",),
+    "nhkenglish": (r"^NHK\s+WORLD\s+RADIO\s+JAPAN\s*-\s*",),
+}
+_TITLE_RULES_RE = {
+    slug: tuple(re.compile(p, re.I) for p in pats) for slug, pats in _TITLE_RULES.items()
+}
+
+
+def _title_name_candidates(site, source):
+    cands = []
+    if site:
+        stem = site.split(".")[0].strip()
+        if len(stem) >= 2 and stem not in cands:
+            cands.append(stem)
+    if source:
+        head = re.split(r"[（(]", source)[0].strip()
+        toks = head.split()
+        for cand in (head, toks[0] if toks else "", " ".join(toks[:2]) if len(toks) >= 2 else ""):
+            if cand and len(cand) >= 2 and cand not in cands:
+                cands.append(cand)
+    cands.sort(key=lambda s: -len(s))
+    return cands
+
+
+def clean_title(title, slug="", suffixes=(), site="", source=""):
+    """標題清理：剝走源名／媒體名殘留（尾綴或前綴），唔好將源名留喺標題度。"""
+    t = unescape_text_deep(title or "").strip()
+    t = re.sub(r"[ \t]{2,}", " ", t).strip()
+    for suf in suffixes or ():
+        if suf and len(t) > len(suf) and t.lower().endswith(suf.lower()):
+            t = t[: -len(suf)].rstrip()
+    for pat in _TITLE_RULES_RE.get(slug, ()):
+        t = pat.sub("", t).strip()
+    for name in _title_name_candidates(site, source):
+        if len(t) <= len(name) + 1:
+            continue
+        t = re.sub(
+            r"[\s\-–—|｜·・•:：]+" + re.escape(name) + r"\s*$", "", t, flags=re.I
+        ).strip()
+        t = re.sub(
+            r"^" + re.escape(name) + r"\s*[-–—|｜·・•:：]+\s*", "", t, flags=re.I
+        ).strip()
+    return t.rstrip(" |-–—｜·・•:：").strip()
+
+
 def fix_fragment_entities(fragment):
     """HTML 片段入面淨係解碼文字節點嘅 entities，唔掂屬性值。"""
     parts = re.split(r"(<[^>]+>)", fragment)

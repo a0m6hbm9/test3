@@ -2,11 +2,11 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a0m6hbm9/test3)
 
-61 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 48 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API／WordPress REST API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇（部分站每輪只提供少量最新文章，以實際抓到為準）、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。每個 MD 淨係收文章內容；各源嘅來源資訊（官方網站、授權條款、轉載條件、公帑聲明、最新文章時間）集中喺 `feeds/README.md` 索引，由 `code/build_index.py` 喺每輪 refresh 結束時生成。
+61 個 Python 腳本，抓取 13 個獨立／公民媒體＋48 個公帑資助公共媒體源（繁簡／粵語／英文版本）嘅可全文轉載中文文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇、完整全文。圖片經 wsrv.nl 等比例壓縮（唔裁剪，w=800、webp，每張 ≤100 KB），位置跟原文排版。各源來源資訊集中喺 [`feeds/README.md`](feeds/README.md) 索引。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
-Actions worker（每 10 分鐘觸發、單 worker 接力）會將最新 feed XML 同 Markdown 檔案 commit 上嚟呢個 repo。下面每個源嘅 XML／MD 連結都係 **blob**（喺 GitHub 網頁直接瀏覽／睇）；想入 RSS reader 訂閱就用下面示範嘅 **raw** 網址格式。
+Actions worker（每 5 分鐘觸發、單 worker 接力）會將最新 feed XML 同 Markdown 檔案 commit 上嚟呢個 repo。下面每個源嘅 XML／MD 連結都係 **blob**（喺 GitHub 網頁直接瀏覽／睇）；想入 RSS reader 訂閱就用下面示範嘅 **raw** 網址格式。
 
 | 源 | Feed XML (raw) | Markdown (raw) |
 |---|---|---|
@@ -146,7 +146,7 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
 
-**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`rfacantonese.py`、`unnews.py`、`rthkch.py`、`rthken.py`、`ptsnews.py`、`nhkworldzh.py`、`nhkenglish.py`、`abcchinese.py`、`abcenglish.py`、`cna.py`、`sbschinese.py`、`sbscantonese.py`、`dwchinese.py`、`dwenglish.py`、`kbschinese.py`、`8world.py`、`bbcchinese.py`、`bbcsimp.py`、`bbcenglish.py`、`tdm.py`、`yna.py`、`titv.py`、`hakkanews.py`、`zaobao.py`、`redants.py`、`bernama.py`、`tvsarawak.py`、`vietnamplus.py`、`nhandan.py`、`sggp.py`、`vovworld.py`、`akp.py`、`appchinese.py`、`rnzchinese.py`、`montsame.py`、`kabar.py`、`uza.py`、`armenpress.py`、`belta.py`、`trtchinese.py`、`apsdz.py`、`shihang.py`、`rri.py`、`swissinfo.py`、`deutschland.py`）：呢 48 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府、韓國政府、台灣原民會／客委會、新加坡 SPH Media 信託、馬來西亞通訊部、砂拉越州政府、越南國家財政、柬埔寨新聞部、巴基斯坦政府、紐西蘭政府、蒙古國政府、吉爾吉斯／烏茲別克／亞美尼亞／白俄羅斯／阿爾及利亞國家通訊社、土耳其政府、羅馬尼亞國會、瑞士公帑、德國聯邦外交部、世界銀行成員國），因此公眾可以將其內容用於非營利用途；呢類源嘅授權行會加「及公眾」，MD 同 feed 尾註會自動加一條公帑資助聲明行：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
+**公帑公共媒體**（即授權表入面標明「及公眾」嗰 48 個源）：由公眾／納稅人／政府資助，內容可作非營利重用；每篇文末自動附公帑資助聲明：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases. VOA 原創屬 public domain（第三方素材除外）；UN News 須註明引自「聯合國網站」；RFA／NHK／UN News 只轉文字。
 
 ## 運行
 
@@ -155,14 +155,26 @@ pip install -r code/requirements.txt
 python code/<slug>.py          # 逐個跑
 ```
 
-每個腳本完全異步（httpx HTTP/2 ＋ asyncio，每條 worker thread 獨立 event loop），喺 free-threaded build（python3.14t，PEP 703/779）會自動開多條 worker。
+每個腳本完全異步（httpx HTTP/2＋多路復用＋asyncio，文章同圖片都用 `asyncio.gather` 並行；每條 worker thread 獨立 event loop），全部請求經 hishel 強制 revalidation 快取（見下節）。執行期間會逐篇印 `⏳ 剩 N 篇待抓` pending 進度。worker 數自動偵測：free-threaded build 最多 8 條（可用 `RSS_WORKERS` 覆蓋），一般 GIL build 就對齊可用 CPU 核心數；lxml 喺 free-threaded 下會重新啟用 GIL，腳本已壓制嗰個 RuntimeWarning，唔好強制 `PYTHON_GIL=0`。本機 RAM 有限時請一次只行一個腳本（`MAX_ITEMS=3 python code/<slug>.py` 先驗證）。
 
-## HTTP 快取（平價 revalidation）
+## HTTP 快取
 
-- [hishel](https://github.com/karpetrosyan/hishel)（RFC 9111 模式）＋ `AsyncSqliteStorage` 內嵌 SQLite 快取（`code/output/<slug>.httpcache*.sqlite3`，每條 worker thread 一個 DB，免鎖競爭）
-- 所有回應一律改寫成 `Cache-Control: max-age=0, must-revalidate`（保留 `no-store`）→ 強制每次重用前向 origin 做條件式 revalidate（`If-None-Match`／`If-Modified-Since`），server 回 304 就直接用返快取 body——即係 `always_revalidate` 嘅語義，平＋快＋輕
-- `CacheOptions(allow_stale=True, shared=False)`：allow_stale 已開啟；RFC 規定 must-revalidate 回應不得用 stale，所以呢個選項喺呢個組合下係保底性質
-- `response.extensions["caching"]` 統計 revalidated／from_cache 次數，執行完會印出
+- 全部請求經 [hishel](https://github.com/karpetrosyan/hishel) 快取並強制每次 revalidate（`max-age=0, must-revalidate`），304 直接用快取內容；快取 DB 喺 `code/output/<slug>.httpcache*.sqlite3`（已 gitignore，唔入 repo），每條 worker thread 一個。
+- 來源故障時會用過期快取兜底（stale-on-error）；log 會印出 revalidated／from_cache／stale 次數。
+
+## 圖片處理（剝 transform、唔裁剪、等比例壓縮）
+
+- 所有圖片先經 `code/rss_imageopt.py` 嘅 `strip_image_transforms` 還原做原圖 URL：剝走各家 image CDN／虛擬主機嘅 resize／crop／format 參數同路徑段。支援範圍包括 Cloudinary（upload 轉換段＋fetch 遠端 URL）、Cloudflare Image Resizing（`/cdn-cgi/image/`）、imgix／Fastly／Bunny／Sirv／ImageKit（query 參數＋`tr:` 段）、WordPress Photon（`iN.wp.com`）、Google／Blogger（`=w800-h600`）、Next.js／Vercel／Netlify image optimizer、Statically、Thumbor（含簽名 URL）、wsrv／DuckDuckGo 代理包裝、WP 縮圖後綴（`-1024x683`）、RTHK 尺寸標記（`_L_/_M_/_S_` → `_`；實測剝走後係幾倍大嘅原圖）等。例外：簽名 URL（如 media.rnztools.nz 嘅 Cloudinary 簽名）簽名覆蓋成段 transform，剝走會 404，只好保留簽名版。
+- 之後一律經 wsrv.nl 等比例縮到 `w=800`（唔畀 height、唔裁剪）＋`trim=1`（剔純黑／純白邊框，唔改變影像語義）＋`output=webp`；質素由 q=75 每輪 −5 降到 q=1，確保每張 ≤100 KB。
+- wsrv 拎唔到原圖（被來源／CDN 擋、404 等）時自動行三級後備：wsrv 直連 → wsrv＋DuckDuckGo 圖片代理 → wsrv＋i3.wp.com（只收冇 query 參數嘅 URL，參數會先剝走）；三級全敗再直接 HEAD 原圖，只有明確 404 先剔除張圖，403／連唔到會保留原圖連結（可能只係對機房 IP 唔友善）。
+
+## 架構（模組化）
+
+- `code/_gen.py` 係 generator：`TEMPLATE` 共用引擎＋61 個源嘅 `CONFIGS`。改共用邏輯改呢度再 `python3 code/_gen.py` 重新生成全部 `<slug>.py`，唔好直接改生成檔。
+- 共用模組：`code/feed_clean.py`（內容清理、去重、標題清理、畸形 URL 修復）、`code/rss_imageopt.py`（圖片 transform 剝除、wsrv 三級後備鏈、質素階梯）。
+- 工具：`code/clean_feeds.py`（遷移清理已生成 feeds）、`code/build_index.py`（生成 `feeds/README.md` 索引）、`code/scan_blocked_urls.py`（braveblock 廣告 URL 掃描）。
+- 每源狀態 DB（`code/output/<slug>.state.sqlite3`）有入 repo，記錄已處理文章，下輪優先出新文；抓取失敗／空殼文章唔標記，會自動重試。
+- 每個生成腳本係自足快照（方便 Actions 逐個平行跑、單個失敗唔影響其他），但共用邏輯全部經上述模組 reuse，唔好喺單個 script 入面複製一份。
 
 ## GitHub Actions worker（`.github/workflows/refresh.yml`）
 
@@ -170,7 +182,6 @@ python code/<slug>.py          # 逐個跑
 - `concurrency: rss-refresh`（`cancel-in-progress: false`）保證全 repo 同一時間只有一個 worker 行緊；新觸發嘅會排隊（GitHub 最多留一個候補，再多會自動略過），所以唔會斬斷行到一半嗰輪
 - 三層 timeout 層層包住：worker 層 `timeout-minutes: 120`（wide）→ 成輪 step `timeout-minutes: 90`（中）→ 每個腳本 `timeout 600`（窄），邊層卡死都 kill 得返，一定唔會無限 loop
 
-- `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
 - 每個腳本 `timeout 600`；全部腳本跑完＋`build_index.py` 行完之後先**一次過 commit＋push**（label：`refresh: single upload (all feeds, one per run)`）；push 失敗會自動 `fetch`＋`reset origin/main` 重新 commit 再試（最多 3 次）
 - sitemap mode 腳本如果 sitemap 抓唔到文（例如出口 IP 被目標站 Cloudflare 擋），會自動 fallback 用 RSS 攞文單（事實查核實驗室已實測生效）
 - 每輪跑晒 61 個腳本（**8 個一批平行執行**提速；每個腳本單次執行 `timeout 600`，一輪為止；任一腳本失敗只出 warning，唔殺成輪）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（每源文章狀態 DB 上 repo；hishel HTTP 快取 DB 已 gitignore，唔入 repo）
@@ -181,7 +192,6 @@ python code/<slug>.py          # 逐個跑
 
 - Worker 每輪係**一個 commit**（`refresh: single upload (all feeds, one per run)`）：該 commit 嘅 diff 就係嗰輪全部變化 — 綠色 `+` 係新文章／新內容，紅色 `-` 係俾擠出 100 篇上限或者改咗內容嘅文章。喺 repo 嘅 [Commits 頁](https://github.com/a0m6hbm9/test3/commits/main/) 點任何一個 commit 就睇到，或者喺單一檔案度睇 [歷史](https://github.com/a0m6hbm9/test3/commits/main/feeds)。
 - 輸出係**確定性**嘅：XML `lastBuildDate` 同 MD「最新文章時間」用最新一篇文章嘅發布時間（唔係生成嗰刻），所以冇新文章又冇內容變更嘅話，檔案一個 byte 都唔會變 → **diff 只會顯示真正嘅變化**，唔會有時間戳噪音。
-- rebase 只係搬 commit 嘅歷史位置，唔會產生／消滅 diff；diff 一直都記錄喺每個 commit 入面。
 
 ## 內容清理（剔樣板垃圾，廣告搬文末）
 
@@ -189,18 +199,15 @@ python code/<slug>.py          # 逐個跑
 - 分三級：**junk**（唔屬於文章嘅樣板／系統雜訊，例如 CMS debug 文字、cookie consent、相關新聞縮圖、跨大量文章重複出現嘅站方圖片同標題）直接剔除；**ad**（贊助呼籲、APP 下載、宣傳橫額）**保留但一律搬到文章末尾**（出處署名尾註之前）；其餘照留。
 - 跨文章去重門檻可以按來源調（`CROSSDUP_THRESHOLDS`／`TEXT_CROSSDUP_THRESHOLDS`）；廣告圖片同廣告文字有豁免，唔會當站飾誤殺。
 - XML 輸出唔做實體轉義：`content:encoded` 由 feedgen 原生 `type="CDATA"`（`lxml.etree.CDATA`）直接輸出 `<![CDATA[...]]>`；`title`／`description` 就由後處理 `unescape_feed_xml` 還原成可讀原文，需要嘅地方都包 CDATA，方便閱讀同索引；冇實體嘅元素原封不動。
+- 文章內重複圖片：同一篇文章入面同一張圖（剝走 transform 後同一 origin，包括唔同尺寸版本）只留第一次出現；生成時（`clean_article_html`）同遷移工具（`clean_feeds`）兩邊都做。
+- 標題去源名：`feed_clean.clean_title` 剝走標題入面嘅源名／媒體名同分類殘留段（例如 CNA 嘅 `| 政治 | 中央社 CNA`、`| annie lab`、`TRT 中文 - ` 前綴），生成同遷移兩邊共用同一套。
+- 空殼／重複文章：主流程同 `clean_feeds` 都會剔走冇實質內容（冇正文、冇圖、冇摘要）同重複連結嘅文章；全部剔晒就唔寫新檔（exit 2）保留上輪 feed，狀態 DB 唔標記已處理，下輪自動重試。
+- 廣告／追蹤圖片：分類器處理唔到嘅廣告圖，另有 `code/scan_blocked_urls.py` 用 braveblock（adblock-rust binding）＋EasyList／EasyPrivacy 規則掃描全部 feed 圖片 URL，`--apply` 剔走被 block 嘅廣告／追蹤圖片（文章原文連結唔郁）；需 Python 3.11 環境行，見腳本頂部說明。
 
-## 已知可接受情況（唔係 bug）
+## 注意事項
 
-- 法庭線首頁間歇 403（hybrid 模式照樣出 10 篇）
-- 報導者 34 篇、莽莽 82 篇、沃草 2 篇（sitemap／列表本身存量）
-- Cofacts 無圖；inmediahk 嘅 `column_images` 俾來源對機房 IP 回 403（經 wsrv／DDG／wp.com 代理都攞唔到，保留原圖連結），其餘圖片已正常經 wsrv 壓縮
-- Annie Lab 部分原圖 gif 曾出現 404（2026-12-09 實測：現時 feed 內圖片全部可達）
-- RFA 同 NHK 係純文字 feed（RFA 條款嚴禁圖片；NHK 縮圖被 wsrv.nl 代理 404）
-- CNA 嘅 aall.aspx 列表頁一次過畀晒 130＋篇，所以 feed 由最新嗰 100 篇組成
-- 澳廣視 TDM 已改用官方 JSON API 接入（`/api/v1.0/news`，全文＋圖片＋日期齊）；RCI 加拿大國際廣播電台中文（React SPA 無 SSR 內容，需 headless browser）、VOA 粵語（403）、RFI／RTI／法國 24 中文（403 WAF）暫時未能接入
-- RFA 粵語組已於 2025-06-30 停播（官方告別文），冇得接入
-- Cofacts 用 GraphQL POST，RFC 9111 規定 POST 唔 cacheable，所以無 revalidation 統計
-- 第十九階段擴展（2026-12）：新增 25 個公帑源（yna、titv、hakkanews、zaobao、redants、bernama、tvsarawak、vietnamplus、nhandan、sggp、vovworld、akp、appchinese、rnzchinese、montsame、kabar、uza、armenpress、belta、trtchinese、apsdz、shihang、rri、swissinfo、deutschland），全部改為**抓網站實際文章頁／站方 API 取全文**，每源上限 100 篇；各列表頁／sitemap 每輪只提供少量最新文章嘅源（yna 20、zaobao／vietnamplus／sggp 依列表存量、redants 約 3、akp 19、bernama 18、appchinese 8、tvsarawak 10、apsdz 10、shihang 7、swissinfo 27）就取該站每輪提供嘅最新文章
-- BelTA 白通社：沙盒內首次大量抓取後 chn.belta.by 對出口 IP 暫時全站 503（限流），state DB 已記錄進度，worker 下輪會自動補返；主流程已加空殼過濾，抓取失敗／提取唔到內文嘅文章（標題得 URL、正文空）會剔除，唔會再出垃圾 feed 項，狀態 DB 亦唔會標記已處理，下輪自動重試
-- 未接入嘅公帑源及原因：客家電視台 hakkaTV（Vue SPA 無 SSR，config.js 嘅 apibase 為空、挖唔到可用 JSON API）、哈通社 Kazinform 中文（SPA，bundle 內搵唔到 REST 端點）、CTS 華視（403 CloudFront）、RTI 央廣（403 CloudFront）、UNDP（403 Akamai）、AZERTAC 阿新社（403 Cloudflare）、UNESCO（SPA＋API 404）、早報校園 ZBSchools（SPA shell 無 SSR）、RCI 加拿大國際廣播（React SPA 無 SSR）
+- 法庭線首頁間歇 403（混合模式仍可出約 10 篇）；報導者約 33 篇、莽莽約 82 篇、沃草約 2 篇，視乎來源本身存量。
+- Cofacts 無圖（GraphQL 純文字）；inmediahk 部分 `column_images` 對機房 IP 回 403，保留原圖連結，其餘圖片正常經 wsrv。
+- RFA、NHK、UN News 係純文字 feed（授權限制，只轉文字）。
+- 抓取失敗或提取唔到內文嘅文章會被剔除（唔出空殼）；Belta 等來源會限流，遲一輪會自己補返。
+- 未能接入嘅源：客家電視台、哈通社、UNESCO、早報校園、RCI（SPA 無 SSR）、CTS、RTI、UNDP、AZERTAC（403）、RFI（403 WAF）等。

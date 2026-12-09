@@ -193,7 +193,7 @@ jobs:
           batch_pids=(); batch_names=()
           for f in $SCRIPTS; do
             echo "--- launching $f"
-            timeout 600 python -u "code/$f.py" 2>&1 | awk -v s="$f" '{ printf "[%s] %s\n", s, $0; fflush() }' | tee "/tmp/run_$f.log" >/dev/null &
+            timeout 600 python -u "code/$f.py" 2>&1 | awk -v s="$f" '{ printf "[%s] %s\n", s, $0; fflush() }' | tee "/tmp/run_$f.log" &
             batch_pids+=("$!"); batch_names+=("$f")
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done

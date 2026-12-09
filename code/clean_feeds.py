@@ -27,6 +27,7 @@ from feed_clean import (  # noqa: E402
     clean_article_html,
     classify,
     clean_text_line,
+    clean_title,
     crossdup_srcs,
     crossdup_texts,
     img_identity,
@@ -35,6 +36,22 @@ from feed_clean import (  # noqa: E402
     unescape_feed_xml,
     unescape_text_deep,
 )
+
+try:
+    import _gen as _gen_mod
+
+    _TITLE_CFG = {
+        c["slug"]: (tuple(c.get("title_suffixes", ())), c.get("site", ""), c.get("source", ""))
+        for c in _gen_mod.CONFIGS
+    }
+except Exception:
+    _TITLE_CFG = {}
+
+
+def _clean_t(slug, text):
+    suffixes, site, source = _TITLE_CFG.get(slug, ((), "", ""))
+    return clean_title(text, slug, suffixes, site, source)
+
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS_DIR = os.path.join(ROOT, "feeds")
@@ -137,12 +154,12 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             out.append(line)
         else:
             stripped = line.strip()
-            if stripped.startswith("## ") or META_LINE_RE.match(stripped):
+            if stripped.startswith("## "):
+                out.append("## " + _clean_t(slug, stripped[3:]))
+                continue
+            if META_LINE_RE.match(stripped):
                 fixed = unescape_text_deep(stripped)
-                if fixed != stripped:
-                    out.append(fixed)
-                else:
-                    out.append(line)
+                out.append(fixed if fixed != stripped else line)
                 continue
             fixed = clean_text_line(line)
             if not fixed:
@@ -172,6 +189,17 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         for ad in ads:
             result = result + [ad, ""]
     result = result + [""]
+    tail = [
+        re.sub(
+            r"(^> 原文出處：\[)(.*?)(\]\()",
+            lambda m: m.group(1) + _clean_t(slug, m.group(2)) + m.group(3),
+            l,
+            count=1,
+        )
+        if ATTR_LINE_RE.match(l)
+        else l
+        for l in tail
+    ]
     return result + tail
 
 
@@ -315,6 +343,22 @@ def _clean_markdown(slug, path):
     return changed
 
 
+def _clean_item_titles(raw, slug):
+    def repl_title(tm):
+        inner = tm.group(2)
+        cdata = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", inner, re.S)
+        if cdata:
+            text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+            return tm.group(1) + "<![CDATA[" + _clean_t(slug, text) + "]]>" + tm.group(3)
+        text = html_mod.unescape(inner)
+        return tm.group(1) + html_mod.escape(_clean_t(slug, text), quote=False) + tm.group(3)
+
+    def repl_block(m):
+        return re.sub(r"(<title>)(.*?)(</title>)", repl_title, m.group(0), count=1, flags=re.S)
+
+    return ITEM_BLOCK_RE.sub(repl_block, raw)
+
+
 def _clean_rss(slug, path):
     with open(path, encoding="utf-8") as handle:
         raw = handle.read()
@@ -334,7 +378,7 @@ def _clean_rss(slug, path):
         items_html.append(text)
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
-    raw = _drop_bad_items(raw)
+    raw = _clean_item_titles(_drop_bad_items(raw), slug)
     raw = CONTENT_RE.sub(_grab, raw)
     pseudo_items = [{"content_html": h} for h in items_html]
     drop_srcs = crossdup_srcs(slug, pseudo_items)

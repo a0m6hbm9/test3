@@ -4,3 +4,5 @@ anysqlite>=0.0.5
 feedgen>=1.0
 beautifulsoup4>=4.12
 lxml>=5.0
+# braveblock 只有 Python <=3.11 嘅 wheel；CI 用 3.14t 會自動跳過，掃描工具請用 3.11 環境行
+braveblock>=0.5.1; python_version < "3.12"

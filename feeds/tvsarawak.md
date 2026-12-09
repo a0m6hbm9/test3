@@ -1,4 +1,4 @@
-## 阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS
+## 阿邦佐：政治起伏乃常态 党内分歧靠协商
 
 *2026-12-09*
 
@@ -28,11 +28,11 @@
 
 “作为领导者，遇到问题时，我们应设法寻找解决方案，尝试沟通劝解，而不是采取对抗的方式，因为我们可以通过协商解决问题。”
 
-> 原文出處：[阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e6%94%bf%e6%b2%bb%e8%b5%b7%e4%bc%8f%e4%b9%83%e5%b8%b8%e6%80%81-%e5%85%9a%e5%86%85%e5%88%86%e6%ad%a7%e9%9d%a0%e5%8d%8f%e5%95%86/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[阿邦佐：政治起伏乃常态 党内分歧靠协商](https://www.tvsarawak.my/2026/12/09/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e6%94%bf%e6%b2%bb%e8%b5%b7%e4%bc%8f%e4%b9%83%e5%b8%b8%e6%80%81-%e5%85%9a%e5%86%85%e5%88%86%e6%ad%a7%e9%9d%a0%e5%8d%8f%e5%95%86/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 郑志国团队派素食 倡导选举和平理性 - TVS
+## 郑志国团队派素食 倡导选举和平理性
 
 *2026-12-09*
 
@@ -50,11 +50,11 @@
 
 他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
 
-> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[郑志国团队派素食 倡导选举和平理性](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## STR及SARA获拨160亿 减轻人民生活负担 - TVS
+## STR及SARA获拨160亿 减轻人民生活负担
 
 *2026-12-09*
 
@@ -84,11 +84,11 @@
 
 在援助发放方面，政府也通过MyKad、MySTR、eBantuan JKM及eCOSS等数码系统，确保各项援助及补贴更精准地发放至目标群体。
 
-> 原文出處：[STR及SARA获拨160亿 减轻人民生活负担 - TVS](https://www.tvsarawak.my/2026/12/09/str%e5%8f%8asara%e8%8e%b7%e6%8b%a8160%e4%ba%bf-%e5%87%8f%e8%bd%bb%e4%ba%ba%e6%b0%91%e7%94%9f%e6%b4%bb%e8%b4%9f%e6%8b%85/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[STR及SARA获拨160亿 减轻人民生活负担](https://www.tvsarawak.my/2026/12/09/str%e5%8f%8asara%e8%8e%b7%e6%8b%a8160%e4%ba%bf-%e5%87%8f%e8%bd%bb%e4%ba%ba%e6%b0%91%e7%94%9f%e6%b4%bb%e8%b4%9f%e6%8b%85/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂财政增长添底气 民都鲁发展增活力 - TVS
+## 砂财政增长添底气 民都鲁发展增活力
 
 *2026-12-09*
 
@@ -104,11 +104,11 @@
 
 阿邦佐哈里也解释，砂稳健财政状况，让砂政府能够采取更多元化发展融资方式，包括通过发行债券，以作为备用资金来源，并以砂收入作为支持。
 
-> 原文出處：[砂财政增长添底气 民都鲁发展增活力 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e8%b4%a2%e6%94%bf%e5%a2%9e%e9%95%bf%e6%b7%bb%e5%ba%95%e6%b0%94-%e6%b0%91%e9%83%bd%e9%b2%81%e5%8f%91%e5%b1%95%e5%a2%9e%e6%b4%bb%e5%8a%9b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂财政增长添底气 民都鲁发展增活力](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e8%b4%a2%e6%94%bf%e5%a2%9e%e9%95%bf%e6%b7%bb%e5%ba%95%e6%b0%94-%e6%b0%91%e9%83%bd%e9%b2%81%e5%8f%91%e5%b1%95%e5%a2%9e%e6%b4%bb%e5%8a%9b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 选委会未雨绸缪 提前运送内陆票箱 - TVS
+## 选委会未雨绸缪 提前运送内陆票箱
 
 *2026-12-09*
 
@@ -136,11 +136,11 @@
 
 至于砂整体提前投票率，则达到93.26%。
 
-> 原文出處：[选委会未雨绸缪 提前运送内陆票箱 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%80%89%e5%a7%94%e4%bc%9a%e6%9c%aa%e9%9b%a8%e7%bb%b8%e7%bc%aa-%e6%8f%90%e5%89%8d%e8%bf%90%e9%80%81%e5%86%85%e9%99%86%e7%a5%a8%e7%ae%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[选委会未雨绸缪 提前运送内陆票箱](https://www.tvsarawak.my/2026/12/09/%e9%80%89%e5%a7%94%e4%bc%9a%e6%9c%aa%e9%9b%a8%e7%bb%b8%e7%bc%aa-%e6%8f%90%e5%89%8d%e8%bf%90%e9%80%81%e5%86%85%e9%99%86%e7%a5%a8%e7%ae%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
+## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu
 
 *2026-12-08*
 
@@ -158,11 +158,11 @@ Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi mem
 
 “Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
 
-> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS
+## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy
 
 *2026-12-08*
 
@@ -178,11 +178,11 @@ Lima juri terbabit ialah Thawuth Pluemsamran, Samantha Bulner, Daniel Van de Wie
 
 Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan dengan pemarkahan panel bebas berkenaan, sekali gus menghasilkan keputusan akhir 57.44 mata untuk Kilat Boy berbanding 56.56 mata bagi Rivaldo.
 
-> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS
+## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis
 
 *2026-12-08*
 
@@ -210,11 +210,11 @@ Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, m
 
 “Seolah-olah saya ini betul-betul polis, itu saya rasa macam terharu. Saya rasa bangga yang mereka itu menganggap saya macam keluarga mereka,” katanya. –TVS
 
-> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## “让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐 - TVS
+## “让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐
 
 *2026-12-08*
 
@@ -244,11 +244,11 @@ Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, m
 
 黄笃荣此次将重启地方发展列为其竞选主张，并表示若获得选民委托，将致力推动浮罗岸城市建设与经济发展，为老城区注入新活力。
 
-> 原文出處：[“让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐 - TVS](https://www.tvsarawak.my/2026/12/08/%e8%ae%a9%e5%81%9c%e6%91%86%e6%97%b6%e9%92%9f%e9%87%8d%e6%96%b0%e8%b5%b0%e5%8a%a8-%e9%bb%84%e7%ac%83%e8%8d%a3%ef%bc%9a%e9%87%8d%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e5%bb%ba%e8%ae%be/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[“让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐](https://www.tvsarawak.my/2026/12/08/%e8%ae%a9%e5%81%9c%e6%91%86%e6%97%b6%e9%92%9f%e9%87%8d%e6%96%b0%e8%b5%b0%e5%8a%a8-%e9%bb%84%e7%ac%83%e8%8d%a3%ef%bc%9a%e9%87%8d%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e5%bb%ba%e8%ae%be/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS
+## Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000
 
 *2026-12-08*
 
@@ -266,4 +266,4 @@ Beliau berkata, bantuan deposit dan kemudahan pembiayaan itu membolehkan penerim
 
 “Baki RM140,000 boleh dibayar secara beransur-ansur dalam tempoh 15 atau 20 tahun, bergantung kepada umur peminjam, tanpa faedah dan hanya dikenakan fi perkhidmatan sebanyak satu peratus,” katanya. – TVS
 
-> 原文出處：[Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS](https://www.tvsarawak.my/2026/12/08/rumah-spk-jelutong-di-bintulu-ditawarkan-pada-harga-rm150000/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000](https://www.tvsarawak.my/2026/12/08/rumah-spk-jelutong-di-bintulu-ditawarkan-pada-harga-rm150000/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

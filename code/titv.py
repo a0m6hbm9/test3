@@ -78,7 +78,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
-from feed_clean import clean_article_html, clean_text_line, dedup_items, unescape_feed_xml, unescape_text_deep
+from feed_clean import clean_article_html, clean_text_line, clean_title, dedup_items, unescape_feed_xml, unescape_text_deep
 
 SOURCE = '原視新聞網 TITV News（財團法人原住民族文化事業基金會）'
 SITE_NAME = 'news.ipcf.org.tw'
@@ -318,10 +318,7 @@ _SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE
 
 
 def _strip_title_suffix(t):
-    for suf in TITLE_SUFFIXES:
-        if t.endswith(suf) and len(t) > len(suf):
-            return t[: -len(suf)].rstrip()
-    return t
+    return clean_title(t, "'titv'", TITLE_SUFFIXES, SITE_NAME, SOURCE)
 
 
 def _is_junk_text(t):
