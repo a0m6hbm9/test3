@@ -1442,8 +1442,6 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
-![Terracotta warriors in Xi'an, China](https://media.rnztools.nz/rnz/image/upload/s--i5g2QYd8--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
 > 原文出處：[Decline in Chinese MPs raises representation concerns](https://www.rnz.co.nz/news/chinese/3006296/decline-in-chinese-mps-raises-representation-concerns)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -1557,8 +1555,6 @@ People who do not meet the visa-free entry conditions will need to apply for a v
 ![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
 
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2941378%2Fchina-extends-30-day-visa-free-policy-for-two-years
 

@@ -278,16 +278,6 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 
 
 ---
-## Norwich City boss Clement diagnosed with cancer
-
-*2026-12-09*
-
-Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an "extended period of medical leave" from the Championship club.
-
-> 原文出處：[Norwich City boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Bowlers shine but familiar errors hurt England in warm-up
 
 *2026-12-09*
@@ -295,16 +285,6 @@ Norwich City head coach Philippe Clement announces he has been diagnosed with pa
 England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.
 
 > 原文出處：[Bowlers shine but familiar errors hurt England in warm-up](https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fury-Joshua news conference descends into chaos
-
-*2026-12-09*
-
-Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.
-
-> 原文出處：[Fury-Joshua news conference descends into chaos](https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

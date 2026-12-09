@@ -352,6 +352,44 @@
 
 
 ---
+## 迎戰AI時代變革　Spotify宣布裁員5%約400人 | 國際
+
+*2026-12-10*
+
+（中央社斯德哥爾摩9日綜合外電報導）音樂產業面臨生成式人工智慧（AI）引發的盜版疑慮等新挑戰之際，串流巨擘Spotify今天表示，為推動業務重組，將裁減5%人力，約影響400名員工。
+
+路透社報導，這家瑞典音樂串流公司共同執行長諾斯特羅姆（Alex Norstrom）與索德斯壯（Gustav Soderstrom）在發給員工、隨後透過新聞稿公開的信函中表示，公司也已在部分國家提出調整方案，2027年恐再影響約250個職位。
+
+兩人寫道：「我們所處的產業正經歷自盜版問題與行動裝置轉型以來，最劇烈的一次變革。」
+
+Spotify指出，作為組織調整的一環，公司將關閉荷蘭辦公室，並縮減在德國的工程研發規模，未來人才將集中配置於斯德哥爾摩、倫敦、聖保羅、紐約、新加坡與洛杉磯等城市。
+
+Spotify表示，今年稍早也已縮減約聘人員數量，並關閉部分公開招募職缺。
+
+在啟動這波重組之前，Spotify今年10月曾看好AI功能將帶動用戶成長，給出高於華爾街預期的第4季獲利財測，當時並預估第4季將淨增1000萬名新訂戶。
+
+Spotify強調，公司具備履行各項承諾的良好條件，並形容目前業務表現「強勁」。兩位共同執行長說：「正因為具備這樣的實力，我們才選擇現在採取行動。」（編譯： 李佩珊 ）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+
+![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
+
+![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
+> 原文出處：[迎戰AI時代變革　Spotify宣布裁員5%約400人 | 國際](https://www.cna.com.tw/news/aopl/202612100016.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美石油庫存增緩解供應疑慮　國際油價持穩 | 產經
 
 *2026-12-10*
@@ -567,42 +605,6 @@
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
 
 > 原文出處：[美通膨壓力未歇　聯準會升息1碼 | 國際](https://www.cna.com.tw/news/aopl/202612100009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達晶片流入中國　盧比歐：美國出口管制須落實 | 國際
-
-*2026-12-10*
-
-（中央社華盛頓9日綜合外電報導）在輝達執行長黃仁勳被爆出與一名涉嫌為中國擔任間諜的人士有染後，美國國務卿盧比歐（Marco Rubio）今天表示，美國對先進晶片的出口管制必須「確實執行並遵守」。
-
-法新社報導，黃仁勳本月接受美國參議院嚴厲質問時，公開承認輝達（Nvidia）高效能晶片遭人走私出境。議員當時指控他出賣國家。
-
-盧比歐在記者會上被問及先進晶片外流是否助長中國發展。他指出：「我們有相關法律規範這類事情，包括出口管制法等，這些法律必須確實執行並遵守。」
-
-他表示：「這攸關國家利益，也關係到保護我國的經濟優勢。」
-
-他還說，美國若「以任何方式將技術交給一個正試圖超越我們的國家，並讓對方以此為基礎發展」，將不符合美國國家利益。
-
-盧比歐指出，中國政府希望取得全球最先進晶片並不令人意外，其他主要經濟體可能也在尋求取得這類晶片。（編譯： 陳正健 ）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
-
-![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
-
-![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
-
-> 原文出處：[輝達晶片流入中國　盧比歐：美國出口管制須落實 | 國際](https://www.cna.com.tw/news/aopl/202612100008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1020,6 +1022,42 @@
 
 
 ---
+## 輝達晶片流入中國　盧比歐：美國出口管制須落實 | 國際
+
+*2026-12-10*
+
+（中央社華盛頓9日綜合外電報導）在輝達執行長黃仁勳被爆出與一名涉嫌為中國擔任間諜的人士有染後，美國國務卿盧比歐（Marco Rubio）今天表示，美國對先進晶片的出口管制必須「確實執行並遵守」。
+
+法新社報導，黃仁勳本月接受美國參議院嚴厲質問時，公開承認輝達（Nvidia）高效能晶片遭人走私出境。議員當時指控他出賣國家。
+
+盧比歐在記者會上被問及先進晶片外流是否助長中國發展。他指出：「我們有相關法律規範這類事情，包括出口管制法等，這些法律必須確實執行並遵守。」
+
+他表示：「這攸關國家利益，也關係到保護我國的經濟優勢。」
+
+他還說，美國若「以任何方式將技術交給一個正試圖超越我們的國家，並讓對方以此為基礎發展」，將不符合美國國家利益。
+
+盧比歐指出，中國政府希望取得全球最先進晶片並不令人意外，其他主要經濟體可能也在尋求取得這類晶片。（編譯： 陳正健 ）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+
+![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
+
+![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
+> 原文出處：[輝達晶片流入中國　盧比歐：美國出口管制須落實 | 國際](https://www.cna.com.tw/news/aopl/202612100008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄 | 國際
 
 *2026-12-10*
@@ -1097,42 +1135,6 @@
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
 
 > 原文出處：[中國商人遭控轉運輝達晶片　Megaspeed撇清關係 | 國際](https://www.cna.com.tw/news/aopl/202612100006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 路透民調：美國約46%民眾對黃仁勳觀感不佳 | 國際
-
-*2026-12-10*
-
-（中央社華盛頓9日綜合外電報導）路透社/益普索最新民調顯示，美國約46%民眾對人工智慧（AI）巨擘輝達（Nvidia）執行長黃仁勳觀感不佳，約52%民眾認為AI對人類有害。
-
-路透社/益普索（Reuters/Ipsos）於12月2日至7日進行線上民調，蒐集全美4136名成年人的回答，抽樣誤差約為正負2個百分點。
-
-根據這項民調，約46%的美國民眾對黃仁勳觀感不佳，但有16%對他抱持正面看法，其餘受訪者則未聽過黃仁勳或未作答。
-
-約52%受訪者認同「AI對人類有害」的說法，但31%不認同這項說法，其餘受訪者則不確定或未回答。2025年8月民調中，認為AI對人類有害者占47%。
-
-這項民調也發現，美國民眾對AI的看法日益呈現黨派分歧，60%的民主黨人認為AI對人類有害，相較之下，共和黨人抱持這種看法的比例為47%。
-
-2025年8月民調中，兩黨認同這項說法的比例相同，均為49%。（編譯： 陳正健 ）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
-
-![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
-
-![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
-
-> 原文出處：[路透民調：美國約46%民眾對黃仁勳觀感不佳 | 國際](https://www.cna.com.tw/news/aopl/202612100002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

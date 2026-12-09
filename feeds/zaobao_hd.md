@@ -100,6 +100,8 @@
 
 ![姜贵瑛：AI两分钟答对国文试题 韩国高考还要考什么？](https://cassette.sphdigital.com.sg/image/zaobao/0a2d44df4235d4deffe6ccc64d819f9fd8bd4bbe852a2de69c5f5de22cd70f08)
 
+![涉戴智能眼镜偷拍女学生 男子疑是曾三次入狱惯犯](https://cassette.sphdigital.com.sg/image/zaobao/2f60904e7a85361e8183a079e99d73125099dfddc1beeddc4f8f0b0327e521c2)
+
 例如，《刑事法典》涵盖偷窥罪，包括未经他人同意，操作设备观察或摄录他人的私密行为，以及为犯下这类罪行而安装设备；《防止骚扰法令》则涵盖骚扰和非法跟踪等行为，并提供刑事和民事救济途径。
 
 在《互联网安全（援助与问责）法令》下，网络内容创作者也可能须为对受害者造成的伤害承担责任；《个人资料保护法令》则要求机构须对收集、使用和披露个人资料的方式负责，这包括可辨识个人身份的照片或视频。
@@ -787,6 +789,8 @@ Atlas说，公司是在12月2日发现网安漏洞，随后已封堵入侵路径
 这件礼服曾于1997年拍卖，为癌症和爱之病慈善机构筹款。不久后，戴安娜在巴黎遇车祸身亡，终年36岁。
 
 苏富比拍卖行的哈利米今年9月说：“在人生最受外界关注、情绪最为激荡的时期之一，戴安娜王妃通过这件礼服，传达了她一生中最有力的信息之一。”
+
+![哈里王子自曝2019年暂别王室期间曾陷入抑郁](https://cassette.sphdigital.com.sg/image/zaobao/f47110881b5f6095cb54b6424b47761b16e43e2c1fb5eb0ba6c1e45155fb304c)
 
 ![戴安娜王妃回忆录畅销 王室片段引发热议](https://cassette.sphdigital.com.sg/image/zaobao/a89e7d0cfb32a8f4547cb51e16992ed87743ee535a77ac4833860c800acc0ebc)
 
@@ -1996,6 +2000,8 @@ No strangers to a heated rivalry 🫣 Extending his head-to-head lead to 5–2, 
 
 “走到这一步还是很难，因为我一直把自己看作一名足球运动员。但现在我想开启新篇章，也觉得是时候了。”
 
+![再次赛场上昏阙 丹麦中场埃里克森发文报平安](https://cassette.sphdigital.com.sg/image/zaobao/f09e34eb98721d80750a292e5f56ae467e6a685c00ff8b3084cf91e8a28bb780)
+
 ![曾心脏骤停捡回一命 丹麦中场埃里克森再倒下所幸恢复意识](https://cassette.sphdigital.com.sg/image/zaobao/f3e4d37a11b0f5ccaca41f42b586eae45166288dff159a49c89266d8ba2960b0)
 
 五年前心脏骤停后，由于意大利的规定不允许他在植入除颤器后继续参赛，埃里克森离开了国际米兰（Inter Milan）。他曾在2021年帮助国米夺得意甲冠军。
@@ -2337,6 +2343,8 @@ No strangers to a heated rivalry 🫣 Extending his head-to-head lead to 5–2, 
 调查发现，被告也通过微信把四名女同事身穿内衣的照片发给一名潜在男顾客，并告知对方地址，以及性服务连同按摩共60分钟的收费150元。她也在网上平台刊登性服务广告。
 
 ![骗吞逾6万元投资款 另涉无照经营按摩院 前银行经理判监罚款](https://cassette.sphdigital.com.sg/image/zaobao/65155b977bea55881e857d6998268bcbe1a9fa40d69eaa5f91ef79beddad5e80)
+
+![宏茂桥按摩女诉苦称有孩子要养 求顾客给赚“外快”](https://cassette.sphdigital.com.sg/image/zaobao-sm/3f1a7094060e4affa26d9c8e9173347c3089ab169ed570c70c99ab7362bdaff3)
 
 另外，被告在2025年3月1日成为吉真那路按摩院Eden Beauty Salon的合伙人之一。当局同月13日检查时，发现一名女按摩师在私人房间里提供全身按摩，但这家店并未持有提供这类按摩服务所需的执照。
 
@@ -3501,6 +3509,8 @@ B组成价上涨3389元或2.7%，报12万8989元。一般用于注册B组汽车�
 法国外贸银行（Natixis）亚太地区首席经济师艾西亚预计，今年全年美国对亚太地区的贸易逆差将超过去年总额。她指出：“AI仍是亚洲出口的核心驱动力，而台湾和韩国尤为关键。这一势头依然强劲，除非大型科技企业突然停止支出，否则这种情况应会持续到2027年。”
 
 ![德国研究：特朗普关税未能缩减美国贸易逆差](https://cassette.sphdigital.com.sg/image/zaobao/d85cb6e8de9ecd9b3326c9e70089952a371093c20d594faba7d7922b094f5f2a)
+
+![美国8月贸易逆差飙升13.7% 创17个月来新高](https://cassette.sphdigital.com.sg/image/zaobao/e0324ce192ddeca82d33de1dbd2cd65d60987f6348c5d130de29ef289aaccade)
 
 随着美国继续从台湾和韩国进口大量电子产品及其他数据中心零部件，与这两个经济体的商品贸易逆差于10月份达到新高；美国对越南商品逆差也创下单月新高。对中国的商品贸易逆差则为206亿美元，回升至特朗普去年初就任后采取激进关税政策前的水平。
 

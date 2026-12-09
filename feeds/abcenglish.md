@@ -1,3 +1,13 @@
+## Commercial fishers struggling after marine park changes
+
+*2026-12-09｜Jess Baker*
+
+Scores of licences have been surrendered in the wake of WA's fishing zone changes, but fishers who have opted to stay in the industry are still waiting for compensation.
+
+> 原文出處：[Commercial fishers struggling after marine park changes](https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Wildlife groups call on Gympie to leave its bats alone
 
 *2026-12-09｜Jessica Ross*
@@ -28,13 +38,13 @@ Farmers in favour of VNI West say they are willing to sacrifice their land for "
 
 
 ---
-## Perth Zoo croc attack teen sentenced as judge slams 'Dickensian' treatment
+## Judge slams treatment of boy who taunted Perth Zoo crocodile as 'appalling'
 
 *2026-12-09｜Lucy Murray*
 
-A teenager who broke into a crocodile enclosure is sentenced for taunting the reptile, as "appalling" details of the boy's treatment by welfare authorities are revealed.
+A teenager who broke into a crocodile enclosure receives a suspended sentence for taunting the reptile, as details of the boy's "disgraceful" treatment by welfare authorities are revealed.
 
-> 原文出處：[Perth Zoo croc attack teen sentenced as judge slams 'Dickensian' treatment](https://www.abc.net.au/news/2026-12-10/teen-sentenced-for-croc-attack-at-perth-zoo/107481370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Judge slams treatment of boy who taunted Perth Zoo crocodile as 'appalling'](https://www.abc.net.au/news/2026-12-10/teen-sentenced-for-croc-attack-at-perth-zoo/107481370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ A South Australian artist is using the experiences of sexual violence victim-sur
 A compensation package remains a long way off for Tasmanian fisheries impacted by shutdowns caused by the farmed salmon industry's use of the antibiotic florfenicol.
 
 > 原文出處：[Fishers worry about being 'kicked out' as salmon industry readies to use antibiotics](https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How Victoria's class of 2026 prepared for today's VCE results
-
-*2026-12-09｜Sacha Payne*
-
-At age 15, the Taliban forced Raihana Rasooli to leave school. Now living in Melbourne, she is graduating and receiving her ATAR along with thousands of other Victorian students.
-
-> 原文出處：[How Victoria's class of 2026 prepared for today's VCE results](https://www.abc.net.au/news/2026-12-10/vce-2026-exam-student-results-school-students-atar/107476920)｜授權：版權屬澳洲廣播公司（ABC）及公眾
