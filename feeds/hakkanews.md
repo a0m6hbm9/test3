@@ -420,6 +420,8 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 「2027台中最強跨年夜」將於31日晚間18時至隔日凌晨1時登場，由理想混蛋開場、周湯豪擔綱倒數前的壓軸演出，晚會活動時間長達7小時，將透過三立都會台、台視主頻、高點電視台、TBC台中資訊台、中華電信Hami Video、三立新聞網YT、三立娛樂YT、VIDOL YT、三立國際台、三立綜合台、好事聯播網同步直播（直播時間為19時至凌晨1時），讓無法到場的民眾也能透過電視及網路收看，另也須留意市府後續公布的交通管制與接駁資訊。
 
+![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
+
 ![A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75)
 
 ![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
@@ -439,8 +441,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 ![海拔近2千公尺！台中梨山最高耶誕樹12/5點燈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-0.webp&q=75)
 
 ![全長5.5公里 台中東豐快「東勢至石岡段」今正式通車](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-4.webp&q=70)
-
-![金馬63／代表業界獲頒「傑出電影工作者」 周佳聖：調光一定要帥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-22-63-1-4.webp&q=75)
 
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
@@ -4718,6 +4718,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
+![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
+
 ![向盛言／從「畫圈」到「破圈」：讓世界走進客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75)
 
 ![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
@@ -4729,8 +4731,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
 
 ![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
-
-![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
 
 ![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
 
@@ -6470,6 +6470,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 生祥樂隊關注農工、環境議題，音樂上則以民間傳統音樂元素為基底，並協調西方當代音樂，使鄉音接合搖滾。從2001年走向國際，巡迴歐、亞、美洲等十幾個國家，把獨樹一格的農村搖滾傳到國際。
 
+![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
+
 ![台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75)
 
 ![桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75)
@@ -6490,8 +6492,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![海拔近2千公尺！台中梨山最高耶誕樹12/5點燈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-0.webp&q=75)
 
-![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
-
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
 ![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
@@ -6502,6 +6502,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
 
+![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
+
 ![胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-202611-1-0.webp&q=75)
 
 ![頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-momo-1.webp&q=75)
@@ -6509,8 +6511,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ![「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75)
 
 ![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![金馬63／舒淇奪「新導演」淚謝恩師 「沒有侯孝賢，就沒有《女孩》。」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-63-1.webp&q=75)
 
 > 原文出處：[林生祥30週年邀百合花、雷光夏助陣　經典重現《大佛普拉斯》、《陽光普照》](https://hakkanews.tw/2026/08/24/298990/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -7538,6 +7538,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![徐彩雲／翻譯，翻的是生命經驗的重逢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-5.webp&q=75)
 
+![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
+
 ![台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75)
 
 ![A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75)
@@ -7553,8 +7555,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
 
 ![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
-
-![胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-202611-1-0.webp&q=75)
 
 > 原文出處：[不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！](https://hakkanews.tw/2026/10/21/308080/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -8040,6 +8040,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-802-17016.webp&q=75)
 
+![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
+
 ![台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75)
 
 ![A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75)
@@ -8055,8 +8057,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
 
 ![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
-
-![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
 
 > 原文出處：[不要怕說出來／下雨天好浪漫？夫妻騎車老公擋雨　容潔頭份街訪超羨慕！](https://hakkanews.tw/2026/06/29/287481/)｜授權：版權屬客家公共傳播基金會及公眾
 

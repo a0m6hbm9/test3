@@ -700,22 +700,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 特朗普反对以色列对伊朗发动新的袭击
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
-
-星期二, 11:40, 01/12/2026
-
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
-
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026年越南国际防务展将展出现代化武器、装备和技术
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-30-11-fm-05_0.jpg&q=75)
@@ -735,6 +719,22 @@ Audio Player Latest Section Popular Section
 Audio Player Latest Section Popular Section
 
 > 原文出處：[2026年越南国际防务展将展出现代化武器、装备和技术](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiangzhanchuxiandaihuawuqizhuangbeihejishu-2484144.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 特朗普反对以色列对伊朗发动新的袭击
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
+
+星期二, 11:40, 01/12/2026
+
+[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
+
+美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -794,28 +794,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F7-viet-nam.jpg&q=75)
-
-在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
-
-星期三, 10:45, 02/12/2026
-
-[VOVWORLD] - 联合国开发计划署（UNDP）12月1日正式发布题为 “共同繁荣：在人与自然的共生之路上推进人类发展”的《2026年人类发展报告》。
-
-河内老年人户外健身俱乐部的一次锻炼活动。图片来源：人民报。
-
-据该报告，越南的人类发展指数（HDI）2025年达到0.769，在193个国家和地区中排名第96位，巩固了在高人类发展指数国家中的地位。这表明，在全球人类发展增速放缓（低于历史最高水平，但不包括新冠疫情期间）的情况下，越南仍取得了显著进步。
-
-联合国开发计划署驻越代表拉姆拉·哈立迪（Ramla Khalidi）表示，越南35年来在人类发展方面取得的持续进步是一项卓越的成就。正式跻身人类发展高水平国家行列，标志着该国在健康、教育和生活水平方面取得了显著进步。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位](https://vovworld.vn/zh-CN/xinwen/zaiquanqiurenleifazhanjinchengfanghuanbeijingxiayuenangonggugaoshuipingrenleifazhanguojiadewei-2484693.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/12/05
 
 星期六, 21:25, 05/12/2026
@@ -853,6 +831,46 @@ Latest Tab Most Popular Tab
 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
 
 > 原文出處：[2026/12/05](https://vovworld.vn/zh-CN/yizhouyinpin/20261205-2485647.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F7-viet-nam.jpg&q=75)
+
+在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
+
+星期三, 10:45, 02/12/2026
+
+[VOVWORLD] - 联合国开发计划署（UNDP）12月1日正式发布题为 “共同繁荣：在人与自然的共生之路上推进人类发展”的《2026年人类发展报告》。
+
+河内老年人户外健身俱乐部的一次锻炼活动。图片来源：人民报。
+
+据该报告，越南的人类发展指数（HDI）2025年达到0.769，在193个国家和地区中排名第96位，巩固了在高人类发展指数国家中的地位。这表明，在全球人类发展增速放缓（低于历史最高水平，但不包括新冠疫情期间）的情况下，越南仍取得了显著进步。
+
+联合国开发计划署驻越代表拉姆拉·哈立迪（Ramla Khalidi）表示，越南35年来在人类发展方面取得的持续进步是一项卓越的成就。正式跻身人类发展高水平国家行列，标志着该国在健康、教育和生活水平方面取得了显著进步。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位](https://vovworld.vn/zh-CN/xinwen/zaiquanqiurenleifazhanjinchengfanghuanbeijingxiayuenangonggugaoshuipingrenleifazhanguojiadewei-2484693.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-2.12-am_toi-19-thuc_day.jpg&q=75)
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+星期三, 19:09, 02/12/2026
+
+[VOVWORLD] - 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+12月2日下午，在河内，越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科在会谈结束后举行联合记者会。 苏林表示，双方举行了非常成功的会谈，会谈在信任、坦诚和友好的氛围中进行。双方回顾了迄今取得的重要成就，并规划了未来的方向与举措，旨在推动两国战略伙伴关系日益迅猛、务实发展。 双方重申致力于进一步巩固政治互信，加强代表团互访，并通过各种渠道保持高层及各层级接触；有效利用现有合作机制，确保已签署协议得到切实落实。双方将经贸与投资合作视为双边关系的核心支柱；承诺加强企业对接，促进彼此商品市场进入，并充分发挥越南与欧亚经济联盟之间自由贸易协定的作用。 双方同意加强国防、安全、科技、教育培训、医疗卫生、农业、工业及交通运输等领域的合作；同时将合作拓展至数字化转型、创新和高科技等新领域；促进文化旅游交流、地方间合作以及民间往来。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[推动越南与白俄罗斯战略伙伴关系迅猛、务实发展](https://vovworld.vn/zh-CN/xinwen/tuidongyuenanyubaieluosizhanehuobanguanxixunmengwushifazhan-2484874.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -896,24 +914,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-2.12-am_toi-19-thuc_day.jpg&q=75)
-
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-星期三, 19:09, 02/12/2026
-
-[VOVWORLD] - 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-12月2日下午，在河内，越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科在会谈结束后举行联合记者会。 苏林表示，双方举行了非常成功的会谈，会谈在信任、坦诚和友好的氛围中进行。双方回顾了迄今取得的重要成就，并规划了未来的方向与举措，旨在推动两国战略伙伴关系日益迅猛、务实发展。 双方重申致力于进一步巩固政治互信，加强代表团互访，并通过各种渠道保持高层及各层级接触；有效利用现有合作机制，确保已签署协议得到切实落实。双方将经贸与投资合作视为双边关系的核心支柱；承诺加强企业对接，促进彼此商品市场进入，并充分发挥越南与欧亚经济联盟之间自由贸易协定的作用。 双方同意加强国防、安全、科技、教育培训、医疗卫生、农业、工业及交通运输等领域的合作；同时将合作拓展至数字化转型、创新和高科技等新领域；促进文化旅游交流、地方间合作以及民间往来。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[推动越南与白俄罗斯战略伙伴关系迅猛、务实发展](https://vovworld.vn/zh-CN/xinwen/tuidongyuenanyubaieluosizhanehuobanguanxixunmengwushifazhan-2484874.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 红海沿岸港口和霍尔木兹海峡紧张局势升级
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30-11-fm-08.jpg&q=75)
@@ -934,24 +934,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 以色列允许国际部队部署到加沙
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252009.jpg&q=75)
-
-星期一, 13:40, 30/11/2026
-
-[VOVWORLD] - 在美国政府多方施压后，29日以色列政府批准向加沙试点部署国际稳定部队（ISF），以执行解除哈马斯武装的使命。
-
-以色列政府在公告中明确指出，在哈马斯被解除武装、整个加沙地带实现非军事化之前，加沙地带的重建无法开始。然而，公告未提及解除武装的具体规模和部署时间表。
-
-向加沙部署国际部队是2025年10月在美国和一些地区国家主持下达成的加沙停火协议中的重要内容之一。然而， 一年多来，停火协议屡遭违反，导致向加沙部署国际部队以及解除哈马斯武装、权力移交和开展重建等多项重要内容均无法推进。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[以色列允许国际部队部署到加沙](https://vovworld.vn/zh-CN/xinwen/yiselieyunxuguojibuduibushudaojiasha-2484162.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 胡志明主席纪念活动在中国举行
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75)
@@ -969,6 +951,24 @@ Audio Player Latest Section Popular Section
 Audio Player Latest Section Popular Section
 
 > 原文出處：[胡志明主席纪念活动在中国举行](https://vovworld.vn/zh-CN/xinwen/huzhimingzhuxijinianhuodongzaizhongguojuxing-2484280.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 以色列允许国际部队部署到加沙
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252009.jpg&q=75)
+
+星期一, 13:40, 30/11/2026
+
+[VOVWORLD] - 在美国政府多方施压后，29日以色列政府批准向加沙试点部署国际稳定部队（ISF），以执行解除哈马斯武装的使命。
+
+以色列政府在公告中明确指出，在哈马斯被解除武装、整个加沙地带实现非军事化之前，加沙地带的重建无法开始。然而，公告未提及解除武装的具体规模和部署时间表。
+
+向加沙部署国际部队是2025年10月在美国和一些地区国家主持下达成的加沙停火协议中的重要内容之一。然而， 一年多来，停火协议屡遭违反，导致向加沙部署国际部队以及解除哈马斯武装、权力移交和开展重建等多项重要内容均无法推进。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[以色列允许国际部队部署到加沙](https://vovworld.vn/zh-CN/xinwen/yiselieyunxuguojibuduibushudaojiasha-2484162.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

@@ -68,23 +68,13 @@ Tech giants have urged organisations to beef up cyber-security measures over fea
 
 
 ---
-## Two charged after girl, 11, dies crossing Channel
+## Footballer Christian Eriksen retires five years after on-field cardiac arrest
 
 *2026-12-09*
 
-The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.
+Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
 
-> 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
-
-*2026-12-09*
-
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
-
-> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Footballer Christian Eriksen retires five years after on-field cardiac arrest](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +88,23 @@ It comes ahead of the government-commissioned review into the adult care sector,
 
 
 ---
-## Hacking suspects face online curbs in UK cyber crime action plan
+## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 *2026-12-09*
 
-Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
 
-> 原文出處：[Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two charged after girl, 11, dies crossing Channel
+
+*2026-12-09*
+
+The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.
+
+> 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -218,13 +218,13 @@ Water pollution tests carried out along the Thames show E.coli spikes over the l
 
 
 ---
-## Footballer Christian Eriksen retires five years after on-field cardiac arrest
+## Hacking suspects face online curbs in UK cyber crime action plan
 
 *2026-12-09*
 
-Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
+Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.
 
-> 原文出處：[Footballer Christian Eriksen retires five years after on-field cardiac arrest](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
