@@ -1,8 +1,8 @@
 ## 严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F212c188bcfa5d45a4ff37b862185ab3b6b191cdc23f1b&q=75)
+![圖片](https://web14.bernama.com/storage/photos/212c188bcfa5d45a4ff37b862185ab3b6b191cdc23f1b)
 
 （布城9日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米说，鉴于大马执法单位仍在调查7名持械菲律宾公民昨天在沙巴拿笃海域被捕事件，我国政府尚未决定是否就此事向菲律宾发出外交照会。
 
@@ -22,7 +22,7 @@
 
 他提到，国际航班方面取得正面进展，来自乌兹别克斯坦、哈萨克斯坦及波兰等等数个国家的国际航空公司，已开通或计划直飞浮罗交怡的航线。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium&q=75)
+![圖片](https://web14.bernama.com/storage/photos/e4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium)
 
 > 原文出處：[严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会](https://bernama.com/man/news.php?id=2645922)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -30,9 +30,9 @@
 ---
 ## 陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186&q=75)
+![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186)
 
 （布城9日马新社讯）交通部长陆兆福今日重返岗位，首要任务是推动国家交通发展议程，包括确保东海岸铁路计划（ECRL）及柔新捷运系统（RTS Link）顺利运作。
 
@@ -66,11 +66,11 @@
 ---
 ## 张念群：数码平台须12至16小时删有害内容
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 张念群：数码平台须12至16小时删有害
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6f8bda5023a33214b66771d3f6ad6a256b18e12882a78&q=75)
+![圖片](https://web14.bernama.com/storage/photos/6f8bda5023a33214b66771d3f6ad6a256b18e12882a78)
 
 （吉隆坡9日马新社讯）通讯部副部长张念群指出，数码平台必须在12至16小时内删除或限制有害网络内容的访问权限，具体取决于2025年线上安全法令下的分类。
 
@@ -102,9 +102,9 @@
 ---
 ## 明年增聘400教师助理·派驻小学减轻教师负担
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F508ed8050be8b1aa05a63df577f724f76b18d271ecffc&q=75)
+![圖片](https://web14.bernama.com/storage/photos/508ed8050be8b1aa05a63df577f724f76b18d271ecffc)
 
 （吉隆坡9日马新社讯）教育部明年将增聘400名教师助理（MyPG）派驻小学，以减轻教师的非教学工作负担。
 
@@ -134,9 +134,9 @@
 ---
 ## 阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a&q=75)
+![圖片](https://web14.bernama.com/storage/photos/e4b09fd4d004fc542e37a982c4549c6a69b779c81b30a)
 
 （布城9日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，第二财长拿督斯里阿米尔韩沙将于本周五结束其部长及上议员任期，今日是他最后一次出席内阁会议。
 
@@ -176,9 +176,9 @@
 ---
 ## 柔警方获增设107职位·加强柔新捷运安全部署
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03&q=50)
+![圖片](https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03)
 
 （新山9日马新社讯）柔佛州总警长拿督阿都拉哈曼指出，公共服务局（JPA）已批准柔州警方增设107个新职位，以加强公共安全与秩序，应对预计于2027年2月全面运作的柔新捷运系统（RTS Link）。
 
@@ -212,11 +212,11 @@
 ---
 ## 通讯部：自2022年逾41万诈骗内容遭下架
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 通讯部：自2022年逾41万诈骗内容遭下
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&q=75)
+![圖片](https://web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de)
 
 （吉隆坡9日马新社讯）在2022年1月1日至今年11月30日期间，网络服务提供商根据大马通讯及多媒体委员会提出的申请，已下架41万813个涉及诈骗及冒充的内容。
 
@@ -248,9 +248,9 @@
 ---
 ## 通讯委会仍研究线上游戏风险 · 张念群：无意设特别执照要求
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3341f635ef3e45cca10fac443837f0e76b18d88831648&q=75)
+![圖片](https://web14.bernama.com/storage/photos/3341f635ef3e45cca10fac443837f0e76b18d88831648)
 
 （吉隆坡9日马新社讯）政府通过大马通讯及多媒体委员会仍在研究线上游戏服务风险，以及合适的监管方式。
 
@@ -288,9 +288,9 @@
 ---
 ## 通讯部：讥讽标签未能免责 · 散播诽谤内容可受法律对付
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9864cd86a88d135e0fe732599e2853f960557eb84db42&q=75)
+![圖片](https://web14.bernama.com/storage/photos/9864cd86a88d135e0fe732599e2853f960557eb84db42)
 
 （吉隆坡9日马新社讯）通讯部强调，冒充新闻网站及散播诽谤或虚假内容的社交媒体帐号管理人，尽管使用讥讽或诙谐模仿的标签，也不能免于被采取法律行动。
 
@@ -324,11 +324,11 @@
 ---
 ## 重新安排明年开学日期·法丽娜促家长提早规划
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 重新安排明年开学日期·法丽娜促家长提早规划
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F50cf0eb2ea6ac418632d7c450e8523906b18b3ee50405&q=75)
+![圖片](https://web14.bernama.com/storage/photos/50cf0eb2ea6ac418632d7c450e8523906b18b3ee50405)
 
 （吉隆坡9日马新社讯）教育部长拿督斯里法丽娜指出，鉴于2026年马来西亚教育文凭（SPM）考试部分科目重新安排考试日期，该部已安排好2027年新学年开学日期，以确保学生学习不受影响。
 
@@ -356,9 +356,9 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 罗芝雅即日起任通讯部秘书长
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F110730e56dd2db5499c087e485365b876b18ae9c170ce&q=75)
+![圖片](https://web14.bernama.com/storage/photos/110730e56dd2db5499c087e485365b876b18ae9c170ce)
 
 （布城9日马新社讯）国内贸易及生活成本部（国内贸易发展）副秘书长拿督罗芝雅受委为通讯部秘书长，即日起生效。
 
@@ -386,11 +386,11 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
 
-*2026-12-08｜BERNAMA*
+*BERNAMA*
 
 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6c7adfd93e2dda4091c072bcba7643ff6b17e540be433&q=75)
+![圖片](https://web14.bernama.com/storage/photos/6c7adfd93e2dda4091c072bcba7643ff6b17e540be433)
 
 （曼谷8日马新社讯）首相拿督斯里安华赞扬国家能源公司（TNB）团队的效率，在仅9分钟的短时间内成功处理孟沙班底主变电站今早发生火灾的事故。
 
@@ -420,11 +420,11 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 11个有组织犯罪集团遭瓦解 · 警方援引SOSMA逮捕143人
 
-*2026-12-08｜BERNAMA*
+*BERNAMA*
 
 11个有组织犯罪集团遭瓦解 · 警方援
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fca10323850a5d6a16aa7c6a809ddfbd66a86d098b346d&q=75)
+![圖片](https://web14.bernama.com/storage/photos/ca10323850a5d6a16aa7c6a809ddfbd66a86d098b346d)
 
 （吉隆坡8日马新社讯）大马皇家警察部队今年援引2012年国家安全罪行（特别措施）法令（SOSMA），逮捕涉及11个有组织犯罪集团的143名本地人，创下3年来的最高纪录。
 
@@ -462,9 +462,9 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信
 
-*2026-12-08｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75)
+![圖片](https://web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415)
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 
@@ -492,9 +492,9 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作
 
-*2026-12-08｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc30dba3306983e8ae90ef3aede095de36b176310da385&q=75)
+![圖片](https://web14.bernama.com/storage/photos/c30dba3306983e8ae90ef3aede095de36b176310da385)
 
 （多哈8日马新社讯）副首相拿督斯里阿末扎希指出，卡塔尔投资局（QIA）有意在马来西亚探索新的投资机会，尤其是医疗保健、农业及清真产业领域。
 
@@ -536,9 +536,9 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 扎希：大马愿与格鲁吉亚分享清真认证专业
 
-*2026-12-07｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845&q=75)
+![圖片](https://web14.bernama.com/storage/photos/57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845)
 
 （多哈7日马新社讯）副首相拿督斯里阿末扎希博士说，马来西亚愿与格鲁吉亚分享清真认证领域的专业知识，以探索两国新的合作机遇。
 
@@ -572,11 +572,11 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 第二财长：SJKP自2008年批近13万份申请
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 第二财长：SJKP自2008年批近13万份申请
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75)
+![圖片](https://web14.bernama.com/storage/photos/9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f)
 
 （吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 
@@ -606,7 +606,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium&q=75)
+![圖片](https://web14.bernama.com/storage/photos/e4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium)
 
 > 原文出處：[第二财长：SJKP自2008年批近13万份申请](https://bernama.com/man/news.php?id=2645994)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -614,9 +614,9 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 2022至今年9月制造业创逾33万工作
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40&q=75)
+![圖片](https://web14.bernama.com/storage/photos/58348c96414a0906b2ccdc9567647b425eda0418e0b40)
 
 （吉隆坡9日马新社讯）在2022年至今年9月期间，于投资、贸易及工业部和大马投资发展局（MIDA）监管下的制造业项目，一共创造33万9741个就业机会。
 
@@ -638,7 +638,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 YYForce 力争 2027 年泰国业务营收突破 1
 
@@ -660,7 +660,7 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://w
 
 SOURCE: YYForce Inc.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium&q=75)
+![圖片](https://web14.bernama.com/storage/photos/e4b09fd4d004fc542e37a982c4549c6a69b779c81b30a-medium)
 
 > 原文出處：[YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢](https://bernama.com/man/news.php?id=2645925)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -668,19 +668,19 @@ SOURCE: YYForce Inc.
 ---
 ## J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
-*2026-12-09｜BERNAMA*
+*BERNAMA*
 
 J&T Express 吉兰丹转运中心启用 包裹处
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7&q=75)
+![圖片](https://web14.bernama.com/storage/photos/f4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fea5f0d694e50617d9ce8ee7043c63b236b19019e9995e&q=75)
+![圖片](https://web14.bernama.com/storage/photos/ea5f0d694e50617d9ce8ee7043c63b236b19019e9995e)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4279f08971c7ac171524b37287eb97d6b1902002ca55&q=75)
+![圖片](https://web14.bernama.com/storage/photos/b4279f08971c7ac171524b37287eb97d6b1902002ca55)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdde45429aec81152cf7ed75b72ce21386b1902457d5e4&q=70)
+![圖片](https://web14.bernama.com/storage/photos/dde45429aec81152cf7ed75b72ce21386b1902457d5e4)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0239aabfc9028766ab7e9c4e91d86ad46b1902a210844&q=75)
+![圖片](https://web14.bernama.com/storage/photos/0239aabfc9028766ab7e9c4e91d86ad46b1902a210844)
 
 （哥打峇鲁9日马新社讯）J&T Express马来西亚在吉兰丹设立的新转运中心正式启用，预计可将当地包裹处理能力提升约140%，同时缩短包裹配送时间，进一步加强吉兰丹州的物流服务网络。
 

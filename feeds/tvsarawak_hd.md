@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg)
 
 （诗巫9日讯）砂盟柏拉旺区候选人拿督程明智表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里已听取诗巫人民对发展的诉求，并希望通过推动大型发展计划，让诗巫未来五年展现不一样的面貌。
 
@@ -22,7 +22,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-21.25.28.jpeg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.25.28.jpeg)
 
 （诗巫9日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年将继续以人民需求为优先，推动峇旺阿山经济发展与基础设施建设同步进行，让当地更好地融入诗巫整体发展。
 
@@ -48,7 +48,7 @@
 
 砂盟武吉阿瑟区候选人钱进一指出，砂拉越政府在砂总理拿督巴丁宜丹斯里阿邦佐哈里领导下，落实各项惠民政策时秉持不分种族原则，确保马来族、马兰诺族、伊班族及华族等各族砂子民，都能公平享有政府提供的福利与援助。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-21.28.28.jpeg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg)
 
 他说，砂政府与联邦政府在政策执行方面有所不同，砂政府强调不以种族作为援助与政策受惠的区分标准，而是希望所有砂子民都能获得公平对待。
 
@@ -70,7 +70,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-4.57.55-PM-7.jpeg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-4.57.55-PM-7.jpeg)
 
 （古晋9日讯）砂盟哥打圣淘沙区候选人叶耀星促请砂行动党候选人张健仁公布担任实旦宾区国会议员期间的服务成绩单，向选民交代所争取的联邦发展拨款及落实的工程项目，以实际工作成果接受公众检验。
 
@@ -112,7 +112,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F933346825_1724581615950966_2566329591770363642_n.jpg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/933346825_1724581615950966_2566329591770363642_n.jpg)
 
 （拿笃9日讯）大马陆军昨晚在沙巴拿笃海域展开安全行动时，发现一艘行踪可疑快艇，随即展开拦截及检查，扣留船上7名菲律宾籍人士，并起获6把枪械及多件装备。
 
@@ -132,7 +132,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png)
 
 BELAGA, 9 Dis: Pelaksanaan projek Program Transformasi Luar Bandar (RTP) memberi peluang kepada penduduk Kampung Data Kakus menikmati kediaman lebih selesa menerusi pembinaan rumah panjang baharu.
 
@@ -158,7 +158,7 @@ Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan 
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg)
 
 （古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
 
@@ -180,7 +180,7 @@ Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan 
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T112453.763.png&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T112453.763.png)
 
 BELAGA, 5 Dis: Peluang melanjutkan pengajian ke institusi pengajian tinggi tanpa perlu menanggung yuran menerusi Skim Pendidikan Tinggi Percuma Sarawak (FTES) menjadi harapan baharu kepada enam pelajar Sekolah Menengah Kebangsaan (SMK) Belaga untuk mengubah kehidupan keluarga masing-masing.
 
@@ -246,7 +246,7 @@ Mereka berharap peluang melanjutkan pengajian menerusi FTES dapat melahirkan leb
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261209_112338.jpg.jpeg&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261209_112338.jpg-scaled.jpeg)
 
 BINTULU, 9 Dis: Dua projek di bawah Program Transformasi Luar Bandar (RTP) dengan anggaran kos keseluruhan RM410,000 bakal dilaksanakan di kawasan Dewan Undangan Negeri (DUN) Tanjong Batu bagi menambah baik kemudahan awam dan menyokong aktiviti ekonomi golongan wanita.
 
@@ -270,7 +270,7 @@ Menurutnya, kemudahan berkenaan juga berpotensi membuka lebih banyak peluang kep
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T095543.115.png&q=75)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T095543.115.png)
 
 SUNGAI ASAP, BELAGA, 9 Dis: Penduduk Sungai Asap berharap sistem kumbahan di kawasan rumah panjang dapat ditambah baik berikutan masalah limpahan dan penyelenggaraan yang didakwa tidak dilakukan sejak 26 tahun lalu.
 

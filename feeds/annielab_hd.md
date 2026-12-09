@@ -4,7 +4,7 @@
 
 The string of lit firecrackers seen in the viral video did not cause the reported fire in Delhi. The footage was filmed in Bengaluru.
 
-![delhi fire title image](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-1.png&q=75)
+![delhi fire title image](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-1.png&q=75)
 
 On Nov. 9, an X account said a massive fire had broken out in Sangam Vihar, Delhi, with huge flames and thick smoke.
 
@@ -26,7 +26,7 @@ During Diwali, people light diyas, dress in new clothes, share sweets, and set o
 
 We identified the location through a road sign visible in the background of the video at 0:01. The sign names the area as Jakkasandra Ward in Bengaluru.
 
-![roadsign says Jakkasandra which is in Karnataka](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-2-e1796228561990.png&q=75)
+![roadsign says Jakkasandra which is in Karnataka](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-2-e1796228561990.png&q=75)
 
 We located and examined a higher-quality version of the video (archived here ), and it showed a billboard advertising a hair transplant clinic.
 
@@ -34,7 +34,7 @@ Searching for its name, Elite Clinic, in Jakkasandra, with the keyword “hair t
 
 In the video, the man holds up a full string of lit firecrackers and twirls with it performatively. When he is nearly finished, he throws the remaining firecrackers on the ground. It sparks and appears to burn out without igniting anything visible in the footage.
 
-![shows video filmed in karnataka](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-3-e1796229258816.png&q=75)
+![shows video filmed in karnataka](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-3-e1796229258816.png&q=75)
 
 Around the time the firecracker video went viral, other videos showing a building on fire in Sangam Vihar were also circulating.
 
@@ -42,7 +42,7 @@ We could not find any news coverage of the fire but managed to verify the locati
 
 According to one X post (archived here ), the fire broke out at a factory at about 10 p.m. on Diwali, Nov. 8.
 
-![fire in sangam vihar, north delhi](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-4-e1796229334918.png&q=75)
+![fire in sangam vihar, north delhi](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-4-e1796229334918.png&q=75)
 
 One Instagram video , posted around 10 p.m. local time, identified the location as Sangam Vihar Gali No. 5, near Wazirabad-Burari in North Delhi (postal code 110084).
 
@@ -70,7 +70,7 @@ The Independent also reported firework-related incidents in other Indian states,
 
 Viral posts suggested the winner condescendingly discussed Japan’s reliance on foreign workers, but his speech was a reflection on his regret over a past video and not about labor needs.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech_1_new.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech_1_new.png&q=75)
 
 Since mid-November, a short clip taken from an award-winning speech at a Japanese-language speech contest for non-native speakers has circulated on social media.
 
@@ -86,7 +86,7 @@ The viral clip takes his speech out of context. It shows only the opening of his
 
 In that opening, Nepali recalls his own past controversial statements and reflects on how his earlier social media remarks stirred anger online. The viral video omits that context and shows only the part where he repeated his past argument although the entire speech implies he no longer stands by it.
 
-![A screenshot from the full speech video of Bimal Nepali on stage](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech-2.jpg&q=75)
+![A screenshot from the full speech video of Bimal Nepali on stage](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech-2.jpg&q=75)
 
 Annie Lab found Nepali’s complete speech (archived here ) on the YouTube channel of the International Education Center, the contest’s co-organizer.
 
@@ -122,7 +122,7 @@ Nepali himself also posted on his TikTok page an excerpt from the contest and la
 
 Japan proposed easing some visa application requirements for certain age group, but the proposed measures have not been implemented and did not provide visa-free entry.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FJapan-Visa.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FJapan-Visa.png&q=75)
 
 On Oct. 25, a Japanese X user claimed that Chinese citizens aged 65 and older no longer need a visa to enter Japan. The post featured a photo of former Japanese Foreign Minister Takeshi Iwaya, suggesting it reflects a government policy.
 
@@ -156,7 +156,7 @@ It outlined visa application requirements for retirees, and advised applicants t
 
 The agency, 桂林光大国际旅游公司 (Guilin Guangda International Travel Company), appears on the consulate’s list of accredited travel agencies for visa application (archived here ).
 
-![Xiaohongshu travel agency validity](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fcomparison-e1795073305370.png&q=75)
+![Xiaohongshu travel agency validity](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fcomparison-e1795073305370.png&q=75)
 
 The agency’s Xiaohongshu profile also displayed business credentials. By scanning a QR code on one of the certificates, Annie Lab verified through China’s National Enterprise Credit Information Publicity System that the company was registered and active.
 
@@ -174,7 +174,7 @@ Meanwhile, the embassy’s guidance lists pension certificates and other financi
 
 The crowd did not chant against the vice president of the Philippines. The video was edited to include unrelated audio of protesters on Sara Duterte’s first day of impeachment trial.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FSaraHK-false-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FSaraHK-false-cover.png&q=75)
 
 A video posted on Facebook on Nov. 8 appears to show a crowd at an event in Hong Kong chanting “Sara Sara magnanakaw, magnanakaw si Sara (Sara Sara is a thief).”
 
@@ -194,13 +194,13 @@ We compared the viral clip with a photo posted by SMNI News on Facebook (archive
 
 At the 0:11 mark in the video, a green screen and several handheld Philippine flags are visible, which can be seen in the news photo as well.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage4-1-e1794882613130.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage4-1-e1794882613130.png&q=75)
 
 At 0:20 mark, a woman wearing a green top and a red hair tie appears in the video.
 
 She also appears in SMNI’s news photo. Some black chairs positioned along the right side of the venue, seemingly behind the woman, provide another matching detail.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage1-e1794882586987.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage1-e1794882586987.png&q=75)
 
 Annie Lab also reviewed SMNI News’ three-hour live stream recording of the event. We found no instance of the crowd chanting “Sara, Sara magnanakaw.”
 
@@ -216,7 +216,7 @@ At the 00:10 mark in the viral video, someone can be heard saying “isa pa,” 
 
 The same phrase and chant can be heard at the 0:09 mark in the July 6 protest video from Abante News.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-1.png&q=75)
 
 Overseas Filipino workers gathered outside the United Centre in Admiralty, where the Philippine Consulate is located.
 
@@ -234,7 +234,7 @@ Philippine media outlet Rappler also fact-checked the same claim and concluded t
 
 Deploying officers at the front of a march is part of their duty to maintain public order and manage demonstrations.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage6-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage6-1.png&q=75)
 
 On Oct. 25, an X post in Spanish claimed that French police officers had joined the demonstrators and walked with them at the front of a protest march.
 
@@ -248,7 +248,7 @@ The caption describes the event as an authorized protest on Oct. 24 against risi
 
 Annie Lab geolocated the viral video to 3 Boulevard Poniatowski in Paris. The location matches part of the protest route reported by Sortir à Paris , a popular online guide for leisure activities in the city.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage2-e1794550391281.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage2-e1794550391281.png&q=75)
 
 Two days before the protest, President Emmanuel Macron announced additional security measures and curfews ahead of expected demonstrations initiated by “groups without legitimacy.”
 
@@ -258,7 +258,7 @@ Officers from France’s Republican Security Companies (Compagnies Républicaine
 
 The CRS specializes in maintaining public order and is best known for riot and crowd control, according to the national newspaper Le Monde (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage3.png&q=75)
 
 A YouTube video from the channel “ Chris Must List RAW ” shows CRS officers lined up with riot shields and helmets. At 28:28 , markings such as “1b” and “2b” are visible on the backs of their uniforms.
 
@@ -266,11 +266,11 @@ At 26:28 , 26:50 , and 28:53 , officers can be seen walking in formation at the 
 
 “Everything seems fairly organized at this point. Police presence is very high. I haven’t seen any military at all. No tanks, no vehicles of that nature,” the content creator says in the video.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
 
 At 59:32 , four police officers are seen arresting a person wearing a black hoodie. A group of protesters are seen throwing tear gas on the streets a few minutes before this happened.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage7-e1794550797759.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage7-e1794550797759.png&q=75)
 
 A separate YouTube livestream by CNBC shows the march from the front.
 
@@ -292,7 +292,7 @@ Annie Lab contacted the Paris Police Prefecture by phone and email, with assista
 
 A police representative acknowledged the receipt of our email and said the request was being processed but gave no estimate of when a response would be available.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage4.png&q=75)
 
 A similar claim circulated in France in 2021 after footage of demonstrations against COVID-19 health pass requirements showed police officers at the front of a march.
 
@@ -304,7 +304,7 @@ According to the Directorate of Legal and Administrative Information , French pu
 
 Euronews reported that on Sept. 4, Nunez met with three police unions that complained about handling of their budget requests. About two weeks later, French police officers protested in Paris as led by Alliance Police Nationale union.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage8.png&q=75)
 
 Alliance Police Nationale posted a compilation of photographs on Facebook on Sept. 15. In another Facebook post, the union expressed support in French for colleagues deployed during the Oct. 24 protests.
 
@@ -318,7 +318,7 @@ Alliance Police Nationale posted a compilation of photographs on Facebook on Sep
 
 Annie Lab traced the two images to photographs on a travel website. Comparisons with the originals, and also AI watermark detection results, indicate the ham was digitally added.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_Hams_cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_Hams_cover.png&q=75)
 
 On Oct. 22, an X user shared two images purportedly showing shops in France displaying pork and ham outside their storefronts. The post in Korean claimed that shop owners were hanging the meat to prevent looting or damage amid ongoing protests in the country.
 
@@ -326,7 +326,7 @@ The post received more than 9,900 likes and 2,800 reposts. Similar claims using 
 
 However, the two images are manipulated, with pork and ham digitally added to authentic photographs. Annie Lab traced them to images in two different articles (archived here , and here ) published by the travel website Blonde Voyage Nashville before the claims began circulating.
 
-![The altered image (left), with a red square highlighting an inconsistent reflection, compared with the original photo (right).](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_2.png&q=75)
+![The altered image (left), with a red square highlighting an inconsistent reflection, compared with the original photo (right).](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_2.png&q=75)
 
 Annie Lab found the original photograph of the first shop, Marin Montagut , in a travel blog article published on Nov. 18, 2024, according to the page’s HTML code. The shop is located at 48 Rue Madame, 75006 Paris, France.
 
@@ -334,7 +334,7 @@ The matching camera angle, storefront displays, and window reflections indicate 
 
 In the altered version, the shop’s nameplate also appears to reflect hanging ham, although none is visible directly in front of it.
 
-![Screenshot of the SynthID Detector result for the altered image, where SynthID was detected.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_3-1.png&q=75)
+![Screenshot of the SynthID Detector result for the altered image, where SynthID was detected.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_3-1.png&q=75)
 
 Google Deepmind’s SynthID Detector indicated that the image had been edited using Google AI.
 
@@ -342,11 +342,11 @@ SynthID watermarks embedded in AI-processed audio-visual content are imperceptib
 
 The second image shows Maison Brémond 1830 at 8 Cr du Commerce Saint-André in Paris . We found the original storefront photograph in another article on the same travel blog website, published on Jan. 3 this year.
 
-![The second altered image (left) compared with its original photo (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_4-e1793773957926.png&q=75)
+![The second altered image (left) compared with its original photo (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_4-e1793773957926.png&q=75)
 
 The items displayed inside the shop are identical in both images, and the sign outside is in the same position and at the same angle. The original photograph does not show ham hanging outside.
 
-![Screenshot of SynthID Detector result for the version found on Instagram, where SynthID was detected.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2569-11-04-at-15.18.31.png&q=75)
+![Screenshot of SynthID Detector result for the version found on Instagram, where SynthID was detected.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2569-11-04-at-15.18.31.png&q=75)
 
 SynthID Detector returned an uncertain result for the second image downloaded from X. However, it detected a SynthID watermark in a less-compressed version of the same image we found on Instagram .
 
@@ -376,7 +376,7 @@ Full Fact examined several viral claims about the protests involving AI-generate
 
 The footage shows an anti-NATO, pro-Palestinian protest in Montreal, Canada, on Nov. 22, 2024. It is not recent and has nothing to do with the unrest in France.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-1.png&q=75)
 
 An X account posted a video on Oct. 21 purportedly showing masked demonstrators during a recent protest in Montreal, Canada. The Portuguese-language post claimed the video showed recent unrest in the city following protests in France.
 
@@ -386,7 +386,7 @@ However, this claim is misleading.
 
 Annie Lab traced the footage to an anti-NATO, pro-Palestinian protest in Montreal on Nov. 22, 2024. Canada’s national daily, The Globe and Mail, published the same vido the next day, showing protesters setting off what appears to be red smoke bombs and smashing windows.
 
-![2024 montreal protest video clips](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-2.png&q=75)
+![2024 montreal protest video clips](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-2.png&q=75)
 
 The protest took place during the 70th annual session of the NATO Parliamentary Assembly, held in downtown Montreal from Nov. 22 to 25, 2024. According to the NATO website , delegates discussed the war in Ukraine and global challenges to Euro-Atlantic security, among other issues.
 
@@ -414,7 +414,7 @@ AFP Canada recently fact-checked the same claim and added further information re
 
 The video shows Silver Beach in Cuddalore, Tamil Nadu, India. Canadian and U.S. fisheries records do not support claims of an imminent collapse in the lake’s salmon population.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_11.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_11.jpg&q=75)
 
 On Sept. 23, an X account posted a video showing a Hindu idol immersion ritual on a beach strewn with debris. It claimed that the clip depicts Lake Ontario and warned that the lake’s salmon population would soon become extinct “because of Indians.”
 
@@ -434,13 +434,13 @@ The account owner confirmed to Annie Lab that the immersion ritual took place at
 
 We then geolocated the beach using Google Maps Street View . A distinctive circular structure in the background of the footage matches one visible on the beach in Street View imagery.
 
-![Comparison between the video posted on X and Google Maps Street View imagery of Silver Beach](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_2.jpg&q=75)
+![Comparison between the video posted on X and Google Maps Street View imagery of Silver Beach](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_2.jpg&q=75)
 
 Indian news outlet TV9 Tamil reported on Facebook (archived here ) that a Grand Vinayagar idol immersion took place at Silver Beach on Sept. 16.
 
 The Instagram account @villupuramkingdom posted another video from the event the same day (archived here ). The same background structures appear in both videos, indicating they were recorded at the same ceremony.
 
-![Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3.jpg&q=75)
+![Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3.jpg&q=75)
 
 No available evidence supports the claim that Lake Ontario’s salmon will soon become extinct because of the practice.
 
@@ -470,7 +470,7 @@ Hindu communities in Canada celebrate Ganesh Chaturthi, often with festivals tha
 
 Ganesh Visarjan, the immersion ceremony that concludes the festival, is held at home or at designated public locations, including sites near Lake Ontario such as Toronto and Mississauga.
 
-![Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4.jpg&q=75)
+![Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4.jpg&q=75)
 
 For example, the Hindu Sabha Temple in Brampton, Ontario, held its annual Ganpati Mahotsav from Sept. 14 to 20. Ganpati is another name for Ganesha.
 
@@ -488,7 +488,7 @@ Such immersions generally require permission from authorities. A member of a Hin
 
 Official data shows most visas granted to Indian nationals are for short-term stays. Available Irish data does not support the claim that Indian migration exceeded births to Irish mothers.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20260929_Ireland-Visa_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20260929_Ireland-Visa_1.png&q=75)
 
 On Sep. 23, Michael O’Keefe, an Irish activist known for his anti-immigration stance with more than 240,000 followers on X, posted that Irish towns and villages were “looking like India all of a sudden.”
 
@@ -514,7 +514,7 @@ DOJHAM’s dataset breaks down visa decisions by nationality from 2017 to Aug. 3
 
 Of those grants, 29,830 were short-stay visas and 8,276 were long-stay visas.
 
-![Ireland visa trends for Indian nationals](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIreland-visa-1-e1791776591863.png&q=75)
+![Ireland visa trends for Indian nationals](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIreland-visa-1-e1791776591863.png&q=75)
 
 In an email to Annie Lab, DOJHAM said its visa team and Freedom of Information Unit treat the dataset as their “single source of truth” for administrative visa statistics.
 
@@ -560,7 +560,7 @@ In February 2025, The Irish Times reported that Musk had engaged with and amplif
 
 The video compilation shows clashes during a February 2025 demonstration. It resurfaced with an unverified claim of a mass protest in the Greek capital.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_1-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_1-1.png&q=75)
 
 On Sept. 29, a video purportedly showing a large riot in Athens, Greece, was posted on X. Part of the caption read, “The Greek capital is on fire —people everywhere have simply had enough,” implying that the protest took place shortly before the video was uploaded.
 
@@ -578,11 +578,11 @@ The first scene (0:00 – 0:03) shows a fireball exploding behind a stone wall i
 
 A keyword search for that day’s clashes led to an ABC News video that includes a clip showing the same explosion at the same location from another angle.
 
-![Riots in Athens in 2025 by an X user and ABC news](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_2.png&q=75)
+![Riots in Athens in 2025 by an X user and ABC news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_2.png&q=75)
 
 Annie Lab also found a Getty Images photo (archived here ) taken during the protest that shows a man who appears in the video’s third scene, wearing dark pants, a heavy black jacket with white stripes on the sleeves, and a black ski mask.
 
-![Comparing between the viral protest video on X and the Getty Images of 2025](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_3.png&q=75)
+![Comparing between the viral protest video on X and the Getty Images of 2025](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_3.png&q=75)
 
 The most recent protests Annie Lab found in Athens before the video was posted on X took place on Sept. 16.
 
@@ -590,7 +590,7 @@ According to the Greek outlet Millet News (archived here ), students and civil s
 
 Reuters published photographs of public-sector workers protesting against the constitutional revisions that day.
 
-![Screeshot of Reuters' reporting for 2026 September 16 protest](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75)
+![Screeshot of Reuters' reporting for 2026 September 16 protest](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75)
 
 We found no news coverage of clashes of a similar scale around the time of the post.
 
@@ -606,7 +606,7 @@ Other clips from February 2025 protests have also been shared misleadingly as re
 
 The footage dates back to Dec. 2, 2023. The clip has gone viral again as Scottish lawmakers debate tightening restrictions on companies linked to the Israeli military.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_1.png&q=75)
 
 On Sept. 11, American political commentator Jackson Hinkle posted a video on X (archived here ) that he said showed a pro-Palestinian march in Scotland, describing it as a “massive protest” and suggesting the footage was recent, with the word “new” in the caption.
 
@@ -622,15 +622,15 @@ We also found a notice about the same protest from the U.S. Embassy and Consulat
 
 One photo on Alamy shows protesters in front of Bank of Scotland Private Banking , about 170 meters from where the viral video was originally filmed.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_2-e1790150672746.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_2-e1790150672746.png&q=75)
 
 After geolocating the exact area of the protest using the street view available on Google Maps, we determined that the video was taken at The Mound, next to the National Galleries of Scotland.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_4-e1790151329844.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_4-e1790151329844.png&q=75)
 
 The placards in the viral video also match those seen in the 2023 demonstration. The most prominent posters read “Stop the massacre” under the word “Gaza” and “CEASEFIRE NOW! STOP THE GENOCIDE” all in caps.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_3-e1790150983742.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_3-e1790150983742.png&q=75)
 
 In September 2025, Scottish First Minister John Swinney announced that arms companies supplying the Israel Defense Forces would be barred from receiving Scottish government grants and investment support (archived here ).
 
@@ -648,7 +648,7 @@ For example, on Sept. 9, a small group of pro-Palestinian demonstrators gathered
 
 A freelance journalist posted a video of the same event on Instagram (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260915_Scotland-Protest_5.png&q=75)
 
 On Sept. 21, the Scottish Trades Union Congress released a statement (archived here ) calling for Construcciones y Auxiliar de Forrocarriles S.A (CAF) to be removed from the shortlist of bidders for a new ScotRail suburban train fleet.
 
@@ -664,7 +664,7 @@ The STUC cited CAF’s role in expanding the Jerusalem Light Rail system into il
 
 The viral image associating Xi with the Republic of China (Taiwan) was a news photo taken and distributed by Agence France-Presse (AFP). The wording was subsequently amended to the full country nam…
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.33.10.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.33.10.png&q=75)
 
 Chinese President Xi Jinping made a two-day state visit to Egypt on Sept. 1 and 2, his first trip to Cairo in a decade, as the two countries marked 70 years of diplomatic relations amid rising tensions in the Middle East.
 
@@ -676,17 +676,17 @@ It lacks the word, “الشعبية (the People’s)” to make “جمهوري
 
 Although some AI detection tools identified the image as likely fabricated, Annie Lab can confirm that the image is authentic.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.38.19.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.38.19.png&q=75)
 
 The photo was taken by AFP’s Khaled Desouki and widely included in the news coverage by media outlets such as France 24 , Radio France Internationale , and CNN Arabic .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.41.01.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2FScreenshot-2026-09-07-at-15.41.01.png&q=75)
 
 Annie Lab also found a video clip posted by Office of the Commissioner of Ministry of Foreign Affairs of China in Macao on Facebook (archived here ) that shows the same digital billboard without the word “الشعبية (the People’s)” in the message.
 
 This footage appears to have been taken at the same location at a different time, as indicated by the temperature reading shown above the billboard.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fcomparison.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2Fcomparison.png&q=75)
 
 The AFP dates the photograph to Aug. 31, a day before Xi’s arrival.
 
@@ -696,7 +696,7 @@ Another video taken by Russian news agency Sputnik on Sept. 1 and a photo publis
 
 Annie Lab reviewed Egyptian news reporting and formal communication material discussing the visit, and they all referred to Xi with the full official title, “رئيس جمهورية الصين الشعبية (president of the People’s Republic of China).”
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name](https://annielab.org/2026/09/07/verified-cairo-billboard-to-welcome-xi-jinping-initially-omitted-peoples-from-chinas-name/)｜授權：CC BY-ND 4.0
 
@@ -708,7 +708,7 @@ Annie Lab reviewed Egyptian news reporting and formal communication material dis
 
 Aviation records do not confirm a jetliner incident matching the video’s description. The clip was made using an AI tool.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-cover.png&q=75)
 
 A viral X post published in Hindi on Aug. 5 claimed that a passenger plane was forced to make an emergency landing on a highway after an in-flight emergency in the U.S. state of Georgia.
 
@@ -728,11 +728,11 @@ Its caption falsely said a Boeing aircraft had overshot a runway in Atlanta, Geo
 
 We have identified multiple signs of AI generation, including physical impossibilities, visual distortions, and inconsistent lighting and shadows.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-1.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-1.jpg&q=75)
 
 During the alleged crash landing, the aircraft’s right landing gear bends unnaturally.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-2.jpg&q=75)
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
@@ -740,7 +740,7 @@ The aircraft’s windows vary in shape and size along the fuselage.
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-4.png&q=75)
 
 The traffic sign on the right side of the highway resembles a Type 3 Right Object Marker (OM3-R) used in the United States.
 
@@ -752,7 +752,7 @@ A standard Type 3 Object Marker is a vertical rectangle measuring 12 by 36 inche
 
 However, the sign in the video appears wider and closer to a 1:2 width-to-height ratio, suggesting that it may be an inaccurately generated element.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-5.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-5.jpg&q=75)
 
 From 0:08 to 0:09, the aircraft disappears entirely after the explosion. In a real crash, aircraft debris would typically remain visible through the smoke.
 
@@ -762,7 +762,7 @@ We find the steady camera framing also implausible. A bystander near a crashing 
 
 This camera angle resembles other AI-generated plane crash videos ( here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-6.png&q=75)
 
 A Hive AI detector analysis (archived here ) assessed the video as likely AI-generated and suggested that it may have been created using Sora 2, OpenAI’s video-generation model. The result is consistent with other videos uploaded by the same creator.
 
@@ -784,7 +784,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 这段视频似乎是以朝鲜最高领导人金正恩和夫人李雪主2018年视察一個渔场的照片为基础制作的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage8.png&q=75)
 
 8月3日，一个粉丝量超22.8万的X平台（前称推特）账号发帖， 声称 视频中一名身穿军装的男子接近朝鲜最高领导人金正恩的夫人李雪主，并试图在视察期间与其自拍。该帖称金正恩“死死地盯着他”，而李雪主则用“乞求的眼神”看着金正恩。帖子还调侃地询问这名男子后来的处境。
 
@@ -796,7 +796,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 金正恩和李雪主在网传影片中的着装、以至室内布局和其他物品，均与八年前金正恩视察朝鲜黄海南道的三泉鲇鱼厂时拍摄的照片一致。这些照片于2018年8月6日向外国媒体发布。根据朝鲜国家通讯社 朝鲜中央通讯社 、以及 韩国联合通讯社 （在 此处 和 此处 存档）报道，李雪主当时在随行人员之列。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6-1.png&q=75)
 
 官方照片中，金正恩戴着一顶宽檐帽，身穿白色汗衫与灰色长裤，李雪主则身着褐灰色西装套裙。两人的着装与网传视频中的一致。
 
@@ -808,7 +808,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 在视频的11至12秒之间，李雪主的右手中凭空出现了一个银白色物品，而在几秒前她的手中空无一物。Annie Lab在官方新闻照片中并未发现此物。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1)
 
 视频中“自拍者”戴的筒帽，其帽徽两侧都缺少红色竖条纹；而在 朝鲜日报 的照片中，同一人的帽子上明显有这些条纹。
 
@@ -822,15 +822,15 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 视频中所谓的自拍者，与韩国媒体 朝鲜日报 和 韩联社 （在 此处 和 此处 存档）发布的金正恩2018年视察照片中的男子高度相似。和被指冒犯自拍的男子报道并未提及该名男子的名字
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage4-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage4-1.png&q=75)
 
 亲朝网站 Explore DPRK （在 此处 存档）转发同一次视察的照片中可见，多数随行官员佩戴大檐帽，该男子是少数头戴圆筒帽而身穿制服的人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-2.png&q=75)
 
 根据韩国媒体的报道，金正恩曾于 2015 、 2017 及2018年（在 此处 以及 此处 存档）三次访问三泉鲇鱼厂，而该男子在历次视察的新闻照片中均有出现，但报道未曾提及其姓名。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage9.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage9.png&q=75)
 
 > 原文出處：[虚假：网传军服男子与李雪主自拍视频疑似AI生成](https://annielab.org/2026/08/25/%e8%99%9a%e5%81%87%ef%bc%9a%e7%bd%91%e4%bc%a0%e5%86%9b%e6%9c%8d%e7%94%b7%e5%ad%90%e4%b8%8e%e6%9d%8e%e9%9b%aa%e4%b8%bb%e8%87%aa%e6%8b%8d%e8%a7%86%e9%a2%91%e7%96%91%e4%bc%bcai%e7%94%9f%e6%88%90/)｜授權：CC BY-ND 4.0
 
@@ -842,7 +842,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 No verified information supports the claim that Iran recently struck Ben Gurion Airport. The video was posted before a later missile-related incident at the airport.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-cover.png&q=75)
 
 On Aug. 9, an X account named “Iran Mil Updates” posted a video , claiming it shows Iran bombed the Ben Gurion Airport, Israel’s main international airport near Tel Aviv.
 
@@ -860,13 +860,13 @@ The video comprises five clips that allegedly show an Iranian attack on the airp
 
 The first clip shows an airport apron being bombed.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-1.png&q=75)
 
 A streetlight pole in the viral video is plain grey. By contrast, photos available on Google Maps and Getty Images show red-and-white poles at Ben Gurion Airport.
 
 The design of the streetlights is also different.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-2-e1787544062859.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-2-e1787544062859.png&q=75)
 
 At the 0:06 mark, an airbridge is visible as the first explosion appears in the distance, suggesting the footage was filmed near the terminal.
 
@@ -876,7 +876,7 @@ The second clip shows several people, some wearing reflective safety vests, runn
 
 From 0:10 to 0:13, the footage shows a parked truck near single-story buildings.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-3.png&q=75)
 
 At 0:13, the light fixture appears detached from the pole next to a building and seems to unnaturally extend, or bleed, downward.
 
@@ -898,7 +898,7 @@ There is a large gap (highlighted in blue) between the right side of the door an
 
 The video also contains apparent inconsistencies in the workers’ clothing.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-6.png&q=75)
 
 In the corridor scene, a ground staff member wears a yellow safety vest and a dark beanie.
 
@@ -906,7 +906,7 @@ At 0:19, the same person is wearing shorts and a watch on his right wrist.
 
 Three seconds later, he appears to be wearing tights underneath the shorts, while the watch and his wrist are visibly distorted.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-7.png&q=75)
 
 The back of the vest in the footage bears the word “FLORA” in capital letters. Annie Lab was unable to find any connection between that name and airport services companies or airport operations.
 
@@ -928,7 +928,7 @@ The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addres
 
 *2026-08-17*
 
-![The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_cover.png&q=75)
+![The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_cover.png&q=75)
 
 In late July, Lewis Herms, a California gubernatorial candidate who r an with no party preference in the state’s June 2026 primary, claimed in a video that a reaction between liquid mercury and metallic aluminum can occur inside people after vaccination.
 
@@ -958,7 +958,7 @@ The aluminum then reacts with oxygen and moisture in the air, producing fibrous 
 
 The clip has since been reposted across social media platforms, often without its original narration (examples here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_image1-e1786942898254.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_image1-e1786942898254.png&q=75)
 
 The reaction in the video involves elemental aluminum (Al 0 ), or aluminum metal, and elemental liquid mercury (Hg 0 ), a liquid metal.
 
@@ -1026,7 +1026,7 @@ In October 2022, MyGoPen published a fact-check addressing claims about thimeros
 
 The digitally altered footage appears to be based on photographs from a 2018 event attended by North Korean leader Kim Jong Un and his wife Ri Sol Ju
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_cover.png&q=75)
 
 An X account with more than 228,000 followers posted a video on Aug. 3 claiming that it shows a man in military uniform approaching, and attempting to take a selfie with, Ri Sol Ju, the wife of the North Korean leader Kim Jong Un.
 
@@ -1042,7 +1042,7 @@ The clothing worn by Kim and Ri in the viral video, as well as the room layout a
 
 Photos of Kim’s inspection visit were distributed to the foreign press on Aug. 6, 2018. The North Korean news agency Korean Central News Agency and South Korea’s Yonhap News Agency (archived here and here ) reported that Ri was among the delegates.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image-1.png&q=75)
 
 Kim wore a wide brim hat, a white undershirt, and gray trousers, while Ri wore a dark gray skirt suit. Their outfits are identical to those shown in the viral footage.
 
@@ -1060,7 +1060,7 @@ Between 11 and 12 seconds, a silver object appears in Ri’s right hand even tho
 
 Annie Lab found no such object in Ri’s hand in the news photos.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3.gif&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3.gif&q=1)
 
 The kepi-style service cap worn by the purported selfie-taker lacks vertical red stripes on either side of the emblem in the video.
 
@@ -1074,21 +1074,21 @@ His face remains blurred throughout the video, and Annie Lab could not find a si
 
 The Korean word “계속” (continue) is seen written on a red banner behind Ri at the beginning of the video, but the text disappears 12 seconds after the uniformed man approaches her.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=75)
 
 The purported selfie-taker resembles a man visible in photographs published by the Chosun Daily and Yonhap (archived here and here ) from the 2018 visit.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image6.png&q=75)
 
 The man wearing a kepi-style service cap stands out because many other officials shown in the photos published by pro-North Korea website Explore DPRK (archived here ) wore wide-topped dress caps.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image7.png&q=75)
 
 Korean media reports indicate that the North Korean leader visited the Samchon Catfish Farm in 2015 , 2017 , and 2018 (archived here and here ).
 
 The same man appeared in news photographs from each visit, although he was not identified in the reports.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image8.png&q=75)
 
 > 原文出處：[False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated](https://annielab.org/2026/08/14/false-video-of-man-taking-a-selfie-with-ri-sol-ju-is-manipulated-likely-ai-generated/)｜授權：CC BY-ND 4.0
 
@@ -1100,7 +1100,7 @@ The same man appeared in news photographs from each visit, although he was not i
 
 The image follows a social media trend and was created by AI tools. Japan’s microchip pet registration system does not require a photo of the animal.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_1.png&q=75)
 
 An image featuring portraits of a cat with different facial expressions has been circulating widely in recent months. It is often shared as an official Japanese government guide for photos required on a “pet license.”
 
@@ -1122,7 +1122,7 @@ The ministry issues a certificate that includes information such as the microchi
 
 (Note: The pet microchip registration website is not accessible with IP addresses outside of Japan; Annie Lab linked to an archived version of the site on Wayback Machine as a reference.)
 
-![Cat ID-photo image from the original Instagram post contains digital watermarks indicating it was generated using OpenAI tools.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_4-e1786596855402.png&q=75)
+![Cat ID-photo image from the original Instagram post contains digital watermarks indicating it was generated using OpenAI tools.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_4-e1786596855402.png&q=75)
 
 The viral image originated from an Instagram post on July 24 by the Japanese account @kurumarerunogasuki, which documents the daily life of a kitten named Kurumi (くるみ) (archived here ). Kurumi’s coat color and pattern resemble those in the purported ID photo instruction.
 
@@ -1140,7 +1140,7 @@ The first category features a serious, forward-facing photo resembling a passpor
 
 A local cat-identification initiative by five distinct local municipalities of Amami Oshima island (奄美大島) in Kagoshima prefecture (鹿児島県) may have contributed to confusion over the claim.
 
-![Pet owners can choose one of the five colors for the card issued by local municipalities (Source: Amami city official website)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_2.png&q=75)
+![Pet owners can choose one of the five colors for the card issued by local municipalities (Source: Amami city official website)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_2.png&q=75)
 
 The Maninchi (archived here ) reported that in April 2023, local authorities on the island of Amami-Oshima began issuing photo-bearing cat cards.
 
@@ -1148,7 +1148,7 @@ The program covers five sparsely populated municipalities on the island: the cit
 
 Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards were once issued in 2020 to promote the microchip program, but those ID cards were for social media sharing and not part of official documentation.
 
-![Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa prefecture for promotion (Source: SoraNews24)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
+![Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa prefecture for promotion (Source: SoraNews24)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
 
 > 原文出處：[Viral cat photo ID guide is a meme, not a Japanese pet license requirement](https://annielab.org/2026/08/13/viral-cat-photo-id-guide-is-a-meme-not-a-japanese-pet-license-requirement/)｜授權：CC BY-ND 4.0
 
@@ -1160,7 +1160,7 @@ Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards wer
 
 Annie Lab翻查歷年的衛星圖片、照片及工程學術文章，發現所謂「裂痕」實為一條存在至少20多年的樓梯，而非結構缺陷。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-cover.png&q=75)
 
 7月18日， Facebook 有用戶發文，聲稱位於中國長江上游的大型水利工程三峽大壩，主壩出現「巨大橫向裂痕」，正在不斷惡化擴大，且流出鏽水。
 
@@ -1176,29 +1176,29 @@ Annie Lab翻查歷年的衛星圖片、照片及工程學術文章，發現所�
 
 該帖文的衛星圖片擷取自 Google地圖 ，座標為 北緯30°49’07.23″，東經110°59’54.77″ ；該位置上的標籤和其他特徵都與網圖相符。根據Google地球的資料，這張最新衛星圖片攝於 2024 年。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
 
 三峽大壩 的兩岸大壩設有發電機組，其中左廠房有14台，右廠房則有12台。
 
 為了精確定位深色痕跡在壩體上的位置，Annie Lab參考了由項目工程師 王小毛 、 徐麟祥 和 廖仁強 撰寫的《 三峽工程大壩設計 》，文中簡介大壩的總體布置及壩段位置。比對文中的布置示意圖和實際衛星影像，可見深色痕跡位於右廠房23號與24號壩段之間的下游壩面。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-2.png&q=75)
 
 《每日經濟新聞》旗下財經科普帳號「直男財經」今年3月在 抖音 （ 備份連結 ）上載一段採訪大壩內部的影片，其中主持由4分13秒開始介紹水壩的右岸電站。在4分22秒及23秒的鏡頭中，均可清晰看見24號壩段上方有一段樓梯，包括梯級和扶手，下方還連接一段垂直爬梯，證明深色痕跡並非裂痕。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-e1785827423484.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-e1785827423484.png&q=75)
 
 翻查Google地球歷史影像，除了廣傳的 2024年 影像，衛星在 2009年 、 2014年 和 2018年 影像都在大壩同一位置拍攝到相關樓梯。右岸廠房以及整個大壩的建設於 2006年 完工。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-e1785836358664.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-e1785836358664.png&q=75)
 
 Annie Lab也在 Getty Images 和 Flickr 找到攝於2008年的照片，有關階梯在圖中清晰可見。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7-e1785836405227.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7-e1785836405227.png&q=75)
 
 Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩內部的廊道相連。由中國工程院院士、長江設計集團首席科學家 鈕新強 撰寫的文章《 三峽工程水工建築物關鍵技術 》顯示，大壩主體內有多個廊道；根據文中標記廊道位置的示意圖，該樓梯可能是用作通往其中兩條高程相若的廊道（見下圖；以橙色和黃色箭頭標記）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6-e1785828916162.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6-e1785828916162.png&q=75)
 
 根據美國內政部的混凝土重力壩設計手冊 （ Design Manual For Concrete Gravity Dams ），廊道通常用作灌漿、排水和檢查等，與李焯芬所指的用途相符。
 
@@ -1220,7 +1220,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 经核查，西湖区公安分局的官方账号并未发布网传通报；通报中出现的商场实际位于上城区，而非该分局的辖区。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-1.png&q=75)
 
 7月27日，一条 X平台（前称推特）的帖子 声称“中国警方以煽颠罪处置”早前广东揭阳“旺旺”虐狗案的动物保护人士。帖子包含了一张据称是警方通报的截图，指杭州西湖区警方以“涉嫌煽动颠覆国家政权罪”为由逮捕了一名商管公司负责人，原因是此人利用一商场广告大屏资源，“蓄意策划并展示带有极端倾向的虐狗图文”。
 
@@ -1238,7 +1238,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 此外，据 百度地图 显示，该商场实际位于上城区，而非西湖区，这与通报落款的“西湖区分局”不一致。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=75)
 
 我们查阅了杭州市上城区2018年发布的最新 分区规划报告 ，证实该商场位于上城区的管辖范围。上城公安分局的 官方微博账号 “上城警方”也并没有任何涉及大型海报或虐狗事件的相关信息。
 
@@ -1258,7 +1258,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 The dark strip in the satellite image is a staircase, not structural damage
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.png&q=75)
 
 A Facebook post claimed on July 18, 2026, that satellite imagery of the Three Gorges Dam, a massive hydroelectric gravity dam on the Yangtze River in Hubei province, China, “revealed a huge transverse crack” that is widening over time and “leaking rusty water.”
 
@@ -1278,7 +1278,7 @@ Visual comparison confirms that the satellite image used in the viral post was t
 
 The labels and the surrounding landmarks in the viral image match the latest satellite view available on Google Earth, which was taken in 2024 .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage4.png&q=75)
 
 There are 14 generating units on the left bank and 12 on the right bank of the Three Gorges Dam .
 
@@ -1286,29 +1286,29 @@ To pinpoint the mark, Annie Lab cross-referenced the image with an academic pape
 
 Our comparison placed the mark between headrace pipes 23 and 24 on the right-bank powerhouse.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.png&q=75)
 
 A Douyin video (archived here ) posted by Zhinan Finance (直男财经), an account affiliated with the National Business Daily (每日经济新闻), provides clear visual evidence that it is a staircase, not a crack.
 
 In footage starting at 4:13, the host introduces the right bank powerhouse, and the staircase, including its steps and handrail near the unit 24 is visible in camera shots at 4:22 and 4:23.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-e1785827423484.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2-e1785827423484.png&q=75)
 
 Historical Google Earth imagery from 2009 , 2014 , 2018 , and 2024 shows the same feature in the same location.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-e1785836358664.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-e1785836358664.png&q=75)
 
 The construction of the right bank powerhouse, along with the entire Dam, was completed in 2006 .
 
 Annie Lab also found 2008 photographs on Getty Images and Flickr showing the staircase.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7-e1785836405227.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7-e1785836405227.png&q=75)
 
 Further examination of the Douyin video indicates the staircase may connect to the dam’s internal galleries.
 
 A paper by Niu Xinqiang from the Changjiang Institute of Survey, Planning, Design and Research, “ Key Technologies of the Hydraulic Structures of the Three Gorges Project ,” shows several galleries inside the dam body, and the elevation of two of them (highlighted in orange and yellow) matches the point where the staircase and an adjoining ladder connect.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6.png&q=75)
 
 The Three Gorges Dam is built with a network of internal galleries .
 
@@ -1334,7 +1334,7 @@ Annie Lab previously debunked similar misleading claims in March and June 2020.
 
 翻查立法會錄影發現，陳穎欣在會議提問期間一直坐於議員席上。該網傳圖片偵測出SynthID隱形水印，證明曾遭生成式人工智能模型修改。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-cover.png&q=75)
 
 自上月31日起，網上流傳一張圖片，疑似顯示工聯會立法會議員陳穎欣在會議期間蹲在議員桌上發言。左上角的發言計時器上方亦有標示「breaking news」，意即「突發新聞」。
 
@@ -1344,19 +1344,19 @@ Annie Lab previously debunked similar misleading claims in March and June 2020.
 
 SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉眼不可見的水印直接嵌入AI生成圖片中，即使經過裁剪、壓縮、截圖或加濾鏡等後製處理仍然可以辨識。目前，OpenAI、Nvidia（英偉達）及ElevenLabs生成的內容均有 採用此技術 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-3.png&q=75)
 
 此為陳穎欣不足一個月內第二度遭失實資訊攻擊。上月警務處 國安處搜查多家書店 並拘捕職員後，香港另一家事實查核組織「 事實查核實驗室 」（Factcheck Lab）查核了一張虛構陳穎欣就事件發言的網圖。
 
 事實查核實驗室在查核陳穎欣發言紀錄時，引用了7月16日 立法會內務委員會會議 的 錄影片段 ，指陳穎欣在會上向官員提問時並未提及書店。查核報告展示的錄影片段截圖，畫面與網傳圖片高度吻合，包括她旁邊議員的衣着坐姿以及整體構圖，唯獨陳穎欣的姿勢變成蹲在桌上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-1.png&q=75)
 
 查核報告採用的截圖，出自會議錄影 第30分09秒處 。其後陳穎欣在影片31分51秒至32分13秒之間就官員回應再次提問；她兩度發言均是如常坐着，未見網圖宣稱的情形。
 
 網圖左上角的發言計時器與立法會視像廣播所見樣式相符，但計時器的「秒」字筆劃變形，為AI圖像生成模型常見的視覺瑕疵。計時器上方亦多了一個立法會直播中沒有的英文標記「breaking news」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-2.png&q=75)
 
 文匯報 7月17日報道，陳穎欣發聲明嚴厲譴責不法之徒冒充其身分發表抹黑國安處執法行動的言論，批評是借發布虛假資訊搞「軟對抗」（ 網頁存檔 ）。
 
@@ -1370,7 +1370,7 @@ SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉�
 
 There has been no Iranian retaliatory strike against Ukraine after the Caspian Sea attack. The video shows March footage from Israel and digitally rendered hypothetical scenarios.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_1.png&q=75)
 
 On July 27, an Arabic post on X claimed that Iran had retaliated against Ukraine’s July 25 strikes on Iranian vessels in the Caspian Sea, with U.S. support. It included a video composed of four clips supposedly showing an Iranian attack.
 
@@ -1390,7 +1390,7 @@ However, as of this writing, Annie Lab has found no reports of a retaliatory str
 
 The video in the post consists of four clips that are presented as proof of an Iranian retaliatory strike against Ukraine, but none of the clips shows that.
 
-![Comparison Image of the first clip](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_2.png&q=75)
+![Comparison Image of the first clip](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_2.png&q=75)
 
 The first clip, from 0:01 to 0:02, matches footage used in NBC News coverage of Iranian missile strikes in Dimona, Israel, on March 21.
 
@@ -1416,7 +1416,7 @@ The footage was described as a digitally rendered hypothetical scenario showing 
 
 A review of the July 16 House Committee video shows Chan was seated while speaking. SynthID markers were detected in the viral image, indicating that it was altered with an AI model.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-cover.png&q=75)
 
 An image of Joephy Chan Wing-yan, a member of Hong Kong’s Legislative Council, seemingly crouching on a desk while speaking during a meeting has spread widely among Hong Kong internet users since July 31.
 
@@ -1428,7 +1428,7 @@ However, Annie Lab can confirm that this image was generated using an AI model. 
 
 SynthID is imperceptible to the human eyes and ears but it withstands digital modifications such as compression, screen capture, cropping, or application of visual and audio filters. It is now adopted by many tech companies including Google, OpenAI, Nvidia, and ElevenLabs.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-3.png&q=75)
 
 It is the second time in less than a month that the Federation of Trade Unions politician has been targeted by misinformation.
 
@@ -1438,7 +1438,7 @@ In the recorded LegCo House Committee meeting on July 16, a frame at around 30:0
 
 This video frame was used by Factcheck Lab in its story, and the cropped area highlighted in red in the picture below is almost identical to the viral image.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-1.png&q=75)
 
 Details in the viral image, such as the posture and clothing of the person next to Chan, and Chan’s outfit, match the screenshot, except for Chan’s pose, implying that the source material for the AI-created image was a photo or a video taken on July 16.
 
@@ -1448,7 +1448,7 @@ In the viral image, the “breaking news” text was added above the on-screen s
 
 In the AI-generated version, the Chinese character “秒 (seconds)” in the speech timer is distorted, an artifact typically seen in images created by AI models.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-2.png&q=75)
 
 In a statement, Chan denied the previously circulated fabricated quote and condemned the creation of fake images impersonating her to smear law enforcement, calling it an act of “soft resistance,” Wen Wei Po reported on July 17 (archived here ).
 
@@ -1462,7 +1462,7 @@ In a statement, Chan denied the previously circulated fabricated quote and conde
 
 The alleged notice does not appear on the Xihu branch’s official Weibo or WeChat accounts. The shopping mall named in the notice is in Shangcheng district, outside the branch’s jurisdiction.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage1.png&q=75)
 
 On July 27, an X post claimed police in Hangzhou’s Xihu district arrested a businessperson who supported animal rights for “inciting state subversion” after the person “projected animal abuse content on a large advertising screen in a shopping district.”
 
@@ -1496,7 +1496,7 @@ The inconsistency stands out because the notice was supposed to have been issued
 
 Also, it is worth noting that the alleged police notice identified the mall by its full name, which is unusual. Police notices in China generally use a location address rather than disclosing an identifiable venue name.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage2.png&q=75)
 
 We reviewed the latest Shangcheng district zoning plan issued in 2018 and can confirm that the mall is included in its jurisdiction.
 
@@ -1522,7 +1522,7 @@ Chinese platforms have since censored relevant keywords including “Jieyang Wan
 
 The court’s decision on presidential immunity came in 2024 concerning the 2020 election, not Epstein-related cases. There has been no new ruling this year on Trump’s immunity.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260721.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260721.png&q=75)
 
 An X account with more than 72,000 followers claimed on July 19 that the U.S. Supreme Court had ruled to strip Donald Trump of his presidential immunity in a case involving the late convicted sex offender Jeffrey Epstein.
 
@@ -1580,7 +1580,7 @@ Its posts often use expressions like “BREAKING” or “JUST IN” in all capi
 
 The video shows an Iranian military adviser, not an IRGC official or a Hamas commander; it features a four-month-old Israeli strike in Tehran targeting Basij posts, not any known IRGC headquarters
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage2-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage2-2.png&q=75)
 
 On July 20, an X post claimed that the U.S. military had killed Islamic Revolutionary Guard Corps (IRGC) official Ismail Masri in a major strike on Tehran.
 
@@ -1600,7 +1600,7 @@ No credible reports connect Masri to IRGC or to any U.S. military action.
 
 The person shown in the accompanying image of the viral post is Mohsen Rezaee, former commander-in-chief of the IRGC between 1981 and 1997 and currently a member of Iran’s Expediency Discernment Council, not Ismail Masri as claimed.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260721_iran.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260721_iran.png&q=75)
 
 A reverse image search using TinEye traced the image of Rezaee to the Persian news site Khabar Farsi as early as January 2017, indicating that the portrait photo was taken more than nine years ago.
 
@@ -1608,7 +1608,7 @@ Iran International and CNN (archived here and here ) describe Rezaee as a former
 
 On July 17, The Times of Israel (archived here ) reported that Rezaee publicly warned against U.S. escalation or any attempt to seize Iranian territory, which underscores that he is alive and active in Iranian politics.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-4.png&q=75)
 
 We found a wider-angle version of the video released by the Israeli military on March 17, 2026.
 
@@ -1646,7 +1646,7 @@ Taiwanese media outlet NewTalk also used the image of the video in its report, m
 
 A conservative commentator cites a single EPA chart to argue heat waves are not becoming more severe. Decades of data and broader scientific evidence show the opposite.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-2.png&q=75)
 
 In late June, Justin Haskins, an author and commentator with more than 137,000 followers on X, posted an animated chart of the U.S. heat wave index, misleadingly suggesting data does not support the idea that “climate change is causing heat waves to become more frequent and extreme.”
 
@@ -1692,7 +1692,7 @@ Tai explained that decade-to-decade variability makes the full chart appear flat
 
 Multiple datasets and methods still agree that heat waves have become more frequent and intense, both in the U.S. and globally, since the mid-20th century.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage2-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage2-1.png&q=75)
 
 Other graphics on the same EPA indicator page, which are absent from the social media posts, show clear changes in heat waves.
 
@@ -1702,7 +1702,7 @@ For example, the average number of heat waves per year increased from about two 
 
 Technical tables in the documentation also report statistically significant long‑term rates of change across multiple heat wave characteristics.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-3.png&q=75)
 
 Heat waves have intensified globally in recent decades, consistent with the rise in global temperatures.
 
@@ -1740,7 +1740,7 @@ Climate change denier Justin Haskins is affiliated with the Heartland Institute,
 
 Annie Lab traced the video to Egypt’s official Facebook page and found the routine pre-match recitation consisted of common Quranic prayers seeking Allah’s protection and blessings.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_2.png&q=75)
 
 On July 8, a post on X claimed that the Egypt’s national football team recited Quranic passages against “infidels” (a derogatory term historically used by both Christians and Muslims for someone who does not share their religion) in the dressing room shortly before the FIFA World Cup match against Argentina on July 7.
 
@@ -1782,7 +1782,7 @@ None of the three Arabic speakers consulted by Annie Lab said Egypt’s team “
 
 The six videos of pre-match prayers uploaded by Egypt’s team are listed below:
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_1-e1784269718831.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_1-e1784269718831.png&q=75)
 
 During the match against Argentina on July 7, Egypt’s head coach Hassan held his arms in a cross over his head, a signal for reporting racist incidents.
 
@@ -1820,7 +1820,7 @@ The news outlet found that they were based on a misrepresentation of a video sho
 
 Researchers tied the apparent link to behavioral factors, such as higher UV exposure and insufficient sunscreen use, not sunscreen itself
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1.png&q=75)
 
 In a post published on X on June 10, Nicolas Hulscher, an anti-vaccine commentator with more than 257,900 followers on the platform, claimed that a study using U.K. Biobank data found “sunscreen use linked to dramatically higher risk of multiple skin cancers,” citing specific figures for three types of skin cancer that allegedly range from “+126%” to “+292%.”
 
@@ -1914,7 +1914,7 @@ Some online posts recommended homemade or “natural” sunscreen. In a July 202
 
 The supposed remark by the England captain about Mexico fans making noises outside the team hotel originated from a satirical post. The accompanying image is AI-generated.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-1.png&q=75)
 
 On July 6, shortly after England defeated Mexico to reach the FIFA World Cup quarter-finals, a Facebook post claimed that Harry Kane, the captain of England’s men’s national football team, had commented on loud and disruptive Mexico fans gathered outside England’s team hotel a day before the match.
 
@@ -1938,7 +1938,7 @@ His post‑match BBC interview focused entirely on the game, speaking about the 
 
 In his Instagram video on July 7, Kane reflected on the atmosphere inside the stadium, praised the team and staff, and said the team is preparing for the next match. He made no reference to Mexico fans or anything resembling the viral quote.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-2-e1783479719738.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-2-e1783479719738.png&q=75)
 
 We identified multiple visual discrepancies between the viral image and verified photos from media outlets, Kane’s official Instagram account , England’s official team channels , and product photos from the England Store, the official merchandise retailer.
 
@@ -1956,7 +1956,7 @@ The image also omits the word “FIFA” that appears above the “World Cup 202
 
 One of the more notable discrepancies involves the logo of ADI Predictstreet, the official prediction market partner for the FIFA World Cup 2026, according to both FIFA and ADI’s official LinkedIn page . In the viral image, two different shapes appear to the left of the ADI wordmark, a pattern absent from the authentic logo, which features a single, solid rectangular block-style symbol.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2FHarry_Kane_AI_Image.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2FHarry_Kane_AI_Image.png&q=75)
 
 Finally, a SynthID watermark was detected in the viral image using OpenAI’s verification tool , which stated the “content was generated using OpenAI tools,” such as ChatGPT, the OpenAI API, or Codex.
 
@@ -1972,7 +1972,7 @@ Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invi
 
 The barriers were temporary crowd-control measures, while other nearby viewing areas remained open. No admission fee for the parade was required.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2FCover-image-1400x600_%E5%89%AF%E6%9C%AC.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2FCover-image-1400x600_%E5%89%AF%E6%9C%AC.png&q=75)
 
 On June 20, a Chinese-language post on X claimed that a tourist attraction in China has been enclosed with steel plates to boost ticket sales, and that tourists could only capture the view inside by pointing their smartphones through tiny holes in the plates.
 
@@ -1992,11 +1992,11 @@ We located the exact shooting spot on Baidu Maps . By searching keywords “苏�
 
 The pattern of small holes in the barriers and the streetlights in these posts match what appears in the video.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-1-e1782965760513.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-1-e1782965760513.png&q=75)
 
 An iconic arched building in Suzhou, the Gate of the Orient (东方之门), is also visible near the center of the frame about eight seconds into the viral clip, further confirming the location.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage5-1-e1782966293909.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage5-1-e1782966293909.png&q=75)
 
 Annie Lab learned that the barriers were only temporarily installed.
 
@@ -2006,7 +2006,7 @@ A photo compilation by a local blogger on Douyin (archived here ) dated June 24 
 
 Geolocation using Baidu Maps confirms that these images we gathered all depict the same location.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
 
 Meanwhile, several posts shortly before the event captured the barriers, including a Douyin clip (archived here ) that discussed the recent installation, and other posts on Xiaohongshu and Douyin (archived here and here ) showing the parade rehearsal on June 18.
 
@@ -2030,7 +2030,7 @@ According to the municipal tourism bureau , the recommended viewing area for the
 
 Footage from different viewing points on social media platforms confirms multiple areas remained open to visitors, including the west bank near the city wall, the south side of the bridge , and the recommended best viewing spot on Moye Road (archived here , here , and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage7-e1782966838735.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage7-e1782966838735.png&q=75)
 
 Contrary to the claim on X, official notices for the Suzhou Dragon Boat Festival events make no mention of tickets or ticket gates.
 
@@ -2038,7 +2038,7 @@ The closest designated scenic area near Xiangmen Bridge is the Xiangmen City Wal
 
 A local user on Xiaohongshu (archived here ) shared photos and directions from the metro exit to the Xiangmen City Wall scenic area that show no ticket gate along the route.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage6-e1782966532874.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage6-e1782966532874.png&q=75)
 
 All information we gathered indicates that the festival’s water parade along the moat, and viewing from public streets and riverbanks, were free of charge.
 
@@ -2054,7 +2054,7 @@ Annie Lab found no evidence that authorities blocked views to force visitors to 
 
 The video shows a teen destroying a Hawaii-themed sand sculpture in a Honolulu hotel lobby in 2019, not an Israeli tourist attacking a symbol dedicated to Palestinian victims
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_sandscuplture_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_sandscuplture_1.png&q=75)
 
 A video posted on X on June 14 claims to show an Israeli tourist in Hawaii destroying a sand sculpture dedicated to the Palestinian victims.
 
@@ -2078,7 +2078,7 @@ The sculpture in the video is not “dedicated to the Palestinian people.” Rat
 
 Through reverse image search, we found a clear photograph of the same sculpture on a Japanese-language travel Instagram account focused on Hawaii. The image shows the word “Makahiki” carved at the base of the sand sculpture (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_sandscuplture_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_sandscuplture_2.png&q=75)
 
 KHON2 reported ( here and here ) that the work, titled “Makahiki ~ Lono’s Season of Peace, Prosperity, Rejuvenation & Games,” was created by the sand sculpting company Sandsational Sand Sculpture on July 15, 2019, at the Royal Hawaiian Hotel. The hotel also introduced this new sand sculpture in a post on its Facebook page.
 
@@ -2100,7 +2100,7 @@ Another incident was reported in Siargao, Philippines, in May 2026. Several medi
 
 A guest speaker’s remarks, not WEF executive’s, on natural capital accounting were distorted in the viral post with a made-up quote
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_1.png&q=75)
 
 On June 9, a video clip of a speech at the World Economic Forum was shared on X with a claim that the speaker proposed to “monetize breathing” and charge people for air and indicated that our lungs would be “owned” by unspecified corporations.
 
@@ -2122,13 +2122,13 @@ Also, our investigation found that the speaker is not a WEF executive but a sust
 
 The viral post uses a segment from the session “ Connecting Climate, Nature and Energy: Understanding Nature’s Ledger ” at the World Economic Forum’s Annual Meeting of the New Champions , held in late June 2024 in Dalian, China.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_2-e1782282819934.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_2-e1782282819934.png&q=75)
 
 Annie Lab identified the speaker as Lindsay Hooper by cross-referencing several resources: the meeting speaker list (archived here ), the moderator’s introduction in the official replay, the nameplate displayed in the live-streamed footage that reads “Hooper,” and her official staff profile (archived here ) on the Cambridge Institute for Sustainability Leadership (CISL) website .
 
 Hooper is the chief executive officer of the CISL, and she joined the session to discuss how corporate competitiveness can be aligned with environmental sustainability, particularly through better measurement of how businesses depend on and affect nature.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_3-e1782276717810.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260616_monetize-breathing_3-e1782276717810.png&q=75)
 
 Hooper responded to Annie Lab through CISL’s head of media via email, saying that the viral narrative misrepresents her remarks. Her comments were about the need for businesses and financial institutions “to recognise the value of nature within economic systems, so that impacts and dependencies are properly accounted for.”
 
@@ -2176,7 +2176,7 @@ If they take action and bear the costs of transition that their competitors aren
 
 Only two out of 10 clips in the video depict the Harbin sandstorm on May 31.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-cover.png&q=75)
 
 Strong gusts and a sandstorm hit Harbin (哈尔滨), the capital of China’s Heilongjiang (黑龙江) province, at around 5 p.m. on May 31, causing damage across the city.
 
@@ -2228,7 +2228,7 @@ The next two clips (0:11 – 0:14) show a person falling from a motorcycle and t
 
 Typhoon Wipha hitting Hong Kong
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-1.2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-1.2.png&q=75)
 
 Another clip (from 0:14 to 0:15) showing bamboo scaffolding collapsing is identical to a Facebook video (archived here ) uploaded on July 20, 2025, documenting damage from Typhoon Wipha in Hong Kong.
 
@@ -2242,11 +2242,11 @@ Two business signs can be identified in the clip: Hongnan Hotel ( 宏南宾馆 )
 
 A separate post (archived here ) on Xiaohongshu shows similar photos from the same area, including the identical storefront signs, captured at 6:20 p.m. on May 31.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-2.png&q=75)
 
 These two storefront signs match those at the intersection of Hongwei Road and Hongnan Street in Harbin, as shown on Baidu Maps below.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_harbin-3.png&q=75)
 
 The second clip (from 0:03 to 0:05) shows scaffolding falling onto a busy road. Annie Lab found that it first appeared in a Weibo post uploaded about five hours after the sandstorm struck (archived here ); the clip was included in Xinhua’s coverage of the extreme weather the next day (0:49 – 0:52).
 
@@ -2268,7 +2268,7 @@ The advertisement is accessible only via WeChat. We obtained and reviewed a scre
 
 Other videos recorded by the visitors at the open day event in Macao shows the vehicles driving off normally after the demonstration and the competition ended.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fmacau-pla-cover2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2Fmacau-pla-cover2.png&q=75)
 
 A video of the open day event held by the Chinese People’s Liberation Army Macao Garrison circulated in late May with a claim that two armored vehicles broke down during a demonstration. The footage shows soldiers pushing them in front of the crowd.
 
@@ -2284,7 +2284,7 @@ Annie Lab found video recordings from the same event posted on the Chinese platf
 
 The competition demonstration took place on April 30, when the garrison opened exclusively to school children. Young audiences in school uniforms seated in the front row in the viral video match the group seen in a Bilibili video recorded on that day this year.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2FMacau-pla1-e1780974611205.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2FMacau-pla1-e1780974611205.png&q=75)
 
 The pushing segment appears to be part of an annual military training demonstration.
 
@@ -2316,7 +2316,7 @@ This original report can only be viewed on WeChat, but Annie Lab obtained and re
 
 The European Union does not require smartphones to return to a classic user-replaceable-battery design by 2027. Major models qualify for the professional-repairer-only exemption.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260505_eu-battery-cover2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260505_eu-battery-cover2.png&q=75)
 
 In late April, a viral post on Threads claimed in Chinese that, due to a new European Union regulation taking effect on Feb. 18, 2027, all smartphones, including those from Apple, Samsung, Sony, and Xiaomi, will be required to support user-replaceable batteries without the need for professional tools.
 
@@ -2352,7 +2352,7 @@ Third-party compliance advisory guide by the EU Compliance Services for consumer
 
 A review of the European Product Registry for Energy Labelling database (EPREL), which provides energy efficiency information on products sold in the EU, shows that most flagship smartphones from major brands like Apple and Samsung currently available likely satisfy the battery durability requirement and can be exempt from the requirement to make the battery replaceable by end-users.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260505_eu-battery_1.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260505_eu-battery_1.1.png&q=75)
 
 Annie Lab requested confirmation from the European Commission’s Spokesperson’s Service on the battery replaceability exemption conditions and the implementation date of the Ecodesign Regulation.
 
@@ -2374,7 +2374,7 @@ In its written response, Europe Direct said it cannot interpret EU law or assess
 
 DNA vaccines are a form of immunization, not gene therapy. No hantavirus vaccines have been in widespread use, with most candidates still in early‑stage research and development.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage1.png&q=75)
 
 In early May, shortly after reports of a hantavirus cluster on the cruise ship MV Hondius emerged, Nicolas Hulscher , a known vaccine skeptic with more than 247,700 followers on X, claimed in a video that U.S. Army and pharmaceutical companies have already developed or are developing 13 hantavirus vaccines or gene‑based treatments.
 
@@ -2390,7 +2390,7 @@ Some users later shared these claims on Facebook and Threads in Chinese, along w
 
 However, all these claims are misleading. They falsely conflate DNA vaccines with gene therapy. They also include facts, such as the DNA delivery mechanism, a trial statistic, and research timing, but without the context needed to understand what they actually indicate.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage2.jpg&q=75)
 
 DNA vaccines work by delivering genetic instructions, rather than the antigen itself, to prompt an immune response. They use a small, circular piece of engineered DNA called a plasmid that encodes a viral protein .
 
@@ -2420,7 +2420,7 @@ Although hundreds of DNA vaccine candidates have been tested or are in clinical 
 
 While multiple COVID‑19 DNA vaccine candidates have reached clinical trials, including one developed (archived here ) by the University of Hong Kong, none are widely deployed. The technology is more established in veterinary medicine , where several DNA vaccines have been approved and are in use.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage3.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage3.jpg&q=75)
 
 The X video features a table listing 13 purported hantavirus DNA vaccine candidates, for which no clear data source is provided.
 
@@ -2482,7 +2482,7 @@ Note : Perplexity’s Deep Research tool was used during the initial phase of th
 
 The viral video in multiple languages depicts replica-making, vegan shrimp molds, legit industrial shrimp processing, and stock footage for ads
 
-![Thumbnail of the story](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_1.png&q=75)
+![Thumbnail of the story](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_1.png&q=75)
 
 A widely circulating video on multiple platforms in many languages falsely claims that the footage shows factories in China manufacturing “fake” shrimps for human consumption.
 
@@ -2504,11 +2504,11 @@ The clips appearing at 0:01 and from 0:19 to 0:26 in the TikTok video show conte
 
 These clips depict how shrimp molds are made, which can be used to produce vegan foods such as konjac- or surimi-based products, as well as novelty items like shrimp-shaped biscuits, according to a promotional video (archived here ) uploaded by the same Douyin user.
 
-![A Douyin video (middle) similar to the viral video (left), and the title of another similar video (right) states that the molds can be used to make vegan shrimp](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_2.png&q=75)
+![A Douyin video (middle) similar to the viral video (left), and the title of another similar video (right) states that the molds can be used to make vegan shrimp](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_2.png&q=75)
 
 A faint watermark is visible at the end of the misleading clip (0:26), which is identical to a mold manufacturer’s company logo seen in their corporate videos (archived here ).
 
-![The watermark in the viral video (left) is consistent with the watermarks on the other video posted by the mold manufacturer (right), which is their company logo](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_3.png&q=75)
+![The watermark in the viral video (left) is consistent with the watermarks on the other video posted by the mold manufacturer (right), which is their company logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_3.png&q=75)
 
 Other segments from 0:02 to 0:05 and 0:37 to 0:43 come from a Douyin account (archived here ) owned by a store specializing in custom food replicas.
 
@@ -2516,13 +2516,13 @@ Their videos show the creation of lifelike but inedible shrimp models, typically
 
 In the original videos (at 0:20, corresponding to 0:42 in the viral version), signage clearly identifies the products as “[food display] replica” but these indicators were removed in the viral version.
 
-![A ‘food replica’ sign seen in Douyin clip (right) has been removed from the TikTok version (left)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_4.png&q=75)
+![A ‘food replica’ sign seen in Douyin clip (right) has been removed from the TikTok version (left)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_4.png&q=75)
 
 Two other segments, from 0:12 to 0:18 and 0:27 to 0:37, also come from a video (archived here ) posted by the same account.
 
 This one depicts molds being made from real shrimp and filled with casting materials.
 
-![Overlaid text found in the original Douyin video (right) appeared to have been digitally removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_5.png&q=75)
+![Overlaid text found in the original Douyin video (right) appeared to have been digitally removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_5.png&q=75)
 
 Original Chinese titles explicitly state the items are inedible replicas, but this context is omitted in the misleading compilation.
 
@@ -2530,31 +2530,31 @@ A scene in the viral clip (from 0:44 to 0:45) shows shelled shrimps on a conveyo
 
 While Annie Lab did not find an exact match, a reverse image search indicates that what it shows is likely industrial freezing equipment commonly used in the seafood industry (see similar machines found on Douyin and a supplier’s website ; archived here and here ).
 
-![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
+![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
 
 The segment from 0:45 to 0:47 is a horizontally flipped version of a Douyin video (archived here ) posted by a processed seafood company.
 
 The subtitles in the original promotional video, which were cropped out in the viral video, state that shrimp meat is sorted by workers before being put into a nitrogen freezer.
 
-![The viral video (left) is a flipped version of a PR video (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_7.png&q=75)
+![The viral video (left) is a flipped version of a PR video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_7.png&q=75)
 
 Similarly, clips showing machinery and workers handling shrimp (from 0:05 to 0:07 and 0:47 to 0:48) match another promotional footage on Douyin (archived here ) posted by a company that sells food processing equipment.
 
 The video’s description says it shows a “shrimp meat quick freezer (虾仁速冻机)”.
 
-![Overlaid text found in the original Douyin video (right), indicating that it is a “shrimp meat quick freezer”, has been removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_8.jpg&q=75)
+![Overlaid text found in the original Douyin video (right), indicating that it is a “shrimp meat quick freezer”, has been removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_8.jpg&q=75)
 
 Some portions of the video, including packaged frozen shrimp and cooking scenes, appear to be generic or widely reused footage.
 
 The segment from 0:07 to 0:11 is taken from a Douyin video (archived here ) posted by a commercial account selling seafood, criticizing the quality of ordinary frozen shrimp meat in the market and promoting their own products.
 
-![The viral video (left) is likely sourced from the Douyin video (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_9.png&q=75)
+![The viral video (left) is likely sourced from the Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_9.png&q=75)
 
 The four scenes from 0:48 to 0:52 show bags of frozen shrimps in a carton box or on display.
 
 These clips appear to have been circulating across multiple platforms and used as stock footage to advertise frozen shrimp products; for example, this Douyin video or this one (archived here and here ).
 
-![The footage of shrimps packed in carton boxes (left) has repeatedly appeared in different product promotional videos (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_10.png&q=75)
+![The footage of shrimps packed in carton boxes (left) has repeatedly appeared in different product promotional videos (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_10.png&q=75)
 
 The cooked shrimp dishes seen from 0:54 to 0:59 come from different platforms ( here , here , here , and here ; archived here , here , here , and here ), except for a less-than-half-a-second clip that we were unable to locate.
 
@@ -2562,13 +2562,13 @@ The segment consists of advertising videos for frozen shrimp or black pepper, an
 
 Reverse image searches indicate these clips are also likely generic footage recycled on the internet, with some returning more than 25 results on Baidu.
 
-![The misleading viral clip (left) appears to have cropped away the overlaid text found in the original videos (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_11.png&q=75)
+![The misleading viral clip (left) appears to have cropped away the overlaid text found in the original videos (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_11.png&q=75)
 
 The final scene (from 1:01 to 1:03), showing a man eating shrimp skewers, comes from a 2023 Douyin video (archived here ) promoting seafood products from Qingdao.
 
 The viral version mirrors (flips horizontally) the original clip.
 
-![The viral video (left) is obtained by mirroring the original video (right)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_12.png&q=75)
+![The viral video (left) is obtained by mirroring the original video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_12.png&q=75)
 
 While past reporting has documented cases of food fraud in China (see Global Times , SCMP , China Daily and People’s Daily ; archived here , here , here , and here ), including vendors injecting gelatin into shrimp to increase weight and improve appearance (fresher and plumper), Annie Lab found no credible reports or evidence of artificially manufactured shrimp being sold as real seafood.
 
@@ -2584,7 +2584,7 @@ We also debunked another video compilation falsely claiming that counterfeit sea
 
 The four clips in the viral video all depict the 2024 Noto Peninsula earthquake in Ishikawa Prefecture, Japan
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCover-image-1400x600-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCover-image-1400x600-1.png&q=75)
 
 A 7.7 magnitude earthquake struck off Japan’s northeastern coast on April 20, according to the Japan Meteorological Agency . A tsunami warning was briefly issued.
 
@@ -2600,13 +2600,13 @@ They depict the Noto Peninsula earthquake in Ishikawa Prefecture that struck on 
 
 The epicenter of the April 20 earthquake was offshore, approximately 100 kilometers east of Miyako City in Iwate Prefecture. According to NHK (archived here ), although the quake prompted evacuation orders and tsunami warnings, its impact on land was limited, with no reports of significant casualties or major property damage.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FVertical-comparison.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FVertical-comparison.png&q=75)
 
 The first clip (from 0:00 to 0:12) shows paving blocks bulging upward during intense shaking. It is identical to a video (archived here ) posted by NTV News on Jan. 31, 2024, which identifies the scene as Nishi Ward in Niigata City (新潟市西区) during the Noto earthquake.
 
 The second clip (from 0:13 to 0:51) shows vehicles shaking in a parking lot. It is identical to a YouTube video (archived here ) published by MBS News on Jan. 2, 2024. Its description says the footage was captured at a shopping mall in Toyama Prefecture during the same quake.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FVertical-comparison2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FVertical-comparison2.png&q=75)
 
 The third clip showing a train station departure board shaking violently matches another video (archived here ) from JR Kanazawa Station posted by MBS News on Jan. 2, 2024.
 
@@ -2622,7 +2622,7 @@ The final segment (from 1:06 to 2:05) shows prolonged shaking inside an office. 
 
 The 18-year-old victim was hospitalized in August 2021. No record shows any suspect was arrested or identified by race or religion. She fully recovered after one day of hospitalization.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260423drugged.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260423drugged.png&q=75)
 
 A Chinese influencer on X has revived a four-year-old case involving British woman Millie Taplin with several misleading claims.
 
@@ -2636,7 +2636,7 @@ There is no public record that any suspect was arrested or that the person who s
 
 Annie Lab found that the supposed “pre-paralysis” image is not from before the incident at all, but from Taplin’s later appearance on ITV’s “This Morning,” where she discussed the episode and her recovery.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FThe-18-Year-Old-Left-Temporarily-Paralysed-After-Drink-Spiking-On-First-Ever-Night-Out-_This-Morning-0-8-01.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FThe-18-Year-Old-Left-Temporarily-Paralysed-After-Drink-Spiking-On-First-Ever-Night-Out-_This-Morning-0-8-01.jpeg&q=75)
 
 The video clip of Taplin in a hospital bed with her hands clawed and body rigid is authentic and was filmed by her mother, who released it in 2021 to warn others about drink spiking, according to U.K. media coverage.
 
@@ -2656,7 +2656,7 @@ The segment of This Morning show in which she recounts the incident and confirms
 
 Online claims mischaracterized voluntary platform real-name measures and falsely said authorities released images showing virtual streamers’ “real faces”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage1.png&q=75)
 
 On March 23, a Japanese-language post on X claimed that China had made it mandatory for VTubers, online creators who use motion-capture virtual avatars, to show their real faces.
 
@@ -2698,7 +2698,7 @@ None of the 10 virtual streamers mentioned in the X post currently displays real
 
 Streamer “ Xinxiaomeng (-欣小萌-)”, who is listed in the new year poster but does not use a virtual avatar, on the other hand, displays her real name “You Xinxin (尤欣欣)”, consistent with the name shown in the viral image.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage2.png&q=75)
 
 The platform measures rolled out in October 2023 were a response to a July notice by the Cyberspace Administration of China (CAC) that tightened the management of self-media (individual-run social media channels that operate outside traditional news media), according to Chinese outlet Southern Weekly .
 
@@ -2730,7 +2730,7 @@ Last November, Annie Lab investigated a viral claim about a “new law” requir
 
 经查，郑丽文当日到访南京市中山陵祭堂，距离石碑约两公里远，且石碑置于高柱上，访客正常情況下难以跟字样以齐平高度合照。
 
-![cover image](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1-1.png&q=75)
+![cover image](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1-1.png&q=75)
 
 中国国民党主席郑丽文应中共中央和总书记习近平邀请， 于4月7日率访问团到访中国大陆 ，开展为期6天的参访行程。
 
@@ -2742,17 +2742,17 @@ Annie Lab分析确认该图片并非真实照片，而是利用谷歌人工智�
 
 中国国民党在脸书的官方账号发布的 照片 显示，郑丽文于4月8日拜谒中山陵当天身着棕色西装外套及西裤，而并非网传图片的灰蓝色半袖外套。据 官方介绍 显示，中山陵是中国国民党创始人暨中国民主革命先驱孙中山的陵墓。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_2-2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_2-2.jpg&q=75)
 
 谷歌图片搜索在网传AI生成图中检测出SynthID水印，这表明图片是利用谷歌AI生成的。 SynthID水印 会嵌入到所有使用过谷歌AI工具生成的图片、音讯、文字、影像内容中，但人眼无法直接识别。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3.png&q=75)
 
 进一步调查显示，网传AI图中郑丽文的着装，可能是利用其2025年10月当选中国国民党主席后的新闻发布会影像所生成。
 
 Annie Lab找到该 新闻发布会视频 ，发现郑丽文当时身穿灰蓝色西装外套、左手手腕戴串珠手链以及胸章，均与AI生成图片的打扮一致。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_4-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_4-1.png&q=75)
 
 郑丽文在今年 3月 也穿过同色同款西装外套，出席宣布访问中国大陆的新闻发布会，但所戴手镯的颜色与形状不同。
 
@@ -2760,7 +2760,7 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 
 此外，石碑上的文字实际上距离地面有一定高度，访客不可能在沒有帮助下站到碑文旁边合照。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_5-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_5-1.png&q=75)
 
 台湾的事实核查机构，包括 台湾事实核查中心 与 MyGoPen ，也核查了此图。
 
@@ -2774,7 +2774,7 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 
 經查，《入境條例》和申請成為永久性居民的相關文件並無列出加分項目；入境處處理申請時會審視申請人離港原因、通常居所及工作等居留情況。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260202_HKPRPointsTC_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260202_HKPRPointsTC_1.png&q=75)
 
 有 小紅書 用戶在2月發文，聲稱香港修訂了永久性居民身份證的申請規定，「永居取消了天數要求」，評核制度並設「加分項」。該帖文指，申請人可通過提交強積金供款記錄、在港經濟貢獻、在港連續7年購買保險的證明以及和其他證明文件得到數值不等的「加分」，以增加審批成功率。
 
@@ -2784,7 +2784,7 @@ Annie Lab發現，類似的說法自2024年以來在 知乎 、 搜狐 等內地
 
 這些帖文常誤稱申請人只要7年內每年在港日數達到180天便符合申請資格。上述小紅書帖文更建議，申請人若單次離港超過180天，必須提交解釋信。然而，180天的留港天數要求未見於香港相關法例或政策。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260202_HKPRPointsTC_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260202_HKPRPointsTC_2.png&q=75)
 
 根據香港法律，申請人必須持有有效及符合資格的簽證（例如工作簽證、受養人簽證或學生簽證）在港「通常居住」連續7年以上，方符合永久性居民身份的資格；非中國籍申請人同時需要以香港為永久居留地。然而，外籍家庭傭工及輸入勞工計劃下的工人無論在港逗留多久，在法律上均被排除在「通常居住」的定義之外。
 
@@ -2816,7 +2816,7 @@ Annie Lab曾就上述傳聞向入境處查詢。處方僅引用公開資訊，�
 
 Viral image of Cheng Li-wun’s mainland trip seemingly taken at a politically sensitive stele was created with Google’s AI tools.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1.png&q=75)
 
 Taiwan’s main opposition Kuomintang (KMT) party chairperson Cheng Li-wun arrived in mainland China on April 7 for a week-long visit, following an invitation from Chinese President Xi Jinping.
 
@@ -2832,19 +2832,19 @@ Annie Lab looked into the image and can confirm that it was created with an AI t
 
 Official photos released by the KMT show Cheng wearing a brown pantsuit, not the grey-blue, half-sleeve jacket seen in the viral image, during her visit to the mausoleum of Sun Yat-sen, the founder of KMT and modern China, in Nanjing on April 8.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_2-1.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_2-1.jpg&q=75)
 
 Google’s image search detected SynthID watermark in the viral image, which indicates that it was generated using a Google’s AI tool.
 
 SynthID watermarks are embedded into all content made or modified using the company’s AI tools, although they are imperceptible to the human eye.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3-e1776060027113.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_3-e1776060027113.jpg&q=75)
 
 Further investigation revealed that the AI image was likely generated with a news photo in October 2025 after she was elected party chair.
 
 We found a press conference footage showing her wearing the same grey-blue outfit and distinctive beaded bracelet seen in the digitally created image.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit.png&q=75)
 
 She was also seen wearing the same light grey-blue jacket in March during a press event announcing her trip to mainland China, but her bracelet was in a different shape and color.
 
@@ -2854,7 +2854,7 @@ Annie Lab reviewed news coverage, including live broadcasting of her visit, and 
 
 Moreover, the inscription is engraved high above ground level, making it physically impossible for a person to pose next to it without assistance.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_5.png&q=75)
 
 MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also looked into the AI image and concluded that it was fabricated.
 
@@ -2868,7 +2868,7 @@ MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also 
 
 The viral figure cannot be traced to any official or credible source. The available census-based figure from 2020 shows the median ages at death for men are around 73.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_1.png&q=75)
 
 The post, which spread widely in early February, lists four strategies for managing health and financial assets. It included an infographic with figures on median life expectancy and the gender gap without citing any credible sources.
 
@@ -2884,7 +2884,7 @@ Detailed age-at-death statistics are primarily collected during the National Pop
 
 The most recent comprehensive data on mortality breakdowns by age and gender comes from the 2020 National Population Census released in May 2021.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_2.png&q=75)
 
 Using data from the 2020 Census Yearbook, which tracked deaths between November 2019 and October 2020, Annie Lab calculated that the median ages at death for men and women in China were approximately 73 and 79 years, respectively. That is a gap of six years, not the 12-year difference claimed in the posts.
 
@@ -2922,7 +2922,7 @@ But this is a misuse of the term. In fact, “ excess mortality ” refers to de
 
 Google SynthID watermarks indicate the footage was created or edited with a generative AI tool.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_1.png&q=75)
 
 A viral video shared on X on March 29 claimed to show Iranian forces capturing Israeli soldiers.
 
@@ -2938,25 +2938,25 @@ NewsMeter , an Indian fact-checking outlet, analyzed the clip using Hive Moderat
 
 Google’s SynthID watermarks are embedded into all content made or modified using the company’s AI tools, although they are imperceptible to the human eye.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_2.png&q=75)
 
 In the video, a watermark added by the original creator is also visible, which reads “Nanang Kocim.”
 
 We found the creator’s Facebook account under the same name that hosted the clip, uploaded on March 28 and gaining more than 43,000 likes and 1,600 comments.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_3.png&q=75)
 
 The video’s Indonesian caption translates to “They will be thrown into the sea” in English, according to Google Translate.
 
 It was accompanied by hashtags such as “#us” and “#usa,” without specifying details about any alleged capture.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_5.png&q=75)
 
 The creator labeled the post as AI-generated but did not clarify whether the video was fully generated with AI or only partially edited.
 
 Annie Lab contacted the creator for confirmation but received no response.
 
-![Other suspected AI-generated videos from the same page](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_4.png&q=75)
+![Other suspected AI-generated videos from the same page](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_4.png&q=75)
 
 Other suspected AI-generated videos related to the recent Iran crisis also appear on the same Facebook page, most carrying an AI tag.
 
@@ -2976,7 +2976,7 @@ The clip shows many tell-tale signs of AI-generated video. The original Douyin c
 
 A widely shared video in February shows a silver SUV catching fire after people light a large ring of firecrackers in front of it. It receieved thousands of likes and shares on X ( here and here ) and Instagram .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony.png&q=75)
 
 In the ten-second clip, the vehicle suddenly burst into flames after the firecrackers stop exploding in an unnatural way. Fire inside the cabin and smoke rising from the roof can be seen at the end of the footage.
 
@@ -2990,19 +2990,19 @@ A close examination of the footage reveals several visual errors typical of AI-c
 
 In one frame, the security camera timestamp at the top left shows “2026-02-20 21:08:35” and counts forward until it abruptly loops back to “30” after reaching “39.”
 
-![AI Video, Description](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=75)
+![AI Video, Description](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1)
 
 The blue license plate is another clue. It contains completely illegible and distorted characters.
 
 Generative AI models are known to often fail to produce consistent text or numbers.
 
-![Car licensee plate comparison.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-copy-5.png&q=75)
+![Car licensee plate comparison.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-copy-5.png&q=75)
 
 Another clear inconsistency is that despite the apparent explosion, the red firecrackers on the ground remain intact and perfectly arranged in a neat circle throughout the clip, rather than being consumed or scattered by the blast.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-3.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-2.png&q=75)
 
 Using Douyin mobile app’s built-in image search function, Annie Lab traced the earliest upload of the same video to a Douyin user who posted it on Feb. 23, 2026.
 
@@ -3010,7 +3010,7 @@ That uploader explicitly labeled the post as “AI-generated,” in compliance w
 
 All of the same user’s other video clips appear to be AI-generated and include the disclaimer.
 
-![AI video label on Douyin.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-3.png&q=75)
+![AI video label on Douyin.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-3.png&q=75)
 
 We reached out to the Douyin account and asked what specific AI tools were used to create the footage. We will update this story when we hear from the creator.
 
@@ -3026,7 +3026,7 @@ Newsmobile , an Indian fact-checking organization, also concluded that the same 
 
 Footage of soldiers resting in a corridor was filmed at Fort Lee, Virginia. It originates from a TikTok post in December last year.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FUS-army-in-UAE.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FUS-army-in-UAE.png&q=75)
 
 A video shared on X and Facebook ( here and here ) on March 17 falsely claims to show U.S. troops in the United Arab Emirates waiting for evacuation orders amid U.S.-Israel strikes on Iran. In the video, many people in camouflage uniforms are seen lying on the floor of a corridor beside their belongings.
 
@@ -3036,7 +3036,7 @@ However, no credit reports indicate that the U.S. troops are being evacuated fro
 
 A reverse video search and source tracing show that the footage originated from a TikTok post uploaded on Dec. 18, 2025 (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE2.png&q=75)
 
 The original post includes a location tag that reads: “Fort Lee ‧ Fort Gregg-Adams.” Fort Lee , formerly known as Fort Gregg-Adams, is a U.S. Army installation in Virginia that houses several training facilities.
 
@@ -3052,7 +3052,7 @@ According to other videos (for example, here and here ) by the same TikTok user,
 
 Additional uploads from the same account feature the same corridor layout and identical location tags ( here and here ; archived here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
 
 Versions of the clip circulating on social media omit the original location tag and include misleading captions, falsely suggesting it was filmed in a different location in the Gulf.
 
@@ -3066,7 +3066,7 @@ Versions of the clip circulating on social media omit the original location tag 
 
 Previously debunked AI-generated videos resurfaced amid Iran-Israel tensions; Israel’s alert records show no strikes on nuclear research centers in recent weeks.
 
-![Debunked AI-generated videos resurfaced amid Iran-Israel tensions; alert records show no strikes on nuclear research centers](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_Israel-Nuclear_1.jpg&q=75)
+![Debunked AI-generated videos resurfaced amid Iran-Israel tensions; alert records show no strikes on nuclear research centers](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_Israel-Nuclear_1.jpg&q=75)
 
 On March 2, 2026, a video posted on Douyin falsely claimed to show “a nuclear power plant in Israel has been destroyed,” with two clips showing an explosion in the distance in what appears to be a city.
 
@@ -3080,7 +3080,7 @@ Multiple fact-checking organizations have debunked the three clips. The Douyin v
 
 The claim is fundamentally false because Israel has no operational nuclear power plant . The Shimon Peres Negev Nuclear Research Center is widely believed to support Israel’s nuclear weapons program, according to the Associated Press . There have been no credible reports about it being damaged in recent weeks.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage2.png&q=75)
 
 The two clips featured in the Douyin post were previously investigated in 2025 by Taiwan fact-checking organization MyGoPen (archive here ), and Palestinian outlet Kashif (archive here ).
 
@@ -3098,9 +3098,9 @@ In the article, Anadolu quoted an Iranian news agency naming Negev as a potentia
 
 Tzofar-Red Alert , a platform that compiles historical data from Israel’s official alert system, shows no alerts in the areas of the Negev or Soreq centers between Feb. 28 and March 5, including around 7:30 to 7:40 a.m. on March 2, when the early social media posts claiming the attack surfaced.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_2.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_1.png&q=75)
 
 Israel and the United States carried out airstrikes against Iran on Feb. 28 “to remove threats” from Tehran, followed by retaliatory attacks in early March.
 
@@ -3116,7 +3116,7 @@ Tzofar recorded 2,170 alerts in Israel during this period, with 1,664 marked in 
 
 Viral videos claiming to show Chinese fireworks actually reuse footage of a staged fireball effect at a 2018 pyrotechnics convention in Iowa
 
-![Viral clips claiming to show Chinese fireworks actually reuse footage of a staged fireball effect at a 2018 pyrotechnics convention in Iowa.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260212_Liuyang-Firework_1.png&q=75)
+![Viral clips claiming to show Chinese fireworks actually reuse footage of a staged fireball effect at a 2018 pyrotechnics convention in Iowa.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260212_Liuyang-Firework_1.png&q=75)
 
 A series of videos showing an explosion resembling an atomic bomb fireball circulated widely on platforms such as Bilibili , X , Douyin , TikTok , Instagram , YouTube , and Facebook in February, with some posts claiming the display is a new fireworks product manufactured in Luiyang, China.
 
@@ -3128,7 +3128,7 @@ Other posts claimed the footage shows a nuclear bomb test (for example, here ) o
 
 However, these claims are misleading. The footage actually shows a controlled professional fireball effect created by a pyrotechnics team based in the United States.
 
-![A visual comparison between the viral social media post (left) and a YouTube video (right) published on Aug. 11, 2018, confirms that the footage is identical.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260212_Liuyang-Firework_2.png&q=75)
+![A visual comparison between the viral social media post (left) and a YouTube video (right) published on Aug. 11, 2018, confirms that the footage is identical.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260212_Liuyang-Firework_2.png&q=75)
 
 Through reverse image search, Annie Lab traced the clip to professional fireball displays at the annual Pyrotechnics Guild International (PGI) convention .
 
@@ -3154,7 +3154,7 @@ The reference to Hiroshima may also allude to rising diplomatic tensions between
 
 The viral image first circulated in early January and was quickly exposed as inauthentic
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260318_Maduro-AI.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260318_Maduro-AI.png&q=75)
 
 Multiple Taiwanese news outlets such as SETN 三立新聞網 , ET Today , Next Apple 壹蘋新聞網 , Yahoo! News Taiwan , FTV 民視新聞網 , Liberty Times 自由時報 and others this week recirculated an AI-generated image purportedly showing ousted Venezuelan leader Nicolás Maduro in a solitary cell, claiming that he shouted, “I am the president of Venezuela!” in the middle of the night.
 
@@ -3168,13 +3168,13 @@ SynthID is a digital watermarking technology developed by Google DeepMind that e
 
 Although no AI detection tool is foolproof, and SynthID only works with content generated by Google’s AI models, a positive detection result means those invisible markers are present. These digital fingerprints indicate that the content was created by one of Google’s AI models.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FScreenshot-2026-03-19-at-10.20.25.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FScreenshot-2026-03-19-at-10.20.25.png&q=75)
 
 The Taiwanese media, citing the falsified image, also quoted unnamed sources to suggest Maduro’s distress behind bars.
 
 Annie Lab cannot independently verify whether Maduro has shown “extreme anxiety,” suffered an “emotional breakdown,” or screamed in his cell at night. What we can confirm is that the image is not authentic. It does not support the claims made in those articles.
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Taiwan media share outdated AI-generated ‘Maduro in detention’ image as real](https://annielab.org/2026/03/19/taiwan-media-share-outdated-ai-generated-maduro-in-detention-image-as-real/)｜授權：CC BY-ND 4.0
 
@@ -3186,7 +3186,7 @@ Annie Lab cannot independently verify whether Maduro has shown “extreme anxiet
 
 There are no new criteria or “bonus point” systems for Hong Kong permanent residency beyond the long-standing legal requirements
 
-![Annie Lab can confirm that there are no newly added criteria or bonus points for a permanent identity card application beyond the established legal requirements.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_1.png&q=75)
+![Annie Lab can confirm that there are no newly added criteria or bonus points for a permanent identity card application beyond the established legal requirements.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_1.png&q=75)
 
 In February, a Xiaohongshu post falsely claimed Hong Kong had modified regulations for permanent residency applications in favor of a “bonus-point” assessment system.
 
@@ -3208,7 +3208,7 @@ The post on Xiaohongshu even suggested prospective applicants should submit an e
 
 However, none of these claims is reflected in Hong Kong’s immigration law or official policy.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_2-v2-e1773046545521.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_2-v2-e1773046545521.png&q=75)
 
 To qualify for permanent residency, an applicant must have “ordinarily resided” in Hong Kong for at least seven continuous years with a valid, eligible visa, such as an employment, dependent, or student visa. Non-Chinese nationals must also declare the city as their permanent home.
 
@@ -3254,7 +3254,7 @@ Immigration-related scams have been on the rise in recent years, according to lo
 
 There are currently no verified images or videos showing the extent of reported plumbing issues on the aircraft carrier.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_1.png&q=75)
 
 Videos ( here and here ) shared on X and Sina on Feb. 24 purportedly show major sewage overflows and a “fecal crisis” on USS Gerald R. Ford, the U.S. aircraft carrier deployed to the Mediterranean amid heightened regional tensions.
 
@@ -3276,21 +3276,21 @@ The U.S. Navy, in a Feb. 26 statement (archived here ), acknowledged sanitation 
 
 Annie Lab identified the four main clips featured in the viral posts and found that all predate the current USS Ford sewage coverage. Our findings are consistent with An-Nahar’s Feb. 24 fact-check , which also concluded that the first three videos were old and taken out of context (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_2.png&q=75)
 
 The earliest version (archived here ) of this video we found was posted on TikTok on June 23, 2023, by a U.S. emergency plumbing business, which attributed the overflow to a backed-up city sewer line.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_3.png&q=75)
 
 A longer version (archived here ) uploaded by the same account in 2025 shows a Taco Bell drive-through sign at 0:15, indicating the footage was shot in a restaurant restroom, not an aircraft carrier.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4.png&q=75)
 
 Another video used to illustrate alleged sewage overflows on the Ford was found in a TikTok post on Jan. 28, 2023, by a user who describes himself as a Naval Engineer Officer in San Diego, California (archived here ).
 
 Lebanese newspaper An-Nahar traced the same video to an earlier post on April 30, 2021 (archived here ) by another TikTok user who identifies himself as a U.S. Navy member, who said in the comments that the ship was the USS Ronald Reagan, a claim Annie Lab could not independently verify.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_5.png&q=75)
 
 This widely shared still image shows a person in a camouflage uniform mopping up wastewater in what appears to be inside a naval ship.
 
@@ -3298,7 +3298,7 @@ It is in fact a screenshot from a TikTok video (archived here ) posted on July 2
 
 In another post , the same user indicated that between February 2019 and November 2025, the only vessel she served aboard was the USS Essex, suggesting (not proving) that the scene was filmed there.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_6.png&q=75)
 
 The fourth clip, showing liquid spraying from pipes on what looks like a naval vessel, can be found in a longer, higher-resolution version uploaded by a Weibo military blogger seven years ago (archived here ).
 
@@ -3314,7 +3314,7 @@ The video is labeled only as a sewage problem on a warship, with no verifiable d
 
 The Instagram user who shot the original clip says it is “a beef leg.” An anatomy expert says it has features typical of hoofed animals such as cows, sheep, goats, camels, or horses.
 
-![cover image](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fcover-2.png&q=75)
+![cover image](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fcover-2.png&q=75)
 
 A Reddit video posted on Jan. 12 appeared to show a piece of meat tightly wrapped in plastic that resembled a human leg. In the video, the person who shot the footage in a supermarket speaks Russian first and then jokingly asks in English if the meat is “human’s,” to which a salesperson’s voice responds, “Pakistan,” possibly not fully understanding the question. The video sparked wide speculations in the comments section, drawing more than 16,000 upvotes and 1,100 comments.
 
@@ -3328,7 +3328,7 @@ We then found that this original account posted two related videos on Jan. 14. T
 
 The second one (archived here ) shows him scrolling through the first post’s engagement data on his mobile phone, confirming he is the one who posted the video.
 
-![The user who posted the original video posted another footage from the same location saying it is “beef leg”.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_1.png&q=75)
+![The user who posted the original video posted another footage from the same location saying it is “beef leg”.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_1.png&q=75)
 
 Annie Lab contacted the original uploader for more information, but he did not provide further details to substantiate his statement that the leg is beef.
 
@@ -3336,13 +3336,13 @@ The price tags visible in the footage show both Arabic and English text, consist
 
 One visible tag on top of a pack of smaller cuts next to the leg reads in English, “PAKISTAN BEEF SHLDR.” Another tag also seen in the clip near the leg says “MUTTON”.
 
-![Price tags (circled in blue) in the video are displayed in both English and Arabic.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_2.png&q=75)
+![Price tags (circled in blue) in the video are displayed in both English and Arabic.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_2.png&q=75)
 
 Forensic anthropologist Winsome Lee , who has extensive experience identifying human remains in conflict zones and disaster sites, told Annie Lab via email that the meat in the video displays two structural characteristics that clearly distinguish it from a human leg.
 
 Lee noted that the hip joint seen in the video is positioned horizontally.
 
-![In the video screenshot, the hip joint (circled in yellow) appears straight.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_3.png&q=75)
+![In the video screenshot, the hip joint (circled in yellow) appears straight.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_3.png&q=75)
 
 Human hip joints, however, are angled diagonally because of the shape of the femur (thighbone), allowing for upright walking and weight-bearing on two legs.
 
@@ -3350,13 +3350,13 @@ By contrast, large quadrupeds such as horses or cattle have long, narrow pelvise
 
 “This configuration aids their running and limits rotational mobility for speed,” Lee explained. “Hence, their hip joints are more functionally horizontal to be consistent with quadrupedal locomotion.”
 
-![Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing's textbook of veterinary anatomy via the University of Calgary)](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage4.png&q=75)
+![Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing's textbook of veterinary anatomy via the University of Calgary)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage4.png&q=75)
 
 At the opposite end of the cut, Lee noted anatomical features resembling a hoof, though she cautioned that packaging and butchering can obscure fine details.
 
 Lee said the overall size, proportions, and form of the distal limb are “consistent with species such as a horse, buffalo, or other similar large animals.”
 
-![The ‘foot’ end of the meat (circled in yellow) shows hoof-like features.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_5-1.png&q=75)
+![The ‘foot’ end of the meat (circled in yellow) shows hoof-like features.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_5-1.png&q=75)
 
 > 原文出處：[Analysis: Viral video’s ‘human leg’ meat likely shows beef or other hoofed animal flesh](https://annielab.org/2026/03/05/analysis-viral-videos-human-leg-meat-likely-shows-beef-or-other-hoofed-animal-flesh/)｜授權：CC BY-ND 4.0
 
@@ -3368,7 +3368,7 @@ Lee said the overall size, proportions, and form of the distal limb are “consi
 
 Footage shows SpaceX-style model rocket tested in Nevada by an Australian engineer with no ties to China
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
 
 On Feb. 2, 2026, a post on X claimed a Chinese civilian team had successfully developed reusable rocket technology with a video depicting a white rocket model descending vertically and being caught by mechanical arms extending from a launch tower.
 
@@ -3378,7 +3378,7 @@ Similar claims also spread on Douyin, WeChat channels, and Weibo , where edited 
 
 One Douyin post from an account with 11,000 followers garnered over 2,000 likes and used hashtags such as #OutdoorTechnology and #RecyclableRockets, along with a Chinese overlay text that reads, “civilian teams have achieved preliminary success in making rockets reusable.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
 
 Many users seem to have taken the video at its face value and interpreted it as evidence that a Chinese private-sector team had achieved a major technological breakthrough.
 
@@ -3394,7 +3394,7 @@ Sandercock is based in Minden, Nevada, where he works as a pilot and researcher 
 
 In an email to Annie Lab, he confirmed that he built the rocket featured in the footage and said he has no affiliation or connection with any Chinese aviation or amateur rocketry teams.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_3-e1771560543613.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_3-e1771560543613.jpg&q=75)
 
 In the original YouTube video (timestamp 4:04 to 4:27 ), Sandercock appears in a small picture-in-picture window in the bottom-right corner as a talking head, narrating the rocket launch.
 
@@ -3404,7 +3404,7 @@ The model rocket is not as tall as 350 centimeters, either.
 
 In the original video, its height only reaches roughly Sandercock’s chest when he stands next to the rocket, underscoring that it is a smaller-scale model .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_4.png&q=75)
 
 Sandercock’s video notes that the rocket was designed to mimic the landing style of SpaceX’s Starship, including its tower-based “catch.”
 
@@ -3430,7 +3430,7 @@ These advances have been widely covered by Chinese state and commercial media in
 
 A screenshot of a 2019 Lianhe Zaobao headline has nothing to do with the recent conviction and 20-year jail term for media mogul Jimmy Lai
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FTrumpXi.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FTrumpXi.png&q=75)
 
 On Feb. 9, Hong Kong media mogul Jimmy Lai, founder of now-defunct popular tabloid Apple Daily, was sentenced to 20 years in prison for conspiracy to collude with foreign forces and publish seditious materials under the National Security Law.
 
@@ -3444,7 +3444,7 @@ The article (archived here ) was written during the height of mass demonstration
 
 As of this writing, the U.S. President has not personally commented on Lai’s 20-year sentence, but Secretary of State Marco Rubio released a statement and called for a “humanitarian parole” (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260215_trump-xi_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260215_trump-xi_1.png&q=75)
 
 The most recent on-the-record remark from Trump about Lai that Annie Lab could find dates back to Dec. 15, 2025, the day Lai was convicted. According to AFP (archived here ), the U.S. president said, “I feel so badly. I spoke to President Xi about it, and I asked to consider his release.”
 
@@ -3452,7 +3452,7 @@ While the Trump quote in the Threads post is misleading, other statements attrib
 
 The Hong Kong government issued a statement on Feb. 10 condemning “the Western countries, anti-China media, organisations and politicians” for questioning the “court’s independent judgement and sentence handed down in accordance with the law.”
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Misleading: Old Trump quote about 2019 protests misused after Jimmy Lai sentencing](https://annielab.org/2026/02/16/misleading-old-trump-quote-about-2019-protests-misused-after-jimmy-lai-sentencing/)｜授權：CC BY-ND 4.0
 
@@ -3466,7 +3466,7 @@ The viral image was meant as a joke, featuring a manipulated screenshot swapping
 
 After Japan’s general election on Feb. 8, a post on X circulated widely, claiming that a Black candidate from the ruling Liberal Democrat Party won a seat in Kyoto’s first district.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2Fkyoto-election.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2Fkyoto-election.png&q=75)
 
 The purported candidate named トロイ, or Troy in English, was described as a “ヒップホップ オタク (hip-hop geek)” in the supposed screenshot image showing an election results table that indicated Troy received 78,098 votes, enough to secure victory.
 
@@ -3482,7 +3482,7 @@ The real winner in Kyoto’s first district was Yasushi Katsume, a former enviro
 
 The official results posted by the Kyoto government also confirms Katsume was the winner (pdf here ).
 
-![Kyoto Elections results, Original image vs Manipulated image,](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage2-e1770953783709.png&q=75)
+![Kyoto Elections results, Original image vs Manipulated image,](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage2-e1770953783709.png&q=75)
 
 A comparison between the doctored image and Nikkei’s website shows Troy’s portrait photo as well as his name and biographical title were used to replace Katsume’s identity.
 
@@ -3498,7 +3498,7 @@ The fabricated version is also missing Troy’s age, which should be displayed n
 
 The viral footage was likely generated from a photo taken during the bridge’s construction. It does not depict the real incident.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_1.png&q=75)
 
 On Feb. 2, an under-construction bridge spanning 95 meters collapsed into the Tongyu River in eastern China’s Jiangsu province, killing five people.
 
@@ -3506,7 +3506,7 @@ The following day, a Douyin user posted a video , claiming it shows the moment t
 
 The social media account of a local TV station in Arun Banner , Inner Mongolia, later shared the same video and included parts of it in a news segment before deleting the post.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_2.jpg&q=75)
 
 Annie Lab compared the viral clip with verified surveillance footage of the incident obtained and published by the Chinese news outlet Jimu News. We can confirm that the viral video does not show the real incident.
 
@@ -3520,7 +3520,7 @@ Other visual details also do not match the site’s geography.
 
 The viral clip shows a wide waterway with large vessels in the background, but satellite images from Google Earth , updated in November 2025, show the actual site is surrounded by land and villages. Although several small streams run nearby, none of them matches the scale.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_4.png&q=75)
 
 Chronological and archival evidence further indicate the clip is inauthentic.
 
@@ -3530,7 +3530,7 @@ The photo, possibly a promotional material showing the bridge, is identical to t
 
 The original photo seemed to have been removed from the construction company’s official WeChat account after the accident, meanwhile.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_5.png&q=75)
 
 Lighting discrepancies also suggest AI-generated manipulation.
 
@@ -3548,7 +3548,7 @@ The Douyin account that uploaded the video has not responded to our inquiries ab
 
 影片的關鍵畫面，跟2012年新華社報道張海迪出席聯合國頒獎禮的新聞照片一致。影片極有可能是利用人工智能圖像轉影片模型生成製作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fzhang-haidi.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fzhang-haidi.png&q=75)
 
 2025年10月底，一條 網傳影片 聲稱顯示中國著名作家、殘疾人權益倡議者張海迪出席一個活動時，手持咪高峰從輪椅站起的情境。
 
@@ -3566,17 +3566,17 @@ The Douyin account that uploaded the video has not responded to our inquiries ab
 
 張海迪坐在輪椅上發言的原圖跟網傳影片第9秒的畫面完全一致，包括張海迪與同框另外三人的姿勢、面部表情、以及四人之間的距離。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_2.gif&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_2.gif&q=75)
 
 該影片極有可能是利用生成式人工智能工具，透過「圖像轉影片」（Image-to-video）功能，以新聞照片為基礎虛構出後續張海迪「站起來」的畫面。對比顯示，人工智能影片的畫面比原圖短，因此原圖左下角的新華社水印、以及人工智能工具水印相信在上載前已被裁走。
 
 我們同時找到 央視 及 四川衛視 等官方媒體報道頒獎禮的片段。在這些影片中並未見她站立的畫面，而張海迪手持咪高峰發言時的高度明顯低於其他與會者，顯示她在發言期間全程坐在輪椅上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_zhanghaidi_Chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_zhanghaidi_Chi-2.png&q=75)
 
 網傳影片中的其他細節進一步顯示其合成痕跡。 韓國殘疾人基金會 （Korea Foundation for Persons with Disabilities）及殘疾人國際協會 亞太分部 （Disabled Peoples’ International Asia-Pacific）上傳的活動照片（備份連結 1 、 2 ）顯示，當日得獎者佩戴的彩色絲巾有明顯白邊；然而網傳影片中張海迪身上的絲巾有別於其他絲巾，底部白邊明顯缺失兩個角，相信是人工智能生成過程中常見的瑕疵。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_zhanghaidi_Chi-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_zhanghaidi_Chi-3.png&q=75)
 
 Annie Lab以電郵聯繫了ESCAP查詢該活動的錄影片段，但對方回覆稱無法從媒體庫找到相關片段。
 
@@ -3596,7 +3596,7 @@ Annie Lab以電郵聯繫了ESCAP查詢該活動的錄影片段，但對方回覆
 
 網傳片段實則源自不同YouTube頻道為鄉村貧困及身障人士籌款的公益影片。經查，片中女子並非居住同一村落，下肢障礙與所謂習俗或家庭暴力毫無關聯。…
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fdisable-women_Chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fdisable-women_Chi-cover.png&q=75)
 
 一段2025年10月上載的抖音 影片 ，聲稱記錄了東南亞某偏鄉農村一個「打斷女性雙腿」的婚嫁習俗，藉此防止她們因為強迫婚姻而嘗試逃走。
 
@@ -3608,7 +3608,7 @@ Annie Lab以電郵聯繫了ESCAP查詢該活動的錄影片段，但對方回覆
 
 該影片在抖音吸引了逾13000次點讚、1500條評論及18000次分享。大部分留言對影片內容表示震驚與同情，但亦有部分網民質疑其真確性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
 
 透過關鍵詞與圖片搜尋，我們發現相關片段、內容雷同的陳述與敘事於 Bilibili 、 YouTube 、 Facebook 、 X 以及Instagram等多個平台廣為流傳（編按：Instagram Reels影片無法存檔）。
 
@@ -3628,11 +3628,11 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 在抖音網傳版本中，片段的部份畫面經過裁剪，刻意刪除原片中的創作者聯絡資訊，藉此掩蓋原片實為慈善募款的背景。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_2.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_2.1.png&q=75)
 
 她在網片身穿淡黃色上衣的出處則未能直接溯源，但另一個YouTube頻道「 My Xuan 」於2025年4月4日發布的 影片 中，可以找到同一次探訪另一鏡頭同時拍攝、場景完全一致的畫面（對應原片 0:44 、 4:40 、 3:27 、 5:55 及 22:36 的時間點）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_3.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_3.1.png&q=75)
 
 越南自由記者 Buu Nguyen 協助翻譯越南語訪問內容，表示Nhom現年22歲，她在約三歲半時感染俗稱小兒麻痺症的 脊髓灰質炎 ，導致腰部以下永久癱瘓。Nhom在YouTube原始訪談表示自己被一名較自己年長的男子騙取信任並發生關係，對方在她懷孕後將她拋棄。她在17歲時誕下女兒，至今未婚，居住在越南東南部平福省（Binh Phuoc） 布當區 （Bu Dang）一間經常漏水的村屋中。
 
@@ -3642,7 +3642,7 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 相關片段撮取自YouTube頻道「 Vung Troi Tay Bac 」於2024年11月11日發布的影片，她分別出現在影片 開頭 以及 9:46 的時間點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_4.2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_4.2.png&q=75)
 
 經Nguyen協助翻譯及查核原始訪問內容，可以確認Lau的行動障礙源於她在兩三個月大時的一場高燒。原片未有披露具體診斷結果，但她的身障明顯跟家暴致殘無關。
 
@@ -3652,7 +3652,7 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 根據 越南車輛登記系統 （ 存檔連結 ），代碼「24」代表越南西北部與中國邊境接壤的 老街省 （Lo Cai）。該省與前述Nhom居住的平福省分別位處越南的南北兩端。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_6.png&q=75)
 
 在網傳影片開頭及後段短暫出現、身穿紅色上衣的女性，實為來自中美洲國家危地馬拉的女童Glendy。在影片所見，她下肢癱瘓，常在住所周圍崎嶇不平的泥地上爬行。
 
@@ -3660,7 +3660,7 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 網傳影片中使用的兩個畫面，擷取自Alo Chapin於2024年7月20日發布的影片（分別對應原片 7:24 及 1:05 的時間點）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_6.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_6.1.png&q=75)
 
 為了核實影片內容，Annie Lab諮詢了精通拉丁美洲西班牙語的阿根廷記者兼研究員 Ana Prieto 。
 
@@ -3682,11 +3682,11 @@ Annie Lab曾聯繫上述兩個YouTube頻道，以詢問更多資訊，惟截稿�
 
 這些以她為主角的影片，故事主軸都圍繞一名聲稱被不忠丈夫拋棄的單親媽媽帶着年幼兒子艱難過活，影片內容富有戲劇色彩、鏡頭角度多變。這系列影片的敘事和越南網絡影片常見的「貧困單親媽媽田野生活」內容相似。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_8.png&q=75)
 
 網傳影片的發布者是一個擁有過百萬追蹤者的抖音帳戶，平均每日發布一段影片，累計獲得逾1200萬次點讚。該視頻主的帳號簡介自稱是「精選紀錄片講解」，影片內容大部分和東南亞地區農村生活有關，但內容大多煽情且夾雜刻板印象。
 
@@ -3696,9 +3696,9 @@ Annie Lab曾聯繫上述兩個YouTube頻道，以詢問更多資訊，惟截稿�
 
 該帳戶懷疑透過煽情故事吸引流量，帶動推廣自己的抖音商城以此獲利。其商城櫥窗頁面展示了兩款產品，更在涉事影片留言區置頂了一條推廣「話費充值」服務的連結，透過提供小額優惠券吸引點擊，生成收益。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_9.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_9.1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2FPicture1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2FPicture1.png&q=75)
 
 失實的「斷腿村」故事並非孤例。Annie Lab找到更多早前發布的事實查核內容，顯示這種挪用真實身體殘障者片段來描繪所謂「野蠻」習俗的手法，持續在中文網絡反覆出現。
 
@@ -3718,7 +3718,7 @@ Annie Lab曾聯繫上述兩個YouTube頻道，以詢問更多資訊，惟截稿�
 
 *2026-01-20*
 
-![A key frame in the clip matches a 2012 Xinhua news photo of Zhang seated in a wheelchair at an UN event. Visual evidence indicates the viral video was created from the old image.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_0.png&q=75)
+![A key frame in the clip matches a 2012 Xinhua news photo of Zhang seated in a wheelchair at an UN event. Visual evidence indicates the viral video was created from the old image.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_0.png&q=75)
 
 A video that purportedly shows Zhang Haidi (張海迪), a prominent Chinese writer and disability advocate, standing up from her wheelchair during an event went viral on social media in late October 2025.
 
@@ -3740,13 +3740,13 @@ The state-run agency’s caption says Zhang received the “ Asia-Pacific Disabi
 
 In the photo, Zhang is seated in a wheelchair while giving a speech. This image matches the viral video’s frame at 0:09; the postures, facial expressions, and relative positions of the four people are all identical.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_2.gif&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_2.gif&q=75)
 
 It is likely that a generative image-to-video AI model was used to animate the original news photo. Any watermark left by the AI model was likely cropped out, just like Xinhua’s logo in the original photo.
 
 Annie Lab also found related news footage aired by CCTV and Sichuan TV , both state-owned media outlets, about the event. In those broadcasts, the angles and positions of Zhang and the other participants show that she remained seated during her speech.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_1.png&q=75)
 
 Further discrepancies indicate the video is inauthentic.
 
@@ -3754,7 +3754,7 @@ Annie Lab reviewed additional event photos posted by the Korea Foundation for Pe
 
 In genuine images, the multicolored ceremonial sashes worn by other award winners have distinct white borders on all four sides. In the viral video, however, Zhang’s sash appears distorted, missing its corners, which is a common artifact of AI rendering.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20260113_Zhanghaidi_3.png&q=75)
 
 Annie Lab also contacted ESCAP to review its video archives of the event, but the UN’s regional development arm replied that it could not locate the related footage.
 
@@ -3776,7 +3776,7 @@ In late October 2025, shortly after the viral video began circulating with claim
 
 Widely shared clips repurpose charity videos on rural poverty and disability, not marriage customs or domestic abuse
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fdisable-women-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fdisable-women-cover.png&q=75)
 
 A Douyin video uploaded in October 2025 claims to document an unnamed rural village in Southeast Asia where women’s legs are systematically broken to prevent them from escaping forced marriages.
 
@@ -3790,7 +3790,7 @@ Set against a backdrop of muddy grounds and dilapidated village homes, the video
 
 It has attracted more than 13,000 likes, 1,500 comments, and 18,000 shares on Douyin, with most comments expressing shock and sympathy, though some users question whether the “custom” is real.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
 
 Through keyword and reverse image searches, Annie Lab identified similar claims and narratives using the same clips on Bilibili , YouTube , Facebook , X , and Instagram (Instagram reels could not be archived).
 
@@ -3814,11 +3814,11 @@ Several clips featuring Nhom in pink clothing in the viral video were taken from
 
 In the version circulating on Douyin, some frames were cropped to remove contact details that appeared in the YouTubers’ original footage, obscuring the context that this was a charity appeal.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_1.1-e1768362110941.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_1.1-e1768362110941.png&q=75)
 
 Shots showing her in a pale yellow shirt were harder to trace directly, but a video posted on April 4, 2025, by another YouTuber, My Xuan , contains identical scenes found in the viral video at 0:44 , 4:40 , 3:27 , 5:55 , and 22:36 , indicating they were filmed simultaneously during the same visit.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_5.1-e1768362192109.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_5.1-e1768362192109.png&q=75)
 
 A Vietnamese freelance journalist, Buu Nguyen , helped us confirm that the woman, now 22 years old, reportedly contracted poliomyelitis (polio) at about three and a half years old, leaving her permanently paralyzed from the waist down.
 
@@ -3832,7 +3832,7 @@ She appears in black clothing, navigating the muddy yard of an old clay-walled h
 
 Her scenes were traced to a video posted on Nov. 11, 2024, by the YouTube channel Vung Troi Tay Bac . She appears at the beginning and again at 9:46 .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_2.1-e1768361063748.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_2.1-e1768361063748.png&q=75)
 
 A translation of the original content checked by Nguyen states that Lau’s mobility problems began after a severe fever when she was two or three months old, though the precise diagnosis is not disclosed.
 
@@ -3842,7 +3842,7 @@ The video does not name her location, but visual clues point to northern Vietnam
 
 The number is assigned to Lao Cai province, according to the country’s vehicle registration system (archived here ). Situated near the Chinese border in northwest Vietnam, Lao Cai is at the opposite end of the country from Binh Phuoc, where Nhom lives.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_6.png&q=75)
 
 The young girl in a red top who appears briefly near the start and again later in the viral video is Glendy, a teenager from Guatemala in Central America. She suffers from chronic paralysis and crawls across uneven ground around her home.
 
@@ -3850,7 +3850,7 @@ Her story has been featured by Guatemala-based YouTube content creators, Alo Cha
 
 The two scenes used in the Douyin compilation were lifted from the video (at 7:24 and 1:05 ) published by Alo Chapin on July 20, 2024.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_3.1-e1768362216609.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_3.1-e1768362216609.png&q=75)
 
 To verify details from the interview videos, Annie Lab consulted Ana Prieto , an Argentinian journalist and digital researcher, who is fluent in Latin American Spanish.
 
@@ -3876,11 +3876,11 @@ In this version, according to Nguyen’s translation, she calls out “Có ai kh
 
 Further uploads Annie Lab has gone through show the same woman in different, possibly scripted, situations, consistent with a “daily life” series about single mothers in poverty, a popular genre in Vietnamese online video (screenshots below).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_8.png&q=75)
 
 The October 2025 upload comes from a prolific Douyin account that claims to present documentary-style glimpses of rural life in Southeast Asia, consisting of rather sensational, stereotypical depictions, as far as Annie Lab can review.
 
@@ -3892,9 +3892,9 @@ Some iterations of its content explicitly flag the footage as fictional entertai
 
 The profile’s Douyin Store displays two product links, and the video in question includes a pinned comment promoting a “mobile top-up (话费充值)” service. By clicking the link, the viewers can earn small rebates or coupons toward their phone bills. Meanwhile, their clicks generate revenue for the creators.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_9.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_9.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2FPicture1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2FPicture1.png&q=75)
 
 Previous fact checks show that the “leg‑breaking village” story is part of a recurring pattern of misleading claims that exploit real disabled individuals to depict supposedly “barbaric” customs.
 
@@ -3918,7 +3918,7 @@ These fact-checking stories revealed a pattern. Some footage gets repeatedly mis
 
 The video conflates footage of established seafood alternatives. It also contains unrelated clips showing a signature dessert at a fine-dining restaurant in Australia.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
 
 In mid-November 2025, a post in Korean on X shared a video purportedly showing “fake” sea cucumbers in China. The clip and its subtitles detail how the fraudulent products are made from start to finish, with ingredients listed.
 
@@ -3936,7 +3936,7 @@ Two segments, which appeared in the first 15 seconds and again from 0:25 to 0:33
 
 According to the reel’s description, the outer shell of the dessert, which resembles the soft spines of a sea cucumber’s cylindrical body, is made of chocolate and cocoa butter. It has no connection to vegan or synthetic sea cucumbers. The segment from 0:25 to 0:33, in particular, shows the molds used to make the dessert.
 
-![Split image comparing a viral video and the original. Both show a hand using a piping tool over a blue mold.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=75)
+![Split image comparing a viral video and the original. Both show a hand using a piping tool over a blue mold.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=75)
 
 From 0:16 onward, the viral video collage uses footage taken from a recipe video posted on Douyin by a creator who focuses on food safety awareness and exposé. Segments providing step-by-step instructions for mixing ingredients such as flour, konjac, and additives for flavor, visual appeal, and texture to make imitation sea cucumbers were edited into the video.
 
@@ -3946,7 +3946,7 @@ For example, at 0:09 of the original (corresponding to 0:18 in the viral clip), 
 
 But those explanations appeared to have been digitally removed from the compiled viral video.
 
-![Comparison of a viral video and original video showing the creation of a synthetic sea cucumber, highlighting the overlay text in the original.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-2.png&q=75)
+![Comparison of a viral video and original video showing the creation of a synthetic sea cucumber, highlighting the overlay text in the original.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-2.png&q=75)
 
 Meanwhile, from 0:34 to 0:40, the viral video incorporates footage from another Douyin post by an industrial food processing machinery supplier advertising silicone molds used to produce vegan sea cucumbers.
 
@@ -3954,7 +3954,7 @@ The ad says these molds are designed to closely replicate real sea cucumbers, ad
 
 Vegan sea cucumber, often made from the konjac plant, is emerging as an alternative delicacy across East Asia, particularly in China. Some manufacturers (archived here ) blend konjac flour, tapioca starch, and bamboo charcoal to mimic the chewiness and appearance of traditional sea cucumber, while Hong Kong and Taiwanese producers (see examples here and here ) have introduced ready-to-cook versions to hotpot restaurants and supermarkets.
 
-![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
+![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
 
 These vegan alternatives appeal to health-conscious customers and vegetarians who want familiar flavors without the environmental cost associated with wild harvesting.
 
@@ -3988,7 +3988,7 @@ The report also outlined ways to tell genuine sea cucumbers from synthetic ones.
 
 網傳影片所示的聊天機械人跟香港政府資助開發的人工智能產品「港話通」無關。該聊天機械人在網傳影片發布約兩個月後才正式開放公測。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-cover.png&q=75)
 
 一段 影片 自2025年9月中在中文社交媒體上廣為流傳，聲稱顯示香港政府資助研發的人工智能聊天機械人。
 
@@ -4002,7 +4002,7 @@ The report also outlined ways to tell genuine sea cucumbers from synthetic ones.
 
 經查，Annie Lab確認片中的聊天機械人跟特首發言以至政府計劃無關，而是由抖音母公司「字節跳動」開發的一款人工智能產品「豆包」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75)
 
 Annie Lab確認影片開首出現特首李家超 發言 片段真確無誤，出自2025年9月17日在立法會發表施政報告期間提及政府拓展人工智能應用的計劃。
 
@@ -4012,7 +4012,7 @@ Annie Lab確認影片開首出現特首李家超 發言 片段真確無誤，出
 
 在截稿前，HKGAI的 網站主頁 （ 備份連結 ）或 新聞公布 頁面（ 備份連結 ）均沒有提及任何在HKGAI V1以外的新產品發布計劃。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-2.png&q=75)
 
 InnoHK透過電郵回覆Annie Lab查詢，指影片中的聊天機械人並非「港話通」，並轉介Annie Lab向「港話通」的開發團隊 港話通全維 （ Ominiserve ）查詢。
 
@@ -4022,19 +4022,19 @@ InnoHK透過電郵回覆Annie Lab查詢，指影片中的聊天機械人並非�
 
 據 傳媒報道 ，「港話通」在11月底正式向公眾推出測試版。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251017_HKGAI-Chi-3.png&q=75)
 
 至於測試聊天機械人粵語對話的片段，香港V在畫面標註來源為一個名為「 番茄的蕃 」的小紅書用戶。
 
 Annie Lab未能在該用戶的小紅書主頁找到同一段影片，但用戶另有帖子紀錄一篇9月中發布的筆記獲超過10萬人次觀看；帖子圖片可見與網片相同的程式界面縮圖（見下圖），但這篇帖子其後亦被刪除。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-3.png&q=75)
 
 該用戶透過私訊功能回覆Annie Lab，確認片段中的聊天機械人為字節跳動開發的人工智能聊天機械人「 豆包 」。
 
 我們查看網上介紹「豆包」功能的影片（例子 1 、 2 ），確認其使用界面跟「港話通」界面並無明顯相似之處，但與網傳影片中可見的界面相符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fdriving-exam-1.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fdriving-exam-1.jpeg&q=75)
 
 我們亦測試了「豆包」目前的粵語語音聊天功能（見以下影片），發現該工具未能完全按用戶要求以粵語回覆提問，主要以普通話生成語音回覆。
 
@@ -4050,7 +4050,7 @@ Hong Kong doesn’t actually issue official identity cards for pets; the card im
 
 Hong Kong government does not issue official pet identity cards; the images of the cards circulating online for years show novelty items. Annie Lab reporters ordered two “pet IDs” for each of their pets to compare the process.
 
-![A photo showing the online purchasing of Hong Kong Pet Identity Cards along with two pets, one dog and one cat with their own ID card](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_1-1.png&q=75)
+![A photo showing the online purchasing of Hong Kong Pet Identity Cards along with two pets, one dog and one cat with their own ID card](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_1-1.png&q=75)
 
 Like pet, like owner. Photos of Hong Kong’s resident ID cards for pets have circulated online for years, with some social media users mistaking them as official certificates of pets’ identity.
 
@@ -4070,11 +4070,11 @@ Other vendors also sell customized pet ID cards made to order on e-commerce plat
 
 To see what the long-running fuss is all about, Annie Lab staff commissioned pet IDs for our beloved pets: Ruby, a three-year-old Shiba Inu, and Gu-Gu, the six-year-old tabby cat.
 
-![Pet dog Ruby with her own Hong Kong pet identity card](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID-10.png&q=75)
+![Pet dog Ruby with her own Hong Kong pet identity card](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID-10.png&q=75)
 
 On the SPCA’s online shop, customized pet “IDs” cost HK$70, excluding shipping. Customers can expect to receive their product two to three weeks after placing an order.
 
-![Interface of the SPCA website showing how to purchase pet identity cards online](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_4-e1764230671447.png&q=75)
+![Interface of the SPCA website showing how to purchase pet identity cards online](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_4-e1764230671447.png&q=75)
 
 The pet ID designed by the SPCA closely mirrors the layout of Hong Kong’s latest generation smart identity card for citizens.
 
@@ -4082,13 +4082,13 @@ Customers fill in their pets’ details such as their English and Chinese names,
 
 They can also customize photo orientation and select colors for a keyring to attach to the ID card.
 
-![Comparison of pet Hong Kong identity card and Hong Kong identity card for humans](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_3-1-e1764230721615.png&q=75)
+![Comparison of pet Hong Kong identity card and Hong Kong identity card for humans](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_3-1-e1764230721615.png&q=75)
 
 The SPCA’s online shop also sells customized “credit cards” for pets. When customers select the “UnionPet” option instead of an ID and fill out pet information, the finished card features the owner’s contact number in place of a bank account number, with the pet’s date of birth replacing the expiry date.
 
 Another option for pet parents is individual sellers on Carousell or Taobao , where delivery typically takes four to five days after ordering.
 
-![Pet cat Gugu with her pet identity card](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_2.png&q=75)
+![Pet cat Gugu with her pet identity card](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251014_Hong-Kong-Pets-ID_2.png&q=75)
 
 Gu-Gu’s pet ID came from a Taobao store, costing 65 yuan, about HK$71.
 
@@ -4126,7 +4126,7 @@ Both dog and cat owners must apply for a special permit from the AFCD before bri
 
 Viral claims about China’s “new law” requiring influencers to prove their qualifications in medicine, law, finance, and education is misleading. It conflated an existing 2022 regulation for livestr…
 
-![Cover photo](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105_internet_photo1-e1764149353299.png&q=75)
+![Cover photo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105_internet_photo1-e1764149353299.png&q=75)
 
 These claims spread widely across social media platforms including X ( here , here , and here ), Instagram , Reddit , Facebook (also here ) and others. For example, posts with similar claims attracted 670,100 likes and 6,874 comments on TikTok , along with 5,800 likes and 1,300 reposts on X, and 60,500 reactions on Facebook with 3,200 comments and 10,000 shares.
 
@@ -4142,7 +4142,7 @@ Annie Lab reviewed documents from the National People’s Congress Standing Comm
 
 Keyword searches in Chinese using terms including “social media influencers (网红),” “specialized topics: medical, law, finance, education (特定议题：医疗、法律、财经、教育)” and “qualifications (专业资格)” all resulted in showing the “ Code of Conduct for Online Presenters ,” or 网络主播行为规范, issued on June 8, 2022 by the National Radio and Television Administration and the Ministry of Culture and Tourism, not by the CAC.
 
-![A screenshot of the Code of Conduct](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105chinainternetlaw_photo2-1.png&q=75)
+![A screenshot of the Code of Conduct](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105chinainternetlaw_photo2-1.png&q=75)
 
 The Code applies specifically to “online presenters”, but not all influencers. This distinction is important, as the viral claims suggested the requirement applied to all social media influencers.
 
@@ -4152,7 +4152,7 @@ Article 13 of the Code states that a qualification verification is required when
 
 The policy has been in place since 2022 to regulate “the ethics, conduct, public image, and social responsibility” of online content creators. No updates or amendments to this regulation have been issued.
 
-![Screenshot and translation of “Code of Conduct for Online Presenters”](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105-China-internet-law_photo3-e1764149229900.png&q=75)
+![Screenshot and translation of “Code of Conduct for Online Presenters”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105-China-internet-law_photo3-e1764149229900.png&q=75)
 
 On Aug. 1, the CAC jointly issued a notice about new regulations concerning medical advice along with the National Health Commission (NHC) and the State Administration for Market Regulation (SAMR).
 
@@ -4184,7 +4184,7 @@ Bilibili , another major livestream platform, also does not require proof of a u
 
 WeChat and Bilibili’s requirements for legal-themed accounts differ slightly by platform, but neither includes a university degree as a mandatory credential.
 
-![Screenshots of WeChat and Bilibili’s requirements for legal-themed accounts](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105-China-internet-law_4-1.png&q=75)
+![Screenshots of WeChat and Bilibili’s requirements for legal-themed accounts](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251105-China-internet-law_4-1.png&q=75)
 
 > 原文出處：[Analysis: No new Chinese law on influencers; livestream regulations took effect in 2022](https://annielab.org/2025/11/26/analysis-no-new-chinese-law-on-influencers-livestream-regulations-took-effect-in-2022/)｜授權：CC BY-ND 4.0
 
@@ -4196,7 +4196,7 @@ WeChat and Bilibili’s requirements for legal-themed accounts differ slightly b
 
 網傳德國有大量傳統聖誕市集因保安考慮被迫取消，然而此說法並無根據，多個市的旅遊部門已確認活動將如期舉行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251024_christmas-market-Chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251024_christmas-market-Chi-cover.png&q=75)
 
 自10月中旬起，大量社交媒體帖文聲稱，由於保安成本日增，德國取消了2025年的大部份聖誕市集。
 
@@ -4204,7 +4204,7 @@ WeChat and Bilibili’s requirements for legal-themed accounts differ slightly b
 
 其中一則X 帖文 提到了Duna Press於10月14日發表的一篇題為「德國取消2025年聖誕市集」（Germany cancels Christmas markets 2025）的 文章 。該文列舉了萊茵費爾德（Rheinfeld）和雄高（Schongau）等城鎮取消聖誕市集的例子，同時指出斯圖加特（Stuttgart）正面臨營運和財務方面的雙重壓力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-Chi.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-Chi.png&q=75)
 
 Annie Lab發現部份人工智能聊天機器人也重複了市集遭取消的說法。其中百度人工智能中文 搜尋摘要 在10月30日引用了一條發布於同月18日的 微博帖文 ，稱「2025年10月，德國柏林和馬格德堡發生恐怖襲擊後，監管部門提高了大型活動安保要求，導致許多組織者因成本過高而取消活動。」
 
@@ -4214,7 +4214,7 @@ Annie Lab發現部份人工智能聊天機器人也重複了市集遭取消的�
 
 Annie Lab聯絡了Duna Press報道提及的所有城鎮的相關部門發言人查詢，並在截稿前收到了兩個城鎮的回覆 【編按：該文有可能將「Rheinfelden（萊茵費爾登）」誤植為「Rheinfeld（萊茵費爾德）」】。
 
-![A screenshot of the Dunapress article highlighting the cities mentioned as examples that Christmas markets were cancelled or facing operational difficulties](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage4.png&q=75)
+![A screenshot of the Dunapress article highlighting the cities mentioned as examples that Christmas markets were cancelled or facing operational difficulties](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage4.png&q=75)
 
 萊茵費爾登 旅遊協會 （Tourismus Rheinfelden）的職員於10月30日透過電話確認，​​其2025年聖誕市集及 相關活動 將按計劃進行。
 
@@ -4238,7 +4238,7 @@ Annie Lab 成功聯繫的市屬或州屬旅遊部門均確認其所在地區的�
 
 在今年的慕尼黑啤酒節上，附近一棟住宅樓宇發生爆炸，一度引起炸彈恐慌，導致10月1日的慶祝活動 延誤數小時 。
 
-![A screenshot of the Christmas market finder by GNTB, showing how many market related events there are](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage2.png&q=75)
+![A screenshot of the Christmas market finder by GNTB, showing how many market related events there are](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage2.png&q=75)
 
 德國國家旅遊局特設一個列出全國各地聖誕節日活動的 索引專頁 。我們在該專頁輸入「市集」（market）一詞，搜尋結果顯示全國有超過2,900個與「市集」一詞相關的活動。
 
@@ -4266,7 +4266,7 @@ Duna Press於10月30日更新了其 文章 ，提及德國之聲的事實查核�
 
 There is no credible evidence to support claims that due to security concerns, a large number of Christmas markets in Germany have been canceled. City officials and local tourism boards have confir…
 
-![Feature image made up of related Christmas market claims and images](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251024_christmasmarket-10.png&q=75)
+![Feature image made up of related Christmas market claims and images](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251024_christmasmarket-10.png&q=75)
 
 Beginning in mid-October, numerous social media posts alleged that Germany had canceled a significant number of Christmas markets in 2025 because of rising security costs.
 
@@ -4274,7 +4274,7 @@ The claim appeared widely in English on X ( here and here ) and Instagram ( here
 
 Among them, one popular X post mentioned an Oct. 14 article by Duna Press titled, “Germany cancels Christmas markets 2025.” The article listed locations, such as Rheinfeld and Schongau, as having canceled their Christmas markets, and described Stuttgart as a city facing operational and financial pressures.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-2.png&q=75)
 
 Some AI chatbots also reiterated the cancellation claims.
 
@@ -4288,7 +4288,7 @@ However, no official sources support the widespread claims. Annie Lab contacted 
 
 Annie Lab contacted officials in all locations mentioned by Duna Press and received responses from two before publication (note: the article likely misspelled Rheinfelden as “Rheinfeld”).
 
-![A screenshot of the Dunapress article highlighting the cities mentioned as examples that Christmas markets were cancelled or facing operational difficulties](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage4.png&q=75)
+![A screenshot of the Dunapress article highlighting the cities mentioned as examples that Christmas markets were cancelled or facing operational difficulties](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage4.png&q=75)
 
 A representative of the Rheinfelden Tourism Association confirmed by phone on Oct. 30 that its Christmas markets and related events will proceed as planned in 2025.
 
@@ -4312,7 +4312,7 @@ According to the official website of the Magdeburg Christmas market (archived he
 
 At this year’s Oktoberfest in Munich, an explosion in a residential building elsewhere led to a bomb scare and delayed the Oct. 1 festivities by several hours .
 
-![A screenshot of the Christmas market finder by GNTB, showing how many market related events there are](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage2.png&q=75)
+![A screenshot of the Christmas market finder by GNTB, showing how many market related events there are](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage2.png&q=75)
 
 The German National Tourist Board maintains a dedicated website listing Christmas markets nationwide. We found more than 2,900 events on the site with the filtering word “market.”
 
@@ -4340,7 +4340,7 @@ Euronews (archived here ) also debunked a widespread image purportedly showing a
 
 The oldest version of the image we found had a watermark of Galaxy AI from Samsung. The Shymkent Zoo confirmed that it has no polar bear, and there has been no escape incident.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_1.png&q=75)
 
 An image circulated widely in early 2025 on Chinese social media claiming that a polar bear purchased by a zoo in Kazakhstan had escaped during transport and was later recaptured after a police search.
 
@@ -4352,7 +4352,7 @@ The claim gained hundreds of thousands of likes on Facebook and Xiaohongshu (arc
 
 Annie Lab also found seven WeChat posts with tens of thousands of likes each. We suspect there can be many more posts with this image on this platform.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_2.png&q=75)
 
 As the claim evolved across platforms over time, some variations of added details emerged, such as the bear “unlocking its cage” or “passively awaiting rescue.”
 
@@ -4370,13 +4370,13 @@ According to Samsung (archived here ), all artwork generated by Galaxy AI automa
 
 To test it, we created an image using Galaxy AI, which produced the same watermark.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_3.png&q=75)
 
 Meanwhile, the police uniforms in the image closely resemble those of Kazakh law enforcement introduced in 2022 (archived here ).
 
 The image’s realistic details suggest the creator may have used an authentic photo as a base before applying Galaxy AI editing tools, though Annie Lab cannot definitively confirm this.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_4-e1762409432109.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251023_Kazakh-Polar-Bear_4-e1762409432109.png&q=75)
 
 The official website of Shymkent Zoo (archived here ) lists all its animal residents, including black and brown bears—but not polar bears.
 
@@ -4402,7 +4402,7 @@ The animal was safely contained without any escape or police search, according t
 
 Internet users occasionally bring up the decade-old “Bridge of Life” campaign in South Korea even now, claiming that the suicide prevention measures in 2012 unintuitively contributed to more people…
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251002_Korea-Suicide_1.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251002_Korea-Suicide_1.jpg&q=75)
 
 A decade-long online claim circulating in South Korea alleges that a suicide prevention measure on a bridge in Seoul in 2012 backfired dramatically, leading to a sharp increase in suicide attempts in the following year. The claim and similar narratives are still occasionally shared in 2025.
 
@@ -4444,7 +4444,7 @@ It shows that in 2013, authorities recorded 93 suicide attempt reports — up fr
 
 The government’s report stated that, “As Mapo Bridge has become a popular tourist attraction, many more citizens have rescued suicide attempters, demonstrating that Mapo Bridge is transforming into a space for saving lives, not suicide” (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251002_Korea-Suicide_2-e1762400009780.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251002_Korea-Suicide_2-e1762400009780.jpg&q=75)
 
 Government data from before and after the campaign show that while the number of reported attempts increased sixfold, the percentage of people rescued improved significantly — from 60% in 2012 to 94.6% in 2013.
 
@@ -4484,7 +4484,7 @@ Shin said, “Physical barriers have consistently proven to be the most effectiv
 
 Neither the State Council order nor the news article in question contains phrases like “organs belong to the state” or “state-owned assets.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_1-e1762312253317.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_1-e1762312253317.png&q=75)
 
 On Oct. 4, an X user posted an image compiled from two screenshots, claiming that Chinese regulations stipulate human organs are considered state property.
 
@@ -4502,7 +4502,7 @@ However, these claims are false. Neither the State Council order nor the People�
 
 A review of the State Council of the People’s Republic of China’s Order No. 767 (archived here ) shows that the phrase “human organs are state-owned assets” does not appear anywhere in the regulation.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_2.png&q=75)
 
 The phrase encircled in red in the search snippet (人体器官属于国有资产) above does not appear in the text of the actual order.
 
@@ -4512,11 +4512,11 @@ The regulation also explicitly prohibits all forms of organ sales, coercion, dec
 
 Our investigation found that the phrase “organs belong to the state (器官属于国有)” was likely digitally added to the second screenshot.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_3.png&q=75)
 
 A reverse image search traced the screenshot to an older X post on July 2, 2024. It included a QR code linking to the original People’s Dairy article (archived here ) on NetEase.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_4.png&q=75)
 
 Scanning the QR code led to the original article (archived here ) titled, “卫健委: 要营造器官捐献光荣的社会氛围 (Health Commission: Fostering a Social Atmosphere Where Organ Donation is Honored),” published in May 2024.
 
@@ -4526,13 +4526,13 @@ The image matches the one in the viral post, except that the phrase in question,
 
 Neither the official document nor the article refers to organs as state property.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_5.png&q=75)
 
 Annie Lab recreated the same NetEase News “share card” using the app’s sharing function.
 
 Although the layout differs slightly from the old viral image, the produced image contains no text referring to state ownership of human organs.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_6.png&q=75)
 
 A closer analysis indicates that the pixels around the “organs belong to the state” text are noticeably sharper and more defined than the background, suggesting these Chinese characters were digitally added.
 
@@ -4546,7 +4546,7 @@ A closer analysis indicates that the pixels around the “organs belong to the s
 
 The chatbot in the viral video is unrelated to Hong Kong government’s AI initiatives. Official sources say the HKChat app is still under development.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FBitcoin-1-1.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FBitcoin-1-1.jpeg&q=75)
 
 A video clip purportedly showing the Hong Kong government’s new AI chatbot has been widely shared since mid-September.
 
@@ -4566,7 +4566,7 @@ Annie Lab looked into the footage and can confirm that the chatbot featured in t
 
 This part of the video shows a demo featuring a commercial AI chatbot developed by ByteDance.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75)
 
 The first clip does accurately show the Chief Executive’s speech announcing the policy address discussing the government’s future plans for AI deployment.
 
@@ -4580,7 +4580,7 @@ HKGAI team is also developing other applications with HKGAI V1, including the do
 
 As of this writing, there is no mention on the HKGAI’s main or announcement page (archived here and here ) of any product launch besides the LLM HKGAI V1.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-2.png&q=75)
 
 Sun Dong, Secretary for Innovation, Technology and Industry, told reporters in August that the development team aimed to launch HKChat to the public in the second half of 2025.
 
@@ -4594,19 +4594,19 @@ This version includes shortcuts labeled “Weather,” “Nearby Arrival,” “
 
 Voice typing is enabled via a microphone icon in the text box, but there is no indication that the app currently supports voice chat.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-4.png&q=75)
 
 The Hong Kong V attributed the AI testing footage to “ 番茄的蕃 ”, an account on Xiaohongshu.
 
 Annie Lab found a post by this creator (see the screenshot below) showing that the video amassed over 100,000 views althogh the video and related posts were later deleted.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-3.png&q=75)
 
 In a private message to Annie Lab, the creator confirmed that the chatbot featured in the video was Doubao (豆包), an AI chatbot developed by ByteDance.
 
 We watched other videos featuring Doubao’s functionalities online, such as here and here , and can confirm that its interface does not look like the one presented by HKChat.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fdriving-exam-1.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fdriving-exam-1.jpeg&q=75)
 
 We also tested Doubao’s current ability to speak Cantonese (video below). In our testing, the chatbot performed poorly and spoke mostly in Mandarin.
 
@@ -4620,7 +4620,7 @@ We also tested Doubao’s current ability to speak Cantonese (video below). In o
 
 The videos show tents set up by music festival attendees on Oct. 2 who spent the night to secure a better spot at the Space Romance Music Festival in Wuhan, Hubei province.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251008_china-tent-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251008_china-tent-cover.png&q=75)
 
 On Oct. 3, a video on X claimed that despite China’s “world-class infrastructure,” ordinary families visiting Beijing cannot afford hotels, and many of them are forced to sleep in tents.
 
@@ -4646,19 +4646,19 @@ With a comment found in an online forum and also on Facebook suggesting that the
 
 Using street views on Baidu Map and Gaode Map , we can confirm that visual clues spotted in the viral video match public facilities outside of Gate One of INTIME Music Park , including a public restroom, a canvas showing “Gate 1” (1号门), a bus stop, and a parking lot sign reading “Han Qi Parking Lot” (汉汽停车场).
 
-![pointing out the keyframes in the viral video](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F1.png&q=75)
+![pointing out the keyframes in the viral video](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F1.png&q=75)
 
-![matching the locations in the video to Baidu street view, Baidu map and gaode map](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F2-e1761905719202.png&q=75)
+![matching the locations in the video to Baidu street view, Baidu map and gaode map](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F2-e1761905719202.png&q=75)
 
-![the tree and roof in the video matches the view on Baidu map street view](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2FImage-31-10-2025-at-11.57-e1761924546702.png&q=75)
+![the tree and roof in the video matches the view on Baidu map street view](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2FImage-31-10-2025-at-11.57-e1761924546702.png&q=75)
 
 We searched Douyin and Xiaohongshu using the Chinese keywords “路边帐篷 (Roadside tents)” and “武汉 (Wuhan),” which resulted in several videos ( here and here ) that appeared to have been taken at the same street seen in the X post.
 
 These two videos we referenced for verification were posted on Oct. 2 and Oct. 3. The Oct. 2 video had a caption explaining that people were queuing for a concert on Oct. 3.
 
-![Comparison with other social media videos on Oct. 2 and Oct. 3, where keyframes containing identifiable items such as a white suitcase, and the tent order can be seen in the original video and the two other reference videos.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F3-e1761905797369.png&q=75)
+![Comparison with other social media videos on Oct. 2 and Oct. 3, where keyframes containing identifiable items such as a white suitcase, and the tent order can be seen in the original video and the two other reference videos.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F3-e1761905797369.png&q=75)
 
-![Comparison with other social media videos on Oct. 2 and Oct. 3, where keyframes containing identifiable items such the order of a garbage bin, person in pink shirt and blue tent can be seen in all three videos](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F4-e1761905842741.png&q=75)
+![Comparison with other social media videos on Oct. 2 and Oct. 3, where keyframes containing identifiable items such the order of a garbage bin, person in pink shirt and blue tent can be seen in all three videos](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F4-e1761905842741.png&q=75)
 
 In our investigation, we also learned that the only music festival in the area during this period was the Space Romance Music Festival (太空奇缘音乐嘉年华), held from Oct. 3 to 7, 2025.
 
@@ -4682,7 +4682,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 影片显示的是 2023 年瑞士伯尔尼市的电车轨道翻修工程，与中欧班列完全无关。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_1.png&q=75)
 
 一则显示挖掘机拆除铁轨的抖音影片截图在网络流传，声称波兰于 9 月 19 日 “暴力拆除中欧铁路”。
 
@@ -4692,7 +4692,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 然而此说法与事实不符。Annie Lab 查证发现，该影片实为 2023 年瑞士伯尔尼市（Bern）的电车轨道翻修工程记录。广传截图既与中欧班列无关，也与 2025 年 9 月波兰拆除铁路毫无关联。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_2.png&q=75)
 
 调查过程中，我们还发现一百度 自媒体帐号 引用同一图片，声称中国因立陶宛支持 “台独” 而拆除其境内铁轨。
 
@@ -4700,7 +4700,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 其后我们在该用户 2023 年 3 月 27 日的一个题为 “ Gleisabbruch ” 的限时动态合集中发现相同影片。该限时动态合集标题为德文，意为 “轨道拆除”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_3.png&q=75)
 
 上传视频的 Instagram 用户 Ugo Boillat 经电邮向 Annie Lab 确认他是拍摄者，视频摄于 2023 年 3 月 27 日。他又表示，Eberhard 为工程的分包商，负责拆除电车轨。
 
@@ -4708,23 +4708,23 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 画面中机械为该公司一款轨道拆除机（ 备份链接 ）。在该公司 Instagram 帐号 中，我们找到同一工地从另一角度拍摄的 影片 （ 备份链接 ）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
 
 所有影片均呈现相同特征：双层建筑、黑屋顶、红框窗户，以及印有 “Thunstrasse 42 Me” 的白色长型广告牌。
 
 在谷歌搜索 “Thunstrasse 42” 能找到伯尔尼市一家广告公司 Messerli Kommunikation （ 备份链接 ），其商标与影片中建筑外墙显示的相符。公司网站显示办公地址为 “Thunstrasse 42, 3074 Muri b. Bern”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
 
 影片中黄色金属集装箱的 “Marti” 标志，经查为伯尔尼市建筑承建商 Marti AG Bern （ 备份链接 ）。查阅该承建商文件与影片后，确认画面记录的是 2023 年 2 月至 10 月期间、Muri b. Bern 至 Egghölzli 区间 1.2 公里电车轨道翻修工程初期阶段。Marti、Eberhard 及影片中另一商标 Frutiger，均列于该工程团队名单。
 
 伯尔尼市政府 网站 公布的工程规划图与影片中电车轨道布局一致。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_6.png&q=75)
 
 Marti 的 工程网页 包含展示该工地施工过程的影片，此内容也曾发布于 Eberhard 的 Facebook 专页 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_7.png&q=75)
 
 9 月 19 日，波兰关闭与白俄罗斯边境，导致中欧班列在 Małaszewicze-Brest 枢纽暂停通行。但 福布斯 、 观察者网 和 欧洲政治报 （备份链接 1 、 2 、 3 ）等媒体报道均未提及铁路基础设施遭破坏。
 
@@ -4740,7 +4740,7 @@ Marti 的 工程网页 包含展示该工地施工过程的影片，此内容也
 
 The footage shows a tram track renovation work in Bern, Switzerland, in 2023. It has nothing to do with the China-Europe Railway Express.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_1.png&q=75)
 
 【 点击查看本文中文版 】 A screenshot of a Douyin video showing an excavator dismantling railway tracks was circulated with a claim that Poland demolished sections of the China-Europe Railway on Sept. 19. While the original Douyin video appears to have been deleted, the screenshot image was widely discussed on social media platforms such as X ( here and here ) and Threads ( here ).
 
@@ -4752,7 +4752,7 @@ However, this claim is false.
 
 Annie Lab found the same video posted in 2023 showing tram track renovation in Bern, Switzerland. The viral image captured from this video is unrelated to either the China-Europe Railway or any events in Poland in September 2025.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_2-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_2-1.png&q=75)
 
 In our investigation, we also encountered a similar claim made by a self-media account on Baidu , featuring the same video. It said China is “removing tracks in Lithuania” due to the country’s support for “Taiwan independence.”
 
@@ -4760,19 +4760,19 @@ Reverse image searches first led to a reel (archived here ) on Instagram posted 
 
 We then located the same video in the user’s Story collection, titled “Gleisabbruch” in German (meaning “track demolition” in English), dated March 27, 2023.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
 
 The excavator in the video bore the logo of Eberhard Unternehmungen, a Swiss company. According to its LinkedIn profile and official website (archived here and here ), the company manufactures machinery and undertakes projects including pit excavation, track dismantling, earthworks, and hydraulic engineering.
 
 The excavator in the video appears to be a “ Schienenhobel ,” or a rail scraper ( archived here ). On the company’s Instagram account , we identified another video (archived here ) which appears to show the same demolition work at the same location from a different angle.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_4.png&q=75)
 
 All these video clips we found show an identical site featuring a two-story building with a black-tiled roof, red-framed windows, and a distinctive long white billboard that reads “Thunstrasse 42 Me,” among other things.
 
 A search for “Thunstrasse 42” on Google led to a website of a Bern-based advertising company called Messerli Kommunikation (archived here ). Its logo can be seen on the building’s exterior in the video. According to the company’s website, its office is located at Thunstrasse 42, 3074 Muri b. Bern.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_5-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_5-1.png&q=75)
 
 Other elements in the video, such as the “Marti” logo on yellow metal containers, led to a page by Marti AG Bern (archived here ), a construction contractor in Bern.
 
@@ -4782,11 +4782,11 @@ Marti, Eberhard, and Frutiger, another company identified from a logo we found i
 
 The Bern government’s website provides a construction plan of this project that aligns with the tram tracks in the video.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_6.png&q=75)
 
 Marti’s project page includes a video showing the site in question undergoing renovation work, which was also shared on Eberhard’s Facebook page .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_7.png&q=75)
 
 On Sept. 19, Poland closed its border with Belarus, leading to a temporary halt in rail traffic for the China-Europe Railway Express at the Małaszewicze-Brest junction. However, news coverage from media sources such as Forbes and Politico EU (archived here and here ) reported no demolition of railway infrastructure.
 
@@ -4802,7 +4802,7 @@ According to Caixin Global and Radio Free Europe (archived here and here ), Pola
 
 Many social media posts in Chinese inaccurately claimed the university began accepting cryptocurrencies this year.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250923_HKU-Bitcoin_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250923_HKU-Bitcoin_1.png&q=75)
 
 A post on X claimed on Aug. 31 that the University of Hong Kong’s Business School “will now accept bitcoin payments for tuition fees and donations.”
 
@@ -4814,7 +4814,7 @@ The claim appears to stem from a remark by the school’s dean, which those agen
 
 Dean Hongbin Cai mentioned the possibility of accepting cryptocurrency for tuition fees and donations at a university-hosted forum on Aug. 27, a few days before the claim spread online.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250923_HKU-Bitcoin-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250923_HKU-Bitcoin-2.png&q=75)
 
 Annie Lab found a clip of Cai’s speech posted by a Xiaohongshu user, in which he mentioned that the school was exploring the use of cryptocurrencies for payments and donations.
 
@@ -4826,7 +4826,7 @@ Annie Lab reviewed the school’s current tuition payment instructions for this 
 
 Bitcoin or other cryptocurrencies are not included.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3.jpg&q=75)
 
 > 原文出處：[HKU Business School not yet accepting bitcoin payments, but exploring options](https://annielab.org/2025/10/02/hku-business-school-not-yet-accepting-bitcoin-payments-but-exploring-options/)｜授權：CC BY-ND 4.0
 
@@ -4838,7 +4838,7 @@ Bitcoin or other cryptocurrencies are not included.
 
 The image features a structure resembling the Arc de Triomphe in Paris, France; the same image was posted two weeks before the London protest took place.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_1.png&q=75)
 
 An image of a large rally showing protesters waving Union Jack flags (the national flag of the United Kingdom) was widely shared on social media, accompanied by a claim that it depicted an anti-immigration protest in London on Sept. 13.
 
@@ -4850,17 +4850,17 @@ However, this image does not show the protest organized by political activist To
 
 A reverse image search, for example, reveals that the image’s background features a structure that resembles the Arc de Triomphe in Paris, France.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_3-e1758887995531.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_3-e1758887995531.jpg&q=75)
 
 A comparison with photographs of the Arc de Triomphe, including one from iStock by photographer Jerome Delaunay and another provided by the Centre des Monuments Nationaux , confirms the resemblance, which led us to suspect the image is not an authentic news photo taken in London, but most likely AI-generated.
 
 Another telltale sign was the U.K. flags in the image, some of which are distorted with blurred elements, merged patterns (highlighted in blue), and inconsistent designs (highlighted in green, yellow, and orange):
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_4-e1758888111830.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_4-e1758888111830.jpg&q=75)
 
 Our investigation also found that the same image was previously shared on Aug. 31 by a now-suspended account on X, two weeks before the London protest.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2.png&q=75)
 
 This account, @Fatima_Khatun01, had a history of sharing misinformation. The false claims circulated by the user include:
 
@@ -4884,7 +4884,7 @@ The original instruction does not mention payment. To release the flotation ring
 
 In mid-September, an image of instructional signage in Simplified Chinese for unlocking a lifebuoy went viral with a claim that a 100-yuan deposit is required before using the emergency flotation ring.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_Lifebuoy_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_Lifebuoy_1.png&q=75)
 
 The instruction in the image directs users to pay by scanning a QR code before pressing the button to release the lifebuoy secured to the device.
 
@@ -4892,13 +4892,13 @@ Posts featuring the same image were found on various social media platforms, inc
 
 Many of those posts ridiculed China for allowing to demand deposit in a life-saving situation. However, Annie Lab can confirm that the instruction in this image is manipulated.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_2.png&q=75)
 
 A search for “QR code payment for lifebuoy (扫码付费救生圈)” on Douyin led to a post (archived here ) published in September 2022, which is the earliest appearance of this image we can find on the platform.
 
 However, this 2022 version of the image does not say payment is required.
 
-![The words in circle are altered](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_3-1-e1758786029150-1.png&q=75)
+![The words in circle are altered](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_3-1-e1758786029150-1.png&q=75)
 
 The instruction in the unaltered photo reads:
 
@@ -4910,13 +4910,13 @@ Scanning the QR code with the WeChat app leads to a web page called an “intell
 
 It shows an unlock button (开锁) for users to press, along with a form to fill in a name and a contact number. It does not ask for any deposit payment.
 
-![After scanning a QR Code on a signage with a phone, a website will pop up on screen which requires you to fill your name and phone number](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_4-1-e1758796367710.png&q=75)
+![After scanning a QR Code on a signage with a phone, a website will pop up on screen which requires you to fill your name and phone number](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_4-1-e1758796367710.png&q=75)
 
 A news video and article (archived here ) by the Hefei Broadcast Television on May 15, 2022, reported that the lifebuoy device seen on the Douyin image is attached to Feihong Bridge (飞虹桥) at Hefei Emerald Lake (合肥翡翠湖).
 
 This information corresponds with the image from Baidu Map Street View .
 
-![Feihong Bridge at Hefei Emerald Lake](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_5.png&q=75)
+![Feihong Bridge at Hefei Emerald Lake](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_5.png&q=75)
 
 The news report states that “Emergency Water Rescue Equipment” (紧急溺水救助设备) provided by Anhui Tanghou Technology Company (安徽唐后智慧科技有限公司) has been installed at both Hefei Emerald Lake Park and Hefei Nanyan Lake Park (南艳湖公园).
 
@@ -4928,7 +4928,7 @@ Scanning the QR code is not necessary in a critical situation.
 
 Based on the evidence gathered, Annie Lab cannot categorically state that no lifebuoy device in China ever requires payment, but we can confirm that the viral image associated with this claim was doctored.
 
-![The news reporter stands next to the lifebuoy and points at the instructional signage](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_6.png&q=75)
+![The news reporter stands next to the lifebuoy and points at the instructional signage](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_lifebuoy_6.png&q=75)
 
 > 原文出處：[False: Image claiming 100-yuan deposit for lifebuoy access is doctored](https://annielab.org/2025/09/25/false-image-claiming-100-yuan-deposit-for-lifebuoy-access-is-doctored/)｜授權：CC BY-ND 4.0
 
@@ -4940,7 +4940,7 @@ Based on the evidence gathered, Annie Lab cannot categorically state that no lif
 
 正值Annie Lab成立六周年之際，我們檢視成立至今的事實查核報告，並回顧學生記者迄今打擊不實資訊的成果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75)
 
 Annie Lab 創立於2019年10月，致力成為香港首屈一指的事實查核組織，積極應對數碼時代全球資訊失序的挑戰。值此運作六周年之際，我們決定在今夏 暫停運作 、重整運作模式，並回顧六年工作成果。
 
@@ -4978,7 +4978,7 @@ Annie Lab源自於一套香港大學於2012年為新聞課程設計的新聞素�
 
 我們以培育下一代具備辨識與查證不實信息的能力為核心教育使命，期望具備文化意識的事實查核人員為守護資訊完整性作出貢獻。
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[六年回顧：Annie Lab事實查核報告分析](https://annielab.org/2025/07/16/%e5%85%ad%e5%b9%b4%e5%9b%9e%e9%a1%a7%ef%bc%9aannie-lab%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e5%a0%b1%e5%91%8a%e5%88%86%e6%9e%90/)｜授權：CC BY-ND 4.0
 
@@ -4990,7 +4990,7 @@ Annie Lab源自於一套香港大學於2012年為新聞課程設計的新聞素�
 
 This year marks the sixth anniversary of our fact-checking newsroom. We analyzed our reports and reflected on the students’ work so far.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fmasked-wordcloud2-1.png&q=75)
 
 Since its launch in October 2019, Annie Lab has strived to become Hong Kong’s premier fact-checking initiative, standing at the forefront of the global information disorder in the digital age. As we mark six years of operation, we have decided to reflect on our journey while restructuring our operation over the summer.
 
@@ -5026,7 +5026,7 @@ The rise of artificial intelligence-generated content, as evidenced by our recen
 
 Equipping the next generation of our global society with sophisticated skills to identify and investigate false narratives plays a vital role in our educational endeavor. We believe culturally-informed fact-checkers are crucial in maintaining information integrity.
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Six years on: Our stories so far](https://annielab.org/2025/07/07/six-years-on-our-stories-so-far/)｜授權：CC BY-ND 4.0
 
@@ -5056,7 +5056,7 @@ We look forward to returning in October 2025, reinvigorated and ready to bring y
 
 Thank you for standing with us.
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Announcement: Three-month suspension of our daily fact-checking operation](https://annielab.org/2025/06/24/announcement-three-month-suspension-of-our-fact-checking-operation/)｜授權：CC BY-ND 4.0
 
@@ -5068,7 +5068,7 @@ Thank you for standing with us.
 
 短片右下角可見Google人工智能（AI）影片生成模型Veo的水印。此外，影片中偵測到Google用以標記旗下AI生成內容的SynthID隱型水印。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-cover.png&q=75)
 
 （註：人工智能技術及相關政策日新月異，本文提及的偵測方法及相關資訊可能會變得過時。）
 
@@ -5080,15 +5080,15 @@ Thank you for standing with us.
 
 首先，該影片右下角有一個清晰可見的水印寫上「Veo」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-1.png&q=75)
 
 雖然單憑此水印並不能完全確認影片由Veo生成，因為這類標記可以經後製篡改到真實影片中，但在Google搜尋器使用「以圖搜圖」功能時， 「關於這張圖片」 的頁面（ 備份連結 ）確認影片是「使用Google AI生成」。搜尋結果還會顯示Google首次為偵測到該圖片的時間，顯示網傳影片的截圖最近才出現在網路上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_Mexican-TV-chi-2.png&q=75)
 
 然而，「關於這張圖片」的偵測機制並非完美無瑕。我們嘗試從不同來源截取不同畫面並以圖搜圖，發現Google有時未能識別出其自家模型生成的內容。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico3.png&q=75)
 
 同時，我們從影片其中一個版本發現一個 TikTok帳號 的標籤，從而找到相信是影片創作者的人。該用戶（@javvidoblev）在個人簡介中以西班牙語自我介紹為AI內容創作者，並於 6月13日 上傳這段「水浸路陷影片」，是Annie Lab目前找到最早的上傳紀錄。該用戶並在帖文提及AI及Veo 3。
 
@@ -5100,11 +5100,11 @@ C2PA 旨在建立一套關於元數據的技術標準，稱為「內容憑證」
 
 Annie Lab是SynthID偵測工具的早期測試者之一；偵測工具在涉事影片截圖識別出SynthID水印。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75)
 
 儘管AI生成圖像和影片的質量顯著提升，但偶爾仍會留下生成式模型常見的痕跡。以這段天氣預報影片為例，雖然人物動作和語氣驟眼看來頗為逼真，但咪高峰和雨衣上的標誌並非真實傳媒機構。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
 
 > 原文出處：[虛假：Google人工智能生成影片被誤當真實電視新聞](https://annielab.org/2025/06/20/%e8%99%9b%e5%81%87%ef%bc%9agoogle%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e7%94%9f%e6%88%90%e5%bd%b1%e7%89%87%e8%a2%ab%e8%aa%a4%e7%95%b6%e7%9c%9f%e5%af%a6%e9%9b%bb%e8%a6%96%e6%96%b0%e8%81%9e/)｜授權：CC BY-ND 4.0
 
@@ -5116,7 +5116,7 @@ Annie Lab是SynthID偵測工具的早期測試者之一；偵測工具在涉事�
 
 The eight-second clip displays the Veo logo, Google’s video generation model, in the bottom right corner. It also contains SynthID, an invisible watermark embedded in images and videos created with…
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico-cover.png&q=75)
 
 [ Note : AI technologies and policies are evolving rapidly. The detection methods and other related information discussed in this article may become outdated in the near future.]
 
@@ -5128,7 +5128,7 @@ Annie Lab can confirm that the video was created using Veo, Google’s video gen
 
 Here are some indicators that helped us identify the Veo clip. First, a Veo watermark is visible in the bottom right corner of the video.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico1-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico1-2.png&q=75)
 
 This watermark does not categorically confirm that it is a Veo-generated video (such a logo can be added to authentic videos in post-production).
 
@@ -5136,11 +5136,11 @@ But a reverse image search result revealed in the “ About this image ” tab (
 
 The search result also indicated when Google first indexed the image, suggesting it “recently appeared online.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico2.png&q=75)
 
 This method of relying on the “about this image” is not perfect, however. Some of our search attempts fail to recognize the AI-generated content.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico3.png&q=75)
 
 Meanwhile, through a TikTok handle spotted in one version of the video, we were able to identify a user who is likely the original creator. The user (@javvidoblev) describes themselves in Spanish as an “AI Content Producer & Creator.”
 
@@ -5158,13 +5158,13 @@ These watermarks are invisible to human eyes but detectable by Google’s detect
 
 Annie Lab is among the early testers for the SynthID Detector tool, which identified invisible, pixel-level watermarks in a screen capture of the video in question.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75)
 
 Despite the significant improvement in the quality of AI-generated images and videos, generative models occasionally leave traces of their artificial intelligence generation.
 
 In the case of this weather report video, while the movements of the characters and the TV reporter’s speech are perhaps convincing to most viewers, the logos on the microphone and raincoat, supposedly identifying the news channel and media group, do not appear to be authentic.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
 
 > 原文出處：[False: AI video made with Google model confused internet users as real TV news](https://annielab.org/2025/06/17/false-ai-video-made-with-google-model-confused-internet-users-as-real-tv-news/)｜授權：CC BY-ND 4.0
 
@@ -5176,7 +5176,7 @@ In the case of this weather report video, while the movements of the characters 
 
 影片中的事故於2023年在西班牙拉科魯尼亞（A Coruña）發生，起因是乾衣機內的衣物中遺留了一個打火機補充燃料。在適當情況下，羽絨一般可以經洗衣機清洗。…
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi.png&q=75)
 
 一名抖音用戶在2月11日發布一段15秒的 影片 ，畫面顯示一名男子步出自助洗衣店後不久，一部洗衣機隨即爆炸並起火，導致窗戶玻璃碎裂。畫面附上的簡體中文文字表示「一定要注意！羽絨服不能機洗」。
 
@@ -5188,19 +5188,19 @@ In the case of this weather report video, while the movements of the characters 
 
 透過圖片搜索可以找到這段影片兩年來在網上流傳的不同語言版本，其中一些包含未經裁剪的片段，清晰顯示自助洗衣店的內部環境。Annie Lab藉以在西班牙報章《ABC》的加利西亞地區報（ ABC Galicia ）2023年4月3日一篇 報道 （ 備份連結 ）中找到同一段影片。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi-1.png&q=75)
 
 據ABC加利西亞地區報內容，意外在2023年3月14日發生，涉事自助洗衣店位於西班牙西北部拉科魯尼亞省的一個村莊梅索伊羅（Mesoiro）。 ABC 加利西亞地區報和美國有線電視新聞網 西班牙語頻道 （CNN Spanish）（ 備份連結 ）均引述當地消防部門，指爆炸是由於其中一部乾衣機內遺留了一個打火機補充氣體所致。
 
 店家在 Google地圖 上載的圖片與影片所見吻合，從而確認洗衣店位於西班牙拉科魯尼亞，而非中國山東。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250506_down-cover-Chi-2.png&q=75)
 
 在中國內地多年來一直流傳機洗羽絨服會導致 爆炸 。不少內地媒體曾進行測試並採訪專家，例如 北京電視台 2013年報道了瀋陽和西安的兩宗事件（ 備份連結 ），事件中洗衣機在羽絨脫水時爆炸損壞。
 
 隨後，北京電視台進行實驗，結果一部舊式雙槽洗衣機在脫水期間，上蓋被氣流撞開，滾筒明顯受損，羽絨亦爆開；但單槽洗衣機脫水10分鐘並未出現問題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket3.png&q=75)
 
 北京市洗染行業協會專家、洗衣公司負責人尹曉軍向北京電視台表示，當體積大的濕羽絨在狹小滾筒內脫水時，容易導致滾筒與外缸碰撞，從而造成損壞。
 
@@ -5222,7 +5222,7 @@ In the case of this weather report video, while the movements of the characters 
 
 Floor plans from the main constructor, online images taken before the earthquake, and an inspection by the authorities confirm that the structure in question is a design feature.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-cover.png&q=75)
 
 On March 30, two days after the powerful earthquake in Myanmar caused a 30-storey building to collapse in Bangkok, Thailand, a video was posted on Threads showing a high-rise under construction with twisted external columns. The user questioned in the post whether the columns became skewed as a result of the quake.
 
@@ -5236,7 +5236,7 @@ Threads user @fridge_sung, who posted the video, told us the exact location wher
 
 In the original video, we noticed a yellow logo with the text “SFC,” which belongs to Sangfah Construction Co., Ltd , a real estate and construction company based in Bangkok.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-1.png&q=75)
 
 Sangfah’s website details an ongoing hotel construction project along Sukhumvit Soi 55 in Bangkok, titled Hotel Indigo Thonglor (archived here ).
 
@@ -5246,7 +5246,7 @@ Sangfah posted images of the construction on March 26 (archived here ), two days
 
 A similar photo (archived here ) was posted by PropCons, a Thai property information page, on Facebook on March 22, four days before the quake.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-2.png&q=75)
 
 Annie Lab contacted Sangfah by phone and email. An officer provided the official floor plans for the 19th to 22nd floors of the building, where the columns appear most visibly skewed.
 
@@ -5254,13 +5254,13 @@ Law Sai Ho, a land surveyor with decades of experience in supervising infrastruc
 
 Law noted that on the floor plan, a straight concrete column (highlighted with a green box) is drawn as a single circle, while a curved column (red box) is drawn as two overlapping circles, indicating that the column’s position from the soffit of the 19th floor to the 20th floor is not vertically aligned.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-3.png&q=75)
 
 Visual comparisons between the floor plan and construction photos further confirm this.
 
 “On the 20th floor, the overlapping circle in the floor plan corresponds to the red arrow, while the single circle corresponds to the green arrow,” Law said.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-4.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-4.jpg&q=75)
 
 Annie Lab also checked the Traffy Fondue, a local complaint platform managed by authorities and used to collect earthquake damage reports .
 
@@ -5276,7 +5276,7 @@ On May 25, a citizen submitted a report regarding the appearance of the hotel co
 
 Eight of the 11 scenes in the compilation footage are irrelevant to the claim that it shows people in Taiwan rallying to support unification with China. Many clips depict events outside of Taiwan.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification-cover.png&q=75)
 
 On April 3, a Douyin video claimed to show citizens in Taiwan rallying in support of the self-governing island’s unification with mainland China.
 
@@ -5290,35 +5290,35 @@ The origins of each footage are explained below. Scenes 1, 2, 4, 5, 6, and 10 we
 
 In the opening shot, a truck with the sign “中国移动” (China Mobile) printed on the side, written in Simplified Chinese (not Traditional characters used in Taiwan), is visible. The car and the antenna resemble China Mobile’s mobile communication on-site support vehicle .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification1.png&q=75)
 
 China Mobile does not operate in Taiwan, according to its official website (archived here ).
 
 We also see people in the video holding a leaflet with the slogan, also written in Simplified Chinese, “70年 砥砺奋进铸辉煌 新时代 牢记使命再出发 (Seventy years of striving for renewed glory; in the new era, remember our mission and forge ahead)”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification2.png&q=75)
 
 Although Annie Lab cannot determine the exact context of this video, keywords from the slogan are closely associated with celebrations marking the 70th anniversary of the People’s Republic of China in 2019 (for example, here and here ).
 
 A reverse image search and further keyword search led to a TikTok video (archived here ) showing the same scene in higher resolution. Chinese text reads, “Taiwan is full of five-star red flags fluttering in the wind.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification3.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification3.jpg&q=75)
 
 However, a sign in Simplified Chinese “八开村足球队 (Bakai Village Football Team)” is visible on a building, alongside other village team names.
 
 Another shot shows the sign “贵州村超 (Guizhou Village Super League),” indicating the footage was taken during a grassroots football competition in Rongjiang County, Guizhou Province.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification4.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification4.jpg&q=75)
 
 A further search on Douyin found the original footage (archived here ) discussing the competition’s popularity. The identical clip appears between the 0:21–0:23 mark.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification5.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification5.jpg&q=75)
 
 Clips from 0:18-0:20 show police in riot gear restraining protesters on the ground, which was filmed in Germany. A YouTube video (archived here ), uploaded on Jan. 15, 2024, contains the same clips (0:37, 0:44-0:46).
 
 Through machine translation, we learned that it shows a march in Berlin commemorating the 105th anniversary of the death of the founders of the German Communist Party and also supporting Palestine.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification6.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification6.jpg&q=75)
 
 A report by online media People Dispatch described a march held on Jan. 14, 2024, in Berlin where pro-Palestine protestors joined the commemoration that turned into a clash with police.
 
@@ -5326,7 +5326,7 @@ At 1:34 in the YouTube video, protesters hold signs reading “SCHLUSS MIT BESAT
 
 Police in the video wear uniforms labeled “POLIZEI,” the German word for police. The uniforms match other photos showing German police .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification7.png&q=75)
 
 A group of people dressed in red are seen holding China’s national flags in a march.
 
@@ -5334,11 +5334,11 @@ This footage was filmed in front of Yee’s Restaurant (archived here ) located 
 
 Annie Lab found a YouTube channel (archived here ) of the Huiyang Clansmen Association in San Francisco, with a video (at 2:50; archived here ), titled “The 75th National Day Parade of the People’s Republic of China,” showing the same group.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification8.png&q=75)
 
 Footage of people holding the Chinese national flag on a boat shows Chinese athletes arriving at the opening ceremony of the 2024 Paris Olympics, not people in Taiwan.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification9.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification9.png&q=75)
 
 In the clip, they are wearing matching red jackets, white shirts, and white pants, identical to the uniforms worn by athletes in a CGTN photo of the ceremony. The boat’s orange seats also match.
 
@@ -5348,7 +5348,7 @@ Between 0:33 and 0:36, the video shows a crowd gathering at night, with many you
 
 Annie Lab reporters identified the location as Tiananmen Square by matching the buildings and street lamps in the footage.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification10-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification10-1.png&q=75)
 
 A search for “Tiananmen Square” on Douyin led to a video shot in Tiananmen Square at night before the National Day flag-raising ceremony last year, showing a nearby structure matching the one in the clip.
 
@@ -5358,11 +5358,11 @@ The clip between 0:25 and 0:31 shows a group of people escorting a man in a whit
 
 The man is the current chairman of the Taiwan People’s Party (TPP), Huang Kuo-chang . The white jacket is official TPP merchandise .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification11.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification11.png&q=75)
 
 The Chinese characters on the flag read “公平正義 (Fair and Justice).” A keyword search for this phrase and Huang’s name returned a YouTube video (archived here ) by Taiwanese media United Daily News, showing the same scene from a different angle (0:06-0:32).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification12.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification12.png&q=75)
 
 The post states the footage was taken at a Jan. 11 assembly in Taipei, in support of detained former party chair Ko Wen-je.
 
@@ -5372,7 +5372,7 @@ The segment from 0:37 to 0:38 also shows TPP supporters sitting on the ground, s
 
 A photo (archived here ) published by Taiwanese media Newtalk shows many demonstrators holding the same signs at a rally in January.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification13.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification13.png&q=75)
 
 A male voice, heard starting from 0:30 to 0:38, speaks in Mandarin that “Lai Ching-te is afraid to face it himself, so he sent the police to block Aiguo West Road.” Lai is Taiwan’s President.
 
@@ -5382,7 +5382,7 @@ Although much of the viral video features footage unrelated to unification prote
 
 Individuals are seen holding banners with the words “統一義勇軍 (Unification Volunteer Army).” A keyword search on TikTok led to an account identifying itself as the “台灣統一義勇軍總司令 (Commander-in-Chief of Taiwan’s Unification Volunteer Army),” which uploaded the original footage (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification14.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification14.png&q=75)
 
 The user 盧朝財 (Lu Chao-cai) wrote in his profile that he is “the Commander of Taiwan’s Unification Volunteer Army — the only patriot in Taiwan who has long opposed pro-independence movements on the streets.”
 
@@ -5398,17 +5398,17 @@ We found a Douyin video (archived here ) posted on Oct. 1, 2022, featuring a vlo
 
 A woman in a red vest and a yellow top is also visible, confirming that the event was filmed in Taiwan and hosted by pro-China supporters.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification15.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification15.png&q=75)
 
 In the ninth clip, people are seen marching with flags of the Unification Volunteer Army, a pro-China organization in Taiwan.
 
 A sign of the Taipei Metro underground exit is visible in the clip. Through Google Maps street view , we identified the location as an area near Exit 3 of Taipei 101/World Trade Center Station.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification16.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification16.png&q=75)
 
 Strait Daobao (archived here ) and a YouTube video (archived here ) reported on the Taipei rally held by the group to celebrate the founding of the PRC in 2023 and support unification.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification17.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification17.png&q=75)
 
 > 原文出處：[Misleading: Irrelevant video misrepresented as Taiwanese supporting unification](https://annielab.org/2025/06/03/misleading-irrelevant-video-misrepresented-as-taiwanese-supporting-unification/)｜授權：CC BY-ND 4.0
 
@@ -5420,7 +5420,7 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 网传视频中的虐待儿童事件发生在俄罗斯新西伯利亚地区一家结核病医院，打人者为医院护士，后被判处为期一年的劳动教养。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi-cover.png&q=75)
 
 4月中旬，社交媒体平台X有用户发布一段14秒的 视频 ，画面中可以看到一名成年人抓着一个孩子的头发，将她摔到了床上。视频的配文用繁体中文写道：”中国幼儿的极限生存模式。”
 
@@ -5430,11 +5430,11 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 通过图片反搜和俄语关键词搜索，我们在 俄罗斯新闻社 （RIA Novosti）2020年11月6日的一篇报道中找到了同一段视频，而且比网传版本稍长且更清晰（在 此 备份）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi-1-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi-1-2.png&q=75)
 
 事件发生后，英国广播公司（BBC） 俄语网 、 塔斯社 （TASS）和俄语媒体 The Insider （备份链接 1 、 2 、 3 ）等进行了报道，其中The Insider将同一视频截图加入到报道中。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi2-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi2-2.png&q=75)
 
 媒体报道提到，该 视频 （ 备份 ）最早由一位用户于2020年11月6日上传至俄语社交媒体网站VK（ВКонтакте），该用户目睹了视频中的虐待过程并录制了下来。
 
@@ -5456,7 +5456,7 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 The widely shared video, filmed by drone, depicts a driving contest for staff at Rizhao Port in China’s Shandong Province. It does not show a driving license exam in Japan or China.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2Fdriving-examcover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2Fdriving-examcover.png&q=75)
 
 A video showing a white SUV masterfully navigating a track marked with white lines, demonstrating advanced manoeuvers such as reverse parking, quarter turns, and three-point turns, was posted on Instagram on Feb. 25.
 
@@ -5480,9 +5480,9 @@ The user, who often posts geolocation investigation videos, identified the drivi
 
 The user also noted that people wore long sleeves in the footage, consistent with the cooler climate of northern China in September, a month when the investigated footage was posted.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort2.png&q=75)
 
 Annie Lab reviewed the latest version of “ Motorized Vehicle Driving License Application and Use Regulations ” issued by China’s Ministry of Public Security on Dec. 21, 2024.
 
@@ -5490,17 +5490,17 @@ Among other things, the regulations outline the requirements for the Subject Two
 
 The official exam includes tasks such as reverse parking, parallel parking, stopping and starting on a slope, 90-degree turns, and S-curve driving. Demonstration videos of these tasks are available online (for example, here (archived here )).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort3.png&q=75)
 
 Compared with these demo videos, the viral drone footage features significantly more complex manoeuvers, including zig-zags, reverse curve driving, reverse bridge crossing, and three-point turns, going beyond the standard requirements for the official Subject Two test.
 
 A search on Douyin with keywords “driving” and “Rizhao Port” found a video (archived here ) posted on Aug. 26, 2021, by Rizhao Port’s official account. The footage was filmed at the same location, featuring a similar vehicle.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort4.png&q=75)
 
 A banner in this video reads: “Service Support Center Inaugural Automotive Driving Contest,” and WeChat articles from Rizhao Port Service Support Center confirm that driving contests were held at the venue in 2021 (archived here ), which also featured the same video, and in 2024 (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort5.png&q=75)
 
 Annie Lab contacted Rizhao Port for further information about the contest and the origin of the drone footage, but has not received a response at the time of publication.
 
@@ -5510,7 +5510,7 @@ According to Japan’s National Public Safety Commission and National Police Age
 
 The road traffic mortality rate per 100,000 population is a common metric to compare road safety levels among countries.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250515_RizhaoPort6.png&q=75)
 
 The World Health Organization’s 2021 estimate for Japan was 2.7 per 100,000, which is significantly lower than the global average of 15 and the Western Pacific countries’ average of 15.2.
 
@@ -5526,7 +5526,7 @@ The estimated figure for China stands at 17.4 per 100,000.
 
 Adoption of a treaty is not the same as signing it. The agreement explicitly preserves national sovereignty and requires further steps before becoming legally binding.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2FScreenshot-2025-05-22-at-15.52.54.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2FScreenshot-2025-05-22-at-15.52.54.png&q=75)
 
 The World Health Organization’s global pandemic agreement, adopted by 124 member states on May 20, 2025, has become the subject of widespread misinformation and misunderstanding on social media.
 
@@ -5564,7 +5564,7 @@ It is not true that all European nations adopted the agreement, or that China di
 
 The United States was absent from the assembly, as the country is in the process of withdrawing from the WHO.
 
-![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75)
 
 > 原文出處：[Misinformation spreads as WHO member states adopt pandemic agreement](https://annielab.org/2025/05/22/misinformation-spreads-as-who-member-states-adopt-pandemic-accord/)｜授權：CC BY-ND 4.0
 
@@ -5576,7 +5576,7 @@ The United States was absent from the assembly, as the country is in the process
 
 The dryer explosion happened in A Coruña, Spain, in 2023. It was caused by a lighter refill left in the laundry. Machine-washing down jackets is considered safe with proper procedures.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket-cover.png&q=75)
 
 On Feb. 11, a Douyin user posted a 15-second video showing a washing machine exploding and catching fire just moments after a man exited a laundromat, shattering the windows. The clip had an eye-catching text block that read, “Do not wash down jackets in a washing machine!”
 
@@ -5592,7 +5592,7 @@ A reverse image search revealed that this video has been circulating in various 
 
 A report (archived here ) published by the Spanish newspaper ABC Galicia on April 3, 2023, featured the same video.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket1-e1746780032784.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket1-e1746780032784.png&q=75)
 
 ABC Galicia reported that the explosion happened on March 14, 2023, in Mesoiro, a village in the northwestern Spanish province of A Coruña.
 
@@ -5600,7 +5600,7 @@ Both ABC Galicia and CNN Spanish (archived here ) quoted the local fire departme
 
 Annie Lab verified the laundromat’s location using Google Maps. We can confirm that it is in A Coruña, Spain, not Shandong, China.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket2.png&q=75)
 
 Whether washing down jackets in a machine can cause explosions has been a widely discussed topic in China for years . Many Chinese media outlets have conducted tests and interviewed experts to provide guidance on safely cleaning down jackets.
 
@@ -5608,7 +5608,7 @@ For instance, in 2013, Beijing TV reported two incidents (archived here ) in She
 
 Subsequently, the TV station conducted its own experiment, which resulted in the lid of an old twin-tub washing machine being blown open and the inner drum visibly damaged.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket3.png&q=75)
 
 Yin Xiaojun, an industry expert and director of a laundry company in Beijing, explained to Beijing TV reporter that when a wet down jacket is spun at high speed in a small drum, it can put force on the drum and collide with the outer casing, causing structural damage.
 
@@ -5636,7 +5636,7 @@ Experts from the National Yunlin University of Science and Technology said it is
 
 The man in the video is the girl’s uncle and is married to a different woman. A family member told Annie Lab that the niece and the uncle are Romani and Christian.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage-cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage-cover.png&q=75)
 
 A video showing a man kissing a young girl on the lips began circulating online in early April with claims that it depicts a marriage between an adult man and a nine-year-old girl in Iraq (Annie Lab has blocked the girl’s face in those images to protect her identity).
 
@@ -5648,11 +5648,11 @@ However, the video has nothing to do with Muslims in Iraq or child marriage.
 
 Two social media handles are visible in the viral video; one led to an Instagram account belonging to a Russian-speaking woman. After reviewing the posts and tags on her account, Annie Lab found several photographs of the man and the girl, along with other guests who appeared to be dressed for a wedding.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage1.png&q=75)
 
 From this account, we found numerous videos and photos (for example, here , here , here and here ) indicating that the groom in the video married an adult bride.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage2.png&q=75)
 
 The video in question is no longer available on the user’s profile. However, the user posted a new version (archived here ) on her account after the claim had gone viral, with an overlay text in Russian that reads, “Uncle and his niece.”
 
@@ -5660,15 +5660,15 @@ The Instagram post went on to say, “Those who post without consent and write d
 
 Annie Lab reached out to her on Instagram, and she confirmed that she is the aunt of the girl seen in the video. The man in the video is her brother and the girl’s uncle, she said, adding that the family is Roma and Christian.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage3-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage3-1.png&q=75)
 
 Further supporting the family’s background, the aunt shared an Instagram story, saved in her highlights, displaying her driver’s license, which indicates she is from Stavropol Krai, Russia (we decided not to include a link to the said Instagram story for privacy reasons).
 
 Additional story highlights ( here and here ) feature Orthodox Christian churches, Bible verses, and religious imagery, displaying their Christian faith.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage4.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage5-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250408_Iraq_childmarriage5-1.png&q=75)
 
 The second Instagram handle visible on the video turned out to be that of a wedding video business based in Russia.
 
@@ -5690,7 +5690,7 @@ Alt News , an Indian fact-checking organization, has also fact-checked this clai
 
 The abuse occurred in the Novosibirsk Regional Tuberculosis Hospital. The abuser was a nurse in the hospital and was later sentenced to one year of correctional labor.
 
-![Featured Image](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_3.png&q=75)
+![Featured Image](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_3.png&q=75)
 
 In mid-April, an X user posted a 14-second video showing an adult lifting a child by the hair and throwing the child onto a bed. The post, written in Traditional Chinese, claimed: “Extreme survival conditions of Chinese children.”
 
@@ -5702,13 +5702,13 @@ However, this video has nothing to do with China. With translation assistance fr
 
 A reverse image search and subsequent keyword searches in Russian led to a longer version of the video in a report by the Russian state-owned RIA Novosti (archived here ) on Nov. 6, 2020.
 
-![Same videos showing an adult grabbing a child’s hair on X (left) and in RIA Novosti’s report (right).](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_1.png&q=75)
+![Same videos showing an adult grabbing a child’s hair on X (left) and in RIA Novosti’s report (right).](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_1.png&q=75)
 
 Multiple news outlets covered this incident at the time, including BBC Russian (archived here ) and TASS (archived here ).
 
 The Insider’s coverage (archived here ) featured an image that matches one frame from the video in the claim.
 
-![The cropped image used by the Insider (right) matches one frame in the video on X (right).](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_2.png&q=75)
+![The cropped image used by the Insider (right) matches one frame in the video on X (right).](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250415_China_abuse_2.png&q=75)
 
 From these reports, Annie Lab learned that the video first appeared on the Russian social media site VK (ВКонтакте) on Nov. 6, 2020, posted by a user who witnessed the incident (archived here ). The original post included the video in question, which was later deleted.
 
@@ -5730,7 +5730,7 @@ According to the final record, the court sentenced the defendant to one year of 
 
 美国各地的领事馆和大使馆定期拍卖多余财产是常见的做法，美国驻沈阳总领事馆在过去八年中已经举办过几次此类拍卖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_5.png&q=75)
 
 4月10日，一条X平台（前称推特）的 帖子 分享了美国驻沈阳总领事馆微博账号发布的一张截图，显示领事馆宣布将于5月20日举行一场美国二手家具的拍卖。该帖子以此为据，声称总领事馆即将关闭。
 
@@ -5746,11 +5746,11 @@ According to the final record, the court sentenced the defendant to one year of 
 
 Annie Lab还发现，美国国务院设有一个专门用于驻外大使馆跟領事館线上拍卖的 网站 。这些拍卖属于例行的行政程序，并不代表任何特定的领事馆或大使馆即将关闭。
 
-![來自美國大使館線上拍賣官方網站的截圖，以表格顯示了在不同國家的美國驻外领事馆进行的拍賣会，包括正在竞标的产品数量和拍卖会的截止時間。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_4.png&q=75)
+![來自美國大使館線上拍賣官方網站的截圖，以表格顯示了在不同國家的美國驻外领事馆进行的拍賣会，包括正在竞标的产品数量和拍卖会的截止時間。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_4.png&q=75)
 
 美国领事馆的多余个人财产拍卖是遵循着美国 《外交事务手册》 （​​Foreign Affairs Manual）中的明确指示（已在此 备份 ）。根据手册，此类拍卖为管理多余资产（如家具和设备）的例行行政程序：“如果在外国的多余个人财产未转让或返还美国，则可在符合美国政府最佳利益的情况下将其出售。”（if foreign excess personal property is not disposed of by transfer or return to the United States, it may be sold if in the best interest of the U.S. Government.）
 
-![美国国务院官网发布的《外交事务手册》文字版截图。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_1.png&q=75)
+![美国国务院官网发布的《外交事务手册》文字版截图。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_1.png&q=75)
 
 2020 年中美局势紧张时，网上也出现过类似的谣言，已被內地的事实核查计划 有据 核查。
 
@@ -5764,7 +5764,7 @@ Annie Lab还发现，美国国务院设有一个专门用于驻外大使馆跟�
 
 调查发现网传的”奖学金”由颐和资本创始人王吉舟捐赠，而非陈启宗。
 
-![cover photo shows the the spreading X posts that include the claims with no evidence](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2FRonnie-Chan-Chinese_1.png&q=75)
+![cover photo shows the the spreading X posts that include the claims with no evidence](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2FRonnie-Chan-Chinese_1.png&q=75)
 
 自4月3日，社交平台X（ 前称 推特）出现一条帖子（如 这里 、 这里 和 这里 ），以香港知名地产商陈启宗的口吻，称自己给“母校”捐款200万元成立“颐和奖学金”，却发现除了他“坚持给理工大学法学院装修”的“模拟法庭”，其他钱款都被用于“教师团建”，“一分钱都没有给学生”。
 
@@ -5786,7 +5786,7 @@ Annie Lab在香港香港交易所成立的 披露易 网站找到了威华达控
 
 Annie Lab追溯到相似的文案最早出现在阿波罗网评论2023年的一篇 “微博精粹”文章 中。阿波罗网是一家具有明显政治倾向的中文新闻网站。文章中的文案与X帖子中的内容基本一致，但没有提到陈启宗的名字和“模拟法庭”。文章的配图来自于上文提到的报道《北理工校友王吉舟为法学院捐资200万元设立“颐和基金”》，照片中可见横幅文字为“北京理工大学校友王吉舟捐赠仪式”。
 
-![阿波罗评论所用的照片来源于北京理工大学王吉舟的捐赠仪式，仪式照片中可见捐赠人并非陈启宗。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2FRonnie-Chan-Chinese_2-e1744689557635.png&q=75)
+![阿波罗评论所用的照片来源于北京理工大学王吉舟的捐赠仪式，仪式照片中可见捐赠人并非陈启宗。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2FRonnie-Chan-Chinese_2-e1744689557635.png&q=75)
 
 阿波罗评论的文章将这一文案的来源指为用户“@dlw20202020”。虽然该文章名为“微博精粹”，但我们没有在微博上找到这位用户，反而是在X上找了相同的用户名。但该 X账号 显示为保护状态，截至文章发布，该用户没有接受Annie Lab的关注请求。
 
@@ -5804,7 +5804,7 @@ Annie Lab追溯到相似的文案最早出现在阿波罗网评论2023年的一�
 
 Regular auctions of surplus property are standard practice at U.S. consulates and embassies globally. The Shenyang consulate has conducted several such auctions over the past eight years.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_3.png&q=75)
 
 On April 10, an X post shared a screenshot of the U.S. Consulate General in Shenyang’s Weibo account announcing an auction of second-hand U.S. furniture scheduled for May 20. The post claimed that the consulate was closing soon.
 
@@ -5822,7 +5822,7 @@ Annie Lab identified a U.S. State Department website dedicated to online auction
 
 These auctions are routine administrative procedures and do not indicate that any given consulate or embassy is closing.
 
-![The screenshot from the official U.S Embassy Online Auction website, showing the lots in auction and hours to closure for the auctions holding in U.S. Embassies in different countries.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_2.png&q=75)
+![The screenshot from the official U.S Embassy Online Auction website, showing the lots in auction and hours to closure for the auctions holding in U.S. Embassies in different countries.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_2.png&q=75)
 
 The auctioning of excess personal property at U.S. consulates operates under clear guidelines outlined in the ​​ Foreign Affairs Manual (archived here ).
 
@@ -5830,7 +5830,7 @@ These guidelines standardize such sales as routine administrative processes for 
 
 According to the manual, “if foreign excess personal property is not disposed of by transfer or return to the United States, it may be sold if in the best interest of the U.S. Government.”
 
-![A screenshot of the text version of the Foreign Affairs Manual from the U.S. Department of State Website stated that “if foreign excess personal property is not disposed of by transfer or return to the United States, it may be sold if in the best interest of the U.S. Government.”](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_1.png&q=75)
+![A screenshot of the text version of the Foreign Affairs Manual from the U.S. Department of State Website stated that “if foreign excess personal property is not disposed of by transfer or return to the United States, it may be sold if in the best interest of the U.S. Government.”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_1.png&q=75)
 
 Similar rumors surfaced online in 2020 during heightened U.S.-China tensions but were debunked by China Factcheck .
 
@@ -5844,7 +5844,7 @@ Similar rumors surfaced online in 2020 during heightened U.S.-China tensions but
 
 Annie Lab’s investigation traced the origin of the allegations to unrelated donations by another individual.
 
-![Two X posts featured the claims about Ronnie Chan and Ou Yangping that we found no evidence of.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250403_RonnieChanDonation_1.png&q=75)
+![Two X posts featured the claims about Ronnie Chan and Ou Yangping that we found no evidence of.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250403_RonnieChanDonation_1.png&q=75)
 
 Several X posts ( here , here and here ) from April 3 allegedly quoted Ronnie Chan, a renowned Hong Kong businessman, accusing a Chinese “technology university” of misusing his donation for teachers’ entertainment, leaving nothing for the students.
 
@@ -5882,7 +5882,7 @@ A 2023 article on a demonstrably partisan news website, Aboluowang (archived her
 
 Instead, it included pictures from a donation ceremony showing Wang Jizhou’s name on a banner. The photos appeared to have been sourced from a 2011 Beijing Institute of Technology report.
 
-![The article from the Beijing Institute of Technology (top right) featured images from Wang Jizhou’s donation ceremony (bottom right), not Ronnie Chan (bottom left).](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250403_RonnieChanDonation_2.png&q=75)
+![The article from the Beijing Institute of Technology (top right) featured images from Wang Jizhou’s donation ceremony (bottom right), not Ronnie Chan (bottom left).](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250403_RonnieChanDonation_2.png&q=75)
 
 The Aboluowang article attributed these claims to a Weibo user named “@dlw202020202,” but we could not find an account under this name on Weibo.
 
@@ -5906,7 +5906,7 @@ He has also publicly stated that donating to charity is preferable to passing we
 
 The image accompanying the false claim shows the police raid at the Apple Daily newspaper headquarters in June 2021.
 
-![Cover photo of this article shows three posts claiming a police raid at CK Hutchison headquaters, which Annie Lab has proved to be false.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_1.png&q=75)
+![Cover photo of this article shows three posts claiming a police raid at CK Hutchison headquaters, which Annie Lab has proved to be false.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_1.png&q=75)
 
 A screenshot of a Facebook post claiming to show a police raid and arrests of directors at CK Hutchison Holdings Limited headquarters began circulating online on March 28.
 
@@ -5916,11 +5916,11 @@ Two tweets ( here and here ) sharing the screenshot have gained over 420 likes. 
 
 As of this writing, we found no credible news reports or records of police operations linked to the claim. We also contacted the police department for clarification and await their response. Meanwhile, we can confirm that the screenshot image is a photo from a National Security police raid on Apple Daily headquarters on June 17, 2021.
 
-![The original photo was taken and published by an Apple Daily reporter four years ago. Photo shows police raid in the Apple Daily Headquaters.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_2.png&q=75)
+![The original photo was taken and published by an Apple Daily reporter four years ago. Photo shows police raid in the Apple Daily Headquaters.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_2.png&q=75)
 
 At the time, this image was distributed globally through news wire services such as the Associated Press. Many news reports covering the raid used it (for example, here , here and here (archived here , here and here ).
 
-![A GIF showing the Apple Daily Headquaters lobby before and aftre the raid.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=75)
+![A GIF showing the Apple Daily Headquaters lobby before and aftre the raid.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=75)
 
 CK Hutchison announced its plan in early March to sell ports at both ends of the Panama Canal to a consortium led by American investment firm Blackrock for a reported US$19 billion .
 
@@ -5940,7 +5940,7 @@ While April 2 was initially suggested as a possible signing date, no new develop
 
 According to her family, she has ichthyosis, a skin disorder that causes scaly, peeling skin, since birth.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_1.png&q=75)
 
 A video of a child with thick, scaly skin on her limbs circulated on Weibo on March 18. The Simplified Chinese caption quoted speculation from an X user that Israeli chemical weapons might have caused the child’s condition.
 
@@ -5964,7 +5964,7 @@ In her videos , reels ( here and here ) and Facebook biography (archived here ),
 
 The child’s father confirmed to Annie Lab via private messages on Facebook that the viral video shows his daughter, who was diagnosed with ichthyosis.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_2.png&q=75)
 
 Ichthyosis, which comes from the Greek word “ichthys” meaning fish, typically features scaly, dry and rough skin resembling fish scales, according to the British Association of Dermatologists ( BAD ). This aligns with the symptoms described by the mother in a YouTube video (archived here ).
 
@@ -5974,7 +5974,7 @@ The mother said in one YouTube video (archived here ) that doctors have not agre
 
 Photos shared on Instagram (archived here ) and Facebook (archived here ) show the girl had dry, scaly skin symptoms as an infant, indicating the condition has existed since birth.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250319_MoroccoGirl_3.png&q=75)
 
 The mother’s Facebook profile (archived here ) lists Tata, Morocco, as her hometown and Agadir, Morocco, as her current residence. In this YouTube video (archived here ), she says the family lives in Agadir as well. She also talked about visiting Turkey in the video, but there was no mention of conflict areas such as Gaza or Lebanon.
 
@@ -5992,7 +5992,7 @@ Chinese social media posts claim a U.S. soldier recently live-streamed himself a
 
 A post on Weibo dated Feb. 4 alleged that a U.S. military person was involved in a violent street brawl in South Korea. The post included two screenshots purportedly taken from Korean TV news reports showing the incident.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_1.png&q=75)
 
 This article post, shared by a verified Weibo user, stated that an American soldier live-streamed the incident on Xiaohongshu (known as RedNote in English), acting on a suggestion from a Chinese netizen to assault passersby on camera to gain followers.
 
@@ -6012,17 +6012,17 @@ The first screenshot shows a person lying on the ground near a white car. A logo
 
 At around 1:30 (archived here ) it discussed a U.S. soldier stationed at Dongducheon getting involved in an altercation with local citizens after jaywalking. The soldier tried to flee the scene afterwards, according to the security camera footage obtained by YTN.
 
-![Comparison between the first screenshot used in the Weibo post and a screenshot from an old news report showing that the two are identical.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_3.png&q=75)
+![Comparison between the first screenshot used in the Weibo post and a screenshot from an old news report showing that the two are identical.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_3.png&q=75)
 
 We traced another screenshot to a December 2022 news report by South Korean broadcaster SBS (archived here ). It reported on a drunken U.S. soldier who assaulted a taxi driver and fled.
 
-![Comparison between the second screenshot used in the Weibo post and a creenshot from an old news report showing that the two are identical.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_4.png&q=75)
+![Comparison between the second screenshot used in the Weibo post and a creenshot from an old news report showing that the two are identical.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_4.png&q=75)
 
 While both incidents concerned U.S. military personnel stationed in South Korea, they are old news that happened in 2022. Neither news report mentioned live-streaming assaults or gaining followers.
 
 Annie Lab reviewed the official USFK website but found no press release or announcement confirming the alleged statement that “forbids troops from assaulting civilians for social media followers” as of this writing. We reached out to USFK for clarification but have not yet received a response.
 
-![Comparison between the screenshot of the claim in the post and a screenshot of the official website of USFK showing that no claim-relevant announcement found on the USFK official website.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_5.png&q=75)
+![Comparison between the screenshot of the claim in the post and a screenshot of the official website of USFK showing that no claim-relevant announcement found on the USFK official website.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_5.png&q=75)
 
 Some videos circulating online with this claim included footage of an individual wearing a U.S. military uniform, implying that this person is the one who live-streamed the incident on Xiaohongshu.
 
@@ -6030,13 +6030,13 @@ However, we can confirm that this footage came from a livestream on TikTok, not 
 
 We compared the footage used in a post on Douyin with the TikTok livestream (see below).
 
-![Comparison between the picture of the person in the post and the screenshot from Instagram account @chris.p.sparks showing that the two persons are identical. Their clothes had the same name tag that write “SPARK”. On their wrists were similar black tattoos.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_2.png&q=75)
+![Comparison between the picture of the person in the post and the screenshot from Instagram account @chris.p.sparks showing that the two persons are identical. Their clothes had the same name tag that write “SPARK”. On their wrists were similar black tattoos.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_2.png&q=75)
 
 We contacted the account owner for clarification via email and Instagram but have not yet received any response as of this writing. Additionally, he publicly lists his social media accounts , which indicates that he does not use Xiaohongshu (RedNote).
 
 On TikTok, he live-streams his communication with his followers daily.
 
-![Comparison of the live-stream interface of TikTok and RedNote.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_6.png&q=75)
+![Comparison of the live-stream interface of TikTok and RedNote.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_6.png&q=75)
 
 A video of a caucasian man beating an Asian-looking man in what appears to be a shopping center was also widely shared with similar claims.
 
@@ -6044,6 +6044,6 @@ It is also one of the most widely shared videos associated with the claim in que
 
 We will update this story or write a new one as soon as we discover the origin of this clip (shown below).
 
-![The enlargement of a poster in the screenshot of the video, indicating that some text can be spotted on a poster in the background which are the letters “DRUM” in capital letters and the letters “BCÈ” in bold yellow capital letters.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_7.png&q=75)
+![The enlargement of a poster in the screenshot of the video, indicating that some text can be spotted on a poster in the background which are the letters “DRUM” in capital letters and the letters “BCÈ” in bold yellow capital letters.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_7.png&q=75)
 
 > 原文出處：[Analysis: No evidence supports viral story of US soldier’s assault in South Korea](https://annielab.org/2025/03/21/analysis-no-evidence-supports-viral-story-of-us-soldiers-assault-in-south-korea/)｜授權：CC BY-ND 4.0

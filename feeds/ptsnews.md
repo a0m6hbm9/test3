@@ -66,7 +66,7 @@
 
 抱著瓶子暢飲、理毛又打呵欠，露西看起來跟其他黑猩猩沒兩樣，私底下卻是「靈長類畢卡索」，牠幼年由人類帶大，總愛隔窗偷學飼養員畫畫。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304395%2Fconversions%2F01M9DENV9QPSC2BSG3XYA78WVQ-webp.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304395/conversions/01M9DENV9QPSC2BSG3XYA78WVQ-webp.webp)
 
 華沙動物園靈長類飼養員韋赫特表示，「露西有次看見我在牠的活動區旁畫畫，牠也想拿來試試，一開始是鉛筆，後來是沾了顏料的畫筆，牠自己拿畫筆往粗樹枝上塗，開始把整根樹枝塗滿顏色。」
 
@@ -144,7 +144,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304370%2Fconversions%2FZqxUyS8NBJtKg8GONwz6WrDpREfomyBJ6xDwbKKE-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304370/conversions/ZqxUyS8NBJtKg8GONwz6WrDpREfomyBJ6xDwbKKE-cover_lg.webp)
 
 日本的日航、全日空等5大航空公司，傳出從當地中午開始，辦理報到、托運行李的系統故障，導致超過100個航班取消或延誤。
 
@@ -182,9 +182,9 @@
 
 此外，8日在華府一場由微軟召集的活動上，史密斯也示警，保護銀行帳戶和供水系統的加密技術正面臨被破解的威脅。他疾呼美國國會在2027年上半年通過跨黨派的AI安全法，甚至呼應英國首相柏南所提出採取全球集體行動，催生新的人工智慧安全保障措施。
 
-![歐洲超市冰箱連續遭駭客入侵 背後資安漏洞原因一次看 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F300488%2FfZpvplerht5UcHvOVGm65KSpPnAg8UQGGGOcVn8v.jpg&q=75)
+![歐洲超市冰箱連續遭駭客入侵 背後資安漏洞原因一次看 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/300488/conversions/fZpvplerht5UcHvOVGm65KSpPnAg8UQGGGOcVn8v-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[澳洲超市伍爾沃斯遭駭 逾1400萬筆顧客個資外洩 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839356)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -224,7 +224,7 @@
 
 國人常搭乘的南韓廉價航空Jin Air日前發生嚴重飛安事件。韓國媒體報導，上週末從台北飛往南韓釜山的航班降落前，正駕駛被指控對副駕駛施暴，副駕駛透過無線電發出「緊急求救」。雖然班機最後平安降落，但涉及此事的正副駕駛都已被停飛，當局目前正展開調查。專家指出，這起事件發生時飛行高度已下降到「只允許與飛航必要相關操作」的「靜默駕艙」階段，嚴重威脅飛航安全。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304363%2Fconversions%2FNhG3OHsVybsI8piDeJswZeUKRN7G2WlMx8jVdanQ-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304363/conversions/NhG3OHsVybsI8piDeJswZeUKRN7G2WlMx8jVdanQ-cover_lg.webp)
 
 韓國媒體報導，就在上週末，載有187名乘客、自台灣台北飛往韓國釜山的真航空（Jin Air）客機，降落前高度約8000英尺，發生正駕駛與副駕駛肢體衝突事件。
 
@@ -302,7 +302,7 @@ JTBC NEWS片段指出，「據了解，正駕駛與副駕駛之間發生肢體�
 
 日本陸上自衛隊9月間傳出，一名20多歲的少尉軍官在移地訓練期間，接受所謂的自主訓練，卻因為疑似被人以藤條和竹劍毆打而傷重死亡。全案警方朝傷害致死罪方向偵辦；不過對於詳細內容，陸上自衛隊方面以事關當事人隱私為由，拒絕詳細說明。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304365%2Fconversions%2F3yDlPqrghSqvkYZ9BT1uTS7hfjHDK9Pk4PYetnqO-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304365/conversions/3yDlPqrghSqvkYZ9BT1uTS7hfjHDK9Pk4PYetnqO-cover_lg.webp)
 
 日本防衛大臣小泉進次郎表示，「我除了為往生的自衛隊員祈福，也向死者家屬致上哀悼之意。此事有必要向當事單位進行確認，並將必要的情形說清楚講明白。」
 
@@ -464,9 +464,9 @@ AI興起後，高中職生在志願選填與未來就業考量，有什麼改變
 
 輝達風波也延燒到公司治理層面。一名投資人上週五（4日）控告輝達董事會，指控董事會在黃仁勳承認與黃樂有親密關係後，仍決定讓他繼續擔任執行長，未能善盡董事職責。原告主張，黃仁勳隱瞞這段關係，導致輝達股價遭到高估，也導致公司執行2900億美元庫藏股回購計畫時，以過高價格買回股票，造成損失，要求董事及黃仁勳賠償。
 
-![涉為Megaspeed掩護走私輝達晶片 中國商人遭美追加起訴 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304341%2FVYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE.jpg&q=75)
+![涉為Megaspeed掩護走私輝達晶片 中國商人遭美追加起訴 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/304341/conversions/VYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[美追加起訴中國商人邵樹偉 涉與美超微高層轉運輝達晶片 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839335)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -494,9 +494,9 @@ OTP退場，新制度何時銜接？金管會主委透露，首波先針對銀�
 
 為什麼OTP「防守」可能失效？學者分析，手機端遭到惡意程式干擾，或是簡訊協定遭到附近基地台干擾，就是兩大弱點。另外也提醒，即使更改驗證方式，惡意程式仍有破解可能，民眾務必要確保手機時常更新、不下載惡意程式，降低相關風險。
 
-![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304149%2Fconversions%2F2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg&q=75)
+![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/304149/conversions/2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[金管會擬刷卡消費、壽險業 均納入OTP驗證檢討 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839329)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -508,7 +508,7 @@ OTP退場，新制度何時銜接？金管會主委透露，首波先針對銀�
 
 42歲華裔廚師梁傑財上月在紐約搭乘地鐵返家途中，遭3名青少年攻擊導致傷重不治，引發美國亞裔社群大規模抗議，要求司法究責並改善地鐵治安。這起案件為何引發亞裔社群強烈憤怒？抗議群眾與聲援的名人提出什麼訴求？3名行兇的青少年可能面臨哪些司法處置與刑責？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304357%2Fconversions%2FWFQ2D2eO18sfxdKScBQvwGLliVjHBGx8XbXhJp1K-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304357/conversions/WFQ2D2eO18sfxdKScBQvwGLliVjHBGx8XbXhJp1K-cover_lg.webp)
 
 華裔廚師梁傑財（Liang Jie Cai）11月25日在紐約布魯克林搭乘地鐵返家途中，遭3名青少年攻擊，送醫搶救後仍於本月初傷重不治，引發美國亞裔社群抗議聲浪，除要求司法究責外，也呼籲改善地鐵治安。
 
@@ -548,7 +548,7 @@ BBC報導， 紐約州長侯可（Kathy Hochul） 表示，將擴大紐約國民
 
 《紐時》報導，曾於二戰的硫磺島等戰役，使用納瓦荷語為美軍傳遞訊息的密碼通訊兵貝蓋（Thomas H. Begay）日前逝世，享壽約101歲。貝蓋與同袍曾在太平洋戰場發揮關鍵作用，但直到美軍1968年解密該計畫後，才獲得公開表揚，其事蹟也曾被翻拍為電影《獵風行動》。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304352%2Fconversions%2Fkve6yGsfRPiA5fvUwDFPi7fHEAUOWhsQtZQe7oGy-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304352/conversions/kve6yGsfRPiA5fvUwDFPi7fHEAUOWhsQtZQe7oGy-cover_lg.webp)
 
 《 紐時 》報導，美軍前密碼通訊兵貝蓋（Thomas H. Begay）6日逝世，享壽約101歲，他曾在二戰期間使用納瓦荷語（Navajo）密碼，幫助美國在硫磺島等太平洋戰場關鍵戰役取勝。
 
@@ -562,7 +562,7 @@ BBC報導， 紐約州長侯可（Kathy Hochul） 表示，將擴大紐約國民
 
 1945年美軍在太平洋與日軍展開激烈作戰在登陸硫磺島當天早上，貝蓋一度被叫去吃「最後的早餐」，不過在登陸後，他與其他密碼兵持續傳遞訊息，在這場著名的戰役中發揮關鍵作用。
 
-![二戰時期的納瓦荷密碼兵（圖／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304353%2Fconversions%2F01M9D42ZQ7EXF0TEJJQKEBHSJH-webp.webp&q=75)
+![二戰時期的納瓦荷密碼兵（圖／AFP）](https://news-data.pts.org.tw/media/304353/conversions/01M9D42ZQ7EXF0TEJJQKEBHSJH-webp.webp)
 
 這些密碼兵作戰時通常以兩人為一組，一人負責操作無線電，另一人則負責發送、接收和翻譯訊息。在硫磺島戰役擔任陸戰隊少校的康諾爾（Howard Connor）回憶，戰役前兩日，6名密碼通訊員日夜不停工作，共收發超過800則訊息，「如果不是納瓦荷人，海軍陸戰隊永遠不可能攻占硫磺島。」
 
@@ -578,7 +578,7 @@ BBC報導， 紐約州長侯可（Kathy Hochul） 表示，將擴大紐約國民
 
 加拿大今（2026）年2月發生該國史上第二大校園槍擊事件，造成包含18歲槍手在內共9人死亡，受害者家屬事後向OpenAI提告，指控ChatGPT協助策劃槍擊案。美國法院近期公布槍手與ChatGPT的聊天紀錄，揭露槍手曾在遭停權後改用不同帳號，取得ChatGPT提供的相關建議。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304350%2Fconversions%2FnARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304350/conversions/nARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp)
 
 加拿大卑詩省塔布勒嶺中學（Tumbler Ridge Secondary School）今年2月發生校園槍擊案，造成包含槍手魯特席拉（Jesse Van Rootselaar）在內共9人死亡，是 加拿大史上第二嚴重的校園槍擊事件 。
 
@@ -606,25 +606,25 @@ OpenAI於8日以書面聲明表示，這起事件是「難以言喻的悲劇」�
 
 由台大跨領域團隊建置的「臺鵠系統」，整合台灣16個一手授權資料庫，範圍涵蓋荷治時期至戰後官方紀錄、社會紀實及地方文史，並運用檢索增強生成技術，不僅可讓民眾透過日常提問，查詢台灣歷史與人文知識，還能結合查核機制，降低AI生成幻覺風險。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304346%2Fconversions%2Fw2G8UN98r98a4Yks9hB1Dx8NvszgnYWz83lGr9y4-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304346/conversions/w2G8UN98r98a4Yks9hB1Dx8NvszgnYWz83lGr9y4-cover_lg.webp)
 
 由台大等跨領域團隊所建置的「 臺鵠系統 」，是整合台灣16個一手授權資料庫的人文知識探勘系統，採用檢索增強生成（RAG）技術，藉由檢索指定資料庫降低AI幻覺風險，同時結合事實查核機制與來源標示，提升回應可信度與可解釋性。
 
 計畫主持人、台灣大學理學院院長葉素玲表示，台鵠（TAIHU）是以「 Tai wan Hu manities」（台灣人文）的字首來命名，民眾只要用日常提問方式，就能透過「臺鵠」了解台灣人文知識，例如可以問「台灣夜市是怎麼形成的」？
 
-![計畫主持人葉素玲說明「臺鵠系統」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304347%2Fconversions%2F01M9CVVC0339TVWT8QYHER4XNV-webp.webp&q=75)
+![計畫主持人葉素玲說明「臺鵠系統」](https://news-data.pts.org.tw/media/304347/conversions/01M9CVVC0339TVWT8QYHER4XNV-webp.webp)
 
 葉素玲表示，台灣本土知識的典藏來源，過去分散在不同館藏，網路未必找的到，若詢問一般常見的AI，來源也不一定充足；而「臺鵠」則是成功整合可信資料庫所提供的資訊。
 
 目前「臺鵠」資料庫蒐集的人文知識，主要由台灣歷史博物館、國史館台灣文獻館等單位提供，文獻年代跨越至荷治時期至戰後，蒐羅範圍包含官方紀錄、社會紀實與地方文史等不同層面的文獻。
 
-![臺鵠的文獻來源（圖／臺鵠系統）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304348%2Fconversions%2F01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp&q=75)
+![臺鵠的文獻來源（圖／臺鵠系統）](https://news-data.pts.org.tw/media/304348/conversions/01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp)
 
 葉素玲也說，網路上有些資料來源可能是英文，雖然可以靠翻譯了解內容，但「語言不只是傳遞訊息，更承載價值與文化」，因此以「臺鵠」來檢索相關資訊，更能貼近台灣本地的人文脈絡。
 
 研究團隊成員、台大資訊工程學系特聘教授傅立成指出，臺鵠系統中也納入查核機制，能進一步減少AI產生的幻覺問題，在每次的生成後，可拆解查證來源，以確認找到的文獻是否足以支持系統給的結果。
 
-![系統可再次「查核出處」、匯出「心智圖」（圖／臺鵠系統）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304349%2Fconversions%2F01M9CVVCBK1CBX070C5Y9SV55Q-webp.webp&q=75)
+![系統可再次「查核出處」、匯出「心智圖」（圖／臺鵠系統）](https://news-data.pts.org.tw/media/304349/conversions/01M9CVVCBK1CBX070C5Y9SV55Q-webp.webp)
 
 除此之外，系統也提供「心智圖」及其他助手建議，讓民眾更能多元運用；另也提供「 臺鵠LINE小幫手 」，提供民眾隨時隨地進行查詢。
 
@@ -638,7 +638,7 @@ OpenAI於8日以書面聲明表示，這起事件是「難以言喻的悲劇」�
 
 美國司法部8日宣布，對美超微共同創辦人廖益賢等人所涉、走私輝達晶片至中國一案進行追加起訴，除已在3月起訴的廖益賢與美超微台灣區業務經理張瑞滄外，還有一名中國商人邵樹偉也遭起訴。根據起訴書內容，邵樹偉涉嫌以旗下公司做為掩護，替Megaspeed等中國客戶向美超微採購含輝達高階晶片的伺服器，再轉運給與中國軍方有關的匿名客戶。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304341%2Fconversions%2FVYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304341/conversions/VYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE-cover_lg.webp)
 
 美國司法部8日 發布新聞稿 表示，對輝達晶片遭走私進入中國一案提出追加起訴，對象包含中國商人邵樹偉（Shuwei Sam Shao，音譯），與美超微共同創辦人廖益賢（Yih-Shyan Wally Liaw，音譯）、台灣區業務經理張瑞滄（Ruei-Tsang Steven Chang，音譯）等3人，其中廖益賢與張瑞滄均已在今（2026）年3月遭到起訴。
 
@@ -670,15 +670,15 @@ FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表�
 
 壯闊的喜馬拉雅山脈、豐富的宗教與文化遺產，尼泊爾每年吸引近 120 萬遊客。8月洪災後正是尼泊爾 9-12 月的旅遊旺季，相較去年同期，今年9-11月遊客總數其實仍有成長。
 
-![相較去年同期，今年9-11月尼泊爾遊客總數仍有成長](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304342%2Fconversions%2F01M9CTAD4RCN3G8VB5B4Q725FX-webp.webp&q=75)
+![相較去年同期，今年9-11月尼泊爾遊客總數仍有成長](https://news-data.pts.org.tw/media/304342/conversions/01M9CTAD4RCN3G8VB5B4Q725FX-webp.webp)
 
 但實際走訪尼泊爾發現，登山健行業可能受創不小。有二十年嚮導經驗的 Balaram Adhikari 表示，尼泊爾有非常多嚮導和揹夫都靠觀光維生，他說自己算幸運，只有9月的訂單被取消，10月開始已慢慢恢復。「現在多數的健行路線都開放了，但遊客已經因為害怕取消行程了。我有在自己接訂單，所以有比較多客人；如果是被公司僱的嚮導，客人就會減少很多，因為嚮導很多，必須輪流接單。」
 
-![嚮導 Bala 分享，受洪災影響，不少遊客取消健行行程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304354%2Fconversions%2F01M9D48KAF2W58WZ3HJMFCGFF0-webp.webp&q=75)
+![嚮導 Bala 分享，受洪災影響，不少遊客取消健行行程](https://news-data.pts.org.tw/media/304354/conversions/01M9D48KAF2W58WZ3HJMFCGFF0-webp.webp)
 
 尼泊爾北部與喜馬拉雅山脈相連，登山健行路線發展成熟，根據尼泊爾 2025 觀光報告，旅客來訪主要目的第一名是「度假休閒」，二、三名的「朝聖」和「登山健行」不相上下，各占14%，一年都吸引超過16 萬遊客。
 
-![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304355%2Fconversions%2F01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp&q=75)
+![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://news-data.pts.org.tw/media/304355/conversions/01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp)
 
 洪災發生的藍塘地區目前已重新開放，其他原本就未受影響的健行熱點安納普納、薩加瑪塔等區，仍持續吸引遊客到訪，其中也有來自台灣的旅人。Anne（亞靜）今年10月底前往尼泊爾，走的是安納普納保護區裡的健行路線，「我家人比較擔心，我是在台灣先找好嚮導，嚮導說我爬的路線沒有受到影響，不用取消。」
 
@@ -686,7 +686,7 @@ FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表�
 
 除了北部的高山健行，尼泊爾南部也有豐富的熱帶生態。在首都南邊奇旺開設手工藝品店的 Ram Krishna Bhatta，他的叔叔、阿姨因朝聖在洪災喪生，生意也受到衝擊。「現在完全不像是旺季，我覺得大概有一半的人取消了原訂的行程。」
 
-![Ram 的叔叔、阿姨在洪災喪生，在奇旺的生意也受到衝擊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304356%2Fconversions%2F01M9D48MKGPMWA7ES70TZM09VX-webp.webp&q=75)
+![Ram 的叔叔、阿姨在洪災喪生，在奇旺的生意也受到衝擊](https://news-data.pts.org.tw/media/304356/conversions/01M9D48MKGPMWA7ES70TZM09VX-webp.webp)
 
 奇旺擁有最受外國遊客歡迎的國家公園，是聯合國指定的世界自然遺產。這裡並非災區，但周邊交通路線曾受影響，現在雖已恢復，遊客量仍回不來。Ram 表示，當時的新聞畫面看起來一切都被摧毀了，會讓大家不敢來尼泊爾。「我非常擔心，因為我在這裡的店非常仰賴遊客。現在還是有遊客，但多數都是國內的，或是來自鄰近國家。」
 
@@ -1304,7 +1304,7 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 許多台灣人都遇過整條路都找不到一個垃圾桶，只好一直拿在手上的情況。而在日本東京秋葉原，最近設置了20幾個智慧垃圾桶，感測器發現垃圾快滿了，桶子就會自動壓縮垃圾、縮小體積，清潔人員也可以上網查詢，垃圾桶快滿了再來收，省錢又省力。另外還有新創公司推出付費垃圾桶，要先掃QR Code付50日圓，垃圾桶才會開門。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304290%2Fconversions%2FHBHKkn0vmqWi6iLGJJ3ehcdSSRwuMSX9uwOXUlDX-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304290/conversions/HBHKkn0vmqWi6iLGJJ3ehcdSSRwuMSX9uwOXUlDX-cover_lg.webp)
 
 東京秋葉原人來人往，有人拆了商品隨手丟下空盒，也有人邊走邊吃留下垃圾；千代田區上個（11）月在秋葉原周邊裝了智慧垃圾桶，分類標示還加上英文，感測器一發現桶子滿了，就把垃圾壓到原本體積的五分之一。
 
@@ -1338,9 +1338,9 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 手機登入行動銀行，輸入轉帳資料及簡訊驗證碼，就能將款項轉出，這就是簡訊OTP驗證機制。不過，近期金融資安事件頻傳，金管會宣布，預計明年3月底前，全體銀行非約定轉帳的簡訊OTP驗證將全面退場，相關驗證機制的檢討，也將擴及保險、證券及期貨業。
 
-![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304149%2Fconversions%2F2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg&q=75)
+![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/304149/conversions/2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 民眾林小姐說道，「應該比較安全，因為他就是靠臉辨識啊。」
 
@@ -1370,9 +1370,9 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 有些民眾趕時間或下雨天時，會選擇搭計程車出門，不過從明年4月起，在北北基搭乘計程車要變貴了。
 
-![北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304151%2Fconversions%2FeyfWBGByaNxrgwb6gdPxO1Tlhy8pAKc9gk8iZ7iR-og_jpg.jpg&q=75)
+![北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/304151/conversions/eyfWBGByaNxrgwb6gdPxO1Tlhy8pAKc9gk8iZ7iR-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 台北市陳小姐提及，「我想有需要的時候還是會搭啦，只是可能會比較減少吧。」
 
@@ -1476,9 +1476,9 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 美東時間10日，黃仁勳將前往眾院出席情報委員會的機密聽證會，屆時他與泰特證詞的矛盾，勢必面對更多的追問。
 
-![美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304237%2FheviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx.jpg&q=75)
+![美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/304237/conversions/heviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[輝達法務長聽證會逐字稿公布 與黃仁勳證詞多處矛盾 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839193)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1512,7 +1512,7 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 24節氣的冬季大雪才剛過，但東北亞的日本與韓國卻都出現極端異常的冬季氣候。受到南方高氣壓勢力增強，濕暖空氣流入與冷空氣交匯，形成滯留鋒面，讓日本彷彿重返秋梅雨季節，各地大雨不斷，氣溫還忽冷忽熱。韓國則是受到「超級聖嬰現象」與全球暖化影響，氣候又暖又濕的，就連知名滑雪場都積雪不足，被迫延後開放。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304259%2Fconversions%2Fy7PMxb4ZDqcWVdCeQVk4ZYpovzkHp0DP27o1zbdP-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304259/conversions/y7PMxb4ZDqcWVdCeQVk4ZYpovzkHp0DP27o1zbdP-cover_lg.webp)
 
 明明已經進入12月，但日本各地，包括福岡、鹿兒島、佐賀，卻連日下雨，還造成河川暴漲、發布4級大雨、土石災害危險警報，彷彿時序退回到「秋梅雨」季節。
 
@@ -1572,9 +1572,9 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 近年來南非不斷有打壓我方行為，從2024年10月起，數度致函要求我代表處遷離首都，還片面降格、更名。而在我經濟部預告，要祭出晶片制裁後，南非又提出協商請求，目前我代表處仍在原地運作。
 
-![南非迫遷我國駐處並降級 外交部強調絕不接受並續溝通 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F226343%2Fconversions%2Fcover-big.webp&q=75)
+![南非迫遷我國駐處並降級 外交部強調絕不接受並續溝通 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/226343/conversions/cover-big.webp)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 而國際挺台力量也持續強化，德國在台協會處長狄嘉信日前在台灣外國記者會活動表態，台灣有事就是歐洲有事，強調德國跟台灣關係，不是中國說了算。
 
@@ -1598,9 +1598,9 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 
 來到嫌犯租屋處，警方起出大量現金還出動數鈔機，不法金額上千萬。這些贓款都來自這輛運鈔車，今年10月8日監視器拍到擔任保全公司運鈔車司機的郭姓主嫌，將運鈔車停在路旁，來回從車上搬運現鈔到停放一旁的機車，沒多久騎車逃逸，檢警查出這起運鈔車監守自盜案，共5人涉案。
 
-![台南保全監守自盜開走運鈔車 捲款1450萬換乘機車逃逸 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F298668%2F01M51NXT6V7YX98A13K4BSR74Y.jpg&q=75)
+![台南保全監守自盜開走運鈔車 捲款1450萬換乘機車逃逸 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/298668/conversions/01M51NXT6V7YX98A13K4BSR74Y-og_jpg.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 台南地檢署襄閱主任檢察官王聖豪表示，「檢察官偵辦後，認被告涉犯《刑法》336條業務侵占及《洗錢防制法》第19條一般洗錢罪嫌，依法提起公訴。」
 
@@ -1716,9 +1716,9 @@ NASA羅曼望遠鏡計畫科學家班佛德指出，「羅曼望遠鏡廣泛的�
 
 遭撤換的6扇百年原窗，後續將送往馬賽修復，並移至巴黎東北方約75公里的皮耶楓城堡展出。不過相關法律攻防尚未落幕，文資團體針對換窗許可提起的訴訟，法院預計要到2027年才會作出裁決。
 
-![巴黎聖母院歷時5年重新開放 火災後如何進行修復？過程中有何意外發現？ ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F221315%2Fconversions%2Fcover-big.webp&q=75)
+![巴黎聖母院歷時5年重新開放 火災後如何進行修復？過程中有何意外發現？ ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/221315/conversions/cover-big.webp)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[聖母院百年彩窗遭當代作品取代 逾33萬人連署反對 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839180)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1760,11 +1760,11 @@ NASA羅曼望遠鏡計畫科學家班佛德指出，「羅曼望遠鏡廣泛的�
 
 檢方調查，被告假借職務之便，採購瘦瘦針轉售給民眾，或是轉售給同事，賺取暴利。台中市衛生局則表示，全案是衛福部食藥署清查出，涉案的台中和平區衛生所，去（2025）年9月至今（2026）年8月，進貨處方藥瘦瘦針68支，懷疑有異常，通知台中市府調查，並且函送司法機關偵辦。
 
-![當處方藥被「商品化」，瘦瘦針熱潮背後的真相！【獨立特派員】 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F284869%2Fconversions%2Fcover-big.webp&q=75)
+![當處方藥被「商品化」，瘦瘦針熱潮背後的真相！【獨立特派員】 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/284869/conversions/cover-big.webp)
 
 當處方藥被「商品化」，瘦瘦針熱潮背後的真相！【獨立特派員】 ｜ 公視新聞 PNN
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[台中和平衛生所藥師、護理師 涉私賣瘦瘦針4人交保 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839178)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1804,7 +1804,7 @@ NASA羅曼望遠鏡計畫科學家班佛德指出，「羅曼望遠鏡廣泛的�
 
 "在台南白河的田野間，一群來自越南的女性，每天頂著陽光、彎身耕作，在陌生的土地上用雙手維持生計，也為台灣農村注入不可或缺的勞動力量。她們種植秋葵、辣椒、番茄與小黃瓜，白河當地的老農說，如果沒有這些新住民，當地的農業無法維持下去。來自越南、在台工作多年的白領移工蘇明軍，很早就注意到這些存在於田野中的同鄉身影。他拿起相機，以越南女性在白河的農耕生活為主軸，透過Hoang、Ut與Tinh三位女性的生命經
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304247%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304247/conversions/cover-cover_lg.webp)
 
 "在台南白河的田野間，一群來自越南的女性，每天頂著陽光、彎身耕作，在陌生的土地上用雙手維持生計，也為台灣農村注入不可或缺的勞動力量。她們種植秋葵、辣椒、番茄與小黃瓜，白河當地的老農說，如果沒有這些新住民，當地的農業無法維持下去。
 
@@ -1818,7 +1818,7 @@ NASA羅曼望遠鏡計畫科學家班佛德指出，「羅曼望遠鏡廣泛的�
 
 這不只是一群越南女性的工作紀錄，更是一段關於勞動、尊嚴、責任與土地情感的故事。透過蘇明軍的鏡頭，我們看見那些長年被忽略的身影，也重新思考：誰在默默支撐台灣農村？而這片土地，又如何因為她們的付出，成為另一個值得扎根的家園？"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304245%2Fphoto.jpg&q=75)
+![圖片](https://news-data.pts.org.tw/media/304245/photo.jpg)
 
 "Những "bóng hồng" gốc Việt giữ nhịp mùa vụ trên cánh đồng Bạch Hà, Đài Nam Giữa nắng gió trên những cánh đồng ở Bạch Hà, thành phố Đài Nam, những người phụ nữ gốc Việt vẫn ngày ngày cần mẫn lao động, bám đất mưu sinh nơi xứ người, góp phần duy trì nhịp sản xuất của nông nghiệp địa phương. Từ những luống đậu bắp, ớt, cà chua đến giàn dưa leo, đôi bàn tay của họ âm thầm vun trồng, thu hoạch, trở thành một phần quan trọng nhưng ít được nhắc đến trong bức tranh nông thôn Đài Loan.
 
@@ -1842,7 +1842,7 @@ Không dừng lại ở việc ghi lại công việc đồng áng, phóng sự 
 
 總統府今（8）日宣布，現行提供15至45歲民眾、每人每年3次免費心理諮商的「心理健康支持方案」，將於明（2027）年起擴大適用年齡至12歲，以納入國中階段孩童的心理困擾與支持需求。此外，幼兒專責醫師照護年齡，也將由3歲延伸至6歲。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304239%2Fconversions%2FJzgOpA2ucoWRGewAusiWykwfSqWiUf0Ot0jKQ4GL-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304239/conversions/JzgOpA2ucoWRGewAusiWykwfSqWiUf0Ot0jKQ4GL-cover_lg.webp)
 
 總統府今日召開「健康台灣推動委員會第9次委員會議」，並宣布自明年起投入4.3億元，將現行提供15至45歲民眾， 每人每年3次免費心理諮商服務 ，擴大下修適用年齡至12歲。
 
@@ -1862,7 +1862,7 @@ Không dừng lại ở việc ghi lại công việc đồng áng, phóng sự 
 
 輝達執行長黃仁勳因婚外情引發國安風波後，輝達法務長泰特2日赴美國眾議院閉門作證，美國聯邦眾議院7日公布183頁完整逐字稿，其中有多段內容與輝達執行長黃仁勳的證詞有所出入，包含輝達何時停止向Megaspeed出售晶片、Megaspeed是否轉運晶片至中國，以及黃仁勳是否攜帶個人裝置前往中國等。黃仁勳與泰特證詞主要差異點有哪些？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304237%2Fconversions%2FheviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304237/conversions/heviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx-cover_lg.webp)
 
 輝達執行長黃仁勳因婚外情引發國安風波，美國聯邦眾議院於1日及2日分別以閉門方式詢問黃仁勳及輝達法務長泰特（Tim Teter），並於7日公布共183頁泰特的完整 證詞逐字稿 ，其中多項細節與黃仁勳的說法出現落差。而黃仁勳則預計於11日再度接受眾議院情報委員會閉門詢問。
 
@@ -1916,7 +1916,7 @@ Các đoàn thể dân sự nhận định Luật Lương tối thiểu đã đ�
 
 Theo khảo sát mới nhất, khoảng 15% lao động ngành xây dựng có thói quen uống các loại nước tăng lực như Whisbih và Paolita B, trong đó hơn một nửa thường uống ngay trong giờ làm việc. Tuy nhiên, các sản phẩm này chứa cả cồn và caffeine, sử dụng lâu dài có thể gây nghiện, thậm chí đe dọa an toàn lao động, giới Y tế kiến nghị người lao động tại công trường nên được kiểm tra nồng độ cồn trước khi vào ca làm việc.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304242%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304242/conversions/cover-cover_lg.webp)
 
 Do đặc thù công việc nặng nhọc và tiêu hao nhiều thể lực, nên không ít lao động tại các công trường thường dùng các loại nước tăng lực có chứa cồn để bổ sung năng lượng và duy trì sự tỉnh táo. Tuy nhiên, các bác sĩ cảnh báo các loại đồ uống này chứa cả cồn lẫn caffeine; nếu lạm dụng không chỉ gây hại cho sức khỏe, dễ gây nghiện, mà còn tiềm ẩn nguy cơ mất an toàn lao động.
 
@@ -1940,7 +1940,7 @@ Bộ Lao động nhấn mạnh, theo Quy định an toàn lao động khi làm v
 
 Khi du lịch nước ngoài dịp cuối năm, người dân cần đặc biệt lưu ý. Hôm nay, Đài Loan ghi nhận thêm một ca sởi ngoại nhập từ Việt Nam, với 120 người tiếp xúc đang được theo dõi. Ngoài ra, thời tiết mùa đông ấm do hiện tượng El Niño cũng khiến nguy cơ bùng phát sốt xuất huyết trong nước vẫn hiện hữu.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304241%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304241/conversions/cover-cover_lg.webp)
 
 Một người đàn ông ngoài 30 tuổi ở miền Trung Đài Loan mắc bệnh sởi sau chuyến đi Việt Nam. Tám ngày sau khi về nước, người này xuất hiện triệu chứng sốt, ho, tiêu chảy, dù đã ba lần đi khám nhưng mãi đến khi phát ban ở mặt, ngực và lưng mới được chẩn đoán mắc sởi. Từ đầu năm đến nay, Đài Loan ghi nhận 12 ca mắc sởi, trong đó 9 ca nhiễm từ nước ngoài, chủ yếu từ Việt Nam, Indonesia, Thái Lan và Malaysia. Ngành y tế khuyến cáo phụ nữ mang thai và trẻ dưới một tuổi tránh đến những vùng có dịch. Bên cạnh đó, nguy cơ sốt xuất huyết cũng cần được cảnh giác. Hiện vẫn còn hai ổ dịch trong nước đang được theo dõi. Cùng với hiện tượng El Niño tiếp diễn, khiến nguy cơ lây lan trong cộng đồng có thể gia tăng.
 
@@ -1954,7 +1954,7 @@ Một người đàn ông ngoài 30 tuổi ở miền Trung Đài Loan mắc b�
 
 Giám đốc điều hành Nvidia ông Jensen Huang, dự kiến ngày 10/12 sẽ tiếp tục ra điều trần kín trước Quốc hội Mỹ, về việc ngăn chặn các dòng chip thuộc diện kiểm soát xuất khẩu lọt vào Trung Quốc, và việc truy tìm chip bị chuyển qua nước thứ ba. Trong khi đó, FBI cũng mở rộng điều tra bà Alice Huang, người được cho là có quan hệ ngoài hôn nhân với ông Jensen Huang, về nghi vấn hoạt động tình báo cho Trung Quốc.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304240%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304240/conversions/cover-cover_lg.webp)
 
 Ngày 10/12, Giám đốc điều hành NVIDIA Jensen Huang sẽ tham dự phiên điều trần kín của Ủy ban Tình báo Hạ viện Mỹ; trọng tâm chất vấn tiếp tục tập trung vào cơ chế ngăn chặn chip thuộc diện kiểm soát xuất khẩu rò rỉ vào Trung Quốc, cũng như mức độ chủ động truy vết các vụ trung chuyển trái phép vào Trung Quốc của tập đoàn này.
 
@@ -1978,7 +1978,7 @@ Bên cạnh đó, bí mật công nghệ cao của Đài Loan cũng bị rò r�
 
 Gần đây, Cục Bảo vệ môi trường Cao Hùng liên tục nhận được phản ánh về mùi lạ xuất hiện ban đêm tại các quận Feng-shan và Ling-ya. Tuy nhiên, kết quả kiểm tra không phát hiện chỉ số ô nhiễm bất thường. Qua kiểm tra, nguyên nhân được xác định là do một số cây ven đường vào mùa ra hoa hoặc rụng quả khi mùa đông đến, phát sinh mùi đặc trưng.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304238%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304238/conversions/cover-cover_lg.webp)
 
 Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm tra tại các khu vực cây xanh trong công viên nhưng không phát hiện bất thường về khí CO hay hợp chất hữu cơ dễ bay hơi. Tuy nhiên, thời gian gần đây người dân sống gần công viên và các tuyến đường có hàng cây xanh liên tục phản ánh xuất hiện mùi lạ, đặc biệt rõ vào ban đêm. Qua tìm hiểu, nguyên nhân được xác định là do cây xanh ven đường. Trong đó, cây hoa sữa khi bước vào mùa ra hoa đầu đông thường tỏa ra mùi hơi giống mùi xác thối. Cây sơn lãm lá to cũng có hiện tượng tương tự khi ra hoa. Riêng cây phúc mộc lại phát ra mùi đặc trưng khi quả chín, rụng xuống và bị phân hủy.
 
@@ -1992,7 +1992,7 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 雪霸國家公園管理處公布最新陸域野生動物監測成果，包含觀霧、雪見等地區的野生動物相對豐富度，均較20年前顯著增加，如台灣長鬃山羊增加6倍、山羌增15倍，台灣黑熊也穩定現蹤。此外，雪管處自2022年起架設58處紅外線自動相機，5年來也已累積逾120萬張照片，展現出長期生態保育成效。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304218%2Fconversions%2F8zTGtol7Os4QQ6AFu30R3VkivzKLUda8p2Q5d0Pt-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304218/conversions/8zTGtol7Os4QQ6AFu30R3VkivzKLUda8p2Q5d0Pt-cover_lg.webp)
 
 雪霸國家公園管理處（雪管處）近期公布雪霸陸域野生動物最新監測成果，根據2025年監測資料顯示，在觀霧、雪見等地區共有10種野生動物相對豐富度，較20年前大幅提升，包含台灣野山羊（長鬃山羊）豐富度上升6倍、山羌增15倍、台灣水鹿增9倍，另外台灣黑熊紀錄樣點也持續增加。
 
@@ -2000,23 +2000,23 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 若進一步將這5年的監測數據與過去20年（2004年起）的調查資料對比，園區內的多數中大型哺乳動物與地棲型鳥類，不僅分布範圍擴張，族群相對豐富度也顯著上升，展現出長期的生態保育成效。
 
-![雪霸國家公園在觀霧、雪見及武陵三大地區架設58處紅外線自動相機進行觀測。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304223%2Fconversions%2F01M9AENBD8HCZ49W4NTJWAJ519-webp.webp&q=75)
+![雪霸國家公園在觀霧、雪見及武陵三大地區架設58處紅外線自動相機進行觀測。](https://news-data.pts.org.tw/media/304223/conversions/01M9AENBD8HCZ49W4NTJWAJ519-webp.webp)
 
 水鹿、長鬃山羊與野豬等10種物種相對豐富度均大幅提升，其中山羌的出現頻度指數（OI值）從2004年的4.18，大幅躍升至2025年的60.54，成長近15倍；2017年才首次在當地被記錄到的水鹿，OI值亦從0.08增加至0.71，成長近9倍。
 
 指特定物種在單位時間內被自動相機記錄到的次數，OI值越高，代表該物種在當地的出沒程度、豐富度越高。
 
-![觀霧地區拍攝到的台灣野豬身影。（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304220%2Fconversions%2F01M9AEESS1CJK1H0DWVJ1P6B9B-webp.webp&q=75)
+![觀霧地區拍攝到的台灣野豬身影。（圖／雪管處）](https://news-data.pts.org.tw/media/304220/conversions/01M9AEESS1CJK1H0DWVJ1P6B9B-webp.webp)
 
 雪見地區在2025年3月首度拍攝到水鹿出沒，增添當地物種新紀錄；過去僅零星出現的台灣黑熊，也自2023年起轉為穩定現蹤。其他多數物種數量也都呈現上升狀態，包含山羌OI值成長約7倍、長鬃山羊上升6倍、野豬上升3.3倍、白鼻心上升4.6倍與台灣獼猴7.3倍，另外黃喉貂則由0提升至0.73。
 
-![雪見地區拍到長鬃山羊（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304221%2Fconversions%2F01M9AEESZP0DQRH7ZABNBTVPND-webp.webp&q=75)
+![雪見地區拍到長鬃山羊（圖／雪管處）](https://news-data.pts.org.tw/media/304221/conversions/01M9AEESZP0DQRH7ZABNBTVPND-webp.webp)
 
 武陵地區的物種紀錄包含，食蟹獴及黃喉貂均於2020年起開始有現身紀錄，但其餘多數物種OI值在2022至2026年間均呈現年間波動，進一步比較2008至2024年與2019至2026年2個區間，多數物種OI值均無顯著升降趨勢。
 
 雪管處林文和處長表示，未來將持續推動園區長期生態監測，累積更完整的科學資料，作為保育管理與因應環境變遷的重要依據。
 
-![觀霧地區拍攝到山羌互相理毛畫面。（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304222%2Fconversions%2F01M9AEET4EWRD59H72FGTP5RB0-webp.webp&q=75)
+![觀霧地區拍攝到山羌互相理毛畫面。（圖／雪管處）](https://news-data.pts.org.tw/media/304222/conversions/01M9AEET4EWRD59H72FGTP5RB0-webp.webp)
 
 > 原文出處：[雪霸國家公園揭最新生態監測 台灣黑熊、山羌紀錄顯著增加 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839139)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -2052,7 +2052,7 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 ผลสำรวจล่าสุดพบว่าแรงงานก่อสร้างราว 15% ติดการดื่มเครื่องดื่มชูกำลัง อาทิ Paolyta-B และ WHISBIH โดยกว่าครึ่งมักดื่มระหว่างทำงาน แต่เนื่องจากเครื่องดื่มเหล่านี้มีส่วนผสมของแอลกอฮอล์และคาเฟอีน หากดื่มต่อเนื่องเป็นเวลานานอาจเสพติดและเกิดอุบัติเหตุขณะทำงานได้ แพทย์จึงแนะนำให้มีการตรวจวัดแอลกอฮอล์ก่อนเข้างาน
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304235%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304235/conversions/cover-cover_lg.webp)
 
 แรงงานก่อสร้างต้องใช้แรงกายอย่างหนัก บางคนจึงนิยมดื่มเครื่องดื่มชูกำลังผสมแอลกอฮอล์เพื่อให้รู้สึกตื่นตัวและมีแรงทำงาน อย่างไรก็ตาม แพทย์เตือนว่า ผลิตภัณฑ์เหล่านี้มีทั้งแอลกอฮอล์และคาเฟอีน หากดื่มเป็นเวลานานหรือดื่มมากเกินไป ไม่เพียงส่งผลเสียต่อสุขภาพ แต่ยังเสี่ยงต่อการเสพติดและอาจก่อให้เกิดอุบัติเหตุในการทำงานด้วย
 
@@ -2076,7 +2076,7 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 ผู้ที่วางแผนไปเที่ยวต่างประเทศช่วงปลายปีต้องเพิ่มความระมัดระวัง วันนี้ (8 ธ.ค. 69) กรมควบคุมโรคไต้หวันแถลงยืนยันพบผู้ป่วยโรคหัดที่ติดเชื้อจากต่างประเทศเพิ่มอีก 1 ราย โดยผู้ป่วยรายนี้มีประวัติเดินทางไปเวียดนาม เจ้าหน้าที่เร่งติดตามผู้สัมผัสใกล้ชิด 120 คน ขณะเดียวกัน ยังเตือนให้เฝ้าระวังโรคไข้เลือดออกอย่างใกล้ชิด เนื่องจากฤดูหนาวปีนี้อากาศอุ่นกว่าปกติจากปรากฏการณ์เอลนีโญ ซึ่งเสี่ยงเกิดการระบาดเป็นกลุ่มก้อน
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304233%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304233/conversions/cover-cover_lg.webp)
 
 ชายวัย 30 ปีเศษในภาคกลาง เดินทางไปเวียดนามเมื่อช่วงกลางเดือนพฤศจิกายน หลังกลับไต้หวันได้ 8 วันเริ่มมีไข้ ไอ และท้องเสีย เข้าพบแพทย์ถึง 3 ครั้ง จนมีผื่นขึ้นบริเวณใบหน้า หน้าอก และแผ่นหลัง จึงได้รับการยืนยันว่าป่วยเป็นโรคหัด ปัจจุบันทั่วไต้หวันมียอดผู้ป่วยสะสมรวม 12 ราย ในจำนวนนี้เป็นผู้ติดเชื้อจากต่างประเทศ 9 ราย โดยมีประวัติเดินทางมาจากเวียดนาม อินโดนีเซีย ไทย และมาเลเซีย ทั้งนี้ กลุ่มเสี่ยงอย่างหญิงตั้งครรภ์และทารกอายุน้อยกว่า 1 ปี ควรหลีกเลี่ยงการเดินทางไปยังพื้นที่ที่มีการระบาด นอกจากนี้ยังต้องเฝ้าระวังโรคไข้เลือดออกอย่างใกล้ชิด เนื่องจากยังมี 2 คลัสเตอร์ในประเทศที่อยู่ในช่วงเฝ้าระวัง ประกอบกับปรากฏการณ์เอลนีโญ ซึ่งอาจเพิ่มความเสี่ยงต่อการแพร่ระบาดในชุมชน
 
@@ -2090,7 +2090,7 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 เจนเซน หวง ซีอีโอ Nvidia มีกำหนดเข้าชี้แจงต่อรัฐสภาสหรัฐฯ อีกครั้งวันที่ 10 ธันวาคมนี้ ท่ามกลางการจับตาเรื่องมาตรการสกัดชิปไม่ให้หลุดไปจีนและการตรวจสอบการลักลอบส่งต่อชิป ขณะเดียวกัน FBI อยู่ระหว่างการสอบสวน อลิซ หวง หญิงที่มีความสัมพันธ์นอกสมรสกับเจนเซน หวง ว่ามีความเกี่ยวพันกับหน่วยข่าวกรองจีนหรือไม่
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304234%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304234/conversions/cover-cover_lg.webp)
 
 ในวันที่ 10 ธันวาคม (2569) Jensen Huang ซีอีโอ Nvidia เตรียมเข้าร่วมการประชุมลับกับคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐฯ โดยประเด็นหลักยังคงอยู่ที่มาตรการป้องกันชิปที่ถูกควบคุมการส่งออกหลุดไปยังจีน และการติดตามตรวจสอบการส่งต่อชิปผ่านประเทศที่สาม
 
@@ -2114,7 +2114,7 @@ Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm 
 
 ช่วงนี้กองอนุรักษ์สิ่งแวดล้อมนครเกาสงได้รับแจ้งจากชาวบ้านในเขตเฟิ่งซานและเขตหลิงหย่าบ่อยครั้งว่าได้กลิ่นไม่พึงประสงค์ในช่วงค่ำ เมื่อสืบหาสาเหตุจึงพบว่าเกิดจากต้นไม้ริมทางที่ส่งกลิ่นเฉพาะตัวตอนออกดอกหรือผลร่วงเมื่อเข้าฤดูหนาว
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304231%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304231/conversions/cover-cover_lg.webp)
 
 เจ้าหน้าที่กองอนุรักษ์สิ่งแวดล้อมลงพื้นที่ตรวจวัดคุณภาพอากาศในสวนสาธารณะนครเกาสง ไม่พบก๊าซคาร์บอนมอนอกไซด์หรือสารระเหยผิดปกติ แต่ช่วงนี้ชาวบ้านที่อยู่ใกล้สวนสาธารณะหรือต้นไม้ริมถนนต่างบ่นว่าได้กลิ่นไม่พึงประสงค์ โดยเฉพาะช่วงหัวค่ำ เมื่อสืบหาสาเหตุจึงพบว่ากลิ่นเหล่านี้มาจากต้นไม้ริมทาง ทั้งต้นพญาสัตบรรณที่มักส่งกลิ่นเน่าอ่อนๆ ตอนออกดอกช่วงเข้าฤดูหนาว ต้นต้าเย่ซานหลั่น (ไม้พื้นเมืองของไต้หวัน) ที่ส่งกลิ่นช่วงออกดอกเช่นกัน รวมถึงต้นพะวาที่มีกลิ่นเฉพาะตัวตอนผลสุกหรือร่วงหล่นและเน่าเปื่อย
 
@@ -2148,7 +2148,7 @@ Ormas menilai, UU Upah Minimum telah disahkan. Oleh karena itu, rapat kelompok p
 
 Survei terbaru menemukan, sekitar 15% pekerja konstrusi terbiasa mengonsumsi minuman penambah stamina seperti Paolyta-B dan Whisbih, lebih dari separuh bahkan meminumnya saat jam kerja. Namun, kandungan alkohol dan kafein di dalamnya dapat memicu ketergantungan jangka panjang serta membahayakan keselamatan kerja. Kalangan medis pun menyarankan agar pekerja konstruksi menjalani tes alkohol sebelum mulai bertugas.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304227%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304227/conversions/cover-cover_lg.webp)
 
 Rutinitas yang menguras tenaga mendorong sebagian pekerja konstruksi untuk beralih ke minuman energi beralkohol untuk menjaga vitalitas dan kondisi prima. Namun, pakar medis memperingatkan, produk semacam ini mengandung alkohol dan kafein, konsumsi berlebihan dalam jangka panjang bukan cuma dapat membahayakan kesehatan, namun juga berpotensi menimbulkan kecanduan bahkan mengancam keselamatan kerja.
 
@@ -2172,7 +2172,7 @@ Kementerian Ketenagakerjaan (MOL) menegaskan, berdasarkan "Standar Langkah Perli
 
 CDC Taiwan hari ini mengumumkan satu kasus campak impor dari Vietnam dengan 120 kontak dalam pemantauan. Selain itu, masyarakat diimbau mewaspadai penularan kluster DBD di dalam negeri, karena fenomena El Niño membuat musim dingin tahun ini lebih hangat.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304226%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304226/conversions/cover-cover_lg.webp)
 
 Pria berusia 30-an asal Taiwan tengah bepergian ke Vietnam pada pertengahan November. Delapan hari setelah kembali, ia mengalami demam, batuk, serta diare, dan sempat berobat sebanyak 3 kali, sebelum akhirnya terdiagnosis campak saat ruam muncul. Sejauh ini tahun ini, Taiwan mencatat 12 kasus campak, termasuk 9 kasus impor dari Vietnam, Indonesia, Tailan, dan Malaysia. Ibu hamil serta bayi di bawah satu tahun diimbau menunda perjalanan ke daerah wabah. Selain itu, masyarakat juga perlu mewaspadai risiko DBD, mengingat dua kluster lokal masih dipantau di tengah fenomena El Niño.
 
@@ -2186,7 +2186,7 @@ Pria berusia 30-an asal Taiwan tengah bepergian ke Vietnam pada pertengahan Nove
 
 Taiwan memiliki lebih dari 440.000 pengemudi profesional. Menyadari bahwa kelelahan merupakan salah satu faktor risiko yang kerap ditemukan dalam kecelakaan besar, Dewan Keselamatan Transportasi Taiwan (TTSB) meliris indikator penilaian kelelahan sebagai acuan bagi perusahaan transportasi. Namun, Asosiasi Transportasi Bus Pariwisata Nasional menyebut akar masalah terletak pada kekurangan tenaga kerja dan mendesak pemerintah melonggarkan perekrutan pengemudi asing.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304229%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304229/conversions/cover-cover_lg.webp)
 
 Kecelakaan bus yang menewaskan empat orang dan melukai 22 korban terjadi di Jalan Tol Nasional No. 3 pada ruas jalan Gukeng tiga tahun silam. Hasil investigasi Dewan Keselamatan Transportasi Taiwan (TTSB) mengungkapkan, sopir bus hanya tidur sekitar empat jam pada malam sebelumnya, sehingga defisiensi tidur diduga menjadi salah satu faktor penyebab insiden. Guna mencegah masalah berkendaraan di bawah kondisi lelah, TTSB untuk pertama kalinya menyusun tabel evaluasi kelelahan dan indikator gejala, mengklasifikasikan faktor kelelahan ke dalam tujuh level sebagai acuan bagi operator industri trasportasi.
 
@@ -2210,7 +2210,7 @@ Pihak operator menuturkan, negara-negara tetangga telah membuka lowongan untuk m
 
 Pemimpin militer tertinggi Hamas, Nafez Sbeih tewas dalam serangan Israel pada Minggu dini hari. Ia menjadi pemimpin militer kelima kelompok tersebut yang tewas sejak perang Israel-Hamas pecah. Dalam serangan udara yang sama, tiga komando senior Hamas lainnya juga dilaporkan tewas.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304230%2Fconversions%2Fcover-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304230/conversions/cover-cover_lg.webp)
 
 Militer Israel merilis sebuah video yang mengklaim bahwa serangan udara di Kota Gaza pada dini hari Minggu, 6 Desember, telah menewaskan Nafez Sbeih, kepala sayap bersenjata Hamas bersama tiga komando senior lainnya.
 
@@ -2226,7 +2226,7 @@ Hamas mengonfirmasi kabar tersebut dan menyebutnya sebagai tragedi besar. Sbeih 
 
 英國政府宣布，將從明（2027）年5月26日起，正式禁止全國16歲以下兒少使用社群媒體，範圍預計涵蓋YouTube、Facebook、Instagram與TikTok等主要社群平台。這些社群平台業者若未能落實年齡查核、有效阻止未滿16歲者使用，最高可能面臨台幣7.6億元，或全球營收10%的鉅額罰款。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304194%2Fconversions%2FhQYtk0t2Mo0rAWg1EUn2qpWhlNNjJs5Ss7X2kB8l-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304194/conversions/hQYtk0t2Mo0rAWg1EUn2qpWhlNNjJs5Ss7X2kB8l-cover_lg.webp)
 
 BBC今（8）日報導指出， 英國政府宣布 ，將於2027年5月26日起，對未滿16歲者正式實施社群媒體禁令，相關社群平台業者必須在使用者登入帳號或使用服務時，確認其年齡是否已滿16歲。
 
@@ -2244,9 +2244,9 @@ BBC指出，目前已經擁有社群帳號、但尚未滿16歲的青少年，其
 
 此外，這項規定主要針對社群平台業者，未滿16歲的兒少即使繞過限制繼續使用社群媒體，兒少本人及其家長都不會受到處罰，也不會因此觸法或留下犯罪紀錄。至於年滿16、17歲的青少年，英國政府則預計實施「 社群宵禁令 」，禁止其在午夜12時至凌晨6時之間使用社群媒體。
 
-![各國祭出社群「年齡禁令」，真能保護兒少嗎？【獨立特派員】 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F292947%2Fconversions%2Fcover-big.webp&q=75)
+![各國祭出社群「年齡禁令」，真能保護兒少嗎？【獨立特派員】 ｜ 公視新聞 PNN](https://news-data.pts.org.tw/media/292947/conversions/cover-big.webp)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+![圖片](https://news.pts.org.tw/favicon-96.png)
 
 > 原文出處：[英國16歲社群禁令明年5月上路 未落實查核業者最高可罰7.6億 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839128)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -2260,7 +2260,7 @@ BBC指出，目前已經擁有社群帳號、但尚未滿16歲的青少年，其
 
 來自菲律賓，目前在中國科技大學就讀的Kurt Sachi Tolentino ，就觀察到自己周圍已4+1學程來台就學的外籍生，面臨每週的工時比上課時數還多的困境。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304208%2Fphoto.jpg&q=75)
+![圖片](https://news-data.pts.org.tw/media/304208/photo.jpg)
 
 This report examines the postives and negative challenges faced by international students under Taiwan's Industry-Academia International Program, which is designed to provide both academic education and professional training. Through interviews with Indonesian and Filipino students, it highlights concerns about demanding work schedules, internship pressure, limited choices, and alleged unfair treatment, including being pressured to work despite illness. It also discusses concerns raised by Filipino students through the Manila Economic and Cultural Office (MECO) and the response from Taiwan's Overseas Community Affairs Council (OCAC). While acknowledging Taiwan's declining birth rate, aging population, and growing labor shortage, the report questions whether the program is prioritizing students' education and welfare or using them primarily to address workforce shortages. Ultimately, it calls for greater government oversight and accountability to ensure that international students are treated as students first, with their education, rights, and well-being protected.
 
@@ -2274,7 +2274,7 @@ This report examines the postives and negative challenges faced by international
 
 2027金球獎入圍名單7日揭曉，克里斯多福諾蘭執導的《奧德賽》獲9項提名，男主角麥特戴蒙、女配角安海瑟薇與珊曼莎摩頓均入圍，成為本屆入圍最大贏家。《開放性邀請》導演兼女主角奧莉薇亞・魏爾德同時獲得2項提名；「阿湯哥」湯姆克魯斯則憑《挖掘者》入圍音樂或喜劇類最佳男主角。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304187%2Fconversions%2F6yjeW7pQWqkFclc6VCwIrrUoZFVhB5jw5E3fUrPD-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304187/conversions/6yjeW7pQWqkFclc6VCwIrrUoZFVhB5jw5E3fUrPD-cover_lg.webp)
 
 好萊塢年度盛會「金球獎」，於當地7日公布 第84屆電影及電視作品入圍名單 ，由克里斯多福・諾蘭（Christopher Nolan）執導的史詩電影《奧德賽》，一共獲得9項提名，成為本屆入圍最大贏家。
 
@@ -2284,11 +2284,11 @@ This report examines the postives and negative challenges faced by international
 
 《開放性邀請》飾演兩對夫妻的4位主要演員全數入圍演技獎項，身兼導演與主演的魏爾德，則同時囊括最佳導演、音樂及喜劇類電影最佳女主角提名，是金球獎 相隔逾40年後，再度有女性導演同時獲得2項提名 。
 
-![（圖／法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304188%2Fconversions%2F01M9A9YZRNM5VY1M5EASX398T0-webp.webp&q=75)
+![（圖／法新社）](https://news-data.pts.org.tw/media/304188/conversions/01M9A9YZRNM5VY1M5EASX398T0-webp.webp)
 
 其他入圍者中，「阿湯哥」湯姆克魯斯（Tom Cruise）憑《挖掘者》入圍音樂或喜劇類最佳男主角；南韓影后全道嬿以李滄東執導的新作《假如愛有如果》，闖進劇情類最佳女主角戰局， 成為南韓史上首位爭奪金球獎影后的演員 。
 
-![（圖／法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304189%2Fconversions%2F01M9A9YZWJQKDS6G5ANKWDV9WB-webp.webp&q=75)
+![（圖／法新社）](https://news-data.pts.org.tw/media/304189/conversions/01M9A9YZWJQKDS6G5ANKWDV9WB-webp.webp)
 
 電視類獎項部分，影集《怒嗆人生》入圍5項最多；《頭號外交官》、《DTF聖路易日記》、《伊甸園東》均入圍4項。首度拍攝電視劇的尼可拉斯・凱吉（Nicholas Cage），也以《暗影蜘蛛》入圍「音樂或喜劇類影集最佳男主角」。本屆金球獎頒獎典禮將於明（2027）年1月10日舉行。
 
@@ -2592,7 +2592,7 @@ The Behemoth! Collective，《巨獸！》（Behemoth!，暫譯）
 
 新北交通局、北市公運處今（8）日宣布，將自2027年4月1日起同步調整北北基3縣市計程車運價，包含起程1.25公里由85元調漲至100元，續程每200公尺5元及延滯計時費率維持不變；夜間加成則由20元調高至30元。此外，明（2027）年2月將先行調漲春節加成，由每趟30元漲至50元。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304151%2Fconversions%2FeyfWBGByaNxrgwb6gdPxO1Tlhy8pAKc9gk8iZ7iR-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304151/conversions/eyfWBGByaNxrgwb6gdPxO1Tlhy8pAKc9gk8iZ7iR-cover_lg.webp)
 
 新北市政府交通局 今日指出，新北市、台北市及基隆市將自明（2027）年4月1日起，同步調整計程車運價，調整範圍包含起程1.25公里由85元調整為100元；續程每200公尺5元，以及延滯計時維持車速每小時5公里以下，累計每60秒5元兩項費率維持不變；夜間11時至翌晨6時的夜間加成時段，每趟次加收金額則由20元調整為30元。
 
@@ -2614,7 +2614,7 @@ The Behemoth! Collective，《巨獸！》（Behemoth!，暫譯）
 
 近期金融業接連發生資安事件，為因應網銀用戶遭盜轉、壽險保單遭存取致資料外洩等事件，金管會7日表示，預計於明（2027）年第一季末時，讓網銀及行動銀行非約定轉帳的簡訊OTP驗證逐步退場，並研議導入人臉、指紋等生物辨識，強化金融交易身分驗證機制。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304149%2Fconversions%2F2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-cover_lg.webp&q=75)
+![圖片](https://news-data.pts.org.tw/media/304149/conversions/2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-cover_lg.webp)
 
 金管會 7日表示，為因應近期國內外金融業接連發生資安事件，包括銀行網銀客戶之帳戶遭異常轉帳或盜轉、壽險公司電子保單下載系統與行動投保建議書系統遭未經授權存取，造成客戶個資外洩等情形，預計將於明（2027）年第一季末，讓網銀及行動銀行非約定轉帳的簡訊OTP驗證機制逐步退場。
 

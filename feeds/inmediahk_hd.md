@@ -8,15 +8,15 @@
 
 有網民中午在社交網站Threads發文，指機場系統出現故障。《獨媒》記者下午到機場客運大樓視察，國泰航空櫃位的人龍已經散去，自助登機設施亦回復正常，機場電子屏幕未見航班有多班顯示延誤。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698629116_e33df98975_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55698629116_e33df98975_b.jpg)
 
 機管局回覆表示，受其中一個航空公司旅客登記系統供應商的系統故障影響，今天中午起部分航空公司，包括國泰航空的旅客登記系統一度受影響，旅客登記服務須改為由地勤人員人手進行，所須時間較長。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697639567_f65498ff2f_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55697639567_f65498ff2f_b.jpg)
 
 不過，稱機管局系統自下午1時45分起陸續恢復，並已派員協助旅客以及於客運大樓作出相關廣播，惟由於部分航班可能延誤，旅客請瀏覽航空公司、機管局網頁及My HKG手機應用程式查閱航班最新資訊。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698811859_a346eccdcb_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55698811859_a346eccdcb_b.jpg)
 
 此外，同一時間日本東京羽田、成田國際機場的國泰、日航亦出現系統故障，需要改用人手辦理登機。有網民張貼相片，顯示韓國仁川國際機場、印尼蘇加諾哈達國際機場亦出現同樣情況，外界關注今次事件涉及航空公司共用的系統 Amadeus。
 
@@ -36,7 +36,7 @@
 
 大埔宏福苑援助基金截至今年3月31日共收到約47.07億元，當中包括43.91億元捐款，3億元政府注資，及約728.3萬元利息，及885萬元兌換收益。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674777421_0da6009af5_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55674777421_0da6009af5_b.jpg)
 
 基金期內支出約7.14億元，其中2.39億元用作業主租金及搬遷補助，約1.94億元用作生活津貼，約1.87億元為業主補助。另外，4,200萬元為慰問金及殮葬金，學生、工友、受傷、外籍家庭傭工及租戶搬遷補助，分別為894萬元、632萬元、500萬元、240萬元，及195萬元。
 
@@ -60,7 +60,7 @@
 
 疑偷拍戴帽男子
 
-![戴帽男](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697198146_d9e063820f_c.jpg&q=75)
+![戴帽男](https://live.staticflickr.com/65535/55697198146_d9e063820f_c.jpg)
 
 居民要求男子刪相、拉扯倒地
 
@@ -68,9 +68,9 @@
 
 男子被記者及居民包圍，先背向鏡頭，用隨身袋遮擋臉部，拒絕回應身分、所屬身分或部門、是否警員。十多名傳媒聯絡隊制服警員及便衣警員，將記者與男子隔開，搭肩將男子帶到對面馬路。傳媒聯絡隊其後聯絡軍裝警員，將男子帶上警車。
 
-![口罩男](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697603925_2ebca67349_c.jpg&q=75)
+![口罩男](https://live.staticflickr.com/65535/55697603925_2ebca67349_c.jpg)
 
-![3B3C1E2A-75F7-40CD-9323-53EBB3552D2F](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696206952_b9f1679766_c.jpg&q=75)
+![3B3C1E2A-75F7-40CD-9323-53EBB3552D2F](https://live.staticflickr.com/65535/55696206952_b9f1679766_c.jpg)
 
 何小姐：街坊互相留意可疑者
 
@@ -80,7 +80,7 @@
 
 何小姐
 
-![4CCAFAAA-584F-444B-9643-560629A83915](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697091563_cd11860d30_c.jpg&q=75)
+![4CCAFAAA-584F-444B-9643-560629A83915](https://live.staticflickr.com/65535/55697091563_cd11860d30_c.jpg)
 
 戴帽男遊走拍攝 街坊發現後登的士
 
@@ -88,7 +88,7 @@
 
 葉家駒
 
-![0739D0B4-85C8-4B05-B337-ECE93A7CE5BD](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697308443_c754c97556_c.jpg&q=75)
+![0739D0B4-85C8-4B05-B337-ECE93A7CE5BD](https://live.staticflickr.com/65535/55697308443_c754c97556_c.jpg)
 
 記者採訪宏福苑相關新聞時，不時會看到有陌生人在現場拍攝，昨晚其中一名男子在街坊受訪時拍照，《獨媒》記者從大埔社區中心對出過馬路，到大榮里準備離開現場時，該名男子亦尾隨記者朝同一方向離去。
 
@@ -108,7 +108,7 @@
 
 立法會環境事務委員會明早舉行今年最後一次會議，綠色和平與低碳想創坊代表11個民間團體及3名專家，周二到政府總部門外遞交《香港高溫行動計劃民間建議書》。11個民間團體包括工業傷亡權益會、同路舍、再癒市中森、低碳想創坊、社區氣候應變關注組、香港工人健康中心、思匯政策研究所、新福事工協會-拾平台、醫護行者、HK2050isNow、港大建築學院教授任超、港大公共衞生學院臨床教授貝大為及前天文台台長林超英。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697004149_b58bf67166_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55697004149_b58bf67166_b.jpg)
 
 在遞交信件前，他們展示一把破洞、寫上「氣候保護傘穿窿」的大傘，並即場寫上「香港高溫行動計劃」及紅色布「修補」洞口，喻意填補《香港氣候行動藍圖2050》漏洞，要求當局參考其他地區氣候適應政策、世界衛生組織及國際高溫治理框架，並在明年5月夏季來臨前，公布香港首份《香港高溫行動計劃》，環境及生態局派員接收信件。
 
@@ -120,7 +120,7 @@
 
 綠色和平項目主任楊潔荔
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696831766_f55b5aa9c5_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55696831766_f55b5aa9c5_b.jpg)
 
 質疑政府應對極端酷熱 欠缺超前部署
 
@@ -132,7 +132,7 @@
 
 低碳想創坊政策分析員何偉歡
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695823387_4145435bf0_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695823387_4145435bf0_b.jpg)
 
 夜間溫度超越「熱夜」門檻 基層市民面對「熱不公」困境
 
@@ -140,7 +140,7 @@
 
 她續指，室內中暑情況非常普遍，調查中有七成受訪住戶即使酷熱令身體不適，但因電費昂貴而不使用降溫設備，只能在「捱貴」及「捱熱」之間選擇。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695826247_e1ca5f6967_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695826247_e1ca5f6967_b.jpg)
 
 倡採用濕球黑球溫度指標 整合暑熱警告成「分級預警系統」
 
@@ -164,7 +164,7 @@
 
 梁榮武(資料圖片)
 
-![DSC_1820](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53871219318_ca35100d0d_b.jpg&q=75)
+![DSC_1820](https://live.staticflickr.com/65535/53871219318_ca35100d0d_b.jpg)
 
 他提到大學有研究指，每年有數百人死於酷熱天氣，指本港近年經歷不同極端天氣，包括世紀暴雨、超強颱風等，皆沒有人死亡，「反而酷熱天氣死幾百人」。
 
@@ -196,7 +196,7 @@
 
 陶文慧（資料圖片）
 
-![陶文慧](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395798_1d75ba93db_b.jpg&q=75)
+![陶文慧](https://live.staticflickr.com/65535/55694395798_1d75ba93db_b.jpg)
 
 主持續提到，本港居民一直可免費到訪郊野，採用與旅客有區別的「雙軌制」是否較為合適。陶文慧重申預約制只適用於周末及公眾假期的人流高峰期，平日一至五毋須預約及收費，仍有彈性。
 
@@ -204,7 +204,7 @@
 
 葉傲冬（資料圖片）
 
-![無標題](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55587428832_0f11649cf5_b.jpg&q=75)
+![無標題](https://live.staticflickr.com/65535/55587428832_0f11649cf5_b.jpg)
 
 收費料數十元
 
@@ -216,7 +216,7 @@
 
 由於去年十一黃金周期間的第一階段預約制，「甩底」率達五至六成，故第二階段引入兩項措施，包括爽約後六個月內不能再預約，以及取消預約時限縮短至24小時前。陶文慧指六個月大致覆蓋行山旺季，對旅客安排行程有一定影響，「點都有少少阻嚇性」。至於「甩底」率會減少多少？陶文慧只稱會持續觀察。她又提到根據調查，有旅客第一次到訪後認為風景優美，會再次到訪，當中約七至八成為大灣區旅客，如「甩底」會影響其再次到訪。
 
-![9732DD6A-6FE7-4D68-B4FC-6E9B46A82AA3](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55509550074_6960875914_b.jpg&q=75)
+![9732DD6A-6FE7-4D68-B4FC-6E9B46A82AA3](https://live.staticflickr.com/65535/55509550074_6960875914_b.jpg)
 
 民建聯立法會議員葉傲冬在同一節目指，第一階段實施期間秩序良好，亦看不到「過度旅遊」或令旅客不便的情況。收費水平方面，他認為可定於50至60元，指如太低無助減少爽約，太高則對市民及旅客造成負擔。長者或小童則提供一定程度減免。
 
@@ -236,7 +236,7 @@
 
 劉慧卿Facebook 圖片
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696548241_42e0af6fd0_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55696548241_42e0af6fd0_b.jpg)
 
 曾任元朗區議員 兩度參選立法會未能入局
 
@@ -246,7 +246,7 @@
 
 劉慧卿Facebook 圖片
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696549781_04d0fff361_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55696549781_04d0fff361_b.jpg)
 
 李永達感非常難過 讚對民主黨黨務發展及地區工作很大貢獻
 
@@ -276,49 +276,49 @@
 
 【獨媒報導】 大埔晚上在旺角場迎來聯賽盃復活組第二圈賽事，以1：6慘負傑志出局。省港盃將在明年1月6日及13日舉行，被問到大埔在緊絀兵源下，有球員或仍會被港隊徵召。大埔主教練李志堅慨嘆足總「乞兒兜揦飯食」，重申假若期間沒有比賽便問題不大，球隊十分支持港隊的比賽：「如果真係有比賽，我睇唔到我哋有咩空間（球員被徵召），我哋絕對支持香港隊，但希望佢哋體諒。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091739_d4d3a8acc6_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695091739_d4d3a8acc6_b.jpg)
 
 兩隊上周均在亞冠二分組賽出局，「綠戰士」今場續由盧兆崎把關，亞蘭特、馬昆奴斯、保連奴及摩連奴前場衝鋒陷陣，王顯琛病癒復出正選登場。傑志則派出艾尼卡爾·買合木提任一號守門員，一眾華將甘智健、陳丞臻及鄭展龍都在正選之列。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091334_5970cfc780_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695091334_5970cfc780_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322245_59f9f392dc_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695322245_59f9f392dc_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322115_b0983c167f_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695322115_b0983c167f_b.jpg)
 
 比提傷出 鄭展龍取士哥
 
 上半場大埔先開波，9分鐘，比提傷出，傑志換入陳俊樂。10分鐘，李家豪禁區內用手推阿祖安，球證陸建燊直指十二碼，阿祖安操刀射入，「藍鳥」領先1：0。16分鐘，祖連奴掃跌亞蘭特，但球證未有表示。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091349_6d966f3312_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695091349_6d966f3312_b.jpg)
 
 傑志在上半場中後段起勢狂攻，大埔門前風聲鶴唳，29分鐘，祖連奴左路開角球，杜度跳頂，盧兆崎飛身撲出。40分鐘，卡馬拉沙左路傳中，韋法頓漏頂，神田夢實近門得手，傑志贏到2：0，這亦是半場比分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695150453_6493dc4abe_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695150453_6493dc4abe_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695148748_9871da353e_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695148748_9871da353e_b.jpg)
 
 下半場換邊，大埔換入華力臣、蔡立靖，收起張憙延、亞蘭特，傑志則派出利亞拿、奧比達，收起慈英、阿祖安。46分鐘，奧比達右路傳地波，鄭展龍近門撞入，傑志3：0遙遙領先。54分鐘，蔡立靖操刀罰球，里安納度頂入，追近1：3較接近的比分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694025287_149d9bcdba_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55694025287_149d9bcdba_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695426735_a046e9ede8_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695426735_a046e9ede8_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695132848_b35f3b51b8_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695132848_b35f3b51b8_b.jpg)
 
 神田夢實梅開二度 陳丞臻、李兆軒表現搶鏡
 
 62分鐘，甘智健發難將皮球送前，祖連奴接應左路傳送，里安納度漏踢，奧比達得手，為「藍鳥」射成4：1。65分鐘，後備入替僅2分鐘的李兆軒，此子扭過李家豪再作傳送，神田夢實接應起腳射入，個人梅開二度，傑志這時候已5：1領前。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695132518_04d7929148_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695132518_04d7929148_b.jpg)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695196924_a8480ec149_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695196924_a8480ec149_b.jpg)
 
 戰至84分鐘，大埔再失守，陳丞臻傳地波，沈承賢漏踢，祖連奴輕鬆破網，傑志擴大比分至6：1，這是今場最終比分。
 
 今場入場人數為650人，在下半場末段，有傑志球迷大叫：「你同我寫低佢，大埔係華人球員墳場。」大埔球迷回敬：「傑狗。你咪一X樣。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322615_a789da1106_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695322615_a789da1106_b.jpg)
 
 李志堅：球員亞冠二後心態及狀態有所下滑
 
@@ -326,7 +326,7 @@
 
 李志堅強調大埔一貫盡力作賽，但今場已是「盡力唔到」，球員今場失去韌力：「我都要諗清楚，佢哋係咪真係太攰。」他希望球隊能「捱過去」，現時目標是聖誕節舉行的高級組銀牌四強，希望加比爾、費蘭度及陳肇鈞可趕及復出，透露加比爾情況較令人憂慮，有機會要進行手術。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695133083_5a981f21f5_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695133083_5a981f21f5_b.jpg)
 
 大埔人手緊絀 李志堅嘆足總「乞兒兜揦飯食」
 
@@ -334,7 +334,7 @@
 
 李志堅慨嘆足總「乞兒兜揦飯食」，重申假若期間沒有比賽便問題不大，亦十分支持港隊的比賽：「如果真係有比賽，我睇唔到我哋有咩空間（球員被徵召），我哋絕對支持香港隊，但希望佢哋體諒。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695197094_315b567b17_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695197094_315b567b17_b.jpg)
 
 卡迪朗欣賞球隊表現 對年輕球員獲上陣感高興
 
@@ -342,7 +342,7 @@
 
 卡迪朗認為，年輕球員可以上場對傑志十分重要：「你明㗎，當你得12歲，見到啲師兄可以上場，呢樣會令你相信，留喺呢間球會係有希望嘅。因為只要你有表現，你就會有機會。呢條路唔易行，亦都唔係必然，但只要你夠好，你就會得到機會。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695196679_9ca74cf888_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55695196679_9ca74cf888_b.jpg)
 
 卡迪朗：省港盃非國際足協國際賽期
 
@@ -378,21 +378,21 @@
 
 資料圖片
 
-![觀景台仍需排隊打卡](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55509549459_007eb40a04_b.jpg&q=75)
+![觀景台仍需排隊打卡](https://live.staticflickr.com/65535/55509549459_007eb40a04_b.jpg)
 
 漁護署於今年9月5日至10月7日期間，在周末及公眾假期於西貢東壩破邊洲段，試行實名預約制。署方今日舉行記者會公布第二階段安排，其餘改動包括取消預約的時限，由48小時前放寬至24小時前。
 
-![無標題](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395718_1fd4d3c88a_b.jpg&q=75)
+![無標題](https://live.staticflickr.com/65535/55694395718_1fd4d3c88a_b.jpg)
 
-![無標題](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395648_35fd9a303a_b.jpg&q=75)
+![無標題](https://live.staticflickr.com/65535/55694395648_35fd9a303a_b.jpg)
 
-![無標題](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694461514_06a19977d4_b.jpg&q=75)
+![無標題](https://live.staticflickr.com/65535/55694461514_06a19977d4_b.jpg)
 
 收費水平方面，當局稱既要確保為訪客所接受，亦須具備足夠的作用令訪客負責任地預約。漁護署署長黎堅明指具體金額待定，參考類似的景點，收費約60至70元，當局在定案時會諮詢：「我哋未有一個落實嘅銀碼嘅，我估大約其實係100蚊以內，50蚊、60蚊到呢個range。」
 
 黎堅明
 
-![黎堅明](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694461499_0ab57d48d7_b.jpg&q=75)
+![黎堅明](https://live.staticflickr.com/65535/55694461499_0ab57d48d7_b.jpg)
 
 至於為何不採用按金制，黎堅明指按金制須訂明具體及清晰的按金退還條款，行政成本較高，認為直接收費較容易獲公眾接受。
 
@@ -424,7 +424,7 @@
 
 政府新聞處圖片
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694564079_5a9f2e20e7_b.jpg&q=75)
+![圖片](https://live.staticflickr.com/65535/55694564079_5a9f2e20e7_b.jpg)
 
 促政府向合資格機構採購服務 再分發予中小企
 
@@ -500,11 +500,11 @@
 
 【獨媒報導】 每年12月的首個星期日，加拿大駐香港及澳門總領事館均會到西灣國殤紀念墳場，悼念二戰時在香港保衛戰中陣亡的加軍。加拿大駐香港及澳門總領事館今日（12月6日）延續傳統，舉行「第79屆加拿大陣亡將士追思儀式」，加拿大駐港澳總領事芮强 （Charles E. Reeves）等人於紀念碑前獻上虞美人花圈，整個過程歷時約一個小時。
 
-![20261206_100902](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692718478_f7bb02f776_b.jpg&q=75)
+![20261206_100902](https://live.staticflickr.com/65535/55692718478_f7bb02f776_b.jpg)
 
-![_MG_6615](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692782544_d64a6dc9f4_b.jpg&q=75)
+![_MG_6615](https://live.staticflickr.com/65535/55692782544_d64a6dc9f4_b.jpg)
 
-![20261206_104222](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692718448_f5683d42d8_b.jpg&q=75)
+![20261206_104222](https://live.staticflickr.com/65535/55692718448_f5683d42d8_b.jpg)
 
 香港保衞戰是加拿大軍隊在二戰期間第一次參戰，亦是加軍傷亡最慘重的戰事之一。
 
@@ -516,9 +516,9 @@
 
 墳場入口的紀念亭內有3面紀念牆，共刻有2,071個各國軍人名字，紀念在香港陣亡而未能尋回遺體的軍人，當中有228名加籍軍人。香港保衞戰陣亡的加籍軍人，大部份在西灣國殤紀念墳場下葬，另有20名葬於赤柱國殤紀念墳場。在香港被俘，死於日本戰俘營的加籍軍人則有137名葬於日本橫濱英聯邦戰死者墓地。
 
-![_MG_6638](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692782384_4af38299df_b.jpg&q=75)
+![_MG_6638](https://live.staticflickr.com/65535/55692782384_4af38299df_b.jpg)
 
-![20261206_102340](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55691603012_10c523827f_b.jpg&q=75)
+![20261206_102340](https://live.staticflickr.com/65535/55691603012_10c523827f_b.jpg)
 
 > 原文出處：[【香港保衛戰】加國領事到西灣墳場 悼念二戰陣亡加軍](https://www.inmediahk.net/node/%E7%94%9F%E6%B4%BB/%E3%80%90%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0%E3%80%91%E5%8A%A0%E5%9C%8B%E9%A0%98%E4%BA%8B%E5%88%B0%E8%A5%BF%E7%81%A3%E5%A2%B3%E5%A0%B4-%E6%82%BC%E5%BF%B5%E4%BA%8C%E6%88%B0%E9%99%A3%E4%BA%A1%E5%8A%A0%E8%BB%8D)｜授權：未見公開授權條款（預設版權保留）
 
@@ -534,13 +534,13 @@
 
 一地本陶圖片
 
-![一地本陶圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692828125_c0ddeb0790_z.jpg&q=75)
+![一地本陶圖片](https://live.staticflickr.com/65535/55692828125_c0ddeb0790_z.jpg)
 
 「一本地陶」每兩年一度，三屆皆在三級歷史建築饒宗頤文化館舉行。對於本港陶藝界而言，活動是令人期待的嘉年華會，不過普遍大眾卻未必認識。
 
 Wy 畢業於浸會大學視覺藝術院，同年即與許俊傑（Ryan Hui）共同成立「梨木製陶所」，剛好十周年。她形容陶藝在香港屬於小眾愛好，相比日本和台灣，本地支援及展覽不多，而且陶藝家大多埋首工作室，行事低調，若要靠工藝生存，必須自發自覺。
 
-![IMG_3865](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692818130_7dbacaed20_z.jpg&q=75)
+![IMG_3865](https://live.staticflickr.com/65535/55692818130_7dbacaed20_z.jpg)
 
 不甘本港缺大型陶藝活動
 
@@ -552,13 +552,13 @@ Wy 畢業於浸會大學視覺藝術院，同年即與許俊傑（Ryan Hui）共
 
 一地本陶圖片
 
-![一地本陶圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692461581_31cff643a2_b.jpg&q=75)
+![一地本陶圖片](https://live.staticflickr.com/65535/55692461581_31cff643a2_b.jpg)
 
 為創作者而努力「係我應該要做到嘅」
 
 「放棄嘅理由有好多，堅持嘅原因只需要一個。」記者追問那具體原因，Wy 想了一下說：「我發現自己好鍾意打造舞台，有追星 feel 㗎！我知道佢哋每一個都好好，想佢哋每個都被人睇到發緊光。」作為陶藝圈一份子，她自覺有推廣陶藝的責任，加上圈內朋友鼓勵、入場人士的迴響，推動她再辦第三屆，「係好欣賞呢班藝術家先搞㗎，一齊做嘅力量好有效果！」
 
-![IMG_3728](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55692818115_37af36d8dc_b.jpg&q=75)
+![IMG_3728](https://live.staticflickr.com/65535/55692818115_37af36d8dc_b.jpg)
 
 資源減少卻最多藝術單位參與
 
@@ -566,7 +566,7 @@ Wy 畢業於浸會大學視覺藝術院，同年即與許俊傑（Ryan Hui）共
 
 如同各行各業，陶藝界也面對北上消費的威脅。近期不少人分享北上景德鎮平價學陶藝的體驗，Wy 認為不是壞事，「如果人哋真係做得好，好生意係應份㗎。如果有人因為咁樣『入咗坑』，佢返香港都要繼續學。假如佢真係鍾意到搬去景德鎮做，咁都有可能未來多一個香港藝術家。」
 
-![一地本陶圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55691422967_b500e129e6_b.jpg&q=75)
+![一地本陶圖片](https://live.staticflickr.com/65535/55691422967_b500e129e6_b.jpg)
 
 > 原文出處：[本地陶藝節凝聚百個藝術單位 發起人冀讓夥伴發光：堅持只要一個理由](https://www.inmediahk.net/node/%E6%96%87%E8%97%9D/%E6%9C%AC%E5%9C%B0%E9%99%B6%E8%97%9D%E7%AF%80%E5%87%9D%E8%81%9A%E7%99%BE%E5%80%8B%E8%97%9D%E8%A1%93%E5%96%AE%E4%BD%8D-%E7%99%BC%E8%B5%B7%E4%BA%BA%E5%86%80%E8%AE%93%E5%A4%A5%E4%BC%B4%E7%99%BC%E5%85%89%EF%BC%9A%E5%A0%85%E6%8C%81%E5%8F%AA%E8%A6%81%E4%B8%80%E5%80%8B%E7%90%86%E7%94%B1)｜授權：未見公開授權條款（預設版權保留）
 
@@ -614,7 +614,7 @@ Teler 又透露，黃樂曾於2026年5月與輝達一群員工會面，談及對
 
 由於黃仁勳在國會一問三不知的表現被受質疑，12月3日參議院公開聆訊，一眾參議員就他的誠信、企業管治、與黃樂關係、及對華認知等方方面面發動圍攻。
 
-![Screenshot 2026-12-05 at 8.53.31 AM](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55690920100_8252a37824_z.jpg&q=75)
+![Screenshot 2026-12-05 at 8.53.31 AM](https://live.staticflickr.com/65535/55690920100_8252a37824_z.jpg)
 
 民主黨參議員 Elizabeth Warren 的提問最尖銳，她直指黃仁勳不斷向監管機構和媒體說謊，在事件未曝光前說沒有證據證實有走私晶片，又表示清點了 Megaspeed 每一顆晶片，惟事實是輝達的晶片被運到上海數據中心。她認為黃的謊言是為了中國數十億的晶片市場，置美國國家安全不顧，並直指輝達透過政治捐獻，當中包括白宮宴會廳2,500萬美元捐款及股票利益，以取得白宮和商務部長的保護。
 
@@ -622,7 +622,7 @@ Teler 又透露，黃樂曾於2026年5月與輝達一群員工會面，談及對
 
 雖然黃仁勳一直向媒體堅稱晶片沒有被走私到中國，但在回答共和黨參議員 Mike Rounds 有關禁運令中「了解你的客戶」規定時，他承認輝達在2025年6月開始發現 Megaspeed 有問題，電腦製造商亦發現 Megaspeed 的電腦沒有上機架，而當輝達派員視察時，其員工拒絕輝達人員開箱檢查，Tim Teter 隨即把 Megaspeed 放進禁售名單。但黃仁勳仍堅持尚沒有證據證明 Megaspeed 有走私晶片。
 
-![Screenshot 2026-12-05 at 8.54.07 AM](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55690515846_850996a102_z.jpg&q=75)
+![Screenshot 2026-12-05 at 8.54.07 AM](https://live.staticflickr.com/65535/55690515846_850996a102_z.jpg)
 
 拒絕相信黃樂為間諜
 
@@ -636,7 +636,7 @@ Teler 又透露，黃樂曾於2026年5月與輝達一群員工會面，談及對
 
 但他承認，黃樂於2025年被新加坡政府扣留調查期間，當局曾致電詢問他有關情況。他繼而要求 Tim Teter 打聽，Teter 隨後致電商務部查詢案情。
 
-![Screenshot 2026-12-05 at 8.53.56 AM](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55690629873_032116c60a_z.jpg&q=75)
+![Screenshot 2026-12-05 at 8.53.56 AM](https://live.staticflickr.com/65535/55690629873_032116c60a_z.jpg)
 
 民主黨參議員 Catherine Cortez Masto 則追問黃仁勳在獲取安全許可證時，有沒有按規定在表格上填寫他與黃樂的親密關係，黃仁勳指自己不知道要填寫；Masto 再質問黃仁勳既然早於2025年6月知道 Megaspeed 被商務部調查，為何仍與黃樂保持關係至2026年初，質疑其做法是否合符合安全許可要求。參議員 Ruben Gallego 也點出，當輝達遊說白宮放寬對華晶片限制時，黃仁勳與黃樂仍維持婚外情關係，而輝達又把草案內容分享給中國企業。
 

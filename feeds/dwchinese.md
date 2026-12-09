@@ -4,7 +4,7 @@
 
 歐盟委員會周三推出一攬子新措施，包括可更快限制第三國進口的快速反應工具，以及資助企業擺脫單一供應國依賴的多元化工具。提案不點名，但實際針對中國。中國外交部同日表示，將堅決維護自身正當權益。
 
-![圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79673645_605.jpg&q=75)
+![圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔](https://static.dw.com/image/79673645_605.jpg)
 
 （德國之聲中文網）歐盟委員會周三（12月9日）將公佈一攬子新措施，增強歐盟在貿易戰中自我保護的能力。這一名為「DiversifyEU」的計畫包括兩大工具：一項「多元化工具」，幫助企業減少對單一供應國的依賴；一項快速反應貿易工具，被稱為「斷電開關」（kill switch），讓歐盟能比現有手段更快地禁止 第三國商品進口 。提案不點名任何國家，但實際針對中國。新工具也可能破壞歐盟與北京之間脆弱的貿易休戰。中國外交部同日回應說，將密切關注歐盟相關工具的推進動向，「堅決維護自身的正當權益」。
 
@@ -50,7 +50,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 根據德國聯邦統計局最新數據，今年1至10月，德國對華貿易逆差已達1035億歐元——對華出口下降近14%，自華進口卻增長11%。與此同時，10月德國全球出口總額意外環比下滑2.1%。經濟學家警告，中國正從德國最重要的出口市場轉變為強勁競爭對手，德國經濟復甦或已陷入停滯。
 
-![夕陽下的漢堡港](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F69237524_605.jpg&q=75)
+![夕陽下的漢堡港](https://static.dw.com/image/69237524_605.jpg)
 
 （德國之聲中文網）根據德國聯邦統計局發布的最新數據，今年1月至10月，德國對中國的貿易逆差達到1035億歐元。作為歐洲最大經濟體，德國10月份的出口總額也出現了意料之外的下滑。
 
@@ -92,7 +92,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從12月起，歐盟將對中國進口混合動力汽車實施配額限制，年度上限近35萬輛。這項臨時措施有效期最長200天，期間歐盟委員會須提出長期方案並獲27個成員國批准。
 
-![在連雲港等待運出海的吉利汽車](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75497453_605.jpg&q=75)
+![在連雲港等待運出海的吉利汽車](https://static.dw.com/image/75497453_605.jpg)
 
 （德國之聲中文網）歐盟在與北京談判後，將從12月起對中國進口的混合動力汽車實施首批配額限制。 歐盟 委員會周二（11月24日）表示，初步設定的進口上限，最多比去年中國向歐盟出口的汽車數量高出約15%。
 
@@ -126,7 +126,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 荷蘭外貿大臣舍爾茨瑪周三趕赴華盛頓，作最後努力游說美國國會放棄《硬體技術管制多邊協調法案》。法案要求盟友在對華晶片設備管制上與美國看齊，將衝擊阿斯麥的對華業務，最快本周付諸表決。中方表示堅決反對。
 
-![阿斯麥 ASML在上海SEMICON 展會上的展台海報](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78072279_605.jpg&q=75)
+![阿斯麥 ASML在上海SEMICON 展會上的展台海報](https://static.dw.com/image/78072279_605.jpg)
 
 （德國之聲中文網）荷蘭外貿與發展合作大臣舍爾茨瑪（Sjoerd Sjoerdsma）周三（12月9日）前往華盛頓，作最後努力，游說美國國會放棄一項法案。該法案將進一步限制荷蘭科技巨頭阿斯麥（ASML）向中國企業出售光刻機。
 
@@ -158,7 +158,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 根據路透社與益普索最新民調，約46%的美國人對英偉達CEO黃仁勳持負面看法，僅16%表示認可。這位晶片巨頭掌門人將於本周四在眾議院情報委員會出席作證。
 
-![黃仁勳在國會聽證會上](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136429_605.jpg&q=75)
+![黃仁勳在國會聽證會上](https://static.dw.com/image/80136429_605.jpg)
 
 （德國之聲中文網）根據路透社與益普索（Ipsos）聯合開展的一項最新民意調查，美國人對科技企業家黃仁勳以及快速發展的人工智慧（AI）領域均持負面看法。
 
@@ -192,7 +192,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 韓國軍方稱，北韓周三向東部海域發射多枚短程彈道導彈，距上次公開試射約40天。此次發射恰在最高領導人金正恩結束對華國事訪問數日後，外界高度關注其戰略意圖。專家指出，金正恩意在以核導實力迫使美國承認北韓核國家地位。
 
-![金正恩和習近平在中南海散步](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80129964_605.jpg&q=75)
+![金正恩和習近平在中南海散步](https://static.dw.com/image/80129964_605.jpg)
 
 （德國之聲中文網） 韓國 軍方表示， 北韓 周三（12月9日）向海域發射了多枚短程彈道導彈。數天前，北韓領導人金正恩剛剛結束了旨在深化雙邊關係的對華國事訪問。
 
@@ -228,7 +228,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國司法部周二公佈起訴書，指控3名商人共謀違反出口管製法規，透過新加坡公司Megaspeed將裝有英偉達先進AI晶片的高性能伺服器非法轉運至中國。其中，新增被告邵姓中國男子尤引關注——檢方指其旗下公司不僅經營AI運算服務，更持有一家專門製造導彈與雷達零件企業的逾八成股權。
 
-![Megaspeed公司的招牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79909046_605.jpg&q=75)
+![Megaspeed公司的招牌](https://static.dw.com/image/79909046_605.jpg)
 
 （德國之聲中文網） 英偉達（NVIDIA） 的國安風波再有新進展。根據美國司法部周二（12月8日）公佈的起訴書，有3位商人涉嫌違反美國出口管製法規，共謀替新加坡公司Megaspeed採購裝有英偉達先進 AI 晶片的高性能伺服器，再透過第三方中介者和各式掩蓋手段，把這些受管制產品轉運到中國。
 
@@ -244,7 +244,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 此案涉及的Megaspeed公司，近期也在美國受到高度關注；跟黃仁勳發生婚外情的中國女子黃樂，便曾是該公司高層。目前美國檢方認定，Megaspeed有些客戶跟中國解放軍有關，因此若美國先進科技落入其手，恐怕不利美國國安。
 
-![記者圍著黃仁勳拍照](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136382_605.jpg&q=75)
+![記者圍著黃仁勳拍照](https://static.dw.com/image/80136382_605.jpg)
 
 黃仁勳上周赴美國國會出席聽證會，聲稱他確實知道有一些裝了英偉達晶片的電腦被轉運到中國，但據他所知Megaspeed並沒有這麼做。美國司法部長布蘭奇（Todd Blanche）周日（6日）則表示，現在並無證據證明黃仁勳有違法。然而，美國兩黨議員紛紛質疑黃仁勳不夠坦白。
 
@@ -266,35 +266,37 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
-## 西格蒙德獲得多數當選薩安州長 成德國首位AfD州長
+## 台北—上海雙城論壇：上海台辦正副主任首次均被拒赴台
 
-*2026-12-08*
+*2026-12-09*
 
-德國選擇黨（AfD）的烏爾裡希‧西格蒙德當選薩安州州長並宣誓就職。在第二輪投票中，他獲得44票——比他本黨議員的票數多了五票。薩安州AfD被憲法保護局定性為確認的右翼極端主義。
+一年一度的台北—上海雙城論壇是台灣與中國大陸之間僅存的高級別官方對話。台灣政府已批准上海市副市長盧山下周訪問台北，參加12月16日舉行的雙城論壇。但上海台辦主任、副主任首次都不被允許來台。
 
-![圖為德國選擇黨候選人西格蒙德當選州長後宣誓就職](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80170829_605.jpg&q=75)
+![台北市長蔣萬安和上海副市長華源](https://static.dw.com/image/71068703_605.jpg)
 
-（德國之聲中文網）烏爾裡希‧西格蒙德（Ulrich Siegmund）成為德國首位AfD州長。在薩安州議會，他在第二輪投票中獲得總共83票中的44票，比他本黨議員的票數多出了五票。
+(德國之聲中文網) 台灣 陸委會本周三（12月9日）表示，已批准上海市副市長盧山率團訪問台北參加台北—上海雙城論壇。陸委會表示，台北市政府以「短期專業交流」事由邀請市政府相關人士來台，經內政部移民署聯審會議審查，決議同意盧山率團訪台。
 
-投票為無記名投票。在兩輪投票中，均有其他政黨的議員投票給西格蒙德，儘管其他政黨領袖此前均排除這一可能。受到多個政黨支持的基民盟候選人齊尚（Tamara Zieschang）在第二輪投票中獲得25票，左翼黨的候選人馮-安格恩（Eva von Angern）獲得九票。
+根據上海市政府公開資料，54歲的盧山是上海市七位副市長之一，其分管領域包括對台事務。
 
-在第一輪投票中，西格蒙德僅差一票即獲得絕對多數——他獲得41票。
+台北市政府在另一份聲明中表示，論壇將於下周三（12月16日）舉行。
 
-據德國電視一台報導，薩安州基民盟議會黨團主席舒爾策（Sven Schulze）對選舉——尤其是偏離本黨路線投票給西格蒙德的議員感到震驚。他忍淚說道：「我希望那些說一套、做一套的人一生悔恨。」
+中國國台辦確認了論壇日期，但並未透露代表團團長人選。上海市政府目前正經歷重大震蕩。11月24日，中共中央政治局委員、 上海市委書記陳吉寧 因「涉嫌嚴重違紀違法」 正式接受紀律審查和監察調查 。本周（12月7日），中國宣佈中共中央政治局委員、國務院副總理 張國清將兼任上海市委書記 。
 
-AfD聯邦黨主席魏德爾（Alice Weidel）則向薩安州議會不屬於AfD但投票給西格蒙德的「民主力量」特別致謝。
+從2022年12月25日起，台北由在野黨中國國民黨執政。在 上個月28日舉行的地方選舉 中，國民黨候選人、 台北市長蔣萬安 以顯著優勢贏得連任 ，國民黨得以繼續執政台北市。
 
-目前尚不清楚， AfD 將與誰聯合執政。其他各政黨均拒絕與AfD合作。BSW則願意在具體的內容上合作。
+台北市副市長林奕華12月9日上午受訪表示，雙城論壇今年的主題是「城市的未來：前瞻創新、永續發展」，將簽訂時尚產業、交通經驗等2項合作備忘錄（MOU），並透過分論壇交流水治理、技職發展及智護健康議題。
 
-聯邦總統施泰因邁爾敦促西格蒙德要忠於憲法。「聯邦層面將會監督，我們的憲法須受到薩安州所有政務人員的遵守，所有人的基本權利必須得到保障。」
+針對上海方來台官員，林奕華說，上海台辦是上海市政府承辦單位，過去因屬工作層級，主任、副主任都獲同意來台。這次應是第一次上海台辦主任、副主任都不被允許來台。她說，雙城論壇有很多工作內容需討論，對此感到遺憾。
 
-總理梅爾茨（基民盟）稱：「選舉給我們的國家帶來深刻的考驗。」他表示，理解許多公民的憂慮和擔心。但自由的民主是強大的。「我們有保障所有公民自由與權利的手段。」
+「雙城論壇」自2010年開始由上海市與台北市輪流舉辦。按慣例，上海台辦正副主任會隨團赴台參加雙城論壇。但2024年，上海台辦僅一名副主任獲准赴台參加雙城論壇籌備事宜，上海台辦主任及另一名副主任未獲許可。當時率團前往台北的為上海市副市長華源。
 
-薩安州 議會投票期間，該州首府馬格德堡約2000人舉行示威。抗議最初保持和平，選舉結果揭曉後，許多人眼淚奪眶而出。前往州長辦公地點的抗議隊伍與警方發生推搡。
+![上海市副市長華源](https://static.dw.com/image/71068685_605.jpg)
 
-更多閱讀：德國選擇黨能否首次執掌州政府？誰會為它打開大門？
+台灣陸委會主委邱垂正日前表示，此次雙城論壇對岸官員來台參會將依照2024年慣例，由一位副市長率團來台。對於上海市台辦正副主任是否能到台灣，邱垂正表示，2024年中國大陸發布「懲獨22條」，對兩岸帶來不利影響；此外中共對台跨國鎮壓層出不窮，對台灣內部造成威嚇與恐懼，因此對這些作為不能視而不見。他說，從2024年以後，基本上就禁止對岸各地台辦正副主任來台，不過另有許可機制。如果是由台商協會推薦，並經過海基會審認，再送至陸評進行綜合考量，就可以讓對方來。但這次市台辦都沒有台商推薦，依此就是「禁止來台」。
 
-德國首位AfD州議長：勞施當選薩安州議長
+本周三，中國國務院台辦發言人朱鳳蓮在例行新聞發布會上強調政府將「推進祖國統一大業」。她說，「上海台北城市論壇已經連續舉辦了16年，達成諸多共識，取得豐碩成果，得到兩市市民、兩岸同胞的普遍肯定和歡迎。」她還強調，「我們充分尊重台灣同胞現有的社會制度和生活方式，但決不允許任何人、任何勢力打著『民主』的幌子分裂國家。」
+
+儘管聲稱更傾向於在「 一國兩制 」模式下以和平方式實現統一，但中國從未放棄武統台灣的選項。台灣沒有任何一個主要政黨支持「一國兩制」模式。台灣總統賴清德及執政黨民進黨拒絕北京的主權聲索，稱只有台灣人民才能決定自己的未來。近年來，中國軍隊在台灣及周邊海空域的行動已逐步形成常態化態勢，民進黨政府認為這是持續不斷的騷擾。
 
 ---
 
@@ -302,7 +304,7 @@ AfD聯邦黨主席魏德爾（Alice Weidel）則向薩安州議會不屬於AfD�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[西格蒙德獲得多數當選薩安州長 成德國首位AfD州長](https://www.dw.com/zh-hant/德國首位afd州長西格蒙德宣誓就職/a-80170976)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[台北—上海雙城論壇：上海台辦正副主任首次均被拒赴台](https://www.dw.com/zh-hant/台北上海雙城論壇下周舉行-上海台辦正副主任均被拒赴台/a-80182722)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -312,7 +314,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從銷售到薩克森-安哈爾特州州長——烏爾裡希‧西格蒙德現已成為「德國選擇黨」（AfD）中首位掌握實權的政治人物。他是如何精心包裝自己的公眾形象？又將如何著手改變該州的發展方向？
 
-![烏爾裡希‧西格蒙德（Ulrich Siegmund）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80160932_605.jpg&q=75)
+![烏爾裡希‧西格蒙德（Ulrich Siegmund）](https://static.dw.com/image/80160932_605.jpg)
 
 （德國之聲中文網）看看他在 社群網站 上發布的數不清的短影片，就不難理解為什麼烏爾裡希‧西格蒙德（Ulrich Siegmund）能成為德國戰後最成功的極右翼政治人物之一，並成為 「德國選擇黨」中首位真正進入政府體系之人 。
 
@@ -332,7 +334,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 二十歲出頭時，西格蒙德看上去將走上一條從商之路。他接受過批發商培訓，在一家眼科診所擔任了三年客戶經理，並在創辦自己的公司之前獲得了「商業心理學和管理」學士學位。求學期間，他曾自費前往中國參加管理培訓。今年9月，他在接受鳳凰衛視記者的採訪時表示，他對中國文化和經濟發展印象深刻；"若當選州長，願在相互尊重平等前提下，推進對華經貿合作"。他還批評德國現政府對華政策，稱不應向外輸出自身政治理念。
 
-![薩安州州長西格蒙德和他任命的內政部長](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80177168_605.jpg&q=75)
+![薩安州州長西格蒙德和他任命的內政部長](https://static.dw.com/image/80177168_605.jpg)
 
 西格蒙德23歲時，多家全國性報紙報導了他的一個奇特的商業想法：在柏林的火車站裡噴灑不同的香味，以應對破壞公物和其他反社會行為。其靈感來自於紐約的類似計畫，當時，紐約將香草的氣味灌入地鐵站。 西格蒙德對柏林的建議是用薰衣草的香氣。
 
@@ -372,7 +374,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 澳洲联邦警察局表示，一名40歲的澳籍男子從中國返回雪梨兩天後於周二（12月8日）被逮捕，他被指控「蓄意進行外國干預」罪，涉嫌為中國國安部蒐集訊息。
 
-![澳洲逮捕一名澳籍男子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80165453_605.jpg&q=75)
+![澳洲逮捕一名澳籍男子](https://static.dw.com/image/80165453_605.jpg)
 
 （德國之聲中文網） 澳洲 聯邦警察局發言人希爾達‧西雷克（Hilda Sirec）在坎培拉對記者表示，周二在雪梨被捕的這名男子，被控一項「蓄意進行外國干預」罪，以及一項「明知故犯地支持外國情報機構」罪。他將於周三出庭受審，警方已拒絕其保釋請求。上述罪名最高分別可判處20年和15年監禁。
 
@@ -380,7 +382,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 當局指控稱，該男子於2025年3月主動與中國國家安全部的一名人員取得聯繫，並由此開始了相關活動。在澳洲情报機構——澳洲安全情報組織（ASIO）展開了先期調查，之後警方於2025年8月介入。
 
-![澳洲警方逮捕一名男子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80165439_605.jpg&q=75)
+![澳洲警方逮捕一名男子](https://static.dw.com/image/80165439_605.jpg)
 
 西雷克說：「據指控，該男子利用公開來源訊息，匯編並提供了關於支持香港民主運動的活動人士、高級宗教領袖、澳洲高级官員及其他政府官員的檔案資料。」
 
@@ -418,7 +420,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-![大眾上海](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75)
+![大眾上海](https://static.dw.com/image/65368230_605.jpg)
 
 （德國之聲中文網）這場爭論也考驗著首席執行官奧博穆（Oliver Blume）此前的一項重大決策——斥資58億美元投資美國電動汽車製造商Rivian。
 
@@ -430,7 +432,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-![施泰因邁爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75)
+![施泰因邁爾訪華](https://static.dw.com/image/79775093_605.jpg)
 
 這場爭論的核心在於 成本 。據大眾汽車內部另外兩位知情人士透露，Rivian的軟體開發成本約為每小時280美元。相比之下，在中國進行軟體開發的成本約為每小時55至77美元，而且Rivian軟體的開發成本至少是德國的兩倍。
 
@@ -464,7 +466,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 在紐約地鐵被毆打之死的華裔廚師梁傑財案件中，一名17歲少年受到謀殺指控，將作為成人接受法庭審理。另一名事發時12歲的少年也受到謀殺指控，但因年齡將在專門審理未成年人案件的家庭法院受審。
 
-![圖為紐約一次抗議活動上，抗議者與梁傑財的照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80151749_605.jpg&q=75)
+![圖為紐約一次抗議活動上，抗議者與梁傑財的照片](https://static.dw.com/image/80151749_605.jpg)
 
 （德國之聲中文網）周一（12月7日），大陪審團就42歲的梁傑財（音）遇害案提出起訴。梁傑財於11月25日在布魯克林的地鐵與三名未成年人發生衝突。梁傑財頭部受重傷，一周多後於12月4日去世。
 
@@ -480,7 +482,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 中國外交部發言人毛寧周一在例行記者會上表示，中國駐紐約總領事館密切關注此案，已向美方提出交涉，將根據家屬需要依法提供必要協助。她表示，希望美方重視此案反映的問題，採取切實有效措施，防止歧視性暴力行為，為中國公民在美生活提供安全、友善的環境。
 
-![圖為紐約抗議的人們手舉」讓我們的家人安全！「等字牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152359_605.jpg&q=75)
+![圖為紐約抗議的人們手舉」讓我們的家人安全！「等字牌](https://static.dw.com/image/80152359_605.jpg)
 
 布魯克林法院門外，約50人聚集，手舉梁傑財以及其他在紐約遭襲的亞裔受害者照片。民主黨地區負責人Jacky Wong表示：「我們的社區真切地關心此事。我們也真實地感到害怕。」
 
@@ -494,7 +496,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 法官裁定13歲少年和15歲少女繼續羈押。他們將於周四再次在家庭法院出庭。
 
-![圖為抗議的人們手舉梁傑財以及其他暴力事件中亞裔受害者的照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80151764_605.jpg&q=75)
+![圖為抗議的人們手舉梁傑財以及其他暴力事件中亞裔受害者的照片](https://static.dw.com/image/80151764_605.jpg)
 
 梁傑財遇害案引發 亞裔 美國人社群的 強烈回響 。他們敦促司法部門將梁傑財的種族作為案件可能的因素，但同時也提出警惕，不要誘發仇視黑人的種族主義，因兩名少年中至少一人是黑人。
 
@@ -522,7 +524,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國雷根研究所最新民調顯示，74%的美國民眾將中國視為敵人，七成認為美軍保衛台灣很重要——但若台灣真遭入侵，支持派兵直接參戰的比例已從去年的60%驟降至44%。另一份獨立民調同樣顯示，僅11%的選民支持以開戰為代價出兵保台。
 
-![台灣和美國國旗懸掛在餐館之外](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65802874_605.jpg&q=75)
+![台灣和美國國旗懸掛在餐館之外](https://static.dw.com/image/65802874_605.jpg)
 
 （德國之聲中文網）美國雷根研究所（Ronald Reagan Institute）最新公佈的2026年國防民調顯示，近四分之三（74%）的美國民眾將中國視為敵人，七成認為美軍保衛 台灣 免受中國侵略很重要，但支持美軍直接參與台灣防衛的比例較去年明顯下降。
 
@@ -534,7 +536,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 然而，若台灣遭到中國入侵，美國應如何回應，民眾的看法則較為分歧。68%支持承認台灣獨立，61%支持對中國實施經濟制裁。與去年相比，所有應對選項的支持度均有所下降：提供更多軍事裝備的支持度從71%降至52%，向該地區增派美國軍事力量的支持度從70%降至53%，派遣美軍參與台灣防衛的支持度則從60%降至44%。
 
-![民眾手舉著台灣和美國國旗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68068317_605.jpg&q=75)
+![民眾手舉著台灣和美國國旗](https://static.dw.com/image/68068317_605.jpg)
 
 這份民調於今年11月4日至12日進行，共訪問2508名美國成年人，誤差率為1.96%。
 
@@ -558,81 +560,13 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
-## 出身移民後裔，兒子在加薩戰爭中陣亡——有望成為下一任以色列總理的加迪‧艾森科特何許人也？
-
-*2026-12-08*
-
-加迪‧艾森科特有望接任以色列最高領導人一職。這位前以色列國防軍總參謀長在加薩衝突中失去了一個兒子。他或許與納坦雅胡并非截然不同，但他身上仍有一些不尋常的地方。
-
-![加迪‧艾森科特（左）和納坦雅胡（右）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80121731_605.jpg&q=75)
-
-（德國之聲中文網）以色列議會議長馬坦‧卡哈納（Matan Kahana）周一正式通知議會（Knesset），反對派領袖艾森科特已經準備好組建政府。議會將在7天內投票決定是否批准由他領導的新政府。
-
-加迪‧艾森科特（Gadi Eisenkot）涉足政壇僅四年，他所代表的正直黨（Yashar）2025年9月才成立，但他卻在複雜的 政治博弈 中脫穎而出，有望接替納坦雅胡，出任以色列總理。
-
-12月6日晚，66歲的艾森科特發表聲明，宣佈他已成功組建新一屆 以色列 政府，並將提交議會進行信任投票。艾森科特所屬的自由派猶太復國主義政黨正直黨（Yashar）在以色列議會120個席位中佔據21席。由於未能與極端正統派猶太教政黨聖經猶太教聯盟達成最終協議， 艾森科特決定組建少數派政府 。這意味著其執政基礎相當脆弱。但他與美國總統川普11月30日的會談顯示，艾森科特即將取得領導權。川普表示，兩人在「非常有建設性」的談話中「志同道合」。要知道，不是每個人都會得到如此的稱讚。
-
-![艾森科特在台上揮手](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80158939_605.jpg&q=75)
-
-支持納坦雅胡的電視主持人伊農‧馬加爾 (Yinon Magal) 在10月 27日大選前稱艾森科特為「米茲拉希-摩洛哥」血統的「猴子」，但納坦雅胡后來與這一言論保持了距離。
-
-拿艾森科特的族裔背景說事，折射出以色列猶太人內部——即歐洲裔猶太人與中東裔猶太人之間長期存在的緊張關係。
-
-艾森科特的父母是來自摩洛哥的移民，他本人在南部港口城市埃拉特（Eilat）長大，遠離耶路撒冷的權力核心。這一點與被視為更具「建制派」色彩的納坦雅胡形成了鮮明對比。
-
-作為以色列國防軍的前將軍，艾森科特在與哈馬斯在 加薩 的戰爭中，失去了五個孩子中的一個。他25歲的兒子加爾（Gal），還有兩個侄子都在戰鬥中犧牲。
-
-今年4月，艾森科特在《新消息報》（Yedioth Ahronoth）上寫道：「在加爾的墓前，我發誓，他和他的戰友們——無論他是否相識——所付出的代價，絕不會白費。」
-
-儘管那些寄望於通過領導層更迭帶來重大政治變革的人可能會感到失望，但艾森科特確實是打著「反納坦雅胡”的旗號參與競選的。希伯來語詞匯「Yashar」意為「誠實」或「正直」。該政黨2025年成立以來，這一名稱便明確暗示了其針對現任領導人的反對立場。
-
-艾森科特在選前的一次演講中表示：「我們將在真相與謊言之間做出選擇。」
-
-![艾森科特](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80158924_605.jpg&q=75)
-
-艾森科特承諾將成立一個獨立的國家調查委員會，對10月7日事件中的失職行為進行調查。納坦雅胡长期以來一直抵制這一舉措。
-
-此外，他此前曾主張取消極端正統派猶太人的義務兵役豁免權。但他的這一立場正經受現實的考驗：為了組建政府，他需要爭取宗教保守派政黨「聯合托拉猶太教黨」（United Torah Judaism）的支持，而該黨希望保留這些豁免權。
-
-另一個分歧點在於，艾森科特明確反對正式吞併被以色列佔領的約旦河西岸，並稱約旦河西岸E1區內極具爭議的建設計畫是「錯誤」的。這主要是出於對國際社會反應的考量。他還表達了遏制該地區定居者暴力的意願，並用「猶太恐怖主義」一詞來形容上個月發生的一系列縱火襲擊事件。
-
-不過，儘管艾森科特曾批評納坦雅胡在10月7日事件前後針對加薩的戰略，但如果他上台，在這一問題上的意識形態立場恐怕不會有太大改變。
-
-艾森科特8月份表示：「目前不存在巴勒斯坦國，在我們組建的政府領導下，也不會建立巴勒斯坦國。」這一立場在以色列猶太政黨陣營中具有廣泛共識。不過，若想掌權，艾森科特將需要與左翼政黨及阿拉伯政黨進行更多合作。而這在納坦雅胡看來是無法接受的。
-
-艾森科特還支持以色列在黎巴嫩和伊朗採取的行動，川普说，艾森科特在「伊朗問題上的態度」與納坦雅胡“非常相似」。此外，以色列與其他中東國家的關係也可能只會出現細微變化。
-
-在1978年至2019年的軍旅生涯中，艾森科特一路晉升，並於2015年出任以色列國防軍總參謀長。他是「達希耶主義」（Dahiya doctrine）的信奉者。該理論得名於貝魯特郊區，一個在2006年以色列與真主黨的戰爭中被摧毀的社區。
-
-![艾森科特](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62806547_605.jpg&q=75)
-
-這一理論的核心在於使用大規模武力摧毀基礎設施和民用區域以威懾敵人，並向敵對政府或武裝組織施加壓力。
-
-就任總參謀長後不久，艾森科特對以色列國防軍進行了一系列重大改革，包括提議增設網路司令部，並主張利用以色列的資源通過強硬攻勢迅速解決衝突，包括所謂的「戰爭間隙行動」（Campaign Between the Wars）——即與情報部門協作，旨在阻止以色列的敵人發展出攻擊以色列的能力。
-
-艾森科特於2019年卸任總參謀長一職。2022年，他作為「國家團結」聯盟（National Unity alliance）的一員和該聯盟中的另一位前以色列國防軍總參謀長本尼‧甘茨（Benny Gantz）一起，當選以色列議會議員。在2023年10月7日的襲擊事件發生後，艾森科特加入了納坦雅胡的戰時內閣，擔任不管部部長。2024年他辭去該職務，並公開表示希望看到納坦雅胡被取代。
-
-2025年7月，艾森科特在辭去議員資格後對《以色列時報》（The Times of Israel）表示：「我們的目標是取代這個糟糕的政府，建立一個秉持猶太復國主義理念、愛國、具備政治家風范且民主的替代政權。」他還表示，自己將「不惜一切代價實現這一目標」。
-
-幾個月後，正直黨成立，並提出以上目標。如今，取代現政府的目標已幾近成為現實。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[出身移民後裔，兒子在加薩戰爭中陣亡——有望成為下一任以色列總理的加迪‧艾森科特何許人也？](https://www.dw.com/zh-hant/加迪艾森科特從將軍到下一任以色列總理/a-80162033)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## 德國外長中國一日行：呼籲平等市場準入 敦促北京推動俄烏停戰
 
 *2026-12-07*
 
 在結束對伊斯蘭堡的訪問後，德國外長瓦德富爾本周一對北京進行為期一天的訪問，並與中聯部部長瀏海星、商務部長王文濤、中國外交部長王毅先後舉行會談。他呼籲更好地平衡兩國貿易關係，並敦促中國履行其在解決當前戰爭和衝突方面的責任。
 
-![德國外長瓦德富爾等會見中聯部部長瀏海星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80155006_605.jpg&q=75)
+![德國外長瓦德富爾等會見中聯部部長瀏海星](https://static.dw.com/image/80155006_605.jpg)
 
 （德國之聲中文網）此次對中國的訪問是德國外長瓦德富爾以外交部長的身份 第二次訪問中國 ，行程只有一天，包括與中共中央對外聯絡部部長瀏海星、商務部長王文濤、外交部長王毅會談以及參加第九輪中德戰略對話。
 
@@ -676,7 +610,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-![圖為德國在華商會的標誌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75)
+![圖為德國在華商會的標誌](https://static.dw.com/image/70936866_605.jpg)
 
 （德國之聲中文網）德國在華企業仍面臨 價格內卷 、需求疲弱的局面。但德國在華商會的年度商業氛圍調查顯示，在華德企的氛圍比去年有所改善。儘管困難持續存在，仍有六成受訪企業計畫在未來兩年內增加在華投資。去年的這一比例為53%。
 
@@ -710,7 +644,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德國外長瓦德富爾時隔一年再次訪華，稀土供應與俄烏戰爭再度成為核心議題，與此同時，歐盟正醞釀出台應對中歐貿易失衡的新工具。柏林此行能取得多大進展？
 
-![2025年12月8日，德國外長瓦德富爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75056621_605.jpg&q=75)
+![2025年12月8日，德國外長瓦德富爾訪華](https://static.dw.com/image/75056621_605.jpg)
 
 （德國之聲中文網）一年前，德國外長瓦德富爾（Johann Wadephul）的訪華行程 一波三折 。如今，他再次到訪北京，於周一（12月7日）和中國外長王毅舉行第九輪中德外交與安全戰略對話，還計畫會見中國商務部長王文濤和中共中央對外聯絡部部長瀏海星。
 
@@ -722,7 +656,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 作為世界第二、第三大經濟體，中德貿易關係對雙方都具有重要意義。2025年，中國時隔一年再次成為德國最大的貿易夥伴。在2016年至2023年期間，中國一直是德國最大的貿易夥伴，但這一地位於2024年被美國取代。但是，中德雙邊貿易額的增長主要由德國自華進口激增所拉動，德國對華出口則出現明顯下滑。
 
-![2025年12月8日，德國外長瓦德富爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75072365_605.jpg&q=75)
+![2025年12月8日，德國外長瓦德富爾訪華](https://static.dw.com/image/75072365_605.jpg)
 
 貝塔斯曼基金會（Bertelsmann Stiftung）資深中國問題專家容愷樺（Cora Jungbluth）對德國之聲表示，就整個歐盟而言，中歐貿易關係正處於關鍵節點。
 
@@ -786,7 +720,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 日本將在年底前修訂三份國家安全文件，並表示有意開始討論發展核動力潛艇。支持者認為，面對中國、北韓和俄羅斯日益增長的海上力量，日本必須跟上；反核人士則擔心，此舉違背和平憲法，是邁向核武裝的一步。
 
-![2025年8月28日，俄羅斯國防部發布的影片截圖顯示，中俄首次聯合潛艇巡航期間，一艘柴電潛艇在亞太海域航行。據俄羅斯太平洋艦隊聲明，參與巡航的潛艇包括俄方的"沃爾霍夫"號（Volkhov），巡航區域為日本海和東海。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77851803_605.jpg&q=75)
+![2025年8月28日，俄羅斯國防部發布的影片截圖顯示，中俄首次聯合潛艇巡航期間，一艘柴電潛艇在亞太海域航行。據俄羅斯太平洋艦隊聲明，參與巡航的潛艇包括俄方的"沃爾霍夫"號（Volkhov），巡航區域為日本海和東海。](https://static.dw.com/image/77851803_605.jpg)
 
 （德國之聲中文網）日本將在年底前發布三份國家安全文件的更新版本，以應對該地區不斷變化的軍事挑戰。政府表示，有意開始討論發展核動力潛艇。
 
@@ -862,7 +796,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 不投贊成票，也可能幫助德國選擇黨AfD上台？德國薩克森-安哈爾特州即將迎來一場具有歷史意義的州長選舉。儘管AfD未能獲德州議會絕對多數席位，但特殊的選舉規則意味著，其他黨派議員僅通過棄權，就可能為該黨執政鋪平道路。梅爾茨一直堅守的政治「防火牆」，會因此被突破嗎？
 
-![在9月6日舉行的州議會選舉中，AfD取得明顯勝利，但並未在新一屆州議會中獲得絕對多數席位](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79662352_605.jpg&q=75)
+![在9月6日舉行的州議會選舉中，AfD取得明顯勝利，但並未在新一屆州議會中獲得絕對多數席位](https://static.dw.com/image/79662352_605.jpg)
 
 （德國之聲中文網）德國東部薩克森-安哈爾特州舉行州議會選舉至今，已過去約三個月。然而，未來這裡將由誰執政、如何執政，至今仍不明朗。如今，局勢或許即將發生變化。極右翼德國選擇黨 AfD 州議會黨團計畫於下周二（12月8日）推舉該黨候選人西格蒙德（Ulrich Siegmund）出任新一任州長。不過，他能否成功當選，目前仍是未知數。
 
@@ -908,7 +842,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 新聞平台《Table.Briefings》分析文章認為，深受習近平信任的國務院副總理張國清接替上海市委書記一職，可能是為其盡快進入權力核心的一個過渡和鋪墊。《法蘭克福匯報》評論稱，加入世貿組織的25年，成就了中國的快速崛起，也加劇了中美地緣政治的爭奪。
 
-![2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75)
+![2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）](https://static.dw.com/image/80159763_605.jpg)
 
 （德國之聲中文網）新聞平台《Table.Briefings》分析文章指出，前任陳吉寧落馬後，張國清擔負起了穩定上海局勢、推進上海產業政策的艱巨任務。不過，在觀察人士看來，這位新任上海市委書記更值得關注的身份，則是他可能成為接替中國最高領導層的 潛在人選 。這篇題為《張國清 – 從上海走向權力中心？》的文章寫道：
 
@@ -926,7 +860,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論寫道，2001年12月11日，中國正式加入世界貿易組織。在隨後的25年當中，中國實現了快速崛起，已經成為同美國平起平坐的世界強國。因此，12月11日是一個極具歷史意義的日子：
 
-![瑞士日內瓦的世界貿易組織總部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79415923_605.jpg&q=75)
+![瑞士日內瓦的世界貿易組織總部](https://static.dw.com/image/79415923_605.jpg)
 
 「自由貿易的理念已經死了。貿易已經不再被視為國與國之間建立在自願和互信基礎之上的商品交換，反而演變成了減少依賴的抗爭。地緣經濟博弈的工具箱裡，充滿了出口限制、進口禁令、關稅及其他一系列整治手段。人們本以為已經一去不復返的重商主義，現在又回來了。
 
@@ -954,7 +888,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《日報》評論寫道，2027年是解放軍建軍100周年，按照習近平的意願，屆時中國將擁有世界上最現代化的軍隊。《商報》稱，目前正在進行的珠海航空展，就是瞭解中國軍隊現代化進程的重要窗口。
 
-![珠海航展期間的飛行表演。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159720_605.jpg&q=75)
+![珠海航展期間的飛行表演。](https://static.dw.com/image/80159720_605.jpg)
 
 （德國之聲中文網）《日報》評論寫道，珠海航空展向世界發出了一個明確的訊號：中國已經擁有一支高度現代化的軍隊，而且仍在大規模擴充軍備。這篇題為《更快、更廉價、更大規模》的評論寫道：
 
@@ -962,7 +896,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這樣的生產規模也充分說明，中國在工業領域的霸主地位也同樣影響著軍事領域。目前，全球貿易中流通的商品三分之一是由中國生產的。一旦發生戰爭，中國那些原本生產消費電子產品的工廠可以在極短時間內就投入武器生產。可以想像的是，中國在無人機生產方面也可能會對准盟友俄羅斯提供支援。維持 普丁戰爭機器 運轉的軍民兩用物資，現在就有很大一部分來自中國。其中包括熱成像感測器、用於製造炸藥的化工原料以及無人機發動機等等。
 
-![珠海航展上的俄羅斯展台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159628_605.jpg&q=75)
+![珠海航展上的俄羅斯展台](https://static.dw.com/image/80159628_605.jpg)
 
 目前正在中國訪問的德國外長瓦德富爾在X上寫道：『中國對俄羅斯具有影響力，中國也必須運用這種影響力促進和平。』然而，迄今為止，中國領導層在俄烏戰爭問題上的立場從未出現過變化。早在2025年，中國外長王毅同歐盟外交與安全政策高級代表卡拉斯的一次談話中就闡明了中方的立場。事後外洩的談話內容顯示，王毅表示，中國承受不了俄羅斯戰敗的後果，因為這樣一來，美國就將可以集中精力對付中國。
 
@@ -976,7 +910,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「多年來，中國一直在推動軍隊的現代化進程，而重點則是海軍和空軍。來自美國國防部的數據顯示，中國海軍目前擁有350艘軍艦和潛艇，艦艇數量之多居全球首位。不過，美國海軍的艦艇總噸位仍遠遠超過中國。美國擁有11艘航空母艦，中國則只擁有三艘。據美國海軍學會的消息，2025年11月投入現役的『福建』號航母目前尚不具備完全的作戰能力。
 
-![中國製造的 Z-10直升機。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159614_605.jpg&q=75)
+![中國製造的 Z-10直升機。](https://static.dw.com/image/80159614_605.jpg)
 
 北京正在快速擴展其艦隊規模，主要目的是取得在南中國海以及針對日本和 台灣 的軍事優勢。一段時間以來，相關海域的摩擦越來越頻繁。上周六，菲律賓指責中國海警船為掩護一艘中國科研船隻，而向菲律賓船隻發射水炮，並以危險方式靠近相關船隻。中國方面承認動用了水炮，但稱中方的行動正當且克制，並表示，事發當時，科研船處在中國水域之內。
 
@@ -1002,7 +936,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》分析文章寫道，英偉達醜聞曝光之後，華盛頓的對華鷹派正在重新佔據上風，美國的對華政策有可能整體趨於強硬。《法蘭克福匯報》評論稱，賓士下調8%薪水成本的決定遠遠不足以應對來自中國的競爭壓力，更痛苦的削減恐怕還在後頭。
 
-![12月3日，英偉達總裁黃仁勳在國會接受質詢。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148121_605.jpg&q=75)
+![12月3日，英偉達總裁黃仁勳在國會接受質詢。](https://static.dw.com/image/80148121_605.jpg)
 
 （德國之聲中文網）《新蘇黎世報》分析文章寫道，英偉達醜聞給了華盛頓對華鷹派一個千載難逢的好機會，他們將借此向川普总統施壓，要求他採取更強硬的對華路線。這篇題為《英偉達醜聞壯大了國會的對華鷹派》的文章寫道：
 
@@ -1014,7 +948,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》分析文章指出，美國可能從明年1月起明顯收緊對科技行業的監管力度，例如要求企業通報中國AI模型的使用情況，限制數據中心使用中國設備等等：
 
-![深圳亞太經合組織峰會期間，中美領導人舉行會晤。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987742_605.jpg&q=75)
+![深圳亞太經合組織峰會期間，中美領導人舉行會晤。](https://static.dw.com/image/79987742_605.jpg)
 
 「在晶片出口管制的執行力度方面，政府有極大的決策空間。在此問題上，商務部長盧特尼克一直受到廣泛批評，並將在12月17日前往國會出席聽證。白宮還釋放出訊號，表示將支持國防預算草案中的一些最新舉措，例如要求美國 晶片公司 追蹤自家晶片的實際使用地點等等。美國還計畫向荷蘭、日本等國施壓，要求他們停止向中國出口晶片製造設備。這項提案想必會在國外引發批評浪潮。
 
@@ -1046,7 +980,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣九合一選舉後，國民黨守住雙北，卻丟掉台中、彰化、雲林等六個縣市。有評論指出，北京透過國共高層會晤牽動台灣選情的傳統劇本已徹底失靈，甚至引發反噬；更實際的損失在基層——它過去二十年在濁水溪以南賴以運作的地方協力網路，已經難以為繼。
 
-![圖為10月26日選戰中的蔣萬安](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954086_605.jpg&q=75)
+![圖為10月26日選戰中的蔣萬安](https://static.dw.com/image/79954086_605.jpg)
 
 （德國之聲中文網）台灣11月28日舉行 九合一選舉 ，國民黨守住雙北，卻丟掉台中、彰化、雲林等六個縣市，民進黨縣市長席次從五席翻倍至十席。台灣《鏡報》論壇本周刊出東京大學研究員林泉忠的評論《「保鄭」卻失中台灣──九合一選後北京對台工作的四大難題》。
 
@@ -1078,59 +1012,13 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 
 ---
-## 德語媒體：中國模式不值得西方效仿
-
-*2026-12-04*
-
-《時代報》評論認為，通過罷免上海市委書記陳吉寧，習近平向黨內發出了一個明確訊號，政治忠誠已經成了決定官員去留的關鍵。《經濟周刊》報導稱，截至今年十月，中國電動車品牌比亞迪在德銷量同比增長了190%，銷量已同特斯拉持平。
-
-![2023年宣誓就職的中央軍委七名成員中，目前已有五人落馬。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75)
-
-（德國之聲中文網）《時代報》評論寫道，深圳峰會的畫面很容易給人營造一種假象：中國是一個制度優越、政局穩定的超級大國。但事實上，中國的實際情況卻會讓很多西方仰慕者感到失望。這篇題為《人人自危是習近平的治國之道》的評論寫道：
-
-「即便是最強大的政治強人也需要相應的政治根基。而在中國，中共中央和中央政治局就是這樣的政治根基。但從2022年黨代會以來，這兩個機構的人員卻在不斷減少。政治局原本有24名委員，但 陳吉寧 已是第四位出局者。而中央委員會的人數更是從376人降至目前的315人，前不久的五中全會上，會場上竟出現了大批空座。
-
-而中央大量減員的原因就是 習近平 接連不斷的殘酷清洗。從2012年上台以來，習近平一直在以嚴厲手段打擊黨內和軍委的腐敗現象。不過，迄今為止，以權謀私的問題似乎並沒有得到解決。當官就能發財，家人也跟著沾光：習近平上台之前如此，現在也依然如此。通過數據，或許可以對習近平反腐任務的艱巨程度有所瞭解：中共擁有1.01億黨員，而因違規違紀和貪腐接受調查的個案就有數十萬之多。
-
-要想讓如此龐大的政治和軍事體系保持清廉，顯然不切實際。今年一月，習近平在對中央紀委發表的內部講話中，怒斥了那些表面對黨忠誠、實際無視黨紀的『兩面人』。習近平發出警告稱：『無論是誰，無論職位多高，無論貢獻多大，只要搞腐敗，就決不饒恕。』」
-
-《時代報》的評論指出，由於沒有獨立的司法、敢於揭露真相的媒體以及自由的選舉制度，獨裁政體一向缺乏民主國家的糾錯機制。當年鄧小平曾吸取毛澤東個人獨裁的教訓，引入了集體領導機制，但習近平卻不甘於只當集體領導中的一員：
-
-「同普丁一樣， 習近平 的統治也看不到盡頭。兩人的統治手法也如出一轍：要讓所有人都感受到恐懼。於是乎，在中國，幾乎天天都有部長、省委書記、市長或軍隊高級將領突然消失，他們的名字被抹去，照片被刪除，總之要讓人們忘記他們。
-
-這樣的統治方式能夠穩固嗎？中共當然不是泥腿巨人，畢竟過去45年該黨也確實取得了令人矚目的成就。但中共的模式真的值得那些精疲力竭的民主國家效仿嗎？絕對不值得。」
-
-《經濟周刊》記者走訪了位於法蘭克福銀行區的一家比亞迪專賣店後發表報導寫道：
-
-「德國汽車市場上從未有過如此之快的挺進速度，而這還僅僅是比亞迪的階段性勝利。這一切都同傳統車企眼下的處境形成了鮮明對比。比亞迪宣佈創紀錄銷量的同一天， 福特 宣佈了關閉科隆百年老廠的消息。關廠理由是，在德國造車的高昂成本已經無法同新車企競爭，而首當其沖的就是比亞迪。
-
-![圖為煙台港等待出口的比亞迪汽車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80032504_605.jpg&q=75)
-
-短短三年之內，比亞迪就已一躍成為中檔車型最強勁的競爭對手。比亞迪德國總裁畢爾科夫斯基（ Lars Bialkowski）表示，比亞迪在德國的實際銷量其實要比統計數據更高，因為部分車輛要到2027年初才正式交付。他表示，儘管歐盟在想方設法限制來自中國的進口車，但預計明年比亞迪的銷量仍將『明顯超過』今年的銷量。歐盟已經對 電動車 進口做出了明確的限制，12月開始，混動車進口也將面臨更嚴格的規定。
-
-面對限制性規定，這家年輕企業的應對方式也一如既往：加快前進步伐。比亞迪設在匈牙利的工廠幾個月之內就將投產，而這裡出廠的車輛將不受歐盟限制性規定的影響。除此之外， 比亞迪 還計畫接手位於法國洛林地區的一座賓士工廠，這裡距離德國薩爾蘭州僅有數公里之遙。
-
-德國汽車保險公司HUK-Coburg最新數據顯示，比亞迪搶走的客戶主要是德國車企的老主顧。2026年，在該公司為比亞迪新車投保的私人車主中，13%此前開大眾，8%開賓士。」
-
-摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## 長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化
 
 *2026-12-04*
 
 香港警方最近在「銳眼」監控網路上啟用AI人臉識別，鏡頭已逾萬個，警方稱這是對「良好市民」的保障。時事評論作家長平指出，同一套技術早已在新疆用來給維吾爾人分類和「告警」。英國的人臉識別可以被法院叫停，香港沒有這樣的剎車。
 
-![2019年5月29日，浙江杭州的大華技術公司辦公樓上正在安裝大華監控攝影頭。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F64651047_605.jpg&q=75)
+![2019年5月29日，浙江杭州的大華技術公司辦公樓上正在安裝大華監控攝影頭。](https://static.dw.com/image/64651047_605.jpg)
 
 （德國之聲中文網）世界太過喧囂，很多罪惡都被忽略。當AI新聞被 黃仁勳醜聞 搶佔版面的時候，少有人留意到香港「新疆化」的又一大步：最近，香港警方在「銳眼計畫」（SmartView）監控網路上啟用AI人臉識別。
 
@@ -1179,198 +1067,6 @@ AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
 > 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## 時事通訊登記
-
-*2012-02-04*
-
-歡迎進入德國之聲時事通訊服務。您可以在此登記訂閱所有的時事通訊。
-
-> 原文出處：[時事通訊登記](https://www.dw.com/zh-hant/時事通訊登記/a-15718269)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Data Privacy Policy
-
-*2023-07-11*
-
-The protection of your personal data is very important to us at Deutsche Welle. We want you to feel safe when using our websites. We explain here what data we collect and how we use it.
-
-Data collection and logging
-
-Each time one of the websites of DW.COM and the data on it is accessed, a log file is created and saved with the following information:
-
-We log the traffic on DW.COM for data security reasons and to ensure the stability and reliability of our system while also protecting DW.COM against possible external attacks. In addition to this, we evaluate the data using statistical analysis. The data kept in the log file are not directly linked to users and their identities, and are for internal purposes only. They are not passed on to third parties. The data is not be used to personally identify visitors to our websites. The data is not collated or merged with any other data. The administration of our websites using information technology as well as anonymous statistical surveys based on data usage allow for a better overall evaluation of the data accessed on DW.COM in order to optimize our online offerings (see below).
-
-You can obviously use the content on DW.COM without disclosing any personal data. Personally data means information that could be used to disclose your identity such as your name, your email address and country.
-
-In certain individual cases (for example competitions, newsletters, blogs or communities), we do, however, need to use personal data. In such cases we will expressly draw your attention to this and will, on principle, kindly ask for your consent to collect and process your personal data. See also our terms of use https://www.dw.com/en/conditions-of-participation/a-16372765
-
-for further information. When we collect, process and use such personal data, we always do so only for the stated purpose. The data will be treated confidentially, stored on secure servers and will not be forwarded to third parties or used for other purposes.
-
-You have the right to withdraw your consent at any time with immediate effect. If you have any questions, please contact the Data Protection Officer of Deutsche Welle (see below for contact).
-
-Your rights (relating to revocation, correction and deletion of information)
-
-Your data will only be used for the stated purposes and will not be sold to anyone. You have the right to revoke your consent at any time. You can direct such requests to us using the contact details on this website. Please note that if you should choose to revoke you consent to access your data, personalized services on DW.COM may, however, no longer be available.
-
-You have the right, as stipulated in EU legislation, to demand information about what personal data (such as your name and address) is stored on DW.COM. Please submit such requests in writing to the Data Protection Officer at Deutsche Welle and state what subject your data disclosure request is in reference to.
-
-In accordance with the statutory provisions, you also have the right to have your personal data corrected and deleted. Please submit such requests to us using the contact details on this website.
-
-Contact forms and confidentiality of emails
-
-We offer contact forms in many places on DW.COM. We will use your data shared on such contact forms for the specified purposes. Should other purposes also be applicable we would explicitly point this out and ask for your consent in such cases. Please also note the following if you send us any emails: we cannot guarantee the confidential treatment of your correspondence on its way to us if you choose to use an unencrypted email service provider.
-
-Cookies are small text files that are temporarily stored on the hard disk of your device. DW.COM uses cookies for technical reasons without pointing this out in detail on each occasion. We save your IP address during the use of cookies.
-
-Cookies do not store any personal data, and are used to collect anonymous data and statistics on the use of the website by visitors. Cookies help us measure how well our websites are performing. This data helps us to improve and customize our content so you get more out of your visit to DW.COM.
-
-Which cookies does DW use?
-
-These cookies only last for the duration of a session. They will disappear from your computer when you close the browser or turn your computer off. If you have chosen to identify yourself on DW.COM, we will also use session cookies that contain encrypted information to identify you.
-
-These cookies remain on your computer even after you close the browser or turn off the device. They are activated each time a user visits the website that created that particular cookie. To this end, you are assigned a unique identifier. This unique identifier is part of a persistent cookie that we leave on your browser. This serves various purposes such as, for example, saving your preferred DW language.
-
-If you do not want us to remember your computer, you can disable the storage of cookies in the browser that you are using or turn on notification for when cookies are sent.
-
-DW.COM can also be used without cookies.
-
-Cookies remain active for 365 days. Post-click cookies (which are necessary to track data after the initial click) is set to 20 days by default.
-
-Measurement and analysis tools (in development)
-
-We employ usage data for statistical purposes and analyses to help us to constantly improve and develop our online content. We do not aggregate the collected data with other data sources. The data is used for internal purposes only and not disclosed to third parties.
-
-The apps that are currently distributed by Deutsche Welle are designed to serve the purpose of data economy. For statistical evaluation purposes, we collect information on when and how often the apps are started, used, closed and updated. This information is analyzed as individual pieces of data and not linked to any other data. No personal data is used during the data analysis process. For evaluation purposes, the IP addresses of devices that use DW-Apps will be logged; however, this happens anonymously.
-
-This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
-
-Deutsche Welle, however, has no influence on which data is collected and stored by network providers and operating system manufacturers when using its apps and how such data used.
-
-Which tools we use and how they work:
-
-We use the analysis tool provided by Adjust GmbH (Saarbrücker Str. 37a, 10405 Berlin, Germany) to measure whether our advertisements actually result in our app being downloaded and to optimize campaigns.
-
-Adjust does not store IP addresses indefinitely as they only remain in temporary storage for less than 30 days (GDPR compliant).
-
-Adjust's Privacy Policy can be found at https://www.adjust.com/privacy-policy/ .
-
-User data is collected by means of cookies in cooperation with Chartbeat Inc. (826 Broadway, 6th Floor, New York, NY 10003, USA) for real-time evaluation and optimization of our content. This service evaluates and processes data and IP addresses only on an anonymous basis.
-
-Anonymized IP addresses are used solely for the purpose of geolocation (at city level) and for detecting when a session is in progress. After data is processed by Chartbeat, DW only receives statistical, aggregated data.
-
-You can learn more about Chartbeat at https://chartbeat.com/about/ . Chartbeat's Privacy Policy can be found at https://www.chartbeat.com/privacy/ .
-
-Cookies sent by Chartbeat can be stopped at any time by changing the settings in your browser.
-
-We use Fabric as an analysis tool to improve our online content. Using Fabric, we collect data on the number of page views, visits, user behavior, and user retention time.
-
-In order to collect this information, Firebase stores certain personal data. We do not aggregate the collected data with other data sources.
-
-This excludes the Crashlytics service provided by Fabric, which we use to locate and fix errors, as this service does not store full IP addresses.
-
-For more information, please read the privacy policy of Fabric here: https://fabric.io/terms
-
-We use Facebook pixel to target people who visit DW's website more directly. As is common in this industry, we use Facebook Pixel to improve our advertisements and to provide people with more relevant ads.
-
-Facebook pixel is a short piece of JavaScript code that is inserted into the HTML code of a web page. When a web page is loaded, Facebook pixel sends general information about the browser session to Facebook. If possible, a secure HTTP connection is used here. No personal data about the visitor to the website is transmitted.
-
-Google Analytics, Firebase Analytics and Google DFP
-
-DW uses the web analytics service provider Google Analytics as well as the app analytics service Firebase Analytics to improve and further develop its content and services in addition to Google DFP which embeds relevant advertising.
-
-These are services provided by Google Inc. (Google). Google uses cookies and text files that are stored on your computer to analyze your usage of this website. The information generated by cookies about your usage of this website (including your IP address) is transmitted to and stored on Google servers in the United States.
-
-Your IP address is anonymized while you use this website. Google normally truncates IP addresses within member states of the European Union as well as the European Economic Area before they are communicated to their servers. Only in exceptional cases will your full IP address be sent to a Google server in the US and shortened there.
-
-Google uses this information to evaluate your use of the website, to compile reports on website activity for the operators of the site and to provide other services related to website activity and internet usage. Google will also transfer this information to third parties if this is required by law or if third parties are used to process this data on behalf of Google. Third parties, including Google, place ads on websites on the Internet, using stored cookies to provide relevant ads based on previous visits by a user to this site.
-
-Google won't associate your IP address with other any data. You can prevent the storage of cookies by a changing the settings on your browser. We would like to point out, however, that in this case you may not be able to fully use all features of this website. You can also prevent Google from collecting and processing data generated by cookies related to your use of the website (including your IP address) by downloading and installing a browser plug-in available using the following link: https://tools.google.com/dlpage/gaoptout?hl=en . For more information about disabling Google ads, please visit the Disable Google Ads page or refer to the Disable Network Ad Initiative page.
-
-You can withdraw your consent to data collection and retention at any time with future effect. For more information about Google's terms, see below.
-
-Google Analytics Opt-Out:
-
-https://tools.google.com/dlpage/gaoptout?hl=de
-
-Basic description of how Google uses cookies to deliver personalized ads and how users can disable this on mobile devices:
-
-https://policies.google.com/technologies/ads?hl=de
-
-General external tool for users to disable personalized ads based on online tracking:
-
-https://optout.networkadvertising.org/?c=1#!/
-
-Personalized ads can also be disabled via the following Google link:
-
-https://www.google.com/settings/ads/anonymous?hl=en
-
-This service is used on all DW products as an analysis tool to improve our online content. Using AT Internet, we collect data on the number of page views and visits, on user behavior and the length of time users spend on our online content. This data is gathered anonymously so no personal data is collected. We do not aggregate the collected data with other data sources.
-
-For further information, please read the privacy policy of the service provider AT Internet: https://www.atinternet.com/en/company/data-protection/
-
-If you do not agree to the tracking of your visit and want to prevent the collection of data by AT Internet, you can switch this off by referring to the opt-out procedure of the service provider: https://www.xiti.com/en/optout.aspx
-
-Internet services and social media integration (currently in development)
-
-Deutsche Welle continues to constantly test new services to support internet-friendly ways of content distribution, including curating services such as ScribbleLive and Storify. We embed our content within social networks such as Facebook, Google Plus, Soundcloud, Twitter and YouTube.
-
-For example, we embed content from providers such as YouTube, which is stored on their servers, on our websites. If you open a link to such a website that features outside content, this provider will receive the IP address of the device you use to go online. This external provider cannot draw any conclusions about your personal data from this IP address alone, but can infer, for example, where you are located geographically. Furthermore, this provider can program cookies on your device, with which they can log your online behavior.
-
-Other examples are the embedded social network recommendation buttons (also called "social plugins") in our content.
-
-Deutsche Welle uses the Disqus commentary function. This service is provided by DISQUS, Inc., 301 Howard St, Floor 3 San Francisco, California-94105, USA. You can find Disqus' data protection information here: https://help.disqus.com/customer/portal/articles/466259-privacy-policy
-
-Disqus offers various login options. You can either access Disqus using your own Disqus account or via existing social media accounts on Facebook, Twitter or Google+.
-
-If you log in to Disqus using a social media account, the applicable social media service providers will also be able collect and process information about your use of Disqus' features. For more information, please see the privacy policy of the respective service provider.
-
-It is possible to comment on DW.COM as a guest without logging on to Disqus. However, this means that some features may not be available. By signing up with Disqus, you can comment on any website that also offers the Disqus comment feature.
-
-For any commentary made using Disqus, Deutsche Welle will receive the following information about the user: the email address you provided and the IP address assigned to you by your provider at the time of your comment. Deutsche Welle only uses these email addresses when it needs to contact you in case of queries regarding your comments. There is no other use of the email addresses, nor will they be publicized of shared with third parties in any way. The IP addresses are only transmitted to prevent any misuse of the comment function. Users that misuse the comment function can be blocked using the IP-address.
-
-For content featuring live blogs or a live ticker (for example, Life Links, football tickers and so on) DW.COM uses the ScribbleLive service provided by Scribble Inc. (Canada), 200-488 Wellington St., West Toronto, Ontario, Canada, M5V 1E3.
-
-We embed ScribbleLive, which uses Scribble Inc. servers, on our websites and blogs.
-
-When you visit a page with a live blog or live ticker, your browser establishes a direct connection to the server of this service provider. Your IP address and other device-related information will be transmitted to Scribble Inc. This service provider and its potential subcontractors are expressly committed to comply with European data protection laws . https://www.scribblelive.com/legal/privacy-policy/
-
-The live blog / live ticker page uses temporary cookies stored on your hard drive to allow you to access the interactive features of the live blog / live ticker.
-
-DW.COM does not employ any tracking cookies when embedding ScribbleLive content.
-
-promio.net Deutsche Welle uses promio.net to send newsletters. promio.net has his own tracking system. By adding some parameters to the URLs of the links used in messages, we know when a member clicks. And by placing a 1x1 pixel at the end of each message, we know if a member opened the message.
-
-The information in this guide is intended to contribute to a better understanding of EU data protection rules. The guidelines will be updated regularly, content may be subject to modifications without notice.
-
-You can contact DW's data protection officer and data protection supervision at
-
-Deutsche Welle Kurt-Schumacher-Strasse 3 53113 Bonn T. +49.228.429-0
-
-> 原文出處：[Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Legal notice
-
-*2023-07-11*
-
-https://p.dw.com/p/4Ti1a
-
-Kurt-Schumacher-Str. 3 53113 Bonn
-
-Post address: Deutsche Welle D-53110 Bonn Germany Tel. +49.228-429.0 Fax. +49.228-429-3000
-
-Value Added Tax identification number: DE123052407
-
-Legally represented by the .
-
-This legal notice extends to the social media profiles of Deutsche Welle.
-
-> 原文出處：[Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
