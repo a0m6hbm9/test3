@@ -1,59 +1,3 @@
-## 川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509886.jpg%3Fver%3De9a3b98e&q=75)
-
-（法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
-
-共和党内部对如何维持政府运作所需的经费意见分歧，民主党则要求将限制对伊朗发动攻势的军事行动，纳入任何协议之中。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-若美国联邦政府经费在11日午夜跨入12日之际到期，政府将陷入停摆，恐导致数十万名联邦雇员被迫放无薪假或无薪工作，并中断公共服务及延误假期交通运输。
-
-川普昨天进一步加大施压力道，在自家社群平台「真实社群」（Truth Social）警告：「如果民主党人强行让政府停摆，我们将被迫把军队撤出亚洲、欧洲（包括乌克兰与北约）、非洲以及世界其他地区。」
-
-他也威胁将停止对乌克兰进一步援助，不过自他重返白宫以来，基辅就未再获得美国出资的新一批武器援助，目前仰赖美国提供的情报，以及北约盟国购买的美制武器。 「华尔街日报」（The Wall Street Journal）报导，美国战争部长赫格塞斯（Pete Hegseth）已拟定一项命令，若联邦政府停摆，将停止五角大厦对乌克兰的支援，包括情报分享，并开始从欧洲撤军。 川普多次扬言要缩减美国在欧洲及亚洲的驻军规模，要求北大西洋公约组织（NATO）及亚洲盟友增加国防支出，并分担更多美军驻扎当地的费用。
-
-不过，大规模撤军可能需要数年时间。即使联邦政府因预算问题停摆，美军仍会持续执行勤务，且国会已设下限制，规定美军在欧洲的驻军人数不得低于7万6000人。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%89%ac%e8%a8%80%e6%92%a4%e6%b5%b7%e5%a4%96%e7%be%8e%e5%86%9b%e5%b9%b6%e6%96%ad%e6%8f%b4%e4%b9%8c-%e7%be%8e%e5%9b%bd%e4%bc%9a%e5%8a%a0%e7%b4%a7%e5%8d%8f%e5%95%86%e9%98%b2%e6%94%bf%e5%ba%9c%e5%85%b3%e9%97%a8/92509899)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 法新社：利雅德地标大楼王国塔遭飞行物击中
-
-*2026-12-09*
-
-法新社：利雅德地标大楼王国塔遭飞行物击中
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509827.jpg%3Fver%3D44f2e0cc&q=75)
-
-（法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
-
-一枚高速飞行物击中大楼低楼层，现场冒出一道烟柱，直窜天际。大楼外墙的灯光装置看来并未受损。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[法新社：利雅德地标大楼王国塔遭飞行物击中](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%e7%a4%be%ef%bc%9a%e5%88%a9%e9%9b%85%e5%be%b7%e5%9c%b0%e6%a0%87%e5%a4%a7%e6%a5%bc%e7%8e%8b%e5%9b%bd%e5%a1%94%e9%81%ad%e9%a3%9e%e8%a1%8c%e7%89%a9%e5%87%bb%e4%b8%ad/92509840)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 美民主党众议员AOC宣布2028角逐参议员 无意问鼎白宫
 
 *2026-12-09*
@@ -63,6 +7,8 @@
 （法新社华盛顿8日电） 美国左派代表人物欧加修－寇蒂兹今天宣布，将参选2028年纽约州联邦参议员，争取接替即将退休的民主党参议院领袖舒默（Chuck Schumer），而非投入白宫选战。
 
 现年37岁的联邦众议员欧加修－寇蒂兹（Alexandria Ocasio-Cortez）是民主党所谓「进步派」阵营中最具知名度的人物之一。她在竞选影片中承诺，将「对抗寡头势力」，为美国劳工阶级发声。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 76岁的舒默6日宣布不再寻求连任后，她随即做出这项决定，为纽约州联邦参议员席次的世代交替铺路。
 
@@ -95,6 +41,8 @@
 （法新社华盛顿8日电） 美国副总统范斯（JD Vance）办公室今天向法新社表示，范斯将于12日在佛罗里达州向企业高阶主管发表演说，为下周登场的20国集团（G20）峰会暖身。
 
 范斯办公室指出，范斯将在美国总统川普（Donald Trump）位于迈阿密的多罗高尔夫度假村（Doral golf resort）发表演说；这里也是14日、15日登场的G20领袖峰会会场。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 彭博（Bloomberg News）报导，范斯的演说将聚焦于协助美国企业与劳工取得成功的愿景。范斯办公室并未证实预计出席的企业执行长名单。
 

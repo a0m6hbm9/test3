@@ -986,6 +986,100 @@ English Premier League
 
 
 ---
+## 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65)
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
+
+![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
+*2026-12-09*
+
+（综合讯） 曾参演多部本地电视剧的台湾男星李博翔，与歌手王欣晨低调交往近5年，如今却爆出疑似劈腿风波。
+
+据台湾《镜周刊》报道，李博翔被直击在11月27日接近中午时分，与女友王欣晨一同现身台北内湖，两人提着大包小包前往停车处取车。随后，李博翔开车载女友前往松隆路一带的地下停车场，两人之后分别驾车离开，各自展开行程。
+
+李博翔独自开车往基隆方向行驶，并在一处山庄入口附近停留，随后一名神秘女子坐上副驾驶座，两人随即驱车离开。
+
+李博翔接着将车开进附近的汽车旅馆，两人停留约68分钟后才离开。随后，他开车返回台北市区，并在金山南路一带靠边停车，两人被拍到在车内亲吻等亲密互动。数分钟后，女子下车，李博翔则独自驾车离去。
+
+针对接连爆出的偷吃传闻， 李博翔至截稿为止未作出回应。
+
+现年37岁的李博翔，父亲是马来西亚华裔，母亲是台湾人。他17岁便踏入演艺圈，早年以拍摄广告起家，之后转往儿童节目发展，再从儿童节目哥哥转型为演员。
+
+李博翔也曾来新加坡发展演艺事业，参演《浴水重生》、《密宅》、《攻星计》及《谢谢你出现在我的行程里》等多部本地电视剧，相信本地观众对他并不陌生。
+
+更新：李博翔稍早透过IG限时动态，回应了偷吃传闻。点击阅读 报道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://www.8world.com/e-news/taiwan-actor-danny-lee-singapore-dramas-suspected-cheating-girlfriend-motel-3364061)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
 *2026-12-09*
@@ -1034,23 +1128,33 @@ English Premier League
 
 
 ---
-## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+## Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝
 
 *2026-12-09*
 
-（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_korea_rain.jpg%3Fitok%3DX5liPd6h&q=75)
 
-据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
+（综合讯） 向来自律、注重健康管理的韩国天王Rain（郑智薰），5日晚原定在首尔举行个人演唱会，没想到开唱前7小时突然送医。
 
-截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
+Rain在社交媒体晒出手臂插着点滴针头的照片，并写道“从来没有过这样的情况”，让不少粉丝担忧他的身体状况。
 
-王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
+Rain随后删除该则限时动态，并再度发文提醒歌迷，由于当天下雨，路上可能出现交通阻塞，叮嘱大家留意交通状况。身体抱恙仍不忘关心粉丝，让歌迷心疼不已。
 
-涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
+向来坚持健身的Rain，2025年曾自曝患有高血脂及脂肪肝，引起外界关注。
 
-另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
+Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健康管理，希望维持健康的身体，不成为家人的负担。
 
-至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
+不过，Rain私下也相当喜爱高热量美食，包括芝士汉堡、辣炒鱿鱼，吃松饼时还要搭配鲜奶油，就连韩国主持人刘在锡也曾忍不住调侃他的饮食习惯，Rain则点头承认。
+
+现年44岁的Rain自出道以来一直活跃于演艺事业，跨界歌舞和戏剧圈，早前不仅挑战反派角色获得好评，接下来还将与边佑锡合作新剧《我独自升级》。如今传出身体抱恙的消息，粉丝纷纷喊话，希望他在忙碌工作之余，也要好好照顾身体。
+
+![金泰希婚后生活曝光！Rain甜喊：每天早上醒来都觉得她好美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_rain-kim-tae-hee_01.jpg%3Fitok%3D-LhrZtqk&q=75)
+
+![颈椎出现移位、腰部老化与发炎，Rain身体出状况！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F01%2F20260201_ent_rain.png%3Fitok%3DxnpMArAJ&q=75)
+
+![只拿手机拍摄被Rain质问“为什么不跳”，歌迷亲曝身体障碍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F20%2F20260120_ent_rain_0.jpg%3Fitok%3DYW19FmNO&q=75)
+
+![Rain指新加坡观众太安静、“没有责任感”，留言区掀论战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_rain_singapore.jpg%3Fitok%3D9qsVZvhJ&q=75)
 
 ---
 
@@ -1062,81 +1166,7 @@ English Premier League
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-*2026-12-09*
-
-Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
-
-（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
-
-Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
-
-然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
-
-短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
-
-2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
-
-![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
-
-![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
-
-![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
-
-![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3D9cCm_C7U&q=60)
-
-（综合讯） 曾参演多部本地电视剧的台湾男星李博翔，与歌手王欣晨低调交往近5年，如今却爆出疑似劈腿风波。
-
-据台湾《镜周刊》报道，李博翔被直击在11月27日接近中午时分，与女友王欣晨一同现身台北内湖，两人提着大包小包前往停车处取车。随后，李博翔开车载女友前往松隆路一带的地下停车场，两人之后分别驾车离开，各自展开行程。
-
-李博翔独自开车往基隆方向行驶，并在一处山庄入口附近停留，随后一名神秘女子坐上副驾驶座，两人随即驱车离开。
-
-李博翔接着将车开进附近的汽车旅馆，两人停留约68分钟后才离开。随后，他开车返回台北市区，并在金山南路一带靠边停车，两人被拍到在车内亲吻等亲密互动。数分钟后，女子下车，李博翔则独自驾车离去。
-
-针对接连爆出的偷吃传闻， 李博翔至截稿为止未作出回应。
-
-现年37岁的李博翔，父亲是马来西亚华裔，母亲是台湾人。他17岁便踏入演艺圈，早年以拍摄广告起家，之后转往儿童节目发展，再从儿童节目哥哥转型为演员。
-
-李博翔也曾来新加坡发展演艺事业，参演《浴水重生》、《密宅》、《攻星计》及《谢谢你出现在我的行程里》等多部本地电视剧，相信本地观众对他并不陌生。
-
-更新：李博翔稍早透过IG限时动态，回应了偷吃传闻。点击阅读 报道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://www.8world.com/e-news/taiwan-actor-danny-lee-singapore-dramas-suspected-cheating-girlfriend-motel-3364061)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝](https://www.8world.com/jk-zone/korean-singer-rain-hospital-iv-drip-reveals-high-cholesterol-fatty-liver-3364941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1145,8 +1175,6 @@ Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：�
 *2026-12-09*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75)
 
 意大利经典甜点融入亚洲风味，会碰撞出怎样的味觉惊喜？位于ION Orchard的Prada Caffè于本月携手国际知名甜点师Louisa Lim，以意大利甜点传统为基础，融合法式糕点技艺与亚洲饮食元素，推出两款独家限定甜点，为年末佳节增添别具一格的甜蜜滋味。
 
@@ -1184,43 +1212,25 @@ Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：�
 
 
 ---
-## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
+## 王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen.jpg%3Fitok%3DC76UpykP&q=75)
 
-（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
+（综合讯） 曾参演多部本地电视剧的台湾男星李博翔， 今天（9日）被台媒爆料恋爱偷吃 。李博翔随后发声，称自己与交往近5年的歌手王欣晨 早已分手 。不过，王欣晨的友人却出面反驳，指两人至今仍同居，王欣晨看到报道及男方的声明后，更气得痛哭。
 
-据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
+王欣晨的友人接受台湾《三立新闻网》访问时，指控李博翔说谎，透露王欣晨看到报道及男方的声明后气得痛哭，并质疑：“他们俩现在还同居住在内湖，哪来分手？”
 
-这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
+该名友人进一步爆料，声称李博翔过去涉及官司的律师费由王欣晨帮忙支付，两人外出用餐时，李博翔看似主动买单，实际上使用的却是王欣晨的信用卡。友人更指控，李博翔曾与已有男友的模特儿发生不正当关系。
 
-歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
+王欣晨的经纪人随后也出面回应，表示是李博翔单方面宣布分手，并透露与李博翔前往汽车旅馆的女子是一名成人展模特儿，且对方本身已有男友。
 
-新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
+李博翔与王欣晨于2022年公开认爱，交往近5年来感情生活相当低调，两人过去还曾计划合资创业，李博翔更一度承诺，若创业有成便会向王欣晨求婚。
 
-如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
+![李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DEUlJLzJV&q=75)
 
-谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
-
-Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
-
-身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
-
-至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
-
-Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
-
-老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
-
-![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
-
-![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
-
-![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
-
-![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
+![《味尽缘》角色有阴阳眼 李博翔“对着空气演戏”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F15%2F20240315_ent_hungry-souls-danny-lee_01.jpeg%3Fitok%3DzLDPKAzB&q=75)
 
 ---
 
@@ -1232,7 +1242,7 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友](https://www.8world.com/e-news/wang-xin-chen-manager-friend-rebut-danny-lee-breakup-clarification-still-3364976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1310,48 +1320,6 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 
 ---
-## Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_korea_rain.jpg%3Fitok%3DX5liPd6h&q=75)
-
-（综合讯） 向来自律、注重健康管理的韩国天王Rain（郑智薰），5日晚原定在首尔举行个人演唱会，没想到开唱前7小时突然送医。
-
-Rain在社交媒体晒出手臂插着点滴针头的照片，并写道“从来没有过这样的情况”，让不少粉丝担忧他的身体状况。
-
-Rain随后删除该则限时动态，并再度发文提醒歌迷，由于当天下雨，路上可能出现交通阻塞，叮嘱大家留意交通状况。身体抱恙仍不忘关心粉丝，让歌迷心疼不已。
-
-向来坚持健身的Rain，2025年曾自曝患有高血脂及脂肪肝，引起外界关注。
-
-Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健康管理，希望维持健康的身体，不成为家人的负担。
-
-不过，Rain私下也相当喜爱高热量美食，包括芝士汉堡、辣炒鱿鱼，吃松饼时还要搭配鲜奶油，就连韩国主持人刘在锡也曾忍不住调侃他的饮食习惯，Rain则点头承认。
-
-现年44岁的Rain自出道以来一直活跃于演艺事业，跨界歌舞和戏剧圈，早前不仅挑战反派角色获得好评，接下来还将与边佑锡合作新剧《我独自升级》。如今传出身体抱恙的消息，粉丝纷纷喊话，希望他在忙碌工作之余，也要好好照顾身体。
-
-![金泰希婚后生活曝光！Rain甜喊：每天早上醒来都觉得她好美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_rain-kim-tae-hee_01.jpg%3Fitok%3D-LhrZtqk&q=75)
-
-![颈椎出现移位、腰部老化与发炎，Rain身体出状况！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F01%2F20260201_ent_rain.png%3Fitok%3DxnpMArAJ&q=75)
-
-![只拿手机拍摄被Rain质问“为什么不跳”，歌迷亲曝身体障碍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F20%2F20260120_ent_rain_0.jpg%3Fitok%3DYW19FmNO&q=75)
-
-![Rain指新加坡观众太安静、“没有责任感”，留言区掀论战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_rain_singapore.jpg%3Fitok%3D9qsVZvhJ&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝](https://www.8world.com/jk-zone/korean-singer-rain-hospital-iv-drip-reveals-high-cholesterol-fatty-liver-3364941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
 
 *2026-12-09*
@@ -1372,8 +1340,6 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_3.jpg%3Fitok%3DOPivlS_-&q=75)
 
-![曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DWgPTRSE4&q=60)
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -1385,6 +1351,58 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
+
+（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
+
+据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
+
+这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
+
+歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
+
+新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
+
+如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
+
+谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
+
+Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
+
+身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
+
+至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
+
+Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
+
+老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
+
+![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
+
+![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
+
+![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
+
+![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1590,6 +1608,8 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_03.jpeg%3Fitok%3DYrmao_Hf&q=75)
+
 一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
 
 本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
@@ -1634,53 +1654,25 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人
+## 华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
 
-*2026-12-08*
+*2026-12-09*
 
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3D--WNEBf5&q=75)
 
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+（综合讯） 42岁华裔厨师梁杰财（Liang Jie Cai）日前在美国纽约地铁遭袭击身亡，事件引发各界关注。为其家属发起的网上筹款活动，至今已筹得超过800万美元（约1034万新元），多名艺人及公众人物纷纷伸出援手，包括奥斯卡影后杨紫琼、韩国男团GOT7成员王嘉尔及冬奥金牌得主谷爱凌。
 
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+据外媒报道，梁杰财是一名丈夫及父亲。他于11月25日晚上在纽约布鲁克林乘搭地铁时，遭3名未成年人袭击，脑部严重受损，最终于12月4日伤重不治。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_liu-yifei-donates-to-new-york-slain-chef-family.jpeg%3Fitok%3D3LmBWM_j&q=75)
+截至12月8日，家属在筹款平台GoFundMe发起的筹款活动已筹得超过800万美元。其中，杨紫琼捐出2万5000美元（约3万2000新元），美籍韩裔演员郑肯（Ken Jeong）捐出1万5000美约1万9000新元）。
 
-Liu Yifei mourns Chinese chef killed in New York, donates US$60,000 to help his family
+王嘉尔及谷爱凌也分别捐出10万美元（约12万9000新元）及11万1111美元（约14万3700新元），帮助梁杰财的家属渡过难关。
 
-Liu Yifei posted a tribute on Dec 8 over the killing of Chinese chef Liang Jiecai in New York, saying she was angry and heartbroken, and donated US$60,000 (about S$77,588) to help his family through the ordeal. In her post, Liu said Liang had worked hard all his life before tragedy struck suddenly, and called on society to support one another when others fall into hardship, providing practical help through collective action. Liang moved to the United States in 2022 and worked as a chef at a Cantonese restaurant in New York. He was attacked while taking the subway home after work, suffered severe head injuries, and died on Dec 4 after undergoing surgery in hospital.
+涉案的3名未成年人身份尚未公开。布鲁克林地方检察官Eric Gonzalez 7日在记者会上宣布，一名17岁男性嫌犯已被控谋杀及其他罪名，预计将在成人法庭受审，一旦罪成，最高可被判处终身监禁。
 
-刘亦菲8日就纽约华裔厨师梁杰财遇害事件发文悼念，表示愤怒与心痛，并捐出6万美元（约7万7588新元）协助家属度过难关。
+另一名在被捕后年满13岁的男性嫌犯同样面临谋杀指控，但案件将在家庭法庭审理，若罪成，最长可被拘留18个月。
 
-刘亦菲在文中称，梁杰财一生勤奋却突遭不幸，呼吁社会在他人陷入困境时彼此扶持，以团结行动提供实际帮助。
-
-梁杰财于2022年移居美国，在纽约一家粤菜餐馆任厨师；他下班搭地铁回家途中遇袭，头部重创，送院手术后于12月4日离世。
-
-（综合讯）拥有美国籍的刘亦菲近日因纽约华裔厨师梁杰财遇害事件引起关注。事发后，她迟迟未公开表态，遭部分网民涌入社交平台留言要求回应。刘亦菲今天（8日）终于发文悼念死者，除了表达对家属的支持，更捐出6万美元（约7万7588新元），希望实际帮助受害者家人度过难关。
-
-刘亦菲在微博发文表示，得知事件后感到愤怒与心痛，并提到梁杰财一生勤奋，只希望为自己所爱的人提供更好的生活，如今却遭遇不幸，令人难以接受。她也感慨，这个世界不应该辜负每一位努力生活的人，呼吁社会在有人陷入困境时彼此扶持，以团结的力量伸出援手。
-
-文末，她特别向梁杰财致意，写下：“永远怀念Jacky（梁杰财），我们的心与他的家人同在。”
-
-梁杰财于2022年移居美国，在纽约一家粤菜餐馆担任厨师。事发当晚，他下班后搭乘地铁回家，途中遭人袭击，头部重创，送院接受紧急手术后，最终于12月4日不幸离世。事件曝光后引起外界广泛关注。
-
-![刘亦菲晒零滤镜生图，素颜获网友大赞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F202261110_ent_liu-yifei_01.jpg%3Fitok%3DHA2WXs8t&q=75)
-
-中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”
-
-![中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ls_vogue_dilireba.jpg%3Fitok%3DRgNBdZSR&q=75)
-
-网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？
-
-![网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_liu-yi-fei_01_0.jpg%3Fitok%3DgGofpauf&q=75)
-
-刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！
-
-![刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ent_liu-yifei.jpg%3Fitok%3DLYIOgxwJ&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+至于另一名15岁少女，由于未被指控直接造成梁杰财死亡，因此面临较轻的控罪，案件同样由家庭法庭审理。
 
 ---
 
@@ -1692,7 +1684,47 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人](https://www.8world.com/e-news/liu-yifei-donates-to-new-york-slain-chef-family-3363791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://www.8world.com/e-news/chinese-chef-jacky-liang-michelle-yeoh-jackson-wang-eileen-gu-donation-3364011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## “钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_simuliu_robertdowneyjr.jpg%3Fitok%3DK-tmQrAC&q=75)
+
+Robert Downey Jr.与其他演员拥抱后，转头看向双手抱胸、面带微笑的刘思慕，两人起初似乎都没有要互动的意思。随后，刘思慕放下双手准备打招呼，Robert Downey Jr.却径直走向下一位演员，与对方拥抱。（图：视频画面）
+
+（综合讯） 好莱坞巨星Robert Downey Jr.凭借Marvel电影“钢铁侠”一角红遍全球，近日却再度卷入种族歧视争议。
+
+Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：末日崛起》（Avengers: Doomsday）合作的演员一起出席宣传活动。根据网上流传的现场视频，身穿浅色西装外套的他沿着演员队伍逐一打招呼，与Vanessa Kirby等演员热情握手、拥抱。
+
+然而，当他走到身穿蓝色服装的刘思慕（Simu Liu）面前时，却未停下脚步，径直走向其他演员。原本准备抬手打招呼的刘思慕见状，将手收回，继续面带微笑站在原地。
+
+短短数秒的画面 在中国和韩国社交媒体上引发热议，不少网民质疑Robert Downey Jr. 对亚裔演员的态度，就连他两年前在奥斯卡颁奖典礼上疑似冷落关继威的往事，也再度被翻出讨论。
+
+2024年，Robert Downey Jr. 凭借电影《奥本海默》（Oppenheimer）夺下第96届奥斯卡金像奖最佳男配角奖。当时，他从上届得主关继威（Ke Huy Quan）手中接过奖座后， 随即转向其他颁奖嘉宾寒暄 ，未见他与关继威有明显的眼神交流，一度遭外界质疑不尊重亚裔演员。
+
+![“Avengers: Doomsday”最新预告片曝光 Robert Downey Jr.成最强反派，2根手指绝杀雷神！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_avengers-doomsday_01.jpg%3Fitok%3DInC39wcS&q=75)
+
+![Iron Man、Captain America奥斯卡惊喜合体！Robert Downey Jr.突掏丁字裤嗨喊：待会工作要用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F20260316_ent_robert-downey-jr.-chris-evans-1.jpg%3Fitok%3DBy4xy2np&q=75)
+
+![“钢铁人”空降狮城！Robert Downey Jr.主持Disney Adventure命名礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2F20260403_ls_robert-downey-jr-disney-adventure_02.jpg%3Fitok%3D5gJm-w8Z&q=75)
+
+![刘思慕法国古堡迎娶台湾女友 婚礼前雨过天晴：相信是祖父母的祝福！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_simu-liu-allison-hsu_01.jpg%3Fitok%3DiA5CEOO9&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议](https://www.8world.com/e-news/robert-downey-jr-simu-liu-interaction-anti-asian-controversy-3364001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1762,11 +1794,11 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 *2026-12-08*
 
+13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
 传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_movies_84th-golden-globe-nominations-jeon-do-yeon-makes-history.jpeg%3Fitok%3DPt0uhrNU&q=75)
 
@@ -1792,9 +1824,9 @@ Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
 
 84th Golden Globe Awards
 
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
 
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 ---
 
@@ -1849,70 +1881,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## en王翊恩2027年1月来新开唱！
-
-*2026-12-06*
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
-
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
-
-en Wang Yien to perform in Singapore in January 2027
-
-Chinese singer en Wang Yien will meet fans in Singapore as part of his new LISTEN world tour.
-
-The Singapore stop is set for 6pm on Sunday, Jan 24, 2027, at the Resorts World Sentosa Convention Centre.
-
-The tour follows his Hello, en World Tour and will trace his growth and creative journey through music.
-
-中国歌手en王翊恩将带着全新“LISTEN”世界巡回演唱会来新加坡与歌迷见面。
-
-新加坡站定于2027年1月24日（星期日）6pm，在圣淘沙名胜世界会议中心举行。
-
-这轮巡演承接“你好，en世界巡回演唱会”，将通过音乐呈现王翊恩的成长与创作历程。
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！
-
-继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。
-
-这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。
-
-对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。
-
-演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。
-
-en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
-
-2027年1月24日（星期日）6pm圣淘沙名胜世界会议中心
-
-王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气
-
-![王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3264,11 +3232,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
+13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
 传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
@@ -3302,9 +3270,9 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 
 artificial intelligence
 
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
 
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 ---
 

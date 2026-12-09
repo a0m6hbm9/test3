@@ -112,6 +112,38 @@
 
 
 ---
+## Online Friday 2026线上购物周：促进网络消费，推广越南国货
+
+*2026-12-09*
+
+12月10日至16日，越南电子商务周（Online Friday 2026）暨12·12国家电子商务日将在全国范围内举行，期间将推出多项科技体验、越南国货推广及线上消费刺激活动。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[Online Friday 2026线上购物周：促进网络消费，推广越南国货](https://zh.vietnamplus.vn/article-post272317.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2027年越南经济：在全球变数中保持增长势头
+
+*2026-12-09*
+
+12月8日，在越南渣打银行于胡志明市举办的“让增长成为下一个目的地：为越南开拓全球机遇”论坛上，专家们认为越南正迎来扩大与全球资本市场对接的机遇，同时需主动应对国际经济环境带来的挑战。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[2027年越南经济：在全球变数中保持增长势头](https://zh.vietnamplus.vn/article-post272316.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 胡志明市力争2027年地区生产总值增长10.4%以上
 
 *2026-12-09*
@@ -153,34 +185,6 @@
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[越南以务实行动助力侨胞倡议落地](https://zh.vietnamplus.vn/article-post272310.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 税务部门公开出境前纳税服务专员信息
-
-*2026-12-09*
-
-税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[税务部门公开出境前纳税服务专员信息](https://zh.vietnamplus.vn/article-post272312.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 人工智能聊天机器人模式助力山区居民接触数字技术
-
-*2026-12-09*
-
-经过一年的实施，老街省吉盛乡的人工智能聊天机器人（Chatbot AI）模式在协助有关职能力量解答行政手续问题、接收群众反映方面取得了显著成效。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[人工智能聊天机器人模式助力山区居民接触数字技术](https://zh.vietnamplus.vn/article-post272302.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -262,6 +266,34 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 税务部门公开出境前纳税服务专员信息
+
+*2026-12-09*
+
+税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[税务部门公开出境前纳税服务专员信息](https://zh.vietnamplus.vn/article-post272312.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 人工智能聊天机器人模式助力山区居民接触数字技术
+
+*2026-12-09*
+
+经过一年的实施，老街省吉盛乡的人工智能聊天机器人（Chatbot AI）模式在协助有关职能力量解答行政手续问题、接收群众反映方面取得了显著成效。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[人工智能聊天机器人模式助力山区居民接触数字技术](https://zh.vietnamplus.vn/article-post272302.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南与加拿大合作提升地方治理能力
 
 *2026-12-09*
@@ -331,36 +363,6 @@ APEC 2027：越南提出三大重点优先事项
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[APEC 2027：越南具备担任APEC东道主的良好基础](https://zh.vietnamplus.vn/article-post272296.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南农业协会与德国拓展合作纵深
-
-*2026-12-09*
-
-越通社驻德国记者报道，12月7日，在对欧洲进行工作访问期间，由越共中央委员、越南农民协会中央委员会主席梁国团率领的越南农民协会代表团与德国食品、农业和消费者保护部（BMLEH），德国农民协会和越南驻德国大使馆举行了工作会谈。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[越南农业协会与德国拓展合作纵深](https://zh.vietnamplus.vn/article-post272290.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☀️ 越通社早安咖啡（2026.12.9）
-
-*2026-12-09*
-
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[☀️ 越通社早安咖啡（2026.12.9）](https://zh.vietnamplus.vn/article-post272288.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -479,38 +481,6 @@ APEC 2027：越南提出三大重点优先事项
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[拓展越南与捷克开展务实合作的机遇](https://zh.vietnamplus.vn/article-post272283.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 胡志明市经济大学向瓦努阿图学生提供50个全额奖学金名额
-
-*2026-12-08*
-
-12月7日下午，瓦努阿图共和国总理乔撒姆·纳帕特（Jotham Napat）率代表团访问胡志明市经济大学（UEH），就推动瓦努阿图与该校在教育培训、创新研究等领域的合作方向进行交流。
-
-![越南外交部副部长阮孟强 图自外交部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1S8VAhP-Z4TN4aBXWcHnEraXQxH1mo68eMR2nSodOfEo%2Fpx0a0155.jpg.avif&q=75)
-
-越南与瓦努阿图：从传统友好迈向务实发展合作
-
-应越南政府总理黎明兴邀请，瓦努阿图总理约坦·纳帕特（Jotham Napat）于2026年11月29日至12月4日对越南进行正式访问。越共中央委员、外交部党委常务副书记、外交部副部长阮孟强在接受越通社采访时表示，此次访问为深化两国传统友好关系、拓展务实合作注入了新动力。双方应以实际合作成果和互利共赢作为衡量双边关系发展的重要标准。
-
-> 原文出處：[胡志明市经济大学向瓦努阿图学生提供50个全额奖学金名额](https://zh.vietnamplus.vn/article-post272272.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南电子商务规模将突破370亿美元大关
-
-*2026-12-09*
-
-2026年越南电子商务规模估计将突破370亿美元、增速超过20%，不断彰显其作为越南经济实现两位数增长目标重要引擎的作用。
-
-![附图。图自Vietnam+](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8Apv0oLPg2SxUDGnKMbxX-jUL6Mo7K3TwyHEMNo11_f3YQnaehN9CZr5BgkPTyGZZwQ%2Fthuong-mai-dien-tu.jpg.avif&q=75)
-
-2026年越南电商市场：“双雄争霸”与可持续增长试金石
-
-根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
-
-> 原文出處：[越南电子商务规模将突破370亿美元大关](https://zh.vietnamplus.vn/article-post272291.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

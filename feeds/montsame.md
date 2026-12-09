@@ -1,160 +1,50 @@
-## 蒙通社 — 蒙古国家通讯社
+## 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+蒙通社乌兰巴托12月8日电，目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/SBq-XwZPRG83iv3GZ4za_)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMCEkaPq7RmSUwTta0CvRQ%D0%B2%D0%B8%D0%B7.png&q=75)
 
+蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
 
----
-## 蒙通社 — 蒙古国家通讯社
+目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+在蒙古国聘用外籍人员，须遵守《劳动力迁移法》《外国公民法律地位法》以及相关法律法规和规章制度。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+教育机构聘用外籍人员时，雇主须向有关部门申请并取得以下许可及证明：
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qBJn3wNF7ByqxRKUo01BG)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+向蒙古国教育总局提交申请，以确认拟聘人员是否具备担任教师或在教育培训机构任职的专业资格。对于政府间合作办学的学校，则须向教育部提出申请。
 
+向蒙古国劳动与社会保障服务总局提交申请，办理外国公民就业许可。
 
----
-## 蒙通社 — 蒙古国家通讯社
+向蒙古国移民局提交申请，办理签证许可及居留许可。
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+有关部门提醒各教育机构，在聘用外籍人员时，应通过可靠渠道核实相关信息，并确保完全符合蒙古国法律法规规定的各项要求。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/BaCvqoyhFgKQpPQznQnKk)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规](https://montsame.mn/cn/article/2nGI6xRQwM5mrIz6s6WG2)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
-## 蒙通社 — 蒙古国家通讯社
+## 蒙中将进一步加强旅游业合作
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+蒙通社乌兰巴托12月7日电，据职业旅游协会消息，以进一步扩展蒙古国与中国旅游合作、增加游客客流、创办旅游新产品为目的，于12 月4日签署了三方合作备忘录。
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/wUY-TmD_bmKbp-jXB1GZz)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F5pl60HZzHX2oRw8DsvXl5Untitled.png&q=75)
 
+据职业旅游协会消息，以进一步扩展蒙古国与中国旅游合作、增加游客客流、创办旅游新产品为目的，于12 月4日签署了三方合作备忘录。
 
----
-## 蒙通社 — 蒙古国家通讯社
+在此背景下，蒙古国旅游组织、中国张家口市旅游协会与北京市旅游与商务厅共同确定合作方针并达成共识。其中包括，发展蒙中边境旅游新线、联手创作“万里茶道”文化与旅游品牌、增加双方游客交流、交换信息、进行共同经商和宣传工作、创建定期合作与交流的机制。
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+此外，中国张家口市文化、广播电视与旅游局代表团前来蒙古国会见旅游领域的国家和职业组织代表并就合作机遇进行探讨。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+据业内专家透露，经此次交往探讨在哈拉呼林市组织文化交流和展览以及张家口市博物馆与哈拉呼林市间建立友好合作，是对拓展历史与文化旅游业具有重要意义。
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/pUOzYNDJ7WfFBIq-wSswv)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+此次合作针对进一步巩固猛涨旅游业商务伙伴、增加两国客流、向国外推介“茶道”旅游业的价值。
 
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/eyH8J_MKusv6ti-bQbA9V)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/sVBPFeshwBNX8He5bY2D0)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9XtR5PducvQN9anb-IH1U)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/63GGguR43jFHZxeSh9o4d)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/i0sAhiIsFNEUWNPckgpv5)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/2oEi-dBfrjavJgNoq1aq1)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9SboIwAPiVC_Nl8-90aB3)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/TmXtMfuACcmikwrF0U7fX)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/AaTjgZZ04_3QgCUMU8s8X)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/Szf_P4LsYKqCjrryHeDm4)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/EJKLMiSNdJ0WCWkNTwc-n)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙中将进一步加强旅游业合作](https://montsame.mn/cn/article/HB0n4qX9rgvMWrFR6YL1I)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -179,6 +69,166 @@
 三方还就共同关心的国际和地区问题交换意见，表示要共同应对风险挑战，推动构建更加公正合理的全球治理体系。
 
 > 原文出處：[蒙中俄举行安全事务高级代表会晤](https://montsame.mn/cn/article/Os6ZirVL-sTw3WovZSZ1W)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/-bLuw5qfAVOg4eyz6a1pd)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/VmzBqdMioUW7uNsXXU5-4)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/47wGAQFd_TjyUjV6LdyWA)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/AYCNo243LL9fUpUuLRaJQ)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/LAKqB6LxVgpbgNdUPpn8_)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/JajjZnnHxneaqD6YWSGrj)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/FQtIQ38acd-RKi9_IaDpE)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/DQQy1LpUMVC8JJzPALoE8)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qZ5GWpfdNJx3vYAnswI7P)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/jIbyDc-XHRnpq-_CmOkvN)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/4m50QkyRJ6_z-ASwFi3fD)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/-_mIREtTros7TVEUf6JHL)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/UBhu3Hx5HSlpq9aT0ncal)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/sQ88iZKa2bDGCuQ1-BH1Z)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/QqMSxzFcxhyxh2WRuAxLV)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙通社 — 蒙古国家通讯社
+
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/Ku5RmTJxMAOZxsSuKPFsw)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -224,8 +274,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjeZjaGYK9rAONFO0JSt9media.jpg&q=75)
 
-蒙古国对外贸易总额达329亿美元 | 蒙通社
-
 据海关总署消息，今年前11个月，蒙古国对外贸易总额达329亿美元。
 
 其中，出口商品及原材料总额为200.151亿美元，进口商品总额为122.878亿美元。出口额高于进口额77.278亿美元，外贸实现顺差。
@@ -264,8 +312,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FDdsljODvkdFlwruoZU3Ho-06122026-1796524686-1740476464-932087642_1619186423581518_6482650336921118254_n.jpg&q=75)
 
-蒙日联合举办“房地产领域投资机遇”论坛 | 蒙通社
-
 蒙通社乌兰巴托12月8日电，据蒙古国驻日本大使馆消息，
 
 为纪念成吉思汗诞辰864周年，以及蒙古国宣布成立共和国、通过首部宪法102周年，作为“蒙古日”活动的一部分，蒙古国-日本经济论坛日前在日本东京明治纪念馆举行。本次论坛以“房地产领域的投资机遇”为主题，由蒙古国金融监管委员会共同参与组织。
@@ -295,34 +341,6 @@
 会见结尾，双方就签署《合作备忘录》达成一致，旨在为两国相关机构之间的合作建立法律基础。该备忘录的签署将开启蒙古国与日本移民管理机构合作的新篇章，对提高面向两国公民的政务质量和普及性具有重要意义。
 
 > 原文出處：[蒙日两国移民管理机构将开展合作](https://montsame.mn/cn/article/hXnV0NKZLaJ0jlTtsQjDd)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
-
-*2026-12-08*
-
-蒙通社乌兰巴托12月8日电，目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMCEkaPq7RmSUwTta0CvRQ%D0%B2%D0%B8%D0%B7.png&q=75)
-
-蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
-
-目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
-
-在蒙古国聘用外籍人员，须遵守《劳动力迁移法》《外国公民法律地位法》以及相关法律法规和规章制度。
-
-教育机构聘用外籍人员时，雇主须向有关部门申请并取得以下许可及证明：
-
-向蒙古国教育总局提交申请，以确认拟聘人员是否具备担任教师或在教育培训机构任职的专业资格。对于政府间合作办学的学校，则须向教育部提出申请。
-
-向蒙古国劳动与社会保障服务总局提交申请，办理外国公民就业许可。
-
-向蒙古国移民局提交申请，办理签证许可及居留许可。
-
-有关部门提醒各教育机构，在聘用外籍人员时，应通过可靠渠道核实相关信息，并确保完全符合蒙古国法律法规规定的各项要求。
-
-> 原文出處：[蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规](https://montsame.mn/cn/article/2nGI6xRQwM5mrIz6s6WG2)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -492,8 +510,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F4gaTB9QPudOOyOVEyXwf9media+%281%29.jpeg&q=75)
 
-蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军 | 蒙通社
-
 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
 
 蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
@@ -516,8 +532,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fow3lWTJwAcEfuJikGPW7Ymedia+%281%29.jpg&q=75)
 
-蒙古国将举办亚洲力量举锦标赛 | 蒙通社
-
 亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。
 
 目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。亚洲力量举重联合会主席法尔希德·索丹尼已抵达蒙古国参加此次赛事相关活动。
@@ -535,8 +549,6 @@
 蒙通社乌兰巴托11月24日电，世界残疾人跆拳道锦标赛于11月20日至22日在韩国茂朱市举行，蒙古国劳动英雄乌·苏仁扎布获得铜牌。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fs2oDolzywvyeSJJ7hxwKTviber_image_2026-11-25_10-08-12-570.jpg&q=75)
-
-蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌 | 蒙通社
 
 蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌
 
@@ -846,8 +858,6 @@
 
 “Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
 
-“Agro Expo 2025”展展示农业先进技术 | 蒙通社
-
 “Agro Expo 2025”展展示农业先进技术
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75)
@@ -905,8 +915,6 @@
 *2025-03-10*
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源，对中央地区尤其对乌兰巴托市能源系统做出较大贡献。
-
-巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源 | 蒙通社
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
@@ -984,6 +992,8 @@
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
+蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75)
 
 策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
@@ -1052,8 +1062,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVmxuRhHNgxyTid6kTzn5pmedia+%289%29.jpeg&q=75)
 
-**“草原之少女”舞蹈团第三次夺得世界冠军** | 蒙通社
-
 **“草原之少女”舞蹈团第三次夺得世界冠军**
 
 “Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
@@ -1077,8 +1085,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjVvCVmLK1QpJJCTUdQmq4media+%284%29.jpeg&q=75)
-
-“Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠 | 蒙通社
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
@@ -1116,8 +1122,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
-乌布苏省狩猎区盘羊数量增至1960只 | 蒙通社
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75)
 
 近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
@@ -1143,8 +1147,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
 *2026-10-09*
-
-彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员 | 蒙通社
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
@@ -1268,8 +1270,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-17*
 
-来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffa1baedc4f4a690f75edd108d595b3cc.png&q=75)
@@ -1303,8 +1303,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2025-11-03*
 
 蒙通社乌兰巴托11月3日电，在蒙古国总统的赞助下实施的全国运动框架内，举办了以“白金-2025”为主题的学术会议。
-
-就“白金-2025”全国运动的实施、目标和解决方案进行讨论 | 蒙通社
 
 就“白金-2025”全国运动的实施、目标和解决方案进行讨论
 
@@ -1344,43 +1342,191 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-## 蒙通社 — 蒙古国家通讯社
+## 降低贷款利率，保护消费者权益
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPAZwVj8yjiKmmmxoIYXHKUntitled.png&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/X22mMoD272Fg-pyhZ_6Q7)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+蒙通社乌兰巴托12月8日电， 据国家大呼拉尔新闻办消息，12月7日，蒙古国国家大呼拉尔主席桑·宾巴朝格特会见蒙央行、金融监管委员会、非银行金融机构协会以及相关法律草案工作组负责人，就降低贷款利率、保护消费者权益，以及减少隐性和重复收费等法律监管措施交换了意见。
 
+他强调，必须切实解决因商业银行、非银行金融机构以及网络和移动手机贷利率过高而给民众带来的债务负担问题。鉴于民众对此类问题的意见和反馈纷纷提出，社会期待较高，相关机构应采取有效、及时的措施。
 
----
-## 蒙通社 — 蒙古国家通讯社
+第一阶段，相关部门已对贷款数据库规定进行了修改，为将偿还金额未超过150万图格里克小额贷款的公民不良贷款记录归类正常贷款创造了便利条件。其结果，已有62万公民的贷款记录被归类为正常类贷款，并能够申请利率相对较低的贷款，包括银行贷款、抵押贷款和教育贷款。
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+他指出，有必要完善相关法律法规，将网络及移动手机贷最高达60%的利率降至40%，将非银行金融机构45%的贷款利率降至30%，同时对贷款实际成本设定上限，并减少重复和隐性收费。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+在此背景下，国家大呼拉尔正在讨论《金融消费者权益保护法》基础性法律草案，以及《民事诉讼法》修正案。他提醒，蒙央行、金融监管委员会等监管机构以及非银行金融机构协会积极参与法律草案的讨论，提出务实建议，并围绕降低贷款利率、保护借款人权益提出明确解决方案，切实取得实际成效。
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/pstKQlzTQQ47GWATVAwuK)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+他还表示，制定相关法律法规，旨在平衡确保借款人与贷款人双方的权益。同时，他还提醒蒙央行、金融监管委员会及金融行业专业协会积极参与法案的制定，并且通过规章制度处理能够解决的问题，以更加便利民众。
 
-
----
-## 蒙通社 — 蒙古国家通讯社
-
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
-
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/tJ-yKnExhacMCiSi4MdG9)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[降低贷款利率，保护消费者权益](https://montsame.mn/cn/article/tMkfAURXMGUrRmaJPiTw3)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
-## 蒙通社 — 蒙古国家通讯社
+## 尼·乌其日勒：2027年第一天将解除所有国有企业负责人的职务
 
-蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FBU4whjD3psBh7Gp5Mpj3IScreenshot+2026-12-08+124056.png&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/0zLymrtOcGTxUeaW3364q)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+蒙通社乌兰巴托12月8日电， 蒙古国政府表示，当前正在按照以下原则推进国有企业改革：
+
+· 启动国有企业改革。 自2027年1月1日起，解除所有国有企业负责人的职务。
+
+· 加强董事会的独立性。 在国有企业董事会中，至少45%的成员必须要通过公开竞争选拔产生的独立董事。
+
+· 提高企业的治理和透明度。 完善国有企业的信息公开、董事会运作、内部审计及财务报告制度，确保相关评价全部达到100%的合格标准。同时，将国有企业平均公司治理评级提高2.5%。
+
+· 推动国有企业公开上市。根据已提交国家大呼拉尔审议的国有资产政策，将29家总估值达5.4万亿图格里克的国有企业推向公开市场，以提升企业价值。
+
+· 引入国际专业管理团队。 由国际专业管理团队负责企业运营，并推动相关企业在国内外证券交易所公开发行股票。
+
+· 首次公开发行股票。 首期计划向公众公开出售20%至25%的股份，预计吸引5亿美元投资。
+
+· 推动经济结构转型。 将目前以银行业为单一支柱的经济结构转变为银行业与资本市场双支柱发展模式，为蒙古国资本市场的发展创造条件。
+
+> 原文出處：[尼·乌其日勒：2027年第一天将解除所有国有企业负责人的职务](https://montsame.mn/cn/article/0agqCMq7c5YA31XSC059p)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙古教员正在培养海地武装部队人员
+
+*2026-12-08*
+
+蒙通社乌兰巴托12月8日电，在蒙古国与海地军事合作框架下，为海地武装部队人员组织了教员培训计划的第一阶段课程。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FX2Flj4K3kia3mXPSIgC5OUntitled.png&q=75)
+
+在蒙古国与海地军事合作框架下，为海地武装部队人员组织了教员培训计划的第一阶段课程。
+
+自10月12日起，在海地执行打击武装犯罪团伙相关任务的蒙古国军队教员，为海地武装部队25名官兵开展了理论与实践相结合的培训。培训围绕军事领导力、纪律和专业技能提升等方面为参训人员提供了相关知识与实践经验。
+
+该培训结业仪式于12月4日举行，海地国防部长马里奥·安德烈索尔出席仪式，并向顺利完成第一阶段培训的官兵颁发证书。马里奥·安德烈索尔高度评价，蒙古国军队实施的培训计划对增强海地武装部队能力作出重要贡献，并呼吁参训人员将所学知识和技能传授给其他官兵。
+
+该培训计划分三个阶段实施，旨在增强海地武装部队的行动能力，培养军事教员，并进一步完善军事训练体系。通过此次合作，蒙古国武装部队军官在执行国际任务的同时，积极分享专业知识、技能和实践经验，一直为提升合作国家国防领域的能力建设作出积极贡献。
+
+> 原文出處：[蒙古教员正在培养海地武装部队人员](https://montsame.mn/cn/article/uMm7Fb7xIMrvxiXmK-Ds5)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 公共交通服务覆盖率将提高23%
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fwm1Y0OiUXu7xJl1fHbJisniysleliyn-niytiyn-teevriyn-hgzhil.jpg&q=75)
+
+蒙通社乌兰巴托12月7日电， 在乌兰巴托市，交通拥堵和空气污染被列为最令市民感到困扰的问题。根据市民意见调查结果，首都市政府制定了2027年度预算。为解决交通拥堵问题，市政府计划进一步提高公共交通的服务覆盖率，并引进新型大容量公共交通工具，相关措施已纳入首都2027年度预算。
+
+为提高公共交通服务覆盖率，政府计划拨款4639亿图格里克，并以此将公共交通服务覆盖率提高23%，同时增加5万名乘客的服务能力。
+
+公共交通系统将进行车辆更新，新增156辆公交车。在15个区域新增公交线路，并提高目前运营的28条公交线路的公交车配置和服务覆盖率。此外，将在首都Janjin Club、巴彦呼舒、7站、第四热电站等五个地点建设公交车终点站及中途停靠站。校车数量将增加75辆。公共交通票价将保持不变，不进行上调。同时，市政府还将对公共交通站点进行改造和完善，以改善乘客出行的舒适度和安全性。
+
+据介绍，通过在明年实施上述项目和措施，预计公共交通服务覆盖率将提高23%。此外，上述措施还将帮助市民节省通勤时间，并为公众创造更加舒适、便利的公共交通出行条件。
+
+> 原文出處：[公共交通服务覆盖率将提高23%](https://montsame.mn/cn/article/piuEGeVDnUD1-yVP-XALO)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 将扩大蒙土医疗卫生领域合作
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FCZFOXUJIrQ2j7HmdkhKKNUntitled.png&q=75)
+
+蒙通社乌兰巴托12月7日电， 蒙古国卫生部国务秘书纳·额尔登巴亚尔于12月3日至6日在土耳其安塔利亚市出席了“第4届国际传统与补充医学大会”暨“第18届欧洲整合医学大会。
+
+此次活动由土耳其共和国卫生部主办，并在土耳其第一夫人埃米内·埃尔多安女士的支持下举行。来自全球20多个国家的代表出席了 会议，围绕传统医学、补充医学领域的国际经验、科研合作以及创新方法和技术进行了讨论。
+
+蒙古国卫生部国务秘书纳·额尔登巴亚尔出席了大会开幕式并致辞。此外，他还会见土耳其卫生部副部长努鲁拉·奥库穆什，就扩大两国医疗卫生健康领域合作问题交换了意见。蒙古国驻土耳其大使奥·拉瓦格苏荣参加了此次会见。
+
+会见中，双方就两国政府签署的《卫生与医科领域合作协议》的落实情况进行了讨论，并商定，提升医生及医疗专业人员的知识水平和技能，以及近期启动为因特定诊断类疾病而需要赴土耳其接受治疗的蒙古国公民提供优惠待遇等事项。
+
+会见结尾，蒙古国药品和医疗器械监督管理局与土耳其相关机构签署了合作谅解备忘录。双方强调，为了落实该谅解备忘录，有必要围绕各合作领域制定具体行动计划，并建立监督合作执行情况的机制。
+
+> 原文出處：[将扩大蒙土医疗卫生领域合作](https://montsame.mn/cn/article/E5B_arPuV6GQUm2qa0gDw)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 今年出口商品及原材料总额超过201亿美元
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FkSWRYLVmNAuf8xQ7IPb1Cexport.png&q=75)
+
+今年出口商品及原材料总额超过201亿美元
+
+> 原文出處：[今年出口商品及原材料总额超过201亿美元](https://montsame.mn/cn/article/9aJtmftdIT0CWdXdhLP2z)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## “托松”热电站正成为蒙古国西部地区能源供应的重要支柱
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaLTwTH2t7MMkHfqXoYv8media.jpg&q=75)
+
+据蒙通社驻扎布汗省记者报道 ， 自2025年1月17日接入蒙古国家统一电网以来，位于扎布汗省托松青格勒县的“托松”热电站已累计生产约2.12亿千瓦时电力，其中约1.8亿千瓦时已输送至国家统一电网。
+
+该热电站生产的电力目前可独立满足阿勒泰—乌里雅苏台能源系统16.4兆瓦的用电需求。据“托松”热电站介绍，今年10月22日，该电厂累计生产并输送的电力达到2亿千瓦时，成为其运营发展过程中的一项重要成就。
+
+近年来，蒙古国电力需求逐年增长，在不断提高国内发电量的同时，仍需从中国和俄罗斯进口电力。在这一背景下，“托松”热电站为增加西部地区本土电力供应来源发挥了重要作用。
+
+为满足未来不断增长的能源需求，目前正推进电厂扩建工程，计划新增70兆瓦装机容量，使总装机容量达到100兆瓦。作为扩建工程的一部分，相关部门正在提升输电线路、特勒门变电站以及变压器的容量。
+
+此外，该热电站已做好向托松青格勒县城居民供应热能的准备。正式供热后，将改善地方居民的生活环境和居住舒适度，同时为住宅、建筑设施以及工商业的发展创造更多条件。此外，通过减少居民日常生活中木材燃料的使用量，有望降低空气污染和烟尘排放，建立更加环保的供热体系。
+
+该项目带来的经济效益不仅体现在能源生产方面。热电站运营所需的煤炭由当地“莫古因戈勒”煤矿供应，从而带动煤炭销售增长，促进区域经济循环发展。“托松”热电站供热高级工程师特·伊德尔楚伦表示，目前电厂已提供100多个就业岗位，每年向国家及地方财政缴纳税款22亿图格里克。
+
+该项目由蒙古国本土私人资本投资建设，由“JEM集团”旗下的“托松能源”有限责任公司负责实施，首期建设投资达1300亿图格里克。项目于2021年启动前期研究工作，2023年开始施工建设，并于2025年分阶段将两台装机容量各为11兆瓦的发电机组接入国家统一电网。
+
+首期建成的电厂总装机容量为22兆瓦，同时具备最高15兆瓦的供热能力。项目还建设了从热电站至特勒门变电站的“布尔奈”110千伏输电架空线路，全长61.7公里，并配套建成户外配电设施。
+
+> 原文出處：[“托松”热电站正成为蒙古国西部地区能源供应的重要支柱](https://montsame.mn/cn/article/2i5hA7CA92_xQz6e2Rtd7)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 扎布汗省：将“奥特根腾格尔”机场等级升至4C级机场
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FxIKJXsFD5v38Izru5i3py6a9788168180c.png&q=75)
+
+蒙通社乌兰巴托12月7日电， 据蒙通社驻扎布汗省记者报道，位于扎布汗省阿勒达尔汗县境内的“奥特根腾格尔”机场用地以及在托松青格勒县境内的“托松青格勒”机场专用土地被划入国家特殊用途用地范围。
+
+奥特根滕格尔机场安全检查部门负责人、检查员兼人力资源和公共关系专家拉·旺古尔玛表示，这举措为实现将奥特根滕格尔机场扩建为4C级机场，并将其发展成为拥有旅客服务综合体的国际机场的目标提供条件。
+
+根据蒙古国政府2025年7月30日第33号决议，“奥特根腾格尔”机场170.6公顷机场土地和“托松青格勒”机场51.1公顷土地被划入国家特殊用途用地，并批准了相关用地边界拐点坐标。该决定对于加强机场土地利用与保护、满足机场安全运行要求，以及通过统一规划实施未来扩建和改造具有重要意义。
+
+“奥特根腾格尔”机场始建于1956年6月，最初位于多柰谷地，使用安-2型飞机开展货物、邮件和旅客运输业务。目前，该机场拥有一条长达2859米的硬化跑道，为当地提供航空运输服务。
+
+截至9月1日，“奥特根腾格尔”机场累计执行航班116架次，运送旅客1725人次。此外，通过定期航班运输行李2906件、手提行李15.2吨。目前，蒙古国民航公司MIAT使用CRJ700型飞机执飞乌兰巴托—乌里雅斯台—乌兰固木—乌兰巴托定期航线。
+
+将“奥特根腾格尔”机场升级为4C级机场，并建设旅客服务综合设施，不仅对扎布汗省，而且对扩大蒙古国西部地区航空运输覆盖范围，促进旅游业、贸易、交通物流及航空货运发展具有重要意义。
+
+与此同时，将“托松青格勒”机场51.1公顷专用土地划入国家特殊用途用地范围，是为保护扎布汗省航空基础设施、今后扩大地方航空运输网络以及提高航空服务覆盖率等确保了必要的土地资源。
+
+> 原文出處：[扎布汗省：将“奥特根腾格尔”机场等级升至4C级机场](https://montsame.mn/cn/article/FWeb4KNtDliLYVRabAfWE)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## 蒙古国代表团出席欧安组织部长理事会会议
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fjr6VcrgDmyyC4LQV0b0h0%D0%B3%D0%B0%D1%8F%D0%B0%D0%BC.png&q=75)
+
+蒙通社乌兰巴托12月4日电， 12月3日至4日，欧洲安全与合作组织（欧安组织）第33届部长理事会会议在瑞士卢加诺举行。蒙古国外交部国务秘书罗·孟和图希格率代表团出席会议。
+
+会议期间，外交部国务秘书罗·孟和图希格在部长理事会全体会议上发表讲话，阐述了蒙古国关于通过对话协商维护国际和地区和平与安全、提高欧安组织工作成效，以及深化与该组织合作的立场。
+
+此外，罗·孟和图希格还分别会见了欧安组织民主制度和人权办公室主任米·特利亚利安、欧安组织媒体自由事务代表扬·布拉图，以及欧安组织少数民族事务高级专员克里斯托夫·坎普。
+
+应有关方面邀请，他还与捷克外交部第一副部长朱·布罗茨基、北大西洋公约组织（北约）副秘书长凯文·汉密尔顿举行双边会晤，就双方合作事宜交换了意见。
+
+欧安组织是地区安全领域规模最大的组织。蒙古国于2012年加入该组织，成为其第57个参与国。目前，蒙古国正积极与欧安组织在网络安全、反腐败、加强经济互联互通、巩固民主制度和保护人权等领域开展合作。
+
+> 原文出處：[蒙古国代表团出席欧安组织部长理事会会议](https://montsame.mn/cn/article/LNR6H2Llu3PRlcTbUBO62)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -1400,8 +1546,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-09-28*
 
-蒙古国记者团参访中国四川之行 | 蒙通社
-
 ![6ab9bfac9a609.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75)
 
 > 原文出處：[蒙古国记者团参访中国四川之行](https://montsame.mn/cn/article/mpost-410835)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
@@ -1411,8 +1555,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
 
 *2026-09-24*
-
-“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱 | 蒙通社
 
 “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
 

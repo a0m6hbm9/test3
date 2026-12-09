@@ -1,3 +1,53 @@
+## Key domino falls as Popovic closes in on Socceroos extension
+
+*2026-12-09*
+
+The path is clear for Tony Popovic to claim a contract extension with the Socceroos with Kevin Muscat choosing to stay with Chinese club Shanghai Port.
+
+> 原文出處：[Key domino falls as Popovic closes in on Socceroos extension](https://www.abc.net.au/news/2026-12-09/tony-popovic-kevin-muscat-socceroos-manager/107480196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary
+
+*2026-12-09｜Dan McCray*
+
+Police stations near Wieambilla are the first in Queensland to receive satellite communication-equipped vehicles ahead of the fourth anniversary of the shootings.
+
+> 原文出處：[Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary](https://www.abc.net.au/news/2026-12-09/police-car-with-starlink-arrives-ahead-of-wieambilla-anniversary/107479176)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Paedophile Peter Liddy avoids bid to detain him at home
+
+*2026-12-09｜Eva Blandis*
+
+South Australia's Supreme Court has refused to put convicted paedophile Peter Liddy back on home detention despite an application from the government to do so.
+
+> 原文出處：[Breaking: Paedophile Peter Liddy avoids bid to detain him at home](https://www.abc.net.au/news/2026-12-09/paedophile-peter-liddy-avoids-home-detention-order/107478584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Anti-choking devices to remain after grieving father's campaign
+
+*2026-12-09｜Pip Waller*
+
+The City of Joondalup in Perth's north will not remove anti-choking devices installed in public venues after a toddler choked on a grape, with councillors declining to support a debate on the proposal.
+
+> 原文出處：[Anti-choking devices to remain after grieving father's campaign](https://www.abc.net.au/news/2026-12-09/anti-choking-devices-installed-after-death-of-toddler-to-remain/107474236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Kmart kidnapper release temporarily blocked
+
+*2026-12-09｜Talissa Siganto*
+
+The Attorney-General has temporarily stopped the release of a convicted paedophile, who is in jail for sexually abusing a girl he abducted from a Queensland shopping centre, in an eleventh hour legal challenge.
+
+> 原文出處：[Kmart kidnapper release temporarily blocked](https://www.abc.net.au/news/2026-12-09/north-lakes-kmart-kidnapper-has-release-temportarily-blocked/107479938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Story of Olympic weightlifter Dean Lukin to become opera
 
 *2026-12-09｜Emma Pedler and Arj Ganesan*
@@ -118,13 +168,13 @@ Australian documentaries, true crime fodder, inclusive comedy, and more are stre
 
 
 ---
-## Live: Test debutant impresses in Perth after early New Zealand wickets
+## Live: Aussie debutant Clayton leads recovery after early NZ double-strike
 
 *2026-12-09｜Chris De Silva, Simon Smale, and Henry Hanson*
 
-Pat Cummins wins the toss and elects to bat first in sweltering Perth heat, with Jack Clayton and Corey Rocchiccioli set for debuts as Australia and New Zealand meet in the first Test of the summer. Follow live.
+Jack Clayton impresses on debut alongside Steve Smith as Australia rebuilds after losing both openers early. Follow live.
 
-> 原文出處：[Live: Test debutant impresses in Perth after early New Zealand wickets](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Aussie debutant Clayton leads recovery after early NZ double-strike](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -132,7 +182,7 @@ Pat Cummins wins the toss and elects to bat first in sweltering Perth heat, with
 
 *2026-12-09｜Lucy Carter and Matt Martino*
 
-Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with multiple suspicious transactions appearing on their credit cards.
+Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with suspicious transactions appearing on their credit cards.
 
 > 原文出處：[People caught in AusPost cyber attack report suspicious credit card activity](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -195,53 +245,3 @@ The cafe has previously been investigated by the regulator over the alleged unde
 In an official swearing-in ceremony on Wednesday morning, Grant Stevens formally takes on the role as South Australia's 37th Governor.
 
 > 原文出處：[New SA Governor's nod to son Charlie's memory in maiden speech](https://www.abc.net.au/news/2026-12-09/grant-stevens-sworn-in-as-new-sa-governor/107478130)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths distribution centres move to manual systems in wake of hack
-
-*2026-12-09*
-
-The Transport Workers' Union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.
-
-> 原文出處：[Woolworths distribution centres move to manual systems in wake of hack](https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Suppression bid flagged in Chinese spying case, court told
-
-*2026-12-09｜Sarah Gerathy*
-
-Shen Yixin was allegedly being paid to spy on figures, including senior government officials and high office holders.
-
-> 原文出處：[Suppression bid flagged in Chinese spying case, court told](https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Pokies closures linked to drop in suicides nearby, study finds
-
-*2026-12-09｜Elise Kinsella*
-
-The Monash University study finds the closure of a single poker machine venue "predicted" a fall in suicides in an area by up to 10 per cent.
-
-> 原文出處：[Pokies closures linked to drop in suicides nearby, study finds](https://www.abc.net.au/news/2026-12-09/pokies-research-suicide-risk-monash-university/107477972)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Second commissioner to be appointed to Big Build royal commission
-
-*2026-12-08｜Rachel Eddie*
-
-The royal commission into corruption in Victoria's Big Build will be broadened to include more unions and greater coercive powers.
-
-> 原文出處：[Second commissioner to be appointed to Big Build royal commission](https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mad Max director George Miller quits AFI to create new film body
-
-*2026-12-08｜Velvet Winter*
-
-The Mad Max director says the Australian Film Institute in its current state is not "effective" or "viable".
-
-> 原文出處：[Mad Max director George Miller quits AFI to create new film body](https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418)｜授權：版權屬澳洲廣播公司（ABC）及公眾

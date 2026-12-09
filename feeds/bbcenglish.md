@@ -1,13 +1,3 @@
-## World on borrowed time with AI safety, Microsoft warns
-
-*2026-12-08*
-
-Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
-
-> 原文出處：[World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 *2026-12-09*
@@ -15,6 +5,16 @@ Microsoft president Brad Smith says the world should not wait for "something tru
 Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
 
 > 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
+
+*2026-12-09*
+
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+
+> 原文出處：[Anthropic restricts new AI models over hacking fears as cyber-security warnings grow](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,13 +48,13 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
+## Burnham to hold cross-party talks on social care ahead of review
 
-*2026-12-08*
+*2026-12-09*
 
-President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
 
-> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -65,6 +65,16 @@ President Trump has posted several AI-generated images of a proposed promenade i
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
+
+*2026-12-08*
+
+President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
+
+> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,16 +115,6 @@ The watchdog says it has banned social media posts promoting AI revision tools t
 The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 
 > 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-
-*2026-12-08*
-
-Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
-
-> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,16 @@ Manchester United's Champions League game passes off without incident but they a
 
 
 ---
+## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+
+*2026-12-08*
+
+Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+
+> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Thousands involved in online drug rape networks, says National Crime Agency
 
 *2026-12-08*
@@ -205,16 +215,6 @@ The operation has led to hundreds of global online networks being identified and
 The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
 
 > 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
-
-*2026-12-09*
-
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
-
-> 原文出處：[Anthropic restricts new AI models over hacking fears as cyber-security warnings grow](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
