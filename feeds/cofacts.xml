@@ -7,6 +7,52 @@
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
     <item>
+      <title>這幾天的資安風暴已經不是大地震，根本是海嘯等級了。把這幾天國內外連環爆的名單攤開來看，會發現一件讓人背脊發涼的事：「AI 自動化攻擊」與「供應鏈破口」，已經全面…</title>
+      <link>https://cofacts.tw/article/iytqiv8zdi55</link>
+      <description>這幾天的資安風暴已經不是大地震，根本是海嘯等級了。把這幾天國內外連環爆的名單攤開來看，會發現一件讓人背脊發涼的事：「AI 自動化攻擊」與「供應鏈破口」，已經全面打穿我們過去以為安全的防線。</description>
+      <content:encoded><![CDATA[<p>這幾天的資安風暴已經不是大地震，根本是海嘯等級了。把這幾天國內外連環爆的名單攤開來看，會發現一件讓人背脊發涼的事：「AI 自動化攻擊」與「供應鏈破口」，已經全面打穿我們過去以為安全的防線。</p>
+<p>短短一週內，台灣從大家常用的訂位平台 inline、中華電信、求職網 518熊班、記憶體大廠芝奇（G.SKILL），到壽險業接連出事——繼新光人壽電子保單系統後，台灣人壽剛證實「行動投保建議書系統」遭異常查詢，初估多達54 萬筆客戶個資受影響；國際上更有逾 400 家企業中招的 React2Keys、數據分析平台 Holistics，以及波及 2,000 家飯店的日本旅宿系統 tripla。</p>
+<p>把這兩波重大事件放在一起看，背後有四個所有台灣企業主、工程師與消費者都該立刻警覺的殘酷訊號：</p>
+<p>1. 駭客已經開始「拿你的 AI 額度，去駭下一家公司」</p>
+<p>國際資安機構揭露的 React2Keys 攻擊，利用 Next.js / React 漏洞結合 AI 自動化工具瘋狂掃描全球伺服器，十天內就攻陷 1.9 萬台主機、偷走超過 5 萬組憑證（鎖定 OpenAI、Anthropic、Gemini 金鑰與 AWS、資料庫權限）。最可怕的是他們的犯罪模式：偷走金鑰驗證有效後，直接拿受害企業付費的 AI Token 跟雲端算力，去發動下一輪更大規模的攻擊。受害者不只被駭，還在幫駭客付算力費，讓攻擊者的邊際成本趨近於零。</p>
+<p>2. 「不存信用卡號、資料有加密」的免死金牌逐漸失靈了</p>
+<p>很多老闆總以為「金流外包、資料有加密」就高枕無憂，但這幾天的案例直接打臉：</p>
+<p>不存卡號照樣被攔截： inline 將完整卡號交由第三方支付處理雖未外洩，但光憑訂位紀錄與卡號末四碼，就足以讓詐騙集團發動精準詐騙；更狠的是日本電商平台 marble ASP，系統本身同樣不存卡號，駭客卻直接竄改「前端結帳頁面」，在消費者輸入卡號的當下直接把資料偷走。</p>
+<p>加密金鑰放在同一個抽屜： 知名商業數據分析 SaaS Holistics 遭入侵，客戶的資料庫連線憑證雖然有加密，但因為「解密金鑰」放在同一個安全邊界裡一起被搬走，加密保護瞬間形同虛設。</p>
+<p>3. 攻破公司的往往不是核心金庫，而是「周邊工具、舊資料與鄰居破口」</p>
+<p>仔細看這次台灣與亞洲的受災名單，出事的幾乎都不是防護最嚴密的核心主機：中華電信疑似外洩的 4.6 萬筆資料，是「往年的抽獎活動舊系統」；台灣人壽初估 54 萬筆資料，破口在業務端使用的「投保建議書系統」；香港會計師公會外洩 11 萬筆個資，連「早就退會的前會員」都跟著陪葬。</p>
+<p>而在 SaaS 供應鏈上，日本旅宿系統 tripla 只是單一海外飯店人員的登入狀態（Session）遭濫用，就因為底層「跨租戶隔離」有缺陷，一口氣連累全球 2,000 家旅宿 訂房資料外流。</p>
+<p>4. AI 寫程式越快，公司的「破洞」開得越多</p>
+<p>過去一家公司只有十幾個正式網站要顧；現在 AI Coding 工具普及，工程師甚至企劃隨手就能生出幾百個活動頁、Demo 測試站與內部業務小工具。開發速度翻了十倍，資安治理卻還在原地踏步。加上開發者環境本身就是高價值目標（例如芝奇 G.SKILL 官網部分硬體控制軟體下載連結驚傳遭植入後門，工程師電腦一旦中招，手上的雲端與 AI 金鑰就會整串淪陷），甚至連 OpenAI 與 Anthropic 上週五都罕見發表聯合聲明，證實未公開的 AI 模型已在部分網際網路密碼學底層找出數學弱點。</p>
+<p>---</p>
+<p>如果你是公司負責人或技術主管，建議這週立刻請團隊落實四件事：</p>
+<p>1. 清點「被遺忘的資產」與歷史舊資料：盤點所有 Next.js 網站、測試站、AI 快速生成的頁面，以及報價、建議書、舊抽獎頁等周邊系統，沒用的立刻下線；已退會或過期的歷史個資建立定期刪除機制，別留著當未爆彈。</p>
+<p>2. 守住「前端結帳頁」與「金鑰分離」： 嚴格監控付款與捐款頁面的程式碼完整性，防止結帳畫面被偷加料；同時盤點所有外部 BI 分析、評論與行銷外掛持有的資料庫憑證，並確保「加密資料」與「解密金鑰」絕對分開存放。</p>
+<p>3. 巡檢 API 帳單、開發機與檔案下載權限： 檢查 OpenAI、Anthropic、AWS 帳單有無異常飆升（也確認工程師電腦近期未安裝來路或遭污染的周邊軟體），並確保電子保單、發票、收據下載都有嚴格的「逐筆身分驗證」。</p>
+<p>4. 把「爆炸半徑（Blast Radius）」列為核心指標： 做多租戶平台或企業系統，不能只祈禱「第一家客戶別被駭」，而是要在架構上確保就算單一商家帳號或憑證淪陷，也絕對無法橫向波及其他客戶。</p>
+<p>未來的企業資安，考驗的早就不是「能不能把一座大城堡守好」，而是當你用 AI 快速蓋出幾百棟小木屋時，能不能管好每一扇門鎖——而且就算其中一間失火，也絕對不會燒光整座村莊。</p>
+<p>你們公司裡那些舊活動表單、內部業務小工具，還有串出去的第三方分析外掛，有多久沒徹底盤點權限了？留言提醒身邊管系統的朋友注意這波風暴！</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/iytqiv8zdi55">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://cofacts.tw/article/iytqiv8zdi55</guid>
+      <pubDate>Wed, 09 Dec 2026 03:04:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>🦴 自費 11 萬的「長骨頭骨鬆針」，健保現在直接免費給付（#要符合健保條件才有哦）！</title>
+      <link>https://cofacts.tw/article/31yj186kav6li</link>
+      <description>🦴 自費 11 萬的「長骨頭骨鬆針」，健保現在直接免費給付（#要符合健保條件才有哦）！</description>
+      <content:encoded><![CDATA[<p>🦴 自費 11 萬的「長骨頭骨鬆針」，健保現在直接免費給付（#要符合健保條件才有哦）！</p>
+<p>家裡長輩有嚴重骨質疏鬆的人請注意！以前這支能「長新骨頭」的頂級骨鬆針（#益穩挺），自費一年要花 11 萬元，很多長輩捨不得花錢就不敢打。</p>
+<p>好消息！自2026 年 8 月起健保已經放寬規定，只要 #符合下面三個條件，就能申請健保免費打：</p>
+<p>1. 停經後女性</p>
+<p>2. 骨密度 T 值 ≤ -3.0</p>
+<p>3. 2 年內曾發生以下骨折（脊椎、髖部、手腕或上臂）：</p>
+<p>• 沒治療過：斷了 2 處以上</p>
+<p>• 已經在打針吃藥：治療期間又斷了 1 處，或副作用受不了</p>
+<p>⚠️ 小提醒：1 年內有 #中風或心肌梗塞不適合打這支針。</p>
+<p>趕快分享給家裡的爸媽、阿公阿嬤，別讓健保權益睡著了！</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/31yj186kav6li">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://cofacts.tw/article/31yj186kav6li</guid>
+      <pubDate>Wed, 09 Dec 2026 02:27:18 +0000</pubDate>
+    </item>
+    <item>
       <title>https://www.facebook.com/share/v/1fiof1KCdp/</title>
       <link>https://cofacts.tw/article/3va6waixcwqu6</link>
       <description>https://www.facebook.com/share/v/1fiof1KCdp/</description>
@@ -964,22 +1010,6 @@
       <description>莫生氣</description>
       <content:encoded><![CDATA[<p>莫生氣</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/1le5b1llk5qqd">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
       <guid isPermaLink="false">https://cofacts.tw/article/1le5b1llk5qqd</guid>
-      <pubDate>Tue, 08 Dec 2026 07:22:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>但這是我的個人隱私，怎麼能隨便告訴她呢</title>
-      <link>https://cofacts.tw/article/xdjsld3ov3n0</link>
-      <description>但這是我的個人隱私，怎麼能隨便告訴她呢</description>
-      <content:encoded><![CDATA[<p>但這是我的個人隱私，怎麼能隨便告訴她呢</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/xdjsld3ov3n0">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
-      <guid isPermaLink="false">https://cofacts.tw/article/xdjsld3ov3n0</guid>
-      <pubDate>Tue, 08 Dec 2026 07:22:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>自己的錢還不能有存取的自由了</title>
-      <link>https://cofacts.tw/article/3aq1zz9k61jex</link>
-      <description>自己的錢還不能有存取的自由了</description>
-      <content:encoded><![CDATA[<p>自己的錢還不能有存取的自由了</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/3aq1zz9k61jex">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
-      <guid isPermaLink="false">https://cofacts.tw/article/3aq1zz9k61jex</guid>
       <pubDate>Tue, 08 Dec 2026 07:22:41 +0000</pubDate>
     </item>
   </channel>

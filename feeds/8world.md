@@ -346,6 +346,36 @@ Singapore Police Force
 
 
 ---
+## 澳洲多家知名企业接连遭网络攻击 当局展开调查
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75)
+
+澳大利亚多家知名企业近期接连遭网络攻击，网络安全机构和情报部门正调查。
+
+总检察长罗兰说，AI兴起助长全球网络攻击趋势，可更快发现并利用系统漏洞。
+
+沃尔沃斯两次遇袭，1400万名顾客受影响；澳洲邮政也有客户和员工资料外泄。
+
+Australia investigates spate of cyberattacks on major companies
+
+Several well-known Australian companies have recently been hit by cyberattacks in quick succession, and cybersecurity agencies and intelligence departments are investigating. Attorney-General Mark Dreyfus said the rise of AI is fuelling the global trend of cyberattacks, allowing attackers to identify and exploit system vulnerabilities more quickly. Woolworths was attacked twice, affecting 14 million customers, while customer and employee data was also leaked at Australia Post.
+
+澳大利亚多家知名企业近期接连遭到网络攻击，当地网络安全机构和情报部门正展开调查。
+
+澳洲总检察长罗兰（Michelle Rowland）接受当地媒体九号电视网（Nine Network）访问时指出，这是个全球问题，人工智能的兴起正助长这一趋势。她说，同过去相比，人工智能能够以更快的速度发现并利用网络系统存在的漏洞。
+
+澳洲大型连锁超市沃尔沃斯（Woolworths）昨天（8日）表示，公司在不到一个星期内，遭到两次网络攻击。第一次攻击导致1400万名顾客受影响，相当于澳洲超过一半的人口。
+
+澳洲国营公司澳洲邮政（Australia Post）也在同一天通报发生网络安全事件，导致500万名客户，以及33万5000名现任和前员工的资料外泄。
+
+莫纳什试管婴儿集团（Monash IVF）和云端服务供应商Megaport也在过去一个星期，通报遭到网络攻击。
+
+> 原文出處：[澳洲多家知名企业接连遭网络攻击 当局展开调查](https://www.8world.com/world/australia-becomes-latest-victim-in-global-wave-of-ai-cyberattacks-3364051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全
 
 *2026-12-09*
@@ -680,6 +710,8 @@ Greece and Bahrain announced at the United Nations the launch of the Friends of 
 
 他的表亲早前在众筹平台GoFundMe发起募款活动，协助死者家属渡过难关，短短七天内已筹得逾690万美元（约892万6000新元）。
 
+![华裔厨师遇袭身亡 家属募款七天筹逾890万新元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_7.30.56_pm.png%3Fitok%3D-LQe03tD&q=75)
+
 ![华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_4.jpg%3Fitok%3DQVV9m8oJ&q=75)
 
 ![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
@@ -689,36 +721,6 @@ Greece and Bahrain announced at the United Nations the launch of the Friends of 
 ![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
 
 > 原文出處：[华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://www.8world.com/world/mother-of-teen-involved-in-nyc-subway-assault-claims-daughter-is-innocent-3363796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 澳洲邮政爆网安事件 约500万名客户及逾33万员工资料外泄
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_200847.png%3Fitok%3DJnkfIZ8Y&q=75)
-
-澳大利亚国营公司澳洲邮政。（图：路透社）
-
-澳洲邮政发生网络安全事件，约500万名客户及33万5000名现任和前员工个人资料外泄。
-
-公司称外泄资料不包括银行账户、信用卡、税号、护照或驾驶执照等资料。
-
-澳洲邮政表示事件已受控，邮政业务、产品和服务未受影响。
-
-Cybersecurity breach at Australia Post leaks data of about 5 million customers and more than 335,000 staff
-
-Australia Post has suffered a cybersecurity incident that exposed the personal data of about 5 million customers and 335,000 current and former employees. The company said the leaked data did not include bank account details, credit card information, tax file numbers, passports or driving licences. Australia Post said the incident has been contained, and its postal operations, products and services were not affected.
-
-澳大利亚国营公司澳洲邮政（Australia Post）发生网络安全事件，导致大约500万名客户以及33万5000名现任和前员工的个人资料外泄。
-
-公司表示，外泄的资料不包括银行账户或信用卡资料，也不涉及税务档案号码、护照或驾驶执照等身份识别资料。
-
-公司强调，事件已受到控制，邮政业务、产品及服务都未受到影响。
-
-澳洲近期发生一系列涉及大型企业的网络安全事件。较早前，云端服务平台Megaport和连锁超市巨头伍尔沃斯集团（Woolworths Group）也发生资料外泄事件，莫纳什试管婴儿集团（Monash IVF）则遭遇网络攻击。
-
-> 原文出處：[澳洲邮政爆网安事件 约500万名客户及逾33万员工资料外泄](https://www.8world.com/world/australia-post-3363761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1128,33 +1130,27 @@ Robert Downey Jr. 7日现身伦敦粉丝活动，与新片《复仇者联盟：�
 
 
 ---
-## NewJeans合体回归梦碎！未来分三路发展
+## 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_jk-zone_newjeans-futire-plans-confirmed.jpeg%3Fitok%3DpLbBEeU3&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3D9cCm_C7U&q=60)
 
-（综合讯）韩国人气女团 NewJeans 经历与经纪公司ADOR的合约风波后，未来发展方向终于曝光，但粉丝期待的完整团体回归恐怕暂时无法实现。
+（综合讯） 曾参演多部本地电视剧的台湾男星李博翔，与歌手王欣晨低调交往近5年，如今却爆出疑似劈腿风波。
 
-ADOR 今天（8日）公布成员未来活动安排，4名成员将分成不同方向发展：
+据台湾《镜周刊》报道，李博翔被直击在11月27日接近中午时分，与女友王欣晨一同现身台北内湖，两人提着大包小包前往停车处取车。随后，李博翔开车载女友前往松隆路一带的地下停车场，两人之后分别驾车离开，各自展开行程。
 
-Haerin与Hyein将以双人组合形式延续NewJeans名义，积极筹备新专辑，预计2027年上半年回归。
+李博翔独自开车往基隆方向行驶，并在一处山庄入口附近停留，随后一名神秘女子坐上副驾驶座，两人随即驱车离开。
 
-Hanni正式朝个人歌手方向发展，推出个人音乐作品。
+李博翔接着将车开进附近的汽车旅馆，两人停留约68分钟后才离开。随后，他开车返回台北市区，并在金山南路一带靠边停车，两人被拍到在车内亲吻等亲密互动。数分钟后，女子下车，李博翔则独自驾车离去。
 
-Minji则将转战戏剧领域，目前ADOR正与她商讨演戏及相关合作机会。
+针对接连爆出的偷吃传闻， 李博翔至截稿为止未作出回应。
 
-据悉，Haerin与Hyein已经投入新专辑筹备工作，不仅参与海外歌曲创作营，也从专辑企划初期便参与制作。
+现年37岁的李博翔，父亲是马来西亚华裔，母亲是台湾人。他17岁便踏入演艺圈，早年以拍摄广告起家，之后转往儿童节目发展，再从儿童节目哥哥转型为演员。
 
-回顾NewJeans的合约风波，成员曾于2024年宣布解除专属合约，随后ADOR提起诉讼。法院于2025年10月判定双方合约仍然有效，之后成员陆续回归公司。不过，Danielle于同年12月遭ADOR终止专属合约，原本的5人阵容正式瓦解。
+李博翔也曾来新加坡发展演艺事业，参演《浴水重生》、《密宅》、《攻星计》及《谢谢你出现在我的行程里》等多部本地电视剧，相信本地观众对他并不陌生。
 
-尽管未来成员将各自发展，ADOR表示仍对NewJeans日后以团体名义重新合体持开放态度，并承诺支持成员的个人事业。不过，目前尚未公布完整团体回归的具体时间。
-
-![NewJeans出道合约再掀争议！疑删未成年保障条款，AI声音授权成焦点](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F07%2F20261107_ent_newjeans_01.jpg%3Fitok%3DlGLrVmJY&q=75)
-
-![NewJeans私下合体了？ Danielle晒“5人出游照”、Hyein喊“姐姐”掀疯猜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_newjeans-danielle_01.jpg%3Fitok%3DzPsISkfG&q=75)
-
-![NewJeans 同框庆祝4周年少一人！Danielle吐心声：光总会再照进来](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F22%2F20260722_ent_newjeans.jpg%3Fitok%3DdtQvaOD7&q=75)
+更新：李博翔稍早透过IG限时动态，回应了偷吃传闻。点击阅读 报道 。
 
 ---
 
@@ -1166,147 +1162,39 @@ Minji则将转战戏剧领域，目前ADOR正与她商讨演戏及相关合作�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[NewJeans合体回归梦碎！未来分三路发展](https://www.8world.com/jk-zone/newjeans-futire-plans-confirmed-3363556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://www.8world.com/e-news/taiwan-actor-danny-lee-singapore-dramas-suspected-cheating-girlfriend-motel-3364061)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 骆思卫、刘佳慧专访 听光影背后的新生代音符
+## 意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
 
-*2026-12-07*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75)
 
-从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
+意大利经典甜点融入亚洲风味，会碰撞出怎样的味觉惊喜？位于ION Orchard的Prada Caffè于本月携手国际知名甜点师Louisa Lim，以意大利甜点传统为基础，融合法式糕点技艺与亚洲饮食元素，推出两款独家限定甜点，为年末佳节增添别具一格的甜蜜滋味。
 
-而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
+此次合作以意大利百年糕点品牌Marchesi 1824甜点艺术总监Diego Crosara研发的食谱为创作起点。Louisa Lim凭借对风味、技法与口感的独到见解，重新演绎甜点配方，打造荞麦茶提拉米苏（Sobacha Tiramisu）及抹茶开心果甜点（Matcha & Pistachio），两款甜点将于12月至2027年1月期间供应。
 
-32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_02.jpg%3Fitok%3DjRUCxEf_&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
+荞麦茶提拉米苏为意大利经典甜点赋予崭新面貌，在保留熟悉风味的同时，融入荞麦茶温润的烘烤香气与坚果芬芳，与浓郁的咖啡香相互呼应。碧根果增添酥脆口感，轻盈的荞麦茶打发甘纳许则丰富了甜点的层次，在熟悉与新鲜感之间取得微妙平衡。
 
-回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
+另一款抹茶开心果甜点，巧妙结合抹茶的淡雅苦韵与伊朗开心果的浓郁醇香。抹茶海绵蛋糕及打发甘纳许突显茶叶质朴的风味，搭配轻盈细腻的开心果香缇奶油，让茶香与坚果香交织，呈现丰富而不失细致的味觉层次。
 
-“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
+曾于2023年获选为“亚洲最佳甜点师”的Louisa Lim，毕业于巴黎蓝带厨艺学院，并曾在法国多家餐厅磨炼厨艺。回到新加坡后，她在高级餐厅Odette与主厨Julien Royer紧密合作，带领甜点团队，将法式糕点技艺与亚洲食材结合，并从咸食料理的烹调手法汲取灵感，逐渐形成细腻、精准且讲究平衡的个人风格。
 
-中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
+如今，她通过个人甜点空间LOULOUCA进一步展现创作理念。这里以“甜点艺廊”为概念，白天供应精心制作的蛋糕与糕点，入夜后则以盘式甜点为主角，带领食客探索不同风味与口感的组合。她也于2026年荣获国际甜点组织Relais Desserts颁发的国际甜点师卓越奖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
+对Louisa Lim而言，甜点不仅是味觉享受，也是承载记忆、情感与文化的媒介。此次与Prada Caffè的合作，正是意大利饮食传承与当代亚洲美学的一场对话，让食客在熟悉的甜蜜滋味中发现新的惊喜。
 
-骆思卫（右）和华乐团演奏家（图：受访者IG）
+地点： ION Orchard, #02-15（Prada店内） 时间： 每日12pm-9pm
 
-后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
+![Prada Caffè 2026圣诞系列登场！意式经典甜点打造节日仪式感](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F20261028_ls_prada-caffe-holiday-2026_01_0.jpg%3Fitok%3DnApokLZa&q=75)
 
-“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
-
-Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
-
-然而，当兴趣成为职业，现实远比想象中复杂。
-
-“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
-
-毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
-
-直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
-
-骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
-
-刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
-
-为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
-
-随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
-
-“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
-
-Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
-
-“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
-
-两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
-
-两人相识于奥地利音乐工作坊（图：受访者提供）
-
-除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
-
-他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
-
-Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
-
-明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
-
-骆思卫（右）录制演奏家音乐（图：受访者提供）
-
-“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
-
-因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
-
-进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
-
-刘佳慧（左）和乐团演奏家（图：受访者IG）
-
-Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
-
-“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
-
-还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
-
-当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
-
-从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
-
-“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
-
-Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
-
-骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
-
-而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
-
-另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
-
-从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
-
-刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
-
-当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
-
-Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
-
-“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=65)
-
-骆思卫（左）回到母校录音（图：受访者提供）
-
-Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
-
-“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
-
-在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
-
-这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
+![在Prada Caffè吃意式冰淇淋，可以很有仪式感](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_prada-caffe-gelato_01.png%3Fitok%3DWNWtKBaX&q=75)
 
 ---
 
@@ -1318,61 +1206,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 在一个数码时代，我们还需要圣诞老人吗？
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
-
-过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
-
-正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg%3Fitok%3DW7QB6lSx&q=75)
-
-数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
-
-然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
-
-今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
-
-因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg%3Fitok%3DkuffJLIT&q=75)
-
-人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
-
-圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
-
-或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
-
-因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
-
-只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
-
-![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
-
-![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
-
-![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://www.8world.com/food/prada-caffe-x-louisa-lim-two-reimagined-desserts-3364081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1425,6 +1259,42 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DAEn89ZNd&q=75)
+
+（综合讯）曾参演多部本地电视剧的台湾男星李博翔， 近日遭台湾媒体直击载神秘女子前往汽车旅馆 ，两人还被拍到在车内亲吻，掀起劈腿疑云。
+
+对此，李博翔今天（9日）透过IG限时动态发声，透露自己与交往近5年的歌手王欣晨早已分手，并反击：“全世界都知道我们分手了，就你不知道。”
+
+李博翔稍早发了黑底白字贴文，写道：“不需证明什么……我们还是朋友……”接着直言：“全世界都知道我们分手了，就你不知道……写跟小三一样。”他还附上多个小丑及笑哭表情符号，反击台媒报道。
+
+据台湾《镜周刊》报道，李博翔11月27日被拍到先与王欣晨见面，随后开车接送另一名神秘女子，并前往汽车旅馆停留约68分钟。两人离开后，还被直击在车内亲吻。当天晚些时候，李博翔又现身台北内湖陪王欣晨吃晚餐，一天之内先后与两名女子见面，引发外界对其感情状况的揣测。
+
+据早前媒体报道， 王欣晨于2022年被媒体拍到与李博翔约会后，双方透过经纪人正式认爱，之后也曾一同接受媒体访问。
+
+交往满3周年时，两人还曾计划合资创业，开设甜点咖啡厅及推出保养品牌。李博翔更一度承诺，若创业有成便会向王欣晨求婚，当时让不少人看好这段恋情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_3.jpg%3Fitok%3DOPivlS_-&q=75)
+
+![曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DWgPTRSE4&q=60)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1604,53 +1474,45 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 
 ---
-## 发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人
+## 在一个数码时代，我们还需要圣诞老人吗？
 
-*2026-12-08*
+*2026-12-07*
 
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
 
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_liu-yifei-donates-to-new-york-slain-chef-family.jpeg%3Fitok%3D3LmBWM_j&q=75)
+正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
 
-Liu Yifei mourns Chinese chef killed in New York, donates US$60,000 to help his family
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg%3Fitok%3DW7QB6lSx&q=75)
 
-Liu Yifei posted a tribute on Dec 8 over the killing of Chinese chef Liang Jiecai in New York, saying she was angry and heartbroken, and donated US$60,000 (about S$77,588) to help his family through the ordeal. In her post, Liu said Liang had worked hard all his life before tragedy struck suddenly, and called on society to support one another when others fall into hardship, providing practical help through collective action. Liang moved to the United States in 2022 and worked as a chef at a Cantonese restaurant in New York. He was attacked while taking the subway home after work, suffered severe head injuries, and died on Dec 4 after undergoing surgery in hospital.
+数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
 
-刘亦菲8日就纽约华裔厨师梁杰财遇害事件发文悼念，表示愤怒与心痛，并捐出6万美元（约7万7588新元）协助家属度过难关。
+然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
 
-刘亦菲在文中称，梁杰财一生勤奋却突遭不幸，呼吁社会在他人陷入困境时彼此扶持，以团结行动提供实际帮助。
+今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
 
-梁杰财于2022年移居美国，在纽约一家粤菜餐馆任厨师；他下班搭地铁回家途中遇袭，头部重创，送院手术后于12月4日离世。
+因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
 
-（综合讯）拥有美国籍的刘亦菲近日因纽约华裔厨师梁杰财遇害事件引起关注。事发后，她迟迟未公开表态，遭部分网民涌入社交平台留言要求回应。刘亦菲今天（8日）终于发文悼念死者，除了表达对家属的支持，更捐出6万美元（约7万7588新元），希望实际帮助受害者家人度过难关。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg%3Fitok%3DkuffJLIT&q=75)
 
-刘亦菲在微博发文表示，得知事件后感到愤怒与心痛，并提到梁杰财一生勤奋，只希望为自己所爱的人提供更好的生活，如今却遭遇不幸，令人难以接受。她也感慨，这个世界不应该辜负每一位努力生活的人，呼吁社会在有人陷入困境时彼此扶持，以团结的力量伸出援手。
+人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
 
-文末，她特别向梁杰财致意，写下：“永远怀念Jacky（梁杰财），我们的心与他的家人同在。”
+圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
 
-梁杰财于2022年移居美国，在纽约一家粤菜餐馆担任厨师。事发当晚，他下班后搭乘地铁回家，途中遭人袭击，头部重创，送院接受紧急手术后，最终于12月4日不幸离世。事件曝光后引起外界广泛关注。
+或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
 
-![刘亦菲晒零滤镜生图，素颜获网友大赞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F202261110_ent_liu-yifei_01.jpg%3Fitok%3DHA2WXs8t&q=75)
+因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
 
-中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”
+只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
 
-![中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ls_vogue_dilireba.jpg%3Fitok%3DRgNBdZSR&q=75)
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
 
-网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？
+![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
 
-![网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_liu-yi-fei_01_0.jpg%3Fitok%3DgGofpauf&q=75)
-
-刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！
-
-![刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ent_liu-yifei.jpg%3Fitok%3DLYIOgxwJ&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
 
 ---
 
@@ -1662,89 +1524,7 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人](https://www.8world.com/e-news/liu-yifei-donates-to-new-york-slain-chef-family-3363791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_tian-xiwei-sues-hater-demands-on-camera-apology.jpeg%3Fitok%3Dyi4jFQaE&q=75)
-
-（综合讯）中国女星田曦薇近日对多次恶意抹黑她的网民采取法律行动，相关名誉权案件于今天（8日）在福建闽侯县人民法院开庭。除了要求对方删除侵权内容、公开道歉及赔偿损失，她更提出特别要求，必须由被告本人露脸拍摄道歉视频，并将道歉声明置顶30天。
-
-据报道，一名网民长期在微博账号发布多篇贬损田曦薇的言论。田曦薇团队决定提告，要求对方在个人微博主页公开道歉，除了发布亲笔签名及捺印的声明，还必须亲自出镜录制道歉视频，连续发布至少30天，相关内容也须经过田曦薇及法官审核。
-
-赔偿方面，田曦薇要求对方支付5万人民币（约9698新元）精神损害抚慰金，以及1.01万人民币（约1959新元）元维权合理开支。
-
-根据中国《民法典》，道歉方式应与原本侵权言论的传播范围相当。由于对方是在公开社交平台发布言论，因此要求通过相同渠道出镜道歉，不过最终仍须由法官根据侵权情节及影响范围判断。
-
-由于被告目前下落不明，法院已采取公告送达方式，公告满30天后即视为送达。若被告届时仍未出庭，案件仍可能进行缺席审判。事实上，田曦薇团队此前曾公开71名黑粉名单，并积极搜集证据维护权益，这次进一步要求对方亲自露脸道歉，再度引起关注。
-
-![田曦薇遭私生粉围堵推倒！狼狈单手撑地仍被狂拍，经纪公司怒发声](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_tian-xiwei.jpg%3Fitok%3DDzA4-PzU&q=75)
-
-![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
-
-![张凌赫、田曦薇深夜散步撒糖？网友揪出“暧昧线索”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DFu6XN9aE&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！](https://www.8world.com/e-news/tian-xiwei-sues-hater-demands-on-camera-apology-3363786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 金刚移居广州 AI兴起影响影视行业，认了拍戏机会减少
-
-*2026-12-08*
-
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_king-kong-moves-to-guangzhou.png%3Fitok%3D50VanJFQ&q=75)
-
-King Kong moves to Guangzhou, says AI boom has reduced acting opportunities
-
-While attending the second Taiwan "Star Motion Cup Celebrity Pickleball" charity tournament in 2026, King Kong revealed that he is currently living in Guangzhou, that he has fewer work opportunities than before, and that most of his income now comes from commercial performances. On his love life, he said he has been single for more than three years since splitting up with Xiao Xian and that the two have not been in contact; for now, he is taking a let-it-happen approach to romance and is not actively looking for a partner. Speaking about what he looks for in a partner, King Kong said he is not considering someone from the entertainment industry for the time being and will leave love to fate; as for Xiao Tiantian (Zhang Keyun), the two are still in touch and remain friends in private.
-
-金刚出席2026年第2届台湾“星动杯明星匹克球”公益赛时透露，自己现阶段在广州生活，工作机会较以往减少，收入主要来自商业演出。
-
-感情上，金刚表示与小娴分手后已超过3年单身，双方没有再联络；他现阶段对恋爱抱持顺其自然的态度，暂无积极寻觅另一半。
-
-谈及择偶条件，金刚说未来暂不考虑圈内人，感情随缘就好；至于小甜甜（张可昀），两人目前仍有联系，私下维持朋友关系。
-
-（综合讯）金刚近日出席2026年第2届台湾“星动杯明星匹克球”公益赛时，透露自己现阶段在广州生活，工作机会不如以往，收入主要来自商业演出。
-
-感情方面，金刚表示与小娴分手后便没有再联络，至今单身超过3年。他坦言现在对恋爱抱着顺其自然的态度，有时觉得一个人生活也不错，暂时没有积极寻找另一半的打算。
-
-谈到择偶条件，金刚透露未来暂时不考虑圈内人，希望感情能够随缘发展。另外，他与小甜甜（张可昀）至今仍保持联系，私下依然是好友。
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[金刚移居广州 AI兴起影响影视行业，认了拍戏机会减少](https://www.8world.com/e-news/king-kong-moves-to-guangzhou-3363746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1937,6 +1717,104 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人
+
+*2026-12-08*
+
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_liu-yifei-donates-to-new-york-slain-chef-family.jpeg%3Fitok%3D3LmBWM_j&q=75)
+
+Liu Yifei mourns Chinese chef killed in New York, donates US$60,000 to help his family
+
+Liu Yifei posted a tribute on Dec 8 over the killing of Chinese chef Liang Jiecai in New York, saying she was angry and heartbroken, and donated US$60,000 (about S$77,588) to help his family through the ordeal. In her post, Liu said Liang had worked hard all his life before tragedy struck suddenly, and called on society to support one another when others fall into hardship, providing practical help through collective action. Liang moved to the United States in 2022 and worked as a chef at a Cantonese restaurant in New York. He was attacked while taking the subway home after work, suffered severe head injuries, and died on Dec 4 after undergoing surgery in hospital.
+
+刘亦菲8日就纽约华裔厨师梁杰财遇害事件发文悼念，表示愤怒与心痛，并捐出6万美元（约7万7588新元）协助家属度过难关。
+
+刘亦菲在文中称，梁杰财一生勤奋却突遭不幸，呼吁社会在他人陷入困境时彼此扶持，以团结行动提供实际帮助。
+
+梁杰财于2022年移居美国，在纽约一家粤菜餐馆任厨师；他下班搭地铁回家途中遇袭，头部重创，送院手术后于12月4日离世。
+
+（综合讯）拥有美国籍的刘亦菲近日因纽约华裔厨师梁杰财遇害事件引起关注。事发后，她迟迟未公开表态，遭部分网民涌入社交平台留言要求回应。刘亦菲今天（8日）终于发文悼念死者，除了表达对家属的支持，更捐出6万美元（约7万7588新元），希望实际帮助受害者家人度过难关。
+
+刘亦菲在微博发文表示，得知事件后感到愤怒与心痛，并提到梁杰财一生勤奋，只希望为自己所爱的人提供更好的生活，如今却遭遇不幸，令人难以接受。她也感慨，这个世界不应该辜负每一位努力生活的人，呼吁社会在有人陷入困境时彼此扶持，以团结的力量伸出援手。
+
+文末，她特别向梁杰财致意，写下：“永远怀念Jacky（梁杰财），我们的心与他的家人同在。”
+
+梁杰财于2022年移居美国，在纽约一家粤菜餐馆担任厨师。事发当晚，他下班后搭乘地铁回家，途中遭人袭击，头部重创，送院接受紧急手术后，最终于12月4日不幸离世。事件曝光后引起外界广泛关注。
+
+![刘亦菲晒零滤镜生图，素颜获网友大赞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F202261110_ent_liu-yifei_01.jpg%3Fitok%3DHA2WXs8t&q=75)
+
+中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”
+
+![中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ls_vogue_dilireba.jpg%3Fitok%3DRgNBdZSR&q=75)
+
+网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？
+
+![网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_liu-yi-fei_01_0.jpg%3Fitok%3DgGofpauf&q=75)
+
+刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！
+
+![刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ent_liu-yifei.jpg%3Fitok%3DLYIOgxwJ&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人](https://www.8world.com/e-news/liu-yifei-donates-to-new-york-slain-chef-family-3363791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_tian-xiwei-sues-hater-demands-on-camera-apology.jpeg%3Fitok%3Dyi4jFQaE&q=75)
+
+（综合讯）中国女星田曦薇近日对多次恶意抹黑她的网民采取法律行动，相关名誉权案件于今天（8日）在福建闽侯县人民法院开庭。除了要求对方删除侵权内容、公开道歉及赔偿损失，她更提出特别要求，必须由被告本人露脸拍摄道歉视频，并将道歉声明置顶30天。
+
+据报道，一名网民长期在微博账号发布多篇贬损田曦薇的言论。田曦薇团队决定提告，要求对方在个人微博主页公开道歉，除了发布亲笔签名及捺印的声明，还必须亲自出镜录制道歉视频，连续发布至少30天，相关内容也须经过田曦薇及法官审核。
+
+赔偿方面，田曦薇要求对方支付5万人民币（约9698新元）精神损害抚慰金，以及1.01万人民币（约1959新元）元维权合理开支。
+
+根据中国《民法典》，道歉方式应与原本侵权言论的传播范围相当。由于对方是在公开社交平台发布言论，因此要求通过相同渠道出镜道歉，不过最终仍须由法官根据侵权情节及影响范围判断。
+
+由于被告目前下落不明，法院已采取公告送达方式，公告满30天后即视为送达。若被告届时仍未出庭，案件仍可能进行缺席审判。事实上，田曦薇团队此前曾公开71名黑粉名单，并积极搜集证据维护权益，这次进一步要求对方亲自露脸道歉，再度引起关注。
+
+![田曦薇遭私生粉围堵推倒！狼狈单手撑地仍被狂拍，经纪公司怒发声](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_tian-xiwei.jpg%3Fitok%3DDzA4-PzU&q=75)
+
+![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
+
+![张凌赫、田曦薇深夜散步撒糖？网友揪出“暧昧线索”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DFu6XN9aE&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！](https://www.8world.com/e-news/tian-xiwei-sues-hater-demands-on-camera-apology-3363786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2155,6 +2033,70 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## en王翊恩2027年1月来新开唱！
+
+*2026-12-06*
+
+中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
+
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
+
+华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
+
+“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
+
+en Wang Yien to perform in Singapore in January 2027
+
+Chinese singer en Wang Yien will meet fans in Singapore as part of his new LISTEN world tour.
+
+The Singapore stop is set for 6pm on Sunday, Jan 24, 2027, at the Resorts World Sentosa Convention Centre.
+
+The tour follows his Hello, en World Tour and will trace his growth and creative journey through music.
+
+中国歌手en王翊恩将带着全新“LISTEN”世界巡回演唱会来新加坡与歌迷见面。
+
+新加坡站定于2027年1月24日（星期日）6pm，在圣淘沙名胜世界会议中心举行。
+
+这轮巡演承接“你好，en世界巡回演唱会”，将通过音乐呈现王翊恩的成长与创作历程。
+
+中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！
+
+继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。
+
+这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。
+
+对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。
+
+演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。
+
+en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
+
+2027年1月24日（星期日）6pm圣淘沙名胜世界会议中心
+
+王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气
+
+![王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2464,56 +2406,6 @@ Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Ch
 
 
 ---
-## 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
-
-*2026-12-07*
-
-人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！你的第一反应是：A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。解析选A：高度自律的“掌控型人格”手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。选B：自带边界的“松弛感哲学家”你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DfisOC929&q=75)
-
-人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！
-
-A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。
-
-B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。
-
-手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。
-
-你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。
-
-天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。
-
-你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。
-
-你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。
-
-这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
-
-![什么时候为手机充电，暴露了你的真实个性！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F20261012_ls_lifetips_quiz-when-will-you-charge-your-handphone_01.jpg%3Fitok%3DeJ4kk-rk&q=75)
-
-![一家人气新餐厅开张了，你会……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75)
-
-![从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75)
-
-![如果世界只剩下黑与白，你会站在哪一块领土？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_lifetips_quiz-black-or-white.png%3Fitok%3D139Ni4Rv&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
 
 *2026-12-07*
@@ -2758,6 +2650,158 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
+## 骆思卫、刘佳慧专访 听光影背后的新生代音符
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
+
+从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
+
+而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
+
+32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
+
+回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
+
+“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
+
+中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
+
+骆思卫（右）和华乐团演奏家（图：受访者IG）
+
+后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
+
+“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
+
+Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
+
+然而，当兴趣成为职业，现实远比想象中复杂。
+
+“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
+
+毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
+
+直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
+
+骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
+
+刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
+
+为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
+
+随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
+
+“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
+
+Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
+
+“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
+
+两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
+
+两人相识于奥地利音乐工作坊（图：受访者提供）
+
+除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
+
+他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
+
+Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
+
+明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
+
+骆思卫（右）录制演奏家音乐（图：受访者提供）
+
+“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
+
+因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
+
+进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
+
+刘佳慧（左）和乐团演奏家（图：受访者IG）
+
+Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
+
+“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
+
+还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
+
+当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
+
+从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
+
+“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
+
+Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
+
+骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
+
+而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
+
+另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
+
+从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
+
+刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
+
+当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
+
+Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
+
+“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=65)
+
+骆思卫（左）回到母校录音（图：受访者提供）
+
+Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
+
+“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
+
+在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
+
+这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
 *2026-12-07*
@@ -2999,66 +3043,6 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[10年自愈重获新生，告别巅峰执念 陈松伶在张铎的宠爱中重新绽放](https://www.8world.com/people/adia-chan-starts-a-new-life-3353956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力
-
-*2026-11-26*
-
-谁说Cosplay（角色扮演）只是年轻人的专利？65岁的Patricia林金明不仅爱打扮，还会穿上华丽战甲拿长剑，在舞台上大展身手！玩Cosplay长达12年的她，越玩越起劲，笑称：“跟年轻人去活动一下，感觉自己更年轻、更有活力！”Patricia昨晚（25日）与新加坡角色扮演俱乐部创办人之一Stephanie罗宛菁一同登上CAPITAL 958《城市夜派对》，接受DJ碧琳和建斌访问，分享自己不受年龄限制、勇敢追求兴趣的故事。孩子长大后追梦Patricia是一名专业化妆师，向来热爱打扮和挑战不同造型。年轻时的她并没有接触Cosplay，直到孩子长大后，才在2014年正式踏入Cosplay世界，有更多时间投入自己的兴趣。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DI-6FAIku&q=75)
-
-谁说Cosplay（角色扮演）只是年轻人的专利？
-
-65岁的Patricia林金明不仅爱打扮，还会穿上华丽战甲拿长剑，在舞台上大展身手！玩Cosplay长达12年的她，越玩越起劲，笑称：“跟年轻人去活动一下，感觉自己更年轻、更有活力！”
-
-Patricia昨晚（25日）与新加坡角色扮演俱乐部创办人之一Stephanie罗宛菁一同登上CAPITAL 958《城市夜派对》，接受DJ碧琳和建斌访问，分享自己不受年龄限制、勇敢追求兴趣的故事。
-
-Patricia是一名专业化妆师，向来热爱打扮和挑战不同造型。年轻时的她并没有接触Cosplay，直到孩子长大后，才在2014年正式踏入Cosplay世界，有更多时间投入自己的兴趣。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim1.jpg%3Fitok%3DSOl5Fjfi&q=75)
-
-她从简单角色开始尝试，逐渐挑战更复杂的造型和舞台演出。其中令人印象深刻的，是她在2017年化身“Wonder Woman”的母亲Queen Hippolyta，穿上华丽战甲，手持长剑和盾牌，霸气十足！
-
-Patricia透露，这套战甲必须特别订制，光是穿戴装备和化妆，就得花上一两小时。尽管盔甲沉重，她却乐在其中说：“如果喜欢就不觉得重，开心嘛！穿起来感觉很帅！”
-
-她的Cosplay可不只是摆姿势、拍美照，还得练习武打动作展现角色特征！Stephanie节目上透露，Ptricia即使穿着沉重盔甲，仍认真参与武打排练，不怕苦也不喊累，还会发挥专业化妆师的所长，帮团队成员检查妆容。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim3.jpeg%3Fitok%3DK99nN4fg&q=75)
-
-Stephanie坦言，40岁以上的Cosplayer在新加坡属少数。但Patricia从不觉得年龄是阻碍。她坦言，身边不少同龄朋友起初不理解她为何热衷Cosplay，但看到她精心打造的服装和角色后，反而羡慕不已，甚至想加入。
-
-“我想要轻松一下、放开自己，跟年轻人去活动一下，感觉自己更年轻、更有活力。”
-
-她也认为，Cosplay让自己越来越有自信，两个儿子更以妈妈是Cosplayer为傲，还会骄傲地向朋友介绍妈妈的特别爱好，其中爱绘画的儿子也会把她的Cosplay造型画出来。
-
-接下来，Patricia将现身新加坡首届大型游戏娱乐盛会 Game On, Dreamers!（G.O.D） ，在活动的Cosplay比赛中挑战电子游戏《鸣潮》角色“绯雪”，与来自东南亚逾10名Cosplay爱好者较劲。
-
-面对即将到来的活动，她直言毫无压力，反而十分期待：“因为兴趣，你不会觉得压力的，你觉得很好玩，很兴奋！”
-
-她也鼓励年长朋友多走出家门，尝试新事物：“不要一直躲在家里胡思乱想，多走动、多运动，对身体很好。”
-
-结合电竞对决、Cosplay、街机游戏和电音派对的Game On, Dreamers!（G.O.D）将于12月11日至13日，在滨海湾金沙会展中心举行。 想一睹这位65岁Cosplayer的风采，或对角色扮演感兴趣的朋友，不妨到场支持和与她交流，感受她对Cosplay的热情！
-
-Game On, Dreamers!（G.O.D） 日期：12月11日至13日 时间：10am – 10pm 地点：滨海湾金沙会展中心B2 Hall D, E, F 官网： www.gameondreamers.com
-
-![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://www.8world.com/people/65-year-old-makeup-artist-cosplayer-3352126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

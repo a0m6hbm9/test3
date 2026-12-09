@@ -8,6 +8,16 @@ Microsoft president Brad Smith says the world should not wait for "something tru
 
 
 ---
+## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+
+*2026-12-09*
+
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+
+> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 *2026-12-09*
@@ -38,16 +48,6 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## Burnham's Man City disclosures held up by fears of missing meetings
-
-*2026-12-08*
-
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
-
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
 
 *2026-12-08*
@@ -65,6 +65,16 @@ President Trump has posted several AI-generated images of a proposed promenade i
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Burnham's Man City disclosures held up by fears of missing meetings
+
+*2026-12-08*
+
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
+
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,13 +98,13 @@ The watchdog says it has banned social media posts promoting AI revision tools t
 
 
 ---
-## Thousands involved in online drug rape networks, says National Crime Agency
+## Woman dies after brick thrown at bus on Teesside
 
 *2026-12-08*
 
-The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 
-> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,16 +115,6 @@ The operation has led to hundreds of global online networks being identified and
 Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
 
 > 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Woman dies after brick thrown at bus on Teesside
-
-*2026-12-08*
-
-The 69-year-old was struck as the vehicle went by on Saturday night, police say.
-
-> 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,16 @@ Manchester United's Champions League game passes off without incident but they a
 
 
 ---
+## Thousands involved in online drug rape networks, says National Crime Agency
+
+*2026-12-08*
+
+The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+
+> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Prince William serves beers at Christmas market in Birmingham
 
 *2026-12-08*
@@ -208,16 +218,6 @@ Tech giants have urged organisations to beef up cyber-security measures over fea
 
 
 ---
-## Batman and Daredevil comic book author Frank Miller dies at 69
-
-*2026-12-08*
-
-Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
-
-> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## MPs approve initial £3bn to begin revamp of Parliament
 
 *2026-12-08*
@@ -228,6 +228,16 @@ A decision on plans for a longer-term, more expensive restoration of Parliament 
 
 
 ---
+## Batman and Daredevil comic book author Frank Miller dies at 69
+
+*2026-12-08*
+
+Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
+
+> 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Neglect arrests after child's body found in pond
 
 *2026-12-08*
@@ -235,16 +245,6 @@ A decision on plans for a longer-term, more expensive restoration of Parliament 
 A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
 
 > 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Lauren Laverne to step down as Desert Island Discs host
-
-*2026-12-08*
-
-After eight years as presenter, she is due to host her last edition on 20 December.
-
-> 原文出處：[Lauren Laverne to step down as Desert Island Discs host](https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

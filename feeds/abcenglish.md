@@ -1,30 +1,60 @@
+## Breaking: Emergency warning issued for bushfire in Sydney's south-west
+
+*2026-12-09｜Chantelle Al-Khouri*
+
+Residents have been told to seek shelter in a solid structure such as a house, and to protect themselves from the approaching fire.
+
+> 原文出處：[Breaking: Emergency warning issued for bushfire in Sydney's south-west](https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Alan Jones trial shown dozens of explicit texts sent to alleged victim
+
+*2026-12-09｜Isobel Roe*
+
+The Crown has revealed more than 30 text messages sent by the broadcaster to one of the complainants in its closing address of Mr Jones's indecent assault and sexual touching trial.
+
+> 原文出處：[Alan Jones trial shown dozens of explicit texts sent to alleged victim](https://www.abc.net.au/news/2026-12-09/nsw-sydney-alan-jones-trial-shown-explicit-messages-/107478728)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man allegedly attacks two WA police officers, leaving one unconscious
+
+*2026-12-09｜Esse Deves*
+
+Selwyn Murray, 34, is charged with two counts of aggravated assault on public officers and will face court later today.
+
+> 原文出處：[Man allegedly attacks two WA police officers, leaving one unconscious](https://www.abc.net.au/news/2026-12-09/wa-man-fitzroy-crossing-alleged-assault-police-officers/107479056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Subway security ramped up in NYC after fatal attack on chef
 
 *2026-12-09*
 
-New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Jie Cai Liang.
+New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Liang Jie Cai.
 
 > 原文出處：[Subway security ramped up in NYC after fatal attack on chef](https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Australia Day stoush erupts between Melbourne lord mayor and Wilson government
+## Premier Jess Wilson says City of Melbourne 'out of their lane' on Australia Day date
 
 *2026-12-09｜Richard Willingham*
 
-Premier Jess Wilson accuses the City of Melbourne of straying "out of their lane", after the council reaffirmed its position to advocate for a change to the date of Australia Day.
+Victoria's attorney-general declares Melbourne's Lord Mayor Nick Reece is "not fit" to hold the office, after the City of Melbourne passed a motion calling for Australia Day to be moved from January 26.
 
-> 原文出處：[Australia Day stoush erupts between Melbourne lord mayor and Wilson government](https://www.abc.net.au/news/2026-12-09/attorney-general-declares-melbourne-mayor-unfit-for-office/107478532)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Premier Jess Wilson says City of Melbourne 'out of their lane' on Australia Day date](https://www.abc.net.au/news/2026-12-09/attorney-general-declares-melbourne-mayor-unfit-for-office/107478532)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Plans unveiled to return tower from 'disgrace' to Canberra icon
+## Canberra tower viewed as 'embarrassment' to be redeveloped
 
 *2026-12-09｜Madeleine Rojahn*
 
-It's hoped new plans for a Telstra Tower visitor experience will help the landmark again attract thousands of visitors, as it did before being closed down.
+It is hoped new plans for a Telstra Tower visitor experience will help the landmark again attract thousands of visitors, as it did before being closed down.
 
-> 原文出處：[Plans unveiled to return tower from 'disgrace' to Canberra icon](https://www.abc.net.au/news/2026-12-09/telstra-tower-visitor-experience-plans-unveiled-/107478142)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Canberra tower viewed as 'embarrassment' to be redeveloped](https://www.abc.net.au/news/2026-12-09/telstra-tower-visitor-experience-plans-unveiled-/107478142)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -38,23 +68,23 @@ Australian documentaries, true crime fodder, inclusive comedy, and more are stre
 
 
 ---
-## Live: Cummins wins crucial toss as Australia bats first against New Zealand
+## Live: Test debutant thrown into deep end after early New Zealand wicket
 
 *2026-12-09｜Chris De Silva and Simon Smale*
 
 Pat Cummins wins the toss and elects to bat first in sweltering Perth heat, with Jack Clayton and Corey Rocchiccioli set for debuts as Australia and New Zealand meet in the first Test of the summer. Follow live.
 
-> 原文出處：[Live: Cummins wins crucial toss as Australia bats first against New Zealand](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Test debutant thrown into deep end after early New Zealand wicket](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Australia Post chief says there was total transparency after hack
+## Possible Australia Post victims come forward after cyber attack
 
 *2026-12-09｜Lucy Carter and Matt Martino*
 
-Attorney-General Michelle Rowland says she learned of an Australia Post cyber attack through the media, after 5 million customers' details and staff information were breached on Friday.
+Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with multiple suspicious transactions appearing on their credit cards.
 
-> 原文出處：[Australia Post chief says there was total transparency after hack](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Possible Australia Post victims come forward after cyber attack](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -72,7 +102,7 @@ Triple Eight champion Broc Feeney announces he will join NASCAR in 2027 while ju
 
 *2026-12-09｜Cam Wilson*
 
-Australia has just had its worst-ever month for cyber-attacks, according to data compiled by third party service CyberSecurity Hunter.
+Australia has just had its worst-ever month for cyber attacks, according to data compiled by third-party service CyberSecurity Hunter.
 
 > 原文出處：[What we know about AI's role in growing number of cyber incidents](https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -108,13 +138,13 @@ The cafe has previously been investigated by the regulator over the alleged unde
 
 
 ---
-## New SA Governor's 'pinch me' moment ahead of swearing-in
+## New SA Governor's nod to son Charlie's memory in maiden speech
 
 *2026-12-09｜Josephine Lim*
 
 In an official swearing-in ceremony on Wednesday morning, Grant Stevens formally takes on the role as South Australia's 37th Governor.
 
-> 原文出處：[New SA Governor's 'pinch me' moment ahead of swearing-in](https://www.abc.net.au/news/2026-12-09/grant-stevens-sworn-in-as-new-sa-governor/107478130)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[New SA Governor's nod to son Charlie's memory in maiden speech](https://www.abc.net.au/news/2026-12-09/grant-stevens-sworn-in-as-new-sa-governor/107478130)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -138,13 +168,13 @@ Shen Yixin was allegedly being paid to spy on figures, including senior governme
 
 
 ---
-## Research links pokies closures with fall in suicides
+## Pokies closures linked to drop in suicides nearby, study finds
 
 *2026-12-09｜Elise Kinsella*
 
 The Monash University study finds the closure of a single poker machine venue "predicted" a fall in suicides in an area by up to 10 per cent.
 
-> 原文出處：[Research links pokies closures with fall in suicides](https://www.abc.net.au/news/2026-12-09/pokies-research-suicide-risk-monash-university/107477972)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Pokies closures linked to drop in suicides nearby, study finds](https://www.abc.net.au/news/2026-12-09/pokies-research-suicide-risk-monash-university/107477972)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -208,40 +238,10 @@ Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony
 
 
 ---
-## Twelve-year-old bowls his way into the cricket record books
+## Cricket young gun strikes twice with hat-tricks in six days
 
 *2026-12-08｜Aaron Kelly*
 
 Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, taking two hat-tricks, and his rare feat has the cricket world talking.
 
-> 原文出處：[Twelve-year-old bowls his way into the cricket record books](https://www.abc.net.au/news/2026-12-09/cricket-two-hat-tricks-in-six-days-rj-pershouse-rockhampton/107467472)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Tasmania's salmon industry granted emergency antibiotic permit
-
-*2026-12-08｜Jano Gibson*
-
-The approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.
-
-> 原文出處：[Tasmania's salmon industry granted emergency antibiotic permit](https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Grommets hailed as 'legends' after saving drowning woman
-
-*2026-12-08｜Rachel Jennings*
-
-When friends Hendrix and Ryder spotted a woman struggling to stay afloat off a WA tourist town, they sprung into action.
-
-> 原文出處：[Grommets hailed as 'legends' after saving drowning woman](https://www.abc.net.au/news/2026-12-09/young-grommets-save-drowning-woman-in-ocean/107463132)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Athletics world mourns rising Ethiopian runner found dead her in home
-
-*2026-12-08*
-
-Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.
-
-> 原文出處：[Athletics world mourns rising Ethiopian runner found dead her in home](https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cricket young gun strikes twice with hat-tricks in six days](https://www.abc.net.au/news/2026-12-09/cricket-two-hat-tricks-in-six-days-rj-pershouse-rockhampton/107467472)｜授權：版權屬澳洲廣播公司（ABC）及公眾

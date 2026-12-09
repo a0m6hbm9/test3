@@ -164,29 +164,25 @@
 
 
 ---
-## 沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS
+## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-11.05.23-PM-1.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
 
-（诗巫7日讯）砂政府计划在诗巫设立卫星心脏中心，进一步提升当地心脏疾病诊断与治疗能力，让诗巫及周边地区患者获得更完善的专科医疗服务。
+BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
 
-砂副总理拿督阿玛沈桂贤指出，诗巫已经引进心脏磁共振成像（MRI）设备，这是砂拉越第二个专门用于心脏检查的相关设备，全国拥有这类设备的医院也不多，进一步加强诗巫作为卫星心脏医疗中心的条件。
+Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
 
-他说，诗巫医院引进这项先进医疗设备，是加强当地心脏医疗服务的重要一步，未来配合卫星心脏中心的发展，将有助于提升砂中区的医疗服务水平。
+“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
 
-沈桂贤昨晚出席峇旺阿山区圣诞文娱晚会上表示，砂心脏中心自2011年成立以来，已经为约30万名砂人提供治疗服务，证明专科医疗设施对砂拉越人民的重要性。
+Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
 
-他回顾，当年心脏中心成立时，曾面对外界对建设成本及收费的质疑，但经过多年发展，该中心已成为砂重要的医疗设施。
+Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
 
-“如果没有这间心脏中心，多少砂拉越人可能无法及时获得所需的心脏治疗？”
+“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
 
-沈桂贤强调，医疗建设不能只着眼于大型医院，也必须逐步扩大专科医疗服务的覆盖范围，让不同地区的人民都能受惠。
-
-他表示，诗巫设立卫星心脏中心的方向，正是要进一步完善砂拉越的心脏医疗网络，让当地患者拥有更多就近接受检查及治疗的机会。
-
-> 原文出處：[沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e8%af%97%e5%b7%ab%e6%8b%9f%e8%ae%be%e5%8d%ab%e6%98%9f%e5%bf%83%e8%84%8f%e4%b8%ad%e5%bf%83-%e5%bc%ba%e5%8c%96%e4%b8%ad%e5%8c%ba%e5%bf%83%e8%84%8f%e5%8c%bb%e7%96%97/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -218,28 +214,6 @@ DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN
 
 
 ---
-## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
-
-BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
-
-Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
-
-“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
-
-Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
-
-Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
-
-“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
-
-> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 民省迎现代化滤水站 料2030年前竣工 - TVS
 
 *2026-12-08*
@@ -261,3 +235,35 @@ Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi mem
 他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
 
 > 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175239.421.jpg&q=75)
+
+KUALA LUMPUR, 8 Dis: Penghayatan watak yang mendalam sehingga disangka anggota polis sebenar menjadi pengalaman menarik buat pelakon Salina Saibi dan A. Galak sepanjang membintangi drama Gerak Khas.
+
+Membawakan watak Asisten Superintenden Polis (ASP) Salina dan Sarjan Hashim, kedua-dua pelakon itu mengakui karakter tersebut semakin sebati dalam diri mereka sehingga penonton dan anggota polis sendiri menganggap mereka sebahagian daripada pasukan keselamatan berkenaan.
+
+Salina berkata, beliau bersyukur apabila terus diberi kepercayaan oleh penerbit dan pengarah, Datuk Dr Yusof Haslam untuk meneruskan watak ASP Salina bagi musim kedua.
+
+Katanya, beliau sering menerima maklum balas positif, malah ada yang terus mengaitkan dirinya dengan watak ASP Salina apabila bertemu di luar lokasi penggambaran.
+
+“Alhamdulillah, terima kasih kepada Datuk Yusof Haslam kerana masih lagi memerlukan saya dan memberi kepercayaan untuk meneruskan watak ASP Salina.
+
+“Bukan tugas mudah sebab satu karakter yang amat lasak, garang, memang seorang ASP yang berdedikasi, yang banyak memberi impak dari segi kekeluargaan, persahabatan dengan aksi lasak semua,” katanya.
+
+Beliau berkata demikian ketika ditemui pada sidang media Gerak Khas 2.0 musim kedua di ibu negara, pada Selasa.
+
+Sementara itu, A. Galak yang membawakan watak Sarjan Hashim berkata, pengalaman paling mengesankan apabila anggota polis sebenar yang ditemuinya di luar penggambaran memberikan tabik hormat kerana menyangka beliau juga anggota pasukan itu.
+
+Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, malah membuktikan bagaimana penghayatan watak mampu meninggalkan kesan mendalam sehingga di luar layar televisyen.
+
+“Walaupun saya bukan polis betul, tapi di luar penggambaran mereka semua menganggap saya ini polis betul. Jadi ke mana saya pergi kalau jumpa anggota polis, mereka bagi hormat pada saya.
+
+“Seolah-olah saya ini betul-betul polis, itu saya rasa macam terharu. Saya rasa bangga yang mereka itu menganggap saya macam keluarga mereka,” katanya. –TVS
+
+> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

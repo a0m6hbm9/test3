@@ -1,10 +1,10 @@
-## 黑斑出現點算?
+## 黑斑、雀斑點樣去？拆解美白護膚迷思
 
 *2026-12-09*
 
-對於許多人士，特別是女士而言，面上長有黑斑或雀斑， 都覺得會影響儀容，其實市面上亦有不少美白產品指能夠退斑，但是，是否適合不同的皮膚？
+臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[黑斑出現點算?](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[黑斑、雀斑點樣去？拆解美白護膚迷思](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -72,7 +72,7 @@
 
 *2026-12-09*
 
-儲銀 RBA 昨日公布今年最後一次議息結果，決定維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
+儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-09122026/q6a131l1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 

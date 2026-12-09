@@ -1,69 +1,3 @@
-## 美民主党众议员AOC宣布2028角逐参议员 无意问鼎白宫
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509657.jpg%3Fver%3Dab183e0a&q=75)
-
-（法新社华盛顿8日电） 美国左派代表人物欧加修－寇蒂兹今天宣布，将参选2028年纽约州联邦参议员，争取接替即将退休的民主党参议院领袖舒默（Chuck Schumer），而非投入白宫选战。
-
-现年37岁的联邦众议员欧加修－寇蒂兹（Alexandria Ocasio-Cortez）是民主党所谓「进步派」阵营中最具知名度的人物之一。她在竞选影片中承诺，将「对抗寡头势力」，为美国劳工阶级发声。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-76岁的舒默6日宣布不再寻求连任后，她随即做出这项决定，为纽约州联邦参议员席次的世代交替铺路。
-
-被外界昵称为AOC的欧加修－寇蒂兹2018年当选联邦众议员时，成为美国史上最年轻的女性众议员，此后逐渐成为自由派理念的重要发声者。
-
-欧加修－寇蒂兹宣布参选后，迅速获得同为民主社会主义者的纽约市长曼达尼（Zohran Mamdani）的支持。
-
-曼达尼在社群平台X转发她的参选影片并写道：「纽约州下一任联邦参议员。一起加油吧！」
-
-欧加修－寇蒂兹表示，当初进入国会时，她所抱持的施政理念「首要之务是为美国劳工阶级发声，拒绝政治受到金钱势力腐化。」 她说，自己「并非轻率做出这项决定」，也「不会将任何一份支持视为理所当然」。
-
-她决定参选联邦参议员，意味着民主党左派将出现一个重要空缺，而民主党预料将有多人角逐2028年总统提名，竞争相当激烈。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[美民主党众议员AOC宣布2028角逐参议员 无意问鼎白宫](https://www.swissinfo.ch/chi/%e7%be%8e%e6%b0%91%e4%b8%bb%e5%85%9a%e4%bc%97%e8%ae%ae%e5%91%98aoc%e5%ae%a3%e5%b8%832028%e8%a7%92%e9%80%90%e5%8f%82%e8%ae%ae%e5%91%98-%e6%97%a0%e6%84%8f%e9%97%ae%e9%bc%8e%e7%99%bd%e5%ae%ab/92509670)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## G20峰会前　美副总统范斯将向企业领袖发表演说
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509671.jpg%3Fver%3D724f4be4&q=75)
-
-（法新社华盛顿8日电） 美国副总统范斯（JD Vance）办公室今天向法新社表示，范斯将于12日在佛罗里达州向企业高阶主管发表演说，为下周登场的20国集团（G20）峰会暖身。
-
-范斯办公室指出，范斯将在美国总统川普（Donald Trump）位于迈阿密的多罗高尔夫度假村（Doral golf resort）发表演说；这里也是14日、15日登场的G20领袖峰会会场。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-彭博（Bloomberg News）报导，范斯的演说将聚焦于协助美国企业与劳工取得成功的愿景。范斯办公室并未证实预计出席的企业执行长名单。
-
-范斯普遍被视为2028年美国总统大选的共和党潜在候选人。自共和党在11月期中选举失利以来，范斯已在多场演说中阐述自己的经济政策主张。
-
-42岁的范斯特别关注财富平等与医疗保健等议题。在川普政府对伊朗采取军事行动之际，财富平等也成为棘手议题。
-
-范斯今天在「华尔街日报」（The Wall Street Journal）投书中表示，美国政治人物应该「少花时间对民众说教，叫他们靠自己努力奋斗，多花时间确保辛勤工作确实有回报」。
-
-不过，辉达（Nvidia）执行长黄仁勋因与一名被指为中国间谍的女子发生婚外情而陷入丑闻后，范斯近期也在协助黄仁勋重返职务上扮演关键角色。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[G20峰会前　美副总统范斯将向企业领袖发表演说](https://www.swissinfo.ch/chi/g20%e5%b3%b0%e4%bc%9a%e5%89%8d%e3%80%80%e7%be%8e%e5%89%af%e6%80%bb%e7%bb%9f%e8%8c%83%e6%96%af%e5%b0%86%e5%90%91%e4%bc%81%e4%b8%9a%e9%a2%86%e8%a2%96%e5%8f%91%e8%a1%a8%e6%bc%94%e8%af%b4/92509684)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 美财长称伊朗若攻击美军或盟友　将招致毁灭性回应
 
 *2026-12-08*
@@ -104,6 +38,8 @@
 
 这两家公司近日首度揭露各自在模型开发上犹如「速度计」的数据，尽管双方对于衡量单位及踩煞车门槛，仍意见分歧。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 Anthropic在4日发布从未公开过的自身研发进度数据。OpenAI首席科学家帕霍茨基（Jakub Pachocki）告诉「麻省理工科技评论」（MIT Technology Review），这类数据具有商业敏感性，通常受到严格保密。
 
 Anthropic首席科学家凯普兰（Jared Kaplan）也在当天写道：「实验室很少分享这类数据。」他同时赞扬OpenAI公开自身资料是「宝贵贡献」。
@@ -142,6 +78,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 伊朗虽然是天然气生产大国，却长期面临供暖用天然气短缺问题，过去几个冬季也曾呼吁商家暂停营业，以降低商家及公共设施的供暖需求。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 今年2月爆发的美伊战争加剧了天然气短缺问题。美国联手以色列发动空袭，击中了包括天然气设施在内的关键基础设施。
 
 政府发言人莫哈杰拉尼（Fatemeh Mohajerani）在国营电视台转播的记者会上表示：「鉴于流感蔓延，加上节省燃料的需要，明天，也就是星期三…是全国国定假日。」
@@ -177,6 +115,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
 
 随着访日游客人数屡创新高，过度观光（overtourism）已成一大挑战。日本去年外国游客人数达4200万人次，并计画于2030年达到每年6000万人次的目标。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 京都作为热门旅游胜地，长期饱受交通壅塞与公车过度拥挤所苦，甚至经常导致当地居民无法上车。
 
@@ -278,6 +218,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -365,6 +307,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
 
 新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
 
@@ -513,8 +457,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 ![瑞士人仍是全球最富有的群体。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2Fa4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg%3Fver%3D7a898953&q=75)
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
@@ -1669,3 +1611,33 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[川普挺约翰韦恩　南加州国家森林与山峰将改名](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8c%ba%e7%ba%a6%e7%bf%b0%e9%9f%a6%e6%81%a9%e3%80%80%e5%8d%97%e5%8a%a0%e5%b7%9e%e5%9b%bd%e5%ae%b6%e6%a3%ae%e6%9e%97%e4%b8%8e%e5%b1%b1%e5%b3%b0%e5%b0%86%e6%94%b9%e5%90%8d/92497733)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美军打击加勒比海船只　击毙两名毒品恐怖分子
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497510.jpg%3Fver%3D8ffb2d4b&q=75)
+
+（法新社华盛顿6日电） 美国军方今天表示，已在加勒比海对一艘船只发动攻击，击毙两名美军所称的「毒品恐怖分子」。
+
+这起空袭是美军针对其所称涉及走私毒品船只发动的一系列打击行动之一，人权团体与法律专家表示，这类攻击可能构成法外处决。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+美军南方司令部（US Southern Command）表示，这艘「高速快艇」当时正「沿着已知的毒品走私路线航行」，「经证实的情报显示」，这艘船只与毒品走私有关。
+
+如同先前宣布的消息，美军南方司令部还附上一段黑白影片，显示这艘船只在疑似遭一枚投射物击中后爆炸。这艘船只在爆炸前似乎没有在移动。
+
+根据法新社统计，在美国总统川普第2任期内，针对加勒比海与东太平洋小型船只发动的打击行动，已造成至少245人丧生或推估死亡，他声称这些行动阻止毒品流入美国。
+
+近年来，随着许多拉丁美洲国家的选举结果向右翼倾斜，川普政府加强与南部邻国的往来，尤其是在缉毒行动方面。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美军打击加勒比海船只　击毙两名毒品恐怖分子](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e6%89%93%e5%87%bb%e5%8a%a0%e5%8b%92%e6%af%94%e6%b5%b7%e8%88%b9%e5%8f%aa%e3%80%80%e5%87%bb%e6%af%99%e4%b8%a4%e5%90%8d%e6%af%92%e5%93%81%e6%81%90%e6%80%96%e5%88%86%e5%ad%90/92497523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
