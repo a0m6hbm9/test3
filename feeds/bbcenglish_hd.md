@@ -78,13 +78,13 @@ A man and a woman arrested on suspicion of neglect are to be held for longer by 
 
 
 ---
-## Businesses told to patch systems over vulnerability in Microsoft software
+## Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
 
 *2026-12-09*
 
-The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
+Huang's conduct has led to several investigations into Nvidia's operations.
 
-> 原文出處：[Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,6 +105,16 @@ In an interview, Zelensky had accused the Trump administration of not wanting Uk
 Other personal information including names and dates of birth was compromised in the incident.
 
 > 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Can £26,000 buy you a decent job in China? This family thought so
+
+*2026-12-09*
+
+Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.
+
+> 原文出處：[Can £26,000 buy you a decent job in China? This family thought so](https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +148,6 @@ Millions across Iran are observing an impromptu shutdown over fuel shortages exa
 
 
 ---
-## Why the Man City scandal's been met by a wall of silence in Abu Dhabi
-
-*2026-12-09*
-
-The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.
-
-> 原文出處：[Why the Man City scandal's been met by a wall of silence in Abu Dhabi](https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
 
 *2026-12-09*
@@ -175,6 +175,16 @@ A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances 
 The Greenock-born writer made his name with a series of hard-hitting plays on the BBC in the 1970s.
 
 > 原文出處：[Peter McDougall: The screenwriter who chronicled Scotland's hard men](https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Businesses told to patch systems over vulnerability in Microsoft software
+
+*2026-12-09*
+
+The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
+
+> 原文出處：[Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,16 +248,6 @@ It is alleged the taxi driver carried out surveillance on Foreign Office staff f
 
 
 ---
-## Boys charged with murder of woman on bus appear in court
-
-*2026-12-09*
-
-Three youths appear in court charged over the death of a woman hit by a piece of concrete on a bus.
-
-> 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30*
@@ -278,6 +278,16 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 
 
 ---
+## Real Madrid beat Arsenal in six-goal Champions League thriller
+
+*2026-12-09*
+
+Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.
+
+> 原文出處：[Real Madrid beat Arsenal in six-goal Champions League thriller](https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Bowlers shine but familiar errors hurt England in warm-up
 
 *2026-12-09*
@@ -288,10 +298,10 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 
 
 ---
-## Real Madrid beat Arsenal in six-goal Champions League thriller
+## 'You cannot handle the heat' - Hearn & White clash
 
 *2026-12-09*
 
-Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.
+Eddie Hearn and Dana White finally come face-to-face over a video call as their increasingly personal rivalry takes another twist during Tyson Fury and Anthony Joshua's fight week.
 
-> 原文出處：[Real Madrid beat Arsenal in six-goal Champions League thriller](https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['You cannot handle the heat' - Hearn & White clash](https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

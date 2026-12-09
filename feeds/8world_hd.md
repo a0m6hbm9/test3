@@ -368,6 +368,32 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 
 
 ---
+## 美国联邦政府再次面临停摆风险
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--KxmMNgNt--/c_crop,h_760,w_1351,x_14,y_0/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2025/10/01/istock-182727706.jpg?itok=7o9Wrd16)
+
+美国联邦政府再次面临停摆风险。国会众议院以压倒性多数票，通过临时拨款法案，但参议院再次推迟表决，两院能否在拨款期限届满前达成协议，仍是未知数。 《路透社》报道，目前由共和党掌控的参众两院，在拨款问题上采取不同做法。众议院在当地时间昨天（9日）以344对74票，通过临时拨款法案，为联邦政府提供运作经费，直到明年3月19日。法案获得共和、民主两党议员的广泛支持。 参议院则试图拟定涵盖范围更广的拨款法案，内容可能包括限制对伊朗战争的拨款，以及处理国会年底前尚待解决的其他事项。 不过，由于未能争取到足够的支持票，参议院共和党人再次推迟程序性表决。民主党人表明，在所有相关法案的内容公布前，不会给予支持。 如果国会无法在明天（11日）午夜的期限前通过拨款法案，联邦政府将面对总统特朗普去年重返白宫以来的第四次停摆。 参议院多数党领袖图恩表示，众议院以压倒性多数票通过拨款法案，可能使参议院更难就涵盖范围更广的方案达成协议。不过，他强调，确保政府有足够经费继续运作，仍是首要目标。
+
+> 原文出處：[美国联邦政府再次面临停摆风险](https://www.8world.com/world/us-house-shutdown-3365791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 以色列前国防军总参谋长有望在投票中胜出 出任总理
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--3dhvtwiD--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/11/29/53493b75-3165-43c5-967d-f4169ea5395e.png?itok=O1SNwH2u)
+
+内坦亚胡（右）与艾森科特（左）。（图：美联社）
+
+以色列前国防军总参谋长艾森科特同极端正统派犹太教政党达成联合执政协议，有望在国会信任投票中胜出，取代内坦亚胡出任总理。 《路透社》报道，在拥有120个议席的以色列国会中，艾森科特阵营原本掌握47席，内坦亚胡阵营则拥有46席。随着拥有七个议席的联合妥拉犹太教联盟加入，艾森科特阵营掌握的议席增加到54席。 艾森科特只须在信任投票中，获得简单多数票，就能上台执政。希望内坦亚胡下台的阿拉伯裔政党，预计也会有部分议员投票支持艾森科特。 以色列国会发言人说，信任投票定当地时间今天（10日）下午5点半举行。 不过，内坦亚胡一直试图瓦解艾森科特的执政联盟，阻止他上台。艾森科特阵营的一些国会议员可能在表决时，弃权或投下反对票。 数百名示威者响应内坦亚胡的号召，昨天在国会大厦外集会，抗议艾森科特依靠阿拉伯裔政党的支持组建政府。内坦亚胡指责这些政党支持恐怖主义，有关政党已驳斥指控。
+
+> 原文出處：[以色列前国防军总参谋长有望在投票中胜出 出任总理](https://www.8world.com/world/israel-deal-3365786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴
 
 *2026-12-10*
@@ -681,66 +707,6 @@ A boarding system outage hit multiple airports in Japan on the 9th, affecting To
 两家航空公司也提醒乘客，在出发前查看最新航班信息。
 
 > 原文出處：[日本多座机场登机系统故障 超过80趟航班取消](https://www.8world.com/world/system-disruptions-hit-multiple-airports-in-japan-3365246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 伊朗宣布今天为公共假日 以节省燃料遏制流感传播
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--nNp4mhVQ--/c_crop,h_1687,w_3000,x_0,y_313/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-20t111157z_1982061155_rc2kroa0z8yc_rtrmadp_3_iran-crisis.jpg?itok=8SEMrmlS)
-
-伊朗因战事持续导致燃料供应紧张，政府宣布全国政府机关和公共机构今天关闭一天，以节省燃料及遏制流感传播，预计影响数千万人。
-
-伊朗长期受到国际制裁，加上战事持续，天然气供应短缺。当局强调，必须控制天然气用量，避免严冬期间供应长时间中断。
-
-此外，伊朗11月和12月的流感病例激增，当局早前已下令全国数十所学校停课数天，以遏制疫情蔓延。
-
-Iran declares one-day public holiday to save fuel, curb flu spread
-
-Iran has ordered government offices and public institutions nationwide to close on Dec 9 to conserve fuel amid shortages caused by international sanctions and the ongoing war. The move is expected to affect tens of millions of people.
-
-The government said the closure would also help curb the spread of flu, following a surge in cases in November and December. Dozens of schools had earlier been ordered to close for several days.
-
-Authorities stressed the need to control natural gas consumption, particularly in northern Iran, to prevent prolonged supply disruptions during winter.
-
-伊朗因战事持续，燃料供应日益紧张，政府下令全国政府机关和公共机构今天（9日）关闭一天，以节省燃料。
-
-《英国广播公司BBC》报道，伊朗政府发言人穆哈杰拉尼在记者会上宣布，将今天列为公共假日，除了节省燃料，也有助于遏制流感传播。
-
-伊朗的流感病例在11月和12月激增，政府早前已下令全国数十所学校停课数天，以遏制疫情蔓延。
-
-伊朗多年来受到国际制裁，加上战事持续，导致天然气供应短缺。
-
-穆哈杰拉尼说，伊朗必须妥善控制天然气用量，尤其是北部地区，以免重演过去严冬期间天然气供应长时间中断的情况。
-
-这次全国政府机关和公共机构关闭一天，预计将影响数千万人。
-
-> 原文出處：[伊朗宣布今天为公共假日 以节省燃料遏制流感传播](https://www.8world.com/world/iran-declares-public-shutdown-over-flu-outbreak-and-gas-shortages-3365226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--UoNImHwA--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/cb2dfff8-6388-4412-87f4-3b21be56e47e.png?itok=2Hj-CuxW)
-
-韩国廉价航空真航空Jin Air。（图：Digital Daily）
-
-韩国廉价航空真航空（Jin Air）一趟从台北飞往南韩釜山（Busan）的航班，疑在飞行途中驾驶舱发生暴力冲突，机长被指涉嫌动手掐住副机师脖子，副机师紧急通过无线电向外求救。
-
-据韩国《Digital Daily》报道，一名自称是真航空员工的网民，星期一（7日）在韩国匿名职场社群“Blind”爆料，该事件于12月5日晚间至隔天清晨发生，客机当时已接近釜山，准备降落。
-
-爆料者称，副机师遭攻击后，立即通过无线电发出紧急求救，并要求航空管制单位保留通话录音，作为日后调查证据。
-
-爆料者也指控，公司相关部门早已掌握情况，却让后续航班照常运作，质疑高层试图掩盖事件。
-
-报道说，真航空已证实驾驶舱内确实发生争执及肢体冲突，强调严肃看待事件，目前正展开调查，并否认包庇隐瞒，表示涉事机师已停止执行后续航班任务。
-
-报道指出，涉事机长可能触犯韩国《航空保安法》，最高可被判监10年，也可能面对其他刑事责任及吊销或暂停飞行资格的处分。
-
-> 原文出處：[台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子](https://www.8world.com/world/jin-air-taipei-busan-flight-hit-by-midair-cockpit-scuffle-captain-accused-3365221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

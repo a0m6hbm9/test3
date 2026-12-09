@@ -80,9 +80,57 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
 > 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese-featured/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 机遇党与国家党已举行“多次”会谈，Wong对进展感到满意
+
+*2026-12-10*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--f1J7EI1j--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
+机遇党党魁Qiulae Wong表示，该党的国会议员和工作人员本周已与国家党的相关人员多次会面，以期寻求共识、努力化解分歧。
+
+Wong仍坚持其承诺，即首先与国会中拥有最多席位的政党 -- 国家党 -- 进行对话。
+
+不过，双方对于谈判进展都很少公布任何消息。国家党党魁Christopher Luxon也多次表示，他不想通过媒体披露谈判的每一步进展。
+
+今天（12月10日）上午，Wong发表声明称，机遇党和国家党正在搭建良好的合作关系。
+
+她说，"我们很高兴，双方进行了建设性的交流，对方也表现出真诚的意愿，希望了解我们的观点。"
+
+"本周，（我方的）国会议员和工作人员与国家党举行了多次会议，讨论了一系列议题，其中包括一些棘手的问题。"
+
+"新西兰人期望我们各方都能取得进展，而我们也确实做到了。"
+
+上周，机遇党曾含蓄地对国家党及其谈判团队的积极主动性表达不满，称其自己的团队每天都做好了会谈的准备。
+
+此外，有望组建新政府联盟的四个政党，目前还不曾坐下来举行四方会谈。
+
+Luxon和资深议员Simeon Brown昨天（周三）上午抵达惠灵顿进行会谈，但两人都对会见对象和会谈进展守口如瓶。
+
+优先党党魁Winston Peters也于周三与该党的国会议员共同参加了圣诞派对，不过目前还不清楚他是否开展了任何会谈。与此同时，行动党党魁David Seymour仍留在奥克兰。
+
+Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和新西兰优先党进行过交谈。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![RNZ](https://media.rnztools.nz/rnz/image/upload/s--4Y0IZrdr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
+
+> 原文出處：[机遇党与国家党已举行“多次”会谈，Wong对进展感到满意](https://www.rnz.co.nz/news/chinese/3139328/wong)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -158,69 +206,17 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
 > 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 央行加息25个基点，OCR升至3%；明年或将继续加息
-
-*2026-12-09*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
-
-![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-与预期判断一致，央行上调了基准利率，并承认需要采取行动来控制通胀，同时暗示未来可能还会出台更多措施。
-
-在10月份的议息决议中意外中断加息进程后，12月9日，央行恢复加息步伐，再次将官方现金利率OCR提高25个基点至3%。
-
-货币政策委员会指出，当前通胀压力加剧，经济不确定性增加，重申其决心将通胀恢复到2%的目标水平。与10月份的议息会议不同的是，本次会议委员一致决定加息。
-
-货币政策声明中称："委员会本次会议认为，用25个基点的加息幅度来调控短期通胀，防止进一步恶化是合理的。"
-
-不过央行同时指出，明年很可能仍需进一步加息。
-
-"很可能还需要进一步加息，但未来的加息幅度和频率将取决于中期通胀数据。"
-
-货币政策委员会表示，通胀明显直接受油价波动影响，但目前油价已经大幅回落，且其成本向下游传导的程度似乎也低于预期。
-
-声明中还提到，由于消费者的不满，许多企业实际无法将部分或全部上涨的成本转嫁给客户。
-
-"核心通胀指标目前已经在3%左右徘徊了，这反映出全球能源成本上涨将导致物价上涨范围扩大。"
-
-"不过长期通胀前景仍然为2%，工资增长受限，闲置产能限制了企业将更高成本完全转嫁给消费者的能力。"
-
-央行表示，新西兰经济正在复苏，但复苏并不均衡，出口领域和旅游业的表现较好，但居民支出仍然低迷。
-
-"全球经济风险仍然显著，新西兰经济的复苏可能会更强劲，也可能会更疲软。"
-
-ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次加息，预计本轮加息顶部在3.5%。不过他表示，央行不一定会连续加息达到这一目标。
-
-同时，工会理事会称，加息决议可能导致就业市场进一步恶化，目前新西兰失业率已经处于11年来的高位。
-
-"我们以前经历过这种情况。"理事会主席Sandra Grey说，"央行在2023年和2024年时把OCR维持在过高的水平，付出代价的是那些失业的工薪阶层。今天再次加息还会产生同样的后果。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
-
-> 原文出處：[央行加息25个基点，OCR升至3%；明年或将继续加息](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -298,11 +294,11 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
 
@@ -345,6 +341,8 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
@@ -440,6 +438,8 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
 > 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -501,6 +501,8 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -658,6 +660,8 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 > 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -708,9 +712,63 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
 > 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 央行加息25个基点，OCR升至3%；明年或将继续加息
+
+*2026-12-09*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
+
+![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+与预期判断一致，央行上调了基准利率，并承认需要采取行动来控制通胀，同时暗示未来可能还会出台更多措施。
+
+在10月份的议息决议中意外中断加息进程后，12月9日，央行恢复加息步伐，再次将官方现金利率OCR提高25个基点至3%。
+
+货币政策委员会指出，当前通胀压力加剧，经济不确定性增加，重申其决心将通胀恢复到2%的目标水平。与10月份的议息会议不同的是，本次会议委员一致决定加息。
+
+货币政策声明中称："委员会本次会议认为，用25个基点的加息幅度来调控短期通胀，防止进一步恶化是合理的。"
+
+不过央行同时指出，明年很可能仍需进一步加息。
+
+"很可能还需要进一步加息，但未来的加息幅度和频率将取决于中期通胀数据。"
+
+货币政策委员会表示，通胀明显直接受油价波动影响，但目前油价已经大幅回落，且其成本向下游传导的程度似乎也低于预期。
+
+声明中还提到，由于消费者的不满，许多企业实际无法将部分或全部上涨的成本转嫁给客户。
+
+"核心通胀指标目前已经在3%左右徘徊了，这反映出全球能源成本上涨将导致物价上涨范围扩大。"
+
+"不过长期通胀前景仍然为2%，工资增长受限，闲置产能限制了企业将更高成本完全转嫁给消费者的能力。"
+
+央行表示，新西兰经济正在复苏，但复苏并不均衡，出口领域和旅游业的表现较好，但居民支出仍然低迷。
+
+"全球经济风险仍然显著，新西兰经济的复苏可能会更强劲，也可能会更疲软。"
+
+ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次加息，预计本轮加息顶部在3.5%。不过他表示，央行不一定会连续加息达到这一目标。
+
+同时，工会理事会称，加息决议可能导致就业市场进一步恶化，目前新西兰失业率已经处于11年来的高位。
+
+"我们以前经历过这种情况。"理事会主席Sandra Grey说，"央行在2023年和2024年时把OCR维持在过高的水平，付出代价的是那些失业的工薪阶层。今天再次加息还会产生同样的后果。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
+![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
+
+> 原文出處：[央行加息25个基点，OCR升至3%；明年或将继续加息](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -834,11 +892,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![RNZ](https://media.rnztools.nz/rnz/image/upload/s--4Y0IZrdr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -873,6 +931,8 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1013,6 +1073,8 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1654,6 +1716,8 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
 > 原文出處：[中国对新西兰的30天免签政策再延长两年](https://www.rnz.co.nz/news/chinese/2942458/30)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -1884,6 +1948,8 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
 > 原文出處：[Peters的沉默无声胜有声，优先党与工党合作本身就是幻想](https://www.rnz.co.nz/news/chinese/2953352/peters)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -1959,6 +2025,8 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
@@ -2052,6 +2120,8 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
 
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 
 > 原文出處：[王书来遇害案两名从犯今日定罪，分获一年、半年居家监禁](https://www.rnz.co.nz/news/chinese/2926408/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -2117,96 +2187,6 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
 > 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦
-
-*2026-12-01*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
-
-![Election 2026: Composite of NZ First leaders](https://media.rnztools.nz/rnz/image/upload/s--IOeF-4qt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHSYZB_election_2026_nz_first_leaders_jpg)
-
-分析： 国家党和行动党此前都曾警告过一种风险的可能性，即Winston Peters寻求与工党组建政府。而在本周一晚间，Christopher Luxon和David Seymour的这个最糟糕的噩梦开始初步成型。
-
-代表新西兰全国94个毛利部落实体的部落主席论坛（Iwi Chairs Forum）报告称，论坛呼吁优先党与工党及其左翼盟友展开对话，而与此同时，Chris Hipkins也开始考虑自己在党内的去留。
-
-工党党团于12月1日上午在国会召开党团会议，虽然Hipkins已经承诺将留任至政府组建完成，但他本人继续坐在党魁位置上可能本身就是工党在最后一刻翻盘执政的关键绊脚石。
-
-![Labour leader Chris Hipkins.](https://media.rnztools.nz/rnz/image/upload/s--fYSQm4xA--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI395_Image_jfif)
-
-RNZ / Samuel Rillstone
-
-优先党在传统上是由来自偏远地区的、移居到偏远地区的中产阶级和工薪阶层的老年新西兰人组成的政党。
-
-这部分群体中有许多人是国家党选民，虽然优先党在2017年与工党联合执政时遭到了强烈反对，但也有一部分核心选民认为，日益壮大的行动党正在削弱国家党的影响力，并让联盟的政治立场进一步右倾--这是这部分核心选民不希望看到的。
-
-优先党最强大的地方在于其能够"左右"党派自身的立场，并且该党向来以能够控制这两个极端之间的平衡而自豪。
-
-现在优先党内出现了一种新的担忧，即过于右倾的联盟将对其未来产生长期的负面影响--尤其是在Peters卸任党魁之后。在这种担忧下，如果中左翼阵营仍然为合作留有空间，并且有其他人推波助澜，这对优先党来说没有坏处。
-
-而部落主席论坛就扮演了这个角色--该论坛呼吁优先党与工党和绿党展开对话。更关键的是，这些党派的高级议员似乎都对对话持开放态度。
-
-![NZ First leader Winston Peters at an MMA gym.](https://media.rnztools.nz/rnz/image/upload/s--zFMvFUo7--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGPV52_Media_79_jpg)
-
-优先党党魁Winston Peters。
-
-过去四年多以来，Peters多次表态不与工党合作--主要原因是Hipkins在疫情期间的任职表现，以及他认为在与工党联合执政期间，自己和优先党不断被政府高层中的工党成员排挤和故意误导。
-
-这种印象并没有改变，不过由于Hipkins上周五曾考虑辞职（工党党内高层呼吁他留任），工党有可能在新党魁的领导下与优先党展开对话。
-
-而几乎可以肯定，能够接替Hipkins的潜在人选不是Barbara Edmonds就是Carmel Sepuloni，因为这两人和Peters和优先党副党魁Shane Jones的关系都不错。
-
-如果工党采取不够老练的冒险策略，可能会选择Arena Williams或者Cushla Tangaere-Manuel出任党魁，并任命Wairarapa选区议员Kieran McAnulty出任副党魁，用这套班子配置来体现工党在选区、城乡以及阶级上的代表组合。
-
-如果Hipkins出于稳定大局的考虑继续留任，那么可能面临与优先党谈判时被对方索要更高谈判筹码的局面。
-
-虽然由工党、优先党、绿党和毛利党的部长组成的全面联合政府似乎不太可能，但各方都能接受一些不同的方案。
-
-优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
-
-![Rueben Taipari deliver sign petitions to parliament](https://media.rnztools.nz/rnz/image/upload/s--Hqq9sv2e--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JZG8L0_Willie_Jackson_1_jpg)
-
-工党毛利竞选主席Willie Jackson。
-
-工党的毛利竞选主席Willie Jackson将主导与优先党的谈判，他将首先与自己的老朋友--优先党副党魁Shane Jones进行接洽，并经由Jones再与Peters本人建立联系。
-
-此外，Ikaroa-Rawhiti选区议员Tangaere-Manuel也与Jones关系密切。
-
-而绿党方面，联合党魁Chlöe Swarbrick似乎也正在幕后为该党争取话语权--本届大选中，绿党取得了历史性胜利，共有17名国会议员。
-
-Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
-
-![Green Party stand up - Chlöe Swarbrick and Marama Davidson](https://media.rnztools.nz/rnz/image/upload/s--fYsXZWYY--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIO4J_0H2A2954_jpg)
-
-Green Party co-leader 绿党联合党魁Chlöe Swarbrick。
-
-RNZ / Cole Eastham-Farrelly
-
-至于国家党的Christopher Luxon和行动党的David Seymour，至少从目前来看，Peters正故意将二人排除在外。由于本周一没有内阁会期，因此三方尚没有一个可以坐下来直接对话的机会。
-
-Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
-
-![Election 2026: Composite of Christopher Luxon and David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--osoCgpNz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JH4X7R_election_2026_luxon_seymour_jpg)
-
-国家党党魁 Christopher Luxon、行动党党魁David Seymour。
-
-这将让Luxon和Seymour之间的关系产生严重后果，此前Luxon无视行动党反对，以政府政策强行推进社交媒体禁令，已经令两党关系产生裂隙。
-
-近期有报道称，Peters曾私下表示，自己在大选结果公布后仍然留有"后手"。
-
-如果工党和绿党真的认真考虑与优先党合作，这可能是自Luxon排除与机遇党合作可能性以来，迄今为止本届大选中最大的政治翻盘。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
-
-> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2292,11 +2272,11 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 

@@ -1,3 +1,23 @@
+## 【兩日三宗大型網絡攻擊】NAB 成新受害者 專家憂威脅陸續有來
+
+*2026-12-10*
+
+澳洲國民銀行成為兩日內第三間遭到網絡攻擊的澳洲大型企業，針對大型企業的攻擊自今年 9 月以來大幅飆升，網絡安全專家警告，在人工智能加持下，情況將越趨嚴重。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【兩日三宗大型網絡攻擊】NAB 成新受害者 專家憂威脅陸續有來](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
+
+*2026-12-10*
+
+加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【環球薈報】加拿大多地12月仍未降初雪 原因為何？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/canada-first-snow-delay/a8ktoiu0s)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？
 
 *2026-12-10*
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 臨近年底，商場停車場每日可能出現爭車位等情況，俗稱「車 Cam」的行車記錄儀，在意外發生時能構成有力證據嗎？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【聖誕商場變泊車戰場？】車Cam片段能否成有效法律證據？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/christmas-shopping-car-park-chaos-will-your-dashcam-footage-hold-up-in-court/ibfpucktc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【水泥廠變搶手貨】AI賣鏟人受追捧 有無隱藏風險？
-
-*2026-11-27*
-
-再有為人工智能提供基礎設施的澳洲企業成功獲利並籌備集資上市。這類被稱為人工智能「賣鏟人」（Picks and Shovels）的企業，為何在澳洲特別受歡迎？「賣鏟人」公司是否已由概念股轉身成市場新貴？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【水泥廠變搶手貨】AI賣鏟人受追捧 有無隱藏風險？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ai-picks-and-shovels-boom-in-australia-precast-concrete-maker-shines-as-data-centre-giant-pulls-ipo/3j9j8t7h2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 27 日)
-
-*2026-11-27*
-
-2026 年 11 月 27 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-27112026/y6lxrs9hn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

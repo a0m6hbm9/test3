@@ -1,3 +1,13 @@
+## Breaking: Spirit of Tasmania II sold to Egyptian ferry operator
+
+*2026-12-09｜Sandy Powell*
+
+One of Tasmania's two retired Bass Strait ferries will sail the Red Sea after being renamed Kemet.
+
+> 原文出處：[Breaking: Spirit of Tasmania II sold to Egyptian ferry operator](https://www.abc.net.au/news/2026-12-10/spirit-of-tasmania-ii-sold-to-egyptian-ferry-operator/107468580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Three centuries in three debuts shows Clayton's cricketing calibre
 
 *2026-12-09｜Kyle Pollard*
@@ -38,13 +48,13 @@ Australian police and the FBI spent several hours searching the home but did not
 
 
 ---
-## Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs
+## Storm great Munster to leave at end of 2027, headed for Rabbitohs
 
 *2026-12-09｜Michael Doyle*
 
 Melbourne Storm great Cameron Munster will leave the club at the end of next season, heading to the South Sydney Rabbitohs in 2028.
 
-> 原文出處：[Breaking: Storm great Munster to leave at end of 2027, headed for Rabbitohs](https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Storm great Munster to leave at end of 2027, headed for Rabbitohs](https://www.abc.net.au/news/2026-12-10/cameron-munster-to-leave-melbourne-storm/107482510)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -168,13 +178,13 @@ Low-income Queensland households' weekly budgets are hundreds of dollars in the 
 
 
 ---
-## Live: ASX set to slip after US central bank hikes rates
+## Live: ASX opens up after US central bank hikes rates
 
 *2026-12-09｜Jessica Irvine*
 
 The US Federal Reserve has voted to increase interest rates in the world's largest economy for the second time this year, flagging two more rate hikes in 2027. Follow live.
 
-> 原文出處：[Live: ASX set to slip after US central bank hikes rates](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: ASX opens up after US central bank hikes rates](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ More than two years after his wife's death, Robert Crawford was found guilty of 
 After a smattering of boos accompanied Test captain Pat Cummins on his way to the crease in the first Test, former Australia coach Darren Lehmann calls on fans to get behind the team.
 
 > 原文出處：[Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth](https://www.abc.net.au/news/2026-12-10/pat-cummins-booed-perth-stadium-new-zealand-test/107481698)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Never too young': Social cohesion programs ramp up in NSW schools
-
-*2026-12-09｜Gavin Coote*
-
-Classrooms are tackling racism and discrimination as Australia's social cohesion comes under ongoing strain.
-
-> 原文出處：['Never too young': Social cohesion programs ramp up in NSW schools](https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410)｜授權：版權屬澳洲廣播公司（ABC）及公眾
