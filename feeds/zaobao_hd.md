@@ -2776,8 +2776,6 @@ B组成价上涨3389元或2.7%，报12万8989元。一般用于注册B组汽车�
 
 这并非被告首次家暴妻子，他去年10月曾因使用伸缩棍殴打妻子被判坐牢五周。
 
-![男子吵架发狠头撞妻 还拿漂白水泼她脸](https://cassette.sphdigital.com.sg/image/zaobao-sm/27713b38cf219d5b3ad67bcd8cf817a5bbb8fb905367f8601a7c5a799a6e80dc)
-
 ![因虐待两自闭儿子入狱 男子争监护与探视权被驳回](https://cassette.sphdigital.com.sg/image/zaobao/0e2f8fbb8dd8ed94ac7f4eb8bd1db95cd545f2e968b6c30c3907f12bf3106ea1)
 
 此外，被告向朋友谎称有驾照，要借车兜风。去年8月1日晚上在盛港东大道向朋友提车，随后开车经过淡滨尼快速公路和汤申路上段，最后停在太戈尔路（Tagore Road）。

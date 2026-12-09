@@ -2950,7 +2950,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 即使同樣是褐蛋也存在差異、同樣是白蛋也存在差異，蛋殼的顏色和營養價值沒有比較的意義
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh3Gjgxt71n8e2KRKZfSdqKdLBvlyQo_bJYQrqtGv8N_rJiqnMwKyfI5d3L1D5-qTxhgacHWC_seLCrEm904iRTP7vdEHhZ4E0QOpeyM7dZuXS6ynEfwO5i10XPs3xDeDyUeSX9CI402JVRrU2qlZEBfO1BB_MBUKLRT15w63tYDuZgp6QRTMl1BrG5l0c%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh3Gjgxt71n8e2KRKZfSdqKdLBvlyQo_bJYQrqtGv8N_rJiqnMwKyfI5d3L1D5-qTxhgacHWC_seLCrEm904iRTP7vdEHhZ4E0QOpeyM7dZuXS6ynEfwO5i10XPs3xDeDyUeSX9CI402JVRrU2qlZEBfO1BB_MBUKLRT15w63tYDuZgp6QRTMl1BrG5l0c%2Fs1600%2Fimage.jpeg&q=75)
 
 【易誤解】紅殼雞蛋是添加色素？偽裝土雞蛋販售？誤導說法！與蛋殼顏色無關
 
@@ -3002,23 +3002,23 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 近期在 Threads 流傳蝦皮「滿千折 999」優惠，留言再把人導向 LINE，要求提供手機號碼及簡訊驗證碼。事實上這是在社群平台以優惠包裝、誘取驗證碼的詐騙陷阱，這樣的手法同時也冒用了多種品牌，相關優惠務必都需要到官方來核對真實性。即使對方聲稱與遊戲橘子合作，也不能因此交出驗證碼。簡訊驗證碼為確認門號本人身分的重要資訊，請勿以任何形式提供給他人。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI%2Fs1600%2Fshop.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI%2Fs1600%2Fshop.png&q=75)
 
 超扯的耶⋯蝦皮瘋了看到趕緊領 輸入期限只到25日 蝦皮全站$1000-999券 折扣碼:XOCH999Z
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs%2Fs1600%2Fss01.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs%2Fs1600%2Fss01.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ%2Fs1600%2Fss02.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ%2Fs1600%2Fss02.png&q=75)
 
 明確提醒，不要領取非官方發放的優惠券；。 想確認活動，務必自行開啟蝦皮 App，查看官方活動資訊，不能因為對方自稱是客服，就把任意將身分驗證交由對方代辦。 後續會收到簡訊標示「遊戲橘子」、內容為 gamapass 的驗證碼，並提醒領獎、優惠或合作活動索取此碼的詐騙風險。 事實上 是橘子集團的帳號服務。遊戲橘子在 ，曾有用戶誤信活動或陌生訊息，交出門號與驗證碼後，發現門號被冒用註冊 gamapass。官方強調，驗證碼主要用來確認門號本人身分，不應交給別人。這組簡訊涉及的是 gamapass 驗證，。歹徒取得門號及驗證碼後，很可能會綁定行動支付 App 進行盜刷或電信小額支付。 只有提供手機號碼：停止對話，不再提供驗證碼或其他資料。若已交出 gamapass 驗證碼，儘速聯繫遊戲橘子客服，查明門號是否遭冒用。列出的專線為（02）2192-6100，按 2。 保存貼文、帳號、對話及簡訊截圖，撥打 165 諮詢。若另有付款資料外洩或異常帳單，立即聯絡相應銀行、電信或支付業者確認。
 
 蝦皮不會以領券失敗、帳號未認證等理由，引導加入非官方 LINE。官方也要求用戶不要分享驗證碼，對象即使自稱蝦皮員工也一樣
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE%2Fs1600%2Fss03-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE%2Fs1600%2Fss03-stamped.png&q=75)
 
 二、簡訊寫的是 gamapass，但不是蝦皮優惠驗證
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75)
 
 回傳代碼可能協助他人完成與門號相關的帳號驗證
 
@@ -3064,7 +3064,7 @@ Full Fact 於 2026 年 10 月 20 日的報告
 
 AFP／The Straits Times 報導
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75)
 
 Bandera palestina en la Torre Eiffel (Contenido no real - IA)
 
@@ -3158,13 +3158,13 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75)
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.37.23-stamped%2520%25281%2529.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.37.23-stamped%2520%25281%2529.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.42.29-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.42.29-stamped.png&q=75)
 
 傳言提到「十月十四日突發消息：五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」，該傳言源自社群平台「NFSCMultiTranslation」，影片中由一位專家說明上述內容。疾管署署長，他在貼文中指出，經過疾管署查證，這個訊息內容錯誤引導，他說明的重點包括：（1）：今年美國軍方 8 月 26 日已發布過一則相關的訊息，並非「10月14日突發消息」。（2）：今年 8 月 26 日美國軍方發布的內容是：雖然莫德納 mRNA 流感疫苗已於 2026 年 8 月 5 日被美國食藥署（FDA）核可使用於 50 歲以上成人，但軍方基於美國疾管中心（CDC）尚未將此疫苗納入建議，因此軍方醫療體系今年依規定不會納入，要等美國 CDC 正式納入疫苗建議，才能使用國防計畫基金來採購此疫苗。因此事情並非「禁止採購和接種莫德納流感疫苗」，而是尚待美國 CDC 納入建議才能依規定採購。（3）：美國 CDC 今年遲至 9 月 1 日才公布 2026 - 2027 流感疫苗「暫行建議」，聲明因疫苗諮詢委員會（ACIP）仍有適法疑慮（今年初ACIP遭聯邦法院判決違法組成）、無法開會做建議，2026 - 2027暫行建議只好沿用前一年度的疫苗建議，無任何更新。（4）羅一鈞補充解釋，因為前一年度還沒有莫德納流感疫苗，因此沿用前一年度的暫行建議，當然也不會有莫德納流感疫苗；。（5）羅一鈞在上述的貼文中已補充表示，國際核可的使用現況是「莫德納 mRNA 流感疫苗」正在歐盟、加拿大、澳洲藥品管理單位審查；臺灣尚未引進這個疫苗，莫德納預計明年向臺灣申請藥證。但莫德納同樣用到 mRNA 技術的「流感 / 新冠二合一疫苗」在今年 4 月已取得歐盟 EMA 核可和建議，今年秋冬已在歐洲使用。疾管署也於 」補充表示：依據美國軍方醫療保險（TRICARE）官方網站有關「流感疫苗給付重要資訊」說明，TRICARE 僅給付美國 CDC 所建議、且符合年齡規範之疫苗劑次，並載明「TRICARE 未給付 mFLUSIVA mRNA 流感疫苗」，惟「若未來美國 CDC 建議使用此疫苗，TRICARE 會更新其給付政策」。由上述說明可知，。傳言提到「與接種傳統流感疫苗的人群相比接種 mFLUSIVA 的人群面臨的『不明原因死亡』風險高出 155%」。上述影片中的內容來自於 ，但醫學界、科學界知名的專業平台「客觀科學」（Unbiased Science）已針對傳言內容：（1）病例數據來自臨床試驗，雖然正確、但「數據被操縱」。（2）在近 7 萬 2 千名參與者的總數據中，mRNA 組有102 人死亡，傳統疫苗對照組有 97 人死亡，兩組死亡人數基本持平。（3）但陰謀論者只選取了一個範圍較窄的類別，在「死因不明」的病例，mRNA 疫苗組有 23 例，傳統疫苗對照組有 9 例，並且把兩者之間的差距視為疫苗導致的死亡。（4）但如果從總死亡人數中減去這些「死因不明」的病例，就會發現 mRNA 組有明確死因的死亡人數實際上比傳統疫苗組少。從上述的專業說明可知，傳言宣稱的 155%，就是拿 23 除以 9、得到 2.55 倍，所以風險增加155%，傳言數據就是這樣算出來的，可見。螢幕上字卡顯示講話的人是「Nicolas Hulscher」，MyGoPen 在 2026 年 10 月 14 日，與包括美國心臟科醫師「彼得·麥卡洛」（Peter McCullough）、英國癌症醫師「安格斯·達格利」（Angus Dalgleish）等多位專家在國際上鼓吹 mRNA 新冠疫苗有害，多年來被各國的事實查核組織、專家團體不斷闢謠澄清。傳言提到「莫德納 Moderna 的 mRNA 流感疫苗」，由於自從新冠疫苗採用 mRNA 技術以後，一直是疫苗陰謀論者的抨擊重點，最主要的連結是指涉 mRNA 與癌症有關。疾管署也曾於 時指出：mRNA 疫苗的作用原理，是將含有一段可轉譯成某種病毒棘蛋白的 mRNA 注射至人體內，接種後會在人體細胞質內製造出這種病毒的棘蛋白、作為疫苗抗原，進而誘發人體產生免疫反應，以對抗這種病毒，。而有關 mRNA 疫苗與癌症是否有關聯的查核報告，提到：信使 RNA（messenger RNA）是一種單鏈分子，與基因的一條 DNA 鏈互補，在蛋白質合成中發揮著至關重要的作用，而蛋白質是維持身體正常運作的必要條件。例如某種類型的白血病中，因為 DNA 轉錄出不準確的 mRNA，使得抑癌蛋白可能無法正確合成，進而導致白血病的形成。也就是說，癌細胞的問題在於源頭的抑癌基因轉錄錯誤。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示上述資料說明了 DNA 轉錄（Transcription）出不準確的 mRNA，進而使得抑癌蛋白轉譯（Translation）失敗而無法抑制癌細胞，但疫苗打進去的是特定病毒的、準確的 mRNA，並沒有不準確 mRNA 的問題，也與後面一連串發生錯誤而無法抑癌的機轉無關；。MyGoPen 也曾於 2026 年 10 月 5 日發布查核報告，報告中也引用了「客觀科學」（Unbiased Science）於 2026 年 7 月發表的文章，提到：疫苗的 mRNA 在細胞質中發揮作用、半衰期很短，會被細胞本身的正常機制清除，它不會寫入人體的 DNA。有人提出疫苗會「耗盡」免疫系統，導致癌症發展，但這些機制只是假設，而非研究結果。疫苗問世才幾年，沒人能斷言這場持久戰已經完全結束，而一種潛伏期長達數十年的癌症，目前還不會出現在任何數據中。總結而言，傳言來自國際知名的疫苗陰謀論者，但「五角大廈禁止施打」的說法已遭臺灣疾管署闢謠，而風險多 155% 的說法，也被專業團體解釋「只是擷取片段數據比較」。傳言為「國際疫苗陰謀論者永動機」的中文版，為不實說法內容。
 
@@ -3248,21 +3248,21 @@ Marches, storming Euronext, and banging pots: Pension reform opponents look to k
 
 網傳社群貼文與 LINE 訊息，描述台北市長參選人沈伯洋自稱 78 歲的爺爺打過古寧頭與八二三砲戰。經查證，這段內容出自另一個 Threads 帳號的貼文，這是該帳號敘述自己的爺爺，頁面作者並不是沈伯洋帳號。流傳版本將網友敘事直接冠為沈伯洋宣稱，再據此指控造假，混淆了發言者，屬誤導資訊。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5ZeOsIN6hDZJ_HrtR9ct4ETFN1GFzkiInc3POTU1d4DWW7GR5s3k3O9sR5hAbcrgufbJSNo0PCwMYBJomB1NXp-TKCLhPV-UrW12PEMar4BKSl4nIuYEmW5HKw7mqnI2LCFKBHZXuzM_j742sLrLG4EajGqyR75JK41Bh5SqTwc8HNQxsX7sPDrFd9a4%2Fs1600%2Fsocial-cover-1792477332361.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5ZeOsIN6hDZJ_HrtR9ct4ETFN1GFzkiInc3POTU1d4DWW7GR5s3k3O9sR5hAbcrgufbJSNo0PCwMYBJomB1NXp-TKCLhPV-UrW12PEMar4BKSl4nIuYEmW5HKw7mqnI2LCFKBHZXuzM_j742sLrLG4EajGqyR75JK41Bh5SqTwc8HNQxsX7sPDrFd9a4%2Fs1600%2Fsocial-cover-1792477332361.png&q=75)
 
 沈伯洋自稱 78 歲爺爺打過古寧頭與八二三砲戰？
 
 轉貼： 台北市長參選人沈伯洋居然宣稱：「我爺爺今年78歲，是當年親自打過古寧頭與八二三炮戰的國軍老榮民，一輩子都住在民生社區，看了沈伯洋直播感動到把文宣貼門口…」 拜託，要造謠編故事前，國小數學跟歷史可以先重讀嗎？ 今年是2026年，你爺爺今年78歲，代表他是1948年（民國37年）出生的！ 請問： 1. 1949年古寧頭戰役開打時，你爺爺才 1歲！是包著尿布拿奶瓶去金門搶灘嗎？ 2. 1958年八二三炮戰時，你爺爺才 10歲！國小四年級就能當國軍老榮民去金門扛砲彈？ 平常在街頭羞辱真正的老榮民，到了選舉需要騙票時，就編出這種「1歲打古寧頭」的鬼故事來消費為國犧牲的前輩。連基本算術都不會就敢出來洗腦大眾，這就是整天喊抗中保台、反認知作戰的青鳥水準嗎？真的可悲又可笑！
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpHbKQuleNgPI1wz6zr0w6KOtLls6ijAaqDoIQohXBbQeHfCCManRuHbVoGjHgTkqHqjabenasI5JEIL7OElAcg_7YWLKo6vGX0I2R-nhQjRIptRzxz5EkgM1MOsHYve_l3YlDWNq0cW7LcsCCZJH7-Uvjr8m67JE7cCiEZqjqukv3kpm7p3l3qb38Duo%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25881.23.22.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpHbKQuleNgPI1wz6zr0w6KOtLls6ijAaqDoIQohXBbQeHfCCManRuHbVoGjHgTkqHqjabenasI5JEIL7OElAcg_7YWLKo6vGX0I2R-nhQjRIptRzxz5EkgM1MOsHYve_l3YlDWNq0cW7LcsCCZJH7-Uvjr8m67JE7cCiEZqjqukv3kpm7p3l3qb38Duo%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25881.23.22.png&q=75)
 
 MyGoPen 檢視流傳轉傳最多的 ，發布帳號為「rogor95279527」，頁面時間欄位顯示台灣時間 2026 年 10 月 18 日。內容以「我爺爺今年78歲」起頭，聲稱爺爺是打過古寧頭與八二三砲戰的老榮民，後文描述爺爺看了沈伯洋直播並把文宣貼在門口。。 2026 年 10 月 19 日的 以「脆友說」引述這段故事。同日的及 也寫「有一位民眾自稱他爺爺」，並未將這段話列為沈伯洋本人自述。 然而，在 LINE 以及提供查核的 Facebook 流傳版本將開頭改為「沈伯洋居然宣稱」，進而指控他編造故事。目前取得的資料沒有提出沈伯洋本人說出這段話的原始影音或貼文。 依，古寧頭戰役於 1949 年 10 月 25 日爆發；則記載八二三砲戰發生於民國 47 年（1958 年）8 月 23 日。 若按貼文所稱 2026 年 78 歲粗略回推，出生年約為 1948 年，兩場戰役發生時分別約 1 歲、10 歲，這與「親自打過兩場戰役的國軍老榮民」敘述有明顯年齡矛盾，相關資料背景無法判定發文作者是否誤植年齡或虛構故事。 這段「78歲爺爺」文字可追溯至另一個 Threads 帳號，而不是沈伯洋署名的貼文。流傳版本將網友敘事直接冠為沈伯洋宣稱，再據此指控他造假，混淆了發言者，屬誤導資訊。
 
 這是該帳號敘述自己的爺爺，頁面作者並非沈伯洋帳號
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwVNZL_GYXAE5VzBFPWytKZp0BtX91YR3awTPEm4SwXRjNOYcWcrhN_HpOX4Mz5MwDgxz5AIKgeWRSlRVnfSDsA721YbwHHHJhoMhBzwboF6GuRwNZGtMimvATHjYSmjwBgHAlN8IqZEtWf6AuzJQvgr0_THF_C1OuRYj_BIjm288B92IarnyAu19spKM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.01.06.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwVNZL_GYXAE5VzBFPWytKZp0BtX91YR3awTPEm4SwXRjNOYcWcrhN_HpOX4Mz5MwDgxz5AIKgeWRSlRVnfSDsA721YbwHHHJhoMhBzwboF6GuRwNZGtMimvATHjYSmjwBgHAlN8IqZEtWf6AuzJQvgr0_THF_C1OuRYj_BIjm288B92IarnyAu19spKM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.01.06.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjoM6bDHK3flEKELQ6SVTzEGjS5reONu8ccAm5gku_twllO87SEX6L9MYDtytRp-ATepOZQlM74L3mxSBVVASFIKV21h_U3YxMOWk-qw6dPeaacNN-V-5OKAh6DrRwkgNnW-nJtaTvLCPtY7tb2BS-A-28tGJAnxi_NN4iXMKsJf2mV5D68Zdm04Nnz1PU%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.04.24-side.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjoM6bDHK3flEKELQ6SVTzEGjS5reONu8ccAm5gku_twllO87SEX6L9MYDtytRp-ATepOZQlM74L3mxSBVVASFIKV21h_U3YxMOWk-qw6dPeaacNN-V-5OKAh6DrRwkgNnW-nJtaTvLCPtY7tb2BS-A-28tGJAnxi_NN4iXMKsJf2mV5D68Zdm04Nnz1PU%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.04.24-side.png&q=75)
 
 rogor95279527：我爺爺今年78歲貼文
 
@@ -3326,13 +3326,13 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 網傳休旅車卡在台灣道路指示牌上的照片。經查證，並無相關事故新聞畫面，近期也沒有相關報導。網傳圖片經過 AI 檢測工具分析，畫面具有 OpenAI 生成或編輯的來源訊號，並非真實事故的照片。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A%2Fs1600%2Fsocial-cover-1792312497285.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A%2Fs1600%2Fsocial-cover-1792312497285.png&q=75)
 
 休旅車卡在台灣道路指示牌上的照片，是 AI 製作的嗎？
 
 看什麼飛天車，特斯拉太慢了。台灣有現成的。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25884.29.39.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25884.29.39.png&q=75)
 
 檢視上述 Facebook 貼文，照片呈現一輛深色休旅車卡在道路上方的綠色指示牌與支架之間，牌面可見「內湖」、「市區交流道」、「板橋 前方出口」等文字。貼文以「台灣有現成的」飛天車作為描述。經查證，該貼文未提供事故日期、確切路段或通報紀錄等核對資訊。實際透過 以及 的結果，都顯示「使用 OpenAI 工具來進行生成」，實際展開詳細資料後，主要。 經查證，台灣近期並無此類事故的新聞報導或通報紀錄，且網傳照片經檢測確定含有 AI 生成或編輯的來源訊號，並非真實事故現場。提醒民眾，隨意編造或散播涉及公共安全的假事故訊息與造假照片，恐觸犯《社會秩序維護法》，收到未經證實的畫面或訊息時請勿隨意轉傳，以免觸法。
 
@@ -3340,9 +3340,9 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 偵測到源自 OpenAI 的 SynthID 浮水印，表示圖片經由特定 AI 工具生成或編輯
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.31.04.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.31.04.png&q=75)
 
 【錯誤】網傳「洋流」造勢畫面登上《時代雜誌》封面？經AI後製的真實現場照片
 
@@ -3378,7 +3378,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Tik
 
 「老年一次金給付」最高僅能領到 50 至 51 萬元，不可能出現 100 萬元這種數目
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgW4ivQU11T4OoMyLkI5JD67nuOZqwRzJ_pDDUI9pqZU2lb74z1P_LkSYzpIfZbB1xThDjvZ_-MscxO-HWCWEIJ86cE4OVlvW_YiY4o6_DCJrdkk5QoL_MMf6HJkgvmcTVnP_RvOZICMffuY9gZhGtP6fV1nt2JtD2zxzuQylbbpCBPtH-CztIzld2VLPU%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgW4ivQU11T4OoMyLkI5JD67nuOZqwRzJ_pDDUI9pqZU2lb74z1P_LkSYzpIfZbB1xThDjvZ_-MscxO-HWCWEIJ86cE4OVlvW_YiY4o6_DCJrdkk5QoL_MMf6HJkgvmcTVnP_RvOZICMffuY9gZhGtP6fV1nt2JtD2zxzuQylbbpCBPtH-CztIzld2VLPU%2Fs1600%2Fimage.jpeg&q=75)
 
 工作 10 年還不能領老年給付，那勞退領得到嗎？
 
@@ -3410,11 +3410,11 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Tik
 
 網傳「蒙古正式官宣通報」的影片及訊息，內容聲稱蒙古近期正式宣布俄羅斯爆發「肺鼠疫」，戳破俄羅斯聲稱沒有疫情的謊言。經查證，網傳影片是蒙古國副總理兼國家緊急事務委員會主席諾姆泰巴亞爾（Nyamtaishiryn Nomtoibayar），於 2026 年 10 月 6 日針對俄國不明肺炎死亡案例召開的會議，他在會議上雖然提到了「俄羅斯」的情況，以及三種鼠疫類型之一的「肺鼠疫」，但他並沒有提到「俄羅斯爆發肺鼠疫」，蒙古衛生部、海關總署、蒙古國國家人獸共患病研究中心等監管機構，開會後也認定蒙古的鼠疫危害為「低風險」， 世界衛生組織（WHO）也於 10 日發布聲明，不建議任何國家因為此事件發布相關的旅行或貿易限制，網傳訊息容易造成民眾誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiC0tTmkT4hJvkP1SZkbqKoIJTZ5ZOVJQvgecKA6PVyDCAkvNmLWXu9fL6HV-Km1Bvvm9iO5jzjRIzWlMC7KQL3faE6MzHsf4k8SI4KrADt0Q25dfpjUxDKn4vYliPYjtCo8T_8eaEF2trKHNkAUJIRnfSeoN81AX9fJ8j5Z2mvAPg5V9Pyd_Gtpbis-fI%2Fs1600%2Fsocial-cover-1792028581303.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiC0tTmkT4hJvkP1SZkbqKoIJTZ5ZOVJQvgecKA6PVyDCAkvNmLWXu9fL6HV-Km1Bvvm9iO5jzjRIzWlMC7KQL3faE6MzHsf4k8SI4KrADt0Q25dfpjUxDKn4vYliPYjtCo8T_8eaEF2trKHNkAUJIRnfSeoN81AX9fJ8j5Z2mvAPg5V9Pyd_Gtpbis-fI%2Fs1600%2Fsocial-cover-1792028581303.png&q=75)
 
 🚨 蒙古國正式官宣通報：俄羅斯爆發「肺鼠疫」！啟動國家應急預案！官方定調徹底戳破莫斯科謊言！ 🔥 紙終究包不住火！ 蒙古國衛生部長剛剛召開新聞發佈會，向全球發出最高級別公衛警報： 俄羅斯伊爾庫茨克州確認爆發肺鼠疫（Pneumonic plague）疫情！ 這份通報的用詞極其嚴厲，危險信號直接拉滿： ⚠️ 最凶險的黑死病形態： 肺鼠疫是鼠疫中病程最急、致死率最高的一種，不需要跳蚤叮咬，直接通過空氣飛沫人傳人，具備極強的大規模暴發破壞力！ 🛑 全國進入臨戰狀態： 蒙古國已全線啟動國家應急預案，邊境所有口岸實施最嚴密檢疫排查，嚴防死守！ 🇲🇳 300萬人口經不起折騰： 全國僅 300 多萬人口，一旦輸入型肺鼠疫撕開防線，對整個國家的醫療系統將是滅頂之災！ 蒙古國衛生部這場發佈會，等於在國際社會給了莫斯科一記響亮的耳光 俄當局還在對內捂嘴、逼著家長簽保密協議，鄰國已經被逼得全面拉響防空警報！ 而更諷刺的是： 同樣與俄羅斯接壤、每天幾十架航班對飛的中共，至今連個新聞通報都不敢發！
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEinGYQTkN5afbWGdpwXvyaeaJCByn6Li1R4mXczG_2wKaD1zu2-c7pas8-hycAWmWzeRHstXU9cRRyXtvjfh2PiOND2JbTou8GwVM98jnbD8DPhaq4Yprb2oa3LF7sbIVSpUsyHeRAwvCz97WOR-20ELHIg2LznIOrFRloVs7_VAS6KguOpqfZT2_dJzRc%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEinGYQTkN5afbWGdpwXvyaeaJCByn6Li1R4mXczG_2wKaD1zu2-c7pas8-hycAWmWzeRHstXU9cRRyXtvjfh2PiOND2JbTou8GwVM98jnbD8DPhaq4Yprb2oa3LF7sbIVSpUsyHeRAwvCz97WOR-20ELHIg2LznIOrFRloVs7_VAS6KguOpqfZT2_dJzRc%2Fs1600%2Fimage.jpeg&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，確認影片中的人物，是蒙古國副總理兼國家緊急事務委員會主席（Nyamtaishiryn Nomtoibayar），網傳畫面即為諾姆泰巴亞爾於 2026 年 10 月 6 日召開會議的。根據影片內容，諾姆泰巴亞爾提到俄羅斯伊爾庫茨克州（Эрхүү , Irkutsk）發生不明肺炎死亡案例，目前仍在詳細調查，鼠疫有分：腺鼠疫（Булцуут тахал）、敗血性鼠疫（Цусны тахал）與肺鼠疫（Уушгины тахал），其中肺鼠疫為最嚴重的形式。諾姆泰巴亞爾在會議上進一步提到，在伊爾庫茨克州，目前有超過 200 人遭到隔離觀察，如果真的是肺鼠疫情，由於蒙古北部與俄羅斯接壤，屬於脆弱的高風險區域，須保持最高警戒；哈薩克、烏茲別克等國都已強化邊境控管，蒙古近期卻發生有人用行李箱走私山羊過境的離譜，擔心這樣的邊境海關是否已做好萬全準備。上述可知，。事實上，自 10 月 2 日俄羅斯發生不明肺炎死亡案例後，（ЗООНОЗЫН ӨВЧИН СУДЛАЛЫН ҮНДЭСНИЙ ТӨВ）皆有實時發布追蹤資訊，蒙古衛生部、海關總署、國家人畜共患病研究中心等機構於 10 月 7 日開會後，認為蒙古目前面臨鼠疫的風險為「低」。世界衛生組織（WHO）也於 10 月 10 日發布，俄羅斯衛生監管機構表示，截至10 月 9 日，所有的隔離者都已確認檢測陰性，並沒有遭到感染。世界衛生組織表示，根據目前掌握到的資訊，不建議針對此事件發布相關的旅行或貿易限制，不過它們仍會繼續監測事態發展，並根據最新資訊更新其建議。總結來說，網傳影片誤解蒙古副總理諾姆泰巴亞爾的發言，他雖然提到「俄羅斯」與「肺鼠疫」，但他沒有說「俄羅斯爆發肺鼠疫」，蒙古衛生監管機構評估後，也認為目前蒙古面臨鼠疫的風險為「低風險」，網傳訊息不正確。
 
@@ -3444,25 +3444,25 @@ Pneumonia of undetermined etiology - Russian Federation
 
 網傳「明年度即將推行雇主必須買單所有外勞來台費用」的圖卡與訊息。經查證，政府單位推動全面禁止向移工收取招募費用與扣留證件，是因應國際間的防制強迫勞動及落實公平招募規範，以及台美對等貿易協定（ART），網傳的 19 萬元其實是移工遭海外不肖仲介剝削的不合理費用，並非政府訂定的雇主負擔標準，圖卡所列各項費用亦未提供估算依據。對於《就業服務法》修正草案目前仍在立法院審查中，不能以其立法進度判定招募費改革的實施時程。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRb9Q__TYcSwgiW3RmPRPd_Yui6q_P-Uj-O0Rue9bEaZ9A6Nz8Cffi3_ea1QDdnmOGsHCp9EQ3V5oK5c1wIpj9c6X8iB3KPTkGiKRaTjPNqycUmxQSOJTPTpuxYAys7EyPtqf9C-IThEpdX15aNNTWkOt0-UGFkw0S0vlf7lHgNVweEs00diw3tm1babI%2Fs1600%2Fsocial-cover-1792027058762.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRb9Q__TYcSwgiW3RmPRPd_Yui6q_P-Uj-O0Rue9bEaZ9A6Nz8Cffi3_ea1QDdnmOGsHCp9EQ3V5oK5c1wIpj9c6X8iB3KPTkGiKRaTjPNqycUmxQSOJTPTpuxYAys7EyPtqf9C-IThEpdX15aNNTWkOt0-UGFkw0S0vlf7lHgNVweEs00diw3tm1babI%2Fs1600%2Fsocial-cover-1792027058762.png&q=75)
 
 除了外勞懷孕等議題，政府誇張事蹟再➕1， 據悉，明年度即將推行雇主必須買單所有外勞來台費用！！？！！！
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgQg-ORFqPIY0TG-qPtWqw4iW4kgnrAlFTcxVRRG6eQFuyCvkkbBb6jPTOzQzA7IWunMtbucBDLGZoCEimV84KyzKh9ubGqLVyP9Ra4zOitgQnp9FE4MFDGsxYfjTfrrgYyYe46mbudX01VeAKVhPG3XNlE05ps-fSV8iYYtMt9u5dOrG4iBTHbOW5X07c%2Fs1600%2F842915529_18121493494887693_2561319461074379971_n-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgQg-ORFqPIY0TG-qPtWqw4iW4kgnrAlFTcxVRRG6eQFuyCvkkbBb6jPTOzQzA7IWunMtbucBDLGZoCEimV84KyzKh9ubGqLVyP9Ra4zOitgQnp9FE4MFDGsxYfjTfrrgYyYe46mbudX01VeAKVhPG3XNlE05ps-fSV8iYYtMt9u5dOrG4iBTHbOW5X07c%2Fs1600%2F842915529_18121493494887693_2561319461074379971_n-stamped.png&q=45)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgkAj-QJFJ7rKinh5OgqJUS9qmRtOKaY1ZHkrqWDZTRu7Ej_QEVmttV0MxktEtL1bnaYF02JJzVmsdTw6Jpz7b6fG7jOj7wPKuTRCxTy8zv7YLpmnhyEsBuA-Q1PBpNq7Aiu5QENaP_LrZLXae4TNGqGDLSj6mX4xuwcZdWFobFBF6AdQ4ABRTF_nzBwgI%2Fs1600%2Fimage%2520%25281%2529.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgkAj-QJFJ7rKinh5OgqJUS9qmRtOKaY1ZHkrqWDZTRu7Ej_QEVmttV0MxktEtL1bnaYF02JJzVmsdTw6Jpz7b6fG7jOj7wPKuTRCxTy8zv7YLpmnhyEsBuA-Q1PBpNq7Aiu5QENaP_LrZLXae4TNGqGDLSj6mX4xuwcZdWFobFBF6AdQ4ABRTF_nzBwgI%2Fs1600%2Fimage%2520%25281%2529.png&q=75)
 
 （一）歐美市場近年已將防止強迫勞動視為必要條件，為接軌國際勞工組織（ILO）公平招募倡議及強迫勞動 11 項指標等國際規範，以及因應我國與美國簽署的「對等貿易協定」（ART），行政院於 2026 年 4 月提出修法。 中要求，我國應落實製造業及漁撈業不得向移工收取招募費及相關費用，也不得扣留移工的護照及證件，有確切執行台灣才能適用較低的 10% 關稅稅率，若未落實就會面臨較高的關稅稅率；協定生效後有 3 年的調適期，相關部門將逐步推動。至本篇查核報告截稿前，行政院已提出《就業服務法》部分條文修正草案，將全面禁止扣押勞工證件，不論勞工是否同意，雇主、仲介一律不得為之，適用對象包含本國與外國移工，並且亦不得侵占財物或收取保證金等。（二）ART 中提到，不得向移工收取招募費及相關費用，但可由雇主支付，因此引發外界擔憂雇主負擔過高，媒體報導也稱「移工仲介費上看 19 萬」、「『移工零付費』最高 19 萬元全由雇主買單」等等。對此，勞動部勞動力發展署外國人勞動權益網的中有解釋這個說法並不正確，海外仲介招募服務費用多落在移工 1 個月的工資，19 萬元是移工為了能來臺工作被海外仲介要求支付的不合理費用。 簡單來說，。勞動部指出，外界所傳的高額費用涉及海外仲介不合理超收，可能使移工在來臺前背負債務，增加遭受強迫勞動的風險。不過，圖卡另列機票、體檢及文件辦理等支出，不能將所有費用一概視為仲介剝削。為改善招募收費問題，政府正推動與移工來源國合作，提高收費透明度，並規劃修正《私立就業服務機構收費項目及金額標準》，釐清收費項目與規範。 （三）檢視行政院提出的可知，現行條文和修正條文差異不大，主要是用詞調整和增加了部分新條文，禁止雇主和仲介向受雇者收取保證金以及禁止扣押受雇者的證件本來就是現行規定，只是修正版將細節訂得更清楚。且根據，目前草案仍在審查中，尚未經過立法院三讀通過，不是明年度就即將推行的新制。目前相關草案還在立法院審查，不是明年即將推行的新制，另外 19 萬元並非政府訂定的雇主負擔標準，圖卡所列費用亦缺乏估算依據。至於禁止留置證件及擴大保證金禁令的修法，應與招募費改革分開說明，不能以草案尚未三讀，直接斷言零招募費政策明年不會推動。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmRrmbc7LuetTdf9QH9Z4rRGb3BZmQ0104cIG65Lu5xhJ5LsLVVUrXa-q5vLJl2DzbQKrq5Lhik-dpIeMBd01_gJK7Q9nNnwjNREYzEz6XFcb0FpAIdECwLnAUlUHk3A1s0ZjXt5rLUhWDtYA8oC07_temcBBe1U_kqNdBQrI0-bnJ2UQMeDrxuFwnxUw%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmRrmbc7LuetTdf9QH9Z4rRGb3BZmQ0104cIG65Lu5xhJ5LsLVVUrXa-q5vLJl2DzbQKrq5Lhik-dpIeMBd01_gJK7Q9nNnwjNREYzEz6XFcb0FpAIdECwLnAUlUHk3A1s0ZjXt5rLUhWDtYA8oC07_temcBBe1U_kqNdBQrI0-bnJ2UQMeDrxuFwnxUw%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjeoI8SCHYB9HzXnMpPmPLex3BFgQDsRuEkEBFI6DQXQBhnQ_YG9Ee4o6P7j7VimTXxw9ai0CNUtahvd-HkJs4H4IHOSVUzEBZ3WA29fBMmQ-mKky1545ZaEOilBtLoJ2Lr-q-O6qodcGSuo40rjbo_9uUBSx2htqAUQaYKC2yJAcgbHNK4HWYEPv03sXI%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjeoI8SCHYB9HzXnMpPmPLex3BFgQDsRuEkEBFI6DQXQBhnQ_YG9Ee4o6P7j7VimTXxw9ai0CNUtahvd-HkJs4H4IHOSVUzEBZ3WA29fBMmQ-mKky1545ZaEOilBtLoJ2Lr-q-O6qodcGSuo40rjbo_9uUBSx2htqAUQaYKC2yJAcgbHNK4HWYEPv03sXI%2Fs1600%2Fimage.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg__eBdBqHzRyjL4JXmRH1pss5WOk35B8IfhGe6UdlTe4lCx7qGNWt4g6Y3q2XoRzb0kVWzv2V_gF65d3DjV6M1nwC4xW08iI0LEyLrWgxfusLujbXN1WMU2lNGqJQ-RcEQX3EYXWdVUjr1A-7ZGeFG4wPy2eaoEZXcpFRhCVa5je4iUs_K0QRQ3Z1EAhs%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg__eBdBqHzRyjL4JXmRH1pss5WOk35B8IfhGe6UdlTe4lCx7qGNWt4g6Y3q2XoRzb0kVWzv2V_gF65d3DjV6M1nwC4xW08iI0LEyLrWgxfusLujbXN1WMU2lNGqJQ-RcEQX3EYXWdVUjr1A-7ZGeFG4wPy2eaoEZXcpFRhCVa5je4iUs_K0QRQ3Z1EAhs%2Fs1600%2Fimage.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi2wAQCS4RtpKO3PcVZVGNvIP2I-PVfJQAyC0WyrnRt4ph849TbzCxVGY7PS003SkntdKOA4tLHuAcjuc7zfcXP0B-B3SK9Sgr8-4tzqehopfNpDe2ec5TSJqAZRdXhO-aQBEByqrL1pR3REkVg9z8c3Tq82zBXbQ1SOQC6sTmwM4F5JkK4rordH7AwBjg%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi2wAQCS4RtpKO3PcVZVGNvIP2I-PVfJQAyC0WyrnRt4ph849TbzCxVGY7PS003SkntdKOA4tLHuAcjuc7zfcXP0B-B3SK9Sgr8-4tzqehopfNpDe2ec5TSJqAZRdXhO-aQBEByqrL1pR3REkVg9z8c3Tq82zBXbQ1SOQC6sTmwM4F5JkK4rordH7AwBjg%2Fs1600%2Fimage.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjwunqKA-q8Ob5dSvAVC6_Nx6RnbbiuQHuIeQBKG0kHEJK-VjBpHHZJk-MLn6UktfzIajY8p8j9qlLi0M2iGyHCVX4JYXHXu_AKj05GD7EI57aLGOjF8K-gRhvCha7b6mOu9-gsWMR1gSEW04EBjo-gqyaA2t7j9-V0OQEdylkbfw_HwUJTqiGFsgy560c%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjwunqKA-q8Ob5dSvAVC6_Nx6RnbbiuQHuIeQBKG0kHEJK-VjBpHHZJk-MLn6UktfzIajY8p8j9qlLi0M2iGyHCVX4JYXHXu_AKj05GD7EI57aLGOjF8K-gRhvCha7b6mOu9-gsWMR1gSEW04EBjo-gqyaA2t7j9-V0OQEdylkbfw_HwUJTqiGFsgy560c%2Fs1600%2Fimage.png&q=75)
 
 政院拍板就服法修法 嚴禁扣押勞工證件、禁收保證金
 
@@ -3486,23 +3486,23 @@ Pneumonia of undetermined etiology - Russian Federation
 
 網傳「洋流上時代雜誌」的訊息和《時代雜誌》封面圖片。經查證，《時代雜誌》最新一期（2026 年 10 月）封面共有 4 個版本，均無網傳畫面。該圖片原為參加台北市長候選人沈伯洋競選總部成立大會的民眾在現場拍攝之照片，支持者利用 AI 工具後製成雜誌封面，因被多次轉傳而失去原始脈絡。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjjS5vB8hBmosF11tBL8XGL328iGVEzy9zarbNhn0nB6H9txagYq-afq00B0ohuwzvB260BU9PfKEOXO4sXYllyOjw3gXeriAbetYWdTmnEgwAmkzhf926zy88_iejBASR1QfZjmohrS3lZLQ_PGMjSSIbrY24ojmSNe9j5iqejXkq0trXlpfjwEiLY7ds%2Fs1600%2Fsocial-cover-1792024648480.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjjS5vB8hBmosF11tBL8XGL328iGVEzy9zarbNhn0nB6H9txagYq-afq00B0ohuwzvB260BU9PfKEOXO4sXYllyOjw3gXeriAbetYWdTmnEgwAmkzhf926zy88_iejBASR1QfZjmohrS3lZLQ_PGMjSSIbrY24ojmSNe9j5iqejXkq0trXlpfjwEiLY7ds%2Fs1600%2Fsocial-cover-1792024648480.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh5hzhkW1kwA6dYGPtK7x3PzbIyU-CqcQT2lqxQAIuyhq2nbN2X6zikZqqrU47ynWklodm3t7B1yYNlPjbwKn38W0Zr4FSI_0TaKlegjyqlcPOxxDkv8xc45G5mGu5wwBy29WfxuTZ0lRrodZlMc3h4TBb7SnPxS9VClIqScp_lO7oRwUYxHD-zGwBrvCM%2Fs1600%2F68718d88e6cc61864749798f639c6087e36e610b.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh5hzhkW1kwA6dYGPtK7x3PzbIyU-CqcQT2lqxQAIuyhq2nbN2X6zikZqqrU47ynWklodm3t7B1yYNlPjbwKn38W0Zr4FSI_0TaKlegjyqlcPOxxDkv8xc45G5mGu5wwBy29WfxuTZ0lRrodZlMc3h4TBb7SnPxS9VClIqScp_lO7oRwUYxHD-zGwBrvCM%2Fs1600%2F68718d88e6cc61864749798f639c6087e36e610b.jpeg&q=75)
 
 實際檢視《時代雜誌》，其於 2026 年 10 月 12 日出版的最新一期封面共有 4 個版本，其中 3 個版本是「次世代百大影響力人物」（TIME100 Next）特刊，封面人物分別是美國演員 Ashley Padilla、美國演員 Druski 和英國歌手 Raye，正式版的封面人物則為美國太平洋司令部司令帕帕羅（Samuel Paparo），沒有網傳版本。2026 年 10 月 5 日，Threads 用戶貼出其於 10 月 4 日台北市長候選人沈伯洋競選總部成立大會現場拍攝的一張照片，照片中的人物是一位從彰化北上參加大會的長輩，可以看到原始畫面和網傳版本的人物角度略有不同，背景也沒有台北 101。底下有人留言稱讚照片拍得很好，「很有時代雜誌封面的感覺」，並把照片後製成《時代雜誌》封面；。透過 AI 偵測工具 Hive Moderation 檢測，結果顯示其使用的 AI 生成工具可能是 ChatGPT；再以 OpenAI 的 檢查，確實含有 OpenAI 的 SynthID 隱形浮水印。綜合以上可知，網傳圖片是網友稱讚原始照片拍得像《時代雜誌》封面的感覺，而支持者將真實照片以 AI 工具後製成雜誌封面樣式，後幾經轉傳造成流傳內容失真，並非真的時代雜誌封面。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJc2L4dKwGVyOBP1xYGoWrk3BB_BI-MH4SJu5J8FqamuzxlDKKZAk_NBIj61nQ47O90QEcoBFxRQP1So2Eka6PhDdh2uqPtLRf_1CETT2Eoov94FFXJEuqTVvR1o-zXfdqVRhtcA1_eDJ-kD1iwJTW1rkmHjsRIy_f0ruwRJII4mLWU10AgjPkDpbCXmw%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJc2L4dKwGVyOBP1xYGoWrk3BB_BI-MH4SJu5J8FqamuzxlDKKZAk_NBIj61nQ47O90QEcoBFxRQP1So2Eka6PhDdh2uqPtLRf_1CETT2Eoov94FFXJEuqTVvR1o-zXfdqVRhtcA1_eDJ-kD1iwJTW1rkmHjsRIy_f0ruwRJII4mLWU10AgjPkDpbCXmw%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75)
 
 該則留言中也有 AI 生成內容的標籤，表示其有使用 AI 工具
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi_KT79tRXk5YgN1gFdaZJnUd78wUIV72dJcNgjsaA4DuEVdK_ooojxacRSmVJoIttstjvLdlI69d6JrR79XQ_pb2pu6ydyBibME6_u-xOOx7ZAZL7902t2jGSeyF9qyK6l8jqYJQc5INYznzml0MveS3oO1sIJ7jmuoj4Q6wADADRBUjN2jp3lk1FWTxg%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi_KT79tRXk5YgN1gFdaZJnUd78wUIV72dJcNgjsaA4DuEVdK_ooojxacRSmVJoIttstjvLdlI69d6JrR79XQ_pb2pu6ydyBibME6_u-xOOx7ZAZL7902t2jGSeyF9qyK6l8jqYJQc5INYznzml0MveS3oO1sIJ7jmuoj4Q6wADADRBUjN2jp3lk1FWTxg%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk%2Fs1600%2Fimage.png&q=75)
 
@@ -3524,11 +3524,11 @@ Pneumonia of undetermined etiology - Russian Federation
 
 網路流傳「2025 年美國國會聽證會，醫師公布屍檢研究發現，有 74% 是由於施打疫苗而致死」影片，片中為醫師專家講述的畫面。但 MyGoPen 查核發現，影片中疫苗陰謀論者所講的內容，早已被國際查核組織闢謠澄清，但中文圈卻持續流傳、更新。MyGoPen 提醒民眾，應以衛福部疾病管制署的衛教宣導為準，不要聽信掐頭去尾、缺乏脈絡及背景的傳言。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhBvXrD2_l044zM2LtfcY2WVPzNElyOFI_oc03bP093SdXOeJBulEuNvJq4niY4HMuh8fWfd-YGuzjGMMrFGrL_0uBXQxffWq06e027gdQPsXnDCeyNJ_VkfhwmAgoBgQJTULJ_CkMFhuL5aRogqAO9ncMRUm3dFFxplCBoqo16ss7PsM47xXWlupZXQA8%2Fs1600%2Fsocial-cover-1791971760962.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhBvXrD2_l044zM2LtfcY2WVPzNElyOFI_oc03bP093SdXOeJBulEuNvJq4niY4HMuh8fWfd-YGuzjGMMrFGrL_0uBXQxffWq06e027gdQPsXnDCeyNJ_VkfhwmAgoBgQJTULJ_CkMFhuL5aRogqAO9ncMRUm3dFFxplCBoqo16ss7PsM47xXWlupZXQA8%2Fs1600%2Fsocial-cover-1791971760962.png&q=75)
 
 疫苗成死因？台灣還在打疫苗？美國屍檢74%疫苗致死 #新冠疫情 #新冠疫苗 #流感疫苗 #流感
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj7ydYGn2wh30h8_cDgL0xBjQ6x6SWn5q61bn1yNkyY95v42EkB9zkgqqF0ZGWD_xfFrnXfWI_j7MxfwnQ-mrUsd2N8QRQ6xriQB3wja3cw4FJBQfmkt4zzrFys99YH3WqeyB7hR8Yp7PkFN-iN9sHoQJmGV-Rw5Nyo5rRyx4wuL165ZKSrQD_Teqnlk9A%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-14%2520%25E4%25B8%258B%25E5%258D%25885.39.39.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj7ydYGn2wh30h8_cDgL0xBjQ6x6SWn5q61bn1yNkyY95v42EkB9zkgqqF0ZGWD_xfFrnXfWI_j7MxfwnQ-mrUsd2N8QRQ6xriQB3wja3cw4FJBQfmkt4zzrFys99YH3WqeyB7hR8Yp7PkFN-iN9sHoQJmGV-Rw5Nyo5rRyx4wuL165ZKSrQD_Teqnlk9A%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-14%2520%25E4%25B8%258B%25E5%258D%25885.39.39.png&q=75)
 
 傳言提到「2025 年美國國會聽證會，醫師公布屍檢研究發現，有 74%是由於施打疫苗而致死」。MyGoPen 以傳言影片中提到的人名、數字進行搜尋，該影片的畫面是美國參議院於 2025 年 5 月 21 日舉辦的，當時國際重要的事實查核組織都有進行查核，包括國際事實查核聯盟 IFCN 成員組織的 Myth Detector，就曾於 2025 年 7 月發布查核報告，重點包括：（1）主要內容是依據畫面中的心臟科醫師彼得·麥卡洛（Peter McCullough）參與撰寫的一項研究，但是該研究因為前後矛盾，以及方法論與結論之間缺乏關聯，而被多家科學期刊撤稿。（2）該研究於 2024 年在《國際法醫學雜誌》（Forensic Science International）。（3）該研究中，作者們檢視分析共 325 例驗屍報告，認為其中 240 例、佔總數 73.9%的病例雖然死因是心臟驟停、肺栓塞、心肌梗塞、腦出血和其他疾病，但該研究的結論是這些死亡病例很可能與新冠疫苗相關的因素有關。（4）上述研究的初步版本最初於 在社會科學研究網絡（SSRN）網站上，該網站是知名醫學期刊《刺胳針》（The Lancet）預印本計畫的一部分（Preprints with The Lancet），該研究也很快從《刺胳針》預印平台（removed），原因是「研究的結論缺乏研究方法的支持」。（5）事實上，麥卡洛團隊的研究常被學術界質疑，2023 年該團隊也曾提出疫苗引發心肌炎的研究，但約翰霍普金斯大學醫學教授、病毒學專家史都華·雷（Stuart Ray）接受法新社採訪時，2023 年提出的研究只對 10 億劑疫苗相關時期內的 28 例驗屍進行了回顧性分析，但並未提供疫苗接種與心血管併發症之間存在因果關係的證據。由上述資料可知，傳言說「驗屍報告顯示 74%是由於打新冠疫苗而致死」為錯誤資訊，。傳言提到「我知情疫苗可能致死，我是撰寫屍檢報報告的資深作者」。上述查核報告及，也都提到彼得·麥卡洛，相關的重點包括：（1）他是國際知名的新冠疫苗陰謀論者，同時也是健康公司（The Wellness Company）的（Chief Scientific Officer），旗下產品為「棘蛋白排毒配方」（Spike Support Formula）。（2）他的合著作者都與這家公司有關，例如希瑟·格斯林（Heather Gessling）、羅傑·霍金森（Roger Hodkinson）等，這些人的相關事蹟包括：* 理查·艾默林（Richard Amerling）：美國醫師和外科醫生協會的成員，曾利用該協會的平台鼓吹新冠肺炎非主流療法等醫療錯誤訊息*保羅·亞歷山大（Paul Alexander）：在美國總統川普的第一任期內擔任科學顧問，曾鼓吹大規模感染作為對抗疫情的最佳方式。*尼古拉斯·胡爾舍（Nicolas Hulscher）：在彼得·麥卡洛基金會擔任流行病學家。傳言影片中也有提到這一位。由上述資料可知，，且他與反疫苗有利益關係，傳言說「2025 年美國國會聽證會，醫師公布屍檢研究」卻不提這位醫師的商業背景、特定立場，傳言為缺乏脈絡、省略背景的錯誤訊息。傳言提到「有的人打了當天就死亡，必須立刻在疫苗上標有黑框警語，該藥品存在嚴重危及生命的風險」、「美國人沒有得到公平的知情權」。MyGoPen 查詢這場公聽會後，事件發展的相關進度，美國媒體 「FDA 計畫（intends）對新冠疫苗發布最嚴厲的警告」、也就是黑框警語的意思（black box warning），但隨即於 （no plans），強調「雖然曾收到相關建議，但是過去的研究結果不能推論（extrapolate）到今天，現在疫苗已經是每年打一次，副作用的盛行率可能不會像以前那麼高了」。傳言只講 2025 年聽證會上說法、卻不提後續發展，。傳言提到「對於 38,607 這個死亡數字的看法」。影片中發言的是召開這場聽證會的美國共和黨參議員羅恩·詹森（Ron Johnson），美國衛生部與 CDC 共同管理的 「疫苗不良事件通報系統」（VAERS）的數據，但 ，該查核報告中當時中央流行疫情指揮中心專家諮詢小組委員李秉穎也表示：（1）adverse event 是指「不良事件」，但「不一定」有因果關係。（2）adverse reaction 是指「不良反應」，「有」因果關係。（3）Side effect 是指「副作用」，就是有相關性、但不一定有害。李秉穎當時就強調，。傳言影片只呈現了國會議員引用「疫苗不良事件通報系統」數字的說法，卻不解釋相關數據的定義、意義，傳言為缺乏脈絡、省略背景的錯誤訊息。總結而言，傳言將歐美疫苗陰謀論專家的會議紀錄、在聽證會的說法等素材，作為散播疫苗有害論的內容，每逢疫苗施打季節就會捲土重來或是推陳出新，但實際上這些內容早就被國際查核組織闢謠澄清，然而相關影片、文字卻還是在中文圈不斷流傳。MyGoPen 提醒民眾，防疫相關資訊應以疾管署等官方單位，或是大醫院、專科醫學會等具有公信力的組織為來源，切勿聽信來路不明的傳言。
 
@@ -3570,25 +3570,25 @@ Pneumonia of undetermined etiology - Russian Federation
 
 網傳「親人過世 4 筆錢可領」的影片及訊息，內容聲稱在台灣，親人過世後有 4 筆錢可以領，但很多人會疏忽忘記，超過 5 年後就不能再領了。經查證，網傳影片出自 YouTube 農場頻道，影片提到勞工保險與國民年金保險中，有關喪葬津貼與遺屬年金等規定，內容雖有部分正確，但影片卻把同性質的補貼分開討論，又把不同性質的保險放在一起比較，民眾聽完只會更加混亂，並非優良的資訊獲取管道，建議民眾想了解勞工過世後有哪些津貼可領，應直接向勞保局詢問，避免在網路上接收來路不明的資訊，反而造成誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhUnalkDmcOBxTubcql_3_mpOh80kCfLGPhZm5Y5qVjtUZBu10JOnGQV0kPWVRRrpYYHsyuGm3uc54Z3RjU2b5wapaB2SejlcIktOTb1RGuYOVLrKYVg3ZADCmQvbrLhmXUJZ6Z2Tb7TVyqC2mL1qZyEESexOlGR2g4V6sYfyY_pemgO0g9Cx7cgXLbtro%2Fs1600%2Fsocial-cover-1791969731174.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhUnalkDmcOBxTubcql_3_mpOh80kCfLGPhZm5Y5qVjtUZBu10JOnGQV0kPWVRRrpYYHsyuGm3uc54Z3RjU2b5wapaB2SejlcIktOTb1RGuYOVLrKYVg3ZADCmQvbrLhmXUJZ6Z2Tb7TVyqC2mL1qZyEESexOlGR2g4V6sYfyY_pemgO0g9Cx7cgXLbtro%2Fs1600%2Fsocial-cover-1791969731174.png&q=75)
 
 網傳親人過世有 4 筆錢 5 年內沒領就作廢？
 
 只有5年！親人走後這4筆錢沒領就作廢：最後一筆最多人不知道
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjAGkP4RAqE7iAawr1ikGJZEdaSHiClDvnHgcn3loVuZMTvhFyJUcp80rJXIbxUasaT3bzuKSfsl10pwnVlMhbnDt4aJrYkWhS50hEbSr0IT0eyDv1hDgTdmoUjCWOyxig89Smf9vsRcXff72w0DAItKJ0VtpuL3Q3URLQNRBVHYShKuIN5TKYqWwzml0%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjAGkP4RAqE7iAawr1ikGJZEdaSHiClDvnHgcn3loVuZMTvhFyJUcp80rJXIbxUasaT3bzuKSfsl10pwnVlMhbnDt4aJrYkWhS50hEbSr0IT0eyDv1hDgTdmoUjCWOyxig89Smf9vsRcXff72w0DAItKJ0VtpuL3Q3URLQNRBVHYShKuIN5TKYqWwzml0%2Fs1600%2Fimage.jpeg&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時光」於 2026 年 9 月 3 日發布的影片，經檢視後，確認即為網傳影片原始出處。「養生時光」屬於典型的農場頻道，自 2017 年 2 月 26 日創立以來，發布過 467 部影片，早期都是 AI 假醫生影片，近期則圍繞養生健康與退休規劃等議題，不過這些影片內容，並非完全正確，。 以「4 筆錢作廢、只有 5 年」等關鍵字進行搜索，可以找到雜誌於 2019 年 8 月 20 日發布的文章，提到勞工突然離世，家人有 4 筆錢可以擇領；於 2025 年 6 月 12 日也發布過類似的文章，提到勞工本人過世後，遺屬可以領 4 種津貼、補助及給付，且喪葬津貼要在死亡翌日起 5 年內提出申請。上述可知，有關「勞工過世有哪些津貼可領」的討論已流傳多年，；影片中提及的規定，也大多施行多年。傳言提到的 4 種津貼補助，分別為：（1）喪葬津貼、（2）遺屬年金、（3）遺屬津貼、（4）家屬死亡給付。第（1）筆錢（喪葬津貼）可參考「我的 E 政府」於 2024 年 12 月 19 日發布的文章，無論是勞保、國保還是農保，申請期限皆為自死亡翌日起 5 年內。至於給付標準，則依被保險人投保薪資、是否為職災、有無遺屬等因素而有所不同。 網傳影片提到的第（2）及（3）筆錢，應區分為國保及勞保 2 個不同類別，國保並沒有「遺屬津貼」，只有「遺屬年金」，相關規定可參考勞動部勞工保險局「」的請領資格說明；則有分遺屬年金跟遺屬津貼，在本人死亡給付中，應擇一領取。至於第（4）筆錢提到的「家屬死亡給付」，同樣是勞保有、國保沒有的制度，只要被保險人在保險期間，父母、配偶或子女死亡時，可以請領喪葬津貼，喪葬津貼與「本人死亡給付」相同，都是按其家屬死亡之當月（含）起前 6 個月之被保險人平均月投保薪資。上述可知，網傳影片內容長度將近 30 分鐘，提及的內容非但不會協助民眾釐清，反而是鬼打牆，把同類型的津貼混在一起，又把不同性質的保險一併討論，例如。總結來說，網傳影片是 YouTube 農場頻道，利用 AI 東拼西湊出來的資料，內容真假參雜，建議民眾想了解勞工過世後有哪些津貼可以請領，應直接洽詢勞保局，不要在網路上搜尋來路不明的影片，看完後反而有更多疑問，網傳訊息容易讓民眾誤解。
 
 且影片使用來源不明的畫面、AI 旁白配音，再搭配聳動標題，在中老年族群間散播恐慌，並非優質的資訊獲取管道
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUHxZAu-7d-DfnBAU8AkULOZRGZ6tlUvPBynpzOeXQzpUeSWMPyEvNxpWJPIaMTn781DWbg8YjlksJJxz2byCdINIlWIyrJ-8RepqaB5A5CP0GdsPBcfuvCOdK0BKrxNOtNkdC1P0Zs2q26Xzx5nYpoztbUgvmMwzEefQtJD2GIUGcHZpdH72LtfzFpZ0%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUHxZAu-7d-DfnBAU8AkULOZRGZ6tlUvPBynpzOeXQzpUeSWMPyEvNxpWJPIaMTn781DWbg8YjlksJJxz2byCdINIlWIyrJ-8RepqaB5A5CP0GdsPBcfuvCOdK0BKrxNOtNkdC1P0Zs2q26Xzx5nYpoztbUgvmMwzEefQtJD2GIUGcHZpdH72LtfzFpZ0%2Fs1600%2Fimage.jpeg&q=75)
 
 網傳影片只是將過去的報導，利用 AI 整理後製成影片，並非新內容
 
 《處理身後事，帶您看喪葬津貼及補助有哪些？》
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiPs7Mi5T-nKFwck0wlQIYoR1ua4KHeCNDryuxjOYTkDcNMrp7QQAvwbuF24oDenkRGW1eBf1KT8G9NY7BvS5XWSs-CcRrb-Z9V7x7hCrk54zMBf2RCQTZd1E3F1B9TGRp16TVWhc3lzJfLZZw-HDk8v7d_nsphwbPnHO8pa4tDyKJyy1OUvOXKaeF37Tg%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiPs7Mi5T-nKFwck0wlQIYoR1ua4KHeCNDryuxjOYTkDcNMrp7QQAvwbuF24oDenkRGW1eBf1KT8G9NY7BvS5XWSs-CcRrb-Z9V7x7hCrk54zMBf2RCQTZd1E3F1B9TGRp16TVWhc3lzJfLZZw-HDk8v7d_nsphwbPnHO8pa4tDyKJyy1OUvOXKaeF37Tg%2Fs1600%2Fimage.jpeg&q=75)
 
 第（1）點跟第（4）點都是在談論喪葬津貼，第（2）點跟第（3）點須區分勞保與國保，不能混為一談
 
@@ -3618,7 +3618,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 刷完牙泡沫不要吐掉！ 醫曝「蛀牙」機率減少26%
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjNLB-alx8vqjZwWfSGMoaBrzQuROKmg46bOXrvij1MzgkZPzY0RjzupnQCTzsTUt35sPZsX7ul4euJiIPaYojADxhkqp4i0bDylndwJJYBtF33mp3rtVk0c1UfOTCGXjAMOSKGpN5v33Ey-hbtcLlLkGYi7AzBP7XYHGAYYy63uKv_OGpwAsVtvmf4ajs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-13%2520%25E4%25B8%258B%25E5%258D%25883.18.08.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjNLB-alx8vqjZwWfSGMoaBrzQuROKmg46bOXrvij1MzgkZPzY0RjzupnQCTzsTUt35sPZsX7ul4euJiIPaYojADxhkqp4i0bDylndwJJYBtF33mp3rtVk0c1UfOTCGXjAMOSKGpN5v33Ey-hbtcLlLkGYi7AzBP7XYHGAYYy63uKv_OGpwAsVtvmf4ajs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-13%2520%25E4%25B8%258B%25E5%258D%25883.18.08.png&q=75)
 
 傳言為媒體報導，MyGoPen 依據內容找到原 PO 牙醫師的 Threads 貼文，可以看到牙醫師在短短 500 字的貼文中，其實已有強調「太空人真的會把牙膏泡泡吃下去，你不用學他吞。但你可以學他『不漱口』」，從原文可以知道，牙醫強調的是牙膏裡的氟化物需要時間發揮作用以預防蛀牙，如果刷完牙就用一大杯水漱口把泡泡漱乾淨，會使牙膏的氟化物被帶走，但轉載時，。流傳的那篇報導不但標題有誤，內容則提到「牙醫表示牙膏中的氟，必須讓它停留在牙齒上才有用，因此建議『刷完牙不用漱口』，太空人更會直接將泡沫吞下肚」；報導在這裡提到了比較正確的「不漱口」，但還是接著以太空人直接吞泡泡進行對比。上述牙醫師的 Threads 上有附上他 2022 年的部落格文章連結，在這篇 1600 字以上的長文中，其實詳細列出了學理依據、專業建議，重點包括：（1）美國牙醫學會（ADA）發言人建議，刷完牙想漱口的話，只含一小口水，或等 20 分鐘再漱。歐洲兒童牙科學會（EAPD）2019 年的氟化物指引寫明，刷完牙避免用大量的水漱口。澳洲的南澳州政府牙科服務（SA Dental）的衛教標題就叫「Spit, don't rinse」——吐掉，不要漱。（2）瑞典一個 3 年的隨機試驗，讓 4 歲的小朋友刷完牙後只含一小口水、用臉頰把泡泡在牙縫間來回帶一分鐘，吐掉後不再用水沖、2 小時內不吃東西。結果牙縫蛀牙比一般刷法少了 26%。（3）英國另一篇追蹤 2621 位青少年 3 年的研究也發現，刷完牙怎麼漱口，跟蛀牙多寡明顯相關。用杯子大口漱的人，蛀牙比較多。（4）瑞典研究的做法並非「完全不碰水」，而是把牙膏泡泡當漱口水使用。該文強調，真的受不了，就含一小口水，在嘴裡轉一轉再吐掉，只漱這一次。一小口水沒關係，一大杯水才是問題。由上述詳細內容可知，，但至於是吐掉但不漱口，或是加一小口水當漱口水在口中來回帶再吐掉，不同的研究設計都有得出對應的實證結論，但 ，2022 年 PTT 熱議所以牙醫師寫了部落格長文，今年 2026 年媒體又一陣轉載報導，可見這個觀念多年來的衛教並未落實，民眾的觀念不普及、用一大杯水漱掉泡泡的行為沒有太大的改變，才會每隔幾年就輪迴出現。MyGoPen 查詢具代表性的學術研究資料，根據《英國牙科雜誌》（British Dental Journal，BDJ）於 2012 年發表的，是目前可以查到最具廣泛性、專業性的總體回顧，重點包括：（1）為了探討關於使用清水和漱口水進行最佳刷牙後漱口習慣的現有證據和建議，而召開了由英、美、德 6 位專家組成的專家會議，本文報告是提供給患者的建議、來自專家會議達成的共識（consensus views）。（2）刷牙後漱口似乎已成為一種常態，其中用水漱口最為普遍。但檢視相關研究，「刷牙後用少量水」、「不用水漱口」的人相比，刷牙後用大量水漱口的人齲齒發生率更高。這些研究中齲齒增量的差異在 6%到 16% 之間、具有統計意義，也就是說用水漱口越徹底，齲齒增量越大。（3）綜合不同的研究，改良的刷牙方式包括：為了充分發揮牙膏的功效，刷牙過程中盡量少吐泡泡；應避免使用過量的水漱掉牙膏泡泡，小口喝水 10 毫升，使牙膏泡泡和水混合成牙膏糊（slurry），然後用臉頰肌肉鼓動，使牙膏糊在牙齒上充分漱口 1 分鐘後再吐出。刷牙後 2 小時內不要再用清水漱口，也不要進食或喝水。總結而言，傳言為媒體轉載牙醫師貼文，但媒體在轉載、報導過程中，標題語意明顯與同篇的內文不同，內文相較之下較符合原牙醫師的貼文內容，更何況該牙醫的 500 字貼文還附上 4 年前部落格 1600 字的原始長文，媒體的版本過於簡略、缺乏脈絡背景。
 
@@ -3656,19 +3656,19 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 #英國 #美軍基地 附近現爆裂物 當局查 #伊朗 是否涉案
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=65)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4/s1600/image.png)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo/s1600/image.png)
 
 （一）將網傳照片以 Google 反搜，可查找到英國媒體《BBC》的相關報導中有使用相似畫面，但不同的是，其畫質較低、人臉也被打上馬賽克，因此網傳版本有可能是經過編輯或修改。先以 AI 檢測工具 Hive Moderation 進行偵測，結果顯示，其有可能含有 AI 生成或深偽（deepfake）內容；再透過「SynthID 檢測工具」檢查，。以關鍵字進行搜尋，綜合《BBC》、《路透社》（Reuters）等媒體報導，當地時間 2026 年 9 月 27 日凌晨，英國皇家空軍費爾福基地（RAF Fairford）附近因重大事故疏散數十戶居民。英國警方指出，有三輛「可疑車輛」駛向英國皇家空軍基地，隨後有 5 名男子因涉嫌準備實施恐怖攻擊和爆裂物犯罪而被捕。美軍自 2026 年 3 月以來將此基地用為對伊朗進行防禦性打擊的中轉站，對此，美國總統川普稱被逮捕者「企圖造成巨大破壞」。至本篇查核報告截稿前，此案已至少逮捕了 7 名男子，其中一名擁有英國和伊朗雙重國籍，目前仍在調查中；美國官員告訴路透社，擔心伊朗密謀對該基地發動無人機攻擊，美國決定將其 B-1 轟炸機撤離，但伊朗方面否認有參與任何攻擊英國皇家空軍基地的陰謀。英國皇家空軍費爾福基地附近確實於 2026 年 9 月底發生警方逮捕涉嫌恐攻與爆裂物犯罪嫌疑犯的事件，但社群平台流傳的清晰男子照片並非真實畫面，是透過 AI 工具二次變造的影像，網傳照片為「錯誤」訊息。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhhEFu6knSwjmBkU-bg1xyvGVfWCV71jBEizINsX43piJx9DeLW_CQfdW3h-8hUW7UzJvm9OelK8zjhkIINBDYVGj8-GFZZcCLMV2AHc4y2Wr0gFPdw16PAmQTRxNnCstdEU4Z3IHu8EKYKABVJefI5Afr1CDm93nhWaGI98RNHTv3l8LseCK032eI8QOI%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhEFu6knSwjmBkU-bg1xyvGVfWCV71jBEizINsX43piJx9DeLW_CQfdW3h-8hUW7UzJvm9OelK8zjhkIINBDYVGj8-GFZZcCLMV2AHc4y2Wr0gFPdw16PAmQTRxNnCstdEU4Z3IHu8EKYKABVJefI5Afr1CDm93nhWaGI98RNHTv3l8LseCK032eI8QOI/s1600/image.png)
 
 網傳圖片有 SynthID 浮水印，代表有使用 AI 的工具
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjkq65_yjYj_BFm9TojfLny2AQi9UBlJ6UkXY2tV22BYa4IQ3MZQcTU9ceIkojiq14O55GvjJX1_qdIyNnARXZCpHNWHK5SqSK7iDzt9n5Difoh_ue9iFKuM7zysV06J8fm6J5qaFVZXB04lKz9zjpaDG-xUwnfxatxpLvHZiFWVZND59yDl6FLI623OWM%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkq65_yjYj_BFm9TojfLny2AQi9UBlJ6UkXY2tV22BYa4IQ3MZQcTU9ceIkojiq14O55GvjJX1_qdIyNnARXZCpHNWHK5SqSK7iDzt9n5Difoh_ue9iFKuM7zysV06J8fm6J5qaFVZXB04lKz9zjpaDG-xUwnfxatxpLvHZiFWVZND59yDl6FLI623OWM/s1600/image.png)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjr3Uh6PDVtXgIXwG_sZjiSRE_ey0Vacwcx7tqYxKLjjhK8MDmOSBSiLk4ZaU2RuEo50HNL4jC9qG-zCSTwsL5KVf3otE3C_nMAPDgEfkaDkvmxv4MD4CexudNhU6-nPk1f9S67ujgBmfXuhXh5xwfD74nKb9Q4QTwassIKD59tT1SEVYSDwjfSui3Z5Og%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr3Uh6PDVtXgIXwG_sZjiSRE_ey0Vacwcx7tqYxKLjjhK8MDmOSBSiLk4ZaU2RuEo50HNL4jC9qG-zCSTwsL5KVf3otE3C_nMAPDgEfkaDkvmxv4MD4CexudNhU6-nPk1f9S67ujgBmfXuhXh5xwfD74nKb9Q4QTwassIKD59tT1SEVYSDwjfSui3Z5Og/s1600/image.png)
 
 Five arrested as counter-terror police investigate major incident near RAF Fairford
 
@@ -3688,21 +3688,21 @@ UK police make further arrest over suspected Fairford airbase plot
 
 網傳「譚敦慈點名十大高蛋白之王」的 YouTube 影片，影片說明也以「譚敦慈老師提醒」引介健康說法。經查證，影片出自非官方的頻道，聲音與畫面均為冒用名義的 AI 生成，譚敦慈已在 Facebook 親自回覆該頻道「是詐騙」，且影片頁面亦標示為 AI 生成內容，此影片非本人授權或發表，提醒民眾切勿作健康參考。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgq5QhfOQkYlHbZmJfiW9FSga5A9IynSFM-RD7tok5zGmSeFJIkSBA-L5jUCFlXF_WQc4IZLUftATN2nWRY9DHQf0enLKocYPXhm8p6q3z8WHJzlxjLaHBoDfhFUk6eUSDVzBFofkuXx4SqZl7bgUDgSdKztUmD6kAf69Jc_KIRLyT8OV16gBMairqB85s%2Fs1600%2Fsocial-cover-1791773890395.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgq5QhfOQkYlHbZmJfiW9FSga5A9IynSFM-RD7tok5zGmSeFJIkSBA-L5jUCFlXF_WQc4IZLUftATN2nWRY9DHQf0enLKocYPXhm8p6q3z8WHJzlxjLaHBoDfhFUk6eUSDVzBFofkuXx4SqZl7bgUDgSdKztUmD6kAf69Jc_KIRLyT8OV16gBMairqB85s%2Fs1600%2Fsocial-cover-1791773890395.png&q=75)
 
 網傳譚敦慈推薦「十大高蛋白之王」的影片？
 
 全球公認「十大高蛋白之王」！譚敦慈點名：雞蛋竟只排最後？第1名菜市場才幾塊錢，50歲後天天吃，拒絕肌少症、雙腿超有力！#高蛋白 #肌少症 #譚敦慈 #骨質疏鬆 #中老年養生 #無毒飲食
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjTQcEe4KrHD4jQ0tzmP8EbhGmhRwz_8RfUbi85mW2deSyfn4nOzIvPoxevK1ugYNM6bU3fHx44h-16JUBkHl9-wkssbKpJul5osn-QPRhdu4B6KTWbZI1h8H2HJJfs1kJfn_kqMvmv1jVLjfb3FqJHqLVWCJ15nkNPQjOfUXy7chjT9mG6_8vd8RogM7s%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.05.29-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjTQcEe4KrHD4jQ0tzmP8EbhGmhRwz_8RfUbi85mW2deSyfn4nOzIvPoxevK1ugYNM6bU3fHx44h-16JUBkHl9-wkssbKpJul5osn-QPRhdu4B6KTWbZI1h8H2HJJfs1kJfn_kqMvmv1jVLjfb3FqJHqLVWCJ15nkNPQjOfUXy7chjT9mG6_8vd8RogM7s%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.05.29-stamped.png&q=75)
 
 檢視（），可見影片於 2026 年 9 月 21 日發布，長度為 22 分 11 秒，發布者為「無毒好生活」。標題使用「譚敦慈點名」，影片說明也以「譚敦慈老師提醒」引介健康說法，容易讓觀眾誤以為內容來自本人。頻道自稱是粉絲與健康推廣者成立的「非官方」知識彙整頻道，並明確說明並非譚敦慈本人或其官方團隊直接經營。頻道聲稱內容來自公開節目、書籍與講座的提煉及二次創作，。 譚敦慈的已驗證 Facebook 帳號在表示 AI 影片生成快速、難以逐一澄清，並提醒大家明辨，不要上當。 在同一貼文的留言區，有網友明確詢問「請問無毒好生活是您的頻道嗎？」譚敦慈的已驗證帳號以作者身分。事實上實際檢視該 YouTube 頻道資訊，也可以發現這是近期才成立的，並且在短時間大量透過 AI 生成內容，並仿造譚敦慈本人的聲音來念這些不明內容。查核重點是來源與本人背書：即使影片出現本人姓名、形象或相關知識，也不能據此認定為本人發表。 本次查核確認的是影片來源與本人推薦的關係，沒有逐項驗證影片列出的十大食物、排名及各項療效。頻道冒用本人名義，不等於其中每項營養資訊都必然錯誤；同樣地，即使部分食物具有蛋白質，也不能證明這個排名是「全球公認」，或證明所宣稱的效果。。以流傳影片為例，針對肌少症，指出，營養補充與運動治療都是預防與改善的重要方向，並提到足夠熱量、均衡飲食及肌力訓練。健康照護不能簡化成每天吃某一種排名食物就能保證雙腿有力。 網傳「譚敦慈點名十大高蛋白之王」影片由冒用名義的 YouTube 內容農場頻道發布，影片為 AI 製作的內容，譚敦慈也在 Facebook 針對該頻道回覆「是詐騙」。提醒民眾切勿把這支影片當作譚敦慈本人發表或背書的健康建議；其中個別營養主張仍須另外查證。
 
 但這是頻道自己的說明，不能因此視為已取得本人授權或背書
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNm2wvPaUFNHY8317TYHgqV8AhYxyJP73GNMmMLnpcuPP7sTEimdZqN43QX1qvu2GxR1rmgtP_bLPJdjZvl5DT02lJhiNDByBOwYwIUfOViDXN6JlypbYf0JwGlpvFiWSeJ3ZLD72E0atCttaUG9NJPzgSsMO9YNqTvE0XUEN5YvF5oJLK5ze6qEpKeOw%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.44.28.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNm2wvPaUFNHY8317TYHgqV8AhYxyJP73GNMmMLnpcuPP7sTEimdZqN43QX1qvu2GxR1rmgtP_bLPJdjZvl5DT02lJhiNDByBOwYwIUfOViDXN6JlypbYf0JwGlpvFiWSeJ3ZLD72E0atCttaUG9NJPzgSsMO9YNqTvE0XUEN5YvF5oJLK5ze6qEpKeOw%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.44.28.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgIGI1tRss1KeOhVu7StwjC_7p1LEdsjVY6UXTTCApiBkWEEV9a_YfP7MbsOdyFaIgR-qnc6vfVHGvB3V46ns1u_1yhK6PdWkGIYnETi_roYhRs0kHX84JlOFPIuz4z9SZlRgn5rkUoUFMqmYuvL-8POqiOsoTk4qg2Ju8OTG7V8TF5KE-cZh7kGmTSwWE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%25889.15.17-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgIGI1tRss1KeOhVu7StwjC_7p1LEdsjVY6UXTTCApiBkWEEV9a_YfP7MbsOdyFaIgR-qnc6vfVHGvB3V46ns1u_1yhK6PdWkGIYnETi_roYhRs0kHX84JlOFPIuz4z9SZlRgn5rkUoUFMqmYuvL-8POqiOsoTk4qg2Ju8OTG7V8TF5KE-cZh7kGmTSwWE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%25889.15.17-stamped.png&q=75)
 
 網傳影片出自短期內成立的 YouTube 內容農場頻道，並非優良資訊獲取管道
 
@@ -3724,11 +3724,11 @@ UK police make further arrest over suspected Fairford airbase plot
 
 網傳「俄羅斯鼠疫壓不住」的影片及訊息，畫面顯示一名檢疫人員持熱像儀，在機上掃瞄有無乘客發燒，聲稱是因為俄羅斯鼠疫已擴散，因此須對所有乘客量測體溫。經查證，網傳影片中的飛機，並非從俄羅斯飛往其他國家的班機，而是泰國飛抵莫斯科謝列梅捷沃國際機場（Sheremetyevo Airport）的俄航「SU273」班機。俄國一座鼠疫實驗室近期確實出現 1 例不明肺炎死亡案例，但網傳影片背景是泰國自 2026 年以來，新冠肺炎確診人數約 14 萬例，謝列梅捷沃國際機場近期開始針對泰國回來的班機進行體溫檢測，沒有證據顯示此舉與疑似鼠疫不明肺炎死亡案例有關，網傳訊息容易造成民眾誤解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh1BFi7UZf5NNJtpvsdYLAdzGWr7ma0kX7M5rN-8jOqC8ydm-W7abXuBSMxl76SLNYtz7ulr1U4y943TeaacYx_gcrUcElPZoG4y23jjZYaH4rBba1A8wxnG0ZldnthHlZ8pXVn9jVk652BO0DnbGtPKMWH47wzgIV2T3Z8Bv7iXsnLV9yTfYUBOgDiUkE%2Fs1600%2Fsocial-cover-1791508103405.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1BFi7UZf5NNJtpvsdYLAdzGWr7ma0kX7M5rN-8jOqC8ydm-W7abXuBSMxl76SLNYtz7ulr1U4y943TeaacYx_gcrUcElPZoG4y23jjZYaH4rBba1A8wxnG0ZldnthHlZ8pXVn9jVk652BO0DnbGtPKMWH47wzgIV2T3Z8Bv7iXsnLV9yTfYUBOgDiUkE/s1600/social-cover-1791508103405.png)
 
 俄羅斯的鼠疫疫情有點紙里包不住火了，民航客機已開始測體溫。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw/s1600/image%20%281%29-stamped.png)
 
 根據於 2026 年 10 月 7 日的報導，俄羅斯一座鼠疫實驗室月初發生 1 名工作人員不明肺炎死亡，俄國隔離約 200 名密切接觸者，其後又傳出有第 2 名實驗室員工同樣罹患不明肺炎。世界衛生組織（WHO）6日已向俄國當局要求提供相關資訊，社群平台則流傳俄國擔心肺炎已經擴散，開始對班機乘客量測體溫。MyGoPen 將網傳影片擷圖，利用圖片反搜工具「Google Lens」進行搜索，可以找到 Facebook 粉專「」於 2026 年 10 月 7 日發布的貼文，經檢視後，確認與網傳畫面相同。該則貼文提到，位於俄羅斯莫斯科的謝列梅捷沃國際機場（Sheremetyevo Airport），有民眾拍到衛生檢疫人員持熱像儀上機，直接在機艙內檢視是否有發燒的乘客，不過貼文。檢視清楚版本的影片畫面，發現座位螢幕上有顯示航班資訊「BKK → SVO」，SVO 是謝列梅捷沃國際機場的簡寫，BKK 則是泰國曼谷機場；另一個螢幕有出現待機畫面，經反搜後，確認是（Aeroflot）的班機，透過航班追蹤網站 Flightradar 24 進一步搜尋，可以確認影片中的班機是俄航「」（AFL273）。上述可知，。以「From Russia with Love」發布的影片進一步反搜，可以找到 Instagram 用戶「」於 10 月 5 日的影片，而檢視他過去發布的貼文，會發現在 10 月 5 日前，貼文內容與地點都是在泰國。而在他發布網傳影片後，另一則提到他們在機上滯留 10 分鐘，所幸沒人被帶到隔離區，可以得知「romchik0101」即為網傳影片原始作者。根據、、 等俄國當地媒體報導，泰國自 2026 年初以來，新冠肺炎確診案例近 14 萬例，謝列梅捷沃國際機場近期開始針對自泰國抵達的旅客進行體溫篩檢，機場新聞處向媒體透露，這項工作由羅斯聯邦消費者權益保護和福利監督局（Rospotrebnadzor）管轄。總結來說，俄羅斯近期確實出現 1 例不明肺炎死亡案例，現有公開證據還無法確認是否與鼠疫有關，而網傳影片是泰國飛抵俄羅斯的班機，機上篩檢的原因是新冠肺炎，沒有直接證據顯示兩起事件有關聯，網傳訊息容易造成民眾誤解。
 
@@ -3738,7 +3738,7 @@ From Russia with Love
 
 網傳影片是泰國飛往莫斯科的班機，若是要防範鼠疫，應該是針對離開俄羅斯的班機進行檢疫，而非抵達俄羅斯的班機
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc/s1600/image.jpeg)
 
 俄國鼠疫實驗室傳第2人染不明肺炎 世衛要求說明
 
@@ -3766,25 +3766,25 @@ Flight history for Aeroflot flight SU273
 
 網傳「法國大騷亂，表面是學生不滿教育政策而上街鬧事」、「其實根本原因是大量伊斯蘭難民湧入」的訊息和影片。經查證，網傳影片混合了無關畫面，其中一則為 2025 年 6 月法國「世界音樂節」活動畫面，並非近期法國學生抗議的相關影像；自 2026 年 9 月中旬開始，法國學生發起大規模示威，訴求為不滿教育預算與師資不足、校舍環境惡劣等問題，與難民、宗教等議題無關。網傳訊息挪用過去的影片，且說法缺乏事實根據，為誤導訊息。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh2iCA5dj_tdI2qaVHKGbnxpz7Wi6AwbTjsT_L5Jf7YGNCc9i0okrJAgMOgmUCh7dCn3qfdtsDx4bxJb0LmXBzAs-2_UouDBkF3vsdx-k_Fc_b_181tbUBa1VCkXoRuad9ucT7CgMzGbnKBihzdVcEmX0Uk5fa52wvTDQ2dFJpvErPYzqJApZhBGhJRLT8%2Fs1600%2Fsocial-cover-1791507142754.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh2iCA5dj_tdI2qaVHKGbnxpz7Wi6AwbTjsT_L5Jf7YGNCc9i0okrJAgMOgmUCh7dCn3qfdtsDx4bxJb0LmXBzAs-2_UouDBkF3vsdx-k_Fc_b_181tbUBa1VCkXoRuad9ucT7CgMzGbnKBihzdVcEmX0Uk5fa52wvTDQ2dFJpvErPYzqJApZhBGhJRLT8%2Fs1600%2Fsocial-cover-1791507142754.png&q=75)
 
 法國大騷亂，表面是學生不滿教育政策而上街鬧事，其實根本原因是大量伊斯蘭難民湧入，左派馬克龍們縱容甚至歡迎（爲政治正確和選票），是法國正變成「法蘭西斯坦」的冰山一角。真正底座是，第一：伊斯蘭化。1970年法國僅有8座清真寺，現2600座，增加了300多倍！ 第二，走向共產主義（國營化，大鍋飯，高稅收，低效率，官僚橫行，窒息市場經濟等）。 不僅法國，整個歐洲都在「法國化」。馬克龍真是龍頭老大，帶來歐洲邁向災難、自宮、自取滅亡！
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgb-yYZ6dPelFGmS7ug5up78fJQm8xCjsYZYLoKxrEdcfm_VNA-tTBpuhmGnhwd_-amKyMSf1UYLSO095C73em79rEOJPlUuqmCBzWH1lydT8ZAMf2xFho-Q2fLgTJbG1FkA_PcXoEefkIce-RwiGHxWYZBEwZn9iNapoZCGUxwDHrlYle1g4r6WuKuMMQ%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgb-yYZ6dPelFGmS7ug5up78fJQm8xCjsYZYLoKxrEdcfm_VNA-tTBpuhmGnhwd_-amKyMSf1UYLSO095C73em79rEOJPlUuqmCBzWH1lydT8ZAMf2xFho-Q2fLgTJbG1FkA_PcXoEefkIce-RwiGHxWYZBEwZn9iNapoZCGUxwDHrlYle1g4r6WuKuMMQ%2Fs1600%2Fimage.png&q=75)
 
 網路上主要流傳兩則影片，一個是有一大群人在圍欄外跳躍的直式影片，另一個則是《Fox News》在巴黎的直播連線報導；查核記者透過影片反搜工具 InVID 分析這兩則影片的關鍵畫面，並進行搜尋。（一）以 Google 反搜，查找到相同的畫面最早至少在 就已經出現在 YouTube 上，是阿拉伯媒體《Erem News》在報導法國某音樂節的一則新聞，標題和影片資訊欄指出，該音樂節發生神秘攻擊事件。《Erem News》的新聞取用了許多不同的影片，和網傳版本相符的片段被標註為 X 帳號「RadioGenoa」發布；以此為線索進一步搜尋，。以關鍵字搜尋 2025 年 6 月法國音樂節的相關新聞，綜合、（Le Parisien）、（Le Monde）等法國媒體報導，法國文化部在每年的 6 月 21 日都會舉辦（Fête de la Musique）活動，歷史悠久，可追溯至 1982 年。而 2025 年的音樂節上，至少有 2 名男子因持械行兇及投毒被逮捕拘留，導致至少 16 人受害；社群媒體上出現要在音樂節攻擊女性的貼文後，至少接獲法國和外國共 145 名受害者向警方報案。整場音樂節活動總共有超過 300 人因各種違法行為被拘留。（二）檢視網傳影片畫面，可以在看到後面建築物有「BOULINIER」字樣的招牌，經搜尋可知，其為位於的一間二手書店。法國旅遊網站2025 年發布的世界音樂節資訊指出，位於聖米歇爾大道盡頭的聖米歇爾廣場有舉辦音樂節相關表演活動；綜合以上，。（一）以 Google 反搜，查找到《Fox News》官方 YouTube 頻道在 2026 年 10 月 7 日發布有相同畫面的，全長接近 10 分鐘，以「法國騷亂愈演愈烈，左翼勢力趁機作亂」為標題。（二）綜合（RFI）、、（The New York Times）等媒體報導，自 2026 年 9 月中旬以來，法國各地的學生持續舉辦抗議活動，根據法國內政部統計，目前全法約有 30 場示威，超過 26 萬人參加，包括高中生、大學生、教師、家長及工會成員。學生主要抗議政府的教育經費不足，校舍破舊、衛生狀況惡劣，師資短缺無人代課，上學時間過長等等，但部分遊行的衝突升高，局勢緊張，演變成暴力事件，數百名學生、教師和警察受傷；數千人被捕，其中包括數量不明的外部滋事分子。網傳影片包含無關片段，其中一則為 2025 年 6 月法國「世界音樂節」的活動，和 2026 年的學生示威無關；法國自 2026 年 9 月爆發大規模的學生示威抗議，主因為教育資源與經費不足、師資短缺等問題，由於參與抗議的人數眾多，部分活動有演變為暴力事件的問題，但傳言宣稱和難民、宗教有關是沒有根據的說法，為誤導訊息。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhpfew8Fu-RMh4JQBocGG4O1_hOnnAC9TlMehxI8hdP6C9Bi6C6_FwDbSAFsEuhTadseZO768cau-vDUNlpX7b_xtZrQjoMGN77UP9zLCJla8YVu2HwEOSKi11xCAh_tIbV5xIH36kDP4Oyz5Wg6g26LyEveGTRMfWLN1P3Lhj_h6ACzKfOK4OTCaSEeAw%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhpfew8Fu-RMh4JQBocGG4O1_hOnnAC9TlMehxI8hdP6C9Bi6C6_FwDbSAFsEuhTadseZO768cau-vDUNlpX7b_xtZrQjoMGN77UP9zLCJla8YVu2HwEOSKi11xCAh_tIbV5xIH36kDP4Oyz5Wg6g26LyEveGTRMfWLN1P3Lhj_h6ACzKfOK4OTCaSEeAw%2Fs1600%2Fimage.png&q=75)
 
 查找到在 2025 年 6 月 25 日曾發布相同影片，但推文中僅稱這是法國的音樂節，並沒有提到發生神秘攻擊
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi6UJEiWN4fOuc8GDhzeap0mlXdcCW4V_IPQfrxRZ2Zn4Ztxh0asiJFr5WEyV7oZRVKJG7HRXJLVWZ985itpbFRNLtROzFp_7Au6hw0TooFenfufbfS6oOm0fLHy3awjPamoJIOEk3QZeSSce5WffcXpQlEXG3JtgSsSEX8v5lqLw9qX-4y7rZw3fCD7ss%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi6UJEiWN4fOuc8GDhzeap0mlXdcCW4V_IPQfrxRZ2Zn4Ztxh0asiJFr5WEyV7oZRVKJG7HRXJLVWZ985itpbFRNLtROzFp_7Au6hw0TooFenfufbfS6oOm0fLHy3awjPamoJIOEk3QZeSSce5WffcXpQlEXG3JtgSsSEX8v5lqLw9qX-4y7rZw3fCD7ss%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ/s1600/image.png)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75)
 
 "حقن في الزحام".. هجمات غامضة تربك مهرجان الموسيقى الفرنسي
 
@@ -3816,17 +3816,17 @@ Live Updates: Students Rally in France for Second Day of Mass Protests in a Week
 
 網傳「銀行不會告訴你的 3 項資訊」的影片及訊息，內容聲稱民眾遇到家人重病或失智時，往往因為法規問題，無法直接提領存款，可以藉由簽訂「指定身故受益人授權書」，跳過繁雜程序，也可以申請「聯名帳戶」，讓父母與子女名字出現在同一本存摺上。經查證，網傳影片出自 YouTube 農場頻道，並非優良的資訊獲取管道。台灣各家銀行並沒有提供「指定身故受益人授權書」，親人過世後，存款會立即成為遺產，需經過各項申報才能進行財產分配，「指定身故受益人授權書」大多只會出現在保單上，可以不受遺產法規限制；目前台灣也沒有銀行推出「聯名帳戶」，僅有類似 LINE Bank「友感帳戶」，或是「正卡與附卡」的功能，因此不可能出現一份存摺上有兩個名字的情況，網傳訊息有諸多錯誤資訊，與實際情況不符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg/s1600/social-cover-1791506077825.png)
 
 銀行絕對不會先告訴你的3項資訊｜如果你已滿65歲，請今天立刻做好準備
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M/s1600/%E6%88%AA%E5%9C%96%202026-10-09%20%E4%B8%8A%E5%8D%888.27.11-stamped.png)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平靜」於 2025 年 11 月 25 日發布的影片，經檢視後，確認即為網傳影片原始出處。「心境平靜」屬於典型的農場頻道，自 2025 年 10 月 3 日創立以來，發布過 59 部影片，主題以飛航規定，或是與台灣相關的議題，不過影片都使用來源不明的畫面，。 實際檢視網傳影片，內容提到多項台灣與銀行相關的規定，例如重病或失智時，如果沒有事先授權，兒女無法領錢等，但資訊有許多與現行法規不符之處。舉例來說，影片聲稱台灣在 1993 年實施金融實名制（2：38 秒開始），實際上是南韓而非台灣。根據報導，南韓總統金泳三於 1993 年 8 月 12 日宣布「金融實名制和保密條例」，當天晚上 8 時開始實行，南韓民眾應使用真實姓名而非假名或他人名義進行交易。影片提到民眾可以盡早到銀行，辦理「指定身故受益人授權書」，但台灣各大銀行並沒有這項服務。當一人因病或因故過世時，他的銀行存款會成為遺產，即使子女持有銀行卡、存摺，甚至知道提領密碼，也不可擅自將錢領出來，因為這些遺產屬於全體繼承人「」。根據，親人過世後，有 4 大面向須處理：除戶、財產、稅務、保險，各自都有不同的負責單位，財產部分涉及地政事務所、保險公司、國稅局、金融機構等；稅務（遺產稅、所得稅）則須到亡者戶籍的稅捐稽徵處，以及國稅局或地方稅徵機關辦理，不是生前簽下「指定身故受益人授權書」，就能省略這些步驟。補充：「指定身故受益人授權書」大多是在亡者生前時，可以確認是否指定受益人。根據規定「保險金額約定於被保險人死亡時給付於其所指定之受益人者，其金額不得作為被保險人之遺產。」只有保險可以指定身故受益人，不行（有特留分限制）。至於重病或是失智的，子女必須要向法院聲請監護宣告，通過後才可以使用父母親的存款。由於監護宣告鑑定時間長短不一，若是有醫療費、看護費等需求，可以在聲請監護宣告同時，視情況向法院聲請「暫時處分」。影片還提到家人可以開立「聯名帳戶」，類似一個存摺上面同時有媽媽跟女兒的名字，未來若是發生事故，另一人可以動用帳戶內的錢。如果以「聯名帳戶、台灣」等關鍵字搜索，，只有類似 LINE Bank 推出的「」，可以邀請好友加入將錢轉入共同帳戶，但只有持有人才能提領或轉帳，其他成員只能看交易紀錄。另外就是銀行提供的「」，讓家人可以使用附卡消費，帳單則會匯到正卡。總結來說，網傳訊息出自 YouTube 內容農場頻道，內容有諸多虛構或是錯誤之處，提到有關生前財產規劃部分，也與台灣現行法規不符，不是優良的資訊獲取管道，建議民眾對於財產運用與分配有任何問題，仍應直接洽詢銀行或是保險公司。
 
 搭配 AI 旁白配音，加上聳動標題，藉此吸引民眾點閱，賺取流量
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec/s1600/image.jpeg)
 
 公同共有和分別共有差在哪？一篇搞懂公同共有遺產分配方式
 
@@ -3856,11 +3856,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網傳「一把黑木耳能穩住全身癌細胞，成本不到五塊錢」影片，提到「黑木耳＋山楂＋陳皮」能「抑制腫瘤細胞增殖」。但專家表示，以 2025 年為例，臺灣一年總死亡人數為 19 萬 9576 人，其中連續 44 年蟬聯十大死因首位的就是「癌症」，死亡人數 5 萬 4838 人，約佔 27.5%；包括臺灣在內全世界都深受癌症所苦，癌症受到先天、後天因素共同複雜地機轉，醫界全力研究、治療癌症的同時，竟有人宣稱一把 OOO 能抑制癌細胞，不管 OOO 是什麼，民眾都千萬不要輕易相信，以免延誤病情，錯過早期發現、早期治療的時機。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU%2Fs1600%2Fsocial-cover-1791364919241.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU%2Fs1600%2Fsocial-cover-1791364919241.png&q=75)
 
 一把黑木耳 能稳住全身癌细胞 成本不到5块钱
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU/s1600/image.png)
 
 傳言提到「研究發現黑木耳含有的木耳多醣，膳食纖維等營養成分，能幫著調理身體代謝、增強免疫力，抑制腫瘤細胞增殖」。MyGoPen 致電諮詢中醫師張家蓓，她表示李時珍在《本草綱目·菜部》的「木耳」條目下，指的就是現代人說的黑木耳，記載黑木耳能「益氣不飢，輕身強志」，也就是增益補血，最常見的用途就是活血、涼血，主要就是「食療」，而不是「中藥」，並沒有像「白木耳」也就是俗稱的「銀耳」那樣，是真的有放到中藥方劑裡，黑木耳入藥非常少、幾乎沒有。但傳言說「黑木耳抑制腫瘤細胞增殖」，意思是治療癌症、抑制癌細胞，張家蓓強調，「黑木耳沒有這樣的功效，沒有看過這樣的記載或說法」。張家蓓進一步解釋，民眾可能因為靈芝多醣體被研究認為具有免疫、癌症抑制的功效，就誤以為同屬真菌類的黑木耳所含的多醣體，也可能等同於靈芝多醣體的抗癌效果，但實際上一物歸一物，不能因為都是真菌類、都有多醣體，就認為兩者具有相同的功效，黑木耳終究不是中藥，不能看到多醣體就直接認為可能有靈芝的各種效果。張家蓓補充指出，。黑木耳雖然沒有什麼藥性，只能當作食療，但張家蓓提醒民眾，黑木耳因為會活血，所以在吃阿斯匹靈等抗血小板凝集用藥的病人，通常中醫師也會交代「盡量少吃黑木耳」，以免產生加乘效應、增加出血風險。傳言提到「山楂能改善體內氣血瘀滯的問題」。張家蓓指出，比起黑木耳只能算是食療，山楂則屬「中藥」，但也是一般民眾非常熟悉的中藥，根據記載，山楂「性微溫，味酸、甘，歸脾、胃、肝經」，山楂主要是「消食藥」與「活血藥」，例如著名的消食配方「保和丸」就是以山楂為主藥，如果吃太多肉在肚子裡，吃一些山楂能幫助胃裡的肉消化掉；而活血的部分，以婦科調理為例，則能緩解因為氣滯血瘀所引起的痛經、產後惡露等，或是用於子宮肌瘤、卵巢囊腫等「癥瘕」；此外現代藥理研究也發現山楂還有軟化血管、降血壓、調節血脂、防血栓的功能。張家蓓指出，臨床上有分生山楂、焦山楂，上述都是指生山楂，而焦山楂還有止瀉的效果。但從上述的典籍記載和臨床用法就能知道，山楂主要二大功能就是消化、活血和心血管，。傳言提到「陳皮能幫把體內的痰濕化解掉」。張家蓓表示，陳皮主要是「理氣」，有「氣滯」的人容易胃脹、不消化，陳皮除了助消化之外，還有行氣的效果，讓局部的循環好一點，。此外，中國也曾發生過炒作陳皮，強調是多少年的陳年陳皮，張家蓓強調，陳皮雖然有黃酮類化合物，但是很多蔬果當中也都有，而且陳皮的揮發油檸檬烯怕熱，傳言說煮 20 分鐘煮成茶水，這樣的煮法會損失揮發油，通常這樣特性的藥材都是「後下」、最後才下鍋，其他都煮完了才下這一味、再短短煮幾分鐘就關火，以保留揮發油的行氣功效。傳言陳皮煮 20 分鐘的說法為錯誤資訊。傳言提到「一起放進鍋裡煮20分鐘，每天早晚各喝一碗，就能幫全身抑制癌細胞」。張家蓓指出，傳言沒有提到黑木耳幾克、山楂幾錢、陳皮要用多少，甚至也沒講水量，煮 20 分鐘是指冷水下鍋煮 20 分鐘、還是水滾煮 20 分鐘，這麼不精確的說法竟然宣稱能抑制癌細胞，傳言可信度非常低。張家蓓補充說明，如果把癌細胞這些壞東西比喻成水溝的青苔，把水溝的水量變多一點、循環變好，會不會把青苔帶走？如果水是清的，會不會就不生青苔？這些可能都和青苔是多是少有關，如果壞東西已經把出口都堵住了，一直加水量反而淹水。相同地，。傳言說「腫瘤說白了就是正氣不足、氣血堵的慌」、「把體內的毒液化開」。張家蓓指出，癌症病人也有可能氣血兩虛，就算原本不虛的，經過各種治療之後也可能變得氣血兩虛，「山楂＋陳皮」會走血、行氣，雖然藥性不至於到破氣血的程度，但是無法滋養氣血，山楂、陳皮雖然很常見，但癌症病患並不能隨意自行吃這二種中藥。傳言「化開堵住的氣血」說法為不管病患狀態的錯誤資訊。張家蓓強調，中醫的癌症治療是「輔助治療」，當病人因為化療、放療、生物製劑、基因治療而有不適症狀時，中醫藥或許是加強這些療效，或許是把副作用降低，。總結而言，傳言自稱是一名中醫，但在中醫藥的典籍記載及現代臨床中，並沒有將黑木耳作為治療癌症的用途；而西醫的研究是用「黑木耳萃取物」，並非日常飲食吃二、三朵黑木耳所能比擬，且相關研究還只是細胞實驗、動物實驗的階段而已，傳言為誇大、缺乏脈絡背景的錯誤資訊。
 
@@ -3896,11 +3896,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網路流傳「沒想到發黴的爛橘子還能派上這麼大用場」影片，片中將發黴橘子搗碎、加入烈酒和水發酵二天。專家表示，光是發黴的橘子上可能就有上億、上兆顆黴菌孢子，搗碎過程會高度污染空氣。臺灣環境高溫高濕，不管是食物發黴、環境物品發黴都很常見，千萬別因來路不明的影片而誤以為發黴的東西還能有用處，青黴菌產生青黴素、再製成盤尼西林的例子是科學製藥的過程，不是民眾辦家家酒就可以仿效的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ%2Fs1600%2Fsocial-cover-1791293303883.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ/s1600/social-cover-1791293303883.png)
 
 我是萬萬沒想到，橘子竟然越爛越值錢，真的驚呆我了，沒想到發黴的爛橘子還能拍上這麼大的用場！！！ #爛橘子 #發黴橘子
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-06%2520%25E6%2599%259A%25E4%25B8%258A9.29.32-stamped.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4/s1600/%E6%88%AA%E5%9C%96%202026-10-06%20%E6%99%9A%E4%B8%8A9.29.32-stamped.png)
 
 傳言提到「用發黴的橘子、加入兩滴烈酒和水，用保鮮膜密封兩天」。MyGoPen 致電諮詢曾任中興大學植物病理學系主任，目前為該系名譽教授的曾德賜，他表示影片中的橘子發黴的部位，上面長的黴菌根本不知道有多少種，哪些是好菌、哪些是壞菌，最後誰會變成優勢菌，整體的變數太多。曾德賜指出，黴菌是需要空氣的「好氧性」微生物、並非厭氧性，傳言說要用保鮮膜密封，這樣黴菌就會長不好，而其它喜歡酸性的細菌反而就在裡面繁殖、分解橘子的果肉和果汁，也就是說，那一團被搗碎的腐爛發黴橘子裡，可能什麼樣的菌都有，例如黴菌可能被後來長出來的厭氧菌分解掉，但也可能還留有一些黴菌。如果運氣好長出來的是酵母類的微生物，它們喜歡這樣偏酸性的環境、能適應厭氧環境，就有可能發酵、生長得比較好，拿這樣的酵母水去澆花沒什麼大問題。但如果是其它各式各樣的壞菌，天曉得會出什麼問題，沒人知道、也找不到人負責，曾德賜強調，黴菌的問題很複雜，發黴橘子水裡就像「垃圾場」一樣，學傳言影片依樣畫葫蘆只能說「願打願挨、風險自負」。。傳言提到「加入兩滴烈酒和水，用保鮮膜密封兩天，兩天後打開發酵橙水」。曾德賜強調，傳言的配方說要加一點點烈酒，主要作用只是想利用厭氧細菌怕高濃度酒精的特性來防止發臭，但實際上只加兩滴烈酒，根本無法達到壓制效果。曾德賜補充表示，如果發黴的東西本身是屬於澱粉類，像花生、米、黃豆等，則會長出屬於黴菌類的黃麴黴菌、產生民眾熟知的「黃麴毒素」，不但有肝毒性還會致命；而咖啡在高溫高濕的環境下也很容易產生具有腎毒性的「赭麴毒素」；橘子雖然沒有什麼澱粉，主要就是橘子汁裡有一些酸性成分、沒多少東西可分解，所以可以看到影片中的黴菌是先長在表皮上，往裡面爛掉時只會把裡面的果肉果汁爛成水。曾德賜指出，黴菌剛開始長的時候會變白，然後慢慢變得比較淺綠色，甚至再濃綠一點，最後會變黑色，黑色的黴菌是非常不好的。曾德賜強調，大家都知道抗生素盤尼西林是從「青黴菌」發現的，但是大家卻不知道青黴菌有好的、有壞的，青黴菌分泌青黴素，除了被做成盤尼西林抗生素的特定青黴素是萬中選一以外，青黴菌還會產生很多不明的有毒物質，這些物質成千上萬，無法一一釐清、通常也沒必要釐清；「青黴菌」不等於「青黴素」，而青黴素的特殊菌株選株、純化、量產，製藥變成「盤尼西林抗生素」又是另外一件事，千萬不能把這些事情混為一談。曾德賜提醒，光是影片中拿過發黴橘子水噴瓶的手、事後都要馬上徹底洗手，嚴禁直接摸口鼻或是食物，更遑論影片中發黴橘子上可能有上億、上兆顆黴菌孢子，傳言竟拿去搗碎，黴菌孢子早就散逸到空氣中、弄得到處都是。他強調植病系是接觸黴菌最多的科系，但都是在實驗箱、戴防護用具的情況下操作；曾德賜說他看到傳言影片中長滿黴菌的橘子時，下意識就想伸手拿口罩戴上，可見黴菌的危害對專業族群而言多麼深植人心；他建議民眾，。傳言影片示範拿「發酵橙水」去噴植物，宣稱「可以幫助植物更茂盛的生長、還可以防止根腐病」。曾德賜強調，拿這樣菌種、有毒物質不明的水去澆花、噴植物，把觀賞性植物弄死了也許無所謂，但是絕對不能拿去澆菜、澆果樹，這樣種出來的蔬果有可能殘留這些不明的有毒物質。曾德賜以一個「春蘭」外銷的南投花農為例，一直依照著過去經驗種植都沒事，但後來卻突然發生「蘭花長不起來」的問題。曾德賜到了現場發現，花農過去慣用花生殼發酵後當植料的基質，既透氣又保水，但正在用的花生殼卻黑黑軟軟的、看起來就不太正常。花農也自述以前買到的花生殼比較乾淨，近期因為雨量太多導致供應商賣的花生殼變差。曾德賜因此提醒花農如果花生殼本身已經長黴，又堆積發酵拿去種春蘭，黴菌與有毒物質混雜在一起，到底有什麼不好的東西也無法確定，要檢驗的項目太多、根本不划算，導致實務上不會去鑑定，建議花農去買乾淨一點的花生殼，後來果然就解決了。曾德賜提醒，觀賞用的蘭花況且都因為花生殼帶黴而受影響，更遑論民眾要吃進肚子裡的穀物、蔬菜、水果等作物，過去曾有人因為某些特定的「鐮刀菌」會產生有助植物生長的「勃激素」而想要走這條研發途徑，但這種真菌也可能會產生嘔吐毒素等各種不明的有毒物質，根本不是那麼簡單容易的事。曾德賜強調，對植物有益的不管是酵母類也好、勃激素也罷，實驗室尚且無法完全控制，操作過程中也充滿不可預知的變數；傳言竟然隨便拿一顆發黴的橘子就宣稱能有益植物生長，就算真的有效，也純屬運氣好、碰巧優勢菌是無害的而已。傳言將機率的結果講成普遍的情況，傳言錯誤。總結而言，傳言宣稱將發黴橘子製成發酵水拿去噴植物能有益生長。不過專家表示，這樣的做法變數極多且極具危險性，就算運氣好培養出無害的菌種，也只是機率的結果。但如果培養出壞菌與有毒物質，不僅可能傷害植物，更有可能被作物吸收而殘留；更遑論在一開始的製作過程中，黴菌孢子早就在空氣中四處散逸，直接危害到人體的呼吸道健康。
 
@@ -3932,9 +3932,9 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網路流傳「英國教授稱新冠疫苗，可能讓癌症復發」的影片。但根據國際各大醫學期刊、專家平台、查核機構的公開辯證，上述說法「並沒有可信的證據」。新冠疫苗問世才幾年、時間不長是很明顯的合理限制，所以科學家也不敢斷言持久戰已經結束，所以仍需進行長期的上市後監測（Post-Marketing Surveillance），但至少快速發病、造成「渦輪癌」的傳言說法現在已能驗證，可以確定的是在相關數據上並未出現因果關係的證據。MyGoPen 提醒，近來「疫苗陰謀論」死灰復燃，民眾切勿輕信，第 1 期（含）以上、且須積極或長期治療的惡性腫瘤，屬於健保「重大傷病卡」對象，為每年疾管署公告第一波接種對象、每年 10 月 1 日開打「左流右新」，癌友應依疾管署宣導配合防疫，以免影響癌症病情及整體健康。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhHtqmWDolO3KZnDJAY0-VySlq53qpoAWuNOEhBew_ekZcI24hb2gWmeABtMInsHemnCrI1MHTshyphenhyphenW3Uz5OlwFHv_GwTbUTEPJu3qVpj51kvW9PTiK1W5nz8QZ-6Gsm-z91AE1Ret12oT-5l-V46qlAevT-baXOmol0RqzHKso3jZ3jtjvLPMYftsy5vGU%2Fs1600%2Fsocial-cover-1791195031169.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhHtqmWDolO3KZnDJAY0-VySlq53qpoAWuNOEhBew_ekZcI24hb2gWmeABtMInsHemnCrI1MHTshyphenhyphenW3Uz5OlwFHv_GwTbUTEPJu3qVpj51kvW9PTiK1W5nz8QZ-6Gsm-z91AE1Ret12oT-5l-V46qlAevT-baXOmol0RqzHKso3jZ3jtjvLPMYftsy5vGU%2Fs1600%2Fsocial-cover-1791195031169.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhs8xR_oxxzGmWDtial3B5Q_xu3TmLpG8_rBaaVI32j2A2VPy7KP0CCImFEPuxJyX9TgQGZbIW4Cuv8ZsNb4xRbZ5eM03ZGjks-USlAJcKSS-_kM_McvU2DgxrwFU8tMjvQ448OlmAvOnC-0zcSr9dchI9Y3om1XL4SA3N2lfDJLXngiX3qBKvNXbZ-jm8%2Fs1600%2FIMG_6485.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhs8xR_oxxzGmWDtial3B5Q_xu3TmLpG8_rBaaVI32j2A2VPy7KP0CCImFEPuxJyX9TgQGZbIW4Cuv8ZsNb4xRbZ5eM03ZGjks-USlAJcKSS-_kM_McvU2DgxrwFU8tMjvQ448OlmAvOnC-0zcSr9dchI9Y3om1XL4SA3N2lfDJLXngiX3qBKvNXbZ-jm8%2Fs1600%2FIMG_6485.jpg&q=75)
 
 傳言提到「英國癌症免疫學教授安格斯·達格利（Angus Dalgleish） 推論新冠疫苗讓癌症復發」。MyGoPen 查詢網路上的公開資料，全球大型癌症護理提供者 Icon 集團（Icon Group）旗下的英國 Icon 癌症中心的官網上，包括醫學博士、英國皇家內科醫師學會會員等，他最重要的醫學貢獻就是以他為首的研究團隊，在 1990 年代研究愛滋病毒時，發現原本用來治療孕吐、但會導致畸胎的「沙利竇麥」（Thalidomide）禁藥，竟然具有抑制血管生成與調節免疫的特性，他重新改良並研發出了新一代的免疫調節藥物（IMiDs），後來成為治療「多發性骨髓瘤」的臨床指引主力藥物。但是近年來 Angus Dalgleish 的言論卻引發英國醫界兩極評論，他最早從 提出「新冠疫苗過度刺激免疫系統，害緩解期的癌症病人癌症復發」，不但在世界四大醫學期刊之一的《英國醫學期刊》（The British Medical Journal，BMJ）官網上公開發文（Rapid Response），也在英國媒體 GB News 的專欄與訪談中。近年重要的進展則是：（1）2025 年 9 月： 英國心臟科醫生阿希姆· 馬爾霍特拉（Aseem Malhotra） 在英國改革黨（Reform UK）的年度大會上發表演講。他在台上宣稱，Angus Dalgleish 「曾私下對他說，新冠 mRNA 疫苗是導致英國皇室成員罹患癌症的重要因素」，意即 2024 年確診癌症的英國國王查爾斯、凱特王妃。這段對話後來媒體也向 Angus Dalgleish 本人證實，而根據，馬爾霍特拉在演講中卻「把他引用的那位腫瘤學家的名字念錯了」，。（2）2026 年 6 月：Angus Dalgleish 受邀至，門診中至少有 6 名原本病情穩定、已維持多年無癌狀態的黑色素瘤（Melanoma）患者，在接種 mRNA 新冠疫苗加強針後全部出現癌症復發。和與會的其他專家發生激烈辯論。由上述資料可知，安格斯·達格利近年言行在國際間頗為兩極，傳言只講安格斯·達格利過去的輝煌，卻不提他近年的爭議，傳言易誤導。傳言提到安格斯·達格利認為「一些原本穩定多年的癌症病人，在接種新冠加強劑之後出現復發」等。世界知名的查核組織 Full Fact 於 2025 年 9 月發表查核報告，提到：（1）劍橋大學病毒免疫學教授布萊恩·弗格森（Brian Ferguson）接受表示「mRNA 疫苗會導致癌症的說法完全是無稽之談，。將這種偽科學與英國王室成員罹癌的不幸事件連結，尤其令人憤慨」。（2）劍橋大學醫學研究委員會毒理學部門主任安妮·威利斯教授（）表示「沒有任何可信的數據支持致癌的說法」。而醫學界、科學界知名的專業平台「客觀科學」（Unbiased Science）則於 2026 年 7 月發表了文章，提到：（1）最知名的研究是 （Biomarker Research）期刊的論文，該研究涵蓋了韓國國家醫療系統中超過 800 萬人的數據，接種疫苗組一年後 6 種癌症發生率較高，其中攝護腺癌、肺癌和甲狀腺癌的增幅最大。但研究作者自己也對結果持謹慎態度，。而且該刊也於 10 月加註編按（Editorial Note），表明「已收到讀者對本文的質疑，編輯部將對此進行全面調查後，採取相應的編輯措施」。（2）這項研究存在研究窗口期只有一年、時間太短。一年的研究幾乎不可能檢測出疫苗引起的癌症，它只能發現那些原本就存在的癌症，只是終於被發現了而已。被討論的「黑色素瘤」，它的復發本來就極難預測，可能在看似緩解後的幾個月到十多年內出現，所以患者需要長期追蹤，在接種疫苗前後出現復發並不能說明（tells nothing）復發的具體原因。（3）疫苗的 mRNA 在細胞質中發揮作用、半衰期很短，會被細胞本身的正常機制清除。它不會寫入人體的 DNA。儘管如此，有人還是提出了一些機制，例如疫苗會「耗盡」免疫系統，導致癌症發展。但這些機制只是假設，而非研究結果。依照這種「渦輪癌」的說法，侵襲性強、快速發展的癌症病例應該會激增，但事實並非如此，韓國研究統計的 6 種癌症，甲狀腺癌、胃癌、大腸癌、肺癌、乳癌和攝護腺癌，都不是快速發病的癌症。（4）疫苗不良反應的監測系統，在這段時間監測到了心肌炎、血栓症候群，但沒有看到（the silence）侵襲性癌症的數據，新冠疫苗受到的監測比歷史上任何疫苗都更密切，如果「渦輪癌」像傳言說的這麼嚴重，系統不太可能會漏掉。（5）目前的情況確實存在一個合理的限制，疫苗問世才幾年，而一種潛伏期長達數十年的癌症，目前還不會出現在任何數據中，沒人能斷言這場持久戰已經完全結束。科學家面臨的問題包括：到底是病毒感染本身、還是疫苗會喚醒休眠的癌細胞；而「未接種疫苗者」並非一個乾淨的控制組，可能已從感染中獲得了更高劑量的棘蛋白或持續性炎症；想要研究關聯性但會因時間越久而越弱、甚至逆轉。所以醫學的各種未知和限制都值得更多的研究。由上述資料及專家說法可知，疫苗、癌症本身都是極其複雜的專業領域，全世界的科學家至今仍然繼續監測、研究，傳言說「新冠疫苗害病情穩定的癌症病人復發」，是一個缺乏細節、脈絡、背景的錯誤資訊。傳言提到「接種疫苗之後，讓癌症惡化的速度快的異常，叫渦輪癌」。上述 2025 年 9 月英國改革黨大會上的說法，當時引起廣大爭議，《英國醫學期刊》於，表示醫療監管機構英國總醫學委員會（General Medical Council）已證實正在考慮是否採取行動，該文還引述了英國多位專家的專業意見，主要重點包括：（1）連當時的英國首相、工黨的史塔默（Keir Starmer）都在首相答詢（PMQs）時公開回應此事，批評這是「令人震驚且毫無根據的言論，聲稱疫苗與癌症有關。這些危險的陰謀論會造成生命損失」；而英國改革黨則表示，馬爾霍特拉是一位有自己觀點的特邀演講嘉賓，該黨「不贊同他的言論，但相信言論自由」。（2）雷丁大學病毒學教授伊恩·瓊斯（Ian Jones）表示，流行病學追蹤數據顯示，新冠疫苗的使用並未導致癌症病例激增，從數百萬人接種了 mRNA 疫苗以來，癌症患者的實際診斷數據並沒有改變。（3）華威大學（University of Warwick）病毒學家兼分子腫瘤學教授勞倫斯·楊格（Lawrence Young）表示，「mRNA 疫苗不是活疫苗，而是產生抗原的遺傳物質，沒有任何證據表明這會以任何方式改變細胞的 DNA」、「這是大規模的錯誤信息、這簡直是荒謬的說法，也是圍繞新冠病毒與所謂的『渦輪癌』陰謀論的一部分」。（4）雷丁大學（University of Reading）細胞微生物學副教授賽門·克拉克（Simon Clarke）表示「我不認為他們提出的 mRNA 致癌論有任何合理的解釋，我見過也聽說過一些類似的說法，但根本沒有證據」。（5）里茲大學（University of Leeds）癌症病毒學教授史蒂芬·格里芬（Stephen Griffin）補充表示「沒有任何證據表明新冠疫苗，或者據我所知的任何疫苗，與癌症發病率的上升有關，當然也與所謂的『渦輪癌』無關」，「我所看到的、Angus Dalgleish 所提及的證據，大多是軼事性的（anecdotal）」。由上述資料及專家說法可知，「渦輪癌」的說法不管從學理依據、疫苗不良反應通報系統、流行病學統計中，都沒有可靠的證據能證實因果關係成立，傳言為缺乏細節、脈絡、背景的錯誤資訊。傳言提到「癌症復發」、「渦輪癌」。上述上，Angus Dalgleish 本人在會中公開發言指稱「應該禁止將 mRNA 用於未來的疫苗，並且現在就應該停止將它用於新冠疫苗」。也出席該聽證會的美國臨床腫瘤學會首席醫療官朱莉·格拉洛（Julie Gralow）則作證指出：「沒有臨床證據證明 mRNA 新冠疫苗會導致癌症」（no clinical evidence proving）；會中還有參議員提出相關研究，強調 於《美國醫學會雜誌》（JAMA）一項涵蓋近 2800 萬人的 4 年長期追蹤研究證實，接種疫苗者相較於未接種者，全因性死亡風險降低 25%、癌症死亡風險降低 15%、心血管死亡風險降低了 24%，因為癌症患者免疫力較低，感染新冠後的重症與死亡風險較高，接種新冠疫苗能獲得保護力。除了上述論文為疫苗安全性的重要研究外，MyGoPen 也查詢公開的資料，根據發表於《歐洲癌症期刊》（European Journal of Cancer）的研究，發現曾因新冠肺炎住院的固體（Solid）腫瘤癌症患者中，接種新冠 mRNA 疫苗中位存活期為 43.6 個月，比未接種的 34.5 個月高，而且疫苗能活化特定的免疫反應、與癌症免疫療法產生協同效應，特別是肺癌患者上更明顯。由上述資料可知，除了疫苗的安全性研究以外，疫苗對於癌症病患的住院風險、死亡率、存活期等都有幫助。傳言未更新後續的進展，傳言為片段、片面的錯誤資訊。總結而言，傳言將複雜的醫界論證過程、專業的知識領域，混合、簡化成短影音的傳言，只有少部分正確，絕大部分都屬錯誤。癌症等重大傷病、新冠疫苗等傳染病疫苗都應以官方機構，例如主管機關衛福部疾病管制署為訊息來源，而不是網路上來路不明的隻字片語、一分鐘短片。
 
@@ -3962,9 +3962,9 @@ Angus Dalgleish 的重要經歷
 
 （四）最新證據顯示 新冠疫苗甚至能幫助抗癌
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhOYdcYmUgIMLrL8fi8rLIEfgn5cSOILcR5mzT8FBwuNK_p3_oNxIXYhThm4ppqGi3-kvZhYYzz4fT5oG4EQZoTjxFFJe5T9C-pkyieTNNWh0YR-yK5PLA317QoT3ysDx2JFFyHLiWim45IjW37qcf2J7lRQbgaRAewab9o4OKah_YJtYPinth3JtaR45M&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhOYdcYmUgIMLrL8fi8rLIEfgn5cSOILcR5mzT8FBwuNK_p3_oNxIXYhThm4ppqGi3-kvZhYYzz4fT5oG4EQZoTjxFFJe5T9C-pkyieTNNWh0YR-yK5PLA317QoT3ysDx2JFFyHLiWim45IjW37qcf2J7lRQbgaRAewab9o4OKah_YJtYPinth3JtaR45M&q=40)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhsqeiP8kMI-TFOJphPMD8TlKtaOnFnwfMDfmI3OyqK_UxAezPV7-_Ecbwzw8L8n2YIr2qFsabgBwEFnBmdw49m3I2pRdtF50H2t6ue37ZBb6dE6QCMLPSODiY_lAn8Z1_1RmeKhjawGvgEC-o786kJUUIVPYhlSFS2GMBsy6VVxlQuMQcAMl4LEO_5X0Y&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhsqeiP8kMI-TFOJphPMD8TlKtaOnFnwfMDfmI3OyqK_UxAezPV7-_Ecbwzw8L8n2YIr2qFsabgBwEFnBmdw49m3I2pRdtF50H2t6ue37ZBb6dE6QCMLPSODiY_lAn8Z1_1RmeKhjawGvgEC-o786kJUUIVPYhlSFS2GMBsy6VVxlQuMQcAMl4LEO_5X0Y&q=75)
 
 【錯誤】疫情後出現渦輪癌？許多癌症一診斷就末期？感染科醫師詳解
 
@@ -3982,25 +3982,25 @@ Angus Dalgleish 的重要經歷
 
 網傳「台灣離婚比率超過 9 成」的圖片及訊息，內容聲稱 2026 年 8 月台灣的結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，並列出各縣市的詳細數據，當月離婚比率達 92.6%。經查證，傳言確實與內政部戶政司公布的數據相同，但是各縣市的詳細數據皆錯誤，與實際數字不符。一般來說，8 月登記結婚的夫妻，有明確的時間區段（8 月 1 日至 31 日）；登記離婚的夫妻，結婚時間確有可能 1 年、5 年、10 年甚至 30 年等，並非 8 月結婚又馬上離婚，兩者比較基準不同，所謂「當月離婚比率」，並不具統計意義。此外，結婚會受到月份長短（2 月天數少）、特殊紀念日（5 月 20 日）、傳統習俗（鬼月）等因素影響，只以單月數據計算離婚比率，只會得出錯誤結論，無法反映台灣婚姻市場現況，網傳訊息不正確。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0/s1600/social-cover-1791008219772.png)
 
 網傳圖卡：台灣 8 月份結離婚比率超過 9 成？
 
 內政部統計數據 115年8月 全台結婚與離婚登記對數表暨比率分析 統計時間:民國115年8月 當月比率：92.6%
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk/s1600/image.png)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 TikTok 用戶「best.buy5907」於 2026 年 9 月 27 日發布的短片，經檢視後確認即為網傳訊息原始出處。該圖表顯示根據內政部戶政司統計，2026 年 8 月全台結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，當月比例達 92.6%。實際檢視內政部戶政司在「」公布的數據，第二項「歷月人口統計資料」的《05. 縣市出生死亡結婚離婚(按登記)(8701)》，有列出自民國 87 年 1 月以來，台灣的結婚對數與離婚／終止對數。根據 115 年公布的資料顯示，8 月份結婚對數為 4,452 對，離婚／終止對數為 4,122 對，與網傳圖表提供的資訊相同。 雖然傳言提到的結婚與離婚總數，與內政部戶政司公布的數據相同，但圖表列出的各縣市數據，例如新北市 8 月份結婚對數為 796 對，離婚／終止對數為 684 對，網傳圖表卻顯示865 對與 780 對。。 傳言提到 8 月份結婚與離婚比率達 92.6%，這是人口統計學理上的謬誤，因為單月結婚對數屬於特定時間（8 月 1 日至 31 日）新增流量，但單月前往戶政機關登記離婚的夫妻，不可能全部都是 8 月結婚又離婚，他們的結婚時間可能分散於過去 1 年、5 年、10 年甚至 30 年等，兩者之間並無法簡單化為分子與分母的關係，因此所謂「8 月份結婚、離婚比率 92.6%」的說法，在統計學上並不具備意義。舉例來說，以戶政司公布的真實數據來看，8 月份桃園市結婚對數 494 對，離婚對數 517 對，如果以簡單分子、分母相除，便會得出「桃園市離婚率超過 100%」的錯誤結論。此外，今年農曆 7 月始於國曆 8 月 13 日，這意味 8 月份有超過一半以上的日子都在農曆 7 月，傳統民俗觀念中，鬼月不適合結婚，離婚則沒有這類禁忌，因此部分縣市才會呈現離婚對數大於結婚對數的情況。事實上，如果逐月檢視 2026 年的數據，會發現，因此，只看單月的結婚與離婚數，並無法反映台灣的婚姻情況。舉例來說，2 月天數最少，加上遇到春節，結婚與離婚的數量皆最少。5 月則應「520」音近「我愛你」，不少新人會選在這天登記，例如 2026 年 5 月 20 日當天就有 657 對新人登記，創下 4 年來紀錄。 總結來說，網傳圖表只有結婚與離婚總數正確，其餘各縣市詳細數據皆錯誤；結婚會受到月份天數、紀念日、傳統民俗等影響，結婚與離婚比率，並無法以單一個月進行計算，網傳訊息不正確。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjQWH0Bid5fmYtAdivB7o8uIutw1HqtWu1czqxxlD1-uhk5xlDK5obvqzhO4fZgtn8QcV-3veZ57OxJpHYdfLMsxeAP_1I-s5xQlvn3BH6Uo0o2adfVsoZeQezeYBOdCI6RCvQT6RRL0othdYy5PVfrDC5Je1fW59I25ARq6L5sNwO16-YPksG6jLHgJD0&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjQWH0Bid5fmYtAdivB7o8uIutw1HqtWu1czqxxlD1-uhk5xlDK5obvqzhO4fZgtn8QcV-3veZ57OxJpHYdfLMsxeAP_1I-s5xQlvn3BH6Uo0o2adfVsoZeQezeYBOdCI6RCvQT6RRL0othdYy5PVfrDC5Je1fW59I25ARq6L5sNwO16-YPksG6jLHgJD0)
 
 圖表中六都及所列縣市，無論是結婚還是離婚對數，皆與實際數據不符
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh2EB09czI5O32uGjN417J9Og-sqSp_th0eUngh0t4yhiyCxJocQ1_ufeRvxNZcp4Ebv9OSTbVDVLELjYxsNRCmM2gZvwvn3giqDSliIfmCnCR344hW1ONXixeLzyJpdaN7HmuLveS7ur1RNV_6yOizKIkuKYf3vVpbTLIFKnpG5o5VDNZrv_7f3HBMx4U&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEh2EB09czI5O32uGjN417J9Og-sqSp_th0eUngh0t4yhiyCxJocQ1_ufeRvxNZcp4Ebv9OSTbVDVLELjYxsNRCmM2gZvwvn3giqDSliIfmCnCR344hW1ONXixeLzyJpdaN7HmuLveS7ur1RNV_6yOizKIkuKYf3vVpbTLIFKnpG5o5VDNZrv_7f3HBMx4U)
 
 除了 8 月以外，每個月的結婚登記對數皆大於離婚登記對數，不過數量多寡，仍會受到月份長短、紀念日等影響
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0)
 
 520結婚人數爆棚！台中昨657對新人結婚 台港跨海、隔50年初戀重逢
 
@@ -4018,21 +4018,21 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社�
 
 網傳「日本桌球選手遭脫衣搜身」的影片及訊息，內容聲稱日本桌球選手張本智和舉報同隊的松島輝空作弊，亞運主辦方對他進行搜身，結果找到可以分析對手球路的黑科技設備，將松島帶走調查。經查證，網傳影片出自 YouTube 農場頻道，影片內容完全是虛構的故事，松島輝空在亞運會上並沒有遭脫衣搜身，或是被帶走調查，截至本次查核報告上架前，松島仍在北京備戰「WTT 中國大滿貫賽」，10 月中也將前往烏茲別克參加桌球亞錦賽，網傳訊息與實際情況不符。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNw3YjldZgwKO6aBtL6E8Ed1IIOlneRPTjNx30ZeRu0q4ieZ0OdrQUm5yB48jfdXgTsqSu7bkLFG7j5Y3yWEzkub7IOTRmGR1CkcBpTt_F-6kEZrxwX218am57Uz3WNku50tslzP0KVzZ-_jJgBUWWRxH43b1DJGuuiRgABUqGkQRM9u5YhybqUOj6fiM%2Fs1600%2Fsocial-cover-1791005990996.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNw3YjldZgwKO6aBtL6E8Ed1IIOlneRPTjNx30ZeRu0q4ieZ0OdrQUm5yB48jfdXgTsqSu7bkLFG7j5Y3yWEzkub7IOTRmGR1CkcBpTt_F-6kEZrxwX218am57Uz3WNku50tslzP0KVzZ-_jJgBUWWRxH43b1DJGuuiRgABUqGkQRM9u5YhybqUOj6fiM%2Fs1600%2Fsocial-cover-1791005990996.png&q=75)
 
 日本亚运会，松岛上场前被孙颖莎拦下！裁判当众脱衣搜身，竟搜出此物！松岛直冒冷汗疯狂解释，被带走调查！#孙颖莎#松岛辉空#日本亚运会
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhyuze3DZqtgsnseDAEMJMbBCWj8UytswoGk54-W806VJgKAbAcNs0EqmyHr4EStunWJnsCyeohLckJq-tmAsrANDAtigv9DhBtnOmKfXLDgDdsnAo5GXJLc9MqIXik0gGeDYtUKH_5B6dlgY5SBpF8sS1cHjX2fMF8Qpm3PM20GpQMpx634hR6MI0BJZ4&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhyuze3DZqtgsnseDAEMJMbBCWj8UytswoGk54-W806VJgKAbAcNs0EqmyHr4EStunWJnsCyeohLckJq-tmAsrANDAtigv9DhBtnOmKfXLDgDdsnAo5GXJLc9MqIXik0gGeDYtUKH_5B6dlgY5SBpF8sS1cHjX2fMF8Qpm3PM20GpQMpx634hR6MI0BJZ4&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁班」於 2026 年 9 月 27 日發布的影片，經檢視後，確認即為網傳影片原始出處。「重工鲁班」自 2024 年 7 月 2 日創立以來，發布了 2,078 部影片，內容絕大多數都與中國桌球主題有關，，不是優良的資訊獲取管道。 網傳影片聲稱日本為了奪下亞運會金牌，無所不用其極，但桌球選手張本智和賽前大義滅親，檢舉同隊的松島輝空作弊，主辦方及裁判隨後要他脫衣搜身，最後在衣服夾層找到一個可以分析對方球路，以及預判站位的黑科技設備，松島輝空最終也被帶走調查。以「松島輝空、亞運會」等關鍵字進行搜索，可以找到、等媒體的報導，內容提到日本桌球男團睽違 60 年再度奪下金牌，不過兩天後男子單打全軍覆沒，松島輝空與張本智和皆在 8 強落敗。若是以「松島輝空遭調查」等關鍵字搜索，。此外，根據日本桌球協會公布的，松島輝空與張本智和等選手目前正在北京參加「WTT 中國大滿貫賽」，預計 10 月 4 日出賽；10 月 19 日也會代表日本隊前往烏茲別克，參加「」，。 總結來說，網傳影片屬於虛構故事，為內容農場頻道騙取流量的手段，與實際情況不符。
 
 但這些影片皆使用來源不明的畫面、AI 旁白配音，加上聳動標題，吸引民眾點閱
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhO-vMzopOhHCuNRZLSH7axooL6Pvv6K452WGYdd31UHxODr268r5l9IlJ_ILGL7QIP2T-2QChx4HXARVHMT8TMLT1knkK7hJaqRPaFJr4dOMkUpSzKYbkALQRS79gO3KES57uDQbmkHEGtMI3fT2X7U4lXFLY9tUk5hOj_rH3_-kMbcFcWW5NdY8Qym9Y&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhO-vMzopOhHCuNRZLSH7axooL6Pvv6K452WGYdd31UHxODr268r5l9IlJ_ILGL7QIP2T-2QChx4HXARVHMT8TMLT1knkK7hJaqRPaFJr4dOMkUpSzKYbkALQRS79gO3KES57uDQbmkHEGtMI3fT2X7U4lXFLY9tUk5hOj_rH3_-kMbcFcWW5NdY8Qym9Y&q=75)
 
 無論是日本當地還是國外媒體，皆沒有看到任何相關新聞報導
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjJbl91M3Bopc7kga0g_2fmf_yNG1m1OcDmi-MuQuTyjWPzdR01impoyL7yRvBPoVimZvz32LxOnJdRtQbtq4MYNwgQ3LuEXEt5AHBu7HFTIOqrBMw1xGzk0W1d7ZZWuRdnhBv2wpba7jLjvJ6aLlRxjV53l-aI-FvZEmlGfLIMVk5NyELcZoYKLOrlFZs&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjJbl91M3Bopc7kga0g_2fmf_yNG1m1OcDmi-MuQuTyjWPzdR01impoyL7yRvBPoVimZvz32LxOnJdRtQbtq4MYNwgQ3LuEXEt5AHBu7HFTIOqrBMw1xGzk0W1d7ZZWuRdnhBv2wpba7jLjvJ6aLlRxjV53l-aI-FvZEmlGfLIMVk5NyELcZoYKLOrlFZs&q=75)
 
 亞運》日桌球男單「雙王牌」翻車 張本智和爆冷輸世界第344名選手
 
@@ -4054,19 +4054,19 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁
 
 網傳「全支付爆盜刷事件」的影片及訊息，內容聲稱全支付發生盜刷事件，共有 39 人受害，損失金額約 340 萬元，顯示銀行帳戶轉帳比信用卡危險百倍。經查證，傳言實為 2025 年 11 月發生的盜刷事件，該次事故並非全支付發生個資外洩，而是詐騙集團偽冒全支付官網，受害者進入釣魚網站輸入個資與提供驗證碼（OTP）後，隨即遭到盜刷。一般來說，消費者使用信用卡、簽帳卡（銀行轉帳）還是現金屬於個人自由，影片為誇大描述，重點是不要隨意點擊不明連結，或是將驗證碼提供給他人，才能杜絕詐騙。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g%2Fs1600%2Fsocial-cover-1790947724212.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g/s1600/social-cover-1790947724212.png)
 
 網傳影片：全支付爆發盜刷事件？39 人受害？
 
 全支付驚爆39人慘遭盜刷340萬！為什麼綁定「銀行帳戶」比信用卡危險百倍？30秒教你改設定自保 #全支付 #盜刷 #銀行帳戶#信用卡 #資安危機#帳戶被盜 #詐騙警訊#shorts
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjjflulnQaya7ECafRyA1YWY64NmkykNplFraSaWZXZRnxfptj7ERZihaNxltNoTSI1efHgCVrM96f9nH8O48Xae-cFedpnM_o6GZugTHEQFwGjeaTYlY7uFdexufa-vvzfQBKfE7ILtyCfgWL4QZQlZUNgT8ELkl28KvBUGiUKxXdQl97vdO90KK0t4Vw&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjjflulnQaya7ECafRyA1YWY64NmkykNplFraSaWZXZRnxfptj7ERZihaNxltNoTSI1efHgCVrM96f9nH8O48Xae-cFedpnM_o6GZugTHEQFwGjeaTYlY7uFdexufa-vvzfQBKfE7ILtyCfgWL4QZQlZUNgT8ELkl28KvBUGiUKxXdQl97vdO90KK0t4Vw)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地誌」於 2026 年 9 月 27 日發布的短片，經檢視後，確認即為網傳影片原始出處。「寶島地誌」屬於內容農場頻道，自 2026 年 5 月 6 日創立以來，發布過 88 部影片，多數為短影音，主題大都圍繞台灣社會民生議題，。 以「全聯盜刷 340 萬」等關鍵字進行搜索，可以找到於 2025 年 12 月 3 日的報導，內容提到全支付於 11 月初發生釣魚盜刷事件，共有 39 名用戶受害，損失金額約 340 萬元，報導內容與傳言大致相同。根據全支付官方於 11 月 3 日發布的，，詐騙集團發送電子郵件給受害者，聲稱全支付帳號要進行安全更新，並於信中附上釣魚連結，用戶點擊後，會進到假的全支付網站，要求輸入個資，並誘導民眾完成手機驗證（OTP），一旦輸入，詐騙集團就能登入用戶帳戶進行盜刷。全支付的聲明也提到防範詐騙 4 大要點：1. 切勿點擊可疑連結，請確認網址是否為品牌官方網站或 App。2. 請勿提供任何個資或驗證碼（OTP） 給未經查證之陌生來源。3. 若發現疑似詐騙行為，請立即撥打 165 反詐騙專線或報警處理。4. 如已提供資料或遭盜刷，請儘速聯繫發卡銀行與遭偽冒單位官方客服，以利後續協助。至於網傳影片後半段的內容，可以參考當時全支付盜刷事件爆發後，「數位時代」於 11 月 6 日發布的文章，提到為何推薦使用信用卡，而非使用銀行轉帳或是即時扣款。不過，信用卡與銀行帳戶扣款的核心差異，在於信用卡是「先消費、後付款」（有信用額度上限），銀行帳戶則是「即刷即扣」（有多少錢扣多少），。於 2025 年 11 月 11 日的報導，金管會銀行局副局長王允中指出，如果消費者沒有過失但卻出現盜用，不管是綁定信用卡或綁定銀行帳戶，電子支付機構都要負責。不過，如果是選擇綁定信用卡，若出問題時，第二條路是找發卡機構，透過爭議款方式處理。但王允中也提醒，根據規定，電子支付機構都要遵守定型化契約應記載及不得記載事項，如果用戶資料被盜用，電子支付機構原則上須負責，除非可以證明沒有故意或過失；但如果是消費者自行把 OTP（一次性密碼）輸入傳給別人，那就不可歸責於電子支付機構。總結來說，網傳訊息出自 2025 年 11 月發生的事件，當時詐團利用釣魚網站，詐騙全支付用戶，並非使用全支付個資會外洩；消費綁定信用卡還是簽帳卡是個人自由，「危險百倍」的說法屬於誇大描述，重點還是不要隨意點擊不明連結，或是把驗證碼（OTP）授予他人。
 
 所有影片皆使用來源不明的畫面，並且搭配 AI 旁白配音，加上聳動標題，吸引民眾點閱，賺取流量，並非優良的資訊獲取管道
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjKPa5BrcZIw0UJ2yVeulZWHOiWwEnGl-2f7Ku6S1_VIwWxd1I5uZ3e8bnEEqSCdRozyfyA-S58jQFL0BgFcS9iL_p8cfO5RoZm5yRxDSqHoIQraJctRqeK3DhKivzs5Becl1Uj5frtF1_RyD2_PefIk_T5xShndVHlrB8vsVWBPNh1FBotyydXgg2gpXE&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjKPa5BrcZIw0UJ2yVeulZWHOiWwEnGl-2f7Ku6S1_VIwWxd1I5uZ3e8bnEEqSCdRozyfyA-S58jQFL0BgFcS9iL_p8cfO5RoZm5yRxDSqHoIQraJctRqeK3DhKivzs5Becl1Uj5frtF1_RyD2_PefIk_T5xShndVHlrB8vsVWBPNh1FBotyydXgg2gpXE)
 
 此次盜刷事件並非全支付發生消費者個資外洩，而是典型的詐騙
 
@@ -4102,13 +4102,13 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「勞動部宣布 10/1 起」、「外籍移工婚假原訂 8 天比照台灣勞工變成 14 天，產假 8 個禮拜變成 12 禮拜」的訊息。經查證，婚假延長至 14 日確實自 2026 年 10 月 1 日實施，但須依《勞動基準法》的適用範圍判斷，不能概括套用到所有移工。產假延長則尚未上路。傳言將已實施的婚假新制與尚在修法程序中的產假政策混為一談，也忽略不同類型移工的適用差異。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhYmU-4dX4k3-X4jPY_P8MoeC174DXynAlHx9QnuHISPHrBxYb2H9kQWiOGvgkvSmIaXaH1fgRI0EJEW3s0PDVL7y-VxQNk4kj7h8cXDQjGfTIvlyblB2pjQDeUb2vmbAmVxRz37Cki_bU0_ZFt4eaq7eCuzAQawvMWr109x9By-dD14ImnQzwbQfToQbk%2Fs1600%2Fsocial-cover-1790926745795.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYmU-4dX4k3-X4jPY_P8MoeC174DXynAlHx9QnuHISPHrBxYb2H9kQWiOGvgkvSmIaXaH1fgRI0EJEW3s0PDVL7y-VxQNk4kj7h8cXDQjGfTIvlyblB2pjQDeUb2vmbAmVxRz37Cki_bU0_ZFt4eaq7eCuzAQawvMWr109x9By-dD14ImnQzwbQfToQbk/s1600/social-cover-1790926745795.png)
 
 外籍移工 10/1 起婚假 14 天、產假 12 週？
 
 勞動部宣布10/1起外籍移工婚假原訂8天比照台灣勞工變成14天，產假8個禮拜變成12禮拜，真的本末倒置，要來照顧人或工作的，來這邊變被照顧領福利的，好笑
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhz2p4a4rp3mDm_EczbrswZC5pgf_VavvcaVPJJwsMiUDJPCrsqc1G7LKD_JVq5PfdPjxHuFtraOkH_RjRsMvXaFeFn4XJc5w78ppOx5RA-sdgpEnVrDdB17Hoxh4xCy_-1bXKAcOI2PwMdImcTJEczOZpX8O8ARKtfXy6AwFiK0FXwhmcuThfO6yAalJg%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-02%2520%25E4%25B8%258B%25E5%258D%25883.05.49-down.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz2p4a4rp3mDm_EczbrswZC5pgf_VavvcaVPJJwsMiUDJPCrsqc1G7LKD_JVq5PfdPjxHuFtraOkH_RjRsMvXaFeFn4XJc5w78ppOx5RA-sdgpEnVrDdB17Hoxh4xCy_-1bXKAcOI2PwMdImcTJEczOZpX8O8ARKtfXy6AwFiK0FXwhmcuThfO6yAalJg/s1600/%E6%88%AA%E5%9C%96%202026-10-02%20%E4%B8%8B%E5%8D%883.05.49-down.png)
 
 勞動部 2026 年 9 月 29 日發布的〈〉內容指出，。 依，在我國境內受僱於適用《勞基法》行業的勞工，不分國籍，均適用該法。因此，適用《勞基法》的移工享有 14 日婚假，並非錯誤資訊；這項調整也不是外籍移工專屬福利。 勞動部 並說明，新增 6 日婚假期間仍由雇主給付工資，再依規定申請工資補助。這是協助雇主分擔新增婚假工資的制度。 移工能否適用婚假新制，不能只看「外籍」身分，還須確認工作適用的法令。 勞動力發展署〈〉說明，製造、營造及養護機構等產業類移工適用《勞基法》；。因此，不能將「家庭看護工」與「機構看護工」混為一談。 此外，不適用《勞基法》，也不代表家庭看護工沒有產假。勞動部《》第 12 頁說明，家事類移工仍有分娩前後 8 星期產假，產假工資依雙方勞動契約辦理。因此，也不宜將所有家庭看護工的產假一概稱為「無薪產假」。 ，內容包括將分娩產假由 8 週延長為 12 週。不過，行政院通過的是修正草案，後續仍須完成立法程序。 勞動部 10 月 1 日更新的 仍說明，《性別平等工作法》修正草案已完成委員會審查，後續配合立法院審議程序辦理。 全國法規資料庫所列《，分娩前後的法定產假仍為 8 星期。。 婚假由 8 日延長至 14 日，確實已於 2026 年 10 月 1 日實施，適用《勞基法》的本國籍與外國籍勞工同享；家庭看護工、幫傭則不適用這項規範。 至於「產假 8 週變 12 週」，與現行法規及官方公布的修法進度不符，傳言混合個人觀點與錯誤資訊，務必確認假別、適用對象與生效日期。
 
@@ -4118,7 +4118,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 《勞工請假規則》修正後，婚假由 8 日延長為 14 日，並自同年 10 月 1 日生效
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE%2Fs1600%2F828712242_1049147978107331_7808496646866585485_n.jpeg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE/s1600/828712242_1049147978107331_7808496646866585485_n.jpeg)
 
 （二）家庭看護工與機構看護工，適用規定不同
 
@@ -4152,7 +4152,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「英雄謝幕 張忠謀的告別信」、「有人說：黃仁勳可能是用另一種方式在保護台灣。」、「蔣萬安送了一把打不開門的鑰匙」的主題文章。經查證，該訊息實為拼湊內容，集結了三個不同時間點出現的網路段落。其中「張忠謀告別信」相關文字，過去已被證實為假藉贈送自傳名義誘騙個人資料的詐騙手法，並非真實訊息。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgxox7o-JxYqQIQNTSsXpfo12eEuMFUIOrAQhEyMvRoDJ1aRrFpq5bBnj93YWogGSyBzcIJXhdw5krVCFf78yhxRbqvD6ZSO_6yMr7wHUtyjbBUm7PdFfY4ChxhaeZ4o8nNdt5F0GZ8OcunbEJPLKNvzWqiEhzOWwfpOceyyrtHQkE4HOA39Ls8yr6rduw%2Fs1600%2Fsocial-cover-1790835179617.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxox7o-JxYqQIQNTSsXpfo12eEuMFUIOrAQhEyMvRoDJ1aRrFpq5bBnj93YWogGSyBzcIJXhdw5krVCFf78yhxRbqvD6ZSO_6yMr7wHUtyjbBUm7PdFfY4ChxhaeZ4o8nNdt5F0GZ8OcunbEJPLKNvzWqiEhzOWwfpOceyyrtHQkE4HOA39Ls8yr6rduw/s1600/social-cover-1790835179617.png)
 
 張忠謀的告別信？講黃仁勳保護台灣和蔣萬安贈市鑰？
 
@@ -4162,13 +4162,13 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 （一）檢視網傳文章，以關鍵字反搜後可知，內容大致可以分成 3 個段落，在不同時期出現在網路上，首先，第一段是「英雄謝幕 張忠謀的告別信......我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。」這段 MyGoPen 在 2026 年 2 月就已經查證過，，只不過這次重新排列再加上一小段新的內容。（二）第二段是「我最近聽到一個很有意思的觀點......或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。」，像是 6 月 3 日就已經出現在 ，6 月 5 日再被轉傳到 。而其中最後兩段是挪用自 6 月 4 日的 Facebook 貼文。（三）第三段是「蔣萬安送了一把『打不開門的鑰匙』......蔣萬安這次的應對，最打動你的是哪一個瞬間 ？」描述台北市長蔣萬安 2026 年 5 月出席輝達（NVIDIA）台灣員工大會和黃仁勳的真實互動。根據「Cofacts 真的假的」的資料庫紀錄，這段的，開始流傳完全相同的版本；，Facebook 上出現 AI 生成的圖卡。（四），「Cofacts 真的假的」的資料庫紀錄顯示，出現了將前述一、二段結合在一起的文章；直到 9 月29 日，再度變形成一、二、三段通通混在一起的此次網傳版本。網傳文章為跨時期拼湊的虛構內容，集結了過去流傳的社群貼文與詐騙文案，並非張忠謀的告別信或公開信。其中關於「張忠謀自傳」的段落，更已被證實為假借贈書名義誘騙民眾個人資料的詐騙手法，請民眾切勿輕信或轉傳。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA)
 
 最早至少在 2025 年 11 月 18 日就已經開始流傳，是以贈書為名義誘騙民眾個資的冠名文案
 
 主要敘述黃仁勳和台灣，相同內容最早至少在 2026 的 6 月就出現在社群平台
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=1)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk)
 
 ![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0)
 
@@ -4196,15 +4196,15 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「敬老禮金快領只有 12 天」的訊息，內容提到台北市重陽敬老禮金，要在 2026 年 9 月 7 日至 18 日前到超商靠卡領取，只有 12 天不要錯過。經查證，2026 年台北市重陽敬老禮金有 3 種領取方式，凡是去年已提供匯款帳戶的長者，9 月 1 日就會自動入帳，不須額外靠卡。欲使用靠卡方式領取的長者，也不僅只有超商，各大捷運站悠遊卡加值機、四大超商、美廉社或透過悠遊付 APP 等方式靠卡，皆可領取敬老禮金，傳言提供的資訊過於簡化，容易造成民眾誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE%2Fs1600%2Fsocial-cover-1788262970781.jpg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE/s1600/social-cover-1788262970781.jpg)
 
 【重要通知】 臺北市重陽敬老卡靠卡 (check mark)嗶嗶1500(check mark) 時間：9/7-9/18 只有12天，不要錯過了，記得拿老人卡去超商靠卡
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w%2Fs1600%2Fimage%2520%25283%2529.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w/s1600/image%20%283%29.png)
 
 以「臺北市重陽敬老卡靠卡」進行關鍵字搜索，可以找到台北市政府社會局「」專區，適用對象分為 2 大族群：65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者、99 歲（原住民為 89 歲）以上之長者。發放金額分為 3 類：（1）於當年 12 月 31 日前年滿 65 歲至 84 歲（原住民為 55 歲至 74 歲）之長者，每人 1,500 元（2）於當年 12 月 31 日前年滿 85 歲至 98 歲（原住民為 75 歲至 88 歲）之長者，每人 3,000 元（3）於當年 12 月 31 日前年滿 99 歲（原住民為 89 歲）以上之長者，每人 10,000 元及禮品1份。65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者有 3 種領取重陽節禮金的方式：（1）2026 年 9 月 1 日匯款至長者指定帳戶（2）2026 年 9 月 7 日至 9 月 18 日敬老卡及愛心卡（敬老註記）靠卡（3）2026 年 10 月 15 日至 10 月 17 日定點領取 上述可知，第（2）項即為傳言提及的內容，不過，第（1）項匯款方式有備註，。至於傳言提到的靠卡方式，其實不只有超商能靠卡，根據悠遊卡公司 8 月 7 日發布的，符合資格的長者與愛心卡持卡人，自 9 月 7 日起至 9 月 18 日止，可以至臺北捷運各車站悠遊卡加值機、四大超商、美廉社，或透過悠遊付 APP 靠卡，領取敬老禮金。MyGoPen 提醒民眾，每逢春節禮金、重陽禮金發放時，社群平台會流傳許多似是而非的內容，建議民眾對於禮金發放有疑問，應直接洽詢各鄉鎮區公所或是社會局（處），避免因接收到錯誤資訊，而對禮金金額或發放方式有所誤解。總結來說，敬老禮金並非只有靠卡才能領取，也不是只能在超商靠卡，網傳訊息過於簡化，容易造成誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0&q=75)
 
 只要去年有提供匯款帳戶的長者，敬老禮金會在 9 月 1 日直接入帳，不需要再另外靠卡
 

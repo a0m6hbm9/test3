@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
+Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
 
 > 原文出處：[Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -18,13 +18,13 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 
 ---
-## National Insurance numbers stolen in Hargreaves Lansdown cyber attack
+## Businesses told to patch systems over vulnerability in Microsoft software
 
 *2026-12-09*
 
-Other personal information including names and dates of birth have been compromised in the incident.
+The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
 
-> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -45,6 +45,16 @@ Kiran Kaur was detained under immigration powers after she was released early fr
 The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.
 
 > 原文出處：[Watch the moment iconic dress sells](https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## National Insurance numbers stolen in Hargreaves Lansdown cyber attack
+
+*2026-12-09*
+
+Other personal information including names and dates of birth have been compromised in the incident.
+
+> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,33 +88,23 @@ Two of the men have been charged under the National Security Act 2023.
 
 
 ---
-## Iran in public shutdown over flu outbreak and gas shortages
+## Burnham holds cross-party talks on social care ahead of review
 
 *2026-12-09*
 
-Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
 
-> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham holds cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Boy, 14, denied mental health support before committing murder
+## Boy, 4, found dead in pond named by police
 
 *2026-12-09*
 
-A review finds bodies do not always work as closely as they should in dealing with violent children.
+A man and a woman arrested on suspicion of neglect are to be held for longer by police.
 
-> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Decade of acrimony spills out at chaotic Fury-AJ news conference
-
-*2026-12-09*
-
-A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
-
-> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boy, 4, found dead in pond named by police](https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,6 +118,16 @@ The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinema
 
 
 ---
+## Decade of acrimony spills out at chaotic Fury-AJ news conference
+
+*2026-12-09*
+
+A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
+
+> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Are you one of the millions who will get a £10 Christmas bonus?
 
 *2026-12-09*
@@ -125,16 +135,6 @@ The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinema
 Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
 
 > 原文出處：[Are you one of the millions who will get a £10 Christmas bonus?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## How Bellingham is building a brand beyond the game
-
-*2026-12-09*
-
-Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?
-
-> 原文出處：[How Bellingham is building a brand beyond the game](https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,13 +148,13 @@ The Federal Reserve's interest rate decisions affect everything from mortgages t
 
 
 ---
-## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
+## Why the Man City scandal's been met by a wall of silence in Abu Dhabi
 
 *2026-12-09*
 
-Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.
+The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.
 
-> 原文出處：[Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why the Man City scandal's been met by a wall of silence in Abu Dhabi](https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,23 +168,23 @@ A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and r
 
 
 ---
-## Weddings at Stonehenge - exciting or disrespectful?
+## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
 
 *2026-12-09*
 
-English Heritage will allow couples to book legal civil ceremonies at the site from 1January.
+Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.
 
-> 原文出處：[Weddings at Stonehenge - exciting or disrespectful?](https://www.bbc.co.uk/news/articles/c85y1rwwv3p0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Burnham's Man City disclosures held up by fears of missing meetings
+## Iran in public shutdown over flu outbreak and gas shortages
 
 *2026-12-09*
 
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
+Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
 
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 
 
 ---
+## Boy, 14, denied mental health support before committing murder
+
+*2026-12-09*
+
+A review finds bodies do not always work as closely as they should in dealing with violent children.
+
+> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Man charged with spying on UK Foreign Office staff for Iran
 
 *2026-12-09*
@@ -208,23 +218,13 @@ It is alleged the taxi driver carried out surveillance on Foreign Office staff f
 
 
 ---
-## PM to hold cross-party talks on social care ahead of review
+## I'm awake, says British endurance runner injured in Colombia crash
 
 *2026-12-09*
 
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
 
-> 原文出處：[PM to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## UK government drops JCB from event after claims it sold diggers to Russia
-
-*2026-12-09*
-
-The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.
-
-> 原文出處：[UK government drops JCB from event after claims it sold diggers to Russia](https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -235,16 +235,6 @@ The company said it opposes Russia's war in Ukraine and has acted within 'the le
 Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
 
 > 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## I'm awake, says British endurance runner injured in Colombia crash
-
-*2026-12-09*
-
-Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
-
-> 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,13 +268,13 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 
 
 ---
-## Norwich boss Clement diagnosed with cancer
+## Norwich City boss Clement diagnosed with cancer
 
 *2026-12-09*
 
-Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and will take an extended period of leave from the Championship club.
+Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an "extended period of medical leave" from the Championship club.
 
-> 原文出處：[Norwich boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Norwich City boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,33 +288,13 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 
 
 ---
-## Why the Man City scandal has been met by wall of silence in Abu Dhabi
+## Fury-Joshua news conference descends into chaos
 
 *2026-12-09*
 
-The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.
+Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.
 
-> 原文出處：[Why the Man City scandal has been met by wall of silence in Abu Dhabi](https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eriksen retires months after collapsing on pitch for second time
-
-*2026-12-09*
-
-Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
-
-> 原文出處：[Eriksen retires months after collapsing on pitch for second time](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Aussie star Caslick '100% open' to Red Roses switch
-
-*2026-12-09*
-
-Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the year, says she would be interested in switching allegiance from Australia
-
-> 原文出處：[Aussie star Caslick '100% open' to Red Roses switch](https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury-Joshua news conference descends into chaos](https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -335,3 +305,13 @@ Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the y
 Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?
 
 > 原文出處：[The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'Built for her' - Brighton showcase £85m women's stadium plans
+
+*2026-12-09*
+
+Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.
+
+> 原文出處：['Built for her' - Brighton showcase £85m women's stadium plans](https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

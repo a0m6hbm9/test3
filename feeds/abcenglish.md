@@ -1,3 +1,113 @@
+## The 2027 AACTA Award nominations are out: Here's who made the list
+
+*2026-12-09｜Velvet Winter*
+
+Miles Franklin adaptation My Brilliant Career led the AACTAs television nominations, while Everest drama Tenzing dominated the film categories.
+
+> 原文出處：[The 2027 AACTA Award nominations are out: Here's who made the list](https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Questions remain over Meanjin's axing as literary journal returns home
+
+*2026-12-09｜Nicola Heath*
+
+QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-year-old magazine. What does the future hold for the literary journal as it begins a new chapter in Brisbane?
+
+> 原文出處：[Questions remain over Meanjin's axing as literary journal returns home](https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Music quiz: Test your knowledge of 2026 in music
+
+*2026-12-09｜Dan Condon*
+
+Ten questions on the biggest music stories of 2026. How many can you get right?
+
+> 原文出處：[Music quiz: Test your knowledge of 2026 in music](https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## These are the frontline faces of the world's decade-plus forgotten war
+
+*2026-12-09｜Matthew Doran, Hamish Harty, Cherine Yazbeck, Sami Sockol, Jenny Ky, Paul Johnson, and Kate Ainsworth*
+
+While other wars in the Middle East seize global attention, the ABC reports from Yemen for the first time in a decade as the Iranian-backed Houthis gain the upper hand.
+
+> 原文出處：[These are the frontline faces of the world's decade-plus forgotten war](https://www.abc.net.au/news/2026-12-10/yemen-civil-war-caught-between-iran-and-saudi-arabia/107460140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How Melbourne and Sydney could quickly gain an extra 40,000 homes
+
+*2026-12-09｜Rhiannon Stevens*
+
+Research finds rising office vacancies and high residential rents in Melbourne and Sydney could make office-to-home conversions more viable.
+
+> 原文出處：[How Melbourne and Sydney could quickly gain an extra 40,000 homes](https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Diesel credits, home battery rebate under scrutiny
+
+*2026-12-09｜Charlotte King and Tim Leslie*
+
+Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.
+
+> 原文出處：[Diesel credits, home battery rebate under scrutiny](https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Companies take your data and you take the risk
+
+*2026-12-09｜Daniel Ziffer*
+
+The Woolworths data breach shows how people can be exposed to hackers through simple activities like grocery shopping. So why are customers taking on all the risk?
+
+> 原文出處：[Companies take your data and you take the risk](https://www.abc.net.au/news/2026-12-10/data-harvesting-risks-cyber-attacks-and-security-failures/107479506)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woolworths shoppers hit by scam emails as experts call for stronger penalties
+
+*2026-12-09｜Annabel Bowles*
+
+Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.
+
+> 原文出處：[Woolworths shoppers hit by scam emails as experts call for stronger penalties](https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Millions of borrowers exposed to 'disturbing' debt tactics
+
+*2026-12-09｜Jessica Irvine*
+
+Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
+
+> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australian schools 'can do much better' new national report card reveals
+
+*2026-12-09｜Conor Duffy*
+
+A think tank has crunched the numbers on performance in national and international testing and exposed “troubling” performance patterns across Australian schools.
+
+> 原文出處：[Australian schools 'can do much better' new national report card reveals](https://www.abc.net.au/news/2026-12-10/australia-school-report-card/107480342)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New allegations of fraud in solar home battery program as complaints surge
+
+*2026-12-09｜Michael Atkin and Loretta Florance*
+
+Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
+
+> 原文出處：[New allegations of fraud in solar home battery program as complaints surge](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Diana's 'revenge dress' sells for record $8.7 million at auction
 
 *2026-12-09*
@@ -135,113 +245,3 @@ The ACT's median emergency department wait time jumps slightly from 25 to 28 min
 A former NT Police officer has joined the NT Police Association in highlighting the dangers of "one-up policing", following a solo female officer finding herself at risk at a remote NT station.
 
 > 原文出處：[Former police officer speaks on stress of solo policing in the remote NT](https://www.abc.net.au/news/2026-12-09/nt-call-to-end-remote-solo-policing-after-kintore-incident/107476838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Josh Willie 'safe as leader' after stadium cost divide, Labor says
-
-*2026-12-09｜Paddy Manning*
-
-Ahead of the expected signing of the Hobart stadium construction contract by the end of next week, new polling commissioned by stadium opponents shows that 63 per cent of Tasmanians believe the state cannot afford the build.
-
-> 原文出處：[Josh Willie 'safe as leader' after stadium cost divide, Labor says](https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cyber attack behind NAB online banking outage
-
-*2026-12-09｜Emilia Terzon, Ange Lavoipierre, and Jason Dasey*
-
-A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.
-
-> 原文出處：[Cyber attack behind NAB online banking outage](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australian company set to be named as preferred Whyalla steelworks buyer
-
-*2026-12-09*
-
-The future of the Whyalla's steelworks has moved a step closer with sources telling the ABC the identity of the government's preferred buyer.
-
-> 原文出處：[Australian company set to be named as preferred Whyalla steelworks buyer](https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests
-
-*2026-12-09｜Natasya Salim and Erin Handley*
-
-Indonesian police have arrested eight people suspected of spreading false news that triggered riots claiming the lives of 60 people in the restive Papua region last week.
-
-> 原文出處：[Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests](https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Corrections officer charged with drug, contraband offences
-
-*2026-12-09｜Lily Nothling*
-
-Carla Fay Mead is charged with misuse of public office, trafficking in a controlled drug and removing a prohibited thing from a correctional centre.
-
-> 原文出處：[Corrections officer charged with drug, contraband offences](https://www.abc.net.au/news/2026-12-09/act-corrections-officer-charged-with-drug-trafficking/107479512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths CEO says cyber investigation in 'very early stages'
-
-*2026-12-09｜Nassim Khadem*
-
-Amanda Bardwell says there is no timeframe for when the retail giant's online services will be restored, apologising to customers over the latest cyber incidents causing massive disruption to its operations.
-
-> 原文出處：[Woolworths CEO says cyber investigation in 'very early stages'](https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Government floats aggressive fuel efficiency targets for cars after 2030
-
-*2026-12-09｜Jake Evans*
-
-The government is considering whether to pursue what would be one of the world's most aggressive emissions policies for cars, as a review begins into the future of the government's fuel efficiency laws after 2030.
-
-> 原文出處：[Government floats aggressive fuel efficiency targets for cars after 2030](https://www.abc.net.au/news/2026-12-09/government-floats-fuel-efficiency-targets-for-cars-after-2030/107479388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man accused of recruiting others in schoolies bashing denied bail
-
-*2026-12-09｜Meghan Dansie*
-
-An 18-year-old accused of recruiting others to attack a boy during schoolies on the Gold Coast has been refused bail.
-
-> 原文出處：[Man accused of recruiting others in schoolies bashing denied bail](https://www.abc.net.au/news/2026-12-09/schoolies-bashing-accused-denied-bail/107480140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Lawyer 'admits he misappropriated money' in missing deposits court case
-
-*2026-12-09｜Jamie McKinnell*
-
-Developer Landmark has alleged that in excess of $19 million has gone missing in relation to works at Dee Why and Blacktown.
-
-> 原文出處：[Lawyer 'admits he misappropriated money' in missing deposits court case](https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Inquest witness apologises for using murdered girl's skull as ashtray
-
-*2026-12-09｜Bryn Wakefield*
-
-A man who found part of Marilyn Wallman's skull and used it as an ashtray apologises to her family and Aboriginal people.
-
-> 原文出處：[Inquest witness apologises for using murdered girl's skull as ashtray](https://www.abc.net.au/news/2026-12-09/marilyn-wallman-inquest-witness-denies-leaving-town-in-a-hurry/107479098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ryan Bayldon-Lumsden's Triple Zero call played in murder trial
-
-*2026-12-09｜Nicholas McElroy*
-
-The former Gold Coast councillor told emergency services he "choked" his stepfather Robert Lumsden in a Triple Zero call and police body cam vision played to the jury in his murder trial.
-
-> 原文出處：[Ryan Bayldon-Lumsden's Triple Zero call played in murder trial](https://www.abc.net.au/news/2026-12-09/ryan-bayldon-lumsden-trial-hears-triple-zero-police-video/107478610)｜授權：版權屬澳洲廣播公司（ABC）及公眾
