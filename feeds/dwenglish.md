@@ -1,3 +1,13 @@
+## Nigeria allows states to form own police forces amid rising attacks
+
+*2026-12-09*
+
+Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.
+
+> 原文出處：[Nigeria allows states to form own police forces amid rising attacks](https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## President Steinmeier's Middle East farewell tour: A focus on diplomacy
 
 *2026-12-08*
@@ -185,16 +195,6 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.
 
 > 原文出處：[Trump threatens Ukraine aid cuts if US government shuts down](https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: Bangladesh claims Indian drones violated its airspace
-
-*2026-12-08*
-
-Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable."
-
-> 原文出處：[India news: Bangladesh claims Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

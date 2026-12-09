@@ -1,3 +1,13 @@
+## 快檢查LINE！
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+快檢查LINE！
+
+> 原文出處：[快檢查LINE！](https://cofacts.tw/article/1u10hh8sqhvaj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 這幾天的資安風暴已經不是大地震，根本是海嘯等級了。把這幾天國內外連環爆的名單攤開來看，會發現一件讓人背脊發涼的事：「AI 自動化攻擊」與「供應鏈破口」，已經全面…
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1397,13 +1407,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 我有拍照片，我準備投訴到她們總部去
 
 > 原文出處：[我有拍照片，我準備投訴到她們總部去](https://cofacts.tw/article/15ycvo1w7fkkn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 莫生氣
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-莫生氣
-
-> 原文出處：[莫生氣](https://cofacts.tw/article/1le5b1llk5qqd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

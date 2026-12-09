@@ -6,6 +6,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMCEkaPq7RmSUwTta0CvRQ%D0%B2%D0%B8%D0%B7.png&q=75)
 
+蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规 | 蒙通社
+
 蒙古国提醒教育机构聘用外籍教师须遵守相关法律法规
 
 目前，蒙古国各类教育机构共有2000多名外籍教师及专业人员任职。根据蒙古国政府决定，2025—2026年，教育领域聘用外籍人员的数量不设上限。
@@ -114,6 +116,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F19GjBaNEeztW3uTsnWPoVUntitled.png&q=75)
 
+蒙日两国移民管理机构将开展合作 | 蒙通社
+
 12月8日，蒙古国移民局局长巴·恩赫苏赫在东京会见了日本出入国在留管理厅长官西山卓尔，就扩大两国移民及人口流动领域的交流与合作，以及今后将开展的相关工作进行了讨论。
 
 双方将在促进两国公民相互往来、交流移民及人口流动领域的政策与行动信息和经验、加强人力资源能力建设，以及改善两国相关机构之间的协调等方面开展合作。
@@ -182,6 +186,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjeZjaGYK9rAONFO0JSt9media.jpg&q=75)
 
+蒙古国对外贸易总额达329亿美元 | 蒙通社
+
 据海关总署消息，今年前11个月，蒙古国对外贸易总额达329亿美元。
 
 其中，出口商品及原材料总额为200.151亿美元，进口商品总额为122.878亿美元。出口额高于进口额77.278亿美元，外贸实现顺差。
@@ -242,6 +248,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FX2Flj4K3kia3mXPSIgC5OUntitled.png&q=75)
 
+蒙古教员正在培养海地武装部队人员 | 蒙通社
+
 在蒙古国与海地军事合作框架下，为海地武装部队人员组织了教员培训计划的第一阶段课程。
 
 自10月12日起，在海地执行打击武装犯罪团伙相关任务的蒙古国军队教员，为海地武装部队25名官兵开展了理论与实践相结合的培训。培训围绕军事领导力、纪律和专业技能提升等方面为参训人员提供了相关知识与实践经验。
@@ -261,6 +269,8 @@
 蒙通社乌兰巴托12月8日电，据蒙古国驻日本大使馆消息，为纪念成吉思汗诞辰864周年，以及蒙古国宣布成立共和国、通过首部宪法102周年，作为“蒙古日”活动的一部分，蒙古国-日本经济论坛日前在日本东京明治...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FDdsljODvkdFlwruoZU3Ho-06122026-1796524686-1740476464-932087642_1619186423581518_6482650336921118254_n.jpg&q=75)
+
+蒙日联合举办“房地产领域投资机遇”论坛 | 蒙通社
 
 蒙通社乌兰巴托12月8日电，据蒙古国驻日本大使馆消息，
 
@@ -317,6 +327,8 @@
 *2026-12-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FkSWRYLVmNAuf8xQ7IPb1Cexport.png&q=75)
+
+今年出口商品及原材料总额超过201亿美元 | 蒙通社
 
 今年出口商品及原材料总额超过201亿美元
 
@@ -434,6 +446,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FKSAD2eXTz7ZGtSI0xCFG0Untitled.png&q=75)
 
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行 | 蒙通社
+
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
 根据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
@@ -494,6 +508,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F4gaTB9QPudOOyOVEyXwf9media+%281%29.jpeg&q=75)
 
+蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军 | 蒙通社
+
 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
 
 蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
@@ -516,6 +532,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fow3lWTJwAcEfuJikGPW7Ymedia+%281%29.jpg&q=75)
 
+蒙古国将举办亚洲力量举锦标赛 | 蒙通社
+
 亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。
 
 目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。亚洲力量举重联合会主席法尔希德·索丹尼已抵达蒙古国参加此次赛事相关活动。
@@ -533,6 +551,8 @@
 蒙通社乌兰巴托11月24日电，世界残疾人跆拳道锦标赛于11月20日至22日在韩国茂朱市举行，蒙古国劳动英雄乌·苏仁扎布获得铜牌。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fs2oDolzywvyeSJJ7hxwKTviber_image_2026-11-25_10-08-12-570.jpg&q=75)
+
+蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌 | 蒙通社
 
 蒙古国劳动英雄乌·苏仁扎布斩获世锦赛铜牌
 
@@ -842,6 +862,8 @@
 
 “Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
 
+“Agro Expo 2025”展展示农业先进技术 | 蒙通社
+
 “Agro Expo 2025”展展示农业先进技术
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75)
@@ -899,6 +921,8 @@
 *2025-03-10*
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源，对中央地区尤其对乌兰巴托市能源系统做出较大贡献。
+
+巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源 | 蒙通社
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
@@ -976,6 +1000,8 @@
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
+蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75)
 
 策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
@@ -1044,6 +1070,8 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVmxuRhHNgxyTid6kTzn5pmedia+%289%29.jpeg&q=75)
 
+**“草原之少女”舞蹈团第三次夺得世界冠军** | 蒙通社
+
 **“草原之少女”舞蹈团第三次夺得世界冠军**
 
 “Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
@@ -1067,6 +1095,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjVvCVmLK1QpJJCTUdQmq4media+%284%29.jpeg&q=75)
+
+“Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠 | 蒙通社
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
@@ -1104,6 +1134,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
+乌布苏省狩猎区盘羊数量增至1960只 | 蒙通社
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75)
 
 近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
@@ -1129,6 +1161,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
 *2026-10-09*
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员 | 蒙通社
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
@@ -1252,6 +1286,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-17*
 
+来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffa1baedc4f4a690f75edd108d595b3cc.png&q=75)
@@ -1286,6 +1322,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月3日电，在蒙古国总统的赞助下实施的全国运动框架内，举办了以“白金-2025”为主题的学术会议。
 
+就“白金-2025”全国运动的实施、目标和解决方案进行讨论 | 蒙通社
+
 就“白金-2025”全国运动的实施、目标和解决方案进行讨论
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F69088ceeae69e.jpeg&q=75)
@@ -1307,6 +1345,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2025-04-14*
 
 蒙通社乌兰巴托4月14日电，据政府决议，在各区召开区域委员会会议。在此决议框架内，杭盖地区委员会”首次会议于2025 年 4 月 14 日在后杭盖省“Ara Arena”综合体举行。 与会者包括从该地区被选任的国家大呼拉尔议员、政府成员以及国家行政机构、杭盖地区各省、县领导、私营部门、国际组织、专业协会、科学家、研究人员以及公民代表。
+
+区域委员会首届会议将从杭盖地区开始 | 蒙通社
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67fc9a2d31aa7.png&q=75)
 
@@ -1384,6 +1424,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-09-28*
 
+蒙古国记者团参访中国四川之行 | 蒙通社
+
 ![6ab9bfac9a609.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75)
 
 > 原文出處：[蒙古国记者团参访中国四川之行](https://montsame.mn/cn/article/mpost-410835)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
@@ -1393,6 +1435,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
 
 *2026-09-24*
+
+“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱 | 蒙通社
 
 “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
 

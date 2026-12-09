@@ -1,10 +1,60 @@
-## Breaking: Emergency warning issued for bushfire in Sydney's south-west
+## Story of Olympic weightlifter Dean Lukin to become opera
+
+*2026-12-09｜Emma Pedler and Arj Ganesan*
+
+Dean Lukin's story took him from Port Lincoln's tuna world to the 1984 Los Angeles Olympics, and now it has been turned into a micro opera by the State Opera of South Australia.
+
+> 原文出處：[Story of Olympic weightlifter Dean Lukin to become opera](https://www.abc.net.au/news/2026-12-09/story-of-olympic-weightlifter-dean-lukin-turned-into-opera/107420138)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## ABC to pay police legal costs after losing suppression order challenge
+
+*2026-12-09｜Conor Byrne*
+
+The ABC and two other media organisations are liable for the costs of the Queensland Police barrister following a failed bid to name a high-profile married Queensland man at the centre of an extortion case.
+
+> 原文出處：[ABC to pay police legal costs after losing suppression order challenge](https://www.abc.net.au/news/2026-12-09/costs-awarded-to-queensland-police-commissioner-in-mm-extortion/107479576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australian smelter operations valued at 'nil' in bleak statement
+
+*2026-12-09｜Daniel Keane*
+
+The latest annual report from Nyrstar's parent company has painted a grim picture of the state of its Australian operations, fuelling further uncertainty for more than 1,000 workers at the Port Pirie and Hobart smelters.
+
+> 原文出處：[Australian smelter operations valued at 'nil' in bleak statement](https://www.abc.net.au/news/2026-12-09/nyrstar-port-pirie-hobart-smelters-in-bleak-trafigura-report/107478450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## WSU to pay $8.35m to former students over unaccredited master's degree
+
+*2026-12-09｜Conor Duffy*
+
+Western Sydney University has joined the University of Newcastle in paying out almost $16 million to former students whose degrees were not accredited, in cases first revealed by ABC News.
+
+> 原文出處：[WSU to pay $8.35m to former students over unaccredited master's degree](https://www.abc.net.au/news/2026-12-09/wsu-class-action-settlement-masters-degrees/107473368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Retired doctor won't serve jail time for indecently assaulting two patients
+
+*2026-12-09｜Sophie Jaggers*
+
+Former Tasmanian doctor Michael Welch was found guilty of indecently assaulting two people, during a sexual health consultation and an eyebrow piercing appointment.
+
+> 原文出處：[Retired doctor won't serve jail time for indecently assaulting two patients](https://www.abc.net.au/news/2026-12-09/retired-doctor-michael-anthony-welch-sentenced-assaults/107476414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Residents told it's too late to leave as bushfire burns in Sydney's south-west
 
 *2026-12-09｜Chantelle Al-Khouri*
 
 Residents have been told to seek shelter in a solid structure such as a house, and to protect themselves from the approaching fire.
 
-> 原文出處：[Breaking: Emergency warning issued for bushfire in Sydney's south-west](https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Residents told it's too late to leave as bushfire burns in Sydney's south-west](https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,23 +118,23 @@ Australian documentaries, true crime fodder, inclusive comedy, and more are stre
 
 
 ---
-## Live: Test debutant thrown into deep end after early New Zealand wicket
+## Live: Test debutant impresses in Perth after early New Zealand wickets
 
-*2026-12-09｜Chris De Silva and Simon Smale*
+*2026-12-09｜Chris De Silva, Simon Smale, and Henry Hanson*
 
 Pat Cummins wins the toss and elects to bat first in sweltering Perth heat, with Jack Clayton and Corey Rocchiccioli set for debuts as Australia and New Zealand meet in the first Test of the summer. Follow live.
 
-> 原文出處：[Live: Test debutant thrown into deep end after early New Zealand wicket](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Test debutant impresses in Perth after early New Zealand wickets](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Possible Australia Post victims come forward after cyber attack
+## People caught in AusPost cyber attack report suspicious credit card activity
 
 *2026-12-09｜Lucy Carter and Matt Martino*
 
 Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with multiple suspicious transactions appearing on their credit cards.
 
-> 原文出處：[Possible Australia Post victims come forward after cyber attack](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[People caught in AusPost cyber attack report suspicious credit card activity](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ The royal commission into corruption in Victoria's Big Build will be broadened t
 The Mad Max director says the Australian Film Institute in its current state is not "effective" or "viable".
 
 > 原文出處：[Mad Max director George Miller quits AFI to create new film body](https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## ED patients waiting more than 45 hours at Western Sydney hospitals
-
-*2026-12-08｜Jean Kennedy*
-
-New data from the Bureau of Health Information shows patients in Greater Western Sydney hospitals are facing long waits for care.
-
-> 原文出處：[ED patients waiting more than 45 hours at Western Sydney hospitals](https://www.abc.net.au/news/2026-12-09/nsw-bureau-of-health-information-report-western-sydney-ed/107477766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Transperth bus driver charged over fatal crash in Perth's north
-
-*2026-12-08*
-
-Police charge a 56-year-old Perth bus driver over a crash in Wanneroo that left a 61-year-old passenger dead and six others injured earlier this year.
-
-> 原文出處：[Transperth bus driver charged over fatal crash in Perth's north](https://www.abc.net.au/news/2026-12-09/transperth-bus-driver-charged-over-fatal-crash-in-wanneroo/107478300)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Heywire winners tell 'honest and courageous' stories of regional life
-
-*2026-12-08*
-
-Thirty-six young people have been named 2027 ABC Heywire winners for their stories of resilience, kindness and community.
-
-> 原文出處：[Heywire winners tell 'honest and courageous' stories of regional life](https://www.abc.net.au/news/2026-12-09/abc-2027-heywire-winners-young-share-stories-of-remote-australia/107450676)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Crows list manager compares trade period to Gallipoli as star departs
-
-*2026-12-08*
-
-Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.
-
-> 原文出處：[Crows list manager compares trade period to Gallipoli as star departs](https://www.abc.net.au/news/2026-12-09/aflw-trade-period-ebony-marinoff-joins-sydney-swans/107478178)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cricket young gun strikes twice with hat-tricks in six days
-
-*2026-12-08｜Aaron Kelly*
-
-Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, taking two hat-tricks, and his rare feat has the cricket world talking.
-
-> 原文出處：[Cricket young gun strikes twice with hat-tricks in six days](https://www.abc.net.au/news/2026-12-09/cricket-two-hat-tricks-in-six-days-rj-pershouse-rockhampton/107467472)｜授權：版權屬澳洲廣播公司（ABC）及公眾

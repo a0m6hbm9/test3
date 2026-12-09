@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-09 03:04 UTC
+- 最新文章時間：2026-12-09 04:03 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 10:58 UTC
+- 最新文章時間：2026-12-09 11:52 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 10:59 UTC
+- 最新文章時間：2026-12-09 11:58 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -237,7 +237,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 00:20 UTC
+- 最新文章時間：2026-12-09 03:40 UTC
 - 訂閱：[XML](bbcchinese.xml)｜[MD](bbcchinese.md)
 
 ## BBC News 中文（简体）
@@ -246,7 +246,7 @@
 - 授權條款：版权属英国广播公司（BBC）及公眾
 - 轉載條件：BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 00:20 UTC
+- 最新文章時間：2026-12-09 03:40 UTC
 - 訂閱：[XML](bbcsimp.xml)｜[MD](bbcsimp.md)
 
 ## 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
@@ -255,7 +255,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 11:02 UTC
+- 最新文章時間：2026-12-09 11:42 UTC
 - 訂閱：[XML](tdm.xml)｜[MD](tdm.md)
 
 ## 自由亞洲電台粵語 RFA Cantonese
@@ -291,7 +291,7 @@
 - 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 18:16 UTC
+- 最新文章時間：2026-12-09 03:46 UTC
 - 訂閱：[XML](dwenglish.xml)｜[MD](dwenglish.md)
 
 ## BBC News English（英國廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 03:07 UTC
+- 最新文章時間：2026-12-09 04:00 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -336,7 +336,7 @@
 - 授權條款：版權屬客家公共傳播基金會及公眾
 - 轉載條件：客新聞由客家委員會公帑設立之客家公共傳播基金會營運；須註明出處 客新聞並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：客新聞（HakkaNews）由台灣客家委員會公帑設立之客家公共傳播基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 04:00 UTC
+- 最新文章時間：2026-12-09 11:35 UTC
 - 訂閱：[XML](hakkanews.xml)｜[MD](hakkanews.md)
 
 ## 聯合早報（新報業媒體信託 SPH Media）
@@ -345,7 +345,7 @@
 - 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 11:03 UTC
+- 最新文章時間：2026-12-09 12:08 UTC
 - 訂閱：[XML](zaobao.xml)｜[MD](zaobao.md)
 
 ## 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -372,7 +372,7 @@
 - 授權條款：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 - 轉載條件：TVS 由砂拉越州政府全資擁有之 Sarawak Media Group 營運；須註明出處 TVS 華語並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：砂拉越電視台（TVS）由砂拉越州政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 11:42 UTC
+- 最新文章時間：2026-12-09 03:42 UTC
 - 訂閱：[XML](tvsarawak.xml)｜[MD](tvsarawak.md)
 
 ## VietnamPlus 中文（越南通訊社 VNA）
@@ -381,7 +381,7 @@
 - 授權條款：版權屬越南通訊社（Vietnam News Agency）所有
 - 轉載條件：VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 10:00 UTC
+- 最新文章時間：2026-12-09 10:50 UTC
 - 訂閱：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)
 
 ## 越南人民報網中文 Nhan Dan（越共中央機關報）
@@ -390,7 +390,7 @@
 - 授權條款：版權屬越南人民報（Nhan Dan）所有
 - 轉載條件：越南人民報為越共中央機關報（國家與黨政財政支持）；須註明出處 越南人民報網並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：越南人民報網由越南共產黨及國家財政支持；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 10:02 UTC
+- 最新文章時間：2026-12-09 10:33 UTC
 - 訂閱：[XML](nhandan.xml)｜[MD](nhandan.md)
 
 ## 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
@@ -399,7 +399,7 @@
 - 授權條款：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 09:57 UTC
+- 最新文章時間：2026-12-09 10:57 UTC
 - 訂閱：[XML](sggp.xml)｜[MD](sggp.md)
 
 ## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -426,7 +426,7 @@
 - 授權條款：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 - 轉載條件：RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 14:28 UTC
+- 最新文章時間：2026-12-09 16:10 UTC
 - 訂閱：[XML](rnzchinese.xml)｜[MD](rnzchinese.md)
 
 ## 蒙通社中文 MONTSAME（蒙古國家通訊社）
@@ -525,7 +525,7 @@
 - 授權條款：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 19:05 UTC
+- 最新文章時間：2026-12-09 02:50 UTC
 - 訂閱：[XML](swissinfo.xml)｜[MD](swissinfo.md)
 
 ## deutschland.de 中文版（德國聯邦外交部資助）

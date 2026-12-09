@@ -5280,41 +5280,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-Albanese urged to set up truth telling inquiry
+Female rail workers demand safe toilets
 
-![Katie Kiss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9568b83d315b6bb301bfa0a24f08e86b&q=75)
+![people on platform with trains](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ec355bd647bd4f123d7cba606a8d088&q=75)
 
-Has Audio Duration: 4 minutes 2 seconds .
+Has Audio Duration: 3 minutes 19 seconds .
 
-Help for people with disabilities negotiating legal system
+Murray-Darling Basin Plan review released
 
-![A white man with short hair sitting at a kitchen table](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff549fab8bf91046bc58554505ca749cc&q=75)
+![A wide brown river and farms](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F28e7278c8895d7398a9ceffc809f4e94&q=75)
 
-Has Audio Duration: 3 minutes 3 seconds .
+Has Audio Duration: 4 minutes 36 seconds .
 
-2026 has proved a tough economic year
+Experts warn of more cyber attacks
 
-![A woman at a lectern with her hand raised to her collarbone](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d3884daa76ad34bbd991bc87ffc9b52&q=75)
+![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
 
-Has Audio Duration: 3 minutes 25 seconds .
+Has Audio Duration: 3 minutes 34 seconds .
 
-On the frontlines of Yemen's Civil War
+Trauma lingers post Bondi terror attack
 
-![Yemen Frontline](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0264c9d652967f453b4ff38ef0f73b78&q=75)
+![NSW Police officers patrol Bondi Beach for We are One — from Darkness to Light event](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F21baff09a65e4e5a096a15cb8afcb500&q=75)
 
-Has Audio Duration: 2 minutes 53 seconds .
+Has Audio Duration: 3 minutes 55 seconds .
 
-AI-driven cyberattacks emerging threat
+Emergency meeting held after cyber attacks
 
-![Alistair MacGibbon Cyber security](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf56af03b0907d8e47403f0db8b2ca97&q=75)
+![Tony Burke standing in front of his office](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F60a3097b04c7029a0399d7a5600afd8f&q=75)
 
-Has Audio Duration: 6 minutes 9 seconds .
+Has Audio Duration: 3 minutes 38 seconds .
 
-The social media ban's about to turn one and studies show its having an impact
+Millions exposed by Woolworths cyber attack
 
-![A generic photo of two teenage schoolkids sitting side by side, using their phones.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32bd2e27ab438bf36bd1ef264972e4c6&q=75)
+![patrons walk silhouetted against a woolworths entrance](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b7a9205773f9c1c7f9f238200c5fb5f&q=75)
 
-Has Audio Duration: 3 minutes 10 seconds .
+Has Audio Duration: 4 minutes 59 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

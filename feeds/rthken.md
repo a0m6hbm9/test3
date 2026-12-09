@@ -1,3 +1,21 @@
+## HKO issues first-ever December rainstorm warning
+
+HKO issues first-ever December rainstorm warning
+
+2026-12-09 HKT 11:23
+
+![Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880848_2_L_20261209113142.jpg&q=75)
+
+Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK
+
+The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The Amber Rainstorm Warning was issued at 7.50am. Thunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947. The Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods. According to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026.
+
+Edited by Edmond Fong
+
+> 原文出處：[HKO issues first-ever December rainstorm warning](https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## HSI opens lower ahead of Fed rate decision
 
 HSI opens lower ahead of Fed rate decision
@@ -1757,19 +1775,3 @@ Horace Cheung says the Pilot Scheme on Sports Dispute Resolution has settled fou
 Hong Kong's pilot scheme for resolving sports disputes is gaining traction in its first year, having already settled four cases with over a dozen more currently being processed. Speaking on a Commercial Radio programme, Deputy Secretary for Justice Horace Cheung said the strong early uptake shows athletes and sports bodies were actively turning to the scheme as a faster, lower-cost alternative to court battles. Confidentiality is a crucial component of the scheme, he noted, giving parties the confidence to come forward and address their disputes. "For athletes and coaches, given their relationships with sports associations – and the fact that these associations are often very sensitive about such matters – the prospect of a dispute being aired publicly in open court is the worst-case scenario," Cheung said. "It could cause significant damage to their reputations. Therefore, the principle of confidentiality is very important." Launched late last year, the Pilot Scheme on Sports Dispute Resolution – which makes up of 53 mediators and 43 arbitrators from 23 jurisdictions – serves as the city's first dedicated mechanism for sports-related conflicts, operating on a "mediation first, arbitration next" model. Applications and evidence are submitted through an online platform, which Cheung said is especially convenient for athletes training or competing overseas. He added that the initiative is central to Hong Kong's broader push to establish itself as an international hub for sports law. "Our objective is to establish Hong Kong as an international hub for legal dispute resolution, and the resolution of sports-related disputes is a key part of this vision," Cheung said. "Over the next few years, we aim to actively build an ecosystem for sports dispute resolution here in Hong Kong – ensuring that when it comes to resolving sports disputes, especially within Asia, Hong Kong is the go-to destination." In a further boost for that goal, the Asian Sports Lawyers Association, led by the Olympic Council of Asia, will sign an agreement on Tuesday to establish its headquarters and secretariat in the city.
 
 > 原文出處：[Game on for sports dispute resolution pilot](https://news.rthk.hk/rthk/en/component/k2/1880417-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Trump picks UN envoy to be White House press secretary
-
-Trump picks UN envoy to be White House press secretary
-
-2026-12-05 HKT 15:03
-
-![Mike Waltz and wife Julia Nesheiwat react during a keynote address by Donald Trump at the defence forum. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880411_1_L_20261205124619.jpg&q=75)
-
-Mike Waltz and wife Julia Nesheiwat react during a keynote address by Donald Trump at the defence forum. Photo: Reuters
-
-US President Donald Trump said United Nations ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary. Trump made the announcement on social media on Friday night, saying “Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity”. Waltz is slated to start on January 1, he said on the same day that Waltz and his wife were present at a defence forum in California where Trump gave a keynote address. Waltz, a retired Army National Guard officer and war veteran, was the first Green Beret elected to the US House, where he served three terms representing an east-central Florida district. Trump picked him as his national security adviser at the start of his second term. But Waltz's tenure was derailed by a security scandal when he added the editor-in-chief of The Atlantic to a group chat with US Defense Secretary Pete Hegseth, US Vice President JD Vance, US Secretary of State Marco Rubio and Tulsi Gabbard, who was then Trump’s director of national intelligence. Trump didn’t fire him, but instead moved Waltz to the United Nations. (AP)
-
-> 原文出處：[Trump picks UN envoy to be White House press secretary](https://news.rthk.hk/rthk/en/component/k2/1880411-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

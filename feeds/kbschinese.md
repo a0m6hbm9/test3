@@ -30,7 +30,7 @@
 
 
 ---
-## 联合国特别报告员：推进弹劾曹喜大威胁司法独立
+## 联合国特别报告员：推进弹劾大法院院长曹喜大威胁司法独立
 
 韩国国际广播电台报道：联合国特别报告员对共同民主党推进弹劾大法院院长曹喜大一事表示担忧。联合国法官和律师独立性特别报告员玛格丽特·萨特思韦特（Margaret Satterthwaite）8日发表声明称，推进弹劾曹喜大“威胁司法独立和法治主义”。萨特思韦特指出，大法院对前 ...
 
@@ -42,7 +42,7 @@
 
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
-> 原文出處：[联合国特别报告员：推进弹劾曹喜大威胁司法独立](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91485)｜授權：版權屬韓國廣播公司（KBS）及公眾
+> 原文出處：[联合国特别报告员：推进弹劾大法院院长曹喜大威胁司法独立](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91485)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---
@@ -203,19 +203,3 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩联参议长候选人：高度关注不断强化的北中俄安全合作](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91449)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## LG新能源15家工厂已有13家恢复生产 最快9日全面恢复正常
-
-韩国国际广播电台报道：因网络攻击而暂停全球生产设施运营的LG新能源公司，预计最快将于9日上午前恢复全部生产线的运转。LG新能源方面表示，截至韩国时间8日上午8时，全球15家生产基地中已有13家完成系统恢复并重启生产。目前尚未复产的是位于印度尼西亚卡拉旺的现代汽车合资工厂H ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[LG新能源15家工厂已有13家恢复生产 最快9日全面恢复正常](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91476)｜授權：版權屬韓國廣播公司（KBS）及公眾

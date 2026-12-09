@@ -1,3 +1,29 @@
+## 颜晓芳：我国期待加强亚细安能源转型合作
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fisetd_gan_siow_huang.jpg%3Fitok%3DPUfgsZVc&q=75)
+
+颜晓芳在首届能源转型与脱碳国际研讨会上致辞。
+
+随着我国明年将担任亚细安轮值主席国。能源、贸易及工业部兼外交部政务部长颜晓芳表示，期待同其他成员国紧密合作，推动区域能源转型。
+
+颜晓芳今天（9日）在首届能源转型与脱碳国际研讨会（International Symposium on Energy Transition and Decarbonisation）致辞时说，亚细安各国可通过相互学习和共同提升能力，加强区域能源转型进程。
+
+“亚细安各行业对能源经理和专家的需求将日益增加，以寻找节能机会、评估新兴技术和新技术，以及落实可靠的脱碳方案。”
+
+她表示，提高不同认证框架的透明度并加深对这些框架的了解，有助于企业识别所需的专业知识和技能，同时促进专业人员在区域内的流动。
+
+颜晓芳也说，研讨会的合作伙伴正探讨成立一个咨询小组，研究能源经理认证计划的相互认可政策与框架。
+
+她强调能源转型是新加坡和本区域面对的最重要挑战之一。而推动能源转型，需要持续投资于科技、基础设施和绿色解决方案。这也有赖专业人员和企业携手合作，分享专业知识，并支持各国各自的能源转型工作。
+
+“新加坡期待同亚细安伙伴合作，加强本区域的能源韧性和竞争力。”
+
+> 原文出處：[颜晓芳：我国期待加强亚细安能源转型合作](https://www.8world.com/singapore/international-symposium-on-energy-transition-and-decarbonisation-3364046)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 车资透明不等于收入改善 私召车司机更关注平台抽佣及生计
 
 *2026-12-09*
@@ -316,33 +342,65 @@ Singapore Police Force
 
 
 ---
-## 明年3月1日起收紧酒驾标准 每100毫升呼气含15微克酒精就算酒驾
+## 澳洲华裔男子涉为中国搜集情报 被控两项罪名
 
-*2026-12-08*
+*2026-12-09*
 
-政府将从明年3月1日起收紧酒驾标准，将构成酒驾的门槛从每100毫升呼气含有35微克酒精，下调至15微克。血液酒精浓度上限也会从每100毫升80毫克收紧到30毫克。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_120023.png%3Fitok%3DMpX7Ma9e&q=75)
 
-律政部长兼内政部第二部长唐振辉在年度杜绝醉酒驾驶运动上做出这项宣布。
+澳大利亚总检察长罗兰表示，涉嫌为中国从事间谍活动而被捕的华裔男子，可能涉及非常严重的罪行。（图：news.com.au）
 
-今年上半年，本地共有888人因酒驾被捕，比去年同期的874人略多。
+澳大利亚总检察长罗兰表示，涉嫌为中国从事间谍活动而被捕的华裔男子，可能涉及非常严重的罪行。
 
-唐振辉指出，即使体内酒精含量较低，也会明显影响驾驶者的反应速度和判断力。
+这名40岁的澳洲公民Shen Yixin被控蓄意进行外国干预及支持外国情报机构的罪状。警方指他涉嫌为中国国家安全部搜集居住在澳洲的香港民主运动活跃人士、宗教领袖及澳洲政府官员的公开资料。
 
-他表示：“现有研究一致显示，即使体内的酒精含量较低，也会明显影响驾驶者的反应速度，判断力和专注力，以及安全应对路况的能力。”
+案件今天（9日）在悉尼法院过堂时，他没有申请保释。
 
-当局也将从这个月底开始，在咖啡店、酒吧和夜店等场所推广防酒驾桌面贴纸，提醒公众在喝酒前就安排好回家的交通方式。
+澳洲总检察长罗兰在开庭前，接受澳洲广播公司（ABC）新闻节目访问时说，男子可能涉及非常严重的罪行。根据初步报告，被男子锁定的潜在目标非常广泛。不过，由于调查仍在进行，她现阶段不能透露太多。
 
-交通警察、陆路交通管理局、新加坡公路安全理事会和新加坡行善运动也联合推出一项新的全国道路安全运动，鼓励公路使用者互相礼让，多为他人的安全着想。
+根据Shen Yixin的社交媒体账号和公司申报文件，他原籍上海，并经营一家财富管理公司，为居住在澳洲的中国公民提供服务。
 
-这项运动鼓励驾驶者、骑士和行人遵守交通规则，通过日常生活中的小举动，包括让行人先过马路、为其他公路使用者腾出空间，以及等绿人亮起后才过马路，共同营造更安全、更有礼的道路环境。
+澳洲金融监管机构的记录显示，男子在2023年被宣告破产，但他在去年6月清偿债务，同年10月脱离穷籍。
 
-当局也推广“闪灯两下，表达谢意”（Blink Twice, Say Thanks）倡议，鼓励驾驶者在其他车辆让路或让自己驶入车道时，闪两下危险警示灯，以示感谢。
+> 原文出處：[澳洲华裔男子涉为中国搜集情报 被控两项罪名](https://www.8world.com/world/alleged-chinese-spy-faces-very-serious-offences-3364961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-![酒驾标准拟下调 代驾订单询问翻倍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F28%2Fboat_quay.jpg%3Fitok%3D_q7HQwj-&q=75)
 
-![内政部拟下调酒驾标准上限 每100毫升呼气含15微克酒精就算酒驾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fistock-1129278897.jpg%3Fitok%3DmvbnX9nI&q=75)
+---
+## 沙特地标王国中心大厦遭胡塞武装袭击 造成13人受伤
 
-> 原文出處：[明年3月1日起收紧酒驾标准 每100毫升呼气含15微克酒精就算酒驾](https://www.8world.com/singapore/drink-driving-and-road-safety-measures-3363811)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-09t031821z_2_lynxmpemb804v_rtroptp_4_iran-crisis-saudi-yemen-attack.jpg%3Fitok%3DVTXdxLOn&q=75)
+
+沙特阿拉伯的地标建筑王国中心大厦。（图：路透社）
+
+沙特利雅得地标王国中心大厦13日凌晨遭也门胡塞武装袭击受损，13人受伤。
+
+这是利雅得奥拉亚中心区一周内第三次有建筑遭袭。
+
+沙特称拦截2枚弹道导弹；胡塞近期加大对沙特基础和能源设施的跨境袭击。
+
+Saudi landmark Kingdom Centre Tower hit in Houthi attack, 13 injured
+
+Saudi Arabia's landmark Kingdom Centre Tower in Riyadh was damaged in an attack by Yemen's Houthi armed group in the early hours of the 13th, leaving 13 people injured. It was the third building in Riyadh's Olaya central district to come under attack within a week. Saudi Arabia said it intercepted two ballistic missiles, while the Houthis have recently stepped up cross-border attacks on Saudi infrastructure and energy facilities.
+
+沙特阿拉伯的地标建筑王国中心大厦（Kingdom Tower）今天（13日）凌晨遭也门胡塞武装袭击受损，造成13人受伤。《路透社》报道，沙特民防部门表示，胡塞武装发射的投射物击中首都利雅得的一座大楼，造成13人受伤，伤者包括七名沙特公民和六名居民。有关部门仍在鉴定投射物的类型。这是利雅得繁华的奥拉亚中心区（Olaya district）一个星期内第三次有建筑遭袭击。《路透社》记者目睹了这栋300米高的大厦遇袭，现场出现橙色火光，并传出巨大爆炸声，随后升起滚滚浓烟。事发后，沙特当局表示，拦截了两枚弹道导弹。胡塞武装近几个星期加大跨境袭击力度，频频向沙特基础设施和能源设施发动导弹和无人机袭击，沙特则空袭也门作为回应。
+
+> 原文出處：[沙特地标王国中心大厦遭胡塞武装袭击 造成13人受伤](https://www.8world.com/world/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-3364951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Anthropic收紧AI使用规定 禁止利用模型开发密码破解技术
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F2026-10-26t203357z_875566533_rc28boa4fzwq_rtrmadp_3_anthropic-ipo.jpg%3Fitok%3DYaVtSetN&q=75)
+
+人工智能巨头Anthropic在首次公开售股前，收入激增，亏损缩小。（图：路透社）
+
+美国人工智能公司Anthropic宣布，将禁止客户利用旗下人工智能模型，开发新的密码破解技术或改进现有技术。 《路透社》报道，限制措施涵盖针对现有加密算法和后量子加密技术的破解研究，以及尝试解决加密技术所依赖的基础数学难题。即使是获得公司认证的网络安全专业人员，也必须遵守有关规定。 Anthropic联合创办人麦坎德利什（Sam McCandlish）在社交媒体平台X发文说，人工智能在数学和密码学方面的能力正迅速提升，公司的安全防护措施也必须跟上步伐。 美国国家安全局和多家科技企业上个星期宣布，人工智能模型发现部分加密技术面临重大威胁，并呼吁全球加快采用能够抵御量子电脑攻击的后量子加密技术。 《路透社》早前报道，美国国家安全局已向人工智能企业提出一系列监管建议，包括限制客户利用人工智能展开高级密码学研究。当局也要求从事敏感人工智能密码学研究的人员取得美国政府颁发的许可，以及让国家安全局优先审阅任何同密码学有关的重大研究成果。 外界越来越担心，先进人工智能模型能够找出加密系统中难以察觉的漏洞，危及私人通信、支付数据和政府机密等信息的安全。
+
+> 原文出處：[Anthropic收紧AI使用规定 禁止利用模型开发密码破解技术](https://www.8world.com/world/anthropic-to-stop-users-from-developing-new-or-improved-code-breaking-3364946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -619,108 +677,6 @@ Greece and Bahrain announced at the United Nations the launch of the Friends of 
 这个跨区域非正式国际合作平台的目标是推动从红海到霍尔木兹海峡重要航道的航行自由与通航安全，缓解地区冲突对全球能源与粮食供应链的冲击。
 
 > 原文出處：[希腊和巴林成立航行自由之友小组 联手20多国护重要航道安全](https://www.8world.com/world/at-un-bahrain-and-greece-launch-maritime-security-initiative-3363851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 印度男子为娶女友爬上高压电塔 致当地停电近六小时
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_10.20.59_pm.png%3Fitok%3D6JVeMDAo&q=75)
-
-印度一名26岁男子因迟迟无法与相恋五年的女友结婚，竟爬上高压电塔，引起大批村民围观。（图：India Today）
-
-印度一名26岁男子因迟迟无法与相恋五年的女友结婚，竟爬上高压电塔，要求当局协助促成两人的婚事才肯下来。当局为确保男子的安全，切断当地电力供应，导致多个地区停电近六小时。 据印度媒体India Today报道，事件发生在比哈尔州西占帕兰县的高查里村（Gauchari）。 涉事男子巴詹·宾（Bhajan Been）在村内教导孩童，与女友相恋已有五年，却迟迟无法如愿结婚。 他爬上一座电压高达13万2000伏特的高压电塔，引来大批村民围观。 警方及相关官员接报赶到现场，多次尝试劝说男子返回地面，但他始终不肯下来。
-
-出于安全考量，当局切断当地主要电网的电力供应，导致三座变电站所覆盖的地区停电近六小时。 男子坚持要求当局安排他与女友通电话，并承诺协助促成两人的婚事。 经过长时间劝说，警方最终同意安排两人通话，并承诺尽力提供协助，男子这才肯从电塔下来。 男子安全返回地面后，随即被警方带走。
-
-> 原文出處：[印度男子为娶女友爬上高压电塔 致当地停电近六小时](https://www.8world.com/world/india-man-climbs-electricity-tower-causing-power-outage-3363841)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 日本京都巴士将实施双重收费 游客车资涨约57%
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_9.47.24_pm.png%3Fitok%3Ditp3EWLV&q=75)
-
-日本京都市为应对过度旅游问题，将实施巴士双重收费制度，当地居民的车资将下调至200日元（约1.60新元），包括游客在内的非居民则须支付360日元（约2.90新元）。新收费制度预计于2027财政年度实施。
-
-据日本广播协会（NHK）报道，京都市议会今天（8日）在全体会议上以多数票通过相关条例修正案。
-
-随着游客人数增加，京都市内的巴士经常出现拥挤情况，导致当地居民难以搭车。
-
-新收费制度将适用于目前统一收费230日元（约1.90新元）的巴士路线。这意味着，当地居民的车资将下调约13%，游客等非居民的车资则将上涨约57%。
-
-京都市政府也考虑要求当地居民搭车时，使用与个人编号卡（My Number Card）绑定的交通卡，以核实居民身份。
-
-京都市政府表示，这是日本首次为应对过度旅游问题，在公共交通系统引入双重收费制度。
-
-京都市议会也通过另一项条例修正案，调整世界文化遗产二条城的入场费。
-
-当地居民的入场费将定为1000日元（约8新元），非居民则须支付2000日元（约16新元），是当地居民的两倍。
-
-> 原文出處：[日本京都巴士将实施双重收费 游客车资涨约57%](https://www.8world.com/world/kyoto-bus-fare-dual-pricing-3363816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_9.06.05_pm.png%3Fitok%3DNlbQaeNd&q=75)
-
-涉案少女的母亲玛丽·安·盖伊（Mary Ann Gay）承认女儿事发时在场，但坚称女儿并未造成梁杰财死亡。（图：纽约邮报）
-
-美国纽约华裔厨师梁杰财遭青少年围殴身亡的案件持续引发关注。其中一名涉案15岁少女的母亲接受媒体访问时为女儿辩护，声称女儿当时只是一时激动，脚碰到梁杰财，并未造成严重伤害。
-
-综合美国《纽约邮报》和《纽约每日新闻》报道，涉案少女的母亲玛丽·安·盖伊（Mary Ann Gay）承认女儿事发时在场，但坚称女儿并未造成梁杰财死亡。
-
-她声称，女儿当时遭梁杰财推倒，才作出踢人的动作，认为女儿是在自卫。
-
-“她当时有些激动，脚只是碰到对方，并没有造成伤害。她没有导致任何人的头部受到撞击，那些事情都不是她做的。”
-
-她也不满警方广泛公布女儿的照片，认为女儿遭到诋毁，被视为导致梁杰财重伤昏迷的罪魁祸首。
-
-她质疑，即使当局要针对女儿踢人的行为提出指控，也不应将她当成重犯对待。
-
-她早前受访时也表示，女儿被捕后可能已受到心理创伤，并认为当局应该向女儿道歉。
-
-涉案少女与母亲同住在康涅狄格州斯坦福市（Stamford）。
-
-母亲透露，女儿过去曾因使用一张捡到的信用卡而触法，并被令佩戴电子脚镣长达六个月。
-
-据美联社报道，检察官昨天（7日）在庭上指出，少女近几个月已离家出走超过十次，大部分时候是为了到纽约布鲁克林与男友见面。
-
-少女的律师则透露，她平时兼职当模特儿，也重视自己的心理健康。
-
-律师指出，少女是在母亲陪同下主动向警方自首，并未参与导致梁杰财死亡的殴打行为，对社区安全也不构成重大威胁，因此要求法官释放她，交由母亲看管。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_164618.png%3Fitok%3DQM44lKtp&q=75)
-
-数以千计的民众上星期六上街游行，要求为梁杰财伸张正义。（图：法新社）
-
-42岁的梁杰财于上个月25日下班回家途中， 在纽约布鲁克林遭青少年袭击 ，头部严重受创，于本月4日伤重不治。
-
-据早前报道，涉案15岁少女的控罪已减轻为一项袭击未遂罪、一项盗用服务罪及一项三级恐吓罪。她并未被指控导致梁杰财死亡。
-
-另外两名分别为17岁和13岁的涉案少年， 昨天被改控二级谋杀罪 。其中，13岁少年事发时年仅12岁。
-
-事件引发当地华人和亚裔社区愤怒，数以千计的民众上星期六（5日）走上街头，要求为梁杰财伸张正义。
-
-他的表亲早前在众筹平台GoFundMe发起募款活动，协助死者家属渡过难关，短短七天内已筹得逾690万美元（约892万6000新元）。
-
-![华裔厨师遇袭身亡 家属募款七天筹逾890万新元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_7.30.56_pm.png%3Fitok%3D-LQe03tD&q=75)
-
-![华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_4.jpg%3Fitok%3DQVV9m8oJ&q=75)
-
-![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
-
-![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
-
-![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
-
-> 原文出處：[华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://www.8world.com/world/mother-of-teen-involved-in-nyc-subway-assault-claims-daughter-is-innocent-3363796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1262,6 +1218,122 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 
 ---
+## “Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3Dj_FdvvLH&q=75)
+
+改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，在日前举行的全球记者会上，主演Timothée Chalamet、Zendaya、Jason Momoa、Anya Taylor-Joy及导演Denis Villeneuve齐齐亮相，分享角色转变与拍摄点滴。
+
+Timothée Chalamet饰演的“Paul Atreides”从为生存而战的年轻人，成为拥有巨大权力的帝王，却逐渐失去人性与自我。
+
+他认为，很难说“Paul”是否得到了自己想要的一切，因为他更像是被推向命中注定的道路。“他的人性和自我意识几乎完全被侵蚀，只剩下血肉之躯，还能让人想起前两部电影中的Paul。”
+
+他最享受最终章的挑战，就是重新找回角色的人性。“这对商业大片的第3集来说很不寻常。通常主角只是前两部的延伸，但这次是一次大胆的尝试，也忠于原著。”
+
+与角色相伴近10年，他回忆拍摄首部曲时，自己和“Paul”一样不知所措；到了第2部，自己也正处于寻找自我的阶段，Zendaya更在幕后给予支持。
+
+最令他感触的是最终章接近结尾的一场戏，那是导演历经3部电影一直在铺陈的画面。
+
+“当时我意识到，自己已经和这个角色、这些朋友相处了将近10年，而这一切真的要结束了。”
+
+导演Denis Villeneuve也感性表示：“我们都在向这个角色道别。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_02.jpg%3Fitok%3DnnwYLNwN&q=75)
+
+Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍摄“Euphoria”期间，突然收到导演短信，询问她会不会跳踢踏舞。
+
+“我当时想，什么？为什么你需要知道这个？我就告诉他，我不会跳踢踏舞，但我会跳舞。”
+
+为了完成这场戏，她与编舞老师合作设计动作。导演希望舞步既有世代相传的传统感，又像角色即兴发挥，同时配合巨大沙虫的反应。
+
+“你几乎得成为自己的节拍器，配合一条巨大的沙虫。你还得有一点害怕，却又必须保持冷静。”
+
+不过，真正踏上沙漠后，动作变得困难。“到了沙地上，我的脚没办法移动得那么快。穿着戏服在沙漠里跳，完全是另一种体验。”
+
+导演也表示，看着她在烈日下移动双脚都觉得痛，而她还得在太阳下表演3、4个小时。
+
+随着系列结束，Zendaya除了舍不得片场建立的友情，也会想念那套经常让她抱怨的蒸馏服（stillsuit）。“我常常说那套戏服的坏话，但内心深处，我其实会想念它。”
+
+她珍惜与演员们一起成长的经历，即使曾抱怨戏服，仍愿意随时再穿上，因为承载了太多回忆。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_dune3_03.jpg%3Fitok%3DstqEMHGz&q=75)
+
+Jason Momoa的17岁儿子Nakoa-Wolf Momoa也在“Dune: Part Three”献出电影处女作，饰演Timothée Chalamet和Zendaya的龙凤胎儿子 “Leto”，在片中也会和父亲同场演出。
+
+Jason Momoa透露，儿子此前从未演过戏，也没有接受过导演指导，因此自己相当紧张。他给儿子的建议是：“导演说什么，你就照着做。你什么都不懂，只要听Denis的就好。”
+
+在演艺圈打拼近30年的他，看到儿子17岁就能参与如此大型制作，感慨表示：“他17岁时就已经比我35岁时更厉害了。”
+
+Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女，最初看到Nakoa-Wolf的试镜影片时，并不知道他是Jason Momoa的儿子。
+
+导演欣赏Nakoa-Wolf身上的野性气质，认为非常符合角色需要。直到得知他的身份，才开玩笑说：“我真的能应付两个Momoa吗？”
+
+“Dune: Part Three”12月16日本地上映。
+
+![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75)
+
+![新片上映：Dune: Part Two](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F29%2F20240229_ent_dune2_02.jpg%3Fitok%3DglkcfaiQ&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_korea_rain.jpg%3Fitok%3DX5liPd6h&q=75)
+
+（综合讯） 向来自律、注重健康管理的韩国天王Rain（郑智薰），5日晚原定在首尔举行个人演唱会，没想到开唱前7小时突然送医。
+
+Rain在社交媒体晒出手臂插着点滴针头的照片，并写道“从来没有过这样的情况”，让不少粉丝担忧他的身体状况。
+
+Rain随后删除该则限时动态，并再度发文提醒歌迷，由于当天下雨，路上可能出现交通阻塞，叮嘱大家留意交通状况。身体抱恙仍不忘关心粉丝，让歌迷心疼不已。
+
+向来坚持健身的Rain，2025年曾自曝患有高血脂及脂肪肝，引起外界关注。
+
+Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健康管理，希望维持健康的身体，不成为家人的负担。
+
+不过，Rain私下也相当喜爱高热量美食，包括芝士汉堡、辣炒鱿鱼，吃松饼时还要搭配鲜奶油，就连韩国主持人刘在锡也曾忍不住调侃他的饮食习惯，Rain则点头承认。
+
+现年44岁的Rain自出道以来一直活跃于演艺事业，跨界歌舞和戏剧圈，早前不仅挑战反派角色获得好评，接下来还将与边佑锡合作新剧《我独自升级》。如今传出身体抱恙的消息，粉丝纷纷喊话，希望他在忙碌工作之余，也要好好照顾身体。
+
+![金泰希婚后生活曝光！Rain甜喊：每天早上醒来都觉得她好美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_rain-kim-tae-hee_01.jpg%3Fitok%3D-LhrZtqk&q=75)
+
+![颈椎出现移位、腰部老化与发炎，Rain身体出状况！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F01%2F20260201_ent_rain.png%3Fitok%3DxnpMArAJ&q=75)
+
+![只拿手机拍摄被Rain质问“为什么不跳”，歌迷亲曝身体障碍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F20%2F20260120_ent_rain_0.jpg%3Fitok%3DYW19FmNO&q=75)
+
+![Rain指新加坡观众太安静、“没有责任感”，留言区掀论战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_rain_singapore.jpg%3Fitok%3D9qsVZvhJ&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝](https://www.8world.com/jk-zone/korean-singer-rain-hospital-iv-drip-reveals-high-cholesterol-fatty-liver-3364941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
 
 *2026-12-09*
@@ -1295,182 +1367,6 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！
-
-*2026-12-08*
-
-在新加坡经营餐饮，竞争日益激烈，海鲜餐馆更是如此。面对不断上涨的食材、人工与营运成本，有人选择涨价，有人靠价格战抢客。然而，来自中国沈阳的杨杰（昵称“杨姐”），却始终守着一套朴素的经营原则。杨杰并非半路出家进入餐饮业，她的父母在沈阳一直经营餐饮生意，家里开过大排档，也做过麻辣烫和烧烤。从小经常跟着父母在厨房帮忙的她，对食材、烹调与餐饮经营耳濡目染，成为她日后创业的重要基础。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_01.jpeg%3Fitok%3DZoXop6LZ&q=75)
-
-在新加坡经营餐饮，竞争日益激烈，海鲜餐馆更是如此。
-
-面对不断上涨的食材、人工与营运成本，有人选择涨价，有人靠价格战抢客。
-
-然而，来自中国沈阳的杨杰（昵称“杨姐”），却始终守着一套朴素的经营原则。
-
-杨杰并非半路出家进入餐饮业，她的父母在沈阳一直经营餐饮生意，家里开过大排档，也做过麻辣烫和烧烤。从小经常跟着父母在厨房帮忙的她，对食材、烹调与餐饮经营耳濡目染，成为她日后创业的重要基础。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_02.jpeg%3Fitok%3DjRCrGEoD&q=75)
-
-吃海鲜，无非是追求其——鲜。（摄影：高明）
-
-2005年，因为亲友在新加坡，加上朋友介绍结识了祖籍广东的丈夫，杨杰远嫁南洋、落地生根。
-
-2015年，她先从经营奶茶店入手，逐步积累本地经商经验；2018年底，她正式跨界，在牛车水登婆街（Temple Street）开设了第一家喜来聚海鲜。
-
-从奶茶店转战海鲜餐馆，背后其实有一段机缘。当时，她在印度尼西亚从事餐饮相关生意的弟弟建议她尝试海鲜批发。杨杰由此建立起印尼货源与供应渠道，主要引进小龙虾、皮皮虾（濑尿虾）及各类贝壳类海鲜。做着做着，她心想：既然自己手握源头货源，与其只做批发，不如重拾老本行开餐馆，让批发客户以外的普通消费者，也能直接享受到价格合理的海鲜。
-
-依托弟弟在印尼协助进货的优势，杨杰得以把成本控制在合理范围，但她从不标榜自己是“全新加坡最便宜”，而是坚持让顾客明明白白消费。店里所有鱼类和海鲜都按规格、重量清楚标价，绝无吃完才发现隐藏收费的情况。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_03.jpeg%3Fitok%3DjGfXuAml&q=75)
-
-帝王蟹也可以有很多种吃法。（摄影：高明）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_04.jpeg%3Fitok%3DLV5VBL91&q=75)
-
-一蟹三味，是杨杰推荐的神仙吃法。（摄影：高明）
-
-杨杰坚持海鲜的品质不能只靠宣传，而要让顾客亲眼所见、亲口所尝。在她看来，海鲜不该只是高消费人士的专属，普通家庭同样值得享受。
-
-其实，很多顾客来到喜来聚，都是为了一尝帝王蟹。
-
-为了让普通人家也能轻松品尝帝王蟹，她特别推出了$398、足够4至5人共享的套餐，包括一整只帝王蟹、4只大型皮皮虾及其他搭配菜品，既有份量又有多样性。
-
-在帝王蟹的烹调上，杨杰最推崇“一蟹三吃”——第一，清蒸。可以品尝到蟹肉的细嫩与原汁鲜甜；第二，炒姜葱。既能提鲜增香，又不会盖过食材本味；第三，做成辣椒蟹风味。用新马一带最熟悉的南洋口味带出帝王蟹的不同层次。此外，店里也提供黑胡椒、蒜蓉、咸蛋黄及煮粥等多种做法，讲究根据食材特性突出本味，而非一味重口味。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_05.jpeg%3Fitok%3DYpVHBW8u&q=75)
-
-现在还是品尝大闸蟹的好时节。（摄影：高明）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_06.jpeg%3Fitok%3DJMip7N4Q&q=75)
-
-懂得吃的人，都懂得公蟹和母蟹的口感之别。（摄影：高明）
-
-喜来聚自2020年开始供应大闸蟹以来，每逢蟹季总有大批老顾客专程光顾。面对市场上太湖、阳澄湖等不同产区的大闸蟹，杨杰直言消费者不应只听产地宣传，而要靠实际口感判断——真正的好蟹，应是蟹肉鲜甜，蟹膏或蟹黄香浓柔软、带自然甜味且没有明显腥味。
-
-这里的大闸蟹提供多种亲民规格（实际供应与价格随季节、规格及货源浮动）：
-
-100至120g的小型大闸蟹，售价$5.80-$8.80；200至250g的大闸蟹，每只售价$20；中大型大闸蟹，每只售价$25.80-$28.80；另有约300至350g的大公蟹，以及250至275g的大母蟹。
-
-杨杰建议：喜欢蟹黄的，可选母蟹，10月开始便可尝鲜；喜欢软糯香甜蟹膏的，可选公蟹，但通常要等到11月以后才够饱满。11月起至12月，都是品尝大闸蟹的最佳时节。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_08_0.jpeg%3Fitok%3DW8iVsS--&q=75)
-
-笋壳鱼为什么要推荐野生的呢？吃一口你就知道了！（摄影：高明）
-
-杨杰的餐馆也汇聚了来自中国、越南、泰国及印尼等地的生猛海鲜，连法国生蚝、鲍鱼、龙虾等也应有尽有。其中，她特别推荐来自印尼的野生海鲜，例如野生笋壳鱼，它不带丝毫的土腥味，口感更贴合本地食客的喜好。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_07_0.jpeg%3Fitok%3DIveHzNsV&q=75)
-
-皮皮虾，也就是香港人爱吃的濑尿虾。（摄影：高明）
-
-皮皮虾（每只$7-$9）也是餐馆的人气招牌之一。这道菜肴还藏着餐馆的贴心细节——考虑到皮皮虾外壳尖锐容易扎手、扎嘴，顾客只要向服务员提出去壳要求，工作人员便会代劳处理，让你吃得方便又安心。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-07_at_21.06.40.jpeg%3Fitok%3D0nSzg9f4&q=75)
-
-脱脂猪蹄，顾名思义，就是好吃、不肥腻。（摄影：高明）
-
-而在一众生猛海鲜之外，菜单上还有几道极具人情味的家常菜。杨杰传承自母亲的东北风味脱脂猪蹄，一份只售$6，猪蹄处理得香而不腻，常见顾客忍不住连吃两盘，还意犹未尽呢！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_10.jpeg%3Fitok%3DFEm6nRq3&q=75)
-
-随着口碑累积，杨杰于2023年在勿洛开设了分店。两家店的核心菜色与亲民定价相近，分店更偏向邻里风格，增设了烧烤、串串，还有$28一只的广式烧鸭。
-
-为了确保两店出品一致，杨杰定下规矩：分店厨师与员工必须先到总店接受半年至一年的培训与磨合，才能正式上岗。目前厨房团队由中国和马来西亚厨师组成——她十分看重本地厨师对辣椒蟹等新马经典菜式的掌握；未来她还将引进一位广州厨师，进一步丰富正宗粤菜选择。
-
-面对餐饮业大环境趋冷、接班难以及越来越多中国餐馆进驻新加坡，杨杰反而抱持开放态度，认为不同地方的菜系各有特色，整条街旺起来大家都能受惠。同时，她也化身网红，亲自在 TikTok平台 分享日常，不刻意迎合一次性打卡游客，而是专注吸引踏实捧场的新加坡本地人，让线上流量化为线下老街坊。
-
-杨杰笑称自己的手机就像“24小时在线客服”，哪怕半夜三更有顾客发信息询问外带或预订，她也会尽力在第一时间回复。
-
-牛车水总店： 50 Temple Street, Singapore 058595, Singapore, 058595。电话：6222 3705 / 8110 0028（WhatsApp） 勿洛分店： Bedok Shopping Centre，306 Bedok Road, Singapore 469466。电话： 6592 4711 / 8910 0288（WhatsApp）
-
-营业时间： 11am-11pm（全年无休）
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！](https://www.8world.com/food/happy-dining-seafood-3363856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 街头突遇恶意袭击，该如何防身与脱险？
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3D5kD3e_Tt&q=75)
-
-近日，一名华裔厨师在纽约街头不幸遇害的事件令人痛心，也再次敲响了公共安全的警钟。
-
-突如其来的恶意挑衅与街头暴力，可能发生在任何人身边。面对无法用常理沟通的袭击者，盲目硬拼往往带来更大伤害；如何在混乱中保持冷静、护住要害并安全脱身，是每个普通人都必须掌握的生存必修课。
-
-街头袭击往往没有规则可言，袭击者可能携带凶器、有同伙，或处于酒精及药物影响下，切勿试图与其讲道理。在危机时刻，请始终牢记一个核心原则：生命安全高于财物，安全脱身高于反击，避免纠缠高于争论。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_02.jpg%3Fitok%3Dz7iwnmnN&q=75)
-
-故意撞肩、吐口水或辱骂通常是激怒受害者的陷阱。一旦停下争论，极易演变为肢体冲突。
-
-这时候一定要压制愤怒，不作任何挑衅动作。察觉对方有攻击意图时，立即结束接触并离开。
-
-与此同时，双手自然抬至胸前、掌心朝外（既示弱避战，又构筑防护空间）。不要紧盯对方，也不要完全背对，用余光观察其手部动作、周围环境及潜在同伙。
-
-迅速走向灯光明亮、有监控、有保安或店员的场所（如便利店、商场、酒店大堂）。若发现被尾随，切勿直接回家，避免暴露住址。
-
-一旦发生挥拳、推撞或抓扯，立即将重心放在护住头颈部和寻找逃生空隙上。
-
-当生命受威胁时，立即放弃背包、手机或外套，切勿因拉扯而陷入缠斗。
-
-不要惊慌沉默，应大声呼喊引起注意并指明危险（如“救命！快报警！”或当地紧急求助语），直接向附近的店员、保安或路人求助。
-
-一般上，人在倒地后极易遭受重创，应立即采取以下动作，待出现空隙后迅速起身撤离：
-
-双手抱紧后脑勺与颈部，防止头部撞地；双肘收紧，护住面部及头部两侧；身体尽量蜷缩，保护胸腹部要害。
-
-切记，不要在袭击者撤离后切勿追赶；若怀疑对方持刀或危险物品，立即寻找掩护、拉开距离并报警，切勿徒手搏斗。
-
-不要因为怕麻烦或觉得伤势较轻而放弃追责，合法维权能有效遏制暴力。
-
-立即拨打当地紧急报警电话，清晰说明事发地点、经过及伤情（在海外若语言不通，可要求提供母语翻译）。若袭击涉及歧视或仇恨言论，务必如实向警方说明。
-
-即使肉眼所见仅轻微擦伤，也要排查头部撞击、头晕、恶心等隐性内伤。完整保留急诊与医疗记录，作为后续法律维权的关键依据。
-
-趁记忆清晰记录时间、地点、袭击者外貌衣着特征；联系周边商家及警方调取监控，防止录像过期覆盖；寻找目击者并留存联系方式。必要时可寻求律师协助，了解合法自卫边界与后续赔偿程序。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_03.jpg%3Fitok%3D2oJ3S95V&q=75)
-
-夜间尽量结伴而行，避开偏僻暗巷，选择照明充足、营业店铺多的路线或正规交通工具。
-
-在路口、地铁站、停车场等区域，避免长时间佩戴降噪耳机或低头刷手机，随时留意异常脚步声与刻意接近的人。
-
-养成留意沿途便利店、警务室等避险点的习惯，遇险时果断改道。可参加正规防身课程，重点学习摆脱抓扯与安全撤离技巧。
-
-真正懂得自卫的人，不是能够把袭击者打倒的人，而是在危险来临时，能够冷静判断、保护自己，并且平安回家的人。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[街头突遇恶意袭击，该如何防身与脱险？](https://www.8world.com/life/how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street-3363821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1782,42 +1678,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 
 ---
-## 田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_tian-xiwei-sues-hater-demands-on-camera-apology.jpeg%3Fitok%3Dyi4jFQaE&q=75)
-
-（综合讯）中国女星田曦薇近日对多次恶意抹黑她的网民采取法律行动，相关名誉权案件于今天（8日）在福建闽侯县人民法院开庭。除了要求对方删除侵权内容、公开道歉及赔偿损失，她更提出特别要求，必须由被告本人露脸拍摄道歉视频，并将道歉声明置顶30天。
-
-据报道，一名网民长期在微博账号发布多篇贬损田曦薇的言论。田曦薇团队决定提告，要求对方在个人微博主页公开道歉，除了发布亲笔签名及捺印的声明，还必须亲自出镜录制道歉视频，连续发布至少30天，相关内容也须经过田曦薇及法官审核。
-
-赔偿方面，田曦薇要求对方支付5万人民币（约9698新元）精神损害抚慰金，以及1.01万人民币（约1959新元）元维权合理开支。
-
-根据中国《民法典》，道歉方式应与原本侵权言论的传播范围相当。由于对方是在公开社交平台发布言论，因此要求通过相同渠道出镜道歉，不过最终仍须由法官根据侵权情节及影响范围判断。
-
-由于被告目前下落不明，法院已采取公告送达方式，公告满30天后即视为送达。若被告届时仍未出庭，案件仍可能进行缺席审判。事实上，田曦薇团队此前曾公开71名黑粉名单，并积极搜集证据维护权益，这次进一步要求对方亲自露脸道歉，再度引起关注。
-
-![田曦薇遭私生粉围堵推倒！狼狈单手撑地仍被狂拍，经纪公司怒发声](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_tian-xiwei.jpg%3Fitok%3DDzA4-PzU&q=75)
-
-![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
-
-![张凌赫、田曦薇深夜散步撒糖？网友揪出“暧昧线索”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DFu6XN9aE&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！](https://www.8world.com/e-news/tian-xiwei-sues-hater-demands-on-camera-apology-3363786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
 *2026-12-08*
@@ -1932,68 +1792,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 
 ---
-## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck.jpeg%3Fitok%3DbXfimIRe&q=75)
-
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
-
-本地电影 《泡泡糖女孩》 再传捷报！继日前在第27届东京FILMeX国际电影节夺下评审团大奖，如今再获国际肯定，在印度尼西亚举行的日惹亚洲电影节（Jogja-NETPAC Asian Film Festival）上获颁荣誉！
-
-第21届日惹亚洲电影节于11月28日至12月5日在印尼日惹举行。在电影节的颁奖礼上，《泡》成功拿下“奈派克奖” （NETPAC Award）。评审团盛赞《泡》透过独特而细腻的女孩视角，呈现能伴随观众一同成长的影像，以及唤醒观众内心童真的声音。
-
-“NETPAC奈派克奖”是由亚洲电影促进联盟设立的国际性电影奖项，旨在表彰优秀亚洲电影、鼓励新锐导演，并将亚洲电影及电影人推向国际舞台。
-
-洪玉桔接受vibes访问时难掩感恩之情，形容《泡》一路走来获得的每一个奖项，都是一份意想不到的小礼物，而这次获得东南亚邻国的肯定，对她而言更是别具意义。
-
-“这让我意识到，尽管我们有着不同的文化背景，但在童年经历和家庭相处模式上，却有许多相似之处。”
-
-电影节期间，观众的真挚反应也让洪玉桔留下深刻印象。有观众看完电影后，含着泪走到她面前，就连评审也向她透露，他们观影时感动落泪，还看了两遍电影。片中小演员王宣静、王雪萁的表现尤其令大家印象深刻。
-
-洪玉桔欣慰地说：“身为导演，知道这么年轻的演员能够打动不同山文化背景的观众，让我很有满足感。比起奖项本身，这些真挚的交流往往更让我难忘。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck_01.jpg%3Fitok%3Dwb203MKe&q=75)
-
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
-
-洪玉桔坦言，当初拍摄《泡》时，并没有多想电影能否获得国际肯定，只希望透过作品，让有过相似童年经历的人获得一些疗愈，不再觉得那么孤单。
-
-“这就像是人生交给我去完成的一项任务。无论我选择做什么，都希望尽自己最大的努力。”
-
-身为Marvel超级英雄电影的粉丝，洪玉桔也有着远大的抱负：“我一直梦想有一天能够执导一部Marvel电影，也希望能朝着这个目标努力！”
-
-她完全理解在大银幕上观看“Avengers”的兴奋心情，也期盼国人能以同样的热情支持本地电影。
-
-“我希望我们在为国际电影感到兴奋的同时，也能对来自自己家乡的故事抱有同样的热情和自豪感，尤其是当这些作品在世界各地受到喜爱与肯定时。”
-
-洪玉桔也希望《泡》能成为观众与亲友交流的契机：“我希望观众能从电影中看到一点自己、父母或童年的影子。或许，这部电影还能让他们与亲爱的人展开一些过去从未有过的对话。”
-
-![900人影厅座无虚席，《泡泡糖女孩》夺东京国际电影节“评审团大奖”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_anggeckgeck_01.jpg%3Fitok%3DnS-uo-y-&q=75)
-
-![20261119 ent ahgirl 02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_ahgirl_02.jpg%3Fitok%3DIx7WVOVE&q=75)
-
-![为《泡泡糖女孩》豁出去了！谢俊峰“脱衣脱裤”，自认出道以来最大尺度！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ahgirl_01.jpg%3Fitok%3Dc2puUqfO&q=75)
-
-![一个想吵架、一个想救妹妹！《泡泡糖女孩》两童星要再拍洪玉桔电影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_ahgirl_01.jpg%3Fitok%3Duat_AZis&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！](https://www.8world.com/movies-shows/ah-girl-3362491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
 *2026-12-07*
@@ -2097,6 +1895,114 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！
+
+*2026-12-08*
+
+在新加坡经营餐饮，竞争日益激烈，海鲜餐馆更是如此。面对不断上涨的食材、人工与营运成本，有人选择涨价，有人靠价格战抢客。然而，来自中国沈阳的杨杰（昵称“杨姐”），却始终守着一套朴素的经营原则。杨杰并非半路出家进入餐饮业，她的父母在沈阳一直经营餐饮生意，家里开过大排档，也做过麻辣烫和烧烤。从小经常跟着父母在厨房帮忙的她，对食材、烹调与餐饮经营耳濡目染，成为她日后创业的重要基础。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_01.jpeg%3Fitok%3DZoXop6LZ&q=75)
+
+在新加坡经营餐饮，竞争日益激烈，海鲜餐馆更是如此。
+
+面对不断上涨的食材、人工与营运成本，有人选择涨价，有人靠价格战抢客。
+
+然而，来自中国沈阳的杨杰（昵称“杨姐”），却始终守着一套朴素的经营原则。
+
+杨杰并非半路出家进入餐饮业，她的父母在沈阳一直经营餐饮生意，家里开过大排档，也做过麻辣烫和烧烤。从小经常跟着父母在厨房帮忙的她，对食材、烹调与餐饮经营耳濡目染，成为她日后创业的重要基础。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_02.jpeg%3Fitok%3DjRCrGEoD&q=75)
+
+吃海鲜，无非是追求其——鲜。（摄影：高明）
+
+2005年，因为亲友在新加坡，加上朋友介绍结识了祖籍广东的丈夫，杨杰远嫁南洋、落地生根。
+
+2015年，她先从经营奶茶店入手，逐步积累本地经商经验；2018年底，她正式跨界，在牛车水登婆街（Temple Street）开设了第一家喜来聚海鲜。
+
+从奶茶店转战海鲜餐馆，背后其实有一段机缘。当时，她在印度尼西亚从事餐饮相关生意的弟弟建议她尝试海鲜批发。杨杰由此建立起印尼货源与供应渠道，主要引进小龙虾、皮皮虾（濑尿虾）及各类贝壳类海鲜。做着做着，她心想：既然自己手握源头货源，与其只做批发，不如重拾老本行开餐馆，让批发客户以外的普通消费者，也能直接享受到价格合理的海鲜。
+
+依托弟弟在印尼协助进货的优势，杨杰得以把成本控制在合理范围，但她从不标榜自己是“全新加坡最便宜”，而是坚持让顾客明明白白消费。店里所有鱼类和海鲜都按规格、重量清楚标价，绝无吃完才发现隐藏收费的情况。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_03.jpeg%3Fitok%3DjGfXuAml&q=75)
+
+帝王蟹也可以有很多种吃法。（摄影：高明）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_04.jpeg%3Fitok%3DLV5VBL91&q=75)
+
+一蟹三味，是杨杰推荐的神仙吃法。（摄影：高明）
+
+杨杰坚持海鲜的品质不能只靠宣传，而要让顾客亲眼所见、亲口所尝。在她看来，海鲜不该只是高消费人士的专属，普通家庭同样值得享受。
+
+其实，很多顾客来到喜来聚，都是为了一尝帝王蟹。
+
+为了让普通人家也能轻松品尝帝王蟹，她特别推出了$398、足够4至5人共享的套餐，包括一整只帝王蟹、4只大型皮皮虾及其他搭配菜品，既有份量又有多样性。
+
+在帝王蟹的烹调上，杨杰最推崇“一蟹三吃”——第一，清蒸。可以品尝到蟹肉的细嫩与原汁鲜甜；第二，炒姜葱。既能提鲜增香，又不会盖过食材本味；第三，做成辣椒蟹风味。用新马一带最熟悉的南洋口味带出帝王蟹的不同层次。此外，店里也提供黑胡椒、蒜蓉、咸蛋黄及煮粥等多种做法，讲究根据食材特性突出本味，而非一味重口味。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_05.jpeg%3Fitok%3DYpVHBW8u&q=75)
+
+现在还是品尝大闸蟹的好时节。（摄影：高明）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_06.jpeg%3Fitok%3DJMip7N4Q&q=75)
+
+懂得吃的人，都懂得公蟹和母蟹的口感之别。（摄影：高明）
+
+喜来聚自2020年开始供应大闸蟹以来，每逢蟹季总有大批老顾客专程光顾。面对市场上太湖、阳澄湖等不同产区的大闸蟹，杨杰直言消费者不应只听产地宣传，而要靠实际口感判断——真正的好蟹，应是蟹肉鲜甜，蟹膏或蟹黄香浓柔软、带自然甜味且没有明显腥味。
+
+这里的大闸蟹提供多种亲民规格（实际供应与价格随季节、规格及货源浮动）：
+
+100至120g的小型大闸蟹，售价$5.80-$8.80；200至250g的大闸蟹，每只售价$20；中大型大闸蟹，每只售价$25.80-$28.80；另有约300至350g的大公蟹，以及250至275g的大母蟹。
+
+杨杰建议：喜欢蟹黄的，可选母蟹，10月开始便可尝鲜；喜欢软糯香甜蟹膏的，可选公蟹，但通常要等到11月以后才够饱满。11月起至12月，都是品尝大闸蟹的最佳时节。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_08_0.jpeg%3Fitok%3DW8iVsS--&q=75)
+
+笋壳鱼为什么要推荐野生的呢？吃一口你就知道了！（摄影：高明）
+
+杨杰的餐馆也汇聚了来自中国、越南、泰国及印尼等地的生猛海鲜，连法国生蚝、鲍鱼、龙虾等也应有尽有。其中，她特别推荐来自印尼的野生海鲜，例如野生笋壳鱼，它不带丝毫的土腥味，口感更贴合本地食客的喜好。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_07_0.jpeg%3Fitok%3DIveHzNsV&q=75)
+
+皮皮虾，也就是香港人爱吃的濑尿虾。（摄影：高明）
+
+皮皮虾（每只$7-$9）也是餐馆的人气招牌之一。这道菜肴还藏着餐馆的贴心细节——考虑到皮皮虾外壳尖锐容易扎手、扎嘴，顾客只要向服务员提出去壳要求，工作人员便会代劳处理，让你吃得方便又安心。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-07_at_21.06.40.jpeg%3Fitok%3D0nSzg9f4&q=75)
+
+脱脂猪蹄，顾名思义，就是好吃、不肥腻。（摄影：高明）
+
+而在一众生猛海鲜之外，菜单上还有几道极具人情味的家常菜。杨杰传承自母亲的东北风味脱脂猪蹄，一份只售$6，猪蹄处理得香而不腻，常见顾客忍不住连吃两盘，还意犹未尽呢！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_lsfood_happy-dining-seafood_10.jpeg%3Fitok%3DFEm6nRq3&q=75)
+
+随着口碑累积，杨杰于2023年在勿洛开设了分店。两家店的核心菜色与亲民定价相近，分店更偏向邻里风格，增设了烧烤、串串，还有$28一只的广式烧鸭。
+
+为了确保两店出品一致，杨杰定下规矩：分店厨师与员工必须先到总店接受半年至一年的培训与磨合，才能正式上岗。目前厨房团队由中国和马来西亚厨师组成——她十分看重本地厨师对辣椒蟹等新马经典菜式的掌握；未来她还将引进一位广州厨师，进一步丰富正宗粤菜选择。
+
+面对餐饮业大环境趋冷、接班难以及越来越多中国餐馆进驻新加坡，杨杰反而抱持开放态度，认为不同地方的菜系各有特色，整条街旺起来大家都能受惠。同时，她也化身网红，亲自在 TikTok平台 分享日常，不刻意迎合一次性打卡游客，而是专注吸引踏实捧场的新加坡本地人，让线上流量化为线下老街坊。
+
+杨杰笑称自己的手机就像“24小时在线客服”，哪怕半夜三更有顾客发信息询问外带或预订，她也会尽力在第一时间回复。
+
+牛车水总店： 50 Temple Street, Singapore 058595, Singapore, 058595。电话：6222 3705 / 8110 0028（WhatsApp） 勿洛分店： Bedok Shopping Centre，306 Bedok Road, Singapore 469466。电话： 6592 4711 / 8910 0288（WhatsApp）
+
+营业时间： 11am-11pm（全年无休）
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！](https://www.8world.com/food/happy-dining-seafood-3363856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2371,6 +2277,74 @@ Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Ch
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint](https://www.8world.com/food/singapores-first-thai-food-street-soi-stories-opens-at-the-centrepoint-3363606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 街头突遇恶意袭击，该如何防身与脱险？
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3D5kD3e_Tt&q=75)
+
+近日，一名华裔厨师在纽约街头不幸遇害的事件令人痛心，也再次敲响了公共安全的警钟。
+
+突如其来的恶意挑衅与街头暴力，可能发生在任何人身边。面对无法用常理沟通的袭击者，盲目硬拼往往带来更大伤害；如何在混乱中保持冷静、护住要害并安全脱身，是每个普通人都必须掌握的生存必修课。
+
+街头袭击往往没有规则可言，袭击者可能携带凶器、有同伙，或处于酒精及药物影响下，切勿试图与其讲道理。在危机时刻，请始终牢记一个核心原则：生命安全高于财物，安全脱身高于反击，避免纠缠高于争论。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_02.jpg%3Fitok%3Dz7iwnmnN&q=75)
+
+故意撞肩、吐口水或辱骂通常是激怒受害者的陷阱。一旦停下争论，极易演变为肢体冲突。
+
+这时候一定要压制愤怒，不作任何挑衅动作。察觉对方有攻击意图时，立即结束接触并离开。
+
+与此同时，双手自然抬至胸前、掌心朝外（既示弱避战，又构筑防护空间）。不要紧盯对方，也不要完全背对，用余光观察其手部动作、周围环境及潜在同伙。
+
+迅速走向灯光明亮、有监控、有保安或店员的场所（如便利店、商场、酒店大堂）。若发现被尾随，切勿直接回家，避免暴露住址。
+
+一旦发生挥拳、推撞或抓扯，立即将重心放在护住头颈部和寻找逃生空隙上。
+
+当生命受威胁时，立即放弃背包、手机或外套，切勿因拉扯而陷入缠斗。
+
+不要惊慌沉默，应大声呼喊引起注意并指明危险（如“救命！快报警！”或当地紧急求助语），直接向附近的店员、保安或路人求助。
+
+一般上，人在倒地后极易遭受重创，应立即采取以下动作，待出现空隙后迅速起身撤离：
+
+双手抱紧后脑勺与颈部，防止头部撞地；双肘收紧，护住面部及头部两侧；身体尽量蜷缩，保护胸腹部要害。
+
+切记，不要在袭击者撤离后切勿追赶；若怀疑对方持刀或危险物品，立即寻找掩护、拉开距离并报警，切勿徒手搏斗。
+
+不要因为怕麻烦或觉得伤势较轻而放弃追责，合法维权能有效遏制暴力。
+
+立即拨打当地紧急报警电话，清晰说明事发地点、经过及伤情（在海外若语言不通，可要求提供母语翻译）。若袭击涉及歧视或仇恨言论，务必如实向警方说明。
+
+即使肉眼所见仅轻微擦伤，也要排查头部撞击、头晕、恶心等隐性内伤。完整保留急诊与医疗记录，作为后续法律维权的关键依据。
+
+趁记忆清晰记录时间、地点、袭击者外貌衣着特征；联系周边商家及警方调取监控，防止录像过期覆盖；寻找目击者并留存联系方式。必要时可寻求律师协助，了解合法自卫边界与后续赔偿程序。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_03.jpg%3Fitok%3D2oJ3S95V&q=75)
+
+夜间尽量结伴而行，避开偏僻暗巷，选择照明充足、营业店铺多的路线或正规交通工具。
+
+在路口、地铁站、停车场等区域，避免长时间佩戴降噪耳机或低头刷手机，随时留意异常脚步声与刻意接近的人。
+
+养成留意沿途便利店、警务室等避险点的习惯，遇险时果断改道。可参加正规防身课程，重点学习摆脱抓扯与安全撤离技巧。
+
+真正懂得自卫的人，不是能够把袭击者打倒的人，而是在危险来临时，能够冷静判断、保护自己，并且平安回家的人。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[街头突遇恶意袭击，该如何防身与脱险？](https://www.8world.com/life/how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street-3363821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

@@ -74,6 +74,56 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 本案从犯Shu Man Poon早前已经对全部指控表示认罪。
 
+本周三，遇害者Kwok夫妇的独生子Ricky Kwok在奥克兰高院讲述了在自己父母家中发现父亲遇害对他造成了怎样的影响。
+
+"那个画面永远地刻在我的脑海里。"Ricky Kwok说。
+
+他说，父亲的遗体被抛弃在自家地板上，"就像一件要被丢弃的东西"。
+
+"任何人都不应该遭受那样的对待，任何人也都不应该眼睁睁地看着自己所爱的人遭受那样的对待。"
+
+![Ricky Kwok told the court his father's birthday should be a day of celebration, but will now be a day of mourning.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--52ja1qWN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDVVTG_Ricky_Kwok_jpg&q=75)
+
+Ricky说，父母是在父亲生日当天遇害的，现在，"那个原本应该庆祝的日子变成了悼念的日子"。
+
+"再也没有生日可过，再也没有假期可言，再也没有周末与父母的团圆饭。我再也听不到我妈妈的声音，再也感受不到爸爸手掌放在我肩上的温度。"
+
+"我平静美满的生活，都被Li亲手毁掉了。"
+
+Ricky说，Li并不只是夺走了自己父母的生命，也同时毁掉了他本人的生活，以及他父母原本应有的晚年生活。
+
+"虽然Poon最终对自己的罪行供认不讳，但Li却让我等了三年多，在经历了一场完整的审判后，才最终由陪审团宣布真相，这种痛苦至今仍在继续。"
+
+在凶案发生一年前，Fuk-Fu Joseph Kwok和Li曾发生过一起轻微交通事故。
+
+这起交通纠纷在提交到小额仲裁庭后，尽管Kwok本人反对，但他的住址依旧在一封电子邮件中被泄露给Li。
+
+Ricky说，Li把那封邮件变成了武器。
+
+"他自己需要对是否使用那件武器做选择，而他选择使用。"Ricky说。
+
+法官Anderson说，她对于收到的18份受害者影响陈述深感动容。
+
+"Kwok先生和Chong女士是令人尊敬的人，他们的生命也是宝贵的。"Anderson说，"他们是自己那唯一儿子备受爱戴的父母；也是他们家族中宝贵的家庭成员。他们的整个家族、同事、朋友都深切缅怀他们。"
+
+法官称，人们感到"不解，为什么如此一件微不足道的小事竟然会引发如此可怕的罪行。
+
+Anderson当庭对Li表示，至少26年的监内服刑是"必要的，这样才能让你对给受害者和全社会造成的伤害承担责任，对你的罪行起到震慑作用，保护社会遭受来自你的伤害。"
+
+Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记住他父母是怎样的人，而不是他们是如何去世的。
+
+他还希望司法部就仲裁庭公布父母地址的举动向自己正式道歉。
+
+警方一份审查发现，公布地址是导致凶案发生的"重大因素"。
+
+受此案影响，司法部已经对个人信息共享方面的政策做出了调整。
+
+该部首席运营官Carl Crafar说，实际住址和邮寄地址现在都属于非公开信息，纠纷各方能够共享的只有电子邮件和电话号码。
+
+负责此案的探长Scott Beard对RNZ表示，警方对此量刑结果表示满意。
+
+"Ricky全家终于等来了正义的裁决。"Beard说。
+
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 ![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
