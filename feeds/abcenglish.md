@@ -1,3 +1,63 @@
+## Subway security ramped up in NYC after fatal attack on chef
+
+*2026-12-09*
+
+New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Jie Cai Liang.
+
+> 原文出處：[Subway security ramped up in NYC after fatal attack on chef](https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australia Day stoush erupts between Melbourne lord mayor and Wilson government
+
+*2026-12-09｜Richard Willingham*
+
+Premier Jess Wilson accuses the City of Melbourne of straying "out of their lane", after the council reaffirmed its position to advocate for a change to the date of Australia Day.
+
+> 原文出處：[Australia Day stoush erupts between Melbourne lord mayor and Wilson government](https://www.abc.net.au/news/2026-12-09/attorney-general-declares-melbourne-mayor-unfit-for-office/107478532)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Plans unveiled to return tower from 'disgrace' to Canberra icon
+
+*2026-12-09｜Madeleine Rojahn*
+
+It's hoped new plans for a Telstra Tower visitor experience will help the landmark again attract thousands of visitors, as it did before being closed down.
+
+> 原文出處：[Plans unveiled to return tower from 'disgrace' to Canberra icon](https://www.abc.net.au/news/2026-12-09/telstra-tower-visitor-experience-plans-unveiled-/107478142)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Local true crime, an Austen remake and more new TV this month
+
+*2026-12-09｜Velvet Winter and Georgia Hitch*
+
+Australian documentaries, true crime fodder, inclusive comedy, and more are streaming on TV screens in December.
+
+> 原文出處：[Local true crime, an Austen remake and more new TV this month](https://www.abc.net.au/news/2026-12-09/what-to-watch-on-tv-december-pride-and-prejudice/107469966)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Cummins wins crucial toss as Australia bats first against New Zealand
+
+*2026-12-09｜Chris De Silva and Simon Smale*
+
+Pat Cummins wins the toss and elects to bat first in sweltering Perth heat, with Jack Clayton and Corey Rocchiccioli set for debuts as Australia and New Zealand meet in the first Test of the summer. Follow live.
+
+> 原文出處：[Live: Cummins wins crucial toss as Australia bats first against New Zealand](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australia Post chief says there was total transparency after hack
+
+*2026-12-09｜Lucy Carter and Matt Martino*
+
+Attorney-General Michelle Rowland says she learned of an Australia Post cyber attack through the media, after 5 million customers' details and staff information were breached on Friday.
+
+> 原文出處：[Australia Post chief says there was total transparency after hack](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Supercars champ Feeney announces major US move for 2027 season
 
 *2026-12-09*
@@ -8,23 +68,23 @@ Triple Eight champion Broc Feeney announces he will join NASCAR in 2027 while ju
 
 
 ---
-## Woolworths hack follows Australia's worst-ever month for cyber attacks
+## What we know about AI's role in growing number of cyber incidents
 
 *2026-12-09｜Cam Wilson*
 
-Australia has just had its worst ever months for cyber-attacks, according to data compiled by third party service CyberSecurity Hunter.
+Australia has just had its worst-ever month for cyber-attacks, according to data compiled by third party service CyberSecurity Hunter.
 
-> 原文出處：[Woolworths hack follows Australia's worst-ever month for cyber attacks](https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[What we know about AI's role in growing number of cyber incidents](https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## NSW Police allegedly find 360,000 valium tablets in truck
+## Police allegedly seize Valium haul worth up to $7.2m in roadside stop
 
 *2026-12-09｜Samuel O'Brien*
 
-A truck driver has been charged after police allegedly found up to $7.2 million worth of valium when they stopped his vehicle on the NSW Mid North Coast.
+A man will remain in jail after police allegedly found up to $7.2 million worth of Valium when they stopped his vehicle on the NSW Mid North Coast.
 
-> 原文出處：[NSW Police allegedly find 360,000 valium tablets in truck](https://www.abc.net.au/news/2026-12-09/nsw-police-allegedly-find-valium-in-truck/107477814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Police allegedly seize Valium haul worth up to $7.2m in roadside stop](https://www.abc.net.au/news/2026-12-09/nsw-police-allegedly-find-valium-in-truck/107477814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -62,7 +122,7 @@ In an official swearing-in ceremony on Wednesday morning, Grant Stevens formally
 
 *2026-12-09*
 
-The transport union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.
+The Transport Workers' Union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.
 
 > 原文出處：[Woolworths distribution centres move to manual systems in wake of hack](https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -185,63 +245,3 @@ When friends Hendrix and Ryder spotted a woman struggling to stay afloat off a W
 Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.
 
 > 原文出處：[Athletics world mourns rising Ethiopian runner found dead her in home](https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## House fire survivor urges home owners to check smoke alarms ahead of deadline
-
-*2026-12-08｜Meghan Dansie*
-
-Home owners are being urged to check their smoke alarm compliance as a new year deadline approaches.
-
-> 原文出處：[House fire survivor urges home owners to check smoke alarms ahead of deadline](https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Elon Musk's plan to launch a million orbital data centres has scientists worried
-
-*2026-12-08｜Chris Lewis*
-
-The race to hear the whispers of the early universe before the roar of AI data centres drowns them out.
-
-> 原文出處：[Elon Musk's plan to launch a million orbital data centres has scientists worried](https://www.abc.net.au/news/2026-12-09/fight-for-quiet-sky-square-kilometre-array-spacex/107469442)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Recovering water 'never the end goal' says Murray-Darling plan boss
-
-*2026-12-08｜Justine Longmore and Selina Green*
-
-The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.
-
-> 原文出處：[Recovering water 'never the end goal' says Murray-Darling plan boss](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Inner West mayor defends housing plan as residents rally against rezoning
-
-*2026-12-08｜Aston Brown*
-
-Mayor Darcy Byrne will move to scale back the second stage of the council's Fairer Future housing plan after more than 4,000 submissions.
-
-> 原文出處：[Inner West mayor defends housing plan as residents rally against rezoning](https://www.abc.net.au/news/2026-12-09/sydney-inner-west-mayor-scales-back-fairer-future-housing-plan/107474976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Female paramedic critically injured in truck crash
-
-*2026-12-08｜Piper Duffy*
-
-A female paramedic in her 30s is in a critical condition after the ambulance she was driving and a truck collided in the NSW Upper Hunter region.
-
-> 原文出處：[Female paramedic critically injured in truck crash](https://www.abc.net.au/news/2026-12-09/nsw-paramedic-critically-injured-muswellbrook-truck-crash/107477790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Frank Miller, comic writer of Batman and Daredevil, dies aged 69
-
-*2026-12-08*
-
-Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.
-
-> 原文出處：[Frank Miller, comic writer of Batman and Daredevil, dies aged 69](https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -346,6 +346,46 @@ Singapore Police Force
 
 
 ---
+## 东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_8.png%3Fitok%3Db6GNvpO9&q=75)
+
+12月5日，日本东京中央区JR马喰町站入口处摆放着鲜花和饮料。（图：共同社）
+
+东京发生中国留学生涉嫌推日本女大学生下站台致死案后，JR东日本将加强站台安全措施。
+
+JR东日本社长对案件表示强烈愤慨，并称岁末年初客流高峰将加强站台巡逻。
+
+公司正推进站台门安装；案发的马喰町站计划2028年度内设置站台门。
+
+Female university student dies after being pushed onto train tracks in Tokyo; rail operator says station safety will be strengthened
+
+After a case in Tokyo in which a Chinese student was suspected of pushing a Japanese female university student off the platform to her death, JR East said it will strengthen platform safety measures. The company's president expressed strong outrage over the case and said platform patrols will be stepped up during the year-end and New Year travel peak. The company is also pressing ahead with the installation of platform doors; Bakurocho Station, where the incident happened, is scheduled to have them installed within fiscal 2028.
+
+日本东京发生中国留学生涉嫌将日本女大学生推下站台铁轨、导致女子丧命的案件后，业者东日本铁路公司表示，将加强站台安全措施。
+
+《共同网》报道，JR东日本社长喜势阳一昨天（8日）在例行记者会上，对这起令人痛心的案件表示强烈愤慨。
+
+喜势说，岁末年初的客流高峰期即将到来。为了让乘客能够放心使用车站，公司将比以往更加努力，加强站台巡逻。
+
+报道指出，公司正在推进站台门的安装工作，防止乘客坠轨。根据计划，案发地点马喰町站（Bakurocho Station）将在2028年度内设置站台门。
+
+东京马喰町站再发生女子落轨事故 初步调查未有第三者介入
+
+![东京马喰町站再发生女子落轨事故 初步调查未有第三者介入](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fimages.jpeg%3Fitok%3DDzhwHWqx&q=75)
+
+东京女生遭推下铁轨丧命 中国嫌犯疑刻意挑无屏蔽门车站干案
+
+![东京女生遭推下铁轨丧命 中国嫌犯疑刻意挑无屏蔽门车站干案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F3c0168b9-4f88-404c-8f82-044a92a48186.png%3Fitok%3DAre7E-Kr&q=75)
+
+![东京月台发生命案 女子遭推落轨道身亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F1796124619-image.jpg%3Fitok%3DMwvTxPsR&q=75)
+
+> 原文出處：[东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全](https://www.8world.com/world/jr-japan-enhance-platform-safety-following-fatal-shoving-incident-3364031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一
 
 *2026-12-09*
@@ -679,36 +719,6 @@ Australia Post has suffered a cybersecurity incident that exposed the personal d
 澳洲近期发生一系列涉及大型企业的网络安全事件。较早前，云端服务平台Megaport和连锁超市巨头伍尔沃斯集团（Woolworths Group）也发生资料外泄事件，莫纳什试管婴儿集团（Monash IVF）则遭遇网络攻击。
 
 > 原文出處：[澳洲邮政爆网安事件 约500万名客户及逾33万员工资料外泄](https://www.8world.com/world/australia-post-3363761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 华裔厨师遇袭身亡 家属募款七天筹逾890万新元
-
-*2026-12-08*
-
-美国纽约华裔厨师梁杰财遭人围殴身亡，引发社会广泛关注。为协助死者家属渡过难关而发起的募款活动，短短七天内已筹得逾690万美元（约892万6000新元），达到筹款目标的97%。梁杰财的表亲Jimmy Wu早前在众筹平台GoFundMe发起募款活动，目标是筹集710万美元（约918万新元）。他透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。不少网民也在筹款平台上留言，表达对梁杰财一家人的慰问和支持，并希望涉案者受到应有的法律制裁，为死者讨回公道。梁杰财的母亲和11岁儿子仍在中国，美国总统特朗普已同意协助死者家属取得赴美签证，并透露中国国家主席习近平也从中提供协助。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_7.30.56_pm.png%3Fitok%3DMwY5m55_&q=75)
-
-梁杰财的表亲Jimmy Wu在众筹平台GoFundMe发起募款活动，短短七天内已筹得逾690万美元（约892万6000新元）。（图：平台截图）
-
-美国纽约，引发社会广泛关注。为协助死者家属渡过难关而发起的募款活动，短短七天内已筹得逾690万美元（约892万6000新元），达到筹款目标的97%。梁杰财的表亲Jimmy Wu早前在众筹平台GoFundMe发起募款活动，目标是筹集710万美元（约918万新元）。他透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。不少网民也在筹款平台上留言，表达对梁杰财一家人的慰问和支持，并希望涉案者受到应有的法律制裁，为死者讨回公道。梁杰财的母亲和11岁儿子仍在中国，美国总统特朗普已同意协助死者家属取得赴美签证，并透露中国国家主席习近平也从中提供协助。
-
-纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治
-
-![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
-
-纽约华裔厨师遭围殴身亡 万人游行示威伸张正义
-
-![纽约华裔厨师遭围殴身亡 万人游行示威伸张正义](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F0612subway.jpg%3Fitok%3DGfg8nPlR&q=75)
-
-华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”
-
-![华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_4.jpg%3Fitok%3DQVV9m8oJ&q=75)
-
-![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
-
-> 原文出處：[华裔厨师遇袭身亡 家属募款七天筹逾890万新元](https://www.8world.com/world/jacky-liangs-cousin-help-raise-over-8million-in-7-days-3363751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1366,6 +1376,58 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
+## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
+
+（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
+
+据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
+
+这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
+
+歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
+
+新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
+
+如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
+
+谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
+
+Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
+
+身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
+
+至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
+
+Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
+
+老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
+
+![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
+
+![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
+
+![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
+
+![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！
 
 *2026-12-08*
@@ -1683,66 +1745,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[金刚移居广州 AI兴起影响影视行业，认了拍戏机会减少](https://www.8world.com/e-news/king-kong-moves-to-guangzhou-3363746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 江华夫妇家有喜事，大儿子迎娶相恋多年中学同学
-
-*2026-12-08*
-
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_01.png%3Fitok%3DdbKsz6pK&q=75)
-
-Kwong Wa and Connie Mak celebrate as eldest son weds his secondary school sweetheart
-
-Kwong Wa and Connie Mak's 30-year-old eldest son, Chan Yiu Chung, recently married his wife, whom he has known since their student days, marking the happy end of their long romance. The warm wedding drew blessings from family, friends and netizens. Although both his parents are artistes, Chan did not enter showbiz. He turned down invitations from entertainment companies in his younger days and chose a professional path instead, hoping for a stable and meaningful job. After graduation, he became a registered nurse and has worked as a frontline nurse at a public hospital, remaining at his post during the pandemic. Mak once praised him for being filial and responsible, and said she was proud of his work in healthcare.
-
-江华与麦洁文的30岁大儿子陈耀淙，近日与相识于学生时代的太太完婚，两人爱情长跑后修成正果，婚礼温馨，获亲友与网友祝福。
-
-虽然父母都是艺人，陈耀淙未有加入娱乐圈，早年婉拒娱乐公司邀请，选择走专业路线，盼拥有稳定且有意义的工作。
-
-陈耀淙毕业后成为注册护士，并在公立医院担任前线护士，疫情期间也坚守岗位；麦洁文曾称赞他孝顺、有责任感，并以儿子的医护工作为荣。
-
-江华和麦洁文结婚多年，育有一儿一女。现年30岁的大儿子陈耀淙与太太相识于学生时代，两人从校服走到婚纱，经过多年的爱情长跑，终于携手步入婚姻殿堂。婚礼现场气氛温馨，一对新人获得不少祝福，网友更大赞两人郎才女貌。
-
-虽然父母都是演艺圈中人，但陈耀淙并没有选择继承父母衣钵，也无意进军娱乐圈追逐明星梦。早年曾有娱乐公司向他招手，但他最终婉拒邀请，认为自己性格较为内向，不适合娱乐圈的生活，反而希望拥有一份稳定而有意义的专业工作。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_02.png%3Fitok%3DwfeDHVzP&q=75)
-
-毕业后，陈耀淙顺利考获注册护士资格，并选择在公立医院担任前线护士。公立医院工作繁忙，责任重大，他仍一直坚守岗位，尤其在疫情期间更尽心照顾病人，从不借助父母的名气为自己铺路，低调踏实的作风赢得不少赞赏。
-
-麦洁文过去受访时也曾大赞大儿子生性、孝顺又有责任感，对他选择投身医护行业感到十分骄傲。如今陈耀淙不仅事业稳定，也与中学同学修成正果，人生迎来新阶段。
-
-江华大儿子陈耀淙预告婚礼！晒校园婚纱照，重现“那些年”纯爱
-
-![江华大儿子陈耀淙预告婚礼！晒校园婚纱照，重现“那些年”纯爱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_kwong-wa-son-1.jpg%3Fitok%3DvN1Pj7vl&q=75)
-
-![江华痛失至亲，发文悼念母亲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F20260505_ent_e-news_kwong-wa_01.png%3Fitok%3Dys3gCFDD&q=75)
-
-TVB“山头文化”+1 江华也不忍了：有人弄权为乐！
-
-![TVB“山头文化”+1 江华也不忍了：有人弄权为乐！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F07%2F20250407-_ent_e-news_kwong-wa.jpg%3Fitok%3DjeVzhAyW&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[江华夫妇家有喜事，大儿子迎娶相恋多年中学同学](https://www.8world.com/e-news/kwong-wa-son-marries-his-school-sweetheart-3363741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2153,70 +2155,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## en王翊恩2027年1月来新开唱！
-
-*2026-12-06*
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
-
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属
-
-“钢铁侠”Robert Downey Jr.再爆歧视亚裔，与刘思慕互动掀热议
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
-
-en Wang Yien to perform in Singapore in January 2027
-
-Chinese singer en Wang Yien will meet fans in Singapore as part of his new LISTEN world tour.
-
-The Singapore stop is set for 6pm on Sunday, Jan 24, 2027, at the Resorts World Sentosa Convention Centre.
-
-The tour follows his Hello, en World Tour and will trace his growth and creative journey through music.
-
-中国歌手en王翊恩将带着全新“LISTEN”世界巡回演唱会来新加坡与歌迷见面。
-
-新加坡站定于2027年1月24日（星期日）6pm，在圣淘沙名胜世界会议中心举行。
-
-这轮巡演承接“你好，en世界巡回演唱会”，将通过音乐呈现王翊恩的成长与创作历程。
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！
-
-继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。
-
-这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。
-
-对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。
-
-演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。
-
-en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
-
-2027年1月24日（星期日）6pm圣淘沙名胜世界会议中心
-
-王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气
-
-![王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

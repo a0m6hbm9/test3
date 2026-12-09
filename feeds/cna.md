@@ -316,103 +316,17 @@
 
 
 ---
-## 台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA
+## 日本：中國海警船連續4天駛入釣魚台「領海」 | 兩岸 | 中央社 CNA
 
 *2026-12-09*
 
-台股早盤跌近400點 台積電最低2105元
+（中央社台北9日電）中國海警今早發布，指日本「瑞寶丸」號漁船8日不顧中方勸阻和警告，非法進入釣魚島及其附屬島嶼（釣魚台列嶼）「領海」，中國海警艦艇對其採取必要管控措施並警告驅離。日本共同社昨夜則報導，這是中國公務船連續4天駛入尖閣諸島（釣魚台列嶼）周邊「領海」，也是今年第24天駛入。
 
-![台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_26432278251401_202612080049000000.jpg&q=70)
+中國海警局新聞發言人姜略今早並聲稱，釣魚島及其附屬島嶼是「中國固有領土」，中方敦促日方立即停止在該海域的一切侵權挑釁行徑。中國海警將持續開展維權執法，維護「國家主權和海洋權益」。
 
-台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）
+共同社報導，日本第11管區海上保安總部（那霸）表示，8日清晨4時05分（台灣時間3時05分）左右，2艘中國海警局船隻相繼進入尖閣諸島周邊「領海」，當晚7 時左右起先後駛出「領海」，進入外側的鄰接區。
 
-（中央社記者台北9日電）投資人等待美國聯邦準備理事會（Fed）利率決策之際，輝達（NVIDIA）股價連5黑，台股今天開低下跌超過399點，最低觸及38577.17點，電子及金融類股浮現賣壓、跌逾1%，資金轉進傳產族群的塑膠類股、上揚逾1%。
-
-電子權值股台積電早盤最低2105元、下跌25元或1.17%，力守2100元之上；聯發科下跌35元至3740元；台達電早盤最低1045元，下跌2.79%。（編輯：林家嫻）1151209
-
-11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高
-
-市調估AI晶片2027年出貨增2位數 產業邁入埃米世代
-
-日月光砸7.4億元購加州建物 擴AI高階晶片測試
-
-輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社記者 黃國芳 嘉義市9日電）張姓男子等5人被控與陳姓男子等人於去年11月間僅因口角後，又在KTV前狹路相逢，雙方演變砸車、械鬥，張男駕車衝撞陳男致斷腿未痊癒，嘉檢偵結，依重傷害等罪嫌起訴5人。
-
-據嘉義地檢署起訴書，雲林縣26歲張姓男子與同鄉4名友人於去年11月20日凌晨至嘉義市友忠路一家餐廳消費，與陳姓男子等3人（所涉罪嫌均另為不起訴處分）發生口角，雙方不歡而散，同日凌晨又於一家KTV前狹路相逢。
-
-嘉檢表示，當時張男等人則持棍棒砸毀陳男2名友人的汽車，陳男等人不甘示弱，分持刀械、棍棒準備教訓張男等人，張男見狀，則開車直接衝撞陳男，致其撞上KTV的階梯，陳男當場倒地不起，張男還下車狠踹，隨後，張男等5人一哄而散。事後，警方陸續逮捕行凶的張男等5人到案。
-
-嘉檢說明，陳男受有四肢擦傷及右側股骨幹骨折的重傷害，大腿骨嚴重斷裂、分離，送醫急救一度須截肢，經醫院多次緊急手術搶救保住，雙腳行走功能是否恢復，須持續觀察，事發逾1年仍須靠輪椅代步。
-
-至於張男是否涉及殺人未遂罪嫌，嘉檢說明，張男駕車撞擊並踢踹陳男後離去，張男見陳男試圖坐起仍未再駕車撞擊至死，顯見張男應無殺害陳男犯意。全案偵結，張男被依重傷害等罪嫌起訴，另張男友人曾男等4人，均依毀損器物罪嫌起訴。（編輯：張銘坤）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社記者 吳柏緯 布魯塞爾8日專電）歐洲投資銀行今天宣布投入2500萬歐元（約新台幣9億元），協助烏克蘭的學校、醫院及其他公共設施興建現代化民防避難所，以保護平民並維持基本公共服務運作。
-
-據歐盟執委會發布的新聞稿，歐洲投資銀行（EIB）副總裁內哈默（Karl Nehammer）與歐盟執委會執行副主席維爾庫南（Henna Virkkunen），8日在「烏克蘭民防避難所聯盟領袖峰會」上共同宣布這項消息。
-
-這筆2500萬歐元資金源自歐盟執委會的「歐盟烏克蘭投資架構」，由歐洲投資銀行負責管理，將用於支持透過歐洲投資銀行現有復原計畫進行重建或升級的學校、醫院及其他公共設施興建避難所。
-
-同時，歐盟執委會也宣布提供500萬歐元的人道援助，專門用於修繕學校避難所並將其改建為安全空間，以支持實體與線上教學持續進行。
-
-維爾庫南表示，隨著俄羅斯持續無情攻擊民用基礎設施，當地的具體防護措施相當重要。這筆由歐洲投資銀行管理的資金，將在現有復原計畫下，在重建中的學校、醫院和重要公共建築區域興建避難所，確保孩童能夠安全學習、重要公共服務得以持續運作，尤其是在前線與脆弱社區，這正是烏克蘭韌性的核心所在。
-
-內哈默表示，在訪問烏克蘭期間，親身經歷了在空襲警報響起時尋找掩護的處境，對數百萬烏克蘭人而言，這就是日常生活。
-
-他強調，沒有任何孩子應該在安全與教育之間被迫做出選擇，也沒有任何病患應該失去醫療照護。這些支持是為了保護生命，並幫助烏克蘭人在戰爭下依然能繼續生活。
-
-這筆資金預計可以在烏克蘭建設多達10座避難所，具體的設置地點則以烏克蘭各地方政府的需求以及「民防避難所聯盟」的標準為主。
-
-「民防避難所聯盟」於2025年11月成立，由烏克蘭與芬蘭共同主持，聚集歐盟、歐洲各國及國際合作夥伴，共同協助烏克蘭在全國各地興建現代化避難所，歐洲投資銀行自聯盟成立以來即為成員。
-
-據統計，自2022年俄羅斯全面入侵烏克蘭以來，歐洲投資銀行持續加強對烏克蘭的財政支持，截至目前融資總額已超過45億歐元。（編輯：田瑞華）1151209
+該部表示，這2艘中國海警船均搭載機關炮，一邊宣揚中方主張，一邊試圖接近作業中的日本漁船。日方巡邏船要求其駛離領海。此外，在鄰接區還發現另外2艘搭載機關炮的中國船隻。包括鄰接區在內，尖閣周邊連續45天發現中國公務船。（編輯： 朱建陵 /邱國強）1151209
 
 ---
 
@@ -430,131 +344,33 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[日本：中國海警船連續4天駛入釣魚台「領海」 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090038.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
-## 新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA
+## 抗衡中國　美議員：台美可攜手在拉美打造科技、製藥供應鏈 | 政治 | 中央社 CNA
 
 *2026-12-09*
 
-（中央社台北9日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶1.1分。1151209
+（中央社記者 侯姿瑩 華盛頓8日專電）中國持續在拉丁美洲拓展影響力，引發外界擔憂華府正失去在該地區的影響力。美議員貝拉（Ami Bera）今天表示，拉美地區擁有人才和年輕勞動力，台美可攜手在當地合作的領域包括打造新興科技及藥品原料的供應鏈。
 
----
+華府智庫大西洋理事會（Atlantic Council）今天舉行「美台在拉丁美洲進行聯合科技外交的契機」（Opportunities for US-Taiwan joint tech diplomacy in Latin America）線上座談，探討美台在拉美地區的經濟合作機會，以抗衡中國在該地區日益擴張的影響力。與談人包括民主黨籍聯邦眾議員貝拉（Ami Bera）、駐美副代表楊懿珊及專家學者。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+貝拉表示，自己曾走訪拉丁美洲，見證當地蘊含的龐大機會，拉美國家渴望維護自身主權，能在不受任何脅迫的情況下做出自主決定，造福其經濟與國家。他認為，這正是美國與其他價值觀相近的民主國家在與中國競爭時，擁有的戰略優勢；中國往往採取「債務外交」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+貝拉指出，美國和台灣可緊密合作的領域包括在新興科技方面，拉丁美洲擁有人才和年輕勞動力，若能進入當地建立相關產業，就能打造相關供應鏈；台美雙方都有稀土和關鍵礦產供應鏈的需求，這是一個投資時機已成熟的領域。
 
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+另一個可能的合作領域則是製藥，貝拉表示，目前藥品原料過度仰賴單一來源，也就是中國，一旦未來美中陷入衝突，可能會對美國造成極為嚴重的供應鏈瓶頸。他認為，這是美國可以與台灣和其他國家攜手合作的領域。
 
-下載中央社「一手新聞」APP，即時掌握最新消息
+大西洋理事會非常駐研究員維拉（Santiago Villa）指出，拉美國家渴望創造製造業就業機會，讓技術勞工生產更高附加價值的產品，台美在這類領域的合作將會受到當地歡迎。
 
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+他還說，台美在拉美的另一項合作機會則在於網路安全領域。
 
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+台灣外交部正推動榮邦計畫，輸出具有台灣優勢的解決方案，協助友邦及理念相近國家經濟發展。楊懿珊表示，在此計畫架構下，台灣需與拉美國家領袖對話，評估他們在建立AI技術方面的優勢。
 
-> 原文出處：[新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+她說，對於像是巴拉圭、瓜地馬拉等台灣邦交國，「我們正在討論許多合作項目」。在此之前，台灣已持續向夥伴國家提供智慧科技，涵蓋農業、醫療系統及交通等領域。
 
-
----
-## 台股開盤跌220.15點 | 證券 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社台北9日電）台北股市今天開盤跌220.15點，加權股價指數為38756.66點，成交金額新台幣78.09億元。1151209
-
-台股早盤跌近400點 台積電最低2105元
-
-輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
-
-台股震盪千點 外資提款249億元買賣聚焦ETF
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台股開盤跌220.15點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA
-
-*2026-12-09*
-
-![參加「2026年世界中學生運動會」的台灣代表團帕拉田徑隊，賽後與前往里約熱內盧加油打氣的僑界人士合影留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmkn_0_C20261209003001.jpg&q=75)
-
-（中央社記者 唐雅陵 聖保羅8日專電）2026年世界中學生運動會（含帕拉運動種類）7日在巴西里約熱內盧落幕，台灣代表團於賽事最後一天再添帕拉田徑1金1銀、柔道2金及角力1銀，總計以12金、14銀、32銅作收，在國際賽場展現青年選手競爭力。
-
-本屆賽會匯聚來自世界各地的中學生運動員，透過多項運動賽事進行競技交流。由中華民國高級中學體育總會與運動部共同組成的台灣代表團，在各項賽事中表現穩定，多名選手站上頒獎台，累積豐富國際競賽經驗。
-
-閉幕日賽事中，台灣選手在帕拉田徑項目摘下1金1銀，柔道項目進帳2面金牌，角力項目則獲得1面銀牌，為代表團獎牌數再添進帳，最終以12金、14銀、32銅結束本屆賽事。
-
-賽會7日晚間舉行閉幕典禮，來自各國的代表團齊聚一堂，為這項青年體育盛會畫下句點。駐聖保羅辦事處處長朱怡靜、聖保羅僑教中心主任尤正才及當地僑界人士也前往賽場為台灣選手加油，並出席閉幕典禮。
-
-駐聖保羅辦事處表示，台灣選手在賽會期間展現運動家精神與拚戰態度，不僅為國爭光，也透過與各國選手交流，深化國際體育互動與友誼。辦事處期盼未來持續透過體育交流增進台灣與巴西間的友好關係，讓更多台灣青年在國際舞台發揮實力。（編輯：田瑞華）1151209
-
-![駐聖保羅辦事處致贈巴西巧克力慰勞參加「2026年世界中學生運動會」的台灣代表隊。左起為中華民國高級中等學校體育總會秘書長朱彩鳳、駐聖保羅辦事處處長朱怡靜及運動部競技運動司科長林奎宇。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1118x900_wmkn_0_C20261209003002.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社華盛頓8日綜合外電報導）美國AI公司Anthropic今天宣布，將禁止用戶以旗下Claude開發全新或改良的密碼破解技術；各界正加緊防堵相關技術擴散，以防威脅支撐數位世界的加密協定。
-
-綜合路透社與法新社報導，Anthropic表示，限制範圍將涵蓋針對現行標準演算法的密碼破解研究，也包括針對未來用來保護電腦、更先進的「後量子加密」（post-quantum encryption）演算法。
-
-Anthropic指出，相關禁令也將涵蓋試圖破解密碼學所仰賴底層數學難題的行為；這項規定甚至適用於Anthropic為經過審核的資安專業人員所設「網路驗證計畫」（cyber verification program）的成員。
-
-Anthropic估計，新規定僅會影響旗下最先進模型極少比例的對話。
-
-這項政策並未限制其他類型的資安工作，例如在產品中加入加密協定、找出軟體漏洞，以及其他與量子相關的研究。
-
-Anthropic共同創辦人麥坎德利什（Sam McCandlish）在社群平台X發文表示：「AI在數學與密碼學方面的能力正迅速提升，我們的防護機制也必須跟上。我們的目標是讓Claude盡可能難以遭到濫用，同時將愈來愈強大的AI交到防禦者手中。」
-
-Anthropic公布這項消息的2天前，路透社才剛報導美國國家安全局（NSA）已與多家AI企業分享擬議規範；國安局考慮中的限制至少有3項，除了限制客戶進行進階密碼學研究，還包括涉及AI的敏感密碼學工作須取得美國政府核發的安全許可，以及讓國安局優先審閱任何與密碼學相關的重大發現。
-
-不過，Anthropic向法新社澄清，公司並未接獲美國國安局禁止破解加密行為的要求。
-
-OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼學領域的研究，同樣引起政府關注。
-
-上週，國安局和一群科技公司宣布，AI模型已發現某些未具名的加密形式面臨「重大威脅」，並呼籲全球加速採用後量子加密技術，以保護裝置和資料免受強大量子電腦威脅。
-
-微軟（Microsoft）總裁史密斯（Brad Smith）今天在部落格文章中寫道，有鑑於最新發展，是時候把部分AI能力從私人手中收回了，「民間各方部署專門用來破解加密的AI應用程式的能力，應受到明確限制」。
-
-然而，路透社訪問的1名議員、2名律師，以及多名運動人士和研究人員表示，儘管民營企業通常可以自行決定客戶在平台上能做什麼，但若要正式禁止進階密碼學研究，將面臨極大阻礙；部分受訪者認為，即便是採取非正式手段壓制這類研究，也會適得其反。
-
-美國俄勒岡州（Oregon）聯邦參議員魏登（Ron Wyden）在聲明中表示：「如果頂尖AI企業停止密碼學研究，或允許美國國安局掌控加密技術，美國人並不會因此更安全。讓多方力量共同尋找漏洞、評估加密技術，是我們國家的強項之一。」（編譯： 張茗喧 ）1151209
+台灣和巴拉圭今年5月簽署「台巴主權AI算力中心投資案合作瞭解備忘錄」，將結合台灣高科技實力與巴國豐沛綠電優勢，共同建設主權AI算力基礎設施，以因應全球人工智慧（AI）發展所帶動的算力與能源需求，進一步深化台巴合作。（編輯：田瑞華）1151209
 
 ---
 
@@ -572,7 +388,199 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[抗衡中國　美議員：台美可攜手在拉美打造科技、製藥供應鏈 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090037.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 加拿大防長淡化美國限制軍演威脅　強調防務合作如常 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社渥太華8日綜合外電報導）加拿大國防部長麥根第（David McGuinty）今天淡化一則有關美國戰爭部可能限制與加拿大軍事合作的報導，表示他不理解華盛頓方面的考量，並強調加美兩國的軍事合作仍然如常。
+
+「紐約時報」（The New York Times）報導，美國戰爭部長赫格塞斯（Pete Hegseth）已擬定計畫，考慮將加拿大軍方排除在部分由美國主導的軍事演習及兵棋推演之外。赫格塞斯過去多次批評加拿大軍費支出不足。
+
+美國總統川普所屬的共和黨在上個月期中選舉失去參、眾兩院控制權。他昨天揚言，若國會與行政部門無法達成協議以避免聯邦政府局部停擺，他將撤回對烏克蘭的援助，並從歐洲撤離部分駐軍。
+
+麥根第在被記者提問紐時報導時表示：「目前美國政府內部究竟發生何事，我實在很難理解。美國政府已經失去國會兩院的控制權…我看到他們現在非常關注國防開支及國防融資問題，但這是他們要面對的挑戰，不是我們的。」
+
+不過，紐時報導，赫格塞斯提出的調整方案，不會影響北約組織（NATO）軍事行動，也不會涉及美加共同負責的北美航太防衛司令部（NORAD）。
+
+加拿大於2025年6月承諾增加軍事預算，並在2025/26財政年度達到北約規定的國防開支佔國內生產毛額（GDP）2%的目標，比原定計劃提早了5年實現。
+
+麥根第強調，加拿大與美國在多個層面仍維持合作，包括軍事、安全及情報事務。他表示：「一切照常運作，這也是為什麼我們要提醒加拿大民眾，甚至美國方面，加拿大從現在到2035年，將在國防上投入超過4500億加元（新台幣10兆4130億元）。」
+
+另一方面，美國官員對加拿大總理卡尼（Mark Carney）尋求降低對美國的依賴感到不滿。由於美加正陷入貿易戰，卡尼已要求軍方重新檢視原先向洛克希德馬丁（Lockheed Martin）採購88架F-35戰機的計畫。
+
+加拿大已正式承諾購買16架F-35戰機，但表示可能採取分批採購方式，並考慮向瑞典紳寶集團（Saab）購買獅鷲（Gripen）戰機，以組成混合機隊。（編譯： 徐睿承 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[加拿大防長淡化美國限制軍演威脅　強調防務合作如常 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090036.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 日月光打造失效分析技術　加速半導體封裝量產效能 | 產經 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 鍾榮峰 台北9日電）日月光投控旗下日月光半導體今天宣布，啟用專屬線上工作流程，可在1秒內識別低功耗元件封裝中的開路或短路（O/S）失效位置，相關失效分析技術已應用在封裝打線接合的多晶片堆疊球柵陣列封裝（BGA）產線。
+
+日月光指出，相關技術未來針對特定應用開發與驗證後，可延伸適用於其他封裝平台，包括覆晶封裝以及扇出型基板上晶片封裝（FOCoS）。
+
+日月光透過新聞稿分析，低功耗元件在速度與密度設計持續增進，堆疊晶片封裝內的失效定位（fault isolation），已成為開發與製造過程中重要環節，電性測試雖能找出開路或短路失效，但在展開實體檢測之前，往往需要耗費大量的資料處理作業，將測試機台的原始輸出數據轉換為特定的晶片或錫球位置。
+
+日月光說明，客製化平台結合失效定位演算法、全端網頁介面以及專為處理龐大多變的O/S測試資料集設計的資料庫架構，日月光的工作流程可處理測試機台資料、辨識潛在的晶片與錫球位置，並自動產出報告以引導後續的失效分析驗證，減少重複性的資料庫查詢與人工資料處理。
+
+日月光表示，提高量產效率的失效分析技術（failure analysis），取代原本耗時約100分鐘的傳統分析前置步驟，讓失效位置識別準確率從約50%提升至超過90%，迅速引導工程師鎖定潛在失效點，相關技術有助實現即時回應封裝驗證（responsive package verification）、更順暢的開發週期，並在產品邁向量產的過渡階段，提供更高的可預測性。
+
+日月光研發副總經理洪志斌指出，半導體創新在兩條時間軸上推進，一是技術架構的長期演進，另一是決定這些創新能否順利邁向量產的即時工程決策。透過即時提供失效定位資訊，在複雜的封裝結構中快速精準判斷應從何處排查，協助客戶加速驗證流程、強化製造效率。（編輯：林家嫻）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[日月光打造失效分析技術　加速半導體封裝量產效能 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090035.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 前中共湖南省委書記沈曉明落馬被查  港媒：涉及檳榔經濟利益 | 兩岸 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 張謙 香港9日電）港媒報導，前中共湖南省委書記沈曉明日前落馬被查，案件涉及海南與湖南龐大的檳榔經濟利益輸送。
+
+明報今天報導，沈曉明在卸任40天後，官方才宣布其落馬被查，引起廣泛關注。
+
+此外，外傳沈曉明妻子及其昔日「大秘」、長沙市委副書記周健也同時被帶走，從湖南省委表態擁護中央查處沈曉明，並強調「嚴肅查處領導幹部家族式腐敗、身邊人腐敗」的情況來看，相關傳聞八九不離十。
+
+報導表示，中國檳榔以「海南種植、湖南深加工」為主要模式，沈曉明主政海南、湖南近10年，正是「檳榔經濟」的巔峰時期。
+
+2017至2023年，沈曉明擔任海南省長、省委書記，將檳榔定位為當地熱帶特色高效農業的核心；2023年，他出任湖南一把手，曾經多次前往當地大型檳榔企業實地調研。
+
+報導表示，沈曉明傾盡心力扶持檳榔產業，也許是為了農民增收和地方經濟發展，但盛傳他捲入了檳榔產業的利益輸送，當中牽涉1名外號「檳榔大王」的業者。
+
+據報導，這名「檳榔大王」是湖南人，少年時代就隨父親在益陽、岳陽等地開檳榔店，之後將產業擴張至海南萬寧等地，在湖南、海南兩省建有9個生產基地，員工上萬人，年銷售額超過人民幣100億元（約新台幣490億元）。
+
+據報導，前長沙市人大黨組副書記劉耘曾在微信發文透露，這家大型檳榔民企銷售額從2020年的36.7億元暴增至2025年的137億元，發展軌迹和沈曉明的仕途高度吻合。（編輯：邱國強）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[前中共湖南省委書記沈曉明落馬被查  港媒：涉及檳榔經濟利益 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090034.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 雙城論壇12/16登場　上海市府組團訪台、將簽2項MOU | 地方 | 中央社 CNA
+
+*2026-12-09*
+
+![台北市主辦雙城論壇將於12月16日登場，上海市政府將組團來台。圖為台北市政府。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261126%2F1200x901_wmky_584755642684_202501090135000000.jpg&q=75)
+
+（中央社記者 葉蓁芸 台北9日電）台北市政府今天表示，雙城論壇將於12月16日登場，由台北市主辦，上海市政府將組團來台，主題為「城市的未來：前瞻創新、永續發展」。另規劃3場分論壇，並簽署2項合作備忘錄。
+
+台北市政府發布新聞稿表示，台北市與上海市自2010年起，每年輪流舉辦「台北上海城市論壇」及互訪交流，今年由台北市主辦，經雙方溝通，決定將於12月16日舉辦「2026台北上海城市論壇」，上海市政府將組團來台出席活動。
+
+北市府表示，此屆論壇以「城市的未來：前瞻創新、永續發展」為主題，聚焦城市治理、人才培育及健康照護等議題。除主論壇外，另規劃水治理、職業技能培訓、智護健康等3場分論壇，分別探討城市水資源永續管理與排水系統建設、2市技職人才培育及能力升級，以及健康照護創新模式。
+
+北市府指出，2市也將在論壇簽署2項合作備忘錄，分別為「台北市與上海市時尚產業交流合作備忘錄」，以及「台北市與上海市交通經驗交流合作備忘錄」。
+
+北市府表示，持續秉持對等、尊嚴、善意、互惠原則，以「雙城好、兩岸好」為願景，推動與上海市交流、延續良好互動，增進2市民眾福祉。（編輯：張銘坤）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[雙城論壇12/16登場　上海市府組團訪台、將簽2項MOU | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090033.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 紐西蘭重啟升息對抗通膨　今年第3度調高利率至3% | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![紐西蘭國旗。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261127%2F2000x1330_wmkn_27322455957349_0.jpg&q=75)
+
+（中央社威靈頓9日綜合外電報導）紐西蘭中央銀行－紐西蘭儲備銀行（RBNZ）今年第3度調高基準利率，以抑制加速升溫的通貨膨脹壓力。
+
+彭博（Bloomberg）報導，紐西蘭央行貨幣政策委員會今天宣布，將官方現金利率（OCR）調高0.25個百分點至3%。這項決定符合調查23名經濟學家中22人的預期。
+
+央行會議紀錄指出，由6名成員組成的貨幣政策委員會一致通過這項決議。
+
+根據紐西蘭央行最新公布的經濟預測，2027年初仍有進一步升息的可能。
+
+消息公布後，紐元走升，紐元兌美元報54.36美分。
+
+由於紐西蘭央行總裁布雷曼（Anna Breman）身體不適，原定當地時間下午3時舉行的記者會改由副總裁席爾克（Karen Silk）主持。（編譯：徐睿承）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[紐西蘭重啟升息對抗通膨　今年第3度調高利率至3% | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612093002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -626,11 +634,15 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 （中央社記者 黃雅詩 梵蒂岡8日專電）耶誕節腳步將近，梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，教宗良十四世不僅驚喜現身剪綵，還駐足欣賞台灣參展的馬槽作品，聆聽駐教廷大使館人員介紹由台灣本地竹子製作的特色馬槽。
 
+![第九屆梵蒂岡百座馬槽展匯集全球26國計126座馬槽作品，台灣也是參展國家之一。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x1200_wmky_0_C20261209000006.jpg&q=75)
+
 天主教傳統會在耶誕節布置耶穌降生於馬槽的場景，作品兼具信仰與藝術意義。今年是第九屆梵蒂岡百座馬槽展（100 Presepi In Vaticano），開幕典禮8日下午4時在聖伯多祿廣場舉行，由教廷福音傳播部代理部長暨馬槽展總策劃費希傑拉（Rino Fisichella）總主教主持，此次馬槽展匯集全球26國計126座馬槽作品。
 
 台灣今年參展作品由台灣主教團提供，名為「竹報平安，平安從主來」，作者是神父張世杰。作品以「竹報平安」象徵耶穌降生帶給全世界平安與依靠，並以台灣特色竹藝搭配台灣山景，呈現耶穌誕生是「普世性」救贖。
 
 馬槽展照例以梵蒂岡樂隊盛大進場拉開序幕，而呼應教廷明年將在韓國盛大舉行「2027年首爾世界青年日」，今年開幕指定表演國是韓國，由韓國神職人員演唱韓語聖歌，穿著韓服的音樂家演奏傳統樂器。
+
+![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，呼應教廷2027年將在韓國盛大舉行「首爾世界青年日」，2026年馬槽展開幕由韓國音樂家表演。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x1200_wmky_0_C20261209000005.jpg&q=75)
 
 隨後在大螢幕投射「歡迎教宗良十四世」與眾人歡呼聲中，教宗良十四世（Pope Leo XIV）搭乘專屬座車驚喜現身，並進入聖伯多祿廣場迴廊仔細參觀今年參展的馬槽。
 
@@ -644,7 +656,7 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，台灣參展作品由台灣主教團提供，名為「竹報平安，平安從主來」，作者是神父張世杰。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1458x900_wmky_0_C20261209000002.jpg&q=75)
 
-![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，呼應教廷2027年將在韓國盛大舉行「首爾世界青年日」，2026年馬槽展開幕由韓國音樂家表演。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x1200_wmky_0_C20261209000005.jpg&q=75)
+![梵蒂岡8日在聖伯多祿廣場迴廊舉辦全球「百座馬槽展」開幕典禮，許多作品創意十足，圖為以舊靴子製作的耶穌降生馬槽場景。中央社記者黃雅詩梵蒂岡攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1629x900_wmky_0_C20261209000011.jpg&q=75)
 
 ---
 
@@ -886,6 +898,92 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 
 ---
+## 聯準會公布利率決策前夕　川普喊話：美國應支付全球最低利率 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+聯準會公布利率決策前夕 川普喊話：美國應支付全球最低利率
+
+![美國聯邦準備理事會將於美東時間9日公布利率決策。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1280x855_wmkn_722149172356_0.jpg&q=75)
+
+美國聯邦準備理事會將於美東時間9日公布利率決策。（圖取自Pixabay圖庫）
+
+（中央社華盛頓8日綜合外電報導）美國聯邦準備理事會（Fed）將於美東時間9日公布利率決策，總統川普今晚發文表示，美國應該支付「全世界最低的利率」。
+
+美國財經媒體CNBC報導，川普在自家社群平台「真實社群」（Truth Social）發文向聯準會理事會喊話表示：「這些數字對美國而言難以維持。」他顯然是在指聯準會目前3.75%至4%的政策利率。
+
+市場預期，聯準會今天會後將升息1碼至4%至4.25%區間，試圖抑制高於目標的通膨。聯準會偏好的通膨指標在10月加速升至3.8%，幾乎是央行2%目標的兩倍。（編譯：）1151209
+
+美國聯準會召開決策會議 市場預期升息1碼
+
+川普要求聯準會大幅降息 與市場升息預期背道而馳
+
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
+
+市場觀望Fed決策 新台幣小貶收32.979元
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[聯準會公布利率決策前夕　川普喊話：美國應支付全球最低利率 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090032.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 吳柏緯 布魯塞爾8日專電）歐洲投資銀行今天宣布投入2500萬歐元（約新台幣9億元），協助烏克蘭的學校、醫院及其他公共設施興建現代化民防避難所，以保護平民並維持基本公共服務運作。
+
+據歐盟執委會發布的新聞稿，歐洲投資銀行（EIB）副總裁內哈默（Karl Nehammer）與歐盟執委會執行副主席維爾庫南（Henna Virkkunen），8日在「烏克蘭民防避難所聯盟領袖峰會」上共同宣布這項消息。
+
+這筆2500萬歐元資金源自歐盟執委會的「歐盟烏克蘭投資架構」，由歐洲投資銀行負責管理，將用於支持透過歐洲投資銀行現有復原計畫進行重建或升級的學校、醫院及其他公共設施興建避難所。
+
+同時，歐盟執委會也宣布提供500萬歐元的人道援助，專門用於修繕學校避難所並將其改建為安全空間，以支持實體與線上教學持續進行。
+
+維爾庫南表示，隨著俄羅斯持續無情攻擊民用基礎設施，當地的具體防護措施相當重要。這筆由歐洲投資銀行管理的資金，將在現有復原計畫下，在重建中的學校、醫院和重要公共建築區域興建避難所，確保孩童能夠安全學習、重要公共服務得以持續運作，尤其是在前線與脆弱社區，這正是烏克蘭韌性的核心所在。
+
+內哈默表示，在訪問烏克蘭期間，親身經歷了在空襲警報響起時尋找掩護的處境，對數百萬烏克蘭人而言，這就是日常生活。
+
+他強調，沒有任何孩子應該在安全與教育之間被迫做出選擇，也沒有任何病患應該失去醫療照護。這些支持是為了保護生命，並幫助烏克蘭人在戰爭下依然能繼續生活。
+
+這筆資金預計可以在烏克蘭建設多達10座避難所，具體的設置地點則以烏克蘭各地方政府的需求以及「民防避難所聯盟」的標準為主。
+
+「民防避難所聯盟」於2025年11月成立，由烏克蘭與芬蘭共同主持，聚集歐盟、歐洲各國及國際合作夥伴，共同協助烏克蘭在全國各地興建現代化避難所，歐洲投資銀行自聯盟成立以來即為成員。
+
+據統計，自2022年俄羅斯全面入侵烏克蘭以來，歐洲投資銀行持續加強對烏克蘭的財政支持，截至目前融資總額已超過45億歐元。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[歐洲投資銀行挹注9億元　助烏克蘭學校醫院建避難所 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 三星豪擲145億美元收購Modexus　拚資料中心冷卻市場 | 國際 | 中央社 CNA
 
 *2026-12-09*
@@ -1091,120 +1189,6 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美民主黨眾議員AOC布局2028參議員　白宮之戰先缺席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![美國共和黨籍聯邦參議員班克斯。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1560_wmky_533312069989_202603040003000000.jpg&q=75)
-
-（中央社記者 廖漢原 華盛頓8日專電）美國網路媒體Axios今天報導，共和黨籍聯邦參議員班克斯將接任國會參議院台灣連線共同主席。他希望定期率團訪台。
-
-Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年初退休的參議員提里斯（Thom Tillis），出任國會參議院台灣連線共同主席；民主黨籍的共同主席為參議員絲拉金（Elissa Slotkin）。
-
-47歲、印第安納州選出的班克斯為美國海軍預備役軍官，曾短暫派駐阿富汗，2025年進入參院，為軍事、銀行等委員會成員。
-
-班克斯曾在4月訪台，近期在參院銀行委員會聽證會中，質疑輝達（NVIDIA）執行長黃仁勳的輕率行徑導致晶片落入美國最大敵人手中。
-
-他也在2026「雷根國防論壇」（Reagan National Defense Forum）指出，中國如果攻台，美國應介入防衛。台灣是美國的民主夥伴，與美國共享相同價值，戰略意義超越半導體產業。
-
-班克斯希望就任後定期率國會訪團訪問台灣。（編輯：田瑞華）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美媒：參議員班克斯將任國會台灣連線共同主席 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-韓第3季GDP年增率上修至3.5% 製造業成長帶動擴張
-
-（中央社首爾9日綜合外電報導）韓國第3季經濟成長優於初步估計。韓國中央銀行韓國銀行（BOK）今天公布修正數據顯示，第3季國內生產毛額（GDP）季增1.1%，較之前公布的初步估計高出0.1個百分點；年增幅度則由原先估計的3.4%上修至3.5%。
-
-彭博（Bloomberg）報導，以產業來看，製造業表現最為突出，第3季產值季增2.6%，年增7.6%，成為推動經濟擴張的重要動力。
-
-建築業方面，第3季產值季增3.3%，年減0.1%，顯示產業復甦表現仍有差異。
-
-服務業則相對平穩，第3季產值與上一季持平，年增2.2%。
-
-整體而言，韓國第3季經濟成長數據獲得上修，主要受製造業強勁帶動。（編譯：徐睿承）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612093001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## G20峰會前　美副總統范斯將向企業領袖發表演說 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![美國副總統范斯將於12日在佛羅里達州向企業高階主管發表演說。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1024x682_wmkn_659161816084_0.jpg&q=75)
-
-（中央社華盛頓8日綜合外電報導）美國副總統范斯（JD Vance）辦公室今天向法新社表示，范斯將於12日在佛羅里達州向企業高階主管發表演說，為下週登場的20國集團（G20）峰會暖身。
-
-范斯辦公室指出，范斯將在美國總統川普（Donald Trump）位於邁阿密的多羅高爾夫度假村（Doral golf resort）發表演說；這裡也是14日、15日登場的G20領袖峰會會場。
-
-彭博（Bloomberg News）報導，范斯的演說將聚焦於協助美國企業與勞工取得成功的願景。范斯辦公室並未證實預計出席的企業執行長名單。
-
-范斯普遍被視為2028年美國總統大選的共和黨潛在候選人。自共和黨在11月期中選舉失利以來，范斯已在多場演說中闡述自己的經濟政策主張。
-
-42歲的范斯特別關注財富平等與醫療保健等議題。在川普政府對伊朗採取軍事行動之際，財富平等也成為棘手議題。
-
-范斯今天在「華爾街日報」（The Wall Street Journal）投書中表示，美國政治人物應該「少花時間對民眾說教，叫他們靠自己努力奮鬥，多花時間確保辛勤工作確實有回報」。
-
-不過，輝達（Nvidia）執行長黃仁勳因與一名被指為中國間諜的女子發生婚外情而陷入醜聞後，范斯近期也在協助黃仁勳重返職務上扮演關鍵角色。（編譯： 劉淑琴 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[G20峰會前　美副總統范斯將向企業領袖發表演說 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1462,6 +1446,8 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 
 數據顯示，中國今年前11個月累計出口稀土5萬3226.6公噸，較去年同期的5萬8193公噸少，年減幅度8.5%。雖然出口量減少，但累計出口金額6億6090萬美元，較去年同期的4億4830萬美元，增加幅度達47.4%。（編輯：/廖文綺）1151208
 
+抗衡中國 美議員：台美可攜手在拉美打造科技、製藥供應鏈
+
 日本技術出口擬變嚴 增列電池、半導體設備相關
 
 未依令處分稀土商持股 澳洲對4名中國相關投資人提訴
@@ -1481,84 +1467,6 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中國1至11月稀土出口量年減8.5%　金額年增47.4% | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080273.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 4中國海警船侵擾金門水域　海巡艇併航監控要求航離 | 兩岸 | 中央社 CNA
-
-*2026-12-08*
-
-![4艘中國海警船8日下午侵擾金門水域，海巡署巡防艇採取併航監控、中英文無線電廣播及全程蒐證等措施，要求中方船舶航離金門限制水域。（海洋委員會海巡署金馬澎分署提供）中央社記者吳玟嶸傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1607x900_wmkn_0_C20261208000171.jpg&q=75)
-
-（中央社記者 吳玟嶸 金門8日電）4艘中國海警船今天侵擾金門水域，海巡巡防艇併航監控並要求中方船舶航離。海巡署表示，中國海警企圖片面改變現狀，不僅徒勞無功，更增添兩岸紛擾，破壞區域和平穩定。
-
-海洋委員會海巡署金馬澎分署透過新聞稿表示，中國海警船今天中午即在金門限制水域外徘徊，海巡單位透過雷達監控發現船舶動態異常，立即調派巡防艇前往預置部署。
-
-金馬澎分署指出，下午2時許，中國海警「14531」、「14608」、「14530」及「14604」等4艘船，分別以兩兩一組方式，自料羅東方及大帽山西南方進入金門限制水域。
-
-金馬澎分署表示，巡防艇隨即採取併航監控、中英文無線電廣播及全程蒐證等措施，嚴正要求中方船舶立即航離金門限制水域。中國海警船於下午4時50分全數航出金門限制水域。
-
-海巡署指出，中華民國台灣是主權獨立國家，與中華人民共和國互不隸屬，「中國海警持續採取編隊方式侵入我國限制水域，企圖片面改變現狀，不僅徒勞無功，更增添兩岸紛擾，破壞區域和平穩定」。
-
-海巡署表示，將持續運用聯合情監偵手段，全天候掌握中國海警船動態，堅決捍衛國家主權及海域安全。（編輯：李亨山）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[4中國海警船侵擾金門水域　海巡艇併航監控要求航離 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080266.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 路透：中國批准2023年以來首批鎵出口美國 | 兩岸 | 中央社 CNA
-
-*2026-12-08*
-
-![北京當局日前批准向美國出口可用於晶片製造，也可作為稀土磁鐵的添加材料鎵。知情人士透露，這批鎵的出貨量不到1公噸。（示意圖／中央社製圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmky_489435902043_0.jpg&q=75)
-
-（中央社台北8日電）路透社報導，自2023年中國對戰略金屬鎵實施出口管制後，北京當局日前批准向美國出口首批鎵。這批貨物的批准時間約在11月美國總統川普（Donald Trump）與中國國家主席習近平會晤前後。
-
-路透社引述3名知情人士作上述報導，其中2名知情人士透露，這批鎵的出貨量不到1公噸。目前尚不清楚是否還有其他貨物獲准出口。
-
-鎵可用於晶片製造，也可作為稀土磁鐵的添加材料 。北京當局於2023年對鎵實施出口管制，並在2024年12月進一步收緊限制，實際上禁止向美國出口鎵，以回應華盛頓對輸中先進晶片實施的出口管制。
-
-中國於2025年11月暫停這項禁令，但中國出口數據顯示，自2023年6月以來，中國未再向美國出口任何鎵金屬。北京當局上個月將禁令的暫停期限延長至2027年1月27日，涉及鎵、鋯、銻及部分超硬材料。
-
-在華府與北京貿易休戰期間，美國取得中國戰略金屬及稀土的管道一直是爭論焦點。美國官員有時會敦促中國落實釋出供應的協議。
-
-報導引述 美國地質調查局（USGS）的數據指出，中國生產全球約99%的原生鎵 。數據還顯示，2018年至2021年間，美國進口的鎵金屬約有53%來自中國。禁令實施後，美國更加仰賴加拿大和日本的供應，而這兩國的鎵主要來自回收或再生材料。
-
-報導還引述中國海關數據顯示，自出口管制生效以來，中國對其他國家的鎵金屬出口量波動，2025年10月出口量超過15公噸，2026年4月則僅有3公斤（編輯： 廖文綺 /馮昭）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[路透：中國批准2023年以來首批鎵出口美國 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080258.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1603,6 +1511,30 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[日韓消費更便利　金管會放寬金融業申請加入財金跨境平台 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080334.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶1.1分。1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新台幣開盤貶1.1分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1842,39 +1774,33 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 
 
 ---
-## OTP退場　金管會：手機若無生物辨識　研議增搖手機驗證 | 產經 | 中央社 CNA
+## 台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA
 
-*2026-12-08*
+*2026-12-09*
 
-![示意圖。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1212_wmkn_18485162858509_0.jpg&q=75)
+台股早盤跌近400點 台積電最低2105元
 
-（中央社記者 高華謙 台北8日電）金管會今天說，預計明年第1季底將網路銀行及行動銀行非約定轉帳的簡訊一次性密碼（OTP）逐步退場，採用生物辨識等多元方式進行身分驗證。若手機不支援生物辨識，目前銀行公會正研議，使用OTP搭配搖動手機來增加驗證強度。
+![台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_26432278251401_202612080049000000.jpg&q=70)
 
-近期國內外金融業資安事件頻傳，外界也關注OTP驗證簡訊恐遭惡意程式攔截。
+台股9日開低下跌超過399點。圖為北市一家券商內，投資人關注盤勢。（中央社檔案照片）
 
-金管會銀行局副局長張嘉魁今天在例行記者會表示，今年5月已函請銀行公會檢討OTP安全性，並研議全面推動數位認證的可行性，除了參考國外作法，銀行公會也有委託第3方進行專案研究。
+（中央社記者台北9日電）投資人等待美國聯邦準備理事會（Fed）利率決策之際，輝達（NVIDIA）股價連5黑，台股今天開低下跌超過399點，最低觸及38577.17點，電子及金融類股浮現賣壓、跌逾1%，資金轉進傳產族群的塑膠類股、上揚逾1%。
 
-張嘉魁說，今年11月底銀行公會有先針對網銀非約轉的OTP簡訊部分先開會，目前規劃將在明年第一季逐步退場，且要採多元方式進行身分驗證。
+電子權值股台積電早盤最低2105元、下跌25元或1.17%，力守2100元之上；聯發科下跌35元至3740元；台達電早盤最低1045元，下跌2.79%。（編輯：林家嫻）1151209
 
-至於OTP逐步退場後，若手機沒有支援生物辨識要如何處理。張嘉魁指出，依現行電子安控基準規定，若中信賴等級以上的安全設計都可以採用，例如綁定手機再輸入SSL轉帳密碼等；另外，若高齡族群等使用舊款手機，銀行公會也有研議替代方案，例如仍使用OTP，但須搭配搖動手機來強化交易意圖驗證，以降低惡意程式自動化操控和偽冒交易的風險。
+11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高
 
-針對搖動手機目的，張嘉魁說，這是為確定操控者真的是使用者本人，例如民眾確定本人收到OTP簡訊，就可以搖動確認等。
+市調估AI晶片2027年出貨增2位數 產業邁入埃米世代
 
-至於銀行公會的委外研究結果是否會提前出爐，張嘉魁指出，委外研究部分持續進行，目前仍預計明年2月出爐，但因為近期OTP非約轉受各界關切、比較緊急，因此銀行公會有提前討論，並積極研擬配套措施，希望優先推動。
+日月光砸7.4億元購加州建物 擴AI高階晶片測試
 
-媒體關注生物辨識是否會被銀行存取、以及是否可能被駭客竊取等。張嘉魁說，生物辨識會存在民眾手機，金融機構不會持有，且除了生物辨識外也會有很多配套措施，像有些銀行沒有使用OTP，而是用綁定手機加輸入密碼方式進行轉帳，且生物辨識有一定強度，驗證過程也有一定安全等級要求；此外，銀行公會目前也在研議，未來銀行APP是否可偵測有異常APP、或手機有無被植入木馬程式等。
-
-金管會資訊服務處高級分析師陳韋志指出，很多資安防護會匹配對應風險，像銀行推動各種身分驗證方式，會對應業務風險程度。此外，所有身分驗證隨科技發展都可能變得相對不安全，但現在從國際標準可看到，生物辨識相對安全很多，且生物辨識是放在手機內的安全區，與簡訊可被遠端連入讀取的風險程度差很多。
-
-張嘉魁說，已請各銀行向客戶宣導，盡量避免點擊來路不明網頁，或下載不必要APP，未來若公會有比較明確的做法，金管會相關配套機制也定案後，會向社會大眾做完整說明。（編輯：黃國倫）1151208
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1884,7 +1810,37 @@ Axios報導，共和黨籍聯邦參議員班克斯（Jim Banks）將接替明年
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[OTP退場　金管會：手機若無生物辨識　研議增搖手機驗證 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080301.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台股開盤跌220.15點 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社台北9日電）台北股市今天開盤跌220.15點，加權股價指數為38756.66點，成交金額新台幣78.09億元。1151209
+
+台股早盤跌近400點 台積電最低2105元
+
+輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在
+
+台股震盪千點 外資提款249億元買賣聚焦ETF
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股開盤跌220.15點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2157,6 +2113,58 @@ AI伺服器方面，緯創表示，目前AI產品占整體營收比重相當高�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[緯創11月營收創新高　廣達寫同期最佳 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080307.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA
+
+*2026-12-09*
+
+![人工智慧公司Anthropic。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x800_wmkn_333344889132_0.jpg&q=75)
+
+（中央社華盛頓8日綜合外電報導）美國AI公司Anthropic今天宣布，將禁止用戶以旗下Claude開發全新或改良的密碼破解技術；各界正加緊防堵相關技術擴散，以防威脅支撐數位世界的加密協定。
+
+綜合路透社與法新社報導，Anthropic表示，限制範圍將涵蓋針對現行標準演算法的密碼破解研究，也包括針對未來用來保護電腦、更先進的「後量子加密」（post-quantum encryption）演算法。
+
+Anthropic指出，相關禁令也將涵蓋試圖破解密碼學所仰賴底層數學難題的行為；這項規定甚至適用於Anthropic為經過審核的資安專業人員所設「網路驗證計畫」（cyber verification program）的成員。
+
+Anthropic估計，新規定僅會影響旗下最先進模型極少比例的對話。
+
+這項政策並未限制其他類型的資安工作，例如在產品中加入加密協定、找出軟體漏洞，以及其他與量子相關的研究。
+
+Anthropic共同創辦人麥坎德利什（Sam McCandlish）在社群平台X發文表示：「AI在數學與密碼學方面的能力正迅速提升，我們的防護機制也必須跟上。我們的目標是讓Claude盡可能難以遭到濫用，同時將愈來愈強大的AI交到防禦者手中。」
+
+Anthropic公布這項消息的2天前，路透社才剛報導美國國家安全局（NSA）已與多家AI企業分享擬議規範；國安局考慮中的限制至少有3項，除了限制客戶進行進階密碼學研究，還包括涉及AI的敏感密碼學工作須取得美國政府核發的安全許可，以及讓國安局優先審閱任何與密碼學相關的重大發現。
+
+不過，Anthropic向法新社澄清，公司並未接獲美國國安局禁止破解加密行為的要求。
+
+OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼學領域的研究，同樣引起政府關注。
+
+上週，國安局和一群科技公司宣布，AI模型已發現某些未具名的加密形式面臨「重大威脅」，並呼籲全球加速採用後量子加密技術，以保護裝置和資料免受強大量子電腦威脅。
+
+微軟（Microsoft）總裁史密斯（Brad Smith）今天在部落格文章中寫道，有鑑於最新發展，是時候把部分AI能力從私人手中收回了，「民間各方部署專門用來破解加密的AI應用程式的能力，應受到明確限制」。
+
+然而，路透社訪問的1名議員、2名律師，以及多名運動人士和研究人員表示，儘管民營企業通常可以自行決定客戶在平台上能做什麼，但若要正式禁止進階密碼學研究，將面臨極大阻礙；部分受訪者認為，即便是採取非正式手段壓制這類研究，也會適得其反。
+
+美國俄勒岡州（Oregon）聯邦參議員魏登（Ron Wyden）在聲明中表示：「如果頂尖AI企業停止密碼學研究，或允許美國國安局掌控加密技術，美國人並不會因此更安全。讓多方力量共同尋找漏洞、評估加密技術，是我們國家的強項之一。」（編譯： 張茗喧 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2892,6 +2900,40 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
+## KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 黃國芳 嘉義市9日電）張姓男子等5人被控與陳姓男子等人於去年11月間僅因口角後，又在KTV前狹路相逢，雙方演變砸車、械鬥，張男駕車衝撞陳男致斷腿未痊癒，嘉檢偵結，依重傷害等罪嫌起訴5人。
+
+據嘉義地檢署起訴書，雲林縣26歲張姓男子與同鄉4名友人於去年11月20日凌晨至嘉義市友忠路一家餐廳消費，與陳姓男子等3人（所涉罪嫌均另為不起訴處分）發生口角，雙方不歡而散，同日凌晨又於一家KTV前狹路相逢。
+
+嘉檢表示，當時張男等人則持棍棒砸毀陳男2名友人的汽車，陳男等人不甘示弱，分持刀械、棍棒準備教訓張男等人，張男見狀，則開車直接衝撞陳男，致其撞上KTV的階梯，陳男當場倒地不起，張男還下車狠踹，隨後，張男等5人一哄而散。事後，警方陸續逮捕行凶的張男等5人到案。
+
+嘉檢說明，陳男受有四肢擦傷及右側股骨幹骨折的重傷害，大腿骨嚴重斷裂、分離，送醫急救一度須截肢，經醫院多次緊急手術搶救保住，雙腳行走功能是否恢復，須持續觀察，事發逾1年仍須靠輪椅代步。
+
+至於張男是否涉及殺人未遂罪嫌，嘉檢說明，張男駕車撞擊並踢踹陳男後離去，張男見陳男試圖坐起仍未再駕車撞擊至死，顯見張男應無殺害陳男犯意。全案偵結，張男被依重傷害等罪嫌起訴，另張男友人曾男等4人，均依毀損器物罪嫌起訴。（編輯：張銘坤）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[KTV衝突男開車撞人斷腿　嘉檢依重傷害罪起訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 花蓮搜救犬Wilson死亡案　曾姓領犬員5萬元交保 | 社會 | 中央社 CNA
 
 *2026-12-08*
@@ -3142,6 +3184,38 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
+## 金門烈嶼鄉代選舉重新計票　結果與原開票相同 | 地方 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 吳玟嶸 金門8日電）無黨籍金門縣烈嶼鄉民代表候選人洪雅明以2票之差敗選，日前向法院聲請重新計票。金門地方法院今天表示，重新計票結果，與原開票結果相同。
+
+根據中央選舉委員會網站資訊，金門縣烈嶼鄉民代表應選7席，婦女應當選名額1名，洪雅明以463票成為落選頭，相差前1名無黨籍候選人林長征465票僅2票。
+
+福建金門地方法院今天透過新聞稿表示，洪雅明於12月2日上午9時59分許向法院聲請重新計票，12月4日下午4時由合議庭赴金門縣選舉委員會山前庫執行查封，就該選區第57號至第64號投開票所之選舉人名冊、全部選票，含有效票、無效票、已領未投票、空白選票、投開票所報告表予以查封。
+
+金門地院指出，12月7日下午2時30分進行重新計票程序，同日晚間8時完成全部重新計票，本件重新計票結果，與原開票結果相同。（編輯：李亨山）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[金門烈嶼鄉代選舉重新計票　結果與原開票相同 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080302.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 屏東縣正副議長選舉　民進黨推李世斌、羅平道角逐 | 地方 | 中央社 CNA
 
 *2026-12-08*
@@ -3179,38 +3253,6 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[屏東縣正副議長選舉　民進黨推李世斌、羅平道角逐 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 金門烈嶼鄉代選舉重新計票　結果與原開票相同 | 地方 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 吳玟嶸 金門8日電）無黨籍金門縣烈嶼鄉民代表候選人洪雅明以2票之差敗選，日前向法院聲請重新計票。金門地方法院今天表示，重新計票結果，與原開票結果相同。
-
-根據中央選舉委員會網站資訊，金門縣烈嶼鄉民代表應選7席，婦女應當選名額1名，洪雅明以463票成為落選頭，相差前1名無黨籍候選人林長征465票僅2票。
-
-福建金門地方法院今天透過新聞稿表示，洪雅明於12月2日上午9時59分許向法院聲請重新計票，12月4日下午4時由合議庭赴金門縣選舉委員會山前庫執行查封，就該選區第57號至第64號投開票所之選舉人名冊、全部選票，含有效票、無效票、已領未投票、空白選票、投開票所報告表予以查封。
-
-金門地院指出，12月7日下午2時30分進行重新計票程序，同日晚間8時完成全部重新計票，本件重新計票結果，與原開票結果相同。（編輯：李亨山）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[金門烈嶼鄉代選舉重新計票　結果與原開票相同 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080302.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3449,42 +3491,6 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[高市圖加入「一證通」服務　全新改版行動借閱APP上架 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080239.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 高雄市民遊日本冰見　出示身分證可獲專屬禮 | 地方 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 蔡孟妤 高雄8日電）高雄市民2028年3月31日前造訪日本富山縣冰見市，只要出示身分證，可於「冰見市漁業文化交流中心」免費獲鰤魚造型便條本，而在冰見漁港場外市場「冰見番屋街」可獲質感書籤。
-
-高雄市政府與冰見共推景點互惠計畫，根據高雄市政府行政暨國際處今天發布新聞稿，冰見位於日本富山灣沿岸，以冬季肥美鮮甜「冰見寒鰤」及肉質細緻冰見牛聞名。冬季造訪冰見，可邊泡湯邊賞海景，漫步街頭可相遇經典漫畫角色「忍者哈特利」等，春秋祭典期間更可欣賞傳統冰見獅子舞。
-
-行政暨國際處長張硯卿說，高雄與冰見緣分始於百年前，出身冰見的日本實業家淺野總一郎曾參與高雄港建設，2018年冰見致贈淺野總一郎銅像給高雄市立歷史博物館，開啟交流契機。
-
-此外，2020年高雄鼓山區與冰見、高雄歷史博物館與冰見市立博物館分別簽友好交流協定，除共同港灣歷史，舞獅也是兩地共有文化特色，兩博物館曾接力推出舞獅文化特展，讓市民認識彼此民俗傳統。
-
-雙方合作也走入校園，國立中山大學西灣學院與冰見簽國際交流合作備忘錄，高雄4所國民小學曾到冰見入校體驗，鼓山高級中學與冰見高校也透過藝術聯展深化學生交流。今年冰見市長菊地正寛更拜訪高雄，向市民推廣當地著名寒鰤美食。
-
-行政暨國際處表示，市府今年8月起陸續公布國際城市景點互惠計畫，各城市推出博物館及溫泉免費入場、景點門票優惠及限定紀念品等高雄市民專屬福利，將持續拓展景點互惠合作城市及優惠項目，吸引民眾走訪彼此城市。（編輯：李明宗）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[高雄市民遊日本冰見　出示身分證可獲專屬禮 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080238.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3866,6 +3872,48 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
+## 世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA
+
+*2026-12-09*
+
+![2026年世界中學生運動會在巴西里約熱內盧舉行，台灣代表團柔道隊表現亮眼，由雅薇．伊斯坦大（前排坐者）、張晉維（後排中）奪得2面金牌。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1620x900_wmkn_0_C20261209003003.jpg&q=75)
+
+（中央社記者 唐雅陵 聖保羅8日專電）2026年世界中學生運動會（含帕拉運動種類）7日在巴西里約熱內盧落幕，台灣代表團於賽事最後一天再添帕拉田徑1金1銀、柔道2金及角力1銀，總計以12金、14銀、32銅作收，在國際賽場展現青年選手競爭力。
+
+本屆賽會匯聚來自世界各地的中學生運動員，透過多項運動賽事進行競技交流。由中華民國高級中學體育總會與運動部共同組成的台灣代表團，在各項賽事中表現穩定，多名選手站上頒獎台，累積豐富國際競賽經驗。
+
+閉幕日賽事中，台灣選手在帕拉田徑項目摘下1金1銀，柔道項目進帳2面金牌，角力項目則獲得1面銀牌，為代表團獎牌數再添進帳，最終以12金、14銀、32銅結束本屆賽事。
+
+![駐聖保羅辦事處致贈巴西巧克力慰勞參加「2026年世界中學生運動會」的台灣代表隊。左起為中華民國高級中等學校體育總會秘書長朱彩鳳、駐聖保羅辦事處處長朱怡靜及運動部競技運動司科長林奎宇。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1118x900_wmkn_0_C20261209003002.jpg&q=75)
+
+賽會7日晚間舉行閉幕典禮，來自各國的代表團齊聚一堂，為這項青年體育盛會畫下句點。駐聖保羅辦事處處長朱怡靜、聖保羅僑教中心主任尤正才及當地僑界人士也前往賽場為台灣選手加油，並出席閉幕典禮。
+
+駐聖保羅辦事處表示，台灣選手在賽會期間展現運動家精神與拚戰態度，不僅為國爭光，也透過與各國選手交流，深化國際體育互動與友誼。辦事處期盼未來持續透過體育交流增進台灣與巴西間的友好關係，讓更多台灣青年在國際舞台發揮實力。（編輯：田瑞華）1151209
+
+![參加「2026年世界中學生運動會」的台灣代表團帕拉田徑隊，賽後與前往里約熱內盧加油打氣的僑界人士合影留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1200x900_wmkn_0_C20261209003001.jpg&q=75)
+
+![台灣代表團帕拉田徑選手林宇弘（右3）在「2026年世界中學生運動會」勇奪男子1500公尺金牌及400公尺銀牌。左3為駐聖保羅辦事處處長朱怡靜。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1051x900_wmkn_0_C20261209003004.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[世界中學生運動會落幕　台灣摘12金14銀32銅 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 洛杉磯奧運舉重資格賽　陳王衡男子65公斤B組抓舉第1 | 運動 | 中央社 CNA
 
 *2026-12-08*
@@ -3937,47 +3985,3 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[許皓鋐棋王賽5連霸　離周俊勛50冠紀錄僅差一步 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 印尼帕拉羽球賽台灣摘1銀1銅　方振宇盼帕運再突破 | 運動 | 中央社 CNA
-
-*2026-12-08*
-
-![台灣帕拉羽球代表隊參加2026年印尼帕拉羽球國際賽，方振宇（第三排左2）在男子單打站立組SU5級奪銀，楊伊宸（第一排右2）、胡光秋（第一排左3）在女子輪椅組雙打WH1-WH2級拿下銅牌，合計獲得1銀1銅。（台灣帕拉羽球代表隊提供）中央社記者羅薇佳雅加達傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmkn_0_C20261208000180.jpg&q=75)
-
-（中央社記者 羅薇佳 雅加達8日專電）台灣帕拉羽球代表隊近日參加印尼國際賽，共摘下1銀1銅。男子單打銀牌得主方振宇今天向中央社表示，盼透過國際賽事持續累積經驗，在2028年洛杉磯帕運尋求突破。
-
-2026年Polytron印尼帕拉羽球國際賽於2日至6日在印尼中爪哇省梭羅（Solo）舉行，屬世界羽球聯盟（BWF）帕拉羽球一級賽事。主辦單位表示，本屆共有來自30個國家約175名選手參賽，賽事共設22個競賽項目，總獎金為1萬5000美元。
-
-依印尼國家帕拉運動委員會（NPC Indonesia）說明，本屆賽事是世界羽球聯盟2026年帕拉羽球賽事行事曆的最後一站，選手可藉此累積世界排名積分，也是備戰2028年洛杉磯帕運的重要國際賽事。
-
-不過，依國際帕拉林匹克委員會公布的資格規定，洛杉磯帕運帕拉羽球資格排名積分計算期自2027年4月5日至2028年4月2日，因此本屆賽事所獲積分不列入該屆帕運資格排名。
-
-賽事中，方振宇於男子單打站立組SU5級獲得銀牌，楊伊宸、胡光秋則在女子輪椅組雙打WH1-WH2級摘下銅牌。
-
-方振宇告訴中央社，很高興今年再度來到印尼梭羅參賽，這項一級賽事每年都吸引世界各地優秀選手。他認為，提供獎金有助鼓勵帕拉羽球發展，也能成為選手持續投入的動力。他並感謝駐印尼代表處提供營養補給品和日常用品，協助選手在海外參賽期間補充營養、恢復體力。
-
-談到這次表現，方振宇表示，成績較去年進步，雖然未能奪金，但從比賽中學到許多。他將檢討不足之處，並把經驗帶回訓練，為明年展開的洛杉磯帕運資格排名積分賽事做準備。
-
-此外，世界羽球聯盟今年通過羽球新賽制，將現行3局2勝制、每局21分，改為3局2勝制、每局15分，預計2027年1月4日起正式實施。本屆印尼賽事已提前採用15分制，讓選手提早適應新的比賽節奏。
-
-台灣帕拉羽球代表隊教練謝豐盛指出，15分新制讓比賽節奏加快、容錯空間縮小，選手必須從第1分開始保持專注，避免慢熱。他表示，團隊將加強發球、接發球及前三拍進攻，並透過短時間高強度多球訓練和間歇衝刺，提升選手爆發力與移動速度，盼盡快適應新賽制，在接下來的國際賽事爭取更好成績。（編輯：張芷瑄）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[印尼帕拉羽球賽台灣摘1銀1銅　方振宇盼帕運再突破 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080286.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

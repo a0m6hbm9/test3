@@ -218,6 +218,28 @@ DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN
 
 
 ---
+## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
+
+BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
+
+Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
+
+“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
+
+Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
+
+Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
+
+“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
+
+> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 民省迎现代化滤水站 料2030年前竣工 - TVS
 
 *2026-12-08*
@@ -239,25 +261,3 @@ DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN
 他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
 
 > 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
-
-BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
-
-Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
-
-“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
-
-Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
-
-Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
-
-“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
-
-> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -38,13 +38,13 @@
 
 
 ---
-## Woolworths 及澳洲郵政網站均遭黑客入侵 近2000萬民眾資料外洩
+## Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
 
 *2026-12-09*
 
-超市巨頭Woolworths 繼上周五發生客戶資料外洩事件後，再次受到網絡攻擊，令Woolworths及Big W的網購和獎勵計劃均要暫時停止服務。 另外， 澳洲郵政亦同樣面對客戶資料外洩事件， 大家又可以如何自保？
+超市巨頭 Woolworths 繼上周五發生客戶資料外洩事件後，再次受網絡攻擊，導致 Woolworths 及 Big W 網上購物和獎勵計劃服務暫停。另外，澳洲郵政證實發生客戶資料外洩事件。接連出現網絡安全事故，市民應如何保障個人資料？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[Woolworths 及澳洲郵政網站均遭黑客入侵 近2000萬民眾資料外洩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-and-australia-post-websites-being-hacked-with-nearly-20-million-people-s-data-being-exposed/c353my69a)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-and-australia-post-websites-being-hacked-with-nearly-20-million-people-s-data-being-exposed/c353my69a)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

@@ -8,16 +8,6 @@ Microsoft president Brad Smith says the world should not wait for "something tru
 
 
 ---
-## I was 14. How could the man accused of raping me argue successfully I consented to sex?
-
-*2026-12-08*
-
-Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
-
-> 原文出處：[I was 14. How could the man accused of raping me argue successfully I consented to sex?](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 *2026-12-09*
@@ -48,23 +38,23 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## Thousands involved in online drug rape networks, says National Crime Agency
+## Burnham's Man City disclosures held up by fears of missing meetings
 
 *2026-12-08*
 
-The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
 
-> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## How AfD made history in Germany after election win
+## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
 
 *2026-12-08*
 
-The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.
+President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
 
-> 原文出處：[How AfD made history in Germany after election win](https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -75,16 +65,6 @@ The former air freshener salesman became the first state premier from a far-righ
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham's Man City disclosures held up by fears of missing meetings
-
-*2026-12-08*
-
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
-
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,6 +88,26 @@ The watchdog says it has banned social media posts promoting AI revision tools t
 
 
 ---
+## Thousands involved in online drug rape networks, says National Crime Agency
+
+*2026-12-08*
+
+The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+
+> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+
+*2026-12-08*
+
+Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+
+> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Woman dies after brick thrown at bus on Teesside
 
 *2026-12-08*
@@ -128,23 +128,13 @@ Betting on the Senate is a gamble nonetheless, one that offers a window into her
 
 
 ---
-## Why two teens charged with murder in NY subway beating may face very different fates
+## I was 14. How could the man accused of raping me argue successfully I consented to sex?
 
 *2026-12-08*
 
-The boy accused of stomping on the victim's neck could walk free long before his co-accused.
+Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
 
-> 原文出處：[Why two teens charged with murder in NY subway beating may face very different fates](https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
-
-*2026-12-08*
-
-President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
-
-> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I was 14. How could the man accused of raping me argue successfully I consented to sex?](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,6 +148,16 @@ Nearly 19 million people will receive a small amount of free money from the gove
 
 
 ---
+## 'It took over my brain': The hidden impact of neighbour noise
+
+*2026-12-09*
+
+More than 340 people are prosecuted for noise offences in last five years, an investigation finds.
+
+> 原文出處：['It took over my brain': The hidden impact of neighbour noise](https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The Papers: 'BBC poll tax' and 'Dame Helen's pride'
 
 *2026-12-09*
@@ -168,23 +168,23 @@ Several front pages discuss BBC funding and many have pictures of Dame Helen Mir
 
 
 ---
-## French right-winger Lisnard shakes up presidential race and challenges front-runners
+## Why two teens charged with murder in NY subway beating may face very different fates
 
 *2026-12-08*
 
-David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
+The boy accused of stomping on the victim's neck could walk free long before his co-accused.
 
-> 原文出處：[French right-winger Lisnard shakes up presidential race and challenges front-runners](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why two teens charged with murder in NY subway beating may face very different fates](https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Estonia questions whether Nato ready to fend off Russian threat by 2030
+## No protests, but no win - Man Utd continue with baby steps
 
 *2026-12-08*
 
-Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.
+Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
 
-> 原文出處：[Estonia questions whether Nato ready to fend off Russian threat by 2030](https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -195,6 +195,16 @@ Estonia's defence minister has questioned whether Nato would be ready to fend of
 The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
 
 > 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
+
+*2026-12-09*
+
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+
+> 原文出處：[Anthropic restricts new AI models over hacking fears as cyber-security warnings grow](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,23 +248,13 @@ After eight years as presenter, she is due to host her last edition on 20 Decemb
 
 
 ---
-## Social media ban will be 'emergency brake' for online harm to children, government says
+## Estonia questions whether Nato ready to fend off Russian threat by 2030
 
 *2026-12-08*
 
-The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.
+Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.
 
-> 原文出處：[Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-
-*2026-12-08*
-
-Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
-
-> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Estonia questions whether Nato ready to fend off Russian threat by 2030](https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
