@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 08:10 UTC
+- 最新文章時間：2026-12-09 10:44 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -525,7 +525,7 @@
 - 授權條款：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 05:35 UTC
+- 最新文章時間：2026-12-09 08:30 UTC
 - 訂閱：[XML](swissinfo.xml)｜[MD](swissinfo.md)
 
 ## deutschland.de 中文版（德國聯邦外交部資助）

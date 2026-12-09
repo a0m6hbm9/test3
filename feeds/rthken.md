@@ -1,10 +1,64 @@
+## 'Strong interest in Hung Shui Kiu Industry Park'
+
+'Strong interest in Hung Shui Kiu Industry Park'
+
+2026-12-09 HKT 17:39
+
+![Jeffrey Lam, left, and Yiu Hing-leung highlight the attractiveness of the Hung Shui Kiu Industry Park. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880903_1_20261209173947.jpg&q=75)
+
+Jeffrey Lam, left, and Yiu Hing-leung highlight the attractiveness of the Hung Shui Kiu Industry Park. Photo: RTHK
+
+A "double-digit number" of local, mainland and overseas enterprises have expressed interest in setting up operations at the Hung Shui Kiu Industry Park, with the first batch of tenants expected to be announced in the first half of next year, according to the government-owned company tasked with planning, developing and operating the facility. Speaking at a media gathering on Wednesday, the chairman of the Hung Shui Kiu Industry Park Company, Jeffrey Lam, said admission requirements for qualifying businesses were also expected to be released in the first half of next year. When bringing in enterprises to the park, he said the company would consider the benefits and returns they bring to Hong Kong, such as investment scale, the creation of high-paying jobs, potential tax revenue and the ability to drive upstream and downstream supply chains. Lam said the interested parties included overseas firms, alongside Hong Kong, mainland and joint-venture companies. They spanned sectors such as commodities, testing and certification, pharmaceutical research and manufacturing, and food processing. Lam said that under preliminary plans, half of the 27.5 hectares in the industry park would be allocated to enterprises in these target industries, while the other half would be reserved for future use to respond to market changes. He added that he had urged the government to allocate more land to the park. "I also hope to push the government to provide more industrial land for further development," Lam said. "Looking ahead, I hope the Hung Shui Kiu Industry Park will not just be an industrial project, but a platform that brings together enterprises, talent, innovation and investment to inject fresh impetus into Hong Kong's economy, and become a key demonstration project for the Northern Metropolis. "In the future, when Hong Kong people talk about heading north, they will mean heading north to the Northern Metropolis." Newly appointed chief executive Yiu Hing-leung said the park company would offer flexibility for businesses to develop. He outlined three main public-private partnership models. Under the self-development and leasing model, the Hung Shui Kiu Industry Park Company would design and build industrial facilities and lease out floor space. Under land disposal, it would allocate specific sites within the park through tenders or direct land grants. The park could also form joint ventures to co-develop and co-invest in individual projects through equity shareholding, or by offering land as capital.
+
+Edited by Edmond Fong
+
+> 原文出處：['Strong interest in Hung Shui Kiu Industry Park'](https://news.rthk.hk/rthk/en/component/k2/1880903-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK, regional stocks lose ground on rate, Nvidia fears
+
+HK, regional stocks lose ground on rate, Nvidia fears
+
+2026-12-09 HKT 16:50
+
+![The Hang Seng Index finishes nearly 0.5 percent lower on Wednesday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880897_1_20261209165051.jpg&q=75)
+
+The Hang Seng Index finishes nearly 0.5 percent lower on Wednesday. File photo: RTHK
+
+Most Asian stocks fell on Wednesday as investors jockeyed for position ahead of the US Federal Reserve's policy meeting, with a close eye also on the Nvidia crisis as the chip titan faces a deadline to file its latest earnings. In Hong Kong, the Hang Seng Index closed 109 points or 0.49 percent lower at 22,443. Mainland stocks finished in the red too, with the benchmark Shanghai Composite Index down 0.12 percent to 3,635 and the Shenzhen Component Index losing 0.94 percent at 10,667. Japan’s benchmark Nikkei 225 shed 1.1 percent to 59,354. Shares of semiconductor maker Kioxia plunged 5.7 percent and computer chip equipment maker Tokyo Electron slumped 8 percent. South Korea’s Kospi slipped 1.3 percent to 5,260. Dealers said while concerns about the AI buildout continue to fuel volatility on global markets, the main focus is the US central bank's interest rate announcement and comments on its outlook. The Fed is widely expected to hike borrowing costs 25 basis points to bring down stubbornly high inflation. Investors are also on edge ahead of Nvidia's delayed quarterly filing, due by Wednesday, and chip firm Broadcom's third-quarter results, also due that day. Doubts about the circular financing behind AI investment and the durability of demand for Asian chipmakers have grown, as tighter US curbs on chip exports and fears that AI advances could break encryption long deemed secure add to the uncertainty. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[HK, regional stocks lose ground on rate, Nvidia fears](https://news.rthk.hk/rthk/en/component/k2/1880897-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Ocean Park deficit widens to HK$385m
+
+Ocean Park deficit widens to HK$385m
+
+2026-12-09 HKT 16:33
+
+![Total visitor numbers decrease by more than 3 percent in the 2025-2026 financial year. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880890_1_20261209163447.jpg&q=75)
+
+Total visitor numbers decrease by more than 3 percent in the 2025-2026 financial year. File photo: RTHK
+
+Ocean Park reported a widening annual deficit of HK$385 million in the 2025-2026 financial year. That's up from a HK$274 million deficit the year before. In a financial report submitted to the Legislative Council on Wednesday, revenue at the theme park was down 7.6 percent to HK$1.19 billion, which it attributed to cautious consumer spending amid global economic and geopolitical uncertainty. But revenue from the sales of panda-themed merchandise and panda-themed food and beverage sales recorded a 13 percent and 11 percent increase respectively. Meanwhile, the total number of visits to Ocean Park and Water World fell more than 3 percent to 3.35 million. Local attendance dropped 7.7 percent, which Ocean Park said reflected a broader trend of Hong Kong residents visiting and spending on the mainland or overseas. By contrast, international visitor numbers rose by 3.5 percent, driven by a 67 percent surge in travellers from Japan, along with significant growth from those from the United Kingdom, Australia and New Zealand. Total sponsorship and donation funding for conservation, education and festive programmes grew by 28.7 percent to HK$67.2 million, with donations dedicated to giant pandas nearly doubled.
+
+Edited by Edmond Fong
+
+> 原文出處：[Ocean Park deficit widens to HK$385m](https://news.rthk.hk/rthk/en/component/k2/1880890-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 'Suppliers face penalties if recycling targets missed'
 
 'Suppliers face penalties if recycling targets missed'
 
 2026-12-09 HKT 15:33
 
-![Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880869_1_L_20261209151042.jpg&q=75)
+![Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880869_1_20261209151042.jpg&q=75)
 
 Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK
 
@@ -22,11 +76,9 @@ Check-in disruption for airport passengers
 
 2026-12-09 HKT 15:13
 
-![The Airport Authority said it took longer to complete check-in procedures. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880883_1_L_20261209150432.jpg&q=70)
+Some travellers had to spend longer on check-in procedures at the Hong Kong International Airport on Wednesday due to service disruptions. The Airport Authority said one of the international providers of the airline passenger check-in system experienced disruption, affecting the check-in operations of a number of airlines, including Cathay Pacific, from around noon. The authority said it had taken longer for passengers to complete check-in procedures, which had to be conducted manually by ground staff. It said operations gradually returned to normal from 1.45pm. The authority added that it deployed additional manpower to assist passengers, and appealed to travellers to check the latest flight information as some flights might be delayed. Cathay Pacific confirmed its check-in and boarding services were affected by what it called third-party technical issues. The airline apologised to customers for the inconvenience caused. The system failure also caused the cancellation of more than 100 flights in Japan. The glitch struck Japan's two biggest carriers, All Nippon Airways and Japan Airlines. (Additional reporting by AFP) ____________________________
 
-The Airport Authority said it took longer to complete check-in procedures. Photo: RTHK
-
-Some travellers had to spend longer on check-in procedures at the Hong Kong International Airport on Wednesday due to service disruptions. The Airport Authority said one of the international providers of the airline passenger check-in system experienced disruption, affecting the check-in operations of a number of airlines, including Cathay Pacific, from around noon. The authority said it had taken longer for passengers to complete check-in procedures, which had to be conducted manually by ground staff. It said operations gradually returned to normal from 1.45pm. The authority added that it deployed additional manpower to assist passengers, and appealed to travellers to check the latest flight information as some flights might be delayed.
+Last updated: 2026-12-09 HKT 18:27
 
 Edited by Edmond Fong
 
@@ -40,7 +92,7 @@ Edited by Edmond Fong
 
 2026-12-09 HKT 13:54
 
-![Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880872_1_L_20261209135409.jpg&q=75)
+![Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880872_1_20261209135409.jpg&q=75)
 
 Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK
 
@@ -58,7 +110,7 @@ Edited by Edmond Fong
 
 2026-12-09 HKT 13:19
 
-![Police investigate the deadly incident in Hiroshima. Reuters screengrab](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880867_1_L_20261209131937.jpg&q=75)
+![Police investigate the deadly incident in Hiroshima. Reuters screengrab](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880867_1_20261209131937.jpg&q=75)
 
 Police investigate the deadly incident in Hiroshima. Reuters screengrab
 
@@ -70,13 +122,13 @@ Edited by Edmond Fong
 
 
 ---
-## 'Fare hike requests for buses carefully scrutinisied'
+## 'Fare hike requests for buses carefully scrutinised'
 
-'Fare hike requests for buses carefully scrutinisied'
+'Fare hike requests for buses carefully scrutinised'
 
 2026-12-09 HKT 13:06
 
-![Patrick Wong says the government will continue to play a gatekeeping role when it comes to evaluating fare increase applications. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880861_2_L_20261209130636.jpg&q=75)
+![Patrick Wong says the government will continue to play a gatekeeping role when it comes to evaluating fare increase applications. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880861_2_20261209130636.jpg&q=75)
 
 Patrick Wong says the government will continue to play a gatekeeping role when it comes to evaluating fare increase applications. Photo: RTHK
 
@@ -84,7 +136,7 @@ A Transport Department official on Wednesday said the government struck a balanc
 
 Edited by Edmond Fong
 
-> 原文出處：['Fare hike requests for buses carefully scrutinisied'](https://news.rthk.hk/rthk/en/component/k2/1880861-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['Fare hike requests for buses carefully scrutinised'](https://news.rthk.hk/rthk/en/component/k2/1880861-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -96,7 +148,7 @@ China CPI up 0.6pc last month
 
 2026-12-09 HKT 12:07
 
-![Food prices fell 3.7 percent year on year in November. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880860_1_L_20261209120755.jpg&q=75)
+![Food prices fell 3.7 percent year on year in November. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880860_1_20261209120755.jpg&q=75)
 
 Food prices fell 3.7 percent year on year in November. File photo: AFP
 
@@ -114,9 +166,11 @@ HKO issues first-ever December rainstorm warning
 
 2026-12-09 HKT 11:23
 
-![Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880848_2_L_20261209113142.jpg&q=75)
+![Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880848_2_20261209113142.jpg&q=75)
 
 Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK
+
+Benjamin Horton speaks to Raymond Yeung
 
 The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The Amber Rainstorm Warning was issued at 7.50am. The signal was in effect for nearly four hours before it was cancelled at 11.45am. Thunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947. The Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods. According to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026. Benjamin Horton, the dean of the School of Energy and Environment at City University of Hong Kong, said the unseasonally wet conditions are caused by multiple factors. "It's resolving around some unusual weather conditions that are occurring in South China that are interacting with weather fronts to cause this warning regarding thunderstorms," he said. "The second aspect is that it's associated with El Niño. El Niño is causing it to be abnormally warm, it's a very, very strong El Niño. Hong Kong has just recorded its warmest day in December since records began. "And then thirdly we have climate change, which is making things or extremes much more frequent nowadays." _____________________________
 
@@ -134,7 +188,7 @@ HSI opens lower ahead of Fed rate decision
 
 2026-12-09 HKT 10:51
 
-![The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880845_1_L_20261209105148.jpg&q=75)
+![The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880845_1_20261209105148.jpg&q=75)
 
 The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK
 
@@ -154,7 +208,7 @@ Houthis strikes Kingdom Tower, 13 injured
 
 2026-12-09 HKT 10:24
 
-![Journalists witnessed a projectile heading towards the iconic Kingdom Tower in Riyadh before it appeared to be hit. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880805_1_L_20261209034012.jpg&q=75)
+![Journalists witnessed a projectile heading towards the iconic Kingdom Tower in Riyadh before it appeared to be hit. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880805_1_20261209034012.jpg&q=75)
 
 Journalists witnessed a projectile heading towards the iconic Kingdom Tower in Riyadh before it appeared to be hit. File photo: AFP
 
@@ -172,7 +226,7 @@ Chinese salon owner hurt in alleged New York attack
 
 2026-12-09 HKT 10:12
 
-![People attend a vigil in memory of Jacky Liang Jiecai, who died last month after being attacked in New York. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880840_1_L_20261209095607.jpg&q=75)
+![People attend a vigil in memory of Jacky Liang Jiecai, who died last month after being attacked in New York. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880840_1_20261209095607.jpg&q=75)
 
 People attend a vigil in memory of Jacky Liang Jiecai, who died last month after being attacked in New York. Photo: Reuters
 
@@ -190,7 +244,7 @@ Alisson willing to extend Liverpool stay
 
 2026-12-09 HKT 08:05
 
-![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880822_1_L_20261209073831.jpg&q=75)
+![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880822_1_20261209073831.jpg&q=75)
 
 Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters
 
@@ -208,11 +262,11 @@ Bayern stunned in Champions League as Barca beat City
 
 2026-12-09 HKT 07:54
 
-![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_L_20261209073503.jpg&q=75)
+![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_20261209073503.jpg&q=75)
 
 A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters
 
-![Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_2_L_20261209073503.jpg&q=75)
+![Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_2_20261209073503.jpg&q=75)
 
 Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters
 
@@ -232,7 +286,7 @@ Afghan strikes target Pakistan intelligence site
 
 2026-12-09 HKT 07:51
 
-![Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880824_1_L_20261209075145.jpg&q=75)
+![Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880824_1_20261209075145.jpg&q=75)
 
 Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters
 
@@ -250,7 +304,7 @@ Iran's economy is collapsing: Scott Bessent
 
 2026-12-09 HKT 07:35
 
-![New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880797_1_L_20261209002245.jpg&q=75)
+![New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880797_1_20261209002245.jpg&q=75)
 
 New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters
 
@@ -270,7 +324,7 @@ French govt forces partial budget through parliament
 
 2026-12-09 HKT 07:26
 
-![Prime Minister Sébastien Lecornu is expected in the coming days to use the same constitutional powers to impose other parts of the social security budget. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880809_1_L_20261209052523.jpg&q=75)
+![Prime Minister Sébastien Lecornu is expected in the coming days to use the same constitutional powers to impose other parts of the social security budget. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880809_1_20261209052523.jpg&q=75)
 
 Prime Minister Sébastien Lecornu is expected in the coming days to use the same constitutional powers to impose other parts of the social security budget. Photo: Reuters
 
@@ -288,7 +342,7 @@ AfD forms first far-right German state govt since WWII
 
 2026-12-09 HKT 07:08
 
-![The AfD party's Ulrich Siegmund poses with members of his future cabinet and party leaders after winning 44 votes in the 83-seat assembly. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880800_2_L_20261209070806.jpg&q=75)
+![The AfD party's Ulrich Siegmund poses with members of his future cabinet and party leaders after winning 44 votes in the 83-seat assembly. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880800_2_20261209070806.jpg&q=75)
 
 The AfD party's Ulrich Siegmund poses with members of his future cabinet and party leaders after winning 44 votes in the 83-seat assembly. Photo: Reuters
 
@@ -308,7 +362,7 @@ US indicts Megaspeed intermediary in Nvidia case
 
 2026-12-09 HKT 06:41
 
-![The US Justice Department says businessman Shuwei Shao had procured computer servers with Nvidia technology for Megaspeed and its customers, and coordinated their shipment to China. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880818_1_L_20261209064159.jpg&q=75)
+![The US Justice Department says businessman Shuwei Shao had procured computer servers with Nvidia technology for Megaspeed and its customers, and coordinated their shipment to China. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880818_1_20261209064159.jpg&q=75)
 
 The US Justice Department says businessman Shuwei Shao had procured computer servers with Nvidia technology for Megaspeed and its customers, and coordinated their shipment to China. File photo: Reuters
 
@@ -328,7 +382,7 @@ Wall Street indices advance as tech rebounds
 
 2026-12-09 HKT 06:29
 
-![The Nasdaq finished up 0.8 percent as tech stocks regained their momentum. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880814_1_L_20261209055720.jpg&q=75)
+![The Nasdaq finished up 0.8 percent as tech stocks regained their momentum. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880814_1_20261209055720.jpg&q=75)
 
 The Nasdaq finished up 0.8 percent as tech stocks regained their momentum. File photo: Reuters
 
@@ -346,7 +400,7 @@ Elderly services group data breach hits 41,000
 
 2026-12-08 HKT 22:20
 
-![The Senior Citizen Home Safety Association says it discovered unauthorised third-party access to staff accounts on its "EasyHome" system. Graphic courtesy of the Senior Citizen Home Safety Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880789_1_L_20261208220329.jpg&q=75)
+![The Senior Citizen Home Safety Association says it discovered unauthorised third-party access to staff accounts on its "EasyHome" system. Graphic courtesy of the Senior Citizen Home Safety Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880789_1_20261208220329.jpg&q=75)
 
 The Senior Citizen Home Safety Association says it discovered unauthorised third-party access to staff accounts on its "EasyHome" system. Graphic courtesy of the Senior Citizen Home Safety Association
 
@@ -362,7 +416,7 @@ Ocasio-Cortez announces run for US Senate
 
 2026-12-08 HKT 21:54
 
-![Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880788_1_L_20261208215444.jpg&q=75)
+![Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880788_1_20261208215444.jpg&q=75)
 
 Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters
 
@@ -378,7 +432,7 @@ Asian Sports Lawyers Association to be based in HK
 
 2026-12-08 HKT 20:59
 
-![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_2_L_20261208212311.jpg&q=75)
+![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_2_20261208212311.jpg&q=75)
 
 Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department
 
@@ -410,7 +464,7 @@ Water pipe-replacement works loom for Fairview Park
 
 2026-12-08 HKT 18:40
 
-![The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880765_1_L_20261208184053.jpg&q=75)
+![The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880765_1_20261208184053.jpg&q=75)
 
 The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK
 
@@ -426,7 +480,7 @@ HKTB turns event tickets into citywide spending
 
 2026-12-08 HKT 18:04
 
-![The dedicated page consolidates ticket-stub offers from major events so visitors and residents can browse through relevant privileges in one place. Image courtesy of HKTB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880762_1_L_20261208174841.jpg&q=75)
+![The dedicated page consolidates ticket-stub offers from major events so visitors and residents can browse through relevant privileges in one place. Image courtesy of HKTB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880762_1_20261208174841.jpg&q=75)
 
 The dedicated page consolidates ticket-stub offers from major events so visitors and residents can browse through relevant privileges in one place. Image courtesy of HKTB
 
@@ -456,7 +510,7 @@ HK stocks climb after Politburo pledge, trade rise
 
 2026-12-08 HKT 16:59
 
-![The Shenzhen Component Index ended 168 points, or 1.59 percent, higher at 10,768 on Tuesday. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880743_1_L_20261208164144.jpg&q=75)
+![The Shenzhen Component Index ended 168 points, or 1.59 percent, higher at 10,768 on Tuesday. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880743_1_20261208164144.jpg&q=75)
 
 The Shenzhen Component Index ended 168 points, or 1.59 percent, higher at 10,768 on Tuesday. File photo: Reuters
 
@@ -474,7 +528,7 @@ Tech chief gauges cybersecurity plugs for loopholes
 
 2026-12-08 HKT 16:49
 
-![Sun Dong meets industry leaders on using AI to detect and respond to cyberattacks. Photo courtesy of Innovation, Technology and Industry Bureau’s Facebook](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880741_1_L_20261208154903.jpg&q=75)
+![Sun Dong meets industry leaders on using AI to detect and respond to cyberattacks. Photo courtesy of Innovation, Technology and Industry Bureau’s Facebook](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880741_1_20261208154903.jpg&q=75)
 
 Sun Dong meets industry leaders on using AI to detect and respond to cyberattacks. Photo courtesy of Innovation, Technology and Industry Bureau’s Facebook
 
@@ -492,7 +546,7 @@ At least 11 injured in Tseung Kwan O collision
 
 2026-12-08 HKT 16:35
 
-![An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880740_1_L_20261208154749.jpg&q=75)
+![An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880740_1_20261208154749.jpg&q=75)
 
 An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.
 
@@ -512,7 +566,7 @@ Govt approves higher bus fares
 
 2026-12-08 HKT 16:16
 
-![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880748_1_L_20261208161729.jpg&q=75)
+![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880748_1_20261208161729.jpg&q=75)
 
 The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK
 
@@ -544,7 +598,7 @@ IOMed hailed for rapid progress in first year
 
 2026-12-08 HKT 13:01
 
-![Hua Chunying says Beijing will continue to support the development of IOMed. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880713_1_L_20261208124106.jpg&q=75)
+![Hua Chunying says Beijing will continue to support the development of IOMed. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880713_1_20261208124106.jpg&q=75)
 
 Hua Chunying says Beijing will continue to support the development of IOMed. Photo: RTHK
 
@@ -578,7 +632,7 @@ China Nov exports up 30.2pc, imports surge 41.8pc
 
 2026-12-08 HKT 12:04
 
-![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_L_20261208113551.jpg&q=75)
+![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_20261208113551.jpg&q=75)
 
 The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters
 
@@ -598,7 +652,7 @@ Lee says design, innovation key to pension schemes
 
 2026-12-08 HKT 11:32
 
-![John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880700_1_L_20261208104757.jpg&q=75)
+![John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880700_1_20261208104757.jpg&q=75)
 
 John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK
 
@@ -616,7 +670,7 @@ Funding delay may affect US troop deployment
 
 2026-12-08 HKT 11:01
 
-![Reports say Pete Hegseth may be preparing to cut support to Ukraine and pull US troops from Europe. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880696_1_L_20261208103622.jpg&q=75)
+![Reports say Pete Hegseth may be preparing to cut support to Ukraine and pull US troops from Europe. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880696_1_20261208103622.jpg&q=75)
 
 Reports say Pete Hegseth may be preparing to cut support to Ukraine and pull US troops from Europe. Photo: Reuters
 
@@ -634,7 +688,7 @@ Hang Seng Index up as mainland markets open flat
 
 2026-12-08 HKT 10:44
 
-![The Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 in Hong Kong on Tuesday. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880694_1_L_20261208103819.jpg&q=75)
+![The Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 in Hong Kong on Tuesday. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880694_1_20261208103819.jpg&q=75)
 
 The Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 in Hong Kong on Tuesday. Photo: Reuters
 
@@ -654,7 +708,7 @@ Shanghai Marathon winner hails China event organisers
 
 2026-12-08 HKT 09:35
 
-![Uganda's Joshua Cheptegei crosses the finish line to win the Shanghai Marathon. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880686_1_L_20261208092610.jpg&q=75)
+![Uganda's Joshua Cheptegei crosses the finish line to win the Shanghai Marathon. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880686_1_20261208092610.jpg&q=75)
 
 Uganda's Joshua Cheptegei crosses the finish line to win the Shanghai Marathon. Photo: Reuters
 
@@ -672,7 +726,7 @@ Mum escapes prison by swapping clothes with daughter
 
 2026-12-08 HKT 07:58
 
-![Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880678_1_L_20261208075803.jpg&q=75)
+![Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880678_1_20261208075803.jpg&q=75)
 
 Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters
 
@@ -690,7 +744,7 @@ Baseball players Clase, Ortiz guilty of pitch-rigging
 
 2026-12-08 HKT 07:39
 
-![Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880676_2_L_20261208073954.jpg&q=75)
+![Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880676_2_20261208073954.jpg&q=75)
 
 Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters
 
@@ -708,7 +762,7 @@ Trump to use TikTok settlement money for giant arch
 
 2026-12-08 HKT 07:34
 
-![The proposed triumphal arch – dubbed the "Arc de Trump" – would be taller than the Arc de Triomphe and would tower over the Lincoln Memorial. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880677_1_L_20261208073450.jpg&q=75)
+![The proposed triumphal arch – dubbed the "Arc de Trump" – would be taller than the Arc de Triomphe and would tower over the Lincoln Memorial. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880677_1_20261208073450.jpg&q=75)
 
 The proposed triumphal arch – dubbed the "Arc de Trump" – would be taller than the Arc de Triomphe and would tower over the Lincoln Memorial. File photo: Reuters
 
@@ -728,7 +782,7 @@ Nigeria declared Ebola-free after no new cases
 
 2026-12-08 HKT 07:21
 
-![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880661_1_L_20261208024518.jpg&q=75)
+![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880661_1_20261208024518.jpg&q=75)
 
 It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters
 
@@ -746,7 +800,7 @@ Edited by Cecil Wong
 
 2026-12-08 HKT 07:16
 
-![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880655_1_L_20261208003801.jpg&q=75)
+![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880655_1_20261208003801.jpg&q=75)
 
 Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters
 
@@ -764,7 +818,7 @@ Gunmen attack Bolivia clinic in bid to free crime boss
 
 2026-12-08 HKT 07:12
 
-![At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880662_1_L_20261208032058.jpg&q=75)
+![At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880662_1_20261208032058.jpg&q=75)
 
 At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP
 
@@ -784,11 +838,11 @@ Teens charged over murder of Chinese chef in NY subway
 
 2026-12-08 HKT 07:02
 
-![Dozens of Chinese Americans protested outside the family court in Brooklyn, holding posters of other Asian Americans who had been attacked. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880674_1_L_20261208070227.jpg&q=75)
+![Dozens of Chinese Americans protested outside the family court in Brooklyn, holding posters of other Asian Americans who had been attacked. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880674_1_20261208070227.jpg&q=75)
 
 Dozens of Chinese Americans protested outside the family court in Brooklyn, holding posters of other Asian Americans who had been attacked. Photo: AFP
 
-![Flowers were left for Liang Jiecai on the platform at the Brooklyn subway station where he was attacked. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880674_2_L_20261208070227.jpg&q=75)
+![Flowers were left for Liang Jiecai on the platform at the Brooklyn subway station where he was attacked. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880674_2_20261208070227.jpg&q=75)
 
 Flowers were left for Liang Jiecai on the platform at the Brooklyn subway station where he was attacked. Photo: AFP
 
@@ -808,7 +862,7 @@ Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader
 
 2026-12-08 HKT 06:46
 
-![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880672_1_L_20261208064634.jpg&q=75)
+![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880672_1_20261208064634.jpg&q=75)
 
 Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP
 
@@ -828,7 +882,7 @@ Wall Street drops as AI growth worries mount
 
 2026-12-08 HKT 06:34
 
-![Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880665_1_L_20261208061229.jpg&q=75)
+![Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880665_1_20261208061229.jpg&q=75)
 
 Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters
 
@@ -848,7 +902,7 @@ Iran says four tankers on fire after hitting mines
 
 2026-12-08 HKT 06:20
 
-![In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880663_1_L_20261208043828.jpg&q=75)
+![In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880663_1_20261208043828.jpg&q=75)
 
 In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters
 
@@ -868,7 +922,7 @@ Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack 
 
 2026-12-07 HKT 22:49
 
-![Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880646_1_L_20261207224915.jpg&q=75)
+![Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880646_1_20261207224915.jpg&q=75)
 
 Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP
 
@@ -884,7 +938,7 @@ Broadway Circuit cyberattack affects 30,000 members
 
 2026-12-07 HKT 21:52
 
-![The cinema chain says its website and mobile app ticketing services are operating normally. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880642_1_L_20261207212321.jpg&q=75)
+![The cinema chain says its website and mobile app ticketing services are operating normally. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880642_1_20261207212321.jpg&q=75)
 
 The cinema chain says its website and mobile app ticketing services are operating normally. File photo: RTHK
 
@@ -902,7 +956,7 @@ Incoming HKBU head to put community trust first
 
 2026-12-07 HKT 21:17
 
-![Francis Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880640_1_L_20261207210012.jpg&q=75)
+![Francis Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880640_1_20261207210012.jpg&q=75)
 
 Francis Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU. File photo: RTHK
 
@@ -918,7 +972,7 @@ SpaceX, Tesla 'terminate discussions' on merger
 
 2026-12-07 HKT 20:57
 
-![Elon Musk has said that Tesla and SpaceX could gain from working together on AI software, chip design, robotics and space-based computing. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880638_1_L_20261207205735.jpg&q=75)
+![Elon Musk has said that Tesla and SpaceX could gain from working together on AI software, chip design, robotics and space-based computing. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880638_1_20261207205735.jpg&q=75)
 
 Elon Musk has said that Tesla and SpaceX could gain from working together on AI software, chip design, robotics and space-based computing. File photo: Reuters
 
@@ -950,7 +1004,7 @@ Police remove two cluster munition remnants
 
 2026-12-07 HKT 20:21
 
-![The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880631_1_L_20261207194534.jpg&q=75)
+![The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880631_1_20261207194534.jpg&q=75)
 
 The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK
 
@@ -1735,55 +1789,3 @@ Coventry City fans wait outside the stadium before the match as kick off is dela
 Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff were barricaded inside the club's training ground by angry supporters. United sit second bottom of the Premier League, having failed to win in their last 11 Premier League matches. Fan protests calling for a change of ownership at the 20-time English champions have escalated with the club at risk of being relegated for the first time since 1974. "Due to unforeseen circumstances, today's kick-off is delayed. Further updates will be provided as soon as possible," United said in a statement less than an hour ahead of the scheduled 1500GMT kick-off time (2300 Hong Kong time). New manager Mauricio Pochettino has lost all three of his league games in charge since replacing the sacked Michael Carrick last month. Pochettino was seen remonstrating with supporters at the gates of the club's Carrington training ground as twice his players and staff had to abort attempts to make their way to Old Trafford. United director of football Jason Wilcox and performance director Sam Erith left the club this week in the latest shake-up to try and turn around the club's fortunes. But it is more fundamental change at the top of the club that supporters are demanding. Despite fierce and persistent protests over two decades, the US-based Glazer family still hold a majority stake in the club, which Malcolm Glazer bought via a leveraged takeover in 2005, saddling United with huge debts. Any hopes that the arrival of British billionaire Jim Ratcliffe as a minority owner in 2024 would signal a new dawn have since faded. Ratcliffe, founder and chairman of industrial giant INEOS, has overseen cost-cutting measures, including widespread redundancies, and hiked up ticket prices, but the club's debt has still soared above £1.1 billion. United have not contended for the Premier League or Champions League since former manager Alex Ferguson retired in 2013. But their awful start to this season has hit a new low. Police and security personnel were in attendance at Carrington in a bid to end the impasse. "We are currently in attendance at #mufc training ground in Trafford, to assist security at the facility with an ongoing protest," Greater Manchester Police said in a statement. "Officers will be present to help facilitate the protection of the site, the right to peaceful protest, and the safety of those in the area." Coventry, who sit seven points ahead of United in the table, did arrive at Old Trafford as scheduled. (AFP)
 
 > 原文出處：[Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Marchand and Douglass shatter world records in Beijing
-
-French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
-
-Marchand and Douglass shatter world records in Beijing
-
-2026-12-05 HKT 22:12
-
-![Silver medallist Yu Zidi (left), gold medallist Jenna Forrester and bronze medallist Agostina Hein (right) celebrate on the podium in Beijing. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880446_1_L_20261205221248.jpg&q=75)
-
-Silver medallist Yu Zidi (left), gold medallist Jenna Forrester and bronze medallist Agostina Hein (right) celebrate on the podium in Beijing. Photo: AFP
-
-French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world swimming championships in Beijing on Saturday. Four-time Olympic champion Marchand destroyed the men's 400m medley world record by more than two seconds to win in a stunning 3min 52.23sec to clinch gold. The 24-year-old comfortably held off Russia's Ilia Borodin, who finished 4.38sec behind for second, and Italy's Alberto Razzetti in third. Marchand's dazzling victory, his third of the week, ended Ryan Lochte's longstanding championship record of 3min 55.5sec set in Dubai in 2010. In the women's 400m medley, Australia's Jenna Forrester held off a challenge by China's 14-year-old star Yu Zidi to win in 4min 22.36sec. The 23-year-old pulled ahead in the backstroke to finish 00.29 seconds faster than Yu, who set an Asian record and beat third-placed Agostina Hein of Argentina by just one-hundredth of a second. Douglass, 25, smashed the women's 50m freestyle world record - twice. She delivered a blistering 22.65sec in the semi-finals, shaving 0.04 seconds from her time in the qualifying heats hours earlier, which had been an all-time best. The Olympic champion later powered the United States to gold in the mixed 4x100m medley relay, anchoring the team to a 3min 24.88sec finish and a world record, lowering the mark by more than five seconds. Her team-mate Gretchen Walsh crushed the 100m butterfly with a dominant 53.20sec, edging the next best by more than a second. The whole podium had reason to celebrate. Second-placed Roos Vanotterdijk of Belgium claimed a European record with 54.46sec and China's Zhang Yufei notched an Asian record of 54.72sec in third. France's Maxime Grousset won the men's 100m fly in 47.80sec, with Hungary's Hubert Kos 0.03sec behind to take silver and Switzerland's Noe Ponti grabbing bronze. Australia's Samuel Short won gold in the men's 800m freestyle with a championship record 7min 23.18sec, edging out Ireland's Daniel Wiffen in second and Germany's Sven Schwarz in third. (AFP)
-
-> 原文出處：[Marchand and Douglass shatter world records in Beijing](https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Evening News on TV32 - Dec 5
-
-Top stories for Saturday, Dec 5, 2026 &...
-
-Evening News on TV32 - Dec 5
-
-2026-12-05 HKT 20:45
-
-- A fire inside a Fujian tunnel kills 26 people. - An accounting institute says the data of around 110-thousand members is compromised in a security breach. - Several people are killed in a militant attack in southwest Pakistan.
-
-Top stories for Saturday, Dec 5, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 5](https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Senior Citizen Card era to end as JoyYou comes of age
-
-Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
-
-Senior Citizen Card era to end as JoyYou comes of age
-
-2026-12-05 HKT 18:59
-
-![The JoyYou Card is gaining wider merchant participation with its numbers hitting 2.72 million. Photo courtesy of Octopus Hong Kong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880432_1_L_20261205180149.jpg&q=75)
-
-The JoyYou Card is gaining wider merchant participation with its numbers hitting 2.72 million. Photo courtesy of Octopus Hong Kong
-
-Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Card set to take over as proof of one's entitlements to senior concessions under a "one card for all" push. The Social Welfare Department said the last day for applications by residents aged 65 or above for the Senior Citizen Card will be January 31. First introduced in 1994 to give residents aged 65 and above proof of age for discounts, the card is being phased out as the JoyYou Card – a personalised Octopus card used for the HK$2 public transport fare concession scheme and held by 2.72 million people aged 60 and over – gains wider merchant participation. Existing Senior Citizen Card holders can keep their cards though anyone wanting a JoyYou Card – including for schemes or offers tied to the card – still needs to apply for one separately. The department said the Senior Citizen Card "no longer serves a practical purpose," adding that its functions can be merged with those of the JoyYou Card so older residents can enjoy concessions simply by presenting their JoyYou Card.
-
-> 原文出處：[Senior Citizen Card era to end as JoyYou comes of age](https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

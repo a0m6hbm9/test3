@@ -654,6 +654,7 @@ Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應
 
 訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
 
+
 > 原文出處：[總督察涉醫院醉酒行為不檢　上訴得直　官：警員不禮貌挑釁　上訴人反應可理解](https://thewitnesshk.com/%e7%b8%bd%e7%9d%a3%e5%af%9f%e6%b6%89%e9%86%ab%e9%99%a2%e9%86%89%e9%85%92%e8%a1%8c%e7%82%ba%e4%b8%8d%e6%aa%a2-%e4%b8%8a%e8%a8%b4%e5%be%97%e7%9b%b4-%e5%ae%98%e8%ad%a6%e5%93%a1%e4%b8%8d%e7%a6%ae%e8%b2%8c/)｜授權：CC BY 4.0
 
 
@@ -728,12 +729,3 @@ Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應
 
 
 ---
-## https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e5%93%80%e5%82%b7%e7%9a%84%e6%a8%a1%e6%a8%a3-%e5%b0%88%e8%a8%aa%e6%b8%af%e5%a4%a7%e8%a1%8c%e7%82%ba%e5%81%a5%e5%ba%b7%e6%95%99%e7%a0%94%e4%b8%ad/
-
-> 原文出處：[https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e5%93%80%e5%82%b7%e7%9a%84%e6%a8%a1%e6%a8%a3-%e5%b0%88%e8%a8%aa%e6%b8%af%e5%a4%a7%e8%a1%8c%e7%82%ba%e5%81%a5%e5%ba%b7%e6%95%99%e7%a0%94%e4%b8%ad/](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e5%93%80%e5%82%b7%e7%9a%84%e6%a8%a1%e6%a8%a3-%e5%b0%88%e8%a8%aa%e6%b8%af%e5%a4%a7%e8%a1%8c%e7%82%ba%e5%81%a5%e5%ba%b7%e6%95%99%e7%a0%94%e4%b8%ad/)｜授權：CC BY 4.0
-
-
----
-## https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab7%e6%a3%9a%e5%b7%a5%e8%bf%bd%e8%a8%8e%e9%80%be53%e8%90%ac%e5%85%83%e6%ac%a0%e8%96%aa-%e6%96%a5%e5%ae%8f%e6%a5%ad%e6%8b%96%e7%b3%a7%e5%8a%a3%e8%b7%a1/
-
-> 原文出處：[https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab7%e6%a3%9a%e5%b7%a5%e8%bf%bd%e8%a8%8e%e9%80%be53%e8%90%ac%e5%85%83%e6%ac%a0%e8%96%aa-%e6%96%a5%e5%ae%8f%e6%a5%ad%e6%8b%96%e7%b3%a7%e5%8a%a3%e8%b7%a1/](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab7%e6%a3%9a%e5%b7%a5%e8%bf%bd%e8%a8%8e%e9%80%be53%e8%90%ac%e5%85%83%e6%ac%a0%e8%96%aa-%e6%96%a5%e5%ae%8f%e6%a5%ad%e6%8b%96%e7%b3%a7%e5%8a%a3%e8%b7%a1/)｜授權：CC BY 4.0

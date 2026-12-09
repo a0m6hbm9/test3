@@ -178,13 +178,18 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
 def _article_link(lines):
     for line in lines:
         if ATTR_LINE_RE.match(line):
-            m = re.search(r"\(([^)]+)\)", line)
+            # 注意：標題本身可以有括號（如「SBS新聞 (2026 年 12 月 9 日)」），
+            # 要抽 markdown 連結嘅 ](...)，唔可以抽第一組括號
+            m = re.search(r"\]\(([^)]+)\)", line)
             return m.group(1).strip() if m else ""
     return ""
 
 
 def _article_has_substance(lines):
+    # 同 template _has_substance 對齊：正文文字合共 >=20 字、或有圖片。
     # lines[0] 係 ## 標題；跳過 meta 行（*...*）、空行、--- 分隔，原文出處尾註起唔計
+    texts = []
+    has_img = False
     for line in lines[1:]:
         s = line.strip()
         if not s or s == "---":
@@ -193,8 +198,11 @@ def _article_has_substance(lines):
             break
         if META_LINE_RE.match(s):
             continue
-        return True
-    return False
+        if s.startswith("!["):
+            has_img = True
+            continue
+        texts.append(s)
+    return has_img or len(" ".join(texts)) >= 20
 
 
 def _drop_bad_articles(articles):
@@ -242,6 +250,19 @@ def _drop_bad_items(raw):
         substance = len(text) >= 20 or "<img" in before_footer
         if text == "請到原文閱讀全文。":
             substance = False
+        if not substance:
+            # 對齊 template：摘要（description）有實質內容亦算有 substance
+            dm = re.search(r"<description>(.*?)</description>", block, re.S)
+            if dm:
+                d = dm.group(1).strip()
+                if d.startswith("<![CDATA["):
+                    d = d[len("<![CDATA["):]
+                    if d.endswith("]]>"):
+                        d = d[:-3]
+                    d = d.replace("]]]]><![CDATA[>", "]]>")
+                dtext = re.sub(r"<[^>]+>", " ", d.split("<hr")[0]).strip()
+                if dtext != "請到原文閱讀全文。" and len(dtext) >= 20:
+                    substance = True
         out.append(raw[pos:m.start()])
         pos = m.end()
         if not substance or (link and link in seen):

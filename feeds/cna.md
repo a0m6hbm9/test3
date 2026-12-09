@@ -38,6 +38,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[卓榮泰：選舉順利落幕是民主勝利　中共無法與台灣相比 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080265.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -78,6 +79,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[盧秀燕動向受關注　藍委：整合後確定宣布承擔重任 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080250.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -117,6 +119,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[接中選會當選證書　何欣純：做全台中市民的市長 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -162,6 +165,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[花蓮縣長選舉重新計票　2天完成111票箱查驗多項異常 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -199,6 +203,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612070266.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -239,6 +244,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[花蓮縣長選舉驗票第2天　完成59票箱查驗 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070257.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -352,6 +358,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[雲縣府運用無穿戴式感測技術  打造互動體感館 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -387,6 +394,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[日本搖滾樂團FLOW　台灣跨年首秀在高雄 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -424,6 +432,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[蕭旭岑會晤捷克國會議員　強調台海和平對全球重要性 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090185.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -459,6 +468,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[大學講座談第一島鏈國家結盟　呂秀蓮：金門是最好推手 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090184.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -497,6 +507,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台糖橋頭住宅引議　經部：4個月內解約並重新招租 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -544,6 +555,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[日本多座機場系統異常　日航、全日空安檢和登機受影響 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090181.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -586,6 +598,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[遠銀：全年EPS拚逾1元　明年總股利可望優於今年 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090180.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -623,6 +636,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[美超微：Megaspeed從未是客戶　未涉不當行為 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090179.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -668,6 +682,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[捷克跨黨派議員團訪台　林佳龍盼推動具體合作計畫 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090164.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -707,6 +722,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[民團籲政府落實新住民基本法　長照使用資格應平等 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -752,6 +768,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[藍指亂象多　移民署：查處失聯移工和非法仲介數均增 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090157.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -795,6 +812,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[數發部：Amazon Leo台明年第2季收訊　建2205站點 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090150.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -842,6 +860,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台日菲研究人員分析中國認知戰　籲民主社會團結 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090141.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -882,6 +901,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[「天馬操演」台東登場  拖式飛彈精準射擊場面震撼 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090137.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -919,6 +939,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[周春米接當選證書　全齡照顧、建設、產業升級3方向不變 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090124.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -992,6 +1013,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中國移民廚師魂斷紐約　亞裔社群再陷疫情後仇恨攻擊恐懼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090178.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1033,6 +1055,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[星馬加強空中交通連結　推新加坡吉隆坡航線彈性改簽 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090177.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1080,6 +1103,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[調查：亞洲逾95%人口公民自由受限　僅台灣、日本列「開放」 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1119,6 +1143,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[出口與投資強勁帶動　韓國第3季經濟季增1.1%優於預期 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090146.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1176,6 +1201,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[歐盟祭貿易防禦措施　為可能爆發對中貿易戰預作準備 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090132.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1217,6 +1243,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[選後離職潮再添一人　白宮通訊主任張振熙宣布卸任 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090128.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1276,6 +1303,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[雪梨會計師涉替中國情蒐　澳洲檢察總長：潛在罪行重大 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090125.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1301,6 +1329,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[沙烏地阿拉伯地標「王國塔」遭攻擊　青年運動襲擊造成13傷 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090109.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1339,6 +1368,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[鍾東錦率團赴中參訪　縣府：聚焦產業園區與農產行銷 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090144.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1382,6 +1412,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[G20前夕　傳中國秘密審判華裔地震學家陳友麟 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090172.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1415,6 +1446,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[國台辦批沈伯洋　陸委會：惡意操作謠言 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090145.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1452,6 +1484,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[張國清空降接掌上海　分析：以副總理身分鎮住當地官場 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090140.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1487,6 +1520,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[張國清兼任上海市委書記首日　瞻仰中共一大會址 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090136.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1527,6 +1561,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[中國公民梁傑財紐約遇襲身亡　人民日報籲不分國籍免於暴力侵害 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090107.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1570,6 +1605,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[陸委會海基會赴陸難　國台辦仍稱積極推動兩岸交流 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090099.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1612,6 +1648,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中國女在日遇襲北京促嚴懲　與留學生推人落軌案態度迥異 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090064.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1651,6 +1688,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[中國文聯作協大會　國台辦：23名台灣代表與會 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612090063.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1694,6 +1732,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中科2026營業額破兆　管理局攜手廠商樹立永續綠色園區 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090175.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1736,6 +1775,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[壽險業遭駭客入侵個資外洩　金管會促1個月內提權益保障方案 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090155.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1769,6 +1809,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[經長：核二燃料棒移出中　預計年底前提出再運轉計畫 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090138.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1810,6 +1851,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台塑化加碼推動SRF轉廢為能　解決雲林生活垃圾問題 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090122.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1849,6 +1891,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[王品尾牙席開850桌　陳正輝：年終再加碼半個月 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1904,6 +1947,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[零股與整股開盤有價差　金管會盼加速推第2階段新制 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090094.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1948,6 +1992,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[觀望Fed升息及輝達財報　台股收跌343點量縮至5395億元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090153.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1976,6 +2021,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[三大法人賣超台股354.94億元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090171.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2003,6 +2049,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[AI前景不明、聯準會決策將至　日股下跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090170.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2038,6 +2085,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[12月電子期金融期齊跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090143.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2069,6 +2117,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[12月台股期指跌410點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090142.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2109,6 +2158,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台股跌343.52點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2158,6 +2208,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台股跌343點收38633點　台積電拉尾盤收2120元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090131.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2195,6 +2246,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[美聯準會決策前夕觀望濃　台股盤中跌逾480點、塑膠股抗跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090059.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2240,6 +2292,7 @@ CIVICUS亞太地區研究員班奈狄克（Josef Benedict）表示：「亞洲�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台股早盤跌近400點　台積電最低2105元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2280,6 +2333,7 @@ Google台灣總經理林雅芳在官方部落格發文表示，從榜單上可�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[Google台灣今年度搜尋榜出爐　世足居首Gemini衝第2 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090085.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2317,6 +2371,7 @@ Google台灣總經理林雅芳在官方部落格發文表示，從榜單上可�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[防偷拍風險　澳洲新南威爾斯州2027學年起公校禁用智慧眼鏡 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2370,6 +2425,7 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2417,6 +2473,7 @@ Anthropic便認為，OpenAI的指標容易被玩弄。柯科塔伊洛更不諱�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[為緩AI發展 OpenAI、Anthropic揭各自計速指標 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612080323.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2468,6 +2525,7 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[NASA羅曼太空望遠鏡首批影像出爐　超廣角拍下宇宙全貌 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612080083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2512,6 +2570,7 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612083001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2549,6 +2608,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2696,6 +2756,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[新北蘆社大橋可行性研究過關　估116年底完成規劃 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090161.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2738,6 +2799,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[國家永續獎49單位獲獎　卓揆：台灣最好的時代 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090173.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2769,6 +2831,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台鐵死傷事故影響　富岡至楊梅間暫時單線雙向行車 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2805,6 +2868,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[竹市5組搜救犬搭檔通過國際評量　3犬年底退役 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090159.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2846,6 +2910,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[畜試所打造智慧羊舍　史瓦帝尼派員來台受訓 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090158.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2882,6 +2947,7 @@ NASA邀請民眾上網，申請認領羅曼太空望遠鏡首批影像的一個�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[計程車第三人責任險傷害保障額度　主約、附加超額險擬可併計 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090151.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2917,6 +2983,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[國中科學奧林匹亞競賽　台學子獲6金國際排第2 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090149.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2960,6 +3027,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台北車站公告禁坐躺臥　勸導不聽由鐵警驅離 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090148.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2995,6 +3063,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[托育機構評鑑造假將重評但仍可收托　涉兒虐除外 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612090147.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3036,6 +3105,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[高雄男赴上海動醫美手術躲教召未請　判刑3月 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090139.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3073,6 +3143,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[交保裁定撤銷重開羈押庭  詐騙案主嫌未到案中院拘提 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090169.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3114,6 +3185,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[松山油漆廠股份借名登記案　國民黨部分勝訴確定 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090129.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3149,6 +3221,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[嘉義市119專線無效通話占2成　謊報最高罰5萬元 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090127.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3196,6 +3269,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[花蓮搜救犬Wilson死亡案遭爆上級施壓  消防局長否認 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090120.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3231,6 +3305,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[謝典霖聲請戒護赴議會宣誓就職　彰化地院：已收到、處理中 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3276,6 +3351,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[吳銘漢夫婦命案民事求償　更二審蘇建和3人免賠 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3309,6 +3385,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[國1楠梓交流道施工疑挖出人骨、古銅錢　警封鎖現場 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090112.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3352,6 +3429,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[3子女吸二手毒煙幼嬰嗆奶亡　雄檢起訴吸毒父母 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612090098.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3389,6 +3467,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[婦幼警察隊動線遭質疑　新北警：隱私無曝光疑慮 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090176.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3432,6 +3511,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中山大學半導體學院進駐棧六庫　陳其邁：人才是產業關鍵 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3468,6 +3548,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[竹縣竹東綜合行政中心獲建築金獎　估117年底完工 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090163.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3503,6 +3584,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台南永康二王市地重劃動土　原公墓區將現不同風貌 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090162.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3542,6 +3624,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[高雄眷村舉辦耶誕活動　岡山醒村12公尺巨型耶誕樹亮相 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090154.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3577,6 +3660,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[谷立言訪侯友宜互動密切　贈「友誼長存」外套 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090130.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3615,6 +3699,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[完善偏鄉住宿式長照服務　花醫豐濱分院提供30床位 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612090126.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3674,6 +3759,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台裔歌手史逸欣用音符譜出氣候行動  盼將力量帶回台灣 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612090160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3716,6 +3802,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中興國際工藝村開幕　李遠盼10年後台灣成為工藝島 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612090134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3755,6 +3842,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[第2屆青漫獎揭曉 高雄鳳新高中學生、陳安璐奪金獎 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612090104.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3837,6 +3925,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[李屏賓赴倫敦台灣電影季　談成功關鍵是願意冒險、追求真實就能動人
 【專訪】 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612090039.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3876,6 +3965,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[【文化普拉斯】從「父後七日」到「再生」　劉梓潔寫作20年奪金典獎年度大獎 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612085004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3911,6 +4001,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[文策院傳霸凌申訴　已組第三方小組調查 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612080114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3952,6 +4043,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[客委會委託顏名秀「山線尋客」　老山歌與平埔歌謠共樂 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612080030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3991,6 +4083,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[水墨藝術教育暨黃光男特展　國際研討會12日登場 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070281.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -4040,6 +4133,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[挑戰4小時現代曲目  許珊綺奪法國奧爾良鋼琴大賽季軍 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070277.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -4082,6 +4176,7 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[溫班亞馬獨拿35分　馬刺擊敗灰熊再闖NBA盃決賽 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -4117,5 +4212,6 @@ IJSO是針對16歲學生舉辦的國際競賽，整合數學、物理、化學�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[周天成逆轉頭號種子波波夫　BWF年終賽首戰奪勝 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612090156.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

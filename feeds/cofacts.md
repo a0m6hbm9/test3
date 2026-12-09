@@ -130,16 +130,6 @@ https://youtu.be/k86qI84Gx34?feature=shared
 
 
 ---
-## 師姐吉祥
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-師姐吉祥
-
-> 原文出處：[師姐吉祥](https://cofacts.tw/article/3pvj24n21o7uk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## https://www.tw-sweetss.vip/index.html
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -219,16 +209,6 @@ ARTISTS
 SHIP
 
 > 原文出處：[台灣公司網](https://cofacts.tw/article/SzkQWaIBEY7yIwhpMXfS)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 快檢查LINE！
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-快檢查LINE！
-
-> 原文出處：[快檢查LINE！](https://cofacts.tw/article/1u10hh8sqhvaj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -339,16 +319,6 @@ https://youtube.com/shorts/rYcR1_Ee-Pw?si=asVeptnOgBT1-QmK
 團長也是賺商品中間的價差，記事本裡面商品的配額價，都是團長給我們的，等於說他有從中賺一手，至於我的部分是領助理的薪水+紅利，像我指導的團員有參加配售並且每天穩定選擇商品給團長賣的話，我都可以從中獲得助理專屬的紅利分成
 
 > 原文出處：[團長也是賺商品中間的價差，記事本裡面商品的配額價，都是團長給我們的，等於說他有從中賺一手，至於我的部分是領助理的薪水+紅利，像我指導的團員有參加配售並且每天穩定…](https://cofacts.tw/article/20q44royjzmk1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## เงินไม่เค้า
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-เงินไม่เค้า
-
-> 原文出處：[เงินไม่เค้า](https://cofacts.tw/article/1yjj0hasl8972)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1114,36 +1084,6 @@ https://www.facebook.com/reel/1794971448473503/?mibextid=ZZyLBr
 
 
 ---
-## 現在幫您註冊財力證明的平台
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-現在幫您註冊財力證明的平台
-
-> 原文出處：[現在幫您註冊財力證明的平台](https://cofacts.tw/article/853n4o8lvwon)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 好的了解
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-好的了解
-
-> 原文出處：[好的了解](https://cofacts.tw/article/eg6bd39nr4a9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 你富邦有外幣賬戶嗎這邊了解下
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-你富邦有外幣賬戶嗎這邊了解下
-
-> 原文出處：[你富邦有外幣賬戶嗎這邊了解下](https://cofacts.tw/article/2rhvrbjmen5ao)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 系統通知：您尚未領取【LV鑰匙零錢包】抽獎券！活動於月底失效，逾期不補！至遠傳來電答鈴申辦抽 fetrbt.net/VNznl O1920
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1174,26 +1114,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 3:38
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-3:38
-
-> 原文出處：[3:38](https://cofacts.tw/article/XzmXVKIBEY7yIwhpoG5D)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 尤其水悅灣社區怎麼可能跟我有關係！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-尤其水悅灣社區怎麼可能跟我有關係！
-
-> 原文出處：[尤其水悅灣社區怎麼可能跟我有關係！](https://cofacts.tw/article/14gfnzxwo3lml)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 助理提醒我這樣加錯賴會被當成詐騙集團，是真的？
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1201,46 +1121,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 助理提醒我這樣加錯賴會被當成詐騙集團，是真的？
 
 > 原文出處：[助理提醒我這樣加錯賴會被當成詐騙集團，是真的？](https://cofacts.tw/article/35nn7t987pm6q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我就想確診件事
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-我就想確診件事
-
-> 原文出處：[我就想確診件事](https://cofacts.tw/article/3t6hfrp21ivqd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 還真被他說中了
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-還真被他說中了
-
-> 原文出處：[還真被他說中了](https://cofacts.tw/article/gxs6161ofqxp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 沒錯
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-沒錯
-
-> 原文出處：[沒錯](https://cofacts.tw/article/ics6rfo6gbdj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 應該我比你大
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-應該我比你大
-
-> 原文出處：[應該我比你大](https://cofacts.tw/article/yzmquppa4mj1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1264,16 +1144,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 我是70年次的巨蟹
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-我是70年次的巨蟹
-
-> 原文出處：[我是70年次的巨蟹](https://cofacts.tw/article/220o9tu0yk5b3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1281,96 +1151,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
 
 > 原文出處：[哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！](https://cofacts.tw/article/wvvy03i48r7i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 哈哈哈！怎麼可能❗️
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-哈哈哈！怎麼可能❗️
-
-> 原文出處：[哈哈哈！怎麼可能❗️](https://cofacts.tw/article/32rknsh3h5fxj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 自娛自樂下也不錯哈哈
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-自娛自樂下也不錯哈哈
-
-> 原文出處：[自娛自樂下也不錯哈哈](https://cofacts.tw/article/y8aaodk340ov)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 妳應該比我小很多
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-妳應該比我小很多
-
-> 原文出處：[妳應該比我小很多](https://cofacts.tw/article/1w25ga0fatbda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 周日好
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-周日好
-
-> 原文出處：[周日好](https://cofacts.tw/article/1i422w70tidgq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 是妳本人？
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-是妳本人？
-
-> 原文出處：[是妳本人？](https://cofacts.tw/article/3apfdvxid7yfs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 照片感覺有點像AI的
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-照片感覺有點像AI的
-
-> 原文出處：[照片感覺有點像AI的](https://cofacts.tw/article/29hj93o4hxl2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 剛無聊點開妳頭貼看了下
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-剛無聊點開妳頭貼看了下
-
-> 原文出處：[剛無聊點開妳頭貼看了下](https://cofacts.tw/article/11269fa5pjqbq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 哈哈哈😄沒有這麼嚴重啦！拜👋
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-哈哈哈😄沒有這麼嚴重啦！拜👋
-
-> 原文出處：[哈哈哈😄沒有這麼嚴重啦！拜👋](https://cofacts.tw/article/2u9uwruds8rpm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 太尷尬了，美女拜拜
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-太尷尬了，美女拜拜
-
-> 原文出處：[太尷尬了，美女拜拜](https://cofacts.tw/article/2nmwx4v6n9cbu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1384,126 +1164,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 抱歉打擾
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-抱歉打擾
-
-> 原文出處：[抱歉打擾](https://cofacts.tw/article/1wknblxa4wcom)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 好吧，可能管理員大哥出錯了
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-好吧，可能管理員大哥出錯了
-
-> 原文出處：[好吧，可能管理員大哥出錯了](https://cofacts.tw/article/22cc3yyu6l1o7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 不好意思！不是
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-不好意思！不是
-
-> 原文出處：[不好意思！不是](https://cofacts.tw/article/g310lso6g0mc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 想好去哪裡玩了嗎
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-想好去哪裡玩了嗎
-
-> 原文出處：[想好去哪裡玩了嗎](https://cofacts.tw/article/1t0gnn476gh16)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 加了后傳條信息給我才能看到妳
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-加了后傳條信息給我才能看到妳
-
-> 原文出處：[加了后傳條信息給我才能看到妳](https://cofacts.tw/article/34u2siwz49n8v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 小妹加下哥的私人號
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-小妹加下哥的私人號
-
-> 原文出處：[小妹加下哥的私人號](https://cofacts.tw/article/3biwe8ghfx2uy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 不太容易接受沒有感情的女生跟自己靠太近
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-不太容易接受沒有感情的女生跟自己靠太近
-
-> 原文出處：[不太容易接受沒有感情的女生跟自己靠太近](https://cofacts.tw/article/1ap75bju1egix)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 明天休假嗎
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-明天休假嗎
-
-> 原文出處：[明天休假嗎](https://cofacts.tw/article/1x0nk58hyvawq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 回去了也方便隨時聯絡
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-回去了也方便隨時聯絡
-
-> 原文出處：[回去了也方便隨時聯絡](https://cofacts.tw/article/34cxlotevwplp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 不聊這些不開心的事
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-不聊這些不開心的事
-
-> 原文出處：[不聊這些不開心的事](https://cofacts.tw/article/clrxgeqs67aw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 能理解妳的這種狀態
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-能理解妳的這種狀態
-
-> 原文出處：[能理解妳的這種狀態](https://cofacts.tw/article/3lb9eyk64483y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 有個過程的
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-有個過程的
-
-> 原文出處：[有個過程的](https://cofacts.tw/article/1e3s5kp08vyu1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 她們有提醒的責任，但不能以此就可以侵犯隱私不是嗎
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1514,20 +1174,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 太太離開我整整4年才走出來
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-太太離開我整整4年才走出來
-
-> 原文出處：[太太離開我整整4年才走出來](https://cofacts.tw/article/3qgn234oo6jbn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 不過現在本來就是越來越嚴格是沒錯
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-不過現在本來就是越來越嚴格是沒錯
-
-> 原文出處：[不過現在本來就是越來越嚴格是沒錯](https://cofacts.tw/article/3894u9h3dnr6w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

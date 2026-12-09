@@ -400,7 +400,7 @@ Latest Tab Most Popular Tab
 ---
 ## 联合国水大会：筹集430亿美元保障全球水安全
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-12/09.12_ams_12_0.jpg)
+![圖片](https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/09.12_ams_12_0.jpg)
 
 联合国水大会：筹集430亿美元保障全球水安全
 

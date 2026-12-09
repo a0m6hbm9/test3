@@ -1,12 +1,6 @@
 ## 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作
 
@@ -68,8 +62,6 @@ Wednesday, 9 December 2026
 
 亚历山大·卢卡申科祝愿萨米娅·苏卢胡·哈桑身体健康、幸福，并祝愿坦桑尼亚居民和平与幸福。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796795932_49895_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
@@ -85,8 +77,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724686_49864_medium.jpg&q=75)
 
 卢卡申科：白罗斯愿推动加强全球水资源合作
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -106,23 +96,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作](https://chn.belta.by/president/view/-49896-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 卢卡申科祝贺共和国临床医学中心建院95周年
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 卢卡申科祝贺共和国临床医学中心建院95周年
 
@@ -184,8 +164,6 @@ Wednesday, 9 December 2026
 
 亚历山大·卢卡申科祝愿医学中心工作人员身体健康、幸福安康、取得新的职业高度，并实现造福祖国白俄罗斯的既定目标。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796729151_49876_medium.jpg&q=75)
@@ -203,8 +181,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796723873_49863_medium.jpg&q=75)
 
 卢卡申科指出水资源领域存在严峻挑战并列举具体事实
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -224,23 +200,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[卢卡申科祝贺共和国临床医学中心建院95周年](https://chn.belta.by/president/view/95-49895-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 卢卡申科祝贺共和国临床医学中心建院95周年
 
@@ -304,8 +270,6 @@ Wednesday, 9 December 2026
 
 工业部副部长列昂尼德·雷日科夫斯基则指出，今天白中企业产业协作在各方向有效发展，从采购设备到建立新的联合生产。机械制造行业发动机、变速箱、液压设备生产项目成功发展。他强调：“在现代条件下，国际工业合作需要稳定的伙伴关系、知识交流和共同研发未来技术。把中国企业技术产品的质量与我们的生产可能性结合起来，我们大幅提升了在现代工业产品领域的能力，并有兴趣进一步扩大。我们愿讨论发展合作链条新的互利方向。我相信，汇聚两国潜力将能够继续找到务实解决方案、创造抢手产品。”
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_medium.jpg&q=75)
@@ -317,8 +281,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -340,23 +302,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -420,22 +372,6 @@ Wednesday, 9 December 2026
 
 另一个重要问题是对设备和技术投资，因而也是培养高素质人才。米哈伊尔·米亚斯尼科维奇强调工程劳动的意义，呼吁更加重视高校教学工作的声望。他认为，国家需要不仅能够掌握现代技术、而且能够创造技术的专家。这位国家活动家在谈到强大师资队伍的作用时说：“只有人格才能塑造人格。”
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -456,23 +392,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范](https://chn.belta.by/society/view/-49892-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -534,8 +460,6 @@ Wednesday, 9 December 2026
 
 各国外交部门负责人讨论了地区和全球问题、增加贸易额的前景以及即将进行的高层和高级别访问日程。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
@@ -553,8 +477,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796655377_49848_medium.jpg&q=75)
 
 雷任科夫披露卢卡申科访问阿联酋的谈判议程细节
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -576,23 +498,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤](https://chn.belta.by/politics/view/-49894-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 白俄工商会期待白中互派商务代表团数量进一步增长
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 卢卡申科祝贺共和国临床医学中心建院95周年
 
@@ -658,8 +570,6 @@ Wednesday, 9 December 2026
 
 在展览活动方面，最近的重要活动是在上海举行的展览会，白俄罗斯设有三个展馆，参观者可以了解白俄罗斯民族美食和民间团体表演。叶莲娜·马利诺夫斯卡娅最后说：“我们每年都为展览活动发展作贡献，邀请中国同事参加在白俄罗斯举办的所有展览。我们自己也会参加，明年将继续这一做法。”
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796749358_49890_medium.jpg&q=75)
@@ -671,8 +581,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -694,29 +602,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/100-49890-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/100-49890-2026/](https://chn.belta.by/economics/view/100-49890-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -812,22 +704,6 @@ Wednesday, 9 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6104_result.jpg&q=75)
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -848,23 +724,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 白俄罗斯与蒙古商定制定医疗卫生合作协议
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -924,22 +790,6 @@ Wednesday, 9 December 2026
 
 双方商定研究于2027年缔结医疗卫生和保健领域单独跨部门合作协议。外交部门新闻处指出：“双方还审议了合作前景方向，包括了解两国相关医疗机构能力、增加白俄罗斯药品在蒙古的供应并简化认证程序、在白俄罗斯医科大学培养蒙古学生。”
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -960,23 +810,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[白俄罗斯与蒙古商定制定医疗卫生合作协议](https://chn.belta.by/society/view/-49888-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -1052,8 +892,6 @@ Wednesday, 9 December 2026
 
 论坛倡议方为白俄罗斯工商会戈梅利分会，州执行委员会和市执行委员会提供支持。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
@@ -1065,8 +903,6 @@ Wednesday, 9 December 2026
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796728846_49875_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796727912_49874_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -1088,35 +924,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势](https://chn.belta.by/economics/view/-49887-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49886-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49886-2026/](https://chn.belta.by/politics/view/-49886-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49885-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49885-2026/](https://chn.belta.by/society/view/-49885-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 心理学家解释为何无限刷屏助长恐惧？
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -1190,22 +1004,6 @@ Wednesday, 9 December 2026
 
 答：有研究表明，看恐怖片尤其僵尸末日题材的人，在新冠疫情期间感觉更平静。他们知道该做什么，储备罐头、水。电影在这个意义上不会造成那么大伤害，因为我们都明白那是艺术作品。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -1226,23 +1024,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[心理学家解释为何无限刷屏助长恐惧？](https://chn.belta.by/society/view/-49884-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 家长应何时首次带孩子看正畸医生？
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -1312,22 +1100,6 @@ Wednesday, 9 December 2026
 
 答：不正确咬合首先影响人咀嚼变差，从而吞下未加工食物，胃肠道负担加重，做不属于它的事。此外，呼吸功能受损，人呼吸变差，因为舌头后位使呼吸道变窄。不正确咬合可能引起打鼾甚至呼吸暂停。例如，当人有反颌或其他类型咬合时，会影响身体在空间中的位置和姿态。当然还有美观。人笑得不自信，看到自己有美学缺陷时感觉不够好、不够幸福。
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796737562_49882_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -1348,29 +1120,13 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[家长应何时首次带孩子看正畸医生？](https://chn.belta.by/society/view/-49883-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49882-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49882-2026/](https://chn.belta.by/society/view/-49882-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 伊帕托夫：代际传承是维系认同、保障国家稳定的机制
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
 Wednesday, 9 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 从贸易走向联合高技术生产：白中合作走过怎样的历程
 
@@ -1442,22 +1198,6 @@ Wednesday, 9 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1947_1-1-2.JPG&q=75)
 
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796751425_49892_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
-
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
 noindex /noindex /noindex
@@ -1478,158 +1218,7 @@ noindex /noindex /noindex
 
 谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
 > 原文出處：[伊帕托夫：代际传承是维系认同、保障国家稳定的机制](https://chn.belta.by/society/view/-49881-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
-## https://chn.belta.by/economics/view/-49879-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49879-2026/](https://chn.belta.by/economics/view/-49879-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49877-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49877-2026/](https://chn.belta.by/politics/view/-49877-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49875-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49875-2026/](https://chn.belta.by/economics/view/-49875-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49878-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49878-2026/](https://chn.belta.by/president/view/-49878-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/2027gdp-49874-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/2027gdp-49874-2026/](https://chn.belta.by/economics/view/2027gdp-49874-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49873-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49873-2026/](https://chn.belta.by/economics/view/-49873-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49876-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49876-2026/](https://chn.belta.by/president/view/-49876-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49872-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49872-2026/](https://chn.belta.by/society/view/-49872-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/120-49871-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/120-49871-2026/](https://chn.belta.by/economics/view/120-49871-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/80-49869-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/80-49869-2026/](https://chn.belta.by/society/view/80-49869-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49868-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49868-2026/](https://chn.belta.by/society/view/-49868-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49867-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49867-2026/](https://chn.belta.by/economics/view/-49867-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49870-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49870-2026/](https://chn.belta.by/president/view/-49870-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49865-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49865-2026/](https://chn.belta.by/economics/view/-49865-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49861-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49861-2026/](https://chn.belta.by/society/view/-49861-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49864-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49864-2026/](https://chn.belta.by/president/view/-49864-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/35-49856-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/35-49856-2026/](https://chn.belta.by/society/view/35-49856-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49826-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49826-2026/](https://chn.belta.by/politics/view/-49826-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49831-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49831-2026/](https://chn.belta.by/society/view/-49831-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/-49833-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/-49833-2026/](https://chn.belta.by/politics/view/-49833-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49846-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49846-2026/](https://chn.belta.by/economics/view/-49846-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/president/view/-49810-2026/
-
-> 原文出處：[https://chn.belta.by/president/view/-49810-2026/](https://chn.belta.by/president/view/-49810-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49816-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49816-2026/](https://chn.belta.by/society/view/-49816-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49819-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49819-2026/](https://chn.belta.by/society/view/-49819-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/politics/view/71-49804-2026/
-
-> 原文出處：[https://chn.belta.by/politics/view/71-49804-2026/](https://chn.belta.by/politics/view/71-49804-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有

@@ -46,6 +46,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[投訴警察｜首 11 個月接 125 項嚴重指控　監警會年報指證明屬實指控升三成](https://thecollectivehk.com/%e6%8a%95%e8%a8%b4%e8%ad%a6%e5%af%9f%ef%bd%9c%e9%a6%96-11-%e5%80%8b%e6%9c%88%e6%8e%a5-125-%e9%a0%85%e5%9a%b4%e9%87%8d%e6%8c%87%e6%8e%a7%e3%80%80%e7%9b%a3%e8%ad%a6%e6%9c%83%e5%b9%b4%e5%a0%b1%e6%8c%87/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -125,6 +126,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑業主大會｜最後會議　不滿合安無溝通　業主持票離場　已售業權街坊被拒入場　懷疑偷拍男被警帶走](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83%ef%bd%9c37-%e6%88%b6%e5%87%ba%e5%b8%ad%e3%80%80%e9%97%9c%e6%b3%a8%e5%b1%8b%e8%8b%91%e9%80%80%e6%ac%be%e3%80%80%e5%b7%b2%e5%94%ae/)｜授權：CC BY（見官方版權聲明）
 
@@ -302,6 +304,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜懷孕六周遇火災　顛簸間誕下女嬰　新手父母　會告訴孩子舊居曾歷火災](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%87%b7%e5%ad%95%e5%85%ad%e5%91%a8%e9%81%87%e7%81%ab%e7%81%bd%e3%80%80%e9%a1%9b%e7%b0%b8%e9%96%93%e8%aa%95%e4%b8%8b%e5%a5%b3/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -356,6 +359,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[大雪最低氣温 25.5 度　再破 12 月最高温記錄](https://thecollectivehk.com/%e5%a4%a7%e9%9b%aa%e6%9c%80%e4%bd%8e%e6%b0%a3%e6%b8%a9-25-5-%e5%ba%a6%e3%80%80%e5%86%8d%e7%a0%b4-12-%e6%9c%88%e6%9c%80%e9%ab%98%e6%b8%a9%e8%a8%98%e9%8c%84/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -394,6 +398,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[這一個月，香港有什麼私隱被外洩？　最少 28 機構「失守」　累計逾 400 萬人次受影響](https://thecollectivehk.com/%e9%80%99%e4%b8%80%e5%80%8b%e6%9c%88%ef%bc%8c%e9%a6%99%e6%b8%af%e6%9c%89%e4%bb%80%e9%ba%bc%e7%a7%81%e9%9a%b1%e8%a2%ab%e5%a4%96%e6%b4%a9%ef%bc%9f%e3%80%80%e6%9c%80%e5%b0%91-28-%e6%a9%9f%e6%a7%8b/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -429,6 +434,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[圖輯｜香港保衛戰　加拿大陣亡將士追思](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e9%a6%99%e6%b8%af%e4%bf%9d%e8%a1%9b%e6%88%b0%e3%80%80%e5%8a%a0%e6%8b%bf%e5%a4%a7%e9%99%a3%e4%ba%a1%e5%b0%87%e5%a3%ab%e8%bf%bd%e6%80%9d-2/)｜授權：CC BY（見官方版權聲明）
 
@@ -477,6 +483,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png)
+
 
 > 原文出處：[圖輯｜香港保衛戰　加拿大陣亡將士追思](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e9%a6%99%e6%b8%af%e4%bf%9d%e8%a1%9b%e6%88%b0%e3%80%80%e5%8a%a0%e6%8b%bf%e5%a4%a7%e9%99%a3%e4%ba%a1%e5%b0%87%e5%a3%ab%e8%bf%bd%e6%80%9d/)｜授權：CC BY（見官方版權聲明）
 
@@ -540,6 +547,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[圖輯｜寄往天堂的信](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%af%84%e5%be%80%e5%a4%a9%e5%a0%82%e7%9a%84%e4%bf%a1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -590,6 +598,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[圖輯｜青山醫院開放日](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e9%9d%92%e5%b1%b1%e9%86%ab%e9%99%a2%e9%96%8b%e6%94%be%e6%97%a5/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -624,6 +633,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75)
 
+
 > 原文出處：[突發．大埔困𨋢｜通往廣福休憩處天橋困𨋢　龍舟隊 12 大隻佬被困　獲救後多謝消防員](https://thecollectivehk.com/%e7%aa%81%e7%99%bc%ef%bc%8e%e5%a4%a7%e5%9f%94%e5%9b%b0%f0%a8%8b%a2%ef%bd%9c%e9%80%9a%e5%be%80%e5%bb%a3%e7%a6%8f%e4%bc%91%e6%86%a9%e8%99%95%e5%a4%a9%e6%a9%8b%e5%9b%b0%f0%a8%8b%a2%e3%80%80%e9%be%8d/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -639,6 +649,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[聚焦．Podcast｜35 分鐘回顧　悼宏福苑後續　食環蛇王　蔡天鳳案裁決　台灣九合一選舉](https://thecollectivehk.com/%e8%81%9a%e7%84%a6%ef%bc%8epodcast%ef%bd%9c35-%e5%88%86%e9%90%98%e5%9b%9e%e9%a1%a7%e3%80%80%e6%82%bc%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%be%8c%e7%ba%8c%e3%80%80%e9%a3%9f%e7%92%b0%e8%9b%87%e7%8e%8b%e3%80%80/)｜授權：CC BY（見官方版權聲明）
 
@@ -722,6 +733,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[蔡天鳳案｜罪成一刻　家屬席傳出”Yes”　家人痛哭　掌聲相送主控團隊　證物曝光](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88%ef%bd%9c%e7%bd%aa%e6%88%90%e4%b8%80%e5%88%bb%e3%80%80%e5%ae%b6%e5%b1%ac%e5%b8%ad%e5%82%b3%e5%87%bayes%e3%80%80%e5%ae%b6%e4%ba%ba%e7%97%9b/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -737,6 +749,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑火災一年｜花海、名字與寄往天堂的信](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e7%81%ab%e7%81%bd%e4%b8%80%e5%b9%b4%ef%bd%9c%e8%8a%b1%e6%b5%b7%e3%80%81%e5%90%8d%e5%ad%97%e8%88%87%e5%af%84%e5%be%80%e5%a4%a9%e5%a0%82%e7%9a%84%e4%bf%a1/)｜授權：CC BY（見官方版權聲明）
 
@@ -846,6 +859,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[蔡天鳳案｜鄺家三父子謀殺罪成囚終身　官斥是殘殺　譚方駿：罪有應得　張燕花：女兒沉冤得雪](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88%ef%bc%8e%e7%ac%ac-51-%e6%97%a5%ef%bd%9c%e9%99%aa%e5%af%a9%e5%9c%98%e5%95%8f%e8%ac%80%e5%8a%83%e5%8f%af%e5%90%a6%e5%8f%aa%e6%b6%89%e5%85%a9%e8%a2%ab%e5%91%8a/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -867,6 +881,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[國家憲法日｜保安局指「潛逃」人士聯繫本地網絡企圖「以災亂港」](https://thecollectivehk.com/%e5%9c%8b%e5%ae%b6%e6%86%b2%e6%b3%95%e6%97%a5%ef%bd%9c%e4%bf%9d%e5%ae%89%e5%b1%80%e6%8c%87%e3%80%8c%e6%bd%9b%e9%80%83%e3%80%8d%e4%ba%ba%e5%a3%ab%e8%81%af%e7%b9%ab%e6%9c%ac%e5%9c%b0%e7%b6%b2%e7%b5%a1/)｜授權：CC BY（見官方版權聲明）
 
@@ -927,6 +942,7 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[黃之鋒上訴｜串謀勾結外國勢力罪被判囚十年　黃之鋒就刑期提上訴](https://thecollectivehk.com/%e9%bb%83%e4%b9%8b%e9%8b%92%e4%b8%8a%e8%a8%b4%ef%bd%9c%e4%b8%b2%e8%ac%80%e5%8b%be%e7%b5%90%e5%a4%96%e5%9c%8b%e5%8b%a2%e5%8a%9b%e7%bd%aa%e8%a2%ab%e5%88%a4%e5%9b%9a%e5%8d%81%e5%b9%b4%e3%80%80%e9%bb%83/)｜授權：CC BY（見官方版權聲明）
 
@@ -1188,6 +1204,7 @@ Sylvia 續說：「168位走咗嘅人，佢哋嘅家屬、佢哋嘅朋友點原�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜痛失家園　舊友罹難　情緒病來襲　她的憂傷與不原諒](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%a5%b9%e7%9a%84%e6%86%82%e5%82%b7%e8%88%87%e4%b8%8d%e5%8e%9f%e8%ab%92%e3%80%80%e7%97%9b%e5%a4%b1%e8%88%8a%e5%8f%8b%e5%92%8c/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1268,6 +1285,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[同志歷史文化展｜書寫香港同性戀者逾百年崎嶇路 　記女同志地下撲朔　男同志走過污名](https://thecollectivehk.com/%e5%90%8c%e5%bf%97%e6%ad%b7%e5%8f%b2%e6%96%87%e5%8c%96%e5%b1%95%ef%bd%9c%e6%9b%b8%e5%af%ab%e9%a6%99%e6%b8%af%e5%90%8c%e6%80%a7%e8%80%85%e9%80%be%e7%99%be%e5%b9%b4%e6%88%80%e5%b4%8e%e5%b6%87%e8%b7%af/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1337,6 +1355,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[大埔林村太平清醮｜罕見「雙櫳頸龍船」巨型竹棚　正醮日筵開 1300 席齋菜](https://thecollectivehk.com/%e5%a4%a7%e5%9f%94%e6%9e%97%e6%9d%91%e5%a4%aa%e5%b9%b3%e6%b8%85%e9%86%ae%ef%bd%9c%e7%bd%95%e8%a6%8b%e3%80%8c%e9%9b%99%e6%ab%b3%e9%a0%b8%e9%be%8d%e8%88%b9%e3%80%8d%e5%b7%a8%e5%9e%8b%e7%ab%b9%e6%a3%9a/)｜授權：CC BY（見官方版權聲明）
 
@@ -1438,6 +1457,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[食環蛇王｜謝展寰曾聽聞風聲　稱食環署長「相當痛心」](https://thecollectivehk.com/%e9%a3%9f%e7%92%b0%e8%9b%87%e7%8e%8b%ef%bd%9c%e8%ac%9d%e5%b1%95%e5%af%b0%e6%8c%87%e6%b6%89%e6%ac%ba%e8%a9%90%e5%b7%b2%e5%a0%b1%e8%ad%a6%e3%80%80%e7%a8%b1%e9%a3%9f%e7%92%b0%e7%bd%b2%e9%95%b7%e3%80%8c/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1496,6 +1516,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜最早收樓街坊　獲優先第三次上樓　未獲安排遺屬質疑　配合度越高越早上樓](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%9c%80%e6%97%a9%e6%94%b6%e6%a8%93%e8%a1%97%e5%9d%8a%e3%80%80%e7%8d%b2%e5%84%aa%e5%85%88%e7%ac%ac%e4%b8%89%e6%ac%a1%e4%b8%8a/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1527,6 +1548,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[黎智英財產｜政府申充公逾 1.2 億　黎方：沒證據曾用作犯罪　律政司：屬防範　官押後裁決](https://thecollectivehk.com/%e9%bb%8e%e6%99%ba%e8%8b%b1%e8%b2%a1%e7%94%a2%ef%bd%9c%e6%94%bf%e5%ba%9c%e7%94%b3%e5%85%85%e5%85%ac%e9%80%be-1-2-%e5%84%84%e3%80%80%e9%bb%8e%e6%96%b9%ef%bc%9a%e6%b2%92%e8%ad%89%e6%93%9a%e6%9b%be/)｜授權：CC BY（見官方版權聲明）
 
@@ -1563,6 +1585,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[蔡天鳳案第 48 日｜法官引導陪審團　指案件有三版本　如認為謀殺　應考慮四問題](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88%e7%ac%ac-48-%e6%97%a5%ef%bd%9c%e6%b3%95%e5%ae%98%e5%bc%95%e5%b0%8e%e9%99%aa%e5%af%a9%e5%9c%98%e3%80%80%e6%8c%87%e6%a1%88%e4%bb%b6%e6%9c%89%e4%b8%89%e7%89%88/)｜授權：CC BY（見官方版權聲明）
 
@@ -1624,6 +1647,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[北都收地｜四代村民曾廣權離場　據悉政府已完成古洞北收地行動](https://thecollectivehk.com/%e5%8c%97%e9%83%bd%e6%94%b6%e5%9c%b0%ef%bd%9c%e5%9b%9b%e4%bb%a3%e6%9d%91%e6%b0%91%e6%9b%be%e5%bb%a3%e6%ac%8a%e9%9b%a2%e5%a0%b4%e3%80%80%e6%93%9a%e6%82%89%e6%94%bf%e5%ba%9c%e5%b7%b2%e5%ae%8c%e6%88%90/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1655,6 +1679,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜台灣港人寒風中悼念　唸 168 死者名字　冀遺屬知有人念記](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%8f%b0%e7%81%a3%e6%b8%af%e4%ba%ba%e5%af%92%e9%a2%a8%e4%b8%ad%e6%82%bc%e5%bf%b5%e3%80%80%e5%94%b8-168-%e6%ad%bb%e8%80%85/)｜授權：CC BY（見官方版權聲明）
 
@@ -1707,6 +1732,7 @@ Beel 又指鄺港傑沒有動機殺害蔡，因與她情同兄妹、亦不能從
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[蔡天鳳案．第47日｜辯方結案　鄺球、鄺港智、鄺港傑代表大律師指　三人沒殺人計劃](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88%ef%bc%8e%e7%ac%ac47%e6%97%a5%ef%bd%9c%e8%be%af%e6%96%b9%e7%b5%90%e6%a1%88%e3%80%80%e9%84%ba%e7%90%83%e3%80%81%e9%84%ba%e6%b8%af%e6%99%ba%e3%80%81%e9%84%ba%e6%b8%af/)｜授權：CC BY（見官方版權聲明）
 
@@ -1767,6 +1793,7 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜拒賣業權何小姐　連日懷疑被跟蹤　「不如你直接埋來同我講」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%8b%92%e8%b3%a3%e6%a5%ad%e6%ac%8a%e4%bd%95%e5%b0%8f%e5%a7%90%e3%80%80%e9%80%a3%e6%97%a5%e6%87%b7%e7%96%91%e8%a2%ab%e8%b7%9f/)｜授權：CC BY（見官方版權聲明）
 
@@ -1843,6 +1870,7 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[台灣九合一選舉｜沈伯洋敗選　蔣萬安連任　沈：不要放棄　蔣：可敬對手](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bd%9c%e6%b2%88%e4%bc%af%e6%b4%8b%e4%bb%a5%e7%b4%84%e4%b9%9d%e8%90%ac%e7%a5%a8%e4%b9%8b%e5%b7%ae%e6%95%97%e9%81%b8%e3%80%80%e8%94%a3/)｜授權：CC BY（見官方版權聲明）
 
@@ -1958,6 +1986,7 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[圖輯｜冬日光影](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%86%ac%e6%97%a5%e5%85%89%e5%bd%b1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2020,6 +2049,7 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[台灣九合一選舉．分析2｜地方政治版圖洗牌　22 縣市「國退民進」　藍營少三席　綠營增五席](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bc%8e%e5%88%86%e6%9e%902%ef%bd%9c%e5%9c%b0%e6%96%b9%e6%94%bf%e6%b2%bb%e7%89%88%e5%9c%96%e6%b4%97%e7%89%8c%e3%80%8022-%e7%b8%a3/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2079,6 +2109,7 @@ Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[台灣九合一選舉．分析1｜「六都」藍綠牌圖　由上屆 4:2 變  3:3](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bc%8e%e5%88%86%e6%9e%901%ef%bd%9c%e3%80%8c%e5%85%ad%e9%83%bd%e3%80%8d%e8%97%8d%e7%b6%a0%e7%89%8c%e5%9c%96%e3%80%80%e7%94%b1%e4%b8%8a/)｜授權：CC BY（見官方版權聲明）
 
@@ -2150,6 +2181,7 @@ Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[圖輯｜「洋流」下的台灣九合一選舉](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e3%80%8c%e6%b4%8b%e6%b5%81%e3%80%8d%e4%b8%8b%e7%9a%84%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2187,6 +2219,7 @@ Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜英國曼徹斯特港人辦悼念會](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e8%8b%b1%e5%9c%8b%e6%9b%bc%e5%be%b9%e6%96%af%e7%89%b9%e6%b8%af%e4%ba%ba%e8%be%a6%e6%82%bc%e5%bf%b5%e6%9c%83/)｜授權：CC BY（見官方版權聲明）
 
@@ -2372,6 +2405,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[台灣九合一選舉　台北市長之戰　「洋流」掃街](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%8f%b0%e5%8c%97%e5%b8%82%e9%81%b8%e8%88%89%e3%80%80%e3%80%8c%e6%b4%8b%e6%b5%81%e3%80%8d%e6%8e%83%e8%a1%97/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2434,6 +2468,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
 
+
 > 原文出處：[台灣九合一選舉｜國民黨台北「安可」保衛戰](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bd%9c%e5%9c%8b%e6%b0%91%e9%bb%a8%e5%8f%b0%e5%8c%97%e3%80%8c%e5%ae%89%e5%8f%af%e3%80%8d%e4%bf%9d%e8%a1%9b%e6%88%b0/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2449,6 +2484,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜夜悼　哭聲不盡　獻花者不斷](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%a4%9c%e6%82%bc%e3%80%80%e5%93%ad%e8%81%b2%e4%b8%8d%e7%9b%a1%e3%80%80%e7%8d%bb%e8%8a%b1%e8%80%85%e4%b8%8d%e6%96%b7/)｜授權：CC BY（見官方版權聲明）
 
@@ -2601,6 +2637,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png)
 
+
 > 原文出處：[台灣九合一選舉2026・前瞻｜ 一文睇清選情重點　牽動藍綠白版圖　影響 2028 總統大選佈局](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%892026%e3%83%bb%e5%89%8d%e7%9e%bb%ef%bd%9c-%e4%b8%80%e6%96%87%e7%9d%87%e6%b8%85%e9%81%b8%e6%83%85%e9%87%8d%e9%bb%9e%e3%80%80%e7%89%bd/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2616,6 +2653,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[宏福苑一年　夜悼　哭聲不盡　獻花者不斷](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e4%b8%80%e5%b9%b4%e3%80%80%e5%a4%9c%e6%82%bc%e3%80%80%e5%93%ad%e8%81%b2%e4%b8%8d%e7%9b%a1%e3%80%80%e7%8d%bb%e8%8a%b1%e8%80%85%e4%b8%8d%e6%96%b7/)｜授權：CC BY（見官方版權聲明）
 
@@ -2692,6 +2730,7 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
 
 > 原文出處：[台灣九合一選舉｜「追星」式選選工程　告別悲情牌談政策　港人首投族如何看「洋流」？](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bd%9c%e3%80%8c%e8%bf%bd%e6%98%9f%e3%80%8d%e5%bc%8f%e9%81%b8%e9%81%b8%e5%b7%a5%e7%a8%8b%e3%80%80%e5%91%8a%e5%88%a5%e6%82%b2%e6%83%85/)｜授權：CC BY（見官方版權聲明）
 

@@ -2,8 +2,6 @@
 
 *2026-12-01*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
 巴基斯坦副总理兼外交部长参议员穆罕默德·伊沙克·达尔（Senator Mohammad Ishaq Dar）周二与澳大利亚外交部长佩妮·黄（Senator Penny Wong）通电话，对澳大利亚公民肖恩·哈德森（Shane Hudson）在雷科迪克（Reko Diq）矿业项目遭受的恐怖袭击中不幸遇难，向其家属表达深切哀悼。
 
 达尔还向澳大利亚政府和人民表示慰问，并强调巴基斯坦英勇安全部队对袭击事件作出了迅速反应。他同时对来自巴基斯坦境外、针对巴基斯坦的恐怖活动表示关切。
@@ -16,33 +14,17 @@
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
 中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
 
@@ -53,8 +35,6 @@
 ## 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
 
@@ -74,22 +54,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调，此类懦弱的恐怖主义行径不会动摇巴基斯坦追求和平、稳定与经济发展的决心，尤其是在俾路支省。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
 > 原文出處：[巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全](https://chinese.app.com.pk/2026/12/08/35669/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -97,8 +61,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 ## 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二再次重申，巴基斯坦坚定不移地致力于彻底消除恐怖主义，并呼吁国际社会支持巴基斯坦打击这一威胁。他保证，将把Reko Diq恐怖袭击事件的所有实施者、协助者、教唆者及幕后支持者绳之以法。
 
@@ -120,22 +82,6 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 他呼吁国际社会支持巴基斯坦消除恐怖主义，并表示沙特阿拉伯、美国、中国、澳大利亚、南非、英国、法国、俄罗斯等多个国家已发表声明，谴责此次恐怖袭击。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
 > 原文出處：[巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法](https://chinese.app.com.pk/2026/12/08/35666/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -143,8 +89,6 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 ## 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长Shen Minjuan近日在北京会见了巴基斯坦新任驻华大使Syed Ali Asad Gilani，双方就中巴双边关系及各领域合作进行了交流。
 
@@ -162,31 +106,15 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
 中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
 
@@ -197,8 +125,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 ## 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
 
 巴通社北京12月7日电 巴基斯坦费萨拉巴德农业大学孔子学院（CI-UAF）在喀喇昆仑国际大学（KIU）设立的教学点上周举办活动，感谢中国为巴基斯坦航天员提供前往中国天宫空间站的机会。这一事件成为巴基斯坦科学领域的历史性里程碑。
 
@@ -214,22 +140,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 活动期间，一名孔子学院学生演唱了一首中文歌曲。学生们还引用《论语》中的名言，并在纸上写下感谢中国的句子，包括：“有朋自远方来，不亦乐乎？”以及“三人行，必有我师焉”，以此感谢中国帮助巴基斯坦打开太空探索的大门，并表达对中国这位良师益友的感激之情。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
 > 原文出處：[巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升](https://chinese.app.com.pk/2026/12/07/35660/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -237,8 +147,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 ## 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
 
 巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
 
@@ -252,31 +160,15 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
 中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
 
@@ -296,31 +188,15 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
 
@@ -350,30 +226,16 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
-
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
-
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
-
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
 
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 > 原文出處：[中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义](https://chinese.app.com.pk/2026/12/07/35650/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有

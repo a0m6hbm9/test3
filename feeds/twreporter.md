@@ -230,6 +230,7 @@
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌](https://www.twreporter.org/a/interview-barbara-demick)｜授權：CC BY-NC-ND 3.0 TW
 
 
@@ -1282,6 +1283,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)｜授權：CC BY-NC-ND 3.0 TW
 
 
@@ -1365,6 +1367,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1595,6 +1598,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[葉浩／政治共同體的自決責任──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（下）](https://www.twreporter.org/a/bookreview-just-and-unjust-wars-2)｜授權：CC BY-NC-ND 3.0 TW
 
 
@@ -1730,6 +1734,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[葉浩／戰爭從來不是道德真空──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（上）](https://www.twreporter.org/a/bookreview-just-and-unjust-wars-1)｜授權：CC BY-NC-ND 3.0 TW
 
