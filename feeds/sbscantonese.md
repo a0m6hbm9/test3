@@ -1,10 +1,190 @@
-## 收到公司清盤通知是否等同失業？律師分析僱員保障權益
+## SBS 晚間新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261209-sbscantonese-nightly-news/uj5cswj6i)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
+
+*2026-12-09*
+
+聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/passport-issues-09122026/essdah4yk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 黑斑、雀斑點樣去？拆解美白護膚迷思
+
+*2026-12-09*
+
+臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[黑斑、雀斑點樣去？拆解美白護膚迷思](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
+
+*2026-12-09*
+
+前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tedhui-09122026/ygg5384ei)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【派對小食之選】越式炸春卷
+
+*2026-12-09*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【派對小食之選】越式炸春卷](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-vietnamese-fried-spring-rolls/yy2r3igzw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS廣東話新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-09122026/24v7iftzb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
+
+*2026-12-09*
+
+超市巨頭 Woolworths 繼上周五發生客戶資料外洩事件後，再次受網絡攻擊，導致 Woolworths 及 Big W 網上購物和獎勵計劃服務暫停。另外，澳洲郵政證實發生客戶資料外洩事件。接連出現網絡安全事故，市民應如何保障個人資料？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-and-australia-post-websites-being-hacked-with-nearly-20-million-people-s-data-being-exposed/c353my69a)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 一夜限定 粵語流行金曲爵士新演繹
+
+*2026-12-09*
+
+這場音樂會不單是一次懷舊之旅，更希望透過不同音樂文化的融合，連結身處海外的港人，讓觀眾重新思考爵士樂與香港文化之間的共通之處，並在熟悉旋律中，重新建構記憶，思考昔日回憶如何在今天賦予新意義。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[一夜限定 粵語流行金曲爵士新演繹](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/today-in-our-memories/t08p1ysjs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+2026 年 12 月 9 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-09122026/6j2ixsrnj)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
+
+*2026-12-09*
+
+儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-09122026/q6a131l1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
+
+*2026-12-09*
+
+Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-124-talking-about-accessibility/kb49nhxkm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS 晚間新聞 (2026 年 12 月 8 日)
+
+*2026-12-08*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261208-sbscantonese-nightly-news/elak5j93o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 全球軍費開支飆升創歷史新高 百大軍火商完整排名
+
+*2026-12-08*
+
+全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[全球軍費開支飆升創歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
+
+*2026-12-08*
+
+信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【醫家等你Call】白內障手術應該何時做？
+
+*2026-12-08*
+
+白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【醫家等你Call】白內障手術應該何時做？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
+
+*2026-12-08*
+
+財長將公布年中經濟及財政展望。面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS廣東話新聞（2026 年 12 月 8 日）
+
+*2026-12-08*
+
+2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 8 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261208/c1lj8cdvm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 8 日)
+
+*2026-12-08*
+
+2026 年 12 月 8 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-08122026/l19a5h9r2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障
 
 *2026-12-07*
 
-近期全澳多間企業接連裁員，部份公司進入清盤程序。當收到公司結業或清盤通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
+早前有華文報紙發出清盤通知，引發結業猜測。當僱員收到公司相關通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[收到公司清盤通知是否等同失業？律師分析僱員保障權益](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -32,7 +212,7 @@
 
 *2026-12-07*
 
-12 月 6 日數以千計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
+12 月 6 日數以萬計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hanukkah-celebrations-return-to-bondi-beach/vsehnixij)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -815,183 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 每個人更年期前期、更年期經歷都不一樣。有實證支持資料，可以幫助你了解這人生階段，等你有信心面對。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[《Every Woman》關於更年期前期及更年期的坦誠對話](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/every-woman-an-open-conversation-about-perimenopause-and-menopause/47vbj0y8f)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標
-
-*2026-11-27*
-
-一名自稱曾任俄羅斯女特務的 Aliia Roza，近日接受媒體訪問，聲稱當年接受過「美人計」訓練。她表示要成功接近目標，關鍵並非單靠美貌，而是運用心理戰術。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/spy-honey-trap/euwafr0iy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 27 日)
-
-*2026-11-27*
-
-2026 年 11 月 27 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-27112026/h7vvyly4c)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261126-sbs-cantonese-nightly-news/hig1zqoot)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承
-
-*2026-11-26*
-
-不少人認識功夫，可能是透過香港電影中飛簷走壁的場面。對在雪梨教授功夫的謝智銓 (Angus) 而言，功夫是一種身體鍛鍊、品格修養，以及承載文化的傳統。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-kungfu-performance/a5irqq67z)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 維州選舉工黨面臨重大考驗 結果會否牽動新州政局？
-
-*2026-11-26*
-
-根據一項民調顯示，工黨在維州議會選舉中將會慘敗。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[維州選舉工黨面臨重大考驗 結果會否牽動新州政局？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/will-the-labor-party-suffer-a-landslide-defeat-in-the-upcoming-victorian-election/tyr5t6k8t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-2026 年 11 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-26112026/3ggt9x9qb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 美國擬再向14個主要貿易夥伴加徵新關稅
-
-*2026-11-26*
-
-美國總統特朗普 (Donald Trump) 宣布向 14 個主要貿易夥伴徵收新一輪關稅，包括中國、日本及歐盟在內。澳洲暫時不在新名單，但長遠影響仍有待觀察。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[美國擬再向14個主要貿易夥伴加徵新關稅](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/trump-unveils-new-section-301-tariffs-of-up-to-40-on-china-japan-and-eu-australia-spared/f7xzcfe04)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【美股看不透？】華爾街看好明年底走勢 途中會否跌入熊市？
-
-*2026-11-26*
-
-有調查指，標普 500 的 2027 年底預測中位數為 8,150 點。即使華爾街看好年底，美股仍有可能在之前先跌入熊市嗎？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【美股看不透？】華爾街看好明年底走勢 途中會否跌入熊市？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-26112026/prc1d769d)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平
-
-*2026-11-26*
-
-英國政府於今年 10 月 22 日推出「Be Ready」緊急應變宣傳活動，提醒民眾為應對惡劣天氣、停電或網絡攻擊等突發情況做好準備，建議每個家庭儲備至少 3 天的必需物資。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/uk-bno-visa-english-requirement/9jjthzwa1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-2026 年 11 月 26 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-26112026/1m46scgjg)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 25 日)
-
-*2026-11-25*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261125-sbscantonese-nightly-news/8hognvgps)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 陪審團一致裁定新州前警員兩項謀殺罪成
-
-*2026-11-25*
-
-陪審團於周三 (11 月 25 日) 對康登 (Beau Lamarre-Condon) 三項控罪，包括兩項謀殺及一項擅闖私人地方罪作出裁決。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[陪審團一致裁定新州前警員兩項謀殺罪成](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/beau-lamarre-condon-found-guilty-in-double-murder-trial/ss60dsee0)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【醫療體系負荷】報告：精神健康患者於急症室需輪候近24小時
-
-*2026-11-25*
-
-最新報告顯示，部份精神健康患者在醫院急症室的輪候時間長近 24 小時。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【醫療體系負荷】報告：精神健康患者於急症室需輪候近24小時](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-report-card-on-mental-health-patients-waiting-entire-day-in-emergency-departments/jdaifovob)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 水耕栽培與土壤耕種哪種更優勝？
-
-*2026-11-25*
-
-比較使用水培和土壤耕種的方式，哪種會令植物生長得更快、更健康？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[水耕栽培與土壤耕種哪種更優勝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-plants-can-be-grown-both-hydroponically-and-in-soil/ans5lasdd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討
-
-*2026-11-25*
-
-微軟高層向員工發出最高級別的「紅色警報」(Code Red) ，要求全面檢討系統。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/microsoft-issues-code-red-after-global-outage-exposes-system-vulnerabilities/aeswpazbn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 最新報告揭示一首府城市樓價較雪梨更難負擔
-
-*2026-11-25*
-
-一份最新報告顯示，澳洲樓價急跌，但借貸成本上升，抵銷樓價下跌帶來的購買力改善，令整體置業負擔能力只錄得輕微改善。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[最新報告揭示一首府城市樓價較雪梨更難負擔](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-report-found-fallen-house-prices-still-cannot-make-buying-a-property-more-affordable/ji7xowhai)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 25 日)
-
-*2026-11-25*
-
-2026 年 11 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-25112026/ym07lypva)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【泰式香濃滋味】炆牛肋骨配香椰飯
-
-*2026-11-25*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「泰式炆牛肋骨配香椰飯」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【泰式香濃滋味】炆牛肋骨配香椰飯](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-thai-braised-beef-ribs-coconut-rice/xi8ltkxge)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

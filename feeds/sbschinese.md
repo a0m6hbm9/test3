@@ -1,32 +1,32 @@
-## 暗網兜售Woolworths資料 黑客稱涉逾千萬客戶
+## 三個月內兩度轉態 墨爾本市議會促更改國慶日期
 
-*2026-12-07*
+*2026-12-09*
 
-超市巨頭 Woolworths 遭網絡攻擊，客戶資料發現正在暗網兜售。
+墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 的日期。維州政府批評此事不屬於地方政府的職權範圍。
 
-![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbe%2F81%2F65d215524b1a8d8ad2d00b8f2423%2Fpeople-1.png&q=75)
+![The Invasion Day rally in Redfern on January 26, 2018.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&q=75)
 
-Published 7 December 2026 3:53 pm
+Published 9 December 2026 5:26 pm
 
-Updated 4 hrs ago, 7:16 pm
+墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。不過，政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
-Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
+市議會周二 (12 月 8 日) 開會，再次就是否支持更改國慶日進行表決。在贊成和反對票數相同的情況下，市長里斯 (Nick Reece) 投下決定性一票，通過議案。
 
-被盜資料包括：姓名、住址、電郵地址、電話號碼、出生日期及 Everyday Rewards 獎賞計劃會員卡號碼。不包含信用卡、銀行戶口、密碼、購物交易紀錄或政府簽發的身份證明文件。
+里斯表示，自上次表決後，他花了很多時間和本地原住民團體會面和交流。「他們向我講述了這場辯論給他們帶來的困惑、傷害和失望。這些談話一直讓我難以忘懷。」
 
-Woolworths 表示，出於謹慎考慮，已關閉 Everyday Rewards 應用程式。顧客嘗試登入時，會被強制登出，顯示「伺服器錯誤，無法載入獎勵」訊息。
+「和解對我個人和墨爾本市均至關重要。這一點從未改變。我支持將澳洲國慶日改期，選擇一個能讓我們所有人團結在一起的日子。」
 
-澳洲廣播公司 (ABC) 報道，一位名叫 KrimCo 用戶今日 (12 月 7 日) 將上述資料在暗網掛牌出售，售價介乎 10 萬至 20 萬美元。
+本次通過議案是市政府不足三個月內第二次改變立場，引發新上任的維州政府猛烈批評。
 
-該用戶在帖文中表示，掌握 1,030 萬名客戶資訊：「澳洲總人口不足 2,800 萬，這是澳洲史上最嚴重的數據外洩事件之一。現在這些數據正在放售。」
+地方政府事務廳長馬仲佳 (Matthew Guy) 表示，國慶日的日期並不屬於地方政府的職權範圍，墨爾本市議會不應動用納稅人的金錢推動更改日期。
 
-KrimCo 是網絡犯罪市場的慣犯，之前亦曾非法出售資料。
+「我們毫不含糊地呼籲墨爾本市政府立即撤銷這項決定。維州的居民希望他們的市議會能夠專注於做好基本工作 —— 收集垃圾、維護道路和提供基本服務，同時保持市政費在可負擔範圍內。」
 
-Woolworths 發言人表示，直至澳廣就此聯絡他們，才知悉客戶資料被兜售。公司今日發聲明表示，正調查暗網上帖文，目前尚未核實數據的真確性，但不會支付任何贖金。「我們正在外部網絡安全專家支持下，繼續應對這次網絡安全事件，亦正在與相關政府部門合作。」
+他又批評此舉加劇社會撕裂。「市中心的小企業經營已經很艱難，他們希望市議會專注於吸引更多人來到這座城市，而不是鼓勵更多的對抗和分裂。」
 
-上星期，雪梨、墨爾本 SEA LIFE 水族館，及黃金海岸 Village Roadshow 主題公園等，因全球票務技術供應商 accesso 受網絡攻擊，大批遊客資訊被盜。
+反對黨領袖桑德爾 (Ellen Sandell) 則歡迎市議會的動議，批評州政府將重點放在「文化戰爭」上。「我們應該擁有一個能夠團結大家、慶祝我們熱愛這個國家的一切、讓每個人都能感受到自己是其中一份子的全國性節日。」
 
-11 月，大型旅遊社 Flight Centre 因第三方住宿預訂系統受攻擊，令資料外洩。9 月公寓式酒店 Quest Apartment Hotels 資料庫系統遭攻擊。
+「自由黨政府可以參與這場建設性的全國對話中，但相反，它上任第一周就選擇將重點放在文化戰爭上：在新聞發布會撤下了原住民和托勒斯海峽島民的旗幟，並推動撕毀全澳首份與原住民簽訂的條約。」
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -38,59 +38,35 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[暗網兜售Woolworths資料 黑客稱涉逾千萬客戶](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-customer-data-for-sale-on-dark-web-after-hack/8r89b5ifk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[三個月內兩度轉態 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
-## 艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低
+## 全澳新冠感染急升 11月確診個案增至逾9,000宗
 
-*2026-12-07*
+*2026-12-09*
 
-總理艾巴尼斯 (Anthony Albanese) 表明，角逐 2028 年聯邦大選。而最新民調顯示，工黨民望跌至本屆任期最低。
+全澳新冠病毒感染出現回升跡象。根據本星期公布數據，澳洲疾病控制中心 (Centre for Disease Control, CDC) 最新監測報告顯示，全國新冠確診個案按月急升超過五成。
 
-![Anthony Albanese wearing a suit with red and black poppy tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F15%2F43d450c44536b9c342e374c81dbe%2F20261203137616091567-original.jpg&q=75)
+![Covid-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&q=75)
 
-Published 7 December 2026 12:53 pm
+Published 9 December 2026 11:39 am
 
-艾巴尼斯星期日 (12 月 6 日) 早上接受澳洲廣播公司 ABC 時事節目《Insiders》訪問，再次確認有意留任總理。
+Updated 6 hrs ago, 1:31 pm
 
-他表示自己每天都享受這份工作，並會參加 2028 年聯邦大選。又說出任總理是莫大的榮譽，自己絕不會視為理所當然，又指有責任令澳洲變得更強大。
+澳洲疾病控制中心監測報告指出，全國新冠個案由 10 月約 6,000 宗，增至 11 月近 9,200 宗，按月多 51.3%。雖然出現明顯反彈，但與過去數年相比，整體疫情仍處於較低水平。
 
-他強調決定再次參選，是希望確保政府施政保持連貫穩定。
+全澳 2026 年至今錄得約 90,000 宗新冠病毒確診個案，較 2025 年超過 176,000 宗大幅減少。疾病控制中心表示，與近年相比，新冠確診數字在 2026 年大致維持低位及穩定。
 
-雪梨晨鋒報 (Sydney Morning Herald) 星期一報道民調顯示，聯邦工黨首選票 (primary vote) 跌至 25%，較上月下跌 3 個百份點，是本屆國會任期最低水平。
+有公共衛生專家認為，新冠確診個案按月上升超過五成，升幅相當大，提醒民眾新冠病毒成為持續在社區流行的疾病，預計未來仍出現周期性反彈，呼籲保持良好衛生習慣，包括勤洗手、人多擠迫或通風欠佳地方佩戴口罩，以及在身體不適時接受檢測。
 
-聯邦兩黨聯盟支持率升至 26%，首次領先工黨。
+報告同時顯示，75 歲或以上人士是今年受疫情影響最嚴重的年齡組別，錄得超過 20,000 宗確診個案。其次是零至 4 歲幼童，感染個案約 12,300 宗。
 
-韓珍 (Pauline Hanson) 領導的一國黨，支持率同樣是 26%
+又提到，全國今年 8 月底及上月均錄得輕微升幅，主要與新州、昆州、南澳、塔州、維州及西澳個案增加有關。有別於過往多年，今年未有出現明顯的全國冬季疫情高峰。
 
-艾巴尼斯近日面對黨內批評，有工黨議員指，內部存在「恐懼文化」，艾巴尼斯否認。
+疫苗接種方面，過去 12 個月有 7.9% 成年人接種新冠疫苗，低於 2025 年的 10.1%。各年齡組別的疫苗接種率亦有所下降，其中 75 歲或以上長者跌幅最大，由 35.5 % 跌至不足 30%。
 
-來自維州工黨右派參議員安南達拉賈 (Michelle Ananda-Rajah) 早前促請政府，在本月公布的預算更新中，大幅調整政策，應付通脹問題。她警告在艾巴尼斯領導下，聯邦工黨黨團已變得「過份順從」，情況令人憂慮。
-
-來自雪梨西區、工黨後排議員胡錫克 (Ed Husic) 亦批評黨內不斷強調紀律和團結，令部份國會議員理解為不應公開發表不同意見。
-
-艾巴尼斯星期日回應時表示，工黨會繼續專注施政，不受外界評論影響。強調每次選舉都會面對各種猜測和批評，政府會在有需要時作出調整，並形容現屆政府施政穩定、內部團結，執政以來沒有重大醜聞。
-
-對於外界猜測會否改組內閣，艾巴尼斯表示無意大幅換班。強調內閣人事變動會自然出現，個別官員會自行決定未來去向。
-
-至於政府被批評未能有效應付通脹和生活開支上升，艾巴尼斯表示，政府難以預計全球通脹等外圍因素，強調已透過預算案節省開支，妥善處理燃油供應，減輕伊朗戰爭帶來影響。他指目前汽油供應較今年 2 月底充裕，有助減低油價上升對運輸及物價的衝擊。
-
-對於自由黨批評，修改負扣稅及資本增值稅的安排推高通脹，艾巴尼斯為政策辯護，指稅制改革不容易，部份人利用信託基金避稅，結果令一般打工仔承擔更多稅務負擔，做法不公平。
-
-![Woman in a light blue blazer stands among supporters and media at an election event, with cameras, large screens and a crowd visible in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F81%2Fad%2Ffdcf31904b83a504985340e67133%2F20261128129900406471-original.jpg&q=75)
-
-談到維州選舉結果，艾巴尼斯承認工黨遭受沉重打擊，認為工黨需要從中汲取教訓。
-
-維州工黨上星期在州選舉中遭遇重挫，下議院 56 席中，大跌至僅保住 3 席。兩黨聯盟取得勝利，威爾遜 (Jess Wilson) 成為維州歷來首位自由黨女州長。
-
-艾巴尼斯形容，這是工黨非常沉痛的一日，反映維州選民已不再支持維州工黨。
-
-至於獲聯邦政府大力支持的墨爾本郊區鐵路環線計劃，被新上任維州政府暫停，艾巴尼斯表示已與威爾遜討論有關問題，尊重維州政府在檢討期間暫停工程的決定。
-
-艾巴尼斯在 2022 年 5 月當選總理，帶領工黨結束兩黨聯盟近十年執政。並於 2025 年大選成功連任。
-
-現年 63 歲的艾巴尼斯，1996 年起代表雪梨 Grayndler 選區，出任聯邦國會議員，曾擔任多個重要部長職務，並於 2013 年出任副總理。
+另外，疾病控制中心指出，今年 10 月與流感相關的死亡個案，數目多於與新冠病毒或呼吸道合胞病毒 (Respiratory Syncytial Virus, RSV) 死亡個案，反映流感仍是全澳公共衛生的重要威脅之一。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -102,43 +78,33 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低](https://www.sbs.com.au/language/chinese/zh-hant/article/albanese-2028-australian-federal-election-labor-leader/3h3y7z340)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
-## 新州男子剛果返澳發燒 將接受伊波拉病毒檢測
+## 新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾
 
-*2026-12-06*
+*2026-12-07*
 
-一名從剛果民主共和國 (DRC) 返澳的新州男子，將接受伊波拉病毒檢測。
+新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
 
-![WESTMEAD HOSPITAL OVERCROWDING RALLY](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb3%2Ff6%2Ffebb551f47159394e989426dc423%2F20250623141597407021-original.jpg&q=75)
+![Personal protection equipment are seen at a facility](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&q=75)
 
-Published 7 December 2026 10:39 am
+Published 8 December 2026 9:13 am
 
-Updated 12 hrs ago, 11:26 am
+Updated 1 day ago, 11:13 am
 
-一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
+一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
-新州首席衛生官錢特 (Kerry Chant) 表示，當局未能排除感染伊波拉病毒的可能性，該名人士由專門救護車送往 Westmead 醫院生物隔離設施接受檢查。
+新州衛生部發言人周二 (12 月 8 日) 早上表示，該名男子的瘧疾檢測結果呈陽性，衛生當局將繼續為他提供適切治療及支援。
 
-Westmead 醫院生物隔離設施位於雪梨西部，是澳洲首個專門建造的同類設施，2023 年啟用，目的是應對未來可能出現的疫情，防止傳染病在新州擴散。中心其中一項特別設計，是設有專用升降機，讓載有傳染病患者的救護車可直接駛入中心。
+男子因出現與多種傳染病相符的症狀，周一被轉送至雪梨 Westmead 醫院的生物隔離設施。
 
-錢特表示：「我希望向公眾保證，即使該名人士真的感染伊波拉病毒，在乘搭交通工具返回澳洲期間並不具傳染性，對社區構成的風險微乎其微。」
+伊波拉是一種病毒性出血熱，可透過直接接觸受感染人士的血液及其他體液在人與人之間傳播。患者在出現症狀前並不具傳染性，病毒不會經空氣中的飛沫傳播。
 
-該名人士目前情況穩定，預計今晚稍後有檢測結果。錢特表示，同時檢查其他可能引致相關症狀的疾病，包括瘧疾、傷寒、新冠肺炎及流感。
+剛果東部的伊波拉疫情，2026 年至今已造成逾 12,000 人感染，6,209 人死亡，是有紀錄以來第二嚴重。今次疫情由罕見的本迪布焦病毒 (Bundibugyo virus) 引起，尚未有獲批准使用的疫苗或治療方法。
 
-如檢測證實該名人士感染伊波拉病毒，將會是澳洲首次錄得確診病例。
-
-錢特表示，自疫情爆發以來，新州衛生部門一直為這類情況作好準備。雖然這是一次不尋常事件，但並非完全出乎意料。她指出，現時世界各地頻繁往來，有人前往疫情爆發的地區，因此當局一直保持警覺，並已制定相應應變措施。
-
-錢特呼籲，計劃出國旅遊人士，應查閱新州衛生廳的旅客健康資訊，以及聯邦政府 Smartraveller 網站。亦建議計劃出國人士最好先向藥劑師或家庭醫生查詢，獲取適當的健康建議。
-
-自 1976 年首次發現伊波拉病毒以來，非洲各地錄得超過 20 次伊波拉疫情。伊波拉病毒可透過直接接觸感染者血液，或其他體液在人與人之間傳播，並非經空氣傳播。感染者在出現症狀前不具傳染性。
-
-今次疫情由伊波拉病毒的本迪布焦 (Bundibugyo) 型病毒株引起，目前未有獲批准疫苗或特定治療方法。
-
-世界衞生組織 (WHO) 表示，剛果民主共和國疫情仍是國際關注的突發公共衛生事件。截至 12 月 2 日，當地錄得 12,550 宗確診病例，包括 6,209 宗確診死亡個案。
+傳染病專家表示，澳洲醫療系統已做好充份準備，應對任何境外傳入的伊波拉病毒感染個案，病毒對社區構成的風險極低。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -150,7 +116,101 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[新州男子剛果返澳發燒 將接受伊波拉病毒檢測](https://www.sbs.com.au/language/chinese/zh-hant/article/person-tested-for-ebola-isolating-on-nsw-after-returning-from-dr-congo/pba13ji6y)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## Nvidia晶片流向中國再受關注 美起訴涉案中國商人
+
+*2026-12-08*
+
+美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
+
+![The top of a building with a logo for Nvidia](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75)
+
+Published 9 December 2026 9:31 am
+
+美國司法部宣布，已向中國公民邵樹偉 (Shuwei "Sam" Shao) 提出起訴，指他涉嫌透過 Megaspeed 及其他中國公司，協調將 Nvidia 晶片非法出口到中國。
+
+被告邵樹偉被列入一宗今年 3 月已提出的案件更新起訴書。案件涉及美國電腦伺服器製造商「超微電腦」(Super Micro Computer) 員工，涉嫌合謀將最先進人工智能晶片轉運中國，包括供中國軍方使用。
+
+起訴書指，涉案人士利用「假伺服器」蒙混美國當局的檢查，並以仿製伺服器作掩飾，將內藏高價值晶片的真正伺服器預先運往中國。
+
+檢控方表示，被告邵樹偉有時被稱為 Megaspeed 財務總監。2025 年 2 月，「超微電腦」因合規問題暫停與 Megaspeed 交易後，被告涉嫌與其他同謀人士合作，向供應商提供虛假的伺服器安裝地址，繼續安排有關交易，並逃避監管。
+
+最新起訴文件聚焦新加坡公司 Megaspeed 的角色。公司在 2025 年前，由黃樂 (Alice Huang) 領導。黃樂早前被指涉嫌從事中國間諜活動，與 Nvidia 行政總裁黃仁勳 (Jensen Huang) 有婚外情，事件曾引起外界關注。
+
+司法部形容被告邵樹偉目前在逃。指他涉嫌協調將 Nvidia 圖像處理器 (GPU) 運往中國，利用自己控制的公司作掩護，隱瞞相關伺服器訂單實際是為 Megaspeed 及中國客戶下達。
+
+當局又指，被告邵樹偉擁有及經營多間公司，其中一間負責為中國導彈及雷達系統研發零部件。
+
+今次修訂起訴書亦點名另外兩名人士，分別是廖益賢 (Yih-Shyan "Wally" Liaw) 及張瑞倉 (Ruei-Tsang "Steven" Chang)。兩人早前已被起訴，涉嫌合謀在未獲出口許可下，將價值約 25 億美元、即約 38 億澳元、配備 Nvidia 晶片的伺服器轉運到中國。據悉，廖益賢為美國「超微電腦」共同創辦人，張瑞倉為「超微電腦」台灣總經理。
+
+其中美國公民廖益賢正等候審訊；台灣公民張瑞倉目前仍然在逃。
+
+起訴書沒有提及黃樂名字，但文件披露，廖益賢在 2025 年 4 月曾以短訊要求邵樹偉，提供「漂亮女老闆」照片。邵樹偉其後傳送一張多人合照。
+
+起訴書引述，廖益賢收到照片後回覆：「嘩…… 這就是 Megaspeed 那位漂亮女老闆的家嗎？」邵樹偉回答：「嗯。」
+
+美國檢察官占美麥當勞 (Jamie McDonald) 表示，被告涉嫌取得整合敏感 Nvidia 技術的伺服器，並代表 Megaspeed 及客戶將產品轉運中國，部份客戶更與中國軍方有聯繫。
+
+他強調這些非法轉運計劃，對美國國家安全構成重大威脅，必須予以制止。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
+
+*2026-12-08*
+
+一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
+
+![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75)
+
+Published 8 December 2026 5:26 pm
+
+澳洲聯邦警察 (AFP) 今日 (12 月 8 日) 在雪梨市中心拘捕 40 歲華裔男子 Yixin Shen，為澳洲公民，中國出生，職業為會計師。
+
+他被指為中國國家安全部在澳洲收集情報，預計將被起訴蓄意外國干預和明知故犯協助外國情報機構兩項罪名。兩項罪名分別最高可判處 20 年和 15 年監禁。
+
+聯邦警察負責國家安全的副警務處長西雷克 (Hilda Sirec) 在新聞發布會上透露，被告於 2025 年 3 月赴華，據報是主動安排與中國國安部官員建立聯繫。
+
+返回澳洲後，被指利用公開資訊，整理並向中方提供有關香港民主活動人士、高級宗教領袖、澳洲高級公職人員和其他政府官員的檔案資料。
+
+案件是由澳洲安全情報組織 (ASIO) 於 2025 年 8 月轉介，警方參與的反外國干預特別工作小組隨後展開調查，在今年 5 月和 9 月兩度搜查其物業。被告之後繼續來往中國。被捕前兩天他最後一次返澳時，被邊防人員沒收手機。
+
+據澳洲廣播公司及九號台報道，被告為經營投資公司的商人沈易欣，洋名 Fernando，在 2006 年來澳留學，並於 2015 年入籍。
+
+西雷克說：「我們指控此人以協助中國國家安全部的情報收集為目的而進行活動。外國干預是一種陰險的犯罪行為，我們將與合作夥伴攜手，利用法律和能力查明要為此負上責任的人士。」
+
+警方未有透露據稱被監視人士身份，強調目前沒任何證據顯示相關人士面臨任何威脅。而被告與外國機構透過微信聯繫的具體細節，有待進一步調查，將在庭審中披露。
+
+中國外交部發言人毛寧在當天的例行記者會，回應澳廣提問時表示不了解相關情況，但「中方一貫反對以間諜活動為由抹黑中國」。
+
+自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -164,7 +224,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 noon
 
-Updated 9 hrs ago, 1:45 pm
+Updated 7 December 2026 1:45 pm
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 
@@ -227,68 +287,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令
-
-*2026-12-05*
-
-維州鄉郊消防局局長庫克 (Garry Cook) 表示，熱浪伴隨強風亦威脅農作物收成，呼籲外出人士做好應對火災的緊急計劃。
-
-![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F09%2F9d%2F07504dde4fccb85f890aac8ef6df%2F20260112184576206099-original.jpg&q=75)
-
-Published 6 December 2026 10:45 am
-
-Updated 9 hrs ago, 1:55 pm
-
-隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
-
-維州約六成小麥產自 Mallee 及 Wimmera 地區，兩個地區已實施全面禁火令。
-
-維州西北部正值農作物收割季節，近期降雨及風暴一度令收割工作受阻。
-
-星期日的天氣情況預料達極端水平，氣溫將升至攝氏 40 度，風速超過每小時 30 公里，風向亦變化不定。
-
-全面禁火令意味著星期六午夜至星期日午夜期間，任何人不得在露天地方生火，亦不得讓已燃點的火種繼續燃燒。
-
-維州鄉郊消防局局長庫克表示，當局作出今次決定前，上星期已兩度在 Mallee 地區頒布禁火令。亦是 Wimmera 地區今年夏季首次實施全面禁火令。
-
-庫克表示：「一旦發生火災，這些天氣條件將令消防人員更難控制火勢。」
-
-「我們呼籲民眾嚴格遵守全面禁火令的相關規定，重新考慮任何農務活動或休閒外出安排。」
-
-「了解火災風險上升將如何影響自己，透過 VicEmergency 應用程式掌握最新消息，確保你的火災應變計劃涵蓋所有可能出現的情況。」
-
-維州居民可透過鄉郊消防局網站，查閱所處地區是否實施禁火令。相關消息通常會於前一天下午 5 時 (澳洲東部夏令時間) 前公布。
-
-過去一星期，澳洲大部份地區受酷熱天氣影響。截至星期六前，除維州及塔州外，其餘各州均曾發布熱浪警告。
-
-西澳 Marble Bar 星期三錄得攝氏 47 度高溫。
-
-雪梨情況未及西澳嚴重，但雪梨機場星期五亦錄得攝氏 41.7 度的酷熱天氣，令旅客備受煎熬。
-
-維州 Gabo Island 星期四錄得攝氏 37.5 度最高氣溫，是當地半世紀以來最炎熱的一天。
-
-這股初夏持續出現的熱浪，由一個幾乎停滯不動的澳洲內陸天氣系統所引發，預料至少持續至下星期中段。
-
-新州天氣尤其炎熱，雪梨西部、Illawarra 及南岸地區均受酷熱天氣影響。
-
-根據歐洲氣候監測服務機構哥白尼 (Copernicus) 數據，11 月全球平均氣溫較工業化前水平，高出超過攝氏 2.05 度。不但對生態系統構成壓力，亦增加風暴、洪水、熱浪及長期乾旱等，極端天氣事件發生的可能性及嚴重程度。
-
-全球科學機構持續警告，隨著燃燒化石燃料所產生的溫室氣體在地球大氣層中不斷累積，極端天氣事件可能變得越來越嚴重。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -570,46 +568,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## 再有本地公司受網絡攻擊影響 客戶護照資料或外洩
-
-*2026-11-26*
-
-本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
-
-![People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75)
-
-Published 27 November 2026 8:00 am
-
-Updated 27 November 2026 11:22 am
-
-本地大型旅遊社 Flight Centre 正調查一宗，涉及第三方訂房供應商的資料外洩事件，表示事件可能導致客戶護照資料，遭未經授權人士獲取。
-
-公司周四 (11 月 26 日) 向澳洲證券交易所 (ASX) 發表聲明，表示正調查旗下品牌使用的一個第三方住宿預訂系統出現「異常活動」，與供應商及網絡安全事故應對團隊合作，調查事件性質及影響範圍。
-
-目前相信有大量客戶紀錄遭不明人士存取，公司仍未確定實際有多少資料被下載或外洩。
-
-初步調查顯示，大部份被存取的紀錄，包括客戶姓名及部份基本旅遊資訊；極少部份涉及護照資料、電郵地址、電話號碼、出生日期等。在少數個案中，涉及健康或行動能力相關資料。
-
-公司強調，信用卡及銀行帳戶資料並無外洩。
-
-Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預訂住宿的旅客亦可如常出行。
-
-公司表示，明白這類事件會令客戶不安，提醒大家要提高警覺，如收到涉及預訂行程的可疑電郵、電話或短訊，不要隨意點擊連結、開啟附件，亦不要提供個人資料。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
 ## 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
 
 *2026-08-20*
@@ -743,126 +701,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 工黨大會邀台灣代表出席 中方抗議無果離席抗議
-
-*2026-07-27*
-
-工黨全國大會發生政治風波。受邀出席的中方代表發現台方也在場後，即刻離席。
-
-![ALP NATIONAL CONFERENCE](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fad%2F66%2F2a714b584b02adc0c2b50c6623b0%2F20260723141714409276-original.jpg&q=75)
-
-Published 27 July 2026 3:44 pm
-
-澳洲工黨第 50 屆全國大會從上周四到周六一連三天在阿德雷德舉行。在揭幕當天上午，總理艾巴尼斯致詞，多國外交官受邀出席。
-
-《澳洲人報》披露，中方人員在現場發現有台灣代表後，向工黨全國秘書長艾歷遜 (Paul Erickson) 要求將對方驅逐，但被拒絕。他表示，澳洲是民主國家，而兩名台方人員是登記為「普通觀察員」，並非持外交官通行證，因此不會接納中方要求。
-
-三名中國外交官隨後離席，沒有參加後續活動。據報這是台方首次獲邀出席工黨全國大會。
-
-中國外交部發言人在周五的例行記者會回應事件：「台灣當局人員四處蹭會刷存在感，進行謀獨活動，注定徒勞無功。中方敦促相關方切實依照一個中國原則妥善處理涉台問題，不為台獨分裂行徑提供任何便利和平台。」
-
-駐澳洲台北經濟文化代表處回應中央通訊社查詢時表示：「台灣與澳洲共享民主理念與價值，也是長期在各種領域關係密切的合作夥伴。」
-
-又指駐外館處一向積極提升與駐在國各界互動，就共同關切議題進行交流，以期強化自由民主及社會韌性，並透過對話確保台灣聲音被國際聽見及重視。
-
-不過當局沒有證實事件，而澳洲工黨發言人亦未有就此事作出回應。有本地時事評論員認為，政黨並不代表政府，無需遵從「一個中國」原則。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 全澳多地本周末将持续出现高温天气
-
-*2026-12-04*
-
-澳大利亚多地遭遇酷热天气，本周末高温仍将持续，短期内难见明显缓解。
-
-![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fqueensland.jpg&q=75)
-
-Published 5 December 2026 10:00 am
-
-悉尼受到的影响尤其严重。悉尼机场和悉尼西部 部分地区的气温接近42摄氏度。气象专家说，这是一场初夏热浪。
-
-随着气温攀升，悉尼市议会 公布了一处临时避暑点，为无家可归者提供纳凉场所。悉尼西部的 帕拉马塔 市议会表示，将向有需要的居民发放300份防暑用品包，里面有风扇和冰袋。
-
-澳大利亚气象局的斯卡利（Sarah Scully）说，天气即将出现变化，但一些地区还要再等几天才能降温。
-
-“预计内陆地区，尤其是西部郊区，气温仍将维持在较高水平。最高气温会稍微低一些，但仍在35摄氏度左右。到周日，气温又会回升至接近40摄氏度。直到周一，一股较强冷锋抵达后，才有望将这股笼罩悉尼地区的酷热空气团彻底带走。”
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-> 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【從黑暗走向光明】邦迪恐襲近一周年 萬人聚首悼念遇難者
-
-*2026-12-05*
-
-雪梨邦迪恐襲震驚全澳，事件發生近一年後，有 15,000 人將聚首邦迪海灘，共同走上療癒之路。
-
-![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F30%2F8c%2F39c4f08d4898935716d6f14e5593%2F20261204160207999720-original.jpg&q=75)
-
-Published 6 December 2026 10:15 am
-
-Updated 9 hrs ago, 1:50 pm
-
-去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
-
-預計約 15,000 人將出席名為「我們同心 — 從黑暗走向光明」(We Are One – from Darkness to Light) 紀念音樂會。主辦單位預料，這將成為澳洲歷史上最大規模的猶太社區集會。
-
-活動將以宣讀遇難者姓名及點燃猶太燭台 (Menorah) 揭開序幕，其後由國際知名猶太歌手弗里德曼 (Benny Friedman) 及夏皮羅 (Mordechai Shapiro)，聯同澳洲本地藝術家表演音樂。
-
-一卷為紀念遇難者而特別委託製作《妥拉》(Torah) 經卷，將於儀式期間完成。
-
-2025 年，邦迪海灘一場猶太光明節慶祝活動遭遇反猶太主義襲擊，造成 15人 死亡，另有一名 90 歲女子於今年 11 月傷重不治。
-
-音樂會由邦迪哈巴德猶太宗教組織 (Chabad of Bondi) 聯同猶太社區籌辦，獲聯邦政府及新州政府支持。
-
-新州州長柯民思 (Chris Minns) 表示，對遇難者家屬、倖存者，以及仍在努力走出襲擊創傷人士而言，事件一周年是一段特別艱難的時期。
-
-他說：「這是一宗針對猶太社區的反猶太主義恐怖襲擊，我們絕不能忘記這一點。」
-
-柯民思希望一系列紀念活動能為受影響人士帶來慰藉。
-
-星期日的音樂會是一周年系列紀念活動之一。其他活動，包括一項由超過 6,000 個亮燈手工陶器組成的公共藝術裝置，裝置星期五在邦迪 Archer Park 已揭幕。
-
-12 月 14 日當天，海灘救生員將於黎明時份在海灘聚集，向遇難者致哀，當晚將在邦迪展館 (Bondi Pavilion) 附近舉行紀念儀式。
-
-當局鼓勵新州各地社區在事件一周年當天，默哀一分鐘。
-
-星期日音樂會免費入場，參加者須預先領取門票，活動將於晚上 7 時開始。亦將透過電視在全國播出，提供網上直播，讓澳洲各地及海外民眾共同參與紀念活動。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[【從黑暗走向光明】邦迪恐襲近一周年 萬人聚首悼念遇難者](https://www.sbs.com.au/language/chinese/zh-hant/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/1g2xb5pxm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

@@ -1,281 +1,269 @@
-## 军机运毒案迎新进展 警方公布照片缉主谋 - TVS
+## 阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS
 
-*2026-12-07*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fpolitik-dadah-e1796634942376.jpg&q=75)
+（加拿逸9日讯）随着恩玛选区在本届砂选举迎来三角战，砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，政治生涯有起有落乃是常态，但对砂的忠诚必须始终坚守。
 
-（梳邦7日讯）针对大马空军运毒案，全国总警长丹斯里莫哈末卡立证实，警方目前正在追缉三名在逃嫌犯，其中包括一名在沙巴商人及政治人物德卫乌丁。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2-1.png&q=75)
 
-莫哈末卡立今日联合国防卫队首长丹斯里马烈拉萨，在梳邦空军基地召开新闻发布会，并公布三名在逃嫌犯照片。他们分别为47岁的政治人物德维乌丁，另外两名嫌犯则是一对34岁夫妻，即纳兹里布费沙和诺鲁艾达。
+（加拿逸9日讯）随着牛麻选区在本届砂选举迎来三角战，砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，政治生涯有起有落乃是常态，但对砂的忠诚必须始终坚守。
 
-他表示，警方对有关贩毒集团网络展开逮捕行动后，这三名嫌犯便乘机潜逃出国。
+也是砂盟主席的阿邦佐哈里表示，党内若出现意见分歧，应通过协商寻求解决方案，并以砂及人民的利益为重。
 
-“首名嫌犯德卫乌丁相信是集团首脑，另外令人则扮演协调员角色，负责统筹运毒和分销事宜。”
+“在政党或组织内，有时会处于低潮，有时也会迎来高峰，但对砂的忠诚必须始终如一。”
 
-他指出，警方于国防卫队将加强与国外执法机构合作，全力追缉这三名嫌犯，并将他们绳之以法。
+他今日在加拿逸南甲恩贡安德鲁克拉尼长屋出席领袖与民交流活动时，如是表示。
 
-另一方面，莫哈末卡立透露，截至12月7日，已有26人在此案中落网，包括9名空军人员、2名监狱局官员、1名关税局官员，以及14名包括一名外籍人士的公众。
+出席者包括砂土保党秘书长拿督斯里亚历山大南达林奇、加拿逸区国会议员拿督斯里艾伦达干、砂盟牛麻区候选人亚历山大唐纳德，以及砂盟马占区候选人艾伦格拉蒙。
 
-“这些落网嫌犯当中，8名嫌犯已在《1952年危险毒品法令》第39B条文下被控，另有6人则在《1985年危险毒品法令》（特别防范措施）下接受调查。”
+本届砂选举，牛麻选区由砂盟候选人亚历山大唐纳德、原任议员安益查纳 ，以及砂达雅党（PBDS）候选人特温贝迪展开三角战。
 
-警方在这起备受瞩目的案件中，共起获重约1136公斤的毒品，市值高达5688万令吉。
+安宜查纳因未获砂盟重新委派上阵，转而以独立候选人身份参选。
 
-> 原文出處：[军机运毒案迎新进展 警方公布照片缉主谋 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%86%9b%e6%9c%ba%e8%bf%90%e6%af%92%e6%a1%88%e8%bf%8e%e6%96%b0%e8%bf%9b%e5%b1%95-%e8%ad%a6%e6%96%b9%e5%85%ac%e5%b8%83%e7%85%a7%e7%89%87%e7%bc%89%e4%b8%bb%e8%b0%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+阿邦佐哈里于本月3日曾指出，尽管安益查纳 自称是亲砂盟的独立候选人，但随着他退出砂人民党（PRS），其砂盟成员资格也自动丧失。
 
+阿邦佐哈里回顾自身的政治生涯时指出，在获得信任领导砂之前，他也曾面对各种挑战。
 
----
-## 黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS
+他提醒，面对挑战必须保持耐心，并时刻谨记对上苍所肩负的责任。
 
-*2026-12-07*
+“作为领导者，遇到问题时，我们应设法寻找解决方案，尝试沟通劝解，而不是采取对抗的方式，因为我们可以通过协商解决问题。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-4.57.38-PM.jpeg&q=75)
-
-（古晋7日讯）砂盟浮罗岸区候选人黄笃荣表示，维持砂盟强大与稳定的政治力量，有助于砂政府在与联邦政府谈判时掌握更有利筹码，进一步争取1963年大马建国契约（MA63）所赋予砂权益。
-
-黄笃荣今日发文告指出，行动党前万宜区国会议员王建民发表的文章，引出了一个值得探讨的问题，即反对党除了在议会发声，还能在推动砂发展及争取权益方面作出哪些实质贡献。
-
-他引述王建民的文章指出，后者早在2023年便曾建议砂行动党领导层，善用该党在联邦政府及槟城和雪兰莪的执政资源，协助推动砂发展，惟有关建议并未获得积极回应。
-
-“砂行动党既然在多项宏观政策上认同砂盟发展方向，却在选举期间强调反对党监督与制衡角色，所以我非常质疑该党的政治立场。”
-
-黄笃荣指出，本土政党与总部设在西马的全国性政党，在组织架构及决策机制上存在差异。
-
-他认为，当砂与联邦政府在资源分配及自主权方面出现分歧时，本土政党能更自主地作出决定，优先维护砂利益。
-
-“争取砂权益是一项长期且艰巨工作，涉及法律、财政、资源管理及行政权限等多领域，需要专业研究、持续谈判及后续跟进。”
-
-他认为，若砂盟在砂立法议会的政治力量受到削弱，可能影响砂政府与联邦政府的谈判筹码。
-
-黄笃荣也强调，争取砂权益与落实政府问责并不矛盾。执政阵营人民代议士同样能在政策制定阶段反映民意，并对资源管理、财政开支及工程进度进行监督，确保相关资源真正用于教育、医疗、基础设施及人民福利。
-
-谈及浮罗岸发展，黄笃荣指出，过去近20年来，由于缺乏执政阵营代议士协调，浮罗岸老城区在争取跨部门大型发展规划及基础设施升级方面面临挑战。
-
-他强调，政治最终必须回归人民实际需求，并希望通过加强选区与政府决策层之间的联系，将发展政策转化为具体建设成果，为浮罗岸居民及下一代创造更好发展条件。
-
-> 原文出處：[黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS](https://www.tvsarawak.my/2026/12/07/%e9%bb%84%e7%ac%83%e8%8d%a3%e5%bc%ba%e8%b0%83%e7%a0%82%e7%9b%9f%e6%94%bf%e6%b2%bb%e5%ae%9e%e5%8a%9b-%e5%85%b3%e7%b3%bb%e7%a0%82%e4%ba%89%e5%8f%96ma63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e6%94%bf%e6%b2%bb%e8%b5%b7%e4%bc%8f%e4%b9%83%e5%b8%b8%e6%80%81-%e5%85%9a%e5%86%85%e5%88%86%e6%ad%a7%e9%9d%a0%e5%8d%8f%e5%95%86/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 军方部署5234军人应对东北季候风 - TVS
+## 郑志国团队派素食 倡导选举和平理性 - TVS
 
-*2026-12-07*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FKHALID-PERISIKAN-e1796620867123.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg&q=75)
 
-（吉隆坡7日讯）为应对东北季候风期间，全国各地可能发生的水灾情况，国防卫队已做好充分准备，随时动员5234名军人以及各类行动资产投入救灾。
+（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
 
-国防部长拿督斯里莫哈末卡立今日在国防部军营阅兵场主持“亲善行动”（Op Murni）汇报和推介礼后指出，今年的行动涉及陆、海、空三军，较去年的4428人增加806人，增幅约18%。
+郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
 
-“国防部同时也调配了陆海空三方面各类资产，包括5589辆陆路机动装备、344项水上机动装备及17项空中机动装备。”
+他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
 
-他补充，所有装备均根据实际行动需求进行配置，包括在发生水灾时，负责将救援人员、粮食及药物运送至陆路交通中断的偏远地区。
+“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
 
-他指出，国防卫队也特备关注国家天灾管理机构（NADMA）所鉴定的水灾热点地区、过往灾情记录以及气象局的天气预报，以确保能在第一时间提前调派兵力与救灾装备进驻高风险地区。
+同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
 
-国防部也在文告中表示，根据汇报，全国目前鉴定出2414个水灾热点，其中彭亨州最多，共571个，其次是柔佛州312个及霹雳州271个。
+他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
 
-> 原文出處：[军方部署5234军人应对东北季候风 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%86%9b%e6%96%b9%e9%83%a8%e7%bd%b25234%e5%86%9b%e4%ba%ba%e5%ba%94%e5%af%b9%e4%b8%9c%e5%8c%97%e5%ad%a3%e5%80%99%e9%a3%8e/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 合约医生问题分批处理 卫长：料明年底前全面解决 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fzul-doktor-e1796619245270.jpg&q=75)
-
-（布城7日讯）尽管首相拿督斯里安华要求在今年底前解决合约医生问题，但卫生部长拿督斯里祖基菲里阿末坦言，鉴于永久职位的填补工作必须分阶段进行，预计有关问题将在2027年底前全面解决。
-
-祖基菲里今日出席卫生部常月集会后接受媒体访问时表示，由于涉及招聘程序及相关行政机制，整个过程仍需要一定时间。
-
-他说，尽管无法按照首相要求，在今年内全面解决合约医生问题，但卫生部将分阶段推进相关工作，确保各项招聘程序及安排顺利落实。
-
-“虽然有关职位已存在，但相关编制尚未落实。因此，招聘程序将分4批进行，预计最后一批将在2027年10月完成。”
-
-沙砂获750特别职位 已接获452份申请
-
-另一方面，祖基菲里指出，卫生部近期也特别为沙巴及砂拉越提供750个职位，目前已接获约452份申请，反应比预期理想。
-
-他说，为吸引更多医生前往沙巴及砂拉越服务，卫生部也提供多项激励措施，包括让医生有机会继续攻读硕士课程，以及申请联邦全额培训奖励，以促进医生的专业发展。
-
-> 原文出處：[合约医生问题分批处理 卫长：料明年底前全面解决 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%90%88%e7%ba%a6%e5%8c%bb%e7%94%9f%e9%97%ae%e9%a2%98%e5%88%86%e6%89%b9%e5%a4%84%e7%90%86-%e5%8d%ab%e9%95%bf%ef%bc%9a%e6%96%99%e6%98%8e%e5%b9%b4%e5%ba%95%e5%89%8d%e5%85%a8%e9%9d%a2%e8%a7%a3%e5%86%b3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 【SPM泄题案】3教师遭提控上庭 - TVS
+## STR及SARA获拨160亿 减轻人民生活负担 - TVS
 
-*2026-12-07*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-4-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fgroceries-shopping-cart-filled-with-fresh-produce-2026-09-22-05-25-36-utc.jpg&q=75)
 
-（怡保7日讯）涉嫌涉及大马教育文凭（SPM）考试试卷泄题案的3名男教师，今天在怡保地庭被控。3人共面对24项控状，惟他们均否认有罪。
+（吉隆坡9日讯）政府通过2027年财政预算案，拨款160亿令吉落实爱心援助金（STR）及基本援助金（SARA），以减轻人民的生活成本负担。
 
-3名被告分别是59岁的阿里瓦拉甘、48岁的安巴南丹以及47岁的莫哈末阿兹哈。每人各面对8项控状。
+财政部副部长刘镇东表示，这是政府历来为上述援助计划提供的最高拨款。
 
-根据控状，首名被告阿里瓦拉甘是在《1972年官方机密法令》第8(1)(d)(iii)条文下被控8项罪名；至于安巴南丹与莫哈末阿兹哈，则各自在相同条文下被控8项罪名，并与该法令第14(c)条文同读。
+他说，政府也落实多项针对性财政措施，涵盖基本生活需求、交通、房屋及公共事业领域，尤其着重于低收入及中等收入群体。
 
-一旦罪名成立，被告可被判处不少于1年及不超过7年监禁。
+“政府致力于通过针对性、全面及可持续的财政措施，减轻人民的生活成本负担，这也符合昌明经济框架的目标。”
 
-控状指，三名嫌犯在2026年11月16日至30日期间，在怡保彬如国中的考试保险库内犯下有关行为。
+他今日在国会上议院会议上，回答上议员蒂亚加拉惹有关2027年财政预算案如何减轻人民生活负担的提问时，如是表示。
 
-法官基于案件所涉及的情况相当特殊，因此驳回三名被告的保释申请，并将他们押往华都牙也监狱候审。案件择定明年1月27日过堂。
+刘镇东指出，为满足人民日常生活需求，政府拨款7亿5000万令吉落实昌明促销计划及昌明农业促销计划，以低于市价多达30%的价格出售生活必需品及新鲜农产品。
 
-这起泄题事件影响全国超过42万名SPM考生，6个科目试卷必须安排重考。 考试局已择定这6个受影响科目将在2027年1月11日至18日重考。
+此外，社会福利局（JKM）的援助拨款也从前一年的31亿令吉增至33亿令吉，而燃油补贴则继续通过昌明补贴计划（BUDI MADANI）落实。
 
-> 原文出處：[【SPM泄题案】3教师遭提控上庭 - TVS](https://www.tvsarawak.my/2026/12/07/%e3%80%90spm%e6%b3%84%e9%a2%98%e6%a1%88%e3%80%913%e6%95%99%e5%b8%88%e9%81%ad%e6%8f%90%e6%8e%a7%e4%b8%8a%e5%ba%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+在公共交通方面，政府拨款2亿3000万令吉落实My50月票计划，另拨近2亿令吉用于BAS.MY 30天通行卡及优惠卡，以及MyKomuter50优惠措施，让4万名电动火车通勤用户每月平均可节省高达160令吉。
 
+房屋方面，政府建议为购买50万令吉及以下首间房屋的购屋者，提供100%印花税豁免。
 
----
-## 沈桂贤：亲子拼图增进互动 减少儿童沉迷荧幕 - TVS
+至于价格介于50万令吉以上至75万令吉的房屋，首50万令吉可享有全额印花税豁免，剩余房价则享有50%印花税豁免。
 
-*2026-12-06*
+刘镇东表示，在公共事业援助方面，政府将符合电费补贴资格的每月用电量门槛，从600千瓦时提高至800千瓦时，惠及逾800万住宅用户，覆盖多达90%的家庭。
 
-（古晋6日讯）砂副总理拿督阿玛沈桂贤指出，在数码时代，儿童越来越容易接触虚拟世界，家长应积极引导孩子养成健康的数码使用习惯，同时通过亲子活动，加强沟通与家庭联系。
+在援助发放方面，政府也通过MyKad、MySTR、eBantuan JKM及eCOSS等数码系统，确保各项援助及补贴更精准地发放至目标群体。
 
-沈桂贤今日受邀出席古晋社区前进协会主办的2026年第三届亲子拼图比赛时，如是表示。由于他不克出席，其讲稿由砂总理政治秘书许德婉代读。
-
-他指出，亲子拼图比赛的主要宗旨，是协助儿童建立更健康生活方式，减少使用3C电子产品时间，让孩子有更多机会参与现实生活中的互动活动。
-
-他说，在现今数码时代，儿童越来越容易接触虚拟世界，而网络上充斥着虚假、误导性及不负责任的内容，这些内容可能对儿童价值观、行为及成长造成负面影响，因此家长在引导孩子养成良好数码使用习惯方面，扮演着重要角色。
-
-他指出，有研究显示，过度使用屏幕可能影响儿童面对面沟通能力，以及建立健康社交互动技巧。
-
-“亲子拼图比赛等活动，能让孩子走出数码环境，通过互动、沟通及合作，培养更健康的社交能力。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.12.jpeg&q=75)
-
-沈桂贤表示，今年比赛获得约65组亲子队伍参与，参赛儿童年龄介于6岁至12岁之间，其中有5组非华裔亲子组合，但孩子皆就读华文小学，反映活动获得不同族群家庭的积极响应。
-
-他说，每组参赛者由一名家长与一名孩子组成，在日常忙碌生活中，家长有时会忽略与孩子坐下来共同专注一件事情、沟通及互相支持的重要性，而这些价值将伴随孩子成长。
-
-“比赛更重要的意义，在于为家长与孩子创造宝贵相处时光，通过共同体验加强家庭联系，并留下有意义回忆。”
-
-沈桂贤也提到，比赛主题每年有所不同，2024年以砂议会大厦为拼图设计主题，去年则以婆罗洲文化博物馆为主题，今年选用其选区内具有代表性及知名度的地标—石角河滨公园。
-
-他表示，主办方希望未来将比赛推向更大平台，吸引更多利益相关者及合作伙伴参与，这是一项令人鼓舞的倡议，有望扩大社区参与度，并为家庭及儿童带来更积极影响。
-
-沈桂贤也肯定古晋社区前进协会的努力，指举办此类活动并不容易，需要投入时间、承诺、赞助及团队合作，但所带来的社会意义十分深远。
-
-他感谢赞助商、合作伙伴及支持活动人士对社区项目的信任，并鼓励家长继续支持孩子参与类似活动。
-
-“当家长与孩子一起坐在地上，协助他们寻找正确拼图时，实际上也是在教导孩子坚韧、耐心与爱的价值。”
-
-他也勉励参赛儿童享受比赛过程，与父母共同合作及沟通，并牢记“我以身为砂人为荣”的精神。
-
-> 原文出處：[沈桂贤：亲子拼图增进互动 减少儿童沉迷荧幕 - TVS](https://www.tvsarawak.my/2026/12/06/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e4%ba%b2%e5%ad%90%e6%8b%bc%e5%9b%be%e5%a2%9e%e8%bf%9b%e4%ba%92%e5%8a%a8-%e5%87%8f%e5%b0%91%e5%84%bf%e7%ab%a5%e6%b2%89%e8%bf%b7%e8%8d%a7%e5%b9%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[STR及SARA获拨160亿 减轻人民生活负担 - TVS](https://www.tvsarawak.my/2026/12/09/str%e5%8f%8asara%e8%8e%b7%e6%8b%a8160%e4%ba%bf-%e5%87%8f%e8%bd%bb%e4%ba%ba%e6%b0%91%e7%94%9f%e6%b4%bb%e8%b4%9f%e6%8b%85/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS
+## 砂财政增长添底气 民都鲁发展增活力 - TVS
 
-*2026-12-06*
+*2026-12-09*
 
-（诗巫6日讯）原任峇旺阿山区议员拿督斯里黄顺舸呼吁选民支持砂盟候选人刘可杰，让年轻一代接过服务接力棒，为峇旺阿山注入新思维与活力，推动地方发展。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175917.137.jpg&q=75)
 
-他说，刘可杰过去3年积极参与地方社区活动，深入基层了解民情，对当地居民需求已有一定认识，是一名重视基层、贴近人民的年轻候选人。
+（民都鲁9日讯）民都鲁发展局将获得砂政府拨款，以加强民都鲁省各项发展计划落实。砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着砂收入逐年增加政府将能够通过更充裕财政拨款，推动更多发展项目。
 
-他指出，峇旺阿山幅员广阔，拥有超过百间伊班长屋，以及华裔、马来裔和马兰诺裔乡村社区，需要一名愿意投入时间与精力，经常走访各地、聆听民声的人民代议士。
+他周二在民都鲁出席与砂总理交流活动及致词时称，砂收入有望在明年达到150亿令吉。砂将把部分收入拨给民都鲁发展局，以推动一直以来所规划发展目标。
 
-“峇旺阿山需要一名能全心投入、随时随地为居民服务的代表。”
+他指出，砂向石油与天然气领域征收销售税，在六年内累计达到270亿令吉，而这笔收入也被用于资助基础设施建设，包括道路、桥梁及基本公共设施。
 
-黄顺舸今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时表示，自己在峇旺阿山服务近40年，对当地各族群及社区发展有深厚感情，也希望将多年来累积经验与服务精神传承给年轻一代。
+“目前相关发展工程仍在进行中。当然，这些建设不可能在一夜间完成，但我们拥有足够资金。”
 
-他说，刘可杰作为砂盟候选人，也有机会通过与砂政府合作，争取更多发展资源，推动道路、桥梁、水供、电力及通讯等基本设施建设。
+阿邦佐哈里也解释，砂稳健财政状况，让砂政府能够采取更多元化发展融资方式，包括通过发行债券，以作为备用资金来源，并以砂收入作为支持。
 
-“我支持刘可杰，不单纯因为他是砂盟候选人，而是希望峇旺阿山能迎来一名有干劲、有毅力、愿意付出，并能与砂政府合作的年轻领袖。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM-1.jpeg&q=75)
-
-另一方面，黄顺舸也针对另一名候选人、诗巫南兰区国会议员刘强燕若当选峇旺阿山区议员后，能否兼顾不同选区服务工作提出疑问。
-
-他说，刘强燕目前除了担任国会议员，也肩负国会下议院副议长职务，因此选民有必要考虑她是否有足够时间兼顾南兰及峇旺阿山两个选区的服务需求。
-
-他认为，峇旺阿山需要一名能长期扎根当地、持续关注居民需求的代表。
-
-“国会议员与国会下议院副议长都有各自重要职责，但峇旺阿山同样需要长期投入。选民应该思考，谁能真正把足够时间和精力放在当地，为人民解决问题。”
-
-黄顺舸强调，选举不应只看候选人的政治资历，更重要的是谁愿意把人民利益放在首位。
-
-他希望选民给予刘可杰机会，让年轻一代接过服务接力棒，通过实际行动赢得人民信任，延续服务精神，为峇旺阿山争取更多发展机会。
-
-> 原文出處：[黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS](https://www.tvsarawak.my/2026/12/06/%e9%bb%84%e9%a1%ba%e8%88%b8%e7%9b%bc%e5%88%98%e5%8f%af%e6%9d%b0%e6%8e%a5%e6%a3%92-%e4%b8%93%e5%bf%83%e6%9c%8d%e5%8a%a1%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂财政增长添底气 民都鲁发展增活力 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e8%b4%a2%e6%94%bf%e5%a2%9e%e9%95%bf%e6%b7%bb%e5%ba%95%e6%b0%94-%e6%b0%91%e9%83%bd%e9%b2%81%e5%8f%91%e5%b1%95%e5%a2%9e%e6%b4%bb%e5%8a%9b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 陈志平：亲子拼图盼添新意 感谢家长鼎力支持 - TVS
+## 选委会未雨绸缪 提前运送内陆票箱 - TVS
 
-*2026-12-06*
+*2026-12-09*
 
-（古晋6日讯）古晋社区前进协会2026年第三届亲子拼图比赛筹委会主席陈志平表示，虽然今年比赛参与人数不如预期理想，但仍有不少熟悉面孔再次参与，显示活动获得部分家庭持续支持，令人欣慰。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-11.13.18-AM.jpeg&q=75)
 
-他说，看到一些家长和孩子连续在去年、前年及今年参与比赛，反映亲子拼图活动已逐渐成为他们共同参与的社区活动，也感谢家长们一直以来的支持与鼓励。
+（斯里阿曼9日讯）为避免持续降雨影响投票日运作，选举委员会提前安排将选票箱运送到内陆地区的投票中心，以确保12月12日投票程序顺利进行。
 
-陈志平指出，筹委会未来也将探讨活动形式创新，除了传统平面拼图比赛之外，考虑加入其他适合亲子共同参与的游戏与互动环节，让活动内容更加丰富。
+选举委员会主席拿督斯里南兰哈伦指出，这项措施涉及交通难以抵达的投票中心，尤其是需要动用直升机进行后勤运输的巴莱林吟及武吉柏古南选区。
 
-他表示，希望通过不断改进与创新，为家长和孩子创造更多共同参与、增进感情的机会，也期待明年的比赛能带来新意，吸引更多家庭响应，让亲子活动持续发展。
+他指出，投票箱的检查工作将提前进行，随后于周四运往远离市区的投票中心。
 
-A组（6岁及以下） 冠军：沈雨柔 亚军：李晨峰 季军：沈新晨
+”提前运送投票箱，是因为气象预测降雨天气可能会持续到周五。“
 
-B组（7-9岁） 冠军：林晨甯 亚军：陈文浩 季军：钟心乐
+”因此，选委会决定采取提前措施，尝试在明天（周四）将选票箱运送到所有距离这里较远的投票中心。“
 
-C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jing Xuan
+他今日巡视斯里阿曼国会议席属下的投票中心，以了解本月12日投票日前的准备工作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.17-1.jpeg&q=75)
+他说，斯里阿曼国会议席涵盖巴莱林吟、武吉柏古南及成邦江三个选区，目前所有投票中心都已准备就绪。
 
-> 原文出處：[陈志平：亲子拼图盼添新意 感谢家长鼎力支持 - TVS](https://www.tvsarawak.my/2026/12/06/%e9%99%88%e5%bf%97%e5%b9%b3%ef%bc%9a%e4%ba%b2%e5%ad%90%e6%8b%bc%e5%9b%be%e7%9b%bc%e6%b7%bb%e6%96%b0%e6%84%8f-%e6%84%9f%e8%b0%a2%e5%ae%b6%e9%95%bf%e9%bc%8e%e5%8a%9b%e6%94%af%e6%8c%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+南兰哈伦指出，选委会也将后勤物流列为首要工作，特别是需要空运物资的地区；至于成邦江选区，目前物流运作没有面对问题。
 
+另一方面，选委会也为投票结束后的点票工作做好准备，包括在可能面对电供中断的投票中心准备发电机，并与砂能源公司协调，以应对突发情况。
 
----
-## 刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS
+此外，斯里阿曼地区共有1,359名警员及军人提前投票，过程顺利，部分投票中心的投票率超过九成。
 
-*2026-12-06*
+至于砂整体提前投票率，则达到93.26%。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM.jpeg&q=75)
-
-（诗巫6日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年是峇旺阿山发展关键时期，他希望传承前辈服务精神，凝聚各界力量，持续推动基础设施建设及经济发展，让峇旺阿山更好地融入诗巫整体发展格局。
-
-刘可杰今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时指出，未来5年，峇旺阿山的发展不能停滞不前，而是必须加快步伐，为地方创造更多发展机遇。
-
-他以汽车作比喻指出，一辆车不能一直踩着煞车，必须拥有良好引擎及明确前进方向，才能持续向前迈进。
-
-“我希望在场各位领袖及整个团队，都能成为推动发展的引擎，大家齐心协力，把这辆车开得更远，让人民看到更多希望，也让峇旺阿山持续发展，为居民带来更多福祉。”
-
-他也呼吁砂人民继续凝聚力量，共同维护砂自主发展方向，并强调团结是推动砂持续进步的重要基础。
-
-刘可杰指出，人民代议士除了推动地方建设，也必须扮演人民与政府部门之间的沟通桥梁，及时反映基层面对的问题，并通过相关渠道积极争取解决方案。
-
-他强调，无论是整个社会还是华社，都需要进一步加强团结。只要大家愿意携手合作，即使面对各种挑战，也能凝聚力量，为社区争取更多发展机会。
-
-“我希望大家不要各走各路，而是团结一致，为峇旺阿山未来共同努力。只要大家给予支持，并与我们携手合作，我们就有更大力量争取发展，让下一代拥有更好生活与更多机会。”
-
-> 原文出處：[刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS](https://www.tvsarawak.my/2026/12/06/%e5%88%98%e5%8f%af%e6%9d%b0%e5%90%81%e5%87%9d%e8%81%9a%e5%90%84%e7%95%8c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e5%8f%91%e5%b1%95%e6%ad%a5%e4%bc%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[选委会未雨绸缪 提前运送内陆票箱 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%80%89%e5%a7%94%e4%bc%9a%e6%9c%aa%e9%9b%a8%e7%bb%b8%e7%bc%aa-%e6%8f%90%e5%89%8d%e8%bf%90%e9%80%81%e5%86%85%e9%99%86%e7%a5%a8%e7%ae%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS
+## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
 
-*2026-12-06*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX3-PREMIER-RANGAU-VALLEY-LIMBANG-20261206-YAZID.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
 
-LIMBANG, 6 Dis: Cadangan menambah kekerapan penerbangan AirBorneo bagi laluan Limbang akan diteliti di peringkat lembaga pengarah syarikat penerbangan itu selepas kerja-kerja pembangunan Lapangan Terbang Limbang selesai.
+BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu penting bagi menentukan kemampuan AirBorneo untuk menambah kekerapan penerbangan ke kawasan berkenaan.
+Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
 
-Menurutnya, cadangan yang dikemukakan calon GPS (DUN Bukit Kota) Datuk Dr Abdul Rahman Ismail itu akan dibawa oleh Pengerusi AirBorneo untuk dibincangkan di peringkat lembaga pengarah sebelum sebarang keputusan dibuat.
+“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
 
-“Pengerusi AirBorneo akan berbincang di peringkat lembaga untuk menilai sama ada kita dapat menambahkan penerbangan. Sekarang ini Lapangan Terbang Limbang masih dalam pembinaan. Selepas siap kelak, barulah kita menilai perkara itu,” katanya.
+Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
 
-Beliau berkata demikian ketika ditemui media selepas Majlis Penyerahan Kunci Rumah Mampu Milik Rangau Valley, Limbang, hari ini.
+Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
 
-Dalam perkembangan berkaitan, Abang Johari turut melihat potensi kerjasama antara AirBorneo dan Royal Brunei Airlines menerusi perkongsian kod penerbangan atau codeshare.
+“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
 
-Katanya, kedudukan Limbang yang hanya kira-kira 15 minit perjalanan dari Bandar Seri Begawan menerusi Jambatan Sungai Limbang membuka ruang kepada kerjasama lebih rapat antara kedua-dua syarikat penerbangan.
+> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
-“Menerusi jambatan baharu kita dengan Bandar Seri Begawan hanya 15 minit. Jadi kita boleh bekerjasama, mungkin code-sharing antara AirBorneo dengan Royal Brunei Airlines,” ujarnya lagi.
 
-Pendekatan itu dilihat berupaya memperluas hubungan penerbangan serantau, sekali gus meningkatkan keberhubungan Limbang dengan Brunei dan destinasi lain.
+---
+## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS
 
-Kedua-dua cadangan itu bagaimanapun masih di peringkat penelitian dan belum dimuktamadkan. – TVS
+*2026-12-08*
 
-> 原文出處：[AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS](https://www.tvsarawak.my/2026/12/06/airborneo-teliti-tambah-penerbangan-limbang-kerjasama-royal-brunei-airlines/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-08T224743.736.jpg&q=75)
+
+KUCHING, 8 Dis: Petinju profesional negara, Daeloniel Mcdelon atau lebih dikenali sebagai Kilat Boy, secara rasmi diisytiharkan sebagai pemenang pertarungan HSS Series 8: The Revelation selepas rayuannya diterima Asian Boxing Commission (ABC).
+
+Keputusan itu menyaksikan keputusan asal yang memihak kepada petinju Indonesia, Forlan Rivaldo menerusi penghakiman sebulat suara, dibatalkan susulan penilaian semula secara bebas terhadap keseluruhan enam pusingan pertarungan berkenaan.
+
+Menurut kenyataan rasmi Team Kilat Boy Management (Team KBM) hari ini, kesemua lima juri antarabangsa yang dilantik bagi proses penilaian semula memberikan kemenangan kepada Kilat Boy.
+
+Lima juri terbabit ialah Thawuth Pluemsamran, Samantha Bulner, Daniel Van de Wiele, Joseph Gwilt dan Toshi Yang, dengan markah masing-masing 60-54, 60-54, 59-55, 60-54 dan 59-55 memihak kepada Kilat Boy.
+
+Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan dengan pemarkahan panel bebas berkenaan, sekali gus menghasilkan keputusan akhir 57.44 mata untuk Kilat Boy berbanding 56.56 mata bagi Rivaldo.
+
+> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy - TVS](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175239.421.jpg&q=75)
+
+KUALA LUMPUR, 8 Dis: Penghayatan watak yang mendalam sehingga disangka anggota polis sebenar menjadi pengalaman menarik buat pelakon Salina Saibi dan A. Galak sepanjang membintangi drama Gerak Khas.
+
+Membawakan watak Asisten Superintenden Polis (ASP) Salina dan Sarjan Hashim, kedua-dua pelakon itu mengakui karakter tersebut semakin sebati dalam diri mereka sehingga penonton dan anggota polis sendiri menganggap mereka sebahagian daripada pasukan keselamatan berkenaan.
+
+Salina berkata, beliau bersyukur apabila terus diberi kepercayaan oleh penerbit dan pengarah, Datuk Dr Yusof Haslam untuk meneruskan watak ASP Salina bagi musim kedua.
+
+Katanya, beliau sering menerima maklum balas positif, malah ada yang terus mengaitkan dirinya dengan watak ASP Salina apabila bertemu di luar lokasi penggambaran.
+
+“Alhamdulillah, terima kasih kepada Datuk Yusof Haslam kerana masih lagi memerlukan saya dan memberi kepercayaan untuk meneruskan watak ASP Salina.
+
+“Bukan tugas mudah sebab satu karakter yang amat lasak, garang, memang seorang ASP yang berdedikasi, yang banyak memberi impak dari segi kekeluargaan, persahabatan dengan aksi lasak semua,” katanya.
+
+Beliau berkata demikian ketika ditemui pada sidang media Gerak Khas 2.0 musim kedua di ibu negara, pada Selasa.
+
+Sementara itu, A. Galak yang membawakan watak Sarjan Hashim berkata, pengalaman paling mengesankan apabila anggota polis sebenar yang ditemuinya di luar penggambaran memberikan tabik hormat kerana menyangka beliau juga anggota pasukan itu.
+
+Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, malah membuktikan bagaimana penghayatan watak mampu meninggalkan kesan mendalam sehingga di luar layar televisyen.
+
+“Walaupun saya bukan polis betul, tapi di luar penggambaran mereka semua menganggap saya ini polis betul. Jadi ke mana saya pergi kalau jumpa anggota polis, mereka bagi hormat pada saya.
+
+“Seolah-olah saya ini betul-betul polis, itu saya rasa macam terharu. Saya rasa bangga yang mereka itu menganggap saya macam keluarga mereka,” katanya. –TVS
+
+> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## “让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-3.53.27-PM.jpeg&q=75)
+
+（古晋8日讯）砂盟浮罗岸区候选人黄笃荣以一座停摆的时钟比喻浮罗岸发展现况，表示希望通过第13届砂选举改变现状，打破发展僵局，为当地注入新发展动力。
+
+“我们希望作出改变，希望在12月12日（投票日）之后，随着砂盟及砂人联党赢得议席，让这座停摆的时钟重新走动。”
+
+黄笃荣今日在砂人联党总部召开记者会时，如是表示。
+
+他认为，浮罗岸过去20年发展进程停滞不前，并将矛头指向长期在该区担任人民代议士的砂行动党，质疑其推动地方建设及改善民生的成效。
+
+他指出，除了浮罗岸，朋岭选区也面临类似发展困境。
+
+针对砂行动党竞选广告牌上有关砂发展成果与人民生活困境的论述，黄笃荣认为，有关说法仅反映部分事实，并质疑反对党多年来在推动地方发展及选区建设方面的实际表现。
+
+“我们希望让浮罗岸重现辉煌，请给我们一次机会，不要相信行动党的空头承诺。”
+
+随着第13届砂选举步入倒数阶段，朝野政党的竞选攻防持续升温，地方发展、城市更新及人民代议士的服务表现，也成为浮罗岸选区的政治交锋焦点。
+
+作为古晋历史悠久的城市选区之一，浮罗岸拥有深厚历史文化底蕴，区内汇聚众多老字号商家、历史建筑及文化旅游资源，传统商业活动活跃。
+
+如何在保留老城区独特历史文化风貌的同时，推动城市更新、完善基础设施及振兴地方经济，一直是当地备受关注的发展课题。
+
+纵观历届砂选举成绩，浮罗岸自2006年起由反对党掌握议席，其中砂公正党于2006年胜出，砂行动党则分别在2011年、2016年及2021年的砂选举中赢得该议席。
+
+黄笃荣此次将重启地方发展列为其竞选主张，并表示若获得选民委托，将致力推动浮罗岸城市建设与经济发展，为老城区注入新活力。
+
+> 原文出處：[“让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐 - TVS](https://www.tvsarawak.my/2026/12/08/%e8%ae%a9%e5%81%9c%e6%91%86%e6%97%b6%e9%92%9f%e9%87%8d%e6%96%b0%e8%b5%b0%e5%8a%a8-%e9%bb%84%e7%ac%83%e8%8d%a3%ef%bc%9a%e9%87%8d%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e5%bb%ba%e8%ae%be/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T172400.508.jpg&q=75)
+
+BINTULU, 8 Dis: Penerima rumah di bawah Skim Pembesaran Kampung (SPK) Jelutong boleh memiliki kediaman pada harga RM150,000 seunit, dengan Kerajaan Sarawak menanggung antara RM200,000 hingga RM220,000 daripada kos pembangunan setiap unit.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata kos pembangunan setiap unit dianggarkan antara RM350,000 hingga RM370,000, dengan perbezaan kos itu ditanggung kerajaan bagi membolehkan rakyat memiliki kediaman pada harga berpatutan.
+
+“Alhamdulillah, rezeki Sarawak ada. Harga rumah ini hanya RM150,000 dan bakinya biar kerajaan tanggung,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
+
+Abang Johari berkata, penerima yang mendapatkan pembiayaan menerusi Mutiara Mortgage & Credit Sdn Bhd turut layak menerima bantuan deposit RM10,000 daripada kerajaan tanpa perlu membayarnya semula.
+
+Beliau berkata, bantuan deposit dan kemudahan pembiayaan itu membolehkan penerima memiliki rumah dengan bayaran ansuran yang lebih mampu ditanggung.
+
+“Baki RM140,000 boleh dibayar secara beransur-ansur dalam tempoh 15 atau 20 tahun, bergantung kepada umur peminjam, tanpa faedah dan hanya dikenakan fi perkhidmatan sebanyak satu peratus,” katanya. – TVS
+
+> 原文出處：[Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS](https://www.tvsarawak.my/2026/12/08/rumah-spk-jelutong-di-bintulu-ditawarkan-pada-harga-rm150000/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

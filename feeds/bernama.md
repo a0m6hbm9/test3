@@ -1,33 +1,3 @@
-## 严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F212c188bcfa5d45a4ff37b862185ab3b6b191cdc23f1b&q=75)
-
-（布城9日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米说，鉴于大马执法单位仍在调查7名持械菲律宾公民昨天在沙巴拿笃海域被捕事件，我国政府尚未决定是否就此事向菲律宾发出外交照会。
-
-他今天在内阁会议后召开记者会时说，大马皇家警察正在盘问嫌犯，以鉴定他们的身份、前来我国的目的，以及涉及任何违法活动的可能性。
-
-他指出，内政部长拿督斯里赛夫丁和国防部长拿督斯里卡立也已在内阁会议作出汇报。
-
-他说：“政府严正看待此事，并将确保国家安全与主权始终受到保护。”
-
-较早前，卡立诺丁发文告说，7名菲律宾公民昨天乘坐快艇靠近拿笃丹绒巴都沿海一带时，被大马陆军人员拦截和检查。
-
-军方在快艇发现M16步枪、IWI Galil ACE-N 22步枪、M4式手榴弹、3把手枪、手枪弹匣、3件防弹衣及1把巴冷刀之后，逮捕这7人。
-
-另一方面，法米说，前往浮罗交怡的新渡轮服务预计在明年中旬启动，一家本地渡轮营运公司正在进行准备工作，包括合约相关事务。
-
-他指出，内阁获得关于加强前往浮罗交怡的交通网络最新进展的汇报，尤其是渡轮服务及国际航班。
-
-他提到，国际航班方面取得正面进展，来自乌兹别克斯坦、哈萨克斯坦及波兰等等数个国家的国际航空公司，已开通或计划直飞浮罗交怡的航线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
-
-> 原文出處：[严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会](https://bernama.com/man/news.php?id=2645922)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ## 陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
 
 *BERNAMA*
@@ -60,6 +30,12 @@
 
 陆兆福于今年9月28日向首相辞呈，并于11月10日宣布辞职即日起生效，以配合该党对吉隆坡高庭批准前首相拿督斯里纳吉居家服刑所采取的立场。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
+
 > 原文出處：[陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运](https://bernama.com/man/news.php?id=2645857)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -68,7 +44,7 @@
 
 *BERNAMA*
 
-张念群：数码平台须12至16小时删有害
+张念群：数码平台须12至16小时删有害�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6f8bda5023a33214b66771d3f6ad6a256b18e12882a78&q=75)
 
@@ -95,6 +71,12 @@
 她说，当局仍依据1998年通讯及多媒体法令第233条文（不当使用网络设备或服务）采取执法行动，而今年截至11月30日，已开档调查62宗涉及AI案件。
 
 “有10宗案件已被提控上庭，其中6宗被判处罚款，总额为1万9500令吉，另有4宗仍在司法程序中。此外，7宗案件接获总额75万5000令吉的罚单通知，另发出17封警告信。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 > 原文出處：[张念群：数码平台须12至16小时删有害内容](https://bernama.com/man/news.php?id=2645778)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -128,51 +110,47 @@
 
 教育部也强调，将确保有效落实后续行动，并保护相关人士免受任何报复，以维护学生对教育部投诉管理系统的信心。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[明年增聘400教师助理·派驻小学减轻教师负担](https://bernama.com/man/news.php?id=2645761)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
-## 阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献
+## 以公民在边境落脚存隐忧 · 安华：泰国保证加强监督
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb80f9fabb8728785b0ec59ea5770b76c6b17e16a95f4e&q=75)
 
-（布城9日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，第二财长拿督斯里阿米尔韩沙将于本周五结束其部长及上议员任期，今日是他最后一次出席内阁会议。
+（曼谷8日马新社讯）随着以色列公民在马泰边境落脚，首相拿督斯里安华指出，泰国政府保证将采取适当行动，并加强安全监督。
 
-他说，内阁高度赞扬阿米尔韩沙近3年来的服务、承诺及贡献，感谢其协助引领国家财政管理及巩固国家经济基础。
+安华说，他今日与泰国首相阿努廷举行会谈时，已提出大马对以色列公民在泰国多个地区落脚，包括马泰边境附近的担忧。
 
-他在每周记者会上说，在阿米尔韩沙任职期间，马来西亚面对多项全球经济挑战，包括地缘政治局势不稳定、生活成本压力，以及国际贸易格局变化。
+他说，泰国政府也对有关社群孤立、与当地社会缺乏交流的情况表示不认同。
 
-“我们（内阁）非常感谢他为国家作出的付出与贡献，祝愿阿米尔韩沙身体健康，并在未来投身的任何领域取得成功。”
+“我们已提出这项课题，而他们似乎同意采取适当行动。不过，这是泰国的内政……
 
-阿米尔韩沙于2023年12月受委为国会上议员及第二财长。
+“只是我们必须提出，因为我们从情报单位获得相关消息。对我而言，泰国政府作出的保证令人满意。”
 
-法米提到，阿米尔韩沙任职期间，国家经济持续展现韧性及增长势头，这也归功于他所落实的数项指导性措施。
+首相今日结束对泰国展开为期2天的正式访问后，向大马媒体这么说。
 
-他说，国家经济其中一项积极发展是令吉汇率走强，从2023年12月兑美元约4.68令吉，升至目前的4.15至4.16令吉。
+安华指出，根据大马情报单位掌握的资料，以色列公民社群不仅出现在普吉岛及苏梅岛，也出现在泰南边境附近地区，因而引起安全方面的隐忧。
 
-他说，2023年第3季国内生产总值（GDP）增长约3.3%，而2026年第3季则取得5.5%增长，表现强劲。
+安华早前说，鉴于以色列情报机构摩萨德（Mossad）在本区域的活动日益增加，我国必须加强警惕，应对以色列在邻国展开的情报活动。
 
-“他任职期间，通胀率维持在相对可控的水平，失业率则从2023年11月的3.3%，降至2026年9月的2.9%，反映劳动力市场状况持续改善。”
-
-另一方面，法米说，交通部长陆兆福已重返工作岗位，并出席今日的内阁会议。
-
-“我们相信他将保持坚定，全力以赴履行其职责与使命，加强国家交通领域的发展，以造福人民及促进马来西亚发展。”
-
-法米也欢迎新任通讯部秘书长拿督罗芝雅今日上任，接替拿督阿都哈林韩沙，并希望这项委任能成为推动该部卓越表现、进步及持续转型的动力。
-
-此外，法米指出，政府首席秘书丹斯里山苏阿兹里今日在内阁会议上提呈一份报告，内容涉及监督、治理与反贪措施，以解决公共服务体系漏洞及加强廉正。
-
-“是的，报告已经提呈，同时也提出数项有关各领域应采取措施的事项。”
-
-首相拿督斯里安华本周一要求山苏阿兹里提呈报告，汇报各部门及机构加强治理、肃贪及滥权所采取的措施。
-
-他提到，内阁今日也讨论有关修改2012年国家安全罪行（特别措施）法令（SOSMA）第13及第30条条文的建议，并交由相关部长视需要提供进一步详情。
+根据报道，全国警察总长丹斯里莫哈末卡立指出，警方将保持高度警惕，随时追踪、评估及应对任何可能威胁国家安全、主权和利益的活动。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
 
-> 原文出處：[阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献](https://bernama.com/man/news.php?id=2645885)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[以公民在边境落脚存隐忧 · 安华：泰国保证加强监督](https://bernama.com/man/news.php?id=2645560)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -208,6 +186,12 @@
 
 该跨境铁路服务专为每个方向每小时运载最多1万名乘客而设计，两站之间的车程约为5分钟。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[柔警方获增设107职位·加强柔新捷运安全部署](https://bernama.com/man/news.php?id=2645834)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -216,7 +200,7 @@
 
 *BERNAMA*
 
-通讯部：自2022年逾41万诈骗内容遭下
+通讯部：自2022年逾41万诈骗内容遭下�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&q=75)
 
@@ -243,6 +227,12 @@
 “于去年和今年期间，在内陆地区一共主办235场活动，录得1万4458名参与者，其中205场是在学校举行，获得1万1417人参与，其余30场则在长屋进行，参与人数达3041人。”
 
 通讯部说，政府将继续扩大推广数码教育和素养的工作，尤其是对乡区及内陆地区人民，以提升他们鉴定假新闻、避免成为数码诈骗受害者，以及安全和负责任地上网的能力。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 > 原文出處：[通讯部：自2022年逾41万诈骗内容遭下架](https://bernama.com/man/news.php?id=2645784)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -284,6 +274,12 @@
 
 “因此，已讨论过的多项标准或层面，包括年龄分级、年龄保障、默认安全设置及家长监控，我们将尽快提呈或敲定所有讨论。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[通讯委会仍研究线上游戏风险 · 张念群：无意设特别执照要求](https://bernama.com/man/news.php?id=2645766)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -320,6 +316,12 @@
 
 该部强调，创作自由必须与保护用户，以及维护社会价值观和道德规范的责任相辅相成。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[通讯部：讥讽标签未能免责 · 散播诽谤内容可受法律对付](https://bernama.com/man/news.php?id=2645745)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -346,77 +348,17 @@
 
 RelatedNews Recommended
 
-YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
 
-严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
-阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献
+陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 > 原文出處：[重新安排明年开学日期·法丽娜促家长提早规划](https://bernama.com/man/news.php?id=2645704)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 罗芝雅即日起任通讯部秘书长
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F110730e56dd2db5499c087e485365b876b18ae9c170ce&q=75)
-
-（布城9日马新社讯）国内贸易及生活成本部（国内贸易发展）副秘书长拿督罗芝雅受委为通讯部秘书长，即日起生效。
-
-政府首席秘书丹斯里山苏阿兹里指出，现年53岁的罗芝雅在公共服务领域拥有29年经验，在经济管理、人力资源与发展，以及国际关系和外交事务有专业能力。
-
-“凭借她在公共服务领域丰富的经验及展现的领导能力，我相信罗芝雅能够胜任通讯部秘书长的重任，加强电讯及数码基础设施建设。”
-
-他今日在文告中说，他也有信心罗芝雅能够推动更具包容性的国家创意产业，并确保有效及准确传递政府信息，以获得人民信任，这符合昌明大马的愿景。
-
-罗芝雅是一名行政与外交官，持有马来西亚国立大学（UKM）环境管理硕士学位。她也曾在能源、绿色工艺；水务部、农业及粮食安全部，以及首相署任职，并曾出任法律事务组主任。
-
-此外，罗芝雅今早8时58分在通讯部大厦打卡，在通讯部高层及职员见证下，正式走马上任。
-
-她是接替拿督阿都哈林韩沙出任通讯部秘书长，后者于12月4日受委为公共服务局总监。
-
-在场者包括副秘书长（通讯策略与创意产业）拿督巴里亚、副秘书长（电讯基础设施）马诺维拉巴特兰，以及高级组秘书（管理）拿督阿米努拉欣。
-
-其他出席者包括新闻局总监艾文凯鲁，以及马新社总编辑拿督阿鲁拉祖。
-
-罗芝雅随后与高层管理人员进行会谈，并听取部门简介汇报。她也将礼貌拜会通讯部长拿督斯里法米，并于今午出席内阁会议后会议。
-
-> 原文出處：[罗芝雅即日起任通讯部秘书长](https://bernama.com/man/news.php?id=2645698)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
-
-*BERNAMA*
-
-变电站火灾9分钟内处理 · 安华赞扬国能应急效率
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6c7adfd93e2dda4091c072bcba7643ff6b17e540be433&q=75)
-
-（曼谷8日马新社讯）首相拿督斯里安华赞扬国家能源公司（TNB）团队的效率，在仅9分钟的短时间内成功处理孟沙班底主变电站今早发生火灾的事故。
-
-他指出，该起事故展现国能官员及管理层，在应对紧急情况的效率。
-
-“我借此机会恭贺国能，因为在位于孟沙的班底主变电站发生火灾后，在9分钟内处理及抢修。
-
-“像这样的好新闻和正面新闻，有时未能获得关注。因此，我们应赞扬官员和管理层的效率。”
-
-首相今日结束对泰国展开为期2天的正式访问后，向大马媒体这么说。
-
-根据媒体报道，位于孟沙的班底主变电站今早9时30分发生火灾，导致周边多个地区停电。
-
-国能发文告说，抢修工作从早上9时58分以分阶段方式展开之后，所有受影响地区在下午2时9分全面恢复电供。
-
-RelatedNews Recommended
-
-YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
-
-严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会
-
-阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献
-
-> 原文出處：[变电站火灾9分钟内处理 · 安华赞扬国能应急效率](https://bernama.com/man/news.php?id=2645573)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -424,7 +366,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 *BERNAMA*
 
-11个有组织犯罪集团遭瓦解 · 警方援
+11个有组织犯罪集团遭瓦解 · 警方援�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fca10323850a5d6a16aa7c6a809ddfbd66a86d098b346d&q=75)
 
@@ -458,7 +400,129 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 “我不要说我们已成功。这场战争仍在持续中，我保证我们将在明年采取更积极的行动。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[11个有组织犯罪集团遭瓦解 · 警方援引SOSMA逮捕143人](https://bernama.com/man/news.php?id=2645563)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 罗芝雅即日起任通讯部秘书长
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F110730e56dd2db5499c087e485365b876b18ae9c170ce&q=75)
+
+（布城9日马新社讯）国内贸易及生活成本部（国内贸易发展）副秘书长拿督罗芝雅受委为通讯部秘书长，即日起生效。
+
+政府首席秘书丹斯里山苏阿兹里指出，现年53岁的罗芝雅在公共服务领域拥有29年经验，在经济管理、人力资源与发展，以及国际关系和外交事务有专业能力。
+
+“凭借她在公共服务领域丰富的经验及展现的领导能力，我相信罗芝雅能够胜任通讯部秘书长的重任，加强电讯及数码基础设施建设。”
+
+他今日在文告中说，他也有信心罗芝雅能够推动更具包容性的国家创意产业，并确保有效及准确传递政府信息，以获得人民信任，这符合昌明大马的愿景。
+
+罗芝雅是一名行政与外交官，持有马来西亚国立大学（UKM）环境管理硕士学位。她也曾在能源、绿色工艺；水务部、农业及粮食安全部，以及首相署任职，并曾出任法律事务组主任。
+
+此外，罗芝雅今早8时58分在通讯部大厦打卡，在通讯部高层及职员见证下，正式走马上任。
+
+她是接替拿督阿都哈林韩沙出任通讯部秘书长，后者于12月4日受委为公共服务局总监。
+
+在场者包括副秘书长（通讯策略与创意产业）拿督巴里亚、副秘书长（电讯基础设施）马诺维拉巴特兰，以及高级组秘书（管理）拿督阿米努拉欣。
+
+其他出席者包括新闻局总监艾文凯鲁，以及马新社总编辑拿督阿鲁拉祖。
+
+罗芝雅随后与高层管理人员进行会谈，并听取部门简介汇报。她也将礼貌拜会通讯部长拿督斯里法米，并于今午出席内阁会议后会议。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[罗芝雅即日起任通讯部秘书长](https://bernama.com/man/news.php?id=2645698)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
+
+*BERNAMA*
+
+变电站火灾9分钟内处理 · 安华赞扬国能应急效率
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6c7adfd93e2dda4091c072bcba7643ff6b17e540be433&q=75)
+
+（曼谷8日马新社讯）首相拿督斯里安华赞扬国家能源公司（TNB）团队的效率，在仅9分钟的短时间内成功处理孟沙班底主变电站今早发生火灾的事故。
+
+他指出，该起事故展现国能官员及管理层，在应对紧急情况的效率。
+
+“我借此机会恭贺国能，因为在位于孟沙的班底主变电站发生火灾后，在9分钟内处理及抢修。
+
+“像这样的好新闻和正面新闻，有时未能获得关注。因此，我们应赞扬官员和管理层的效率。”
+
+首相今日结束对泰国展开为期2天的正式访问后，向大马媒体这么说。
+
+根据媒体报道，位于孟沙的班底主变电站今早9时30分发生火灾，导致周边多个地区停电。
+
+国能发文告说，抢修工作从早上9时58分以分阶段方式展开之后，所有受影响地区在下午2时9分全面恢复电供。
+
+RelatedNews Recommended
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
+
+> 原文出處：[变电站火灾9分钟内处理 · 安华赞扬国能应急效率](https://bernama.com/man/news.php?id=2645573)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 避免误将人贩受害者当“人蛇” · 7执法机构3000人加强识别力
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe6860f9cca126c2773959b3d26dfcd0264152c7916fbe&q=75)
+
+（布城8日马新社讯）政府将在2026至2030年期间，为7个执法机构的3000名前线人员提供培训，以加强打击人口贩运及提高受害者保护成效。
+
+内政部今日推介隶属马来西亚国家转介机制（NRM）的“受害者识别英雄宣言”倡议，旨在提升官员在边境、港口及工作场所识别与保护人口贩运受害者的能力。
+
+内长拿督斯里赛夫丁纳苏申指出，政府委派143名主要培训师，确保相关官员能够识别剥削迹象，并区分人口贩运受害者与违反移民法令者。
+
+参与的7个机构分别是警方、移民局、关税局、海事执法机构、半岛劳工局、沙巴劳工局及砂拉越劳工局。
+
+“他们也接受培训，以识别虐待的隐蔽迹象，并区分非法移民与人口贩运受害者。”
+
+他原定出席决心打击人口贩运活动，由于未克出席，其讲词由内政部秘书长拿督阿旺阿立代读。
+
+赛夫丁提到，国家转介机制是我国首个综合性受害者照护系统，汇集超过15个政府机构及非政府组织。
+
+“国家转介机制的核心原则是，人口贩运受害者必须视为遭受严重创伤的幸存者，并获得相应对待，而非被视为违反移民法令者。”
+
+他说，政府也推介2026年至2030年国家反人口贩运行动计划（NAPTIP 4.0），涵盖19项目标及76项活动，并与联合国6项可持续发展目标保持一致。
+
+他说，这项为期5年的计划也着重提升执法机构应对数码威胁的能力，包括运用数码取证及金融情报，瓦解利用社交媒体和人工智能进行网络诈骗的非法集团。
+
+“打击人口贩运罪行，不仅是为了取得国际评级，更是一项道德责任，捍卫每个人的尊严与人格。”
+
+此外，赛夫丁指出，马来西亚在美国国务院于11月9日发布的2026年人口贩运报告中维持在第2级，这也是我国连续第三年取得这项成绩。
+
+他说，马来西亚对人口贩运罪行坚持零容忍政策，包括严厉对付任何滥用职权或辜负人民信任的公务员。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[避免误将人贩受害者当“人蛇” · 7执法机构3000人加强识别力](https://bernama.com/man/news.php?id=2645498)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -487,6 +551,12 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -532,6 +602,12 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -568,6 +644,12 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -591,6 +673,12 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 他今天在上议院总结2027年供应法案辩论时，这么说。
 
 有鉴于此，沈志勤说，该数据显示我国人民的就业机会增加，尤其是在就业质量及薪金有所提升。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[2022至今年9月制造业创逾33万工作](https://bernama.com/man/news.php?id=2645864)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -628,45 +716,116 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
 “许多制造业公司也面对同样的问题，他们无法达到相关要求。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
 > 原文出處：[扎富睿：英伟达晶片许可短期不影响大马](https://bernama.com/man/news.php?id=2645833)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
-## YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
+## SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务
 
 *BERNAMA*
 
-YYForce 力争 2027 年泰国业务营收突破 1
+SPACE42 与 Amazon Leo 在阿联酋推出低地球
 
-现有客户及新服务合同有望推动增长，并预计在 2028 年进一步扩张
+阿拉伯联合酋长国阿布扎比, Dec 8 (Bernama) -- 总部位于阿联酋、具有全球影响力的 AI 驱动航天科技公司 Space42 (ADX: SPACE42) 与 Amazon Leo 今日宣布达成协议，将在阿联酋提供大容量低地球轨道宽带服务。相关服务预计将于 2027 年第四季度上线。
 
-新加坡和曼谷, Dec 9 (Bernama) -- YYForce Inc. (NASDAQ：YFOR) (简称“YYForce”或“公司”) 是一家 AI 赋能的一线人力、机器人及设施解决方案提供商，今日宣布其泰国业务目标是 2027 年营收突破 1 亿泰铢。现有合同项下持续开展的工作，以及未来几个月即将启动的新合同，将为该目标提供支撑。
+根据协议，Space42 将推出由 Amazon Leo 提供技术支持的 Space42 Connect，这是面向阿联酋公共部门、企业和住宅客户的全新宽带服务。
 
-YY Circle Thailand 专注于为本地客户提供可靠的人力服务。随着新合同启动，团队的首要任务是保障排班到位、快速响应不断变化的人力需求，并在各客户站点维持服务质量。YYForce 预计，随着新合同不断落地、本地团队持续拓展业务，泰国业务在 2028 年将实现进一步增长。
+Space42 将依托自有牌照，负责阿联酋境内的服务交付、客户关系维护以及 Space42 Connect 网络运营。新增低地球轨道连接能力，将进一步完善 Space42 更广泛的太空系统布局。
 
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们的泰国团队凭借不懈努力赢得了本地客户的信任。这体现在按需完成排班、兑现服务承诺。这份良好业绩正持续为我们带来新合同，而泰国在 YYForce 的区域业务布局中变得愈发重要。”
+Space42 太空服务首席执行官 Ali Al Hashmi 表示：“这项协议的优势在于强强联合。Amazon Leo 拥有全球最先进的低地球轨道卫星网络之一，而 Space42 深耕本地区市场，并在 NTN 服务领域怀有明确雄心。正是依靠此类合作，我们才能够将雄心转化为交付到客户手中的先进连接服务。”
 
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他高度依赖一线人员的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+Amazon Leo 业务与产品副总裁 Chris Weber 表示：“我们与 Space42 携手，为阿联酋各类客户提供网络连接——无论是公共部门办事机构、偏远地区企业，还是家庭用户。针对多种用例量身定制的天线解决方案，是我们交付快速、可靠服务的关键一步。”
 
-如需了解更多信息，请访问 https://www.yyforce.ai 。
+Amazon Leo 的卫星网络在 Ka 频段运行，可提供快速、可靠的卫星宽带连接。Amazon Leo 由初始规模达数千颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列紧凑型高性能天线——Amazon Leo Nano、Leo Pro 和 Leo Ultra。
 
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括泰国业务 2027 年营收目标、预期合同启动日期以及 2028 年增长预期。该类陈述基于当前预期，受各类风险与不确定性影响，实际结果可能与表述存在重大差异。各类影响因素包括：合同启动日期、客户需求和人力规模、劳动力供给、服务交付、获取新合同的能力，以及公司向美国证券交易委员会提交的文件中所述的其他风险。该营收目标反映了管理层的当前估计，未经公司独立审计师审查或审计，不应作为实际结果的预测依据。除法律要求外，公司无义务更新前瞻性陈述。
+该协议推进了 Space42 成为全球非地面网络 (NTN) 服务领导者的雄心，并将其低地球轨道宽带纳入覆盖多轨道的业务组合。结合 Space42 的地球静止轨道卫星机队 (包括 Al Yah 1、Al Yah 2、Thuraya-2 和 Thuraya-4，以及规划中的 Al Yah 4 和 Al Yah 5)，这一合作使 Space42 能够根据每位客户的需求匹配最优系统：低地球轨道提供商业宽带，地球静止轨道卫星实现广域覆盖，从而巩固其作为安全连接领域领导者的地位。
 
-YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
+Space42 Connect 将面向企业和公共部门用户提供服务，包括站点位于光纤覆盖范围之外的能源与工业客户，以及来自服务不足地区、有高速宽带需求的住宅用户。Space42 Connect 将向行业合作伙伴提供天线和服务套餐。Space42 与 Amazon Leo 将分别与阿联酋电信和数字政府监管局 (TDRA) 对接，在服务上线前满足各项监管前提条件。
 
-SOURCE: YYForce Inc.
+该协议通过强化国家太空基础设施、扩展卫星通信能力以及增强长期数字韧性，推进了 Space42 对阿联酋 2031 年太空战略的支持。这将使阿联酋成为下一代太空赋能服务的区域领导者。
+
+Space42 (ADX: SPACE42) 是一家总部位于阿联酋的 AI 驱动航天科技公司，融合卫星通信与地理空间智能，从太空洞察地球。公司通过两个业务部门开展运营。Space Services 运营着一支对地静止卫星群，其中包括 Thuraya 移动网络，在 120 多个国家/地区为地、海和空应用提供安全连接。Smart Solutions 运营着一支低地球轨道合成孔径雷达卫星群，覆盖全球 90% 的人口，并利用 AI 将这些影像转化为可付诸行动的洞察。Space42 为国防与安全、能源、环境保护以及自主出行等领域的政府部门和企业提供服务。主要股东包括 G42、Mubadala 及 International Holding Company (IHC)。
+
+更多信息请访问： space42.ai LinkedIn： Space42ai Instagram： Space42ai X： Space42ai media@space42.ai
+
+Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网络无法覆盖的地区提供快速、可靠的互联网服务，服务对象涵盖普通家庭、小型企业、大型企业和政府客户，以及介于其间的所有人。Amazon Leo 由初始规模超过 3,000 颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列可与过境卫星通信的紧凑型高性能天线——Leo Nano、Leo Pro 和 Leo Ultra。整个系统均由 Amazon 内部设计、搭建和运营，旨在连接全球数千万客户。 了解更多关于 Amazon Leo 的信息 。
+
+本公告可能包含基于当前对未来事件的预期和假设而作出的前瞻性陈述。这些陈述可通过诸如“预计”、“将”或类似术语加以识别，受风险和不确定性影响，可能会被证明不准确。这些陈述反映了截至本公告日期可获得的信息，相关公司不承担更新其内容的任何义务。不能保证任何前瞻性陈述必将实现，不应过度依赖此类陈述。本公告不构成任何司法管辖区内的金融推广或证券买卖要约。
+
+本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
 
-> 原文出處：[YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢](https://bernama.com/man/news.php?id=2645925)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务](https://bernama.com/man/news.php?id=2645497)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## Quest Software 推动新一代身份安全发展，65% 的企业认为非人类身份是最大威胁
+
+*BERNAMA*
+
+Quest Software 推动新一代身份安全发展�
+
+得克萨斯州奥斯汀, Dec 8 (Bernama) -- 身份安全领域领军企业 Quest Software 今日宣布，为其 Security Management Platform 推出四项全新创新，旨在应对网络安全领域最严峻的挑战之一：身份韧性。新功能包括 AD Lockdown，可在 Active Directory 遭到恶意更改前予以阻止；Attack Narrative，可用通俗易懂的语言还原针对身份的攻击过程，加快调查；Secure Replay，可恢复可信的运行状态，同时避免重新引入攻击者所做的更改；Guardian Exposure Management，可帮助组织发现隐蔽的身份风险。这些功能在同一平台上协同运行，帮助组织更快地从检测推进到干净恢复。
+
+随着 AI 智能体、服务账户及其他非人类身份不断增多，传统的身份管理与安全工具已难以应对这一变化。 Quest Security Labs 第四次开展的年度 《2027 年 ITDR 现状研究》（State of ITDR 2027） 发现，65% 的组织认为非人类身份是其最难应对的身份安全挑战，而仅有 37% 的组织非常有把握在遭遇网络攻击后完全恢复身份基础设施。
+
+这些创新共同帮助组织持续发现身份暴露、防范身份失陷、加快响应并有把握地完成恢复，从而在 Microsoft 混合环境中形成更具韧性的身份安全做法。
+
+“近期发生的服务中断表明，一个关键系统出现故障，短时间内就可能扰乱数千家组织，”Quest Software 首席执行官 Tim Page 表示， “身份系统或许是所有控制系统中影响最深远的一个。身份失陷时，企业必须阻止攻击、恢复信任，让业务重新运转。当今的 AI 威胁需要专为身份安全与韧性打造的解决方案，这正是我们构建 Quest Security Management Platform 的原因。”
+
+Quest Security Management Platform 是业界面向 Microsoft Active Directory 和 Entra ID 的功能最全面的身份威胁检测与响应（ITDR）平台，与 NIST 网络安全框架保持一致。Quest 帮助组织增强运营韧性，应对日益复杂的、以身份为目标的攻击。此次发布标志着 Quest 进一步加大对面向 Microsoft 的解决方案的投入。Quest 近期 获 Microsoft 认可，从 4,500 家公司中脱颖而出，成为其年度合作伙伴奖的入围者 。随着 Active Directory 和 Entra ID 对安全与韧性愈发关键，Microsoft 对 Quest 的认可让客户确信，他们正与值得信赖的合作伙伴协作。
+
+全新 Identity Defense 增强功能帮助组织更快阻止攻击
+
+Quest 还发布了 全新 Identity Defense 功能 ，可在攻击蔓延前将其阻止，并在攻击发生时加快调查。AD Lockdown 可在更改发生前阻断常见的 Active Directory 攻击手法，包括注册恶意域控制器（DCShadow）、滥用目录复制功能（DCSync）和削弱账户加密强度（Kerberoasting）。一旦攻击突破防线，Attack Narrative 会自动根据审计事件，用通俗易懂的语言说明攻击经过，识别恶意更改，并帮助加快恢复。
+
+“Quest AI 通过自动检测异常登录模式，帮助我们改进了身份安全工作，使我们能够更快应对潜在威胁，”DATAGROUP 的 IT 顾问 Alexander Hammer 表示， “Quest 持续让复杂的身份安全挑战更易于理解和应对。”
+
+全新恢复创新 帮助组织弥补恢复准备中的关键缺口
+
+Quest 还宣布扩展 Secure Replay——Quest Security Management Platform 推出的最重要的恢复创新之一 。使用原生恢复工具或企业备份工具时，每次恢复都必须作出取舍：回滚到干净的备份，丢失数天的实际工作成果；或者恢复到最新状态，承担攻击者随之卷土重来的风险。
+
+Gartner 于 2026 年 10 月警告称：“攻击者往往会在环境中潜伏数周甚至数月，修改配置并植入恶意软件，导致干净的恢复点更难确定，也动摇了传统的 RTO/RPO 假设。”1 Secure Replay 将 Active Directory 恢复至攻击前最干净的恢复点，重新应用自该恢复点以来的所有合法更改，并排除攻击者所做的更改。Secure Replay 应对了 Gartner 强调的一项挑战：“恶意更改往往在事件被发现前数周或数月就已发生，因此，恢复工作应在利用备份数据的同时掌握相关更改，并纳入威胁调查和恢复验证流程。”2
+
+“恢复仍是网络安全领域最大的短板之一，”Quest Software 产品副总裁 Rakesh Shah 表示， “Secure Replay 与 Attack Narrative 使用相同的身份数据，因此在需要恢复时，平台已经知道哪些更改是恶意的。客户可以通过一套连贯的流程完成从检测到恢复的全过程，减少所需工具和人工操作，同时避免在各个环节浪费时间。”
+
+全新 Quest Guardian Exposure Management 服务帮助组织发现并消除隐蔽的身份风险
+
+为帮助组织落地这些功能，Quest 还将托管服务从恢复拓展至预防。在 近期推出的 Quest Guardian Managed Recovery Service 基础上，Quest 又推出了全新的年度订阅服务 Quest Guardian Exposure Management。该服务面向 Active Directory 和 Entra ID 环境，将依托 Quest Identity Defense 和 Quest Identity Insights 提供支持的持续自动化身份评估，与每月一次的专家审查相结合。该服务评估人类身份、非人类身份及受支持的智能体身份，并在每月面向高管的报告中将这些身份与 MITRE ATT&CK 框架进行映射，同时提供整改指引。客户可直接向 Quest 购买该服务，也可通过 Quest 合作伙伴购买，包括以自有品牌贴牌提供该服务的合作伙伴。
+
+“如果连某个身份的存在都不知道，就无从保护它，”Shah 表示， “AI 智能体、服务账户和遗留权限叠加，在几乎每家企业中都造成了安全盲区。Exposure Management 帮助组织在攻击者利用这些隐蔽的访问路径之前发现并消除它们。”
+
+此次产品发布恰逢 Quest Security Labs 发布年度《2027 年 ITDR 现状研究》。研究发现，目前已有 66% 的组织建立了 ITDR 实践体系，高于去年的 57%。尽管取得了进展，仍有 65% 的组织表示，非人类身份是其身份基础设施中最难监控或保护的部分；目前仅有 46% 的组织使用自动化威胁响应功能；73% 的组织每年进行身份恢复测试的次数不足两次。只有 37% 的组织表示，非常有把握在遭遇勒索软件攻击后完全恢复身份系统。
+
+研究结果进一步表明，行业正日益将重心转向身份韧性：安全负责人不仅要检测威胁，还必须持续了解身份风险暴露情况、遏制安全失陷，并在预防措施失效时恢复可信的业务运行。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[Quest Software 推动新一代身份安全发展，65% 的企业认为非人类身份是最大威胁](https://bernama.com/man/news.php?id=2645487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+出席开幕仪式的嘉宾包括吉兰丹州消拯局局长法汉苏菲安，以及马来西亚皇家警察哥打峇鲁警区总部罪案防范与社区安全组主任海鲁阿祖拉。
 
 ---
 ## J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 *BERNAMA*
 
-J&T Express 吉兰丹转运中心启用 包裹处
+J&T Express 吉兰丹转运中心启用 包裹处�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7&q=75)
 
@@ -700,4 +859,54 @@ J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该�
 
 J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
+
 > 原文出處：[J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%](https://bernama.com/man/news.php?id=2645836)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F269bbbdc86a3d12ab9f9942901ea6d656b17d7f3d055b&q=75)
+
+（吉隆坡8日马新社讯）尽管13至18岁染毒青少年已有下降趋势，但禁毒组织提醒，仍须加强青少年预防教育，协助他们建立正确价值观及判断能力，以免受到毒品诱惑。
+
+禁毒及社会公益组织指出，面对电子烟、毒品及非传染性疾病对下一代带来的威胁，单靠政府或个别机构的努力并不足够。
+
+马来西亚防范毒品协会（PEMADAM）培训局主任莫哈末苏海米说，青少年时期是建立正确价值观与判断能力的重要阶段。
+
+“防范毒品不能只是告诉孩子什么不能做，更重要的是让他们明白为什么不能做，以及面对诱惑时如何作出正确的选择。”
+
+配合PEMADAM成立50周年，莫哈末苏海米早前出席“2026年非传染性疾病健康嘉年华”，在会上这么说。
+
+根据大会发给马新社的一篇文告，上述嘉年华会由PEMADAM与公益与关怀平台“梦同行”（Dreams Series）、儿童公益数码化平台ChildESG联办，并获得卫生部及吉隆坡市政厅支持。
+
+国家反毒机构（AADK）的数据显示，2025年全国涉及毒品滥用并接受治疗及康复的人数达19万1832人，较2024年的19万2857人微降约 0.5%。
+
+当中，13至18岁青少年已从2024年的1255人，略降至2025年的1213人（占总数的0.63%）。此外，2025年未录得5至12岁儿童涉毒个案，2024年则有3宗。
+
+另外，嘉年华筹委会主席兼梦同行主席彭伟进指出，预防教育不应等到青少年成为受害者后才展开，而应及早融入家庭、学校及社区。
+
+他强调，相关教育也必须采用年轻一代容易接受的方式传递，以提高他们的防范意识。
+
+他指出，本次嘉年华以联合国可持续发展目标SDG 17“促进目标实现的伙伴关系”为核心，通过娱乐式教育、健康筛检、专家分享及亲子互动，探索可持续的全民预防教育模式。
+
+“我们希望改变的不只是教育内容，更是教育的传递方式，让孩子愿意听、愿意参与，并将所学应用在生活中。”
+
+活动共举办7场专家专题分享，涵盖非传染性疾病预防、财商教育、校园霸凌与法律意识、家庭营养、婴幼儿急救、生命最初1000天及儿童发展早期干预。
+
+本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根](https://bernama.com/man/news.php?id=2645532)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

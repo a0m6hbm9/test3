@@ -1,20 +1,250 @@
-## Ukraine: Zelenskyy to meet with UK's Andy Burnham in London
+## Germany: Merz faces questions after Ulrich Siegmund's victory
 
-*2026-12-07*
+*2026-12-09*
 
-Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.
+Chancellor Friedrich Merz is set to address questions from lawmakers as AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
 
-> 原文出處：[Ukraine: Zelenskyy to meet with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
-## Syria 2 years after Assad's ouster: Progress, but obstacles remain
+## India news: Cyclone Kaani likely to intensify
+
+*2026-12-09*
+
+Cyclone Kaani continues to develop over the Indian Ocean and is likely to turn into a severe cyclonic storm. Sustained winds of 110 to 120 kph.
+
+> 原文出處：[India news: Cyclone Kaani likely to intensify](https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported
+
+*2026-12-09*
+
+The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.
+
+> 原文出處：[Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported](https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Nigeria allows states to form own police forces amid rising attacks
+
+*2026-12-09*
+
+Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.
+
+> 原文出處：[Nigeria allows states to form own police forces amid rising attacks](https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## President Steinmeier's Middle East farewell tour: A focus on diplomacy
+
+*2026-12-08*
+
+As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
+
+> 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?
+
+*2026-12-08*
+
+The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?
+
+> 原文出處：[Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?](https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Senegal: Is Russia intentionally forging a political crisis in Dakar?
+
+*2026-12-08*
+
+A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.
+
+> 原文出處：[Senegal: Is Russia intentionally forging a political crisis in Dakar?](https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Is the North Korea-Russia alliance on the rocks?
+
+*2026-12-08*
+
+Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.
+
+> 原文出處：[Is the North Korea-Russia alliance on the rocks?](https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany treads carefully in 'de-risking' China partnership
+
+*2026-12-08*
+
+For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.
+
+> 原文出處：[Germany treads carefully in 'de-risking' China partnership](https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What Barrow's third term means for Gambia
+
+*2026-12-08*
+
+Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.
+
+> 原文出處：[What Barrow's third term means for Gambia](https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## AfD in power: What their rule will mean for Saxony-Anhalt
+
+*2026-12-08*
+
+The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. What do they want to change?
+
+> 原文出處：[AfD in power: What their rule will mean for Saxony-Anhalt](https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Who owns what? Humboldt Forum explores responsibility issues
+
+*2026-12-08*
+
+Amid complex restitution debates, Berlin's Humboldt Forum launches reflections on ownership with its new thematic focus, "Mine. Yours. Ours!?."
+
+> 原文出處：[Who owns what? Humboldt Forum explores responsibility issues](https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Serbia: Muted presidential race after a political earthquake
+
+*2026-12-08*
+
+Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
+
+> 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Pakistan attacks Afghan site after terror attack on mine project
+
+*2026-12-08*
+
+Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.
+
+> 原文出處：[Pakistan attacks Afghan site after terror attack on mine project](https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ethiopian athlete, 20, dies with husband named as suspect
+
+*2026-12-08*
+
+Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.
+
+> 原文出處：[Ethiopian athlete, 20, dies with husband named as suspect](https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany's AfD becomes first far-right party to lead a state since WWII
+
+*2026-12-08*
+
+In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
+
+> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Who is Ulrich Siegmund, Germany's first AfD premier?
+
+*2026-12-08*
+
+From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.
+
+> 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Soaring prices: Can central banks bring inflation under control?
+
+*2026-12-08*
+
+Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
+
+> 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Australian police charge accountant with spying for China
+
+*2026-12-08*
+
+A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.
+
+> 原文出處：[Australian police charge accountant with spying for China](https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
+
+*2026-12-08*
+
+Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers.
+
+> 原文出處：[Ukraine updates: Zelenskyy, Finnish PM host civil defense summit](https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## UK youth social media ban set to start in May
+
+*2026-12-08*
+
+Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans.
+
+> 原文出處：[UK youth social media ban set to start in May](https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Why Fields Medal winner Peter Scholze refuses to use AI
+
+*2026-12-08*
+
+AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
+
+> 原文出處：[Why Fields Medal winner Peter Scholze refuses to use AI](https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Why music is good for the brain
 
 *2026-12-07*
 
-Two years after the end of the Assad dictatorship, Syria's new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.
+The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
 
-> 原文出處：[Syria 2 years after Assad's ouster: Progress, but obstacles remain](https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Why music is good for the brain](https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Roya Karimi: From child bride to top bodybuilder
+
+*2026-12-07*
+
+In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a new life for herself, encouraging Afghan women to strive for freedom and pursue their dreams.
+
+> 原文出處：[Roya Karimi: From child bride to top bodybuilder](https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Far-right AfD takes aim at how Germany remembers the Holocaust
+
+*2026-12-07*
+
+Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups warn the past is being questioned.
+
+> 原文出處：[Far-right AfD takes aim at how Germany remembers the Holocaust](https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -28,113 +258,13 @@ A German-Iranian man has been convicted of abusing children and young people onl
 
 
 ---
-## Malaysia confirms MH370 search has resumed
-
-*2026-12-07*
-
-The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.
-
-> 原文出處：[Malaysia confirms MH370 search has resumed](https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Germany news: Merz ally warns against backing far right in state vote
 
 *2026-12-07*
 
-A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes. DW has more.
+A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
 
 > 原文出處：[Germany news: Merz ally warns against backing far right in state vote](https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India: Supreme Court allows Bilkis Bano to join convicts' appeals
-
-*2026-12-07*
-
-The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.
-
-> 原文出處：[India: Supreme Court allows Bilkis Bano to join convicts' appeals](https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Thailand: PM Anutin faces no-confidence motion
-
-*2026-12-07*
-
-The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.
-
-> 原文出處：[Thailand: PM Anutin faces no-confidence motion](https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US military kills 2 in Caribbean boat strike
-
-*2026-12-07*
-
-No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.
-
-> 原文出處：[US military kills 2 in Caribbean boat strike](https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US F-16 downed near Iran mistakenly targeted by own side, US says
-
-*2026-12-06*
-
-The US military says a preliminary assessment points to "incorrect targeting" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as "friendly fire."
-
-> 原文出處：[US F-16 downed near Iran mistakenly targeted by own side, US says](https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gadi Eisenkot: A former IDF general and Israel's next prime minister
-
-*2026-12-06*
-
-Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
-
-> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's next prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Israel: Gadi Eisenkot tells president he can form government
-
-*2026-12-06*
-
-Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.
-
-> 原文出處：[Israel: Gadi Eisenkot tells president he can form government](https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Iran allows women to get motorcycle licenses, with hijab mandatory
-
-*2026-12-06*
-
-Iran has opened the way for women to obtain motorcycle licenses for the first time, ending years of legal uncertainty. But applicants must still follow strict safety rules and wear the mandatory hijab.
-
-> 原文出處：[Iran allows women to get motorcycle licenses, with hijab mandatory](https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gambia: President Adama Barrow wins re-election
-
-*2026-12-06*
-
-Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.
-
-> 原文出處：[Gambia: President Adama Barrow wins re-election](https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation
-
-*2026-12-06*
-
-Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.
-
-> 原文出處：[Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation](https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -148,36 +278,6 @@ Cramps, bleeding, even miscarriages: That is what respondents to a French survey
 
 
 ---
-## Chuck Schumer to retire from US Senate in 2029
-
-*2026-12-06*
-
-Chuck Schumer's planned departure opens two contests: who will fill his New York seat and who will lead the Senate Democrats after him.
-
-> 原文出處：[Chuck Schumer to retire from US Senate in 2029](https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nigeria: At least 80 killed in attacks in Plateau State
-
-*2026-12-06*
-
-Scores were killed in attacks on communities attributed to bandits in the Barkin Ladi area. Central Nigeria has for years seen clashes between farmers and herders over land and resources.
-
-> 原文出處：[Nigeria: At least 80 killed in attacks in Plateau State](https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Car bomb used in militant attack on Pakistani mine, officials say
-
-*2026-12-06*
-
-Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.
-
-> 原文出處：[Car bomb used in militant attack on Pakistani mine, officials say](https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## German car industry lags in international comparison
 
 *2026-12-06*
@@ -185,16 +285,6 @@ Officials have given details of Saturday's militant attack on a mine in Balochis
 Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.
 
 > 原文出處：[German car industry lags in international comparison](https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Search resumes for missing MH370 plane, families say
-
-*2026-12-06*
-
-An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens 12 years ago.
-
-> 原文出處：[Search resumes for missing MH370 plane, families say](https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -442,7 +532,7 @@ Bassam Hassan, a senior Syrian military officer and adviser to former President 
 
 *2026-12-02*
 
-The ESN alliance, founded by Germany’s hard-right AfD party in 2024, has violated core EU values, experts have found. It stands to lose millions in EU funding.
+The ESN alliance, founded by Germany's hard-right AfD party in 2024, has violated core EU values, experts have found. It stands to lose millions in EU funding.
 
 > 原文出處：[EU: Far-right ESN party alliance could lose public funding](https://www.dw.com/en/eu-far-right-esn-party-alliance-could-lose-public-funding/a-80121187?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -818,16 +908,6 @@ A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new cont
 
 
 ---
-## Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong
-
-*2026-11-27*
-
-The tiny Vallarta mud turtle was only discovered in 2018. It's critically endangered with around 300 thought to live in the wild. Almost one tenth of that number were stashed in a traveler's luggage, bound in duct tape.
-
-> 原文出處：[Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong](https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs
 
 *2026-11-27*
@@ -915,83 +995,3 @@ Germany forward Laura Freigang has been suspended until October 2027 after missi
 World football's governing body says the cyberattack targeted personal and business information. They struck at a sensitive time for the under-fire organization and its president, Gianni Infantino.
 
 > 原文出處：[FIFA says a cyberattack against it targeted a 'limited set of personal and business information'](https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## EU-Indonesia trade deal opens new markets, but challenges remain
-
-*2026-11-26*
-
-The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe's growing interest in its markets and critical minerals into sustainable gains at home?
-
-> 原文出處：[EU-Indonesia trade deal opens new markets, but challenges remain](https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Joshua Kimmich critcizes Bayern bosses over Musiala health comments
-
-*2026-11-26*
-
-Joshua Kimmich has slammed Bayern Munich's leadership over comments about Jamal Musiala's health issues. The bosses have questioned whether the player can return to previous form – and is still worth his high salary.
-
-> 原文出處：[Joshua Kimmich critcizes Bayern bosses over Musiala health comments](https://www.dw.com/en/joshua-kimmich-critcizes-bayern-bosses-over-musiala-health-comments/a-80060155?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany news: Cologne court awards record damages in Catholic sex abuse case
-
-*2026-11-26*
-
-A court has awarded the highest damages ever in Germany to a victim of sexual abuse linked to the Catholic Church. An alleged spy and suspected terrorists are also making headlines in Germany on Thursday.
-
-> 原文出處：[Germany news: Cologne court awards record damages in Catholic sex abuse case](https://www.dw.com/en/germany-news-cologne-court-awards-record-damages-in-catholic-sex-abuse-case/live-80056746?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany: 2 arrested, suspected of plotting synagogue attack
-
-*2026-11-26*
-
-Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne.
-
-> 原文出處：[Germany: 2 arrested, suspected of plotting synagogue attack](https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## €561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink
-
-*2026-11-25*
-
-The budget for 2027 has reached new highs, and pension funds, defense spending and a weak economy are increasing the pressure. At the same time, tensions are mounting within the government.
-
-> 原文出處：[€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink](https://www.dw.com/en/€561-billion-and-still-not-enough-germany-s-2027-budget-exposes-a-coalition-on-the-brink/a-80052664?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## German firms eye Africa as global trade shocks hit traditional markets
-
-*2026-11-25*
-
-German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.
-
-> 原文出處：[German firms eye Africa as global trade shocks hit traditional markets](https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ice hockey prospect Max Calce follows Leon Draisaitl's path, leaving Mannheim for Canada
-
-*2026-11-25*
-
-The player widely seen as Germany's biggest ice hockey talent to come along in years is leaving the country's top professional league for Canada – changing tracks in his bid to make it to the NHL.
-
-> 原文出處：[Ice hockey prospect Max Calce follows Leon Draisaitl's path, leaving Mannheim for Canada](https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Climate loss and damage fund exists, but the money doesn't
-
-*2026-11-25*
-
-Climate-vulnerable countries fought for years to create a loss and damage fund. Four years on, demand far outstrips funding, pledges are scarce, and disaster-hit nations are still waiting for support.
-
-> 原文出處：[Climate loss and damage fund exists, but the money doesn't](https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
