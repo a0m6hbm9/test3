@@ -404,6 +404,32 @@ Telegram群组SGRoad Blocks/Traffic News流传的现场照片显示，一辆银�
 
 
 ---
+## 韩国电子旅行许可豁免延至明年底 我国公民继续受惠
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912korea.jpg%3Fitok%3DgYGYt8kq&q=70)
+
+我国公民明年赴韩国旅游，继续豁免韩国电子旅行许可（K-ETA），无须事先申请。
+
+韩国法务部把豁免措施延长一年，期限为明年1月1日至12月31日，适用于包括新加坡在内的现有豁免国家和地区。
+
+新加坡驻韩国大使馆提醒旅客出国前通过外交部eRegister登记行程，并购买旅游保险。
+
+South Korea e-travel authorisation dispensation extended to end of next year, Singaporeans continue to benefit
+
+Singapore citizens travelling to South Korea next year will continue to be exempt from the Korea Electronic Travel Authorisation (K-ETA) and will not need to apply in advance. South Korea's Ministry of Justice has extended the dispensation by one year, from Jan 1 to Dec 31 next year, and it applies to existing exempt countries and regions, including Singapore. The Singapore Embassy in South Korea reminded travellers to register their trips through MFA's eRegister before travelling and to buy travel insurance.
+
+我国公民明年前往韩国旅游，可继续享有韩国电子旅行许可（K-ETA）豁免待遇，无须事先申请有关许可。
+
+新加坡驻韩国大使馆今天（9日）在Facebook页面发文指出，韩国法务部已宣布将电子旅行许可豁免措施延长一年，从明年1月1日至12月31日，适用于目前享有豁免待遇的所有国家和地区，包括新加坡。
+
+大使馆也呼吁我国公民在出国前，通过外交部的电子登记系统（eRegister）登记行程，并购买旅游保险，做好出行准备。
+
+> 原文出處：[韩国电子旅行许可豁免延至明年底 我国公民继续受惠](https://www.8world.com/world/singaporeans-k-eta-exemption-3365511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 美国俄州小学外两少女遭枪杀 涉案女子当场被捕
 
 *2026-12-09*
@@ -729,42 +755,6 @@ The Pentagon estimated the renaming would cost nearly US$52 million, while the C
 欧盟负责环境和水资源事务的专员，在会议上强调，在地缘政治分歧日益加剧的背景下，水资源安全对促进和平稳定，以及可持续发展至关重要。丹麦和德国也敦促各国，加强在水资源领域上的合作。法国则计划推动后续议决，以建立监督机制来跟进各国做出的承诺。
 
 > 原文出處：[联合国警告AI数据中心用水需求加剧全球水资源压力](https://www.8world.com/world/un-water-conference-3365051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 佩洛西告别近40年国会生涯 呼吁民主党推动深远改革
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fus.jpg%3Fitok%3D_AGyheSM&q=75)
-
-美国众议院首位女议长南希·佩洛西（Nancy Pelosi）在众议院议事厅发表告别演说。（图：路透社）
-
-美国众议院首位女议长南希·佩洛西（Nancy Pelosi）发表告别演说，为近40年的国会生涯画下句点。她呼吁民主党同僚取得历史性多数议席后，推动具有深远影响的改革。
-
-美联社报道，86岁的佩洛西在众议院议事厅发表演讲时，形容众议院是“美国民主的心脏“，称议员来自全国各地和不同社会背景，聚集一起讨论如何让国家更加完善。她敦促议员善用选民赋予的权力，让政府更好地为人民服务。
-
-佩洛西回顾众议院在废除奴隶制和扩大投票权方面的作用，并呼吁来自各地、背景各异的议员携手推动实质改革。
-
-佩洛西在演说中也回顾了2006年协助民主党夺回众议院多数席位的经历，并将当年的形势与当前局势相联系。民主党如今正准备在新的一年重掌众议院。
-
-佩洛西在1987年出任众议员。2002年选举后，佩洛西成为众议院民主党领袖。
-
-民主党在2006年选举中夺回众议院控制权后，她当选美国史上首位众议院女议长，并在总统继任顺序中位列第二。
-
-她任内推动通过俗称“奥巴马医保“的《平价医疗法案》，并协助推动2008年金融危机后的金融监管改革。在民主党2018年重掌众议院后，佩洛西再度当选议长。
-
-佩洛西也曾两度推动众议院弹劾特朗普，分别涉及特朗普暂扣对乌克兰的军事援助，以及涉嫌煽动国会大厦骚乱。不过，参议院两次都裁定特朗普无罪。
-
-2021年1月6日国会大厦遭冲击后，佩洛西推动国会当天复会，确认拜登当选总统。
-
-民主党在2022年中期选举失去众议院控制权后，佩洛西宣布卸下民主党领导职务，但继续以普通议员身份留在国会，并保留荣誉议长头衔。
-
-今年，民主党籍加州州议员斯科特·威纳（Scott Wiener）击败佩洛西支持的同党候选人陈诗敏（Connie Chan），赢得她留下的众议院席位。
-
-佩洛西明年将到加州大学伯克利分校任教。以她命名的代议民主研究所定明年1月启用。
-
-> 原文出處：[佩洛西告别近40年国会生涯 呼吁民主党推动深远改革](https://www.8world.com/world/pelosis-farewell-address-caps-nearly-40-years-in-congress-3365006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

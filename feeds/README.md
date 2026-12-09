@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-09 11:57 UTC
+- 最新文章時間：2026-12-09 12:05 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -165,7 +165,7 @@
 - 授權條款：版權屬公共電視文化事業基金會（公視）及公眾
 - 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 18:33 UTC
+- 最新文章時間：2026-12-09 19:43 UTC
 - 訂閱：[XML](ptsnews.xml)｜[MD](ptsnews.md)
 
 ## NHK WORLD-JAPAN 中文新聞
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 19:51 UTC
+- 最新文章時間：2026-12-09 19:56 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 19:42 UTC
+- 最新文章時間：2026-12-09 20:01 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -246,7 +246,7 @@
 - 授權條款：版权属英国广播公司（BBC）及公眾
 - 轉載條件：BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 11:44 UTC
+- 最新文章時間：2026-12-09 12:10 UTC
 - 訂閱：[XML](bbcsimp.xml)｜[MD](bbcsimp.md)
 
 ## 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
@@ -255,7 +255,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 19:47 UTC
+- 最新文章時間：2026-12-09 20:12 UTC
 - 訂閱：[XML](tdm.xml)｜[MD](tdm.md)
 
 ## 自由亞洲電台粵語 RFA Cantonese
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 12:01 UTC
+- 最新文章時間：2026-12-09 12:11 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -399,7 +399,7 @@
 - 授權條款：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 19:00 UTC
+- 最新文章時間：2026-12-09 19:13 UTC
 - 訂閱：[XML](sggp.xml)｜[MD](sggp.md)
 
 ## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -525,7 +525,7 @@
 - 授權條款：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 10:50 UTC
+- 最新文章時間：2026-12-09 04:50 UTC
 - 訂閱：[XML](swissinfo.xml)｜[MD](swissinfo.md)
 
 ## deutschland.de 中文版（德國聯邦外交部資助）

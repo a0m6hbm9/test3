@@ -972,8 +972,6 @@
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
-蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75)
 
 策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
@@ -1251,8 +1249,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## 来自各国的牧民在蒙古国欢聚一堂
 
 *2026-08-17*
-
-来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75)
 
