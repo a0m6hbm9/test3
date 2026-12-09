@@ -618,11 +618,9 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月27日星期五 11:31
+2026年12月08日星期二 21:52
 
-老挝总理沙伦塞·贡马西和夫人对越南进行正式访问：推动越老关系日益紧密
-
-应越南政府总理黎明兴邀请，老挝政府总理沙伦塞·贡马西和夫人于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）及第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。
+越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -688,9 +686,11 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -866,9 +866,11 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年06月04日星期四 19:17
+2026年08月11日星期二 20:04
 
-在顺化首次展出取得成功后，“天·山·水｜Allusive Panorama”艺术展近日来到河内，展出越南阮朝前皇帝咸宜的20幅珍贵画作，吸引观众前来观赏。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -882,11 +884,11 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年08月11日星期二 20:04
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
 
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -900,11 +902,9 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1012,11 +1012,11 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ik0nrkgLWIs4_-1pUXdHEsHkO3i02eaoDnB-9VyY4dbg%2F712cauvang.jpg.webp&q=75)
 
-2026年12月02日星期三 19:19
+2026年12月09日星期三 10:33
 
-北宁市在2026年水果节期间推出93条免费旅游线路
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
 
-2026年北宁水果节预计于12月4日至7日在朱（Chũ）坊中心广场举行。为方便民众、游客、中小学生及大学生参加水果节，探索当地果园系统和历史文化遗迹，北宁市将在此期间推出93条免费旅游线路，并分为两组。
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[培育一批引领越南旅游业发展的企业](https://cn.nhandan.vn/article-post163891.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1030,11 +1030,11 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgSV7o_Udw08KQMm297JGNPHkO3i02eaoDnB-9VyY4dbg%2Fdu-lich.jpg.webp&q=75)
 
-2026年12月02日星期三 19:19
+2026年12月09日星期三 10:33
 
-北宁市在2026年水果节期间推出93条免费旅游线路
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
 
-2026年北宁水果节预计于12月4日至7日在朱（Chũ）坊中心广场举行。为方便民众、游客、中小学生及大学生参加水果节，探索当地果园系统和历史文化遗迹，北宁市将在此期间推出93条免费旅游线路，并分为两组。
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[2026年推动越南旅游业实现跨越式发展的亮点](https://cn.nhandan.vn/article-post163902.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1066,10 +1066,10 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2adhv9ozog1A4LqoUCR9hdi7ITOyIhkOr7lnjwP3CltQ%2F111jpg-800x436-144.jpg.webp&q=75)
 
-2026年12月01日星期二 11:12
+2026年12月02日星期三 19:19
 
-2026年《首都法》助力河内挖掘过境旅客'金矿'
+北宁市在2026年水果节期间推出93条免费旅游线路
 
-2026年《首都法》及河内市人民议会的相关细化决议，正为河内通过内排国际机场开发专项中转旅游产品奠定法律、基础设施及技术基础。
+2026年北宁水果节预计于12月4日至7日在朱（Chũ）坊中心广场举行。为方便民众、游客、中小学生及大学生参加水果节，探索当地果园系统和历史文化遗迹，北宁市将在此期间推出93条免费旅游线路，并分为两组。
 
 > 原文出處：[越捷航空胡志明市—马尔代夫航线正式开通](https://cn.nhandan.vn/article-post163901.html)｜授權：版權屬越南人民報（Nhan Dan）所有

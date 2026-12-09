@@ -1,3 +1,37 @@
+## 阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS
+
+*2026-12-09*
+
+（加拿逸9日讯）随着恩玛选区在本届砂选举迎来三角战，砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，政治生涯有起有落乃是常态，但对砂的忠诚必须始终坚守。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2-1.png&q=75)
+
+（加拿逸9日讯）随着牛麻选区在本届砂选举迎来三角战，砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，政治生涯有起有落乃是常态，但对砂的忠诚必须始终坚守。
+
+也是砂盟主席的阿邦佐哈里表示，党内若出现意见分歧，应通过协商寻求解决方案，并以砂及人民的利益为重。
+
+“在政党或组织内，有时会处于低潮，有时也会迎来高峰，但对砂的忠诚必须始终如一。”
+
+他今日在加拿逸南甲恩贡安德鲁克拉尼长屋出席领袖与民交流活动时，如是表示。
+
+出席者包括砂土保党秘书长拿督斯里亚历山大南达林奇、加拿逸区国会议员拿督斯里艾伦达干、砂盟牛麻区候选人亚历山大唐纳德，以及砂盟马占区候选人艾伦格拉蒙。
+
+本届砂选举，牛麻选区由砂盟候选人亚历山大唐纳德、原任议员安益查纳 ，以及砂达雅党（PBDS）候选人特温贝迪展开三角战。
+
+安宜查纳因未获砂盟重新委派上阵，转而以独立候选人身份参选。
+
+阿邦佐哈里于本月3日曾指出，尽管安益查纳 自称是亲砂盟的独立候选人，但随着他退出砂人民党（PRS），其砂盟成员资格也自动丧失。
+
+阿邦佐哈里回顾自身的政治生涯时指出，在获得信任领导砂之前，他也曾面对各种挑战。
+
+他提醒，面对挑战必须保持耐心，并时刻谨记对上苍所肩负的责任。
+
+“作为领导者，遇到问题时，我们应设法寻找解决方案，尝试沟通劝解，而不是采取对抗的方式，因为我们可以通过协商解决问题。”
+
+> 原文出處：[阿邦佐：政治起伏乃常态 党内分歧靠协商 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e6%94%bf%e6%b2%bb%e8%b5%b7%e4%bc%8f%e4%b9%83%e5%b8%b8%e6%80%81-%e5%85%9a%e5%86%85%e5%88%86%e6%ad%a7%e9%9d%a0%e5%8d%8f%e5%95%86/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 郑志国团队派素食 倡导选举和平理性 - TVS
 
 *2026-12-09*
@@ -106,30 +140,6 @@
 
 
 ---
-## 阿邦佐：凝聚强大民意 争取砂权益 - TVS
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175917.137.jpg&q=75)
-
-（民都鲁9日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂拉越需要获得人民强而有力的民意授权，以巩固砂政府的政治地位，并在与联邦政府协商砂权益时，拥有更大的话语权。
-
-他说，砂政府必须拥有足够的政治实力，才能继续依据1963年大马建国契约（MA63），争取砂应有的权益。
-
-“所以当我们强大时，我的声音也强大，如果我们不强大，我在与联邦政府谈判时，声音也不强大。”
-
-他是昨日在民都鲁出席与砂总理交流活动致词时，如是表示。
-
-鉴于此，身为砂盟主席的阿邦佐哈里也特别强调，赢得目前仍在角逐的三个议席，即日拔、丹绒峇都及姆伦，非常重要。
-
-“倘若这三个选区多败选，我身后就没有人，我的声音也不够强大，争取权利就会变得声嘶力竭。”
-
-阿邦佐哈里强调，砂盟放眼赢得日拔议席，不仅是为了候选人的胜负，而是关乎在12月12日投票日来临之际，进一步巩固砂政府的政治地位。
-
-> 原文出處：[阿邦佐：凝聚强大民意 争取砂权益 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e5%87%9d%e8%81%9a%e5%bc%ba%e5%a4%a7%e6%b0%91%e6%84%8f-%e4%ba%89%e5%8f%96%e7%a0%82%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
 
 *2026-12-08*
@@ -149,34 +159,6 @@ Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi mem
 “Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
 
 > 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-15.43.24.jpeg&q=75)
-
-LUNDU, 8 Dis: Wakil rakyat yang berada di blok pembangkang dikhuatiri berdepan cabaran membawa masuk peruntukan pembangunan bagi memenuhi keperluan kawasan masing-masing.
-
-Ahli Parlimen Puncak Borneo, Datuk Willie Mongin berkata, keadaan itu berikutan jumlah perbelanjaan yang besar diperlukan untuk memenuhi pelbagai keperluan penduduk di sesuatu kawasan.
-
-“Sekiranya calon itu menang namun bukan berada dalam blok kerajaan mana mungkin mereka dapat membawa pembangunan danjuga memenuhi permohonan daripada persatuan, JKKK, tempat ibadat dan banyak lagi.
-
-“Ini adalah reality yang sememangnya berlaku, bukan kita ingin menekan atau mengugut tetapi inilah reality politik di mana mana,” katanya ketika menyertai Kempen Gabungan Parti Sarawak (GPS) di Dewan Undangan Negeri (DUN) Opar, di sini, hari ini.
-
-Beliau berkata demikian ketika ditemui media dalam lawatan di Kampung Bitokan 2 di Dewan CR Asiang Gihep, Kpg Bitokan/Selampit (DUN Opar), di sini, hari ini.
-
-Jelasnya, perancangan pembangunan lebih mudah dilaksanakan apabila wakil rakyat berada dalam blok kerajaan menerusi pelbagai program kerajaan.
-
-“Tempoh 5 tahun itu bukan tempoh yang singkat, kita boleh ketinggalan jauh dari sudut pembangunan. Memilih calon hendaklah berdasarkan rekod pembangunan yang telah dibawa bukan berasaskan emosi.
-
-“Kita tidak membenci pembangkang, pembangkang ad aitu sangat bagus menunjukkan semangat demokrasi tetapi kita juga harus melihat realitinya,” ujarnya.
-
-DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 dengan GPS diwakili Billy Sujang, Parti Bansa Dayak Sarawak (PBDS), Bayang Teron, Parti Aspirasi Rakyat Sarawak (ASPIRASI) Jileng Kion dan Parti Tindakan Demokratik (DAP), Lim Nee Kon. – TVS
-
-> 原文出處：[Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS](https://www.tvsarawak.my/2026/12/08/willie-mongin-jelaskan-cabaran-wakil-rakyat-di-blok-pembangkang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -263,3 +245,25 @@ Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, m
 黄笃荣此次将重启地方发展列为其竞选主张，并表示若获得选民委托，将致力推动浮罗岸城市建设与经济发展，为老城区注入新活力。
 
 > 原文出處：[“让停摆时钟重新走动” 黄笃荣：重启浮罗岸建设步伐 - TVS](https://www.tvsarawak.my/2026/12/08/%e8%ae%a9%e5%81%9c%e6%91%86%e6%97%b6%e9%92%9f%e9%87%8d%e6%96%b0%e8%b5%b0%e5%8a%a8-%e9%bb%84%e7%ac%83%e8%8d%a3%ef%bc%9a%e9%87%8d%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e5%bb%ba%e8%ae%be/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T172400.508.jpg&q=75)
+
+BINTULU, 8 Dis: Penerima rumah di bawah Skim Pembesaran Kampung (SPK) Jelutong boleh memiliki kediaman pada harga RM150,000 seunit, dengan Kerajaan Sarawak menanggung antara RM200,000 hingga RM220,000 daripada kos pembangunan setiap unit.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata kos pembangunan setiap unit dianggarkan antara RM350,000 hingga RM370,000, dengan perbezaan kos itu ditanggung kerajaan bagi membolehkan rakyat memiliki kediaman pada harga berpatutan.
+
+“Alhamdulillah, rezeki Sarawak ada. Harga rumah ini hanya RM150,000 dan bakinya biar kerajaan tanggung,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
+
+Abang Johari berkata, penerima yang mendapatkan pembiayaan menerusi Mutiara Mortgage & Credit Sdn Bhd turut layak menerima bantuan deposit RM10,000 daripada kerajaan tanpa perlu membayarnya semula.
+
+Beliau berkata, bantuan deposit dan kemudahan pembiayaan itu membolehkan penerima memiliki rumah dengan bayaran ansuran yang lebih mampu ditanggung.
+
+“Baki RM140,000 boleh dibayar secara beransur-ansur dalam tempoh 15 atau 20 tahun, bergantung kepada umur peminjam, tanpa faedah dan hanya dikenakan fi perkhidmatan sebanyak satu peratus,” katanya. – TVS
+
+> 原文出處：[Rumah SPK Jelutong di Bintulu ditawarkan pada harga RM150,000 - TVS](https://www.tvsarawak.my/2026/12/08/rumah-spk-jelutong-di-bintulu-ditawarkan-pada-harga-rm150000/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

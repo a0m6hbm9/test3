@@ -400,7 +400,7 @@ Latest Tab Most Popular Tab
 ---
 ## 联合国水大会：筹集430亿美元保障全球水安全
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_ams_12_0.jpg&q=75)
+![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-12/09.12_ams_12_0.jpg)
 
 联合国水大会：筹集430亿美元保障全球水安全
 
@@ -614,26 +614,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 越中国际贸易旅游博览会开幕
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
-
-星期日, 18:06, 29/11/2026
-
-[VOVWORLD] - 越中国际贸易旅游博览会开幕
-
-越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
-
-主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
-
-谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 朝鲜最高领导人金正恩将对中国进行国事访问
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11_am_13_0.jpg&q=75)
@@ -658,25 +638,23 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 欧盟反对美国关于向中国出口芯片制造设备的法案
+## 越中国际贸易旅游博览会开幕
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
 
-欧盟反对美国关于向中国出口芯片制造设备的法案
+星期日, 18:06, 29/11/2026
 
-星期二, 17:38, 01/12/2026
+[VOVWORLD] - 越中国际贸易旅游博览会开幕
 
-[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
+越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
 
-11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
+主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
 
-根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
-
-与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
+谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -719,6 +697,28 @@ Latest Tab Most Popular Tab
 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
 
 > 原文出處：[2026/12/03](https://vovworld.vn/zh-CN/yizhouyinpin/20261203-2485189.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+星期二, 17:38, 01/12/2026
+
+[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
+
+根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
+
+与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -766,48 +766,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 2026/12/01
-
-星期二, 22:48, 01/12/2026
-
-Latest Tab Most Popular Tab
-
-2026年欧洲河粉周：从推广美食到提升越南河粉品牌
-
-联合国水大会：筹集430亿美元保障全球水安全
-
-将越南与塔吉克斯坦合作潜力转化为具体经济价值
-
-五角大楼制定美国政府停摆下的从欧洲撤军计划
-
-议会合作是越南—哈萨克斯坦关系的重要组成部分
-
-2026年概要：美伊冲突深刻改变中东格局
-
-朝鲜最高领导人金正恩将对中国进行国事访问
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
-越南一贯尊重缅甸的独立、主权、统一和领土完整
-
-2026年国防外交：增强互信，提升国家地位
-
-越南和新加坡一致推动VSIP在全部34个省市建设
-
-在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
-
-2026年越南国际防务展将展出现代化武器、装备和技术
-
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-> 原文出處：[2026/12/01](https://vovworld.vn/zh-CN/yizhouyinpin/20261201-2484669.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/11/29
 
 星期日, 18:24, 29/11/2026
@@ -850,6 +808,48 @@ Latest Tab Most Popular Tab
 
 
 ---
+## 2026/12/01
+
+星期二, 22:48, 01/12/2026
+
+Latest Tab Most Popular Tab
+
+2026年欧洲河粉周：从推广美食到提升越南河粉品牌
+
+联合国水大会：筹集430亿美元保障全球水安全
+
+将越南与塔吉克斯坦合作潜力转化为具体经济价值
+
+五角大楼制定美国政府停摆下的从欧洲撤军计划
+
+议会合作是越南—哈萨克斯坦关系的重要组成部分
+
+2026年概要：美伊冲突深刻改变中东格局
+
+朝鲜最高领导人金正恩将对中国进行国事访问
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+越南一贯尊重缅甸的独立、主权、统一和领土完整
+
+2026年国防外交：增强互信，提升国家地位
+
+越南和新加坡一致推动VSIP在全部34个省市建设
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
+
+2026年越南国际防务展将展出现代化武器、装备和技术
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+> 原文出處：[2026/12/01](https://vovworld.vn/zh-CN/yizhouyinpin/20261201-2484669.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南一贯尊重缅甸的独立、主权、统一和领土完整
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-13-vn_nhat_quan.jpg&q=75)
@@ -869,22 +869,6 @@ Latest Tab Most Popular Tab
 Audio Player Latest Section Popular Section
 
 > 原文出處：[越南一贯尊重缅甸的独立、主权、统一和领土完整](https://vovworld.vn/zh-CN/xinwen/yuenanyiguanzunzhongmiandiandedulizhuquantongyihelingtuwanzheng-2484073.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 特朗普反对以色列对伊朗发动新的袭击
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
-
-星期二, 11:40, 01/12/2026
-
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
-
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -922,6 +906,22 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 特朗普反对以色列对伊朗发动新的袭击
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
+
+星期二, 11:40, 01/12/2026
+
+[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
+
+美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南和新加坡一致推动VSIP在全部34个省市建设
 
 [VOVWORLD] - 越南政府总理黎明兴和新加坡总理黄循财12月3日下午在胡志明市共同主持两国总理第三次年度会议，并出席越新工业园区联营责任有限公司成立30周年纪念典礼。
@@ -943,28 +943,6 @@ Audio Player Latest Section Popular Section
 [VOVWORLD] - 新加坡媒体纷纷报道，越共中央政治局委员、中央书记处常务书记陈锦秀将于8月24日至25日对新加坡进行正式访问，并共同主持首次越新战略对话。
 
 > 原文出處：[越南和新加坡一致推动VSIP在全部34个省市建设](https://vovworld.vn/zh-CN/xinwen/yuenanhexinjiapoyizhituidongvsipzaiquanbu34geshengshijianshe-2485165.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F7-viet-nam.jpg&q=75)
-
-在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
-
-星期三, 10:45, 02/12/2026
-
-[VOVWORLD] - 联合国开发计划署（UNDP）12月1日正式发布题为 “共同繁荣：在人与自然的共生之路上推进人类发展”的《2026年人类发展报告》。
-
-河内老年人户外健身俱乐部的一次锻炼活动。图片来源：人民报。
-
-据该报告，越南的人类发展指数（HDI）2025年达到0.769，在193个国家和地区中排名第96位，巩固了在高人类发展指数国家中的地位。这表明，在全球人类发展增速放缓（低于历史最高水平，但不包括新冠疫情期间）的情况下，越南仍取得了显著进步。
-
-联合国开发计划署驻越代表拉姆拉·哈立迪（Ramla Khalidi）表示，越南35年来在人类发展方面取得的持续进步是一项卓越的成就。正式跻身人类发展高水平国家行列，标志着该国在健康、教育和生活水平方面取得了显著进步。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位](https://vovworld.vn/zh-CN/xinwen/zaiquanqiurenleifazhanjinchengfanghuanbeijingxiayuenangonggugaoshuipingrenleifazhanguojiadewei-2484693.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -997,6 +975,28 @@ Audio Player Latest Section Popular Section
 因此，一系列新项目不仅扩大了工业用地储备，还为广宁省的生产、物流和供应链创造了额外的联系。这是当地发展模式从粗放型工业转向现代、绿色、高科技产业的基础。（完）
 
 > 原文出處：[广宁省重塑工业空间，提升产业水平](https://vovworld.vn/zh-CN/yuenanjingji/guangningshengzhongsugongyekongjiantishengchanyeshuiping-2484478.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F7-viet-nam.jpg&q=75)
+
+在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
+
+星期三, 10:45, 02/12/2026
+
+[VOVWORLD] - 联合国开发计划署（UNDP）12月1日正式发布题为 “共同繁荣：在人与自然的共生之路上推进人类发展”的《2026年人类发展报告》。
+
+河内老年人户外健身俱乐部的一次锻炼活动。图片来源：人民报。
+
+据该报告，越南的人类发展指数（HDI）2025年达到0.769，在193个国家和地区中排名第96位，巩固了在高人类发展指数国家中的地位。这表明，在全球人类发展增速放缓（低于历史最高水平，但不包括新冠疫情期间）的情况下，越南仍取得了显著进步。
+
+联合国开发计划署驻越代表拉姆拉·哈立迪（Ramla Khalidi）表示，越南35年来在人类发展方面取得的持续进步是一项卓越的成就。正式跻身人类发展高水平国家行列，标志着该国在健康、教育和生活水平方面取得了显著进步。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位](https://vovworld.vn/zh-CN/xinwen/zaiquanqiurenleifazhanjinchengfanghuanbeijingxiayuenangonggugaoshuipingrenleifazhanguojiadewei-2484693.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

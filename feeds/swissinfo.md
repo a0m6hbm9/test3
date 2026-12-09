@@ -1,81 +1,3 @@
-## 日本牙科诊所传枪响2人身亡　死者疑含院长
-
-*2026-12-09*
-
-日本牙科诊所传枪响2人身亡 死者疑含院长
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510609.jpg%3Fver%3Dff1f7c1a&q=75)
-
-（法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
-
-日本媒体报导，警方研判，其中一名死者当时可能开枪。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-现场位在广岛新交通1号线大原站东北方约150公尺的河畔住宅区，附近设有幼儿园与餐厅。
-
-现场已经拉起封锁线，聚集警察与救护人员。现场发现疑似为枪枝的物品。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[日本牙科诊所传枪响2人身亡　死者疑含院长](https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e7%89%99%e7%a7%91%e8%af%8a%e6%89%80%e4%bc%a0%e6%9e%aa%e5%93%8d2%e4%ba%ba%e8%ba%ab%e4%ba%a1%e3%80%80%e6%ad%bb%e8%80%85%e7%96%91%e5%90%ab%e9%99%a2%e9%95%bf/92510622)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 雪梨会计师替中国情搜港民主派 澳洲检察总长：潜在罪行重大
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510623.jpg%3Fver%3D070596e7&q=75)
-
-（法新社雪梨9日电） 澳洲检察总长罗兰德（Michelle Rowland）今天表示，雪梨一名40岁会计师涉嫌替中国情报机构搜集香港民主运动人士与政府官员的详细资料，被控犯下「极为严重的潜在罪行」。
-
-雪梨法院今天审理这起案件时，沈一新（Yixin Shen，音译）没有声请保释，也未亲自出庭。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-沈一新昨天在雪梨中央商业区（Central Business District）被捕，被控蓄意从事外国干预，以及在知情情况下支持外国情报机构等罪名。
-
-罗兰德表示，沈一新似乎锁定「广泛的潜在目标」。
-
-罗兰德接受澳洲广播公司（ABC）访问时说：「澳洲民众可以放心，政府各部门、包括与国际伙伴间的合作，都非常重视这件事。」
-
-沈一新的律师卡恩（John Kahn）今天告诉法院，他不会为当事人声请保释，但日后打算提出相关法律声请，争取让当事人获释。
-
-检察官杜德森（Mara Dodson）表示，澳洲外交部将向法院声请限制公开令，禁止公开未来庭审的相关资讯。
-
-根据沈一新的社群媒体帐号与公司登记资料，他出生于上海，又名费南度（Fernando），在澳洲经营财富管理业务，客户主要是居住在澳洲的海外华人。
-
-根据金融监管机关的纪录，沈一新2023年被宣告无力偿债，但债务已于2025年6月清偿，并于同年10月解除破产身分。
-
-警方指控他去年3月「主动联系」中国国家安全部。
-
-警方还说，沈一新搜集有关香港民主派人士、宗教领袖、澳洲政府高阶官员和其他政府官员的公开资讯。
-
-沈一新的领英（LinkedIn）个人档案中，有一张与澳洲保守派前总理艾波特（Tony Abbott）的合照。艾波特告诉澳洲媒体，他不记得曾与此人见过面。
-
-此外，沈一新还涉嫌聘请私家侦探，搜集一名旅居澳洲的香港民主派人士个人资料。
-
-澳洲警方昨天表示：「这些资讯包括受害者的住址、职业、银行帐户资料、资产以及人际关系。」
-
-中国驻澳洲大使馆未回应置评要求。（编译：刘文瑜）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[雪梨会计师替中国情搜港民主派 澳洲检察总长：潜在罪行重大](https://www.swissinfo.ch/chi/%e9%9b%aa%e6%a2%a8%e4%bc%9a%e8%ae%a1%e5%b8%88%e6%9b%bf%e4%b8%ad%e5%9b%bd%e6%83%85%e6%90%9c%e6%b8%af%e6%b0%91%e4%b8%bb%e6%b4%be-%e6%be%b3%e6%b4%b2%e6%a3%80%e5%af%9f%e6%80%bb%e9%95%bf%ef%bc%9a%e6%bd%9c%e5%9c%a8%e7%bd%aa%e8%a1%8c%e9%87%8d%e5%a4%a7/92510636)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 白宫通讯主任张振熙宣布卸任 结束与川普10年合作
 
 *2026-12-09*
@@ -169,8 +91,6 @@
 （法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
 
 法新社驻利雅德记者表示，市内最高摩天大楼之一的王国塔（Kingdom Tower），今天凌晨疑似遭到攻击。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这名记者目击，当地先传出至少两次爆炸，接着在今天凌晨1时20分左右，一枚飞行物疑似击中大楼下半部，现场冒出烟柱，直窜天际。
 
@@ -1625,3 +1545,105 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[印尼军方：从巴布亚动乱地区撤离数百人](https://www.swissinfo.ch/chi/%e5%8d%b0%e5%b0%bc%e5%86%9b%e6%96%b9%ef%bc%9a%e4%bb%8e%e5%b7%b4%e5%b8%83%e4%ba%9a%e5%8a%a8%e4%b9%b1%e5%9c%b0%e5%8c%ba%e6%92%a4%e7%a6%bb%e6%95%b0%e7%99%be%e4%ba%ba/92498388)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 卡尼寻求与印度经贸合作　加拿大锡克社群感到不安
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92498389.jpg%3Fver%3Db31ee16d&q=75)
+
+（法新社加拿大纽马克特7日电） 加拿大民众支持总理卡尼（Mark Carney）寻求海外贸易协议，以因应美国关税冲击，但对加拿大锡克社群而言，卡尼向印度示好无异于再揭锡克社群伤疤，带来痛楚。
+
+印度总理莫迪（Narendra Modi）本周访问加拿大，预料将签署扩大双边经济关系的协议。与此同时，莫迪政府否认曾策划在加拿大境内恐吓及暴力对待锡克社运人士，包括涉及一起谋杀案。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+世界锡克组织（World Sikh Organization）成员辛赫（Balpreet Singh）在多伦多以北的纽马克特（Newmarket）接受法新社访问时指出，卡尼邀请莫迪访问加拿大令人不安。纽马克特是加拿大锡克社群数十年来蓬勃发展的郊区社区之一。
+
+加拿大拥有印度以外规模最大的锡克社群。主张建立名为「哈利斯坦」（Khalistan）独立锡克国家的加拿大人士，长期以来抱怨遭印度政府特工或其代理人打压。
+
+辛赫告诉法新社，2023年时任总理杜鲁道（Justin Trudeau）在国会公开证实这类打压行为存在时，「我们当时真的以为事情会有所改变」。
+
+他说：「现在最糟糕的是，我们陷入一种人们明明知道，却根本不在乎的处境。」
+
+辛赫表示，卡尼对一名政府被指与加拿大境内锡克社运人士遇刺案有可信关联的印度领袖说「欢迎来到加拿大」，显示「我们的生命是可以牺牲的」。
+
+多伦多大学荣誉政治学教授魏斯曼（Nelson Wiseman）告诉法新社，相较于杜鲁道，曾任央行总裁的卡尼本来就可能在公开场合更重视贸易，而非人权。
+
+魏斯曼说，卡尼认为加拿大经济表现「远低于潜力」，希望藉此刺激成长。而美国总统川普（Donald Trump）发动贸易战，使这项目标更为迫切。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[卡尼寻求与印度经贸合作　加拿大锡克社群感到不安](https://www.swissinfo.ch/chi/%e5%8d%a1%e5%b0%bc%e5%af%bb%e6%b1%82%e4%b8%8e%e5%8d%b0%e5%ba%a6%e7%bb%8f%e8%b4%b8%e5%90%88%e4%bd%9c%e3%80%80%e5%8a%a0%e6%8b%bf%e5%a4%a7%e9%94%a1%e5%85%8b%e7%a4%be%e7%be%a4%e6%84%9f%e5%88%b0%e4%b8%8d%e5%ae%89/92498415)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 巴西亚马逊野火烧逾20天 居民吸浓烟直呼难以忍受
+
+*2026-12-07*
+
+巴西亚马逊野火烧逾20天 居民吸浓烟直呼难以忍受
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92498214.jpg%3Fver%3D59ee8cc1&q=75)
+
+（法新社桑塔林7日电） 巴西北部亚马逊城市桑塔林（Santarem）周边森林已持续燃烧20多天，火势丝毫没有停歇迹象，吸入浓烟已成为当地居民的日常。
+
+63岁的家庭主妇舒兹（Bonilda Schultz）说：「这简直难以忍受，我们觉得肺部很沉重。」她把丈夫的呼吸道问题归咎于这片霾害。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+人口36万的桑塔林，是巴西亚马逊地区这波野火中受创最严重的城市之一。
+
+圣婴气候现象使当地气温升高、降雨减少，导致植被干燥并助长火势蔓延。
+
+当局表示，许多火势是由纵火犯引起，他们企图清理土地以供开发、耕作或畜牧。
+
+巴西环境部长卡波比安柯（Joao Paulo Capobianco）本周稍早表示：「这些火都是蓄意且犯罪性的纵火，大家都心知肚明，目的不是为了巩固森林砍伐成果，就是为了破坏土地以便日后非法占据。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[巴西亚马逊野火烧逾20天 居民吸浓烟直呼难以忍受](https://www.swissinfo.ch/chi/%e5%b7%b4%e8%a5%bf%e4%ba%9a%e9%a9%ac%e9%80%8a%e9%87%8e%e7%81%ab%e7%83%a7%e9%80%be20%e5%a4%a9-%e5%b1%85%e6%b0%91%e5%90%b8%e6%b5%93%e7%83%9f%e7%9b%b4%e5%91%bc%e9%9a%be%e4%bb%a5%e5%bf%8d%e5%8f%97/92498227)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 波索纳洛能减刑？巴西多数大法官认相关法律合宪
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92498200.jpg%3Fver%3D97533df8&q=75)
+
+（法新社巴西利亚6日电） 巴西最高法院今天朝维持一项法律的效力更进一步，这项法律可减轻前总统波索纳洛（Jair Bolsonaro）及其他因2022年政变未遂案遭定罪者的刑期。
+
+多数大法官认定这项2025年通过的法律合宪。这项法律可让企图阻止左翼总统鲁拉（Luiz Inacio Lula da Silva）就职者减刑，并加快转入较宽松监禁制度的速度。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+最高法院将持续审议至12月15日，当天是大法官线上表决的截止日。在此之前，大法官随时可以更改投票决定。
+
+鲁拉在2022年10月大选击败波索纳洛，波索纳洛因密谋推翻鲁拉的胜选结果，被判处27年徒刑，但他至今仍是巴西右翼及极右派的领袖人物。
+
+这项阴谋最终演变成波索纳洛支持者于2023年1月8日，攻击位于巴西利亚（Brasilia）的总统府、国会及最高法院。
+
+超过1500人因这起动乱遭起诉，这起事件也被拿来与2021年1月的美国国会暴动相提并论。
+
+刑事辩护律师诺盖拉（Thulio Guilherme Nogueira）表示，若这项法律获维持，波索纳洛的刑期可能减至22年，他须服刑约4年，才符合假释资格。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[波索纳洛能减刑？巴西多数大法官认相关法律合宪](https://www.swissinfo.ch/chi/%e6%b3%a2%e7%b4%a2%e7%ba%b3%e6%b4%9b%e8%83%bd%e5%87%8f%e5%88%91%ef%bc%9f%e5%b7%b4%e8%a5%bf%e5%a4%9a%e6%95%b0%e5%a4%a7%e6%b3%95%e5%ae%98%e8%ae%a4%e7%9b%b8%e5%85%b3%e6%b3%95%e5%be%8b%e5%90%88%e5%ae%aa/92498213)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

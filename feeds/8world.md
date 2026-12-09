@@ -394,6 +394,40 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 
 
 ---
+## 日本多座机场登机系统故障 超过80趟航班取消
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fairline.jpg%3Fitok%3DyrTkgL-C&q=75)
+
+日本多座机场今天（9日）出现系统故障。（图：每日新闻）
+
+日本多座机场9日发生登机系统故障，东京羽田机场等受影响，逾80趟航班取消，部分航班延误。
+
+故障从中午12点30分左右影响乘客值机、安检和登机，通关及登机闸口耗时更长。
+
+日本航空正调查原因，恢复时间未定；航空公司提醒乘客提早到机场并查询最新航班信息。
+
+Boarding system outage at multiple Japan airports sees more than 80 flights cancelled
+
+A boarding system outage hit multiple airports in Japan on the 9th, affecting Tokyo's Haneda Airport and others. More than 80 flights were cancelled and some were delayed. The disruption began at about 12.30pm, affecting passenger check-in, security screening and boarding, while immigration clearance and boarding gates took longer to process. Japan Airlines is investigating the cause and it is unclear when services will be restored; airlines have advised passengers to arrive early at the airport and check the latest flight information.
+
+日本多座机场今天（9日）发生登机系统故障，影响乘客办理值机、安检及登机手续，导致超过80趟航班取消，另有部分航班延误。受影响的机场包括东京羽田机场。
+
+日本《每日新闻》（Mainichi）报道，日本航空公司（Japan Airlines）表示，从今天中午12点30分左右开始，受系统故障影响，乘客通过安检及登机闸口所需的时间比平时更长。
+
+另据日本TBS电视台报道，截至当地时间下午2点24分，日本航空和全日空航空公司（All Nippon Airways）已有超过80趟航班取消。
+
+日本航空目前正在调查系统故障的原因，系统何时能够恢复正常运作仍未确定。
+
+全日空呼吁乘客提早抵达机场，预留充足时间办理相关手续。
+
+两家航空公司也提醒乘客，在出发前查看最新航班信息。
+
+> 原文出處：[日本多座机场登机系统故障 超过80趟航班取消](https://www.8world.com/world/system-disruptions-hit-multiple-airports-in-japan-3365246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 伊朗宣布今天为公共假日 以节省燃料遏制流感传播
 
 *2026-12-09*
@@ -675,46 +709,6 @@ Several well-known Australian companies have recently been hit by cyberattacks i
 莫纳什试管婴儿集团（Monash IVF）和云端服务供应商Megaport也在过去一个星期，通报遭到网络攻击。
 
 > 原文出處：[澳洲多家知名企业接连遭网络攻击 当局展开调查](https://www.8world.com/world/australia-becomes-latest-victim-in-global-wave-of-ai-cyberattacks-3364051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_8.png%3Fitok%3Db6GNvpO9&q=75)
-
-12月5日，日本东京中央区JR马喰町站入口处摆放着鲜花和饮料。（图：共同社）
-
-东京发生中国留学生涉嫌推日本女大学生下站台致死案后，JR东日本将加强站台安全措施。
-
-JR东日本社长对案件表示强烈愤慨，并称岁末年初客流高峰将加强站台巡逻。
-
-公司正推进站台门安装；案发的马喰町站计划2028年度内设置站台门。
-
-Female university student dies after being pushed onto train tracks in Tokyo; rail operator says station safety will be strengthened
-
-After a case in Tokyo in which a Chinese student was suspected of pushing a Japanese female university student off the platform to her death, JR East said it will strengthen platform safety measures. The company's president expressed strong outrage over the case and said platform patrols will be stepped up during the year-end and New Year travel peak. The company is also pressing ahead with the installation of platform doors; Bakurocho Station, where the incident happened, is scheduled to have them installed within fiscal 2028.
-
-日本东京发生中国留学生涉嫌将日本女大学生推下站台铁轨、导致女子丧命的案件后，业者东日本铁路公司表示，将加强站台安全措施。
-
-《共同网》报道，JR东日本社长喜势阳一昨天（8日）在例行记者会上，对这起令人痛心的案件表示强烈愤慨。
-
-喜势说，岁末年初的客流高峰期即将到来。为了让乘客能够放心使用车站，公司将比以往更加努力，加强站台巡逻。
-
-报道指出，公司正在推进站台门的安装工作，防止乘客坠轨。根据计划，案发地点马喰町站（Bakurocho Station）将在2028年度内设置站台门。
-
-东京马喰町站再发生女子落轨事故 初步调查未有第三者介入
-
-![东京马喰町站再发生女子落轨事故 初步调查未有第三者介入](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fimages.jpeg%3Fitok%3DDzhwHWqx&q=75)
-
-东京女生遭推下铁轨丧命 中国嫌犯疑刻意挑无屏蔽门车站干案
-
-![东京女生遭推下铁轨丧命 中国嫌犯疑刻意挑无屏蔽门车站干案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F3c0168b9-4f88-404c-8f82-044a92a48186.png%3Fitok%3DAre7E-Kr&q=75)
-
-![东京月台发生命案 女子遭推落轨道身亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F1796124619-image.jpg%3Fitok%3DMwvTxPsR&q=75)
-
-> 原文出處：[东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全](https://www.8world.com/world/jr-japan-enhance-platform-safety-following-fatal-shoving-incident-3364031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1306,6 +1300,44 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 
 ---
+## 前WWE摔角巨星3岁外孙遭枪击身亡，警方展开刑事调查
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dustinrhodes_grandson.jpg%3Fitok%3DHsGcjPom&q=75)
+
+（综合讯） 美国前WWE摔角巨星“金沙”（Goldust）Dustin Rhodes与前妻Terri Runnels的3岁外孙Rowan Dane Oney，日前惊传在佛罗里达州遭枪击身亡，震惊外界。目前，佛罗里达州执法部门已接手展开刑事调查。
+
+据美国娱乐媒体《TMZ》报道，3岁男童在外婆泰瑞朗奈尔斯名下的一间小屋内遭枪击，该小屋位于佛罗里达州拉斐特郡，就在男童母亲Dakota Runnels住家的后方。
+
+消息人士透露，事发时，男童的外公并不在现场。Dustin Rhodes今天（9日）也首度打破沉默发文澄清，强调事发时，她、丈夫及父亲3人均不在现场。
+
+目前，警方尚未公布事发时是谁操作枪支，以及枪击事件发生的具体原因。
+
+据报道，事发后，家属立即开车载男童前往医院，途中与急救人员会合，随后出动医疗直升机将男童紧急送院抢救，但他最终仍于11月24日伤重不治，家属于隔天对外公布死讯。
+
+佛罗里达州第8区法医办公室已证实，事件涉及正在进行的刑事调查，目前案件已移交佛罗里达州执法部门进一步调查。
+
+痛失年仅3岁的外孙，让Dustin Rhodes深受打击。他目前已暂时放下在全精英摔角（AEW）的工作，专心陪伴家人度过难关。
+
+Dustin Rhodes本月6日也在社交媒体发文更新近况，透露外孙已安葬，并心碎写道：“小宝贝Rowan已经安息了。我们爱你，宝贝，我们总有一天会再相见。”
+
+截至目前，调查人员仍未公布这起枪击事件的详细经过。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[前WWE摔角巨星3岁外孙遭枪击身亡，警方展开刑事调查](https://www.8world.com/e-news/former-wwe-wrestling-star-dustin-rhodes-3-yeard-old-grandson-shot-dead-3365261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站
 
 *2026-12-09*
@@ -1615,40 +1647,6 @@ Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：传统绿豆爽](https://www.8world.com/food/traditional-mung-bean-dessert-recipe-3365056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen.jpg%3Fitok%3DC76UpykP&q=75)
-
-（综合讯） 曾参演多部本地电视剧的台湾男星李博翔， 今天（9日）被台媒爆料恋爱偷吃 。李博翔随后发声，称自己与交往近5年的歌手王欣晨 早已分手 。不过，王欣晨的友人却出面反驳，指两人至今仍同居，王欣晨看到报道及男方的声明后，更气得痛哭。
-
-王欣晨的友人接受台湾《三立新闻网》访问时，指控李博翔说谎，透露王欣晨看到报道及男方的声明后气得痛哭，并质疑：“他们俩现在还同居住在内湖，哪来分手？”
-
-该名友人进一步爆料，声称李博翔过去涉及官司的律师费由王欣晨帮忙支付，两人外出用餐时，李博翔看似主动买单，实际上使用的却是王欣晨的信用卡。友人更指控，李博翔曾与已有男友的模特儿发生不正当关系。
-
-王欣晨的经纪人随后也出面回应，表示是李博翔单方面宣布分手，并透露与李博翔前往汽车旅馆的女子是一名成人展模特儿，且对方本身已有男友。
-
-李博翔与王欣晨于2022年公开认爱，交往近5年来感情生活相当低调，两人过去还曾计划合资创业，李博翔更一度承诺，若创业有成便会向王欣晨求婚。
-
-![李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DEUlJLzJV&q=75)
-
-![《味尽缘》角色有阴阳眼 李博翔“对着空气演戏”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F15%2F20240315_ent_hungry-souls-danny-lee_01.jpeg%3Fitok%3DzLDPKAzB&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友](https://www.8world.com/e-news/wang-xin-chen-manager-friend-rebut-danny-lee-breakup-clarification-still-3364976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

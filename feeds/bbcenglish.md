@@ -8,16 +8,6 @@ A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and r
 
 
 ---
-## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
-
-*2026-12-09*
-
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
-
-> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Man charged with spying on UK Foreign Office staff
 
 *2026-12-09*
@@ -25,6 +15,16 @@ Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingd
 It is alleged he carried out surveillance on Foreign, Commonwealth and Development Office staff.
 
 > 原文出處：[Man charged with spying on UK Foreign Office staff](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Iran in public shutdown over flu outbreak and gas shortages
+
+*2026-12-09*
+
+This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.
+
+> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,23 +48,13 @@ Water pollution tests carried out along the Thames show E.coli spikes over the l
 
 
 ---
-## Councils say local government shake-up has cost millions and delayed decisions
+## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 *2026-12-09*
 
-Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
 
-> 原文出處：[Councils say local government shake-up has cost millions and delayed decisions](https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Iran in public shutdown over flu outbreak and gas shortages
-
-*2026-12-09*
-
-This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.
-
-> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -75,26 +65,6 @@ This comes ahead of a winter Iran says will be worse because of attacks on its g
 Concerns that some of the PM's dealings with the club were still missing has delayed publication.
 
 > 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## AI warning from doctors as families blame ChatGPT for sons' deaths
-
-*2026-12-09*
-
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
-
-> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## JCB boss called before MPs over claims its diggers are being sold to Russia
-
-*2026-12-09*
-
-The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.
-
-> 原文出處：[JCB boss called before MPs over claims its diggers are being sold to Russia](https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -115,6 +85,36 @@ The National Audit Office says 44,000 students are at institutions that could fo
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## JCB boss called before MPs over claims its diggers are being sold to Russia
+
+*2026-12-09*
+
+The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.
+
+> 原文出處：[JCB boss called before MPs over claims its diggers are being sold to Russia](https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Councils say local government shake-up has cost millions and delayed decisions
+
+*2026-12-09*
+
+Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.
+
+> 原文出處：[Councils say local government shake-up has cost millions and delayed decisions](https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI warning from doctors as families blame ChatGPT for sons' deaths
+
+*2026-12-09*
+
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+
+> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

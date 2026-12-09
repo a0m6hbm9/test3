@@ -192,7 +192,7 @@ The City of Joondalup in Perth's north will not remove anti-choking devices inst
 
 *2026-12-09｜Talissa Siganto*
 
-The Attorney-General has temporarily stopped the release of a convicted paedophile, who is in jail for sexually abusing a girl he abducted from a Queensland shopping centre, in an eleventh hour legal challenge.
+In an 11th hour legal challenge Queensland's attorney-general has temporarily stopped the release of a convicted paedophile who is in jail for sexually abusing a girl he abducted from a North Lakes shopping centre.
 
 > 原文出處：[Kmart kidnapper release temporarily blocked](https://www.abc.net.au/news/2026-12-09/north-lakes-kmart-kidnapper-has-release-temportarily-blocked/107479938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

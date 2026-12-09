@@ -7,6 +7,41 @@
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
     <item>
+      <title>台大建「臺鵠」知識探勘系統 可從日常提問了解台灣人文 ｜ 公視新聞 PNN</title>
+      <link>https://news.pts.org.tw/article/839265</link>
+      <description>由台大跨領域團隊建置的「臺鵠系統」，整合台灣16個一手授權資料庫，範圍涵蓋荷治時期至戰後官方紀錄、社會紀實及地方文史，並運用檢索增強生成技術，不僅可讓民眾透過日常提問，查詢台灣歷史與人文知識，還能結合查核機制，降低AI生成幻覺風險。</description>
+      <content:encoded><![CDATA[<html><body><p>由台大跨領域團隊建置的「臺鵠系統」，整合台灣16個一手授權資料庫，範圍涵蓋荷治時期至戰後官方紀錄、社會紀實及地方文史，並運用檢索增強生成技術，不僅可讓民眾透過日常提問，查詢台灣歷史與人文知識，還能結合查核機制，降低AI生成幻覺風險。</p><p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304346%2Fconversions%2Fw2G8UN98r98a4Yks9hB1Dx8NvszgnYWz83lGr9y4-cover_lg.webp&amp;q=75"/></p>
+<p>由台大等跨領域團隊所建置的「 臺鵠系統 」，是整合台灣16個一手授權資料庫的人文知識探勘系統，採用檢索增強生成（RAG）技術，藉由檢索指定資料庫降低AI幻覺風險，同時結合事實查核機制與來源標示，提升回應可信度與可解釋性。</p>
+<p>計畫主持人、台灣大學理學院院長葉素玲表示，台鵠（TAIHU）是以「 Tai wan Hu manities」（台灣人文）的字首來命名，民眾只要用日常提問方式，就能透過「臺鵠」了解台灣人文知識，例如可以問「台灣夜市是怎麼形成的」？</p>
+<p><img alt="計畫主持人葉素玲說明「臺鵠系統」" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304347%2Fconversions%2F01M9CVVC0339TVWT8QYHER4XNV-webp.webp&amp;q=75"/></p>
+<p>葉素玲表示，台灣本土知識的典藏來源，過去分散在不同館藏，網路未必找的到，若詢問一般常見的AI，來源也不一定充足；而「臺鵠」則是成功整合可信資料庫所提供的資訊。</p>
+<p>目前「臺鵠」資料庫蒐集的人文知識，主要由台灣歷史博物館、國史館台灣文獻館等單位提供，文獻年代跨越至荷治時期至戰後，蒐羅範圍包含官方紀錄、社會紀實與地方文史等不同層面的文獻。</p>
+<p><img alt="臺鵠的文獻來源（圖／臺鵠系統）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304348%2Fconversions%2F01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp&amp;q=75"/></p>
+<p>葉素玲也說，網路上有些資料來源可能是英文，雖然可以靠翻譯了解內容，但「語言不只是傳遞訊息，更承載價值與文化」，因此以「臺鵠」來檢索相關資訊，更能貼近台灣本地的人文脈絡。</p>
+<p>研究團隊成員、台大資訊工程學系特聘教授傅立成指出，臺鵠系統中也納入查核機制，能進一步減少AI產生的幻覺問題，在每次的生成後，可拆解查證來源，以確認找到的文獻是否足以支持系統給的結果。</p>
+<p><img alt="系統可再次「查核出處」、匯出「心智圖」（圖／臺鵠系統）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304349%2Fconversions%2F01M9CVVCBK1CBX070C5Y9SV55Q-webp.webp&amp;q=75"/></p>
+<p>除此之外，系統也提供「心智圖」及其他助手建議，讓民眾更能多元運用；另也提供「 臺鵠LINE小幫手 」，提供民眾隨時隨地進行查詢。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.pts.org.tw/article/839265">公視新聞網 PTS News</a><br/>⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾<br/>公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。<br/>🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://news.pts.org.tw/article/839265</guid>
+      <pubDate>Wed, 09 Dec 2026 15:35:48 +0800</pubDate>
+    </item>
+    <item>
+      <title>涉為Megaspeed掩護走私輝達晶片 中國商人遭美追加起訴 ｜ 公視新聞 PNN</title>
+      <link>https://news.pts.org.tw/article/839264</link>
+      <description>美國司法部8日宣布，對美超微共同創辦人廖益賢等人所涉、走私輝達晶片至中國一案進行追加起訴，除已在3月起訴的廖益賢與美超微台灣區業務經理張瑞滄外，還有一名中國商人邵樹偉也遭起訴。根據起訴書內容，邵樹偉涉嫌以旗下公司做為掩護，替Megaspeed等中國客戶向美超微採購含輝達高階晶片的伺服器，再轉運給與中國軍方有關的匿名客戶。</description>
+      <content:encoded><![CDATA[<html><body><p>美國司法部8日宣布，對美超微共同創辦人廖益賢等人所涉、走私輝達晶片至中國一案進行追加起訴，除已在3月起訴的廖益賢與美超微台灣區業務經理張瑞滄外，還有一名中國商人邵樹偉也遭起訴。根據起訴書內容，邵樹偉涉嫌以旗下公司做為掩護，替Megaspeed等中國客戶向美超微採購含輝達高階晶片的伺服器，再轉運給與中國軍方有關的匿名客戶。</p><p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304341%2Fconversions%2FVYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE-cover_lg.webp&amp;q=75"/></p>
+<p>美國司法部8日 發布新聞稿 表示，對輝達晶片遭走私進入中國一案提出追加起訴，對象包含中國商人邵樹偉（Shuwei Sam Shao，音譯），與美超微共同創辦人廖益賢（Yih-Shyan Wally Liaw，音譯）、台灣區業務經理張瑞滄（Ruei-Tsang Steven Chang，音譯）等3人，其中廖益賢與張瑞滄均已在今（2026）年3月遭到起訴。</p>
+<p>涉走私輝達AI晶片至中國 美超微台美高層遭美國起訴</p>
+<p>綜合起訴書與 外媒報導 ，邵樹偉名下擁有多家公司，其中包含一家開發中國飛彈與雷達系統零組件的公司，他涉嫌利用這些公司為Megaspeed及其他中國客戶進行掩護，採購配有輝達高階晶片的伺服器，再進一步轉運給與中國軍方有關聯的匿名集團客戶。</p>
+<p>美國司法部長布蘭奇（Todd Blanche）指出，「邵樹偉涉嫌利用旗下公司，隱瞞他實際上是代表Megaspeed與中國客戶下單採購伺服器，並協助他們將輝達GPU運往中國。」</p>
+<p>起訴書中並提及，邵樹偉與廖益賢兩人是2025年認識，隨後廖益賢從掮客孫廷偉（Ting-Wei Willy Sun，音譯）處得知，Megaspeed無法通過美超微的審查流程，因此要求孫廷偉利用一家日本公司名義，為邵樹偉向美超微採購超過1000台輝達伺服器，並在簡訊中明言實際的下游買家為Megaspeed。</p>
+<p>此外，廖益賢也介紹某家東南亞公司的高階主管給邵樹偉認識，要求該公司協助邵樹偉將伺服器轉運至中國，同時指示該東南亞公司主管再下單1000台伺服器交給邵樹偉，並稱這批貨是要交給與中國軍方有關的匿名集團。</p>
+<p>FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表示，「本案顯示，中國政府為了研發武器系統、強化軍力，並削弱我們的經濟與國安，正不惜代價搶奪美國尖端技術。」強調會持續追查相關案件。</p>
+<p>美方此次起訴的罪名與3月相同，均為共謀違反《出口管制改革法》罪、共謀從美國走私貨品罪與共謀詐欺美國等罪，其中違反《出口管制改革法》最高刑期為20年，其餘兩罪均為5年。而此次遭起訴的3人中，廖益賢目前正在候審，但張瑞滄與邵樹偉仍在逃；至於3月遭逮捕起訴的孫廷偉，則已在10月時認罪。</p>
+<p>美超微 則在8日發布新聞稿 指出，早在2025年2月時就已封鎖Megaspeed，該公司從未成為美超微的客戶或最終買家，聲明中並強調，美超微在此案中從未被指控有任何不當行為，也從未成為司法機關調查目標。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.pts.org.tw/article/839264">公視新聞網 PTS News</a><br/>⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾<br/>公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。<br/>🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://news.pts.org.tw/article/839264</guid>
+      <pubDate>Wed, 09 Dec 2026 15:03:19 +0800</pubDate>
+    </item>
+    <item>
       <title>詐團首腦詐逾5億遭求刑30年 500萬交保後疑潛逃 ｜ 公視新聞 PNN</title>
       <link>https://news.pts.org.tw/article/839261</link>
       <description>跨國詐騙集團首腦涉嫌在柬埔寨設立機房，2年多詐得超過5億元，檢方起訴李姓主嫌並求刑30年，沒想到台中地院裁定500萬元交保後，李嫌卻遲遲未能到案。檢方抗告、法院撤銷交保，如今李姓主嫌行蹤成謎，12月8日羈押庭也未現身，疑似已經潛逃。</description>
@@ -1819,43 +1854,6 @@
 <p>花蓮縣從4日上午正式啟動重新計票程序，日前國民黨立院總召傅崑萁偕同縣長當選人游淑貞出席活動時，提及首日驗票結果雙方差距5票左右。這次驗票，包括地院及兩邊陣營共48人、分成8組全程錄影驗票，法院也預估11日完成近17萬張選票的查驗。</p><hr/><p>📄 原文出處：<a href="https://news.pts.org.tw/article/839019">公視新聞網 PTS News</a><br/>⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾<br/>公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。<br/>🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
       <guid isPermaLink="false">https://news.pts.org.tw/article/839019</guid>
       <pubDate>Mon, 07 Dec 2026 20:53:11 +0800</pubDate>
-    </item>
-    <item>
-      <title>核安會強調尊重廢非核公投結果 以安全為原則做好把關 ｜ 公視新聞 PNN</title>
-      <link>https://news.pts.org.tw/article/839018</link>
-      <description>廢除非核家園公投通過，各界關心重啟核二廠、核三廠的進度，核安會副主委張欣今（7）日到立院備詢，強調核安會絕對尊重公投結果，會秉持專業，做好核安管制；也強調，台電的核三再運轉計畫，已經通過審查，核二再運轉計畫，則尚未提出。</description>
-      <content:encoded><![CDATA[<p>廢除非核家園公投通過，各界關心重啟核二廠、核三廠的進度，核安會副主委張欣今（7）日到立院備詢，強調核安會絕對尊重公投結果，會秉持專業，做好核安管制；也強調，台電的核三再運轉計畫，已經通過審查，核二再運轉計畫，則尚未提出。</p>
-
-
-
-<p>廢除非核家園公投通過，行政院長卓榮泰表示，行政部門受公投拘束，將啟動因應措施，重啟核二、核三。核安會7日到立院備詢，在野黨立委針對公投通過，追問相關重啟進度。</p>
-<p>民眾黨立委蔡春綢詢問，「最需要知道的是，核二跟核三各自走到哪一個審查的階段？」</p>
-<p>核安會副主委張欣則回應，「核三廠在今（2026）年3月，他們就提出了再運轉計畫，那這個計畫本身的目的，是要讓他們可以把進入除役的設備組件，以及他們的人力配置，恢復成可運轉的一個狀況，至於核二廠的部分，目前他們還沒有提出申請。」</p>
-<p>國民黨立委葛如鈞提問，「目前以及正在動工的乾貯場，是不是可以容納現有跟未來，核三重啟產生的用過核燃料?」</p>
-<p>核安會核物料管制組長陳文泉表示，「台電公司已經完成核三的，核三的室內乾貯的招標決標，目前正在設計，完工其實可以容納重啟的燃料所需。」</p>
-<p>在野黨立委也針對卓揆提到相關修法和具體作法，仍需凝聚社會共識的說法，批評公投743萬同意票，如果不是社會共識，那什麼才是社會共識。</p>
-<p>不過，執政黨立委質詢時，認為公投的結果，不代表核電就必須重啟。</p>
-<p>民進黨立委吳思瑤指出，「個人是認為，即便公投的結果可以做為政策的參考，但是不代表核電就必然重啟。」</p>
-<p>核安會副主委張欣則回應，「對核安會來說，只要台電提出申請，我們會以安全第一為原則，來做好安全的把關。」</p>
-<p>至於台電的核二再運轉計畫，是否最快在今年底提出，台電回應，積極準備中。</p>
-<p>台電發言人黃美蓮表示，「核二廠目前正進行自主安全檢查，也同步準備再運轉計畫相關文件，跟整備的作業，那我們完成後，也會正式提送到核能安全委員會來審查。」</p>
-<p>台電表示，目前核二廠已啟動自主安全檢查，室外乾貯設施也在10月完成熱測試，並向核安會申請運轉執照，待審查通過、取得執照過後，就能展開用過核燃料的運貯作業。</p><hr/><p>📄 原文出處：<a href="https://news.pts.org.tw/article/839018">公視新聞網 PTS News</a><br/>⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾<br/>公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。<br/>🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
-      <guid isPermaLink="false">https://news.pts.org.tw/article/839018</guid>
-      <pubDate>Mon, 07 Dec 2026 19:40:12 +0800</pubDate>
-    </item>
-    <item>
-      <title>約54萬筆客戶資料遭異常存取 金管會督導台灣人壽究因 ｜ 公視新聞 PNN</title>
-      <link>https://news.pts.org.tw/article/839017</link>
-      <description>金融業資安事件連環爆，繼永豐銀行客戶存款遭盜轉、新光人壽500多件電子保單遭非法下載後，如今台灣人壽也爆出資安事件，初估54萬筆客戶資料遭異常存取。專家提醒，個資一旦落入詐騙集團手中，恐讓民眾更容易受騙。面對駭客可能利用AI發動攻擊，企業更應強化身分驗證、權限控管，並即時偵測異常行為。</description>
-      <content:encoded><![CDATA[<html><body><p>金融業資安事件連環爆，繼永豐銀行客戶存款遭盜轉、新光人壽500多件電子保單遭非法下載後，如今台灣人壽也爆出資安事件，初估54萬筆客戶資料遭異常存取。專家提醒，個資一旦落入詐騙集團手中，恐讓民眾更容易受騙。面對駭客可能利用AI發動攻擊，企業更應強化身分驗證、權限控管，並即時偵測異常行為。</p><p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304178%2Fconversions%2FBvPjxioZMvFgkHXj5GS0WKeYR7dAGJdXiDrz7Erm-cover_lg.webp&amp;q=75"/></p>
-<p>在平板上登入系統，完成身分驗證後，保險業務員就能查閱客戶資料、辦理投保，這是台灣人壽的行動投保系統，取代傳統紙本作業。不過如今系統中的行動投保建議書工具，卻爆出資安事件。台灣人壽母公司中信金發布重訊，證實行動投保建議書系統遭未經授權查詢，已啟動防禦措施，並通報主管機關。</p>
-<p>大誠保經業務副總程睿紳表示，「個人的基本條件，都可能會在這個下載的過程當中被擷取，那這時候的你可能就是手機也有、mail也有，那你就降低你的警戒心了，那這個可能都是由這個資料，上面就看得到。」</p>
-<p>國內金融業資安事件連環爆，11月初永豐銀行發生網銀盜轉事件，418名客戶遭盜轉超過4,176萬元。緊接著，新光人壽11月30日公告資安事件，疑似是OTP簡訊驗證機制遭突破，導致500多件電子保單遭下載。如今台灣人壽也爆出資安事件，初估約54萬筆客戶資料遭異常存取，涉及姓名、身分證字號、地址及電話等個資。</p>
-<p>短短一個多月，金融業資安事件頻傳，專家點出，身分驗證及權限控管，可能都是破口。</p>
-<p>資安專家Max指出，「行動投保建議書這個系統，是業務員在外面常用的，那常見的突破口有兩個，第一個就是業務員本身的帳號密碼被外洩，所以被冒用登入，第二個是系統沒有做權限上面的檢設，讓這筆資料是不是該給這個人看，或者是這個人可以查詢到什麼程度，所以會變成說，讓駭客一旦駭入之後，可以一筆接一筆的做查詢。」</p>
-<p>面對駭客可能利用AI發動攻擊，專家提醒，企業應強化零信任架構，嚴格控管資料存取權限，並即時偵測異常行為。金管會已要求新光人壽8日前提出完整調查報告，釐清資安破口及有無內控缺失，再決定是否裁罰。至於台灣人壽的資安事件，也將督導業者查明原因、補強漏洞。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.pts.org.tw/article/839017">公視新聞網 PTS News</a><br/>⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾<br/>公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。<br/>🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
-      <guid isPermaLink="false">https://news.pts.org.tw/article/839017</guid>
-      <pubDate>Mon, 07 Dec 2026 20:01:32 +0800</pubDate>
     </item>
   </channel>
 </rss>
