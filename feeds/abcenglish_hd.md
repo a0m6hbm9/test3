@@ -1,3 +1,63 @@
+## Government backs down on proposed changes to home births
+
+*2026-12-09｜Stephanie Borys*
+
+A plan to require some private midwives to meet higher professional standards to access indemnity insurance for homebirths is scrapped by the federal government, following backlash from Australian women and midwives.
+
+> 原文出處：[Government backs down on proposed changes to home births](https://www.abc.net.au/news/2026-12-10/federal-government-backs-down-on-proposed-changes-to-homebirths/107481642)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New data reveals Canberra's most expensive and affordable suburbs to buy property
+
+*2026-12-09｜Caitlin Maloney*
+
+New data reveals the most expensive and affordable areas to buy property in Canberra, with median property values falling in most suburbs.
+
+> 原文出處：[New data reveals Canberra's most expensive and affordable suburbs to buy property](https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## International students willing to study in Darwin may get cheaper visas
+
+*2026-12-09｜Holly Tregenza*
+
+Cheaper visas could be on offer to international students in a bid to push them toward the Northern Territory and Tasmania under a new higher education plan being considered by the government.
+
+> 原文出處：[International students willing to study in Darwin may get cheaper visas](https://www.abc.net.au/news/2026-12-10/labor-consider-plan-for-cheaper-international-student-visa/107480286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How Robert Crawford's lawnmower accident story got pulled apart in court
+
+*2026-12-09｜Talissa Siganto*
+
+More than two years after his wife's death, Robert Crawford was found guilty of her murder. He continues to insist he is innocent.
+
+> 原文出處：[How Robert Crawford's lawnmower accident story got pulled apart in court](https://www.abc.net.au/news/2026-12-10/robert-crawford-murder-trial/107443922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth
+
+*2026-12-09｜Jon Healy*
+
+After a smattering of boos accompanied Test captain Pat Cummins on his way to the crease in the first Test, former Australia coach Darren Lehmann calls on fans to get behind the team.
+
+> 原文出處：[Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth](https://www.abc.net.au/news/2026-12-10/pat-cummins-booed-perth-stadium-new-zealand-test/107481698)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Never too young': Social cohesion programs ramp up in NSW schools
+
+*2026-12-09｜Gavin Coote*
+
+Classrooms are tackling racism and discrimination as Australia's social cohesion comes under ongoing strain.
+
+> 原文出處：['Never too young': Social cohesion programs ramp up in NSW schools](https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Rubio rejects talk of State Department exit to prepare presidential run
 
 *2026-12-09*
@@ -68,16 +128,6 @@ Miles Franklin adaptation My Brilliant Career led the AACTAs television nominati
 
 
 ---
-## Music quiz: Test your knowledge of 2026 in music
-
-*2026-12-09｜Dan Condon*
-
-Ten questions on the biggest music stories of 2026. How many can you get right?
-
-> 原文出處：[Music quiz: Test your knowledge of 2026 in music](https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ## Questions remain over Meanjin's axing as literary journal returns home
 
 *2026-12-09｜Nicola Heath*
@@ -88,13 +138,13 @@ QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-y
 
 
 ---
-## Millions of borrowers exposed to 'disturbing' debt tactics
+## Music quiz: Test your knowledge of 2026 in music
 
-*2026-12-09｜Jessica Irvine*
+*2026-12-09｜Dan Condon*
 
-Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
+Ten questions on the biggest music stories of 2026. How many can you get right?
 
-> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Music quiz: Test your knowledge of 2026 in music](https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -105,16 +155,6 @@ Cost of living pressures are expected to tip more borrowers over the edge where 
 Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.
 
 > 原文出處：[Green and fossil subsidies face scrutiny as Treasury swings the axe](https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New allegations of fraud, dodgy work hit home battery scheme
-
-*2026-12-09｜Michael Atkin and Loretta Florance*
-
-Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
-
-> 原文出處：[New allegations of fraud, dodgy work hit home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -168,6 +208,26 @@ The Woolworths data breach shows how people can be exposed to hackers through si
 
 
 ---
+## Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites
+
+*2026-12-09｜Jessica Irvine*
+
+Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
+
+> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Fresh fraud claims hit Albanese government's solar home battery scheme
+
+*2026-12-09｜Michael Atkin and Loretta Florance*
+
+Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
+
+> 原文出處：[Fresh fraud claims hit Albanese government's solar home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Diana's 'revenge dress' sells for record $8.7 million at auction
 
 *2026-12-09*
@@ -178,70 +238,10 @@ The final sale price, which is recorded before taxes, far surpassed the estimate
 
 
 ---
-## Andrew Tate charged with four child sex offences in UK relating to 15yo girl
+## Andrew Tate charged with four child sex offences in UK
 
 *2026-12-09｜Riley Stuart*
 
 Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
 
-> 原文出處：[Andrew Tate charged with four child sex offences in UK relating to 15yo girl](https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Houthi drones repeatedly target Saudi skyscrapers in Riyadh
-
-*2026-12-09*
-
-Video shows smoke and damage at the 300-metre tall Kingdom Tower in Riyadh, with 13 injuries reported.
-
-> 原文出處：[Houthi drones repeatedly target Saudi skyscrapers in Riyadh](https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Iran declares one-day shutdown as war strains energy supplies
-
-*2026-12-09*
-
-Iran has shutdown its government amid energy supply concerns, as the US claims their campaign of "economic asphyxiation" is working.
-
-> 原文出處：[Iran declares one-day shutdown as war strains energy supplies](https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot
-
-*2026-12-09｜Matthew Doran and Matthew Doran*
-
-The support of the United Torah Judaism faction lends extra support to Gadi Eisenkot in his bid to oust Benjamin Netanyahu from the prime ministership.
-
-> 原文出處：[Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot](https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Military joins search for escaped tiger that has closed Indian villages
-
-*2026-12-09*
-
-The 12-year-old male tiger, which has previously killed two people, escaped from a wildlife rescue centre.
-
-> 原文出處：[Military joins search for escaped tiger that has closed Indian villages](https://www.abc.net.au/news/2026-12-09/tiger-at-large-in-indian-city-forest/107481790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## TikTok issued first failure to comply fine under social media crackdown
-
-*2026-12-09｜Ewa Staszewska*
-
-eSafety has requested documents to ensure social media platforms, including TikTok, are complying with Australia's under-16s social media restrictions.
-
-> 原文出處：[TikTok issued first failure to comply fine under social media crackdown](https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fresh details emerge in Thai teen's alleged murder case
-
-*2026-12-09｜Karishma Vyas and Supattra Vimonsuknopparat*
-
-Police officers have testified about their investigation into the alleged murder of a Thai teen.
-
-> 原文出處：[Fresh details emerge in Thai teen's alleged murder case](https://www.abc.net.au/news/2026-12-09/no-knife-found-in-simon-carman-murder-trial/107480458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Andrew Tate charged with four child sex offences in UK](https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082)｜授權：版權屬澳洲廣播公司（ABC）及公眾

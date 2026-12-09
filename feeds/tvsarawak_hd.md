@@ -294,24 +294,34 @@ Mereka berharap peluang melanjutkan pengajian menerusi FTES dapat melahirkan leb
 
 
 ---
-## Dua projek RTP bernilai RM410,000 bakal dilaksana di Tanjong Batu - TVS
+## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS
 
 *2026-12-09*
 
-![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261209_112338.jpg-scaled.jpeg)
+KOTA KINABALU, 9 Dis: Polis sedang mendapatkan pengesahan daripada kerajaan Filipina bagi menentukan kesahihan dakwaan tujuh individu yang ditahan selepas dikesan memasuki perairan negara di Lahad Datu, malam tadi. Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
 
-BINTULU, 9 Dis: Dua projek di bawah Program Transformasi Luar Bandar (RTP) dengan anggaran kos keseluruhan RM410,000 bakal dilaksanakan di kawasan Dewan Undangan Negeri (DUN) Tanjong Batu bagi menambah baik kemudahan awam dan menyokong aktiviti ekonomi golongan wanita.
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg)
 
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi DUN Tanjong Batu, Johnny Pang Leong Ming berkata, kedua-dua projek itu membabitkan kerja menaik taraf kawasan tempat letak kereta di Pejabat Pendidikan Daerah (PPD) Bintulu bernilai RM160,000 dan menaik taraf kemudahan dapur Persatuan Perkumpulan Wanita Sarawak (PPWS) Bintulu dengan peruntukan RM250,000.
+Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
 
-“Kedua-dua projek ini telah diluluskan sebelum pilihan raya, iaitu sebelum DUN dibubarkan. Bagaimanapun, proses dokumentasi menyebabkan penyerahan tapak mengambil sedikit masa dan kerja-kerja perlu dimulakan dalam tahun ini,” katanya.
+Menurutnya, siasatan turut menjurus kepada motif sebenar mereka memasuki perairan negara dengan membawa senjata api.
 
-Beliau berkata demikian ketika ditemui TVS selepas sesi tinjauan dan penyerahan tapak projek RTP bersama Jabatan Kerja Raya (JKR) di PPWS Bintulu, di sini, pagi ini.
+“Kita masih menjalankan siasatan terhadap semua individu yang ditahan bagi mengenal pasti sama ada mereka benar-benar anggota pasukan keselamatan atau sebaliknya.
 
-Mengulas lanjut mengenai projek menaik taraf dapur PPWS, Johnny menjelaskan, kemudahan itu akan menyediakan ruang yang lebih bersih, selesa dan sesuai untuk golongan wanita menjalankan aktiviti penyediaan makanan.
+“Siasatan lanjut turut dijalankan bagi mengenal pasti motif sebenar mereka memasuki perairan negara,” katanya ketika dihubungi, sebentar tadi.
 
-Menurutnya, kemudahan berkenaan juga berpotensi membuka lebih banyak peluang kepada suri rumah untuk menjana pendapatan menerusi aktiviti penyediaan makanan dan pembuatan kuih-muih.
+Sehubungan itu, Victor meminta orang ramai supaya bertenang dan tidak bimbang berhubung insiden berkenaan kerana tahap keselamatan di sempadan Sabah masih terkawal.
 
-“Golongan wanita sering menjalankan aktiviti penyediaan makanan dan membuat kuih-muih. Mereka memerlukan ruang yang sesuai untuk memasak dan bekerja, selain menjalankan aktiviti yang membolehkan mereka menyumbang kepada masyarakat,” ujarnya.-TVS
+Katanya, kawasan sempadan negara terus dikawal rapi oleh Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM) bersama pasukan keselamatan berkaitan.
 
-> 原文出處：[Dua projek RTP bernilai RM410,000 bakal dilaksana di Tanjong Batu - TVS](https://www.tvsarawak.my/2026/12/09/dua-projek-rtp-bernilai-rm410000-bakal-dilaksana-di-tanjong-batu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+“Apa yang penting, orang ramai tidak perlu gusar kerana kawalan keselamatan di sempadan Sabah sentiasa dipantau rapi pihak berkuasa negara,” ujarnya.
+
+Terdahulu, tujuh warga Filipina ditahan anggota Tentera Darat Malaysia (TDM) selepas bot yang dinaiki mereka dikesan di pesisir pantai Tanjung Labian, Lahad Datu, malam tadi.
+
+Dua daripada mereka didapati memakai pakaian menyerupai seragam polis Filipina, manakala pemeriksaan lanjut membawa kepada rampasan beberapa senjata api dan peralatan lain.
+
+Difahamkan, hasil soal siasat awal mendapati semua individu terbabit mengaku sebagai anggota polis Filipina yang sedang menjalankan rondaan di kawasan sempadan.
+
+Bagaimanapun, mereka mendakwa bot yang dinaiki mengalami kerosakan dan kehabisan minyak sebelum dihanyutkan arus ke pesisir pantai Tanjung Labian.-TVS
+
+> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

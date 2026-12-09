@@ -1,3 +1,13 @@
+## Israel: Eisenkot strikes deal with ultra-Orthodox party
+
+*2026-12-09*
+
+Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.
+
+> 原文出處：[Israel: Eisenkot strikes deal with ultra-Orthodox party](https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Former ICC judge Pillay to collect Nobel Peace Prize in Oslo
 
 *2026-12-09*
@@ -975,16 +985,6 @@ A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new cont
 The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.
 
 > 原文出處：[Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs](https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## BSW set to play major role in German politics once more
-
-*2026-11-27*
-
-Sahra Wagenknecht's BSW party is set to disrupt German politics yet again. Espousing a mix of left-wing economic policy and populist far-right anti-migration rhetoric, it now stands to play kingmaker to the far right AfD
-
-> 原文出處：[BSW set to play major role in German politics once more](https://www.dw.com/en/bsw-set-to-play-major-role-in-german-politics-once-more/a-80074417?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

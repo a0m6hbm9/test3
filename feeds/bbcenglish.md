@@ -18,6 +18,16 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 
 ---
+## Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
+
+*2026-12-09*
+
+In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
+
+> 原文出處：[Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Businesses told to patch systems over vulnerability in Microsoft software
 
 *2026-12-09*
@@ -32,7 +42,7 @@ The NCSC says the weakness could allow malicious actors to remotely execute code
 
 *2026-12-09*
 
-The actor told the BBC it was "beyond my imagination" to be going from Batman to Bond.
+The actor told the BBC it was "beyond my imagination" to be going from playing Batman to James Bond.
 
 > 原文出處：[Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'](https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -88,26 +98,6 @@ The opposition leader needs a simple majority in a confidence vote currently sch
 
 
 ---
-## Mother of Henry Nowak's killer refused bail
-
-*2026-12-09*
-
-Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
-
-> 原文出處：[Mother of Henry Nowak's killer refused bail](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
-
-*2026-12-09*
-
-Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
-
-> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Are you one of the millions who will get a £10 Christmas bonus?
 
 *2026-12-09*
@@ -158,16 +148,6 @@ The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether t
 
 
 ---
-## Decade of acrimony spills out at chaotic Fury-AJ news conference
-
-*2026-12-09*
-
-A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
-
-> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
 
 *2026-12-09*
@@ -175,6 +155,16 @@ A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances 
 Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.
 
 > 原文出處：[Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Decade of acrimony spills out at chaotic Fury-AJ news conference
+
+*2026-12-09*
+
+A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
+
+> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +178,16 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 
 
 ---
+## Mother of Henry Nowak's killer refused bail
+
+*2026-12-09*
+
+Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
+
+> 原文出處：[Mother of Henry Nowak's killer refused bail](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Burnham holds cross-party talks on social care ahead of review
 
 *2026-12-09*
@@ -195,6 +195,16 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
 
 > 原文出處：[Burnham holds cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
+
+*2026-12-09*
+
+Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
+
+> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,31 +218,11 @@ It is alleged the taxi driver carried out surveillance on Foreign Office staff f
 
 
 ---
-## 'End of an era' as cooling towers demolished
-
-*2026-12-09*
-
-West Burton A, one of the last coal-fired power stations in the UK, was closed in 2023.
-
-> 原文出處：['End of an era' as cooling towers demolished](https://www.bbc.co.uk/news/articles/ck30g2y4veeeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Iran in public shutdown over flu outbreak and gas shortages
-
-*2026-12-09*
-
-Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
-
-> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boys charged with murder of woman on bus appear in court
 
 *2026-12-09*
 
-Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
+Three youths appear in court charged over the death of a woman hit by a piece of concrete on a bus.
 
 > 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
