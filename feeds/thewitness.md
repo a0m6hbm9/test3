@@ -416,6 +416,22 @@ Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應
 
 ![1208 業主大會｜何小姐、黃生、歐太（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-5.jpg&q=75)
 
+另外，周二晚業主大會後，有宏福苑居民指控一名戴口罩男子偷拍其他街坊，雙方一度拉扯，該名居民捉緊男子的黑色袋，混亂間男子疑推倒居民。多名警員及傳媒上前了解。
+
+該名男子背向鏡頭，用袋子遮掩臉部。傳媒聯絡隊警員上前與他交談期間，其他隊員將他與人群分隔。期間有人大叫：「攞部手機出嚟」、「佢偷影相呀」。數分鐘後，警員搭肩將男子帶到對面馬路，再帶上警車。期間有在場人士高聲問「係咪伙記？」未有人回應。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-5.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-6.jpg&q=75)
+
+警方周三（9 日）回覆《法庭線》查詢，指警方昨晚在大埔鄉事會街近大埔綜合大樓，發現一名男子被多人包圍，為確保公眾安全和秩序，人員將該名男子帶離現場。
+
+《法庭線》另問及男子為何被帶上車？據警方了解，現場發生甚麼事？該名男子報稱甚麼職業？是否記者或執法人員？警方均未有回應。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-1.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-4.jpg&q=75)
+
 > 原文出處：[宏福苑業主周年大會　多名業主手持票紙離場　批合安未有列出業權份數](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%91%a8%e5%b9%b4%e5%a4%a7%e6%9c%83-%e5%a4%9a%e5%90%8d%e6%a5%ad%e4%b8%bb%e6%89%8b%e6%8c%81%e7%a5%a8%e7%b4%99%e9%9b%a2%e5%a0%b4-%e6%89%b9%e5%90%88%e5%ae%89/)｜授權：CC BY 4.0
 
 

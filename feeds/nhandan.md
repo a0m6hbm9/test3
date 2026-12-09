@@ -334,11 +334,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2xsyR9C1ko6ACNPrnJwAzBD0HpJOC7Ro8fET12aRsMbA%2Fty-gia-1305.jpg.webp&q=75)
 
-2026年11月23日星期一 23:08
+2026年12月09日星期三 09:02
 
-越南股市升级后：探索将市场期待转化为现实的路径
+越南外汇和黄金市场的相关信息【图表新闻】
 
-被全球指数编制和管理机构富时罗素（FTSE Russell）提升至次级新兴市场，越南股市由此迎来吸引国际资本流入、改善市场流动性和提升市场地位的机遇。
+2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
 
 > 原文出處：[越南外汇和黄金市场的相关信息【图表新闻】](https://cn.nhandan.vn/article-post163872.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -568,9 +568,9 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月08日星期二 20:10
+2026年11月26日星期四 23:08
 
-顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
+11月26日，越南与巴拿马经贸与投资合作混合委员会第二次会议以视频方式在河内和巴拿马城举行，越南工贸部副部长梁皇太和巴拿马工商部副部长奥马尔·托雷斯·德莱昂（Omar Torres De León）共同主持会议。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -602,9 +602,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月08日星期二 19:23
+2026年12月01日星期二 20:34
 
-12月7日晚，河内市友好组织联合会与古巴驻越南大使馆、智利驻越南大使馆及拉丁美洲各国驻越南大使馆联合举办第十四届拉丁美洲音乐之夜活动。
+2026年越南文化、体育与旅游十大新闻评选活动正式启动
+
+2026年越南文化、体育与旅游十大新闻评选新闻发布会12月1日上午在河内举行。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -648,9 +650,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -664,11 +668,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年12月09日星期三 10:33
+2026年11月12日星期四 09:43
 
-越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
+全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
 
-在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
+从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -682,9 +686,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -742,15 +748,13 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 *2026-11-28*
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月22日星期日 22:26
+2026年11月28日星期六 18:35
 
-何氏厚成为夺得2026世界越野跑大满贯冠军的首位越南运动员
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-11月22日，越南运动员何氏厚正式斩获2026世界越野跑大满贯冠军。她是夺得2026世界越野跑大满贯系列赛两站冠军的唯一一名女性运动员。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -938,11 +942,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1bVX4qAoFkHlyf9aoRLoOVpUkdfqslkClNweAR6IWHlQ%2F1-4419.png.webp&q=75)
 
-2026年11月26日星期四 10:15
+2026年12月09日星期三 09:02
 
 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年11月26日上午，越南国家银行所公布的越盾对美元的中心汇率为25676。
+2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
 
 > 原文出處：[12月8日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post164000.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -956,11 +960,11 @@ APEC 2027：越南具备担任APEC东道主的良好基础
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJe8SykLnLnL4TkNkVAuUyI8KKOsJEpSGFPL0hrzqmb-w%2Fbia-ck.png.webp&q=75)
 
-2026年11月25日星期三 10:00
+2026年12月09日星期三 09:02
 
 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年11月25日上午，越南国家银行所公布的越盾对美元的中心汇率为25679。
+2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
 
 > 原文出處：[12月7日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post163923.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

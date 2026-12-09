@@ -1,3 +1,47 @@
+## 三個月內兩度轉態 墨爾本市議會促更改國慶日期
+
+*2026-12-09*
+
+墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 的日期。維州政府批評此事不屬於地方政府的職權範圍。
+
+![The Invasion Day rally in Redfern on January 26, 2018.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&q=75)
+
+Published 9 December 2026 5:26 pm
+
+墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。不過，政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
+
+市議會周二 (12 月 8 日) 開會，再次就是否支持更改國慶日進行表決。在贊成和反對票數相同的情況下，市長里斯 (Nick Reece) 投下決定性一票，通過議案。
+
+里斯表示，自上次表決後，他花了很多時間和本地原住民團體會面和交流。「他們向我講述了這場辯論給他們帶來的困惑、傷害和失望。這些談話一直讓我難以忘懷。」
+
+「和解對我個人和墨爾本市均至關重要。這一點從未改變。我支持將澳洲國慶日改期，選擇一個能讓我們所有人團結在一起的日子。」
+
+本次通過議案是市政府不足三個月內第二次改變立場，引發新上任的維州政府猛烈批評。
+
+地方政府事務廳長馬仲佳 (Matthew Guy) 表示，國慶日的日期並不屬於地方政府的職權範圍，墨爾本市議會不應動用納稅人的金錢推動更改日期。
+
+「我們毫不含糊地呼籲墨爾本市政府立即撤銷這項決定。維州的居民希望他們的市議會能夠專注於做好基本工作 —— 收集垃圾、維護道路和提供基本服務，同時保持市政費在可負擔範圍內。」
+
+他又批評此舉加劇社會撕裂。「市中心的小企業經營已經很艱難，他們希望市議會專注於吸引更多人來到這座城市，而不是鼓勵更多的對抗和分裂。」
+
+反對黨領袖桑德爾 (Ellen Sandell) 則歡迎市議會的動議，批評州政府將重點放在「文化戰爭」上。「我們應該擁有一個能夠團結大家、慶祝我們熱愛這個國家的一切、讓每個人都能感受到自己是其中一份子的全國性節日。」
+
+「自由黨政府可以參與這場建設性的全國對話中，但相反，它上任第一周就選擇將重點放在文化戰爭上：在新聞發布會撤下了原住民和托勒斯海峽島民的旗幟，並推動撕毀全澳首份與原住民簽訂的條約。」
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[三個月內兩度轉態 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 全澳新冠感染急升 11月確診個案增至逾9,000宗
 
 *2026-12-09*
@@ -8,7 +52,7 @@
 
 Published 9 December 2026 11:39 am
 
-Updated 3 hrs ago, 1:31 pm
+Updated 4 hrs ago, 1:31 pm
 
 澳洲疾病控制中心監測報告指出，全國新冠個案由 10 月約 6,000 宗，增至 11 月近 9,200 宗，按月多 51.3%。雖然出現明顯反彈，但與過去數年相比，整體疫情仍處於較低水平。
 
@@ -35,6 +79,44 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾
+
+*2026-12-07*
+
+新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
+
+![Personal protection equipment are seen at a facility](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&q=75)
+
+Published 8 December 2026 9:13 am
+
+Updated 1 day ago, 11:13 am
+
+一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
+
+新州衛生部發言人周二 (12 月 8 日) 早上表示，該名男子的瘧疾檢測結果呈陽性，衛生當局將繼續為他提供適切治療及支援。
+
+男子因出現與多種傳染病相符的症狀，周一被轉送至雪梨 Westmead 醫院的生物隔離設施。
+
+伊波拉是一種病毒性出血熱，可透過直接接觸受感染人士的血液及其他體液在人與人之間傳播。患者在出現症狀前並不具傳染性，病毒不會經空氣中的飛沫傳播。
+
+剛果東部的伊波拉疫情，2026 年至今已造成逾 12,000 人感染，6,209 人死亡，是有紀錄以來第二嚴重。今次疫情由罕見的本迪布焦病毒 (Bundibugyo virus) 引起，尚未有獲批准使用的疫苗或治療方法。
+
+傳染病專家表示，澳洲醫療系統已做好充份準備，應對任何境外傳入的伊波拉病毒感染個案，病毒對社區構成的風險極低。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -87,44 +169,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾
-
-*2026-12-07*
-
-新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
-
-![Personal protection equipment are seen at a facility](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&q=75)
-
-Published 8 December 2026 9:13 am
-
-Updated 1 day ago, 11:13 am
-
-一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
-
-新州衛生部發言人周二 (12 月 8 日) 早上表示，該名男子的瘧疾檢測結果呈陽性，衛生當局將繼續為他提供適切治療及支援。
-
-男子因出現與多種傳染病相符的症狀，周一被轉送至雪梨 Westmead 醫院的生物隔離設施。
-
-伊波拉是一種病毒性出血熱，可透過直接接觸受感染人士的血液及其他體液在人與人之間傳播。患者在出現症狀前並不具傳染性，病毒不會經空氣中的飛沫傳播。
-
-剛果東部的伊波拉疫情，2026 年至今已造成逾 12,000 人感染，6,209 人死亡，是有紀錄以來第二嚴重。今次疫情由罕見的本迪布焦病毒 (Bundibugyo virus) 引起，尚未有獲批准使用的疫苗或治療方法。
-
-傳染病專家表示，澳洲醫療系統已做好充份準備，應對任何境外傳入的伊波拉病毒感染個案，病毒對社區構成的風險極低。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -659,44 +703,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 工黨大會邀台灣代表出席 中方抗議無果離席抗議
-
-*2026-07-27*
-
-工黨全國大會發生政治風波。受邀出席的中方代表發現台方也在場後，即刻離席。
-
-![ALP NATIONAL CONFERENCE](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fad%2F66%2F2a714b584b02adc0c2b50c6623b0%2F20260723141714409276-original.jpg&q=75)
-
-Published 27 July 2026 3:44 pm
-
-澳洲工黨第 50 屆全國大會從上周四到周六一連三天在阿德雷德舉行。在揭幕當天上午，總理艾巴尼斯致詞，多國外交官受邀出席。
-
-《澳洲人報》披露，中方人員在現場發現有台灣代表後，向工黨全國秘書長艾歷遜 (Paul Erickson) 要求將對方驅逐，但被拒絕。他表示，澳洲是民主國家，而兩名台方人員是登記為「普通觀察員」，並非持外交官通行證，因此不會接納中方要求。
-
-三名中國外交官隨後離席，沒有參加後續活動。據報這是台方首次獲邀出席工黨全國大會。
-
-中國外交部發言人在周五的例行記者會回應事件：「台灣當局人員四處蹭會刷存在感，進行謀獨活動，注定徒勞無功。中方敦促相關方切實依照一個中國原則妥善處理涉台問題，不為台獨分裂行徑提供任何便利和平台。」
-
-駐澳洲台北經濟文化代表處回應中央通訊社查詢時表示：「台灣與澳洲共享民主理念與價值，也是長期在各種領域關係密切的合作夥伴。」
-
-又指駐外館處一向積極提升與駐在國各界互動，就共同關切議題進行交流，以期強化自由民主及社會韌性，並透過對話確保台灣聲音被國際聽見及重視。
-
-不過當局沒有證實事件，而澳洲工黨發言人亦未有就此事作出回應。有本地時事評論員認為，政黨並不代表政府，無需遵從「一個中國」原則。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

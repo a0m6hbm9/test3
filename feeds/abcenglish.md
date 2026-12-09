@@ -1,3 +1,53 @@
+## Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests
+
+*2026-12-09｜Natasya Salim and Erin Handley*
+
+Indonesian police have arrested eight people suspected of spreading false news that triggered riots claiming the lives of 60 people in the restive Papua region last week.
+
+> 原文出處：[Thousands evacuated from riot-hit city as Indonesia makes 'hoax' arrests](https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Corrections officer charged with drug, contraband offences
+
+*2026-12-09｜Lily Nothling*
+
+Carla Fay Mead is charged with misuse of public office, trafficking in a controlled drug and removing a prohibited thing from a correctional centre.
+
+> 原文出處：[Corrections officer charged with drug, contraband offences](https://www.abc.net.au/news/2026-12-09/act-corrections-officer-charged-with-drug-trafficking/107479512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Woolworths CEO says cyber investigation in 'very early stages'
+
+*2026-12-09｜Nassim Khadem*
+
+Amanda Bardwell has fronted the media over the latest cyber incidents causing massive disruption to its operations.
+
+> 原文出處：[Breaking: Woolworths CEO says cyber investigation in 'very early stages'](https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Government floats aggressive fuel efficiency targets for cars after 2030
+
+*2026-12-09｜Jake Evans*
+
+The government is considering whether to pursue what would be one of the world's most aggressive emissions policies for cars, as a review begins into the future of the government's fuel efficiency laws after 2030.
+
+> 原文出處：[Government floats aggressive fuel efficiency targets for cars after 2030](https://www.abc.net.au/news/2026-12-09/government-floats-fuel-efficiency-targets-for-cars-after-2030/107479388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man accused of recruiting others in schoolies bashing denied bail
+
+*2026-12-09｜Meghan Dansie*
+
+An 18-year-old accused of recruiting others to attack a boy during schoolies on the Gold Coast has been refused bail.
+
+> 原文出處：[Man accused of recruiting others in schoolies bashing denied bail](https://www.abc.net.au/news/2026-12-09/schoolies-bashing-accused-denied-bail/107480140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Lawyer 'admits he misappropriated money' in missing deposits court case
 
 *2026-12-09｜Jamie McKinnell*
@@ -78,23 +128,23 @@ Police stations near Wieambilla are the first in Queensland to receive satellite
 
 
 ---
-## Breaking: Paedophile Peter Liddy avoids bid to detain him at home
+## Paedophile Peter Liddy avoids return to home detention
 
 *2026-12-09｜Eva Blandis*
 
 South Australia's Supreme Court has refused to put convicted paedophile Peter Liddy back on home detention despite an application from the government to do so.
 
-> 原文出處：[Breaking: Paedophile Peter Liddy avoids bid to detain him at home](https://www.abc.net.au/news/2026-12-09/paedophile-peter-liddy-avoids-home-detention-order/107478584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Paedophile Peter Liddy avoids return to home detention](https://www.abc.net.au/news/2026-12-09/paedophile-peter-liddy-avoids-home-detention-order/107478584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Anti-choking devices to remain after grieving father's campaign
+## Grieving father relieved as proposal to remove anti-choking devices fails
 
 *2026-12-09｜Pip Waller*
 
 The City of Joondalup in Perth's north will not remove anti-choking devices installed in public venues after a toddler choked on a grape, with councillors declining to support a debate on the proposal.
 
-> 原文出處：[Anti-choking devices to remain after grieving father's campaign](https://www.abc.net.au/news/2026-12-09/anti-choking-devices-installed-after-death-of-toddler-to-remain/107474236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Grieving father relieved as proposal to remove anti-choking devices fails](https://www.abc.net.au/news/2026-12-09/anti-choking-devices-installed-after-death-of-toddler-to-remain/107474236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -182,7 +232,7 @@ The Crown has revealed more than 30 text messages sent by the broadcaster to one
 
 *2026-12-09｜Esse Deves*
 
-Selwyn Murray, 34, is charged with two counts of aggravated assault on public officers and will face court later today.
+Selwyn Murray, 34, is charged with two counts of aggravated assault on public officers and has been remanded in custody.
 
 > 原文出處：[Man allegedly attacks two WA police officers, leaving one unconscious](https://www.abc.net.au/news/2026-12-09/wa-man-fitzroy-crossing-alleged-assault-police-officers/107479056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -195,53 +245,3 @@ Selwyn Murray, 34, is charged with two counts of aggravated assault on public of
 New York City is deploying additional police officers and National Guard troops to the subway system after a fatal attack on 42-year-old chef Liang Jie Cai.
 
 > 原文出處：[Subway security ramped up in NYC after fatal attack on chef](https://www.abc.net.au/news/2026-12-09/nypd-and-national-guard-increase-subway-presence-after-attack/107478294)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Premier Jess Wilson says City of Melbourne 'out of their lane' on Australia Day date
-
-*2026-12-09｜Richard Willingham*
-
-Victoria's attorney-general declares Melbourne's Lord Mayor Nick Reece is "not fit" to hold the office, after the City of Melbourne passed a motion calling for Australia Day to be moved from January 26.
-
-> 原文出處：[Premier Jess Wilson says City of Melbourne 'out of their lane' on Australia Day date](https://www.abc.net.au/news/2026-12-09/attorney-general-declares-melbourne-mayor-unfit-for-office/107478532)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Canberra tower viewed as 'embarrassment' to be redeveloped
-
-*2026-12-09｜Madeleine Rojahn*
-
-It is hoped new plans for a Telstra Tower visitor experience will help the landmark again attract thousands of visitors, as it did before being closed down.
-
-> 原文出處：[Canberra tower viewed as 'embarrassment' to be redeveloped](https://www.abc.net.au/news/2026-12-09/telstra-tower-visitor-experience-plans-unveiled-/107478142)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Local true crime, an Austen remake and more new TV this month
-
-*2026-12-09｜Velvet Winter and Georgia Hitch*
-
-Australian documentaries, true crime fodder, inclusive comedy, and more are streaming on TV screens in December.
-
-> 原文出處：[Local true crime, an Austen remake and more new TV this month](https://www.abc.net.au/news/2026-12-09/what-to-watch-on-tv-december-pride-and-prejudice/107469966)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Smith falls straight after lunch as debutant Clayton leads Australia's recovery
-
-*2026-12-09｜Chris De Silva, Simon Smale, and Henry Hanson*
-
-Jack Clayton impresses on debut, but Steve Smith has fallen to a wild shot as Australia is forced to rebuild after losing both openers early. Follow live.
-
-> 原文出處：[Live: Smith falls straight after lunch as debutant Clayton leads Australia's recovery](https://www.abc.net.au/news/2026-12-09/australia-vs-new-zealand-first-test-day-one-live-blog/107479052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## People caught in AusPost cyber attack report suspicious credit card activity
-
-*2026-12-09｜Lucy Carter and Matt Martino*
-
-Multiple people have contacted the ABC saying they believe they are victims of the Australia Post cyber hack, with suspicious transactions appearing on their credit cards.
-
-> 原文出處：[People caught in AusPost cyber attack report suspicious credit card activity](https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526)｜授權：版權屬澳洲廣播公司（ABC）及公眾

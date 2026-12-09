@@ -1,3 +1,71 @@
+## BTS演唱会部分门票作废重售 专家：二手渠道购票存在风险
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fgrab_20261209_121724_1938.jpg%3Fitok%3D_joUZkPQ&q=75)
+
+韩国人气男团防弹少年团（BTS）即将在新加坡开唱。
+
+韩国人气男团防弹少年团（BTS）即将在新加坡开唱，但部分演唱会门票因涉及未经授权的转售和黄牛炒票行为，被主办方宣布作废，引发关注。受访专家提醒，通过二手渠道购票的公众，可能面对门票无效、无法入场，甚至无法取回购票款项的风险。
+
+演唱会主办方Live Nation上星期一（11月30日）宣布，将涉及未经授权转售和炒票活动的门票作废，并在隔天中午重新发售这些门票。
+
+新加坡管理大学李光前商学院市场营销学副教授张瀚文博士指出，主办方可通过分析购票账户的活动记录，识别可疑的炒票行为。
+
+她说，一些炒票者可能使用多个账户购票，但这些账户使用相同的信用卡，或来自相同的网络IP地址。
+
+“这些账户的活动记录可能存在许多共同特征，主办方就可以通过这些线索识别可疑的炒票行为。”
+
+此外，主办方也可查看门票转售平台，追查有哪些门票正在被挂牌转售。
+
+信约律师事务所董事许存涵指出，即使知道转售门票可能无效，一些忠实粉丝仍可能为了观看偶像演出，选择承担风险。
+
+他表示，如果粉丝无法通过官方渠道买到门票，转而向未经授权的转售商购票，就必须清楚了解当中的风险。
+
+“这毕竟是自己选择承担的风险。如果不是那么狂热的粉丝，就必须问问自己，是否真的愿意冒这个险，向未经授权的转售商购买门票。”
+
+张瀚文博士则建议，已经通过二手渠道购买演唱会门票的公众，应尽量保留所有交易和沟通记录，以便在出现问题时尝试申请退款或追讨款项。
+
+不过，她提醒，即使保留相关记录，也不代表一定能够取回购票款项，消费者仍须做好承担损失的心理准备。
+
+> 原文出處：[BTS演唱会部分门票作废重售 专家：二手渠道购票存在风险](https://www.8world.com/singapore/bts-ticketing-and-scalping-3365156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 总理分享今年最爱歌手榜单 引起网民共鸣
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fwhatsapp_image_2026-12-09_at_1.46.56_pm.jpeg%3Fitok%3D7jl3jfTa&q=75)
+
+黄循财总理在社交平台上分享自己今年最爱的五大歌手榜单。（图：CNA/Jeremy Long、Facebook/黄循财）
+
+年末将至，很多人开始回顾并总结自己这一年来的经历。黄循财总理也加入大家，在社交平台上分享自己今年最爱的五大歌手榜单，引起网民共鸣。
+
+不少网民在总理的贴文下分享自己的年度歌手榜单，还有网民甚至向总理许愿，能将喜爱的乐团请到新加坡开唱。
+
+不时在社交媒体分享音乐日常的黄循财总理，今早（9日）通过Facebook和Instagram公布了自己的Spotify年度音乐回顾，并揭晓过去一年最常聆听的五组歌手和乐团。
+
+其中，榜首由美国歌手罗伊欧比森（Roy Orbison）拿下，美国摇滚乐团Creedence Clearwater Revival紧随其后，英国摇滚乐团Oasis则排名第三。
+
+另外两组登榜的音乐人，依次是美国女歌手埃塔·詹姆丝（Etta James）和美国摇滚乐团Journey。
+
+总理公开自己的音乐喜好后，也引来不少网民留言。大家纷纷在贴文下，留下自己喜爱的歌手或乐队名单。
+
+有网民惊讶自己喜欢的乐队和总理一样，也有网民分享上榜歌手和乐队曾给年少的自己留下美好的回忆，还有人许愿能听到总理即兴演奏一曲。
+
+甚至有网民趁机向总理喊话，希望他能设法把Oasis请来新加坡开唱，让本地歌迷也有机会欣赏他们的现场演出。
+
+值得一提的是，这并不是总理第一次公开自己的Spotify年度榜单。
+
+总理在2024年公布榜单时，排名第一的是罗伊欧比森，其次为英国合成器流行双人组合灭迹合唱团（Erasure）、英国歌手艾尔顿·约翰（Elton John）、Oasis和美国摇滚乐队灵魂收容所（Soul Asylum）。
+
+到了2025年，Oasis和罗伊欧比森继续留在榜单中，澳大利亚摇滚乐队AC/DC、苏格兰摇滚乐队The Proclaimers和Creedence Clearwater Revival入榜。
+
+> 原文出處：[总理分享今年最爱歌手榜单 引起网民共鸣](https://www.8world.com/singapore/pm-wong-top-artists-3364986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 裕廊创新区人行天桥暴雨期间积水 裕廊集团与公用事业局调查原因
 
 *2026-12-09*
@@ -278,10 +346,6 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fspf_suspected_money_laundering_and_unlicensed_payment_services.png%3Fitok%3DhhRjLViu&q=75)
-
-警方在执法行动中扣押的资产。（图：新加坡警察部队）
-
 警方前天（7日）展开执法行动，并逮捕了四名涉嫌参与洗钱和无牌提供支付服务活动的男女，同时扣押总值超过1100万元的现金和加密货币。
 
 警方今天（9日）凌晨发文告表示，刑事侦查局在执法行动中逮捕的四人包括三男一女，他们年龄介于34到57岁。警方是在调查有人涉嫌在我国清洗海外诈骗集团成员犯罪所得的案件时，逮捕这四人的。
@@ -333,58 +397,6 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 警方回复《8视界新闻网》询问时证实，接到报案，调查正在进行中。
 
 > 原文出處：[四青年疑企图偷摩托车现金卡 遭居民喝止后逃离](https://www.8world.com/singapore/teenagers-suspected-of-stealing-obu-cash-cards-from-motorbikes-3363491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 饮料店现做饮料有苍蝇 客户：苍蝇洗澡水？
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffly%2520in%2520drinks.jpg%3Fitok%3DmQE0ph7G&q=75)
-
-网民买饮料惊见苍蝇。（图：小红书/momo是大鼠）
-
-有网民在小红书分享照片，指自己在南洋理工大学一家饮料店买饮料，却在里面发现一只苍蝇。
-
-网民上星期五（4日）发布的照片显示，饮料杯封膜完好，一只苍蝇漂浮在水面，从透明杯子侧面清晰可见。
-
-贴文中则写道：“今天蛋白质直接拉满了。后续是店员给了一杯新的，但我严重怀疑还是苍蝇洗澡水。”
-
-许多网民对照片的清晰程度感到震惊，还有人庆幸事主在喝之前就发现了。
-
-有网民调侃说：“苍蝇溺死在糖水里很幸福了”。
-
-有的则表示“这图高清得让人不适”，“还好你没插吸管”。
-
-事后有自称店家的小红书用户在贴文下留言，指已经把之前的饮料配料全部丢弃，清洗后补上全新配料。
-
-店家还说：“水源是单独过滤的纯净水，不会出现苍蝇污染的问题。为保证后期不会出现类似问题，我们已经跟食阁方沟通，加强蚊蝇清理，驱蝇和杀虫是食阁方负责的。”
-
-店家也在留言中表示未来店里会加装驱蝇装置，保证后期不会再出现类似问题。
-
-事主则回复店家，称已向新加坡食品局通报。
-
-食品局受询时透露，正在跟进这起事件，并表示过程中会联系当事人了解更多详情。
-
-“一旦掌握充分证据，当局将毫不犹豫地采取执法行动。”
-
-> 原文出處：[饮料店现做饮料有苍蝇 客户：苍蝇洗澡水？](https://www.8world.com/singapore/fly-in-drinks-3363941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 涉持刀闯店抢劫伤人 19岁男青年落网
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fdesign_untitled_15.png%3Fitok%3D-grlV7k3&q=75)
-
-男子相信是带着图中的利器作案。（图：新加坡警察部队）
-
-一名19岁男青年涉嫌在凌晨持刀打抢一间商店，还伤及店员，在干案隔天被逮捕。 新加坡警察部队今天晚间（8日）发布文告透露，昨天（7日）上午9点接到通报，指裕廊西42街一间店面发生持械抢劫案。 初步调查发现，一名男子当天凌晨约3点50分持刀进入店面，向值班店员发出多番询问和要求，包括询问收银机内是否有现金，以及要求进入收银区。 当男店员拒绝让对方进入收银区时，男子向店员挥刀，导致店员双臂蒙受皮外伤。 男子随后逃离现场。受轻伤的男店员则拒绝送院。
-
-裕廊警署警员在进行现场调查后，利用警方摄像头及电眼成功在接到报案的16小时内逮捕涉案的男青年。 警方在男青年身上搜出相信用来干案的一把刀子。 他明天（9日）将在抢劫伤人罪名下被控上法院。 若被判罪名成立，男子可面对最短五年，最长20年的监禁，外加至少12道鞭刑。 警方提醒，遭遇抢劫的民众应保持冷静，记下劫匪的外貌及明显特征，并及时报警。
-
-> 原文出處：[涉持刀闯店抢劫伤人 19岁男青年落网](https://www.8world.com/singapore/19-year-old-man-arrested-for-armed-robbery-3363946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -499,10 +511,6 @@ Saudi Arabia's landmark Kingdom Centre Tower in Riyadh was damaged in an attack 
 ## Anthropic收紧AI使用规定 禁止利用模型开发密码破解技术
 
 *2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F2026-10-26t203357z_875566533_rc28boa4fzwq_rtrmadp_3_anthropic-ipo.jpg%3Fitok%3DYaVtSetN&q=75)
-
-人工智能巨头Anthropic在首次公开售股前，收入激增，亏损缩小。（图：路透社）
 
 美国人工智能公司Anthropic宣布，将禁止客户利用旗下人工智能模型，开发新的密码破解技术或改进现有技术。 《路透社》报道，限制措施涵盖针对现有加密算法和后量子加密技术的破解研究，以及尝试解决加密技术所依赖的基础数学难题。即使是获得公司认证的网络安全专业人员，也必须遵守有关规定。 Anthropic联合创办人麦坎德利什（Sam McCandlish）在社交媒体平台X发文说，人工智能在数学和密码学方面的能力正迅速提升，公司的安全防护措施也必须跟上步伐。 美国国家安全局和多家科技企业上个星期宣布，人工智能模型发现部分加密技术面临重大威胁，并呼吁全球加快采用能够抵御量子电脑攻击的后量子加密技术。 《路透社》早前报道，美国国家安全局已向人工智能企业提出一系列监管建议，包括限制客户利用人工智能展开高级密码学研究。当局也要求从事敏感人工智能密码学研究的人员取得美国政府颁发的许可，以及让国家安全局优先审阅任何同密码学有关的重大研究成果。 外界越来越担心，先进人工智能模型能够找出加密系统中难以察觉的漏洞，危及私人通信、支付数据和政府机密等信息的安全。
 
@@ -652,9 +660,15 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DzrK-uxQU&q=75)
+中国籍厨师梁杰才在纽约地铁站遭围殴身亡后，美国当局加强地铁巡逻。
 
-纽约市和州政府官员加强地铁警力部署之际，地铁犯罪率已接近多年来的最低水平。（图：纽约时报）
+纽约市警方8日增派100名警员；纽约州将扩大国民警卫队部署至200个地铁站，至少持续到年底佳节后。
+
+今年纽约地铁罪案和袭击已致10人死亡，去年全年4人；警方仍称今年治安为过去15年来第二好。
+
+Chinese chef killed in New York subway station attack; authorities step up patrols
+
+After Chinese chef Liang Jiecai was beaten to death in a New York subway station, US authorities stepped up subway patrols. New York City police deployed 100 more officers on the 8th, while New York state will expand National Guard deployments to 200 subway stations for at least through the year-end festive period. Crime and assaults on the New York subway have killed 10 people so far this year, compared with four in the whole of last year, though police still said public safety this year is the second-best in the past 15 years.
 
 美国当局在中国籍厨师梁杰才在美国纽约市地铁站遭围殴后丧命后，增派警员和国民警卫队到纽约市地铁站巡逻。
 
@@ -670,6 +684,12 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 
 尽管如此，当地警方指出，不包括冠病疫情期间，截至目前，今年是纽约市地铁系统过去15年来、治安第二好的一年。
 
+中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻
+
+![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
+
+中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕
+
 ![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
 
 ![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
@@ -681,10 +701,6 @@ The far-right Le Pen's National Rally (RN) party has suggested it might not vote
 ## 美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国
 
 *2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F000_d797763.jpg%3Fitok%3D3sFBwp2V&q=75)
-
-超速国际（Megaspeed International）设在新加坡海洋金融中心（Ocean Financial Centre）的办公室。（图：法新社）
 
 美国司法部指控一名中国籍商人同总部设在新加坡的云计算服务公司超速国际（Megaspeed）联手，将采用晶片巨头英伟达技术的电脑伺服器转运到中国，涉嫌违反美国出口管制规定。
 
@@ -1020,51 +1036,63 @@ English Premier League
 
 
 ---
-## 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+## “Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
 
-Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
 
-顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
 
-初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+'Ah Girls Go Army' influencer Charlene Huang suffers miscarriage, tells unborn baby: Come back to us anytime
 
-Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+Local content creator and host Charlene Huang shared a video on social media on Dec 8, revealing that she had suffered a miscarriage. She said the journey from the joy of learning she was pregnant to losing the baby had become an unforgettable experience in her 41st year. Quoting her doctor, Charlene Huang said it was nobody's fault. She also gave a gentle farewell to the baby she never got to meet, saying that if fate allows, the baby is always welcome to come back to the family. After learning that the baby would soon be gone, her son reminded her to ask the doctor to take one last photo of the baby as a keepsake. Charlene Huang is active in online content creation and hosting, and previously appeared in Jack Neo's film 'Ah Girls Go Army'. She and her engineer husband Alan have an eight-year-old son.
 
-Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+本地内容创作者兼主持人Charlene黄湘淋8日在社交媒体发视频，透露自己经历流产，坦言从得知怀孕的喜悦到失去宝宝，成为41岁这一年难忘的经历。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
+Charlene黄湘淋引述医生说，此事不是谁的错；她也向未能见面的宝宝温柔告别，表示若有缘分，仍欢迎宝宝回来找家人。
 
-不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+Charlene黄湘淋8岁的儿子在得知宝宝即将离开后，提醒妈妈请医生为宝宝拍下最后一张照片，留下纪念。
 
-对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+Charlene黄湘淋活跃于网络内容创作与主持，曾参演梁志强电影《女兵外传》；她与工程师丈夫Alan育有一名8岁儿子。
 
-她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+本地内容创作者兼主持人Charlene黄湘淋昨天（8日）在社交媒体上传视频，透露自己经历流产之痛。
 
-拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+黄湘淋通过视频对流失的宝宝说道：“41岁的这一年，你突然到来，又悄悄走了。医生说，这不是谁的错，或许一开始你就没有打算留下。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65)
+从得知怀孕的喜悦，到面对失去宝宝的遗憾，黄湘淋感叹，人生又多了一个难忘的篇章。她形容，宝宝离开的那一天，出奇地平静。
 
-在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+令人动容的是，黄湘淋今年8岁的儿子得知宝宝即将离开后，还不忘提醒妈妈，请医生为宝宝拍下最后一张照片，留下纪念。
 
-对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+黄湘淋也向未能见面的宝宝温柔喊话：“虽然这一次没能见面，但如果这辈子还有缘，随时欢迎你回来找我们，不然，就下辈子见咯。”
 
-她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+网红黄湘淋曾参与梁志强电影《女兵外传》（Ah Girls Go Army），也参演电视剧和微短剧，同时主持网络节目，并活跃于创作网络内容。她和工程师老公Alan育有8岁儿子。据早前报道，一家三口与黄湘淋的父母同住。
 
-从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+View this post on Instagram
 
-或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……
 
-日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+![自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F24%2F20251224_ent_charlene_01.jpg%3Fitok%3DlqdSsHiN&q=75)
 
-![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
+自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！
 
-![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
+![自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F23%2F20251223_ent_charlene.jpg%3Fitok%3DCQU2szZR&q=75)
+
+称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！
+
+![称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F16%2F20250616_ent_mayiduo_01.jpg%3Fitok%3DGc80KNgu&q=75)
+
+不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！
+
+![不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F05%2F20241105_ent_charlenehuang_01.jpg%3Fitok%3D3NtiBKUl&q=75)
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 ---
 
@@ -1076,7 +1104,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们](https://www.8world.com/e-news/ah-girls-go-army-charlene-huang-41-year-old-suffers-miscarriage-3365036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1159,6 +1187,68 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事](https://www.8world.com/e-news/taiwan-actor-denies-fired-by-singapore-bar-hits-back-former-colleague-3364016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75)
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65)
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
+
+![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1246,6 +1336,118 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 
 ---
+## 三岁定八十？孩子有暴力倾向的5个高危信号！
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_01.jpg%3Fitok%3DZfcSWjTK&q=75)
+
+“三岁定八十”虽非绝对，但幼儿期确实是塑造情绪管理与行为规范的关键窗口。孩子出现打人、推搡、咬人等行为，多数源于语言表达受限和情绪调节能力尚未成熟，而非天生“暴力”。
+
+判断孩子是否需要重点干预，关键不在于“有没有动过手”，而在于行为的频率、强度、目的性以及事后的情绪反应。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_02.jpg%3Fitok%3Db5qVjTH5&q=75)
+
+普通的闹脾气是一过性的情绪宣泄，若孩子持续出现以下表现，家长必须提高警觉：
+
+同理心缺失：弄疼同伴或看到小动物受伤时，毫无愧疚或安抚之意，甚至表现出冷漠、嘲笑或兴奋。
+
+蓄意欺凌弱小：经多次制止后，仍反复虐待小动物、欺负年幼弱小的孩子，或刻意破坏他人珍视的物品。
+
+报复心理强烈：冲突平息后，仍伺机报复（如趁人不备推倒对方、偷藏或破坏其心爱的玩具），已形成以伤害解决冲突的模式。
+
+低挫折容忍度：只要需求未满足、游戏输了或被拒绝，第一反应便是打砸、咬踢，且在成人引导下极难平复。
+
+追求霸权控制：专挑体弱或内向的孩子下手，习惯通过威吓、推搡强迫他人服从，以此获取玩具或游戏主导权。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_03.jpg%3Fitok%3Dj-WCIP1I&q=75)
+
+教育绝不能“以暴制暴”。父母若用打骂回应攻击，只会向孩子传递“谁拳头硬谁有理”的错误信号。正确的做法是温和而坚定地立规矩：
+
+立即制止：蹲下平视孩子，用坚定简短的语气制止（“你可以生气，但绝对不能打人”），先确保被伤害者安全，再将孩子带离现场冷静，切忌在情绪失控时讲大道理。若孩子通过打人抢到玩具，必须立即归还，绝不让他享受暴力带来的好处，随后引导其用语言重新表达需求。
+
+正视后果：别只逼孩子说“对不起”，要指明行为后果（“你看，他的手被抓红了，现在很痛”）。引导孩子做力所能及的弥补，如递纸巾、归还玩具或协助修复损坏物品。目的是让他明白“伤害需要弥补”，而非羞辱他。
+
+以身作则：避免在孩子面前与人大声争吵、摔门打骂，也不要在孩子磕碰后去“打桌子、踢地板”（这会暗示遇事可用攻击发泄）。限制接触充斥打斗、欺凌或将暴力英雄化的动画片、短视频及游戏。
+
+若家长持续以温和坚定的方式引导后，孩子的攻击行为仍频繁发生甚至升级（造成明显伤害、严重影响幼儿园社交），或同时伴随语言发育迟缓、注意力极度不集中等现象，应及时前往儿童心理科或发育行为儿科评估。
+
+专业医生会排查是否存在注意缺陷多动障碍（ADHD）、对立违抗障碍（ODD）等神经发育或情绪障碍。切记，出现攻击行为不代表一定患病，家长切勿自行对号入座。
+
+三岁不是决定一生的终点，却是学会尊重他人、管理情绪、承担责任的起点。父母在每一次玩具争抢和情绪失控中的耐心引导，都在决定孩子未来面对冲突时，是选择挥舞拳头，还是运用理性。
+
+![孩子老是喜欢顶嘴！别叫他“闭嘴”，4个应对方法更有效](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F06%2F05%2F20240605_ls_lifetips_kid-talk-back_01.jpg%3Fitok%3DzCmi4TbW&q=75)
+
+![“你不觉得他是天才吗？” 狄莺的问题比孙安佐更严重？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2F20260521_ls_lifetips_is-di-ying-problems-more-serious-than-edward-sun_01.png%3Fitok%3DlPN9fOig&q=75)
+
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[三岁定八十？孩子有暴力倾向的5个高危信号！](https://www.8world.com/life/warning-signs-of-aggression-in-young-children-3365146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DrnFOYl2A&q=75)
+
+（综合讯） 中国安徽10岁罕病女童“蓝妮妮”，因拥有甜美的天使脸孔而受到关注。她患有极为罕见的遗传代谢疾病，智力发育仍停留在约1岁幼儿的水平，至今无法开口说话。
+
+女童妈妈过去透过社交媒体账号“蓝妮妮是地球的”记录女儿的复健日常，吸引超过200万名粉丝追踪，近期却突然停更近2个月，引起网民关心。
+
+据中国媒体报道，蓝妮妮的妈妈夏女士透露，随着女儿逐渐长大，开始有了自我意识，也越来越抗拒镜头。尽管停止更新意味着家庭失去一项收入来源，夫妻俩仍决定尊重女儿的意愿，不想勉强她继续拍摄。
+
+夏女士也向粉丝报平安，表示妮妮目前身体状况平稳，正慢慢进步。虽然女儿至今仍无法说话，生活也无法自理，但夫妻俩愿意继续陪伴她学习，并感谢网民多年来的支持与鼓励。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel_2.jpg%3Fitok%3DDCeIQjPs&q=75)
+
+妮妮在6个月大时便出现四肢无力、无法抬头及难以与人进行眼神交流等症状，起初被诊断为发育迟缓。1岁多时，父母带她到上海求医，一度被怀疑患有自闭症，甚至有医生评估，她的身体机能未来可能逐渐退化，最终成为植物人。
+
+经过近3年的求医过程，直到妮妮快4岁时，一名湖南省妇幼保健院的遗传科专家主动联系一家人，并为他们进行基因及血液检测，最终确诊妮妮患有极为罕见的“神经退行性疾病伴脑铁沉积6型”。
+
+据报道，这类疾病的患病率约为百万分之1至9，目前尚无特效药物，主要依靠针对症状的治疗及复健维持身体机能。
+
+为了帮助女儿，夏女士从妮妮约3岁起，几乎每天带着她往返安徽合肥两家复健机构，单日车程长达4小时。
+
+经过多年努力，妮妮不仅学会走路，也逐渐掌握自行使用汤匙进食、蹦跳等动作，至今未出现明显的身体机能退化。
+
+随着妮妮逐渐长大，身体也开始发育，夏女士坦言，自己也越来越焦虑。
+
+针对网上盛传她已生下第二胎的消息，夏女士澄清，自己去年确实曾意外怀孕，却因患病必须接受手术而失去胎儿。同年，她又被诊断患有肾脏疾病，身体状况已不允许她再次生育。
+
+如今，她最放心不下的，是万一将来夫妻俩都不在了，无法独立生活的妮妮该怎么办？
+
+妮妮个性亲人，喜欢主动拥抱及亲吻家人，却缺乏足够的自我保护能力。夏女士因此反复教导女儿与陌生人保持适当距离，日常生活中也格外留意她的人身安全。
+
+目前，夏女士已带着女儿返回安徽家乡，继续接受感觉统合治疗。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑](https://www.8world.com/e-news/10-year-old-chinese-girl-mental-age-1-mother-biggest-worry-3364991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 食谱：传统绿豆爽
 
 *2026-12-09*
@@ -1281,80 +1483,6 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：传统绿豆爽](https://www.8world.com/food/traditional-mung-bean-dessert-recipe-3365056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
-
-*2026-12-09*
-
-13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
-
-曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
-
-传态度差遭新加坡酒吧开除，台湾男星反击、反控前同事
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_charlenehuang.jpg%3Fitok%3DuX4Yz7jE&q=75)
-
-'Ah Girls Go Army' influencer Charlene Huang suffers miscarriage, tells unborn baby: Come back to us anytime
-
-Local content creator and host Charlene Huang shared a video on social media on Dec 8, revealing that she had suffered a miscarriage. She said the journey from the joy of learning she was pregnant to losing the baby had become an unforgettable experience in her 41st year. Quoting her doctor, Charlene Huang said it was nobody's fault. She also gave a gentle farewell to the baby she never got to meet, saying that if fate allows, the baby is always welcome to come back to the family. After learning that the baby would soon be gone, her son reminded her to ask the doctor to take one last photo of the baby as a keepsake. Charlene Huang is active in online content creation and hosting, and previously appeared in Jack Neo's film 'Ah Girls Go Army'. She and her engineer husband Alan have an eight-year-old son.
-
-本地内容创作者兼主持人Charlene黄湘淋8日在社交媒体发视频，透露自己经历流产，坦言从得知怀孕的喜悦到失去宝宝，成为41岁这一年难忘的经历。
-
-Charlene黄湘淋引述医生说，此事不是谁的错；她也向未能见面的宝宝温柔告别，表示若有缘分，仍欢迎宝宝回来找家人。
-
-Charlene黄湘淋8岁的儿子在得知宝宝即将离开后，提醒妈妈请医生为宝宝拍下最后一张照片，留下纪念。
-
-Charlene黄湘淋活跃于网络内容创作与主持，曾参演梁志强电影《女兵外传》；她与工程师丈夫Alan育有一名8岁儿子。
-
-本地内容创作者兼主持人Charlene黄湘淋昨天（8日）在社交媒体上传视频，透露自己经历流产之痛。
-
-黄湘淋通过视频对流失的宝宝说道：“41岁的这一年，你突然到来，又悄悄走了。医生说，这不是谁的错，或许一开始你就没有打算留下。”
-
-从得知怀孕的喜悦，到面对失去宝宝的遗憾，黄湘淋感叹，人生又多了一个难忘的篇章。她形容，宝宝离开的那一天，出奇地平静。
-
-令人动容的是，黄湘淋今年8岁的儿子得知宝宝即将离开后，还不忘提醒妈妈，请医生为宝宝拍下最后一张照片，留下纪念。
-
-黄湘淋也向未能见面的宝宝温柔喊话：“虽然这一次没能见面，但如果这辈子还有缘，随时欢迎你回来找我们，不然，就下辈子见咯。”
-
-网红黄湘淋曾参与梁志强电影《女兵外传》（Ah Girls Go Army），也参演电视剧和微短剧，同时主持网络节目，并活跃于创作网络内容。她和工程师老公Alan育有8岁儿子。据早前报道，一家三口与黄湘淋的父母同住。
-
-View this post on Instagram
-
-自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……
-
-![自称“明星”只是节目效果，黄湘淋放话要改叫自己“巨星”，原因是……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F24%2F20251224_ent_charlene_01.jpg%3Fitok%3DlqdSsHiN&q=75)
-
-自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！
-
-![自封“明星”被酸“不要脸”，黄湘淋霸气连环回呛网民！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F23%2F20251223_ent_charlene.jpg%3Fitok%3DCQU2szZR&q=75)
-
-称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！
-
-![称黄湘淋“演到让人刮目相看”，马一朵为此眼眶泛红！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F16%2F20250616_ent_mayiduo_01.jpg%3Fitok%3DGc80KNgu&q=75)
-
-不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！
-
-![不怕被观众骂“凭什么”！黄湘淋首任电影女主角，放眼登金马影后宝座！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F05%2F20241105_ent_charlenehuang_01.jpg%3Fitok%3D3NtiBKUl&q=75)
-
-意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们](https://www.8world.com/e-news/ah-girls-go-army-charlene-huang-41-year-old-suffers-miscarriage-3365036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1463,40 +1591,6 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DAEn89ZNd&q=75)
-
-（综合讯）曾参演多部本地电视剧的台湾男星李博翔， 近日遭台湾媒体直击载神秘女子前往汽车旅馆 ，两人还被拍到在车内亲吻，掀起劈腿疑云。
-
-对此，李博翔今天（9日）透过IG限时动态发声，透露自己与交往近5年的歌手王欣晨早已分手，并反击：“全世界都知道我们分手了，就你不知道。”
-
-李博翔稍早发了黑底白字贴文，写道：“不需证明什么……我们还是朋友……”接着直言：“全世界都知道我们分手了，就你不知道……写跟小三一样。”他还附上多个小丑及笑哭表情符号，反击台媒报道。
-
-据台湾《镜周刊》报道，李博翔11月27日被拍到先与王欣晨见面，随后开车接送另一名神秘女子，并前往汽车旅馆停留约68分钟。两人离开后，还被直击在车内亲吻。当天晚些时候，李博翔又现身台北内湖陪王欣晨吃晚餐，一天之内先后与两名女子见面，引发外界对其感情状况的揣测。
-
-据早前媒体报道， 王欣晨于2022年被媒体拍到与李博翔约会后，双方透过经纪人正式认爱，之后也曾一同接受媒体访问。
-
-交往满3周年时，两人还曾计划合资创业，开设甜点咖啡厅及推出保养品牌。李博翔更一度承诺，若创业有成便会向王欣晨求婚，当时让不少人看好这段恋情。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_3.jpg%3Fitok%3DOPivlS_-&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1748,6 +1842,40 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DAEn89ZNd&q=75)
+
+（综合讯）曾参演多部本地电视剧的台湾男星李博翔， 近日遭台湾媒体直击载神秘女子前往汽车旅馆 ，两人还被拍到在车内亲吻，掀起劈腿疑云。
+
+对此，李博翔今天（9日）透过IG限时动态发声，透露自己与交往近5年的歌手王欣晨早已分手，并反击：“全世界都知道我们分手了，就你不知道。”
+
+李博翔稍早发了黑底白字贴文，写道：“不需证明什么……我们还是朋友……”接着直言：“全世界都知道我们分手了，就你不知道……写跟小三一样。”他还附上多个小丑及笑哭表情符号，反击台媒报道。
+
+据台湾《镜周刊》报道，李博翔11月27日被拍到先与王欣晨见面，随后开车接送另一名神秘女子，并前往汽车旅馆停留约68分钟。两人离开后，还被直击在车内亲吻。当天晚些时候，李博翔又现身台北内湖陪王欣晨吃晚餐，一天之内先后与两名女子见面，引发外界对其感情状况的揣测。
+
+据早前媒体报道， 王欣晨于2022年被媒体拍到与李博翔约会后，双方透过经纪人正式认爱，之后也曾一同接受媒体访问。
+
+交往满3周年时，两人还曾计划合资创业，开设甜点咖啡厅及推出保养品牌。李博翔更一度承诺，若创业有成便会向王欣晨求婚，当时让不少人看好这段恋情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_3.jpg%3Fitok%3DOPivlS_-&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道](https://www.8world.com/e-news/taiwan-actor-danny-lee-responds-cheating-allegations-whole-world-knows-3364076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
 *2026-12-08*
@@ -1814,7 +1942,7 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 *2026-12-08*
 
-13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
 
 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
 
@@ -3200,7 +3328,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们
 
 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
 

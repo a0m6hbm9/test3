@@ -1,3 +1,13 @@
+## https://tyenews.com/2026/12/1438847/?fbclid=IwdGRzaAWFy8BjbGNrBYXLqGV4dG4DYWVtAj…
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://tyenews.com/2026/12/1438847/?fbclid=IwdGRzaAWFy8BjbGNrBYXLqGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbN_wLYO51gtib6QIFCOWb75aoOQ1uMCZkcpGIr6z0DKbuz40e0tbxDiCbmc_aem_zM-hrPEaRBWFczqPrt6Daw
+
+> 原文出處：[https://tyenews.com/2026/12/1438847/?fbclid=IwdGRzaAWFy8BjbGNrBYXLqGV4dG4DYWVtAj…](https://cofacts.tw/article/1etlx2emzfr0h)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 敬老及愛心二代卡換發，於116年1月4日起開跑，
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1429,13 +1439,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 她們也是用這個理由
 
 > 原文出處：[她們也是用這個理由](https://cofacts.tw/article/h23hb3dsgw3d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 川哥莫衝動
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-川哥莫衝動
-
-> 原文出處：[川哥莫衝動](https://cofacts.tw/article/6hi8hobvw0kp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

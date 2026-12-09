@@ -1,3 +1,13 @@
+## India news: Cyclone Kaani likely to intensify
+
+*2026-12-09*
+
+Cyclone Kaani continues to develop over the Indian Ocean and is likely to turn into a severe cyclonic storm. Sustained winds of 110 to 120 kph.
+
+> 原文出處：[India news: Cyclone Kaani likely to intensify](https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported
 
 *2026-12-09*
@@ -22,7 +32,7 @@ Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it woul
 
 *2026-12-08*
 
-As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust building and rule of law must be pursued.
+As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
 
 > 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -512,7 +522,7 @@ Bassam Hassan, a senior Syrian military officer and adviser to former President 
 
 *2026-12-02*
 
-The ESN alliance, founded by Germany’s hard-right AfD party in 2024, has violated core EU values, experts have found. It stands to lose millions in EU funding.
+The ESN alliance, founded by Germany's hard-right AfD party in 2024, has violated core EU values, experts have found. It stands to lose millions in EU funding.
 
 > 原文出處：[EU: Far-right ESN party alliance could lose public funding](https://www.dw.com/en/eu-far-right-esn-party-alliance-could-lose-public-funding/a-80121187?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -985,13 +995,3 @@ Germany forward Laura Freigang has been suspended until October 2027 after missi
 World football's governing body says the cyberattack targeted personal and business information. They struck at a sensitive time for the under-fire organization and its president, Gianni Infantino.
 
 > 原文出處：[FIFA says a cyberattack against it targeted a 'limited set of personal and business information'](https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## EU-Indonesia trade deal opens new markets, but challenges remain
-
-*2026-11-26*
-
-The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe's growing interest in its markets and critical minerals into sustainable gains at home?
-
-> 原文出處：[EU-Indonesia trade deal opens new markets, but challenges remain](https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

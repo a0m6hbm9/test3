@@ -22,6 +22,8 @@
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
@@ -638,6 +640,8 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。
 
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
+
 Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他才得知黃仁勳（Jensen Huang）與一名被指為中國間諜女子的婚外情，而這樣「很不好」。
 
 上星期，在其上司黃仁勳出席國會議員質詢後一天，蒂姆·泰特（Tim Teter）接受了一個國會委員會數小時的質詢。
@@ -653,8 +657,6 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 目前外界懷疑該公司將部分晶片轉運至中國境內企業，違反美國出口法。黃樂亦被懷疑與中國政府分享情報。
 
 泰特在證詞中表示，他是大約與全球其他人在同一時間，透過媒體報導才得知黃仁勳與黃樂的婚外情。
-
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 在最新公布的逐字稿中，他表示：「那篇報導刊出那個星期五（10月30日），我正開車前往一個會議，而我和黃仁勳有過一次交流，他承認了這件事。」
 

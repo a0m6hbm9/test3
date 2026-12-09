@@ -1,3 +1,13 @@
+## Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+
+*2026-12-09*
+
+A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+
+> 原文出處：[Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 *2026-12-09*
@@ -68,13 +78,13 @@ The broadcaster says the procedure due to frostbite meant for weeks she could no
 
 
 ---
-## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
+## Iran declares public shutdown over flu outbreak and gas shortages
 
-*2026-12-08*
+*2026-12-09*
 
-President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
+Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.
 
-> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Iran declares public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,16 +118,6 @@ Concerns that some of the PM's dealings with the club were still missing has del
 
 
 ---
-## Woman dies after brick thrown at bus on Teesside
-
-*2026-12-08*
-
-The 69-year-old was struck as the vehicle went by on Saturday night, police say.
-
-> 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## AOC puts White House ambitions on hold with safer bet on Senate run
 
 *2026-12-08*
@@ -125,16 +125,6 @@ The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations.
 
 > 原文出處：[AOC puts White House ambitions on hold with safer bet on Senate run](https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## I was 14. How could the man accused of raping me argue successfully I consented to sex?
-
-*2026-12-08*
-
-Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
-
-> 原文出處：[I was 14. How could the man accused of raping me argue successfully I consented to sex?](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -155,6 +145,16 @@ Nearly 19 million people will receive a small amount of free money from the gove
 More than 340 people are prosecuted for noise offences in last five years, an investigation finds.
 
 > 原文出處：['It took over my brain': The hidden impact of neighbour noise](https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
+
+*2026-12-08*
+
+President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
+
+> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -185,6 +185,16 @@ The boy accused of stomping on the victim's neck could walk free long before his
 Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
 
 > 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Woman dies after brick thrown at bus on Teesside
+
+*2026-12-08*
+
+The 69-year-old was struck as the vehicle went by on Saturday night, police say.
+
+> 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -245,16 +255,6 @@ The Prince of Wales handed out pints during a visit to the city's Frankfurt Chri
 A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.
 
 > 原文出處：[MPs approve initial £3bn to begin revamp of Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Neglect arrests after child's body found in pond
-
-*2026-12-08*
-
-A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
-
-> 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
