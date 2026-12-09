@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YmV6P2u.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__YmV6P2u.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦卫生部长达米尔·奥斯莫诺夫在“吉尔吉斯共和国数字医疗：现在与未来”论坛上表示，2027年吉尔吉斯斯坦将特别重视发展远程医疗、引入人工智能和扩大数字医疗服务。
 
@@ -32,7 +32,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D5K3JKP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__D5K3JKP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦社会基金公共关系与媒体工作局局长热尼什别克·穆卡姆别托夫在“人民之声”节目中向卡巴尔通讯社介绍，吉尔吉斯斯坦为切尔诺贝利核电站事故后果清理参与者规定了1000索姆的额外补偿金。此外，自2027年1月1日起，在服义务兵役期间或因此致残公民的最低养老金将提高至12300索姆。
 
@@ -52,7 +52,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ALqv7xm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__ALqv7xm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 奥什计划建设配备两台直线加速器的肿瘤中心
 
@@ -84,7 +84,7 @@
 
 据吉尔吉斯斯坦自然资源部消息，伊塞克湖州通区目击者在路边拍摄到一只猞猁。 这只野生动物的画面在社交媒体上传播。 据自然资源部消息，猞猁数量最多的是伊塞克湖州和贾拉拉巴德州。 猞猁是列入红皮书的珍稀野生动物，栖息于山区。 这段显示动物在自然栖息地自由活动的视频再次证明了该国丰富的生物多样性。 根据最新野生动物统计结果，吉尔吉斯斯坦共记录有1957只猞猁。 其中数量最多的是伊塞克湖州——509只...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__HN86A4m.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__HN86A4m.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 据吉尔吉斯斯坦自然资源部消息，伊塞克湖州通区目击者在路边拍摄到一只猞猁。
 
@@ -114,7 +114,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员塔莱别克·马萨比罗夫祝贺吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫在东京（日本）大满贯赛上夺冠，并指出其在国际赛场上的出色表现。
 
@@ -140,7 +140,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__j2xKQ7a.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__j2xKQ7a.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁副总理乌兰·马马特卡诺夫在“吉尔吉斯共和国数字医疗：现状与前景”论坛上表示，医疗卫生数字化是吉尔吉斯斯坦发展的优先方向之一。
 
@@ -162,7 +162,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__3kFdssr.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__3kFdssr.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦英雄母亲养老金补贴自1月1日起提高
 
@@ -184,7 +184,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MrBl7hu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__MrBl7hu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦主枞树将于12月15日在阿拉套广场点亮
 
@@ -208,7 +208,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qVDxK6t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__qVDxK6t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦总统下属国家投资署消息，吉尔吉斯斯坦与阿塞拜疆讨论了在工业、能源、医疗卫生和农业领域吸引新投资和实施联合项目的问题。
 
@@ -232,7 +232,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hUtrAhI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__hUtrAhI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月9日，卡巴尔通讯社） 吉尔吉斯斯坦缝纫和轻工业在国家经济中占有特殊地位。它为数以千计的人提供工作，尤其促进女性创业和地区小型生产发展。近年来，缝纫业面临严峻考验。主要出口市场需求收紧、物流成本上升、竞争加剧和销售问题影响了众多企业家。在此条件下，内阁加强对缝纫企业家的财政支持并协助轻工业企业进入外部市场成为重要举措。保持生产、推动其迈上新台阶和技术更新的政策如何落实？
 
@@ -310,7 +310,7 @@
 
 *2026-12-02*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oi06sMn.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__oi06sMn.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 据吉尔吉斯斯坦劳动、社会保障和移民部消息，2027年1月初，吉尔吉斯斯坦居民将迎来七天新年假期，1月1日至7日（含）为休息日。
 
@@ -330,7 +330,7 @@
 
 吉尔吉斯斯坦水资源、农业和加工业部继续推进农产品储存、物流和加工基础设施发展。 据该部消息，2026年全国计划投用75个设施。截至目前，已投用51个设施，包括10个贸易物流中心、5个仓库和36家加工企业。其余24个设施计划于年底前投运。 需要指出的是，全国贸易物流基础设施数量也在增长。2025年全国有40个贸易物流中心，2026年已增至50个。此外，目前全国仓库总数为270个。 同时，已确定...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4jKVkyS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__4jKVkyS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦2027年计划开设100家加工企业
 
@@ -358,7 +358,7 @@
 
 吉尔吉斯斯坦将在高峰时段临时限制用电功率。 据吉尔吉斯斯坦国家电网消息，限制措施将在上午7:00至9:00和晚间18:00至22:00实施。 居民用户限额将从5千瓦降至3千瓦，无替代供暖来源的多层住宅居民将从7千瓦降至5千瓦。 但这不是拉闸限电。据解释，如果同时开启的电器总功率超过规定限额，电表将自动暂时停止向住宅或公寓供电。负荷降低后，供电将自动恢复。 一天中其他时段维持原有规定用电功率。...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦将在高峰时段临时限制用电功率。
 
@@ -384,7 +384,7 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月4日，卡巴尔通讯社） 比什凯克已开工建设25层商业中心“飞行员”，该中心将纳入“吉尔吉斯斯坦机场”股份公司架构。项目造价估计约2500万美元，建设周期为两年至两年半。
 
@@ -412,7 +412,7 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问
 
@@ -444,7 +444,7 @@
 
 据比什凯克市政府消息，比什凯克主新年枞树的节日装饰工作仍在继续。 据该部数据，阿拉套广场主新年枞树的安装工作于11月9日开始。 枞树结构高32米，直径12.7米。 “塔扎雷克”市政企业员工已于11月25日完成枞树的全部安装工作。目前，“比什凯克照明”市政企业正在进行节日装饰和灯饰安装工作。 市政府指出，未来几天首都主广场将焕然一新，充满节日氛围，为比什凯克市民和宾客营造新年气氛。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__aqbVUoP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__aqbVUoP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 比什凯克主新年树节日装饰进展如何——图片
 
@@ -470,7 +470,7 @@
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__9m3fTxX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__9m3fTxX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，2026年12月6日，卡巴尔通讯社） 吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月6日与夫人艾古丽·扎帕罗娃一道，到“阿拉套度假区”滑雪。此消息由总统办公厅发布。
 
@@ -494,7 +494,7 @@
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Tib2Sm8.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__Tib2Sm8.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月8日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫向电视和广播工作者祝贺职业节日。
 
@@ -518,37 +518,11 @@
 
 
 ---
-## 吉尔吉斯斯坦总统萨德尔·扎帕罗夫呼吁投资者雇用当地居民
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__5cZlRUl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
-
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫呼吁投资者雇用当地居民
-
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在楚河州“克明水泥”水泥厂开业仪式上表示，吉尔吉斯斯坦新工业企业的领导层必须特别重视雇用当地居民、培养本国专家并向他们传授现代技术。
-
-据国家元首介绍，工业发展应伴随企业的社会责任。企业必须遵守环保法规、节约使用自然资源、保障工业安全和适当的劳动条件。
-
-总统强调：“我们希望伴随投资进入吉尔吉斯斯坦的是新知识和先进的生产文化。”
-
-他还指出，每个新企业都应促进地区发展和增加就业岗位，使年轻人能够在家乡工作，保障家庭的未来。
-
-萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
-
-萨德尔·扎帕罗夫与 Oppenheimer Europe 讨论吸引投资事宜
-
-萨德尔·扎帕罗夫为造价1.37亿美元的水泥厂揭幕（讲话全文）
-
-> 原文出處：[吉尔吉斯斯坦总统萨德尔·扎帕罗夫呼吁投资者雇用当地居民](https://cn.kabar.kg/news/1298375389586/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
-
-
----
 ## 吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
 
 *2026-12-03*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
 
@@ -572,67 +546,33 @@
 
 
 ---
-## 吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
+## 吉尔吉斯斯坦脑膜炎发病率下降35%
 
-*2026-11-27*
+*2026-11-24*
 
-![圖片](https://cn.kabar.kg/media/images/image__INgeutN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
+![圖片](https://cn.kabar.kg/media/images/image__Zf1o9MU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
-（比什凯克，11月27日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻处消息，最高议会国际事务、国防、安全和移民委员会议员在赴华工作访问期间，会见了广东金桥百信律师事务所代表以及居住在吉尔吉斯斯坦驻广州总领事馆领区的同胞。
+据吉尔吉斯斯坦卫生部消息，2026年1月至10月，吉尔吉斯斯坦登记脑膜炎病例35例，去年同期为54例，发病率下降35.2%。
 
-11月26日，吉尔吉斯斯坦代表团与所长莫哲率领的律师事务所代表会晤，了解了该所主要业务方向、组织结构和法律服务经验。
+（比什凯克，11月24日，卡巴尔通讯社）
 
-委员会主席埃尔维拉·苏拉巴尔迪耶娃指出，加强吉中战略伙伴关系、发展经贸联系、吸引投资和为企业创造有利条件十分重要。
+据疾病预防与国家卫生流行病学监督局数据，全国流行病学形势保持稳定，呈发病率下降趋势。
 
-她还强调，必须完善投资立法、确保国家程序透明度、加强对本国和外国投资者的法律保障。
+卫生部提醒，脑膜炎球菌感染通过密切和长时间接触经空气飞沫传播。最易感人群为14岁以下儿童，尤其是幼儿，以及有组织集体中的青少年和年轻人。
 
-双方特别关注保护在华吉尔吉斯斯坦公民的权利，讨论了中国法律组织与吉尔吉斯斯坦外交代表机构合作，为同胞提供专业法律帮助和咨询的可能性。
+季节性发病高峰多见于2月至5月。主要症状包括突发高热、剧烈头痛、呕吐、明显乏力和颈部肌肉僵硬。重症可出现出血性皮疹。
 
-在第二场会见中，议员们与居住在吉尔吉斯斯坦驻广州总领事馆领区的吉尔吉斯斯坦公民交流。与会者讨论了海外公民权利保护、劳动移民、领事服务和遵守中国移民法等问题。
+为预防疾病，专家建议定期通风、避免与患者密切接触并遵守个人和呼吸道卫生规则。如出现高热、剧烈头痛、反复呕吐或皮疹，须立即就医。
 
-同胞们还提出了教育、就业、劳动移民家庭成员在华居留、医疗服务可及性和国家创业支持等问题。
+该部指出，发现病例后会开展流行病学调查，确定接触者并组织必要的防疫措施。
 
-埃尔维拉·苏拉巴尔迪耶娃指出，必须完善海外公民权利保护立法、提高国家机关互动效率、扩大电子政务和领事服务获取渠道。
+吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
 
-就提出的问题，委员会委员和吉尔吉斯斯坦驻广州总领事埃尔尼斯特·扎曼库洛夫向同胞提供了必要信息。
+塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
 
-会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
+朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
 
-> 原文出處：[吉尔吉斯斯坦最高议会议员在广州会见同胞和律师](https://cn.kabar.kg/news/2391857789360970/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
-
-
----
-## 萨德尔·扎帕罗夫接受外国大使递交国书
-
-*2026-11-26*
-
-![圖片](https://cn.kabar.kg/media/images/image__VH0AxW2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
-
-（比什凯克，11月25日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫11月25日在比什凯克接受了外国大使递交的国书。
-
-出席仪式的有英国大使文森特·索莱尔·杜卡尔和美国大使斯蒂芬·吉伦，以及在吉尔吉斯共和国兼辖的各国大使：阿根廷大使恩里克·伊格纳西奥·费雷尔·维埃拉、格鲁吉亚大使列万·迪亚萨米泽、拉脱维亚大使达采·鲁特卡、圣马力诺大使里卡多·文图里尼、葡萄牙大使若泽·德卡斯特罗·阿塔伊德·阿马拉尔、以色列大使约阿夫·贝斯特里茨基、保加利亚大使格奥尔基·沃登斯基、斯里兰卡大使弗雷德·塞内维拉特内、丹麦大使拉尔斯·图埃森、马来西亚大使拉费达·阿卜杜勒·本·阿齐兹、越南大使阮清河、埃及大使萨梅赫·法鲁克·穆罕默德·谢哈特、阿尔及利亚大使贾米拉·阿舒尔和斯洛伐克大使柳博米尔·雷加克。
-
-国家元首祝贺各位外交官正式开始使命，表示相信他们的工作将有助于加强友好关系、发展政治对话和扩大吉尔吉斯斯坦与所代表国家之间的互利合作。
-
-萨德尔·扎帕罗夫在讲话中指出，吉尔吉斯斯坦奉行多方位、平衡和务实的外交政策，以相互尊重、平等和考虑共同利益为原则。
-
-国家元首介绍了合作优先方向和根据《吉尔吉斯共和国至2030年国家发展纲要》确定的主要目标。
-
-总统强调吉尔吉斯斯坦当选2027至2028年联合国安理会非常任理事国的重要意义，指出国家愿促进建设性国际对话和加强全球安全。
-
-鉴于世界部分地区持续发生武装冲突和人道主义危机，萨德尔·扎帕罗夫指出现代国际进程的复杂性以及采取共同行动加强安全和可持续发展的必要性。
-
-关于巴以问题，国家元首强调，落实“两国方案”是建立持久和平的唯一途径。
-
-会议还特别关注气候变化和山区可持续发展问题。为此，国家元首邀请外交使团代表积极参加定于2027年10月21日至23日在比什凯克举行的第二届全球山地峰会“比什凯克+25”。
-
-总统还通报了定于2027年1月27日举行的吉尔吉斯共和国总统选举，以及为确保选举合法、公开和透明正在开展的工作。为此，萨德尔·扎帕罗夫邀请外国代表作为国际观察员参加选举监督。
-
-谈到国际合作前景时，总统指出吸引投资和实施大型基础设施和战略项目的优先性，包括建设坎巴拉塔1号水电站、中国—吉尔吉斯斯坦—乌兹别克斯坦铁路、发展CASA-1000能源走廊，以及数字基础设施、农业和旅游集群。
-
-最后，萨德尔·扎帕罗夫祝愿各位大使外交工作取得成功，祝愿他们所代表的国家和平、稳定与繁荣。
-
-> 原文出處：[萨德尔·扎帕罗夫接受外国大使递交国书](https://cn.kabar.kg/news/3948732168578798/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦脑膜炎发病率下降35%](https://cn.kabar.kg/news/350987657897/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
 
 
 ---
@@ -640,7 +580,7 @@
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦文化部消息，2026年12月5日，俄罗斯莫斯科全俄展览中心（ВДНХ）园区内的吉尔吉斯斯坦展馆举行了《玛纳斯》史诗日纪念活动。
 
@@ -664,7 +604,7 @@
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦桑搏选手在喀山赛事中斩获两枚金牌
 
@@ -688,7 +628,7 @@
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦批准与法国关于设立文化中心的协议
 
@@ -710,7 +650,7 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__kNt8N82.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__kNt8N82.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月4日，卡巴尔通讯社） 据吉尔吉斯斯坦国家体育运动局消息，11月28日至12月3日，世界腰带摔跤锦标赛在俄罗斯联邦喀山市举行。
 
@@ -756,7 +696,7 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯共和国国务秘书阿尔斯兰·科伊奇耶夫在“玛纳斯史诗日”国家活动上表示，《玛纳斯》史诗反映了吉尔吉斯斯坦人民的历史记忆、精神价值观和争取维护独立的斗争。
 
@@ -780,7 +720,7 @@
 
 *2026-12-02*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__m9LuY6o.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__m9LuY6o.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 吉尔吉斯斯坦推出废弃物数字登记册和生态枢纽建设构想
 
@@ -806,7 +746,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-01*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 比什凯克橡树公园40座雕塑可通过二维码了解
 
@@ -834,7 +774,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-30*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27805.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/27805.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 在11月25日至29日于中国举行的一项国际赛事中，吉尔吉斯斯坦青年篮球队以93比59战胜美国青年选拔队（USA Youth Select）。吉尔吉斯斯坦篮球协会社交媒体账号发布了这一消息。
 
@@ -858,7 +798,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-30*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 新年前夕，阿·马尔德巴耶夫吉尔吉斯斯坦国家学术歌剧与芭蕾舞剧院将上演备受期待的彼得·柴可夫斯基经典芭蕾舞剧《胡桃夹子》。
 
@@ -882,7 +822,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 35年来，吉尔吉斯斯坦在完善选举进程方面走过了一段复杂的道路。在某些历史阶段，投票组织存在缺陷、计票透明度受到质疑以及选举结果缺乏公信力等问题，曾引发社会不满。自独立以来，吉尔吉斯斯坦历次重大社会政治危机，都或多或少与公众对选举结果的认知有关。
 
@@ -920,7 +860,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-02*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tae5gXT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__tae5gXT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，11月1日，卡巴尔通讯社） 近年来，吉尔吉斯斯坦开展了旨在更新道路基础设施的大规模工作。目标不仅是建设新道路，更是连接各地区、提高路线质量并扩大国家过境潜力。得益于国家预算收入的增长，基础设施项目正在积极推进。如果说此前每年用于道路建设的拨款约为20亿索姆，那么近年来这一指标已达到600亿索姆。为将吉尔吉斯斯坦打造为地区交通物流枢纽，中国—吉尔吉斯斯坦—乌兹别克斯坦铁路正在建设中。卡巴尔通讯社为您讲述近年来作为国家“血液循环系统”的道路行业取得的积极成果。
 
@@ -972,7 +912,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”
 
@@ -1024,7 +964,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -1094,7 +1034,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-18*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![圖片](https://cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg)
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 

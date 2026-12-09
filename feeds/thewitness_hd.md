@@ -18,7 +18,7 @@
 
 針對上訴方質疑，申請人未能提出具體個案，顯示有人因警員沒展示編號而阻礙投訴及調查。陳回應指，法庭除了透過個別案件檢視當局有否違反《人權法》，亦須審視整個制度有否不足，有否導致當局未能履行《人權法》下的義務。而在本案中，當局有義務提供有效機制，調查涉及《人權法》第 3 條下酷刑、苛待等行為的指控。
 
-![防暴警](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-06.png&q=75)
+![防暴警](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-06.png&q=75)
 
 潘兆初關注，警方不再使用警員編號系統，也可以是優化制度。陳回應指，但實際上警方是令制度倒退。他解釋，警方引入行動呼號和「Alpha ID」系統，原意是應對「起底」問題，「那要怎樣令警員較難被『起底』呢？就是令警員較難辨認。」
 
@@ -26,7 +26,7 @@
 
 陳續指，即使申請方認為行動呼號系統，無礙警方辨認個別警員，受害者能否辨認警員身分亦是關鍵，而受害者須感到，毋須採取額外行動便能辨別警員身分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-04.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-04.png&q=75)
 
 陳又指，辨認身分是整個調查機制的基礎，若削弱這一環，難言有利調查。他重申，本案牽涉《人權法》第 3 條免受酷刑的權利，屬於憲法不能容忍的行為，當局有絕對義務保障此權利，法庭須高度警惕地檢視。
 
@@ -34,7 +34,7 @@
 
 陳重申，行動呼號系統的引入，是刻意令公眾較難辨認警員身分，「你可以說這是個為了有效調查而引入的系統嗎？」
 
-![防暴警](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-07.png&q=75)
+![防暴警](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-07.png&q=75)
 
 潘兆初歸納指，本案可理解為，警方在引入行動呼號系統時，考慮到警員擔心被「起底」、須安心執勤，然後平衡了一旦處理投訴時，辨認身分的需要，而警方認為已採取合適平衡，現時則由法庭判斷，這是否符合《人權法》第 3 條下的責任。
 
@@ -116,11 +116,11 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 47 人案 11 名被告申請終極上訴許可，終審法院周四（10 日）早上聆訊，由常任法官李義、霍兆剛及林文瀚審理。司法機構公布，終院將設 130 張公眾籌，其中正庭佔 19 張。周三大雨，約 30 人下午在終院外排隊，將帆布架在欄杆擋雨。據悉有市民投訴後，排隊人士卸下帆布。 11 名被告分別為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。他們已獲上訴庭批出證明書，指顛覆罪「其他非法手段」的正確詮釋等 5 個涉案議題，具重大而廣泛重要性。
 
-![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-05.png&q=75)
+![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-05.png&q=75)
 
-![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-10.png&q=75)
+![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-10.png&q=75)
 
-![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08.png&q=75)
+![終審法院外 47人案leave前一日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08.png&q=75)
 
 記者周三下午約 5 時到終審法院，看到司法機構的告示指，周四將設 130 張公眾籌，其中 19 張在正庭，其餘座位設於法庭大堂、二號法庭及展覽廊。傳媒籌共有 59 張，同樣有 19 張在正庭。
 
@@ -172,7 +172,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 已故前立法會議員邵家臻創辦的囚權倡議組織「石牆花」，2021 年 9 月宣布結束運作並解散，不過公司註冊仍有效。公司註冊處今年 8 月票控「石牆花」 一項「未有交付周年申報表及該財政年度的報告文件 」。公司代表、社工曾醒祥周三（9 日）在東區裁判法院認罪，罰款 6,500 元。 曾庭上指，公司於 2021 年停運後，曾與邵家臻商討，認為牌照得來不易故保留，並每年繳費及交報告，至 2025 年邵去世後決定結業。他理解結業手續已於同年 3 月完成，惟一年後才得知結業未獲批並牽涉本案。他指會承擔責任，但自石牆花後找不到全職工作，盼法庭從輕法落。官接納機構屬非牟利性質，決定判處整體罰款，而非按失責日數逐日計算。
 
-![曾醒祥](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-01-1.png&q=75)
+![曾醒祥](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-01-1.png&q=75)
 
 石牆花周三由社工曾醒祥代表應訊。甫開庭，控方指石牆花尚未遞交文件，故申請把控罪中的失責日，由 132 日增至 301 日，獲暫委裁判官莊靜敏批准。
 
@@ -260,7 +260,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 開審前整合
 
-![訂閱《法庭線》支持繼續報道](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2024%2F05%2Fwebsite-featureAD-1.png&q=75)
+![訂閱《法庭線》支持繼續報道](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2024%2F05%2Fwebsite-featureAD-1.png&q=75)
 
 第118日審訊（2023.12.4）
 
@@ -552,13 +552,13 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 宏福苑法團管理人合安周二（8 日）在大埔社區中心召開業主周年大會，共 37 名業主及授權代表出席，會上通過選聘 2026 年財政年度的核數師。會後，多名居民手持投票紙離場，未有在會上投票，批評合安沒在票紙列明業權份數。 沒出售業權的歐太表示，合安開會時稱有民政事務處人員列席，但當居民要求民政解釋時卻不獲協助。她指，知悉政府是單一大業主，作為小業主難以抗衡，但合安仍有責任確保程序公正。 父母在大火離世的 Toby 亦指，會議秘書起初稱票紙會列明業權份數，惟最終未見相關資料，主席僅重申投票程序合法，「咁我都唔知佢呢個法例喺邊一度啦。」《法庭線》正向民政總署查詢。
 
-![1208 業主大會（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-7.jpg&q=75)
+![1208 業主大會（Nasha Chan攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-7.jpg&q=75)
 
 傍晚 6 時，陸續有居民進入大埔社區中心會堂，亦有接駁巴士接載居民到場。其中住在宏泰閣、在大火失去老爺及姑仔的葉太表示，下午 5 時才知悉可進場，批評合安「做嘢一塌糊塗，我真係冇期望㗎，即管聽吓乜嘢囉。」
 
 合安物業服務總監陳偉光、高級經理梁穎詩、合安代表律師梁秉釗匯報、回答業主提問。據悉，親身及授權出席的業主人數為 37 人，佔 359 名全體業主人數的 10.31%；代表宏福苑的不可分割業權份數則為 21,603 份，佔全體屋苑總業權份數 83.76%，達法定要求。
 
-![1208 業主大會｜李俊豪及爸爸（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-1.jpg&q=75)
+![1208 業主大會｜李俊豪及爸爸（Nasha Chan攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-1.jpg&q=75)
 
 會議約於晚上 7 時 15 分開始，至大約 8 時半結束。陳偉光首先匯報屋苑財務狀況，指截至 2026 年 9 月 30 日，屋苑淨資產為 17,720,085 元，扣減應收未收帳款、預付費用、按金共 2,955,242 元，以及約 1,100 萬元合約終止的備用退款，如石油氣或太陽能板合約，流動資金為 3,764,843 元。
 
@@ -568,23 +568,23 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 翻查政府的「大埔宏福苑支援服務網頁」，整個屋苑的業權份數為 25,794 份，每個住宅單位佔 12 至 14 份。按此推算投票結果，由政府為收購業權而成立的「收購宏福苑業權有限公司」應該有投票。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19-1024x682.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-14.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-14.png&q=75)
 
 未售業權的 13 戶之一的宏泰閣歐太會後表示，過往在宏福苑開會，票紙上都會列明業權份數，但今次未有列明，指合安一直漠視業主要求，僅稱「過票機就會知道嗰個業權份數」，「即係話成件事，唔係公平、公正、公開，只係合安一方面知道每人業權份數幾多」。
 
 歐太指，合安開會時表示有民政事務處人員在場，但當業主要求民政提供協助，審視情況是否符合《建築物管理條例》時，卻無民政代表協助。她指，合安單方面結束投票時間，亦在沒業主監票下，「強行自己通過投票」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-17.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-17.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=75)
 
 她指，99.3% 宏福苑業主向政府出售業權，知道政府是單一大業主，「作為小業主都好珍惜今次機會，我哋要為自己單位投票，但你政府單一嗰張票，已經冚過晒我哋，咁我哋嘅出席係咪冇意義？」
 
 她形容業主大會荒謬、感失望，現場只有一半業主投票，其他業主手持票紙離開會場。「連棄權、反對都唔會投，因為我質疑緊你程序嘅時候，我有乜理由聽你合安講先投票，根本成件事唔合理、有問題嘅時候，我投咗票都係一個唔負責任嘅決定，大家都覺得，與其不明不白去投票，倒不如我哋揸返自己張選票。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-21.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-21.png&q=75)
 
 父母在大火離世、宏泰閣居民 Toby 則指，會議秘書起初稱票紙會列明業權份數，惟最終未見相關資料，主席僅重申投票程序合法，「咁我都唔知佢呢個法例喺邊一度啦。」
 
@@ -592,23 +592,23 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 她又指，合安在問答環節只回答了兩條問題，其中一條與光纖有關，其後有街坊不滿，「喂你畀人問埋個問題，你答埋先啦。」她批評合安無視業主，並指會議原定至 10 時結束，「咪覺得過份囉。你明明講去到 10 點。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-18.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-18.png&q=75)
 
 遺屬、宏昌閣 Phyllis 表示，首度參與合安舉辦的業主大會，「我未嚟過好想睇吓，咪感受吓合安舉辦嘅大會⋯⋯熟悉吓 344 章（《建築物管理條例》）都好呀嘛。」她形容，對將來要出席自己物業的業主大會有用，「作為業主真係要行出嚟」。她同樣指投票不清晰，「（主席）猛咁話過機就會知（業權份數）㗎喇。過機知道，你知我唔知㗎嘛。」
 
 未透露業權狀況的鄧生則指，今次業主大會可出席的住戶已減少，但合安至周二早上才完成核實其出席資格，「我唔明喇，即係剩返咁少人出席啦照計，點解都仲係咁忟先通知呢？覺得佢呢啲做法好唔理想。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-24.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-24.png&q=75)
 
 部分已出售業權的住戶，傍晚到場嘗試登記進入業主大會不果。宏仁閣李生表示，「宏福苑對我嚟講仲係有好深厚嘅感情，希望能夠盡一盡做業主嘅責任，入去開呢個會，睇下佢究竟講啲咩嘢。」李提到，他就宏福苑尚有很多事情需要質詢，例如第二期退款尚未收到，「唔畀我入去開會，即係點樣呢？」
 
 他又質疑，「如果入面個 agenda 傾咗有咩同我哋舊業主利益有關，係咪政府賠返畀我哋呀？」並認為應先召開大會、解釋清楚權益，才要求業主出售業權，「而家政府本末倒置，跟住唔畀我哋開會，係咪侵犯我哋應有權益呀？」他亦不滿會議安排「如臨大敵」，「我哋而家做咩事要監視我哋呢？我哋而家犯咗啲咩嘢法呢？」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-25.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-25.png&q=75)
 
 遺屬葉家駒則指，他一早知道單位已轉名，所以被拒入內時沒有糾纏，選擇在休息室內等候。對業主大會，他直言「點會有期望呀」，解釋指雖然已獲合安退款，但仍對一些屋苑項目的款項有所質疑。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=75)
 
 民政事務總署周三（9 日）回覆指，合安恪守《建築物管理條例》的規定，在上一次業主周年大會後 12 至 15 個月內，再次舉行業主周年大會，且會議安排妥當。
 
@@ -624,23 +624,23 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應該做嘅嘢啦，唔好再做縮頭烏龜」，又稱「我唔係死剩種，我仍然有我嘅屋企人」。何小姐亦要求陳道歉，指其言論不尊重 168 名死者，「點解可以講『你唔係死絕種同埋軟對抗』，我唔覺得應該出自佢口去講⋯⋯呢樣嘢唔係我哋想同政府對抗，只不過我覺得你唔合理我先咁做。」
 
-![1208 業主大會｜何小姐、黃生、歐太（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-5.jpg&q=75)
+![1208 業主大會｜何小姐、黃生、歐太（Nasha Chan攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_01-copy-5.jpg&q=75)
 
 另外，周二晚業主大會後，有宏福苑居民指控一名戴口罩男子偷拍其他街坊，雙方一度拉扯，該名居民捉緊男子的黑色袋，混亂間男子疑推倒居民。多名警員及傳媒上前了解。
 
 該名男子背向鏡頭，用袋子遮掩臉部。傳媒聯絡隊警員上前與他交談期間，其他隊員將他與人群分隔。期間有人大叫：「攞部手機出嚟」、「佢偷影相呀」。數分鐘後，警員搭肩將男子帶到對面馬路，再帶上警車。期間有在場人士高聲問「係咪伙記？」未有人回應。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-5.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-5.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-6.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-6.jpg&q=75)
 
 警方周三（9 日）回覆《法庭線》查詢，指警方昨晚在大埔鄉事會街近大埔綜合大樓，發現一名男子被多人包圍，為確保公眾安全和秩序，人員將該名男子帶離現場。
 
 《法庭線》另問及男子為何被帶上車？據警方了解，現場發生甚麼事？該名男子報稱甚麼職業？是否記者或執法人員？警方均未有回應。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-1.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-1.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-4.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_02_content_03-copy-4.jpg&q=75)
 
 > 原文出處：[宏福苑業主周年大會　多名業主手持票紙離場　批合安未有列出業權份數](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%91%a8%e5%b9%b4%e5%a4%a7%e6%9c%83-%e5%a4%9a%e5%90%8d%e6%a5%ad%e4%b8%bb%e6%89%8b%e6%8c%81%e7%a5%a8%e7%b4%99%e9%9b%a2%e5%a0%b4-%e6%89%b9%e5%90%88%e5%ae%89/)｜授權：CC BY 4.0
 
@@ -734,7 +734,7 @@ Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應
 
 周照做，而被告沒有給予周任何形式的「保密令」副本，兩人各自離開。2025 年 9 月，周返校見到防詐騙宣傳，意識到自己受騙，遂報警。周隨後在警署認人程序認出被告。
 
-![被告梁貴和（右）](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75)
+![被告梁貴和（右）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75)
 
 另一事主李韋儁在證人陳述書供稱，2025 年 9 月 15 或 16 日約中午 12 時，他收到自稱「中國移動經理」的來電，對方以普通話稱其身份證在內地登記了一個電話號碼，而該號碼涉及投資訊息等違規行為，並將電話轉接至「雲浮市公安局」。
 
@@ -760,7 +760,7 @@ Toby 亦指，「希望陳鐵彪先生可以企出嚟，做返一個成年人應
 
 兩人亦供稱，有自稱不同機構的人士透過視像、通話，向他們進行「調查」、「錄口供」。兩人庭上同意，在向香港警方報案之前，一直深信自己被雲浮市公安局調查，感到緊張。
 
-![第一證人周奕葳](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_02-copy.jpg&q=75)
+![第一證人周奕葳](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_02-copy.jpg&q=75)
 
 控方另傳召偵緝警員呂偉豪作供。呂供稱，2025 年 9 月 30 日他獲指派前往城大，接觸假冒公安案件的潛在受害人，即被告梁貴和。他和 3 名同僚晚上在宿舍活動室與被告見面，被告否認被騙，其後呂與同僚跟隨被告前往其宿舍房間。
 

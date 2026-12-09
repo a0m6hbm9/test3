@@ -8,6 +8,16 @@ The prime minister was asked about adding a charge to utility bills or streaming
 
 
 ---
+## Andrew Tate charged in UK with sexual offences against girl of 15
+
+*2026-12-09*
+
+Andrew Tate is charged with four offences of sexual activity with a 15-year-old girl in 2012.
+
+> 原文出處：[Andrew Tate charged in UK with sexual offences against girl of 15](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Mother of Henry Nowak's killer refused bail
 
 *2026-12-09*
@@ -22,29 +32,19 @@ Kiran Kaur was detained under immigration powers after she was released early fr
 
 *2026-12-09*
 
-The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.
+The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
 
 > 原文出處：[Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Man charged with spying on UK Foreign Office staff for Iran
+## Four arrested near RAF base face no further action
 
 *2026-12-09*
 
-It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
+Two of the men have been charged under the National Security Act 2023.
 
-> 原文出處：[Man charged with spying on UK Foreign Office staff for Iran](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Boy, 14, denied mental health support before committing murder
-
-*2026-12-09*
-
-A review finds bodies do not always work as closely as they should in dealing with violent children.
-
-> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Four arrested near RAF base face no further action](https://www.bbc.co.uk/news/articles/c6702vg5qp59o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,13 +58,13 @@ Iranian leaders have warned people that this winter will be worse because of US 
 
 
 ---
-## Boulder blown up above Rest and Be Thankful road
+## Man charged with spying on UK Foreign Office staff for Iran
 
 *2026-12-09*
 
-Bear Scotland carried out the controlled blast after the rock was left in a "perilous position" following landslides.
+It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
 
-> 原文出處：[Boulder blown up above Rest and Be Thankful road](https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man charged with spying on UK Foreign Office staff for Iran](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,33 +78,23 @@ Concerns that some of the PM's dealings with the club were still missing has del
 
 
 ---
-## Boys accused of murdering woman in bus attack
+## Boy, 14, denied mental health support before committing murder
 
 *2026-12-09*
 
-Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
+A review finds bodies do not always work as closely as they should in dealing with violent children.
 
-> 原文出處：[Boys accused of murdering woman in bus attack](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Watch: Riyadh skyscraper hit by Houthi projectile
+## Boulder blown up above Rest and Be Thankful road
 
 *2026-12-09*
 
-At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.
+Bear Scotland carried out the controlled blast after the rock was left in a "perilous position" following landslides.
 
-> 原文出處：[Watch: Riyadh skyscraper hit by Houthi projectile](https://www.bbc.co.uk/news/videos/cklyeppjgjzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Footballer Christian Eriksen retires months after second collapse on pitch
-
-*2026-12-09*
-
-Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
-
-> 原文出處：[Footballer Christian Eriksen retires months after second collapse on pitch](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boulder blown up above Rest and Be Thankful road](https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,23 +168,23 @@ English Heritage will allow couples to book legal civil ceremonies at the site f
 
 
 ---
-## I'm awake, says British endurance runner injured in Colombia crash
+## Watch: Riyadh skyscraper hit by Houthi projectile
 
 *2026-12-09*
 
-Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
+At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.
 
-> 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Riyadh skyscraper hit by Houthi projectile](https://www.bbc.co.uk/news/videos/cklyeppjgjzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Anthropic tries to block Claude AI from being used to crack security systems
+## Boys charged with murder of woman on bus appear in court
 
 *2026-12-09*
 
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
 
-> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,13 +218,13 @@ Emma Hardy insists it is possible to build more homes in a way that protects the
 
 
 ---
-## Flights cancelled across Japan after outage hits travel software firm Amadeus
+## I'm awake, says British endurance runner injured in Colombia crash
 
 *2026-12-09*
 
-Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.
+Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
 
-> 原文出處：[Flights cancelled across Japan after outage hits travel software firm Amadeus](https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,6 +278,16 @@ Captain Pat Cummins is booed by parts of the Australian crowd in the first Test 
 
 
 ---
+## Eriksen retires months after collapsing on pitch for second time
+
+*2026-12-09*
+
+Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
+
+> 原文出處：[Eriksen retires months after collapsing on pitch for second time](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Concern or defiance? Man City fans' verdict on the club they love
 
 *2026-12-09*
@@ -318,10 +318,10 @@ Which teams are actually playing well and who is in relegation trouble? BBC Spor
 
 
 ---
-## Joshua respects Fury but they'll never be friends - Hearn
+## The friends who risked a house deposit on radio rights after sandpapergate
 
 *2026-12-09*
 
-In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotional training camp, rivalry with Tyson Fury and retirement plans.
+How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
 
-> 原文出處：[Joshua respects Fury but they'll never be friends - Hearn](https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The friends who risked a house deposit on radio rights after sandpapergate](https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

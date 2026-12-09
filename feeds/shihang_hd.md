@@ -34,8 +34,6 @@ https://www.shihang.org/ext/zh/en/news
 ---
 ## 因全球冲击加剧预计大宗商品价格2026年上涨23%
 
-*2026-10-28*
-
 https://www.shihang.org/
 
 https://www.shihang.org/ext/zh/news
@@ -226,8 +224,6 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 ---
 ## 增长乏力时代人工智能为发展中经济体提供生命线
 
-*2026-08-04*
-
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
 
 https://www.shihang.org/ext/zh/home
@@ -304,7 +300,7 @@ https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launch
 
 *2026-10-12*
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75)
+![圖片](https://www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?width=1200&format=pjpg&optimize=medium)
 
 https://www.shihang.org
 
@@ -328,7 +324,7 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-
 
 从小型人工智能到1120亿美元私人资本，了解2026年年会如何为12亿年轻人解决就业缺口。阅读亮点点。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F18%2Fmedia_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif%3Foptimize%3Dmedium&q=75)
+![圖片](https://www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?width=1200&format=pjpg&optimize=medium)
 
 https://www.shihang.org
 

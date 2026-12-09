@@ -4,11 +4,11 @@
 
 墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 日期。維州政府批評此事不屬於地方政府的職權範圍。
 
-![The Invasion Day rally in Redfern on January 26, 2018.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&q=75)
+![The Invasion Day rally in Redfern on January 26, 2018.](https://assets.sbs.com.au/dims4/default/5e19e64/2147483647/strip/true/crop/704x396+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&imwidth=1280)
 
 Published 9 December 2026 5:26 pm
 
-Updated 6 hrs ago, 8:01 pm
+Updated 7 hrs ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
@@ -50,7 +50,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 全澳新冠病毒感染出現回升跡象。根據本星期公布數據，澳洲疾病控制中心 (Centre for Disease Control, CDC) 最新監測報告顯示，全國新冠確診個案按月急升超過五成。
 
-![Covid-19](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&q=75)
+![Covid-19](https://assets.sbs.com.au/dims4/default/d80232b/2147483647/strip/true/crop/847x476+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&imwidth=1280)
 
 Published 9 December 2026 11:39 am
 
@@ -90,7 +90,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
 
-![Personal protection equipment are seen at a facility](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&q=75)
+![Personal protection equipment are seen at a facility](https://assets.sbs.com.au/dims4/default/222432b/2147483647/strip/true/crop/4928x2772+0+254/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&imwidth=1280)
 
 Published 8 December 2026 9:13 am
 
@@ -128,7 +128,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
 
-![The top of a building with a logo for Nvidia](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75)
+![The top of a building with a logo for Nvidia](https://assets.sbs.com.au/dims4/default/30431aa/2147483647/strip/true/crop/4000x2250+0+209/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&imwidth=1280)
 
 Published 9 December 2026 9:31 am
 
@@ -178,7 +178,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75)
+![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://assets.sbs.com.au/dims4/default/82e684d/2147483647/strip/true/crop/8256x4644+0+430/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&imwidth=1280)
 
 Published 8 December 2026 5:26 pm
 
@@ -222,7 +222,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 巴基斯坦精銳部隊救出逾 1,000 名工人，一名澳洲人質與另外七人在襲擊中遇害。
 
-![A view of the Pakistan desert where the Reko Diq mine is situated.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&q=75)
+![A view of the Pakistan desert where the Reko Diq mine is situated.](https://assets.sbs.com.au/dims4/default/58afb98/2147483647/strip/true/crop/1600x900+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&imwidth=1280)
 
 Published 6 December 2026 noon
 
@@ -298,7 +298,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75)
+![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://assets.sbs.com.au/dims4/default/aa15d5e/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&imwidth=1280)
 
 Published 25 November 2026 10:15 am
 
@@ -394,7 +394,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 三代人、一家六口，同一屋簷下，是好是壞？當中有何好處、磨合和體會呢？
 
-![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&q=75)
+![A variety of cookies shaped as houses.](https://assets.sbs.com.au/dims4/default/2825fd9/2147483647/strip/true/crop/5990x3369+0+312/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&imwidth=1280)
 
 Published 13 November 2026 3:00 pm
 
@@ -410,7 +410,7 @@ By Yee Ching Gloria Lau
 
 選擇居住 Doncaster，除了考慮環境，亦希望照顧第一代父母的需要。對英文水平有限的父母來說，附近有華人商店、街坊街里、茶餐廳和飲茶地方，日常買餸、外出用膳較為方便，亦容易適應澳洲生活。身處華人聚居的社區，也帶來一份心理上的安定和歸屬感。
 
-![Lo Sifu home 3.png](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F88%2F207b52564900afb2412c70b8a078%2Flo-sifu-home-3.png&q=75)
+![Lo Sifu home 3.png](https://assets.sbs.com.au/cd/88/207b52564900afb2412c70b8a078/lo-sifu-home-3.png?imwidth=1280)
 
 「我們全部由香港過來，第一代英文不太流利，孫兒會幫手，例如買餸、幫忙翻譯文件、診所覆診、看病又會幫手。十年前我們來到的時候，很多老華僑已移民二、三十年，變相要三代同屋可能較為困難，無論英文或生活都不會太依賴下一代。但近年回流居住的家庭，其實很需要一樣東西，要互相幫助、互相支援。」David 說。
 
@@ -418,7 +418,7 @@ David 在這家中是第二代，身份是爸爸，亦是女婿。他觀察到�
 
 「你發覺第三代來到這裡，很快適應澳洲，即是外國式的生活。他們相對獨立或鍾意追求人與人之間的平等。甚麼是平等呢？可能他們會覺得跟第二代、第一代，即是他們爸媽、外祖父母，應該大家平等相待。」
 
-![Lo Sifu home 4.png](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F77%2Ff0%2F9fb434c04269a5007623f88e0c57%2Flo-sifu-home-4.png&q=75)
+![Lo Sifu home 4.png](https://assets.sbs.com.au/77/f0/9fb434c04269a5007623f88e0c57/lo-sifu-home-4.png?imwidth=1280)
 
 David 補充，第三代認為不一定凡事都要聽從長輩安排。而這種想法未必完全符合第一代的傳統觀念。
 
@@ -426,7 +426,7 @@ David 補充，第三代認為不一定凡事都要聽從長輩安排。而這�
 
 日常生活小事也反映差異。例如在學校有食物掉在地上，小朋友會拿起來吃，外祖父母會覺得不衛生；小朋友在戶外玩耍，弄得滿身泥濘，長輩亦可能認為不夠整潔。
 
-![IMG_4577.jpg](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F68%2Fe4%2Fb8c552ee4660829d21ec1d1a65fa%2Fimg-4577.jpg&q=75)
+![IMG_4577.jpg](https://assets.sbs.com.au/68/e4/b8c552ee4660829d21ec1d1a65fa/img-4577.jpg?imwidth=1280)
 
 Candy 認為，自己作為第二代，正好擔當兩代人之間的橋樑。既了解父母成長背景和生活習慣，也明白子女在澳洲接受教育後形成的思考方式，因此需要在兩邊之間協調。
 
@@ -438,7 +438,7 @@ Candy 認為，自己作為第二代，正好擔當兩代人之間的橋樑。�
 
 「我自己每天花不少時間準備六人飯餸，當然辛苦，但聽到家人稱讚一句，今晚這餐飯很好吃，整天辛勞便一掃而空。」
 
-![Lo Sifu home 1.png](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fc0%2F22dba9a44e1ea438765cd6cc0b54%2Flo-sifu-home-1.png&q=75)
+![Lo Sifu home 1.png](https://assets.sbs.com.au/26/c0/22dba9a44e1ea438765cd6cc0b54/lo-sifu-home-1.png?imwidth=1280)
 
 而家中日常溝通主要使用廣東話，亦是為了遷就不太懂英文的 Bob 和 Ada。遇到需要使用英文的場合，便由子女和孫兒協助。
 
@@ -450,7 +450,7 @@ David 估計，若一家人分開居住，把租金等支出計算在內，總�
 
 分擔住屋成本外，長輩在孫兒年幼時，亦曾幫忙照顧，讓 Candy 和 David 可以安心外出工作，節省託兒費用。
 
-![Lo Sifu home 2.png](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F4e%2F85%2Fa0ffa07a47f589b762a2a9371eb3%2Flo-sifu-home-2.png&q=75)
+![Lo Sifu home 2.png](https://assets.sbs.com.au/4e/85/a0ffa07a47f589b762a2a9371eb3/lo-sifu-home-2.png?imwidth=1280)
 
 如今子女已長大，亦有能力幫忙照顧公公婆婆，家庭責任不再只落在第二代身上。
 
@@ -462,7 +462,7 @@ Bob 和 Ada 對孫兒的學業和未來相當關心，甚至會向華人社區�
 
 問到為何如此著緊孫兒的學業，Ada 和 Bob 解釋，兩人多年來從事點心工作，體力勞動辛苦，關節因長年工作勞損。他們希望孫兒能夠靠知識改變命運，日後有更好的工作和生活。
 
-![IMG_4574.JPG](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F47%2F20%2F35fc216e40f0a5fc3bcb344a0c44%2Fimg-4574.JPG&q=75)
+![IMG_4574.JPG](https://assets.sbs.com.au/47/20/35fc216e40f0a5fc3bcb344a0c44/img-4574.JPG?imwidth=1280)
 
 相比之下，第二代 David 和 Candy 對子女的期望較為開放。Candy 認為，讀書不是衡量一個人將來成就的唯一標準，人際關係、溝通能力和其他生活技能同樣重要。最希望子女找到自己喜歡的方向，開心生活。
 
@@ -504,7 +504,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75)
+![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://assets.sbs.com.au/dims4/default/bd3d9d6/2147483647/strip/true/crop/4853x2730+1+26/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&imwidth=1280)
 
 Published 2 December 2026 11:23 am
 
@@ -542,7 +542,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-![China Visa Free](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75)
+![China Visa Free](https://assets.sbs.com.au/dims4/default/5b07dac/2147483647/strip/true/crop/7399x4162+0+231/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&imwidth=1280)
 
 Published 2 December 2026 7:28 pm
 
@@ -576,7 +576,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-![Untitled.jpg](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75)
+![Untitled.jpg](https://assets.sbs.com.au/dims4/default/8461342/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&imwidth=1280)
 
 Published 20 August 2026 3:04 pm
 
@@ -618,7 +618,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 被譽為中國「國車」的紅旗車，預計明年初在澳洲銷售，長遠目標是一年全澳銷量達到 30,000 輛，力求「超越特斯拉 (Tesla)」。
 
-![Sri Lanka Politics](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&q=75)
+![Sri Lanka Politics](https://assets.sbs.com.au/dims4/default/218e5de/2147483647/strip/true/crop/711x400+44+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&imwidth=1280)
 
 Published 18 August 2026 2:31 pm
 
@@ -660,7 +660,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳洲前駐華大使表示，澳洲與中國不太可能建立真正的夥伴關係。
 
-![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fc4%2F4a85d127441c843520f7d3d8e9a8%2F20250715113172153530-original.jpg&q=75)
+![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://assets.sbs.com.au/dims4/default/1c1360d/2147483647/strip/true/crop/4241x2386+483+1455/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fc4%2F4a85d127441c843520f7d3d8e9a8%2F20250715113172153530-original.jpg&imwidth=1280)
 
 Published 10 August 2026 10:54 am
 
@@ -714,7 +714,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75)
+![圖片](https://videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg)
 
 SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 

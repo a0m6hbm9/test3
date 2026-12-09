@@ -4,7 +4,7 @@
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-![马德里教师罢工进入第二个月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75)
+![马德里教师罢工进入第二个月](https://d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?width=1440&format=webp&quality=80)
 
 （资料图）西班牙首都马德里教师罢工仍在继续 / Anadolu Agency (Wire)
 
@@ -48,7 +48,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 印度南部有关部门在特伦甘纳邦暴发尼帕病毒疫情、造成两人死亡后，已将约350人实施隔离，并加大病毒检测力度。
 
-![印度南部全力防范尼帕病毒传播](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75)
+![印度南部全力防范尼帕病毒传播](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?width=1440&format=webp&quality=80)
 
 印度南部一个地区暴发尼帕病毒疫情，至少两人死于这种致命感染。为遏制病毒传播，当局已隔离300多人，并开展环境卫生整治，加强检测。
 
@@ -76,7 +76,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 在本期播客中，我们将探讨太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一现状。从埃隆·马斯克的太空版特斯拉到凯斯勒综合征，从SpaceX旗下每年需进行355,000次避撞操作的Starlink卫星，再到2009年的铱星-科斯莫斯卫星碰撞事件，我们通过具体数据探讨这一话题， 我们同时倾听了布法罗大学的约翰·克拉西迪斯教授和哈佛-史密森尼中心的乔纳森·麦克道威尔等专家的警示。
 
-![太空中的无声威胁：54,000个物体，零规则](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75)
+![太空中的无声威胁：54,000个物体，零规则](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b168ec97331dc7bbccbbb13/original/f7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg?width=1440&format=webp&quality=80)
 
 一辆特斯拉汽车正在太空中滑行。驾驶座上坐着一个身穿宇航服的模特。车载音响里正播放着大卫·鲍伊的歌曲。
 
@@ -186,7 +186,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据分析人士称，安卡拉的主要目标是防止叙利亚卷入与可能将社会拖入冲突、并可能为以色列干预创造条件的地区民兵组织或当地势力之间的冲突。
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
+![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?width=1440&format=webp&quality=80)
 
 外交部长哈坎·菲丹指出，以色列为了将叙利亚军队卷入直接军事冲突，每周都会通过直升机向叙利亚南部的一个德鲁兹派团体提供武器和弹药。
 
@@ -258,6 +258,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
 
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
+![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
+
 > 原文出處：[以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -268,7 +272,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 会晤将讨论共同打击新型犯罪组织，以及继续开展“跨境围捕”行动。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75)
+![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?width=1440&format=webp&quality=80)
 
 土耳其、阿塞拜疆和格鲁吉亚内政部长将于明天在伊斯坦布尔举行会晤，讨论打击跨境犯罪及安全领域的合作。
 
@@ -298,7 +302,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
+![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?width=1440&format=webp&quality=80)
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -402,7 +406,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-![从柏林到安塔利亚：全球气候外交31年的历程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75)
+![从柏林到安塔利亚：全球气候外交31年的历程](https://d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?width=1440&format=webp&quality=80)
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -488,7 +492,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30*
 
-![土耳其与利比亚的海上管辖权协议为何重要？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75)
+![土耳其与利比亚的海上管辖权协议为何重要？](https://d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?width=1440&format=webp&quality=80)
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -560,7 +564,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
+![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?width=1440&format=webp&quality=80)
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -628,6 +632,12 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
+![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
+
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1356856f649c4aa3fd9ea0/original/3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png?width=512&format=webp&quality=80)
+
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -638,7 +648,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 希腊对 10 海里空域的主权声索引发争议，加剧了与土耳其的紧张关系，并引发了人们对雅典如何利用航空规则巩固其对爱琴海主权的质疑。
 
-![希腊所谓的“侵犯”言论，实际上是在维护一条并不存在的领空边界](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad2372edae61c3ccb3df13c%2Foriginal%2F16d44842-0e11-478f-a418-5c739e91d1d1-1792161582408.jpg&q=75)
+![希腊所谓的“侵犯”言论，实际上是在维护一条并不存在的领空边界](https://d341l694dl30ad.cloudfront.net/images/cms/2026/10/16/6ad2372edae61c3ccb3df13c/original/16d44842-0e11-478f-a418-5c739e91d1d1-1792161582408.jpg?width=1440&format=webp&quality=80)
 
 在爱琴海上空存在一条虚构的分界线，雅典多年来将为民用航空划定的一条线视为单方面的主权宣示。
 
@@ -734,7 +744,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 袭击事件另外造成7人受伤，其中2人重伤。
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75)
+![以军对加沙北部一难民营发动袭击 致2人死亡](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?width=1440&format=webp&quality=80)
 
 以军袭击加沙北部一处营地，造成包括一名儿童在内的2人死亡。 / َAA
 
@@ -780,7 +790,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据巴勒斯坦政府下属机构称，被捕人员中包括巴勒斯坦人民解放阵线高级官员哈利达·贾拉尔以及一些前囚犯。
 
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75)
+![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?width=1440&format=webp&quality=80)
 
 巴勒斯坦一政府机构表示，以色列军队周三在被占领的约旦河西岸各地进行突袭，拘捕了至少41名巴勒斯坦人，其中包括解放巴勒斯坦人民阵线高级成员哈立达·贾拉尔和曾被关押的人员。
 
@@ -808,7 +818,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 韩国军方此前曾表示，朝鲜向东海方向发射了一枚类型不明的导弹。
 
-![韩国在朝鲜向东海发射导弹后召开紧急会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75)
+![韩国在朝鲜向东海发射导弹后召开紧急会议](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?width=1440&format=webp&quality=80)
 
 （资料图）朝鲜此前宣布进行了远程战略巡航导弹打击演习。 / Reuters
 
@@ -858,7 +868,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-![泽连斯基称特朗普不希望乌克兰赢得战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75)
+![泽连斯基称特朗普不希望乌克兰赢得战争](https://d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?width=1440&format=webp&quality=80)
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -888,7 +898,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 日本各机场发生的系统故障导致航班延误和取消
 
-![日本各机场发生的系统故障导致航班延误和取消](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75)
+![日本各机场发生的系统故障导致航班延误和取消](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?width=1440&format=webp&quality=80)
 
 （资料图）日本机场系统故障导致航班延误和取消 / Reuters (Wire)
 
@@ -924,6 +934,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -934,7 +946,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-![伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75)
+![伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?width=1440&format=webp&quality=80)
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -962,7 +974,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-![英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75)
+![英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?width=1440&format=webp&quality=80)
 
 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕，以防备可能发生的俄罗斯袭击（资料图） / Reuters (Wire)
 
@@ -1010,7 +1022,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据报道，中央情报局(CIA)内部成立了一个部门，旨在维持与各公司之间的情报共享。
 
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F12%2F6a02fab818b32a8fa5e90935%2Foriginal%2F0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg&q=75)
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?width=1440&format=webp&quality=80)
 
 CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
@@ -1058,7 +1070,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 巴勒斯坦社会发展部称，在恶劣天气和以色列严苛封锁的情况下，受影响家庭需要26,304顶帐篷、95,106张防水布、135,129条毯子和123,379张床垫。
 
-![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1443c2e3c66f9d2584de0e%2Foriginal%2F309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg&q=75)
+![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?width=1440&format=webp&quality=80)
 
 巴勒斯坦社会发展部表示，过去一周，一场冬季风暴影响了被围困的加沙地带近56,700个巴勒斯坦家庭。以色列在这一受封锁地区造成的人道主义危机仍在持续恶化。
 
@@ -1096,7 +1108,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 *2026-12-09*
 
-![俄罗斯：“继续袭击乌克兰能源设施”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17e44bd52c4d84bbfadf9c%2Foriginal%2F6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg&q=75)
+![俄罗斯：“继续袭击乌克兰能源设施”](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?width=1440&format=webp&quality=80)
 
 俄罗斯：“我们继续对乌克兰的能源设施实施打击” / TRT Polski
 
@@ -1142,7 +1154,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-![美国国会给以色列一记重击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75)
+![美国国会给以色列一记重击](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?width=1440&format=webp&quality=80)
 
 由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
 
@@ -1176,7 +1188,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 对人工智能系统失去人类控制，已不再是一种理论上的风险。
 
-![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75)
+![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?width=1440&format=webp&quality=80)
 
 人类失去对人工智能系统的控制，已不再是理论上的风险。
 
@@ -1224,7 +1236,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?width=1440&format=webp&quality=80)
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基在伦敦举行会晤 / Anadolu Agency (Wire)
 
@@ -1272,7 +1284,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 "变革阵营"与Yashar党领袖艾森科特："我们将组建紧急政府，将内塔尼亚胡赶下台"
 
-![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75)
+![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/03/6ae94f8ba1f364824caf5b2c/original/118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG?width=1440&format=webp&quality=80)
 
 以色列“变革阵营”及亚沙尔党领导人加迪·艾森科特宣布，他已组建联合政府，将结束现任总理本雅明·内塔尼亚胡的执政。
 
@@ -1294,8 +1306,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1306,7 +1316,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国中情局局长在加利福尼亚州举办的里根国家国防论坛上就该议题发表了看法。
 
-![中情局局长称伊朗的石油出口将于12月底停止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75)
+![中情局局长称伊朗的石油出口将于12月底停止](https://d341l694dl30ad.cloudfront.net/images/ap/2026/05/14/6a063f34c1036c76a3352934/original/9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg?width=1440&format=webp&quality=80)
 
 美国中央情报局（CIA）局长约翰·拉特克利夫称，由于美国的海上封锁，伊朗石油出口将在12月底完全停止，德黑兰当局将被迫在经济压力下作出让步。
 
@@ -1320,8 +1330,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
 > 原文出處：[中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1332,7 +1340,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 叙利亚总统艾哈迈德·沙拉在联合国大会的表决中表示，支持戈兰高地属于叙利亚领土的国家数量已增至138个。戈兰高地目前被以色列占领。
 
-![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cb959fee9d5514906dc876%2Foriginal%2Fddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg&q=75)
+![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cb959fee9d5514906dc876/original/ddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg?width=1440&format=webp&quality=80)
 
 总统沙拉在卡塔尔首都多哈举行的2026年多哈论坛上表示，叙利亚解放前，约有80多个国家在有关戈兰问题正当性的投票中投票支持，如今这一数字已增至138个国家，其中包括英国等大国。
 
@@ -1344,8 +1352,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1356,7 +1362,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 在会谈中,埃尔多安总统祝贺叙利亚革命两周年,并表示,土耳其将一如既往地继续支持守护自己国家的叙利亚兄弟人民。
 
-![埃尔多安总统与叙利亚总统沙拉通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75)
+![埃尔多安总统与叙利亚总统沙拉通电话](https://d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?width=1440&format=webp&quality=80)
 
 （资料图）埃尔多安总统与叙利亚总统沙拉通电话 / Anadolu Agency (Wire)
 
@@ -1386,8 +1392,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
 > 原文出處：[埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1397,6 +1401,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-08*
 
 TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
+
+![TRT合拍电影在金球奖中获得六项提名](https://d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?width=1440&format=webp&quality=80)
 
 据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
 
@@ -1423,6 +1429,8 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 为防止疫情扩散，未接种疫苗者被要求接种两剂疫苗。
+
+![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?width=1440&format=webp&quality=80)
 
 （资料图）加拿大多伦多因猴痘病例增加宣布暴发疫情 / Anadolu Agency (Wire)
 
@@ -1458,14 +1466,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
 > 原文出處：[加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1475,6 +1475,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-08*
 
 卡塔尔外交部将“乌姆萨拉勒号”油轮遭袭定性为敌对行为，称其公然违反国际法和《联合国宪章》。
+
+![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?width=1440&format=webp&quality=80)
 
 卡塔尔宣布，卡塔尔天然气运输公司（Nakilat）旗下名为“乌姆萨拉勒”的液化天然气（LNG）运输船在波斯湾航行时遭伊朗袭击，并对伊朗政府表示谴责。
 
@@ -1496,12 +1498,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 公司表示正密切关注事态发展，员工安全、环境保护和资产安全是其最重要的优先事项。
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
 > 原文出處：[卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://www.trtzhongwen.com/article/885dcdb76970)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1511,6 +1507,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-08*
 
 土耳其总统雷杰普·塔伊普·埃尔多安为已故的贝基尔·博兹达发表了吊唁声明。
+
+![埃尔多安总统就博兹达逝世致哀](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?width=1440&format=webp&quality=80)
 
 土耳其共和国总统雷杰普·塔伊普·埃尔多安（TRT新闻） / TRT Haber
 
@@ -1553,6 +1551,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 北京指责菲律宾海岸警卫队船只故意接近该海域内的一艘中国船只，称此举危及作业安全。
+
+![中国就南海局势紧张问题对菲律宾发出严厉警告](https://d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?width=1440&format=webp&quality=80)
 
 一艘中国海警船与一艘菲律宾补给船对峙，南海海上紧张局势持续成为摩擦根源。（资料图） / AP Archive
 
@@ -1600,6 +1600,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 *2026-12-08*
 
+![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?width=1440&format=webp&quality=80)
+
 伊拉克总理阿里·扎伊迪在巴格达会见土耳其外长哈坎·菲丹时，讨论了发展之路项目和加强双边关系等议题。
 
 据伊拉克总理新闻办公室发布的书面声明，扎伊迪会见了到访巴格达的菲丹。
@@ -1631,6 +1633,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 这件夹克在一支音乐录影带中穿过之后，成为拍卖会上售价最高的服装。
+
+![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?width=1440&format=webp&quality=80)
 
 （资料图）迈克尔·杰克逊在《Thriller》MV中穿过的标志性夹克以1330万美元售出 / Reuters (Wire)
 
@@ -1667,6 +1671,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-08*
 
 “对土耳其而言，尤其是在国防工业领域，增强军事实力、形成强大威慑力，不仅是一种选择，更是一项必然要求。”
+
+![埃尔多安总统主持内阁会议](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?width=1440&format=webp&quality=80)
 
 总统雷杰普·塔伊普·埃尔多安表示：“我们已跻身全球国防工业前三强。”
 
@@ -1732,6 +1738,10 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 在此期间，A-HEAT将继续持有Guntner集团25%的股权。
 
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
+![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
+
 > 原文出處：[土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://www.trtzhongwen.com/article/b75fbfd43b68)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1745,6 +1755,8 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 安理会成员将12月4日至5日在查盖县发生的事件描述为"令人发指、怯懦的恐怖袭击"。
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?width=1440&format=webp&quality=80)
 
 2026年12月6日，巴基斯坦奎达雷科迪克发生恐怖袭击后，伤者被送往急诊室，人们聚集在急诊室外。[资料图] / Reuters
 
@@ -1791,6 +1803,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-08*
 
 NASA最新的旗舰级项目南希·格雷斯·罗曼太空望远镜于今年8月从佛罗里达发射升空，目前已运行在距离地球160万公里的位置，并发布了七张首批图像，展现了其非凡的能力。
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?width=1440&format=webp&quality=80)
 
 美国国家航空航天局（NASA）发布了其最新旗舰天文台——南希·格蕾丝·罗曼空间望远镜拍摄的首批图像，展现了银河系繁密的中心区域以及或近或远的星系等宇宙景象。
 
@@ -1852,6 +1866,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 自4月1日以来，全国因棕熊袭击事件已有6人死亡，约50人受伤。
 
+![日本发生熊袭人事件：2人受伤](https://d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?width=1440&format=webp&quality=80)
+
 （资料图）日本发生熊袭击事件致2人受伤 / AP (Wire)
 
 在日本群马县，一只进入居民区且一段时间以来未被捕获的熊袭击了两人，造成两人受伤。
@@ -1906,6 +1922,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据法国媒体报道，这把剑由这位法国军事领袖在1800年马伦戈战役中佩戴，其弯曲的设计借鉴了奥斯曼弯刀，预计可拍得约580万美元。
 
+![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1683c3d316702fbae7429c/original/cc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg?width=1440&format=webp&quality=80)
+
 拿破仑·波拿巴在其一次重大军事胜利中佩戴的一把佩剑，定于周四在巴黎拍卖。
 
 据苏富比拍卖行介绍，这把佩剑的弯曲造型受到奥斯曼土耳其弯刀的启发。1800年6月14日，拿破仑在意大利北部与奥地利军队交战的马伦戈战役中佩戴了这把剑。
@@ -1924,8 +1942,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
-
 > 原文出處：[拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1935,6 +1951,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 *2026-12-07*
 
 工业部长穆罕默德·法提赫·卡哲尔表示，土耳其政府还正在与一家全球大型硬件制造商就另一项投资进行磋商，该投资将纳入其50亿美元半导体激励计划。
+
+![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://d341l694dl30ad.cloudfront.net/images/aa/2026/07/30/6a6b7cbfcdeb3c271e88a8d2/original/9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg?width=1440&format=webp&quality=80)
 
 土耳其工业和技术部长穆罕默德·法提赫·卡哲尔周一表示，土耳其计划于2027年完成对新芯片生产基础设施的投资，并正与一家全球大型硬件制造商就另一项投资进行谈判。
 
@@ -1967,6 +1985,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ## 马来西亚将遣返约1500名缅甸公民
 
 *2026-12-07*
+
+![马来西亚将遣返约1500名缅甸公民](https://d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1ec2854d01395e0a79dfc/original/c4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg?width=1440&format=webp&quality=80)
 
 马来西亚正根据一项遣返在马缅甸公民的计划，将约1500名缅甸人送回国。
 
@@ -2002,7 +2022,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 乌克兰总统弗拉基米尔·泽连斯基表示，乌方袭击了俄罗斯在下诺夫哥罗德州的军事目标，但乌方与该州所属萨罗夫市核设施发生的火灾无关。
 
-![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75)
+![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://d341l694dl30ad.cloudfront.net/images/cms/2026/07/15/6a572e43f326b018019f8553/original/04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG?width=1440&format=webp&quality=80)
 
 乌克兰总统弗拉基米尔·泽连斯基 / reuters
 
