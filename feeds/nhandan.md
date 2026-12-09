@@ -346,11 +346,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqZ6Ki8o7zGdwiuFAfhSla9WULpDmiAcMGKw5BhMEab8TO1wOPS4O0MDENEVmZB0EceQ7eLTZ5qgOcH71XJjh1u%2F008081b1-24a6-4c60-8349-f795c2929d35.jpg.webp&q=75)
 
-2026年12月07日星期一 17:49
+2026年12月09日星期三 17:56
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+据越南教育培训部消息，10月8日至9日在河内举行的数字时代教育合作国际会议框架内，越南教育管理部门、教育机构、组织和企业与国际伙伴签署并交换了24份合作谅解备忘录。
 
 > 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://cn.nhandan.vn/article-post163860.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -572,11 +570,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月09日星期三 18:34
+2026年11月27日星期五 16:48
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+超过6000亿越盾投资建设GO! Pleiku购物中心
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
+Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -608,11 +606,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月09日星期三 18:34
+2026年12月02日星期三 13:59
 
-越共中央书记处常务书记陈锦秀：越通社维持主力新闻机构地位 加快数字化转型
+越南佳丽丁氏青垂荣获2026年东南亚女企业家小姐桂冠
 
-12月9日上午，越通社在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席会议并发表指导讲话。
+在11月30日晚于岘港市举行的决赛之夜中，越南佳丽丁氏青垂击败诸多国内外佳丽，成功摘下2026 年东南亚女企业家小姐桂冠。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -644,9 +642,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -660,11 +660,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -678,11 +676,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月12日星期四 09:43
+2026年12月09日星期三 10:33
 
-全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
 
-从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -696,11 +694,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -796,13 +792,15 @@
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -880,11 +878,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年06月01日星期一 17:02
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
 
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

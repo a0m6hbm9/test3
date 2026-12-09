@@ -700,6 +700,22 @@ Latest Tab Most Popular Tab
 
 
 ---
+## 特朗普反对以色列对伊朗发动新的袭击
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
+
+星期二, 11:40, 01/12/2026
+
+[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
+
+美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 2026年越南国际防务展将展出现代化武器、装备和技术
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-30-11-fm-05_0.jpg&q=75)
@@ -719,22 +735,6 @@ Latest Tab Most Popular Tab
 Audio Player Latest Section Popular Section
 
 > 原文出處：[2026年越南国际防务展将展出现代化武器、装备和技术](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiangzhanchuxiandaihuawuqizhuangbeihejishu-2484144.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 特朗普反对以色列对伊朗发动新的袭击
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
-
-星期二, 11:40, 01/12/2026
-
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
-
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -856,6 +856,24 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-2.12-am_toi-19-thuc_day.jpg&q=75)
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+星期三, 19:09, 02/12/2026
+
+[VOVWORLD] - 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+12月2日下午，在河内，越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科在会谈结束后举行联合记者会。 苏林表示，双方举行了非常成功的会谈，会谈在信任、坦诚和友好的氛围中进行。双方回顾了迄今取得的重要成就，并规划了未来的方向与举措，旨在推动两国战略伙伴关系日益迅猛、务实发展。 双方重申致力于进一步巩固政治互信，加强代表团互访，并通过各种渠道保持高层及各层级接触；有效利用现有合作机制，确保已签署协议得到切实落实。双方将经贸与投资合作视为双边关系的核心支柱；承诺加强企业对接，促进彼此商品市场进入，并充分发挥越南与欧亚经济联盟之间自由贸易协定的作用。 双方同意加强国防、安全、科技、教育培训、医疗卫生、农业、工业及交通运输等领域的合作；同时将合作拓展至数字化转型、创新和高科技等新领域；促进文化旅游交流、地方间合作以及民间往来。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[推动越南与白俄罗斯战略伙伴关系迅猛、务实发展](https://vovworld.vn/zh-CN/xinwen/tuidongyuenanyubaieluosizhanehuobanguanxixunmengwushifazhan-2484874.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 红海沿岸港口和霍尔木兹海峡紧张局势升级
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30-11-fm-08.jpg&q=75)
@@ -873,44 +891,6 @@ Audio Player Latest Section Popular Section
 Audio Player Latest Section Popular Section
 
 > 原文出處：[红海沿岸港口和霍尔木兹海峡紧张局势升级](https://vovworld.vn/zh-CN/xinwen/honghaiyanangangkouhehuoermuzihaixiajinzhangjushishengji-2484161.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 胡志明主席纪念活动在中国举行
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75)
-
-星期一, 21:04, 30/11/2026
-
-[VOVWORLD] - 值此联合国教科文组织（UNESCO）通过决议表彰“胡志明主席——民族解放英雄、杰出文化家”40周年（1987—2027）之际，11月29日，越南驻广州总领事馆、驻南宁总领事馆和驻昆明总领事馆在中国广东省广州市越南青年革命同志会旧址联合举行“胡志明：民族解放英雄、—杰出文化家”纪念活动。
-
-这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
-
-广东革命历史博物馆党总支书记李岚在活动上强调，在这一历史地点举行纪念胡志明主席活动具有深远意义。这里是两党、两国和两国人民“同志加兄弟”传统友谊的见证。广州不仅是中国民主革命的摇篮和中心，也是越南革命在胡志明主席领导下寻求救国道路的重要起点。
-
-值此之际，代表们参观了越南青年革命同志会旧址关于胡志明主席生平与革命活动的图片展。此前，代表们前往黄花岗公园向范鸿泰烈士墓敬香、献花。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[胡志明主席纪念活动在中国举行](https://vovworld.vn/zh-CN/xinwen/huzhimingzhuxijinianhuodongzaizhongguojuxing-2484280.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-2.12-am_toi-19-thuc_day.jpg&q=75)
-
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-星期三, 19:09, 02/12/2026
-
-[VOVWORLD] - 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-12月2日下午，在河内，越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科在会谈结束后举行联合记者会。 苏林表示，双方举行了非常成功的会谈，会谈在信任、坦诚和友好的氛围中进行。双方回顾了迄今取得的重要成就，并规划了未来的方向与举措，旨在推动两国战略伙伴关系日益迅猛、务实发展。 双方重申致力于进一步巩固政治互信，加强代表团互访，并通过各种渠道保持高层及各层级接触；有效利用现有合作机制，确保已签署协议得到切实落实。双方将经贸与投资合作视为双边关系的核心支柱；承诺加强企业对接，促进彼此商品市场进入，并充分发挥越南与欧亚经济联盟之间自由贸易协定的作用。 双方同意加强国防、安全、科技、教育培训、医疗卫生、农业、工业及交通运输等领域的合作；同时将合作拓展至数字化转型、创新和高科技等新领域；促进文化旅游交流、地方间合作以及民间往来。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[推动越南与白俄罗斯战略伙伴关系迅猛、务实发展](https://vovworld.vn/zh-CN/xinwen/tuidongyuenanyubaieluosizhanehuobanguanxixunmengwushifazhan-2484874.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -979,6 +959,26 @@ Latest Tab Most Popular Tab
 特种部队的每一位干部、战士都全身心地投入到准备工作中，决心在2026年越南国际防务展上，向世界展示精锐、富有特色、不断发展壮大的越南人民军队形象。
 
 > 原文出處：[从训练场到国家舞台](https://vovworld.vn/zh-CN/yuenanzhichuang/congxunlianchangdaoguojiawutai-2484937.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 胡志明主席纪念活动在中国举行
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75)
+
+星期一, 21:04, 30/11/2026
+
+[VOVWORLD] - 值此联合国教科文组织（UNESCO）通过决议表彰“胡志明主席——民族解放英雄、杰出文化家”40周年（1987—2027）之际，11月29日，越南驻广州总领事馆、驻南宁总领事馆和驻昆明总领事馆在中国广东省广州市越南青年革命同志会旧址联合举行“胡志明：民族解放英雄、—杰出文化家”纪念活动。
+
+这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
+
+广东革命历史博物馆党总支书记李岚在活动上强调，在这一历史地点举行纪念胡志明主席活动具有深远意义。这里是两党、两国和两国人民“同志加兄弟”传统友谊的见证。广州不仅是中国民主革命的摇篮和中心，也是越南革命在胡志明主席领导下寻求救国道路的重要起点。
+
+值此之际，代表们参观了越南青年革命同志会旧址关于胡志明主席生平与革命活动的图片展。此前，代表们前往黄花岗公园向范鸿泰烈士墓敬香、献花。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[胡志明主席纪念活动在中国举行](https://vovworld.vn/zh-CN/xinwen/huzhimingzhuxijinianhuodongzaizhongguojuxing-2484280.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

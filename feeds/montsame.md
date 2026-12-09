@@ -1126,8 +1126,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-10-09*
 
-彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员 | 蒙通社
-
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75)
@@ -1425,8 +1423,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## 蒙古国记者团参访中国四川之行
 
 *2026-09-28*
-
-蒙古国记者团参访中国四川之行 | 蒙通社
 
 ![6ab9bfac9a609.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75)
 

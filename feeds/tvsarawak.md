@@ -230,36 +230,6 @@ Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan 
 
 
 ---
-## Baki 16 kilometer jalan Igan ke Sibu jadi keutamaan - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_3387.jpg&q=75)
-
-MATU, 8 Dis: Baki 16 kilometer jalan dari Jambatan Igan ke Bulatan Sungai Bidut menjadi antara keutamaan bagi melengkapkan hubungan darat antara Igan dengan Sibu dan memendekkan masa perjalanan penduduk.
-
-Calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Jemoreng, Datuk Dr Juanda Jaya, berkata laluan itu akan memudahkan perjalanan penduduk Jemoreng serta masyarakat dari Mukah dan Daro yang menggunakan jalan berkenaan untuk ke Sibu.
-
-“Apabila siap sepenuhnya, laluan berkenaan dijangka menghubungkan Igan dengan Sibu melalui perjalanan kira-kira 69 kilometer yang boleh mengambil masa kurang satu jam,” katanya ketika berucap di Rumah Panjang Julin, Kebuaw, di sini, hari ini.
-
-Kunjungan itu sebahagian daripada siri kempen Juanda yang turut meliputi Rumah Raya, Rumah Mission, Rumah Lang dan Rumah Joseph Aus di Sungai Ilas serta Rumah Julit di Kebuaw. Beliau turut mengadakan kempen di balai raya dan bertemu penduduk di Sungai Ilas serta beberapa kampung di daerah kecil Igan.
-
-Juanda berkata, sambungan jalan darat sudah mengubah cara penduduk Rumah Panjang Julin menjalankan urusan harian kerana mereka kini boleh menggunakan kereta dan motosikal, selepas sekian lama bergantung pada pengangkutan sungai.
-
-Dalam siri kunjungan sama, beliau turut menyentuh perkembangan projek pembinaan Jalan Kampung Igan ke Rumah Panjang Sungai Ilas dan Kampung Sah, Kebuaw, Batang Igan (Fasa 1) bernilai RM23 juta, yang sebelum ini dikategorikan sebagai projek sakit.
-
-Katanya, kemajuan fizikal projek itu sudah mencapai kira-kira 85 peratus ketika kontrak asal ditamatkan. Kontraktor penyelamat dilantik untuk menyiapkan baki 15 peratus kerja pembinaan yang dijangka selesai pada Februari atau Mac 2027.
-
-Juanda berkata, jaringan jalan raya yang lebih baik dapat membuka peluang pekerjaan dan menggalakkan kegiatan ekonomi luar bandar. Kemudahan itu juga berpotensi mendorong penduduk yang menetap di bandar, termasuk Sibu, untuk kembali ke kampung halaman dan membina kehidupan di rumah panjang.
-
-Beliau menyifatkan pembinaan jalan raya sebagai pelaburan jangka panjang yang perlu diteruskan secara berperingkat. Katanya, perpaduan dan kerjasama masyarakat penting supaya keperluan penempatan yang mempunyai bilangan penduduk lebih kecil turut diberi perhatian.
-
-“Penyediaan jalan raya amat penting bagi memudahkan penduduk menghantar anak ke sekolah, mendapatkan rawatan kesihatan serta menjalankan aktiviti ekonomi tanpa terlalu bergantung kepada pengangkutan air,” katanya.
-
-> 原文出處：[Baki 16 kilometer jalan Igan ke Sibu jadi keutamaan - TVS](https://www.tvsarawak.my/2026/12/08/baki-16-kilometer-jalan-igan-ke-sibu-jadi-keutamaan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Pinjaman RM150 juta daripada Singapura untuk pembangunan Sabah, Sarawak tidak pernah dibuat – Mustapha - TVS
 
 *2026-12-08*
@@ -333,3 +303,27 @@ Dalam pada itu, Razi berkata, kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri
 Katanya, sokongan kepada calon GPS pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 mencerminkan kepercayaan masyarakat terhadap kepimpinan Premier Sarawak memastikan agenda pembangunan negeri menerusi Strategi Pembangunan Pasca COVID-19 (PCDS) 2030 dapat diteruskan.-TVS
 
 > 原文出處：[Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang - TVS](https://www.tvsarawak.my/2026/12/08/annuar-rapaee-mampu-menang-besar-berdasarkan-rekod-prestasi-cemerlang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’ - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T212551.938.jpg&q=75)
+
+BA’KELALAN, 8 Dis: Potensi Ba’kelalan sebagai destinasi agropelancongan wajar dikaji secara menyeluruh bagi membangunkan kawasan tanah tinggi itu sebagai destinasi pelancongan berasaskan pertanian, seumpama Tanah Tinggi Cameron di Pahang.
+
+Calon Gabungan Parti Sarawak (GPS) DUN Ba’kelalan, Baru Bian berkata cadangan tersebut pernah disampaikan kepada Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah sebelum ini.
+
+“Saya berkata kepada beliau saya percaya Ba’kelalan mampu menjadi ‘Cameron of Sarawak’ dan menteri yang bertanggungjawab, Abdul Karim berkata mereka akan ke kawasan ini untuk mengkaji,” katanya pada Program Pemimpin Bersama Rakyat di Buduk Nur di sini, hari ini.
+
+Menurut beliau, Ba’kelalan mempunyai kelebihan dari segi kesuburan tanah yang menyumbang kepada penghasilan produk pertanian tempatan berkualiti tinggi, termasuk beras Adan dan kopi Arabica.
+
+Sehubungan itu, beliau menggalakkan masyarakat setempat, khususnya golongan belia agar merebut peluang untuk meneroka potensi hasil pertanian tempatan sebagai sumber ekonomi.
+
+“Anak muda, ini sesuatu yang sangat unik, malah boleh bertanam bunga juga,” katanya.
+
+Katanya, kawasan tanah tinggi itu juga pernah menjadi lokasi penanaman buah-buahan seperti epal dan strawberi, didorong keadaan cuaca yang sesuai untuk tanaman berkenaan. -TVS
+
+> 原文出處：[Kaji potensi Ba’kelalan sebagai ‘Cameron of Sarawak’ - TVS](https://www.tvsarawak.my/2026/12/08/kaji-potensi-bakelalan-sebagai-cameron-of-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

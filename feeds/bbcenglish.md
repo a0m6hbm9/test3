@@ -12,29 +12,9 @@ Iranian leaders have warned people that this winter will be worse because of US 
 
 *2026-12-09*
 
-It is alleged he carried out surveillance on Foreign Office staff for Iran.
+It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
 
 > 原文出處：[Man charged with spying on UK Foreign Office staff for Iran](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Anthropic tries to block Claude AI from being used to crack security systems
-
-*2026-12-09*
-
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
-
-> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Three charged with murder of woman hit by brick on bus
-
-*2026-12-09*
-
-Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.
-
-> 原文出處：[Three charged with murder of woman hit by brick on bus](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,11 +28,31 @@ The company is fined £184,000 after the government accuses it of breaching rest
 
 
 ---
+## Three charged with murder of woman hit by brick on bus
+
+*2026-12-09*
+
+Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.
+
+> 原文出處：[Three charged with murder of woman hit by brick on bus](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Anthropic tries to block Claude AI from being used to crack security systems
+
+*2026-12-09*
+
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+
+> 原文出處：[Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Two charged after girl, 11, dies crossing Channel
 
 *2026-12-09*
 
-The men are expected to appear at Margate Magistrates' Court on Wednesday.
+The men remain in custody after appearing at Margate Magistrates' Court on Wednesday.
 
 > 原文出處：[Two charged after girl, 11, dies crossing Channel](https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -98,13 +98,13 @@ Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the gove
 
 
 ---
-## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+## PM to hold cross-party talks on social care ahead of review
 
 *2026-12-09*
 
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
 
-> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[PM to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,13 +178,13 @@ English Heritage will allow couples to book legal civil ceremonies at the site f
 
 
 ---
-## AI warning from doctors as families blame ChatGPT for sons' deaths
+## Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 *2026-12-09*
 
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
 
-> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ Some 14,000 travellers in Japan's airports were affected by the outages linked t
 
 
 ---
+## Raducanu set for Grand Slam return in Australia
+
+*2026-12-09*
+
+Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.
+
+> 原文出處：[Raducanu set for Grand Slam return in Australia](https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## More universities at risk of going bust, report says
 
 *2026-12-09*
@@ -205,16 +215,6 @@ Some 14,000 travellers in Japan's airports were affected by the outages linked t
 The National Audit Office says 44,000 students are at institutions that could fold within a year
 
 > 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham to hold cross-party talks on social care ahead of review
-
-*2026-12-09*
-
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
-
-> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,6 +288,16 @@ Captain Pat Cummins is booed by parts of the Australian crowd in the first Test 
 
 
 ---
+## Denmark midfielder Eriksen retires aged 34
+
+*2026-12-09*
+
+Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
+
+> 原文出處：[Denmark midfielder Eriksen retires aged 34](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Arsenal equaliser v Man City among VAR errors - Premier League panel
 
 *2026-12-09*
@@ -315,16 +325,6 @@ In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotion
 How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
 
 > 原文出處：[The friends who risked a house deposit on radio rights after sandpapergate](https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Raducanu set for Grand Slam return in Australia
-
-*2026-12-09*
-
-Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.
-
-> 原文出處：[Raducanu set for Grand Slam return in Australia](https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

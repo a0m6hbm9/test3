@@ -66,8 +66,6 @@
 
 双方同意保持密切沟通，探索深化巴基斯坦与波兰合作的新机遇，重点涉及能源、关键矿产和炼油厂发展等领域。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
 > 原文出處：[巴基斯坦与波兰同意加强能源和矿产领域的合作](https://chinese.app.com.pk/2026/12/09/35683/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -84,6 +82,8 @@
 
 巴基斯坦与波兰同意加强能源和矿产领域的合作
 
+Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
+
 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
 
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
@@ -93,10 +93,6 @@
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
 > 原文出處：[总统扎尔达里祝贺坦桑尼亚独立日](https://chinese.app.com.pk/2026/12/09/35680/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -123,8 +119,6 @@
 讨论体现了双方将巴基斯坦和中国长期以来的伙伴关系转化为务实合作、探索互利新机遇的共同愿望。
 
 巴方代表团由石油部部长、石油部副部长以及巴基斯坦国家石油公司（PSO）、巴基斯坦阿拉伯炼油有限公司（PARCO）、石油天然气开发有限公司（OGDCL）和政府控股（私人）有限公司（GHPL）的总经理组成。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
 
 > 原文出處：[巴基斯坦与中国探索能源领域合作新途径](https://chinese.app.com.pk/2026/12/09/35677/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
