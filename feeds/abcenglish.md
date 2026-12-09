@@ -1,3 +1,63 @@
+## Rubio rejects talk of State Department exit to prepare presidential run
+
+*2026-12-09*
+
+After the Republicans' brutal defeat in the US midterms, reports have been circulating that the US Secretary of State was mulling a 2028 presidential bid.
+
+> 原文出處：[Rubio rejects talk of State Department exit to prepare presidential run](https://www.abc.net.au/news/2026-12-10/marco-rubio-year-end-press-conference/107482074)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## $9m bailout for Australia's last grower-owned sugar mill
+
+*2026-12-09｜Tayla Larsen*
+
+Isis Central Sugar Mill has secured a three-year loan from the Queensland government to remain operational.
+
+> 原文出處：[$9m bailout for Australia's last grower-owned sugar mill](https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: US Federal Reserve raises rates by a quarter of a percentage point
+
+*2026-12-09*
+
+An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.
+
+> 原文出處：[Breaking: US Federal Reserve raises rates by a quarter of a percentage point](https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Powerful' exhibition challenges victim-blaming attitudes
+
+*2026-12-09*
+
+A South Australian artist is using the experiences of sexual violence victim-survivors to create colourful and gripping artworks to challenge common stereotypes and misconceptions.
+
+> 原文出處：['Powerful' exhibition challenges victim-blaming attitudes](https://www.abc.net.au/news/2026-12-10/sa-exhibition-tackles-myths-around-sexual-violence/107479066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Payouts unclear for fisheries impacted by salmon shutdowns
+
+*2026-12-09｜Adam Holmes*
+
+A compensation package remains a long way off for Tasmanian fisheries impacted by shutdowns caused by the farmed salmon industry's use of the antibiotic florfenicol.
+
+> 原文出處：[Payouts unclear for fisheries impacted by salmon shutdowns](https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How Victoria's class of 2026 prepared for today's VCE results
+
+*2026-12-09｜Sacha Payne*
+
+At age 15, the Taliban forced Raihana Rasooli to leave school. Now living in Melbourne, she is graduating and receiving her ATAR along with thousands of other Victorian students.
+
+> 原文出處：[How Victoria's class of 2026 prepared for today's VCE results](https://www.abc.net.au/news/2026-12-10/vce-2026-exam-student-results-school-students-atar/107476920)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## The 2027 AACTA Award nominations are out: Here's who made the list
 
 *2026-12-09｜Velvet Winter*
@@ -28,23 +88,13 @@ QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-y
 
 
 ---
-## These are the frontline faces of the world's decade-plus forgotten war
+## Millions of borrowers exposed to 'disturbing' debt tactics
 
-*2026-12-09｜Matthew Doran, Hamish Harty, Cherine Yazbeck, Sami Sockol, Jenny Ky, Paul Johnson, and Kate Ainsworth*
+*2026-12-09｜Jessica Irvine*
 
-While other wars in the Middle East seize global attention, the ABC reports from Yemen for the first time in a decade as the Iranian-backed Houthis gain the upper hand.
+Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
 
-> 原文出處：[These are the frontline faces of the world's decade-plus forgotten war](https://www.abc.net.au/news/2026-12-10/yemen-civil-war-caught-between-iran-and-saudi-arabia/107460140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How Melbourne and Sydney could quickly gain an extra 40,000 homes
-
-*2026-12-09｜Rhiannon Stevens*
-
-Research finds rising office vacancies and high residential rents in Melbourne and Sydney could make office-to-home conversions more viable.
-
-> 原文出處：[How Melbourne and Sydney could quickly gain an extra 40,000 homes](https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -58,13 +108,43 @@ Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's
 
 
 ---
-## Companies take your data and you take the risk
+## New allegations of fraud, dodgy work hit home battery scheme
 
-*2026-12-09｜Daniel Ziffer*
+*2026-12-09｜Michael Atkin and Loretta Florance*
 
-The Woolworths data breach shows how people can be exposed to hackers through simple activities like grocery shopping. So why are customers taking on all the risk?
+Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
 
-> 原文出處：[Companies take your data and you take the risk](https://www.abc.net.au/news/2026-12-10/data-harvesting-risks-cyber-attacks-and-security-failures/107479506)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[New allegations of fraud, dodgy work hit home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## These are the frontline faces of the world's decade-plus forgotten war
+
+*2026-12-09｜Matthew Doran, Hamish Harty, Cherine Yazbeck, Sami Sockol, Jenny Ky, Paul Johnson, and Kate Ainsworth*
+
+While other wars in the Middle East seize global attention, the ABC reports from Yemen for the first time in a decade as the Iranian-backed Houthis gain the upper hand.
+
+> 原文出處：[These are the frontline faces of the world's decade-plus forgotten war](https://www.abc.net.au/news/2026-12-10/yemen-civil-war-caught-between-iran-and-saudi-arabia/107460140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Troubling' patterns across Australian schools in new annual report card
+
+*2026-12-09｜Conor Duffy*
+
+A think tank has crunched the numbers on performance in national and international testing and exposed “troubling” performance patterns across Australian schools.
+
+> 原文出處：['Troubling' patterns across Australian schools in new annual report card](https://www.abc.net.au/news/2026-12-10/australia-school-report-card/107480342)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How Melbourne and Sydney could quickly gain an extra 40,000 homes
+
+*2026-12-09｜Rhiannon Stevens*
+
+Research finds rising office vacancies and high residential rents in Melbourne and Sydney could make office-to-home conversions more viable.
+
+> 原文出處：[How Melbourne and Sydney could quickly gain an extra 40,000 homes](https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,33 +158,13 @@ Consumers and cybersecurity experts are questioning whether more can be done to 
 
 
 ---
-## Millions of borrowers exposed to 'disturbing' debt tactics
+## Giving it up to get almost nothing. The data bind that traps us all
 
-*2026-12-09｜Jessica Irvine*
+*2026-12-09｜Daniel Ziffer*
 
-Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
+The Woolworths data breach shows how people can be exposed to hackers through simple activities like grocery shopping. So why are customers taking on all the risk?
 
-> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australian schools 'can do much better' new national report card reveals
-
-*2026-12-09｜Conor Duffy*
-
-A think tank has crunched the numbers on performance in national and international testing and exposed “troubling” performance patterns across Australian schools.
-
-> 原文出處：[Australian schools 'can do much better' new national report card reveals](https://www.abc.net.au/news/2026-12-10/australia-school-report-card/107480342)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New allegations of fraud, dodgy work hit home battery scheme
-
-*2026-12-09｜Michael Atkin and Loretta Florance*
-
-Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
-
-> 原文出處：[New allegations of fraud, dodgy work hit home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Giving it up to get almost nothing. The data bind that traps us all](https://www.abc.net.au/news/2026-12-10/data-harvesting-risks-cyber-attacks-and-security-failures/107479506)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -185,63 +245,3 @@ eSafety has requested documents to ensure social media platforms, including TikT
 Police officers have testified about their investigation into the alleged murder of a Thai teen.
 
 > 原文出處：[Fresh details emerge in Thai teen's alleged murder case](https://www.abc.net.au/news/2026-12-09/no-knife-found-in-simon-carman-murder-trial/107480458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Clayton's vigil just the tonic after Australian cricket's month of drama
-
-*2026-12-09｜Russell Jackson*
-
-After a month of rancour and infighting, Australian cricket can look to the application and guts of debutant Jack Clayton as a throwback to simpler times.
-
-> 原文出處：[Clayton's vigil just the tonic after Australian cricket's month of drama](https://www.abc.net.au/news/2026-12-09/australia-new-zealand-first-test-day-one-analysis-jack-clayton/107481446)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow
-
-*2026-12-09*
-
-Jack Clayton's heart is firmly in his mouth at the start and end of his debut Test century, as the heat takes down New Zealand's fiercest fast bowler. Here are the quick hits from day one of the first Test between Australia and New Zealand in Perth.
-
-> 原文出處：[Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow](https://www.abc.net.au/news/2026-12-09/australia-new-zealand-test-cricket-first-test-day-one-quick-hits/107479214)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Shocking vision of officers being thrown down stairs released by police
-
-*2026-12-09*
-
-Shocking body-worn camera vision is released showing a man's alleged violent assault on two WA police officers, with one knocked out cold and the other being thrown with force.
-
-> 原文出處：[Shocking vision of officers being thrown down stairs released by police](https://www.abc.net.au/news/2026-12-09/fitzroy-crossing-police-vision-shows-alleged-officer-assaults/107481420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former union chief paid more than $250k for 'less than a year's work', royal commission hears
-
-*2026-12-09｜Costa Haritos*
-
-A former CFMEU official has been interrogated at Victoria's royal commission about how he came to be paid more than $250,000 for less than a year's work.
-
-> 原文出處：[Former union chief paid more than $250k for 'less than a year's work', royal commission hears](https://www.abc.net.au/news/2026-12-09/vic-royal-commission-joe-myles-makes-first-appearance/107480716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Canberra's ED presentations surge by more than 10,000 in one year
-
-*2026-12-09｜Jade Toomey*
-
-The ACT's median emergency department wait time jumps slightly from 25 to 28 minutes — 10 minutes longer than the 18-minute national average.
-
-> 原文出處：[Canberra's ED presentations surge by more than 10,000 in one year](https://www.abc.net.au/news/2026-12-09/canberra-emergency-department-presentations-grow/107480838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former police officer speaks on stress of solo policing in the remote NT
-
-*2026-12-09｜Courtney Barrett Peters*
-
-A former NT Police officer has joined the NT Police Association in highlighting the dangers of "one-up policing", following a solo female officer finding herself at risk at a remote NT station.
-
-> 原文出處：[Former police officer speaks on stress of solo policing in the remote NT](https://www.abc.net.au/news/2026-12-09/nt-call-to-end-remote-solo-policing-after-kintore-incident/107476838)｜授權：版權屬澳洲廣播公司（ABC）及公眾

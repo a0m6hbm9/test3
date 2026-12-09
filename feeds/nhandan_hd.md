@@ -344,17 +344,19 @@
 
 
 ---
-## 越共中央总书记、国家主席苏林出席第82次全国公安会议【组图】
+## 社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
 
-*2026-12-07*
+*2026-12-08*
 
-越共中央总书记、国家主席苏林12月7日上午在河内出席第82次全国公安会议。
+应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙共同签署联合声明。](https://cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mOrpU8dvK7tr18nRfbOVzHn/ky2.jpg.avif)
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRo7t4pbIXVFXkt6Na2Kgg0CWYL5YYPz_bRbm-7PaGa0Q/tranthanhman.jpg.webp)
 
-越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署联合声明【组图】
+2026年12月08日星期二 21:52
 
-> 原文出處：[越共中央总书记、国家主席苏林出席第82次全国公安会议【组图】](https://cn.nhandan.vn/article-post163910.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
+
+> 原文出處：[社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展](https://cn.nhandan.vn/article-post163952.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -444,13 +446,15 @@
 
 *2026-12-09*
 
+今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iletwdhkdlgEy3PVnRneZCHkO3i02eaoDnB-9VyY4dbg/912giunhip.jpg.webp)
 
-2026年12月09日星期三 20:55
+2026年12月03日星期四 17:10
 
-从国际游客接待量创新高到保持市场发展势头
+2026年前11个月越南国际游客到访量达2160万人次
 
-今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
+据越南国家旅游局统计，2026年前11个月，越南接待国际游客2160万人次，同比增长12.6%。
 
 > 原文出處：[从国际游客接待量创新高到保持市场发展势头](https://cn.nhandan.vn/article-post164054.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -464,11 +468,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRVd9-uUC4VrVgid4R-w2Rf2G_VwfK9PP4lv4FMRb1Dww/nghean.jpg.webp)
 
-2026年12月09日星期三 20:59
+2026年12月07日星期一 16:28
 
-海外越南人可通过税务部门官网查询暂缓出境信息
+英勇救人之举及感人故事引发国际媒体广泛关注
 
-海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
+一名越南男子不顾危险冲入铁轨，将一名昏迷骑手拉离危险区域，在火车驶来前一秒成功救人。这一画面近日被多家国际通讯社和新闻媒体机构广泛报道，其义举被赞誉为英勇无畏、充满人道主义精神。在国际媒体上引发强烈反响的视频主人公，是岘港市三英乡美山村62岁的申仁先生。
 
 > 原文出處：[500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务](https://cn.nhandan.vn/article-post164050.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -596,11 +600,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp)
 
-2026年12月09日星期三 18:34
+2026年11月27日星期五 16:48
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+超过6000亿越盾投资建设GO! Pleiku购物中心
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
+Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -614,11 +618,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp)
 
-2026年11月21日星期六 22:40
+2026年11月27日星期五 15:52
 
-弘扬APEC价值 共同开创自强、繁荣的新时代
+时评：面对网络上的'救火'言论应保持冷静
 
-越共中央总书记、国家主席苏林偕夫人及越南高级代表团在出席第33次亚太经合组织（APEC）领导人会议周，并接过2027年APEC东道主接力棒。此行给地区各方留下了美好而深刻的印象，彰显了越南正以更加积极主动、负责任的姿态奋发进取，携手开创自强、繁荣的新时代。
+11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -632,11 +636,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp)
 
-2026年12月02日星期三 23:26
+2026年12月09日星期三 23:12
 
-纪念越南与联合国教科文组织建立合作关系50周年
+越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
 
-12月1日晚，在拜订寺国际会议中心，宁平省与越南外交部、越南联合国教科文组织全国委员会及文化体育和旅游部联合举办纪念越南与联合国教科文组织建立合作关系50周年暨在越南启动“文化促进可持续发展国际十年”活动。
+12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -682,9 +686,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,9 +704,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年10月30日星期五 09:01
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】
+
+10月28日，题为“革命情谊：越南同志与广州起义”专题展览在河内开幕。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -732,11 +740,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g/1080.jpg.avif)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -780,13 +786,15 @@
 
 *2026-12-09*
 
+国际足联12月8日公布最新一期会员协会女足代表队年终世界排名。越南 女足队以1585.06分排在世界第19位、亚洲第6位和东南亚首位。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5cllFs6clOfFLfsPy2KSSkW4JZkjC4pCtz8h6MGW6SEw/bong-da-nu.png.webp)
 
-2026年12月09日星期三 10:19
+2026年10月02日星期五 20:50
 
-国际足联女足年终排名出炉 越南女足队名列东南亚首位
+越南队4比2击败巴基斯坦队 名列B组第二位
 
-国际足联12月8日公布最新一期会员协会女足代表队年终世界排名。越南 女足队以1585.06分排在世界第19位、亚洲第6位和东南亚首位。
+2026年国际足联东盟杯足球赛甲级B组第五场比赛10月2日在印度尼西亚首都雅加达格罗拉蓬卡诺体育场（Gelora Bung Karno）进行。越南队迎战巴基斯坦队。
 
 > 原文出處：[国际足联女足年终排名出炉 越南女足队名列东南亚首位](https://cn.nhandan.vn/article-post164013.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -800,9 +808,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ/2-12-anh-fifa.jpg.webp)
 
-2026年12月09日星期三 10:45
+2026年12月10日星期四 01:04
 
-12月8日晚，捷克总理安德烈·巴比什离开胡志明市，圆满结束应越南政府总理黎明兴邀请对越南进行的正式访问。
+越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
+
+在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -876,9 +886,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjBISDVl6PwSDBpcGdghqPz8eoTv0Y75whsSt0MpVYHTg/un-tourism.jpg.webp)
 
-2026年11月23日星期一 22:51
+2026年12月09日星期三 20:58
 
-古巴《波希米亚》（Bohemia）杂志近日刊登了作者玛丽亚·维多利亚·巴尔德斯·罗达（Maria Victoria Valdes Rodda）的文章，高度赞扬了越南始终砥砺前行、不断谋求发展与革新以及凝聚团结力量的精神。
+越南多项倡议在2027年APEC非正式高官会上获广泛支持
+
+12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
 
 > 原文出處：[2026年前9个月全球国际游客人数增长1.3%](https://cn.nhandan.vn/article-post164045.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -908,11 +920,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp)
 
-2026年06月01日星期一 17:02
+2026年12月08日星期二 09:33
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
-
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -926,11 +936,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5/vnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

@@ -28,23 +28,23 @@ The NCSC says the weakness could allow malicious actors to remotely execute code
 
 
 ---
+## Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'
+
+*2026-12-09*
+
+The actor told the BBC it was "beyond my imagination" to be going from Batman to Bond.
+
+> 原文出處：[Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'](https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Diana's 'revenge dress' sells for $5.8m at New York auction
 
 *2026-12-09*
 
-The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.
+The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.
 
 > 原文出處：[Diana's 'revenge dress' sells for $5.8m at New York auction](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch the moment iconic dress sells
-
-*2026-12-09*
-
-The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.
-
-> 原文出處：[Watch the moment iconic dress sells](https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -52,7 +52,7 @@ The strapless evening dress was worn by the princess to a dinner in 1994, hours 
 
 *2026-12-09*
 
-Other personal information including names and dates of birth have been compromised in the incident.
+Other personal information including names and dates of birth was compromised in the incident.
 
 > 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -65,6 +65,16 @@ Other personal information including names and dates of birth have been compromi
 A man and a woman arrested on suspicion of neglect are to be held for longer by police.
 
 > 原文出處：[Boy, 4, found dead in pond named by police](https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison
+
+*2026-12-09*
+
+Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts of sex abuse against two women when they were children
+
+> 原文出處：[Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +108,23 @@ Opponents have accused Merz of a failure of leadership after the AfD won a vote 
 
 
 ---
-## Burnham holds cross-party talks on social care ahead of review
+## Are you one of the millions who will get a £10 Christmas bonus?
 
 *2026-12-09*
 
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
 
-> 原文出處：[Burnham holds cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Are you one of the millions who will get a £10 Christmas bonus?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## One in five women unpaid at recent international tournaments
+
+*2026-12-09*
+
+One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.
+
+> 原文出處：[One in five women unpaid at recent international tournaments](https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,16 +138,6 @@ The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinema
 
 
 ---
-## Are you one of the millions who will get a £10 Christmas bonus?
-
-*2026-12-09*
-
-Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
-
-> 原文出處：[Are you one of the millions who will get a £10 Christmas bonus?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Watch: What's behind the public shutdown in Iran?
 
 *2026-12-09*
@@ -135,16 +145,6 @@ Nearly 19 million people will receive a small amount of free money from the gove
 Millions across Iran are observing an impromptu shutdown over fuel shortages exacerbated by war with the US and Israel and the spread of flu.
 
 > 原文出處：[Watch: What's behind the public shutdown in Iran?](https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means
-
-*2026-12-09*
-
-The Federal Reserve's interest rate decisions affect everything from mortgages to car loans
-
-> 原文出處：[US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means](https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,36 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 
 
 ---
+## Burnham holds cross-party talks on social care ahead of review
+
+*2026-12-09*
+
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+
+> 原文出處：[Burnham holds cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Iranian man denies spying on UK Foreign Office staff
+
+*2026-12-09*
+
+It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
+
+> 原文出處：[Iranian man denies spying on UK Foreign Office staff](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'End of an era' as cooling towers demolished
+
+*2026-12-09*
+
+West Burton A, one of the last coal-fired power stations in the UK, was closed in 2023.
+
+> 原文出處：['End of an era' as cooling towers demolished](https://www.bbc.co.uk/news/articles/ck30g2y4veeeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Iran in public shutdown over flu outbreak and gas shortages
 
 *2026-12-09*
@@ -195,36 +225,6 @@ The remains of a giant elephant have provided a rare glimpse into the lives of s
 Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.
 
 > 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Boy, 14, denied mental health support before committing murder
-
-*2026-12-09*
-
-A review finds bodies do not always work as closely as they should in dealing with violent children.
-
-> 原文出處：[Boy, 14, denied mental health support before committing murder](https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Man arrested after MP's office attacked with hammer
-
-*2026-12-09*
-
-Police were called to Christian Wakeford's office in Radcliffe, Greater Manchester, at 15:00 GMT.
-
-> 原文出處：[Man arrested after MP's office attacked with hammer](https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## I'm awake, says British endurance runner injured in Colombia crash
-
-*2026-12-09*
-
-Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
-
-> 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -315,13 +315,3 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.
 
 > 原文出處：[Fury-Joshua news conference descends into chaos](https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'Built for her' - Brighton showcase £85m women's stadium plans
-
-*2026-12-09*
-
-Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.
-
-> 原文出處：['Built for her' - Brighton showcase £85m women's stadium plans](https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

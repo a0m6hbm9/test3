@@ -18,7 +18,7 @@
 
 與時俱進的應用性轉化，可謂義戰論的核心傳統。 華瑟（Michael Walzer） 的義戰論亦是如此，而理解這一轉化的關鍵，就在萬民法逐漸演化為現代國際法的過程。按照主流國際關係課本的歷史敘事，1648年結束30年戰爭的 《西伐利亞和約》（Peace of Westphalia） ，向來被視為現代主權國家體系形成的起點。早在1555年的 《奧格斯堡和約》（Peace of Augsburg） 中，「教隨君定」（cuius regio, eius religio）便已成為處理宗教歧見所造成的政治衝突之方案，讓各領地自行選擇教派；《西伐利亞和約》則進一步重整了神聖羅馬帝國內部政治與宗教權威的關係，後來也逐漸成為領土內政治權威與外部不干涉原則的象徵性起點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=1)
+![圖片](https://www.twreporter.org/images/20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png)
 
 國際關係教科書向來將這套安排理解為一種以「宗教寬容」為名義的「暫定協議」（modus vivendi，原意為「活命之道」），也經常以羅馬民法中的財產權概念說明近代領土主權逐漸形成的排他性。正如財產所有人原則上有權排除他人介入其所有物，領土政治權威也逐漸被理解為在一定疆界之內享有排他的統治權。土地、統治權與君主之間原本緊密交纏的關係，因而提供了一種理解近代領土主權的重要法律類比；國家之間的互不干涉，也逐漸被理解為彼此尊重各自在領土範圍內的政治權威。
 
@@ -206,7 +206,7 @@
 
 這一點也可以從華瑟對 約翰．彌爾（J. S. Mill） 「社群自決」（communal self-determination）思想的改造看出。華瑟大抵接受彌爾關於政治共同體應當自行爭取並決定其政治命運、外國不應輕率介入的基本主張，但不接受19世紀自由主義與國際法中常見的「文明」與「野蠻」之等級區分，而且將自決原則普遍化為所有政治共同體原則上都應受到尊重的權利。要進一步理解這些延續與改造，仍有必要繼續這一部義戰論傳統的極簡史。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=1)
+![圖片](https://www.twreporter.org/images/20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png)
 
 （本文由衛城出版提供，文章標題與文內小標經《報導者》編輯所改寫）
 
@@ -276,7 +276,7 @@
 
 「我關注的是人，不是地緣政治，也不是政權。」以《我們最幸福》、《吃佛》、《竹林姊妹》等作品聞名的美國記者芭芭拉．德米克（Barbara Demick），始終相信記者必須在場，更相信長篇非虛構敘事是新聞的最高形式：「如果我們成功了，我們就為讀者提供了沉浸在一個完全不同世界的體驗。它擁有小說的美，卻更勝一籌，因為它是真實的。」
 
-![以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213219-0e3e40f193193b22afc8d16080fc4ee8-mobile.jpg&q=1)
+![以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）](https://www.twreporter.org/images/20261204213219-0e3e40f193193b22afc8d16080fc4ee8-mobile.jpg)
 
 當戰爭不再登上新聞頭條、當威權統治成為生活日常，記錄真相的記者們能怎麼突破「同情疲勞」，讓世界持續關心那些身處新聞當中的人們？
 
@@ -300,7 +300,7 @@
 
 當時《MORE》位於曼哈頓中城57街一棟現代建築裡，德米克幾乎一踏進辦公室，就知道：自己來到對的地方、遇到了頻率相同的人們。而她也很快就知道，可以滿足她對各種議題好奇心的記者工作，是最適合她的職業。
 
-![德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213651-b5be4a3c3925d09d3457017a133dd94a-mobile.jpg&q=75)
+![德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）](https://www.twreporter.org/images/20261204213651-b5be4a3c3925d09d3457017a133dd94a-mobile.jpg)
 
 踏進新聞業之初，德米克或許未曾想像過，有一天會因書寫 脫北者 故事的 《我們最幸福》 ，以及描述中國藏人處境的 《吃佛》 ，成為當代非虛構寫作的代表名家，並在台灣擄獲大群讀者。
 
@@ -320,7 +320,7 @@
 
 「我當時並不是很勇敢，不打算讓自己置身在危險之中。」德米克起初對派令有點遲疑，擔心自己會被捲進鄰近的南斯拉夫戰事。她向編輯坦言了這份擔心，並抗拒報導這場戰爭，但編輯卻向她保證：「等妳抵達那裡，戰爭應該早已結束。」
 
-![德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213417-898f82c627fc06ce24030f5c6a20c95d-mobile.jpg&q=1)
+![德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）](https://www.twreporter.org/images/20261204213417-898f82c627fc06ce24030f5c6a20c95d-mobile.jpg)
 
 德米克被派到歐洲這年，建有清真寺、猶太會堂、東正教和天主教教堂的波士尼亞首都 塞拉耶佛（Sarajevo） ，自該年4月起遭到圍困，不僅糧食和電力供應被切斷，一般民眾也遭到無情砲擊。而塞拉耶佛的圍困長達1,425天。
 
@@ -346,7 +346,7 @@
 
 於是，在駐歐的這幾年，最初以報導歐洲經濟再整合過程為目標的德米克，最後卻一篇商業報導都沒有寫，她大部分時間都在報導波士尼亞戰爭。
 
-![塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213131-0fcf5b2267b91c4dfff91287f9d95af8-mobile.jpg&q=75)
+![塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）](https://www.twreporter.org/images/20261204213131-0fcf5b2267b91c4dfff91287f9d95af8-mobile.jpg)
 
 「新聞界有一句名言：『見血的新聞，才登得上頭條。』（When it bleeds, it leads.）戰爭比什麼都更能吸引（報導）關注，但熱潮也消退得極快。」德米克抵達塞拉耶佛時，這座城市已經被圍攻近兩年，受困的居民掙扎著尋找食物、水、暖氣和藥品，不斷躲避狙擊手，並在迫擊砲轟炸下瑟瑟發抖：
 
@@ -370,7 +370,7 @@
 
 德米克認為，當時的記者們或許帶點天真，卻都對這場戰爭有著強烈的情感。日後，她以書寫脫北者的《我們最幸福》和以藏人為題的《吃佛》獲得肯定，在非虛構寫作領域打響名號，雖然這兩部作品也讓她投入不少情感與精力，但塞拉耶佛在她心裡始終有著特別的位置，因為她和自己筆下的人一起經歷了這場戰爭，「就像報導 西班牙內戰 的記者一樣，報導這場戰爭是我們的共同使命，我們深深投入其中。」
 
-![德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213122-d0114a39aab5d37e8aec4e380e8cf417-mobile.jpg&q=75)
+![德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）](https://www.twreporter.org/images/20261204213122-d0114a39aab5d37e8aec4e380e8cf417-mobile.jpg)
 
 洛加維納街系列報導，不僅得到新聞界肯定，也讓不少記者仿效，逐漸成為一種常見的報導方法，德米克自己也持續採用這種「以小見大」（microcosm）的方法採訪寫作：寫北韓時，她選擇 清津市 ；寫藏區時，她選擇 阿壩鎮 ；而現在正在寫的新作品，則鎖定了柏林的某一條街。她選擇持續追蹤同一群人，讓讀者逐漸關心他們，進而勾出同理心。
 
@@ -410,7 +410,7 @@
 
 「普通人有時比知識分子更有智慧。」德米克表示，自己對藏傳佛教的理解，來自一位幾乎沒受過教育的阿壩婦人，但她的說法卻比任何艱深的典籍都對德米克更有幫助；而一位她在中國邊境訪談的北韓煤礦工人，則對她說：
 
-![德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213610-f07c07bf5ee714b56dc18904c32a95e9-mobile.jpg&q=75)
+![德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）](https://www.twreporter.org/images/20261204213610-f07c07bf5ee714b56dc18904c32a95e9-mobile.jpg)
 
 在非民主國家採訪，意味著頂著風險，對受訪者而言如此，對採訪者也是。
 
@@ -450,11 +450,11 @@
 
 對人的好奇，也讓她始終相信記者必須在場。即使在這個資訊碎片化、閱聽眾沒有耐心專注於一個議題與報導的時代，德米克仍堅持記者存在的必要，更相信長篇非虛構敘事是新聞的最高形式：
 
-![藏人為何自焚？從一座城市窺見西藏的劫難與求生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210716165829-d396869d385de9ec492c5647ac9c151f-w400.jpg&q=1)
+![藏人為何自焚？從一座城市窺見西藏的劫難與求生](https://www.twreporter.org/images/20210716165829-d396869d385de9ec492c5647ac9c151f-w400.jpg)
 
 一個沒沒無名的小鎮阿壩，為何成為藏人自焚之都、中共維穩重點？著有《我們最幸福：北韓人民的真實生活》的美國記者潛入採訪，以《吃佛》一書見證藏人橫跨三個世代的創傷。
 
-![《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251008091528-2ca5992dcef1b7498b28bc28dcc35ce8-w400.jpg&q=75)
+![《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？](https://www.twreporter.org/images/20251008091528-2ca5992dcef1b7498b28bc28dcc35ce8-w400.jpg)
 
 就像「熊貓外交」把最上相的國寶送往海外動物園一樣，國際收養也曾是中國拓展軟實力的一種方式。海外家庭收養業務帶來龐大的「捐款」收入，成為中國不少孤兒院的經濟支柱。表面看來似乎是多贏的局面，但這一切終究是違法的⋯⋯
 
@@ -708,7 +708,7 @@
 
 拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
 
-![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://www.twreporter.org/images/logo/logo-header-white.release.svg)
 
 ![阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）](https://www.twreporter.org/images/20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg)
 
@@ -1586,7 +1586,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 「每一案都有故事，『無人來拜』還是會『毋甘』。我是佛教徒，平常就順便幫往生者唸經；如果剛好有法會，我會去寫個牌位，多給往生者一道祝福。既然要做，就要做好一點，視為家中長輩過世，幫他入土為安。畢竟有緣碰到了嘛。」
 
-![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://www.twreporter.org/images/logo/logo-header-white.release.svg)
 
 5年來，「有名無主」案從2020年74件攀升至2025年730件。這些往生者可能經過3天、1個月才被發現，人生最後一哩路，即便有親屬，但卻無人認領遺體。
 
@@ -1682,7 +1682,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 台灣5年有近3,000名已知身分卻無親屬認領的死者。里長、基層公務員說，在目前以血緣優先的法律制度下，亡者即便有朋友、鄰居、同事惦記並想送別最後一程，難上加難；他們遺留下的遺物、遺產，處置起來也充滿矛盾與困難。
 
-![他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg&q=1)
+![他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」](https://www.twreporter.org/images/20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg)
 
 一個人不是到了獨自死亡那一刻，才突然變得孤立。離家、失聯、失去住處，在疾病與貧窮中接連受挫，都可能讓他與親友的距離愈來愈遠。我們試著從遺族與友人的視角了解：兩個獨居猝逝的人，生前遇上哪些維繫關係的難？
 
@@ -2082,7 +2082,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 《報導者》使用3D取景技術，重建小學通學區場景，希望讀者能透過小學生POV，體驗到全台各地通學路上潛藏哪些各種道路工程不足造成的車禍風險？
 
-![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://www.twreporter.org/images/logo/logo-header-white.release.svg)
 
 ![圖片](https://www.twreporter.org/images/20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg)
 
@@ -2198,11 +2198,11 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 2026年6月，他們的分析員也來到台灣，參加由國家智庫「科技、民主與社會研究中心」（DSET）所舉辦的 2026供應鏈韌性戰略國際高峰會 ，了解台灣無人載具產業面上的機會和困境。
 
-![2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.twreporter.org%2Fimages%2F20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg&q=1)
+![2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）](https://www.twreporter.org/images/20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg)
 
 ![2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）](https://www.twreporter.org/images/20261108121602-9a2c422aa7a1682454046e6bf9955438-mobile.jpg)
 
-![2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg&q=75)
+![2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）](https://www.twreporter.org/images/20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg)
 
 《台灣的黑海戰略藍圖》首先分析烏克蘭在黑海成功與失敗的經驗，接著將台海周邊水文海象、解放軍可能的登陸點列出，也針對台灣目前兩個攻擊無人艇的型號 「快奇」（NCSIST Kuai Chi） 與 「奮進魔鬼魚號」（Endeavor Manta） ，跟烏克蘭的 「海寶貝」（Sea Baby） 與 「MAGURA V5」 進行比較。
 
@@ -2220,7 +2220,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 第三，則是敵人的實力。報告提到，俄羅斯基本上沒有發展自己的無人艇。但中國則是世界海軍第二強，解放軍的艦隊，也是特別針對跨海作戰所設計，包括兩棲攻擊艦、船塢登陸船等。此外，解放軍也有可能學習烏克蘭的經驗，使用無人艇作為攻擊。
 
-![2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg&q=75)
+![2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）](https://www.twreporter.org/images/20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg)
 
 根據這些差異，報告提出幾大重點。第一是台灣海峽的惡劣氣候，時常被判定是一項劣勢，但多位烏克蘭第一線的無人艇操作員表示，惡劣氣候反而是無人艇的絕佳掩蔽，能幫助避開敵人的攻擊，也提升中國解放軍登陸的挑戰；第二是無人艇的放置與部署，以及在戰爭情況下，台灣作為孤立的島嶼，如何讓生產線具有轉移與調度的韌性。
 
@@ -2250,7 +2250,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 「因此，這項工作現在就可以開始，」布查茨基説。
 
-![2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg&q=75)
+![2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）](https://www.twreporter.org/images/20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg)
 
 台灣的軍事專家也強調，雖然黑海與台海條件迥異，烏克蘭在黑海的實戰經驗，有幾點仍能給台灣非常重要的啟發。
 
@@ -2266,7 +2266,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 蘇紫雲在看完報告之後向《報導者》表示：「他們把黑海無人船使用成功的經驗，投射到台灣海峽，反映出歐洲、特別是烏克蘭，開始認知到中國跟俄羅斯這種極權國家是真正的威脅。即使烏克蘭可能還會擔心中國持續支援俄羅斯，仍然選擇發布這份報告，展現出民主國家之間共同的安全意志。」
 
-![2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg&q=1)
+![2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）](https://www.twreporter.org/images/20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg)
 
 這份報告的重點，也反映出烏克蘭期待與台灣、亞太盟友有更多的合作。但布查茨基同樣理解，台灣與烏克蘭的關係確實很複雜。
 
@@ -3062,7 +3062,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://www.twreporter.org/images/logo/logo-header-white.release.svg)
 
 ![圖片](https://www.twreporter.org/images/20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg)
 
@@ -3176,7 +3176,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 無止盡且單調的「後室」為何令人不安與害怕？文化研究者詹育杰從英國文化理論家馬克・費雪，談起「後室」如何對應晚期資本主義的空間生產邏輯，以及身在其中的當代人如何陷入無盡的飄移、等待，且喪失對另類可能的想像。
 
-![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://www.twreporter.org/images/logo/logo-header-white.release.svg)
 
 ![2019年5月，一名匿名使用者在4chan的討論板張貼一張色調泛黃、日光燈與米色地毯的空蕩辦公室照片，後來演變成「後室」（The Backrooms）的都市傳說。（照片來源／Bob Mazza／Wiki Commons）](https://www.twreporter.org/images/20261103211029-cb39da08a55ce420d9db12b6d3eb8cbf-mobile.jpg)
 

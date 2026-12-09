@@ -1030,23 +1030,57 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 报道认为，中央情报局此举与禁止将该局及其他情报机构收集的信息转交给美国私营企业的政策相抵触。
 
+![印度南部全力防范尼帕病毒传播](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?width=512&format=webp&quality=80)
+
+![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?width=512&format=webp&quality=80)
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?width=512&format=webp&quality=80)
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+![俄罗斯：“继续袭击乌克兰能源设施”](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?width=512&format=webp&quality=80)
+
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
-土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
-NASA公开其下一代太空望远镜的首批"神奇"图像
-
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
-卡哲尔：力争2027年前建成新的芯片生产基础设施
+![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1356856f649c4aa3fd9ea0/original/3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png?width=512&format=webp&quality=80)
+
+美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b150c597331dc7bbccbb6a8/original/17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG?width=512&format=webp&quality=80)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![加沙地带12个帐篷营地被淹没](https://d341l694dl30ad.cloudfront.net/images/aa/2026/04/18/69e3d0eea8e45814fbaf4d92/original/cc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg?width=512&format=webp&quality=80)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12badebe91838f6fdda10c/original/2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg?width=512&format=webp&quality=80)
+
+美国一半的年轻人和32%的民众将以色列视为敌人
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/11/03/6ae9eaa4cec0cc0fc1e78706/original/3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg?width=512&format=webp&quality=80)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/01/6b0e9f796f649c4aa3fd9011/original/d0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg?width=512&format=webp&quality=80)
+
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/24/69ebab0f1830789b0cd991a8/original/2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg?width=512&format=webp&quality=80)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
+
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://d341l694dl30ad.cloudfront.net/images/cms/2026/09/28/6aba4246ba5734bc36335bf5/original/004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG?width=512&format=webp&quality=80)
+
+阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
+
+![俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/30/69f3231751c6661d706fe14b/original/b6a81145-e46a-4ae2-a8dd-168728da7f8f-1777541911468.jpg?width=512&format=webp&quality=80)
+
+俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁
+
+![沙特遭导弹袭击 4人受伤](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/12/03/6b110ff00db52e6ccb7f7319/original/8eb5a4dc-42cc-4310-91ff-a9f2289602a7-1796280304208.jpg?width=512&format=webp&quality=80)
 
 > 原文出處：[《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://www.trtzhongwen.com/article/48943c8462de)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1244,23 +1278,75 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+![美国国会给以色列一记重击](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?width=512&format=webp&quality=80)
 
-中国就南海局势紧张问题对菲律宾发出严厉警告
+![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/03/6ae94f8ba1f364824caf5b2c/original/118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG?width=512&format=webp&quality=80)
 
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
 
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+![中情局局长称伊朗的石油出口将于12月底停止](https://d341l694dl30ad.cloudfront.net/images/ap/2026/05/14/6a063f34c1036c76a3352934/original/9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg?width=512&format=webp&quality=80)
 
-土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+中情局局长称伊朗的石油出口将于12月底停止
 
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cb959fee9d5514906dc876/original/ddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg?width=512&format=webp&quality=80)
 
-NASA公开其下一代太空望远镜的首批"神奇"图像
+沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
 
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
+![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://d341l694dl30ad.cloudfront.net/images/cms/2026/07/15/6a572e43f326b018019f8553/original/04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG?width=512&format=webp&quality=80)
 
-卡哲尔：力争2027年前建成新的芯片生产基础设施
+泽连斯基表示乌克兰与俄罗斯核设施火灾无关
+
+![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/07/01/6a44e740d3598b9956e9ebaf/original/370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg?width=512&format=webp&quality=80)
+
+英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈
+
+![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?width=512&format=webp&quality=80)
+
+以色列在叙利亚的代理人游戏：安卡拉将如何回应？
+
+![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/02/6b0fdd57929359140e1f84b7/original/4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp?width=512&format=webp&quality=80)
+
+泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”
+
+![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://d341l694dl30ad.cloudfront.net/images/aa/2026/08/26/6a8f60e152231eda9c1c6fb0/original/96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg?width=512&format=webp&quality=80)
+
+联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
+
+![数千人在巴黎示威要求增加教育经费预算](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/26/6b0846063cee95fa80d09683/original/c1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg?width=512&format=webp&quality=80)
+
+![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://d341l694dl30ad.cloudfront.net/images/ap/2026/11/26/6b083c1b3cee95fa80d091ad/original/33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg?width=512&format=webp&quality=80)
+
+阿根廷和巴拉圭领导人就"深化"双边关系达成一致
+
+![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/15/6af9a0c52b4a62392e76a3b4/original/da43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg?width=512&format=webp&quality=80)
+
+北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年
+
+![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/19/6afe9b82d5fa73b50961e574/original/0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg?width=512&format=webp&quality=80)
+
+特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：
+
+![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://d341l694dl30ad.cloudfront.net/images/ap/2026/11/18/6afd94acacf0f04047617507/original/294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg?width=512&format=webp&quality=80)
+
+特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈
+
+![外长菲丹：土耳其的核心作用受到各方赞赏](https://d341l694dl30ad.cloudfront.net/images/aa/2026/11/16/6afb5fd5f182b2e1d0238afd/original/4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg?width=512&format=webp&quality=80)
+
+![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://d341l694dl30ad.cloudfront.net/images/cms/2026/05/16/6a08776ede488d070369835f/original/d01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp?width=512&format=webp&quality=80)
+
+埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业
+
+![德国将向乌克兰提供2亿欧元冬季援助](https://d341l694dl30ad.cloudfront.net/images/aa/2026/09/29/6abbf422981d92d6127f8e56/original/d8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg?width=512&format=webp&quality=80)
+
+![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?width=512&format=webp&quality=80)
+
+利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战
+
+![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://d341l694dl30ad.cloudfront.net/images/cms/2026/11/12/6af5a52b82b670fa7c7ac1bd/original/8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg?width=512&format=webp&quality=80)
+
+欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”
+
+![美国代表在都柏林与泽连斯基举行会谈](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/11/12/6af62620bf73f4a78c8ec47c/original/d0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg?width=512&format=webp&quality=80)
 
 > 原文出處：[英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://www.trtzhongwen.com/article/ea6c6c5e9d60)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
