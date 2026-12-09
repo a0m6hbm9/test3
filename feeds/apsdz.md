@@ -68,15 +68,17 @@
 
 
 ---
-## 陆军上将赛义德·尚格里哈对越南社会主义共和国进行正式访问
+## 期间开展了多项活动，并与越南高级官员举行了会晤
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb390d560a38cd9cd4ac9e71d9849d660.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa3e1661300495fb25e34e73c5112cb74.webp&q=75)
 
-陆军上将赛义德·尚格里哈对越南社会主义共和国进行正式访问
+陆军上将对越南社会主义共和国进行正式访问的第一天
 
-阿尔及尔——据国防部（MDN）一份公报称，陆军上将、国防部长代表兼人民国民军总参谋长赛义德·尚格里哈（Saïd Chanegriha）应越南社会主义共和国副总理兼国防部长潘文江上将（Phan Van Giang）的邀请，对越南社会主义共和国进行正式访问，并将参加2026年越南国际防务展。
+期间开展了多项活动，并与越南高级官员举行了会晤
 
-> 原文出處：[陆军上将赛义德·尚格里哈对越南社会主义共和国进行正式访问](https://www.aps.dz/cn/algerie/actualite-nationale/mxd49syj-陆军上将赛义德-尚格里哈对越南社会主义共和国进行正式访问)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+阿尔及尔——国防部长助理、人民国民军总参谋长陆军上将赛义德·尚格里哈 （Saïd Chanegriha）对越南社会主义共和国进行正式访问的第一天，开展了多项活动，并与越南高级官员举行了会晤，旨在探讨加强两国双边军事合作的途径。阿尔及利亚国防部周二发布的公报对此作出了说明。
+
+> 原文出處：[期间开展了多项活动，并与越南高级官员举行了会晤](https://www.aps.dz/cn/algerie/actualite-nationale/mxfwo0tn-期间开展了多项活动-并与越南高级官员举行了会晤)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
@@ -92,24 +94,24 @@
 
 
 ---
-## 布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
+## 布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcb012b2045614da75d4267a98939747b.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fae933c42f1e1801edb926b91bc3cff55.webp&q=75)
 
-布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
+布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会
 
-阿尔及尔——据阿尔及利亚国民议会发布的一份声明称，国民议会议长哈利达·布菲代什（Khalida Boufedeche）将出席非洲议会议长会议（COSPAL）第四届大会。会议于周二在利比里亚首都蒙罗维亚开幕。
+阿尔及尔——阿尔及利亚国民议会主席哈莉达·布夫德什（Khalida Boufedeche）于周二晚间启程，开始对利比里亚共和国进行访问。访问期间，她将出席非洲议会议长及立法机构主席会议（CoSPAL）第四届大会。据议会下议院发布的公报称。
 
-> 原文出處：[布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会](https://www.aps.dz/cn/algerie/actualite-nationale/mxem2avj-布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[布夫德什女士访问利比里亚，参加第四届非洲议会主权联盟大会](https://www.aps.dz/cn/algerie/actualite-nationale/mxfvg6p3-布夫德什女士访问利比里亚-参加第四届非洲议会主权联盟大会)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
-## 阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长
+## 探讨建立阿尔及利亚与尼日尔禁毒合作机制的途径
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F89d162f0a3330d2c1e631c8d29c500cb.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F7af424dc05efab6d29afa5f6d1010431.webp&q=75)
 
-阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长
+探讨建立阿尔及利亚与尼日尔禁毒合作机制的途径
 
-阿尔及尔——据阿尔及利亚外交部发布的一份公报，国务部长、外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）先生周一在约旦首都安曼，会见了印度尼西亚共和国外交部副部长阿里夫·哈瓦斯·奥格罗塞诺（Arif Havas Oegroseno）先生。此次会晤是在阿塔夫代表共和国总统阿卜杜勒-马吉德·特本（Abdelmadjid Tebboune）出席“在战争时期维护人性”高级别国际会议期间举行的。
+阿尔及尔——阿尔及利亚国家禁毒与戒毒办公室（ONLCDT）周二发布公报称，该办公室主任塔里克·库尔（Tarek Kour）当天在阿尔及尔会见了由尼日尔共和国内政、公共安全与领土管理部副秘书长率领的官方代表团，双方共同探讨了在打击非法毒品贩运领域建立阿尔及利亚与尼日尔合作机制的具体途径。
 
-> 原文出處：[阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长](https://www.aps.dz/cn/algerie/actualite-nationale/mxdk2nye-阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[探讨建立阿尔及利亚与尼日尔禁毒合作机制的途径](https://www.aps.dz/cn/algerie/actualite-nationale/mxf1opw6-探讨建立阿尔及利亚与尼日尔禁毒合作机制的途径)｜授權：版權屬阿爾及利亞新聞社（APS）所有

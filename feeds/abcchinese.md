@@ -1,3 +1,83 @@
+## 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
+
+*2026-12-09*
+
+沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳大利亚经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
+
+![A man with glasses, black hair, a dark blue jacket and tie, and a light blue shirt.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc3d483b557f5d808553356f2ac28f93e&q=75)
+
+沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 ( LinkedIn: Yixin Shen )
+
+据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为“Fernando”。
+
+这名40岁的悉尼男子昨天（12月8日）被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
+
+一个以“Fernando Shen”为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
+
+以下是公开记录中有关沈易欣的资料。他目前被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。
+
+澳大利亚广播公司（ABC）了解到，沈易欣出生于中国，后来以国际学生身份来到澳大利亚学习会计。
+
+商业记录显示，2014年至2015年期间，沈易欣曾担任一家澳大利亚公司——上海建工集团有限公司（Shanghai Construction Group Pty Ltd）的总监和秘书。
+
+这家澳大利亚公司的名称与中国国有建筑企业上海建工集团完全相同。后者在澳大利亚也设有业务。
+
+2019年，一篇刊登在微信公众号上的采访称，沈易欣是FCS集团的创办人。称该集团已经为数十名投资移民提供移民、财务和税务咨询服务。
+
+在采访中，沈易欣谈到了人们移民的原因，并就如何满足澳大利亚188C重大投资移民签证的申请条件提供建议。该签证类别要求申请人在澳大利亚至少投资500万澳元，目前已关闭。
+
+商业登记资料还显示，沈易欣于2013年至2022年期间担任悉尼公司FCS Business Service Pty Ltd的董事。
+
+一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为“Fernando”。
+
+![A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F58d6301b68f1c80cac95f9363c00eeab&q=75)
+
+“Fernando Shen”的领英页面头像是一张与澳大利亚前总理阿博特合影。 ( LinkedIn: Fernando Shen )
+
+“Fernando Shen”的领英个人页面头像是他和澳大利亚前总理阿博特的合影。阿博特向ABC表示，他对沈易欣“毫无印象”，也“不认识”此人。
+
+阿博特说：“公众人物每天都会被人拦下来要求自拍十几次。我通常也很乐意与公众合影，但之后这张照片会被怎样使用，我实在无法负责。”
+
+沈易欣还被列为WMOA Fund Management Pty Ltd的创办人。该公司于2017年成立。
+
+根据公司网站介绍，WMOA澳亚集团是一家财富管理公司，在悉尼、新加坡和上海设有办公室。
+
+网站称，该公司主要服务中国超高净值家族和企业家。
+
+公司表示，其业务包括协助这些客户“进入澳大利亚和新加坡，及海外资金投资中国”。
+
+该公司的中文网站介绍，沈易欣是在澳大利亚、新西兰和新加坡均获得认可的特许会计师。
+
+网站还称，他经手的房地产交易总额超过40亿澳元。
+
+该公司的英文网站则没有刊登有关沈易欣的任何介绍。
+
+澳大利亚联邦警察（AFP）指称，沈易欣曾“主动联系”中国国家安全部，协助其收集情报。
+
+澳大利亚联邦警察副局长希尔达·西雷克（Hilda Sirec）表示，在澳大利亚安全情报组织（ASIO）展开调查后，警方于2025年8月启动了相关调查。
+
+她说，沈易欣涉嫌“利用公开来源的信息，收集并提供有关支持香港民主活动人士、宗教界高级领袖、澳大利亚要职人员及其他政府官员的详细资料”。
+
+警方还指称，沈易欣曾雇用一名私人调查员，收集一名澳大利亚居民的个人信息，此人是知名的支持香港民主的活动人士。
+
+ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、公务员、一名佛教领袖，以及澳大利亚和新西兰多名高级公职人员。
+
+当被问及这些指控时，中国外交部发言人毛宁表示，她“不了解”有关情况。
+
+但是ABC在外交部每日例行记者会举行前数小时就已向中国外交部提出相关问题。
+
+西雷克表示，沈易欣可能是单独行动，而非某个更大间谍网络的一部分。
+
+周三，沈易欣的案件在法庭上简短提及，但他本人并未出庭。
+
+代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
+
+案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
+
+> 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.abc.net.au/chinese/2026-12-09/shen-yixin-alleged-spy-for-china/107478556)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## 美中科技战扩展至人形机器人领域 中国企业主导全球市场
 
 *2026-12-07*
@@ -2928,9 +3008,27 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Federal government will put pressure on states to rein in spending, says leading economist
+Another oil shock could see RBA hike interest rates again, says Westpac's Luci Ellis
 
 Business, Economics and Finance
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff658e19b57828e361c87bc9c9bb42fc2&q=75)
+
+Has Video Duration: 3 minutes 37 seconds .
+
+Tuesday Finance with David Chau
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 37 seconds .
+
+Emergency services at the Hawkesbury Heights crash scene
+
+![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
+
+Has Video Duration: 23 seconds .
+
+Federal government will put pressure on states to rein in spending, says leading economist
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ea6be84ada9abb08f3f044bc8ddeaac&q=75)
 
@@ -2944,29 +3042,7 @@ Has Video Duration: 4 minutes 30 seconds .
 
 Monday Finance with David Chau
 
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
 Has Video Duration: 1 minute 43 seconds .
-
-How much further could the Australian dollar fall?
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fea270439851e3b931262b27c6c29c33d&q=75)
-
-Has Video Duration: 2 minutes 56 seconds .
-
-16 victims of Bondi terror attack remembered
-
-![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
-
-Has Video Duration: 4 minutes 51 seconds .
-
-Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood.
-
-Fishing and Aquaculture Industry
-
-![Becca Mills smiles as she hold up a bowl of trepang stew in her kitchen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4c6f082451e47d40018e9f59dbeba774&q=75)
-
-Has Video Duration: 3 minutes 42 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3544,9 +3620,27 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Federal government will put pressure on states to rein in spending, says leading economist
+Another oil shock could see RBA hike interest rates again, says Westpac's Luci Ellis
 
 Business, Economics and Finance
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff658e19b57828e361c87bc9c9bb42fc2&q=75)
+
+Has Video Duration: 3 minutes 37 seconds .
+
+Tuesday Finance with David Chau
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 37 seconds .
+
+Emergency services at the Hawkesbury Heights crash scene
+
+![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
+
+Has Video Duration: 23 seconds .
+
+Federal government will put pressure on states to rein in spending, says leading economist
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ea6be84ada9abb08f3f044bc8ddeaac&q=75)
 
@@ -3560,29 +3654,7 @@ Has Video Duration: 4 minutes 30 seconds .
 
 Monday Finance with David Chau
 
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
 Has Video Duration: 1 minute 43 seconds .
-
-How much further could the Australian dollar fall?
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fea270439851e3b931262b27c6c29c33d&q=75)
-
-Has Video Duration: 2 minutes 56 seconds .
-
-16 victims of Bondi terror attack remembered
-
-![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
-
-Has Video Duration: 4 minutes 51 seconds .
-
-Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood.
-
-Fishing and Aquaculture Industry
-
-![Becca Mills smiles as she hold up a bowl of trepang stew in her kitchen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4c6f082451e47d40018e9f59dbeba774&q=75)
-
-Has Video Duration: 3 minutes 42 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5280,7 +5352,13 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-AOC announces Senate bid
+Tas fishers alarmed by salmon antibiotic permit
+
+![lobsters on board a grey metal boat and in nets being measured and tagged](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c91f6ff0c8028e1474688b33302ff2b&q=75)
+
+Has Audio Duration: 4 minutes 23 seconds .
+
+Ocasio-Cortez announces Senate bid
 
 ![Photo shows woman with dark hair and big smile with hand in the air.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95b41342eccb07e2009c486244944272&q=75)
 
@@ -5292,7 +5370,7 @@ Vic Royal Commission gets new powers
 
 Has Audio Duration: 4 minutes 30 seconds .
 
-Witnesses give evidence in Simon Carman trial
+Simon Carman trial continues in Thailand
 
 ![A middle aged man with a solemn expression stars at the camera through thick bars and wire mesh.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee20327ab91362054e44ac56b9e88fd9&q=75)
 
@@ -5309,12 +5387,6 @@ Federal Government reassures Australians after cyber breaches
 ![Tony Burke standing in front of his office](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F60a3097b04c7029a0399d7a5600afd8f&q=75)
 
 Has Audio Duration: 6 minutes 2 seconds .
-
-Female rail workers demand safe toilets
-
-![people on platform with trains](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ec355bd647bd4f123d7cba606a8d088&q=75)
-
-Has Audio Duration: 3 minutes 19 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -10227,141 +10299,3 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 莫斯科州州长安德烈·沃罗比约夫表示，一架无人机击中了茹科夫斯基镇的一栋住宅楼。他还说，其他地区的建筑物也因无人机残骸坠落受损，造成17人受伤，其中包括两名儿童。
 
 > 原文出處：[头条：美伊谅解备忘录细节公开 部分共和党人猛烈抨击特朗普](https://www.abc.net.au/chinese/2026-06-19/republicans-slammed-mou-signed-with-iran/106817424)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 头条：美伊正式签署谅解备忘录 结束战争并重开霍尔木兹海峡
-
-*2026-06-18*
-
-协议规定，霍尔木兹海峡在60天内免收通行费，但未排除此后征收通行费的可能性。协议还包含一项3000亿美元（约合4240亿澳元）的伊朗重建基金，但美方官员表示，这并不意味着美国将直接提供资金。协议重申了伊朗不采购或研发核武器的承诺。
-
-![Several ships in an ocean, as seen from a coastline](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faa909cdaa7693a66f7595515e65efc90&q=75)
-
-据报伊朗计划在60天停火期结束后开始对过境霍尔木兹海峡的船只征收费用。 ( Reuters/Stringer )
-
-每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是6月18日，星期四。
-
-![Donald Trump, wearing a suit, talks and gestures with his hand.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6463490666e54338bc1434f7ebfec11&q=75)
-
-特朗普警告伊朗，若协议破裂，美国将准备恢复军事行动。 ( Reuters: Evan Vucci )
-
-美国和伊朗总统已正式签署一份旨在结束两国战争、重开霍尔木兹海峡的谅解备忘录。
-
-该协议原定于周五在瑞士举行正式签署仪式，但白宫和伊朗官方媒体确认，签署已提前完成。
-
-今天早些时候，一名美国高级官员在包括澳大利亚广播公司（ABC）记者在内的媒体电话简报会上，宣读了这份14点协议的全文。
-
-协议规定，霍尔木兹海峡在60天内免收通行费，但未排除此后征收通行费的可能性。不过，一名美国高级官员对此表示不会发生。
-
-协议还包含一项3000亿美元（约合4240亿澳元）的伊朗重建基金，但美方官员表示，这并不意味着美国将直接提供资金。
-
-协议重申了伊朗不采购或研发核武器的承诺，但将核计划相关的核心问题留待最终谈判解决。
-
-在外界对协议内容的猜测和消息泄露持续发酵数日后，白宫公布了协议条款。就在公布前片刻，特朗普总统在出席G7峰会的法国举行新闻发布会，驳斥了外界对协议的批评。
-
-美国高级官员在电话简报会上宣读的谅解备忘录文本，与此前的报道大致吻合，但在若干最具争议的问题上有所细化，例如伊朗浓缩铀库存的处置方式，以及黎巴嫩停火安排。
-
-协议此前预定于周五在瑞士举行正式签署仪式，但特朗普此前已开始就是否按时签署含糊其词，甚至调侃自己仍在考虑是否留在欧洲亲自出席签署仪式。
-
-有记者问他，此前决定派副总统万斯（JD Vance）出席，是否是为了在协议生变时为自己留有余地。
-
-“这样一来，如果成了，功劳算我的；如果没成，我就把责任推给JD，”特朗普回答说。
-
-特朗普还表示，以色列已看到了协议副本。以色列媒体此前报道称其要求获得协议内容的请求遭拒，内塔尼亚胡总理也在本周早些时候的新闻发布会上表示，他并不知晓协议的全部条款。
-
-![Smoke billowing from buildings on a hill](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa20dbb8279a679b48de08e32980e2d98&q=75)
-
-白宫公布的文本称，美国、伊朗及其盟友必须确保“黎巴嫩的领土完整与主权”。 ( Reuters: Stringer )
-
-白宫公布的文本对黎巴嫩局势作出了更为具体的表述。
-
-数日前泄露的协议第一段内容规定，在所有战线、包括黎巴嫩“立即、永久”停火——这是伊朗数月来一直坚持的诉求，背后是其对代理人真主党的支持。
-
-以色列对此深感不满，担心被迫向自3月初起炮击以色列北部社区的真主党妥协。
-
-近日，争议又蔓延至以色列在黎巴嫩被占领土上的驻军问题。
-
-内塔尼亚胡坚持，以军将在必要时间内继续驻扎于黎巴嫩南部，维持其在以色列北部边境线外设立“缓冲区”或“安全地带”的政策。伊朗随即作出回应，外长阿拉格奇表示，德黑兰要求以军撤离。
-
-白宫公布的文本称，美国、伊朗及其盟友必须确保“黎巴嫩的领土完整与主权”，此表述似乎直接针对以色列持续占领的问题。
-
-与此同时，以色列与真主党之间的战斗仍在继续，以色列持续发动空袭，真主党则发射装有爆炸物的无人机攻击以色列士兵，造成五人受伤。
-
-![Women in traditional Islamic attire waving a yellow Hezbollah flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F81ac96d2d523f80ac42234b5a92e25be&q=75)
-
-协议重申了伊朗不采购或研发核武器的承诺。 ( ABC News: Daniel Pannett )
-
-围绕伊朗浓缩铀库存——特朗普将其称为“核尘埃（nuclear dust）”——的处置问题，各方争议持续。
-
-协议文本中一项显见的新增内容是，库存铀必须进行“降浓”处理，即通过与贫化铀或低品位铀混合来稀释其浓度，使其不再具备制造核武器的潜力。
-
-降浓处理的时间表及库存铀的长期保管方式，将在60天停火及谈判期间与其他议题一并讨论。目前，协议文本尚未要求将相关材料运出伊朗境外。
-
-近日，伊朗官方媒体报道称，德黑兰计划在60天停火期结束后开始对过境霍尔木兹海峡的船只征收费用，这与特朗普一再坚持该航道必须“免收通行费”重开的立场相悖。
-
-新公布的文本写明“仅在60天内免收通行费”，似乎印证了上述说法，与美国始终坚持海峡必须恢复战前安排的立场存在落差。
-
-文本还要求伊朗就海峡的长期管理问题与阿曼及其他波斯湾国家进行磋商。白宫将这部分内容列为协议的重要成果之一。
-
-此前泄露的协议版本明确表示，伊朗导弹计划及其对地区各武装团体——黎巴嫩真主党、加沙哈马斯、也门胡塞武装等——的支持问题，将不在此次协议的讨论范围之内。这一措辞在白宫公布的最终文本中已不复存在。不过，特朗普在此前的新闻发布会上暗示，这些问题仍未被纳入谈判议程。
-
-协议其余部分的实质内容大致未变，而60天的时间框架对于解决若干更为棘手的问题而言，仍然相当紧迫。
-
-协议仍包含为伊朗重建提供3000亿美元资金的承诺，具体细节将在60天谈判期内敲定。特朗普大多时候都不愿谈及这一承诺的细节，坚称美国不会向伊朗注资，但表示无法阻止其他方“投资”该基金。
-
-他还就向德黑兰提供美国资金与解冻伊朗被扣押资产作出区分，称后者本属于伊朗政府，只是遭到没收。
-
-![大多数年龄组的受访对象都认为澳大利亚是世界上最适合居住的国家，但年轻人对此不是很确定。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F146063cc3d1d56526a2a7f2975d1749b&q=75)
-
-近期澳大利亚各政党就移民问题展开激烈争论。 ( ABC News: James Oaten )
-
-澳大利亚统计局（ABS）将于今日（6月18日）发布截至6月的过去12个月移民数据，这是年度人口统计的一部分。
-
-近期各大政党就应削减多少移民人数展开激烈争论，有关多元文化政策的共识也逐渐出现分歧，此时的确切移民数字就格外引人关注。
-
-自由党和一国党批评工党此前低估了净海外移民人数，而政府在5月公布的 联邦预算 中已将预测移民人数上调了5.5万人。
-
-政府此前预计年度移民人数为24万，如今认为在过去一年中，进入澳大利亚的外国人数将接近30万。
-
-这一数字与2024/25年度的30.6万人几乎持平，但明显低于2022年和2023年的高峰期。当时疫情后的反弹使净移民人数飙升至创纪录的53.8万人。
-
-一国党领袖宝琳·汉森（Pauline Hanson）昨天在全国新闻记者俱乐部首次发表的演讲中表示，对多元文化的执着以及大量海外移民已构成“国家危机”。
-
-她说：“澳大利亚人是否觉得这个国家正在失去其身份和价值观？我们都知道答案。”
-
-“在失败的多元文化政策下，所有文化都被视为与我们的文化同等。反对[多元文化]这一点难道是种族主义吗？这只是常识。”
-
-一国党主张将签证上限设为13万人，远低于政府长期预测的每年22.5万人的水平。
-
-联邦反对党自由-国家党联盟提出将移民政策与住房建成数量挂钩。反对党领袖安格斯·泰勒（Angus Taylor）表示，这一举措可能使移民规模至少减少70%。
-
-与此同时，统计局5月发布的 另一组数据 显示，认为“由不同文化构成的社会很好”的澳大利亚人比例从85%下降至75%。
-
-研究社会凝聚力的斯坎伦基金会研究所（Scanlon Foundation Research Institute）首席执行官安西娅·汉考克斯（Anthea Hancocks）表示，这一下降令人担忧，但多元化仍然得到社会的广泛支持。
-
-“澳大利亚依然拥有非常强大的中间基础，因此仍有75%的人持支持态度。”
-
-她还指出，将经济困难和激进主义问题归咎于移民，会分散人们对如何改进制度这一重要议题的关注。
-
-汉考克斯表示，“在移民问题上，确实需要一种非党派的处理方式”，“移民是澳大利亚繁荣中极其重要的一部分”。
-
-![澳大利亚是世界领先的锂生产国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff57f4971fc7bd94f08d3e6068c702e84&q=50)
-
-在稀土和磁体加工领域，中国控制着全球90%的产量。 ( ABC News: Rachel Pupazzoni )
-
-七国集团领导人周三达成一致，将加强协调以减少各国对中国关键矿产的依赖，包括协调储备计划，并启动一个新平台以扩大国际能源署的作用。
-
-西方国家正竞相实现国防、科技和可再生能源关键金属供应多元化，并减少对中国的依赖。去年，北京对永磁体出口的限制扰乱了相关行业，暴露了相关行业对单一来源的依赖，震动全球市场。
-
-尽管没有点名中国，但七国集团领导人表示，他们的目标是到2030年将对七国集团及其伙伴国以外的任何单一供应商在稀土和永磁体方面的依赖度降低到60%以下，并“尽快”实现50%的最终目标。
-
-“我们致力于建立协调一致、可互操作的机制…这将首先从锂和镍这两种关键矿产作为试点，并力求避免损害竞争力或造成过高的成本负担，”七国集团领导人在一份联合声明中表示。
-
-这些机制之后将扩展到每年检测五种新的矿物，重点是稀土元素。
-
-七国集团还承诺增加工业和公共部门的关键矿产国内储备。
-
-但分析人士表示，60%的目标将极具挑战性，尤其是在稀土和磁体加工领域，中国控制着全球90%的产量。
-
-> 原文出處：[头条：美伊正式签署谅解备忘录 结束战争并重开霍尔木兹海峡](https://www.abc.net.au/chinese/2026-06-18/us-iran-ceasefire-deal-new-detail-revealed-urainium-and-lebanon/106812326)｜授權：版權屬澳洲廣播公司（ABC）及公眾

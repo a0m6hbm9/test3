@@ -1,8 +1,58 @@
+## Meta loses appeal against EU's ban on targeted advertising
+
+*2026-12-09*
+
+The European Union's second-highest court rejected Meta's challenge to the bloc's limits on targeted advertising. The judges cited the scale and intrusive nature of the data processing affecting millions of users.
+
+> 原文出處：[Meta loses appeal against EU's ban on targeted advertising](https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## G20 summit: Can it overcome growing geopolitical divisions?
+
+*2026-12-09*
+
+As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?
+
+> 原文出處：[G20 summit: Can it overcome growing geopolitical divisions?](https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Iran shuts down public facilities over fuel shortages, flu outbreak
+
+*2026-12-09*
+
+Iranians are facing an unexpected shutdown after authorities announced a public holiday to conserve energy and prevent the spread of the flu.
+
+> 原文出處：[Iran shuts down public facilities over fuel shortages, flu outbreak](https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Far-right AfD threatens to cut funding for 'modern-thinking' culture
+
+*2026-12-09*
+
+The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.
+
+> 原文出處：[Far-right AfD threatens to cut funding for 'modern-thinking' culture](https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Deadly attacks against journalists declined in 2026 — RSF report shows
+
+*2026-12-09*
+
+A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.
+
+> 原文出處：[Deadly attacks against journalists declined in 2026 — RSF report shows](https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Germany: Merz faces questions after Ulrich Siegmund's victory
 
 *2026-12-09*
 
-Chancellor Friedrich Merz is set to address questions from lawmakers as AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
+Chancellor Friedrich Merz is set to address questions from lawmakers as the AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
 
 > 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -68,13 +118,13 @@ A Russian social media channel has leaked documents on Senegal's military cooper
 
 
 ---
-## Is the North Korea-Russia alliance on the rocks?
+## Is the Russia-North Korea alliance on the rocks?
 
 *2026-12-08*
 
-Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.
+Reports of a complete rift between Russia and North Korea may be overblown, but changes on the battlefield in Ukraine mean the alliance may hold less appeal.
 
-> 原文出處：[Is the North Korea-Russia alliance on the rocks?](https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Is the Russia-North Korea alliance on the rocks?](https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -98,13 +148,13 @@ Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is
 
 
 ---
-## AfD in power: What their rule will mean for Saxony-Anhalt
+## AfD in charge: What will change in Saxony-Anhalt?
 
 *2026-12-08*
 
-The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. What do they want to change?
+The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.
 
-> 原文出處：[AfD in power: What their rule will mean for Saxony-Anhalt](https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[AfD in charge: What will change in Saxony-Anhalt?](https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -162,7 +212,7 @@ In the second round of voting, Ulrich Siegmund became Germany's first far-right 
 
 *2026-12-08*
 
-From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.
+Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state. Here's how he got there.
 
 > 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -175,16 +225,6 @@ From salesman to state premier: Ulrich Siegmund has become the first Alternative
 Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
 
 > 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Australian police charge accountant with spying for China
-
-*2026-12-08*
-
-A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.
-
-> 原文出處：[Australian police charge accountant with spying for China](https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -888,16 +928,6 @@ A German businessman is accused of supplying equipment to smugglers organizing m
 
 
 ---
-## Divisions deepen between EU member states after tense budget summit
-
-*2026-11-27*
-
-An EU leaders summit on the bloc's seven-year budget fell apart amid divisions over how to fund Ukraine. The budget proposal also includes a 3% tax on US tech companies, in a bid for the EU to generate additional funds.
-
-> 原文出處：[Divisions deepen between EU member states after tense budget summit](https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors
 
 *2026-11-27*
@@ -958,26 +988,6 @@ In a landmark ruling, judges in Cologne found the Catholic Church responsible fo
 
 
 ---
-## Trial of Berlin woman accused of spying for Russia begins after delay
-
-*2026-11-26*
-
-Despite delays due to health issues, the trial of the Berlin woman accused of spying for Russia has begun. Prosecutors say the defendant used her military contacts to provide information on German defense and Ukraine.
-
-> 原文出處：[Trial of Berlin woman accused of spying for Russia begins after delay](https://www.dw.com/en/trial-of-berlin-woman-accused-of-spying-for-russia-begins-after-delay/a-80057677?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## On farewell trip, Steinmeier calls for more investment in Africa
-
-*2026-11-26*
-
-Cote d'Ivoire, Ghana, Kenya: On his last trip to Africa, outgoing German President Frank-Walter Steinmeier called on companies at home to be bolder and seize opportunities in Africa.
-
-> 原文出處：[On farewell trip, Steinmeier calls for more investment in Africa](https://www.dw.com/en/on-farewell-trip-steinmeier-calls-for-more-investment-in-africa/a-80067717?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Freigang banned — Germany star to miss 2027 World Cup
 
 *2026-11-26*
@@ -985,13 +995,3 @@ Cote d'Ivoire, Ghana, Kenya: On his last trip to Africa, outgoing German Preside
 Germany forward Laura Freigang has been suspended until October 2027 after missing three doping tests, ruling her out of next year's Women's World Cup in Brazil. Freigang has denied any intention to evade controls.
 
 > 原文出處：[Freigang banned — Germany star to miss 2027 World Cup](https://www.dw.com/en/freigang-banned-germany-star-to-miss-2027-world-cup/a-80063930?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## FIFA says a cyberattack against it targeted a 'limited set of personal and business information'
-
-*2026-11-26*
-
-World football's governing body says the cyberattack targeted personal and business information. They struck at a sensitive time for the under-fire organization and its president, Gianni Infantino.
-
-> 原文出處：[FIFA says a cyberattack against it targeted a 'limited set of personal and business information'](https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

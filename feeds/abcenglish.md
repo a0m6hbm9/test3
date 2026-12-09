@@ -1,3 +1,83 @@
+## Military joins search for escaped tiger that has closed Indian villages
+
+*2026-12-09*
+
+The 12-year-old male tiger, which has previously killed two people, escaped from a wildlife rescue centre.
+
+> 原文出處：[Military joins search for escaped tiger that has closed Indian villages](https://www.abc.net.au/news/2026-12-09/tiger-at-large-in-indian-city-forest/107481790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## TikTok issued first failure to comply fine under social media crackdown
+
+*2026-12-09｜Ewa Staszewska*
+
+eSafety has requested documents to ensure social media platforms, including TikTok, are complying with Australia's under-16s social media restrictions.
+
+> 原文出處：[TikTok issued first failure to comply fine under social media crackdown](https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Fresh details emerge in Thai teen's alleged murder case
+
+*2026-12-09｜Karishma Vyas and Supattra Vimonsuknopparat*
+
+Police officers have testified about their investigation into the alleged murder of a Thai teen.
+
+> 原文出處：[Fresh details emerge in Thai teen's alleged murder case](https://www.abc.net.au/news/2026-12-09/no-knife-found-in-simon-carman-murder-trial/107480458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Clayton's vigil just the tonic after Australian cricket's month of drama
+
+*2026-12-09｜Russell Jackson*
+
+After a month of rancour and infighting, Australian cricket can look to the application and guts of debutant Jack Clayton as a throwback to simpler times.
+
+> 原文出處：[Clayton's vigil just the tonic after Australian cricket's month of drama](https://www.abc.net.au/news/2026-12-09/australia-new-zealand-first-test-day-one-analysis-jack-clayton/107481446)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow
+
+*2026-12-09*
+
+Jack Clayton's heart is firmly in his mouth at the start and end of his debut Test century, as the heat takes down New Zealand's fiercest fast bowler. Here are the quick hits from day one of the first Test between Australia and New Zealand in Perth.
+
+> 原文出處：[Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow](https://www.abc.net.au/news/2026-12-09/australia-new-zealand-test-cricket-first-test-day-one-quick-hits/107479214)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Shocking vision of officers being thrown down stairs released by police
+
+*2026-12-09*
+
+Shocking body-worn camera vision is released showing a man's alleged violent assault on two WA police officers, with one knocked out cold and the other being thrown with force.
+
+> 原文出處：[Shocking vision of officers being thrown down stairs released by police](https://www.abc.net.au/news/2026-12-09/fitzroy-crossing-police-vision-shows-alleged-officer-assaults/107481420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former union chief paid more than $250k for 'less than a year's work', royal commission hears
+
+*2026-12-09｜Costa Haritos*
+
+A former CFMEU official has been interrogated at Victoria's royal commission about how he came to be paid more than $250,000 for less than a year's work.
+
+> 原文出處：[Former union chief paid more than $250k for 'less than a year's work', royal commission hears](https://www.abc.net.au/news/2026-12-09/vic-royal-commission-joe-myles-makes-first-appearance/107480716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Canberra's ED presentations surge by more than 10,000 in one year
+
+*2026-12-09｜Jade Toomey*
+
+The ACT's median emergency department wait time jumps slightly from 25 to 28 minutes — 10 minutes longer than the 18-minute national average.
+
+> 原文出處：[Canberra's ED presentations surge by more than 10,000 in one year](https://www.abc.net.au/news/2026-12-09/canberra-emergency-department-presentations-grow/107480838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Former police officer speaks on stress of solo policing in the remote NT
 
 *2026-12-09｜Courtney Barrett Peters*
@@ -12,19 +92,19 @@ A former NT Police officer has joined the NT Police Association in highlighting 
 
 *2026-12-09｜Paddy Manning*
 
-Ahead of the expected signing of the Hobart stadium construction contract by the end of next week, new polling shows that 63 per cent of Tasmanians believe the state cannot afford the build.
+Ahead of the expected signing of the Hobart stadium construction contract by the end of next week, new polling commissioned by stadium opponents shows that 63 per cent of Tasmanians believe the state cannot afford the build.
 
 > 原文出處：[Josh Willie 'safe as leader' after stadium cost divide, Labor says](https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## NAB races to restore services after online banking goes down
+## Cyber attack behind NAB online banking outage
 
-*2026-12-09｜Emilia Terzon*
+*2026-12-09｜Emilia Terzon and Ange Lavoipierre*
 
-NAB customers are reporting difficulty accessing the bank's online banking services.
+A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.
 
-> 原文出處：[NAB races to restore services after online banking goes down](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cyber attack behind NAB online banking outage](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -32,7 +112,7 @@ NAB customers are reporting difficulty accessing the bank's online banking servi
 
 *2026-12-09*
 
-The future of the Whyalla's steelworks has moved a step closer, with sources telling the ABC the identity of the government's preferred buyer.
+The future of the Whyalla's steelworks has moved a step closer with sources telling the ABC the identity of the government's preferred buyer.
 
 > 原文出處：[Australian company set to be named as preferred Whyalla steelworks buyer](https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -98,13 +178,13 @@ Developer Landmark has alleged that in excess of $19 million has gone missing in
 
 
 ---
-## Murder inquest witness denies abruptly moving to SA after girl's abduction
+## Inquest witness apologises for using murdered girl's skull as ashtray
 
 *2026-12-09｜Bryn Wakefield*
 
-The brother of murdered Mackay schoolgirl Marilyn Wallman asks a witness if he left town in a hurry after the girl's abduction in Queensland in 1972.
+A man who found part of Marilyn Wallman's skull and used it as an ashtray apologises to her family and Aboriginal people.
 
-> 原文出處：[Murder inquest witness denies abruptly moving to SA after girl's abduction](https://www.abc.net.au/news/2026-12-09/marilyn-wallman-inquest-witness-denies-leaving-town-in-a-hurry/107479098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Inquest witness apologises for using murdered girl's skull as ashtray](https://www.abc.net.au/news/2026-12-09/marilyn-wallman-inquest-witness-denies-leaving-town-in-a-hurry/107479098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -165,83 +245,3 @@ The path is clear for Tony Popovic to claim a contract extension with the Soccer
 Police stations near Wieambilla are the first in Queensland to receive satellite communication-equipped vehicles ahead of the fourth anniversary of the shootings.
 
 > 原文出處：[Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary](https://www.abc.net.au/news/2026-12-09/police-car-with-starlink-arrives-ahead-of-wieambilla-anniversary/107479176)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Paedophile Peter Liddy avoids return to home detention
-
-*2026-12-09｜Eva Blandis*
-
-South Australia's Supreme Court has refused to put convicted paedophile Peter Liddy back on home detention despite an application from the government to do so.
-
-> 原文出處：[Paedophile Peter Liddy avoids return to home detention](https://www.abc.net.au/news/2026-12-09/paedophile-peter-liddy-avoids-home-detention-order/107478584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Grieving father relieved as proposal to remove anti-choking devices fails
-
-*2026-12-09｜Pip Waller*
-
-The City of Joondalup in Perth's north will not remove anti-choking devices installed in public venues after a toddler choked on a grape, with councillors declining to support a debate on the proposal.
-
-> 原文出處：[Grieving father relieved as proposal to remove anti-choking devices fails](https://www.abc.net.au/news/2026-12-09/anti-choking-devices-installed-after-death-of-toddler-to-remain/107474236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Kmart kidnapper release temporarily blocked
-
-*2026-12-09｜Talissa Siganto*
-
-In an 11th hour legal challenge Queensland's attorney-general has temporarily stopped the release of a convicted paedophile who is in jail for sexually abusing a girl he abducted from a North Lakes shopping centre.
-
-> 原文出處：[Kmart kidnapper release temporarily blocked](https://www.abc.net.au/news/2026-12-09/north-lakes-kmart-kidnapper-has-release-temportarily-blocked/107479938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Story of Olympic weightlifter Dean Lukin to become opera
-
-*2026-12-09｜Emma Pedler and Arj Ganesan*
-
-Dean Lukin's story took him from Port Lincoln's tuna world to the 1984 Los Angeles Olympics, and now it has been turned into a micro opera by the State Opera of South Australia.
-
-> 原文出處：[Story of Olympic weightlifter Dean Lukin to become opera](https://www.abc.net.au/news/2026-12-09/story-of-olympic-weightlifter-dean-lukin-turned-into-opera/107420138)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## ABC to pay police legal costs after losing suppression order challenge
-
-*2026-12-09｜Conor Byrne*
-
-The ABC and two other media organisations are liable for the costs of the Queensland Police barrister following a failed bid to name a high-profile married Queensland man at the centre of an extortion case.
-
-> 原文出處：[ABC to pay police legal costs after losing suppression order challenge](https://www.abc.net.au/news/2026-12-09/costs-awarded-to-queensland-police-commissioner-in-mm-extortion/107479576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australian smelter operations valued at 'nil' in bleak statement
-
-*2026-12-09｜Daniel Keane*
-
-The latest annual report from Nyrstar's parent company has painted a grim picture of the state of its Australian operations, fuelling further uncertainty for more than 1,000 workers at the Port Pirie and Hobart smelters.
-
-> 原文出處：[Australian smelter operations valued at 'nil' in bleak statement](https://www.abc.net.au/news/2026-12-09/nyrstar-port-pirie-hobart-smelters-in-bleak-trafigura-report/107478450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## WSU to pay $8.35m to former students over unaccredited master's degree
-
-*2026-12-09｜Conor Duffy*
-
-Western Sydney University has joined the University of Newcastle in paying out almost $16 million to former students whose degrees were not accredited, in cases first revealed by ABC News.
-
-> 原文出處：[WSU to pay $8.35m to former students over unaccredited master's degree](https://www.abc.net.au/news/2026-12-09/wsu-class-action-settlement-masters-degrees/107473368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Retired doctor won't serve jail time for indecently assaulting two patients
-
-*2026-12-09｜Sophie Jaggers*
-
-Former Tasmanian doctor Michael Welch was found guilty of indecently assaulting two people, during a sexual health consultation and an eyebrow piercing appointment.
-
-> 原文出處：[Retired doctor won't serve jail time for indecently assaulting two patients](https://www.abc.net.au/news/2026-12-09/retired-doctor-michael-anthony-welch-sentenced-assaults/107476414)｜授權：版權屬澳洲廣播公司（ABC）及公眾

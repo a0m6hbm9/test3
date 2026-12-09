@@ -1,3 +1,35 @@
+## Seminar to promote spirit of Fifth Plenary Session
+
+Seminar to promote spirit of Fifth Plenary Session
+
+2026-12-09 HKT 19:26
+
+![The seminar will be held at Central Government Offices in Tamar. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880922_1_20261209191028.jpg&q=75)
+
+The seminar will be held at Central Government Offices in Tamar. File photo: RTHK
+
+A seminar hosted by two members of the central government's publicity delegation will take place next Monday to promote the spirit of the Fifth Plenary Session of the 20th Communist Party of China (CPC) Central Committee. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), and Zhang Yuzhuo, president of the Chinese Academy of Engineering, will lead the seminar. Senior SAR officials, as well as people from various sectors of the community, will attend the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre. "The Resolution of the Central Committee of the Communist Party of China on Certain Major Issues concerning Persevering with Full and Rigorous Party Self-Governance adopted at the Fifth Plenary Session of the 20th CPC Central Committee is of great positive impact to the implementation of 'one country, two systems' and Hong Kong's development," a government spokesman said. "Members of the public should actively seek to understand the spirit of the Fifth Plenary Session." RTHK will broadcast the seminar live from 9:30am on its TV 31 and website. Alternatively, people can tune in by going onto the Facebook page of the Constitutional and Mainland Affairs Bureau.
+
+> 原文出處：[Seminar to promote spirit of Fifth Plenary Session](https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## CM hospital to roll out 24-hour inpatient services
+
+CM hospital to roll out 24-hour inpatient services
+
+2026-12-09 HKT 19:24
+
+![The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880925_1_20261209192410.jpg&q=75)
+
+The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong
+
+The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day care. The hospital located in Tseung Kwan O will start off with 32 beds on the first day of a phased roll-out that will reach a first-phase complement of 93 inpatient beds, the Health Bureau said on Wednesday. The hospital is also boosting its radiological diagnostics capacity with CT, MRI and ultrasound scanning technology coming on stream to support the inpatient launch. However, it will not have an intensive care unit or an accident and emergency department. Speaking at a press conference on Wednesday, the hospital's chair Wong Kwai-huen said the hospital plans to expand its services and training further, while promoting traditional Chinese medicine across all 18 districts. "To continue increasing outpatient and day-patient service volumes and the number of special disease programmes as planned, we will also further expand training programmes for Chinese medicine students, Chinese medicine practitioners, and cross-disciplinary healthcare professionals, actively advance research work, build the Clinical Trial and Research Centre, and continue promoting research on herb-drug interactions." Wong noted that public demand had consistently exceeded the original forecast. "As at November 30 this year, the outpatient service volume of the hospital has already exceeded 140 000 patients in less than a year since commencing services, more than double the original target of 60 000," he said. Secretary for Health Lo Chung-mau described the the launch of 24-hour inpatient services as a "major breakthrough in Hong Kong's healthcare development". The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. It will cover accommodation, visits by both Chinese and Western medicine doctors, Chinese medicine treatments as well as routine lab and X-ray tests. CT and MRI scans will be charged separately.
+
+> 原文出處：[CM hospital to roll out 24-hour inpatient services](https://news.rthk.hk/rthk/en/component/k2/1880925-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 'Strong interest in Hung Shui Kiu Industry Park'
 
 'Strong interest in Hung Shui Kiu Industry Park'
@@ -147,10 +179,6 @@ China's consumer price index, a main gauge of inflation, rose 0.6 percent year o
 China CPI up 0.6pc last month
 
 2026-12-09 HKT 12:07
-
-![Food prices fell 3.7 percent year on year in November. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880860_1_20261209120755.jpg&q=75)
-
-Food prices fell 3.7 percent year on year in November. File photo: AFP
 
 China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau of Statistics said on Wednesday. That compared with a 0.7 percent rise the month before. On a monthly basis, the CPI was down 0.2 percent. In the first 11 months of the year, the index rose 0.9 percent year on year on average. In November, food prices fell 3.7 percent year on year, while non-food prices rose 1.6 percent. Prices of consumer goods increased 0.4 percent and service prices went up 1 percent. Analysts said a recent rally in stocks, sparked by Beijing's pledge to expand the role of state-backed investors in stabilising the market, has helped steady retail investor sentiment. Meanwhile, the producer price index, which measures costs for goods at the factory gate, went up 5.3 percent year on year in November. The index rose 5.7 percent in October. The moderation from a near 4-1/2-year high comes as price pressures eased due to lower oil prices. In November, crude posted its first monthly decline since June as Middle Eastern producers exported at a robust pace despite the US-Israeli war on Iran, easing a key source of imported inflation pressure in China. (Xinhua/Reuters)
 
@@ -1753,39 +1781,3 @@ A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for a deadly 20
 Edited by Robert Kemp
 
 > 原文出處：[US Army executes Fort Hood shooter Nidal Hasan](https://news.rthk.hk/rthk/en/component/k2/1880458-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Man United notch up rare victory after player siege
-
-Man United notch up rare victory after player siege
-
-2026-12-06 HKT 06:43
-
-![A banner protesting against Manchester United's owners is displayed outside Old Trafford ahead of the game against Coventry City. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880456_1_20261206064332.jpg&q=75)
-
-A banner protesting against Manchester United's owners is displayed outside Old Trafford ahead of the game against Coventry City. Photo: Reuters
-
-Manchester United beat Coventry 3-1 to clinch Mauricio Pochettino's first win as manager after their Premier League game was delayed by more than 90 minutes when furious fans stopped the players leaving the club's training ground. United supporters clad all in black descended on the Carrington training base just before midday on Saturday to block the team coach's exit in protest at their miserable season. The fans called for United owners the Glazer family and minority shareholder Jim Ratcliffe to sell the club. Fan protests demanding a change of ownership at the 20-time English champions have escalated in recent months with United at risk of being relegated for the first time since 1974. United twice had to abort attempts to make their way to Old Trafford before Pochettino spent six minutes in animated conversation with a representative of the fans. United confirmed that the match would be delayed "due to unforeseen circumstances" just 51 minutes before the scheduled kick-off as doubts grew over whether the fixture could go ahead. The match started at 1635, with the players emerging to cheers from United fans inside as chants for the Glazers to sell up continued. Police said one man was arrested and at least two officers injured during the Carrington incident. "I want to say thank you to all the security people, the police and everything, because they were protecting us and they also deal so well with the fans," Pochettino said. Pochettino had lost all three of his Premier League games and drawn once in the Champions League since replacing the sacked Michael Carrick last month. The former United States boss was finally able to celebrate his maiden win thanks to a first-half goal spree following the surreal delay. Matheus Cunha struck in the eighth and 10th minutes with clinical finishes from a pair of Bruno Fernandes assists. Fernandes blasted United's third in the 30th minute before Jack Rudoni reduced the deficit with a 53rd-minute penalty after he was fouled by Cunha. United remain in the relegation zone despite winning in the league for the first time in 12 games dating back to their only other top-flight victory this season against Ipswich on August 30. "It's never nice to experience that type of situation but we were calm," Pochettino said. Chelsea dented Liverpool's title challenge and extended their own revival with a 3-0 win as Reds forward Bradley Barcola was sent off. Xabi Alonso's side took the lead through Moises Caicedo's first-half goal at Stamford Bridge. Barcola was dismissed for a second booking after the interval and late goals from Emmanuel Emegha and Estevao Willian killed off Liverpool to reward Chelsea for an enterprising display. After three wins in the previous four league games, third-placed Liverpool's momentum stalled as they failed to close the five-point gap on leaders Arsenal, who face north London rivals Tottenham on Sunday. The Blues are now just three points behind Liverpool, reviving their bid to qualify for the Champions League and buying under-fire Alonso some breathing space. "It was the most complete game we have played," Alonso said. Fourth-placed Brighton are without a win in four league games after missing a chance to go second in a 0-0 draw at Nottingham Forest. Crystal Palace are rooted to the bottom of the table after blowing a three-goal lead in their 3-3 draw at Aston Villa. Villa struck three times in the last 11 minutes through Alysson, Brian Madjo and Ibrahim Mbaye, who netted in the fifth minute of stoppage-time. Hull maintained their superb return to the top flight, winning 2-0 at Bournemouth to end the Cherries' 12-game unbeaten run. Dominic Calvert-Lewin's last-minute header sealed Leeds' 2-1 win against Ipswich at Elland Road. In the late game, Manchester City and Brentford drew 1-1 at Brentford.
-
-Edited by Robert Kemp
-
-> 原文出處：[Man United notch up rare victory after player siege](https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Man Utd v Coventry match delayed by fan protest
-
-Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff we...
-
-Man Utd v Coventry match delayed by fan protest
-
-2026-12-05 HKT 23:09
-
-![Coventry City fans wait outside the stadium before the match as kick off is delayed by protestors. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880447_1_20261205231000.jpg&q=75)
-
-Coventry City fans wait outside the stadium before the match as kick off is delayed by protestors. Photo: Reuters
-
-Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff were barricaded inside the club's training ground by angry supporters. United sit second bottom of the Premier League, having failed to win in their last 11 Premier League matches. Fan protests calling for a change of ownership at the 20-time English champions have escalated with the club at risk of being relegated for the first time since 1974. "Due to unforeseen circumstances, today's kick-off is delayed. Further updates will be provided as soon as possible," United said in a statement less than an hour ahead of the scheduled 1500GMT kick-off time (2300 Hong Kong time). New manager Mauricio Pochettino has lost all three of his league games in charge since replacing the sacked Michael Carrick last month. Pochettino was seen remonstrating with supporters at the gates of the club's Carrington training ground as twice his players and staff had to abort attempts to make their way to Old Trafford. United director of football Jason Wilcox and performance director Sam Erith left the club this week in the latest shake-up to try and turn around the club's fortunes. But it is more fundamental change at the top of the club that supporters are demanding. Despite fierce and persistent protests over two decades, the US-based Glazer family still hold a majority stake in the club, which Malcolm Glazer bought via a leveraged takeover in 2005, saddling United with huge debts. Any hopes that the arrival of British billionaire Jim Ratcliffe as a minority owner in 2024 would signal a new dawn have since faded. Ratcliffe, founder and chairman of industrial giant INEOS, has overseen cost-cutting measures, including widespread redundancies, and hiked up ticket prices, but the club's debt has still soared above £1.1 billion. United have not contended for the Premier League or Champions League since former manager Alex Ferguson retired in 2013. But their awful start to this season has hit a new low. Police and security personnel were in attendance at Carrington in a bid to end the impasse. "We are currently in attendance at #mufc training ground in Trafford, to assist security at the facility with an ongoing protest," Greater Manchester Police said in a statement. "Officers will be present to help facilitate the protection of the site, the right to peaceful protest, and the safety of those in the area." Coventry, who sit seven points ahead of United in the table, did arrive at Old Trafford as scheduled. (AFP)
-
-> 原文出處：[Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

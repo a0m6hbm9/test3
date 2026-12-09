@@ -1,32 +1,34 @@
-## 三個月內兩度轉態 墨爾本市議會促更改國慶日期
+## 三個月內兩度轉軚 墨爾本市議會促更改國慶日期
 
 *2026-12-09*
 
-墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 的日期。維州政府批評此事不屬於地方政府的職權範圍。
+墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 日期。維州政府批評此事不屬於地方政府的職權範圍。
 
 ![The Invasion Day rally in Redfern on January 26, 2018.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&q=75)
 
 Published 9 December 2026 5:26 pm
 
-墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。不過，政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
+Updated 3 hrs ago, 8:01 pm
 
-市議會周二 (12 月 8 日) 開會，再次就是否支持更改國慶日進行表決。在贊成和反對票數相同的情況下，市長里斯 (Nick Reece) 投下決定性一票，通過議案。
+墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
-里斯表示，自上次表決後，他花了很多時間和本地原住民團體會面和交流。「他們向我講述了這場辯論給他們帶來的困惑、傷害和失望。這些談話一直讓我難以忘懷。」
+市議會周二 (12 月 8 日) 開會，再次就是否支持更改國慶日進行表決。贊成和反對票數相同的情況下，市長里斯 (Nick Reece) 投下決定性一票，通過議案。
 
-「和解對我個人和墨爾本市均至關重要。這一點從未改變。我支持將澳洲國慶日改期，選擇一個能讓我們所有人團結在一起的日子。」
+里斯表示，自上次表決後，花了很多時間和本地原住民團體會面和交流。「他們向我講述這場辯論給他們帶來的困惑、傷害和失望。這些談話一直讓我難以忘懷。」
 
-本次通過議案是市政府不足三個月內第二次改變立場，引發新上任的維州政府猛烈批評。
+「和解對我個人和墨爾本市至關重要。這一點從未改變。我支持將澳洲國慶日改期，選擇一個能讓我們所有人團結在一起的日子。」
 
-地方政府事務廳長馬仲佳 (Matthew Guy) 表示，國慶日的日期並不屬於地方政府的職權範圍，墨爾本市議會不應動用納稅人的金錢推動更改日期。
+本次通過議案是市政府不足三個月內，第二次改變立場，引發新上任的維州政府猛烈批評。
 
-「我們毫不含糊地呼籲墨爾本市政府立即撤銷這項決定。維州的居民希望他們的市議會能夠專注於做好基本工作 —— 收集垃圾、維護道路和提供基本服務，同時保持市政費在可負擔範圍內。」
+地方政府事務廳長馬仲佳 (Matthew Guy) 表示，國慶日的日期不屬於地方政府職權範圍，墨爾本市議會不應動用納稅人金錢推動更改日期。
 
-他又批評此舉加劇社會撕裂。「市中心的小企業經營已經很艱難，他們希望市議會專注於吸引更多人來到這座城市，而不是鼓勵更多的對抗和分裂。」
+「我們呼籲墨爾本市政府立即撤銷這項決定。維州居民希望他們的市議會能夠專注做好基本工作。收集垃圾、維護道路和提供基本服務，同時保持市政費在可負擔範圍。」
 
-反對黨領袖桑德爾 (Ellen Sandell) 則歡迎市議會的動議，批評州政府將重點放在「文化戰爭」上。「我們應該擁有一個能夠團結大家、慶祝我們熱愛這個國家的一切、讓每個人都能感受到自己是其中一份子的全國性節日。」
+又批評此舉加劇社會撕裂。「市中心的小企業經營已很艱難，他們希望市議會專注於吸引更多人來到這座城市，而不是鼓勵更多對抗和分裂。」
 
-「自由黨政府可以參與這場建設性的全國對話中，但相反，它上任第一周就選擇將重點放在文化戰爭上：在新聞發布會撤下了原住民和托勒斯海峽島民的旗幟，並推動撕毀全澳首份與原住民簽訂的條約。」
+反對黨領袖桑德爾 (Ellen Sandell) 歡迎市議會動議，批評州政府將重點放在「文化戰爭」上。「我們應該擁有一個能夠團結大家、慶祝我們熱愛這個國家的一切，讓每個人能感受到自己是其中一份子的全國性節日。」
+
+「自由黨政府可以參與這場建設性的全國對話中，相反上任第一周選擇將重點放在文化戰爭上：在新聞發布會撤下原住民和托勒斯海峽島民的旗幟，並推動撕毀全澳首份與原住民簽訂的條約。」
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -38,8 +40,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
-> 原文出處：[三個月內兩度轉態 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[三個月內兩度轉軚 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -53,7 +54,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 9 December 2026 11:39 am
 
-Updated 6 hrs ago, 1:31 pm
+Updated 10 hrs ago, 1:31 pm
 
 澳洲疾病控制中心監測報告指出，全國新冠個案由 10 月約 6,000 宗，增至 11 月近 9,200 宗，按月多 51.3%。雖然出現明顯反彈，但與過去數年相比，整體疫情仍處於較低水平。
 
@@ -79,7 +80,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -94,7 +94,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 8 December 2026 9:13 am
 
-Updated 1 day ago, 11:13 am
+Updated 2 days ago, 11:13 am
 
 一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
@@ -117,7 +117,6 @@ Updated 1 day ago, 11:13 am
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -169,7 +168,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -213,7 +211,6 @@ Published 8 December 2026 5:26 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -290,7 +287,6 @@ Updated 7 December 2026 1:45 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -387,7 +383,6 @@ Canstar 研究發現，家庭只要針對五項最大宗開支，嘗試轉換服
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -499,7 +494,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -538,7 +532,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -572,7 +565,6 @@ Published 2 December 2026 7:28 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -616,7 +608,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -658,7 +649,6 @@ Updated 18 August 2026 2:38 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
 
 > 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -712,7 +702,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -742,6 +731,5 @@ Skip to article content
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
 
 > 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
