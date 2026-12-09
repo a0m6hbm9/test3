@@ -28,7 +28,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[橋檢查辦2里長虛遷戶籍案　12人交保或限制住居 | 社會](https://www.cna.com.tw/news/asoc/202612090218.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -73,7 +72,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[卓榮泰：選舉順利落幕是民主勝利　中共無法與台灣相比 | 政治](https://www.cna.com.tw/news/aipl/202612080265.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -114,7 +112,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[盧秀燕動向受關注　藍委：整合後確定宣布承擔重任 | 政治](https://www.cna.com.tw/news/aipl/202612080250.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -154,7 +151,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[接中選會當選證書　何欣純：做全台中市民的市長 | 地方](https://www.cna.com.tw/news/aloc/202612080095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -200,7 +196,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[花蓮縣長選舉重新計票　2天完成111票箱查驗多項異常 | 政治](https://www.cna.com.tw/news/aipl/202612080027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -238,7 +233,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[雲林縣長選舉驗票首日　藍指3票匭有溢領票、綠不臆測 | 社會](https://www.cna.com.tw/news/asoc/202612070266.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -280,7 +274,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[花蓮縣長選舉驗票第2天　完成59票箱查驗 | 政治](https://www.cna.com.tw/news/aipl/202612070257.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -314,7 +307,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[中選會：尊重雲林花蓮法院驗票　縣長當選證書擇日致送、不影響交接 | 政治](https://www.cna.com.tw/news/aipl/202612070219.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -362,8 +354,121 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[韓國瑜接見捷克議員團　盼深化公衛醫療與半導體合作 | 政治](https://www.cna.com.tw/news/aipl/202612090347.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 北檢偵辦義賣案約談後請回　張延廷：只是去說明而已 | 社會
+
+*2026-12-09*
+
+（中央社記者 劉建邦 台北9日電）國民黨籍台北市中正區、萬華區議員當選人張延廷，遭控選前義賣10元關廟麵涉嫌賄選。張延廷今天經北檢檢察官複訊後請回，他透過臉書表示，把來龍去脈一一陳述說得很清楚，只是去說明而已。
+
+媒體報導，張延廷6月27日在牯嶺公園舉辦愛心麵義賣活動，限量販售600包關廟麵，每包僅售10元。有民眾質疑，活動關廟麵市價160元，以10元出售涉變相賄選，前往北檢按鈴申告。
+
+張延廷當時回應，他們是大批進貨，購買成本不到30元，且活動只賣不送，「完全合乎選罷法」，也都有單據證明。
+
+法務部調查局台北市調查處今天以被告身分約談張延廷、競選辦公室陳姓主任、陳姓主任的胞兄及中正區廖姓里長當選人，訊後依違反公職人員選舉罷免法罪嫌送往台北地檢署複訊，4人複訊後均請回。
+
+張延廷透過臉書表示，非常謝謝大家的關心，今天到地檢署說明半年前義賣的事情，把來龍去脈一一陳述說得很清楚，媒體卻說成賄選，好像要「語不驚人死不休」，根本沒有交不交保的問題，只是去說明而已。
+
+張延廷說，基於「偵查不公開」原則，不能進一步說明，等到水落石出再向大家詳細報告，再次謝謝朋友關心，法律戰打多了，這種場面也看多了，反而大家替他操心，他愧不敢當，再次感謝，謝謝大家給他很大的能量。（編輯：蕭博文）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[北檢偵辦義賣案約談後請回　張延廷：只是去說明而已 | 社會](https://www.cna.com.tw/news/asoc/202612090351.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美股開低　市場靜待聯準會決策 | 證券
+
+*2026-12-09*
+
+（中央社紐約9日綜合外電報導）華爾街主要指數今天開低，未能延續前一交易日由科技股帶動的漲勢，投資人在美國聯邦準備理事會（Fed）公布政策決定前轉趨謹慎。
+
+路透社報導，道瓊工業指數開盤下跌104.4點或0.21%，報50634.43點。
+
+標準普爾500指數開盤下跌17.7點或0.24%，報7239.39點。
+
+那斯達克綜合指數開盤下跌105.7點或0.44%，報23920.439點。（編譯：）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美股開低　市場靜待聯準會決策 | 證券](https://www.cna.com.tw/news/afe/202612090350.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 健康台灣5年489億　賴總統：明年邁入第2階段 | 政治
+
+*2026-12-09*
+
+（中央社記者 葉素萍 台北9日電）總統賴清德今天表示，健康台灣深耕計畫突破健保總額框架，額外投入5年新台幣489億元，目前第1階段已有255個種子計畫在全台陸續展開，部分院所導入人工智慧（AI）科技，文書工時減少近7至9成；明年計畫將邁入第2階段，持續推動至2029年。
+
+賴總統晚間透過臉書指出，近日有網友發文提到「健康台灣深耕計畫，我們醫院開始感受到了」，他很高興，也藉此分享計畫的來龍去脈。
+
+總統說，他競選總統時提出「健康台灣」願景，當選後邀集醫界夥伴在全台舉辦5場論壇，傾聽第一線醫事人員心聲，彙整建議提出健康台灣深耕計畫，讓各地醫療院所與醫事團體提案，由政府提供經費支持。
+
+總統表示，行政院去年2月核定計畫，除承諾分年編列預算，也與醫界約定每年共同檢視執行成果，這個週末將舉辦論壇，對計畫進行總體檢。
+
+總統並從醫療人力、智慧醫療、醫療平權、精準醫療及綠色永續等5大面向，說明計畫執行成果。
+
+他說，醫療人力方面，南投草屯療養院透過計畫改善宿舍、推動彈性工時，逐步打造友善職場環境。智慧醫療方面，已有醫院導入AI科技，協助醫師與護理師撰寫病歷、整理交班資料，根據衛福部統計，部分院所文書工時減少近7至9成，減輕醫護人員負擔。
+
+醫療平權方面，衛福部屏東醫院添購智慧醫療巡迴車，規劃配備攜帶式腹部超音波及五官鏡，讓部落居民就近接受篩檢；恆春旅遊醫院去年5月啟用當地首間心導管室，並與南門醫院、恆春基督教醫院合作，目前已有逾7成急性冠心症病人能留在當地接受治療。
+
+精準醫療方面，彰化211家基層診所與30家醫院合作推動心腎代謝症候群精準防治，透過AI輔助判讀眼底影像、篩檢視網膜異常，並藉由連續血糖監測，協助病友了解血糖變化。
+
+綠色永續方面，林口長庚醫療團隊研究洗腎所需水電、耗材及產生的碳排，在確保病人安全與醫療品質前提下，找出節能減碳方法。
+
+總統說，台灣人平均壽命已突破80歲，卻有約8年的不健康年數，因此他上任後在總統府成立健康台灣推動委員會，希望從結構面解決問題，讓民眾不只活得長壽，更要活得健康。
+
+總統表示，明年深耕計畫將邁入第2階段，持續推動至2029年，政府會持續投入資源、傾聽第一線醫護人員的聲音，讓改變逐步落實。（編輯：林克倫）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[健康台灣5年489億　賴總統：明年邁入第2階段 | 政治](https://www.cna.com.tw/news/aipl/202612090349.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -407,7 +512,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[受賄逾百億破中國紀錄 南京經開區前官員執行死刑 | 兩岸](https://www.cna.com.tw/news/acn/202612090348.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -442,7 +546,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[艾森科特獲組閣關鍵票源　以色列極端正統派政黨加入執政聯盟 | 國際](https://www.cna.com.tw/news/aopl/202612090346.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -476,7 +579,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[今彩539第115297期　頭獎2注中獎 | 生活](https://www.cna.com.tw/news/ahel/202612090345.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -534,127 +636,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[LINE隱私設定怎麼調整？關閉蒐集瀏覽紀錄、相簿授權步驟一次看 | 生活](https://www.cna.com.tw/news/ahel/202612095004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 法國明年總統大選投票日惹議　馬克宏指示進行協商 | 國際
-
-*2026-12-09*
-
-（中央社巴黎9日綜合外電報導）法國總統馬克宏（Emmanuel Macron）今天下令，就明年總統大選日期可能變更進行協商。原先選定的第2輪投票日為5月2日，為5月1日勞動節假日的後一天，引發右派疑慮。
-
-法新社報導，傳統上，法國工會與左派陣營都會在5月1日舉行集會。右派政黨擔心，若在5月2日投票，可能讓左派候選人占上風。
-
-根據法國法律，投票日前一天不得進行任何政治競選活動。
-
-法國政府發言人勒菲佛（Mathieu Lefèvre）在內閣會議後表示，馬克宏已要求內政部長努涅斯（Laurent Nunez）與各候選人進行會談，「就選舉日期凝聚共識」。
-
-當被問及選舉日期是否可能更動時，勒菲佛不願「預判」協商結果。
-
-保守派的參議院議長拉謝（Gérard Larcher）及多位總統候選人呼籲將選舉時程提前一週，即首輪投票於4月11日舉行，第2輪投票則在4月25日舉行。
-
-目前民調顯示，極右翼領袖瑪琳．雷朋（Marine Le Pen）與極左翼領袖梅蘭雄（Jean-Luc Mélenchon）可能進入第2輪決選。馬克宏在連任兩屆總統後，已達法定任期上限，必須卸下總統職務。（譯者： 高照芬 /核稿：楊昭彥）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-
-> 原文出處：[法國明年總統大選投票日惹議　馬克宏指示進行協商 | 國際](https://www.cna.com.tw/news/aopl/202612090344.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## WTT年終賽林昀儒錯失5賽末點　惜敗張本智和止步首輪[影] | 運動
-
-*2026-12-09*
-
-![台灣「桌球一哥」林昀儒9日在WTT年終總決賽男單比賽上，不敵日本好手張本智和。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_73842543664702_202609280091000000.jpg&q=75)
-
-（中央社記者 陳容琛 台北9日電）在香港舉行的WTT年終總決賽，台灣「桌球一哥」林昀儒今天與尋求衛冕的日本好手張本智和激戰7局，可惜錯失5次賽末點，終場以3比4吞敗，止步男單首輪。
-
-世界排名第5的「台灣一哥」林昀儒，這次世界桌球職業大聯盟（WTT）年終賽男單首輪就面臨硬仗，對決世界排名第2的日本名將張本智和，兩人堪稱最熟悉的對手，過去曾交手過16次，林昀儒以5勝11負居下風。
-
-此役首局開打後，雙方互探虛實，而林昀儒憑藉前三板的絕佳手感緊咬比分，終於在後段逮到機會連得4分，以11比8先馳得點，然而第2局無法有效限制對手情況下，讓林昀儒以5比11遭到扳平，甚至第3局一開始就陷入0比7大幅落後，接連再以7比11、5比11被取得聽牌。
-
-面臨「背水一戰」的局面，林昀儒在第5局嘗試放慢擊球節奏，成功影響張本智和進攻，改變比賽走勢，順利以11比5扳回一城，加上第6局頂住對手反撲的壓力，林昀儒如願以11比8延長戰線。
-
-進入決勝第7局，兩人擊球選擇更加謹慎，讓戰況變得膠著，雖然林昀儒率先打出賽末點，不過也立刻遭到化解，雙方隨即進入「丟士」（Deuce）大戰，卻遲遲未能拿到關鍵1分，尤其林昀儒又錯失4次提前終結比賽的機會，導致最後以16比18惜敗，無緣挺進男單8強。
-
-結束男單賽事後，林昀儒經過短暫休息，明天將與鄭怡靜攜手拚混雙賽場，世界排名第9的兩人，首輪對決西班牙組合羅布雷斯（Alvaro Robles）、肖瑤茜，尋求躋身4強之列。（編輯：管中維）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-
-> 原文出處：[WTT年終賽林昀儒錯失5賽末點　惜敗張本智和止步首輪[影] | 運動](https://www.cna.com.tw/news/aspt/202612090343.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 聯準會預料將升息1碼　市場聚焦華許談話與點陣圖 | 國際
-
-*2026-12-09*
-
-![美國聯準會9日幾乎篤定會調升基準利率，市場注意力將轉向聯準會主席華許及其他官員對經濟走向的看法。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x600_wmkn_449850176170_0.jpg&q=75)
-
-（中央社紐約9日綜合外電報導）美國聯邦準備理事會（Fed）幾乎篤定今天會調升基準利率，市場注意力將轉向聯準會主席華許及其他官員對經濟走向的看法，以及這些判斷將如何影響未來貨幣政策路徑。
-
-不過，決策前夕也出現一則牽動市場目光的消息：美國財經媒體CNBC昨晚率先報導，兩名知情人士透露，總統川普（Donald Trump）的幕僚哈普（Natalie Harp）週末曾寄電子郵件給聯準會理事，轉達川普要求聯準會降息的訊息。
-
-這則報導並未動搖投資人對升息幾乎已成定局的看法，市場預期聯準會將升息0.25個百分點（1碼），使主要利率的目標區間升至4%至4.25%。
-
-因此，市場焦點將迅速轉向聯準會更新的「點陣圖」，以從中了解官員對未來幾年利率走向的預測。而聯準會將公布的經濟估測摘要（Summary of Economic Projections）也將納入官員對國內生產毛額（GDP）、失業率及通膨的整體展望。
-
-法盛投資管理（Natixis Investment Managers）全球策略主管切圖安（Mabrouk Chetouane）寫道：「所有目光將聚焦GDP、通膨、利率這3項指標的最新預測…以及聯準會主席的談話與問答環節。」
-
-他表示：「儘管華許（Kevin Warsh）仍堅定主張放棄『前瞻指引』，投資人無疑仍會逐字檢視他的發言，從中擷取關鍵訊息，據以推斷2027年最可能出現的情境。」
-
-聯邦公開市場委員會（FOMC）將於美東時間下午2時公布決策。華許隨後將於下午2時30分召開記者會，屆時勢必會面臨有關川普最新一波試圖影響聯準會行動的提問。（編譯： 楊昭彥 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-
-> 原文出處：[聯準會預料將升息1碼　市場聚焦華許談話與點陣圖 | 國際](https://www.cna.com.tw/news/aopl/202612090342.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -684,7 +666,9 @@
 
 此外，林佳龍會前接受媒體聯訪時也表示，外交部對於南非單方的更改，不管是入境或是海關的標示，已表達關切跟抗議，也不接受任何矮化台灣主權地位等不友善的行為。
 
-南非政府自2024年10月起數度致函要求台灣駐處遷離首都普利托利亞，雙方磋商之際，南非外交部官網將台灣代表處名稱片面改為台北商務辦事處，且將地址改列約翰尼斯堡。（編輯：林克倫）1151209
+南非政府自2024年10月起數度致函要求台灣駐處遷離首都普利托利亞，雙方磋商之際，南非外交部官網將台灣代表處名稱片面改為台北商務辦事處，且將地址改列約翰尼斯堡。
+
+針對國民黨主席鄭麗文4月率團訪中，事後向台灣民主基金會申請補助480萬元一事，林佳龍說，民主基金會應依法行政，不得就非許可的科目進行核銷；如果鄭麗文不要申請此案，民主基金會董事會就不會有困擾與為難。（編輯：林克倫）1151209
 
 ---
 
@@ -701,7 +685,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案 | 政治](https://www.cna.com.tw/news/aipl/202612090341.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -744,7 +727,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[鄭麗君指示推動個資收集最小化　明年擴大資安稽核範圍 | 政治](https://www.cna.com.tw/news/aipl/202612090340.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -790,7 +772,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[行政院國防科技貢獻獎　「天劍計畫」團隊獲肯定 | 政治](https://www.cna.com.tw/news/aipl/202612090333.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -831,7 +812,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[外交部擬投入3.2億元　拆遷檀香山華埠文化廣場 | 政治](https://www.cna.com.tw/news/aipl/202612090330.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -868,7 +848,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[美糧食濟貧組織總裁：珍視與台夥伴關係　攜手貢獻糧安 | 政治](https://www.cna.com.tw/news/aipl/202612090327.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -904,7 +883,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[鄭麗文喊無私整合最強人選　藍委盼黨主席扮造王者 | 政治](https://www.cna.com.tw/news/aipl/202612090326.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -974,34 +952,29 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[2027年教召開放查詢　14天津貼、免召資格一次看 | 政治](https://www.cna.com.tw/news/aipl/202612095003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
-## 卓榮泰：永續力是國家競爭力指標　經濟成長須兼顧公平分配 | 政治
+## 聯準會預料將升息1碼　市場聚焦華許談話與點陣圖 | 國際
 
 *2026-12-09*
 
-![115年國家永續發展獎9日在台北頒獎。行政院長卓榮泰（圖）出席致詞表示，國家永續發展獎自176個機關單位當中挑選出49個得獎的作品，是「萬中選一」。中央社記者郭日曉攝 115年12月9日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F1210x900_wmky_0_C20261209000105.jpg&q=75)
+![美國聯準會9日幾乎篤定會調升基準利率，市場注意力將轉向聯準會主席華許及其他官員對經濟走向的看法。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F900x600_wmkn_449850176170_0.jpg&q=75)
 
-（中央社記者 潘姿羽 台北9日電）行政院長卓榮泰今天表示，永續力是國家競爭力的重要指標，追求經濟成長之餘，也須兼顧環境保護與社會包容。他強調，經濟成長的數字固然反映國家強盛，但能夠實現更公平的分配，才是文明社會的重要象徵。
+（中央社紐約9日綜合外電報導）美國聯邦準備理事會（Fed）幾乎篤定今天會調升基準利率，市場注意力將轉向聯準會主席華許及其他官員對經濟走向的看法，以及這些判斷將如何影響未來貨幣政策路徑。
 
-卓榮泰今天出席「115年國家永續發展獎」頒獎典禮，他於致詞時表示，國家永續發展獎是一項極具特殊意義的獎項，其核心價值不在於興建大規模的工程或創造經濟成績，而在於為國家的未來播下綿延不斷的種子，引領台灣在各領域穩健前進。
+不過，決策前夕也出現一則牽動市場目光的消息：美國財經媒體CNBC昨晚率先報導，兩名知情人士透露，總統川普（Donald Trump）的幕僚哈普（Natalie Harp）週末曾寄電子郵件給聯準會理事，轉達川普要求聯準會降息的訊息。
 
-卓榮泰指出，面對氣候變遷、地緣政治、全球供應鏈重組、人口結構少子女化與高齡化等多重挑戰，環境保護與共榮已是一項重要工作，不僅攸關國家未來發展，更關係產業競爭力、社會公平與世代正義等跨領域重要課題。
+這則報導並未動搖投資人對升息幾乎已成定局的看法，市場預期聯準會將升息0.25個百分點（1碼），使主要利率的目標區間升至4%至4.25%。
 
-卓榮泰說，誠如聯合國永續發展目標（SDGs）所揭示的17項核心目標，涵蓋經濟、社會與環境3大面向，真正的永續發展不能只是追求經濟成長，也要兼顧環境保護與社會包容，讓未來每一個世代都能享有更好的生活環境。
+因此，市場焦點將迅速轉向聯準會更新的「點陣圖」，以從中了解官員對未來幾年利率走向的預測。而聯準會將公布的經濟估測摘要（Summary of Economic Projections）也將納入官員對國內生產毛額（GDP）、失業率及通膨的整體展望。
 
-卓榮泰強調，永續力是國家競爭力的重要指標，唯有將永續理念融入產業發展、公共治理與日常生活，才能開創更具韌性、公平、普惠且具競爭力的時代，也唯有從中央到地方、從大型企業到中小微企業、從學校到社區，透過公私協力與全民共同參與，才能建構永續環境。
+法盛投資管理（Natixis Investment Managers）全球策略主管切圖安（Mabrouk Chetouane）寫道：「所有目光將聚焦GDP、通膨、利率這3項指標的最新預測…以及聯準會主席的談話與問答環節。」
 
-卓榮泰重申，經濟成長的數字固然是代表國家強盛的指標，但能夠實現更公平的分配，才是文明社會的重要象徵，台灣正逐步邁向更文明、更進步的社會。
+他表示：「儘管華許（Kevin Warsh）仍堅定主張放棄『前瞻指引』，投資人無疑仍會逐字檢視他的發言，從中擷取關鍵訊息，據以推斷2027年最可能出現的情境。」
 
-另外，行政院新聞稿指出，雲林縣政府在此屆「國家永續發展獎－政府機關類」奪得兩項殊榮，雲林縣長張麗善親自領獎。
-
-卓榮泰致詞時特別肯定張麗善8年任內帶領雲林縣從農業大縣逐步轉型，融入諸多科技發展。卓榮泰說，今天雲林縣獲頒國家永續發展獎，絕非張麗善的「畢業禮物」，而是國家給予她的最高榮譽，期盼未來國家進步的過程中，中央與地方持續腳步一致地向前邁進。
-
-「115年國家永續發展獎」共計176個機關團體報名參選，經由評審委員評選，最終計有49個單位得獎。（編輯：林克倫）1151209
+聯邦公開市場委員會（FOMC）將於美東時間下午2時公布決策。華許隨後將於下午2時30分召開記者會，屆時勢必會面臨有關川普最新一波試圖影響聯準會行動的提問。（編譯： 楊昭彥 ）1151209
 
 ---
 
@@ -1019,8 +992,45 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+> 原文出處：[聯準會預料將升息1碼　市場聚焦華許談話與點陣圖 | 國際](https://www.cna.com.tw/news/aopl/202612090342.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
-> 原文出處：[卓榮泰：永續力是國家競爭力指標　經濟成長須兼顧公平分配 | 政治](https://www.cna.com.tw/news/aipl/202612090306.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+---
+## 法國明年總統大選投票日惹議　馬克宏指示進行協商 | 國際
+
+*2026-12-09*
+
+（中央社巴黎9日綜合外電報導）法國總統馬克宏（Emmanuel Macron）今天下令，就明年總統大選日期可能變更進行協商。原先選定的第2輪投票日為5月2日，為5月1日勞動節假日的後一天，引發右派疑慮。
+
+法新社報導，傳統上，法國工會與左派陣營都會在5月1日舉行集會。右派政黨擔心，若在5月2日投票，可能讓左派候選人占上風。
+
+根據法國法律，投票日前一天不得進行任何政治競選活動。
+
+法國政府發言人勒菲佛（Mathieu Lefèvre）在內閣會議後表示，馬克宏已要求內政部長努涅斯（Laurent Nunez）與各候選人進行會談，「就選舉日期凝聚共識」。
+
+當被問及選舉日期是否可能更動時，勒菲佛不願「預判」協商結果。
+
+保守派的參議院議長拉謝（Gérard Larcher）及多位總統候選人呼籲將選舉時程提前一週，即首輪投票於4月11日舉行，第2輪投票則在4月25日舉行。
+
+目前民調顯示，極右翼領袖瑪琳．雷朋（Marine Le Pen）與極左翼領袖梅蘭雄（Jean-Luc Mélenchon）可能進入第2輪決選。馬克宏在連任兩屆總統後，已達法定任期上限，必須卸下總統職務。（譯者： 高照芬 /核稿：楊昭彥）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[法國明年總統大選投票日惹議　馬克宏指示進行協商 | 國際](https://www.cna.com.tw/news/aopl/202612090344.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1057,7 +1067,6 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[氣旋襲斯里蘭卡影響2萬多人　當局籲防範洪水土石流 | 國際](https://www.cna.com.tw/news/aopl/202612090339.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1109,7 +1118,6 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[美國防授權法案納入對中晶片出口新限制　眾院最快本週表決 | 國際](https://www.cna.com.tw/news/aopl/202612090334.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1154,7 +1162,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[黃仁勳回歸輝達前　川普相關持股帳面恐虧逾1億美元 | 國際](https://www.cna.com.tw/news/aopl/202612090325.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1197,7 +1204,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[菲越深化國防合作　簽署相互後勤支援備忘錄 | 國際](https://www.cna.com.tw/news/aopl/202612090313.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1237,7 +1243,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[泰國調查緬甸邊境逾57處礦場　17處疑致河川混濁 | 國際](https://www.cna.com.tw/news/aopl/202612090307.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1281,7 +1286,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[紐約市長曼達尼提議向富人加稅　盼增80億美元稅收 | 國際](https://www.cna.com.tw/news/aopl/202612090304.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1318,7 +1322,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[陸批上海台辦正副主任不能赴台　陸委會：沒有卡關問題 | 兩岸](https://www.cna.com.tw/news/acn/202612090267.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1346,7 +1349,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[歐亞開發銀行：中國成中亞最大外國投資者 | 兩岸](https://www.cna.com.tw/news/acn/202612090336.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1381,7 +1383,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[明道、吳克群出席中國文聯大會　陸委會：持續關注 | 兩岸](https://www.cna.com.tw/news/acn/202612090291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1421,7 +1422,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[珠海最大國企華發償債難　中國地方債發行大量取消 | 兩岸](https://www.cna.com.tw/news/acn/202612090289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1453,7 +1453,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[中國傳以「貸款免還」誘台灣人辦身分證　陸委會：已移請查處 | 兩岸](https://www.cna.com.tw/news/acn/202612090287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1488,7 +1487,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[香港也要傳達中共20屆五中全會精神 | 兩岸](https://www.cna.com.tw/news/acn/202612090285.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1528,7 +1526,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[歐盟祭貿易防禦措施 中國：堅決維護自身權益 | 兩岸](https://www.cna.com.tw/news/acn/202612090239.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1567,7 +1564,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[德銀預測中國2027年經濟成長率4.5% | 兩岸](https://www.cna.com.tw/news/acn/202612090214.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1603,7 +1599,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[國銀五大信賴產業放款 10月底餘額破5.12兆 | 產經](https://www.cna.com.tw/news/afe/202612090319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1651,7 +1646,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[聯卡中心：前1%頂級刷手　30歲以下年刷198萬元 | 產經](https://www.cna.com.tw/news/afe/202612090311.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1685,7 +1679,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[統一超相隔23年擬再發債　上限150億元 | 產經](https://www.cna.com.tw/news/afe/202612090309.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1724,7 +1717,6 @@ CNBC記者11月23日詢問，前一週科技類股拋售潮是否影響川普介
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[油價回檔　台塑化避險產生未實現損失約1.65億元 | 產經](https://www.cna.com.tw/news/afe/202612090305.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1774,7 +1766,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[半導體設備銷售估連5年創新高　2028年衝2790億美元 | 產經](https://www.cna.com.tw/news/afe/202612090301.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1821,7 +1812,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[貨櫃三雄力甩傳統淡季　11月營收大幅年增 | 產經](https://www.cna.com.tw/news/afe/202612090296.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1863,7 +1853,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[財部：全年進出口可望三級跳　明年出口挑戰連40紅 | 產經](https://www.cna.com.tw/news/afe/202612090292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1907,7 +1896,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[寶綠特：今年優於去年　看好印度塑料回收再製統包服務 | 產經](https://www.cna.com.tw/news/afe/202612090290.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1943,7 +1931,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[好樂迪：部分資訊系統遭網路入侵　尚未發現個資外洩 | 產經](https://www.cna.com.tw/news/afe/202612090288.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1985,7 +1972,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[溢泰11月營收增逾2成　萬年清年減21% | 證券](https://www.cna.com.tw/news/afe/202612090317.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2019,7 +2005,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[台積電10日除息每股配7元　影響台股指數55.53點 | 證券](https://www.cna.com.tw/news/afe/202612090278.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2059,7 +2044,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[投資人靜待聯準會利率決策　亞洲股市大多收低 | 證券](https://www.cna.com.tw/news/afe/202612090271.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2097,7 +2081,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[台股成交量5395億寫今年次低　外資連4賣提款357億 | 證券](https://www.cna.com.tw/news/afe/202612090262.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2137,7 +2120,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[電信股今年強升　中華電漲最多、台灣大外資持股大增 | 證券](https://www.cna.com.tw/news/afe/202612090245.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2169,7 +2151,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[華碩11月營收960億元　創同期新高 | 證券](https://www.cna.com.tw/news/afe/202612090234.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2211,7 +2192,6 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[健喬11月營收歷史次高　國邑創今年新高 | 證券](https://www.cna.com.tw/news/afe/202612090227.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2244,41 +2224,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[光寶科11月營收220億年增逾5成　歷年同期新高 | 證券](https://www.cna.com.tw/news/afe/202612090189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台達電11月營收719億元年增逾4成　歷史次高 | 證券
-
-*2026-12-09*
-
-（中央社記者 曾仁凱 台北9日電）台達電今天公布11月營收新台幣719.59億元，從10月的歷史高點下滑3.6%，但較去年同期成長42.4%，為歷史次高，也是連續第2個月營收突破700億元。
-
-台達電今年前11月營收6862.93億元，年增36.9%，持續推高全年營收紀錄。
-
-台達電今年主要營運動能來自AI，觀察4大產品線11月表現，電源及零組件業務占營收比重過半，達53%；包含散熱系統在內的基礎設施業務占比34%，兩者合計高達87%。交通事業占比5%，自動化事業占比8%。
-
-台達電董事長鄭平先前在法說會中表示，受供應鏈長短料等因素影響，台達電營運沒辦法每季平順成長，中間可能碰到路障，但AI趨勢與需求沒變，看台達電第4季營收比第3季高，且2027年仍然是成長趨勢。（編輯：楊蘭軒）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-
-> 原文出處：[台達電11月營收719億元年增逾4成　歷史次高 | 證券](https://www.cna.com.tw/news/afe/202612090187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2318,7 +2264,6 @@ Google台灣總經理林雅芳在官方部落格發文表示，從榜單上可�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[Google台灣今年度搜尋榜出爐　世足居首Gemini衝第2 | 科技](https://www.cna.com.tw/news/ait/202612090085.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2350,7 +2295,6 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[Google發表新圖像模型　可一鍵去背精準修圖 | 科技](https://www.cna.com.tw/news/ait/202612090274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2389,7 +2333,6 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[防偷拍風險　澳洲新南威爾斯州2027學年起公校禁用智慧眼鏡 | 科技](https://www.cna.com.tw/news/ait/202612090166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2443,7 +2386,6 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2491,7 +2433,6 @@ Anthropic便認為，OpenAI的指標容易被玩弄。柯科塔伊洛更不諱�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[為緩AI發展 OpenAI、Anthropic揭各自計速指標 | 科技](https://www.cna.com.tw/news/ait/202612080323.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2543,7 +2484,6 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[NASA羅曼太空望遠鏡首批影像出爐　超廣角拍下宇宙全貌 | 科技](https://www.cna.com.tw/news/ait/202612080083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2588,7 +2528,6 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技](https://www.cna.com.tw/news/ait/202612083001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2626,7 +2565,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2692,7 +2630,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[泰國力拚太空自主　研議太空港發展、盼與台灣探索合作【專訪】 | 科技](https://www.cna.com.tw/news/ait/202612070203.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2747,7 +2684,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[國合會歐洲首座台灣語言中心揭牌　深化台捷教育合作 | 生活](https://www.cna.com.tw/news/ahel/202612090329.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2773,7 +2709,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[今彩539第115297期開獎 | 生活](https://www.cna.com.tw/news/ahel/202612090321.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2815,7 +2750,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[禁廚餘養豬　台灣首座廚餘生質能廠量能將增至3倍 | 生活](https://www.cna.com.tw/news/ahel/202612090316.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2853,7 +2787,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[科技應用提升競爭力 10家農企業獲菁創獎 | 生活](https://www.cna.com.tw/news/ahel/202612090315.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2898,7 +2831,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[高鐵再購12組新車2031年初全上線　700T汰換參考S0系 | 生活](https://www.cna.com.tw/news/ahel/202612090312.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2946,7 +2878,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[立委促為教師輕生道歉　教部：逐案協助並改善環境 | 生活](https://www.cna.com.tw/news/ahel/202612090303.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2985,7 +2916,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[新北YouBike增購2350輛　劉和然：借車更便利 | 生活](https://www.cna.com.tw/news/ahel/202612090302.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3022,7 +2952,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[北市議員當選人張延廷被控義賣涉賄選　北檢複訊後請回 | 社會](https://www.cna.com.tw/news/asoc/202612090338.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3054,7 +2983,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[北竿議員、鄉代候選人賄選案　2嫌交保 | 社會](https://www.cna.com.tw/news/asoc/202612090323.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3092,7 +3020,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[花蓮縣長選舉重新計票第4天　還剩126票箱 | 社會](https://www.cna.com.tw/news/asoc/202612090308.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3126,7 +3053,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[男駕曳引車未減速右轉輾斃騎士　屏東地院：至為惡劣判刑3年 | 社會](https://www.cna.com.tw/news/asoc/202612090300.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3163,7 +3089,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[義賣10元關廟麵遭控賄選　北市議員當選人張延廷北檢複訊 | 社會](https://www.cna.com.tw/news/asoc/202612090299.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3219,7 +3144,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[防範食用油異常囤貨　法務部啟動聯合稽查 | 社會](https://www.cna.com.tw/news/asoc/202612090281.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3251,7 +3175,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[宜蘭礁溪當街強押討債 警2小時逮2嫌送辦 | 社會](https://www.cna.com.tw/news/asoc/202612090256.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3286,7 +3209,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[苗栗男隨機殺人未遂 判無期徒刑定讞 | 社會](https://www.cna.com.tw/news/asoc/202612090230.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3334,7 +3256,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[李四川團隊赴新北市政府　首次協商交接就職事宜【獨家】 | 地方](https://www.cna.com.tw/news/aloc/202612090328.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3370,7 +3291,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[新北議會正副議長選舉　藍捉對廝殺、綠暫無人登記 | 地方](https://www.cna.com.tw/news/aloc/202612090331.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3408,7 +3328,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[連江縣府籲小三通旅客勿任意代購醫療器材 | 地方](https://www.cna.com.tw/news/aloc/202612090324.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3438,7 +3357,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[台南永康排水渠道大量魚隻死亡　市府連夜打撈清理 | 地方](https://www.cna.com.tw/news/aloc/202612090320.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3478,7 +3396,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[陳奇祿故居土橄欖樹受保護案　北市文化局：審查完7天後公布 | 地方](https://www.cna.com.tw/news/aloc/202612090318.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3517,7 +3434,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[食品所推動國產乳製品多元料理　法式台菜驚艷上桌 | 地方](https://www.cna.com.tw/news/aloc/202612090310.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3552,7 +3468,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[談宜蘭縣府人事　林國漳：一定會給韓瑩最適當職務 | 地方](https://www.cna.com.tw/news/aloc/202612090294.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3586,7 +3501,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[台中登革熱累計29例 近3個月增11例均境外移入 | 地方](https://www.cna.com.tw/news/aloc/202612090277.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3632,7 +3546,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[花蓮玉里鎮清潔隊工作吃重　調整收運資源回收量提升 | 地方](https://www.cna.com.tw/news/aloc/202612090272.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3670,7 +3583,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[沈伯洋開直播推書　繪本、專書全擠進網路書店排行榜 | 文化](https://www.cna.com.tw/news/acul/202612090337.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3713,7 +3625,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[「隱隱微光」追索原住民白恐經歷　獲台北國際書展大獎 | 文化](https://www.cna.com.tw/news/acul/202612090332.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3765,7 +3676,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[托雷多美術館珍藏登台 莫內巨幅「睡蓮」展出 | 文化](https://www.cna.com.tw/news/acul/202612090314.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3805,7 +3715,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[霍內克指揮台北大師星秀音樂節管弦樂團 開啟學子國際視野 | 文化](https://www.cna.com.tw/news/acul/202612090293.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3849,7 +3758,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[八方藝術節聚焦土地故鄉　跨族群作品國美館展出 | 文化](https://www.cna.com.tw/news/acul/202612090235.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3889,7 +3797,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
 
 > 原文出處：[鄭立彬接任台北愛樂樂團音樂總監 朝職業化目標前進 | 文化](https://www.cna.com.tw/news/acul/202612090202.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3949,7 +3856,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[台裔歌手史逸欣用音符譜出氣候行動 盼將力量帶回台灣 | 文化](https://www.cna.com.tw/news/acul/202612090160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -3992,7 +3898,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[中興國際工藝村開幕　李遠盼10年後台灣成為工藝島 | 文化](https://www.cna.com.tw/news/acul/202612090134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -4033,8 +3938,45 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[第2屆青漫獎揭曉 高雄鳳新高中學生、陳安璐奪金獎 | 文化](https://www.cna.com.tw/news/acul/202612090104.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## WTT年終賽林昀儒錯失5賽末點　惜敗張本智和止步首輪[影] | 運動
+
+*2026-12-09*
+
+![台灣「桌球一哥」林昀儒9日在WTT年終總決賽男單比賽上，不敵日本好手張本智和。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_73842543664702_202609280091000000.jpg&q=75)
+
+（中央社記者 陳容琛 台北9日電）在香港舉行的WTT年終總決賽，台灣「桌球一哥」林昀儒今天與尋求衛冕的日本好手張本智和激戰7局，可惜錯失5次賽末點，終場以3比4吞敗，止步男單首輪。
+
+世界排名第5的「台灣一哥」林昀儒，這次世界桌球職業大聯盟（WTT）年終賽男單首輪就面臨硬仗，對決世界排名第2的日本名將張本智和，兩人堪稱最熟悉的對手，過去曾交手過16次，林昀儒以5勝11負居下風。
+
+此役首局開打後，雙方互探虛實，而林昀儒憑藉前三板的絕佳手感緊咬比分，終於在後段逮到機會連得4分，以11比8先馳得點，然而第2局無法有效限制對手情況下，讓林昀儒以5比11遭到扳平，甚至第3局一開始就陷入0比7大幅落後，接連再以7比11、5比11被取得聽牌。
+
+面臨「背水一戰」的局面，林昀儒在第5局嘗試放慢擊球節奏，成功影響張本智和進攻，改變比賽走勢，順利以11比5扳回一城，加上第6局頂住對手反撲的壓力，林昀儒如願以11比8延長戰線。
+
+進入決勝第7局，兩人擊球選擇更加謹慎，讓戰況變得膠著，雖然林昀儒率先打出賽末點，不過也立刻遭到化解，雙方隨即進入「丟士」（Deuce）大戰，卻遲遲未能拿到關鍵1分，尤其林昀儒又錯失4次提前終結比賽的機會，導致最後以16比18惜敗，無緣挺進男單8強。
+
+結束男單賽事後，林昀儒經過短暫休息，明天將與鄭怡靜攜手拚混雙賽場，世界排名第9的兩人，首輪對決西班牙組合羅布雷斯（Alvaro Robles）、肖瑤茜，尋求躋身4強之列。（編輯：管中維）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[WTT年終賽林昀儒錯失5賽末點　惜敗張本智和止步首輪[影] | 運動](https://www.cna.com.tw/news/aspt/202612090343.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -4068,44 +4010,4 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-
 > 原文出處：[球芽基金鼓勵中部小球員閱讀　陳柏瑜現身頒獎 | 運動](https://www.cna.com.tw/news/aspt/202612090335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 喬科維奇破紀錄第22度征戰澳網　力拚第25座大滿貫賽冠軍 | 運動
-
-*2026-12-09*
-
-![塞爾維亞網球名將喬科維奇。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x658_wmkn_592020113955_0.jpg&q=75)
-
-（中央社墨爾本9日綜合外電報導）澳洲網球公開賽今天公布會內賽名單，曾10度封王的塞爾維亞名將喬科維奇名列其中，將於明年1月第22度出戰澳網會內賽，創下公開賽年代紀錄。
-
-法新社報導，美國名將小威廉絲（Serena Williams）與地主人氣球星基爾喬斯（Nick Kyrgios）都不在名單中。但是目前仍有5張外卡尚未發出，兩人仍有機會獲邀參賽。
-
-本季受到健康問題困擾的喬科維奇（Novak Djokovic）今年澳網挺進決賽，最終不敵西班牙猛將艾卡拉茲（Carlos Alcaraz）。
-
-39歲的他將力拚遲遲未能到手、將締造紀錄的生涯第25座大滿貫賽冠軍。
-
-世界排名前100的男單選手中有99人報名在墨爾本球場（Melbourne Park）出賽，唯一缺席的是因傷未參賽的義大利好手、世界第2的辛納（Jannik Sinner）。
-
-今年在法國網球公開賽與美國網球公開賽封王的世界球王茲韋列夫（Alexander Zverev），以及爭取衛冕的艾卡拉茲，預料將是大會前兩號種子。（編譯： 何宏儒 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-
-> 原文出處：[喬科維奇破紀錄第22度征戰澳網　力拚第25座大滿貫賽冠軍 | 運動](https://www.cna.com.tw/news/aspt/202612090322.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

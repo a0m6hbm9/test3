@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512855.jpg%3Fver%3D896b45ad&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?ver=896b45ad)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
 
@@ -32,7 +32,7 @@
 
 北韩朝日本海发射不明飞行物 疑为弹道飞弹
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512490.jpg%3Fver%3D80f499cc&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?ver=80f499cc)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
 
@@ -52,7 +52,7 @@
 
 瑞士企业 对 人工智能 投资 趋于谨慎。调查显示，只有四成企业计划增加 AI投资 ，相比之下，七成企业计划增加 网络安全 投入。瑞士企业更关注人工智能能否真正创造价值，以及自身是否具备应用条件。
 
-![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg%3Fver%3Dacae3753&q=75)
+![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg?ver=acae3753)
 
 根据万宝盛华集团(Manpower Group)旗下技术服务专业公司Experis发布的国际研究报告《安全扩展人工智能》(Scaling AI Securely)，四成的瑞士IT管理人员认为，其所在企业在人工智能领域的投资已经过多。
 
@@ -62,7 +62,7 @@
 
 瑞士的调查结果与全球其他地区存在显著差异。只有43%的瑞士企业计划增加人工智能投资，而全球这一比例为66%。
 
-![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fhacker.jpg%3Fver%3D755a6c27&q=75)
+![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/hacker.jpg?ver=755a6c27)
 
 此内容发布于 2026年12月04日 自主发动的攻击已波及瑞士的政府部门和企业，而且数量每天都在增加。
 
@@ -86,7 +86,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
+![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -104,7 +104,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 以色列国会明天开会表决艾森科特筹组政府案
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510951.jpg%3Fver%3D6b99c41e&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?ver=6b99c41e)
 
 （法新社耶路撒冷9日电） 经过数日密集的联合政府协商，以色列国会议长决定，国会将于明天开会表决是否批准由前将领艾森科特（Gadi Eisenkot）筹组政府，来取代现任总理尼坦雅胡（Benjamin Netanyahu）。
 
@@ -124,7 +124,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 日本牙科诊所传枪响2人身亡 死者疑含院长
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510609.jpg%3Fver%3Dff1f7c1a&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?ver=ff1f7c1a)
 
 （法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
 
@@ -146,7 +146,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510623.jpg%3Fver%3D070596e7&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?ver=070596e7)
 
 （法新社雪梨9日电） 澳洲检察总长罗兰德（Michelle Rowland）今天表示，雪梨一名40岁会计师涉嫌替中国情报机构搜集香港民主运动人士与政府官员的详细资料，被控犯下「极为严重的潜在罪行」。
 
@@ -188,7 +188,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510158.jpg%3Fver%3D61d74344&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?ver=61d74344)
 
 （法新社华盛顿8日电） 美国白宫通讯主任张振熙（Steven Cheung）今天表示，他将卸下职务。他向来以在社群媒体上用激烈言词抨击总统川普批评者而闻名。
 
@@ -216,7 +216,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510144.jpg%3Fver%3Df1ce17e2&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?ver=f1ce17e2)
 
 （法新社布鲁塞尔9日电） 欧洲联盟（EU）今天将公布一系列新措施，以便在可能爆发贸易战时加强自我防卫，但此举也可能危及欧盟与中国脆弱的贸易休兵局面。
 
@@ -260,7 +260,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510099.jpg%3Fver%3D8104ab96&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?ver=8104ab96)
 
 （法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
 
@@ -284,7 +284,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510056.jpg%3Fver%3Db2ab0cbf&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510056.jpg?ver=b2ab0cbf)
 
 （法新社莫斯科8日电） 俄罗斯多家新闻社报导，美国政府一架专机今天在3天内第2度飞往俄罗斯，引发外界揣测美方高层可能走访俄罗斯。
 
@@ -314,7 +314,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510070.jpg%3Fver%3D817aab9a&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510070.jpg?ver=817aab9a)
 
 （法新社纽约8日电） 纽约市一名市议员今天誓言，在中国籍厨师梁杰财遭杀害后，居住在纽约的亚裔将不再任人欺凌。随着这起致命殴打事件引发的怒火持续升高，社区不满情绪也日益加深。
 
@@ -340,7 +340,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510021.jpg%3Fver%3D87bc6c0a&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510021.jpg?ver=87bc6c0a)
 
 （法新社华盛顿8日电） 美国联邦众议院史上唯一女性议长裴洛西今天在国会发表告别演说，结束近40年的国会生涯。她呼吁国会议员推动具变革性的改革，改善劳工家庭生活，让一般美国民众不仅能维持生计，更能取得成功。
 
@@ -378,7 +378,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509886.jpg%3Fver%3De9a3b98e&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509886.jpg?ver=e9a3b98e)
 
 （法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
 
@@ -404,7 +404,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 法新社：利雅德地标大楼王国塔遭飞行物击中
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509827.jpg%3Fver%3D44f2e0cc&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509827.jpg?ver=44f2e0cc)
 
 （法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
 
@@ -422,7 +422,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509657.jpg%3Fver%3Dab183e0a&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509657.jpg?ver=ab183e0a)
 
 （法新社华盛顿8日电） 美国左派代表人物欧加修－寇蒂兹今天宣布，将参选2028年纽约州联邦参议员，争取接替即将退休的民主党参议院领袖舒默（Chuck Schumer），而非投入白宫选战。
 
@@ -450,7 +450,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509671.jpg%3Fver%3D724f4be4&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509671.jpg?ver=724f4be4)
 
 （法新社华盛顿8日电） 美国副总统范斯（JD Vance）办公室今天向法新社表示，范斯将于12日在佛罗里达州向企业高阶主管发表演说，为下周登场的20国集团（G20）峰会暖身。
 
@@ -476,7 +476,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509330.jpg%3Fver%3D1c8385ab&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509330.jpg?ver=1c8385ab)
 
 （法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
 
@@ -500,7 +500,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92508033.jpg%3Fver%3D3fc38b60&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?ver=3fc38b60)
 
 （法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
 
@@ -534,7 +534,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92507783.jpg%3Fver%3D86bc19f1&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?ver=86bc19f1)
 
 （法新社德黑兰8日电） 伊朗政府宣布，基于流感蔓延以及节约能源需要，订明天为国定假日，政府机关将关闭，但课程改为线上授课。官员警告，天然气供应出现庞大缺口，部分原因在于美伊战争。
 
@@ -566,7 +566,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 京都通过公车「双重票价制」以因应过度观光
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92507469.jpg%3Fver%3Db5d2d0ec&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?ver=b5d2d0ec)
 
 （法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
 
@@ -588,7 +588,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506955.jpg%3Fver%3D9382143d&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?ver=9382143d)
 
 （法新社多伦多8日电） 加拿大总理卡尼（Mark Carney）领导的自由党今天进一步巩固对国会的掌控，成功翻转两个选区。不过，自由党在蒙特娄意外失利，显示当地选民对他气候政策的不安加深。
 
@@ -624,7 +624,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506500.jpg%3Fver%3D44f453bf&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?ver=44f453bf)
 
 （法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
 
@@ -650,7 +650,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506228.jpg%3Fver%3D3f4ef56a&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?ver=3f4ef56a)
 
 （法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
 
@@ -670,7 +670,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 德国极右派角逐邦长 首轮表决差一票未能过关
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506042.jpg%3Fver%3D55b58eab&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?ver=55b58eab)
 
 （法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
 
@@ -696,7 +696,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506070.jpg%3Fver%3D25553c29&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?ver=25553c29)
 
 （法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
 
@@ -722,7 +722,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506056.jpg%3Fver%3D65808ce3&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?ver=65808ce3)
 
 （法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
 
@@ -742,7 +742,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505889.jpg%3Fver%3Db790d313&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?ver=b790d313)
 
 （法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
 
@@ -768,7 +768,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505595.jpg%3Fver%3D515accdb&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505595.jpg?ver=515accdb)
 
 （法新社马德堡8日电） 德国极右翼另类选择党期盼今天首度组成政府，让36岁候选人席格蒙德出任萨克森安哈特邦（Saxony-Anhalt）邦长。这个位于德国东部、幅员不大的邦，过去曾在共产政权统治之下。
 
@@ -794,7 +794,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504966.jpg%3Fver%3Df7f67fe8&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504966.jpg?ver=f7f67fe8)
 
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
@@ -824,13 +824,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 瑞银最新报告显示，今年全球亿万富豪人数首次突破三千人，财富总额增长也创下历史新高。瑞士亿万富豪人数在西欧仅次于德国，其财富增长幅度也高于全球平均水平。女性亿万富豪人数虽少，但财富增长速度超过男性。
 
-![全球亿万富豪比以往任何时候都更富有。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Faf731faabfc3f693b530625bda949efb71ae9f47-92480617.jpg%3Fver%3Da75e2623&q=75)
+![全球亿万富豪比以往任何时候都更富有。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/af731faabfc3f693b530625bda949efb71ae9f47-92480617.jpg?ver=a75e2623)
 
 瑞银发布的《亿万富豪报告》(Billionaire Ambitions Report)指出，今年全球亿万富豪的财富总额增长了近四分之一。与此同时，亿万富豪人数增长13%，达到3302人。
 
 13%的人数增幅创下五年来的最高水平，2025年的增幅尚为8.8%。自2017年以来，亿万富豪的财富总额从当年的8.9万亿美元增长了约120%。
 
-![2025年11月4日,瑞士商界精英(从右至左)：丹尼尔·耶吉(Mercuria)、阿尔弗雷德·甘特纳(Partners Group)、约翰·鲁珀特(历峰集团)、 让-弗雷德里克·杜福尔(劳力士)、马万·沙卡奇(MKS PAMP)，在美国华盛顿白宫椭圆形办公室与美国总统唐纳德·特朗普会面。 此次会晤旨在巩固瑞士与美国之间的经济关系。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F10%2Fkeystone-highres-687152115_e68973.jpg%3Fver%3D9a133871&q=75)
+![2025年11月4日,瑞士商界精英(从右至左)：丹尼尔·耶吉(Mercuria)、阿尔弗雷德·甘特纳(Partners Group)、约翰·鲁珀特(历峰集团)、 让-弗雷德里克·杜福尔(劳力士)、马万·沙卡奇(MKS PAMP)，在美国华盛顿白宫椭圆形办公室与美国总统唐纳德·特朗普会面。 此次会晤旨在巩固瑞士与美国之间的经济关系。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/10/keystone-highres-687152115_e68973.jpg?ver=9a133871)
 
 此内容发布于 2026年11月12日 富人在民主制度中扮演什么角色？面对全球贫富差距不断扩大的趋势，就连富人们自己也在思考这个问题。
 
@@ -850,13 +850,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 《亿万富豪报告》结合了对瑞银超级富豪客户的问卷调查，以及普华永道(PwC)对全球47个市场约3000名亿万富豪财富变化趋势的分析。瑞银于2026年6月25日-9月20日期间开展了此次线上调查。
 
-![瑞士人仍是全球最富有的群体。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2Fa4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg%3Fver%3D7a898953&q=75)
+![瑞士人仍是全球最富有的群体。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/a4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg?ver=7a898953)
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
+![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -874,7 +874,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 2025年底，经济学家曾预计瑞士2026年GDP仅增长1.0%，对经济前景持谨慎态度。然而，受益于全球经济韧性增强、出口和私人消费稳健增长等利好因素，2026年临近年末之际，经济学家大幅上调瑞士经济增长预期，将全年增幅预测提高至1.9%。
 
-![瑞士经济联合会经济学家大幅上调经济增长预期。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Ff7651d50a43f0ae11c6e68103d3115ce7b2b4ffe-92472835.jpg%3Fver%3Dda9815d3&q=75)
+![瑞士经济联合会经济学家大幅上调经济增长预期。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f7651d50a43f0ae11c6e68103d3115ce7b2b4ffe-92472835.jpg?ver=da9815d3)
 
 瑞士经济联合会于周三(12月2日)宣布，将瑞士2026年实际国内生产总值(GDP)增长预期从1.0%上调至1.9%；2027年预期从1.2%调升至1.7%。
 
@@ -896,7 +896,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
+![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -914,7 +914,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 墨西哥2027年调升最低工资10.5% 来到1万588披索
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504353.jpg%3Fver%3D8fb5138b&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504353.jpg?ver=8fb5138b)
 
 （法新社墨西哥市7日电） 墨西哥总统薛恩鲍姆（Claudia Sheinbaum）今天宣布，明年全国最低工资将调涨10.5%。
 
@@ -940,7 +940,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504204.jpg%3Fver%3Dbdf0f9ea&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504204.jpg?ver=bdf0f9ea)
 
 （法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
 
@@ -970,7 +970,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503959.jpg%3Fver%3D108b8d29&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503959.jpg?ver=108b8d29)
 
 （法新社雪梨8日电） 澳洲警方今天起诉1名40岁会计师，指控他涉嫌为中国情报机构搜集情报，包括刺探支持香港民主运动人士、宗教领袖及政府官员的详细资料。
 
@@ -992,7 +992,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503973.jpg%3Fver%3D2f2bf982&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503973.jpg?ver=2f2bf982)
 
 （法新社东京8日电） 日本气象机构表示，2026年东京市中心降下破纪录雨量，超越1938年创下的前高。
 
@@ -1030,7 +1030,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503987.jpg%3Fver%3Dc9eb9c19&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503987.jpg?ver=c9eb9c19)
 
 （法新社纽约8日电） 一名13岁少年因涉嫌在美国纽约地铁殴打一名中国移民厨师致死，被控谋杀罪名；这起案件已引爆纽约亚裔社群的怒火。
 
@@ -1056,7 +1056,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 美国务院证实遭骇客入侵 积极修补漏洞强化资安
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503926.jpg%3Fver%3Dbb56cfba&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503926.jpg?ver=bb56cfba)
 
 （法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
 
@@ -1080,7 +1080,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503912.jpg%3Fver%3Ddb386028&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503912.jpg?ver=db386028)
 
 （法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
 
@@ -1114,7 +1114,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503710.jpg%3Fver%3Dbfae100c&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503710.jpg?ver=bfae100c)
 
 （法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
 
@@ -1140,7 +1140,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503677.jpg%3Fver%3D47ba287d&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503677.jpg?ver=47ba287d)
 
 （法新社雪梨8日电） 澳洲联邦警署今天表示，警方在雪梨中央商业区（CBD）逮捕一名涉嫌替中国情报机关搜集资讯的40岁男子。
 
@@ -1162,7 +1162,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 川普：美国政府若停摆 恐被迫从亚洲等地撤走美军
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503600.jpg%3Fver%3D08b6c6c0&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503600.jpg?ver=08b6c6c0)
 
 （法新社华盛顿7日电） 美国总统川普（Donald Trump）今天指出，若国会没能避免联邦政府在耶诞节期间停摆，将被迫撤走驻扎于亚洲和欧洲等地区的美军。 美国国会议员正忙于在11日期限前达成联邦政府经费的协议。
 
@@ -1184,7 +1184,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92502279.jpg%3Fver%3D9f5f1415&q=75)
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92502279.jpg?ver=9f5f1415)
 
 （法新社北京7日电） 德国外交部长瓦德福今天在北京呼吁中国运用对俄罗斯总统普丁的影响力，来推动俄乌战争结束。他还表示，欧洲与中国的贸易失衡「无法继续下去」，欧洲已准备好捍卫自身利益。
 
@@ -1201,3 +1201,27 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[德国外长呼吁中国 施压普丁来结束俄乌战争](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%96%e9%95%bf%e5%91%bc%e5%90%81%e4%b8%ad%e5%9b%bd-%e6%96%bd%e5%8e%8b%e6%99%ae%e4%b8%81%e6%9d%a5%e7%bb%93%e6%9d%9f%e4%bf%84%e4%b9%8c%e6%88%98%e4%ba%89/92502292)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科
+
+*2026-12-07*
+
+泽伦斯基称俄军战场处境「数年来最弱」 吁华府施压莫斯科
+
+![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92501319.jpg?ver=1129c8b3)
+
+（法新社伦敦7日电） 目前正在英国访问的乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，俄罗斯目前在战场上的处境是「数年来最弱」，并敦促华府向莫斯科施压。
+
+泽伦斯基在伦敦举行的「克里米亚平台」（Crimea Platform）会议上指出：「只要对侵略者施压，美国就能停止这场战争。」
+
+他并警告，与俄罗斯总统普丁（Vladimir Putin）靠拢的政治人物「正在失去公众信任，也正在输掉选举」。
+
+泽伦斯基昨天抵达英国访问，寻求「深化」与伦敦的合作，预计今天与英国首相柏南（Andy Burnham）会晤。?
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e7%a7%b0%e4%bf%84%e5%86%9b%e6%88%98%e5%9c%ba%e5%a4%84%e5%a2%83%e3%80%8c%e6%95%b0%e5%b9%b4%e6%9d%a5%e6%9c%80%e5%bc%b1%e3%80%8d%e3%80%80%e5%90%81%e5%8d%8e%e5%ba%9c%e6%96%bd%e5%8e%8b%e8%8e%ab%e6%96%af%e7%a7%91/92501332)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

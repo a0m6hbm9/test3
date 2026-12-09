@@ -1,4 +1,4 @@
-## 程明智：阿邦佐盼诗巫未来五年焕然一新
+## 程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS
 
 *2026-12-09*
 
@@ -14,11 +14,11 @@
 
 对此，程明智呼吁选民于12月12日投票日踊跃投票，并表示诗巫未来的发展方向，需要各方共同努力。
 
-> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 刘可杰：经济与基建并进 推动诗巫持续发展
+## 刘可杰：经济与基建并进 推动诗巫持续发展 - TVS
 
 *2026-12-09*
 
@@ -38,11 +38,11 @@
 
 刘可杰感谢出席者的支持，并希望与人民携手合作，共同推动诗巫迈向更好的未来。
 
-> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展 - TVS](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂政府秉持“色盲”原则 钱进一：各族一视同仁
+## 砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS
 
 *2026-12-09*
 
@@ -62,11 +62,11 @@
 
 他表示，砂未来5年仍有进一步发展的空间，并希望人民继续团结，在阿邦佐哈里领导的团队带领下，推动砂拉越迈向更高的发展水平。
 
-> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民
+## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS
 
 *2026-12-09*
 
@@ -104,11 +104,11 @@
 
 他重申，砂选举与全国大选性质不同，国会议员与砂议员应专注各自职责，以实际行动推动地方发展及解决人民所面对的民生问题。
 
-> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 拿笃海域截可疑快艇 军方扣7人起获6枪
+## 拿笃海域截可疑快艇 军方扣7人起获6枪 - TVS
 
 *2026-12-09*
 
@@ -124,115 +124,11 @@
 
 莫哈末卡立表示，7名嫌犯已被军方扣留，并移交警方作进一步调查及采取后续行动。
 
-> 原文出處：[拿笃海域截可疑快艇 军方扣7人起获6枪](https://www.tvsarawak.my/2026/12/09/%e6%8b%bf%e7%ac%83%e6%b5%b7%e5%9f%9f%e6%88%aa%e5%8f%af%e7%96%91%e5%bf%ab%e8%89%87-%e5%86%9b%e6%96%b9%e6%89%a37%e4%ba%ba%e8%b5%b7%e8%8e%b76%e6%9e%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[拿笃海域截可疑快艇 军方扣7人起获6枪 - TVS](https://www.tvsarawak.my/2026/12/09/%e6%8b%bf%e7%ac%83%e6%b5%b7%e5%9f%9f%e6%88%aa%e5%8f%af%e7%96%91%e5%bf%ab%e8%89%87-%e5%86%9b%e6%96%b9%e6%89%a37%e4%ba%ba%e8%b5%b7%e8%8e%b76%e6%9e%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-08T224743.736.jpg&q=75)
-
-KUCHING, 8 Dis: Petinju profesional negara, Daeloniel Mcdelon atau lebih dikenali sebagai Kilat Boy, secara rasmi diisytiharkan sebagai pemenang pertarungan HSS Series 8: The Revelation selepas rayuannya diterima Asian Boxing Commission (ABC).
-
-Keputusan itu menyaksikan keputusan asal yang memihak kepada petinju Indonesia, Forlan Rivaldo menerusi penghakiman sebulat suara, dibatalkan susulan penilaian semula secara bebas terhadap keseluruhan enam pusingan pertarungan berkenaan.
-
-Menurut kenyataan rasmi Team Kilat Boy Management (Team KBM) hari ini, kesemua lima juri antarabangsa yang dilantik bagi proses penilaian semula memberikan kemenangan kepada Kilat Boy.
-
-Lima juri terbabit ialah Thawuth Pluemsamran, Samantha Bulner, Daniel Van de Wiele, Joseph Gwilt dan Toshi Yang, dengan markah masing-masing 60-54, 60-54, 59-55, 60-54 dan 59-55 memihak kepada Kilat Boy.
-
-Selaras dengan Peraturan Rayuan ABC, markah asal juri di gelanggang digabungkan dengan pemarkahan panel bebas berkenaan, sekali gus menghasilkan keputusan akhir 57.44 mata untuk Kilat Boy berbanding 56.56 mata bagi Rivaldo.
-
-> 原文出處：[HSS Series 8: Asian Boxing Commission sahkan kemenangan Kilat Boy](https://www.tvsarawak.my/2026/12/08/hss-series-8-asian-boxing-commission-sahkan-kemenangan-kilat-boy/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T222434.335.jpg&q=75)
-
-SRI AMAN, 7 Dis: Menangani isu bekalan air, kerosakan jalan raya serta memperluas peluang pendidikan dan ekonomi menjadi antara fokus manifesto calon Gabungan Parti Sarawak (GPS) bagi DUN Simanggang, Leonard Libau Anol.
-
-Beliau berkata, pembangunan perlu memberi manfaat secara langsung kepada kehidupan harian penduduk, terutama dari segi kemudahan asas dan peluang masa depan generasi muda.
-
-“Bagi saya, kemajuan perlu dapat dirasai dalam kehidupan harian kita. Apabila bekalan air berfungsi, urusan keluarga menjadi lebih mudah dan apabila jalan diperbaiki perjalanan lebih selamat, hati kita kurang bimbang,” katanya ketika berucap pada Program Pemimpin Bersama Rakyat di Dewan Serbaguna Kampung Muhibbah, malam ini.
-
-Menurutnya, masalah gangguan bekalan, tekanan air dan kebocoran di Bandar Simanggang serta kawasan sekitarnya termasuk DUN Lingga perlu diberi perhatian melalui kerjasama dengan agensi berkaitan.
-
-Beliau berkata, sumber bekalan air alternatif juga perlu dikaji dengan mengambil kira kualiti air, kesesuaian lokasi, kapasiti rawatan dan kos operasi sekiranya bekalan sedia ada tidak mencukupi.
-
-Dalam aspek infrastruktur, Leonard mahu kerosakan jalan raya ditangani menerusi kaedah pembaikan lebih menyeluruh dengan mengambil kira keselamatan pengguna dan ketahanan jangka panjang.
-
-Beliau turut memberi perhatian kepada masalah liputan telekomunikasi dan capaian internet, yang penting untuk menyokong pembelajaran, perniagaan serta komunikasi penduduk luar bandar.
-
-Dalam pada itu, Leonard mahu akses kepada bantuan pendidikan, peluang melanjutkan pengajian dan kemudahan seperti kolej komuniti diperluas kepada penduduk Simanggang dan Bahagian Sri Aman.
-
-Selain itu, beliau juga mahu golongan belia dan pencari kerja dihubungkan dengan peluang latihan kemahiran, pekerjaan serta sokongan keusahawanan mengikut kelayakan masing-masing.
-
-Seterusnya kata Leonard, pembangunan pelancongan berasaskan komuniti turut menjadi fokus dengan mengetengahkan potensi alam semula jadi dan budaya tempatan sebagai tarikan pelancongan.
-
-Beliau menegaskan bahawa pandangan penduduk perlu diambil kira dalam setiap perancangan pembangunan bagi memastikan keperluan masyarakat setempat terus diberi perhatian. – TVS
-
-> 原文出處：[Manifesto Leonard tekankan kesejahteraan dan masa depan penduduk](https://www.tvsarawak.my/2026/12/08/manifesto-leonard-tekankan-kesejahteraan-dan-masa-depan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0013.jpg&q=75)
-
-SIBU, 8 Dis: Calon Gabungan Parti Sarawak (GPS), Datuk Dr. Annuar Rapaee diyakini mampu meraih kemenangan besar pada Pilihan Raya DUN Sarawak ke-13 bagi kerusi N.55 Nangka, berdasarkan rekod prestasi dan pencapaian beliau sepanjang empat penggal menjadi wakil rakyat kawasan itu.
-
-Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti, Datuk Mohammad Razi Sitam berkata, rekod kepimpinan Annuar serta perancangan pembangunan yang dilaksanakan menjadi asas keyakinan GPS untuk terus mempertahankan kerusi berkenaan.
-
-Menurutnya, kesinambungan kepimpinan itu bukan sahaja penting untuk pembangunan kawasan Nangka, malah turut memberi manfaat kepada masyarakat Sibu secara keseluruhan.
-
-Sehubungan itu, beliau menyeru pengundi termasuk golongan muda berusia 18 tahun ke atas yang pertama kali mengundi supaya keluar menunaikan tanggungjawab pada 12 Disember ini dan memberikan sokongan kepada calon GPS.
-
-“Tapi saya yakin kalau melihat lawan calon DUN Nangka saya yakin calon nangka GPS boleh menang besar pada 12 Disember kelak dan bukan kita merendah-rendahkan calon lawan tetapi kerana kepimpinan Datuk Dr Annuar Rapaee sendiri yang dah cemerlang di Nangka sepanjang empat penggal di sini,” katanya ketika berucap pada Program BBQ Pemuda PBB DUN Nangka di sini, malam ini.
-
-Dalam pada itu, Razi berkata, kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg yang berjaya meningkatkan pendapatan negeri serta mengangkat imej Sarawak di peringkat nasional dan antarabangsa membuktikan keberkesanan hala tuju pentadbiran negeri.
-
-Katanya, sokongan kepada calon GPS pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 mencerminkan kepercayaan masyarakat terhadap kepimpinan Premier Sarawak memastikan agenda pembangunan negeri menerusi Strategi Pembangunan Pasca COVID-19 (PCDS) 2030 dapat diteruskan.-TVS
-
-> 原文出處：[Annuar Rapaee mampu menang besar berdasarkan rekod prestasi cemerlang](https://www.tvsarawak.my/2026/12/08/annuar-rapaee-mampu-menang-besar-berdasarkan-rekod-prestasi-cemerlang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Annuar hargai kehadiran pemimpin PBB bantu jentera GPS di Sibu
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T223307.322.jpg&q=75)
-
-SIBU, 8 Dis: Semangat setiakawan dan perpaduan dalam kalangan pemimpin serta ahli Parti Pesaka Bumiputera Bersatu (PBB) menjadi kekuatan penting dalam usaha Gabungan Parti Sarawak (GPS) meraih kemenangan besar di kerusi Dewan Undangan Negeri (DUN) Nangka pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
-
-Calon GPS bagi kerusi DUN Nangka, Datuk Dr. Annuar Rapaee yang juga Naib Presiden PBB, menghargai kesudian rakan seperjuangan yang turun padang secara sukarela membantu jentera parti di Sibu.
-
-Menurutnya, kehadiran pemimpin dan ahli parti dari kawasan lain membuktikan keutuhan perpaduan PBB, khususnya ketika rakan seperjuangan memerlukan sokongan.
-
-Beliau berkata, kemenangan dengan majoriti besar penting bagi mengukuhkan kedudukan PBB sebagai parti tonggak GPS, selain memperlihatkan kekuatan kerjasama bersama komponen lain, Parti Rakyat Bersatu Sarawak (SUPP) dan Parti Demokratik Progresif (PDP).
-
-“Jadi orang akan hormat dengan kita apabila orang hormat dengan kita senang kita hendak bekerjasama dengan mana-mana pihak sebab inilah hakikatnya kemenangan bukan untuk saya bukan untuk kemenangan peribadi tetapi ia adalah merupakan suatu kemenangan untuk perjuangan parti PBB di bandar Sibu.
-
-“Satu-satunya kerusi yang di bawah PBB di Sibu sebab itu kita bukan sahaja perlu mempertahankan tetapi kita harus memenangkan parti ini sebagai parti tunggak dalam pilihan raya ini,” katanya ketika berucap pada Program BBQ Pemuda PBB DUN Nangka di sini, malam ini.
-
-Dalam pada itu, Annuar turut merakamkan penghargaan kepada seluruh jentera GPS DUN Nangka yang telah bekerja keras sepanjang tempoh kempen dan berharap mereka terus mengekalkan komitmen serta fokus menjelang hari pengundian pada 12 Disember ini.
-
-Katanya, setiap jentera perlu memastikan ahli keluarga dan penyokong terdekat keluar mengundi bagi membantu mencapai kemenangan yang disasarkan.
-
-Program itu turut dihadiri Penolong Bendahari Agung PBB, Datuk Dr. Ripin Lamat; Ahli Majlis Kerja Tertinggi (MKT) PBB, Datuk Mohammad Razi Sitam; Ahli Majlis Tertinggi PBB merangkap Penolong Setiausaha Pemuda PBB Sarawak, Mohamad Shafizan Kepli; Ketua Penerangan Pergerakan Pemuda PBB Sarawak, Royston Valentine; serta Exco Pergerakan Pemuda PBB, Awang Nashfarini Awang Sarbini yang memenangi kerusi DUN Beting Maro.-TVS
-
-> 原文出處：[Annuar hargai kehadiran pemimpin PBB bantu jentera GPS di Sibu](https://www.tvsarawak.my/2026/12/08/annuar-hargai-kehadiran-pemimpin-pbb-bantu-jentera-gps-di-sibu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Projek RTP tingkat keselesaan penduduk kampung data Kakus
+## Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS
 
 *2026-12-09*
 
@@ -254,4 +150,156 @@ Ketiga-tiga penduduk itu ditemui pada Majlis Simbolik Perasmian Tapak dan Strukt
 
 Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan kesejahteraan penduduk luar bandar menerusi penyediaan kediaman lebih selesa dan kemudahan asas. -TVS
 
-> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 郑志国团队派素食 倡导选举和平理性 - TVS
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg&q=75)
+
+（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
+
+郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
+
+他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
+
+“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
+
+同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
+
+他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
+
+> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Pendidikan percuma, impian besar enam pelajar Belaga - TVS
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T112453.763.png&q=75)
+
+BELAGA, 5 Dis: Peluang melanjutkan pengajian ke institusi pengajian tinggi tanpa perlu menanggung yuran menerusi Skim Pendidikan Tinggi Percuma Sarawak (FTES) menjadi harapan baharu kepada enam pelajar Sekolah Menengah Kebangsaan (SMK) Belaga untuk mengubah kehidupan keluarga masing-masing.
+
+Bagi mereka, inisiatif Kerajaan Sarawak itu bukan sekadar membantu meringankan beban kewangan, malah membuka peluang lebih luas untuk mengejar cita-cita, membina kerjaya dan meningkatkan taraf sosioekonomi keluarga pada masa hadapan.
+
+Mereka menyedari bahawa pendidikan merupakan antara laluan penting untuk mengubah kehidupan, khususnya bagi masyarakat yang menetap di kawasan luar bandar dan pedalaman.
+
+Peluang melanjutkan pengajian ke peringkat lebih tinggi dilihat sebagai satu pelaburan masa depan yang bukan sahaja memberi manfaat kepada diri sendiri, malah berpotensi membawa perubahan kepada keluarga dan komuniti masing-masing.
+
+Antara pelajar yang menyimpan impian besar ialah Nicholas Ezekiel Ului dari Kejaman Lasah yang bercita-cita melanjutkan pengajian dalam bidang hospitaliti sebelum merealisasikan hasrat menjadi pemilik hotel di Belaga.
+
+Menurutnya, Belaga mempunyai banyak lokasi menarik yang berpotensi dibangunkan sebagai tarikan pelancongan, khususnya Bukit Jayong yang sering dikunjungi pelancong dari luar kerana menawarkan pemandangan kawasan Belaga serta suasana yang menenangkan.
+
+“Saya melihat FTES sebagai satu peluang yang sangat baik untuk anak Sarawak melanjutkan pengajian ke peringkat lebih tinggi. Saya bercadang memilih bidang hospitaliti kerana mempunyai impian untuk menjadi pemilik hotel di Belaga suatu hari nanti.
+
+“Belaga sebenarnya mempunyai banyak tempat menarik yang berpotensi diterokai, khususnya Bukit Jayong yang menawarkan pemandangan keseluruhan kawasan Belaga. Lokasi itu juga sering menjadi tumpuan pengunjung dari luar kerana suasananya yang tenang dan sesuai untuk merehatkan minda,” katanya.
+
+Sementara itu, Maxdixson Chim berhasrat melanjutkan pengajian dalam bidang kejuruteraan elektrik dengan matlamat membina kerjaya yang mampu meningkatkan taraf kehidupan keluarganya.
+
+“Bagi saya, FTES merupakan inisiatif yang sangat bermanfaat kerana dapat membuka lebih banyak peluang kepada anak Sarawak untuk melanjutkan pengajian tanpa terlalu dibebani kos pendidikan.
+
+“Saya berminat mengambil bidang kejuruteraan elektrik kerana mahu membina kerjaya dalam bidang itu dan seterusnya meningkatkan taraf hidup keluarga saya,” ujarnya.
+
+Pandangan sama dikongsi Christina Annie yang menyifatkan FTES sebagai langkah penting untuk memastikan lebih ramai anak Sarawak mendapat peluang melanjutkan pengajian ke peringkat lebih tinggi khususnya mereka yang berdepan kekangan kewangan.
+
+Menurutnya, kepelbagaian pilihan kursus turut memberi ruang kepada pelajar menentukan bidang pengajian berdasarkan minat dan kecenderungan masing-masing.
+
+“Saya berpendapat FTES merupakan satu inisiatif yang sangat baik kerana memberi peluang kepada lebih ramai anak Sarawak untuk melanjutkan pengajian ke peringkat lebih tinggi, khususnya mereka yang berdepan kekangan kewangan.
+
+“Selain membantu dari segi pembiayaan pengajian, skim ini juga menawarkan pelbagai pilihan kursus yang boleh dipertimbangkan oleh pelajar berdasarkan minat dan bidang yang ingin diceburi,” jelasnya.
+
+Bagi Bradley Balai pula, pendidikan percuma itu merupakan peluang besar kepada anak Sarawak untuk meneruskan pengajian dan membina masa depan lebih baik.
+
+Beliau turut menyatakan hasrat memilih bidang kejuruteraan elektrik selepas menamatkan persekolahan.
+
+“Pada pandangan saya, FTES sangat menguntungkan anak Sarawak kerana dapat membantu kami meneruskan pengajian ke peringkat lebih tinggi tanpa terlalu memikirkan beban yuran pengajian.
+
+“Saya bercadang memilih bidang kejuruteraan elektrik kerana melihatnya sebagai peluang untuk membina masa depan yang lebih baik, sekali gus membantu meningkatkan taraf hidup keluarga,” katanya.
+
+Seorang lagi pelajar Tingkatan Lima, Nicodemus Crossly Roni dari Kejaman Neh, pula bercadang melanjutkan pengajian dalam bidang pentadbiran perniagaan.
+
+Menurutnya, hasrat memilih bidang itu didorong keinginan untuk membina kerjaya dan mengubah kehidupan keluarganya pada masa hadapan.
+
+“Saya bercadang melanjutkan pengajian dalam bidang pentadbiran perniagaan kerana mempunyai hasrat untuk membina kerjaya dalam bidang tersebut.
+
+“Matlamat utama saya adalah untuk mengubah kehidupan keluarga supaya suatu hari nanti saya dapat membantu mereka menikmati kehidupan yang lebih baik,” ujarnya.
+
+FTES mula dilaksanakan pada 2026 dengan menyediakan pembiayaan yuran pengajian bagi 64 program ijazah sarjana muda terpilih di empat institusi pengajian tinggi milik Kerajaan Sarawak.
+
+Kerajaan Sarawak memperuntukkan RM250 juta menerusi Belanjawan 2026 bagi pelaksanaan skim berkenaan sebagai usaha memperluas akses pendidikan tinggi kepada anak Sarawak.
+
+Inisiatif itu diharap dapat membuka lebih banyak peluang kepada generasi muda, termasuk dari kawasan luar bandar dan pedalaman, untuk melanjutkan pengajian tanpa menjadikan kekangan kewangan sebagai penghalang mencapai cita-cita.
+
+Bagi pelajar SMK Belaga, pendidikan bukan sekadar laluan untuk memperoleh kelayakan akademik, sebaliknya menjadi landasan untuk mengubah masa depan keluarga.
+
+Mereka berharap peluang melanjutkan pengajian menerusi FTES dapat melahirkan lebih ramai generasi berpendidikan dari kawasan pedalaman yang bukan sahaja mampu meningkatkan taraf sosioekonomi keluarga, malah berupaya menyumbang semula kepada pembangunan masyarakat setempat.-TVS
+
+> 原文出處：[Pendidikan percuma, impian besar enam pelajar Belaga - TVS](https://www.tvsarawak.my/2026/12/09/pendidikan-percuma-impian-besar-enam-pelajar-belaga/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Dua projek RTP bernilai RM410,000 bakal dilaksana di Tanjong Batu - TVS
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261209_112338.jpg.jpeg&q=75)
+
+BINTULU, 9 Dis: Dua projek di bawah Program Transformasi Luar Bandar (RTP) dengan anggaran kos keseluruhan RM410,000 bakal dilaksanakan di kawasan Dewan Undangan Negeri (DUN) Tanjong Batu bagi menambah baik kemudahan awam dan menyokong aktiviti ekonomi golongan wanita.
+
+Calon Gabungan Parti Sarawak (GPS) bagi kerusi DUN Tanjong Batu, Johnny Pang Leong Ming berkata, kedua-dua projek itu membabitkan kerja menaik taraf kawasan tempat letak kereta di Pejabat Pendidikan Daerah (PPD) Bintulu bernilai RM160,000 dan menaik taraf kemudahan dapur Persatuan Perkumpulan Wanita Sarawak (PPWS) Bintulu dengan peruntukan RM250,000.
+
+“Kedua-dua projek ini telah diluluskan sebelum pilihan raya, iaitu sebelum DUN dibubarkan. Bagaimanapun, proses dokumentasi menyebabkan penyerahan tapak mengambil sedikit masa dan kerja-kerja perlu dimulakan dalam tahun ini,” katanya.
+
+Beliau berkata demikian ketika ditemui TVS selepas sesi tinjauan dan penyerahan tapak projek RTP bersama Jabatan Kerja Raya (JKR) di PPWS Bintulu, di sini, pagi ini.
+
+Mengulas lanjut mengenai projek menaik taraf dapur PPWS, Johnny menjelaskan, kemudahan itu akan menyediakan ruang yang lebih bersih, selesa dan sesuai untuk golongan wanita menjalankan aktiviti penyediaan makanan.
+
+Menurutnya, kemudahan berkenaan juga berpotensi membuka lebih banyak peluang kepada suri rumah untuk menjana pendapatan menerusi aktiviti penyediaan makanan dan pembuatan kuih-muih.
+
+“Golongan wanita sering menjalankan aktiviti penyediaan makanan dan membuat kuih-muih. Mereka memerlukan ruang yang sesuai untuk memasak dan bekerja, selain menjalankan aktiviti yang membolehkan mereka menyumbang kepada masyarakat,” ujarnya.-TVS
+
+> 原文出處：[Dua projek RTP bernilai RM410,000 bakal dilaksana di Tanjong Batu - TVS](https://www.tvsarawak.my/2026/12/09/dua-projek-rtp-bernilai-rm410000-bakal-dilaksana-di-tanjong-batu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Warga Sungai Asap mohon sistem kumbahan ditambah baik - TVS
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-09T095543.115.png&q=75)
+
+SUNGAI ASAP, BELAGA, 9 Dis: Penduduk Sungai Asap berharap sistem kumbahan di kawasan rumah panjang dapat ditambah baik berikutan masalah limpahan dan penyelenggaraan yang didakwa tidak dilakukan sejak 26 tahun lalu.
+
+Penduduk Sungai Asap, Nora Igang berkata, masalah berkenaan semakin ketara apabila penggunaan tandas meningkat, khususnya ketika ramai penghuni dan pengunjung berada di rumah panjang.
+
+Menurutnya, penyelenggaraan sistem kumbahan perlu diberikan perhatian segera menerusi penyediaan peruntukan serta perkhidmatan khusus bagi memastikan kemudahan berkenaan kembali berfungsi dengan baik.
+
+“Masalah kumbahan ini berlaku di rumah panjang apabila sistemnya melimpah keluar, terutama apabila ramai penduduk menggunakan tandas.
+
+“Keadaan sistem kumbahan yang dilaporkan mengalami limpahan serta mengeluarkan bau kurang menyenangkan, terutama ketika musim perayaan, menimbulkan kebimbangan penduduk terhadap kebersihan persekitaran dan kesihatan komuniti rumah panjang, kerana sudah 26 tahun tiada penyelengaraan dilakukan terhadap sistem kumbahan tandas.” Katanya ketika ditemui TVS, hari ini.
+
+Justeru itu, beliau berharap mana-mana calon yang diberikan mandat mewakili DUN Murum kelak dapat membawa isu berkenaan kepada pihak atasan supaya penyelesaian dapat dilaksanakan.
+
+Sementara itu, seorang lagi penduduk, Daisy Igang berkata, selain kemudahan asas, penduduk turut mengharapkan penyelesaian terhadap masalah jalan ke lot pertanian yang sekian lama menjadi tuntutan mereka.
+
+Katanya, ketiadaan akses jalan menyukarkan penduduk mengusahakan tanah pertanian kerana terpaksa berjalan kaki untuk sampai ke lot masing-masing.
+
+“Isu yang sangat hangat setiap kali pilihan raya ialah masalah jalan ke lot pertanian yang masih belum dilaksanakan.
+
+“Saya sebagai penduduk Sungai Asap amat berharap supaya pembinaan jalan ke lot ini dapat dipercepatkan kerana kami menghadapi kesukaran untuk pergi ke lot bagi mengusahakan tanaman,” katanya.
+
+Dalam pada itu, seorang pengunjung dari Kuching, Hassan Tugimin, melihat Sungai Asap mempunyai potensi untuk diketengahkan sebagai destinasi pelancongan komuniti menerusi keunikan seni bina rumah panjang serta hasil kraftangan masyarakat tempatan.
+
+Menurutnya, kepelbagaian reka bentuk rumah panjang, susun atur ruang dan hasil seni tangan penduduk merupakan antara keistimewaan yang boleh menarik lebih ramai pengunjung.
+
+“Saya dapat melihat kepelbagaian reka bentuk rumah panjang di sini. Ia bukan hanya satu bentuk, sebaliknya mempunyai pelbagai reka bentuk dan susun atur.
+
+“Selain itu, terdapat juga perabot, sulaman dan kain-kain hasil tangan penduduk tempatan yang menjadi antara keunikan tempat ini,” katanya.
+
+Justeru, usaha meningkatkan kemudahan asas termasuk sistem kumbahan yang lebih baik dilihat penting dalam memastikan persekitaran Sungai Asap sentiasa bersih, selesa dan mampu menyokong potensi pelancongan komuniti setempat. -TVS
+
+> 原文出處：[Warga Sungai Asap mohon sistem kumbahan ditambah baik - TVS](https://www.tvsarawak.my/2026/12/09/warga-sungai-asap-mohon-sistem-kumbahan-ditambah-baik/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

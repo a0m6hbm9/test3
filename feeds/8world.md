@@ -1,3 +1,43 @@
+## 本地酒店在夜店办招聘活动 96职位吸引约700人申请
+
+*2026-12-09*
+
+本地酒店业者采用创新招聘方式，并通过提供额外假期和改善员工设施，吸引和留住人才。求职网站Indeed的数据显示，今年8月到10月，酒店业的招聘活动减少近12%。 即将开业的克拉码头Moxy酒店打破传统招聘模式，把招聘活动搬到夜店举行，96个职位吸引约700人申请，求职者来自不同行业。 一名求职者受访时说，自己虽然没有酒店业的工作经验，但曾在银行业和旅游业工作。 另一名求职者则曾从事房地产投资，因为对酒店业仍抱有热忱，决定重返这个行业。 为了留住员工，酒店也提供额外福利，包括考试假和入职周年假等。 酒店销售和营销总监张燕受访时说表示，他们酒店的核心理念就是享受乐趣、贴心服务。 “我们希望招聘一些年轻人加入团队，有相同的兴趣、相同的爱好。”
+
+其他酒店业者也投入资金改善工作环境，提升员工满意度。樟宜机场皇冠假日酒店过去两年投入至少20万元，改善员工休息区和健身房等设施。 求职网站Indeed的职场专家指出，酒店业招聘活动有所放缓，并不意味着行业面临困境，而是在今年较早时候经历强劲增长后，逐步恢复常态。
+
+> 原文出處：[本地酒店在夜店办招聘活动 96职位吸引约700人申请](https://www.8world.com/singapore/hotel-hiring-3365731)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 智能眼镜引发隐私忧虑 我国政府将检讨监管框架
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2Fscreenshot_2026-09-25_135011.png%3Fitok%3D2gWgTgpx&q=75)
+
+一款带有摄像头的智能眼镜。（示意图：iStock）
+
+随着民众对智能眼镜侵犯隐私的忧虑日益增加，内政部与数码发展及新闻部今天（9日）表示，将随着科技、相关风险及保障措施的发展，检讨监管框架，确保法规与时俱进。 教育部及受访大学则表示，正采取预防措施，避免学生在考场中利用这类科技作弊。 亚洲新闻台CNA报道，近几个月来，涉及滥用智能眼镜进行骚扰及偷拍的事件引发关注。 《8视界新闻网》今年9月报道 ，警方证实正在调查一起男子佩戴智能眼镜涉嫌尾随女学生的事件。
+
+近几个月来，荷兰、挪威和澳大利亚等地因担忧智能眼镜侵犯隐私、被用于偷拍及干扰课堂教学，而着手限制或监管这类器材的使用。 澳大利亚新南威尔士州（NSW）今天（9日）宣布，明年起禁止在公立学校内使用智能眼镜，以免干扰课堂教学，或导致学生及教职员在未经许可的情况下被偷拍。 挪威则在今年10月提出，在敏感公共空间暂时禁用具备人工智能功能的智能眼镜，也是首个提出禁令的国家。拟议禁令涵盖校园、更衣室、健身房及沙滩等场所。 多个荷兰消费者与数码权利组织则基于隐私顾虑入禀当地法院，要求禁止售卖科技巨头Meta出产的智能眼镜。
+
+内政部与数码发展及新闻部今天（9日）答复CNA询问时表示，知悉其他地区推出的相关监管措施，并指出我国现行法律可应对滥用录像科技所涉及的偷拍、骚扰及非法跟踪等行为。 两个部门在联合回应中指出，民众一般可在公共场所拍照或录像，但有关行为是否违法，取决于行为的性质及具体情况。 “这些法律是‘科技中立’的，着重于违法行为的性质、具体情况，以及所涉及的危害和风险，而非拍摄者使用的是智能眼镜、手机还是其他录像工具。” 在《刑事法典》下，相关罪行包括偷拍、持有或传播特定偷拍或私密图片及影像。 《防止骚扰法令》（Protection from Harassment Act, 简称POHA）则针对包括骚扰及非法跟踪的行为，提供刑事及民事追究途径。 而在《互联网安全（援助与问责）法令》（Online Safety (Relief and Accountability) Act）下，网络内容创作者也须对受害者所蒙受的相关伤害负责。 针对机构操守，《个人资料保护法令》（PDPA）则规定，机构须对如何收取、使用及透露个人资料负责。这类个人资料也包括可辨识身份的照片或影像。 两个部门指出，机构一般无须事先征得同意就可在公共场所拍照或录像，但之后使用或披露有关个人资料时，必须遵守相关法律规定。 “机构必须确保资料用于适当用途，也不会在没有必要的情况下继续保留有关影像。”
+
+除了隐私问题，智能眼镜也引发考试作弊的忧虑。 韩国上个月传出一名在全国税务师资格考试中考获榜首的考生，承认利用智能眼镜作弊。本地多家学府表示，已采取措施防范类似作弊事件。 教育部指出，正与新加坡考试与评鉴局（SEAB）追踪人工智能器材的发展，以及作弊手法的演变，并会定期检讨考试与评鉴中使用智能器材的规范，以确保相关政策与时俱进且有效。 目前，新加坡考评局严禁考生在考场内持有未经许可的电子或通讯器材，包括智能手表及智能眼镜。 “监考员会被要求保持警惕，留意反常行为及未经许可的器材使用，在必要时也会进行适当检查。”
+
+新加坡管理大学（SMU）教务长陈金梁教授（Alan Chan）受询时指出，这类附人工智能科技的穿戴式器材能够轻易混入眼镜等日常穿戴配件，单靠传统的肉眼侦测可能不易发现。 “为了侦测这类器材而进行额外检查，需要考虑实际操作的可行性，包括考试规模、后勤安排及监考员的职责。” “新加坡管理大学会因应新兴科技和不断演变的风险，定期检讨考试程序，同时确保保障考试诚信的措施能有效实施，不会给监考人员增添不必要的额外负担。” 南洋理工大学副教务长颜志励教授（Gan Chee Lip）则表示，考虑到一些学生因医疗需要而使用穿戴式科技器材参与考试，校方在执行规定时会采取坚定且兼顾实际需要的做法。 南大也会随着这类隐蔽式装置的演变，持续检视及更新相关的指导方针及应对措施。
+
+![韩国严厉取缔高考作弊 98名考生用智能设备作弊被抓](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_231318.png%3Fitok%3DGvHlgdrb&q=75)
+
+![约会变偷拍现场 韩男戴AI眼镜偷拍四名女子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F09%2Fnews-p.v1.20260709.bdb860c7e6f94283b011508fb859c26b_p1.jpg%3Fitok%3DVj9H2PaO&q=75)
+
+![男子戴智能眼镜疑追拍女学生 警方接报展开调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F23%2Fman_in_smart_glass_following_student.jpg%3Fitok%3DHedN2GIY&q=75)
+
+> 原文出處：[智能眼镜引发隐私忧虑 我国政府将检讨监管框架](https://www.8world.com/singapore/singapore-to-review-regulatory-frameworks-smart-glasses-privacy-concerns-3365461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Komala's Foods中央厨房发现活蟑螂 被令暂停营业
 
 *2026-12-09*
@@ -81,10 +121,6 @@ Bao Guangqing则被控在明知Bao Jie无牌提供境内汇款服务的情况下
 ## 企业常年晚宴预算缩水 人工智能制作服务受青睐
 
 *2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_201705.png%3Fitok%3DcOZsxqqG&q=75)
-
-年底是企业举办常年晚宴、慰劳员工的旺季。（图：Shock Entertainment）
 
 年底是企业举办常年晚宴、慰劳员工的旺季。受访活动策划公司表示，经济前景不明朗，约七成企业削减晚宴预算，平均减幅达两成。不过人工智能技术的应用，为业者带来了新商机。
 
@@ -171,10 +207,6 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 ## 新传媒原创动画进军亚太市场
 
 *2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fstuffed_warrrios.jpg%3Fitok%3DVe9hfVDV&q=75)
-
-新加坡制作的儿童原创动画《Stuffed Warriors》。(视频截图：新传媒、Skydance)
 
 毛绒玩具摇身一变，成为拥有机械力量的英雄，带领孩童在一场场精彩的冒险中克服生活中的烦恼。新传媒携手国际媒体与娱乐公司Skydance，将联合制作的原创儿童动画推向亚太市场。
 
@@ -372,41 +404,67 @@ The case involving the duty-unpaid cigarettes has been referred to Singapore Cus
 
 
 ---
-## 双溪勿洛地铁站办圣诞活动 居民抢先体验三未启用新站
+## 曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴
 
 *2026-12-09*
 
-陆交局在双溪勿洛地铁站举办圣诞庆祝活动，共有400名宾客受邀参加。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DVIhjNPHN&q=75)
 
-交通部政务部长马炎庆为圣诞装置揭幕，并为八家福利机构的受益人送上佳节礼物。
+韩俊镐涉嫌不当领取育儿假津贴。（图：韩国先驱报）
 
-参与者抢先体验新地铁站，三个新站将于本月26日中午12点正式开始载客服务。
+曾因发表 贬低新加坡人 的言论而引发争议的韩国行政安全部长提名人韩俊镐，再被揭发于2010年利用育儿假前往新加坡留学约四个月，涉嫌不当领取育儿假津贴。
 
-LTA held a Christmas celebration at Sungei Bedok MRT station, with 400 guests invited to the event.
+韩国《朝鲜日报》报道，当时在韩国文化广播公司（MBC）担任主播的韩俊镐，于2010年5月17日至12月17日休了七个月的育儿假，期间有约四个月在新加坡管理大学（SMU）参加交换生课程，妻儿则留在韩国。
 
-Minister of State for Transport Baey Yam Keng unveiled a Christmas installation and presented festive gifts to beneficiaries from eight welfare organisations.
+根据韩俊镐的国会人事听证会筹备团队提供的资料，他当时共在海外逗留114天。
 
-Participants got an early experience of the new MRT stations, which will begin passenger service at noon on Dec 26.
+据报道，举报者要求韩俊镐退还这114天期间领取的育儿假津贴，金额约为187万韩元（约1834新元）。
 
-陆路交通管理局携手社区伙伴欢庆佳节，在即将启用的双溪勿洛地铁站举办圣诞庆祝活动，让参与者感受佳节气氛的同时，也抢先体验三个即将启用的地铁站。交通部政务部长马炎庆为地铁站内特别设计的圣诞装置揭幕，并为八家福利机构的受益人送上佳节礼物。陆路交通管理局东南社区伙伴关系经理王静雯表示，当局在新地铁站启用前，已陆续同沿线社区交流，让居民进一步了解新站及交通衔接安排。“今天的活动让我们有机会与社区伙伴齐聚一堂，共享佳节的欢乐，同时回馈社会。”马炎庆随后也同参与者一起试乘列车，参观锡林和勿洛南地铁站。现场也设有多项趣味手作活动，让参与者亲手制作微型生态瓶和圣诞饰品。共有400名宾客受邀参加这次活动。
+当时，韩国每月发放的育儿假津贴为50万韩元（约490新元）。
 
-Ministry of Transport
+举报也指出，如果韩俊镐当年申请津贴时隐瞒在海外逗留的事实，可能构成骗领津贴。届时，他除了须退还已领取的津贴，还可能被要求额外缴付同等金额的款项，总额约为374万韩元（约3668新元）。
 
-> 原文出處：[双溪勿洛地铁站办圣诞活动 居民抢先体验三未启用新站](https://www.8world.com/singapore/lta-celebrate-xmas-3365336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+另一方面，《韩国先驱报》报道，韩国最大在野党国民力量党国会议员朱晋佑（Joo Jin-woo）昨天（8日）就此事提出质疑，要求韩俊镐公开当年申请的假别及领取的津贴金额，并退还任何不当领取的款项。
+
+他指出，根据韩国2018年修订前的相关条例，员工在休育儿假期间若不再与孩子同住，必须通知雇主，育儿假也可能因此提前终止。
+
+他认为，如果韩俊镐以照顾妻儿为由申请育儿假，却利用假期出国留学，同时领取津贴，就等同欺骗雇主。
+
+针对有关指控，韩俊镐的人事听证会筹备团队起初解释，韩俊镐在休育儿假期间，共有100天专心照顾孩子。
+
+团队指出，这包括赴新加坡留学前的72天、留学期间短暂返国的七天，以及结束留学返国后的21天。
+
+不过，据《首尔经济日报》报道，韩俊镐随后被揭发在返回韩国当天就已复工，其团队也因此修正了上述说法，并表示将按照相关规定尽快采取必要措施，包括退还相关款项。
+
+韩俊镐早在2010年接受媒体访问时就曾解释，他在得知妻子怀上第三胎之前，已计划前往新加坡留学。
+
+韩俊镐于上星期五（4日）及前天（7日）两度就有关言论公开 道歉 。
+
+韩俊镐是韩国共同民主党两届国会议员，于11月23日获总统李在明提名出任行政安全部长，国会人事听证会定于星期四（10日）举行。
+
+针对外界提出的多项指控，韩俊镐表示，将在听证会上作出充分解释，并接受全面审查。他也表明，不会退出部长提名程序。
+
+> 原文出處：[曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://www.8world.com/world/south-korea-minister-nominee-parental-leave-singapore-3365706)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## BTS主题车资卡开卖引粉丝抢购 二手平台叫价翻倍
+## 美国国防法案拟进一步限制中国获取AI晶片
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_bts_simply_go_card.jpg%3Fitok%3DRQ-1ShKU&q=75)
+美国众议院拟议修改国防法案，包括进一步限制中国获取人工智能晶片，并通过立法禁止中国汽车进入美国市场。中国外交部表示，反对美国国防法案纳入涉华消极内容，并强调中方将维护国家主权，安全和发展利益。
 
-BTS主题车资卡开卖引粉丝抢购，二手平台叫价翻倍。（图：旋转平台/Facebook、SimplyGoSG）
+美国众议院一名资深共和党议员公布一份4000多页的2027财政年度国防法案，包括赋予国会监管先进晶片出口的权力，以及要求企业追踪晶片流向等，进一步限制美国企业向中国出口晶片。
 
-配合韩国人气男团防弹少年团（BTS）即将在我国举行的演唱会，新易通（SimplyGo）推出特别版EZ-Link车资卡，吸引粉丝抢购。有网民申诉排队也买不到，二手交易平台上则已有卖家开价20元转售。 这款车资卡昨天（8日）正式开卖，卡面融入本地特色元素，包括鱼尾狮、樟宜机场控制塔、滨海湾金沙、辣椒螃蟹和水獭等。 有网民昨天在社交媒体平台小红书发帖，指自己排队却未能买到车资卡。 记者查看二手交易平台旋转拍卖（Carousell）发现，已有卖家以15元至20元的价格转售这款车资卡。 每张车资卡原价10元，内含5元储值额。 根据官方公布的资料，这款车资卡的发售日期为本月8日至31日，公众可到樟宜机场第二和第三搭客大厦指定的新易通自动贩卖机，以及13个地铁站的SMRT乘客服务柜台购买。 这些地铁站包括樟宜机场、卡迪、政府大厦、多美歌、百胜、港湾、加冷、体育场、莱佛士坊、滨海湾、乌节、索美塞和海湾舫。
+法案也规定， 在2042年之前禁止中国汽车进入美国市场，并允许美国商务部以国家安全为由延长禁令。
 
-> 原文出處：[BTS主题车资卡开卖引粉丝抢购 二手平台叫价翻倍](https://www.8world.com/singapore/bts-simplygo-sg-3365316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+中国外交部受询时反对美方的做法，并强调将坚决维护国家主权、安全和发展利益。
+
+中国外交部发言人毛宁说：“我们坚决反对美国国会借国防授权法案夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。”
+
+英伟达总裁黄仁勋涉嫌卷入间谍事件曝光后，美国国会议员加强审查中国获取美国人工智能晶片的情况，三项涉及晶片的立法措施也因此加速推进。
+
+> 原文出處：[美国国防法案拟进一步限制中国获取AI晶片](https://www.8world.com/world/us-defence-bill-3365701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -719,66 +777,6 @@ Authorities stressed the need to control natural gas consumption, particularly i
 报道指出，涉事机长可能触犯韩国《航空保安法》，最高可被判监10年，也可能面对其他刑事责任及吊销或暂停飞行资格的处分。
 
 > 原文出處：[台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子](https://www.8world.com/world/jin-air-taipei-busan-flight-hit-by-midair-cockpit-scuffle-captain-accused-3365221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国国防部更名为“战争部”条款未列入国防授权法案
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F24%2Fistock-1058382956.jpg%3Fitok%3DFht5VJsj&q=70)
-
-美国国会公布的《国防授权法案》最终版本，未纳入将国防部正式更名为“战争部”的条款。
-
-特朗普去年已签署行政命令，授权国防部使用“战争部”的名称，但至今未获国会立法确认。五角大楼早前也曾敦促国会保留更名条款。
-
-五角大楼估计，更名将耗资近5200万美元，但国会预算办公室指出，费用可能高达1亿2500万美元。
-
-US defence bill leaves out 'Department of War' renaming provision
-
-The final version of the US National Defense Authorization Act (NDAA) does not include a provision to formally rename the Department of Defense as the "Department of War", despite earlier support from Republican lawmakers.
-
-President Donald Trump signed an executive order last year allowing the department to use the name, but the change has yet to receive congressional approval. The Pentagon had urged Congress to retain the provision.
-
-The Pentagon estimated the renaming would cost nearly US$52 million, while the Congressional Budget Office said costs could reach US$125 million.
-
-美国国会公布的《国防授权法案》（NDAA）的最终版本，没有纳入将国防部正式更名为“战争部”的条款。
-
-美国多家媒体报道，尽管国会参众两院的共和党议员早前都曾投票支持将更名条款纳入法案，但昨天（8日）深夜公布、长达4000多页的最终版本，却没有包含相关条文。
-
-为国防部更名是特朗普政府的优先事项之一。总统特朗普去年签署行政命令，授权国防部使用“战争部”的名称，但有关更名至今没有获国会立法确认。
-
-包括特朗普和国防部长赫格塞斯在内的政府高层官员，以及多名共和党议员，已采用“战争部”的名称。
-
-五角大楼今年10月曾敦促国会在法案最终版本中保留更名条款。
-
-五角大楼估计，更名将耗资近5200万美元，但美国国会预算办公室指出，相关费用可能高达1亿2500万美元。
-
-> 原文出處：[美国国防部更名为“战争部”条款未列入国防授权法案](https://www.8world.com/world/congress-dumps-trumps-plan-for-war-department-renaming-3365196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fe11cc2c2-7f3a-4605-ac58-e8130a63a6be.png%3Fitok%3D9SHYE2Y8&q=75)
-
-涉案少女母亲离开法庭时涉挥拳袭击记者。（图：每日邮报）
-
-纽约华裔厨师梁杰财（Jei Cai Liang）遭袭身亡案再受关注，涉案15岁少女的母亲离开法庭时，涉嫌挥拳袭击英国《每日邮报》(Daily Mail)摄影记者，还爆粗要求对方停止拍摄。
-
-据英国《每日邮报》报道，少女母亲玛丽·安·盖伊（Mary Ann Gay）星期一（7日）离开布鲁克林家庭法院(Brooklyn Family Court)时，突然向摄影记者挥拳，并大声辱骂对方。她当时戴着口罩和毛线帽，身上还挂着一条粗金属链。
-
-据报道，盖伊的15岁女儿当天因涉及袭击、逃票及恐吓等罪名出庭。盖伊在开庭前，多次在法院外高声反复说：“他们必须知道事实！”
-
-报道说，盖伊此前曾为女儿辩护，声称女儿只是用脚碰到梁杰财。
-
-这名少女与一名13岁男孩及一名17岁男孩，涉嫌涉及11月25日发生在纽约日落公园地铁站（Sunset Park subway station）的命案。42岁的梁杰财当时遭人袭击，最终被其他少年踩踏致死。
-
-少女目前未被控谋杀罪，也尚未作出答辩和认罪。法官另下令媒体不得公开少女姓名或刊登足以辨认她身份的照片。
-
-> 原文出處：[纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者](https://www.8world.com/world/moms-despicable-antics-after-girl-charged-over-chef-stomped-to-death-3365181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1134,12 +1132,15 @@ View this post on Instagram
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸](https://www.8world.com/travel/bts-the-city-arirang-the-kallang-feel-alive-zone-3365351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1205,12 +1206,15 @@ View this post on Instagram
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[“Ah Girls Go Army”网红黄湘淋流产，悼念未出世宝宝：欢迎随时回来找我们](https://www.8world.com/e-news/ah-girls-go-army-charlene-huang-41-year-old-suffers-miscarriage-3365036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1238,12 +1242,15 @@ View this post on Instagram
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍](https://www.8world.com/e-news/taiwan-actor-danny-lee-singapore-dramas-suspected-cheating-girlfriend-motel-3364061)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1299,12 +1306,15 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1340,12 +1350,15 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[Rain开唱前急送医打点滴，健身狂魔竟患高血脂、脂肪肝](https://www.8world.com/jk-zone/korean-singer-rain-hospital-iv-drip-reveals-high-cholesterol-fatty-liver-3364941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1381,12 +1394,15 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://www.8world.com/food/prada-caffe-x-louisa-lim-two-reimagined-desserts-3364081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1436,12 +1452,15 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[王欣晨认了分手，不评论李博翔私生活、祝福事业发展](https://www.8world.com/e-news/ex-singer-girlfriend-confirms-break-up-danny-lee-declines-comment-private-3365481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1561,12 +1580,15 @@ Pan Pacific Orchard属下的Mosella今年带来地中海风情圣诞盛宴，菜
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://www.8world.com/food/christmas-buffet-2026-3365371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1598,12 +1620,15 @@ Pan Pacific Orchard属下的Mosella今年带来地中海风情圣诞盛宴，菜
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[在新加坡从未遇过！网红白汶旸赴马工作获粉丝请客感到受宠若惊](https://www.8world.com/e-news/singapore-influencer-royal-pek-overwhelmed-malaysia-fans-treat-mamak-stall-3365386)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1655,12 +1680,15 @@ Pan Pacific Orchard属下的Mosella今年带来地中海风情圣诞盛宴，菜
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[潘慧如遭邻居投诉杂物堆门口，反控对方长期拍摄住处](https://www.8world.com/e-news/taiwanese-actress-ada-pan-accused-leving-clutter-house-neighbour-filming-3365321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1696,12 +1724,15 @@ Pan Pacific Orchard属下的Mosella今年带来地中海风情圣诞盛宴，菜
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[没有排挤或歧视，Robert Downey Jr.、刘思慕私下交情曝光](https://www.8world.com/e-news/robert-downey-jr-simu-liu-no-snub-or-discrimination-insiders-reveal-3365276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1733,12 +1764,15 @@ Dustin Rhodes本月6日也在社交媒体发文更新近况，透露外孙已安
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[前WWE摔角巨星3岁外孙遭枪击身亡，警方展开刑事调查](https://www.8world.com/e-news/former-wwe-wrestling-star-dustin-rhodes-3-yeard-old-grandson-shot-dead-3365261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1788,12 +1822,15 @@ Dustin Rhodes本月6日也在社交媒体发文更新近况，透露外孙已安
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站](https://www.8world.com/music/stefanie-sun-wears-daughter-handmade-bracelet-guangzhou-finale-concert-3365201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1845,12 +1882,15 @@ Azealia Banks目前仍未删除相关贴文或公开道歉。
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://www.8world.com/e-news/us-singer-azealia-banks-sparks-fury-racist-remarks-chinese-chef-jacky-3365166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1898,12 +1938,15 @@ Azealia Banks目前仍未删除相关贴文或公开道歉。
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2041,12 +2084,15 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://www.8world.com/food/res-group-serves-up-more-than-20-ways-to-feast-this-christmas-3362741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2114,12 +2160,15 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2175,12 +2224,15 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限](https://www.8world.com/movies-shows/peter-ho-reveals-the-dark-side-of-human-nature-behind-romance-drama-love-3363311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2226,12 +2278,15 @@ Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2277,12 +2332,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2328,12 +2386,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2365,12 +2426,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[食谱：传统绿豆爽](https://www.8world.com/food/traditional-mung-bean-dessert-recipe-3365056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2472,12 +2536,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[价格可以亲民，诚信绝不打折 到喜来聚吃定帝王蟹！](https://www.8world.com/food/happy-dining-seafood-3363856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2519,12 +2586,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://www.8world.com/life/3-ways-to-avoid-trouble-in-public-3365176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2580,12 +2650,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[三岁定八十？孩子有暴力倾向的5个高危信号！](https://www.8world.com/life/warning-signs-of-aggression-in-young-children-3365146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2647,12 +2720,15 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[街头突遇恶意袭击，该如何防身与脱险？](https://www.8world.com/life/how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street-3363821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2702,12 +2778,15 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！](https://www.8world.com/travel/coliwoo-hotel-changi-expo-3362541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2805,12 +2884,15 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2888,12 +2970,15 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3039,12 +3124,15 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3116,12 +3204,15 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3187,12 +3278,15 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！](https://www.8world.com/people/osn-3360946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3280,12 +3374,15 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[10年自愈重获新生，告别巅峰执念 陈松伶在张铎的宠爱中重新绽放](https://www.8world.com/people/adia-chan-starts-a-new-life-3353956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3311,12 +3408,15 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣](https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3392,12 +3492,15 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[Meta Muse横空出世！6大AI神仙打架，谁最懂你？](https://www.8world.com/tech/battle-of-the-ai-tools-3358146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3423,12 +3526,15 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望](https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3460,12 +3566,15 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[凭实力提前退休！日本两只山羊靠吃超额完成KPI](https://www.8world.com/omg/jr-goat-3361261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3495,12 +3604,15 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[连AI都不想上班了？机器人便利店员工竟然跑路！](https://www.8world.com/omg/ai-work-strike-3361256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3556,11 +3668,14 @@ artificial intelligence
 
 ---
 
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
 ![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
 ![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
 
 > 原文出處：[主人假死，AI竟自己打工赚钱续命？](https://www.8world.com/omg/ai-survival-3356871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
