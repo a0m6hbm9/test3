@@ -1,3 +1,85 @@
+## 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
+
+*2026-12-10*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
+
+![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif)
+
+By Xiaoning Mo 和 Echo Hui
+
+据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为"Fernando"。
+
+这名40岁的悉尼男子昨天（12月8日）被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
+
+一个以"Fernando Shen"为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
+
+以下是公开记录中有关沈易欣的资料。他目前被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。
+
+澳大利亚广播公司（ABC）了解到，沈易欣出生于中国，后来以国际学生身份来到澳大利亚学习会计。
+
+商业记录显示，2014年至2015年期间，沈易欣曾担任一家澳大利亚公司--上海建工集团有限公司（Shanghai Construction Group Pty Ltd）的总监和秘书。
+
+这家澳大利亚公司的名称与中国国有建筑企业上海建工集团完全相同。后者在澳大利亚也设有业务。
+
+2019年，一篇刊登在微信公众号上的采访称，沈易欣是FCS集团的创办人。称该集团已经为数十名投资移民提供移民、财务和税务咨询服务。
+
+在采访中，沈易欣谈到了人们移民的原因，并就如何满足澳大利亚188C重大投资移民签证的申请条件提供建议。该签证类别要求申请人在澳大利亚至少投资500万澳元，目前已关闭。
+
+商业登记资料还显示，沈易欣于2013年至2022年期间担任悉尼公司FCS Business Service Pty Ltd的董事。
+
+一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为"Fernando"。
+
+"Fernando Shen"的领英个人页面头像是他和澳大利亚前总理阿博特的合影。阿博特向ABC表示，他对沈易欣"毫无印象"，也"不认识"此人。
+
+阿博特说："公众人物每天都会被人拦下来要求自拍十几次。我通常也很乐意与公众合影，但之后这张照片会被怎样使用，我实在无法负责。"
+
+沈易欣还被列为WMOA Fund Management Pty Ltd的创办人。该公司于2017年成立。
+
+根据公司网站介绍，WMOA澳亚集团是一家财富管理公司，在悉尼、新加坡和上海设有办公室。
+
+网站称，该公司主要服务中国超高净值家族和企业家。
+
+公司表示，其业务包括协助这些客户"进入澳大利亚和新加坡，及海外资金投资中国"。
+
+该公司的中文网站介绍，沈易欣是在澳大利亚、新西兰和新加坡均获得认可的特许会计师。
+
+网站还称，他经手的房地产交易总额超过40亿澳元。
+
+该公司的英文网站则没有刊登有关沈易欣的任何介绍。
+
+澳大利亚联邦警察（AFP）指称，沈易欣曾"主动联系"中国国家安全部，协助其收集情报。
+
+澳大利亚联邦警察副局长希尔达·西雷克（Hilda Sirec）表示，在澳大利亚安全情报组织（ASIO）展开调查后，警方于2025年8月启动了相关调查。
+
+她说，沈易欣涉嫌"利用公开来源的信息，收集并提供有关支持香港民主活动人士、宗教界高级领袖、澳大利亚要职人员及其他政府官员的详细资料"。
+
+警方还指称，沈易欣曾雇用一名私人调查员，收集一名澳大利亚居民的个人信息，此人是知名的支持香港民主的活动人士。
+
+ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、公务员、一名佛教领袖，以及澳大利亚和新西兰多名高级公职人员。
+
+当被问及这些指控时，中国外交部发言人毛宁表示，她"不了解"有关情况。
+
+但是ABC在外交部每日例行记者会举行前数小时就已向中国外交部提出相关问题。
+
+西雷克表示，沈易欣可能是单独行动，而非某个更大间谍网络的一部分。
+
+周三，沈易欣的案件在法庭上简短提及，但他本人并未出庭。
+
+代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
+
+案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--MLheV3F4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
+
+> 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 央行加息25个基点，OCR升至3%；明年或将继续加息
 
 *2026-12-09*
@@ -37,6 +119,8 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 "我们以前经历过这种情况。"理事会主席Sandra Grey说，"央行在2023年和2024年时把OCR维持在过高的水平，付出代价的是那些失业的工薪阶层。今天再次加息还会产生同样的后果。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
@@ -120,6 +204,8 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
@@ -174,7 +260,9 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 *2026-12-08*
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3093471
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png)
 
@@ -256,11 +344,11 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3093471
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
-> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -320,7 +408,7 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -418,7 +506,7 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -484,11 +572,347 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
 > 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 天气预报分级：新西兰的气象预警体系是如何运作的？
+
+*2025-05-01*
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG)
+
+上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+
+不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
+
+当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
+
+天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
+
+世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
+
+![The Waiho River sitting above 8m as rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png)
+
+随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
+
+当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
+
+一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
+
+在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
+
+当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
+
+降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
+
+![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png)
+
+Supplied/Stewart Glasson
+
+风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
+
+如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
+
+MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
+
+"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
+
+MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
+
+这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
+
+适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
+
+MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
+
+"公众也应该做好准备，听从官方机构和应急部门的建议。"
+
+![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG)
+
+在气象地图中，红色警报的图标用三角形表示。
+
+红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
+
+上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
+
+大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
+
+严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
+
+严重风暴警报没有橙色和红色的区别，只有红色。
+
+实时信息可以在MetService的 警报/预警网页 上查到。
+
+您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
+
+此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
+
+国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
+
+RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+
+> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
+
+*2023-07-28*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+
+![RNZ Chinese screenshot of homepage on launch day, 19 July 2023.](https://media.rnztools.nz/rnz/image/upload/s--jtLwOofj--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L5N0N5_RNZAsia1_jpg)
+
+从今天开始，各位读者将发现我们rnz.co.nz 的网页发生了变化，包括新增两个刚刚推出的亚洲频道：RNZ中文和IndoNZ，旨在为华人社区和印度社区提供新闻报道与相关资讯。
+
+当您访问新西兰广播电台(RNZ, Radio New Zealand)的主页RNZ.co.nz时，在网页顶部的导航栏，您会看到我们共有四个栏目，体现RNZ关注新西兰多元文化族裔社区的不断发展与需求。 这四个栏目的名称及其对应服务的社区分别为：Te Ao Māori（毛利裔社区）, Pacific（太平洋岛裔社区）, IndoNZ（印度社区）以及中文（华人社区）。
+
+通过这些最新的升级，我们强化了一直以来提供毛利与太平洋岛裔社区新闻的版块Te Ao Māori 和Pacific。同时，这次我们还为新西兰华人社区和印度社区推出两个全新的版块，请点击：
+
+（您也可以在我们主页顶部的导航栏找到它们）
+
+RNZ推出这两个全新频道，希望与新西兰不断增长的亚洲多元文化社区增进沟通和加强相关新闻报道。
+
+其中，新设的印度社区版块主要推送由RNZ的专业记者所撰写的英文原创报道。
+
+华语社区版块目前为简体中文版，华语读者将可以在此版块阅读华人社区感兴趣的原创报道以及 RNZ 英文新闻的中文翻译版本。
+
+RNZ中文频道将首先使用简体中文，之后探讨使用繁体中文的需求与可行性。
+
+上述几项举措是对 NZ On Air 一项研究调查的回应，该调查发现，新西兰的印度社区和华人社区在语言和新闻获取方式上各有自己的需求与特点。
+
+这同时也是 RNZ 进入每日新闻翻译领域的第一步。在此次推出最新版块之前，我们针对翻译的准确性已经建立相应的工作体系，我们的报道经过双重、三重审校。同时，RNZ还寻求读者反馈，以确保我们对报道内容的理解正确，此外，我们还将对翻译工作定期开展独立审核。我们热切希望得到您的宝贵意见。
+
+此次最新发布的印度社区版块与华人社区版块，是我们与 NZ On Air开展两年合作的工作成果。计划启动的第一年，记者和翻译团队的资金来自公共利益新闻基金（Public Interest Journalism Fund），计划的第二年，由RNZ提供有关资金，并拥有续期运营权。
+
+RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和太平洋地区40多家媒体机构使用发布。
+
+我们相信，RNZ向新西兰多元文化社区提供新闻内容具有重要意义。
+
+新西兰的亚裔人口正在快速增长，尤以奥克兰最为突出。
+
+2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+
+> 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 国家党、行动党党魁进行大选后首次正式会面
+
+*2026-12-07*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--8zJgHPeb--/w_32/f_auto/q_auto:eco/4JM8EXH_giles_dexter_profile_tight_2026_png)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--_cFWyYR4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
+
+自一周多以前正式大选结果公布以来，国家党和行动党两党党魁终于进行了一次面对面的正式对话。
+
+行动党一名发言人确认，党魁David Seymour本周一与Christopher Luxon在其他国会议员和相关工作人员的参与下于国会大厦正式会面。
+
+两人此前曾通过电话交谈，且两人在上周均分别于优先党党魁Winston Peters进行过会面，但三方党派仍然没有举行过三边对话。
+
+此外，机遇党上周五含蓄地讽刺了国家党及其配合度，称该党已准备随时与国家党会面，双方的工作人员也确实在国家党一方"有空时"进行了会面。
+
+本周一，Luxon在RNZ的早间新闻节目中表示，有关谈判进展缓慢的报道是"彻头彻尾的胡说八道"并且"完全不属实"，并表示谈判正在以最快的速度进行。
+
+"一旦有消息要告诉新西兰人，我们会及时发布最新消息，我们也会尽可能地随时更新进展。"他说。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
+
+> 原文出處：[国家党、行动党党魁进行大选后首次正式会面](https://www.rnz.co.nz/news/chinese/3071141/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 执政谈判进程预计本周加速
+
+*2026-12-07*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
+
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--LUEN_1fJ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
+
+在经历了此前速度缓慢的开局后，组建下一届政府的谈判预计将在本周加快步伐。
+
+看守总理Christopher Luxon在12月6日公布了22个空缺的正副部长级职位的人选。
+
+相关空缺是由于大选后一些高级议员以及行动党前任副党魁离职而产生的。
+
+Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职位已根据2023年联合执政协议重新分配给了国家党议员。
+
+国家党和行动党发言人均向RNZ确认，上周末并没有进行任何正式谈判，不过党派之间仍然互动频繁。
+
+不过有消息向RNZ透露，随着重新计票工作的完成，最终大选结果将随令状返回国会而正式确认，因此谈判进程将会加快。
+
+内阁在12月7日没有会议，而行动党和国家党在本周也都没有线下党团会议安排。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
+
+> 原文出處：[执政谈判进程预计本周加速](https://www.rnz.co.nz/news/chinese/3067225/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 令状返回被推迟，更多时间意味着Luxon有更多选择吗？
+
+*2026-12-04*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
+
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--YnDCN5x4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif)
+
+时评： 特殊选票计票结果公布至今已经一周，没有什么明确证据能够显示四个党派正在进行任何组建政府的谈判。
+
+机遇党一名发言人上周日时表示，谈判团队已经为"接下来一周的谈判进展做好了准备"，并且将随时向外界公布消息。
+
+David Seymour和Winston Peters在本周二时进行了短暂会面，Christopher Luxon则与Peters在周三进行接洽。
+
+但没有任何消息表明这些联合执政伙伴之间有什么接触，或者进行任何谈判。
+
+压力最大的首席谈判代表是Luxon--他不仅需要在残酷的竞选之后修复与Seymour和Peters的关系，还要尝试与他曾说永远不会合作的政党达成新的协议。
+
+Luxon似乎已经让Seymour和Peters感到不快--在最终结果尚未揭晓之前，Luxon就提前与机遇党党魁Qiulae Wong通气，此举向其联盟伙伴释放出一个信号：在未来的任何谈判中，她都是重要人物。
+
+Luxon此前称行动党和优先党是一群"愣头青"和"老顽固"，并表示如果有得选，他宁愿不希望在内阁看到这些人--而现在，这些评价让他在两党前尤其被动。
+
+但真正得罪盟友的还不仅于此--此前，Luxon故意无视行动党和优先党的反对意见，在工党的支持下以政府政策形式强行推动了16岁以下未成年人社交媒体禁令。
+
+然后是另一个"小问题"：他将如何协调各方对部长职位重新调整的预期，以及国家党党内的预期。
+
+按照选举章程，令状返回后24小时内必须进行内阁改组，卸任议员的部长任期也随之终止。
+
+由于国家党直到周三最后一刻才确认将寻求对Wairarapa和Hamilton East两个选区的重新计票，令状返回已被推迟--按规定，验票申请必须在本周三结束前提交。
+
+国家党可能会被指责有意拖延时间--该党今年曾多次表示不满选举委员会的工作效率太低，但自己却花了五天时间才作出申请验票的决定。
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--iAF46hE4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg)
+
+Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让党内其他现任部长们接手这些空缺（作为奖励）；也可以回应执政盟友的要求，让包括Seymour、Peters和Jones在内的其他资深部长分担这些要职。
+
+也许，正是这种进退两难的处境让Luxon无法出席周五早上在奥克兰举行的"2026美国商业峰会"。
+
+外交部长和贸易部长都会在峰会上发表讲话，Luxon本人的朋友、前白宫副幕僚长Chris Liddell以及美国大使Jared Novelly也会发表讲话。
+
+而Luxon宁愿通过提前录制好的视频致辞庆祝峰会开幕，也不选择直接从他在奥克兰的住处前往现场。
+
+目前，Luxon、Seymour和Peters都在奥克兰，三人的幕僚长则都在惠灵顿--这些高级幕僚本周都在惠灵顿开会，但具体开会频率尚不明确。
+
+2017年大选后谈判到现在这个阶段时，Peters曾同时收到了来自国家党和工党抛出的橄榄枝。
+
+鉴于下一届新西兰政府的走势尚不明朗，新西兰人也不敢放心消费，而企业界也感到压力。
+
+这种对未来的不确定性可能会持续到下一年。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
+
+> 原文出處：[令状返回被推迟，更多时间意味着Luxon有更多选择吗？](https://www.rnz.co.nz/news/chinese/2995672/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
+
+*2026-12-04*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
+
+![RNZ](https://media.rnztools.nz/rnz/image/upload/s--3cYbXtAA--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
+
+尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
+
+RNZ在一份声明中表示，在满足法律要求的情况下，审计结果可以在2027年3月公布。
+
+这份12月4日公布的审计方向显示，审计组的工作是查明导致出现财务问题的关键决策、行动或疏漏，包括有谁在当时知道这些问题以及采取了哪些应对措施。
+
+不过，此次审计工作不会决定或建议具体行为人是否应该面临纪律处分、解职或承担法律责任。
+
+任何可能需要进一步调查的问题都将以非公开形式单独向RNZ董事会提交，以便相关行为人有机会进行回应。
+
+RNZ表示，预计将于12月11日（周五）确认审计组成员构成，之后将尽快开始工作。
+
+财政部副部长David Seymour以及媒体事务部长Paul Goldsmith此前要求采取更严格的审计标准，严查具体责任人和每笔支出。
+
+Seymour上个月对RNZ表示："我们收到的总体反馈是要严查。我希望在圣诞节之前得到结论。"
+
+Goldsmith也希望能在圣诞节前得出结论。
+
+作为一家公共媒体，RNZ在截至6月的一年间预期亏损为47万纽元，但实际亏损1180万纽元，是预期规模的25倍。
+
+RNZ错误地将出售土地所得的200万纽元计入为预算收入；员工成本超支320万纽元；其他运营成本超支640万纽元。
+
+董事会表示，此前的内部财务报告未能如实反映RNZ的财务状况。直到10月份对其年度账目进行审计时，相关问题才被暴露。
+
+根据职权范围，本次审计将至少追溯到2024/25财年，如有必要，还将追溯更长时间。
+
+审计组将审查2025/26年的账目和2026/27年的预算，以及相关的错误报表是如何传达给管理人员、董事会和主管部长的。
+
+此外，审计组还会向高级职员和董事会成员了解情况，看相关人员对这些财务数据是否进行过仔细核验、是否有任何问题、以及是否进行跟进处理。
+
+另外，国库部的监督方面的工作也在审查范围内，包括对高层人员的任命建议，以及基于RNZ的汇报材料是否在适当时间内提出了正确的质疑。
+
+其他审计内容还包括：奥克兰办公室搬迁以及其他固定资产相关的成本；RNZ在预算减少的情况下如何规范人员配备和开支情况；未经部长批准就设立500万纽元透支额度的决定，以及将其信用卡额度提高到100万纽元的原因；RNZ出售设备后再回租的有关交易。
+
+此次调查将就未来如何降低类似失败的风险提出建议，但不会调查RNZ整体的财务可持续性，也不会对避免未来亏损给出建议。
+
+调查将由三名董事会成员组成的小组负责，包括Paula Browning、Angela Busby和Ciara McGuigan。三人均于2026年7月1 日或之后加入董事会，此时相关财政年度已经结束，下一年度的预算也已编制完成，因此不涉及利益冲突。
+
+在审查报告完成前，任何受到批评的人都将有机会做出回应。
+
+由于前任财务主管Hilary Parker在10月初意外辞职，本周，RNZ也开始公开招聘新财务主管。
+
+目前该职务由董事会成员Richard Dellabarca临时受命担任。
+
+RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决于"强大、可靠的财务领导"，同时其自身也在努力应对资金紧张问题。
+
+广告中称，成功的申请人需要加强RNZ的财务系统和控制，支持"成本效益计划"，并对财务报表的完整性负责。
+
+"你将确保RNZ有能力为其战略目标提供充足资金，并确保所有决策都基于准确、及时且清晰的财务信息。"
+
+招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
+
+> 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -592,331 +1016,123 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
-> 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese-featured/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
-## 天气预报分级：新西兰的气象预警体系是如何运作的？
+## Explainer: How to avoid parking fines when travelling in New Zealand?
 
-*2025-05-01*
+*2026-12-08*
 
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+RNZ / News / 中文 / 英语新闻
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2979950%2Fexplainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand
 
-![MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.](https://media.rnztools.nz/rnz/image/upload/s--hmSAFG9---/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KRY4YW_Weather_warnings_JPG)
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
-不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
+Explainer - The Department of Conservation will start to charge car park fees at an additional eight popular tourist sites across the North and South Islands from mid-December.
 
-当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
+Half hourly charges and daily caps will be levied at seven South Island places: Tasman Glacier, Kepler Track (control gates), Kura Tāwhiti/Castle Hill, Blue Pools, Routeburn Divide, Deepwater Basin (Piopiotahi/Milford Sound) and Devils Punchbowl.
 
-天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
+In the North Island, parking fees will also be charged at Te Hāwere-a-Maki/Goat Island marine reserve near Leigh.
 
-世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
+The new parking charges follow fees introduced last year at Punakaiki Pancake Rocks, Franz Josef Glacier and White Horse Hill near the popular Hooker Valley Track in Aoraki Mt Cook National Park.
 
-![The Waiho River sitting above 8m as rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png)
+A number of international visitors have shared their experiences of being fined at DOC sites or other locations due to various reasons online, including failing to pay or parking in places they weren't supposed to park.
 
-随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
+No traveller likes dealing with extra headaches while on the road, so here are a few things related to parking you should be mindful of to avoid incurring a fine.
 
-当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
+Drivers should not park where traffic signs prohibit them from stopping or parking.
 
-一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
+They can't park on the right-hand side of a road, except in a one-way street, and on no stopping lines - those broken yellow lines placed near the edge of a road.
 
-在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
+Drivers also can't park on any footpath, pedestrian crossing, cycle lane, traffic island, taxi stand or marked bus stop, or where a sign says that part of the road is only for buses, taxis or goods service vehicles.
 
-当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
+They are also not allowed to park on a fire hydrant, or alongside another parked vehicle.
 
-降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
+Private or public car parks can also place restrictions on where a particular type of vehicle can or can't park.
 
-![The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.](https://media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png)
+Parking inappropriately may risk being fined or having the vehicle towed away.
 
-Supplied/Stewart Glasson
+More rules can be found on the Transport Agency's website .
 
-风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
+![The White Horse Hill carpark in Aoraki/Mount Cook National Park provides access to several popular day and overnight walks](https://media.rnztools.nz/rnz/image/upload/s--xXzWZeiS--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KC5CYU_Whitehorse_Hill_carpark_Aoraki_Mount_Cook_credit_DOC_jpg)
 
-如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
+The car park at White Horse Hill near the popular Hooker Valley Track in Aoraki Mt Cook National Park.
 
-MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
+SUPPLIED / DEPARTMENT OF CONSERVATION
 
-"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
+No, not always. Signs typically state the maximum length of time drivers can park in a particular place - usually accompanying a letter "P".
 
-MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
+For example, "P60" means drivers are allowed to park in that car park for an hour maximum.
 
-这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
+A loading zone often has a much shorter time limit, for example five or 10 minutes, allowing people to unload goods or people, but the vehicle must not be left unattended for more than the amount of time specified on the sign.
 
-适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
+Shopping malls and supermarkets often provide free parking spaces for customers, but drivers risk being fined if they are not a customer or stay beyond the permitted time limit.
 
-MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
+Examples of parking signs can be found on the Transport Agency's website .
 
-"公众也应该做好准备，听从官方机构和应急部门的建议。"
+How you pay depends on where you park. Many council car parks and on-street spaces use pay-by-plate systems, where drivers just need to enter their plate number, and no display ticket is required.
 
-![A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.](https://media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG)
+Council car parks generally accept credit and debit cards, but not all accept coins or banknotes.
 
-在气象地图中，红色警报的图标用三角形表示。
+DOC says payment machines are highly visible at its paid car parks, which accept debit and credit cards, but not cash.
 
-红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
+For the three DOC sites that already charge parking fees - Punakaiki, Franz Josef and Aoraki Mt Cook - drivers can pay on arrival or before they leave.
 
-上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
+For the eight sites where a fee will be implemented from 14 December, drivers must pay on arrival.
 
-大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
+Parking infringement fees are generally set by the government and enforced by local authorities, so the fine amount is largely the same across different councils, although councils can set lower fees for some overstaying offences.
 
-严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
+For example, generally, parking over a specified time limit can face a fine between $20 and $97.
 
-严重风暴警报没有橙色和红色的区别，只有红色。
+Parking on broken yellow lines can incur fines of $100, and parking at a disabled car park without displaying a valid permit carries a fine of $750.
 
-实时信息可以在MetService的 警报/预警网页 上查到。
+For DOC sites, non-payment of parking fees will incur breach notices of $75.
 
-您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
+Yes, but disputing a fine does not mean it will be cancelled.
 
-此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
+If you believe a parking infringement notice was issued incorrectly, you can ask the issuing authority to review it and provide evidence supporting your case.
 
-国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
+For example, Auckland Council says successful disputes should have a valid legal basis and strong evidence to support them.
 
-RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
+If drivers intend to dispute their ticket or request a court hearing, they should do this before making a payment, the council says.
 
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+The council also says drivers should submit a dispute in writing as that could allow evidence to be attached and provides a written record of the dispute.
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
+Parking fees at DOC sites will be enforced by outside company Stellar, which has installed the paid parking hardware.
 
-> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+The absence of an obvious camera or parking officer doesn't mean a car park isn't monitored.
 
+In some cases, cameras record the entry and exit times of vehicles as well as their registration information.
 
----
-## RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
+In other cases, staff monitor the site each day.
 
-*2023-07-28*
+Leaving New Zealand doesn't necessarily mean unpaid parking fines disappear, and drivers can still be charged from overseas.
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+For parking infringements issued by local councils or other authorities, drivers who fail to pay by the due date will have their fines transferred to a court.
 
-![RNZ Chinese screenshot of homepage on launch day, 19 July 2023.](https://media.rnztools.nz/rnz/image/upload/s--jtLwOofj--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L5N0N5_RNZAsia1_jpg)
+The fine then becomes an infringement fine, and additional court costs of $55 will be added.
 
-从今天开始，各位读者将发现我们rnz.co.nz 的网页发生了变化，包括新增两个刚刚推出的亚洲频道：RNZ中文和IndoNZ，旨在为华人社区和印度社区提供新闻报道与相关资讯。
+Drivers can contact the Ministry of Justice to make a payment plan.
 
-当您访问新西兰广播电台(RNZ, Radio New Zealand)的主页RNZ.co.nz时，在网页顶部的导航栏，您会看到我们共有四个栏目，体现RNZ关注新西兰多元文化族裔社区的不断发展与需求。 这四个栏目的名称及其对应服务的社区分别为：Te Ao Māori（毛利裔社区）, Pacific（太平洋岛裔社区）, IndoNZ（印度社区）以及中文（华人社区）。
+If a visitor is driving a rental car, returning the vehicle doesn't end their liability.
 
-通过这些最新的升级，我们强化了一直以来提供毛利与太平洋岛裔社区新闻的版块Te Ao Māori 和Pacific。同时，这次我们还为新西兰华人社区和印度社区推出两个全新的版块，请点击：
+Rental companies in New Zealand are required to keep records of their cars and individuals who hire them, meaning a hirer can be identified and held responsible for infringements they incur while using the vehicle.
 
-（您也可以在我们主页顶部的导航栏找到它们）
+If you believe a notice has been issued incorrectly, it's better to follow the relevant dispute process rather than simply ignore it.
 
-RNZ推出这两个全新频道，希望与新西兰不断增长的亚洲多元文化社区增进沟通和加强相关新闻报道。
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
 
-其中，新设的印度社区版块主要推送由RNZ的专业记者所撰写的英文原创报道。
+![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
 
-华语社区版块目前为简体中文版，华语读者将可以在此版块阅读华人社区感兴趣的原创报道以及 RNZ 英文新闻的中文翻译版本。
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
-RNZ中文频道将首先使用简体中文，之后探讨使用繁体中文的需求与可行性。
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2979950%2Fexplainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand
 
-上述几项举措是对 NZ On Air 一项研究调查的回应，该调查发现，新西兰的印度社区和华人社区在语言和新闻获取方式上各有自己的需求与特点。
-
-这同时也是 RNZ 进入每日新闻翻译领域的第一步。在此次推出最新版块之前，我们针对翻译的准确性已经建立相应的工作体系，我们的报道经过双重、三重审校。同时，RNZ还寻求读者反馈，以确保我们对报道内容的理解正确，此外，我们还将对翻译工作定期开展独立审核。我们热切希望得到您的宝贵意见。
-
-此次最新发布的印度社区版块与华人社区版块，是我们与 NZ On Air开展两年合作的工作成果。计划启动的第一年，记者和翻译团队的资金来自公共利益新闻基金（Public Interest Journalism Fund），计划的第二年，由RNZ提供有关资金，并拥有续期运营权。
-
-RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和太平洋地区40多家媒体机构使用发布。
-
-我们相信，RNZ向新西兰多元文化社区提供新闻内容具有重要意义。
-
-新西兰的亚裔人口正在快速增长，尤以奥克兰最为突出。
-
-2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
-
-> 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 国家党、行动党党魁进行大选后首次正式会面
-
-*2026-12-07*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--8zJgHPeb--/w_32/f_auto/q_auto:eco/4JM8EXH_giles_dexter_profile_tight_2026_png)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--_cFWyYR4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
-
-自一周多以前正式大选结果公布以来，国家党和行动党两党党魁终于进行了一次面对面的正式对话。
-
-行动党一名发言人确认，党魁David Seymour本周一与Christopher Luxon在其他国会议员和相关工作人员的参与下于国会大厦正式会面。
-
-两人此前曾通过电话交谈，且两人在上周均分别于优先党党魁Winston Peters进行过会面，但三方党派仍然没有举行过三边对话。
-
-此外，机遇党上周五含蓄地讽刺了国家党及其配合度，称该党已准备随时与国家党会面，双方的工作人员也确实在国家党一方"有空时"进行了会面。
-
-本周一，Luxon在RNZ的早间新闻节目中表示，有关谈判进展缓慢的报道是"彻头彻尾的胡说八道"并且"完全不属实"，并表示谈判正在以最快的速度进行。
-
-"一旦有消息要告诉新西兰人，我们会及时发布最新消息，我们也会尽可能地随时更新进展。"他说。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
-
-> 原文出處：[国家党、行动党党魁进行大选后首次正式会面](https://www.rnz.co.nz/news/chinese/3071141/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 执政谈判进程预计本周加速
-
-*2026-12-07*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://media.rnztools.nz/rnz/image/upload/s--LUEN_1fJ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE095K_coalition_talks_jpg)
-
-在经历了此前速度缓慢的开局后，组建下一届政府的谈判预计将在本周加快步伐。
-
-看守总理Christopher Luxon在12月6日公布了22个空缺的正副部长级职位的人选。
-
-相关空缺是由于大选后一些高级议员以及行动党前任副党魁离职而产生的。
-
-Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职位已根据2023年联合执政协议重新分配给了国家党议员。
-
-国家党和行动党发言人均向RNZ确认，上周末并没有进行任何正式谈判，不过党派之间仍然互动频繁。
-
-不过有消息向RNZ透露，随着重新计票工作的完成，最终大选结果将随令状返回国会而正式确认，因此谈判进程将会加快。
-
-内阁在12月7日没有会议，而行动党和国家党在本周也都没有线下党团会议安排。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
-
-> 原文出處：[执政谈判进程预计本周加速](https://www.rnz.co.nz/news/chinese/3067225/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 令状返回被推迟，更多时间意味着Luxon有更多选择吗？
-
-*2026-12-04*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
-
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--YnDCN5x4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif)
-
-时评： 特殊选票计票结果公布至今已经一周，没有什么明确证据能够显示四个党派正在进行任何组建政府的谈判。
-
-机遇党一名发言人上周日时表示，谈判团队已经为"接下来一周的谈判进展做好了准备"，并且将随时向外界公布消息。
-
-David Seymour和Winston Peters在本周二时进行了短暂会面，Christopher Luxon则与Peters在周三进行接洽。
-
-但没有任何消息表明这些联合执政伙伴之间有什么接触，或者进行任何谈判。
-
-压力最大的首席谈判代表是Luxon--他不仅需要在残酷的竞选之后修复与Seymour和Peters的关系，还要尝试与他曾说永远不会合作的政党达成新的协议。
-
-Luxon似乎已经让Seymour和Peters感到不快--在最终结果尚未揭晓之前，Luxon就提前与机遇党党魁Qiulae Wong通气，此举向其联盟伙伴释放出一个信号：在未来的任何谈判中，她都是重要人物。
-
-Luxon此前称行动党和优先党是一群"愣头青"和"老顽固"，并表示如果有得选，他宁愿不希望在内阁看到这些人--而现在，这些评价让他在两党前尤其被动。
-
-但真正得罪盟友的还不仅于此--此前，Luxon故意无视行动党和优先党的反对意见，在工党的支持下以政府政策形式强行推动了16岁以下未成年人社交媒体禁令。
-
-然后是另一个"小问题"：他将如何协调各方对部长职位重新调整的预期，以及国家党党内的预期。
-
-按照选举章程，令状返回后24小时内必须进行内阁改组，卸任议员的部长任期也随之终止。
-
-由于国家党直到周三最后一刻才确认将寻求对Wairarapa和Hamilton East两个选区的重新计票，令状返回已被推迟--按规定，验票申请必须在本周三结束前提交。
-
-国家党可能会被指责有意拖延时间--该党今年曾多次表示不满选举委员会的工作效率太低，但自己却花了五天时间才作出申请验票的决定。
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--iAF46hE4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg)
-
-Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让党内其他现任部长们接手这些空缺（作为奖励）；也可以回应执政盟友的要求，让包括Seymour、Peters和Jones在内的其他资深部长分担这些要职。
-
-也许，正是这种进退两难的处境让Luxon无法出席周五早上在奥克兰举行的"2026美国商业峰会"。
-
-外交部长和贸易部长都会在峰会上发表讲话，Luxon本人的朋友、前白宫副幕僚长Chris Liddell以及美国大使Jared Novelly也会发表讲话。
-
-而Luxon宁愿通过提前录制好的视频致辞庆祝峰会开幕，也不选择直接从他在奥克兰的住处前往现场。
-
-目前，Luxon、Seymour和Peters都在奥克兰，三人的幕僚长则都在惠灵顿--这些高级幕僚本周都在惠灵顿开会，但具体开会频率尚不明确。
-
-2017年大选后谈判到现在这个阶段时，Peters曾同时收到了来自国家党和工党抛出的橄榄枝。
-
-鉴于下一届新西兰政府的走势尚不明朗，新西兰人也不敢放心消费，而企业界也感到压力。
-
-这种对未来的不确定性可能会持续到下一年。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-> 原文出處：[令状返回被推迟，更多时间意味着Luxon有更多选择吗？](https://www.rnz.co.nz/news/chinese/2995672/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
-
-*2026-12-04*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
-
-![RNZ](https://media.rnztools.nz/rnz/image/upload/s--3cYbXtAA--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
-
-尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
-
-RNZ在一份声明中表示，在满足法律要求的情况下，审计结果可以在2027年3月公布。
-
-这份12月4日公布的审计方向显示，审计组的工作是查明导致出现财务问题的关键决策、行动或疏漏，包括有谁在当时知道这些问题以及采取了哪些应对措施。
-
-不过，此次审计工作不会决定或建议具体行为人是否应该面临纪律处分、解职或承担法律责任。
-
-任何可能需要进一步调查的问题都将以非公开形式单独向RNZ董事会提交，以便相关行为人有机会进行回应。
-
-RNZ表示，预计将于12月11日（周五）确认审计组成员构成，之后将尽快开始工作。
-
-财政部副部长David Seymour以及媒体事务部长Paul Goldsmith此前要求采取更严格的审计标准，严查具体责任人和每笔支出。
-
-Seymour上个月对RNZ表示："我们收到的总体反馈是要严查。我希望在圣诞节之前得到结论。"
-
-Goldsmith也希望能在圣诞节前得出结论。
-
-作为一家公共媒体，RNZ在截至6月的一年间预期亏损为47万纽元，但实际亏损1180万纽元，是预期规模的25倍。
-
-RNZ错误地将出售土地所得的200万纽元计入为预算收入；员工成本超支320万纽元；其他运营成本超支640万纽元。
-
-董事会表示，此前的内部财务报告未能如实反映RNZ的财务状况。直到10月份对其年度账目进行审计时，相关问题才被暴露。
-
-根据职权范围，本次审计将至少追溯到2024/25财年，如有必要，还将追溯更长时间。
-
-审计组将审查2025/26年的账目和2026/27年的预算，以及相关的错误报表是如何传达给管理人员、董事会和主管部长的。
-
-此外，审计组还会向高级职员和董事会成员了解情况，看相关人员对这些财务数据是否进行过仔细核验、是否有任何问题、以及是否进行跟进处理。
-
-另外，国库部的监督方面的工作也在审查范围内，包括对高层人员的任命建议，以及基于RNZ的汇报材料是否在适当时间内提出了正确的质疑。
-
-其他审计内容还包括：奥克兰办公室搬迁以及其他固定资产相关的成本；RNZ在预算减少的情况下如何规范人员配备和开支情况；未经部长批准就设立500万纽元透支额度的决定，以及将其信用卡额度提高到100万纽元的原因；RNZ出售设备后再回租的有关交易。
-
-此次调查将就未来如何降低类似失败的风险提出建议，但不会调查RNZ整体的财务可持续性，也不会对避免未来亏损给出建议。
-
-调查将由三名董事会成员组成的小组负责，包括Paula Browning、Angela Busby和Ciara McGuigan。三人均于2026年7月1 日或之后加入董事会，此时相关财政年度已经结束，下一年度的预算也已编制完成，因此不涉及利益冲突。
-
-在审查报告完成前，任何受到批评的人都将有机会做出回应。
-
-由于前任财务主管Hilary Parker在10月初意外辞职，本周，RNZ也开始公开招聘新财务主管。
-
-目前该职务由董事会成员Richard Dellabarca临时受命担任。
-
-RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决于"强大、可靠的财务领导"，同时其自身也在努力应对资金紧张问题。
-
-广告中称，成功的申请人需要加强RNZ的财务系统和控制，支持"成本效益计划"，并对财务报表的完整性负责。
-
-"你将确保RNZ有能力为其战略目标提供充足资金，并确保所有决策都基于准确、及时且清晰的财务信息。"
-
-招聘公司Kerridge & Partners负责此次招聘，申请截止日期为 12 月 23 日下午 5 点。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-> 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[Explainer: How to avoid parking fines when travelling in New Zealand?](https://www.rnz.co.nz/news/chinese/2979950/explainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -1047,8 +1263,6 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -1224,11 +1438,11 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 "Most importantly I will advocate for the benefits that come from the diverse cultures and perspectives that make up modern New Zealand. I believe it is one of our country's greatest strengths."
 
+![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
+
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 ![Terracotta warriors in Xi'an, China](https://media.rnztools.nz/rnz/image/upload/s--i5g2QYd8--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg)
-
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://media.rnztools.nz/rnz/image/upload/s--StaVOWmp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
@@ -1340,9 +1554,11 @@ Under the policy, passport holders of 49 countries travelling to China for busin
 
 People who do not meet the visa-free entry conditions will need to apply for a visa before entry, according to China's Ministry of Foreign Affairs.
 
+![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
+
 ![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://media.rnztools.nz/rnz/image/upload/s--StaVOWmp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2941378%2Fchina-extends-30-day-visa-free-policy-for-two-years
 
@@ -1538,6 +1754,8 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
 > 原文出處：[Peters的沉默无声胜有声，优先党与工党合作本身就是幻想](https://www.rnz.co.nz/news/chinese/2953352/peters)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -1610,6 +1828,8 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
 > 原文出處：[移民局四成认证雇主申请无人工介入，中介行业担心应用 AI 存在隐患](https://www.rnz.co.nz/news/chinese/2955707/ai)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -1637,6 +1857,8 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 根据该政策，49个国家的护照持有者赴华经商、旅游观光、探亲访友、交流访问及过境，且停留不超过30天，可免办签证入境。
 
 中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -1725,6 +1947,8 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 据悉，刘凯潇夫妇已经对定罪和量刑提出上诉，但重新开庭日期尚未确定。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 
@@ -1918,107 +2142,11 @@ Supplied / NZ Police
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
 
 > 原文出處：[新西兰警方捣毁洗钱团伙，缴获14本中国护照及现金](https://www.rnz.co.nz/news/chinese/2929440/14)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题
-
-*2026-11-30*
-
-时评：Christopher Luxon需要一种新"打法"。
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
-
-![Prime Minister Christopher Luxon.](https://media.rnztools.nz/rnz/image/upload/s--JzQZfX7c--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJYKME_Image_13_jfif)
-
-时评： Christopher Luxon需要一种新"打法"。
-
-与本次联合执政谈判相比，Luxon三年前主导的那次谈判已经算小巫见大巫，并且如今与他打交道的David Seymour和Winston Peters不仅更老练，某种情况下甚至更难攻克。
-
-此前，Luxon决定绕过行动党和优先党，不走议员提案通道，而是用政府立法程序发布并推动社交媒体禁令，并以此展示强硬姿态--这一决定恐怕在未来几个月会给他带来麻烦。
-
-"二等公民"只是用来形容Luxon过去三年来对待其执政联盟伙伴的一种说法。
-
-在接下来的几周甚至几个月时间里，对话的语气和尊重的态度对谈判能否取得成功至关重要。因此，在进行任何实质性对话之前，Luxon的安排中都还需要有一些安抚盟友情绪和修复关系的事情要做。
-
-如果联合政府三个党派要想与机遇党达成一个不至于让自身做出重大妥协的协议，那么三位党魁之间的关系必须要修复到能够冰释前嫌的程度。
-
-Peters采取了他一贯以来的应对策略--这位优先党党魁当前基本上淡出了公共视野。
-
-无论是在奥克兰还是在他位于北地Whananaki的大本营，Peters都在用行动表明自己不会按照别人的时间表做事--他甚至还刻意营造一种自己有其他选择的假象。
-
-他的"其他选择"包括--在机遇党的对话进程中从中作梗，使合作协议流产并重新大选；或者现与其他当前的合作伙伴对话，再看是否有与工党和绿党合作的可能性。
-
-绿党联合党魁Chloe Swarbrick和Winston Peters虽然在激烈的大选辩论中充满敌意，但二人在国会的日常工作中其实要缓和很多。
-
-就像与Shane Jones一样，Swarbrick和Peters二人之间的关系"表面上还过得去"，不过绿党另一位联合党魁Marama Davidson则与优先党这两位一号、二号人物的关系则好很多，因为Davidson与二人有亲族关系。
-
-虽然一些与优先党关系密切的人认为该党与中左翼达成协议的可能性极小，但只要一直不排除这种可能性，就能给国家党和行动党造成压力，进而让Luxon和Seymour在谈判桌上作出一些政策让步。
-
-尽管Peters至今为止仍然保持回避和沉默的态度，但行动党党魁David Seymour已经明确表达了自己的一些期望。
-
-Seymour希望包括机遇党在内的四个党派签署同一份协议，这样能够给公众"更多确定性"。并且并希望在下届国会任期期间，任何政府事务或立法都由执政的多数派签署，而不是只有在得到反对党的帮助下才能通过。
-
-随着三个联合执政党艰难地开始制定协议，谈判团队的成员可能会很快发现，下届政府更注重完成此前未完成的事务，而不是开展任何新的改革。
-
-国家党和优先党都曾致力于KiwiSaver强制储蓄改革和打破超市行业双头垄断局面的政策，不过要想获得行动党在这两方面的支持，其代价可能远超两党的承受范围。
-
-目前自上周五以来，各方的接洽仅限于幕僚长级别，但这并不罕见，并且也是党派谈判中的最佳实践--要把党魁对话留给真正难以解决的分歧点。
-
-Luxon眼前有更为紧迫的问题需要处理，其他事务可以留给党内同僚去解决。
-
-上周二时，国家党曾召开党团会议，一个重要议程是推选新任副党魁。
-
-Nicola Willis正式卸任看守财长职务的时间最快可能在本周五，不过具体取要决于是否需要重新计票--这将把最终的选举结果公布推迟到下周。
-
-国家党内部普遍认为，资深议员兼部长Louise Upston将担任副党魁一职。
-
-她不仅有丰富的从政经验，同时也是Luxon的忠诚支持者之一。此外，她牢牢掌握陶坡选区，这也让她与根基在奥克兰的党魁相比能够带来一些选区上的多样性。
-
-此后，随着Willis、Paul Goldsmith以及Chris Bishop的即将离任，Luxon还需要重新安排这些部长职务的人选。
-
-Luxon办公室回复RNZ称，相关职务将由现任其他部长担任，不会在当前的看守政府内任命任何新负责人。
-
-由于本周一没有内阁会议，且距离上周五公布大选结果也已经过去了近三天，目前没有任何可预计的日程安排让Luxon、Seymour和Peters三人共同坐下来交换意见。
-
-Luxon在上周日与机遇党党魁Qiulae Wong进行了会面，其办公室称这是一次"建设性会面"。
-
-对于Luxon来说，至少从目前来看，与任何人接洽都比与Peters和Seymour更容易。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
-
-> 原文出處：[安抚盟友与作出让步：Luxon在通往连任之路上的紧要难题](https://www.rnz.co.nz/news/chinese/2901435/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始
-
-*2026-11-30*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--zNgz3Wpa--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg)
-
-国家党、行动党、优先党以及机遇党之间正在就组建新一届政府进行对话。
-
-上周日，国家党党魁Christopher Luxon与机遇党党魁Qiulae Wong进行会面。
-
-此外，国家党幕僚长也分别与行动党和优先党的幕僚长进行了沟通。
-
-敬请通过RNZ的英文实时博客关注后续报道：
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
-
-> 原文出處：[选后谈判进展：国家党、行动党、优先党与机遇党政治谈判开始](https://www.rnz.co.nz/news/chinese/2896902/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2104,9 +2232,115 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 > 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 解释性报道：在新西兰旅行，如何才能避免吃停车罚单？
+
+*2026-12-03*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+
+解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
+
+南岛将有七个地点将按每半小时收费，并设每日收费上限。这些地点包括塔斯曼冰川（Tasman Glacier）、Kepler Track的Control Gates、Kura Tāwhiti/Castle Hill、Blue Pools、Routeburn Divide、Deepwater Basin（Milford Sound/ Piopiotahi）和Devils Punchbowl。
+
+在北岛，Leigh附近的Te Hāwere-a-Maki/山羊岛海洋保护区也将收取停车费。
+
+在决定对这些新的地点收费之前，保育部去年已开始在Punakaiki Pancake Rocks、Franz Josef Glacier，以及库克山国家公园热门的Hooker Valley Track附近的White Horse Hill停车场收取停车费。
+
+一些国际游客在网上分享了自己在保育部景点或其他地方收到停车罚单的经历，原因包括没有缴费，或把车停在了不允许停车的地方。
+
+没有旅客希望在途中遇到额外的麻烦。以下是一些停车时需要留意的事项，以避免收到罚单。
+
+驾驶者不应在交通标志禁止停车或临时停车的地方停车。
+
+司机在停车时不得逆向停车（即道路右侧，但单行道除外）；也不能在路边画有黄色虚线的禁停路段停车。
+
+驾驶者也不能把车停在人行道、人行横道、自行车道、交通岛、出租车停靠点或有标识的公交车站，也不能停在有标志注明仅供公交车、出租车或货运服务车辆使用的路段。
+
+车辆也不得停在阻碍消防栓的地方，或与另一辆已停放的车辆并排停车。
+
+私营或公共停车场也可能根据自身需求对特定类型车辆规划停车区域限制。
+
+不当停车可能面临罚款，车辆也可能被拖走。
+
+更多规定可以在新西兰 交通局网站 上找到。
+
+不一定。标志通常会注明驾驶者在某个地方最长可以停多久，通常会配有字母"P"。
+
+例如，"P60"表示最多可以停车一小时。
+
+装卸区（loading zone）通常有更短的停车时间限制，例如5分钟或10分钟，供人们装卸货物或接送乘客，但车辆无人看管的时间不能超过标志上规定的时限。
+
+购物中心和超市通常会为顾客提供免费停车位，但如果停车者并非顾客，或停车时间超过规定时限，就可能面临罚款。
+
+新西兰 交通局网站 例举了一些停车标识。
+
+如何缴费取决于你把车停在哪里。许多市议会管理的停车场和路边停车位采用"按车牌付费"（pay-by-plate）系统，驾驶者只需要输入自己的车牌号码，无需在车内展示停车票。
+
+议会管理的停车场通常接受信用卡和借记卡，但并不是所有地方都接受硬币或纸币。
+
+保育部表示，其收费停车场的缴费机都设在显眼位置，可使用借记卡和信用卡，但不接受现金。
+
+在已经收费的三个保育部景点--Punakaiki、Franz Josef和库克山--驾驶者可以在抵达时缴费，也可以在离开前缴费。
+
+对于从12月14日起实施收费的八个景点，驾驶者必须在抵达时缴费。
+
+停车违规费一般由中央政府制定，并由地方政府执行，因此不同地方议会的罚款金额大致相同，不过对于部分超时停车行为，议会可以选择设定较低的收费。
+
+例如，一般而言，超过规定停车时限可面临20至97纽元的罚款。
+
+把车停在黄色虚线上可能面临100纽元罚款；没有展示有效许可证而把车停在无障碍停车位上，罚款为750纽元。
+
+在保育部景点，没有缴纳停车费将收到75纽元的罚款。
+
+可以，但提出异议并不意味着罚款一定会被撤销。
+
+如果你认为停车违规通知开错了，可以要求发出通知的机构进行复核，并提供支持自己主张的证据。
+
+例如，奥克兰市议会表示，成功的申诉应该具有有效的法律依据，并有充分的证据支持。
+
+奥克兰市议会还说，如果驾驶者打算对罚单提出异议或要求法院审理，应在付款之前进行；另外，驾驶者应以书面形式提出异议，这样既可以附上相关证据，也能够留下关于申诉过程的书面记录。
+
+保育部停车场的停车收费将由外部公司Stellar负责执行，该公司提供了保育部收费停车所需的硬件设施。
+
+没有明显的摄像头或停车执法人员，并不意味着停车场无人监管。
+
+在一些地方，摄像头会记录车辆进出停车场的时间以及车辆的车牌信息。
+
+在另一些地方，工作人员每天会对停车地点进行巡查。
+
+离开新西兰并不一定意味着未缴纳的停车罚款会随之消失，驾驶者人在海外仍可能需要处理相关罚款。
+
+对于地方议会或其他机构发出的停车违规通知，如果人们没有在截止日期前缴纳，罚款将被移交法院。
+
+此后，它会成为"违规罚款"（infringement fine），并额外加收55纽元的法院费用。
+
+人们可以联系司法部（Ministry of Justice）安排付款计划。
+
+如果游客驾驶的是租赁车辆，归还车辆并不会终止其责任。
+
+新西兰法律规定，租车公司必须保存其车辆以及租车人的记录，这意味着租车人可以被识别，并可能需要对其使用车辆期间发生的违规行为承担责任。
+
+如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
+
+![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
+
+> 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese-featured/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2237,8 +2471,6 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -3965,79 +4197,3 @@ Knight说："除非总理能证明即将上任的国会议员中多数支持重�
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2579408
 
 > 原文出處：[这次大选后国会又有可能出现悬峙局面，它到底是怎么回事？](https://www.rnz.co.nz/news/chinese-featured/2579408/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 遗憾、反思与公信力的崩塌：大选后各党派的政治得失与信任危机
-
-*2026-11-13*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2575297
-
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--peE2j5tT--/w_32/f_auto/q_auto:eco/4JL4HUG_tim_watkin_profile_tight_2026_png)
-
-![Composite of political party leaders](https://media.rnztools.nz/rnz/image/upload/s--yYu078OZ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K9TUCD_poll_party_leaders_jpg)
-
-时评： 美国老牌巨星Frank Sinatra在其代表作【我自己的路】（My Way）的歌词中唱到："遗憾总是存在，细细回想却不值一提"-- 但在等待近40万张特殊选票清点完毕期间，各党派党魁以及智囊和幕僚们却有很多遗憾需要反思。
-
-最终谁的遗憾更大，目前还不得而知。虽然国家党、行动党和优先党组成的中右翼联盟暂时领先，但出现悬峙国会、甚至中左翼获胜的可能性也仍然存在。
-
-如果特殊选票的计票结果像上次大选一样，那么绿党将再获得一个席位、优先党丢掉一个席位。另外，机遇党距离再拿到一个席位也仅差0.26%的支持率，因此最终结果仍然存在很大变数--对了，Wairarapa选区的最终归属也仍然悬而未决。
-
-但各个党派确实有--或者说肯定有一些值得反思的地方。本周RNZ的Caucus节目中对初步结果进行了回顾，并一一盘点各党派在本次大选中的错误。
-
-历史将对两大主要政党给出最严厉的批判--国家党、工党总支持率创下自MMP制度实施以来的最低水平，比1996年还低3.5%--你可以把它称之为"紫色选民的自由落体"。
-
-1996年， Jim Bolger领导的国家党以33.9%的支持率与优先党勉强实现联合执政，但那届政府甚至没能撑过一个完整任期。而现如今，Christopher Luxon领导下的国家党甚至更弱，支持率仅有29%。
-
-工党对自己在奥克兰的表现应该也不满意。全市22个选区，工党只拿到了8个。尽管这比2023年大选时的6个席位增加了2个，并且西部支持率也出现了增加趋势，但与2020年"全国上下一片红"的背景下斩获的12个席位相比仍有不小差距。
-
-简单来说，这个成绩还是不够好。国家党依然牢牢占据奥克兰北岸和东区的大部分选区，尤为关键的是，国家党还守住了Maungakiekie和Takanini这两个选区。
-
-奥克兰是新西兰最大的城市，在工党有实力与国家党在这座城市"掰手腕"之前，其处境恐怕仍将十分艰难。
-
-从当前结果来看，除非奥克兰人健忘到忘记了疫情封城的痛苦，或者Chris Hipkins卸任工党党魁，否则这种局面恐怕难以改变。
-
-能够连续两次大选创下支持率纪录，绿党当然可以感到满意。该党联合党魁Chloe Swarbrick在竞选时表现出了成熟的一面，在大多数场合都显得稳重老练。不过绿党此前多次强调要实现"政权更迭"，显然这一点并未能达成--从Nelson和Wairarapa两个选区的战果就可以看出来绿党错失了怎样的机会。
-
-当前的联合政府党派显然倾向于维持现有格局，Winston Peters甚至呼吁Hutt South选区的选民把票投给Chris Bishop，但左翼阵营这边却缺乏步调一致的战略配合--国家党在Nelson和Wairarapa这两个选区对工党的领先优势极其微弱，如果绿党能够提前意识到超额席位带来的风险，并呼吁这两个选区的支持者把票投给工党候选人，那么如今这两个选区现在应该已经在左翼阵营控制下了。
-
-另一方面，尽管毛利党自己不愿承认，但仍需对竞选期间采取（且公开宣扬）的分票策略进行反思。这种刻意制造超额席位的策略恰恰让右翼阵营在初步计票结果中凭借超额席位占据优势地位。
-
-就在一年前，优先党还信誓旦旦地宣称将在2026年大选中取得突破性胜利，迎来一场足以改变政治格局的选举。
-
-虽然优先党取得了自2002年以来的最好成绩，但行动党显然更胜一筹。优先党仍然面临丢掉一个席位的风险，并且对大选前爆出负面言论的党内候选人Michael Laws如何处置尚无定论。
-
-相较之下，行动党和机遇党可能是所有党派中唯二两个表现尚可的党派。
-
-在David Seymour的领导下，行动党连续三次大选实现稳步增长，Seymour本人在大多数辩论期间也是表现最认真的候选人。正如Jo Moir在节目中所说，副总理的身份似乎让Seymour在竞选中无法放开手脚，但实际上，这种身份约束反而促使他表现出更得体的自律，而这种克制也为他的政治表现加了分。
-
-机遇党也不简单--这个党实现了一项历史性突破：自MMP制度实施以来，该党是首个没有任何选区、完全凭借党票比例进入国会的党派，并且还很可能成为左右局势的造王者。
-
-不过行动党和机遇党"后悔"的时候可能还在后头。
-
-行动党可能无缘政府成为在野党--Seymour自大选以来便称计票结果将让下届政府"锚定"在右翼立场上，并断言国家党的超市反垄断政策"出台即夭折"--这些大胆的表态背后带着一丝傲慢，因此他也需要谨慎，不能因为手握11%的党票就开始过分膨胀。
-
-机会党同样可能面临难题：他们或许最终不得不在两位都不受欢迎的政党领袖之间作出选择，并承担支持一个潜在不稳定政府的政治后果。
-
-至于国家党--选民已经传递出一个明确的信息：与其说他们支持国家党这个"品牌"，不如说选民更认可国家党的具体候选人。这对国家党意味着什么，恐怕党内必须认真思考，并采取相应行动。
-
-不过，Luxon在此次大选期间最大的"后悔"恐怕出自他自己言之凿凿的表态--他曾向选民作出明确承诺：大选结束后，他绝对、无论如何、在任何情况下都不会主动联系机遇党党魁Qiulae Wong--但大选刚结束，他就立刻做了自己此前指天发誓绝不会做的事情。
-
-政治是一门妥协的艺术，因此，政治人物往往认为自己不得不在事实和真相面前有所保留。
-
-但我们纵观新西兰政坛，很少有哪个政客会像Luxon这样，如此明目张胆且反复地作出一项自己显然根本无意兑现的承诺。
-
-信任的建立，既取决于一个人是否有能力履行承诺，也取决于他是否真心打算履行承诺。而Luxon显然从一开始就没打算信守承诺。因此，这次食言在新西兰政治史可以说是堪称罕见。
-
-更糟糕的是，这一切恰恰发生在公众对社会核心机构的信任已经跌至危险低点之际。如果这次大选后Luxon还继续出任总理，他也将带着几乎荡然无存的个人公信力重新执政。而他本人对新西兰民众对政治制度的信任所造成的伤害，也将成为他难以甩掉的政治包袱。
-
-这是一份沉重的政治包袱。但令人遗憾的是，为此付出代价、承受后果的，将不仅仅是Luxon本人，而是我们所有人。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2575297
-
-> 原文出處：[遗憾、反思与公信力的崩塌：大选后各党派的政治得失与信任危机](https://www.rnz.co.nz/news/chinese-featured/2575297/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用

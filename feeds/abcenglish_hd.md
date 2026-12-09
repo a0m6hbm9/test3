@@ -1,3 +1,133 @@
+## Wildlife groups call on Gympie to leave its bats alone
+
+*2026-12-09｜Jessica Ross*
+
+A Queensland council serves an eviction notice to a bat colony, but wildlife groups say dispersal efforts will prove futile.
+
+> 原文出處：[Wildlife groups call on Gympie to leave its bats alone](https://www.abc.net.au/news/2026-12-10/gympie-regional-council-bat-colony/107469296)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Premier League confirms VAR errors against Man City in Arsenal draw
+
+*2026-12-09*
+
+More bad news for Manchester City, with confirmation VAR made two key errors in Arsenal's favour in the teams' top-of-the-table Premier League clash which ended in a draw.
+
+> 原文出處：[Premier League confirms VAR errors against Man City in Arsenal draw](https://www.abc.net.au/news/2026-12-10/premier-league-confirms-var-key-errors-man-city-arsenal/107482300)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Farmers backing VNI West concerned by Coalition plan to scrap project
+
+*2026-12-09｜Coco Veldkamp*
+
+Farmers in favour of VNI West say they are willing to sacrifice their land for "the good of the people", as the new Victorian government pushes ahead with its promise to cancel the project.
+
+> 原文出處：[Farmers backing VNI West concerned by Coalition plan to scrap project](https://www.abc.net.au/news/2026-12-10/vni-west-cancellation-plan-concerns-farmers/107470740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Perth Zoo croc attack teen sentenced as judge slams 'Dickensian' treatment
+
+*2026-12-09｜Lucy Murray*
+
+A teenager who broke into a crocodile enclosure is sentenced for taunting the reptile, as "appalling" details of the boy's treatment by welfare authorities are revealed.
+
+> 原文出處：[Perth Zoo croc attack teen sentenced as judge slams 'Dickensian' treatment](https://www.abc.net.au/news/2026-12-10/teen-sentenced-for-croc-attack-at-perth-zoo/107481370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Driver reverses into town's only petrol bowser
+
+*2026-12-09｜Aiden McNamara*
+
+A crash at a service station in in SA's south-east leaves drivers unable to fill up with unleaded ahead of the summer holidays.
+
+> 原文出處：[Driver reverses into town's only petrol bowser](https://www.abc.net.au/news/2026-12-10/meningie-service-station-crash/107474196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Court hears teenage boy's terror charges 'over-egged' in latest bail bid
+
+*2026-12-09｜Olivana Lathouris*
+
+Lawyers for a 14-year-old boy charged with terrorism offences have accused prosecutors of "hype" and "over-egging" the charges against him, saying "cooler heads need to prevail", as a judge considers his release on bail.
+
+> 原文出處：[Court hears teenage boy's terror charges 'over-egged' in latest bail bid](https://www.abc.net.au/news/2026-12-10/nt-teenager-accused-of-terrorism-offences-third-bail-attempt/107479708)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man accused of attacking MP Helen Haines moved to mental health hospital
+
+*2026-12-09｜Erin Somerville*
+
+A man accused of attacking a federal MP has been moved into forensic mental health care.
+
+> 原文出處：[Man accused of attacking MP Helen Haines moved to mental health hospital](https://www.abc.net.au/news/2026-12-10/brendan-nugent-mental-health-hospital-helen-haines/107470566)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Woolworths investigation ongoing as cyber attacks continue
+
+*2026-12-09｜Brianna Morris-Grant*
+
+Woolworths is still investigating the two cyber attacks that forced it to take its platforms offline as NAB announces it has also been targeted. Follow live.
+
+> 原文出處：[Live: Woolworths investigation ongoing as cyber attacks continue](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former champ Keys to miss Australian Open but 'not pregnant'
+
+*2026-12-09*
+
+2025 Australian Open champion Madison Keys confirms she will miss next month's tournament, while threatening to block people wrongly speculating that she is pregnant.
+
+> 原文出處：[Former champ Keys to miss Australian Open but 'not pregnant'](https://www.abc.net.au/news/2026-12-10/former-champ-keys-misses-australian-open-but-not-pregnant/107482180)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Labor MP breaks ranks to call for gas tax
+
+*2026-12-09｜Joshua Boscaini*
+
+Labor backbencher Gordon Reid says gas companies should "pay their fair share" but has stopped short of endorsing the 25 per cent figure backed by independent David Pocock. Follow live.
+
+> 原文出處：[Live: Labor MP breaks ranks to call for gas tax](https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Struggling Qld households face weekly budget shortfalls of almost $300
+
+*2026-12-09｜Alex Brewster*
+
+Low-income Queensland households' weekly budgets are hundreds of dollars in the red, as support payments and rebates fail to cover the basic cost of living.
+
+> 原文出處：[Struggling Qld households face weekly budget shortfalls of almost $300](https://www.abc.net.au/news/2026-12-10/qcoss-report-shows-weekly-budget-shortfalls/107480952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: ASX set to slip after US central bank hikes rates
+
+*2026-12-09｜Jessica Irvine*
+
+The US Federal Reserve has voted to increase interest rates in the world's largest economy for the second time this year, flagging two more rate hikes in 2027. Follow live.
+
+> 原文出處：[Live: ASX set to slip after US central bank hikes rates](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cyclist killed in collision with car in Macedon Ranges
+
+*2026-12-09｜Anna McGuinness*
+
+The cyclist died at the scene after the crash at Riddells Creek last night.
+
+> 原文出處：[Cyclist killed in collision with car in Macedon Ranges](https://www.abc.net.au/news/2026-12-10/cyclist-dies-riddells-creek-macedon-ranges/107482190)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Government backs down on proposed changes to home births
 
 *2026-12-09｜Stephanie Borys*
@@ -8,33 +138,33 @@ A plan to require some private midwives to meet higher professional standards to
 
 
 ---
-## New data reveals Canberra's most expensive and affordable suburbs to buy property
+## The Canberra suburbs with the biggest drops in property prices
 
 *2026-12-09｜Caitlin Maloney*
 
 New data reveals the most expensive and affordable areas to buy property in Canberra, with median property values falling in most suburbs.
 
-> 原文出處：[New data reveals Canberra's most expensive and affordable suburbs to buy property](https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The Canberra suburbs with the biggest drops in property prices](https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## International students willing to study in Darwin may get cheaper visas
+## Labor releases plan to improve 'quality' of international student cohort
 
 *2026-12-09｜Holly Tregenza*
 
 Cheaper visas could be on offer to international students in a bid to push them toward the Northern Territory and Tasmania under a new higher education plan being considered by the government.
 
-> 原文出處：[International students willing to study in Darwin may get cheaper visas](https://www.abc.net.au/news/2026-12-10/labor-consider-plan-for-cheaper-international-student-visa/107480286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Labor releases plan to improve 'quality' of international student cohort](https://www.abc.net.au/news/2026-12-10/labor-consider-plan-for-cheaper-international-student-visa/107480286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## How Robert Crawford's lawnmower accident story got pulled apart in court
+## Why murderer's story was rejected by jury, police and his own children
 
 *2026-12-09｜Talissa Siganto*
 
 More than two years after his wife's death, Robert Crawford was found guilty of her murder. He continues to insist he is innocent.
 
-> 原文出處：[How Robert Crawford's lawnmower accident story got pulled apart in court](https://www.abc.net.au/news/2026-12-10/robert-crawford-murder-trial/107443922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Why murderer's story was rejected by jury, police and his own children](https://www.abc.net.au/news/2026-12-10/robert-crawford-murder-trial/107443922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,33 +208,33 @@ Isis Central Sugar Mill has secured a three-year loan from the Queensland govern
 
 
 ---
-## Breaking: US Federal Reserve raises rates by a quarter of a percentage point
+## US Federal Reserve raises rates by a quarter of a percentage point
 
 *2026-12-09*
 
 An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.
 
-> 原文出處：[Breaking: US Federal Reserve raises rates by a quarter of a percentage point](https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[US Federal Reserve raises rates by a quarter of a percentage point](https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## 'Powerful' exhibition challenges victim-blaming attitudes
+## Art addresses question no-one should be asked: what were you wearing
 
-*2026-12-09*
+*2026-12-09｜Isabella Carbone*
 
 A South Australian artist is using the experiences of sexual violence victim-survivors to create colourful and gripping artworks to challenge common stereotypes and misconceptions.
 
-> 原文出處：['Powerful' exhibition challenges victim-blaming attitudes](https://www.abc.net.au/news/2026-12-10/sa-exhibition-tackles-myths-around-sexual-violence/107479066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Art addresses question no-one should be asked: what were you wearing](https://www.abc.net.au/news/2026-12-10/sa-exhibition-tackles-myths-around-sexual-violence/107479066)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Payouts unclear for fisheries impacted by salmon shutdowns
+## Fishers worry about being 'kicked out' as salmon industry readies to use antibiotics
 
 *2026-12-09｜Adam Holmes*
 
 A compensation package remains a long way off for Tasmanian fisheries impacted by shutdowns caused by the farmed salmon industry's use of the antibiotic florfenicol.
 
-> 原文出處：[Payouts unclear for fisheries impacted by salmon shutdowns](https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Fishers worry about being 'kicked out' as salmon industry readies to use antibiotics](https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -115,133 +245,3 @@ A compensation package remains a long way off for Tasmanian fisheries impacted b
 At age 15, the Taliban forced Raihana Rasooli to leave school. Now living in Melbourne, she is graduating and receiving her ATAR along with thousands of other Victorian students.
 
 > 原文出處：[How Victoria's class of 2026 prepared for today's VCE results](https://www.abc.net.au/news/2026-12-10/vce-2026-exam-student-results-school-students-atar/107476920)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The 2027 AACTA Award nominations are out: Here's who made the list
-
-*2026-12-09｜Velvet Winter*
-
-Miles Franklin adaptation My Brilliant Career led the AACTAs television nominations, while Everest drama Tenzing dominated the film categories.
-
-> 原文出處：[The 2027 AACTA Award nominations are out: Here's who made the list](https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Questions remain over Meanjin's axing as literary journal returns home
-
-*2026-12-09｜Nicola Heath*
-
-QUT threw Meanjin a lifeline after MUP announced in 2025 it was closing the 85-year-old magazine. What does the future hold for the literary journal as it begins a new chapter in Brisbane?
-
-> 原文出處：[Questions remain over Meanjin's axing as literary journal returns home](https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Music quiz: Test your knowledge of 2026 in music
-
-*2026-12-09｜Dan Condon*
-
-Ten questions on the biggest music stories of 2026. How many can you get right?
-
-> 原文出處：[Music quiz: Test your knowledge of 2026 in music](https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Green and fossil subsidies face scrutiny as Treasury swings the axe
-
-*2026-12-09｜Charlotte King and Tim Leslie*
-
-Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.
-
-> 原文出處：[Green and fossil subsidies face scrutiny as Treasury swings the axe](https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## These are the frontline faces of the world's decade-plus forgotten war
-
-*2026-12-09｜Matthew Doran, Hamish Harty, Cherine Yazbeck, Sami Sockol, Jenny Ky, Paul Johnson, and Kate Ainsworth*
-
-While other wars in the Middle East seize global attention, the ABC reports from Yemen for the first time in a decade as the Iranian-backed Houthis gain the upper hand.
-
-> 原文出處：[These are the frontline faces of the world's decade-plus forgotten war](https://www.abc.net.au/news/2026-12-10/yemen-civil-war-caught-between-iran-and-saudi-arabia/107460140)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Troubling' patterns across Australian schools in new annual report card
-
-*2026-12-09｜Conor Duffy*
-
-A think tank has crunched the numbers on performance in national and international testing and exposed “troubling” performance patterns across Australian schools.
-
-> 原文出處：['Troubling' patterns across Australian schools in new annual report card](https://www.abc.net.au/news/2026-12-10/australia-school-report-card/107480342)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How Melbourne and Sydney could quickly gain an extra 40,000 homes
-
-*2026-12-09｜Rhiannon Stevens*
-
-Research finds rising office vacancies and high residential rents in Melbourne and Sydney could make office-to-home conversions more viable.
-
-> 原文出處：[How Melbourne and Sydney could quickly gain an extra 40,000 homes](https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths shoppers hit by scam emails as experts call for stronger penalties
-
-*2026-12-09｜Annabel Bowles*
-
-Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.
-
-> 原文出處：[Woolworths shoppers hit by scam emails as experts call for stronger penalties](https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Giving it up to get almost nothing. The data bind that traps us all
-
-*2026-12-09｜Daniel Ziffer*
-
-The Woolworths data breach shows how people can be exposed to hackers through simple activities like grocery shopping. So why are customers taking on all the risk?
-
-> 原文出處：[Giving it up to get almost nothing. The data bind that traps us all](https://www.abc.net.au/news/2026-12-10/data-harvesting-risks-cyber-attacks-and-security-failures/107479506)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites
-
-*2026-12-09｜Jessica Irvine*
-
-Cost of living pressures are expected to tip more borrowers over the edge where they risk falling prey to "harmful" debt collection strategies, the corporate regulator warns.
-
-> 原文出處：[Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites](https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fresh fraud claims hit Albanese government's solar home battery scheme
-
-*2026-12-09｜Michael Atkin and Loretta Florance*
-
-Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.
-
-> 原文出處：[Fresh fraud claims hit Albanese government's solar home battery scheme](https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Diana's 'revenge dress' sells for record $8.7 million at auction
-
-*2026-12-09*
-
-The final sale price, which is recorded before taxes, far surpassed the estimated US$150,000 to US$300,000 that Sotheby's expected that the daring off-the-shoulder gown would fetch.
-
-> 原文出處：[Diana's 'revenge dress' sells for record $8.7 million at auction](https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Andrew Tate charged with four child sex offences in UK
-
-*2026-12-09｜Riley Stuart*
-
-Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
-
-> 原文出處：[Andrew Tate charged with four child sex offences in UK](https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082)｜授權：版權屬澳洲廣播公司（ABC）及公眾

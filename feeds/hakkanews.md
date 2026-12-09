@@ -1344,6 +1344,8 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://gcs.hakkanews.tw/2026/11/2026-11-30-8.webp)
 
+![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp)
+
 ![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp)
 
 ![高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院](https://gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp)
@@ -1365,8 +1367,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp)
 
 ![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://gcs.hakkanews.tw/2026/12/2026-12-08-1.webp)
-
-![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://gcs.hakkanews.tw/2026/12/social-cover-1796647904928.webp)
 
 > 原文出處：[客家老山歌與平埔歌謠共樂　〈山線尋客〉12/10國家音樂廳首演](https://hakkanews.tw/2026/12/08/316664/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3592,6 +3592,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![新北第11座哈客館落腳鶯歌 串聯三鶯線與陶瓷文化](https://gcs.hakkanews.tw/2026/11/2026-11-09-811.webp)
 
+![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp)
+
 ![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp)
 
 ![高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院](https://gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp)
@@ -3611,8 +3613,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp)
 
 ![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp)
-
-![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://gcs.hakkanews.tw/2026/12/2026-12-08-1.webp)
 
 > 原文出處：[淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火](https://hakkanews.tw/2026/12/07/316500/)｜授權：版權屬客家公共傳播基金會及公眾
 

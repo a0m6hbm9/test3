@@ -8,6 +8,16 @@ Andy Burnham says during Prime Minister's Questions he was open to various optio
 
 
 ---
+## Inside the BBC funding crisis: Could it still clinch the deal it wants?
+
+*2026-12-09*
+
+The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
+
+> 原文出處：[Inside the BBC funding crisis: Could it still clinch the deal it wants?](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Andrew Tate charged in UK with sexual activity with a child
 
 *2026-12-09*
@@ -18,13 +28,13 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 
 ---
-## Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
+## Federal Reserve hikes US interest rate and signals further rises likely in 2027
 
 *2026-12-09*
 
-In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
+It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.
 
-> 原文出處：[Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,13 +68,13 @@ The late princess wore the evening dress to a dinner after then-Prince Charles p
 
 
 ---
-## National Insurance numbers stolen in Hargreaves Lansdown cyber attack
+## National Insurance numbers stolen in Hargreaves Lansdown cyber-attack
 
 *2026-12-09*
 
 Other personal information including names and dates of birth was compromised in the incident.
 
-> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,13 +98,13 @@ Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts o
 
 
 ---
-## Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
+## Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 
 *2026-12-09*
 
-The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
+In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
 
-> 原文出處：[Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,16 +115,6 @@ The opposition leader needs a simple majority in a confidence vote currently sch
 Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
 
 > 原文出處：[Are you one of the millions who will get a £10 Christmas bonus?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## One in five women unpaid at recent international tournaments
-
-*2026-12-09*
-
-One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.
-
-> 原文出處：[One in five women unpaid at recent international tournaments](https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -165,6 +165,26 @@ Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernak
 A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
 
 > 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Peter McDougall: The screenwriter who chronicled Scotland's hard men
+
+*2026-12-09*
+
+The Greenock-born writer made his name with a series of hard-hitting plays on the BBC in the 1970s.
+
+> 原文出處：[Peter McDougall: The screenwriter who chronicled Scotland's hard men](https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
+
+*2026-12-09*
+
+The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
+
+> 原文出處：[Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,16 +248,6 @@ Three youths appear in court charged over the death of a woman hit by a piece of
 
 
 ---
-## No torches at torch-lit parade for safety reasons
-
-*2026-12-09*
-
-Lit torches are banned due to crowd size, flammable clothing and proximity to a petrol station
-
-> 原文出處：[No torches at torch-lit parade for safety reasons](https://www.bbc.co.uk/news/articles/c6jeqppvg9dgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30*
@@ -278,16 +288,6 @@ Norwich City head coach Philippe Clement announces he has been diagnosed with pa
 
 
 ---
-## The 'Scottish Messi' on verge of leading team to MLS Cup final
-
-*2026-12-09*
-
-Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?
-
-> 原文出處：[The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Bowlers shine but familiar errors hurt England in warm-up
 
 *2026-12-09*
@@ -305,3 +305,13 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.
 
 > 原文出處：[Fury-Joshua news conference descends into chaos](https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The 'Scottish Messi' on verge of leading team to MLS Cup final
+
+*2026-12-09*
+
+Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?
+
+> 原文出處：[The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

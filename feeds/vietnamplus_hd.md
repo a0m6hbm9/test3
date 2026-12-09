@@ -94,6 +94,36 @@
 
 
 ---
+## 岘港企业寻求机会将商品打入国际分销渠道
+
+*2026-12-10*
+
+在12月7日下午举行的“2026岘港跨境电商与全球生态互联高层论坛”框架内，岘港市工贸局举办了“2026年外国企业团与岘港市采购对接活动”。
+
+![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif)
+
+12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
+
+> 原文出處：[岘港企业寻求机会将商品打入国际分销渠道](https://zh.vietnamplus.vn/article-post272240.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南出口发力冲刺2026年6000亿美元大关
+
+*2026-12-10*
+
+据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
+
+![附图。图自越通社](https://mediazh.vietnamplus.vn/images/gHq-Lwx0Oq0GBtzEJGScM8eHfqmAxbqrjbkml-CZJ4xcQiAZkKnJoG1qSWJRciiFDDOJw4xdqnXfA2RY76ECnCXE_zUeaddLFOn3TkcGEZkocj0ee1mNc79Wqzi9cFy57SagQqB6eoVLLqK60dlQ2jmvdtRoaRDsQ-Nqg8PFmq0/vnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086601.jpg.avif)
+
+越南10个月货物进出口额突破1万亿美元大关
+
+越南工贸部进出口局10月29日下午公布，2026年前10个月，越南货物进出口总额估计达1.0106万亿美元，同比增长32.3%，正式突破1万亿美元大关。其中，10月份进出口额估计达1222亿美元，同比增长47.6%。出口继续保持强劲增长势头，前10个月出口额估计达4990亿美元，增长27.4%，为实现并超越全年出口增长15%–16%的目标注入了积极动力。
+
+> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://zh.vietnamplus.vn/article-post272235.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 为越捷战略伙伴关系注入新动力
 
 *2026-12-09*
@@ -139,38 +169,6 @@
 12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://zh.vietnamplus.vn/article-post272359.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
-
-*2026-12-09*
-
-越通社驻欧洲记者报道，12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
-
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
-
-马来西亚武装部队总司令对越南进行正式访问
-
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
-
-> 原文出處：[越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动](https://zh.vietnamplus.vn/article-post272358.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克
-
-*2026-12-09*
-
-12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
-
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
-
-马来西亚武装部队总司令对越南进行正式访问
-
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
-
-> 原文出處：[潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克](https://zh.vietnamplus.vn/article-post272356.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -254,6 +252,38 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
+
+*2026-12-09*
+
+越通社驻欧洲记者报道，12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
+
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
+
+马来西亚武装部队总司令对越南进行正式访问
+
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
+
+> 原文出處：[越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动](https://zh.vietnamplus.vn/article-post272358.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克
+
+*2026-12-09*
+
+12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
+
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
+
+马来西亚武装部队总司令对越南进行正式访问
+
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
+
+> 原文出處：[潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克](https://zh.vietnamplus.vn/article-post272356.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 第十五次越美政治、安全、国防对话在河内举行
 
 *2026-12-09*
@@ -329,38 +359,6 @@ APEC 2027：越南提出三大重点优先事项
 2026年12月8日，越南工贸部颁布第3261/QĐ-BCT号决定，正式出台《至2030年推动跨境电子商务发展、提升越南企业出口能力方案》。该方案旨在推动跨境电子商务成为出口的重要支柱之一，同时构建支持越南企业通过数字平台开拓国际市场的生态系统。
 
 > 原文出處：[敞开大门，助力越南木制品征服印度市场](https://zh.vietnamplus.vn/article-post272347.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南与塔吉克斯坦在新时代继续发展友好关系和互利全面合作
-
-*2026-12-09*
-
-12月9日上午，越共中央总书记、国家主席苏林在国会大厦举行欢迎仪式，欢迎塔吉克斯坦共和国总统埃莫马利·拉赫蒙及塔吉克斯坦高级代表团对越南进行正式访问。欢迎仪式结束后，两国领导人举行了会谈。
-
-![APEC 2027：越南提出三大重点优先事项](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[越南与塔吉克斯坦在新时代继续发展友好关系和互利全面合作](https://zh.vietnamplus.vn/article-post272346.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南主持仪式 欢迎塔吉克斯坦总统对越南进行正式访问
-
-*2026-12-09*
-
-12月9日上午，越共中央总书记、国家主席苏林在国会大厦主持仪式，欢迎塔吉克斯坦共和国总统埃莫马利·拉赫蒙对越南进行正式访问。
-
-![APEC 2027：越南提出三大重点优先事项](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[越南主持仪式 欢迎塔吉克斯坦总统对越南进行正式访问](https://zh.vietnamplus.vn/article-post272327.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

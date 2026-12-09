@@ -3496,7 +3496,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75)
 
 該則留言中也有 AI 生成內容的標籤，表示其有使用 AI 工具
 
@@ -3504,7 +3504,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk/s1600/image.png)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk%2Fs1600%2Fimage.png&q=75)
 
 【錯誤】網傳沈伯洋名下三公司遭中國官方懲戒？與事實不符的虛構內容
 
@@ -3656,7 +3656,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 #英國 #美軍基地 附近現爆裂物 當局查 #伊朗 是否涉案
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=65)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo%2Fs1600%2Fimage.png&q=75)
 
@@ -3702,7 +3702,7 @@ UK police make further arrest over suspected Fairford airbase plot
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNm2wvPaUFNHY8317TYHgqV8AhYxyJP73GNMmMLnpcuPP7sTEimdZqN43QX1qvu2GxR1rmgtP_bLPJdjZvl5DT02lJhiNDByBOwYwIUfOViDXN6JlypbYf0JwGlpvFiWSeJ3ZLD72E0atCttaUG9NJPzgSsMO9YNqTvE0XUEN5YvF5oJLK5ze6qEpKeOw%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.44.28.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgIGI1tRss1KeOhVu7StwjC_7p1LEdsjVY6UXTTCApiBkWEEV9a_YfP7MbsOdyFaIgR-qnc6vfVHGvB3V46ns1u_1yhK6PdWkGIYnETi_roYhRs0kHX84JlOFPIuz4z9SZlRgn5rkUoUFMqmYuvL-8POqiOsoTk4qg2Ju8OTG7V8TF5KE-cZh7kGmTSwWE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%25889.15.17-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgIGI1tRss1KeOhVu7StwjC_7p1LEdsjVY6UXTTCApiBkWEEV9a_YfP7MbsOdyFaIgR-qnc6vfVHGvB3V46ns1u_1yhK6PdWkGIYnETi_roYhRs0kHX84JlOFPIuz4z9SZlRgn5rkUoUFMqmYuvL-8POqiOsoTk4qg2Ju8OTG7V8TF5KE-cZh7kGmTSwWE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%25889.15.17-stamped.png&q=75)
 
 網傳影片出自短期內成立的 YouTube 內容農場頻道，並非優良資訊獲取管道
 
@@ -3816,17 +3816,17 @@ Live Updates: Students Rally in France for Second Day of Mass Protests in a Week
 
 網傳「銀行不會告訴你的 3 項資訊」的影片及訊息，內容聲稱民眾遇到家人重病或失智時，往往因為法規問題，無法直接提領存款，可以藉由簽訂「指定身故受益人授權書」，跳過繁雜程序，也可以申請「聯名帳戶」，讓父母與子女名字出現在同一本存摺上。經查證，網傳影片出自 YouTube 農場頻道，並非優良的資訊獲取管道。台灣各家銀行並沒有提供「指定身故受益人授權書」，親人過世後，存款會立即成為遺產，需經過各項申報才能進行財產分配，「指定身故受益人授權書」大多只會出現在保單上，可以不受遺產法規限制；目前台灣也沒有銀行推出「聯名帳戶」，僅有類似 LINE Bank「友感帳戶」，或是「正卡與附卡」的功能，因此不可能出現一份存摺上有兩個名字的情況，網傳訊息有諸多錯誤資訊，與實際情況不符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75)
 
 銀行絕對不會先告訴你的3項資訊｜如果你已滿65歲，請今天立刻做好準備
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平靜」於 2025 年 11 月 25 日發布的影片，經檢視後，確認即為網傳影片原始出處。「心境平靜」屬於典型的農場頻道，自 2025 年 10 月 3 日創立以來，發布過 59 部影片，主題以飛航規定，或是與台灣相關的議題，不過影片都使用來源不明的畫面，。 實際檢視網傳影片，內容提到多項台灣與銀行相關的規定，例如重病或失智時，如果沒有事先授權，兒女無法領錢等，但資訊有許多與現行法規不符之處。舉例來說，影片聲稱台灣在 1993 年實施金融實名制（2：38 秒開始），實際上是南韓而非台灣。根據報導，南韓總統金泳三於 1993 年 8 月 12 日宣布「金融實名制和保密條例」，當天晚上 8 時開始實行，南韓民眾應使用真實姓名而非假名或他人名義進行交易。影片提到民眾可以盡早到銀行，辦理「指定身故受益人授權書」，但台灣各大銀行並沒有這項服務。當一人因病或因故過世時，他的銀行存款會成為遺產，即使子女持有銀行卡、存摺，甚至知道提領密碼，也不可擅自將錢領出來，因為這些遺產屬於全體繼承人「」。根據，親人過世後，有 4 大面向須處理：除戶、財產、稅務、保險，各自都有不同的負責單位，財產部分涉及地政事務所、保險公司、國稅局、金融機構等；稅務（遺產稅、所得稅）則須到亡者戶籍的稅捐稽徵處，以及國稅局或地方稅徵機關辦理，不是生前簽下「指定身故受益人授權書」，就能省略這些步驟。補充：「指定身故受益人授權書」大多是在亡者生前時，可以確認是否指定受益人。根據規定「保險金額約定於被保險人死亡時給付於其所指定之受益人者，其金額不得作為被保險人之遺產。」只有保險可以指定身故受益人，不行（有特留分限制）。至於重病或是失智的，子女必須要向法院聲請監護宣告，通過後才可以使用父母親的存款。由於監護宣告鑑定時間長短不一，若是有醫療費、看護費等需求，可以在聲請監護宣告同時，視情況向法院聲請「暫時處分」。影片還提到家人可以開立「聯名帳戶」，類似一個存摺上面同時有媽媽跟女兒的名字，未來若是發生事故，另一人可以動用帳戶內的錢。如果以「聯名帳戶、台灣」等關鍵字搜索，，只有類似 LINE Bank 推出的「」，可以邀請好友加入將錢轉入共同帳戶，但只有持有人才能提領或轉帳，其他成員只能看交易紀錄。另外就是銀行提供的「」，讓家人可以使用附卡消費，帳單則會匯到正卡。總結來說，網傳訊息出自 YouTube 內容農場頻道，內容有諸多虛構或是錯誤之處，提到有關生前財產規劃部分，也與台灣現行法規不符，不是優良的資訊獲取管道，建議民眾對於財產運用與分配有任何問題，仍應直接洽詢銀行或是保險公司。
 
 搭配 AI 旁白配音，加上聳動標題，藉此吸引民眾點閱，賺取流量
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75)
 
 公同共有和分別共有差在哪？一篇搞懂公同共有遺產分配方式
 
@@ -3856,11 +3856,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網傳「一把黑木耳能穩住全身癌細胞，成本不到五塊錢」影片，提到「黑木耳＋山楂＋陳皮」能「抑制腫瘤細胞增殖」。但專家表示，以 2025 年為例，臺灣一年總死亡人數為 19 萬 9576 人，其中連續 44 年蟬聯十大死因首位的就是「癌症」，死亡人數 5 萬 4838 人，約佔 27.5%；包括臺灣在內全世界都深受癌症所苦，癌症受到先天、後天因素共同複雜地機轉，醫界全力研究、治療癌症的同時，竟有人宣稱一把 OOO 能抑制癌細胞，不管 OOO 是什麼，民眾都千萬不要輕易相信，以免延誤病情，錯過早期發現、早期治療的時機。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU%2Fs1600%2Fsocial-cover-1791364919241.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU/s1600/social-cover-1791364919241.png)
 
 一把黑木耳 能稳住全身癌细胞 成本不到5块钱
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU/s1600/image.png)
 
 傳言提到「研究發現黑木耳含有的木耳多醣，膳食纖維等營養成分，能幫著調理身體代謝、增強免疫力，抑制腫瘤細胞增殖」。MyGoPen 致電諮詢中醫師張家蓓，她表示李時珍在《本草綱目·菜部》的「木耳」條目下，指的就是現代人說的黑木耳，記載黑木耳能「益氣不飢，輕身強志」，也就是增益補血，最常見的用途就是活血、涼血，主要就是「食療」，而不是「中藥」，並沒有像「白木耳」也就是俗稱的「銀耳」那樣，是真的有放到中藥方劑裡，黑木耳入藥非常少、幾乎沒有。但傳言說「黑木耳抑制腫瘤細胞增殖」，意思是治療癌症、抑制癌細胞，張家蓓強調，「黑木耳沒有這樣的功效，沒有看過這樣的記載或說法」。張家蓓進一步解釋，民眾可能因為靈芝多醣體被研究認為具有免疫、癌症抑制的功效，就誤以為同屬真菌類的黑木耳所含的多醣體，也可能等同於靈芝多醣體的抗癌效果，但實際上一物歸一物，不能因為都是真菌類、都有多醣體，就認為兩者具有相同的功效，黑木耳終究不是中藥，不能看到多醣體就直接認為可能有靈芝的各種效果。張家蓓補充指出，。黑木耳雖然沒有什麼藥性，只能當作食療，但張家蓓提醒民眾，黑木耳因為會活血，所以在吃阿斯匹靈等抗血小板凝集用藥的病人，通常中醫師也會交代「盡量少吃黑木耳」，以免產生加乘效應、增加出血風險。傳言提到「山楂能改善體內氣血瘀滯的問題」。張家蓓指出，比起黑木耳只能算是食療，山楂則屬「中藥」，但也是一般民眾非常熟悉的中藥，根據記載，山楂「性微溫，味酸、甘，歸脾、胃、肝經」，山楂主要是「消食藥」與「活血藥」，例如著名的消食配方「保和丸」就是以山楂為主藥，如果吃太多肉在肚子裡，吃一些山楂能幫助胃裡的肉消化掉；而活血的部分，以婦科調理為例，則能緩解因為氣滯血瘀所引起的痛經、產後惡露等，或是用於子宮肌瘤、卵巢囊腫等「癥瘕」；此外現代藥理研究也發現山楂還有軟化血管、降血壓、調節血脂、防血栓的功能。張家蓓指出，臨床上有分生山楂、焦山楂，上述都是指生山楂，而焦山楂還有止瀉的效果。但從上述的典籍記載和臨床用法就能知道，山楂主要二大功能就是消化、活血和心血管，。傳言提到「陳皮能幫把體內的痰濕化解掉」。張家蓓表示，陳皮主要是「理氣」，有「氣滯」的人容易胃脹、不消化，陳皮除了助消化之外，還有行氣的效果，讓局部的循環好一點，。此外，中國也曾發生過炒作陳皮，強調是多少年的陳年陳皮，張家蓓強調，陳皮雖然有黃酮類化合物，但是很多蔬果當中也都有，而且陳皮的揮發油檸檬烯怕熱，傳言說煮 20 分鐘煮成茶水，這樣的煮法會損失揮發油，通常這樣特性的藥材都是「後下」、最後才下鍋，其他都煮完了才下這一味、再短短煮幾分鐘就關火，以保留揮發油的行氣功效。傳言陳皮煮 20 分鐘的說法為錯誤資訊。傳言提到「一起放進鍋裡煮20分鐘，每天早晚各喝一碗，就能幫全身抑制癌細胞」。張家蓓指出，傳言沒有提到黑木耳幾克、山楂幾錢、陳皮要用多少，甚至也沒講水量，煮 20 分鐘是指冷水下鍋煮 20 分鐘、還是水滾煮 20 分鐘，這麼不精確的說法竟然宣稱能抑制癌細胞，傳言可信度非常低。張家蓓補充說明，如果把癌細胞這些壞東西比喻成水溝的青苔，把水溝的水量變多一點、循環變好，會不會把青苔帶走？如果水是清的，會不會就不生青苔？這些可能都和青苔是多是少有關，如果壞東西已經把出口都堵住了，一直加水量反而淹水。相同地，。傳言說「腫瘤說白了就是正氣不足、氣血堵的慌」、「把體內的毒液化開」。張家蓓指出，癌症病人也有可能氣血兩虛，就算原本不虛的，經過各種治療之後也可能變得氣血兩虛，「山楂＋陳皮」會走血、行氣，雖然藥性不至於到破氣血的程度，但是無法滋養氣血，山楂、陳皮雖然很常見，但癌症病患並不能隨意自行吃這二種中藥。傳言「化開堵住的氣血」說法為不管病患狀態的錯誤資訊。張家蓓強調，中醫的癌症治療是「輔助治療」，當病人因為化療、放療、生物製劑、基因治療而有不適症狀時，中醫藥或許是加強這些療效，或許是把副作用降低，。總結而言，傳言自稱是一名中醫，但在中醫藥的典籍記載及現代臨床中，並沒有將黑木耳作為治療癌症的用途；而西醫的研究是用「黑木耳萃取物」，並非日常飲食吃二、三朵黑木耳所能比擬，且相關研究還只是細胞實驗、動物實驗的階段而已，傳言為誇大、缺乏脈絡背景的錯誤資訊。
 
@@ -3982,25 +3982,25 @@ Angus Dalgleish 的重要經歷
 
 網傳「台灣離婚比率超過 9 成」的圖片及訊息，內容聲稱 2026 年 8 月台灣的結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，並列出各縣市的詳細數據，當月離婚比率達 92.6%。經查證，傳言確實與內政部戶政司公布的數據相同，但是各縣市的詳細數據皆錯誤，與實際數字不符。一般來說，8 月登記結婚的夫妻，有明確的時間區段（8 月 1 日至 31 日）；登記離婚的夫妻，結婚時間確有可能 1 年、5 年、10 年甚至 30 年等，並非 8 月結婚又馬上離婚，兩者比較基準不同，所謂「當月離婚比率」，並不具統計意義。此外，結婚會受到月份長短（2 月天數少）、特殊紀念日（5 月 20 日）、傳統習俗（鬼月）等因素影響，只以單月數據計算離婚比率，只會得出錯誤結論，無法反映台灣婚姻市場現況，網傳訊息不正確。
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0/s1600/social-cover-1791008219772.png)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75)
 
 網傳圖卡：台灣 8 月份結離婚比率超過 9 成？
 
 內政部統計數據 115年8月 全台結婚與離婚登記對數表暨比率分析 統計時間:民國115年8月 當月比率：92.6%
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 TikTok 用戶「best.buy5907」於 2026 年 9 月 27 日發布的短片，經檢視後確認即為網傳訊息原始出處。該圖表顯示根據內政部戶政司統計，2026 年 8 月全台結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，當月比例達 92.6%。實際檢視內政部戶政司在「」公布的數據，第二項「歷月人口統計資料」的《05. 縣市出生死亡結婚離婚(按登記)(8701)》，有列出自民國 87 年 1 月以來，台灣的結婚對數與離婚／終止對數。根據 115 年公布的資料顯示，8 月份結婚對數為 4,452 對，離婚／終止對數為 4,122 對，與網傳圖表提供的資訊相同。 雖然傳言提到的結婚與離婚總數，與內政部戶政司公布的數據相同，但圖表列出的各縣市數據，例如新北市 8 月份結婚對數為 796 對，離婚／終止對數為 684 對，網傳圖表卻顯示865 對與 780 對。。 傳言提到 8 月份結婚與離婚比率達 92.6%，這是人口統計學理上的謬誤，因為單月結婚對數屬於特定時間（8 月 1 日至 31 日）新增流量，但單月前往戶政機關登記離婚的夫妻，不可能全部都是 8 月結婚又離婚，他們的結婚時間可能分散於過去 1 年、5 年、10 年甚至 30 年等，兩者之間並無法簡單化為分子與分母的關係，因此所謂「8 月份結婚、離婚比率 92.6%」的說法，在統計學上並不具備意義。舉例來說，以戶政司公布的真實數據來看，8 月份桃園市結婚對數 494 對，離婚對數 517 對，如果以簡單分子、分母相除，便會得出「桃園市離婚率超過 100%」的錯誤結論。此外，今年農曆 7 月始於國曆 8 月 13 日，這意味 8 月份有超過一半以上的日子都在農曆 7 月，傳統民俗觀念中，鬼月不適合結婚，離婚則沒有這類禁忌，因此部分縣市才會呈現離婚對數大於結婚對數的情況。事實上，如果逐月檢視 2026 年的數據，會發現，因此，只看單月的結婚與離婚數，並無法反映台灣的婚姻情況。舉例來說，2 月天數最少，加上遇到春節，結婚與離婚的數量皆最少。5 月則應「520」音近「我愛你」，不少新人會選在這天登記，例如 2026 年 5 月 20 日當天就有 657 對新人登記，創下 4 年來紀錄。 總結來說，網傳圖表只有結婚與離婚總數正確，其餘各縣市詳細數據皆錯誤；結婚會受到月份天數、紀念日、傳統民俗等影響，結婚與離婚比率，並無法以單一個月進行計算，網傳訊息不正確。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjQWH0Bid5fmYtAdivB7o8uIutw1HqtWu1czqxxlD1-uhk5xlDK5obvqzhO4fZgtn8QcV-3veZ57OxJpHYdfLMsxeAP_1I-s5xQlvn3BH6Uo0o2adfVsoZeQezeYBOdCI6RCvQT6RRL0othdYy5PVfrDC5Je1fW59I25ARq6L5sNwO16-YPksG6jLHgJD0&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjQWH0Bid5fmYtAdivB7o8uIutw1HqtWu1czqxxlD1-uhk5xlDK5obvqzhO4fZgtn8QcV-3veZ57OxJpHYdfLMsxeAP_1I-s5xQlvn3BH6Uo0o2adfVsoZeQezeYBOdCI6RCvQT6RRL0othdYy5PVfrDC5Je1fW59I25ARq6L5sNwO16-YPksG6jLHgJD0&q=75)
 
 圖表中六都及所列縣市，無論是結婚還是離婚對數，皆與實際數據不符
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh2EB09czI5O32uGjN417J9Og-sqSp_th0eUngh0t4yhiyCxJocQ1_ufeRvxNZcp4Ebv9OSTbVDVLELjYxsNRCmM2gZvwvn3giqDSliIfmCnCR344hW1ONXixeLzyJpdaN7HmuLveS7ur1RNV_6yOizKIkuKYf3vVpbTLIFKnpG5o5VDNZrv_7f3HBMx4U&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh2EB09czI5O32uGjN417J9Og-sqSp_th0eUngh0t4yhiyCxJocQ1_ufeRvxNZcp4Ebv9OSTbVDVLELjYxsNRCmM2gZvwvn3giqDSliIfmCnCR344hW1ONXixeLzyJpdaN7HmuLveS7ur1RNV_6yOizKIkuKYf3vVpbTLIFKnpG5o5VDNZrv_7f3HBMx4U&q=75)
 
 除了 8 月以外，每個月的結婚登記對數皆大於離婚登記對數，不過數量多寡，仍會受到月份長短、紀念日等影響
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEiq23i1daTv6wCE_k4MtLAJLNs69BaQySM9E4SWZtVtjil8dWgXRuH1RQjb5qy_HKBP0_G_xw23nGEGz6UYGHGtmAFjJXF0q8UTd7YYQOTK9wlWWj07XjO3T26MDqBkw67O7mT2aLAWx7nQagdneSe_8d7zKr7jU56NHQQguzO3PATq16C0gNUBNJ5SfX0&q=75)
 
 520結婚人數爆棚！台中昨657對新人結婚 台港跨海、隔50年初戀重逢
 
@@ -4018,21 +4018,21 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社�
 
 網傳「日本桌球選手遭脫衣搜身」的影片及訊息，內容聲稱日本桌球選手張本智和舉報同隊的松島輝空作弊，亞運主辦方對他進行搜身，結果找到可以分析對手球路的黑科技設備，將松島帶走調查。經查證，網傳影片出自 YouTube 農場頻道，影片內容完全是虛構的故事，松島輝空在亞運會上並沒有遭脫衣搜身，或是被帶走調查，截至本次查核報告上架前，松島仍在北京備戰「WTT 中國大滿貫賽」，10 月中也將前往烏茲別克參加桌球亞錦賽，網傳訊息與實際情況不符。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNw3YjldZgwKO6aBtL6E8Ed1IIOlneRPTjNx30ZeRu0q4ieZ0OdrQUm5yB48jfdXgTsqSu7bkLFG7j5Y3yWEzkub7IOTRmGR1CkcBpTt_F-6kEZrxwX218am57Uz3WNku50tslzP0KVzZ-_jJgBUWWRxH43b1DJGuuiRgABUqGkQRM9u5YhybqUOj6fiM%2Fs1600%2Fsocial-cover-1791005990996.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNw3YjldZgwKO6aBtL6E8Ed1IIOlneRPTjNx30ZeRu0q4ieZ0OdrQUm5yB48jfdXgTsqSu7bkLFG7j5Y3yWEzkub7IOTRmGR1CkcBpTt_F-6kEZrxwX218am57Uz3WNku50tslzP0KVzZ-_jJgBUWWRxH43b1DJGuuiRgABUqGkQRM9u5YhybqUOj6fiM/s1600/social-cover-1791005990996.png)
 
 日本亚运会，松岛上场前被孙颖莎拦下！裁判当众脱衣搜身，竟搜出此物！松岛直冒冷汗疯狂解释，被带走调查！#孙颖莎#松岛辉空#日本亚运会
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhyuze3DZqtgsnseDAEMJMbBCWj8UytswoGk54-W806VJgKAbAcNs0EqmyHr4EStunWJnsCyeohLckJq-tmAsrANDAtigv9DhBtnOmKfXLDgDdsnAo5GXJLc9MqIXik0gGeDYtUKH_5B6dlgY5SBpF8sS1cHjX2fMF8Qpm3PM20GpQMpx634hR6MI0BJZ4&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhyuze3DZqtgsnseDAEMJMbBCWj8UytswoGk54-W806VJgKAbAcNs0EqmyHr4EStunWJnsCyeohLckJq-tmAsrANDAtigv9DhBtnOmKfXLDgDdsnAo5GXJLc9MqIXik0gGeDYtUKH_5B6dlgY5SBpF8sS1cHjX2fMF8Qpm3PM20GpQMpx634hR6MI0BJZ4&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁班」於 2026 年 9 月 27 日發布的影片，經檢視後，確認即為網傳影片原始出處。「重工鲁班」自 2024 年 7 月 2 日創立以來，發布了 2,078 部影片，內容絕大多數都與中國桌球主題有關，，不是優良的資訊獲取管道。 網傳影片聲稱日本為了奪下亞運會金牌，無所不用其極，但桌球選手張本智和賽前大義滅親，檢舉同隊的松島輝空作弊，主辦方及裁判隨後要他脫衣搜身，最後在衣服夾層找到一個可以分析對方球路，以及預判站位的黑科技設備，松島輝空最終也被帶走調查。以「松島輝空、亞運會」等關鍵字進行搜索，可以找到、等媒體的報導，內容提到日本桌球男團睽違 60 年再度奪下金牌，不過兩天後男子單打全軍覆沒，松島輝空與張本智和皆在 8 強落敗。若是以「松島輝空遭調查」等關鍵字搜索，。此外，根據日本桌球協會公布的，松島輝空與張本智和等選手目前正在北京參加「WTT 中國大滿貫賽」，預計 10 月 4 日出賽；10 月 19 日也會代表日本隊前往烏茲別克，參加「」，。 總結來說，網傳影片屬於虛構故事，為內容農場頻道騙取流量的手段，與實際情況不符。
 
 但這些影片皆使用來源不明的畫面、AI 旁白配音，加上聳動標題，吸引民眾點閱
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhO-vMzopOhHCuNRZLSH7axooL6Pvv6K452WGYdd31UHxODr268r5l9IlJ_ILGL7QIP2T-2QChx4HXARVHMT8TMLT1knkK7hJaqRPaFJr4dOMkUpSzKYbkALQRS79gO3KES57uDQbmkHEGtMI3fT2X7U4lXFLY9tUk5hOj_rH3_-kMbcFcWW5NdY8Qym9Y&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEhO-vMzopOhHCuNRZLSH7axooL6Pvv6K452WGYdd31UHxODr268r5l9IlJ_ILGL7QIP2T-2QChx4HXARVHMT8TMLT1knkK7hJaqRPaFJr4dOMkUpSzKYbkALQRS79gO3KES57uDQbmkHEGtMI3fT2X7U4lXFLY9tUk5hOj_rH3_-kMbcFcWW5NdY8Qym9Y&q=75)
 
 無論是日本當地還是國外媒體，皆沒有看到任何相關新聞報導
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjJbl91M3Bopc7kga0g_2fmf_yNG1m1OcDmi-MuQuTyjWPzdR01impoyL7yRvBPoVimZvz32LxOnJdRtQbtq4MYNwgQ3LuEXEt5AHBu7HFTIOqrBMw1xGzk0W1d7ZZWuRdnhBv2wpba7jLjvJ6aLlRxjV53l-aI-FvZEmlGfLIMVk5NyELcZoYKLOrlFZs&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjJbl91M3Bopc7kga0g_2fmf_yNG1m1OcDmi-MuQuTyjWPzdR01impoyL7yRvBPoVimZvz32LxOnJdRtQbtq4MYNwgQ3LuEXEt5AHBu7HFTIOqrBMw1xGzk0W1d7ZZWuRdnhBv2wpba7jLjvJ6aLlRxjV53l-aI-FvZEmlGfLIMVk5NyELcZoYKLOrlFZs&q=75)
 
 亞運》日桌球男單「雙王牌」翻車 張本智和爆冷輸世界第344名選手
 
@@ -4054,7 +4054,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁
 
 網傳「全支付爆盜刷事件」的影片及訊息，內容聲稱全支付發生盜刷事件，共有 39 人受害，損失金額約 340 萬元，顯示銀行帳戶轉帳比信用卡危險百倍。經查證，傳言實為 2025 年 11 月發生的盜刷事件，該次事故並非全支付發生個資外洩，而是詐騙集團偽冒全支付官網，受害者進入釣魚網站輸入個資與提供驗證碼（OTP）後，隨即遭到盜刷。一般來說，消費者使用信用卡、簽帳卡（銀行轉帳）還是現金屬於個人自由，影片為誇大描述，重點是不要隨意點擊不明連結，或是將驗證碼提供給他人，才能杜絕詐騙。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g%2Fs1600%2Fsocial-cover-1790947724212.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g%2Fs1600%2Fsocial-cover-1790947724212.png&q=75)
 
 網傳影片：全支付爆發盜刷事件？39 人受害？
 
@@ -4102,13 +4102,13 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「勞動部宣布 10/1 起」、「外籍移工婚假原訂 8 天比照台灣勞工變成 14 天，產假 8 個禮拜變成 12 禮拜」的訊息。經查證，婚假延長至 14 日確實自 2026 年 10 月 1 日實施，但須依《勞動基準法》的適用範圍判斷，不能概括套用到所有移工。產假延長則尚未上路。傳言將已實施的婚假新制與尚在修法程序中的產假政策混為一談，也忽略不同類型移工的適用差異。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhYmU-4dX4k3-X4jPY_P8MoeC174DXynAlHx9QnuHISPHrBxYb2H9kQWiOGvgkvSmIaXaH1fgRI0EJEW3s0PDVL7y-VxQNk4kj7h8cXDQjGfTIvlyblB2pjQDeUb2vmbAmVxRz37Cki_bU0_ZFt4eaq7eCuzAQawvMWr109x9By-dD14ImnQzwbQfToQbk%2Fs1600%2Fsocial-cover-1790926745795.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhYmU-4dX4k3-X4jPY_P8MoeC174DXynAlHx9QnuHISPHrBxYb2H9kQWiOGvgkvSmIaXaH1fgRI0EJEW3s0PDVL7y-VxQNk4kj7h8cXDQjGfTIvlyblB2pjQDeUb2vmbAmVxRz37Cki_bU0_ZFt4eaq7eCuzAQawvMWr109x9By-dD14ImnQzwbQfToQbk%2Fs1600%2Fsocial-cover-1790926745795.png&q=75)
 
 外籍移工 10/1 起婚假 14 天、產假 12 週？
 
 勞動部宣布10/1起外籍移工婚假原訂8天比照台灣勞工變成14天，產假8個禮拜變成12禮拜，真的本末倒置，要來照顧人或工作的，來這邊變被照顧領福利的，好笑
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhz2p4a4rp3mDm_EczbrswZC5pgf_VavvcaVPJJwsMiUDJPCrsqc1G7LKD_JVq5PfdPjxHuFtraOkH_RjRsMvXaFeFn4XJc5w78ppOx5RA-sdgpEnVrDdB17Hoxh4xCy_-1bXKAcOI2PwMdImcTJEczOZpX8O8ARKtfXy6AwFiK0FXwhmcuThfO6yAalJg%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-02%2520%25E4%25B8%258B%25E5%258D%25883.05.49-down.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhz2p4a4rp3mDm_EczbrswZC5pgf_VavvcaVPJJwsMiUDJPCrsqc1G7LKD_JVq5PfdPjxHuFtraOkH_RjRsMvXaFeFn4XJc5w78ppOx5RA-sdgpEnVrDdB17Hoxh4xCy_-1bXKAcOI2PwMdImcTJEczOZpX8O8ARKtfXy6AwFiK0FXwhmcuThfO6yAalJg%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-02%2520%25E4%25B8%258B%25E5%258D%25883.05.49-down.png&q=75)
 
 勞動部 2026 年 9 月 29 日發布的〈〉內容指出，。 依，在我國境內受僱於適用《勞基法》行業的勞工，不分國籍，均適用該法。因此，適用《勞基法》的移工享有 14 日婚假，並非錯誤資訊；這項調整也不是外籍移工專屬福利。 勞動部 並說明，新增 6 日婚假期間仍由雇主給付工資，再依規定申請工資補助。這是協助雇主分擔新增婚假工資的制度。 移工能否適用婚假新制，不能只看「外籍」身分，還須確認工作適用的法令。 勞動力發展署〈〉說明，製造、營造及養護機構等產業類移工適用《勞基法》；。因此，不能將「家庭看護工」與「機構看護工」混為一談。 此外，不適用《勞基法》，也不代表家庭看護工沒有產假。勞動部《》第 12 頁說明，家事類移工仍有分娩前後 8 星期產假，產假工資依雙方勞動契約辦理。因此，也不宜將所有家庭看護工的產假一概稱為「無薪產假」。 ，內容包括將分娩產假由 8 週延長為 12 週。不過，行政院通過的是修正草案，後續仍須完成立法程序。 勞動部 10 月 1 日更新的 仍說明，《性別平等工作法》修正草案已完成委員會審查，後續配合立法院審議程序辦理。 全國法規資料庫所列《，分娩前後的法定產假仍為 8 星期。。 婚假由 8 日延長至 14 日，確實已於 2026 年 10 月 1 日實施，適用《勞基法》的本國籍與外國籍勞工同享；家庭看護工、幫傭則不適用這項規範。 至於「產假 8 週變 12 週」，與現行法規及官方公布的修法進度不符，傳言混合個人觀點與錯誤資訊，務必確認假別、適用對象與生效日期。
 
@@ -4118,7 +4118,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 《勞工請假規則》修正後，婚假由 8 日延長為 14 日，並自同年 10 月 1 日生效
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE%2Fs1600%2F828712242_1049147978107331_7808496646866585485_n.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE%2Fs1600%2F828712242_1049147978107331_7808496646866585485_n.jpeg&q=75)
 
 （二）家庭看護工與機構看護工，適用規定不同
 
@@ -4158,27 +4158,27 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 英雄謝幕 張忠謀的告別信 我已經九十四歲了，這些年身體的訊號，越來越清楚地告訴我時間不多了，五年內我做了三次心臟手術，糖尿病讓我學會節制，也讓我明白人能留下的不是財富而是選擇。 ------～ ----- ～---- 我留給台灣的最後禮物我的自傳，不是關於成功的故事，而是關於「責任」與「選擇」的記錄，為這片土地再做一次貢獻，願每位仍在努力的“台灣人”，都能在這本書裡，看見屬於自己的信念。 ～近日影片中看到他坐著輪椅，滿臉歲月鑿出來的滄桑，此刻「金錢」顯得一如塵埃，與我輩凡人何別？～ 老話中肯「當下」才是自己真正擁有的！人生最大的公平，第一項就是每個人都會死，第二項就是沒有可以帶走，任何一切自己所擁有的東西，每個人都會經歷生老病死，唯一可以留存的就是自己的思想。 天地雖闊，但不留我身，宇宙雖大，我如微塵，我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。 我最近聽到一個很有意思的觀點。有人說：「黃仁勳可能是用另一種方式在保護台灣。」 一開始我覺得有點誇張。後來想想，好像也不完全沒道理。過去大家都說台積電是護國神山，因為全世界都需要台灣的晶片。 但現在進入 AI 時代後，台灣的重要性已經不只是晶片。從台積電、鴻海、廣達、緯創、緯穎到台達電，幾乎整條 AI 供應鏈都有台灣的身影。 而把這些企業串起來的人，正是黃仁勳。他沒有喊口號，也沒有談政治，沒跟各級政府首長碰面。但他讓全世界最熱門的產業，越來越離不開台灣。 所以我突然想到一件事，真正提升一個國家安全感的，不一定是武器。有時候是讓全世界都需要你。因為當你的存在跟全球經濟、科技和產業發展綁在一起時，你的價值自然會被看見。 當然黃仁勳首先是商人，我們不知道他是否真的把保護台灣當成使命。但有件事很現實，如果他不相信台灣的未來，就不會持續把研發資源、人才和投資放在這裡。嘴巴上的支持很容易，願意把數千億美元市值的未來押在台灣身上，才是最昂貴的表態。 有時候我甚至覺得，黃仁勳送給台灣最大的禮物，不是 AI，而是讓全世界再次看見台灣的重要性。 年輕時總以為，招商廣告要在大會議廳，招開記者說明會，生意要在酒店談，合約要在包廂簽，成功人士都要左手洋酒、右手雪茄。看見黃仁勳後才發現，真正的大老闆逛台灣庶民夜市吃小吃，坐在板凳喝台啤，談上億生意，用台啤決定世界的未來。 畢竟有實力的人，到哪裡都是會議室。沒實力的人，就算坐在總統套房打算盤，或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。 蔣萬安送了一把 「打不開門的鑰匙」、 一幅藏著玄機的書法，硬是讓黃仁勳當眾說出那句：「台灣，永遠是我的家」這短短幾分鐘的同框，外行人看的是熱鬧，內行人看的是蔣萬安那份藏都藏不住的高情商。 一個是臺北市長，一個是被全世界尊稱為「AI 教父」的黃仁勳。兩個人站在一起，你會發現，蔣萬安幾乎每一個動作，都是衝著黃仁勳這個人、量身設計的。 先說一個小細節，那天他特地用英文致詞。這不只是客套，而是一種「我願意走進你的世界、跟你站在同一個頻率上」的尊重。 兩人一見面就來了個大擁抱。但真正見真章的，是送禮。蔣萬安先遞上象徵城市最高禮遇的「臺北市市鑰」，意思是——歡迎輝達深耕臺北，也歡迎臺北成為輝達的另一個家。 黃仁勳接過手，幽默地回了一句：「那門在哪裡？」全場瞬間笑翻，換作一般人，大概就跟著乾笑帶過了。但蔣萬安想都沒想，立刻接住這顆球——他說，這可不是普通鑰匙，它是「Powered by accelerated computing」，由加速運算驅動，能開啟所有機會的大門。短短一句，把輝達最核心的 AI 精神，神不知鬼不覺地，縫進了這份禮物裡。黃仁勳秒接梗： 「那我以後，可以開啟任何一扇門了。」 你一句我一句，那節奏，漂亮得像一場排練過千百遍的對手戲。而真正的殺手鐧，是第二份禮物，一幅他親手寫的書法，上頭八個字： 「日月同輝，飛黃騰達。」「日月同輝」，是說輝達像日月一樣，照亮全世界。「飛黃騰達」，除了祝企業一飛沖天，那個「黃」，正好對上黃仁勳的姓；而「輝達」兩個字，也悄悄藏在最後。 名字、企業、祝福， 全揉進這短短八個字裡，而且，是一筆一畫，親手寫下的。一個站在世界科技頂端、什麼大場面沒見過的人，接過這份禮物時，眼神，是真的被打動了。 黃仁勳一個勁地稱讚：太美了，非常有意義，也非常令我感動。 接著，他說了那句讓無數台灣人聽了會鼻酸又驕傲的話「台灣，永遠是我的家。」蔣萬安幾乎是立刻接話：「歡迎回家，恭喜。」 短短四個字剛剛好。沒有多餘的客套，卻把那份「這裡，始終等你回來」的心意，穩穩接住。你會發現，蔣萬安真正厲害的是：讓一個世界級的人物，在眾人面前卸下身段，認認真真地說出那句：台灣是我的家。說到底，能讓人記住你的，從來不是你講了多少漂亮話，而是對方有沒有真切地感覺到— 你，是真的有把他放在心上。 換作是你，蔣萬安這次的應對，最打動你的是哪一個瞬間 ？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-01%2520%25E4%25B8%258B%25E5%258D%25882.04.22.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY/s1600/%E6%88%AA%E5%9C%96%202026-10-01%20%E4%B8%8B%E5%8D%882.04.22.png)
 
 （一）檢視網傳文章，以關鍵字反搜後可知，內容大致可以分成 3 個段落，在不同時期出現在網路上，首先，第一段是「英雄謝幕 張忠謀的告別信......我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。」這段 MyGoPen 在 2026 年 2 月就已經查證過，，只不過這次重新排列再加上一小段新的內容。（二）第二段是「我最近聽到一個很有意思的觀點......或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。」，像是 6 月 3 日就已經出現在 ，6 月 5 日再被轉傳到 。而其中最後兩段是挪用自 6 月 4 日的 Facebook 貼文。（三）第三段是「蔣萬安送了一把『打不開門的鑰匙』......蔣萬安這次的應對，最打動你的是哪一個瞬間 ？」描述台北市長蔣萬安 2026 年 5 月出席輝達（NVIDIA）台灣員工大會和黃仁勳的真實互動。根據「Cofacts 真的假的」的資料庫紀錄，這段的，開始流傳完全相同的版本；，Facebook 上出現 AI 生成的圖卡。（四），「Cofacts 真的假的」的資料庫紀錄顯示，出現了將前述一、二段結合在一起的文章；直到 9 月29 日，再度變形成一、二、三段通通混在一起的此次網傳版本。網傳文章為跨時期拼湊的虛構內容，集結了過去流傳的社群貼文與詐騙文案，並非張忠謀的告別信或公開信。其中關於「張忠謀自傳」的段落，更已被證實為假借贈書名義誘騙民眾個人資料的詐騙手法，請民眾切勿輕信或轉傳。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
 
 最早至少在 2025 年 11 月 18 日就已經開始流傳，是以贈書為名義誘騙民眾個資的冠名文案
 
 主要敘述黃仁勳和台灣，相同內容最早至少在 2026 的 6 月就出現在社群平台
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=75)
 
 ![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0)
 
 相似版本至少在 2026 年就出現在網路上
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84&q=75)
 
 ![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs)
 
 【錯誤】網傳台積電英雄張忠謀的告別信？留給台灣的最後禮物？假借冠名的虛構文章
 
@@ -4196,15 +4196,15 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「敬老禮金快領只有 12 天」的訊息，內容提到台北市重陽敬老禮金，要在 2026 年 9 月 7 日至 18 日前到超商靠卡領取，只有 12 天不要錯過。經查證，2026 年台北市重陽敬老禮金有 3 種領取方式，凡是去年已提供匯款帳戶的長者，9 月 1 日就會自動入帳，不須額外靠卡。欲使用靠卡方式領取的長者，也不僅只有超商，各大捷運站悠遊卡加值機、四大超商、美廉社或透過悠遊付 APP 等方式靠卡，皆可領取敬老禮金，傳言提供的資訊過於簡化，容易造成民眾誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE%2Fs1600%2Fsocial-cover-1788262970781.jpg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE/s1600/social-cover-1788262970781.jpg)
 
 【重要通知】 臺北市重陽敬老卡靠卡 (check mark)嗶嗶1500(check mark) 時間：9/7-9/18 只有12天，不要錯過了，記得拿老人卡去超商靠卡
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w%2Fs1600%2Fimage%2520%25283%2529.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w/s1600/image%20%283%29.png)
 
 以「臺北市重陽敬老卡靠卡」進行關鍵字搜索，可以找到台北市政府社會局「」專區，適用對象分為 2 大族群：65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者、99 歲（原住民為 89 歲）以上之長者。發放金額分為 3 類：（1）於當年 12 月 31 日前年滿 65 歲至 84 歲（原住民為 55 歲至 74 歲）之長者，每人 1,500 元（2）於當年 12 月 31 日前年滿 85 歲至 98 歲（原住民為 75 歲至 88 歲）之長者，每人 3,000 元（3）於當年 12 月 31 日前年滿 99 歲（原住民為 89 歲）以上之長者，每人 10,000 元及禮品1份。65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者有 3 種領取重陽節禮金的方式：（1）2026 年 9 月 1 日匯款至長者指定帳戶（2）2026 年 9 月 7 日至 9 月 18 日敬老卡及愛心卡（敬老註記）靠卡（3）2026 年 10 月 15 日至 10 月 17 日定點領取 上述可知，第（2）項即為傳言提及的內容，不過，第（1）項匯款方式有備註，。至於傳言提到的靠卡方式，其實不只有超商能靠卡，根據悠遊卡公司 8 月 7 日發布的，符合資格的長者與愛心卡持卡人，自 9 月 7 日起至 9 月 18 日止，可以至臺北捷運各車站悠遊卡加值機、四大超商、美廉社，或透過悠遊付 APP 靠卡，領取敬老禮金。MyGoPen 提醒民眾，每逢春節禮金、重陽禮金發放時，社群平台會流傳許多似是而非的內容，建議民眾對於禮金發放有疑問，應直接洽詢各鄉鎮區公所或是社會局（處），避免因接收到錯誤資訊，而對禮金金額或發放方式有所誤解。總結來說，敬老禮金並非只有靠卡才能領取，也不是只能在超商靠卡，網傳訊息過於簡化，容易造成誤解。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0&q=75)
+![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0)
 
 只要去年有提供匯款帳戶的長者，敬老禮金會在 9 月 1 日直接入帳，不需要再另外靠卡
 

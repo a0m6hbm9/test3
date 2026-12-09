@@ -194,37 +194,31 @@ Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan 
 
 
 ---
-## STR及SARA获拨160亿 减轻人民生活负担 - TVS
+## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
 
 *2026-12-09*
 
-![圖片](https://s3.tvstv.my/wp-content/uploads/2026/11/groceries-shopping-cart-filled-with-fresh-produce-2026-09-22-05-25-36-utc-scaled.jpg)
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg)
 
-（吉隆坡9日讯）政府通过2027年财政预算案，拨款160亿令吉落实爱心援助金（STR）及基本援助金（SARA），以减轻人民的生活成本负担。
+KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
 
-财政部副部长刘镇东表示，这是政府历来为上述援助计划提供的最高拨款。
+Premier Sarawak Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelaksanaan projek itu memerlukan masa dan pihaknya sedang meneliti usaha mendapatkan peruntukan yang diperlukan.
 
-他说，政府也落实多项针对性财政措施，涵盖基本生活需求、交通、房屋及公共事业领域，尤其着重于低收入及中等收入群体。
+“Jambatan itu telah dimasukkan dalam program pembangunan kerajaan Sarawak. Ia akan mengambil masa untuk direalisasikan. Jumlah kosnya melebihi RM300 juta. Saya sedang meneliti usaha mendapatkan dana bagi melaksanakan projek ini.
 
-“政府致力于通过针对性、全面及可持续的财政措施，减轻人民的生活成本负担，这也符合昌明经济框架的目标。”
+“Cadangan projek ini juga pernah disampaikan oleh pemimpin terdahulu di kawasan ini (Pelagus),” katanya ketika berucap dalam Majlis Pemimpin Bersama Rakyat Bagi Kawasan Dewan Undangan Negeri (DUN) Pelagus di Rumah Rantai, Nanga Semunte di sini, hari ini.
 
-他今日在国会上议院会议上，回答上议员蒂亚加拉惹有关2027年财政预算案如何减轻人民生活负担的提问时，如是表示。
+Menurut Pengerusi Gabungan Parti Sarawak (GPS) itu, tindakan selanjutnya bagi projek memerlukan mandat baharu yang diperoleh kerajaan selepas Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13, memandangkan beliau tidak dapat membuat keputusan sepanjang memimpin kerajaan sementara.
 
-刘镇东指出，为满足人民日常生活需求，政府拨款7亿5000万令吉落实昌明促销计划及昌明农业促销计划，以低于市价多达30%的价格出售生活必需品及新鲜农产品。
+Dalam perkembangan berasingan, Abang Johari berkata Kerajaan Sarawak bersama Menteri Kerja Raya, Datuk Seri Alexander Nanta Linggi, sedang meneliti cadangan pembinaan sebuah lagi jambatan merentasi Sungai Rajang berhampiran bandar Kapit.
 
-此外，社会福利局（JKM）的援助拨款也从前一年的31亿令吉增至33亿令吉，而燃油补贴则继续通过昌明补贴计划（BUDI MADANI）落实。
+Menurutnya, jambatan yang dicadangkan itu akan menghubungkan rangkaian jalan raya di kedua-dua tebing sungai, sekali gus meningkatkan akses dan kesalinghubungan bagi memudahkan urusan harian masyarakat setempat di kawasan tersebut.
 
-在公共交通方面，政府拨款2亿3000万令吉落实My50月票计划，另拨近2亿令吉用于BAS.MY 30天通行卡及优惠卡，以及MyKomuter50优惠措施，让4万名电动火车通勤用户每月平均可节省高达160令吉。
+Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari Kanowit ke kawasan di seberang sungai, yang pernah dibincangkan ketika lawatan terdahulunya ke Ngemah.
 
-房屋方面，政府建议为购买50万令吉及以下首间房屋的购屋者，提供100%印花税豁免。
+Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
 
-至于价格介于50万令吉以上至75万令吉的房屋，首50万令吉可享有全额印花税豁免，剩余房价则享有50%印花税豁免。
-
-刘镇东表示，在公共事业援助方面，政府将符合电费补贴资格的每月用电量门槛，从600千瓦时提高至800千瓦时，惠及逾800万住宅用户，覆盖多达90%的家庭。
-
-在援助发放方面，政府也通过MyKad、MySTR、eBantuan JKM及eCOSS等数码系统，确保各项援助及补贴更精准地发放至目标群体。
-
-> 原文出處：[STR及SARA获拨160亿 减轻人民生活负担 - TVS](https://www.tvsarawak.my/2026/12/09/str%e5%8f%8asara%e8%8e%b7%e6%8b%a8160%e4%ba%bf-%e5%87%8f%e8%bd%bb%e4%ba%ba%e6%b0%91%e7%94%9f%e6%b4%bb%e8%b4%9f%e6%8b%85/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

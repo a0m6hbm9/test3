@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
+
+> 原文出處：[https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u](https://cofacts.tw/article/1eilwdblklp51)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
