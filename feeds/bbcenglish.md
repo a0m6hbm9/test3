@@ -128,13 +128,13 @@ Betting on the Senate is a gamble nonetheless, one that offers a window into her
 
 
 ---
-## What we know about Burnham's meetings with Man City
+## Why two teens charged with murder in NY subway beating may face very different fates
 
 *2026-12-08*
 
-The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
+The boy accused of stomping on the victim's neck could walk free long before his co-accused.
 
-> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why two teens charged with murder in NY subway beating may face very different fates](https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -275,6 +275,16 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 A school inspector's plans go awry when he is kicked in the head by a donkey and loses his memory
 
 > 原文出處：[A donkey kick turns Christmas upside down](https://www.bbc.co.uk/iplayer/episode/m0033t3j?at_mid=ISUOrOFTYU&at_campaign=Nativity_3_Dude_Wheres_My_Donkey&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033t3j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Nativity_3_Dude_Wheres_My_Donkey&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## No protests, but no win - Man Utd continue with baby steps
+
+*2026-12-08*
+
+Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
+
+> 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -320,7 +320,67 @@ F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 
 
 ---
-## 新加坡公司卷入英伟达伺服器转运案 中国商人遭美国起诉
+## france
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F2026-10-21_22h04_53.png%3Fitok%3DcrFJVU9l&q=75)
+
+法国政府动用宪法权力绕过国会表决，强行通过明年部分财政预算案。
+
+总理勒科尔尼宣布，明年退休金将全面随通胀调整，并可能以同样方式通过其余预算案。
+
+社会党和不屈法国提出不信任动议；极右翼国民联盟称可能有条件支持政府继续执政。
+
+The French government used constitutional powers to bypass a vote in Parliament and force through part of next year's Budget.
+
+Prime Minister Sébastien Lecornu announced that pensions will be fully adjusted in line with inflation next year, and that the rest of the Budget could be passed in the same way.
+
+The left-wing Socialists immediately announced they would file a no-confidence motion. The hard-left France Unbowed (LFI) party also said it would be filing its own motion.
+
+The far-right Le Pen's National Rally (RN) party has suggested it might not vote down the government on certain conditions, including that it abandon a plan to stop indexing some pensions to inflation.
+
+法国政府动用宪法赋予的权力，绕过国会表决，强行通过明年的部分财政预算案，随即面临不信任动议。
+
+《法新社》报道，法国总理勒科尔尼（Sébastien Lecornu）宣布，法国明年的退休金将全面随通货膨胀率调整。
+
+报道指出，勒科尔尼在接下来几天可能会以同样的方式，强行通过其余的社会保障和国家预算案。
+
+对此，左翼社会党和极左翼政党不屈法国（France Unbowed，LFI）相继提出不信任动议。
+
+不过，在法国下议院拥有最多议席的极右翼国民联盟则表示，可能会有条件地支持政府继续执政。目前在法国总统选举处于领先地位的国民联盟领袖勒庞（Marine Le Pen）说，比起完全没有预算案，他们宁愿接受一份糟糕、但可以在她上台后，就能修改的预算案。
+
+> 原文出處：[france](https://www.8world.com/world/french-govt-faces-no-confidence-vote-after-forcing-through-partial-budget-3363991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DzrK-uxQU&q=75)
+
+纽约市和州政府官员加强地铁警力部署之际，地铁犯罪率已接近多年来的最低水平。（图：纽约时报）
+
+美国当局在中国籍厨师梁杰才在美国纽约市地铁站遭围殴后丧命后，增派警员和国民警卫队到纽约市地铁站巡逻。
+
+《纽约时报》报道，纽约市警察局昨天（8日）表示，袭击事件发生后，警方已增派100名警员到地铁系统执勤。
+
+纽约州长霍楚尔（Kathy Hochul）同一天也宣布，将扩大国民警卫队在地铁系统的部署范围，覆盖总计200个地铁站。这一措施将至少持续到年底佳节结束。
+
+她表示，目前已有约500名国民警卫队人员在地铁系统巡逻，另外300人将接受培训，以便在必要时提供支援。
+
+尽管纽约市警方已增派警力，但霍楚尔仍呼吁纽约市长马姆达尼（Zohran Mamdani）指示警方增派更多警员，加强地铁站的巡逻工作。
+
+今年以来，已有十人在纽约市地铁系统发生的罪案和袭击事件丧命，去年全年则只有四人。
+
+尽管如此，当地警方指出，不包括冠病疫情期间，截至目前，今年是纽约市地铁系统过去15年来、治安第二好的一年。
+
+> 原文出處：[中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://www.8world.com/world/new-york-police-dept-sends-more-officers-to-patrol-subway-after-deadly-3363981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国
 
 *2026-12-09*
 
@@ -342,7 +402,7 @@ F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 
 案件中的另一名被告是超微电脑承包商孙廷伟。他已在今年10月认罪。
 
-> 原文出處：[新加坡公司卷入英伟达伺服器转运案 中国商人遭美国起诉](https://www.8world.com/world/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-3363976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国](https://www.8world.com/world/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-3363976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -615,68 +675,6 @@ Pakistan confirmed an overnight air strike in Afghanistan's Nimruz province, say
 较早前，巴基斯坦指责阿富汗境内人员策划矿场袭击事件，造成八人死亡，包括三名外国公民。俾路支解放阵线宣称对袭击负责。
 
 > 原文出處：[巴基斯坦证实夜间空袭阿富汗 击毙30多名涉铜金矿袭击“恐怖分子”](https://www.8world.com/world/afghanistan-pakistan-airstrike-southwestern-nimroz-province-3363686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 中国老妇在日本遭陌生男子尾随殴打 颅脑严重受损
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fhero_image.png%3Fitok%3DaEEngiQg&q=75)
-
-一名61岁中国籍女子在日本横滨购物时，遭一名陌生男子尾随并殴打，导致颅脑严重受损，被紧急送院抢救。（图：X/ @BETTY372c）
-
-一名61岁中国籍女子在日本横滨购物时，遭一名陌生男子尾随并殴打，导致颅脑严重受损，被紧急送院抢救。
-
-央视新闻引述中国驻日本大使馆的消息报道，事件发生在本月3日，地点位于横滨桥通商店街。涉案男子已被日本警方当场控制。
-
-大使馆已向当地警方提出交涉，要求日方依法严惩施暴者。
-
-根据网传视频，一名穿着橘色外套的男子跟在一名妇女身后，过后用力将她推倒在地上。妇女起身后，男子又用力挥拳，并一路对妇女拳打脚踢。
-
-有日本网民日前在社交平台Threads发文说，事发当天经过横滨桥商店街时，看到一名浑身是血的女子倒在地上，有护士在现场为她进行紧急救治。
-
-网民说，女子的头部和嘴巴都在流血。据现场其他人透露，女子疑似遭人摔倒在地，但施暴者当时似乎已不在现场。
-
-另一名自称目击事发经过的日本网民留言说，涉案男子身材高大，当时戴着口罩和眼镜，并拉低连帽上衣的帽子，行为可疑。
-
-这名网民说，当时商店街上大多是年长者、家庭主妇和带着孩子的民众，加上男子身材高大，现场无人敢上前制止。
-
-中国驻日本大使馆表示，事发后已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保障在日中国公民的生命和财产安全。
-
-大使馆也再次提醒在日本的中国公民提高安全防范意识，加强自我保护。如遇紧急情况，应及时报警，并联系中国驻日使领馆寻求协助。
-
-> 原文出處：[中国老妇在日本遭陌生男子尾随殴打 颅脑严重受损](https://www.8world.com/world/chinese-woman-assaulted-in-yokohama-3363661)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## IATA：伊朗战争导致燃油飙升 全球航空业今明两年净利料连续下滑
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F12%2Fistock-2007336797.jpg%3Fitok%3Diglcz8Yw&q=75)
-
-国际航空运输协会（IATA）表示，受伊朗战争导致航空燃油价格飙升影响，全球航空业今明两年的净利预计将连续下滑，是冠病疫情以来首次出现年度盈利下降。
-
-《路透社》报道，协会预计，全球航空业今年的净利预计只有216亿美元，不到去年的一半，明年更将进一步下降到139亿美元。
-
-按照协会的预测，全球航空业明年的净利将比去年减少约69%。
-
-这也意味着，高昂燃油价格对航空业盈利造成的影响，可能还未完全显现。
-
-尽管盈利大幅下滑，全球航空业明年的营业收入预计仍将攀升到创纪录的1万3000亿美元。
-
-不过，全球航空公司的燃油开支预计也将创下4380亿美元的历史新高，相当于总营收的约三分之一。
-
-这意味着，即使航空公司的营收持续增长，成本上涨仍将严重侵蚀利润。
-
-另外，飞机交付延误也成为航空业面对的另一项重大挑战。
-
-全球两大飞机制造商空中巴士（Airbus）和波音（Boeing）近年来都面对飞机交付延误的问题。全球积压的飞机订单超过1万8000架，相当于目前全球运营机队规模的大约30%。
-
-国际航空运输协会总干事扎希迪（Saadia Zahidi）指出，除了飞机交付延误，航空公司也面对供应链受限的问题。
-
-> 原文出處：[IATA：伊朗战争导致燃油飙升 全球航空业今明两年净利料连续下滑](https://www.8world.com/world/global-airline-profits-tumble-on-soaring-jet-fuel-costs-iata-says-3363626)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
