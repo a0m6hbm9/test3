@@ -266,7 +266,7 @@ At 26:28 , 26:50 , and 28:53 , officers can be seen walking in formation at the 
 
 “Everything seems fairly organized at this point. Police presence is very high. I haven’t seen any military at all. No tanks, no vehicles of that nature,” the content creator says in the video.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
 
 At 59:32 , four police officers are seen arresting a person wearing a black hoodie. A group of protesters are seen throwing tear gas on the streets a few minutes before this happened.
 
@@ -1176,7 +1176,7 @@ Annie Lab翻查歷年的衛星圖片、照片及工程學術文章，發現所�
 
 該帖文的衛星圖片擷取自 Google地圖 ，座標為 北緯30°49’07.23″，東經110°59’54.77″ ；該位置上的標籤和其他特徵都與網圖相符。根據Google地球的資料，這張最新衛星圖片攝於 2024 年。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
 
 三峽大壩 的兩岸大壩設有發電機組，其中左廠房有14台，右廠房則有12台。
 
@@ -2006,7 +2006,7 @@ A photo compilation by a local blogger on Douyin (archived here ) dated June 24 
 
 Geolocation using Baidu Maps confirms that these images we gathered all depict the same location.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
 
 Meanwhile, several posts shortly before the event captured the barriers, including a Douyin clip (archived here ) that discussed the recent installation, and other posts on Xiaohongshu and Douyin (archived here and here ) showing the parade rehearsal on June 18.
 
@@ -2530,7 +2530,7 @@ A scene in the viral clip (from 0:44 to 0:45) shows shelled shrimps on a conveyo
 
 While Annie Lab did not find an exact match, a reverse image search indicates that what it shows is likely industrial freezing equipment commonly used in the seafood industry (see similar machines found on Douyin and a supplier’s website ; archived here and here ).
 
-![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
+![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
 
 The segment from 0:45 to 0:47 is a horizontally flipped version of a Douyin video (archived here ) posted by a processed seafood company.
 
@@ -3052,7 +3052,7 @@ According to other videos (for example, here and here ) by the same TikTok user,
 
 Additional uploads from the same account feature the same corridor layout and identical location tags ( here and here ; archived here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
 
 Versions of the clip circulating on social media omit the original location tag and include misleading captions, falsely suggesting it was filmed in a different location in the Gulf.
 
@@ -3284,7 +3284,7 @@ The earliest version (archived here ) of this video we found was posted on TikTo
 
 A longer version (archived here ) uploaded by the same account in 2025 shows a Taco Bell drive-through sign at 0:15, indicating the footage was shot in a restaurant restroom, not an aircraft carrier.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4-203x300.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4.png&q=75)
 
 Another video used to illustrate alleged sewage overflows on the Ford was found in a TikTok post on Jan. 28, 2023, by a user who describes himself as a Naval Engineer Officer in San Diego, California (archived here ).
 
@@ -3368,7 +3368,7 @@ Lee said the overall size, proportions, and form of the distal limb are “consi
 
 Footage shows SpaceX-style model rocket tested in Nevada by an Australian engineer with no ties to China
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
 
 On Feb. 2, 2026, a post on X claimed a Chinese civilian team had successfully developed reusable rocket technology with a video depicting a white rocket model descending vertically and being caught by mechanical arms extending from a launch tower.
 
@@ -3378,7 +3378,7 @@ Similar claims also spread on Douyin, WeChat channels, and Weibo , where edited 
 
 One Douyin post from an account with 11,000 followers garnered over 2,000 likes and used hashtags such as #OutdoorTechnology and #RecyclableRockets, along with a Chinese overlay text that reads, “civilian teams have achieved preliminary success in making rockets reusable.”
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
 
 Many users seem to have taken the video at its face value and interpreted it as evidence that a Chinese private-sector team had achieved a major technological breakthrough.
 
@@ -3876,7 +3876,7 @@ In this version, according to Nguyen’s translation, she calls out “Có ai kh
 
 Further uploads Annie Lab has gone through show the same woman in different, possibly scripted, situations, consistent with a “daily life” series about single mothers in poverty, a popular genre in Vietnamese online video (screenshots below).
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
 
@@ -3918,7 +3918,7 @@ These fact-checking stories revealed a pattern. Some footage gets repeatedly mis
 
 The video conflates footage of established seafood alternatives. It also contains unrelated clips showing a signature dessert at a fine-dining restaurant in Australia.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
 
 In mid-November 2025, a post in Korean on X shared a video purportedly showing “fake” sea cucumbers in China. The clip and its subtitles detail how the fraudulent products are made from start to finish, with ingredients listed.
 
@@ -3946,7 +3946,7 @@ For example, at 0:09 of the original (corresponding to 0:18 in the viral clip), 
 
 But those explanations appeared to have been digitally removed from the compiled viral video.
 
-![Comparison of a viral video and original video showing the creation of a synthetic sea cucumber, highlighting the overlay text in the original.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-2.png&q=75)
+![Comparison of a viral video and original video showing the creation of a synthetic sea cucumber, highlighting the overlay text in the original.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-2.png&q=75)
 
 Meanwhile, from 0:34 to 0:40, the viral video incorporates footage from another Douyin post by an industrial food processing machinery supplier advertising silicone molds used to produce vegan sea cucumbers.
 
@@ -3954,7 +3954,7 @@ The ad says these molds are designed to closely replicate real sea cucumbers, ad
 
 Vegan sea cucumber, often made from the konjac plant, is emerging as an alternative delicacy across East Asia, particularly in China. Some manufacturers (archived here ) blend konjac flour, tapioca starch, and bamboo charcoal to mimic the chewiness and appearance of traditional sea cucumber, while Hong Kong and Taiwanese producers (see examples here and here ) have introduced ready-to-cook versions to hotpot restaurants and supermarkets.
 
-![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
+![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
 
 These vegan alternatives appeal to health-conscious customers and vegetarians who want familiar flavors without the environmental cost associated with wild harvesting.
 
@@ -4708,13 +4708,13 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 画面中机械为该公司一款轨道拆除机（ 备份链接 ）。在该公司 Instagram 帐号 中，我们找到同一工地从另一角度拍摄的 影片 （ 备份链接 ）。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
 
 所有影片均呈现相同特征：双层建筑、黑屋顶、红框窗户，以及印有 “Thunstrasse 42 Me” 的白色长型广告牌。
 
 在谷歌搜索 “Thunstrasse 42” 能找到伯尔尼市一家广告公司 Messerli Kommunikation （ 备份链接 ），其商标与影片中建筑外墙显示的相符。公司网站显示办公地址为 “Thunstrasse 42, 3074 Muri b. Bern”。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
 
 影片中黄色金属集装箱的 “Marti” 标志，经查为伯尔尼市建筑承建商 Marti AG Bern （ 备份链接 ）。查阅该承建商文件与影片后，确认画面记录的是 2023 年 2 月至 10 月期间、Muri b. Bern 至 Egghölzli 区间 1.2 公里电车轨道翻修工程初期阶段。Marti、Eberhard 及影片中另一商标 Frutiger，均列于该工程团队名单。
 
@@ -4760,7 +4760,7 @@ Reverse image searches first led to a reel (archived here ) on Instagram posted 
 
 We then located the same video in the user’s Story collection, titled “Gleisabbruch” in German (meaning “track demolition” in English), dated March 27, 2023.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
 
 The excavator in the video bore the logo of Eberhard Unternehmungen, a Swiss company. According to its LinkedIn profile and official website (archived here and here ), the company manufactures machinery and undertakes projects including pit excavation, track dismantling, earthworks, and hydraulic engineering.
 

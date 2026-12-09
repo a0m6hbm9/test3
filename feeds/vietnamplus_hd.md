@@ -1,3 +1,19 @@
+## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
+
+*2026-12-09*
+
+当地时间12月9日上午，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总理奥尔扎斯·阿巴耶维奇·别克捷诺夫。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://zh.vietnamplus.vn/article-post272352.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
 
 *2026-12-09*
@@ -20,29 +36,29 @@
 
 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
 
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
+
+马来西亚武装部队总司令对越南进行正式访问
+
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
+
+> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://zh.vietnamplus.vn/article-post272345.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫
+
+*2026-12-09*
+
+越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦审计院院长阿利汗·斯迈洛夫。
+
 ![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
 
 越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
 
 12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
 
-> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://zh.vietnamplus.vn/article-post272345.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏参观哈萨克斯坦国家博物馆
-
-*2026-12-09*
-
-在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆](https://zh.vietnamplus.vn/article-post272333.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫](https://zh.vietnamplus.vn/article-post272363.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -59,22 +75,6 @@
 12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
 
 > 原文出處：[越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心](https://zh.vietnamplus.vn/article-post272362.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
-
-*2026-12-09*
-
-当地时间12月9日上午，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总理奥尔扎斯·阿巴耶维奇·别克捷诺夫。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://zh.vietnamplus.vn/article-post272352.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -164,11 +164,11 @@
 
 12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克](https://zh.vietnamplus.vn/article-post272356.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -276,11 +276,11 @@ APEC 2027：越南提出三大重点优先事项
 
 12月8日，老挝副总理兼财政部部长、老越合作委员会主席桑提帕·丰威汉主持召开会议，就预计于2027年初举行的老越双边合作政府间联合委员会第49次会议文件草案征求意见。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[老挝与越南加快解决双方战略项目中存在的问题和障碍](https://zh.vietnamplus.vn/article-post272354.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -292,11 +292,11 @@ APEC 2027：越南提出三大重点优先事项
 
 12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WxY9nJpdgneWwdMfzw4kIj/vnanet_tbc.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
 
 > 原文出處：[马来西亚武装部队总司令对越南进行正式访问](https://zh.vietnamplus.vn/article-post272351.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -422,11 +422,11 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 越南与日本发表《共同愿景声明》
+## 越南正式接任2027年APEC东道主
 
-*2026-11-09*
+*2026-11-19*
 
-应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
+越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
 
 ![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
@@ -434,7 +434,7 @@ APEC 2027：越南提出三大重点优先事项
 
 12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
-> 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南正式接任2027年APEC东道主](https://zh.vietnamplus.vn/article-post271426.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -502,11 +502,11 @@ APEC 2027：越南提出三大重点优先事项
 
 12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[拓展越南与捷克开展务实合作的机遇](https://zh.vietnamplus.vn/article-post272283.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -817,6 +817,22 @@ APEC 2027：越南提出三大重点优先事项
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://zh.vietnamplus.vn/article-post272337.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏参观哈萨克斯坦国家博物馆
+
+*2026-12-09*
+
+在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆](https://zh.vietnamplus.vn/article-post272333.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -2792,7 +2792,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=75)
 
@@ -5820,7 +5820,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 沈阳市和平区人民法院没有回复《莽莽》的置评请求。判决书并未公开 7 ，《莽莽》得到了一份判决书的副本。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UM75%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UM75%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
 
 献给709律师，和律师的律师，和律师的律师的律师…… █
 
@@ -7172,7 +7172,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 我对这份工作的理解是，它提供一定的福祉保障，为心理状态不佳的隔离人员解决困难、尽可能避免其在这段时间内遭遇创伤。但是，在这片土地上，这一意义更多体现为“维持各项制度稳定运行”的目标。我想起之前某精神专科医院的医师开展培训，说哪些患者是高风险、哪些是低风险；医生、社区、警察形成的网络会怎样管理这些人云云。如果人被叙述成了“需要管理的风险”，而不是有能动性的生命，何谈去帮助和关怀呢？
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21u-pZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21u-pZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
 
 从服务隔离人员的工作者成为隔离人员，就在一瞬间
 
@@ -8300,7 +8300,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 我看到在一部讲述学校历史的纪录片里，储存了早期学校建筑木材的来源方式。学生分成三组：第一组从黄河上游伐木；第二组把原木冲进黄河，让其一路漂到拉加；第三组从学校边的黄河浅滩上的捞起木材，建成了学校早期的多个建筑。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yI3D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yI3D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
 
 校长吉美坚赞是个教育家，也是一个企业家，最初学校得以维持独立办学，就是依靠他创办的“雪域珍宝”奶制品公司（下称奶酪厂）。奶酪厂最开始的技术是从两个欧洲人那里学过来的，做的乳制品也是出口外销的，乳制品可以帮助牧民获得收入，所得的盈利都给学校作开支，让学校免费给学生提供教育和食宿，给教职工发工资。那时我大学毕业后，才开始接触社会组织的运营，我惊叹于长年待在高原的校长，是在哪里学到并建立了这套非常前卫的“社会企业”的理念，用这样先进的模式来促进牧区的可持续发展呢？
 
@@ -8430,7 +8430,7 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 关校的消息最后传到的，是在学校教了四年汉语文的L老师。她直到看到学生们用僧袍和哈达掩面哭泣、走出校门的那一刻她才知道，学校真的要关掉了。她是个修行人，在学校教了四年书，不问世事，甚至不在学校的教师群里，因为她读不懂藏文。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
 
 拉加学校的最后一课，没有人在黑板上写下“法兰西万岁”。毕业生们在毕业典礼上听到了学校要停办的消息，他们身着绿色的绶带，听着台上老师对他们未来人生的鼓励，他们低下头，抹着眼泪。高一高二的学生也不会在拉加学校有毕业典礼了，毕业生走后，他们也被聚集在一起，听着老师说：学校要关了，你们今天也毕业了。
 
