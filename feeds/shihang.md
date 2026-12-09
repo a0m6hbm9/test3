@@ -34,6 +34,8 @@ https://www.shihang.org/ext/zh/en/news
 ---
 ## 因全球冲击加剧预计大宗商品价格2026年上涨23%
 
+*2026-10-28*
+
 https://www.shihang.org/
 
 https://www.shihang.org/ext/zh/news
@@ -223,6 +225,8 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 
 ---
 ## 增长乏力时代人工智能为发展中经济体提供生命线
+
+*2026-08-04*
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
 

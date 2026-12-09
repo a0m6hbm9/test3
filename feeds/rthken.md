@@ -1,6 +1,26 @@
-## HK urged to offer better experiences for Mice visitors
+## Burst water pipe floods To Kwa Wan streets
 
-HK urged to offer better experiences for Mice visitors
+*2026-12-09*
+
+Burst water pipe floods To Kwa Wan streets
+
+2026-12-09 HKT 23:06
+
+![The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880942_1_20261209230318.jpg&q=75)
+
+The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK
+
+A number of streets in To Kwa Wan were flooded on Wednesday after a water pipe burst on Chatham Road North. In a social media post, the Water Supplies Department said the pipe was a fresh water supply main with a diameter of 300 millimetres. It said fresh water supply was not affected following water supply dispatch. The department said its staff members had rushed to the scene to shut off the water valve and clear the site. All lanes of Chatham Road North towards Kowloon City – between San Lau Street and Chi Kiang Street – had been closed to traffic due to the water pipe burst. The Transport Department said affected bus routes had to be diverted and urged motorists to use alternative routes.
+
+> 原文出處：[Burst water pipe floods To Kwa Wan streets](https://news.rthk.hk/rthk/en/component/k2/1880942-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## 'HK can offer better experiences for Mice visitors'
+
+*2026-12-09*
+
+'HK can offer better experiences for Mice visitors'
 
 2026-12-09 HKT 22:28
 
@@ -8,13 +28,15 @@ HK urged to offer better experiences for Mice visitors
 
 Racing tour organiser Tony Perry (right) says tours to Hong Kong have been popular among Australian tourists. Photo: RTHK
 
-Lawmaker Kenneth Fok on Wednesday said Hong Kong should better cater to visitors coming to Hong Kong for Meetings, Incentives, Conferences and Exhibitions (Mice). He made the call as about 160 global sports leaders attending the Association of National Olympic Committees General Assembly in the city visited the Happy Valley Racecourse. Speaking to reporters, Fok, who's also the chairman of the steering committee for the general assembly, said Mice activities could boost the city's event economy. "Mice is important. As an event economy, we encourage more meetings to be held in Hong Kong," he said. "Most delegates come from the serious part of the meeting, but at the same time they want to relax. "So I think as an organiser, it's our responsibility not just to make sure the event goes well, but on the extra activities, how we could do the extra mile to make them enjoy themselves." Fok said many delegates visiting the SAR for the general assembly brought their families, who will visit the city’s other attractions such as Victoria Harbour and Disneyland. Organisers of mega events in the city should work with different sectors to offer diversified tourism experiences, he added. According to the Hong Kong Jockey Club, more than 2,000 Mice tourists have visited the city's two racecourses since the current racing season began in September. It said the guests came from various places around the world, including the United Kingdom, the United States, France, Singapore and India. The HKJC added its International Races Week this month attracted more than 1,300 visitors from overseas racing tours. Tony Perry, managing director of an Australian racing tour organiser World Racing Tours, said most of his clients are professionals or those who own their businesses. "To come on our tours, they're spending about HK$50,000 to join the tour," he said. "On top of that, they probably spend another HK$50,000 to HK$100,000 on other things that they do while they're in Hong Kong." Perry said the racing tours to Hong Kong have been popular among tourists. "The demand is extraordinary. Our tours sold out in 10 days," he said. "I think it's the attraction of not just the racing, but everything Hong Kong has to offer. It's an extraordinary city, it's an exciting city."
+Lawmaker Kenneth Fok on Wednesday said Hong Kong can better cater to visitors coming to Hong Kong for Meetings, Incentives, Conferences and Exhibitions (Mice). He made the call as about 160 global sports leaders attending the Association of National Olympic Committees General Assembly in the city visited the Happy Valley Racecourse. Speaking to reporters, Fok, who's also the chairman of the steering committee for the general assembly, said Mice activities could boost the city's event economy. "Mice is important. As an event economy, we encourage more meetings to be held in Hong Kong," he said. "Most delegates come from the serious part of the meeting, but at the same time they want to relax. "So I think as an organiser, it's our responsibility not just to make sure the event goes well, but on the extra activities, how we could do the extra mile to make them enjoy themselves." Fok said many delegates visiting the SAR for the general assembly brought their families, who will visit the city’s other attractions such as Victoria Harbour and Disneyland. Organisers of mega events in the city should work with different sectors to offer diversified tourism experiences, he added. According to the Hong Kong Jockey Club, more than 2,000 Mice tourists have visited the city's two racecourses since the current racing season began in September. It said the guests came from various places around the world, including the United Kingdom, the United States, France, Singapore and India. The HKJC added its International Races Week this month attracted more than 1,300 visitors from overseas racing tours. Tony Perry, managing director of an Australian racing tour organiser World Racing Tours, said most of his clients are professionals or those who own their businesses. "To come on our tours, they're spending about HK$50,000 to join the tour," he said. "On top of that, they probably spend another HK$50,000 to HK$100,000 on other things that they do while they're in Hong Kong." Perry said the racing tours to Hong Kong have been popular among tourists. "The demand is extraordinary. Our tours sold out in 10 days," he said. "I think it's the attraction of not just the racing, but everything Hong Kong has to offer. It's an extraordinary city, it's an exciting city."
 
-> 原文出處：[HK urged to offer better experiences for Mice visitors](https://news.rthk.hk/rthk/en/component/k2/1880937-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['HK can offer better experiences for Mice visitors'](https://news.rthk.hk/rthk/en/component/k2/1880937-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
 ## Evening News on TV32 - Dec 9
+
+*2026-12-09*
 
 Top stories for Wednesday, Dec 9, 2026 ...
 
@@ -32,6 +54,8 @@ Top stories for Wednesday, Dec 9, 2026
 ---
 ## Seminar to promote spirit of Fifth Plenary Session
 
+*2026-12-09*
+
 Seminar to promote spirit of Fifth Plenary Session
 
 2026-12-09 HKT 19:26
@@ -48,6 +72,8 @@ A seminar hosted by two members of the central government's publicity delegation
 ---
 ## CM hospital to roll out 24-hour inpatient services
 
+*2026-12-09*
+
 CM hospital to roll out 24-hour inpatient services
 
 2026-12-09 HKT 19:24
@@ -63,6 +89,8 @@ The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, e
 
 ---
 ## 'Strong interest in Hung Shui Kiu Industry Park'
+
+*2026-12-09*
 
 'Strong interest in Hung Shui Kiu Industry Park'
 
@@ -82,6 +110,8 @@ Edited by Edmond Fong
 ---
 ## HK, regional stocks lose ground on rate, Nvidia fears
 
+*2026-12-09*
+
 HK, regional stocks lose ground on rate, Nvidia fears
 
 2026-12-09 HKT 16:50
@@ -99,6 +129,8 @@ Edited by Edmond Fong
 
 ---
 ## Ocean Park deficit widens to HK$385m
+
+*2026-12-09*
 
 Ocean Park deficit widens to HK$385m
 
@@ -118,6 +150,8 @@ Edited by Edmond Fong
 ---
 ## 'Suppliers face penalties if recycling targets missed'
 
+*2026-12-09*
+
 'Suppliers face penalties if recycling targets missed'
 
 2026-12-09 HKT 15:33
@@ -136,6 +170,8 @@ Edited by Edmond Fong
 ---
 ## Check-in disruption for airport passengers
 
+*2026-12-09*
+
 Check-in disruption for airport passengers
 
 2026-12-09 HKT 15:13
@@ -151,6 +187,8 @@ Edited by Edmond Fong
 
 ---
 ## 'Help the elderly brave the cold'
+
+*2026-12-09*
 
 'Help the elderly brave the cold'
 
@@ -170,6 +208,8 @@ Edited by Edmond Fong
 ---
 ## 2 dead at Hiroshima clinic in suspected shooting
 
+*2026-12-09*
+
 2 dead at Hiroshima clinic in suspected shooting
 
 2026-12-09 HKT 13:19
@@ -187,6 +227,8 @@ Edited by Edmond Fong
 
 ---
 ## 'Fare hike requests for buses carefully scrutinised'
+
+*2026-12-09*
 
 'Fare hike requests for buses carefully scrutinised'
 
@@ -206,6 +248,8 @@ Edited by Edmond Fong
 ---
 ## China CPI up 0.6pc last month
 
+*2026-12-09*
+
 China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bu...
 
 China CPI up 0.6pc last month
@@ -221,6 +265,8 @@ Edited by Edmond Fong
 
 ---
 ## HKO issues first-ever December rainstorm warning
+
+*2026-12-09*
 
 HKO issues first-ever December rainstorm warning
 
@@ -244,6 +290,8 @@ Edited by Edmond Fong
 ---
 ## HSI opens lower ahead of Fed rate decision
 
+*2026-12-09*
+
 HSI opens lower ahead of Fed rate decision
 
 2026-12-09 HKT 10:51
@@ -261,6 +309,8 @@ Edited by Edmond Fong
 
 ---
 ## Houthis strikes Kingdom Tower, 13 injured
+
+*2026-12-09*
 
 Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Hout...
 
@@ -282,6 +332,8 @@ Edited by Cecil Wong
 ---
 ## Chinese salon owner hurt in alleged New York attack
 
+*2026-12-09*
+
 Chinese salon owner hurt in alleged New York attack
 
 2026-12-09 HKT 10:12
@@ -300,6 +352,8 @@ Edited by Altis Wong
 ---
 ## Alisson willing to extend Liverpool stay
 
+*2026-12-09*
+
 Alisson willing to extend Liverpool stay
 
 2026-12-09 HKT 08:05
@@ -317,6 +371,8 @@ Edited by Cecil Wong
 
 ---
 ## Bayern stunned in Champions League as Barca beat City
+
+*2026-12-09*
 
 Bayern stunned in Champions League as Barca beat City
 
@@ -340,6 +396,8 @@ Edited by Cecil Wong
 ---
 ## Afghan strikes target Pakistan intelligence site
 
+*2026-12-09*
+
 Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan p...
 
 Afghan strikes target Pakistan intelligence site
@@ -360,6 +418,8 @@ Edited by Cecil Wong
 ---
 ## Iran's economy is collapsing: Scott Bessent
 
+*2026-12-09*
+
 Iran's economy is collapsing: Scott Bessent
 
 2026-12-09 HKT 07:35
@@ -377,6 +437,8 @@ Edited by Cecil Wong
 
 ---
 ## French govt forces partial budget through parliament
+
+*2026-12-09*
 
 France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliame...
 
@@ -398,6 +460,8 @@ Edited by Cecil Wong
 ---
 ## AfD forms first far-right German state govt since WWII
 
+*2026-12-09*
+
 AfD forms first far-right German state govt since WWII
 
 2026-12-09 HKT 07:08
@@ -418,6 +482,8 @@ Edited by Cecil Wong
 ---
 ## US indicts Megaspeed intermediary in Nvidia case
 
+*2026-12-09*
+
 US indicts Megaspeed intermediary in Nvidia case
 
 2026-12-09 HKT 06:41
@@ -435,6 +501,8 @@ Edited by Cecil Wong
 
 ---
 ## Wall Street indices advance as tech rebounds
+
+*2026-12-09*
 
 Wall Street's main indices closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks a...
 
@@ -456,6 +524,8 @@ Edited by Cecil Wong
 ---
 ## Elderly services group data breach hits 41,000
 
+*2026-12-08*
+
 Elderly services group data breach hits 41,000
 
 2026-12-08 HKT 22:20
@@ -471,6 +541,8 @@ The Senior Citizen Home Safety Association said on Tuesday that a cyber attack o
 
 ---
 ## Ocasio-Cortez announces run for US Senate
+
+*2026-12-08*
 
 Ocasio-Cortez announces run for US Senate
 
@@ -488,6 +560,8 @@ Star US Democratic congresswoman Alexandria Ocasio-Cortez announced on Tuesday t
 ---
 ## Asian Sports Lawyers Association to be based in HK
 
+*2026-12-08*
+
 Asian Sports Lawyers Association to be based in HK
 
 2026-12-08 HKT 20:59
@@ -503,6 +577,8 @@ The Asian Sports Lawyers Association is set to establish its headquarters and se
 
 ---
 ## Evening News on TV32 - Dec 8
+
+*2026-12-08*
 
 Top stories for Tuesday, Dec 8, 2026 &l...
 
@@ -520,6 +596,8 @@ Top stories for Tuesday, Dec 8, 2026
 ---
 ## Water pipe-replacement works loom for Fairview Park
 
+*2026-12-08*
+
 Water pipe-replacement works loom for Fairview Park
 
 2026-12-08 HKT 18:40
@@ -535,6 +613,8 @@ An independent expert panel investigating a severe water loss problem at Fairvie
 
 ---
 ## HKTB turns event tickets into citywide spending
+
+*2026-12-08*
 
 HKTB turns event tickets into citywide spending
 
@@ -552,6 +632,8 @@ The Hong Kong Tourism Board (HKTB) is launching one-stop services aimed at turni
 ---
 ## HK wants to be 'global capital of mediation': CE
 
+*2026-12-08*
+
 HK wants to be 'global capital of mediation': CE
 
 2026-12-08 HKT 17:37
@@ -565,6 +647,8 @@ Edited by Edmond Fong
 
 ---
 ## HK stocks climb after Politburo pledge, trade rise
+
+*2026-12-08*
 
 HK stocks climb after Politburo pledge, trade rise
 
@@ -584,6 +668,8 @@ Edited by Edmond Fong
 ---
 ## Tech chief gauges cybersecurity plugs for loopholes
 
+*2026-12-08*
+
 Tech chief gauges cybersecurity plugs for loopholes
 
 2026-12-08 HKT 16:49
@@ -601,6 +687,8 @@ Edited by Edmond Fong
 
 ---
 ## At least 11 injured in Tseung Kwan O collision
+
+*2026-12-08*
 
 At least 11 injured in Tseung Kwan O collision
 
@@ -622,6 +710,8 @@ Edited by Edmond Fong
 ---
 ## Govt approves higher bus fares
 
+*2026-12-08*
+
 Govt approves higher bus fares
 
 2026-12-08 HKT 16:16
@@ -640,6 +730,8 @@ Edited by Edmond Fong
 ---
 ## Hong Kong hosts Olympic assembly for first time
 
+*2026-12-08*
+
 Hong Kong hosts Olympic assembly for first time
 
 2026-12-08 HKT 13:21
@@ -653,6 +745,8 @@ Edited by Edmond Fong
 
 ---
 ## IOMed hailed for rapid progress in first year
+
+*2026-12-08*
 
 IOMed hailed for rapid progress in first year
 
@@ -672,6 +766,8 @@ Edited by Edmond Fong
 ---
 ## Growing IOMed membership 'shows interest in mediation'
 
+*2026-12-08*
+
 Growing IOMed membership 'shows interest in mediation'
 
 2026-12-08 HKT 12:14
@@ -685,6 +781,8 @@ Edited by Edmond Fong
 
 ---
 ## China Nov exports up 30.2pc, imports surge 41.8pc
+
+*2026-12-08*
 
 China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic...
 
@@ -706,6 +804,8 @@ Edited by Edmond Fong
 ---
 ## Lee says design, innovation key to pension schemes
 
+*2026-12-08*
+
 Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and i...
 
 Lee says design, innovation key to pension schemes
@@ -726,6 +826,8 @@ Edited by Edmond Fong
 ---
 ## Funding delay may affect US troop deployment
 
+*2026-12-08*
+
 Funding delay may affect US troop deployment
 
 2026-12-08 HKT 11:01
@@ -744,6 +846,8 @@ Edited by Edmond Fong
 ---
 ## Hang Seng Index up as mainland markets open flat
 
+*2026-12-08*
+
 Hang Seng Index up as mainland markets open flat
 
 2026-12-08 HKT 10:44
@@ -761,6 +865,8 @@ Edited by Edmond Fong
 
 ---
 ## Shanghai Marathon winner hails China event organisers
+
+*2026-12-08*
 
 The men's winner of the 2026 Shanghai Marathon has praised organisers of the event after his maiden victory at the...
 
@@ -782,6 +888,8 @@ Edited by Altis Wong
 ---
 ## Mum escapes prison by swapping clothes with daughter
 
+*2026-12-08*
+
 Mum escapes prison by swapping clothes with daughter
 
 2026-12-08 HKT 07:58
@@ -799,6 +907,8 @@ Edited by Cecil Wong
 
 ---
 ## Baseball players Clase, Ortiz guilty of pitch-rigging
+
+*2026-12-08*
 
 Baseball players Clase, Ortiz guilty of pitch-rigging
 
@@ -818,6 +928,8 @@ Edited by Cecil Wong
 ---
 ## Trump to use TikTok settlement money for giant arch
 
+*2026-12-08*
+
 Trump to use TikTok settlement money for giant arch
 
 2026-12-08 HKT 07:34
@@ -835,6 +947,8 @@ Edited by Cecil Wong
 
 ---
 ## Nigeria declared Ebola-free after no new cases
+
+*2026-12-08*
 
 Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days withou...
 
@@ -856,6 +970,8 @@ Edited by Cecil Wong
 ---
 ## 'Duterte drugs killings turned on and off like water'
 
+*2026-12-08*
+
 'Duterte drugs killings turned on and off like water'
 
 2026-12-08 HKT 07:16
@@ -873,6 +989,8 @@ Edited by Cecil Wong
 
 ---
 ## Gunmen attack Bolivia clinic in bid to free crime boss
+
+*2026-12-08*
 
 Gunmen attack Bolivia clinic in bid to free crime boss
 
@@ -893,6 +1011,8 @@ Edited by Cecil Wong
 
 ---
 ## Teens charged over murder of Chinese chef in NY subway
+
+*2026-12-08*
 
 Teens charged over murder of Chinese chef in NY subway
 
@@ -916,6 +1036,8 @@ Edited by Cecil Wong
 ---
 ## 'No green light for Iran-US nuclear talks'
 
+*2026-12-08*
+
 Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei ha...
 
 'No green light for Iran-US nuclear talks'
@@ -935,6 +1057,8 @@ Edited by Cecil Wong
 
 ---
 ## Wall Street drops as AI growth worries mount
+
+*2026-12-08*
 
 Wall Street's main indexes closed down on Monday and hit their lowest levels since late November, weighed down by A...
 
@@ -956,6 +1080,8 @@ Edited by Cecil Wong
 ---
 ## Iran says four tankers on fire after hitting mines
 
+*2026-12-08*
+
 Iran's army and the Revolutionary Guards said on Monday in separate statements that four oil tankers hit mines and...
 
 Iran says four tankers on fire after hitting mines
@@ -976,6 +1102,8 @@ Edited by Robert Kemp
 ---
 ## 'The Odyssey' leads Golden Globe nominations with nine
 
+*2026-12-07*
+
 Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy &qu...
 
 'The Odyssey' leads Golden Globe nominations with nine
@@ -994,6 +1122,8 @@ Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack 
 ---
 ## Broadway Circuit cyberattack affects 30,000 members
 
+*2026-12-07*
+
 Broadway Circuit cyberattack affects 30,000 members
 
 2026-12-07 HKT 21:52
@@ -1009,6 +1139,8 @@ Hong Kong cinema chain Broadway Circuit on Monday said that a cyberattack on its
 
 ---
 ## Incoming HKBU head to put community trust first
+
+*2026-12-07*
 
 Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his first priority will be to build tru...
 
@@ -1028,6 +1160,8 @@ Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his
 ---
 ## SpaceX, Tesla 'terminate discussions' on merger
 
+*2026-12-07*
+
 SpaceX, Tesla 'terminate discussions' on merger
 
 2026-12-07 HKT 20:57
@@ -1043,6 +1177,8 @@ SpaceX and Tesla were unable to reach an agreement on a merger and have terminat
 
 ---
 ## Evening News on TV32 - Dec 7
+
+*2026-12-07*
 
 Top stories for Monday, Dec 7, 2026 <...
 
@@ -1060,6 +1196,8 @@ Top stories for Monday, Dec 7, 2026
 ---
 ## Police remove two cluster munition remnants
 
+*2026-12-07*
+
 Police remove two cluster munition remnants
 
 2026-12-07 HKT 20:21
@@ -1075,6 +1213,8 @@ Explosives officers removed two suspected cluster munition remnants found on Mon
 
 ---
 ## Groundwork laid out for Muslim-friendly tourism push
+
+*2026-12-07*
 
 Groundwork laid out for Muslim-friendly tourism push
 
@@ -1096,6 +1236,8 @@ Edited by Edmond Fong
 ---
 ## Politburo meeting highlights technological revolution
 
+*2026-12-07*
+
 Politburo meeting highlights technological revolution
 
 2026-12-07 HKT 17:58
@@ -1116,6 +1258,8 @@ Edited by Altis Wong
 ---
 ## HK stocks rise as policy support lifts property sector
 
+*2026-12-07*
+
 HK stocks rise as policy support lifts property sector
 
 2026-12-07 HKT 17:28
@@ -1133,6 +1277,8 @@ Edited by Edmond Fong
 
 ---
 ## Ex-CUHK dean takes over Baptist University reins
+
+*2026-12-07*
 
 Ex-CUHK dean takes over Baptist University reins
 
@@ -1154,6 +1300,8 @@ Edited by Edmond Fong
 ---
 ## Think tank calls for solar power boost in NM
 
+*2026-12-07*
+
 Think tank calls for solar power boost in NM
 
 2026-12-07 HKT 16:01
@@ -1174,6 +1322,8 @@ Edited by Edmond Fong
 ---
 ## China raises alert as snowfall, storms to hit north
 
+*2026-12-07*
+
 China raises alert as snowfall, storms to hit north
 
 2026-12-07 HKT 15:38
@@ -1191,6 +1341,8 @@ Edited by Edmond Fong
 
 ---
 ## Over 30 injured as KMB buses collide in San Po Kong
+
+*2026-12-07*
 
 Over 30 injured as KMB buses collide in San Po Kong
 
@@ -1211,6 +1363,8 @@ Edited by Edmond Fong
 
 ---
 ## PLA flying high as Airshow China opens
+
+*2026-12-07*
 
 PLA flying high as Airshow China opens
 
@@ -1234,6 +1388,8 @@ Edited by Edmond Fong
 ---
 ## Evaluation of drugs 'to go first tier with new centre'
 
+*2026-12-07*
+
 Evaluation of drugs 'to go first tier with new centre'
 
 2026-12-07 HKT 13:29
@@ -1251,6 +1407,8 @@ Edited by Edmond Fong
 
 ---
 ## 'US to oversee cryptography work by leading AI labs'
+
+*2026-12-07*
 
 'US to oversee cryptography work by leading AI labs'
 
@@ -1270,6 +1428,8 @@ Edited by Edmond Fong
 ---
 ## Commuters all aboard with Central Kowloon Bypass rides
 
+*2026-12-07*
+
 Commuters all aboard with Central Kowloon Bypass rides
 
 2026-12-07 HKT 12:53
@@ -1288,6 +1448,8 @@ Edited by Edmond Fong
 ---
 ## Booking fee mulled for Po Pin Chau
 
+*2026-12-07*
+
 Booking fee mulled for Po Pin Chau
 
 2026-12-07 HKT 12:47
@@ -1302,6 +1464,8 @@ Edited by Edmond Fong
 ---
 ## New bypass section 'diverts Kowloon East traffic'
 
+*2026-12-07*
+
 New bypass section 'diverts Kowloon East traffic'
 
 2026-12-07 HKT 11:42
@@ -1315,6 +1479,8 @@ Edited by Edmond Fong
 
 ---
 ## 'Signage on new route needs improvement'
+
+*2026-12-07*
 
 'Signage on new route needs improvement'
 
@@ -1334,6 +1500,8 @@ Edited by Edmond Fong
 ---
 ## HK rises as rate hikes loom, US starts 23-hour trading
 
+*2026-12-07*
+
 HK rises as rate hikes loom, US starts 23-hour trading
 
 2026-12-07 HKT 10:46
@@ -1351,6 +1519,8 @@ Edited by Edmond Fong
 
 ---
 ## Patriots beat Bills again as Purdy sparks 49ers win
+
+*2026-12-07*
 
 Patriots beat Bills again as Purdy sparks 49ers win
 
@@ -1374,6 +1544,8 @@ Edited by Nazvi Careem
 ---
 ## 'Man City officials misled inquiry into club finances'
 
+*2026-12-07*
+
 'Man City officials misled inquiry into club finances'
 
 2026-12-07 HKT 08:12
@@ -1392,6 +1564,8 @@ Edited by Cecil Wong
 ---
 ## Verstappen ends season with win at Abu Dhabi
 
+*2026-12-07*
+
 Verstappen ends season with win at Abu Dhabi
 
 2026-12-07 HKT 08:01
@@ -1409,6 +1583,8 @@ Edited by Cecil Wong
 
 ---
 ## Arsenal earn draw as Sunderland down Newcastle
+
+*2026-12-07*
 
 Gabriel Magalhaes rode to Arsenal's rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday...
 
@@ -1430,6 +1606,8 @@ Edited by Cecil Wong
 ---
 ## Betis snatch victory over Atletico in 11-goal thriller
 
+*2026-12-07*
+
 Betis snatch victory over Atletico in 11-goal thriller
 
 2026-12-07 HKT 07:45
@@ -1448,6 +1626,8 @@ Edited by Cecil Wong
 ---
 ## Meloni and Le Pen meet to mend ties
 
+*2026-12-07*
+
 Meloni and Le Pen meet to mend ties
 
 2026-12-07 HKT 07:43
@@ -1465,6 +1645,8 @@ Edited by Cecil Wong
 
 ---
 ## Pakistan accuses India of orchestrating mine attack
+
+*2026-12-07*
 
 Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project i...
 
@@ -1488,6 +1670,8 @@ Edited by Cecil Wong
 ---
 ## 'F16 brought down by another US aircraft'
 
+*2026-12-07*
+
 'F16 brought down by another US aircraft'
 
 2026-12-07 HKT 07:28
@@ -1505,6 +1689,8 @@ Edited by Cecil Wong
 
 ---
 ## Riyadh skyscraper struck by drone in Houthi attack
+
+*2026-12-07*
 
 Riyadh skyscraper struck by drone in Houthi attack
 
@@ -1524,6 +1710,8 @@ Edited by Cecil Wong
 ---
 ## Israel's Eisenkot announces new government
 
+*2026-12-07*
+
 Israel's Eisenkot announces new government
 
 2026-12-07 HKT 07:15
@@ -1542,6 +1730,8 @@ Edited by Cecil Wong
 ---
 ## US Senate Democratic leader Schumer to retire in '28
 
+*2026-12-06*
+
 US Senate Democratic leader Schumer to retire in '28
 
 2026-12-06 HKT 22:17
@@ -1557,6 +1747,8 @@ US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he t
 
 ---
 ## HK rejects US joint statement on human rights
+
+*2026-12-06*
 
 HK rejects US joint statement on human rights
 
@@ -1574,6 +1766,8 @@ The SAR government on Sunday strongly condemned a statement made by the United S
 ---
 ## Evening News on TV32 - Dec 6
 
+*2026-12-06*
+
 Top stories for Sunday, Dec 6, 2026 <...
 
 Evening News on TV32 - Dec 6
@@ -1589,6 +1783,8 @@ Top stories for Sunday, Dec 6, 2026
 
 ---
 ## Manulife data breach may hit 75,000 individuals
+
+*2026-12-06*
 
 Manulife data breach may hit 75,000 individuals
 
@@ -1606,6 +1802,8 @@ Manulife is among the latest victims in a recent wave of cyberattacks, as it rep
 ---
 ## Search for long-missing flight MH370 resumes
 
+*2026-12-06*
+
 Search for long-missing flight MH370 resumes
 
 2026-12-06 HKT 17:26
@@ -1621,6 +1819,8 @@ The search for missing Malaysia Airlines flight MH370 resumed on Sunday, familie
 
 ---
 ## New Yorkers march to honour slain Chinese chef
+
+*2026-12-06*
 
 New Yorkers march to honour slain Chinese chef
 
@@ -1638,6 +1838,8 @@ New York politicians, community leaders and others marched across the Brooklyn B
 ---
 ## Hiker dies after collapsing on Wilson Trail
 
+*2026-12-06*
+
 Hiker dies after collapsing on Wilson Trail
 
 2026-12-06 HKT 16:41
@@ -1653,6 +1855,8 @@ A man in his 60s died after collapsing during a hike in Hong Kong Island on Sund
 
 ---
 ## Minister orders close watch on Route 6 rush hour
+
+*2026-12-06*
 
 Minister orders close watch on Route 6 rush hour
 
@@ -1670,6 +1874,8 @@ Transport minister Mable Chan has instructed authorities to pay close attention 
 ---
 ## FEHD tightens approval system for union activities
 
+*2026-12-06*
+
 FEHD tightens approval system for union activities
 
 2026-12-06 HKT 15:10
@@ -1685,6 +1891,8 @@ The head of the Food and Environmental Hygiene Department (FEHD) on Sunday said 
 
 ---
 ## FS to lead delegation to Xi'an, Chongqing and Chengdu
+
+*2026-12-06*
 
 FS to lead delegation to Xi'an, Chongqing and Chengdu
 
@@ -1702,6 +1910,8 @@ Financial Secretary Paul Chan will lead a delegation to Xi'an, Chongqing and Che
 ---
 ## Route 6 hailed for its speed upon full commissioning
 
+*2026-12-06*
+
 Route 6 hailed for its speed upon full commissioning
 
 2026-12-06 HKT 14:56
@@ -1713,6 +1923,8 @@ The first passengers who boarded a special open-topped bus that travelled along 
 
 ---
 ## Hundreds of SMEs sign up for free AI security scans
+
+*2026-12-06*
 
 Hundreds of SMEs sign up for free AI security scans
 
@@ -1727,6 +1939,8 @@ Edited by Robert Kemp
 
 ---
 ## Fed expected to raise rates this week
+
+*2026-12-06*
 
 Fed expected to raise rates this week
 
@@ -1746,6 +1960,8 @@ Edited by Robert Kemp
 ---
 ## Human remains found after shark attack in NSW
 
+*2026-12-06*
+
 Human remains found after shark attack in NSW
 
 2026-12-06 HKT 09:35
@@ -1759,21 +1975,3 @@ A shark attacked a surfer Sunday off a beach in eastern Australia, with police s
 Edited by Robert Kemp
 
 > 原文出處：[Human remains found after shark attack in NSW](https://news.rthk.hk/rthk/en/component/k2/1880465-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Water Supplies Department suffers data leak
-
-Water Supplies Department suffers data leak
-
-2026-12-06 HKT 09:18
-
-![The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880464_2_20261206092230.jpg&q=75)
-
-The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.
-
-The Water Supplies Department says hackers accessed its e-Application System via email. It said affected users are corporate or organisation accounts, and not individuals. In a statement late on Saturday, it said hackers had accessed five applications: Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers and Filters), General Acceptance of Pipes and Fittings, Quality Water Supply for Buildings (Fresh water and Flushing Water), and conducting activities in waterworks areas/buildings. All have now been suspended. The department said, as a result of the hack, its system might have sent emails containing verification codes to affected users. It also confirmed that two had received such emails. The e-Application System contains data on about 1,400 users. This includes company names, contact persons' names, contact telephone numbers, correspondence addresses, fax numbers, and email addresses. The department said the incident took place on Thursday. It said it had contacted the police, the Office of the Privacy Commissioner for Personal Data, and the Digital Policy Office.
-
-Edited by Robert Kemp
-
-> 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

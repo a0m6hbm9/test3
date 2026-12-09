@@ -16,7 +16,7 @@ import sys
 import threading
 import warnings as warnings_mod
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # lxml 6.x 喺 free-threaded build 上 import 時會重新啟用 GIL 並發 RuntimeWarning；
 # 唔好強制 PYTHON_GIL，等日後 lxml 7.0（真正支援 GIL-disabled）自動受惠 free-threading
@@ -195,14 +195,53 @@ def _parse_date(raw):
     if not raw:
         return None
     raw = raw.strip()
+    if raw.isdigit():
+        # 純數字緊湊日期（RTHK livetime 202612092219 之類）要優先行 strptime，
+        # parsedate_to_datetime 會將佢誤讀成另一時間；按位數揀格式，
+        # 因為 strptime 會寬鬆將 12 位字串錯拆做 %H%M%S
+        fmt = {14: "%Y%m%d%H%M%S", 12: "%Y%m%d%H%M", 8: "%Y%m%d"}.get(len(raw))
+        if fmt:
+            try:
+                return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
+            except ValueError:
+                pass
     try:
-        return parsedate_to_datetime(raw)
+        dt = parsedate_to_datetime(raw)
+        if dt:
+            # 無時區嘅解析結果補 UTC，否則 build_feed 會當冇日期丟棄
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
     except Exception:
         pass
     try:
-        return datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
     except Exception:
-        return None
+        pass
+    m_cn = re.search(r"((?:19|20)\\d\\d)年([一二三四五六七八九十]{1,3})月(\\d{1,2})日", raw)
+    if m_cn:
+        cn_months = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
+        if m_cn.group(2) in cn_months:
+            t_m = re.search(r"(\\d{1,2}):(\\d{2})(?::(\\d{2}))?", raw[m_cn.end():])
+            hh, mm, ss = (int(t_m.group(1)), int(t_m.group(2)), int(t_m.group(3) or 0)) if t_m else (0, 0, 0)
+            try:
+                return datetime(int(m_cn.group(1)), cn_months[m_cn.group(2)], int(m_cn.group(3)), hh, mm, ss, tzinfo=timezone.utc)
+            except ValueError:
+                pass
+    for fmt in (
+        "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
+        "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%d/%m/%Y",
+        "%Y/%m/%d %H:%M:%S", "%Y/%m/%d %H:%M", "%Y/%m/%d",
+        "%d %b %Y %H:%M:%S %z", "%d %b %Y %H:%M", "%d %b %Y",
+        "%B %d, %Y %H:%M", "%B %d, %Y",
+        "%d/%m/%Y %I:%M:%S %p", "%d/%m/%Y %I:%M %p",
+        "%Y-%m-%d %I:%M:%S %p", "%Y-%m-%d %I:%M %p",
+        "%Y%m%d%H%M%S", "%Y%m%d%H%M", "%Y%m%d",
+    ):
+        try:
+            return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None
 
 
 async def fetch_with_retry(client, url, method="GET", **kwargs):
@@ -454,12 +493,49 @@ def _extract_published(soup, url):
             parsed = _parse_date(m.group(1))
             if parsed:
                 return parsed
+    # 站方自訂日期 meta（RTHK livetime=YYYYMMDDHHMM 等）
+    for meta_name in ("livetime", "date", "publishdate", "pubdate", "published_at"):
+        parsed = _parse_date(_og_text(soup, meta_name))
+        if parsed:
+            if meta_name == "livetime":
+                # RTHK livetime 係香港時間（UTC+8）牆上時間，要標返 +08:00 先係正確時刻
+                parsed = parsed.replace(tzinfo=timezone(timedelta(hours=8)))
+            return parsed
+    # class 含 date 嘅元素（VOV 嗰種「星期三, 18:56, 09/12/2026」）
+    for el in soup.find_all(True, class_=re.compile(r"date", re.I)):
+        txt = el.get_text(" ", strip=True)
+        m = re.search(r"\\d{1,2}/\\d{1,2}/\\d{4}(?:\\s+\\d{1,2}:\\d{2}(?::\\d{2})?)?|\\d{4}[-/]\\d{1,2}[-/]\\d{1,2}(?:[ T]\\d{1,2}:\\d{2}(?::\\d{2})?)?", txt)
+        if m:
+            parsed = _parse_date(m.group(0))
+            if parsed:
+                return parsed
+    # 正文開頭嘅撰稿日期線（例如「金边2026年12月8日」）
+    head_text = " ".join(p.get_text(" ", strip=True) for p in soup.find_all("p")[:3])
+    m = re.search(r"((?:19|20)\\d\\d)年(\\d{1,2})月(\\d{1,2})日", head_text)
+    if m:
+        try:
+            return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=timezone.utc)
+        except ValueError:
+            pass
+    h1_tag = soup.find("h1")
+    if h1_tag and h1_tag.parent:
+        scope_text = h1_tag.parent.get_text(" ", strip=True)[:800]
+        for cand in re.findall(r"\\d{4}年[一二三四五六七八九十]{1,3}月\\d{1,2}日(?:\\s*\\d{1,2}:\\d{2})?|\\d{1,2}/\\d{1,2}/\\d{4}(?:\\s+\\d{1,2}:\\d{2})?|\\d{4}[-/]\\d{1,2}[-/]\\d{1,2}(?:[ T]\\d{1,2}:\\d{2})?", scope_text):
+            parsed = _parse_date(cand)
+            if parsed:
+                return parsed
     url_date = re.search(r"/(2\\d{3})/(\\d{1,2})/", url)
     if url_date:
         try:
             return datetime(int(url_date.group(1)), int(url_date.group(2)), 1, tzinfo=timezone.utc)
         except ValueError:
-            return None
+            pass
+    url_compact = re.search(r"[-_/]((?:19|20)\\d\\d)(\\d\\d)(\\d\\d)(?:[_\\-./a-zA-Z]|$)", url)
+    if url_compact:
+        try:
+            return datetime(int(url_compact.group(1)), int(url_compact.group(2)), int(url_compact.group(3)), tzinfo=timezone.utc)
+        except ValueError:
+            pass
     return None
 
 
@@ -548,7 +624,10 @@ async def process_item(client, item):
     if LOAD_ARTICLE_PAGE and len(item["content_html"]) < 400:
         page = await fetch_article_page(client, item["link"])
         if page:
+            keep_pub = item.get("published")
             item.update(page)
+            if item.get("published") is None and keep_pub is not None:
+                item["published"] = keep_pub
         else:
             with stats_lock:
                 IMAGE_FAILURES.append({
@@ -1236,7 +1315,8 @@ async def fetch_items(client):
             log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
         except Exception as exc:
             log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
-    return [_item("", url, None) for url in links[:MAX_ITEMS]]
+    by_url = dict(ranked)
+    return [_item("", url, _parse_date(by_url.get(url, ""))) for url in links[:MAX_ITEMS]]
 '''
 
 HYBRID_FETCH_ITEMS = '''HYBRID_LIST_URLS = @@HYBRID_LIST_URLS@@
@@ -1354,10 +1434,7 @@ async def fetch_items(client):
                     og_image = _og_text(soup, "og:image")
                     if og_image:
                         body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
-            published = None
-            time_tag = soup.find("time")
-            if time_tag:
-                published = _parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
+            published = _extract_published(soup, url)
             return _item(title, url, published, "沃草 Watchout", body, description)
 
     results = await asyncio.gather(*[detail(url) for url in links])

@@ -1,6 +1,6 @@
 ## 严正看待菲公民闯沙海域 · 法米：暂未决定发外交照会
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F212c188bcfa5d45a4ff37b862185ab3b6b191cdc23f1b&q=75)
 
@@ -30,7 +30,7 @@
 ---
 ## 陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186&q=75)
 
@@ -66,7 +66,7 @@
 ---
 ## 张念群：数码平台须12至16小时删有害内容
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 张念群：数码平台须12至16小时删有害
 
@@ -102,7 +102,7 @@
 ---
 ## 明年增聘400教师助理·派驻小学减轻教师负担
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F508ed8050be8b1aa05a63df577f724f76b18d271ecffc&q=75)
 
@@ -134,7 +134,7 @@
 ---
 ## 阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe4b09fd4d004fc542e37a982c4549c6a69b779c81b30a&q=75)
 
@@ -176,7 +176,7 @@
 ---
 ## 柔警方获增设107职位·加强柔新捷运安全部署
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03&q=50)
 
@@ -212,7 +212,7 @@
 ---
 ## 通讯部：自2022年逾41万诈骗内容遭下架
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 通讯部：自2022年逾41万诈骗内容遭下
 
@@ -248,7 +248,7 @@
 ---
 ## 通讯委会仍研究线上游戏风险 · 张念群：无意设特别执照要求
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3341f635ef3e45cca10fac443837f0e76b18d88831648&q=75)
 
@@ -288,7 +288,7 @@
 ---
 ## 通讯部：讥讽标签未能免责 · 散播诽谤内容可受法律对付
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9864cd86a88d135e0fe732599e2853f960557eb84db42&q=75)
 
@@ -324,7 +324,7 @@
 ---
 ## 重新安排明年开学日期·法丽娜促家长提早规划
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 重新安排明年开学日期·法丽娜促家长提早规划
 
@@ -356,7 +356,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 罗芝雅即日起任通讯部秘书长
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F110730e56dd2db5499c087e485365b876b18ae9c170ce&q=75)
 
@@ -386,7 +386,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
 
-*BERNAMA*
+*2026-12-08｜BERNAMA*
 
 变电站火灾9分钟内处理 · 安华赞扬国能应急效率
 
@@ -420,7 +420,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 11个有组织犯罪集团遭瓦解 · 警方援引SOSMA逮捕143人
 
-*BERNAMA*
+*2026-12-08｜BERNAMA*
 
 11个有组织犯罪集团遭瓦解 · 警方援
 
@@ -462,7 +462,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信
 
-*BERNAMA*
+*2026-12-08｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75)
 
@@ -492,7 +492,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作
 
-*BERNAMA*
+*2026-12-08｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc30dba3306983e8ae90ef3aede095de36b176310da385&q=75)
 
@@ -536,7 +536,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 扎希：大马愿与格鲁吉亚分享清真认证专业
 
-*BERNAMA*
+*2026-12-07｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845&q=75)
 
@@ -572,7 +572,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 第二财长：SJKP自2008年批近13万份申请
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 第二财长：SJKP自2008年批近13万份申请
 
@@ -614,7 +614,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## 2022至今年9月制造业创逾33万工作
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40&q=75)
 
@@ -638,7 +638,7 @@ YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 ---
 ## YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 YYForce 力争 2027 年泰国业务营收突破 1
 
@@ -668,7 +668,7 @@ SOURCE: YYForce Inc.
 ---
 ## J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
-*BERNAMA*
+*2026-12-09｜BERNAMA*
 
 J&T Express 吉兰丹转运中心启用 包裹处
 
