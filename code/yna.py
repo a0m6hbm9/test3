@@ -224,6 +224,7 @@ def _build_client(db_suffix=""):
 
 stats_lock = threading.Lock()
 IMAGE_RECORDS = []
+_IMG_CHOOSE_CACHE = {}
 IMAGE_FAILURES = []
 STALE_URLS = []
 COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
@@ -745,43 +746,50 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
         dead = False
         async with semaphore:
             original = normalize_original_url(src)
-            chosen = await optimize_image_quality(
-                client,
-                wsrv_base_url(original, width),
-                article=item["title"][:60],
-                records=IMAGE_RECORDS if record_stats else None,
-                failures=None,
-                lock=stats_lock,
-                width=width,
-                fixed_q=fixed_q,
-            )
-            if chosen is None:
+            # 跨文章快取同一原圖嘅揀圖結果（banner/logo 逐篇重試三級候選太慢，Belta 曾因此逾時）
+            cache_key = (_image_identity(src), width, fixed_q)
+            cached = _IMG_CHOOSE_CACHE.get(cache_key)
+            if cached is not None:
+                chosen, dead = cached
+            else:
                 chosen = await optimize_image_quality(
                     client,
-                    wsrv_base_url_raw(original, width),
+                    wsrv_base_url(original, width),
                     article=item["title"][:60],
                     records=IMAGE_RECORDS if record_stats else None,
-                    failures=IMAGE_FAILURES if record_stats else None,
+                    failures=None,
                     lock=stats_lock,
                     width=width,
                     fixed_q=fixed_q,
                 )
                 if chosen is None:
-                    # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
-                    # 先剔除張圖；403／連唔到／405 保留原圖（可能只係對機房 IP 唔友善）。
-                    # 爆發式請求可能觸發來源限流回非 404，加 UA 同一次重試避開誤判。
-                    for attempt in range(2):
-                        try:
-                            resp = await client.head(
-                                original, timeout=15, follow_redirects=True,
-                                headers={"User-Agent": USER_AGENTS[attempt % len(USER_AGENTS)]},
-                            )
-                            if resp.status_code == 404:
-                                dead = True
-                            break
-                        except Exception:
-                            if attempt == 0:
-                                await asyncio.sleep(2)
+                    chosen = await optimize_image_quality(
+                        client,
+                        wsrv_base_url_raw(original, width),
+                        article=item["title"][:60],
+                        records=IMAGE_RECORDS if record_stats else None,
+                        failures=IMAGE_FAILURES if record_stats else None,
+                        lock=stats_lock,
+                        width=width,
+                        fixed_q=fixed_q,
+                    )
+                    if chosen is None:
+                        # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
+                        # 先剔除張圖；403／連唔到／405 保留原圖（可能只係對機房 IP 唔友善）。
+                        # 爆發式請求可能觸發來源限流回非 404，加 UA 同一次重試避開誤判。
+                        for attempt in range(2):
+                            try:
+                                resp = await client.head(
+                                    original, timeout=15, follow_redirects=True,
+                                    headers={"User-Agent": USER_AGENTS[attempt % len(USER_AGENTS)]},
+                                )
+                                if resp.status_code == 404:
+                                    dead = True
+                                break
+                            except Exception:
+                                if attempt == 0:
+                                    await asyncio.sleep(2)
+                _IMG_CHOOSE_CACHE[cache_key] = (chosen, dead)
         with stats_lock:
             if dead:
                 img.decompose()
