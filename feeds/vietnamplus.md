@@ -112,6 +112,34 @@
 
 
 ---
+## 越南重视加强同哈萨克斯坦的议会合作
+
+*2026-12-09*
+
+哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜于当地时间12月8日下午在首都阿斯塔纳主持隆重仪式，欢迎对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏及越南高级代表团。欢迎仪式结束后，双方举行会谈。
+
+![越南致力于完善统一的工作岗位数据库](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFDyCAgvscAnAeNPhxizX4rQG-_kYe6iSlHQxUcRIkMYXDiHfR0qM2O-7O5qGRWyj8g1DlifQkeLuC4hZMtfE3a8_kQ674XoQ4yfg-54afdRJJlWsrw5toSWFr00ThWo3YobKHk1jmr-ybpA_9dr74k6k9gIaHA8FbcVpOU_yYGsX_nnddd_yjmKPKD2MgfblGTFpaKNVTQP3yThTMHcbkGMNw1IcqjmuJ8MLfxQs4MDXN%2Fvnanet_potal-hoi-nghi-toan-quoc-ve-hoan-thien-he-thong-vi-tri-viec-lam-trong-he-thong-chinh-tri-gan-voi-xay-dung-doi-ngu-can-bo-va-quan-ly-bien-che-9190394.jpg.avif&q=75)
+
+12月1日，越共中央政治局在河内召开全国会议，研究完善政治体系工作岗位体系，将其与干部队伍建设和编制管理相结合。会议以线上线下相结合的方式举行，在全国设5220个分会场，共有超过12.5万名代表参加。越共中央总书记、国家主席苏林主持会议。中央政治局委员、政府总理黎明兴，中央政治局委员、国会主席陈青敏，中央政治局委员、中央书记处常务书记陈锦秀共同出席并主持会议。
+
+> 原文出處：[越南重视加强同哈萨克斯坦的议会合作](https://zh.vietnamplus.vn/article-post272318.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 教育合作国际会议：签署24份谅解备忘录
+
+*2026-10-10*
+
+据越南教育培训部消息，在10月8日至9日于河内举行的数字时代教育合作国际会议框架内，越南教育管理部门、教育机构、组织和企业与国际伙伴签署并交换了24份合作谅解备忘录。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[教育合作国际会议：签署24份谅解备忘录](https://zh.vietnamplus.vn/article-post272319.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 *2026-12-09*
@@ -160,34 +188,6 @@
 
 
 ---
-## 海外越侨胞代表团瞻仰胡志明主席陵并敬献花圈
-
-*2026-12-09*
-
-12月9日上午，出席第五届全球越南海外人会议的侨胞代表团在越南外交部副部长吴黎文率领下，前往胡志明主席陵墓敬献花圈，并在河内北山路英雄烈士纪念碑敬献花圈。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[海外越侨胞代表团瞻仰胡志明主席陵并敬献花圈](https://zh.vietnamplus.vn/article-post272313.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南以务实行动助力侨胞倡议落地
-
-*2026-12-09*
-
-越南外交部12月8日晚在河内为与会代表举行招待宴会。这是第五届全球海外越南人会议框架下的活动之一。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[越南以务实行动助力侨胞倡议落地](https://zh.vietnamplus.vn/article-post272310.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -215,22 +215,6 @@
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
 > 原文出處：[2027年APEC非正式高官会：2027年越南APEC年的开场活动](https://zh.vietnamplus.vn/article-post272253.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南嘉莱省归仁探索体旅融合发展新路径
-
-*2026-12-09*
-
-精彩的加速冲刺、娴熟的水上转弯，以及现场观众此起彼伏的欢呼声，为越南嘉莱省归仁这座海滨城市增添了别样的活力。尽管旅游旺季已过，首届Jetsurf水上动力冲浪板比赛的举办，依然让这座海滨城市热闹非凡，吸引数千名当地居民和游客前来观看。
-
-![APEC 2027：越南提出三大重点优先事项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_05-isom-apec.jpg.avif&q=75)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[越南嘉莱省归仁探索体旅融合发展新路径](https://zh.vietnamplus.vn/article-post272304.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -263,6 +247,34 @@ APEC 2027：越南提出三大重点优先事项
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 海外越侨胞代表团瞻仰胡志明主席陵并敬献花圈
+
+*2026-12-09*
+
+12月9日上午，出席第五届全球越南海外人会议的侨胞代表团在越南外交部副部长吴黎文率领下，前往胡志明主席陵墓敬献花圈，并在河内北山路英雄烈士纪念碑敬献花圈。
+
+![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
+
+12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
+
+> 原文出處：[海外越侨胞代表团瞻仰胡志明主席陵并敬献花圈](https://zh.vietnamplus.vn/article-post272313.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南以务实行动助力侨胞倡议落地
+
+*2026-12-09*
+
+越南外交部12月8日晚在河内为与会代表举行招待宴会。这是第五届全球海外越南人会议框架下的活动之一。
+
+![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
+
+12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
+
+> 原文出處：[越南以务实行动助力侨胞倡议落地](https://zh.vietnamplus.vn/article-post272310.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -324,6 +336,22 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 越南嘉莱省归仁探索体旅融合发展新路径
+
+*2026-12-09*
+
+精彩的加速冲刺、娴熟的水上转弯，以及现场观众此起彼伏的欢呼声，为越南嘉莱省归仁这座海滨城市增添了别样的活力。尽管旅游旺季已过，首届Jetsurf水上动力冲浪板比赛的举办，依然让这座海滨城市热闹非凡，吸引数千名当地居民和游客前来观看。
+
+![APEC 2027：越南提出三大重点优先事项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_05-isom-apec.jpg.avif&q=75)
+
+APEC 2027：越南提出三大重点优先事项
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+> 原文出處：[越南嘉莱省归仁探索体旅融合发展新路径](https://zh.vietnamplus.vn/article-post272304.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 捷克总理圆满结束对越南的正式访问
 
 *2026-12-09*
@@ -335,34 +363,6 @@ APEC 2027：越南提出三大重点优先事项
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[捷克总理圆满结束对越南的正式访问](https://zh.vietnamplus.vn/article-post272300.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 旅瑞越南知识分子拓宽科技合作桥梁
-
-*2026-12-09*
-
-越南驻瑞士大使馆近日同旅居瑞士越南知识分子和专家协会（AVIES）成员举行了见面座谈会，旨在寻求对接方式，有效发挥海外越南人智力资源，服务国家发展事业。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[旅瑞越南知识分子拓宽科技合作桥梁](https://zh.vietnamplus.vn/article-post272289.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## APEC 2027：越南具备担任APEC东道主的良好基础
-
-*2026-12-09*
-
-经济发展成就、此前成功举办两次亚太经合组织（APEC）会议的经验以及广泛的经济伙伴关系网络，为越南成功举办2027 APEC“越南年”创造便利条件，同时也有助于越南发挥桥梁作用，推动对话、加强合作，增进各成员经济体之间的联系。
-
-![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
-
-12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
-
-> 原文出處：[APEC 2027：越南具备担任APEC东道主的良好基础](https://zh.vietnamplus.vn/article-post272296.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

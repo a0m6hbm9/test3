@@ -1,3 +1,13 @@
+## Risk of solo policing in remote NT not 'taken seriously', says union
+
+*2026-12-09｜Courtney Barrett Peters*
+
+A former NT Police officer has joined the NT Police Association in highlighting the dangers of "one-up policing", following a solo female officer finding herself at risk at a remote NT station.
+
+> 原文出處：[Risk of solo policing in remote NT not 'taken seriously', says union](https://www.abc.net.au/news/2026-12-09/nt-call-to-end-remote-solo-policing-after-kintore-incident/107476838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## New poll shows majority of Tasmanians believe stadium unaffordable
 
 *2026-12-09｜Paddy Manning*
@@ -52,7 +62,7 @@ Carla Fay Mead is charged with misuse of public office, trafficking in a control
 
 *2026-12-09｜Nassim Khadem*
 
-Amanda Bardwell has fronted the media over the latest cyber incidents causing massive disruption to its operations.
+Amanda Bardwell says there is no timeframe for when the retail giant's online services will be restored, apologising to customers over the latest cyber incidents causing massive disruption to its operations.
 
 > 原文出處：[Woolworths CEO says cyber investigation in 'very early stages'](https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -235,13 +245,3 @@ Western Sydney University has joined the University of Newcastle in paying out a
 Former Tasmanian doctor Michael Welch was found guilty of indecently assaulting two people, during a sexual health consultation and an eyebrow piercing appointment.
 
 > 原文出處：[Retired doctor won't serve jail time for indecently assaulting two patients](https://www.abc.net.au/news/2026-12-09/retired-doctor-michael-anthony-welch-sentenced-assaults/107476414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Residents told it's too late to leave as bushfire burns in Sydney's south-west
-
-*2026-12-09｜Chantelle Al-Khouri*
-
-Residents have been told to seek shelter in a solid structure such as a house, and to protect themselves from the approaching fire.
-
-> 原文出處：[Residents told it's too late to leave as bushfire burns in Sydney's south-west](https://www.abc.net.au/news/2026-12-09/nsw-emergency-warning-for-st-helens-park-bushfire/107479620)｜授權：版權屬澳洲廣播公司（ABC）及公眾

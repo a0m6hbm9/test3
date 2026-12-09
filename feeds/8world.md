@@ -392,6 +392,66 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 
 
 ---
+## 台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fcb2dfff8-6388-4412-87f4-3b21be56e47e.png%3Fitok%3D2Hj-CuxW&q=75)
+
+韩国廉价航空真航空Jin Air。（图：Digital Daily）
+
+韩国廉价航空真航空（Jin Air）一趟从台北飞往南韩釜山（Busan）的航班，疑在飞行途中驾驶舱发生暴力冲突，机长被指涉嫌动手掐住副机师脖子，副机师紧急通过无线电向外求救。
+
+据韩国《Digital Daily》报道，一名自称是真航空员工的网民，星期一（7日）在韩国匿名职场社群“Blind”爆料，该事件于12月5日晚间至隔天清晨发生，客机当时已接近釜山，准备降落。
+
+爆料者称，副机师遭攻击后，立即通过无线电发出紧急求救，并要求航空管制单位保留通话录音，作为日后调查证据。
+
+爆料者也指控，公司相关部门早已掌握情况，却让后续航班照常运作，质疑高层试图掩盖事件。
+
+报道说，真航空已证实驾驶舱内确实发生争执及肢体冲突，强调严肃看待事件，目前正展开调查，并否认包庇隐瞒，表示涉事机师已停止执行后续航班任务。
+
+报道指出，涉事机长可能触犯韩国《航空保安法》，最高可被判监10年，也可能面对其他刑事责任及吊销或暂停飞行资格的处分。
+
+> 原文出處：[台北飞釜山韩廉航爆驾驶舱冲突 机长涉掐副机师脖子](https://www.8world.com/world/jin-air-taipei-busan-flight-hit-by-midair-cockpit-scuffle-captain-accused-3365221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 美国国防部更名为“战争部”条款未列入国防授权法案
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F24%2Fistock-1058382956.jpg%3Fitok%3DFht5VJsj&q=70)
+
+美国国会公布的《国防授权法案》最终版本，未纳入将国防部正式更名为“战争部”的条款。
+
+特朗普去年已签署行政命令，授权国防部使用“战争部”的名称，但至今未获国会立法确认。五角大楼早前也曾敦促国会保留更名条款。
+
+五角大楼估计，更名将耗资近5200万美元，但国会预算办公室指出，费用可能高达1亿2500万美元。
+
+US defence bill leaves out 'Department of War' renaming provision
+
+The final version of the US National Defense Authorization Act (NDAA) does not include a provision to formally rename the Department of Defense as the "Department of War", despite earlier support from Republican lawmakers.
+
+President Donald Trump signed an executive order last year allowing the department to use the name, but the change has yet to receive congressional approval. The Pentagon had urged Congress to retain the provision.
+
+The Pentagon estimated the renaming would cost nearly US$52 million, while the Congressional Budget Office said costs could reach US$125 million.
+
+美国国会公布的《国防授权法案》（NDAA）的最终版本，没有纳入将国防部正式更名为“战争部”的条款。
+
+美国多家媒体报道，尽管国会参众两院的共和党议员早前都曾投票支持将更名条款纳入法案，但昨天（8日）深夜公布、长达4000多页的最终版本，却没有包含相关条文。
+
+为国防部更名是特朗普政府的优先事项之一。总统特朗普去年签署行政命令，授权国防部使用“战争部”的名称，但有关更名至今没有获国会立法确认。
+
+包括特朗普和国防部长赫格塞斯在内的政府高层官员，以及多名共和党议员，已采用“战争部”的名称。
+
+五角大楼今年10月曾敦促国会在法案最终版本中保留更名条款。
+
+五角大楼估计，更名将耗资近5200万美元，但美国国会预算办公室指出，相关费用可能高达1亿2500万美元。
+
+> 原文出處：[美国国防部更名为“战争部”条款未列入国防授权法案](https://www.8world.com/world/congress-dumps-trumps-plan-for-war-department-renaming-3365196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 纽约华裔厨师命案 涉案少女母亲离开法庭时涉挥拳袭击记者
 
 *2026-12-09*
@@ -651,82 +711,6 @@ PRISM定后天（11日）正式公开售股，为期五天。锚定投资者可�
 公司计划下个星期五（18日）在印度国家证券交易所和孟买证券交易所挂牌上市。
 
 > 原文出處：[路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一](https://www.8world.com/world/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-3363986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 法国政府绕过国会表决通过部分预算案 面对不信任动议
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F2026-10-21_22h04_53.png%3Fitok%3DcrFJVU9l&q=75)
-
-法国政府动用宪法权力绕过国会表决，强行通过明年部分财政预算案。
-
-总理勒科尔尼宣布，明年退休金将全面随通胀调整，并可能以同样方式通过其余预算案。
-
-社会党和不屈法国提出不信任动议；极右翼国民联盟称可能有条件支持政府继续执政。
-
-The French government used constitutional powers to bypass a vote in Parliament and force through part of next year's Budget.
-
-Prime Minister Sébastien Lecornu announced that pensions will be fully adjusted in line with inflation next year, and that the rest of the Budget could be passed in the same way.
-
-The left-wing Socialists immediately announced they would file a no-confidence motion. The hard-left France Unbowed (LFI) party also said it would be filing its own motion.
-
-The far-right Le Pen's National Rally (RN) party has suggested it might not vote down the government on certain conditions, including that it abandon a plan to stop indexing some pensions to inflation.
-
-法国政府动用宪法赋予的权力，绕过国会表决，强行通过明年的部分财政预算案，随即面临不信任动议。
-
-《法新社》报道，法国总理勒科尔尼（Sébastien Lecornu）宣布，法国明年的退休金将全面随通货膨胀率调整。
-
-报道指出，勒科尔尼在接下来几天可能会以同样的方式，强行通过其余的社会保障和国家预算案。
-
-对此，左翼社会党和极左翼政党不屈法国（France Unbowed，LFI）相继提出不信任动议。
-
-不过，在法国下议院拥有最多议席的极右翼国民联盟则表示，可能会有条件地支持政府继续执政。目前在法国总统选举处于领先地位的国民联盟领袖勒庞（Marine Le Pen）说，比起完全没有预算案，他们宁愿接受一份糟糕、但可以在她上台后，就能修改的预算案。
-
-> 原文出處：[法国政府绕过国会表决通过部分预算案 面对不信任动议](https://www.8world.com/world/french-govt-faces-no-confidence-vote-after-forcing-through-partial-budget-3363991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻
-
-*2026-12-09*
-
-中国籍厨师梁杰才在纽约地铁站遭围殴身亡后，美国当局加强地铁巡逻。
-
-纽约市警方8日增派100名警员；纽约州将扩大国民警卫队部署至200个地铁站，至少持续到年底佳节后。
-
-今年纽约地铁罪案和袭击已致10人死亡，去年全年4人；警方仍称今年治安为过去15年来第二好。
-
-Chinese chef killed in New York subway station attack; authorities step up patrols
-
-After Chinese chef Liang Jiecai was beaten to death in a New York subway station, US authorities stepped up subway patrols. New York City police deployed 100 more officers on the 8th, while New York state will expand National Guard deployments to 200 subway stations for at least through the year-end festive period. Crime and assaults on the New York subway have killed 10 people so far this year, compared with four in the whole of last year, though police still said public safety this year is the second-best in the past 15 years.
-
-美国当局在中国籍厨师梁杰才在美国纽约市地铁站遭围殴后丧命后，增派警员和国民警卫队到纽约市地铁站巡逻。
-
-《纽约时报》报道，纽约市警察局昨天（8日）表示，袭击事件发生后，警方已增派100名警员到地铁系统执勤。
-
-纽约州长霍楚尔（Kathy Hochul）同一天也宣布，将扩大国民警卫队在地铁系统的部署范围，覆盖总计200个地铁站。这一措施将至少持续到年底佳节结束。
-
-她表示，目前已有约500名国民警卫队人员在地铁系统巡逻，另外300人将接受培训，以便在必要时提供支援。
-
-尽管纽约市警方已增派警力，但霍楚尔仍呼吁纽约市长马姆达尼（Zohran Mamdani）指示警方增派更多警员，加强地铁站的巡逻工作。
-
-今年以来，已有十人在纽约市地铁系统发生的罪案和袭击事件丧命，去年全年则只有四人。
-
-尽管如此，当地警方指出，不包括冠病疫情期间，截至目前，今年是纽约市地铁系统过去15年来、治安第二好的一年。
-
-中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻
-
-![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
-
-中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕
-
-![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
-
-![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
-
-> 原文出處：[中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://www.8world.com/world/new-york-police-dept-sends-more-officers-to-patrol-subway-after-deadly-3363981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1318,6 +1302,62 @@ Rain过去曾透露，母系亲属因糖尿病离世，因此他格外重视健�
 
 
 ---
+## 36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun.jpg%3Fitok%3DTJVUwIHX&q=75)
+
+历时20个月、走过16座城市、累计36场演出，本地天后孙燕姿“就在日落以后”巡回演唱会在广州迎来最终场。值得一提的是，孙燕姿当晚特地戴上女儿亲手制作的彩色手环登台，带着家人的爱与祝福，为这趟音乐旅程画下温馨句点。
+
+孙燕姿以《我要的幸福》开场，并分享每次演出前的心情总是既期待又紧张，甚至在升上舞台的最后一秒，发型师还在帮她整理头发。
+
+她笑问歌迷：“当我开口唱第一句的时候，你们知道什么没有变吗？”随后给出答案：“是你们，你们一直都在。”一番话道出多年来与歌迷之间不曾改变的情谊。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_2.jpg%3Fitok%3DReps9qFj&q=75)
+
+演唱会上，孙燕姿特别安排歌迷点歌环节，带来《天天年年》、《尚好的青春》、《和平》等歌曲。有歌迷感谢她多年来的陪伴，也有人喊话，希望她不要再让大家等太久才开演唱会。
+
+面对歌迷的不舍，孙燕姿坦言，不知道下一次与大家见面会是什么时候，但即使有一天彼此不在视线范围内，也不代表陪伴就此消失，一起走过的时光与感动，依然会留在心里。
+
+当晚，孙燕姿身穿金色礼服，站上舞台的漂浮岛屿唱起《遇见》时，一度情绪涌上心头，忍不住落泪，随后接连献唱《爱情证书》、《我怀念的》，让现场沉浸在感动之中。
+
+她也忆起小时候总喜欢在家中各个角落唱歌，如今站在舞台上，能够感受到台下每一颗心的跳动，并再次感谢一路支持她的家人、朋友、工作伙伴及歌迷。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_3.jpg%3Fitok%3DCR13XznM&q=75)
+
+出道26年的孙燕姿，在最终场演出时，手腕上戴着女儿亲手制作的彩色手环，为这场别具意义的演出增添一份温暖。
+
+回顾这趟巡演，孙燕姿表示，当初构思演唱会时，曾试着将自己想象成台下的观众，希望打造一场贴近歌迷、让大家自在享受其中的演出。
+
+她也始终相信，音乐能够陪伴大家走过人生不同阶段，正如她在演唱会上所说：“就算在日落以后，还是可以走得很远……很远。”
+
+演唱会尾声，当《日落》的旋律响起，全场歌迷一同合唱，大屏幕也播放巡演启程以来的珍贵画面，带领大家重温过去20个月的点滴。
+
+孙燕姿最后再次唱起《极美》，与开演前歌迷自发献唱的歌声相互呼应，为长达20个月、共36场的巡回演唱会画下圆满句点。
+
+![陈洁仪从“心”出发本地开唱，林俊杰、孙燕姿、梁文福、李伟菘全来捧场！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_kitchan_01.jpg%3Fitok%3Dy7HpKEZ4&q=75)
+
+![孙燕姿天津演唱会重摔，一瘸一拐敬业完成演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun.jpg%3Fitok%3DTkHKNfKM&q=75)
+
+![“最近脚缩小了”……孙燕姿曝演唱会重摔后身体现况](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun_3.jpg%3Fitok%3DzAXHtUEK&q=75)
+
+![孙燕姿咖啡店用餐被目击！T恤、短裤配拖鞋打扮获赞：接地气的天后](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2F20260818_ent_sun-yanzi.jpg%3Fitok%3DEiVSTKXA&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站](https://www.8world.com/music/stefanie-sun-wears-daughter-handmade-bracelet-guangzhou-finale-concert-3365201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒
 
 *2026-12-09*
@@ -1608,80 +1648,6 @@ Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美
 
 
 ---
-## “Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3Dj_FdvvLH&q=75)
-
-改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，在日前举行的全球记者会上，主演Timothée Chalamet、Zendaya、Jason Momoa、Anya Taylor-Joy及导演Denis Villeneuve齐齐亮相，分享角色转变与拍摄点滴。
-
-Timothée Chalamet饰演的“Paul Atreides”从为生存而战的年轻人，成为拥有巨大权力的帝王，却逐渐失去人性与自我。
-
-他认为，很难说“Paul”是否得到了自己想要的一切，因为他更像是被推向命中注定的道路。“他的人性和自我意识几乎完全被侵蚀，只剩下血肉之躯，还能让人想起前两部电影中的Paul。”
-
-他最享受最终章的挑战，就是重新找回角色的人性。“这对商业大片的第3集来说很不寻常。通常主角只是前两部的延伸，但这次是一次大胆的尝试，也忠于原著。”
-
-与角色相伴近10年，他回忆拍摄首部曲时，自己和“Paul”一样不知所措；到了第2部，自己也正处于寻找自我的阶段，Zendaya更在幕后给予支持。
-
-最令他感触的是最终章接近结尾的一场戏，那是导演历经3部电影一直在铺陈的画面。
-
-“当时我意识到，自己已经和这个角色、这些朋友相处了将近10年，而这一切真的要结束了。”
-
-导演Denis Villeneuve也感性表示：“我们都在向这个角色道别。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_02.jpg%3Fitok%3DnnwYLNwN&q=75)
-
-Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍摄“Euphoria”期间，突然收到导演短信，询问她会不会跳踢踏舞。
-
-“我当时想，什么？为什么你需要知道这个？我就告诉他，我不会跳踢踏舞，但我会跳舞。”
-
-为了完成这场戏，她与编舞老师合作设计动作。导演希望舞步既有世代相传的传统感，又像角色即兴发挥，同时配合巨大沙虫的反应。
-
-“你几乎得成为自己的节拍器，配合一条巨大的沙虫。你还得有一点害怕，却又必须保持冷静。”
-
-不过，真正踏上沙漠后，动作变得困难。“到了沙地上，我的脚没办法移动得那么快。穿着戏服在沙漠里跳，完全是另一种体验。”
-
-导演也表示，看着她在烈日下移动双脚都觉得痛，而她还得在太阳下表演3、4个小时。
-
-随着系列结束，Zendaya除了舍不得片场建立的友情，也会想念那套经常让她抱怨的蒸馏服（stillsuit）。“我常常说那套戏服的坏话，但内心深处，我其实会想念它。”
-
-她珍惜与演员们一起成长的经历，即使曾抱怨戏服，仍愿意随时再穿上，因为承载了太多回忆。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_dune3_03.jpg%3Fitok%3DstqEMHGz&q=75)
-
-Jason Momoa的17岁儿子Nakoa-Wolf Momoa也在“Dune: Part Three”献出电影处女作，饰演Timothée Chalamet和Zendaya的龙凤胎儿子 “Leto”，在片中也会和父亲同场演出。
-
-Jason Momoa透露，儿子此前从未演过戏，也没有接受过导演指导，因此自己相当紧张。他给儿子的建议是：“导演说什么，你就照着做。你什么都不懂，只要听Denis的就好。”
-
-在演艺圈打拼近30年的他，看到儿子17岁就能参与如此大型制作，感慨表示：“他17岁时就已经比我35岁时更厉害了。”
-
-Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女，最初看到Nakoa-Wolf的试镜影片时，并不知道他是Jason Momoa的儿子。
-
-导演欣赏Nakoa-Wolf身上的野性气质，认为非常符合角色需要。直到得知他的身份，才开玩笑说：“我真的能应付两个Momoa吗？”
-
-“Dune: Part Three”12月16日本地上映。
-
-![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75)
-
-![新片上映：Dune: Part Two](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F29%2F20240229_ent_dune2_02.jpg%3Fitok%3DglkcfaiQ&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 在一个数码时代，我们还需要圣诞老人吗？
 
 *2026-12-07*
@@ -1930,6 +1896,80 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## “Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3Dj_FdvvLH&q=75)
+
+改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，在日前举行的全球记者会上，主演Timothée Chalamet、Zendaya、Jason Momoa、Anya Taylor-Joy及导演Denis Villeneuve齐齐亮相，分享角色转变与拍摄点滴。
+
+Timothée Chalamet饰演的“Paul Atreides”从为生存而战的年轻人，成为拥有巨大权力的帝王，却逐渐失去人性与自我。
+
+他认为，很难说“Paul”是否得到了自己想要的一切，因为他更像是被推向命中注定的道路。“他的人性和自我意识几乎完全被侵蚀，只剩下血肉之躯，还能让人想起前两部电影中的Paul。”
+
+他最享受最终章的挑战，就是重新找回角色的人性。“这对商业大片的第3集来说很不寻常。通常主角只是前两部的延伸，但这次是一次大胆的尝试，也忠于原著。”
+
+与角色相伴近10年，他回忆拍摄首部曲时，自己和“Paul”一样不知所措；到了第2部，自己也正处于寻找自我的阶段，Zendaya更在幕后给予支持。
+
+最令他感触的是最终章接近结尾的一场戏，那是导演历经3部电影一直在铺陈的画面。
+
+“当时我意识到，自己已经和这个角色、这些朋友相处了将近10年，而这一切真的要结束了。”
+
+导演Denis Villeneuve也感性表示：“我们都在向这个角色道别。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_02.jpg%3Fitok%3DnnwYLNwN&q=75)
+
+Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍摄“Euphoria”期间，突然收到导演短信，询问她会不会跳踢踏舞。
+
+“我当时想，什么？为什么你需要知道这个？我就告诉他，我不会跳踢踏舞，但我会跳舞。”
+
+为了完成这场戏，她与编舞老师合作设计动作。导演希望舞步既有世代相传的传统感，又像角色即兴发挥，同时配合巨大沙虫的反应。
+
+“你几乎得成为自己的节拍器，配合一条巨大的沙虫。你还得有一点害怕，却又必须保持冷静。”
+
+不过，真正踏上沙漠后，动作变得困难。“到了沙地上，我的脚没办法移动得那么快。穿着戏服在沙漠里跳，完全是另一种体验。”
+
+导演也表示，看着她在烈日下移动双脚都觉得痛，而她还得在太阳下表演3、4个小时。
+
+随着系列结束，Zendaya除了舍不得片场建立的友情，也会想念那套经常让她抱怨的蒸馏服（stillsuit）。“我常常说那套戏服的坏话，但内心深处，我其实会想念它。”
+
+她珍惜与演员们一起成长的经历，即使曾抱怨戏服，仍愿意随时再穿上，因为承载了太多回忆。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_dune3_03.jpg%3Fitok%3DstqEMHGz&q=75)
+
+Jason Momoa的17岁儿子Nakoa-Wolf Momoa也在“Dune: Part Three”献出电影处女作，饰演Timothée Chalamet和Zendaya的龙凤胎儿子 “Leto”，在片中也会和父亲同场演出。
+
+Jason Momoa透露，儿子此前从未演过戏，也没有接受过导演指导，因此自己相当紧张。他给儿子的建议是：“导演说什么，你就照着做。你什么都不懂，只要听Denis的就好。”
+
+在演艺圈打拼近30年的他，看到儿子17岁就能参与如此大型制作，感慨表示：“他17岁时就已经比我35岁时更厉害了。”
+
+Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女，最初看到Nakoa-Wolf的试镜影片时，并不知道他是Jason Momoa的儿子。
+
+导演欣赏Nakoa-Wolf身上的野性气质，认为非常符合角色需要。直到得知他的身份，才开玩笑说：“我真的能应付两个Momoa吗？”
+
+“Dune: Part Three”12月16日本地上映。
+
+![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75)
+
+![新片上映：Dune: Part Two](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F29%2F20240229_ent_dune2_02.jpg%3Fitok%3DglkcfaiQ&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
 *2026-12-08*
@@ -2093,48 +2133,6 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_chen-yiyi-wu-jiahui_01.jpg%3Fitok%3DTbgXpLpO&q=75)
-
-暌违21年再推出个人专辑，出道30年的陈依依携全新EP《写你》重返乐坛。这次回归不仅是她音乐生涯的新起点，更离不开丈夫伍家辉的支持与鼓励。夫妻俩首次以歌手与制作人的身份携手打造作品，让彼此找到新的音乐火花。
-
-陈依依上一张个人专辑于2005年发行，之后因家庭及人生不同阶段，逐渐淡出乐坛。如今重新投入音乐，她感慨地说：“我觉得很庆幸，音乐没有放弃我，兜兜转转还是把我拉了回来。”
-
-父亲是马来西亚资深音乐人陈欣（又名陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
-
-新EP《写你》筹备超过两年，收录5首歌曲，其中粤语同名主打歌最能代表陈依依现阶段的心境。她表示，歌曲并非写给某个特定的人，而是记录许多人共同经历的平凡故事，“它其实不是什么大起大落的故事，就是你也是我”。
-
-伍家辉这次除了参与词曲创作，也担任EP制作人。谈及夫妻合作是否容易产生摩擦，两人毫不犹豫承认：“肯定会！”
-
-陈依依形容，两人的音乐喜好截然不同。伍家辉对喜欢的曲风相当执着，她则热爱爵士、歌剧及音乐剧等不同类型，喜欢将各种元素融合，因此经常出现意见分歧。不过随着相处时间增长，两人逐渐学会接纳彼此。
-
-陈依依表示这次录歌时她选择完全信任丈夫，将主导权交给制作人，反而让伍家辉笑言压力更大：“虽然这是她的个人EP，但里面也结合了很多我眼中的她，以及我想呈现的音乐方式。”
-
-除了音乐，两人的生活习惯也大不相同。陈依依喜欢探索新餐馆，伍家辉却偏爱熟悉的食物，甚至曾陪妻子到咖啡座却什么也不点。伍家辉笑称，两人花了整整7年才找到婚姻中的“生存法则”。如今他愿意陪妻子尝试不同食物，彼此迁就成为维系感情的重要方式。
-
-随着陈依依顺利推出EP，接下来夫妻俩的音乐重心将转向伍家辉。伍家辉透露，计划于2027年开始专注个人音乐作品，同时不排除邀请太太参与词曲创作。他也表示，两人的合唱作品将持续推出，希望每年都能有新歌与歌迷见面。
-
-陈依依则笑言，重新投入创作后已经开始“上瘾”，格外珍惜如今能够专心写歌的时光。《写你》不仅是陈依依的回归之作，也是夫妻携手开启音乐新篇章的起点。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

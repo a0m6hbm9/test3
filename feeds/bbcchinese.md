@@ -22,7 +22,7 @@
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -332,8 +332,6 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
 
-![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
-
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
 這座新天文台於8月30日從地球發射升空，能夠拍攝廣闊的太空全景影像。
@@ -428,7 +426,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
 
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
@@ -494,7 +492,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -872,6 +870,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。
 
+![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75)
+
 「娘娘，娘娘，臣妾要告發熹貴妃私通，穢亂後宮，罪不容誅！」
 
 話音剛落，現場便爆出一陣笑聲。有人忘詞，有人笑場，有人還沒從「打工人」的身份切換成深宮妃嬪。
@@ -887,8 +887,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
-
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -1032,8 +1030,6 @@ Scalp 導彈及其英國版本「風暴影」此前已由英國和法國提供�
 
 印度砸千億及高端人才拚晶片自主，工廠動工、補貼加碼，卻仍難追上台積電與三星的技術領先，專家表示。
 
-![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
-
 圖像來源， AFP via Getty Images
 
 印度正嘗試少數國家成功做到的事：幾乎從零開始建立半導體產業。
@@ -1053,6 +1049,8 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 圖像來源， AFP via Getty Images
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
+
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -1910,7 +1908,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
-![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -2092,8 +2090,6 @@ Christy問女兒：「那你現在在哪裡？」
 
 經過14年的等待，我們終於迎來了由熱門系列《殺手》（Hitman）幕後團隊打造的《007：初露鋒芒》。
 
-![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
-
 ![這是《007：初露鋒芒》的一張截圖。畫面中，邦德正對著鏡頭外微笑。他很年輕，有著濃密的棕色頭髮，右臉頰上有一道疤痕。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdde8%2Flive%2Fb0be2e30-ee64-11f1-aca5-a54ec43fd11f.png.webp&q=75)
 
 圖像來源， IO Interactive
@@ -2266,6 +2262,8 @@ Christy問女兒：「那你現在在哪裡？」
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
 
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
 該部門指出，現行標準未能充分考慮人形機器人的獨特特徵，例如類人互動、情感模擬，以及其在長者照護等高風險場景中的應用。
@@ -2311,8 +2309,6 @@ Christy問女兒：「那你現在在哪裡？」
 多位接受BBC中文採訪的白紙親歷者、研究中國社會運動的學者不約而同地提到同一個變化：城市裡供年輕人聚集、交談的空間，以及陌生人之間建立安全連結的場所，正在一個個消失。
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
-
-![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 ![一些電瓶車經過烏魯木齊中路，附近有圍欄，一些青年準備過馬路。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 

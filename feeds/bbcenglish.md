@@ -38,16 +38,6 @@ Water pollution tests carried out along the Thames show E.coli spikes over the l
 
 
 ---
-## AI warning from doctors as families blame ChatGPT for sons' deaths
-
-*2026-12-09*
-
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
-
-> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Councils say local government shake-up has cost millions and delayed decisions
 
 *2026-12-09*
@@ -55,26 +45,6 @@ Families of two teenagers want more awareness of what young people may face if t
 Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.
 
 > 原文出處：[Councils say local government shake-up has cost millions and delayed decisions](https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Louise Minchin says she had toe amputations after Arctic challenge
-
-*2026-12-08*
-
-The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
-
-> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More universities at risk of going bust, report says
-
-*2026-12-09*
-
-The National Audit Office says 44,000 students are at institutions that could fold within a year
-
-> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,26 +58,6 @@ Wednesday's shutdown comes ahead of a winter Iran says will be worse because of 
 
 
 ---
-## Burnham to hold cross-party talks on social care ahead of review
-
-*2026-12-09*
-
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
-
-> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## AI revision adverts aimed at students banned after making misleading claims
-
-*2026-12-09*
-
-The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.
-
-> 原文出處：[AI revision adverts aimed at students banned after making misleading claims](https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Burnham's Man City disclosures held up by fears of missing meetings
 
 *2026-12-08*
@@ -115,6 +65,56 @@ The watchdog says it has banned social media posts promoting AI revision tools t
 Concerns that some of the PM's dealings with the club were still missing has delayed publication.
 
 > 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI warning from doctors as families blame ChatGPT for sons' deaths
+
+*2026-12-09*
+
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+
+> 原文出處：[AI warning from doctors as families blame ChatGPT for sons' deaths](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## JCB boss called before MPs over claims its diggers are being sold to Russia
+
+*2026-12-09*
+
+The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.
+
+> 原文出處：[JCB boss called before MPs over claims its diggers are being sold to Russia](https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More universities at risk of going bust, report says
+
+*2026-12-09*
+
+The National Audit Office says 44,000 students are at institutions that could fold within a year
+
+> 原文出處：[More universities at risk of going bust, report says](https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Louise Minchin says she had toe amputations after Arctic challenge
+
+*2026-12-08*
+
+The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
+
+> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Burnham to hold cross-party talks on social care ahead of review
+
+*2026-12-09*
+
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+
+> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,9 +188,19 @@ Manchester United's Champions League game passes without incident but they are u
 
 
 ---
+## AI revision adverts aimed at students banned after making misleading claims
+
+*2026-12-09*
+
+The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.
+
+> 原文出處：[AI revision adverts aimed at students banned after making misleading claims](https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Woman dies after brick thrown at bus on Teesside
 
-*2026-12-08*
+*2026-12-09*
 
 The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 
@@ -218,16 +228,6 @@ The musician was not home at the time of the blaze, according to his representat
 
 
 ---
-## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-
-*2026-12-08*
-
-Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
-
-> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Thousands involved in online drug rape networks, says National Crime Agency
 
 *2026-12-08*
@@ -245,16 +245,6 @@ The operation has led to hundreds of global online networks being identified and
 The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
 
 > 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## MPs approve initial £3bn to begin revamp of Parliament
-
-*2026-12-08*
-
-A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.
-
-> 原文出處：[MPs approve initial £3bn to begin revamp of Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,6 +298,16 @@ How three Australians bet a house deposit and an overheating mobile phone on a c
 
 
 ---
+## More sprints and engine tweaks - what's new in F1 in 2027?
+
+*2026-12-09*
+
+With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.
+
+> 原文出處：[More sprints and engine tweaks - what's new in F1 in 2027?](https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Klitschko predicts victory for 'powerhouse' Joshua
 
 *2026-12-08*
@@ -325,13 +325,3 @@ Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-an
 BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
 
 > 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## McLaren seek to overturn Norris penalty which cost team £7.7m
-
-*2026-12-08*
-
-McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.
-
-> 原文出處：[McLaren seek to overturn Norris penalty which cost team £7.7m](https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

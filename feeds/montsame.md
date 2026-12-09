@@ -78,7 +78,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/BaCvqoyhFgKQpPQznQnKk)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/OrEhwXiHTyD1cgsMZZX7S)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -88,7 +88,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/wUY-TmD_bmKbp-jXB1GZz)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/bCzk9NHjfGwDWc5_3c7-n)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -98,7 +98,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/pUOzYNDJ7WfFBIq-wSswv)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/zxkKwTzUSeUunnL3zLBdh)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -108,7 +108,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/eyH8J_MKusv6ti-bQbA9V)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/CvyHDK_1-kLOe9vL0tnwl)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -118,7 +118,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/sVBPFeshwBNX8He5bY2D0)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/SPIDRXXAF6Ar7c5maJIEO)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -128,7 +128,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/SBq-XwZPRG83iv3GZ4za_)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/tAeUwJ5miOZ9AxHUYpccH)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -138,7 +138,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9XtR5PducvQN9anb-IH1U)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/onsttd_-ru7lp4W4fyt9o)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -148,7 +148,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/63GGguR43jFHZxeSh9o4d)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/nvT7LV3PnjHeNgadfcUPH)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -158,7 +158,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/i0sAhiIsFNEUWNPckgpv5)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/dbeRTWaByuTBUGsHVwZlc)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -168,7 +168,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/2oEi-dBfrjavJgNoq1aq1)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qAw6-9aC7j5dDJPPQNj7m)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -178,7 +178,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/9SboIwAPiVC_Nl8-90aB3)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/iggfpdTFROdFS8EUHheUR)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -188,7 +188,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/qBJn3wNF7ByqxRKUo01BG)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/_hYEyBEJcF_2-bbo19oPT)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -198,7 +198,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/TmXtMfuACcmikwrF0U7fX)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/q7zmtj8_K5NcrZhZl-sCl)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -208,7 +208,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/AaTjgZZ04_3QgCUMU8s8X)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/_XH96RJyCBFLFYn2uGS0C)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -218,7 +218,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/Szf_P4LsYKqCjrryHeDm4)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/hHiBrtZr8tBtbKTlQe6Ex)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -228,7 +228,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/EJKLMiSNdJ0WCWkNTwc-n)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/xgsVS6o2iQvMQCP9B8t5N)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -324,6 +324,28 @@
 
 
 ---
+## 蒙古国迎来第100万名外国游客
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FePvtFSbS9s9hUZPelj6T6Untitled.png&q=75)
+
+蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
+
+文化体育旅游和青年部部长珠·阿勒达尔扎布赫兰率领旅游业界代表在“成吉思汗”国际机场隆重迎接了这位游客。迎接仪式上，蒙古国政府向第100万名游客颁发了总理签署的纪念证书，并邀请他携家人于2027年再次访问蒙古国，观看蒙古国国庆那达慕节。此外，蒙古国民航公司MIAT向其一家提供往返机票，蒙古国旅游专业协会则赠送了免费旅游券。
+
+根据国家统计数据，截至本月8日，赴蒙古国旅游的外国游客主要来自以下国家：
+
+2025年，蒙古国接待外国游客超过84.7万人次。根据联合国世界旅游组织的评估，蒙古国在旅游业短期快速增长的前十个国家中排名第七。今后，蒙古国计划进一步提升旅游服务质量和标准，完善基础设施，发展四季旅游，给当地居民分配旅游业发展成果，同时吸引更多来自欧洲、北美和东南亚国家的游客。
+
+蒙古国政府将2023-2028年定为“做客蒙古国之年”，积极推广“Go Mongolia”国家品牌，提升口岸通关能力，实施签证便利化政策以及增加国际航班运力等措施，是有效促进了外国游客数量的增长。
+
+未来，蒙古国计划通过优惠旅游贷款政策，改善公路沿线旅游服务设施和公共卫生设施，同时增加飞往欧洲国家的航班数量并拓展吸引游客的机遇。
+
+> 原文出處：[蒙古国迎来第100万名外国游客](https://montsame.mn/cn/article/on048c77GmihJ1J5RIiKh)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
 ## 蒙古国将与白俄罗斯签署卫生领域合作协定
 
 *2026-12-09*
@@ -346,47 +368,13 @@
 
 
 ---
-## 蒙古国在全球182个国家和地区的腐败感知指数中排名第124位
+## 蒙通社 — 蒙古国家通讯社
 
-*2026-12-09*
+蒙通社（MONTSAME）中文网：蒙古国政治、经济、社会、文化及体育新闻。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtByEn0Hv95imufSWyqrrkScreenshot+2026-12-09+121923.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75)
 
-蒙通社乌兰巴托12月9日电， 12月9日是国际反腐败日。根据国际透明组织公布的2025年腐败感知指数（CPI），蒙古国获得31分（满分100分），在全球182个国家和地区中排名第124位。
-
-过去五年，蒙古国的腐败感知指数总体呈下降趋势。具体来看，2021年蒙古国得分为35分，2022年下降至33分。2023年和2024年均维持在33分，但2025年再次下降2分，降至31分。
-
-这意味着，五年来蒙古国的腐败感知指数累计下降了4分。在国际排名方面，蒙古国从2021年的第110位下降至2025年的第124位，排名下滑了14位。
-
-目前，全球腐败感知指数平均分为42分，亚太地区平均分为45分。蒙古国的得分比亚太地区平均水平低14分。
-
-在该指数排名中，新加坡获得84分，不丹和日本均获得71分，韩国获得63分。在亚太地区与蒙古国情况较为接近的国家中，泰国获得32分，老挝获得34分。
-
-腐败感知指数（CPI）是根据专家和企业经营者的评价，对各国公共部门的腐败程度进行衡量的指标。其中，0分代表腐败程度非常高，100分则代表腐败程度非常低。
-
-据了解，根据联合国大会决议，国际反腐败日定于每年12月9日举行。
-
-> 原文出處：[蒙古国在全球182个国家和地区的腐败感知指数中排名第124位](https://montsame.mn/cn/article/DAlrcCzyQHPKjoPXLyHiP)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
-## 蒙日两国移民管理机构将开展合作
-
-*2026-12-08*
-
-蒙通社乌兰巴托12月8日电，12月8日，蒙古国移民局局长巴·恩赫苏赫在东京会见了日本出入国在留管理厅长官西山卓尔，就扩大两国移民及人口流动领域的交流与合作，以及今后将开展的相关工作进行了讨论。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F19GjBaNEeztW3uTsnWPoVUntitled.png&q=75)
-
-12月8日，蒙古国移民局局长巴·恩赫苏赫在东京会见了日本出入国在留管理厅长官西山卓尔，就扩大两国移民及人口流动领域的交流与合作，以及今后将开展的相关工作进行了讨论。
-
-双方将在促进两国公民相互往来、交流移民及人口流动领域的政策与行动信息和经验、加强人力资源能力建设，以及改善两国相关机构之间的协调等方面开展合作。
-
-从居留海外的蒙古国公民人数来看，日本位居韩国、美国之后，排名第三。目前，居留日本的蒙古国公民已超过2万人。双方表示，有必要进一步扩大两国移民领域的合作、开展密切合作，并使保护两国公民合法权益的合作取得实际成效。
-
-会见结尾，双方就签署《合作备忘录》达成一致，旨在为两国相关机构之间的合作建立法律基础。该备忘录的签署将开启蒙古国与日本移民管理机构合作的新篇章，对提高面向两国公民的政务质量和普及性具有重要意义。
-
-> 原文出處：[蒙日两国移民管理机构将开展合作](https://montsame.mn/cn/article/hXnV0NKZLaJ0jlTtsQjDd)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+> 原文出處：[蒙通社 — 蒙古国家通讯社](https://montsame.mn/cn/article/DAlrcCzyQHPKjoPXLyHiP)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
@@ -880,17 +868,19 @@
 
 *2025-04-07*
 
+“Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
+
+“Agro Expo 2025”展展示农业先进技术
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75)
 
-蒙通社乌兰巴托4月7日电， “ Agro Expo 2025 ” 国际农业展览于本月 4-6 日在 “ Buyant Ukhaa ”体育馆 举行。
+公司主办并得到食品农牧业与轻工业部的支持。期间展示了农牧业的先进技术和设备以及种苗、草、花卉种子等产品和服务。此外，该行业科学家和农牧业专家提供有关行业增速和发展趋势相关信息。
 
-该展会由 “ 蒙古博览会 ” 公司主办并得到食品农牧业与轻工业部的支持。期间展示了农牧业的先进技术和设备以及种苗、草、花卉种子等产品和服务。此外，该行业科学家和农牧业专家提供有关行业增速和发展趋势相关信息。
+上述展会旨在寻求新机会、扩大跨行间合作和增进合作交流。食品农牧业和轻工业部代理国务秘书
 
-上述展会旨在寻求新机会、扩大跨行间合作和增进合作交流。食品农牧业和轻工业部代理国务秘书 策·包勒尔楚伦 说， “ 在由总统发起的 ‘ 食品革命 ’ 全国行动 和政府宣布的 ‘ 第四开垦行动 ’ 框架内举办 “ Agro Expo 2025 ”展会 。虽然蒙古国未生产农业设备，是个进口国，但利用现代设备并引进新技术是至关重要。我们决定向经销商公司提供优惠贷款。在此范围下，将进行技术改造。 ”
+。虽然蒙古国未生产农业设备，是个进口国，但利用现代设备并引进新技术是至关重要。我们决定向经销商公司提供优惠贷款。在此范围下，将进行技术改造。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7c78cb9b7eae21e08817ebfddcd46e13.png&q=75)
-
-Mongolia’s Exports Top USD 20.1 Billion in 11 Months
 
 > 原文出處：[“Agro Expo 2025”展展示农业先进技术](https://montsame.mn/cn/article/mpost-366076)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
@@ -1362,6 +1352,26 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
+## 蒙日两国移民管理机构将开展合作
+
+*2026-12-08*
+
+蒙通社乌兰巴托12月8日电，12月8日，蒙古国移民局局长巴·恩赫苏赫在东京会见了日本出入国在留管理厅长官西山卓尔，就扩大两国移民及人口流动领域的交流与合作，以及今后将开展的相关工作进行了讨论。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F19GjBaNEeztW3uTsnWPoVUntitled.png&q=75)
+
+12月8日，蒙古国移民局局长巴·恩赫苏赫在东京会见了日本出入国在留管理厅长官西山卓尔，就扩大两国移民及人口流动领域的交流与合作，以及今后将开展的相关工作进行了讨论。
+
+双方将在促进两国公民相互往来、交流移民及人口流动领域的政策与行动信息和经验、加强人力资源能力建设，以及改善两国相关机构之间的协调等方面开展合作。
+
+从居留海外的蒙古国公民人数来看，日本位居韩国、美国之后，排名第三。目前，居留日本的蒙古国公民已超过2万人。双方表示，有必要进一步扩大两国移民领域的合作、开展密切合作，并使保护两国公民合法权益的合作取得实际成效。
+
+会见结尾，双方就签署《合作备忘录》达成一致，旨在为两国相关机构之间的合作建立法律基础。该备忘录的签署将开启蒙古国与日本移民管理机构合作的新篇章，对提高面向两国公民的政务质量和普及性具有重要意义。
+
+> 原文出處：[蒙日两国移民管理机构将开展合作](https://montsame.mn/cn/article/hXnV0NKZLaJ0jlTtsQjDd)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
 ## 降低贷款利率，保护消费者权益
 
 *2026-12-08*
@@ -1575,8 +1585,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ## 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
 *2026-11-06*
-
-芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演 | 蒙通社
 
 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 

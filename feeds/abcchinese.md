@@ -532,7 +532,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=70)
+![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75)
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -5280,41 +5280,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+AOC announces Senate bid
+
+![Photo shows woman with dark hair and big smile with hand in the air.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95b41342eccb07e2009c486244944272&q=75)
+
+Has Audio Duration: 4 minutes 46 seconds .
+
+Vic Royal Commission gets new powers
+
+![A graphic of a silhouette of a person against a crane background with a cfmeu flag hanging off it](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7f0f6f9f734eb35ef4be2708b0c3c94c&q=75)
+
+Has Audio Duration: 4 minutes 30 seconds .
+
+Witnesses give evidence in Simon Carman trial
+
+![A middle aged man with a solemn expression stars at the camera through thick bars and wire mesh.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee20327ab91362054e44ac56b9e88fd9&q=75)
+
+Has Audio Duration: 3 minutes 13 seconds .
+
+Should you prepare for a cyber disaster?
+
+![A man looks at the power outages on his phone during a blackout.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F73dde8152dbd5c5614868e0ca5636943&q=75)
+
+Has Audio Duration: 4 minutes 41 seconds .
+
+Federal Government reassures Australians after cyber breaches
+
+![Tony Burke standing in front of his office](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F60a3097b04c7029a0399d7a5600afd8f&q=75)
+
+Has Audio Duration: 6 minutes 2 seconds .
+
 Female rail workers demand safe toilets
 
 ![people on platform with trains](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ec355bd647bd4f123d7cba606a8d088&q=75)
 
 Has Audio Duration: 3 minutes 19 seconds .
-
-Murray-Darling Basin Plan review released
-
-![A wide brown river and farms](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F28e7278c8895d7398a9ceffc809f4e94&q=75)
-
-Has Audio Duration: 4 minutes 36 seconds .
-
-Experts warn of more cyber attacks
-
-![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
-
-Has Audio Duration: 3 minutes 34 seconds .
-
-Trauma lingers post Bondi terror attack
-
-![NSW Police officers patrol Bondi Beach for We are One — from Darkness to Light event](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F21baff09a65e4e5a096a15cb8afcb500&q=75)
-
-Has Audio Duration: 3 minutes 55 seconds .
-
-Emergency meeting held after cyber attacks
-
-![Tony Burke standing in front of his office](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F60a3097b04c7029a0399d7a5600afd8f&q=75)
-
-Has Audio Duration: 3 minutes 38 seconds .
-
-Millions exposed by Woolworths cyber attack
-
-![patrons walk silhouetted against a woolworths entrance](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b7a9205773f9c1c7f9f238200c5fb5f&q=75)
-
-Has Audio Duration: 4 minutes 59 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -1,3 +1,21 @@
+## Check-in disruption for airport passengers
+
+Check-in disruption for airport passengers
+
+2026-12-09 HKT 15:13
+
+![The Airport Authority said it took longer to complete check-in procedures. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880883_1_L_20261209150432.jpg&q=70)
+
+The Airport Authority said it took longer to complete check-in procedures. Photo: RTHK
+
+Some travellers had to spend longer on check-in procedures at the Hong Kong International Airport on Wednesday due to service disruptions. The Airport Authority said one of the international providers of the airline passenger check-in system experienced disruption, affecting the check-in operations of a number of airlines, including Cathay Pacific, from around noon. The authority said it had taken longer for passengers to complete check-in procedures, which had to be conducted manually by ground staff. It said operations gradually returned to normal from 1.45pm. The authority added that it deployed additional manpower to assist passengers, and appealed to travellers to check the latest flight information as some flights might be delayed.
+
+Edited by Edmond Fong
+
+> 原文出處：[Check-in disruption for airport passengers](https://news.rthk.hk/rthk/en/component/k2/1880883-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 'Help the elderly brave the cold'
 
 'Help the elderly brave the cold'
@@ -1769,19 +1787,3 @@ The Tianwen-2 probe landed and collected samples from asteroid 2016HO3. Photo co
 China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space Administration. The probe, at an altitude of 30 metres above the asteroid, used autonomous navigation and control to match the asteroid's rotational velocity and attitude, aligning itself with the sampling site. It then descended vertically and made high-precision contact with the sampling area at 11.59am. Employing a sampling device with brushes and high-velocity gas, the probe collected samples before lifting off again, the agency said. Video data from the probe's sampling-process monitoring camera confirmed the samples were successfully acquired, it said. China launched its first asteroid sample-return mission, Tianwen-2, on May 29, 2026, aiming to achieve multiple goals over a decade-long expedition: collecting samples from the near-Earth asteroid 2016HO3 and exploring the main-belt comet 311P, which is more distant than Mars. After rendezvousing with the asteroid in July this year, the Tianwen-2 probe conducted scientific exploration at various altitudes above the asteroid, acquiring high-resolution images, spectral data and thermal radiation data. By analysing and studying the acquired data, the mission team determined the asteroid's orbit, rotational characteristics, shape and size, morphological features and surface properties. Known as a quasi-satellite of Earth, asteroid 2016HO3 orbits the sun and appears to circle around Earth as well, remaining a constant companion to our planet. Dubbed as "cosmic fossils," asteroids preserve critical information about the solar system's infancy, scientists say. The study of 2016HO3 is akin to opening a window to the early history of the solar system, offering significant scientific value for unraveling the material composition, formation processes and evolutionary trajectory of the solar system in its primordial phase. As the first spacecraft in history to approach asteroid 2016HO3 for close-up investigation, Tianwen-2 has overcome the limitations of previous ground-based and space telescope observations in terms of accuracy, deepening humanity's scientific understanding of near-Earth asteroids. The asteroid has complex rotational characteristics and is the smallest celestial body ever sampled internationally, making the operation extremely difficult and risky. Before embarking on its return journey to Earth in April, 2027, the Tianwen-2 mission will continue to perform sampling operations and scientific exploration, provided that the spacecraft's safety can be ensured, the agency said. After completing the sampling, the spacecraft will fly back to the vicinity of Earth. A return capsule will separate from the main probe and is expected to deliver the samples to Earth by the end of 2027. The main probe will then continue its voyage to rendezvous with the more distant target, the main-belt comet 311P, to carry out subsequent exploration tasks. (Xinhua)
 
 > 原文出處：[Tianwen-2 collects sample from Earth-circling asteroid](https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 110,000 put on alert after hacking of accounting body
-
-110,000 put on alert after hacking of accounting body
-
-2026-12-05 HKT 17:26
-
-![The Hong Kong Institute of Certified Public Accountants says it is investigating the full scope of the data breach. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880421_1_L_20261205160818.jpg&q=75)
-
-The Hong Kong Institute of Certified Public Accountants says it is investigating the full scope of the data breach. File photo: RTHK
-
-The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000 current, former and student members exposed. In a statement, the accounting body said it detected the cybersecurity incident on Friday involving unauthorised access to personal data. The compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses. The institute said it has reported the incident to the Office of the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council and the police. The full scope of the impact is subject to further investigation, the institute said, adding that affected individuals will be notified. The accounting body added that it has taken urgent remedial measures, including strengthening its firewall and network monitoring protection, resetting relevant system and account passwords, and launching a comprehensive investigation and system security assessment. Members are urged to be on the alert for suspicious phone calls, emails, text messages or links. The Accounting and Financial Reporting Council said it has ordered the institute to submit a report within four weeks, adding that it will closely monitor remediation efforts to ensure legal and regulatory standards are maintained and the interests of the profession and the public are protected.
-
-> 原文出處：[110,000 put on alert after hacking of accounting body](https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

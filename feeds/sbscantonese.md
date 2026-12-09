@@ -1,3 +1,13 @@
+## SBS 晚間新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261209-sbscantonese-nightly-news/uj5cswj6i)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
 
 *2026-12-09*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 每個人更年期前期、更年期經歷都不一樣。有實證支持資料，可以幫助你了解這人生階段，等你有信心面對。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[《Every Woman》關於更年期前期及更年期的坦誠對話](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/every-woman-an-open-conversation-about-perimenopause-and-menopause/47vbj0y8f)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標
-
-*2026-11-27*
-
-一名自稱曾任俄羅斯女特務的 Aliia Roza，近日接受媒體訪問，聲稱當年接受過「美人計」訓練。她表示要成功接近目標，關鍵並非單靠美貌，而是運用心理戰術。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/spy-honey-trap/euwafr0iy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
