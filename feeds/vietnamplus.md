@@ -360,11 +360,11 @@ APEC 2027：越南提出三大重点优先事项
 
 2026年第三届越南国际国防展将于12月10日上午在河内嘉林机场正式开幕，拉开12月10日至13日展会框架内系列活动序幕。
 
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif?w=800&ssl=1&quality=75)
+![文艺操演。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/NZKylzS-zcQXynWO9yyT_GJ2UKDVxPCg_REZESu2FItxiG_A3FdSXhRivkvauLCcjXf2XGA4_cs7zDuEJQfqhg/vnanet-nghe-thuat-tlqp.jpg.avif?w=800&ssl=1&quality=75)
 
-马来西亚武装部队总司令对越南进行正式访问
+2026年越南国际防务展：当军人用艺术“讲述国家故事”
 
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
+2026年第三届越南国际防务展的一大亮点是开幕式上的欢迎文艺演出，整场演出被编排成一曲歌颂民族历史、力量与渴望的交响乐章。节目以荣圣形象为核心，激发出建国卫国的豪迈气概，同时生动刻画了当今国家与越南人民军在建设和保卫祖国征程中的崭新面貌。
 
 > 原文出處：[越南国际国防展体现独立、自主、和平、友好、合作与发展的一贯主张](https://zh.vietnamplus.vn/article-post272368.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

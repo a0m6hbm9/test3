@@ -1,3 +1,213 @@
+## 【第13届砂选举】选委会预测投票率达六成 - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.33.56-AM.jpeg?w=800&ssl=1&quality=75)
+
+（西连10日讯）选举委员会预测，第13届砂选举投票日当天的投票率，能够在本周六投票日达到60%的目标。
+
+选委会主席拿督斯里南兰哈伦指出，尽管已经有29个议席不战而胜，导致符合资格的选民人数减少，的那选委会仍对投票率目标保持信心。
+
+他说，在扣除这29个不战而胜的议席后，目前符合资格投票的选民人数，估计约有140万人，相较原本的205万人有所减少。
+
+他是今日在西连会议中心与武吉舍慕惹选区选举工作人员进行选举工作汇报时，这么表示。
+
+谈及投票率目标时，南兰表示，选委会有信心投票率能够达到60%。
+
+有鉴于此，他希望所有合格选民把握机会，在投票日当天履行公民责任，并提早规划行程，以确保投票过程顺利进行。
+
+> 原文出處：[【第13届砂选举】选委会预测投票率达六成 - TVS](https://www.tvsarawak.my/2026/12/10/%e3%80%90%e7%ac%ac13%e5%b1%8a%e7%a0%82%e9%80%89%e4%b8%be%e3%80%91%e9%80%89%e5%a7%94%e4%bc%9a%e9%a2%84%e6%b5%8b%e6%8a%95%e7%a5%a8%e7%8e%87%e8%be%be%e5%85%ad%e6%88%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂盟领袖为沈桂贤站台 力挺延续石角发展 - TVS
+
+*2026-12-10*
+
+（古晋10日讯）第13届砂选举进入倒数阶段，砂盟石角区候选人拿督阿玛沈桂贤在石角Pines Mall举行政治讲座会，获得砂总理政治秘书阿都沙末加尼，以及砂盟摩拉端候任议员达央诺菲扎瓦蒂到场支持为其站台演讲，并呼吁选民支持沈桂贤延续石角发展 。
+
+阿都沙末加尼在演讲时指出，沈桂贤过去两届担任石角区议员期间，为当地推动多项发展计划，包括改善排水系统、社区发展及基础设施建设，尤其是2016年至2026年期间，石角经历了多项大型发展。
+
+他说，这些发展成果有目共睹，为了确保现有发展项目和工程能够持续落实，必须确保沈桂贤继续中选，让他能够延续服务，继续为人民争取福祉。
+
+他也提到，人联党目前已有两名候选人不战而胜，认为这反映人民对人联党的信心，并相信砂盟有能力赢得所有出战的议席。
+
+针对反对党提出的监督与制衡论述，阿都沙末则质疑，反对党究竟为砂拉越带来了什么实际发展，并指反对党没有提出竞选宣言，也没有为砂拉越的发展制定明确规划。
+
+他表示，砂盟政府拥有明确的发展目标及长远计划，致力于带领砂拉越迈向更加繁荣的未来。
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-00.38.23-1.jpeg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-00.38.23.jpeg?w=800&ssl=1&quality=75)
+
+另一方面，砂盟摩拉端候任议员达央诺菲扎瓦蒂指出，她能够不战而胜，反映人民对砂盟政府落实各项惠民政策的支持，也显示人民切实感受到相关政策所带来的实际效益。
+
+她强调，砂盟秉持“砂拉越优先”（Sarawak First）的理念，所有政策都以砂人民的利益和福祉为出发点，并朝着明确的发展方向前进。
+
+她也为砂多元种族团结和谐的社会感到自豪，呼吁人民继续维护团结，不让外来因素破坏砂的和谐。
+
+她强调，只有砂人才能照顾好砂拉越，确保砂人民的利益始终摆在首位。
+
+> 原文出處：[砂盟领袖为沈桂贤站台 力挺延续石角发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%a0%82%e7%9b%9f%e9%a2%86%e8%a2%96%e4%b8%ba%e6%b2%88%e6%a1%82%e8%b4%a4%e7%ab%99%e5%8f%b0-%e5%8a%9b%e6%8c%ba%e5%bb%b6%e7%bb%ad%e7%9f%b3%e8%a7%92%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 阿邦佐肯定前议员贡献 吁继续肩负发展使命 - TVS
+
+*2026-12-10*
+
+（加帛讯）砂盟（GPS）前议员受促继续支持接班团队及新候选人，确保砂发展议程得以延续。
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
+
+（加帛10日讯）砂盟（GPS）前议员受促继续支持接班团队及新候选人，确保砂发展议程得以延续。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，砂盟前议员的贡献将受到铭记，并呼吁他们在领导层交替后，继续为砂发展贡献力量。
+
+“我们专注于发展。我谨代表砂盟领导层，衷心感谢所有曾经服务的民选代议士所作出的贡献，也希望他们继续为砂奋斗。”
+
+身兼砂盟主席的阿邦佐哈里，周三在南甲瑟蒙德兰泰长屋出席柏拉固选区领袖与民同在活动时，如是表示。
+
+在本届砂选举中，砂盟派出的82名候选人当中，有11张新面孔。
+
+阿邦佐哈里指出，候选人更替也涉及砂土保党，部分资深领袖在服务多年后决定退位，其中一些是基于健康因素。
+
+他说，领导层交替为年轻候选人提供崭露头角的机会，让他们成为新一代接班人，延续砂发展议程。
+
+> 原文出處：[阿邦佐肯定前议员贡献 吁继续肩负发展使命 - TVS](https://www.tvsarawak.my/2026/12/10/%e9%98%bf%e9%82%a6%e4%bd%90%e8%82%af%e5%ae%9a%e5%89%8d%e8%ae%ae%e5%91%98%e8%b4%a1%e7%8c%ae-%e5%90%81%e7%bb%a7%e7%bb%ad%e8%82%a9%e8%b4%9f%e5%8f%91%e5%b1%95%e4%bd%bf%e5%91%bd/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 阿邦佐盼获新委托 推进加帛建桥计划 - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.21.47.jpeg?w=800&ssl=1&quality=75)
+
+（加帛10日讯）砂政府将研究在加帛地区兴建桥梁的建议，其中包括一座耗资逾3亿令吉的桥梁，以进一步完善当地陆路交通网络。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，有关建桥工程早已纳入前领导提出的发展计划，但落实仍需时间，政府目前正研究如何筹措所需资金。
+
+“若将所有费用计算在内，桥梁的建设成本将超过3亿令吉，我必须设法筹措这笔资金。”
+
+他也希望在本届砂选举中获选民给予新委托，以推进有关建桥计划。
+
+身兼砂盟主席的阿邦佐哈里，周三在南甲瑟蒙德兰泰长屋出席柏拉固选区领袖与民同在活动时，如是表示。
+
+另一方面，阿邦佐哈里透露，砂政府正与工程部共同研究在加帛镇附近兴建另一座横跨拉让江的桥梁。
+
+他说，拟议中的桥梁将连接拉让江两岸的道路网络，进一步改善当地交通条件，便利居民日常出行。
+
+> 原文出處：[阿邦佐盼获新委托 推进加帛建桥计划 - TVS](https://www.tvsarawak.my/2026/12/10/%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%8e%b7%e6%96%b0%e5%a7%94%e6%89%98-%e6%8e%a8%e8%bf%9b%e5%8a%a0%e5%b8%9b%e5%bb%ba%e6%a1%a5%e8%ae%a1%e5%88%92/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂总理关注圣淘沙建设 叶耀星盼延续发展进程 - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.45.23-AM.jpeg?w=800&ssl=1&quality=75)
+
+（ 古晋10日讯）砂盟哥打圣淘沙区候选人叶耀星表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里关注当地发展，并多次主动了解民生需求，探讨如何加快发展步伐。
+
+他说，当地仍有多项基础设施有待改善，包括提升排水系统、改善道路及增设路灯，以满足居民需求。
+
+叶耀星昨晚在哥打圣淘沙举行选民集会，吸引大批民众到场。砂副总理兼砂人联党主席拿督阿玛沈桂贤也到场为叶耀星助选。
+
+其他到场助选者包括砂人联党前中央领袖拿督叶金来、砂总理政治秘书许德婉、巴达旺市议会主席陈开，以及多名社团领袖和地方闻人。
+
+另一方面，沈桂贤在致词时指出，砂应继续维护多元族群和谐、政治稳定及建设性的发展环境，让各族人民共同参与砂的发展。
+
+他强调，本届砂选举关系砂拉越未来的发展方向及争取自主权的进程，并呼吁选民理性思考、审慎抉择，选出能够推动砂稳健发展的砂盟候选人。
+
+> 原文出處：[砂总理关注圣淘沙建设 叶耀星盼延续发展进程 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%a0%82%e6%80%bb%e7%90%86%e5%85%b3%e6%b3%a8%e5%9c%a3%e6%b7%98%e6%b2%99%e5%bb%ba%e8%ae%be-%e5%8f%b6%e8%80%80%e6%98%9f%e7%9b%bc%e5%bb%b6%e7%bb%ad%e5%8f%91%e5%b1%95%e8%bf%9b%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
+
+*2026-12-09*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
+
+KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
+
+Premier Sarawak Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelaksanaan projek itu memerlukan masa dan pihaknya sedang meneliti usaha mendapatkan peruntukan yang diperlukan.
+
+“Jambatan itu telah dimasukkan dalam program pembangunan kerajaan Sarawak. Ia akan mengambil masa untuk direalisasikan. Jumlah kosnya melebihi RM300 juta. Saya sedang meneliti usaha mendapatkan dana bagi melaksanakan projek ini.
+
+“Cadangan projek ini juga pernah disampaikan oleh pemimpin terdahulu di kawasan ini (Pelagus),” katanya ketika berucap dalam Majlis Pemimpin Bersama Rakyat Bagi Kawasan Dewan Undangan Negeri (DUN) Pelagus di Rumah Rantai, Nanga Semunte di sini, hari ini.
+
+Menurut Pengerusi Gabungan Parti Sarawak (GPS) itu, tindakan selanjutnya bagi projek memerlukan mandat baharu yang diperoleh kerajaan selepas Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13, memandangkan beliau tidak dapat membuat keputusan sepanjang memimpin kerajaan sementara.
+
+Dalam perkembangan berasingan, Abang Johari berkata Kerajaan Sarawak bersama Menteri Kerja Raya, Datuk Seri Alexander Nanta Linggi, sedang meneliti cadangan pembinaan sebuah lagi jambatan merentasi Sungai Rajang berhampiran bandar Kapit.
+
+Menurutnya, jambatan yang dicadangkan itu akan menghubungkan rangkaian jalan raya di kedua-dua tebing sungai, sekali gus meningkatkan akses dan kesalinghubungan bagi memudahkan urusan harian masyarakat setempat di kawasan tersebut.
+
+Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari Kanowit ke kawasan di seberang sungai, yang pernah dibincangkan ketika lawatan terdahulunya ke Ngemah.
+
+Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
+
+> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
+
+*2026-12-09*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T224059.435.jpg?w=800&ssl=1&quality=75)
+
+SRI AMAN, 9 Dis: Usaha menangani penyalahgunaan dadah, jenayah siber dan judi dalam talian dalam kalangan belia di Sarawak akan terus diperkukuh menerusi peluasan program kesedaran dan pencegahan di peringkat bahagian, daerah serta komuniti.
+
+Timbalan Menteri Pembangunan Wanita, Kanak-Kanak dan Kesejahteraan Komuniti Sarawak, Datuk Dr Mohammad Razi Sitam berkata, pendekatan memberi pendedahan secara langsung kepada golongan muda penting bagi meningkatkan pemahaman mereka mengenai risiko dan kesan gejala berkenaan.
+
+“Kita telah mengadakan satu program khusus untuk belia di Saribas yang memberi fokus kepada isu penyalahgunaan dadah dan jenayah siber, termasuk judi dalam talian,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Program Kenduri Rakyat bersama masyarakat di sini, malam ini.
+
+Razi berkata, program berkenaan mendapat penyertaan lebih 300 peserta, termasuk lebih 150 belia berusia 18 tahun ke bawah.
+
+Katanya, kementerian turut memperluas usaha pencegahan menerusi pelaksanaan inisiatif One-Stop Centre for Addiction (OSCMED) di peringkat bahagian dan daerah.
+
+Menerusi inisiatif itu, peranan setiap daerah dalam menyelaras program pencegahan penyalahgunaan dadah dan judi dalam talian akan diperkukuh.
+
+Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar bandar bagi memastikan lebih ramai belia mendapat manfaat daripada program kesedaran dan intervensi sosial yang disediakan.
+
+“Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
+
+> 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Japan welcomes SoftBank, Grab and PETROS AI push in Sarawak - TVS
+
+*2026-12-09*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-09T165628.921.jpg?w=800&ssl=1&quality=75)
+
+TOKYO, Dec 9: Japan’s Ministry of Foreign Affairs has welcomed plans by Tokyo-based technology conglomerate SoftBank Group Corp, Grab Holdings Limited and Petroleum Sarawak Berhad (PETROS) to jointly invest in artificial intelligence (AI) infrastructure in Sarawak, describing the collaboration as a positive step forward for bilateral technology ties between Malaysia and Japan.
+
+Ministry of Foreign Affairs of Japan Deputy Director, Kenta Kawamura said the initiative reflects shared values and strong momentum in cutting-edge technology cooperation.
+
+“This is very positive news for both Malaysia and Japan. Meeting the technology standards in Japan is highly evaluated, and I believe this is why the investment took place.
+
+“We share common values, we are getting into cutting-edge tech and we are moving in a stronger direction,” Kawamura said through an interpreter during a Q&A session under the ministry’s JENESYS 2026 programme here on Tuesday (Dec 8).
+
+The remarks follow a Joint Development Agreement announced on Nov 9, 2026, by SoftBank, Grab and PETROS involving plans for US$1 billion (approximately RM4.07 billion) in initial combined seed capital to build AI infrastructure in Sarawak, advancing a Framework Agreement signed in Kuching on Oct 8, 2026.
+
+Under the agreement, the Japanese investment holding company will contribute US$800 million as lead developer and majority shareholder, while Grab and PETROS will contribute US$100 million each, working towards a long-term target of 5 gigawatts of AI compute capacity.
+
+According to joint statements issued by the companies, the collaboration combines SoftBank’s global AI and technology capabilities, Grab’s digital expertise and PETROS’ energy and infrastructure role under the Sarawak Gas Roadmap and Kuching Low-Carbon Hub.
+
+The project is being developed in coordination with Malaysia’s Federal Government and the Sarawak Government, aligning with the National AI Action Plan 2026–2030 (AI Nation 2030) and Sarawak’s Post COVID-19 Development Strategy 2030.
+
+The session in Tokyo was part of the JENESYS 2026 media exchange organised by the Japan International Cooperation Center (JICE) from Dec 8 to Dec 15, 2026, bringing together 20 young media professionals and aspiring media students from Indonesia, Malaysia, Thailand and Timor-Leste. – TVS
+
+> 原文出處：[Japan welcomes SoftBank, Grab and PETROS AI push in Sarawak - TVS](https://www.tvsarawak.my/2026/12/09/japan-welcomes-softbank-grab-and-petros-ai-push-in-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS
 
 *2026-12-09*
@@ -36,222 +246,24 @@
 
 
 ---
-## 程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS
+## Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS
 
 *2026-12-09*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-20.35.04.jpeg?w=800&ssl=1&quality=75)
 
-（诗巫9日讯）砂盟柏拉旺区候选人拿督程明智表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里已听取诗巫人民对发展的诉求，并希望通过推动大型发展计划，让诗巫未来五年展现不一样的面貌。
+SONG, 9 Dis: Seorang wanita warga emas berusia 84 tahun yang dilaporkan hilang berhampiran Kem Pembalakan Hariwood, Song, ditemukan selamat pada hari kedua operasi mencari dan menyelamat (SAR), hari ini.
 
-他今晚出席诗巫中央市场小贩中心会员联欢晚会时指出，诗巫人民希望城市发展能够追上美里、民都鲁及古晋，因此阿邦佐哈里已关注当地人民的声音，并有意推动诗巫转型与发展。
+Miah Anak Beti ditemukan pasukan SAR pada kira-kira 11.27 pagi di kawasan berhampiran Sungai Tenggangai, Jalan Kem Pembalakan Hariwood.
 
-他说，诗巫5个砂盟候选人将代表砂盟团队，配合砂政府推动各项发展计划，确保阿邦佐哈里为诗巫规划的改革与发展方向能够顺利落实。
+Ketua Polis Daerah Song, DSP Benedict Faris Jimoy berkata, mangsa ditemukan dalam keadaan lemah ketika sedang menuju ke jalan raya dari arah hulu sungai.
 
-他希望，有关发展计划能够从明年开始逐步落实，让诗巫在未来五年迎来新的发展与改变。
+“Mangsa kemudiannya dibawa ke Klinik Kesihatan Song untuk menjalani pemeriksaan dan menerima rawatan lanjut,” katanya dalam kenyataan, hari ini.
 
-对此，程明智呼吁选民于12月12日投票日踊跃投票，并表示诗巫未来的发展方向，需要各方共同努力。
+Benedict memaklumkan, operasi SAR hari kedua melibatkan 25 anggota terdiri daripada lima anggota Polis Diraja Malaysia (PDRM), empat anggota Jabatan Bomba dan Penyelamat Malaysia (JBPM), lima anggota Angkatan Pertahanan Awam Malaysia (APM) serta 11 ahli keluarga dan penduduk rumah panjang.
 
-> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Menurut beliau, pencarian meliputi kawasan lereng bukit, laluan jalan balak dan kawasan rumah panjang berhampiran dengan radius kira-kira 17 kilometer.
 
+Susulan penemuan mangsa, operasi SAR ditamatkan pada 12 tengah hari atas arahan Ketua Polis Daerah Song. – TVS
 
----
-## 刘可杰：经济与基建并进 推动诗巫持续发展 - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.25.28.jpeg?w=800&ssl=1&quality=75)
-
-（诗巫9日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年将继续以人民需求为优先，推动峇旺阿山经济发展与基础设施建设同步进行，让当地更好地融入诗巫整体发展。
-
-他今晚出席诗巫中央市场小贩中心会员联欢晚会时指出，过去一直秉持脚踏实地的态度服务人民，未来也将继续努力，为诗巫及峇旺阿山争取更多发展机会。
-
-刘可杰表示，未来将专注于3个方向，包括积极为人民争取发展机会、贴近民众协助解决生活问题，以及在人民面对问题或政府部门服务不足时，扮演人民的代议士。
-
-他也希望把人民的心声带入砂拉越立法议会，争取更多资源，推动诗巫持续发展。
-
-他指出，未来5年对诗巫的发展非常重要，经济与基础设施必须同步提升，才能为当地带来更多发展机会。
-
-他也呼吁峇旺阿山选民于12月12日投票日履行公民责任，并表示每一张选票都是推动诗巫发展的重要力量。
-
-刘可杰感谢出席者的支持，并希望与人民携手合作，共同推动诗巫迈向更好的未来。
-
-> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展 - TVS](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS
-
-*2026-12-09*
-
-砂盟武吉阿瑟区候选人钱进一指出，砂拉越政府在砂总理拿督巴丁宜丹斯里阿邦佐哈里领导下，落实各项惠民政策时秉持不分种族原则，确保马来族、马兰诺族、伊班族及华族等各族砂子民，都能公平享有政府提供的福利与援助。
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg?w=800&ssl=1&quality=75)
-
-他说，砂政府与联邦政府在政策执行方面有所不同，砂政府强调不以种族作为援助与政策受惠的区分标准，而是希望所有砂子民都能获得公平对待。
-
-钱进一今晚出席诗巫中央市场小贩中心会员联欢晚会时表示，过去5年，砂政府推行多项惠民政策，包括砂基本需求援助计划、肯雅兰金卡，以及乐龄人士健康福利计划等。
-
-他也指出，砂政府于2026年推出免费高等教育计划，涵盖砂拉越4所大学的64个科系，让符合资格的砂子民能够免费接受高等教育，相关费用由砂拉越政府承担。
-
-此外，符合条件的学生每年也可获得1万5000令吉援助，进一步减轻家庭的教育负担。
-
-钱进一强调，砂拉越的发展成果应由各族人民共同分享，政府推行政策的核心理念，是不分种族背景，让所有砂子民都能享有平等机会。
-
-他表示，砂未来5年仍有进一步发展的空间，并希望人民继续团结，在阿邦佐哈里领导的团队带领下，推动砂拉越迈向更高的发展水平。
-
-> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-4.57.55-PM-7.jpeg?w=800&ssl=1&quality=75)
-
-（古晋9日讯）砂盟哥打圣淘沙区候选人叶耀星促请砂行动党候选人张健仁公布担任实旦宾区国会议员期间的服务成绩单，向选民交代所争取的联邦发展拨款及落实的工程项目，以实际工作成果接受公众检验。
-
-他指出，国会议员与砂议员各有职责，两者应各司其职，分别在联邦及砂层面发挥作用，为人民争取更多发展资源，以及解决民生问题。
-
-叶耀星今日在砂人联党总部召开记者会时表示，古晋目前已有两名行动党国会议员，即俞利文及张健仁，两人有责任善用国会平台，为砂争取更多联邦拨款及发展工程，并针对任何对砂不公平的联邦政策发声。
-
-“国会议员的职责不仅是在国会发声，更应积极争取发展资源、推动更公平国家政策，并为选民带来实际成果。”
-
-他强调，哥打圣淘沙需要一名能专注地方事务、深入社区及持续跟进民生问题的砂议员，同时与砂政府密切配合，推动社区建设及各项发展工程。
-
-叶耀星声称，目前哥打圣淘沙正在落实的发展工程主要由砂政府拨款推动，因此维持地方发展工作的延续性十分重要。
-
-询及张健仁是否曾为实旦宾国会选区辖下3个砂选区争取联邦发展工程时，他表示本身并不掌握相关详情，因此希望张健仁主动公布有关资料。
-
-针对交通基础设施建设课题，叶耀星以槟城及砂公共交通发展计划为例，质疑行动党在不同地区交通建设课题上的立场，并指砂同样有改善公共交通系统及完善交通网络的迫切需求。
-
-他也强调，道路及桥梁建设对于加强区域互联互通、改善人民生活及带动地方经济发展具有重要意义。
-
-针对行动党提出的“更强声音”及监督与制衡等竞选论述，叶耀星认为，监督与制衡不应仅停留在政治论述及批评层面，更应体现在实际工作成果。
-
-“政治人物应秉持政治道德及问责精神，以事实和政绩接受公众检验，而非单纯透过政治言论争取支持。”
-
-另一方面，叶耀星呼吁各政党及支持者在竞选期间秉持公平、理性及诚信原则，避免散播未经证实的言论及误导性资讯。
-
-他说，若对任何发展工程、采购程序或拨款事项存有疑问，可向反贪污委员会等相关执法机构举报，并交由有关机构依法调查。
-
-此外，他也提醒各政党有责任向党员及支持者传达正确信息，避免混淆联邦政府与砂政府的权限及职责。
-
-针对哥打圣淘沙选区八点地徙置区足球场建设工程，叶耀星也驳斥网络上有关该工程的言论，强调该项目由他负责推动，并指责对手支持者在社交媒体上扭曲事实，误导公众。
-
-他重申，砂选举与全国大选性质不同，国会议员与砂议员应专注各自职责，以实际行动推动地方发展及解决人民所面对的民生问题。
-
-> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
-
-KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
-
-Premier Sarawak Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelaksanaan projek itu memerlukan masa dan pihaknya sedang meneliti usaha mendapatkan peruntukan yang diperlukan.
-
-“Jambatan itu telah dimasukkan dalam program pembangunan kerajaan Sarawak. Ia akan mengambil masa untuk direalisasikan. Jumlah kosnya melebihi RM300 juta. Saya sedang meneliti usaha mendapatkan dana bagi melaksanakan projek ini.
-
-“Cadangan projek ini juga pernah disampaikan oleh pemimpin terdahulu di kawasan ini (Pelagus),” katanya ketika berucap dalam Majlis Pemimpin Bersama Rakyat Bagi Kawasan Dewan Undangan Negeri (DUN) Pelagus di Rumah Rantai, Nanga Semunte di sini, hari ini.
-
-Menurut Pengerusi Gabungan Parti Sarawak (GPS) itu, tindakan selanjutnya bagi projek memerlukan mandat baharu yang diperoleh kerajaan selepas Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13, memandangkan beliau tidak dapat membuat keputusan sepanjang memimpin kerajaan sementara.
-
-Dalam perkembangan berasingan, Abang Johari berkata Kerajaan Sarawak bersama Menteri Kerja Raya, Datuk Seri Alexander Nanta Linggi, sedang meneliti cadangan pembinaan sebuah lagi jambatan merentasi Sungai Rajang berhampiran bandar Kapit.
-
-Menurutnya, jambatan yang dicadangkan itu akan menghubungkan rangkaian jalan raya di kedua-dua tebing sungai, sekali gus meningkatkan akses dan kesalinghubungan bagi memudahkan urusan harian masyarakat setempat di kawasan tersebut.
-
-Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari Kanowit ke kawasan di seberang sungai, yang pernah dibincangkan ketika lawatan terdahulunya ke Ngemah.
-
-Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
-
-> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS
-
-*2026-12-09*
-
-KOTA KINABALU, 9 Dis: Polis sedang mendapatkan pengesahan daripada kerajaan Filipina bagi menentukan kesahihan dakwaan tujuh individu yang ditahan selepas dikesan memasuki perairan negara di Lahad Datu, malam tadi. Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg?w=800&ssl=1&quality=75)
-
-Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
-
-Menurutnya, siasatan turut menjurus kepada motif sebenar mereka memasuki perairan negara dengan membawa senjata api.
-
-“Kita masih menjalankan siasatan terhadap semua individu yang ditahan bagi mengenal pasti sama ada mereka benar-benar anggota pasukan keselamatan atau sebaliknya.
-
-“Siasatan lanjut turut dijalankan bagi mengenal pasti motif sebenar mereka memasuki perairan negara,” katanya ketika dihubungi, sebentar tadi.
-
-Sehubungan itu, Victor meminta orang ramai supaya bertenang dan tidak bimbang berhubung insiden berkenaan kerana tahap keselamatan di sempadan Sabah masih terkawal.
-
-Katanya, kawasan sempadan negara terus dikawal rapi oleh Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM) bersama pasukan keselamatan berkaitan.
-
-“Apa yang penting, orang ramai tidak perlu gusar kerana kawalan keselamatan di sempadan Sabah sentiasa dipantau rapi pihak berkuasa negara,” ujarnya.
-
-Terdahulu, tujuh warga Filipina ditahan anggota Tentera Darat Malaysia (TDM) selepas bot yang dinaiki mereka dikesan di pesisir pantai Tanjung Labian, Lahad Datu, malam tadi.
-
-Dua daripada mereka didapati memakai pakaian menyerupai seragam polis Filipina, manakala pemeriksaan lanjut membawa kepada rampasan beberapa senjata api dan peralatan lain.
-
-Difahamkan, hasil soal siasat awal mendapati semua individu terbabit mengaku sebagai anggota polis Filipina yang sedang menjalankan rondaan di kawasan sempadan.
-
-Bagaimanapun, mereka mendakwa bot yang dinaiki mengalami kerosakan dan kehabisan minyak sebelum dihanyutkan arus ke pesisir pantai Tanjung Labian.-TVS
-
-> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 郑志国团队派素食 倡导选举和平理性 - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg?w=800&ssl=1&quality=75)
-
-（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
-
-郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
-
-他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
-
-“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
-
-同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
-
-他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
-
-> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T224059.435.jpg?w=800&ssl=1&quality=75)
-
-SRI AMAN, 9 Dis: Usaha menangani penyalahgunaan dadah, jenayah siber dan judi dalam talian dalam kalangan belia di Sarawak akan terus diperkukuh menerusi peluasan program kesedaran dan pencegahan di peringkat bahagian, daerah serta komuniti.
-
-Timbalan Menteri Pembangunan Wanita, Kanak-Kanak dan Kesejahteraan Komuniti Sarawak, Datuk Dr Mohammad Razi Sitam berkata, pendekatan memberi pendedahan secara langsung kepada golongan muda penting bagi meningkatkan pemahaman mereka mengenai risiko dan kesan gejala berkenaan.
-
-“Kita telah mengadakan satu program khusus untuk belia di Saribas yang memberi fokus kepada isu penyalahgunaan dadah dan jenayah siber, termasuk judi dalam talian,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Program Kenduri Rakyat bersama masyarakat di sini, malam ini.
-
-Razi berkata, program berkenaan mendapat penyertaan lebih 300 peserta, termasuk lebih 150 belia berusia 18 tahun ke bawah.
-
-Katanya, kementerian turut memperluas usaha pencegahan menerusi pelaksanaan inisiatif One-Stop Centre for Addiction (OSCMED) di peringkat bahagian dan daerah.
-
-Menerusi inisiatif itu, peranan setiap daerah dalam menyelaras program pencegahan penyalahgunaan dadah dan judi dalam talian akan diperkukuh.
-
-Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar bandar bagi memastikan lebih ramai belia mendapat manfaat daripada program kesedaran dan intervensi sosial yang disediakan.
-
-“Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
-
-> 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS](https://www.tvsarawak.my/2026/12/09/wanita-warga-emas-hilang-ketika-ke-rumah-cucu-di-song-ditemukan-selamat-2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

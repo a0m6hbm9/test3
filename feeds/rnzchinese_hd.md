@@ -84,9 +84,9 @@ Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75)
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
@@ -356,7 +356,7 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75)
 
@@ -458,7 +458,7 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75)
 
@@ -602,7 +602,7 @@ Westland 纪念日：11月29日周一；
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
@@ -908,9 +908,9 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Psmn2eD4--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75)
 
-![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--H1Oa2Z02--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
+![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -1132,7 +1132,7 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 ![Ellerslie double-murder trial begins](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=1200&ssl=1&quality=75)
 
-![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=1200&ssl=1&quality=75)
+![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1244,7 +1244,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -1506,7 +1506,7 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -1776,7 +1776,7 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -1848,7 +1848,7 @@ People who do not meet the visa-free entry conditions will need to apply for a v
 
 ![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
@@ -1958,7 +1958,7 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -2306,7 +2306,7 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -2506,7 +2506,7 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -2618,7 +2618,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2760,7 +2760,7 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -2848,7 +2848,7 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -2956,7 +2956,7 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -3026,7 +3026,7 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -3124,7 +3124,7 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
@@ -3182,7 +3182,7 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -3284,7 +3284,7 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
@@ -3360,7 +3360,7 @@ RNZ / Samuel Rillstone
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
@@ -3504,7 +3504,7 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
@@ -3548,7 +3548,7 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3614,7 +3614,7 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
@@ -3780,7 +3780,7 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
@@ -3900,7 +3900,7 @@ Walsh说："教师委员会及其纪律机构审理的所有案件，都会根�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
@@ -3998,7 +3998,7 @@ Higgins还指出，Niu从未申请过允许他在新西兰合法从事有偿工�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
@@ -4088,7 +4088,7 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
@@ -4184,7 +4184,7 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
@@ -4256,7 +4256,7 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
@@ -4316,7 +4316,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
@@ -4368,7 +4368,7 @@ ANZ资深经济师Miles Workman说，统计局相关数据支持他早前季度�
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 
@@ -4460,7 +4460,7 @@ Supplied / Consumer NZ
 
 ![Papatoetoe.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--BHJaN3PB--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=1200&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2631403
 

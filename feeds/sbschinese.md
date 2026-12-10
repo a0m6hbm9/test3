@@ -2,27 +2,29 @@
 
 *2026-12-10*
 
-有傳媒根據 2026 年 NAPLAN 考試成績進行分析。
+News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績進行分析，找出全國表現最出色的公立小學。
 
 ![Primary school children in Queensland](https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/primary_school_childen_in_qld_aap.jpg?w=800&ssl=1&quality=75)
 
 Published 10 December 2026 3:07 pm
 
-News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績進行分析，找出全國表現最出色的公立小學。分析發現，新州學校在排名中佔主導地位，共有 11 間學校入選，其次是維州的 8 間，以及昆州的 1 間。
+Updated 17 min ago, 4:20 pm
 
-雪梨的 Beecroft Public School 名列全國榜首。
+分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 
-Beecroft Public School 位於雪梨北部郊區，在 2026 年全國讀寫及計算能力測試(NAPLAN) 五年級評估中取得全國最佳成績，學生在閱讀、串字、文法及數學方面均表現出色。
+雪梨 Beecroft Public School 名列全國榜首。
 
-Beecroft Public School 約四分之三的學生家庭來自經濟條件最好的四分之一家庭；另外，77% 的學生來自非英語語言背景。
+Beecroft Public School 位於雪梨北部，2026 年全國讀寫及計算能力測試 (NAPLAN) 五年級評估中，取得全國最佳成績，學生在閱讀、串字、文法及數學方面均表現出色。
 
-與背景相近的學生比較，該校五年級學生的表現被評為「遠高於」同類學生。
+Beecroft Public School 約四份三的學生家庭，來自經濟條件最好的四份之一家庭。另外，77% 學生來自非英語語言背景。
 
-墨爾本東部地區，有多間小學在 NAPLAN 評估中取得優異成績，其中位於 Glen Waverley 的 Highvale Primary 是維州表現最佳的公立小學。
+與背景相近的學生比較，該校五年級學生的表現，評為「遠高於」同類學生。
 
-位於 Templestowe 的 Serpell Primary 排名第二，其次是 Doncaster 的 Birralee Primary。排名第四及第五的分別是位於 Bellarine Peninsula 南端的 Queenscliff Primary，以及墨爾本東南部的 Oakleigh South Primary。
+墨爾本東部地區，多間小學在 NAPLAN 評估中，取得優異成績。位於 Glen Waverley 的 Highvale Primary 是維州表現最佳的公立小學。
 
-Queenscliff Primary 的五年級學生之中，接近七成在閱讀方面取得遠高於平均水平的成績。
+Templestowe 的 Serpell Primary 排第二，其次是 Doncaster 的 Birralee Primary。排名第四及第五，分別是位於 Bellarine Peninsula 南端 Queenscliff Primary，以及墨爾本東南部 Oakleigh South Primary。
+
+Queenscliff Primary 五年級學生中，近七成在閱讀方面取得遠高於平均水平的成績。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -48,7 +50,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 9 December 2026 5:26 pm
 
-Updated 20 hrs ago, 8:01 pm
+Updated 21 hrs ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 

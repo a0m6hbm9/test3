@@ -1268,7 +1268,7 @@ Both the Public Health Agency of Canada and Public Health Ontario already mandat
 
 *2026-12-08*
 
-![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-nasa-1.webp?w=800&ssl=1&quality=60)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-nasa-1.webp?w=800&ssl=1&quality=65)
 
 【國際中心／綜合報導】美國國家航空暨太空總署（NASA）今天（8日）公布 羅曼太空望遠鏡首批影像 ，以超廣角視野為宇宙拍下「超大尺寸」的全景，影像畫素超過100億像素，捕捉了約3億顆恆星。這座望遠鏡的視野比哈伯太空望遠鏡（Hubble Space Telescope）大100倍以上，也明顯比韋伯太空望遠鏡（James Webb Space Telescope）寬廣，科學家期盼這座望遠鏡能開啟天文學新紀元。
 

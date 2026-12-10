@@ -3572,7 +3572,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 網路流傳「2025 年美國國會聽證會，醫師公布屍檢研究發現，有 74% 是由於施打疫苗而致死」影片，片中為醫師專家講述的畫面。但 MyGoPen 查核發現，影片中疫苗陰謀論者所講的內容，早已被國際查核組織闢謠澄清，但中文圈卻持續流傳、更新。MyGoPen 提醒民眾，應以衛福部疾病管制署的衛教宣導為準，不要聽信掐頭去尾、缺乏脈絡及背景的傳言。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhBvXrD2_l044zM2LtfcY2WVPzNElyOFI_oc03bP093SdXOeJBulEuNvJq4niY4HMuh8fWfd-YGuzjGMMrFGrL_0uBXQxffWq06e027gdQPsXnDCeyNJ_VkfhwmAgoBgQJTULJ_CkMFhuL5aRogqAO9ncMRUm3dFFxplCBoqo16ss7PsM47xXWlupZXQA8%2Fs1600%2Fsocial-cover-1791971760962.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBvXrD2_l044zM2LtfcY2WVPzNElyOFI_oc03bP093SdXOeJBulEuNvJq4niY4HMuh8fWfd-YGuzjGMMrFGrL_0uBXQxffWq06e027gdQPsXnDCeyNJ_VkfhwmAgoBgQJTULJ_CkMFhuL5aRogqAO9ncMRUm3dFFxplCBoqo16ss7PsM47xXWlupZXQA8/s1600/social-cover-1791971760962.png?w=1200&ssl=1&quality=75)
 
 疫苗成死因？台灣還在打疫苗？美國屍檢74%疫苗致死 #新冠疫情 #新冠疫苗 #流感疫苗 #流感
 

@@ -1,3 +1,43 @@
+## Man sentenced over 'appalling, outrageous' vandalism at sacred site
+
+*2026-12-10｜Philippe Perez*
+
+Jarrod Waddington will serve a year in prison after admitting to vandalising Paradise Falls, a Taungurung sacred site in Victoria's Alpine National Park.
+
+> 原文出處：[Man sentenced over 'appalling, outrageous' vandalism at sacred site](https://www.abc.net.au/news/2026-12-10/jarrod-waddington-jailed-for-graffiti-at-aboriginal-sacred-site/107484438)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Albanese cannot escape gas tax pressure as Labor MP breaks ranks
+
+*2026-12-10｜Courtney Gould*
+
+Anthony Albanese prides himself on the unity of the Labor caucus, but some within the party are starting to reassess that approach, particularly around the issue of a tax on gas exports.
+
+> 原文出處：[Albanese cannot escape gas tax pressure as Labor MP breaks ranks](https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Questions raised over future of Kati Thanda-Lake Eyre under water plan
+
+*2026-12-10｜Isabella Kelly*
+
+A draft water management plan released by the Queensland government could have devastating flow-on effects for far north South Australia and the Lake Eyre Basin, according to residents.
+
+> 原文出處：[Questions raised over future of Kati Thanda-Lake Eyre under water plan](https://www.abc.net.au/news/2026-12-10/kati-thanda-lake-eyre-water-harvesting-concerns/107469370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former Catholic priest jailed for historic child sex abuse
+
+*2026-12-10｜Emily Anderson and Isabella Garrido*
+
+A paedophile priest has been sentenced for offending against his 30th victim, nearly 50 years after the crimes.
+
+> 原文出處：[Former Catholic priest jailed for historic child sex abuse](https://www.abc.net.au/news/2026-12-10/neville-creen-sentenced-for-child-sexual-abuse/107474902)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## How to navigate those awkward comments if you're avoiding alcohol
 
 *2026-12-10｜Anna Chisholm*
@@ -28,13 +68,13 @@ Two Ipswich men are charged with hundreds of offences dating back to the early 9
 
 
 ---
-## Breaking: Dean Winter resigns from Tasmanian Labor shadow cabinet
+## Winter resigns over Labor's Hobart stadium stance
 
 *2026-12-10｜Adam Langenberg*
 
 Former Tasmanian Labor leader Dean Winter has resigned as shadow treasurer after splitting from his party's position on the Hobart stadium.
 
-> 原文出處：[Breaking: Dean Winter resigns from Tasmanian Labor shadow cabinet](https://www.abc.net.au/news/2026-12-10/dean-winter-resigns-from-tasmanian-labor-shadow-cabinet/107485386)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Winter resigns over Labor's Hobart stadium stance](https://www.abc.net.au/news/2026-12-10/dean-winter-resigns-from-tasmanian-labor-shadow-cabinet/107485386)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Northern Territory Police is calling for the community not to take the law into 
 Joe Furlonger was "in the doldrums" when he took his kids to a circus, and it inspired him to spend years creating art about the theatrics. Here are five works to see at his exhibition.
 
 > 原文出處：[Five works to see at Circus exhibition](https://www.abc.net.au/news/2026-12-10/five-circus-artworks-to-see-pine-rivers-joe-furlonger/107428462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Starc strikes three balls into NZ innings after Australia posts 379
-
-*2026-12-10｜Simon Smale, Chris De Silva, and Henry Hanson*
-
-Mitchell Starc removes New Zealand captain Tom Latham in the one over before the lunch break on day two in Perth. Follow live.
-
-> 原文出處：[Live: Starc strikes three balls into NZ innings after Australia posts 379](https://www.abc.net.au/news/2026-12-10/live-updates-australia-vs-new-zealand-first-test-day-two-perth/107483884)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Multi-party committee calls for halt to Hobart stadium contract
-
-*2026-12-10｜Monty Jacka and Josh Duggan*
-
-A powerful committee with cross-party representation recommends the imminent signing of a contract to build the Macquarie Point stadium be put on hold until funding for cost overruns is secured.
-
-> 原文出處：[Multi-party committee calls for halt to Hobart stadium contract](https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## SA Housing Trust under fire as tenants receive emergency accommodation
-
-*2026-12-10*
-
-Housing Trust tenants living among fire-ravaged buildings facing demolition have been left fretting over their belongings as the state's housing minister admits authorities could have "communicated better".
-
-> 原文出處：[SA Housing Trust under fire as tenants receive emergency accommodation](https://www.abc.net.au/news/2026-12-10/housing-trust-fire-uninhabitable-dwellings-housing-minister/107480512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Outdoor supplies website hacked exposing customer data
-
-*2026-12-10*
-
-4WD Supacentre's website was taken offline after hackers gained access, exposing customers' payment data between November 30 and December 9.
-
-> 原文出處：[Outdoor supplies website hacked exposing customer data](https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570)｜授權：版權屬澳洲廣播公司（ABC）及公眾

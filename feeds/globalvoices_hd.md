@@ -4,7 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-![塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663-1200x675.webp?w=1200&ssl=1&quality=75)
+![塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663.webp?w=1200&ssl=1&quality=75)
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -48,15 +48,15 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody-1200x675.webp?w=1200&ssl=1&quality=75)
+![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window-1200x675.webp?w=1200&ssl=1&quality=75)
+![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-![蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left--1200x675.webp?w=1200&ssl=1&quality=75)
+![蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left-.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
@@ -1100,7 +1100,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM-652x600.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png?w=1200&ssl=1&quality=75)
 
 在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
 
@@ -1226,7 +1226,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 一直以來，中國的經濟和能源產業都依賴煤炭，替中國和其他國家帶來環境和健康風險。為了減少對煤炭的依賴，中國國務院在 2013 年公佈了一項 空氣污染防治行動計劃 ，並提出實施「煤改氣」和「煤改電」。儘管中國正在提升 國內的天然氣和石油生產 ，但目前仍依賴進口天然氣。2021 年，中國對 外國天然氣的依賴度 達到了44.37％。中國的主要天然氣 供應國 有澳洲、俄羅斯、卡達和土庫曼，其中土庫曼的天然氣佔中國管道天然氣進口的 一半以上 。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-12.35.17%E2%80%AFPM-800x450.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-12.35.17%E2%80%AFPM.png?w=1200&ssl=1&quality=75)
 
 中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV Youtube 頻道。
 
@@ -1442,7 +1442,7 @@ Todo ano o governo do Rio Grande do Sul fica extremamente espantado que as chuva
 
 州長 愛德華多．萊特，在面對批評時僅表示 「現在不是究責的時機」。各界質疑，南大河州是否做足了面對暴雨和洪災的相關準備，以及是否能在後續協助受災民眾。在萊特的兩屆任期當中，他 改變 了對於環境法案的看法， 鬆綁 了在環境保護地區建置水壩的法規，更將2024年的 民防預算刪減 到比前一年更低。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/05/20240505121422_IMG_8971-800x534.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/05/20240505121422_IMG_8971.jpg?w=1200&ssl=1&quality=75)
 
 獲救的南大河州阿列格雷港市民眾。 照片 來源：Giulian Serafim/PMPA。 自由使用 。
 
@@ -2420,7 +2420,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2-1200x675.jpg?w=1200&ssl=1&quality=75)
+![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2.jpg?w=1200&ssl=1&quality=75)
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2766,7 +2766,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2-800x448.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg?w=1200&ssl=1&quality=75)
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
@@ -2856,7 +2856,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1-800x600.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1.jpg?w=1200&ssl=1&quality=75)
 
 在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
 
@@ -4818,7 +4818,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR-800x600.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpg?w=1200&ssl=1&quality=75)
 
 Photo from DAR activists showing maps of Block 58, used with permission
 
@@ -6212,7 +6212,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo-800x450.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo.png?w=1200&ssl=1&quality=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 
