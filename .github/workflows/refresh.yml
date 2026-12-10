@@ -75,6 +75,14 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r code/requirements.txt
 
+      - name: Restore hishel HTTP cache (persist across CI runs)
+        uses: actions/cache@v4
+        with:
+          path: code/output/*.httpcache*.sqlite3
+          key: hishel-${{ hashFiles('code/_gen.py', 'code/requirements.txt', 'code/rss_imageopt.py', 'code/feed_clean.py') }}-${{ github.run_id }}
+          restore-keys: |
+            hishel-${{ hashFiles('code/_gen.py', 'code/requirements.txt', 'code/rss_imageopt.py', 'code/feed_clean.py') }}-
+
       - name: Install Cloudflare WARP
         run: |
           curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
@@ -205,6 +213,7 @@ jobs:
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done
           if [ "${#batch_pids[@]}" -gt 0 ]; then flush_batch; fi
+          python code/validate_feeds.py --revert-bad || echo "::warning::validate_feeds still failing after revert; check log above"
           python code/build_index.py || true
           commit_and_push "single upload (all feeds, one per run)" || true
           echo "=== single round done, worker ends ==="

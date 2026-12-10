@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 warnings_mod.filterwarnings("ignore", message="The global interpreter lock.*")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from feed_clean import real_src  # noqa: E402
+from feed_clean import atomic_write_text, real_src  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS_DIR = os.path.join(ROOT, "feeds")
@@ -120,8 +120,7 @@ def apply_md(engine, slug, path):
     if removed:
         new = "\n".join(out).rstrip() + "\n"
         if new != text:
-            with open(path, "w", encoding="utf-8") as fh:
-                fh.write(new)
+            atomic_write_text(path, new)
     return removed
 
 
@@ -161,8 +160,7 @@ def apply_xml(engine, slug, path):
     new = ITEM_BLOCK_RE.sub(repl_block, text)
     if removed[0]:
         ET.fromstring(new)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(new)
+        atomic_write_text(path, new)
     return removed[0]
 
 

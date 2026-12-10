@@ -76,7 +76,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
-from feed_clean import clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, unescape_feed_xml, unescape_text_deep
+from feed_clean import atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, unescape_feed_xml, unescape_text_deep
 from _concurrency import detect_cpu_cores, worker_count
 
 SOURCE = '卡巴爾國家通訊社中文 Kabar（吉爾吉斯）'
@@ -202,10 +202,41 @@ class _StaleOnFailTransport(httpx.AsyncBaseTransport):
         return response
 
 
+_CACHE_WARNED = {"done": False}
+
+
+def _warn_cache_off(message):
+    # 每個 process 只出聲一次，唔會俾每條 worker thread 洗版
+    if not _CACHE_WARNED["done"]:
+        _CACHE_WARNED["done"] = True
+        log("⚠️", message)
+
+
+def _rotate_cache_if_oversized(db_path):
+    """hishel 過期條目唔自動清，DB 會無限大；超過上限就成個輪換重建（內容靠 revalidate 保鮮，刪快取唔影響正確性）。"""
+    try:
+        limit = int(os.environ.get("HTTP_CACHE_MAX_BYTES", str(128 * 1024 * 1024)))
+    except ValueError:
+        limit = 128 * 1024 * 1024
+    try:
+        if limit > 0 and os.path.exists(db_path) and os.path.getsize(db_path) > limit:
+            for suffix in ("", "-wal", "-shm"):
+                try:
+                    os.remove(db_path + suffix)
+                except OSError:
+                    pass
+            log("🧹", f"httpcache 超過 {limit // (1024 * 1024)} MB 已輪換重建：{os.path.basename(db_path)}")
+    except Exception:
+        pass
+
+
 def _build_client(db_suffix=""):
+    # hishel（RFC 9111）只存 GET／HEAD；POST（如 Cofacts GraphQL）唔入快取，靠 fetch_with_retry，係刻意設計
     if not HESHEL_AVAILABLE:
+        _warn_cache_off("hishel 未安裝，今輪無 HTTP 快取（裝返 requirements.txt 即恢復）")
         return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
     try:
+        _rotate_cache_if_oversized(HTTP_CACHE_DB + db_suffix + ".sqlite3")
         storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
         cache_transport = AsyncCacheTransport(
             next_transport=_AlwaysRevalidateTransport(
@@ -218,7 +249,8 @@ def _build_client(db_suffix=""):
             rfc=hishel.CacheOptions(allow_stale=True, shared=False),
         )
         return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
-    except Exception:
+    except Exception as exc:
+        _warn_cache_off(f"hishel 初始化失敗，今輪無 HTTP 快取：{type(exc).__name__}: {exc}")
         return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
 
 
@@ -983,11 +1015,8 @@ def build_markdown(items, hd=False):
 
 
 def atomic_write(path, text):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as handle:
-        handle.write(text)
-    os.replace(tmp, path)
+    # 共用實現放喺 feed_clean.atomic_write_text（tmp＋fsync＋os.replace＋失敗清理）
+    atomic_write_text(path, text)
 
 
 STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
@@ -1130,6 +1159,9 @@ def main():
         if COUNTERS.get("dead_dropped"):
             log("🧹", f"剔除 {COUNTERS['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
         items = dedup_items('kabar', items)
+        dateless = sum(1 for it in items if not it["published"])
+        if dateless:
+            log("⚠️", f"{dateless} 篇文章冇可信發布日期，將無 pubDate 出 feed（來源頁缺日期資料）")
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")
         xml_text = unescape_feed_xml(xml_text)

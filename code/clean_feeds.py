@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feed_clean import (  # noqa: E402
+    atomic_write_text,
     CROSSDUP_MIN_COUNT,
     CROSSDUP_MIN_RATIO,
     CROSSDUP_SLUGS,
@@ -339,8 +340,7 @@ def _clean_markdown(slug, path):
     new_text = "\n".join(out).rstrip() + "\n"
     changed = new_text != text
     if changed:
-        with open(path, "w", encoding="utf-8") as handle:
-            handle.write(new_text)
+        atomic_write_text(path, new_text)
     return changed
 
 
@@ -413,8 +413,7 @@ def _clean_rss(slug, path):
     raw = unescape_feed_xml(raw)
     raw = raw.replace("\ufffd", "")
     ET.fromstring(raw)
-    with open(path, "w", encoding="utf-8") as handle:
-        handle.write(raw)
+    atomic_write_text(path, raw)
     return True
 
 

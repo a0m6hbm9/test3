@@ -8,6 +8,7 @@
   3. 郵票式清理已提交嘅 feeds/*.md 同 feeds/*.xml（clean_feeds.py）
 """
 import html as html_mod
+import os
 import re
 from urllib.parse import parse_qs, unquote, urlparse
 
@@ -689,3 +690,33 @@ def unescape_feed_xml(xml_text):
         return "<" + tag + ">" + unescaped + "</" + tag + ">"
 
     return _CDATA_TARGETS_RE.sub(_conv, xml_text)
+
+
+def atomic_write_text(path, text):
+    """原子寫檔：先寫同目錄 tmp（帶 pid 避開平行撞名）＋fsync，成功先 os.replace。
+
+    程式俾 timeout 殺死嗰陣，原檔保持完整；tmp 殘留會即刻清，唔會變孤兒檔入 git。
+    """
+    directory = os.path.dirname(os.path.abspath(path))
+    os.makedirs(directory, exist_ok=True)
+    tmp = f"{path}.tmp{os.getpid()}"
+    try:
+        with open(tmp, "w", encoding="utf-8") as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(tmp, path)
+        try:
+            dir_fd = os.open(directory, os.O_RDONLY)
+            try:
+                os.fsync(dir_fd)
+            finally:
+                os.close(dir_fd)
+        except OSError:
+            pass
+    except BaseException:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+        raise

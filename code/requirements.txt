@@ -1,8 +1,8 @@
-httpx[http2]>=0.28
-hishel[httpx]>=2.0
-anysqlite>=0.0.5
-feedgen>=1.0
-beautifulsoup4>=4.12
-lxml>=5.0
+httpx[http2]>=0.28,<0.30
+hishel[httpx]>=2.0,<3.0
+anysqlite>=0.0.5,<1.0
+feedgen>=1.0,<2.0
+beautifulsoup4>=4.12,<5.0
+lxml>=5.0,<7.0
 # braveblock 只有 Python <=3.11 嘅 wheel；CI 用 3.14t 會自動跳過，掃描工具請用 3.11 環境行
-braveblock>=0.5.1; python_version < "3.12"
+braveblock>=0.5.1,<1.0; python_version < "3.12"

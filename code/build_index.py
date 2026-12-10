@@ -6,13 +6,13 @@
 pubDate 取最大值，feed 未生成則標「未知」）、XML／MD 訂閱連結。
 用法：python3 build_index.py
 """
-import io
 import os
 import xml.etree.ElementTree as ET
 from datetime import timezone
 from email.utils import parsedate_to_datetime
 
 import _gen
+from feed_clean import atomic_write_text
 
 FEEDS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds")
 
@@ -67,7 +67,7 @@ def main():
             lines.append(sub)
         lines.append("")
     out = os.path.join(FEEDS_DIR, "README.md")
-    io.open(out, "w", encoding="utf-8").write("\n".join(lines).rstrip() + "\n")
+    atomic_write_text(out, "\n".join(lines).rstrip() + "\n")
     print("written:", out)
 
 

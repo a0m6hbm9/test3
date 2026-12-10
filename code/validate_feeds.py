@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""驗證 feeds/ 全部 XML（生產閘門）：結構合法、每篇有可解析 pubDate、省流／高清配對齊全。
+
+用法：
+  python3 code/validate_feeds.py                 # 淨驗證，有問題 exit 1
+  python3 code/validate_feeds.py --revert-bad    # 有問題嘅源 revert 返 origin/main 版，再複驗
+
+淨用 stdlib，冇網絡。CI 喺 commit 前行 --revert-bad，壞 feed 唔會入主線；
+revert 唔到（origin 版本身都壞）就照出警告，交人手跟。
+"""
+import os
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FEEDS_DIR = os.path.join(ROOT, "feeds")
+
+
+def _base_slug(name):
+    return name[:-3] if name.endswith("_hd") else name
+
+
+def validate(feeds_dir):
+    """回傳 (bad_bases, stats)。bad_bases 係出問題嘅源 slug（剝咗 _hd）set。"""
+    bad = set()
+    stats = {"xml": 0, "items": 0, "pubdates": 0}
+    names = sorted(f for f in os.listdir(feeds_dir) if f.endswith(".xml"))
+    present = {f[:-4] for f in names}
+    for fname in names:
+        stem = fname[:-4]
+        base = _base_slug(stem)
+        path = os.path.join(feeds_dir, fname)
+        stats["xml"] += 1
+        # 省流 ↔ 高清配對：兩邊 xml/md 四個檔要齊
+        for needed in (base, base + "_hd"):
+            if needed not in present or not os.path.exists(os.path.join(feeds_dir, needed + ".md")):
+                bad.add(base)
+        try:
+            with open(path, encoding="utf-8") as fh:
+                text = fh.read()
+            root = ET.fromstring(text)
+        except Exception as exc:
+            print(f"FAIL {stem}: XML 解析失敗（{type(exc).__name__}: {exc}）")
+            bad.add(base)
+            continue
+        if "\ufffd" in text:
+            print(f"FAIL {stem}: 有 U+FFFD 亂碼字元")
+            bad.add(base)
+        items = root.iter("item")
+        n_items = 0
+        for item in items:
+            n_items += 1
+            stats["items"] += 1
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub = (item.findtext("pubDate") or "").strip()
+            if not title or not link:
+                print(f"FAIL {stem}: 有文章缺標題或連結")
+                bad.add(base)
+            if not pub:
+                print(f"FAIL {stem}: 有文章缺 pubDate（{link or title[:30]}）")
+                bad.add(base)
+            else:
+                try:
+                    parsedate_to_datetime(pub)
+                    stats["pubdates"] += 1
+                except Exception:
+                    print(f"FAIL {stem}: pubDate 無法解析：{pub!r}")
+                    bad.add(base)
+        if n_items == 0:
+            print(f"FAIL {stem}: 冇任何 item")
+            bad.add(base)
+    return bad, stats
+
+
+def revert_bad(feeds_dir, bad_bases):
+    root = os.path.dirname(os.path.abspath(feeds_dir)) if os.path.basename(os.path.abspath(feeds_dir)) == "feeds" else os.getcwd()
+    for base in sorted(bad_bases):
+        rels = [os.path.join("feeds", base + ext) for ext in (".xml", ".md", "_hd.xml", "_hd.md")]
+        proc = subprocess.run(
+            ["git", "-C", root, "checkout", "origin/main", "--"] + rels,
+            capture_output=True, text=True,
+        )
+        if proc.returncode != 0:
+            # origin/main 冇呢個源（新源第一次出壞檔）：刪走本地壞檔
+            for rel in rels:
+                try:
+                    os.remove(os.path.join(root, rel))
+                except OSError:
+                    pass
+            print(f"↩️ {base}: origin/main 無此源，已刪本地壞檔")
+        else:
+            print(f"↩️ {base}: 已 revert 返 origin/main 版")
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    feeds_dir = FEEDS_DIR
+    revert = "--revert-bad" in argv
+    for i, arg in enumerate(argv):
+        if arg == "--feeds-dir" and i + 1 < len(argv):
+            feeds_dir = argv[i + 1]
+    bad, stats = validate(feeds_dir)
+    print(f"xml files: {stats['xml']} | items: {stats['items']} | pubDates: {stats['pubdates']}")
+    if bad and revert:
+        revert_bad(feeds_dir, bad)
+        bad, stats = validate(feeds_dir)
+        print(f"revert 後複驗：xml files: {stats['xml']} | items: {stats['items']} | pubDates: {stats['pubdates']}")
+    if bad:
+        print(f"FAIL slugs: {sorted(bad)}")
+        return 1
+    print("validate_feeds: ALL OK")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

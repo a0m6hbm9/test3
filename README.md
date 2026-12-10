@@ -169,16 +169,18 @@ pip install -r code/requirements.txt
 python code/<slug>.py          # 逐個執行 · run one by one
 ```
 
-每個腳本完全非同步執行（httpx HTTP/2＋多路複用＋asyncio，文章與圖片皆以 `asyncio.gather` 平行處理；每條 worker thread 使用獨立 event loop），全部請求經 hishel 強制 revalidation 快取（見下節）。執行期間會逐篇印出 `⏳ 剩 N 篇待抓` 的 pending 進度。worker 數量自動偵測：free-threaded 建置最多 8 條（可用 `RSS_WORKERS` 覆寫），一般 GIL 建置則對齊可用 CPU 核心數；lxml 在 free-threaded 下會重新啟用 GIL，腳本已抑制該 RuntimeWarning，不要強制 `PYTHON_GIL=0`。本機 RAM 有限時，請一次只執行一個腳本（先以 `MAX_ITEMS=3 python code/<slug>.py` 驗證）。
+每個腳本完全非同步執行（httpx HTTP/2＋多路複用＋asyncio，文章與圖片皆以 `asyncio.gather` 平行處理；每條 worker thread 使用獨立 event loop），GET／HEAD 請求經 hishel 強制 revalidation 快取（見下節）。執行期間會逐篇印出 `⏳ 剩 N 篇待抓` 的 pending 進度。worker 數量自動偵測：free-threaded 建置最多 8 條（可用 `RSS_WORKERS` 覆寫），一般 GIL 建置則對齊可用 CPU 核心數；lxml 在 free-threaded 下會重新啟用 GIL，腳本已抑制該 RuntimeWarning，不要強制 `PYTHON_GIL=0`。本機 RAM 有限時，請一次只執行一個腳本（先以 `MAX_ITEMS=3 python code/<slug>.py` 驗證）。
 
-Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio; articles and images are processed in parallel via `asyncio.gather`, one event loop per worker thread), and every request goes through the hishel always-revalidate cache (see below). Progress is printed per article (`⏳ N articles remaining`). Worker count is auto-detected: at most 8 threads on free-threaded builds (override with `RSS_WORKERS`), or matched to available CPU cores on regular GIL builds. lxml re-enables the GIL on free-threaded builds; the scripts already suppress that RuntimeWarning — do not force `PYTHON_GIL=0`. On RAM-limited machines, run one script at a time (verify first with `MAX_ITEMS=3 python code/<slug>.py`).
+Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio; articles and images are processed in parallel via `asyncio.gather`, one event loop per worker thread), and GET/HEAD requests go through the hishel always-revalidate cache (see below). Progress is printed per article (`⏳ N articles remaining`). Worker count is auto-detected: at most 8 threads on free-threaded builds (override with `RSS_WORKERS`), or matched to available CPU cores on regular GIL builds. lxml re-enables the GIL on free-threaded builds; the scripts already suppress that RuntimeWarning — do not force `PYTHON_GIL=0`. On RAM-limited machines, run one script at a time (verify first with `MAX_ITEMS=3 python code/<slug>.py`).
 
 ## HTTP 快取 · HTTP cache
 
-- 全部請求經 [hishel](https://github.com/karpetrosyan/hishel) 快取並強制每次 revalidate（`max-age=0, must-revalidate`），304 時直接使用快取內容；快取 DB 在 `code/output/<slug>.httpcache*.sqlite3`（已 gitignore，不入 repo），每條 worker thread 一個。
-- 來源故障時使用過期快取兜底（stale-on-error）；log 會印出 revalidated／from_cache／stale 次數。
-- All requests go through the [hishel](https://github.com/karpetrosyan/hishel) cache with forced revalidation on every reuse (`max-age=0, must-revalidate`); a 304 reuses the cached body. Cache DBs live in `code/output/<slug>.httpcache*.sqlite3` (gitignored, not committed), one per worker thread.
-- On origin failure, stale cache is served as a fallback (stale-on-error); logs print revalidated/from_cache/stale counts.
+- 文章與圖片嘅 GET／HEAD 請求全部經 [hishel](https://github.com/karpetrosyan/hishel) 快取並強制每次 revalidate（`max-age=0, must-revalidate`），304 時直接使用快取內容；快取 DB 在 `code/output/<slug>.httpcache*.sqlite3`（已 gitignore，不入 repo），每條 worker thread 一個。唯一例外係 POST（Cofacts GraphQL）：RFC 9111 唔存 POST 回應，hishel 實測唔會快取佢，靠 fetch retry 處理——係刻意設計，唔係漏咗。
+- 來源故障時使用過期快取兜底（stale-on-error）；log 會印出 revalidated／from_cache／stale 次數。hishel 初始化失敗會出警告並降級直連，唔會靜默無快取。
+- 快取 DB 超過 `HTTP_CACHE_MAX_BYTES`（預設 128 MB）會自動輪換重建；CI 經 `actions/cache` 跨輪保存 httpcache，唔使每輪冷啟動（key 綁 `_gen.py`／`requirements.txt` hash，code 變咗就換新快取）。
+- Articles and images are fetched with GET/HEAD through the [hishel](https://github.com/karpetrosyan/hishel) cache with forced revalidation on every reuse (`max-age=0, must-revalidate`); a 304 reuses the cached body. Cache DBs live in `code/output/<slug>.httpcache*.sqlite3` (gitignored, not committed), one per worker thread. The only exception is POST (Cofacts GraphQL): RFC 9111 does not store POST responses and hishel measurably never caches them, so they rely on fetch retries — by design, not an oversight.
+- On origin failure, stale cache is served as a fallback (stale-on-error); logs print revalidated/from_cache/stale counts. A hishel init failure logs a warning and degrades to direct fetch instead of silently running uncached.
+- Cache DBs exceeding `HTTP_CACHE_MAX_BYTES` (default 128 MB) rotate and rebuild automatically; CI persists the httpcache across runs via `actions/cache` (keyed on the `_gen.py`/`requirements.txt` hashes), so rounds never start cold.
 
 ## 圖片處理 · Image handling (strip transforms, no cropping, proportional scaling)
 
@@ -197,8 +199,10 @@ Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio
 - `code/_gen.py` is the generator: the shared `TEMPLATE` engine plus `CONFIGS` for all 61 sources. Change shared logic there and regenerate everything with `python3 code/_gen.py`; never hand-edit generated scripts.
 - 共用模組：`code/feed_clean.py`（內容清理、去重、標題清理、畸形 URL 修復）、`code/rss_imageopt.py`（圖片 transform 剝除、wsrv 三級後備鏈、品質階梯）、`code/_concurrency.py`（thread 數量自動偵測）。
 - Shared modules: `code/feed_clean.py` (cleanup, dedup, title cleaning, malformed-URL repair), `code/rss_imageopt.py` (transform stripping, wsrv three-level fallback, quality ladder), `code/_concurrency.py` (auto-detected thread counts).
-- 工具：`code/clean_feeds.py`（遷移清理已產生的 feeds）、`code/build_index.py`（產生 `feeds/README.md` 索引）、`code/scan_blocked_urls.py`（braveblock 廣告 URL 掃描）。
-- Tools: `code/clean_feeds.py` (one-off migration cleanup of generated feeds), `code/build_index.py` (generates the `feeds/README.md` index), `code/scan_blocked_urls.py` (braveblock ad-URL scanner).
+- 工具：`code/clean_feeds.py`（遷移清理已產生的 feeds）、`code/build_index.py`（產生 `feeds/README.md` 索引）、`code/scan_blocked_urls.py`（braveblock 廣告 URL 掃描）、`code/validate_feeds.py`（CI commit 前閘門：全部 XML 驗證＋壞檔 revert）。所有寫檔經 `feed_clean.atomic_write_text`（tmp＋fsync＋原子 replace，俾 timeout 殺死都唔會寫壞原檔）。
+- Tools: `code/clean_feeds.py` (one-off migration cleanup of generated feeds), `code/build_index.py` (generates the `feeds/README.md` index), `code/scan_blocked_urls.py` (braveblock ad-URL scanner), `code/validate_feeds.py` (pre-commit gate in CI: validates every XML and reverts bad files). All writes go through `feed_clean.atomic_write_text` (tmp file + fsync + atomic replace, so a timeout kill can never corrupt the existing file).
+- 回歸測試：`python3 -m unittest discover -s tests -v`（`tests/test_production.py`，覆蓋 atomic write、日期解析、cache 輪換、feed 驗證）。
+- Regression tests: `python3 -m unittest discover -s tests -v` (`tests/test_production.py`, covering atomic writes, date parsing, cache rotation, and feed validation).
 - 每個來源的狀態 DB（`code/output/<slug>.state.sqlite3`）有入 repo，記錄已處理文章，下一輪優先產出新文；抓取失敗／空殼文章不標記，會自動重試。
 - Each source's state DB (`code/output/<slug>.state.sqlite3`) is committed to the repo, recording processed articles so unseen items come first next round; failed/empty fetches stay unmarked and retry automatically.
 - 每個產生的腳本是自足的快照（方便 Actions 逐個平行執行、單一失敗不影響其他），但共用邏輯全部經上述模組重用，不要在單一腳本內複製一份。
@@ -212,10 +216,10 @@ Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio
 
 - 每個腳本 `timeout 600`；全部腳本跑完＋`build_index.py` 執行完之後才**一次過 commit＋push**（label：`refresh: single upload (all feeds, one per run)`）；push 失敗會自動 `fetch`＋`reset origin/main` 重新 commit 再試（最多 3 次）
 - sitemap mode 腳本如果 sitemap 抓不到文章（例如出口 IP 被目標站 Cloudflare 阻擋），會自動 fallback 使用 RSS 取得文章清單（事實查核實驗室已實測有效）
-- 每輪跑完 61 個腳本（**8 個一批平行執行**以提速；每腳本單次執行 `timeout 600`，只跑一輪；任一腳本失敗只出 warning，不中斷整輪）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（每源文章狀態 DB 上 repo；hishel HTTP 快取 DB 已 gitignore，不入 repo）
+- 每輪跑完 61 個腳本（**8 個一批平行執行**以提速；每腳本單次執行 `timeout 600`，只跑一輪；任一腳本失敗只出 warning，不中斷整輪）→ `code/validate_feeds.py --revert-bad`（驗證全部 XML 合法、每篇有 `pubDate`、省流／高清配對齊全；壞檔 revert 返主線版，唔入 commit）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（每源文章狀態 DB 上 repo；hishel HTTP 快取 DB 已 gitignore，經 `actions/cache` 跨輪保存，不入 repo）
 - 執行腳本前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 連上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，不會 fallback 到 WireGuard/Auto，驗證 step（`warp=on`＋MASQUE）失敗會令整個 job 失敗，不會直連照跑
 - Python 優先使用 free-threaded `3.14t`
-- English summary: a single worker runs every 5 minutes (plus manual/push triggers on code changes), batches of 8 scripts in parallel with a 600s per-script timeout inside 90/120-minute outer timeouts, then one commit+push per round (retried 3 times on push failure). Traffic goes through Cloudflare WARP in forced MASQUE mode; if WARP verification fails the job fails rather than running direct. Python prefers free-threaded `3.14t`.
+- English summary: a single worker runs every 5 minutes (plus manual/push triggers on code changes), batches of 8 scripts in parallel with a 600s per-script timeout inside 90/120-minute outer timeouts, validates every feed (well-formed XML, a pubDate per item, complete data-saver/HD pairs; bad files revert to the main-branch version and never enter the commit), then one commit+push per round (retried 3 times on push failure). Traffic goes through Cloudflare WARP in forced MASQUE mode; if WARP verification fails the job fails rather than running direct. Python prefers free-threaded `3.14t`.
 
 ## 查看 feeds 變化 · Tracking feed changes (new/updated articles)
 
