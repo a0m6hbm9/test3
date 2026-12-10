@@ -205,3 +205,17 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   呢個係現有抽取結果，唔好為咗「顯示廣告」去行 JS 渲染成個廣告網絡。
 - 現況數字（2026-12-10，8abbe13 樹）：592 篇文章文末有廣告區塊，XML 同 MD 都係 592 個分隔線；
   分佈喺 cna／twreporter／8world／thecollectivehk／sbschinese／dwchinese／kbschinese 7 個源。
+
+## CDN 化 + alt 政策（2026-12-10 追加）
+
+- 圖片 CDN 化（wsrv）喺 CI 對約 38 個源係 0%：weserv 某些 PoP 拉唔到 CNA／DW／BBC 等
+  來源 CDN（CI log：wsrv 全線 403，沙盒直連 wsrv 就 200，似 PoP 出口俾來源封）。
+  已加第四級後備：Photon（i3.wp.com）直連，`w`＋`quality` 行同一階梯
+  （`rss_imageopt.photon_direct_base`／`optimize_image_quality` 尾段），
+  HD fallback 嘅 CDN 標記同步認 i3.wp.com。下輪 CI 睇 log 嘅
+  「圖片優化完成：共 N 張，M 張經 wsrv」同 label `i3.wp.com-direct` 驗證覆蓋率。
+- 冇 alt 嘅圖**唔好加字**：MD 生成唔再 fallback「圖片」二字（空 alt `![](url)`）；
+  XML 側本來就只喺有 alt 先寫 alt 屬性，唔郁。`clean_feeds` 遷移會將舊 MD 嘅
+  `![圖片](...)` 轉做空 alt。注意：clean_feeds 全量遷移後要跑 parity 審計——
+  cofacts 曾經出現 MD 行級 substance 判斷剔走 4 篇但 XML 冇剔嘅不對稱，
+  已還原 cofacts MD；再全量遷移前先抽樣睇 diff。

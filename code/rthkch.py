@@ -776,7 +776,7 @@ def _merge_hd_fallback(hd_html, sd_html):
     for hd_img, sd_img in zip(hd_imgs, sd_imgs):
         hd_src = hd_img.get("src") or ""
         sd_src = sd_img.get("src") or ""
-        if hd_src != sd_src and "wsrv.nl" not in hd_src and "weserv" not in hd_src and ("wsrv.nl" in sd_src or "weserv" in sd_src):
+        if hd_src != sd_src and not any(m in hd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")) and any(m in sd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")):
             hd_img["src"] = sd_src
     return str(hd_soup)
 
@@ -1018,7 +1018,8 @@ def build_markdown(items, hd=False):
                     if img_src.startswith("http"):
                         alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
                         lines.append("")
-                        lines.append("![" + (alt_txt or "圖片") + "](" + md_url_encode(img_src) + ")")
+                        # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
+                        lines.append("![" + alt_txt + "](" + md_url_encode(img_src) + ")")
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not _is_junk_text(text):

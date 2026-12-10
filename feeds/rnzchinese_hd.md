@@ -6,7 +6,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
 ![Credit card payment EFTPOS](https://media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792)
 
@@ -226,7 +226,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
 
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--1HzN9fqV--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
@@ -358,7 +358,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png)
 
 ![Papatoetoe.](https://media.rnztools.nz/rnz/image/upload/s--H1Oa2Z02--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png)
 
@@ -456,7 +456,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg)
 
@@ -782,7 +782,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
 
@@ -874,7 +874,7 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--8zJgHPeb--/w_32/f_auto/q_auto:eco/4JM8EXH_giles_dexter_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--8zJgHPeb--/w_32/f_auto/q_auto:eco/4JM8EXH_giles_dexter_profile_tight_2026_png)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--_cFWyYR4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
@@ -946,7 +946,7 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--YnDCN5x4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_8_jfif)
 
@@ -1012,7 +1012,7 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
 
 ![RNZ](https://media.rnztools.nz/rnz/image/upload/s--3cYbXtAA--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXN7_261124_RNZ_generics_14_jpg)
 
@@ -1090,9 +1090,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
 
@@ -1178,7 +1178,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
+![](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -1194,9 +1194,9 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2979950%2Fexplainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 Explainer - The Department of Conservation will start to charge car park fees at an additional eight popular tourist sites across the North and South Islands from mid-December.
 
@@ -1290,7 +1290,7 @@ Rental companies in New Zealand are required to keep records of their cars and i
 
 If you believe a notice has been issued incorrectly, it's better to follow the relevant dispute process rather than simply ignore it.
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
+![](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
@@ -1308,7 +1308,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--tEsSMk2W--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
@@ -1442,7 +1442,7 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--tEsSMk2W--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
@@ -1450,7 +1450,7 @@ Audio player for " Representation of Chinese NZers in Parliament drops to just t
 
 Visit page to play audio: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--urpYXrOj--/c_fill,f_auto,g_auto,h_100,q_auto,w_100/v1792701992/4JGBFMO_checkpoint_internal_cover_jun_2026_jpg?_a=BACCd2AD)
+![](https://media.rnztools.nz/rnz/image/upload/s--urpYXrOj--/c_fill,f_auto,g_auto,h_100,q_auto,w_100/v1792701992/4JGBFMO_checkpoint_internal_cover_jun_2026_jpg?_a=BACCd2AD)
 
 Political candidates and community leaders have raised concerns that reduced Chinese representation in Parliament may leave Chinese New Zealanders with fewer advocates and make it harder for their voices to be heard over the next three years.
 
@@ -1602,7 +1602,7 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 "Most importantly I will advocate for the benefits that come from the diverse cultures and perspectives that make up modern New Zealand. I believe it is one of our country's greatest strengths."
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
@@ -1618,7 +1618,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png)
 
 ![Christmas cards from kids.](https://media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg)
 
@@ -1748,7 +1748,7 @@ Under the policy, passport holders of 49 countries travelling to China for busin
 
 People who do not meet the visa-free entry conditions will need to apply for a visa before entry, according to China's Ministry of Foreign Affairs.
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![](https://media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2941378%2Fchina-extends-30-day-visa-free-policy-for-two-years
 
@@ -1764,7 +1764,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
 
 ![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--zNgz3Wpa--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg)
 
@@ -1862,7 +1862,7 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png)
 
 ![NZ First leader Winston Peters toured Auckland shopping district of Commercial Bay during his 2026 election campaign.](https://media.rnztools.nz/rnz/image/upload/s--jiM27Y1O--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JGGQ5U_Image_16_jfif)
 
@@ -2136,7 +2136,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
 
 ![Wellington Beehive](https://media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg)
 
@@ -2294,7 +2294,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png)
 
@@ -2388,9 +2388,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
+![](https://media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531)
 
 解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
 
@@ -2476,7 +2476,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
+![](https://media.rnztools.nz/rnz/image/upload/s--bqFt0Ewk--/w_614/f_auto/q_auto:eco/4MAX985_copyright_image_262909)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2492,7 +2492,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://media.rnztools.nz/rnz/image/upload/s--tEsSMk2W--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg)
 
@@ -2626,7 +2626,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png)
 
 ![Christmas cards from kids.](https://media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg)
 
@@ -2706,7 +2706,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
 
 ![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://media.rnztools.nz/rnz/image/upload/s--zNgz3Wpa--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEDC2D_Luxon_Wong_Peters_Seymour_jpg)
 
@@ -2806,7 +2806,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png)
 
 ![Wellington Beehive](https://media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg)
 
@@ -2868,7 +2868,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
 
 ![Election 2026: Composite of NZ First leaders](https://media.rnztools.nz/rnz/image/upload/s--IOeF-4qt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHSYZB_election_2026_nz_first_leaders_jpg)
 
@@ -3008,7 +3008,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
 ![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://media.rnztools.nz/rnz/image/upload/s--ttIUerO8--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEM1U6_Ben_Yang_and_his_logos_jpg)
 
@@ -3102,7 +3102,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif)
 
@@ -3170,7 +3170,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
 
 ![Browns Bay Senior Citizens Association English class senior Chinese](https://media.rnztools.nz/rnz/image/upload/s--p84Eyqse--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF04G7_20261117_0S8A9097_jpg)
 
@@ -3342,7 +3342,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png)
 
 ![A selection of tiki ready for their journey to China.](https://media.rnztools.nz/rnz/image/upload/s--QsNliTPr--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JFYEM1_POU_2601028_0004_jpg)
 
@@ -3400,7 +3400,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--udIlBEn9--/w_32/f_auto/q_auto:eco/4JMUGM4_lillian_hanly_profile_photo_june_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--udIlBEn9--/w_32/f_auto/q_auto:eco/4JMUGM4_lillian_hanly_profile_photo_june_2026_png)
 
 ![Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.](https://media.rnztools.nz/rnz/image/upload/s--1pZqOjVo--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEUYWH_FOCUS_ON_POLITICS_november_png)
 
@@ -3558,7 +3558,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg)
 
 ![An empty primary school classroom.](https://media.rnztools.nz/rnz/image/upload/s--92A6iRp0--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NGCMQB_image_crop_75112)
 
@@ -3670,7 +3670,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png)
 
 ![Employment Relations Authority](https://media.rnztools.nz/rnz/image/upload/s--2b0LmYUn--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4OSLD4L_image_crop_13846)
 
@@ -3842,9 +3842,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png)
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--SzASk6B9--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEZAQH_IMG_0984_JPG_16x10_jpg)
+![](https://media.rnztools.nz/rnz/image/upload/s--SzASk6B9--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEZAQH_IMG_0984_JPG_16x10_jpg)
 
 46名专家学者日前公开呼吁政界人士对混合成员比例选举制度（MMP）进行紧急改革，避免未来出现不符合民主原则的大选。
 
@@ -3996,7 +3996,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--PxIzviKT--/w_32/f_auto/q_auto:eco/4JLOMOY_susan_edmunds_profile_tight_2026_png)
 
 ![Nvidia CEO Jensen Huang attends the Q&A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant's CEO Jensen Huang.](https://media.rnztools.nz/rnz/image/upload/s--ina6EsNX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg)
 
@@ -4046,7 +4046,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 
-![圖片](https://media.rnztools.nz/rnz/image/upload/s--TvM0daYW--/w_32/f_auto/q_auto:eco/4JL2MDH_gyles_beckford_profile_tight_2026_png)
+![](https://media.rnztools.nz/rnz/image/upload/s--TvM0daYW--/w_32/f_auto/q_auto:eco/4JL2MDH_gyles_beckford_profile_tight_2026_png)
 
 ![Composite of hand pumping fuel, money and cars.](https://media.rnztools.nz/rnz/image/upload/s--vh8b_oGt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JR7QUQ_fuel_pump_price_jpg)
 

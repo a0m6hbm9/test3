@@ -40,6 +40,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[三個月內兩度轉軚 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -79,6 +80,7 @@ Updated 23 hrs ago, 1:31 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -130,6 +132,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -175,6 +178,7 @@ Published 8 December 2026 5:26 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -253,6 +257,7 @@ Updated 7 December 2026 1:45 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -349,6 +354,7 @@ Canstar 研究發現，家庭只要針對五項最大宗開支，嘗試轉換服
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -460,6 +466,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -500,6 +507,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -533,6 +541,7 @@ Published 2 December 2026 7:28 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -578,6 +587,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -619,6 +629,7 @@ Updated 18 August 2026 2:38 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -672,6 +683,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -712,6 +724,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
+
 > 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
@@ -724,7 +737,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-![圖片](https://videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg)
+![](https://videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg)
 
 SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
@@ -741,5 +754,6 @@ Skip to article content
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
+
 
 > 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

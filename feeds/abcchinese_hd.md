@@ -2172,7 +2172,7 @@ Information Technology Industry
 
 澳大利亚运动员乔安娜·维特日克就自己在北京参加HYROX比赛期间失禁后仍继续参赛一事致歉。她说：“我知道我的行为不仅影响了我自己，我也向所有受到影响的人表示由衷的歉意。”她决定追溯性地退出比赛，并放弃已获得的积分。
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/e1b06e049b8dbd38d167b39531b38d9a?impolicy=wcms_crop_resize&cropH=3943&cropW=3943&xPos=548&yPos=0&width=160&height=160)
+![](https://live-production.wcms.abc-cdn.net.au/e1b06e049b8dbd38d167b39531b38d9a?impolicy=wcms_crop_resize&cropH=3943&cropW=3943&xPos=548&yPos=0&width=160&height=160)
 
 ![维特日克在比赛期间突发失禁状况。](https://live-production.wcms.abc-cdn.net.au/35ab144595bd1dd97a79ff8acc201128?impolicy=wcms_crop_resize&cropH=743&cropW=1320&xPos=0&yPos=300&width=862&height=485)
 
@@ -3012,7 +3012,7 @@ Another oil shock could see RBA hike interest rates again, says Westpac's Luci E
 
 Business, Economics and Finance
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/f658e19b57828e361c87bc9c9bb42fc2?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/f658e19b57828e361c87bc9c9bb42fc2?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 3 minutes 37 seconds .
 
@@ -3030,13 +3030,13 @@ Has Video Duration: 23 seconds .
 
 Federal government will put pressure on states to rein in spending, says leading economist
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/8ea6be84ada9abb08f3f044bc8ddeaac?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/8ea6be84ada9abb08f3f044bc8ddeaac?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 5 minutes 38 seconds .
 
 Inside the scheme that took investors' superannuation
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/fdea13da354adee5e076ada578e1f06a?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/fdea13da354adee5e076ada578e1f06a?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 4 minutes 30 seconds .
 
@@ -3624,7 +3624,7 @@ Another oil shock could see RBA hike interest rates again, says Westpac's Luci E
 
 Business, Economics and Finance
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/f658e19b57828e361c87bc9c9bb42fc2?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/f658e19b57828e361c87bc9c9bb42fc2?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 3 minutes 37 seconds .
 
@@ -3642,13 +3642,13 @@ Has Video Duration: 23 seconds .
 
 Federal government will put pressure on states to rein in spending, says leading economist
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/8ea6be84ada9abb08f3f044bc8ddeaac?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/8ea6be84ada9abb08f3f044bc8ddeaac?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 5 minutes 38 seconds .
 
 Inside the scheme that took investors' superannuation
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/fdea13da354adee5e076ada578e1f06a?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/fdea13da354adee5e076ada578e1f06a?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485)
 
 Has Video Duration: 4 minutes 30 seconds .
 
@@ -5924,7 +5924,7 @@ ABC没有发现有联邦警察制服出售，但发现中国多家在线零售�
 
 新西兰外长彼得斯在议会辩论中对出生于中国的华裔绿党议员南西说出“回你自己的国家去”等言论，引发广泛争议。中国驻新西兰大使王小龙公开回应，中国驻新西兰使馆也向新西兰外交贸易部提出严正交涉。
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/f273bdf5a6c0900eafdfc14f740cdde3?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=4&width=862&height=485)
+![](https://live-production.wcms.abc-cdn.net.au/f273bdf5a6c0900eafdfc14f740cdde3?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=4&width=862&height=485)
 
 彼得斯让出生于中国的议员南西“回你自己国家”的言论引发争议。 ( Reuters: Brendan Smialowski/X:Lawrence Xu-Nan )
 
@@ -8208,7 +8208,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 与伊朗最高安全机构有关联的“努尔新闻”（Nournews）援引伊朗军方消息人士的话称，伊朗计划近期对美国在该地区的军事基地发动“大规模攻击”予以报复。
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/8cea312e16af572e478bcfd3bdf54139?impolicy=wcms_crop_resize&cropH=1440&cropW=2160&xPos=0&yPos=0&width=862&height=575)
+![](https://live-production.wcms.abc-cdn.net.au/8cea312e16af572e478bcfd3bdf54139?impolicy=wcms_crop_resize&cropH=1440&cropW=2160&xPos=0&yPos=0&width=862&height=575)
 
 据西藏之声报道，西藏独立运动人士洛嘎让赞7月2日在纽约联合国总部前自焚身亡。 ( Lobga Rangzen via Facebook/via Reuters )
 
@@ -8762,9 +8762,9 @@ ABC还以最近的一项调查为例，说明了人工智能如何助力公益�
 
 从7月1日起，澳大利亚数十个签证类别的申请费在毫无预警的情况下突然上涨，部分涨幅超过200%。留学生和移民家庭纷纷表示震惊，感觉遭到了“剥削”。
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/3e35aedb1b8eec12ed1fb9e4dbb7b717?impolicy=wcms_crop_resize&cropH=2939&cropW=2939&xPos=0&yPos=0&width=160&height=160)
+![](https://live-production.wcms.abc-cdn.net.au/3e35aedb1b8eec12ed1fb9e4dbb7b717?impolicy=wcms_crop_resize&cropH=2939&cropW=2939&xPos=0&yPos=0&width=160&height=160)
 
-![圖片](https://live-production.wcms.abc-cdn.net.au/bc41e79a7bd78b112bb4524275df0ebb?impolicy=wcms_crop_resize&cropH=424&cropW=424&xPos=889&yPos=48&width=160&height=160)
+![](https://live-production.wcms.abc-cdn.net.au/bc41e79a7bd78b112bb4524275df0ebb?impolicy=wcms_crop_resize&cropH=424&cropW=424&xPos=889&yPos=48&width=160&height=160)
 
 ![艾丽斯·维尔班特一直在尝试申请配偶签证，该签证的申请费涨到了11,710澳元。](https://live-production.wcms.abc-cdn.net.au/696a1e358a91a349174bb63fcb0a23a3?impolicy=wcms_crop_resize&cropH=1505&cropW=2258&xPos=320&yPos=211&width=862&height=575)
 

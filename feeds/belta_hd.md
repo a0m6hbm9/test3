@@ -52,7 +52,7 @@ Wednesday, 9 December 2026
 
 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从政府新闻处获悉，白俄罗斯副总理亚历山大·捷列霍夫主持召开部长会议紧急情况委员会会议。
 
@@ -64,13 +64,13 @@ Wednesday, 9 December 2026
 
 会议成果是通过了旨在提高公民安全水平和完善紧急情况预防与应对体系的决定。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
@@ -148,7 +148,7 @@ Wednesday, 9 December 2026
 
 伊帕托夫：代际传承是维系认同、保障国家稳定的机制
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_big.jpg&q=75)
 
 白通社莫斯科12月9日电 白通社记者报道，白通社从议会大会新闻处获悉，白俄罗斯和俄罗斯联盟议会大会保存和保护历史记忆委员会会议将于12月14日以视频会议形式在明斯克和莫斯科举行。
 
@@ -158,11 +158,11 @@ Wednesday, 9 December 2026
 
 会议邀请联盟国家常设委员会、白俄罗斯和俄罗斯教育和军事部门、联邦青年事务署、斯摩棱斯克州政府、莫吉廖夫州执行委员会代表以及搜索运动代表参加。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
@@ -242,7 +242,7 @@ Wednesday, 9 December 2026
 
 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，俄罗斯历史学会主席、俄罗斯对外情报局局长谢尔盖·纳雷什金在致第四届国际科学实践会议参与者的视频讲话中表示，俄罗斯和白俄罗斯一贯反对为纳粹主义翻案、修改纽伦堡法庭判决的企图。会议恰逢联合国《防止及惩治灭绝种族罪公约》通过。
 
@@ -252,9 +252,9 @@ Wednesday, 9 December 2026
 
 谢尔盖·纳雷什金说：“谈到过去的罪行，也不能不关注当今事件。在俄罗斯边境地区，基辅政权武装编队的炮击导致和平居民受伤和死亡。敌方打击的单独目标是教堂和博物馆、纪念设施和军人墓葬。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
@@ -332,7 +332,7 @@ Wednesday, 9 December 2026
 
 白俄罗斯与巴拿马讨论双边和多边形式发展关系前景
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。独联体已通过600多项国际条约，规范社会生活的各个领域。独联体经济法院主席格尔曼·努尔巴耶夫在"刑事、民事、经济、行政案件司法裁决中直接适用国际法规范"国际会议前向记者作出上述表示。
 
@@ -344,17 +344,17 @@ Wednesday, 9 December 2026
 
 格尔曼·努尔巴耶夫还强调，今天独联体已通过600多项国际条约，规范从基本人权到国家间关系的社会生活各个领域。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
@@ -432,13 +432,13 @@ Wednesday, 9 December 2026
 
 外交官：白俄罗斯和阿曼应利用彼此机会进入第三国市场
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。白俄罗斯国家科学院积极致力于保存战争真相，这是集体历史记忆的基础之一。白俄罗斯国家科学院主席团主席弗拉基米尔·卡拉尼克在恰逢《联合国防止及惩治灭绝种族罪公约》通过的第四届国际科学与实践会议上作出上述表示。
 
 弗拉基米尔·卡拉尼克表示："我们这一代人最大的幸福和特权是生活在和平天空下，能够在故土上平静地创造和工作。但我们每个人的神圣义务是铭记，在自己的土地上生活的权利是以何等代价换来的。伟大卫国战争期间，我国人民失去了数百万生命，但成功捍卫了国家主权。那些年，法西斯罪犯无情地屠杀白俄罗斯苦难土地上手无寸铁的妇女、老人、儿童和平民，他们注定要遭受被绞死、被枪杀、被活活烧死的可怕命运，或在盖世太保的酷刑中痛苦挣扎，或在纳粹地狱中死于不堪忍受的苦役。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result-1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result-1.jpg&q=75)
 
 正如白俄罗斯国家科学院主席团主席所指出的，今天白俄罗斯人民种族灭绝仍在每个白俄罗斯人心中激起痛苦。他说："我们至今仍感受到其人口后果。我们没有道德权利忘记占领者的罪行，必须继续为历史正义的胜利而斗争，让所有参与企图消灭我们民族的人受到惩罚，无论时效如何。"
 
@@ -446,13 +446,13 @@ Wednesday, 9 December 2026
 
 议长指出，在白俄罗斯国家科学院基础上成立了跨部门工作组，负责研究调查白俄罗斯人民种族灭绝刑事案件过程中获得的资料，并制定对其历史价值的共同立场："科学院学者全力协助检察机关、博物馆和档案机构，尽一切努力查明针对我们人民罪行的所有事实，向纳粹暴行的所有受害者致敬，说出所有对希特勒分子暴行负有罪责和参与其中的人的名字。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_result-1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_result-1.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1991_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1991_result.jpg&q=75)
 
 弗拉基米尔·卡拉尼克强调，在今天的会议上，重要的是制定综合性方法来理解种族灭绝的本质，即纳粹德国消灭人口的有针对性政策。白俄罗斯国家科学院主席团主席总结说："客观理解过去和阐释本国历史，是保存民族记忆、向后代传递经历过的经验、价值体系和行为模式、民族文化传承要素的最重要因素，从而也是保障主权白俄罗斯共和国可持续发展和国家安全的重要因素。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
@@ -530,13 +530,13 @@ Wednesday, 9 December 2026
 
 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。当前存在为纳粹主义辩护、美化其帮凶、出现新的极端民族主义运动的企图，这些运动的目的之一包括重新审视历史事件。历史越来越频繁地被人试图服从于一时之利，但已经确立的真相不能取决于政治局势。这是白俄罗斯总统办公厅主任德米特里·克鲁托伊致第四届国际科学与实践会议与会者的致辞中所述。该会议恰逢《联合国防止及惩治灭绝种族罪公约》通过。总统办公厅副主任奥莉加·丘普里斯宣读了致辞。
 
 此次国际会议致力于当代人类最重要的任务之一，即防止种族灭绝、保存历史真相和对受害者的记忆。总统办公厅主任的致辞中说："1948年12月9日，《联合国防止及惩治灭绝种族罪公约》缔结。次日，《世界人权宣言》通过。这两个日期在历史上的相邻蕴含深意。经历了第二次世界大战恐怖的世界宣布了两项相互关联的原则：人的生命的绝对价值，以及不容许以民族、族群、种族或宗教归属为由消灭人。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
 
 致辞中说："对白俄罗斯而言，这些原则具有神圣意义。哈廷、奥拉、利托韦茨等数千座被焚毁的村庄、特罗斯捷涅茨死亡营、数百万被摧残的命运，这些都是纳粹主义反人类罪行的悲惨见证。每一个战争统计数字背后都隐藏着一个具体人的生命，每一份档案文件背后都是一个被试图从地球上抹去的命运。正因如此，在白俄罗斯保存历史记忆和真相不仅仅是对过去的致敬，而是社会对当代和后代的责任问题。"
 
@@ -544,11 +544,11 @@ Wednesday, 9 December 2026
 
 德米特里·克鲁托伊的致辞中说："今天，争取历史真相的斗争具有新的意义。我们正目睹为纳粹主义辩护、美化其帮凶、出现新的极端民族主义运动的企图，这些运动的目的之一包括重新审视已经发生的事件。历史越来越频繁地被人试图服从于一时之利，但已经确立的真相不能取决于政治局势，危害人类和平与安全的罪行不能有辩护理由。不能忘记：种族灭绝在仇恨和消灭人不再引起社会谴责的地方成为可能。因此，防止种族灭绝罪行不仅需要有效的国际法机制，还需要持续开展社会意识工作，首先是青年工作。科学界在这方面发挥着特殊作用。正是客观研究、历史文件和已确认的事实应当成为反对篡改第二次世界大战结果、遗忘受害者和英雄记忆的可靠手段。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
 
 在总检察院主持下举行的此次会议清楚地表明，记忆没有时效，历史真相没有国界，人类无权重蹈过去的错误。白俄罗斯总统办公厅主任表示确信，与会者内容丰富的科学实践对话将有助于加强国家间合作与相互理解、和平与善良，将促进对《联合国公约》所确立的"种族灭绝"一词形成明确一致的理解。
 
@@ -626,25 +626,25 @@ Wednesday, 9 December 2026
 
 2027年白俄罗斯GDP增长和通胀将如何？欧亚开发银行发布新预测
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796807391_49905_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796807391_49905_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。一些欧洲首都的侵略性复仇野心再次抬头，部分欧盟政客中盛行的基于殖民主义和专制原则的例外论再次将世界推向危险边缘。此类趋势的复活是欧洲新一轮大灾难开始的先兆，对地区安全与稳定构成严重挑战。白俄罗斯国防部长维克托·赫列宁在纪念联合国《防止及惩治灭绝种族罪公约》通过的第四届国际科学实践会议上作出上述表示。
 
 白俄罗斯国防部长表示："这份文件是人类对第二次世界大战恐怖、首先是对纳粹罪行的直接回应。纽伦堡审判是给人类最大悲剧画上句号的中心事件，它恰好于80年前结束。根据战后世界秩序缔造者的设想，审判不仅应惩罚战犯，还应根除种族优越论意识形态本身，永远埋葬纳粹主义和法西斯主义。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result.jpg&q=75)
 
 维克托·赫列宁还指出："各国人民的法庭判决在法律上确认，危害和平罪、战争罪和反人类罪没有诉讼时效，不能以任何政治目的为其辩护。然而几十年后，我们不安地看到，欧洲并未汲取悲惨的历史教训。民族优越和世界霸权思想、漠视国家主权和压制整个民族权利的观念，遗憾的是并未销声匿迹。我们看到，一些欧洲首都的侵略性复仇野心再次抬头，部分欧盟政客中盛行的基于殖民主义和专制原则的例外论再次将世界推向危险边缘。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_result-1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_result-1.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1603_result-1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1603_result-1.jpg&q=75)
 
 据白俄罗斯国防部长说，欧盟统治集团试图以实力地位解决问题、与以白俄罗斯和俄罗斯为假想敌的对抗路线、加强军事化和盲目制裁政策，正像回旋镖一样反噬其自身内部稳定。他表示："日益加剧的经济和社会问题、物价和费率肆无忌惮地上涨、生活水平和安全水平下降，在欧洲国家引发数万人抗议。然而欧洲国家精英选择性解释人权，严厉压制任何对现行政策的不满，迫害政治反对者、限制言论自由，从而越来越明显地蜕变为独裁。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_result.jpg&q=75)
 
 维克托·赫列宁表示："此类趋势的复活无异于欧洲新一轮大灾难开始的先兆，对地区安全与稳定构成严重挑战。正因如此，今天以下问题比以往任何时候都更加现实：人类能否汲取纽伦堡的教训，当代西方政客是否看到，他们无视平等和不可分割安全原则以及各国人民平等对话，正将世界推向全球冲突，给人类带来致命后果？"
 
@@ -654,7 +654,7 @@ Wednesday, 9 December 2026
 
 白俄罗斯国防部长表示相信，第四届国际科学实践会议上的讨论和提出的建议将成为加强国际对话的重要贡献，并将对那些准备在追逐虚幻霸权中牺牲各国人民命运的轻率西方政客起到警示作用。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情
 
@@ -730,7 +730,7 @@ Wednesday, 9 December 2026
 
 大使：发展白俄罗斯-阿曼合作的制度基础已经建立
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796804755_49904_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796804755_49904_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，白俄罗斯最高法院院长安德烈·什韦德在致第四届国际科学实践会议参与者的欢迎词中表示，最高法院对种族灭绝期间在白俄罗斯土地上所犯罪行的法律评估，将为保存历史真相、铭记白俄罗斯人民的坚韧和英勇、为当代和后代形成价值导向、有效应对现代挑战作出特殊贡献。会议恰逢联合国《防止及惩治灭绝种族罪公约》通过。
 
@@ -738,19 +738,19 @@ Wednesday, 9 December 2026
 
 据白俄罗斯最高法院院长认为，当前地缘政治形势、西方世界利用信息战加剧紧张，要求抵制强加给白俄罗斯人民历史过去的扭曲观念，表明形成对法西斯主义和其他民族主义意识形态不容忍态度、抵制对青年意识负面影响的重要性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET1508_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET1508_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1603_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1603_result.jpg&q=75)
 
 欢迎词说：“2021年4月白俄罗斯共和国总检察院就伟大卫国战争期间和战后时期白俄罗斯人民种族灭绝事实提起刑事案件，有助于实现这些目标。我们清楚明白，试图为纳粹主义翻案、歪曲军事事件结果，对我国和平与安全构成严重威胁。保护历史记忆被列为白俄罗斯共和国战略国家利益并非偶然。因此，查明白俄罗斯人民种族灭绝的真实规模和后果，揭露和惩罚那些战争年代残忍消灭我国民众的刽子手，无论他们现在身在何处、是否活到今天，具有重要国家和公共意义。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_result.jpg&q=75)
 
 据安德烈·什韦德认为，得益于立法修改，白俄罗斯得以对种族灭绝相关刑事案件进行调查和司法审理。他强调：“对已故被告的诉讼不是死后惩罚，因为惩罚作为国家强制措施只适用于活人，这是确立法律上重要事实的司法行为。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_result.jpg&q=75)
 
 白俄罗斯共和国最高法院在审理白俄罗斯人民种族灭绝刑事案件时，系统开展研究伟大卫国战争悲剧事件的法律工作。安德烈·什韦德的欢迎词说：“不是秘密的是，战后一些纳粹帮凶被找到并受到应有惩罚，但许多人得以随德军逃走并藏身所谓自由世界国家。我们至今感受到他们罪行的后果。在此背景下，不仅最高法院公开审理种族灭绝刑事案件，而且持续向公众包括在国际层面通报此类审理结果，都具有特殊意义。例如，今年3月对纳粹罪犯汉斯·齐格林伟大卫国战争期间在白俄罗斯苏维埃社会主义共和国领土上的行为作出刑事法律评估。最高法院已将针对活到1997年的德国公民被告的生效判决副本发送该国主管部门。”
 
@@ -758,9 +758,9 @@ Wednesday, 9 December 2026
 
 安德烈·什韦德在欢迎词中表示相信，最高法院对白俄罗斯土地上所犯罪行的法律评估将为保存历史真相、铭记白俄罗斯人民的坚韧和英勇、为当代和后代形成价值导向、有效应对现代挑战作出特殊贡献。举办如此大规模论坛无疑将有助于实现这些目标。首先这对我们的子孙后代很重要，因为失去英雄过去的形象可能使人民失去未来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情
 
@@ -840,7 +840,7 @@ Wednesday, 9 December 2026
 
 "阿曼和卡塔尔商业指南"论坛在戈梅利汇聚120多名参与者
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796802375_49899_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796802375_49899_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。防止种族灭绝必须从捍卫历史真相、加强国家制度、防止歧视和制止暴力呼吁开始。安全委员会国务秘书亚历山大·沃洛福维奇在纪念联合国《防止及惩治灭绝种族罪公约》通过的第四届国际科学实践会议上作出上述表示。
 
@@ -848,17 +848,17 @@ Wednesday, 9 December 2026
 
 安全委员会国务秘书指出："伟大卫国战争不仅是对国家和军队的考验，首先是对每一个被这场最血腥战争波及的人的考验。建立在种族仇恨和整个民族低劣观念之上的纳粹意识形态，导致了规模空前的罪行，这些罪行没有诉讼时效。战争暴露了此类仇视人类理论的极端危险性，这些理论否认人人生而平等，为基于民族、种族、宗教的暴力辩护。结果，数百万平民死于法西斯之手，被消灭、驱逐、遭受酷刑、侮辱和奴役劳动。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_rezultat.jpg&q=75)
 
 据亚历山大·沃洛福维奇说，战争的恐怖凸显了维护和平的极端重要性，并责成胜利一代的后人尽一切努力防止可怕悲剧重演。他指出："遗憾的是，法西斯主义和新纳粹主义再次成为现实，个别欧洲政客竭力歪曲那场战争的真相，为迎合自己的地缘政治野心而改写历史。甚至到了完全荒谬的地步：提及官方文件、公布关于苏联各族人民种族灭绝及其在粉碎法西斯政权中决定性作用的客观数据，竟被追究刑事责任。为解放欧洲摆脱褐色瘟疫而牺牲的士兵纪念碑和坟墓被拆除和亵渎。"
 
 亚历山大·沃洛福维奇表示："历史表明，种族灭绝不会突然发生。它之前是仇恨的传播、法律虚无主义、政治宣传、社会不平等、煽动恐惧以及按民族、宗教或其他特征塑造臆造的敌人形象。同时，越来越多记录到利用人工智能技术达到这些目的的事实。因此，防止种族灭绝必须从捍卫历史真相、加强国家制度、防止歧视和制止暴力呼吁开始。对法西斯受害者的记忆不是对过去的正式致敬，而是对我们和子孙后代的道德指引。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1005_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1005_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
 
 历史记忆将有助于捍卫国家战略利益。这位国务秘书强调："我们必须保存那场悲剧的真相，以真实名字称呼罪犯，不允许从我们共同的基因记忆中抹去数百万人的苦难。"他指出，与此同时，重要的是向年轻人传递的不仅是对战争的知识，还有对伟大胜利以何等代价换来的理解。
 
@@ -866,23 +866,23 @@ Wednesday, 9 December 2026
 
 他相信，举办此类汇聚不同国家、活动领域和科学界代表参加的国际活动，有助于在保存历史记忆、谴责种族灭绝和防止民族主义意识形态在当代社会复活等问题上凝聚力量。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1349_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1349_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1920_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1920_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_rezultat.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_rezultat.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
 
 noindex /noindex /noindex
 
@@ -962,7 +962,7 @@ Wednesday, 9 December 2026
 
 大使：发展白俄罗斯-阿曼合作的制度基础已经建立
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。白俄罗斯外交部平台开始举行《二十一世纪欧亚多样性与多极化宪章》首轮谈判。
 
@@ -972,45 +972,45 @@ Wednesday, 9 December 2026
 
 据这位副部长说，宪章草案所依据的主要原则是《联合国宪章》和赫尔辛基十项原则的规定。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5323_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5323_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5697_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5697_result.jpg&q=75)
 
 伊戈尔·谢克列塔确信，对文件和谈判进程的高度关注是继续工作的良好基础。他表示：“最重要的是，草案和我们的工作不针对任何一方。‘赫尔辛基精神’的第二项基本原则是：只要没有全部达成一致，就没有任何事项达成一致。透明、开放的形式。我们不强调参与级别。我们欢迎能让各代表团有效研究文件文本的参与级别。”
 
 在首轮谈判开幕式上，这位白俄罗斯外交官强调，现在各方正从启动谈判进程转向制定具体文件，该文件应成为未来多年欧亚合作的根本基础。他还指出，正是欧亚大陆拥有全球70%以上的人口，这里也有增长最活跃的经济体。因此，构建大陆安全架构是一项极其重要的任务。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_8577_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_8577_result.jpg&q=75)
 
 据白通社此前报道，2026年9月25日，在纽约联合国大会第81届高级别周期间，在白俄罗斯和俄罗斯外长共同主持下举行了部长级会议，正式启动《二十一世纪欧亚多样性与多极化宪章》谈判进程。
 
 会议通过了两份文件：关于启动宪章谈判进程的联合声明；欧亚宪章制定工作组工作规程。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5631_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5631_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5530_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5530_result.jpg&q=75)
 
 所有部长级会议参与者都收到了白俄罗斯和俄罗斯共同编写的宪章“零”草案文本。
 
 谈判对欧亚所有国家开放。后续轮次将每季度举行一次，将在其他欧亚国家首都举行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_8345_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_8345_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_4933_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_4933_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_4913_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_4913_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716208_49858_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796716208_49858_medium.jpg&q=75)
 
 塞内加尔总统、联合国会议联合主席：应保障平等获取水资源
 
@@ -1090,21 +1090,21 @@ Wednesday, 9 December 2026
 
 跆拳道选手斯特鲁涅茨和普雷舍夫斯基在欧洲青年大奖赛决赛中夺冠
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796798761_49897_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796798761_49897_big.jpg&q=75)
 
 白通社平斯克12月8日电 白通社记者报道，国家旅游署外出研讨会“平斯克的旅游密码：天主教和犹太遗产作为吸引力”期间，讨论了平斯克宗教对象对发展白俄罗斯旅游业的意义。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7508_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7508_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7528_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7528_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7619_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7619_result.jpg&q=75)
 
 对话平台在圣母升天主教座堂举行。这是保存完好的17至18世纪方济各会修道院建筑群的核心，是皮纳河畔城市的亮丽名片。这座圣地的美丽和重要性获得小宗座圣殿的高贵称号。
 
 内部装饰令人惊叹：镀金精美雕刻、圣徒和天使雕像、众多画作，其中阿尔弗雷德·罗默的《平斯克圣母》占据特殊位置，还有现代风格彩色壁画。教堂的骄傲是白俄罗斯最大的历史管风琴之一，得益于它，平斯克每年举办管风琴音乐节。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8231_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8231_result.jpg&q=75)
 
 平斯克主教安东尼·杰米扬科指出，该地区集中了许多建筑古迹，即吸引游客的教堂。研讨会参与者只能了解其中一些。安东尼·杰米扬科说：“多亏旅游业代表和媒体，我们的地区吸引来自全国和国外的旅行者和朝圣者。”
 
@@ -1114,51 +1114,51 @@ Wednesday, 9 December 2026
 
 旅游业代表是知道如何吸引游客到地区的专业人士。宗教和民族事务专员机关方面愿意向他们提供各种支持。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR7821_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR7821_result.jpg&q=75)
 
 国家旅游署国内旅游发展和服务质量处副处长安娜·沃辛丘克指出，研讨会期间该署努力从不同角度展示白俄罗斯各地区。这次关注焦点是平斯克的天主教和犹太遗产。途中团队参观了伊什科尔季和巴拉诺维奇区新梅什、平斯克区洛吉申的教堂。收集的材料可用于为游客包括外国游客制定旅游套餐，何况与许多国家实行免签制度。安娜·沃辛丘克补充说：“旅游业从2026年起转入经济领域，我们需要扩大接触、提高能力水平。重要的是获得反馈。”
 
 平斯克市执行委员会意识形态工作和青年事务处处长基里尔·尤尔琴科则指出，得益于共同努力，平斯克正成为越来越有吸引力的旅行目的地。他说：“我们有东西可展示、可讲述。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8637_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8637_result.jpg&q=75)
 
 宗教旅游对象具有特殊潜力：历史价值、独特建筑、与重要事件和传统的联系。正是这使它们成为旅游业发展的驱动力：吸引客人、刺激基础设施，总体上提升地区知名度和经济发展。
 
 国家旅游署“平斯克的旅游密码：天主教和犹太遗产作为吸引力”研讨会为期两天。第一天聚焦平斯克天主教遗产，第二天将献给犹太宗教遗产。研讨会参与者包括旅游组织负责人和代表、经济委员会代表、旅游信息中心专家、导游、翻译导游、旅游学科教师和记者。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8692_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR8692_result.jpg&q=75)
 
 除方济各会修道院建筑群外，今天在平斯克研讨会参与者还参观了前耶稣会学院，现为白俄罗斯波列西耶博物馆。这些景点是吸引游客的主要地点。学院大楼正在改造，但展品对游客开放。许多展品是独特文物。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6486_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6486_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6618_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6618_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6662_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6662_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6680_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6680_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6668_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6668_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6733_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6733_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR7069_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR7069_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6836_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6836_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6976_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6976_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR9158_result.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR9158_result.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796746886_49889_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796744604_49888_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739451_49884_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796739167_49883_medium.jpg&q=75)
 
 "时代选择了我们！"以新的宪法地位举行的全白俄罗斯人民大会首次会议如何举行
 
@@ -1242,7 +1242,7 @@ Wednesday, 9 December 2026
 
 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796796267_49896_big.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796796267_49896_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科祝贺坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑及该国友好人民独立日。
 
@@ -1252,19 +1252,19 @@ Wednesday, 9 December 2026
 
 亚历山大·卢卡申科祝愿萨米娅·苏卢胡·哈桑身体健康、幸福，并祝愿坦桑尼亚居民和平与幸福。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796795932_49895_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796795932_49895_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796729151_49876_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796729151_49876_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796723499_49870_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796723499_49870_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724426_49866_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724426_49866_medium.jpg&q=75)
 
 卢卡申科呼吁终止非法制裁、不把水变成政治的人质
 
-![圖片](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724686_49864_medium.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724686_49864_medium.jpg&q=75)
 
 卢卡申科：白罗斯愿推动加强全球水资源合作
 

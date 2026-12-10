@@ -256,11 +256,11 @@
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-![圖片](https://cloud.vdootech.com/cn/February/12/1.jpg)
+![](https://cloud.vdootech.com/cn/February/12/1.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/12/2.jpg)
+![](https://cloud.vdootech.com/cn/February/12/2.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/12/3.jpg)
+![](https://cloud.vdootech.com/cn/February/12/3.jpg)
 
 > 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -296,19 +296,19 @@ Single Featured Post
 
 Single Featured Post
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg)
+![](https://cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg)
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -334,23 +334,23 @@ Single Featured Post
 
 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_1.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_1.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_2.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_2.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_3.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_3.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_4.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_4.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_5.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_5.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_6.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_6.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_7.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_7.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_8.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_8.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/27/f_5_9.jpg)
+![](https://cloud.vdootech.com/cn/February/27/f_5_9.jpg)
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -396,17 +396,17 @@ Single Featured Post
 
 Single Featured Post
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_4.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_4.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_5.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_5.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_6.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_6.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_7.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_7.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_8.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_8.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_9.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_9.jpg)
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -432,17 +432,17 @@ Single Featured Post
 
 Single Featured Post
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_10.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_10.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_11.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_11.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_12.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_12.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_13.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_13.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_14.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_14.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/2026/March/2/M_15.jpg)
+![](https://cloud.vdootech.com/cn/2026/March/2/M_15.jpg)
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -468,19 +468,19 @@ Single Featured Post
 
 柬新社华盛顿，2026年2月20日 --
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_1.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_1.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_2.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_2.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_3.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_3.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_4.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_4.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_5.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_5.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_6.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_6.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/20/f_8_7.jpg)
+![](https://cloud.vdootech.com/cn/February/20/f_8_7.jpg)
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
@@ -506,21 +506,21 @@ Single Featured Post
 
 外交部向外国使节通报打击网络犯罪行动情况
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v2.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v2.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v4.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v4.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v6.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v6.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v7.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v7.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v8.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v8.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v9.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v9.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v10.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v10.jpg)
 
-![圖片](https://cloud.vdootech.com/cn/February/18/v3.jpg)
+![](https://cloud.vdootech.com/cn/February/18/v3.jpg)
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 

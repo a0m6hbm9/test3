@@ -2,7 +2,7 @@
 
 *2017-03-30*
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fimg%2Ftop_logo_news.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fimg%2Ftop_logo_news.png&q=75)
 
 > 原文出處：[美國之音粵語廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
 

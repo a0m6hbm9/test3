@@ -361,7 +361,26 @@ def candidate_wsrv_bases(wsrv_base, width=800):
     return bases
 
 
+def photon_direct_base(original_url, width=800):
+    """Photon（i3.wp.com）直連 base：繞過 weserv 前端。
+
+    CI 經 Cloudflare WARP 出口打 wsrv.nl 嗰陣，weserv 某些 PoP 拉唔到亞洲來源 CDN
+    （CNA／DW／BBC 等主機全軍覆沒，2026-12-10 CI log 實證），三級 wsrv 組合全滅；
+    Photon 喺 Automattic 伺服器拉圖，唔經 weserv，實測可拉到上述主機。
+    """
+    parsed = urllib.parse.urlsplit(original_url or "")
+    if not parsed.netloc or not parsed.path:
+        return None
+    ssl = "&ssl=1" if parsed.scheme == "https" else ""
+    return "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path + "?w=" + str(width) + ssl
+
+
 def base_label(wsrv_base):
+    try:
+        if urllib.parse.urlparse(wsrv_base).netloc == WP_PROXY_HOST:
+            return "i3.wp.com-direct"
+    except Exception:
+        pass
     # DDG／wp.com 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
     decoded = urllib.parse.unquote(wsrv_base)
     if "external-content.duckduckgo.com" in decoded:
@@ -371,11 +390,11 @@ def base_label(wsrv_base):
     return "wsrv"
 
 
-def modify_image_url(imageUrl, new_quality):
-    # 修改圖片 URL 中嘅質量參數（照抄 rthk.py）
+def modify_image_url(imageUrl, new_quality, q_param="q"):
+    # 修改圖片 URL 中嘅質量參數（照抄 rthk.py）；Photon 直連用 quality 參數名
     parsed_url = urllib.parse.urlparse(imageUrl)
     query_params = urllib.parse.parse_qs(parsed_url.query)
-    query_params["q"] = [str(new_quality)]
+    query_params[q_param] = [str(new_quality)]
     new_query = urllib.parse.urlencode(query_params, doseq=True)
     new_url = urllib.parse.urlunparse(parsed_url._replace(query=new_query))
     new_url = new_url.replace("n=-1&w=800", "n=-1&we&w=800")  # 修正特定參數
@@ -389,11 +408,11 @@ def _safe_int(v):
         return 0
 
 
-async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None):
+async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None, q_param="q"):
     # 單一候選 base 嘅 q 優化循環：成功回傳 (chosen_url, chosen_q, original_size, final_size)，
     # 候選層級失敗（網路錯誤／HTTP 拒絕）回傳 None 交由呼叫者改試下一個候選
     q = 75
-    chosen_imgUrl = modify_image_url(wsrv_base, 1)  # 保底：最低品質
+    chosen_imgUrl = modify_image_url(wsrv_base, 1, q_param)  # 保底：最低品質
     chosen_q = 1
     original_size = 0
     final_size = 0
@@ -409,7 +428,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
     if fixed_q is not None:
         # 高清版：固定 q（唔行階梯、唔卡 100 KB），淨係驗證可攞到
-        url_fixed = modify_image_url(wsrv_base, fixed_q)
+        url_fixed = modify_image_url(wsrv_base, fixed_q, q_param)
         response = None
         last_err = None
         for attempt in range(1, attempts + 1):
@@ -434,7 +453,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
         return (url_fixed, fixed_q, up or cl, cl)
 
     while True:
-        url_with_q = modify_image_url(wsrv_base, q)
+        url_with_q = modify_image_url(wsrv_base, q, q_param)
         response = None
         last_err = None
         for attempt in range(1, attempts + 1):
@@ -507,8 +526,9 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
 async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None):
     # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
-    # 三級候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ wsrv+DDG 組合 →
-    # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）
+    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ wsrv+DDG 組合 →
+    # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）→
+    # i3.wp.com（Photon）直連（繞過 weserv 前端，quality 參數行同一階梯）
     bases = candidate_wsrv_bases(wsrv_base, width)
     chosen_imgUrl = None
     chosen_q = 1
@@ -524,6 +544,9 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
         else:
             target.append(entry)
 
+    _photon_match = re.search(r"[?&]url=([^&]+)", wsrv_base)
+    photon_base = photon_direct_base(urllib.parse.unquote(_photon_match.group(1)), width) if _photon_match else None
+
     for idx, base in enumerate(bases):
         last = idx == len(bases) - 1
         result = await _optimize_with_base(
@@ -531,7 +554,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             base,
             article=article,
             category=category,
-            failures=failures if last else None,
+            failures=failures if (last and not photon_base) else None,
             attempts=attempts,
             lock=lock,
             fixed_q=fixed_q,
@@ -541,6 +564,23 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             break
         if not last:
             _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）")
+
+    if chosen_imgUrl is None and photon_base:
+        # 第四級：Photon 直連，繞過 weserv 前端（CI WARP 出口打 weserv 嘅 PoP 拉唔到某些來源主機時用）
+        _log("ℹ️", f"圖片候選 3/3（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）")
+        result = await _optimize_with_base(
+            client,
+            photon_base,
+            article=article,
+            category=category,
+            failures=failures,
+            attempts=attempts,
+            lock=lock,
+            fixed_q=fixed_q,
+            q_param="quality",
+        )
+        if result is not None:
+            chosen_imgUrl, chosen_q, original_size, final_size = result
 
     if chosen_imgUrl is None:
         return None

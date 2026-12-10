@@ -670,7 +670,7 @@
 
 *2026-12-02*
 
-![圖片](https://i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg)
+![](https://i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg)
 
 > 原文出處：[莫斯科的帕什尼扬-普京会晤](https://armenpress.am/zh/article/1267236)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -872,41 +872,41 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![圖片](https://armenpress.am/resized/1080/storage/images/articles/2026/11/24/qDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp)
+![](https://armenpress.am/resized/1080/storage/images/articles/2026/11/24/qDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/i69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/i69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/YvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/YvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/vDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/vDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/bmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/bmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/i1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/i1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/nblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/nblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/CeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/CeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/f4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/f4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/KOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/KOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/EpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/EpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/QNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/QNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/hrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/hrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/WmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/WmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/zSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/27/zSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp)
 
 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
@@ -918,17 +918,17 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![圖片](https://armenpress.am/resized/1080/storage/images/articles/2026/11/24/zXtNDvDPtTw38LWYecB3ig0Y2vgFrqnBPmZqCpmE.webp)
+![](https://armenpress.am/resized/1080/storage/images/articles/2026/11/24/zXtNDvDPtTw38LWYecB3ig0Y2vgFrqnBPmZqCpmE.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/xEtd4YVVzqncAxGDgYuSIqufWot7WAcgNr8DGCkx.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/xEtd4YVVzqncAxGDgYuSIqufWot7WAcgNr8DGCkx.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/UdSnH8dMVtHdzdRBhWq17JwTLhFGlME4a4QL3wL1.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/UdSnH8dMVtHdzdRBhWq17JwTLhFGlME4a4QL3wL1.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/OOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/OOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/mIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/mIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/a9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/11/24/a9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp)
 
 > 原文出處：[由亚美尼亚总理率领的代表团抵达罗马尼亚](https://armenpress.am/zh/article/1266439)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -938,95 +938,95 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-10-29*
 
-![圖片](https://armenpress.am/resized/1080/storage/images/articles/2026/10/29/FMLYn88Jo6nSdq4faWWL8Blk82GRUN0oQ5awTeuZ.webp)
+![](https://armenpress.am/resized/1080/storage/images/articles/2026/10/29/FMLYn88Jo6nSdq4faWWL8Blk82GRUN0oQ5awTeuZ.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/GQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/GQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/bCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/bCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/lgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/lgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/TfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/TfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/jZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/jZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/MGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/MGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/pyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/pyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/dCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/dCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/tgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/tgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/oVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/oVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/HH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/HH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/yrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/yrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/XLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/XLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/bCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/bCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/AMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/AMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/kfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/kfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Wg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Wg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/HMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/HMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/zANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/zANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/M0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/M0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/jB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/jB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/iHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/iHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/I8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/I8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/s1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/s1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/VZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Rg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Rg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/mjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/mjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/dbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/dbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/JmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/JmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/i0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/i0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Amdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/Amdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/iy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/iy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/OpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/OpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp)
 
-![圖片](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/DfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp)
+![](https://armenpress.am/resized/720/storage/images/articles/2026/10/29/DfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp)
 
 2026年塔拉勒王子人类发展国际奖颁奖典礼
 
@@ -1038,7 +1038,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![圖片](https://i.ytimg.com/vi/faKhOoT5TfI/hqdefault.jpg)
+![](https://i.ytimg.com/vi/faKhOoT5TfI/hqdefault.jpg)
 
 亚美尼亚总理与罗马尼亚总统的单独会晤已经举行
 
@@ -1050,7 +1050,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![圖片](https://i.ytimg.com/vi/7ZsIznOc_FU/hqdefault.jpg)
+![](https://i.ytimg.com/vi/7ZsIznOc_FU/hqdefault.jpg)
 
 罗马尼亚总统府举行欢迎亚美尼亚总理的仪式
 
@@ -1068,19 +1068,19 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/10/22/vK0wGepB0E3MzKXCkZrk5i086tZ29X5iSUCKoJ5Q.webp)
+![](https://armenpress.am/storage/images/articles/2026/10/22/vK0wGepB0E3MzKXCkZrk5i086tZ29X5iSUCKoJ5Q.webp)
 
 教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔扬告诉“亚美尼亚通讯社”，来自世界各国的约250支队伍参加了10月13日至16日在克罗地亚首都萨格勒布举行的比赛。亚美尼亚派出了六支队伍参赛。两支参加“未来创新者”类别，四支参加“机器人任务”类别。所有参赛者都曾在亚美尼亚全国阶段赢得各自类别。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/10/22/18oCkbXWmP1NxxjYJa6DXTAjjh8Uvcv5m5t3926M.webp)
+![](https://armenpress.am/storage/images/articles/2026/10/22/18oCkbXWmP1NxxjYJa6DXTAjjh8Uvcv5m5t3926M.webp)
 
 久姆里发展实验室团队展示了一款用于自动扫描书籍的机器人。它扫描一本书并将其内容转换为不同格式，包括视频、音频和幻灯片演示。该项目旨在帮助有阅读和视觉困难的人，以及需要学习大量文献、备考的学生。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/10/22/UcJekAWqFl1fvl9wdkGXRGaLS66ayMDMcVZjvRtA.webp)
+![](https://armenpress.am/storage/images/articles/2026/10/22/UcJekAWqFl1fvl9wdkGXRGaLS66ayMDMcVZjvRtA.webp)
 
 团队成员包括15至16岁的西尔维·哈恰特良、埃伦·哈恰特良和大卫·彼得罗相。他们的教练是阿绍特·齐尔菲米扬。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/10/22/TxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp)
+![](https://armenpress.am/storage/images/articles/2026/10/22/TxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp)
 
 久姆里发展实验室成立于2021年。它促进儿童技术知识、工程技能和创新思维的发展。
 
@@ -1164,13 +1164,13 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 在“亚美尼亚通讯社”新闻厅举行的记者会上，《亚美尼亚》封闭式股份公司管理咨询部门负责人提格兰·德尔巴希扬在介绍研究结果时表示，这一工作负荷的高峰期落在30至35岁的女性身上，每周达到44至49小时。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/07/27/27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp)
+![](https://armenpress.am/storage/images/articles/2026/07/27/27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp)
 
 “男性平均每周花费3.6小时用于家务劳动，2.2小时用于照料事务，其负担峰值仅在30至40岁之间达到每周8至11小时。研究表明，处于工作年龄段的女性所做的工作量约为男性的4至5倍。这是非货币化的工作，即没有报酬，但女性在从事这类劳动时创造了成果，这一成果非常重要，应当得到重视，”提格兰·德尔巴希扬解释。
 
 提格兰·德尔巴希扬在分析研究结果时指出，女性所做的工作中有78%是无偿劳动。换句话说，这是女性在家中用于照料家庭所付出的工作量占比。实际上，女性所做的工作中仅有22%获得报酬。而就男性而言，约11%的工作为无偿劳动，89%为有偿劳动。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/07/27/IS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp)
+![](https://armenpress.am/storage/images/articles/2026/07/27/IS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp)
 
 发言者指出，女性在社会中的生产力要高得多，因为她们受教育程度更高。因此，发言者认为，应当为女性提供工作的机会，以免经济失去创造更高附加值的机会。
 
@@ -1256,19 +1256,19 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚提交的两项提名被列入联合国教科文组织人类非物质文化遗产代表作名录。它们是《阿雷尼社区酿酒传统》和《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/12/02/YCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp)
+![](https://armenpress.am/storage/images/articles/2026/12/02/YCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp)
 
 据亚美尼亚教育、科学、文化和体育部称，列入名录的正式确认于12月2日在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上进行，该会议于11月30日至12月5日举行。
 
 值得注意的是，两项新列入名录的遗产之一《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》是与伊朗伊斯兰共和国联合提交的多国提名。它反映了两个民族的文化中所保留传统之间的共性和联系。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/12/02/w7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp)
+![](https://armenpress.am/storage/images/articles/2026/12/02/w7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp)
 
 这些提名由亚美尼亚教育、科学、文化和体育部在相关社区、文化遗产传承人、专家和有关组织的参与下编制。
 
 “这两项新列入名录都是亚美尼亚非物质文化遗产获得国际认可和推广的重要里程碑。它们有助于提高亚美尼亚非物质文化遗产的国际知名度和推广，认可各社区的文化认同、其传统及传承人的作用，并确保传统知识、技能和实践的活力及其代代相传。提名列入对于提高年轻一代对自身文化遗产的兴趣、加强文化多样性、跨文化对话和各国人民之间的相互理解尤为重要。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/12/02/IhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp)
+![](https://armenpress.am/storage/images/articles/2026/12/02/IhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp)
 
 同时，列入联合国教科文组织名录不仅是国际认可方面的重要里程碑，也是确保这些传统持续活力的长期责任。社区和遗产传承人的积极参与对这一进程至关重要，因为非物质文化遗产的真正价值在于其持续实践、传承以及在社会生活中的意义，”该部表示。
 
@@ -1440,19 +1440,19 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 据亚美尼亚通讯社报道，中文学习和教学竞赛获奖者颁奖仪式在中国大使馆隆重举行。仪式上，对为汉语在亚美尼亚的推广和教学作出重要贡献的人员予以表彰。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/11/25/pJoMgdREpW3YjqyrIPyCxOvQZKYZ6nAl21sHKZgh.webp)
+![](https://armenpress.am/storage/images/articles/2026/11/25/pJoMgdREpW3YjqyrIPyCxOvQZKYZ6nAl21sHKZgh.webp)
 
 中华人民共和国驻亚美尼亚共和国特命全权大使李鑫炜祝贺竞赛参与者和获奖者，并强调中文是世界上最古老、最难的语言之一，学习中文需要付出巨大努力、持之以恒和多年的工夫。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/11/25/YcT364blXXF1lLR7rhQFjg8u2PbJvwj0bsuMU50O.webp)
+![](https://armenpress.am/storage/images/articles/2026/11/25/YcT364blXXF1lLR7rhQFjg8u2PbJvwj0bsuMU50O.webp)
 
 “我为你们所有人感到骄傲和钦佩，因为如果我是你们，我可能没有勇气选择中文来学习或教授。我感谢亚美尼亚共和国政府和教育文化部多年来对亚美尼亚中文学习的支持。我希望在不久的将来会创造更多学习中文的平台。而这只有通过我们的共同努力才有可能，”大使指出。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/11/25/fiBJ4Z2vSkjaQqNqyrCyrrSN9COAGDorVA0SdbBY.webp)
+![](https://armenpress.am/storage/images/articles/2026/11/25/fiBJ4Z2vSkjaQqNqyrCyrrSN9COAGDorVA0SdbBY.webp)
 
 据“布留索夫”国立大学孔子学院亚美尼亚方院长戈尔·萨尔基相介绍，此类活动不仅是对工作的认可，也是继续和发展已开始工作的重要激励。他指出，亚美尼亚对中国语言、历史和中国文化的兴趣逐年增长。汉语教学在普通教育和高等教育体系中的不断拓展，也是这种兴趣日益增长的一个体现。
 
-![圖片](https://armenpress.am/storage/images/articles/2026/11/25/LzEfPm1MZnl0aSWpZrp1ydGFZzK6QtxAAbNofpN3.webp)
+![](https://armenpress.am/storage/images/articles/2026/11/25/LzEfPm1MZnl0aSWpZrp1ydGFZzK6QtxAAbNofpN3.webp)
 
 “一个鲜明的例证是，目前亚美尼亚有7所学校将汉语作为主要课程进行教学。另有2所学校申请加入该项目。中文教学在高等教育体系中也在积极发展。亚美尼亚有3所大学将中文作为第一附加外语学习，”萨尔基相说。
 

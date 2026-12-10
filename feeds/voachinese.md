@@ -1100,27 +1100,27 @@ OpenAI首席执行官萨姆·奥特曼(Sam Altman)和SpaceX创始人埃隆·马�
 
 今天的重点新闻内容包括：1)卡塔尔谴责该国一艘天然气运输船在霍尔木兹海峡遭袭，称这是一起“敌对行为” 2)美国财政部长贝森特说，伊朗经济崩溃正在加速，其国内生产总值从今年3月至明年3月预计将下降25% 3)纽约42岁华人厨师梁杰才在地铁站遭人围殴致死，案件持续引发社区关注 4)德国一个州将由民族主义政党领导政府，这是几十年来的第一次。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc8fe810b-10b1-4f90-1067-08df3f223b28_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc8fe810b-10b1-4f90-1067-08df3f223b28_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年12月7日) 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年；罗斯在乌克兰各地发动的袭击造成至少五人死亡、至少33人受伤
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffed6f04b-e9c4-4663-e5f3-08df3f2283ee_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffed6f04b-e9c4-4663-e5f3-08df3f2283ee_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年12月4日) 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会；特朗普总统给予63人赦免或减刑
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb998f7f0-c4cd-4d0e-c2ac-08df3efe370f_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb998f7f0-c4cd-4d0e-c2ac-08df3efe370f_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年12月3日)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffaef0fcc-f743-4134-0d38-08df3efe32e2_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffaef0fcc-f743-4134-0d38-08df3efe32e2_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年12月2日) 卢比奥国务卿：美国针对伊朗的经济压力正在发挥作用，目前无需采取军事行动；金正恩首次对华国事访问，中朝各打什么算盘？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb5faa4db-e999-4ae9-f1a9-08df3efe22be_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb5faa4db-e999-4ae9-f1a9-08df3efe22be_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年12月1日) 金正恩首次对华国事访问，中朝各打什么算盘？特朗普特使向美国议员通报乌克兰会谈情况，北约警告俄罗斯可能“绝望”行事
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1b1ace6a-d720-4808-e595-08df3f2283ee_w33_r1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1b1ace6a-d720-4808-e595-08df3f2283ee_w33_r1.jpg&q=75)
 
 美国之音中文广播 (2026年11月30日) 在刚刚举行的西班牙大选中，保守派和民族主义政党取得重大胜利，执政近十年的进步派首相桑切斯将下台；特朗普建议以色列在组成新政府前不要打击伊朗
 

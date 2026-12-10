@@ -4,7 +4,7 @@
 
 在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRbuLdkP3cqjYm5yoffjIymJ_qCQ0WvAxDacU64z4HPug/ai2.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRbuLdkP3cqjYm5yoffjIymJ_qCQ0WvAxDacU64z4HPug/ai2.jpg.webp)
 
 2026年12月09日星期三 14:50
 
@@ -20,7 +20,7 @@
 
 应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQpt8Me8AZLcIMi-xqyXxJYJ_qCQ0WvAxDacU64z4HPug/sec.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQpt8Me8AZLcIMi-xqyXxJYJ_qCQ0WvAxDacU64z4HPug/sec.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -38,7 +38,7 @@
 
 越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtyoMNiBuSzbxlbpaBk45Znwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtyoMNiBuSzbxlbpaBk45Znwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -56,7 +56,7 @@
 
 应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR7qvUWrs2xW-DDS__ggI_tDhOO7EsLlUWa8RteqPW4Og/kyket.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR7qvUWrs2xW-DDS__ggI_tDhOO7EsLlUWa8RteqPW4Og/kyket.jpg.webp)
 
 2026年12月09日星期三 14:50
 
@@ -72,7 +72,7 @@
 
 12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ-rzPhBw8XdZbvbXDIPAPXjNGvLHoTm4iqV0DQ2f6sHA/qp2.png.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ-rzPhBw8XdZbvbXDIPAPXjNGvLHoTm4iqV0DQ2f6sHA/qp2.png.webp)
 
 2026年12月10日星期四 01:04
 
@@ -90,7 +90,7 @@
 
 会见中，黎明兴总理强调，越南一向重视并希望不断巩固和发展越塔传统友谊与良好合作关系。他重申，越南政府将同塔方密切配合，有效落实两国高层达成的共识和协议。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgm91CZn6KxAO5iPUXwNcKkJ_qCQ0WvAxDacU64z4HPug/5-8848.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgm91CZn6KxAO5iPUXwNcKkJ_qCQ0WvAxDacU64z4HPug/5-8848.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -108,7 +108,7 @@
 
 12月8日，越共中央书记处书记、政府副总理范氏清茶在政府总部会见来访的法国勒阿弗尔市负责文化与国际事务的副市长、法国城市联合会（Cités Unies France）越南国家小组主席卡罗琳·勒克莱尔（Caroline Leclercq）。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1LfLy3XtCQxEYM9uf7nrBTV5l_EUedF0Td-3ON4tMeNw/1-8342.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1LfLy3XtCQxEYM9uf7nrBTV5l_EUedF0Td-3ON4tMeNw/1-8342.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -126,7 +126,7 @@
 
 2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTvtBWj_ezKNzo6Q5_Qhus58XG8fCSmVKghKMP9LMzuzQ/ai.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTvtBWj_ezKNzo6Q5_Qhus58XG8fCSmVKghKMP9LMzuzQ/ai.jpg.webp)
 
 2026年12月07日星期一 22:32
 
@@ -144,7 +144,7 @@
 
 阮新疆大将在会谈上表示，马来西亚武装部队总司令及夫人和代表团首次访问越南具有重要意义，正直越马双边关系强劲发展，2024年11月两国关系提升为全面战略伙伴关系。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhoXyHW0iKStHCvV6ygyaNN4TcwPZtlkhE5BIVyDA9Jjs52ElJGlhN59VgrtjdI92BAHAhvcxulV93AwPGdQXJH/0912-tu-lenh-quoc-phong-malaysia-tham-viet-nam.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhoXyHW0iKStHCvV6ygyaNN4TcwPZtlkhE5BIVyDA9Jjs52ElJGlhN59VgrtjdI92BAHAhvcxulV93AwPGdQXJH/0912-tu-lenh-quoc-phong-malaysia-tham-viet-nam.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -162,7 +162,7 @@
 
 正在对哈萨克斯坦进行正式访问的越南国会主席陈青敏当地时间12月9日访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦库鲁尔泰副主席努尔兰·别克纳扎罗夫在座。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgKRyEme71H8q05LsHnbX_68J-EiPuD2kk4_qeYTS7rkw/ctqh.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgKRyEme71H8q05LsHnbX_68J-EiPuD2kk4_qeYTS7rkw/ctqh.jpg.webp)
 
 2026年12月09日星期三 20:01
 
@@ -180,7 +180,7 @@
 
 越南政府总理黎明兴12月9日下午在河内会见了对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0Es7famYYzIjhSvEERmrGJ_qCQ0WvAxDacU64z4HPug/1-2995.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0Es7famYYzIjhSvEERmrGJ_qCQ0WvAxDacU64z4HPug/1-2995.jpg.webp)
 
 2026年12月09日星期三 23:12
 
@@ -198,7 +198,7 @@
 
 当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg7brH_Se3eBKCjmlp0APKIJ_qCQ0WvAxDacU64z4HPug/1-6465.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg7brH_Se3eBKCjmlp0APKIJ_qCQ0WvAxDacU64z4HPug/1-6465.jpg.webp)
 
 2026年12月07日星期一 22:32
 
@@ -216,7 +216,7 @@
 
 距离圣诞节还有两周多的时间，自12月初以来，许多当地民众和游客在节日期间熟悉的目的地——河内马街就充满了圣诞气氛和绚丽的色彩。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo32ncuUYWWFDceEb3R9WmuFHkO3i02eaoDnB-9VyY4dbg/01-7236.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo32ncuUYWWFDceEb3R9WmuFHkO3i02eaoDnB-9VyY4dbg/01-7236.jpg.webp)
 
 2026年12月09日星期三 17:11
 
@@ -232,7 +232,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyNXcwvdXlgGQWyKrO4guQQjLUrp0Q7YM16Y21xGGefA/3nhakhoahoc.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyNXcwvdXlgGQWyKrO4guQQjLUrp0Q7YM16Y21xGGefA/3nhakhoahoc.jpg.webp)
 
 2026年12月09日星期三 20:59
 
@@ -250,7 +250,7 @@
 
 河内市人民委员会责成市工贸局牵头研究并推进设立首都自由贸易区和自由经济区，同时发展配套产业、完善基础设施，支持国内企业融入外商直接投资（FDI）企业的价值链和供应链。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTgmcgN-bBEcEAwW-eQ7yCDalV9kbrmmgfeaJLmx8dRjg/hoalac.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTgmcgN-bBEcEAwW-eQ7yCDalV9kbrmmgfeaJLmx8dRjg/hoalac.jpg.webp)
 
 2026年11月27日星期五 23:36
 
@@ -264,7 +264,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRwcpBQ6IhCIgCeEhpxAZ5lHkO3i02eaoDnB-9VyY4dbg/nhtg.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRwcpBQ6IhCIgCeEhpxAZ5lHkO3i02eaoDnB-9VyY4dbg/nhtg.jpg.webp)
 
 2026年12月09日星期三 20:58
 
@@ -282,7 +282,7 @@
 
 画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg/hson9877.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg/hson9877.jpg.webp)
 
 2026年12月02日星期三 16:16
 
@@ -298,7 +298,7 @@
 
 2026年12月7日上午，越南国家银行所公布的越盾对美元的中心汇率为25695。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2xsyR9C1ko6ACNPrnJwAzBD0HpJOC7Ro8fET12aRsMbA/ty-gia-1305.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2xsyR9C1ko6ACNPrnJwAzBD0HpJOC7Ro8fET12aRsMbA/ty-gia-1305.jpg.webp)
 
 2026年12月09日星期三 15:37
 
@@ -316,7 +316,7 @@
 
 12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -334,7 +334,7 @@
 
 12月7日上午，越南政府总理黎明兴在政府驻地主持仪式，正式欢迎于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0D7q792DbfynzHeWOcZ-7ldaJebVxR33z-kGn7hJGkAQ/001-2160.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0D7q792DbfynzHeWOcZ-7ldaJebVxR33z-kGn7hJGkAQ/001-2160.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -364,7 +364,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg/vanhoa.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg/vanhoa.jpg.webp)
 
 2026年12月09日星期三 23:12
 
@@ -382,7 +382,7 @@
 
 以“重塑全球信任”为主题的多哈论坛在卡塔尔举行，重点讨论安全与发展挑战，寻求在日益激烈的战略竞争、面临挑战的国际承诺以及效力下降的对话机制等背景下恢复国家间信任的解决方案。论坛期间，各方为寻求解决美伊冲突的途径而展开的密集外交接触表明，尽管存在诸多障碍，对话仍然是防止紧张局势失控的不可替代的途径。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2h0LqkOCEsk4rvJV6r5wrcpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2h0LqkOCEsk4rvJV6r5wrcpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp)
 
 2026年11月19日星期四 16:19
 
@@ -398,7 +398,7 @@
 
 由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp)
 
 2026年12月02日星期三 16:16
 
@@ -412,7 +412,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSeFfaJoHBb-ndEECNXoyd8HkO3i02eaoDnB-9VyY4dbg/etax.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSeFfaJoHBb-ndEECNXoyd8HkO3i02eaoDnB-9VyY4dbg/etax.jpg.webp)
 
 2026年12月09日星期三 20:59
 
@@ -428,7 +428,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQfBo71jw9OgxnIwaaeWhmCnSiyQenwNArSajAvtIuhQBOkPoYV82__Sgasx_dzLii1wIkndlo13KSdB5MNvZiEYLac6W899eHeVuDVjZVeEQ/vnanet-potal-isom-apec-2027-be-mac-phien-hop-som-toan-the.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQfBo71jw9OgxnIwaaeWhmCnSiyQenwNArSajAvtIuhQBOkPoYV82__Sgasx_dzLii1wIkndlo13KSdB5MNvZiEYLac6W899eHeVuDVjZVeEQ/vnanet-potal-isom-apec-2027-be-mac-phien-hop-som-toan-the.jpg.webp)
 
 2026年12月09日星期三 20:58
 
@@ -444,7 +444,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iletwdhkdlgEy3PVnRneZCHkO3i02eaoDnB-9VyY4dbg/912giunhip.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iletwdhkdlgEy3PVnRneZCHkO3i02eaoDnB-9VyY4dbg/912giunhip.jpg.webp)
 
 2026年12月09日星期三 20:55
 
@@ -462,7 +462,7 @@
 
 截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRVd9-uUC4VrVgid4R-w2Rf2G_VwfK9PP4lv4FMRb1Dww/nghean.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRVd9-uUC4VrVgid4R-w2Rf2G_VwfK9PP4lv4FMRb1Dww/nghean.jpg.webp)
 
 2026年12月09日星期三 20:59
 
@@ -480,7 +480,7 @@
 
 美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnToa1O-EGYrNm9HbT9LCR6ZJ_qCQ0WvAxDacU64z4HPug/sro.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnToa1O-EGYrNm9HbT9LCR6ZJ_qCQ0WvAxDacU64z4HPug/sro.jpg.webp)
 
 2026年12月09日星期三 14:50
 
@@ -496,7 +496,7 @@
 
 据兴安省财政厅报告，2026年该省公共投资资金总计划超过55.764万亿越盾。其中，政府总理下达的资金计划为43.488万亿越盾，扣除按规定节省的地方财政预算资金5%（相当于2.127万亿越盾）后，剩余资金计划为41.361万亿越盾。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhs_HFSy89JDtai70DbRZQy/hy.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhs_HFSy89JDtai70DbRZQy/hy.jpg.webp)
 
 2026年12月09日星期三 20:58
 
@@ -510,7 +510,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSLgCuzV-f0Nv_-hofMz5m2kCcOYSwV69pIrG1yiwLAAA/gialai.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSLgCuzV-f0Nv_-hofMz5m2kCcOYSwV69pIrG1yiwLAAA/gialai.jpg.webp)
 
 2026年12月09日星期三 18:34
 
@@ -540,7 +540,7 @@
 
 *2026-12-08*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g/1-7581.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g/1-7581.jpg.webp)
 
 2026年12月08日星期二 23:02
 
@@ -558,7 +558,7 @@
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp)
 
 2026年12月08日星期二 10:56
 
@@ -574,7 +574,7 @@
 
 10月27日上午，广义省人民委员会召开会议，听取关于打击非法、不报告和不受管制（IUU）捕捞行动计划实施情况的报告。广义省人民委员会副主席杜心显要求各厅局、部门和地方在11月10日前完成水产品来源追溯软件（eCDT）的安装工作，同时对存在较高违规风险的渔船实施全天候监管。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp)
 
 2026年12月08日星期二 10:56
 
@@ -590,7 +590,7 @@
 
 实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp)
 
 2026年12月09日星期三 18:34
 
@@ -608,7 +608,7 @@
 
 正如多次明确阐述，越南有充分的法律依据和历史证据证明越南对黄沙群岛拥有主权，其符合国际法律，越南建议其他国家尊重这一事实。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp)
 
 2026年11月21日星期六 22:40
 
@@ -626,7 +626,7 @@
 
 莱州省委日前召开专题会议，就新发展阶段若干重要内容提出意见。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp)
 
 2026年12月09日星期三 23:12
 
@@ -644,7 +644,7 @@
 
 正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏及夫人与越南高级代表团于当地时间12月9日上午参观了哈萨克斯坦国家博物馆。哈萨克斯坦议会副议长努尔兰·别克纳扎罗夫陪同参观。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjlboSloTeXORzm1-TmzmWC8XG8fCSmVKghKMP9LMzuzQ/1-603.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjlboSloTeXORzm1-TmzmWC8XG8fCSmVKghKMP9LMzuzQ/1-603.jpg.webp)
 
 2026年12月09日星期三 23:12
 
@@ -662,7 +662,7 @@
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif)
+![](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif)
 
 2026年06月01日星期一 22:21
 
@@ -680,7 +680,7 @@
 
 河内市人民委员会主席近日签发行动计划，落实越共河内市委员会第32号决议，力争2026年全年地区生产总值增长11%以上。
 
-![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif)
+![](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif)
 
 2026年06月01日星期一 22:21
 
@@ -698,7 +698,7 @@
 
 胡志明主席陵管理委员会近日发布通知，自2026年11月3日起，重新开放胡志明主席陵，迎接前来瞻仰胡志明主席和参观遗迹区的人民及国际游客。
 
-![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif)
+![](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif)
 
 2026年06月01日星期一 22:21
 
@@ -716,7 +716,7 @@
 
 越南不仅是备受游客青睐的旅游目的地，也凭借合理的生活成本、多样的自然风光、丰富的美食和友善的民风，吸引着越来越多的外国人前来定居。
 
-![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci/1080.jpg.avif)
+![](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci/1080.jpg.avif)
 
 2026年11月09日星期一 18:09
 
@@ -732,7 +732,7 @@
 
 10月28日，题为“革命情谊：越南同志与广州起义”专题展览在河内开幕。
 
-![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g/1080.jpg.avif)
+![](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g/1080.jpg.avif)
 
 2026年06月01日星期一 22:21
 
@@ -750,7 +750,7 @@
 
 世界银行集团执行董事会12月8日讨论了2027-2032财年越南国家伙伴关系框架（CPF）。新的伙伴关系框架将支持越南在下一阶段推进经济转型，朝着到2045年成为高收入国家的目标迈进。
 
-![圖片](https://cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg)
+![](https://cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg)
 
 2026年12月09日星期三 20:58
 
@@ -766,7 +766,7 @@
 
 12月9日上午，越通社在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席会议并发表指导讲话。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw/1-9298.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw/1-9298.jpg.webp)
 
 2026年12月09日星期三 23:12
 
@@ -782,7 +782,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5cllFs6clOfFLfsPy2KSSkW4JZkjC4pCtz8h6MGW6SEw/bong-da-nu.png.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5cllFs6clOfFLfsPy2KSSkW4JZkjC4pCtz8h6MGW6SEw/bong-da-nu.png.webp)
 
 2026年12月09日星期三 10:19
 
@@ -800,7 +800,7 @@
 
 国际足联（FIFA）主席詹尼·因凡蒂诺重申，将继续与越南足球同行，并同意研究有关支持在越南南部投资建设一所青少年足球学院的提议。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ/2-12-anh-fifa.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ/2-12-anh-fifa.jpg.webp)
 
 2026年12月10日星期四 01:04
 
@@ -816,7 +816,7 @@
 
 *2026-11-28*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w/u17.png.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w/u17.png.webp)
 
 2026年11月28日星期六 18:35
 
@@ -832,7 +832,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg/hat1.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg/hat1.jpg.webp)
 
 2026年12月09日星期三 17:12
 
@@ -846,7 +846,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiQNqCondg6_e6CikS8Avoo5wg9Cz8psvmpZti3Z43G_eu9S53C4iINxmJ4AASkw5mVQEA11Alw9GLL_36xl6rF9IyEaPqOtqIlnt9O1BmM2Mw3NgEM4VhWVQ-O53DERKI/viet-nam-canada-hop-tac-nang-cao-nang-luc-quan-tri-dia-phuong-9206560-resize.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiQNqCondg6_e6CikS8Avoo5wg9Cz8psvmpZti3Z43G_eu9S53C4iINxmJ4AASkw5mVQEA11Alw9GLL_36xl6rF9IyEaPqOtqIlnt9O1BmM2Mw3NgEM4VhWVQ-O53DERKI/viet-nam-canada-hop-tac-nang-cao-nang-luc-quan-tri-dia-phuong-9206560-resize.jpg.webp)
 
 2026年12月09日星期三 11:52
 
@@ -862,7 +862,7 @@
 
 12月7日，在对欧洲进行工作访问期间，由越共中央委员、越南农民协会中央委员会主席梁国段率领的越南农民协会代表团与德国食品、农业和消费者保护部（BMLEH），德国农民协会和越南驻德国大使馆举行了工作会谈。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhZ6DN3XDQ1o0TwqaAO8tVGkhV1qizgP8JW-fYfrCE6nYW2gnd0YegNvkS14ujm2lN6Mk2yvzqpTxw_paoyvCpi/hoi-nong-dan-viet-nam-mo-rong-hop-tac-voi-duc.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhZ6DN3XDQ1o0TwqaAO8tVGkhV1qizgP8JW-fYfrCE6nYW2gnd0YegNvkS14ujm2lN6Mk2yvzqpTxw_paoyvCpi/hoi-nong-dan-viet-nam-mo-rong-hop-tac-voi-duc.jpg.webp)
 
 2026年12月06日星期日 15:17
 
@@ -878,7 +878,7 @@
 
 根据联合国旅游组织（UN Tourism）最新公布的数据，尽管中东地区国际游客人数下降15%，但全球国际游客人数仍估计达12亿人次，同比增长1.3%。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjBISDVl6PwSDBpcGdghqPz8eoTv0Y75whsSt0MpVYHTg/un-tourism.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjBISDVl6PwSDBpcGdghqPz8eoTv0Y75whsSt0MpVYHTg/un-tourism.jpg.webp)
 
 2026年12月09日星期三 20:58
 
@@ -894,7 +894,7 @@
 
 *2026-12-08*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ/dsc.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ/dsc.jpg.webp)
 
 2026年12月08日星期二 09:33
 
@@ -910,7 +910,7 @@
 
 在河内经历了49个昼夜的激烈战斗后，1947年丁亥年春节正月初一晚，首都团举办了一场外交宴会，邀请美国、英国、中华民国总领事以及印度侨民代表出席。这不仅是一项独具匠心的倡议，旨在驳斥法国殖民者的宣传论调，而且还生动展现了河内人民、越南人民在踏上长期抗战征程时所具有的优雅风度、沉着坚定的气度和坚定不移的信念。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp)
 
 2026年12月08日星期二 09:33
 
@@ -926,7 +926,7 @@
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5/vnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5/vnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp)
 
 2026年08月11日星期二 20:04
 
@@ -944,7 +944,7 @@
 
 应哈萨克斯坦议会（库鲁尔泰）议长艾别克·达德巴伊（Aibek Dadebay）和俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）的邀请，越南国会主席陈青敏偕夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持于2026年12月8日至13日举行的越南国会与俄罗斯联邦会议国家杜马议会间合作委员会第五次会议。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1TdeQzN30qXbDv3v2k1VX48J-EiPuD2kk4_qeYTS7rkw/9.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1TdeQzN30qXbDv3v2k1VX48J-EiPuD2kk4_qeYTS7rkw/9.jpg.webp)
 
 越南国会主席陈青敏与哈萨克斯坦议会议长艾别克·达杰拜举行会谈【组图】
 
@@ -984,7 +984,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD06hQSwev-QMYTZRPkUPkhOMtLe9Q3pzHUycOogX1wAFw/img-1338.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD06hQSwev-QMYTZRPkUPkhOMtLe9Q3pzHUycOogX1wAFw/img-1338.jpg.webp)
 
 2026年12月09日星期三 17:55
 
@@ -1000,7 +1000,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp)
 
 2026年12月09日星期三 15:37
 
@@ -1018,7 +1018,7 @@
 
 2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjeg6fPQg_XmGgTUBaEaTCNSL1K5qLvQUuHjkf2kVuO8w/ty-gia-110.png.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjeg6fPQg_XmGgTUBaEaTCNSL1K5qLvQUuHjkf2kVuO8w/ty-gia-110.png.webp)
 
 2026年11月23日星期一 23:08
 
@@ -1034,7 +1034,7 @@
 
 *2026-12-09*
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRU15xH7ZsAAkWECVVt6zUWZ1nYUea9xGjWBM_UgFfklw/dulich.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRU15xH7ZsAAkWECVVt6zUWZ1nYUea9xGjWBM_UgFfklw/dulich.jpg.webp)
 
 2026年12月09日星期三 10:33
 
@@ -1052,7 +1052,7 @@
 
 越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ik0nrkgLWIs4_-1pUXdHEsHkO3i02eaoDnB-9VyY4dbg/712cauvang.jpg.webp)
+![](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ik0nrkgLWIs4_-1pUXdHEsHkO3i02eaoDnB-9VyY4dbg/712cauvang.jpg.webp)
 
 2026年12月03日星期四 17:10
 

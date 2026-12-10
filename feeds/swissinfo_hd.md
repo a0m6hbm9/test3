@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516371.jpg?ver=4e481540)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516371.jpg?ver=4e481540)
 
 （法新社纽约9日电） 已故英国黛安娜王妃（Princess Diana）在时任王储查尔斯公开承认外遇当晚所穿的知名「复仇洋装」，今天在纽约拍卖会上以破纪录的720万美元（约新台币2亿3400万元）高价成交。
 
@@ -34,7 +34,7 @@
 
 联准会升息1码 华许：美国通膨过高但经济强劲
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516292.jpg?ver=9df3939a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516292.jpg?ver=9df3939a)
 
 （法新社华盛顿9日电） 美国联邦准备理事会（Fed）今天升息1码，主席华许（Kevin Warsh）在记者会上表示，美国通膨「过高」，但美国经济「强劲且具持久性」。
 
@@ -60,7 +60,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516234.jpg?ver=fd63904c)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516234.jpg?ver=fd63904c)
 
 （法新社华盛顿9日电） 美国国务卿卢比欧（Marco Rubio）今天表示，他愿意前往国会，就辉达（Nvidia）及美国对中国出售先进晶片一事作证。
 
@@ -86,7 +86,7 @@
 
 辉达晶片流入中国 美国务卿：出口管制须落实
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516015.jpg?ver=c5356abb)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516015.jpg?ver=c5356abb)
 
 （法新社华盛顿9日电） 在辉达执行长黄仁勋被爆出与一名涉嫌为中国担任间谍的人士有染后，美国国务卿卢比欧（Marco Rubio）今天表示，美国对先进晶片的出口管制必须「确实执行并遵守」。
 
@@ -112,7 +112,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514526.jpg?ver=f4e018bf)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514526.jpg?ver=f4e018bf)
 
 （法新社伊斯兰马巴德9日电） 阿富汗昨天发动跨境攻击，声称此举是对巴基斯坦致命打击进行报复。伊斯兰马巴德驳斥此一说法，表示拦截一架无人机，幸未造成人员受伤。
 
@@ -140,7 +140,7 @@
 
 以色列极端正统派政党加入艾森科特执政联盟
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514512.jpg?ver=d7d208d3)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514512.jpg?ver=d7d208d3)
 
 （法新社耶路撒冷9日电） 以色列一个极端正统派政党今天宣布，已经与有意角逐总理的艾森科特达成联合政府协议。在他寻求国会批准其政府的前一天，这项协议为他提供至关重要的额外票源。
 
@@ -158,7 +158,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514540.jpg?ver=2cb29b6b)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514540.jpg?ver=2cb29b6b)
 
 （法新社亚松森9日电） 巴拉圭当局今天清晨表示，首都亚松森及周边地区夜间遭猛烈风暴侵袭，造成8人死亡，强风吹毁建筑物，并且将树木连根拔起。
 
@@ -178,7 +178,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514318.jpg?ver=299a2701)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514318.jpg?ver=299a2701)
 
 （法新社巴黎9日电） 法国总统马克宏（Emmanuel Macron）今天下令，就明年总统大选日期可能变更进行协商。原先选定的第2轮投票日为5月2日，为5月1日劳动节假日的后一天，引发右派疑虑。
 
@@ -204,7 +204,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?ver=896b45ad)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?ver=896b45ad)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
 
@@ -234,7 +234,7 @@
 
 北韩朝日本海发射不明飞行物 疑为弹道飞弹
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?ver=80f499cc)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?ver=80f499cc)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
 
@@ -306,7 +306,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 以色列国会明天开会表决艾森科特筹组政府案
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?ver=6b99c41e)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?ver=6b99c41e)
 
 （法新社耶路撒冷9日电） 经过数日密集的联合政府协商，以色列国会议长决定，国会将于明天开会表决是否批准由前将领艾森科特（Gadi Eisenkot）筹组政府，来取代现任总理尼坦雅胡（Benjamin Netanyahu）。
 
@@ -326,7 +326,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 日本牙科诊所传枪响2人身亡 死者疑含院长
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?ver=ff1f7c1a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?ver=ff1f7c1a)
 
 （法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
 
@@ -348,7 +348,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?ver=070596e7)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?ver=070596e7)
 
 （法新社雪梨9日电） 澳洲检察总长罗兰德（Michelle Rowland）今天表示，雪梨一名40岁会计师涉嫌替中国情报机构搜集香港民主运动人士与政府官员的详细资料，被控犯下「极为严重的潜在罪行」。
 
@@ -390,7 +390,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?ver=61d74344)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?ver=61d74344)
 
 （法新社华盛顿8日电） 美国白宫通讯主任张振熙（Steven Cheung）今天表示，他将卸下职务。他向来以在社群媒体上用激烈言词抨击总统川普批评者而闻名。
 
@@ -418,7 +418,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?ver=f1ce17e2)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?ver=f1ce17e2)
 
 （法新社布鲁塞尔9日电） 欧洲联盟（EU）今天将公布一系列新措施，以便在可能爆发贸易战时加强自我防卫，但此举也可能危及欧盟与中国脆弱的贸易休兵局面。
 
@@ -462,7 +462,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?ver=8104ab96)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?ver=8104ab96)
 
 （法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
 
@@ -486,7 +486,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510056.jpg?ver=b2ab0cbf)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510056.jpg?ver=b2ab0cbf)
 
 （法新社莫斯科8日电） 俄罗斯多家新闻社报导，美国政府一架专机今天在3天内第2度飞往俄罗斯，引发外界揣测美方高层可能走访俄罗斯。
 
@@ -516,7 +516,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510070.jpg?ver=817aab9a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510070.jpg?ver=817aab9a)
 
 （法新社纽约8日电） 纽约市一名市议员今天誓言，在中国籍厨师梁杰财遭杀害后，居住在纽约的亚裔将不再任人欺凌。随着这起致命殴打事件引发的怒火持续升高，社区不满情绪也日益加深。
 
@@ -542,7 +542,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510021.jpg?ver=87bc6c0a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510021.jpg?ver=87bc6c0a)
 
 （法新社华盛顿8日电） 美国联邦众议院史上唯一女性议长裴洛西今天在国会发表告别演说，结束近40年的国会生涯。她呼吁国会议员推动具变革性的改革，改善劳工家庭生活，让一般美国民众不仅能维持生计，更能取得成功。
 
@@ -580,7 +580,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509886.jpg?ver=e9a3b98e)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509886.jpg?ver=e9a3b98e)
 
 （法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
 
@@ -606,7 +606,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 法新社：利雅德地标大楼王国塔遭飞行物击中
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509827.jpg?ver=44f2e0cc)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509827.jpg?ver=44f2e0cc)
 
 （法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
 
@@ -624,7 +624,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509657.jpg?ver=ab183e0a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509657.jpg?ver=ab183e0a)
 
 （法新社华盛顿8日电） 美国左派代表人物欧加修－寇蒂兹今天宣布，将参选2028年纽约州联邦参议员，争取接替即将退休的民主党参议院领袖舒默（Chuck Schumer），而非投入白宫选战。
 
@@ -652,7 +652,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509671.jpg?ver=724f4be4)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509671.jpg?ver=724f4be4)
 
 （法新社华盛顿8日电） 美国副总统范斯（JD Vance）办公室今天向法新社表示，范斯将于12日在佛罗里达州向企业高阶主管发表演说，为下周登场的20国集团（G20）峰会暖身。
 
@@ -678,7 +678,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509330.jpg?ver=1c8385ab)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509330.jpg?ver=1c8385ab)
 
 （法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
 
@@ -702,7 +702,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?ver=3fc38b60)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?ver=3fc38b60)
 
 （法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
 
@@ -736,7 +736,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?ver=86bc19f1)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?ver=86bc19f1)
 
 （法新社德黑兰8日电） 伊朗政府宣布，基于流感蔓延以及节约能源需要，订明天为国定假日，政府机关将关闭，但课程改为线上授课。官员警告，天然气供应出现庞大缺口，部分原因在于美伊战争。
 
@@ -768,7 +768,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 京都通过公车「双重票价制」以因应过度观光
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?ver=b5d2d0ec)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?ver=b5d2d0ec)
 
 （法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
 
@@ -790,7 +790,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?ver=9382143d)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?ver=9382143d)
 
 （法新社多伦多8日电） 加拿大总理卡尼（Mark Carney）领导的自由党今天进一步巩固对国会的掌控，成功翻转两个选区。不过，自由党在蒙特娄意外失利，显示当地选民对他气候政策的不安加深。
 
@@ -826,7 +826,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?ver=44f453bf)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?ver=44f453bf)
 
 （法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
 
@@ -852,7 +852,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?ver=3f4ef56a)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?ver=3f4ef56a)
 
 （法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
 
@@ -872,7 +872,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 德国极右派角逐邦长 首轮表决差一票未能过关
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?ver=55b58eab)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?ver=55b58eab)
 
 （法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
 
@@ -898,7 +898,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?ver=25553c29)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?ver=25553c29)
 
 （法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
 
@@ -924,7 +924,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?ver=65808ce3)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?ver=65808ce3)
 
 （法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
 
@@ -944,7 +944,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?ver=b790d313)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?ver=b790d313)
 
 （法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
 
@@ -970,7 +970,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505595.jpg?ver=515accdb)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505595.jpg?ver=515accdb)
 
 （法新社马德堡8日电） 德国极右翼另类选择党期盼今天首度组成政府，让36岁候选人席格蒙德出任萨克森安哈特邦（Saxony-Anhalt）邦长。这个位于德国东部、幅员不大的邦，过去曾在共产政权统治之下。
 
@@ -996,7 +996,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504966.jpg?ver=f7f67fe8)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504966.jpg?ver=f7f67fe8)
 
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
@@ -1116,7 +1116,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 墨西哥2027年调升最低工资10.5% 来到1万588披索
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504353.jpg?ver=8fb5138b)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504353.jpg?ver=8fb5138b)
 
 （法新社墨西哥市7日电） 墨西哥总统薛恩鲍姆（Claudia Sheinbaum）今天宣布，明年全国最低工资将调涨10.5%。
 
@@ -1142,7 +1142,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504204.jpg?ver=bdf0f9ea)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504204.jpg?ver=bdf0f9ea)
 
 （法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
 
@@ -1172,7 +1172,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503959.jpg?ver=108b8d29)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503959.jpg?ver=108b8d29)
 
 （法新社雪梨8日电） 澳洲警方今天起诉1名40岁会计师，指控他涉嫌为中国情报机构搜集情报，包括刺探支持香港民主运动人士、宗教领袖及政府官员的详细资料。
 
@@ -1194,7 +1194,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503973.jpg?ver=2f2bf982)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503973.jpg?ver=2f2bf982)
 
 （法新社东京8日电） 日本气象机构表示，2026年东京市中心降下破纪录雨量，超越1938年创下的前高。
 
@@ -1232,7 +1232,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503987.jpg?ver=c9eb9c19)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503987.jpg?ver=c9eb9c19)
 
 （法新社纽约8日电） 一名13岁少年因涉嫌在美国纽约地铁殴打一名中国移民厨师致死，被控谋杀罪名；这起案件已引爆纽约亚裔社群的怒火。
 
@@ -1258,7 +1258,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 美国务院证实遭骇客入侵 积极修补漏洞强化资安
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503926.jpg?ver=bb56cfba)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503926.jpg?ver=bb56cfba)
 
 （法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
 
@@ -1282,7 +1282,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503912.jpg?ver=db386028)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503912.jpg?ver=db386028)
 
 （法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
 
@@ -1316,7 +1316,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503710.jpg?ver=bfae100c)
+![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503710.jpg?ver=bfae100c)
 
 （法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
 

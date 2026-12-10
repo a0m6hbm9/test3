@@ -220,7 +220,7 @@
 
 新加坡国立大学苏瑞福公共卫生学院研究团队发布的《 2026年新加坡儿童和青少年体能活动成绩单 》显示，根据现有未满12岁儿童数据估算，仅41.7%达到平均每天至少进行60分钟中高强度体能活动的国际建议标准，整体评级为C−，与2022年持平。
 
-![圖片](https://cassette.sphdigital.com.sg/image/zaobao/0045bc6138cd9eb48bc7c3366a9be737de90f76b552cd7de16cb53baa90a771b)
+![](https://cassette.sphdigital.com.sg/image/zaobao/0045bc6138cd9eb48bc7c3366a9be737de90f76b552cd7de16cb53baa90a771b)
 
 中等强度活动包括快走、骑脚踏车、跳舞等；高强度活动则有跑步、踢足球等。
 
@@ -282,7 +282,7 @@
 
 主导研究的新加坡国立大学苏瑞福公共卫生学院团队在报告中指出，27.8%的家长会陪孩子跑跳玩耍。不过，这项数据取自现有调查，仅涵盖育有5岁和6岁孩子的家长，无法反映其他年龄层孩童的情况。
 
-![圖片](https://cassette.sphdigital.com.sg/image/zaobao/0045bc6138cd9eb48bc7c3366a9be737de90f76b552cd7de16cb53baa90a771b)
+![](https://cassette.sphdigital.com.sg/image/zaobao/0045bc6138cd9eb48bc7c3366a9be737de90f76b552cd7de16cb53baa90a771b)
 
 调查也显示，家长在周末陪孩子跑跳玩耍的比率，明显高于工作日。以5岁孩子的家长为例，周末的比率为44.4%，工作日则为20.6%。6岁孩子的家长在这两种日子的比率分别为33.7%和12.6%。
 
@@ -1072,7 +1072,7 @@ Atlas说，公司是在12月2日发现网安漏洞，随后已封堵入侵路径
 
 *2026-12-10*
 
-![圖片](https://cassette.sphdigital.com.sg/image/zaobao/612c4577803a71cb1b9ab36bc603452104693b5cd7b1cfc3617834d1ae38d35b?f=webp&o=zbimg&oloc=se)
+![](https://cassette.sphdigital.com.sg/image/zaobao/612c4577803a71cb1b9ab36bc603452104693b5cd7b1cfc3617834d1ae38d35b?f=webp&o=zbimg&oloc=se)
 
 美国 联邦储备委员会星期三（12月9日）如市场预期宣布 加息25个基点 ，以应对持续高企的通胀，并暗示2027年可能至少再加息两次，美股收盘涨跌互现。
 
@@ -1366,7 +1366,7 @@ Letact Cloud的业绩也出现大起大落。去年，公司营收同比下跌62
 
 *2026-12-09*
 
-![圖片](https://cassette.sphdigital.com.sg/image/zaobao/d06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593?f=webp&o=zbimg&oloc=se)
+![](https://cassette.sphdigital.com.sg/image/zaobao/d06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593?f=webp&o=zbimg&oloc=se)
 
 美国华尔街股市主要股指期货在星期三（12月9日）走低，整体交易气氛显得谨慎。市场投资者正在等待着美联储联邦公开市场委员会（FOMC），在今晚较迟时候宣布的最新联邦基金利率消息。目前市场普遍认为，上调25个基点（即0.25个百分点）几乎已成定局。
 
@@ -2488,7 +2488,7 @@ B组成价上涨3389元或2.7%，报12万8989元。一般用于注册B组汽车�
 
 他说，A组拥车证成价居高不下，促使一些买家转而购买B组车辆，进而推高B组成价。“买家会想：反正A组拥车证都那么贵，还不如买B组车辆，毕竟B组在性能等方面更有优势。”
 
-![圖片](https://cassette.sphdigital.com.sg/image/zaobao/e9f8b2ab2af7b2aa3ae2aff7cb8d87ecb9ebf67ec7e391ef816e2d35c5c978bc)
+![](https://cassette.sphdigital.com.sg/image/zaobao/e9f8b2ab2af7b2aa3ae2aff7cb8d87ecb9ebf67ec7e391ef816e2d35c5c978bc)
 
 这是两个月来，A组拥车证成价第二次低于B组，两组本轮成价仅相差199元。陆路交通管理局早前 拟议合并A组和B组 ，并根据汽车抵岸价（OMV）中位数划分三个或五个等级，给予相应回扣或征收附加费，最高各为1万5000元。
 

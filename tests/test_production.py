@@ -107,6 +107,60 @@ class MdUrlEncodeTests(unittest.TestCase):
         self.assertEqual(md_url_encode("https://e.com/a%20b.png"), "https://e.com/a%20b.png")
 
 
+class PhotonFallbackTests(unittest.TestCase):
+    def test_photon_direct_when_wsrv_all_fail(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, code, cl=0):
+                self.status_code = code
+                self.headers = {"content-length": str(cl)}
+
+        class FakeClient:
+            def __init__(self):
+                self.calls = []
+
+            async def head(self, url, **kw):
+                self.calls.append(url)
+                if "i3.wp.com" in url and "wsrv" not in url.split("?")[0]:
+                    return Resp(200, 50000)
+                return Resp(403, 0)
+
+        async def go():
+            client = FakeClient()
+            base = rss_imageopt.wsrv_base_url("https://imgcdn.cna.com.tw/x/photo.jpg")
+            chosen = await rss_imageopt.optimize_image_quality(client, base, width=800)
+            return client, chosen
+
+        client, chosen = asyncio.run(go())
+        self.assertIsNotNone(chosen)
+        self.assertIn("i3.wp.com", chosen)
+        self.assertIn("quality=75", chosen)
+        self.assertTrue(any("wsrv.nl" in u for u in client.calls))
+
+
+class AltTextTests(unittest.TestCase):
+    def test_clean_article_html_never_invents_alt(self):
+        out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')
+        self.assertIn('<img src="https://e.com/a.jpg">', out)
+
+    def test_clean_feeds_strips_fake_alt(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["## T", "", "![圖片](https://e.com/a.jpg)", "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertIn("![](https://e.com/a.jpg)", joined)
+        self.assertNotIn("![圖片](", joined)
+
+
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
 class GeneratedTemplateTests(unittest.TestCase):
     def test_parse_date_rfc2822_and_iso(self):
@@ -149,6 +203,14 @@ class GeneratedTemplateTests(unittest.TestCase):
         dt = generated._extract_published(soup, "https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87458/")
         self.assertIsNotNone(dt)
         self.assertEqual(dt.year, 2026)
+
+    def test_build_markdown_no_alt_no_invented_text(self):
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p>正文內容文字，夠長用來測試。</p><img src="https://e.com/a.jpg">',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertIn("![](https://e.com/a.jpg)", md)
+        self.assertNotIn("![圖片](", md)
 
     def test_atomic_write_delegates(self):
         with tempfile.TemporaryDirectory() as d:

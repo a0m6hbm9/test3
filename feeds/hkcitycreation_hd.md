@@ -1750,7 +1750,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 導演林善傍晚在社交媒體指，獲告知藝穗會場地出現電力故障需立即維修，放映將被取消：「希望你們都有看到這則緊急通告，以免白走一趟。」他最後提及：「下次有機會再見。」
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2F20260105_162241_4ZeJ22iiLh_p.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2F20260105_162241_4ZeJ22iiLh_p.png&q=75)
 
 藝穗會形容《不赦之罪》談及信仰與仇恨的拉扯，「原諒」是否真能贖罪？
 
@@ -2466,7 +2466,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 翻查資料， 《我們最快樂》曾在2022年在同一個場地演出，當時更是 代表香港藝術節的節目。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F566210228_1420255366776364_5538724436568772075_n.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F566210228_1420255366776364_5538724436568772075_n.jpg&q=75)
 
 莊梅岩早前受訪指出，這次演出很難得，因為不是每套戲劇都可以很正常地上演，現在可以上演，可以做這個題材，可以和喜歡藝術家一起做，感恩又開心。「因為香港有很多禁忌，很多說不清楚的事，很多審查，而大多都未必是法律上的審查，這些都很窒礙創作。」
 
@@ -4166,7 +4166,7 @@ Hair: Lupus Chui @Orient4
 
 目前書本在誠品書店和各間獨立書店有售，如經《大城誌》直接購買，將包本地平郵及附送明信片一張，可選擇以「PayPal」或「轉數快」付款，並填妥以下郵寄資料，成功付款及填妥郵寄資料後，我們將於一至兩星期內寄出書本，如有問題可聯絡 info@hkcitycreation.com。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2024%2F07%2FCreateCityStories-CoverProductShot.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2024%2F07%2FCreateCityStories-CoverProductShot.jpg&q=75)
 
 大時代動盪過後，社會經歷遽變，自媒體《大城誌》在這個背景下創立，猶如在大海中飄浮，順著浪潮而走，偶爾又激起一些浪花。兩年時間，寫下萬語千言，繼續記錄這座城市一些人和事。書中收錄逾30篇文章，圍繞四大主題，包括光影故事、浮塵細語、離散人物和採訪手記，從不同人物的思緒，側面印證香港變遷。（包本地平郵及附送明信片一張）
 

@@ -140,7 +140,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         if line.startswith(IMAGE_LINE_PREFIX):
             m = IMG_LINE_RE.match(line)
             if m:
-                line = "![" + m.group(1) + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
+                _alt = "" if m.group(1) == "圖片" else m.group(1)
+                line = "![" + _alt + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
                 src = real_src(m.group(2))
                 ident = img_identity(m.group(2))
                 if ident in seen_img_ids:

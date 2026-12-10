@@ -18,7 +18,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -29,6 +29,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[花蓮縣長選舉重新計票第4天　還剩126票箱 | 社會](https://www.cna.com.tw/news/asoc/202612090308.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -62,7 +63,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -73,6 +74,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[雲林縣長選舉驗票第3天 驗完半數投開票所選票 | 政治](https://www.cna.com.tw/news/aipl/202612090298.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -96,7 +98,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -107,6 +109,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[橋檢查辦2里長虛遷戶籍案　12人交保或限制住居 | 社會](https://www.cna.com.tw/news/asoc/202612090218.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -138,7 +141,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -149,6 +152,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[花蓮縣長選舉驗票　校園拾獲2張空白票與用餘票短少數量相同 | 政治](https://www.cna.com.tw/news/aipl/202612090024.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -176,7 +180,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -187,6 +191,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[雲林縣長選舉驗票　藍指選務瑕疵、綠籲交法院認定 | 社會](https://www.cna.com.tw/news/asoc/202612080276.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -220,9 +225,9 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -231,6 +236,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[卓榮泰：選舉順利落幕是民主勝利　中共無法與台灣相比 | 政治](https://www.cna.com.tw/news/aipl/202612080265.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -260,7 +266,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -271,6 +277,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[盧秀燕動向受關注　藍委：整合後確定宣布承擔重任 | 政治](https://www.cna.com.tw/news/aipl/202612080250.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -300,9 +307,9 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -311,6 +318,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[接中選會當選證書　何欣純：做全台中市民的市長 | 地方](https://www.cna.com.tw/news/aloc/202612080095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -376,7 +384,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -387,6 +395,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[無視川普降息要求　聯準會升息1碼且明年恐持續緊縮 | 國際](https://www.cna.com.tw/news/aopl/202612100030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -410,7 +419,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -419,6 +428,7 @@
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台股開盤漲475.3點 | 證券](https://www.cna.com.tw/news/afe/202612100031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -458,9 +468,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -469,6 +479,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[洛杉磯全球最大野生動物天橋啟用　李奧納多獲頒P-22保育獎 | 國際](https://www.cna.com.tw/news/aopl/202612100029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -504,7 +515,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -515,6 +526,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[瑞士友台政治人物齊沙當選聯邦委員　駐處代表盼深化交流 | 國際](https://www.cna.com.tw/news/aopl/202612100028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -550,9 +562,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -561,6 +573,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[全台24神尊搭機赴日祈福交流　劉世芳送機呈獻登機證 | 文化](https://www.cna.com.tw/news/acul/202612100027.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -586,7 +599,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -597,6 +610,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[基隆北海岸防大雨　吳德榮：未來一週3波東北季風接力 | 生活](https://www.cna.com.tw/news/ahel/202612100026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -638,9 +652,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -649,6 +663,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美前大使：輝達醜聞衝擊美中和緩局勢　籲川普推進對台軍售 | 政治](https://www.cna.com.tw/news/aipl/202612100025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -682,7 +697,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -693,6 +708,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美眾院一致通過禁中國車輸美至2042年　參院闖關仍有變數 | 國際](https://www.cna.com.tw/news/aopl/202612100024.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -730,9 +746,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -741,6 +757,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[健康台灣5年489億　賴總統：明年邁入第2階段 | 政治](https://www.cna.com.tw/news/aipl/202612090349.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -776,9 +793,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -787,6 +804,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[韓國瑜接見捷克議員團　盼深化公衛醫療與半導體合作 | 政治](https://www.cna.com.tw/news/aipl/202612090347.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -826,9 +844,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -837,6 +855,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[南非海關申報錯列中國台灣　林佳龍：跨部會盤點因應方案 | 政治](https://www.cna.com.tw/news/aipl/202612090341.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -870,7 +889,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -881,6 +900,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[鄭麗君指示推動個資收集最小化　明年擴大資安稽核範圍 | 政治](https://www.cna.com.tw/news/aipl/202612090340.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -914,9 +934,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -925,6 +945,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[行政院國防科技貢獻獎　「天劍計畫」團隊獲肯定 | 政治](https://www.cna.com.tw/news/aipl/202612090333.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -954,7 +975,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -965,6 +986,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[外交部擬投入3.2億元　拆遷檀香山華埠文化廣場 | 政治](https://www.cna.com.tw/news/aipl/202612090330.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -990,9 +1012,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1001,6 +1023,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美糧食濟貧組織總裁：珍視與台夥伴關係　攜手貢獻糧安 | 政治](https://www.cna.com.tw/news/aipl/202612090327.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1028,7 +1051,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1039,6 +1062,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[鄭麗文喊無私整合最強人選　藍委盼黨主席扮造王者 | 政治](https://www.cna.com.tw/news/aipl/202612090326.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1080,9 +1104,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1091,6 +1115,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[輝達：黃仁勳放棄1.89億美元股票　復職年薪1美元 | 國際](https://www.cna.com.tw/news/aopl/202612100023.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1118,9 +1143,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1129,6 +1154,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[輝達陷晶片走私風波　公司內部調查出貨台灣1客戶恐面臨重罰 | 國際](https://www.cna.com.tw/news/aopl/202612100021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1168,7 +1194,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1179,6 +1205,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[德國通過器官捐贈新制　2030年起未拒絕視為同意 | 國際](https://www.cna.com.tw/news/aopl/202612100020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1212,9 +1239,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1223,6 +1250,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美議員華倫：嚴管AI企業　觸法高層也得坐牢 | 國際](https://www.cna.com.tw/news/aopl/202612100019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1254,7 +1282,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1265,6 +1293,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[歐盟防經濟脅迫與貿易武器化　推多元計畫反制工具 | 國際](https://www.cna.com.tw/news/aopl/202612100018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1290,9 +1319,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1301,6 +1330,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[陸批上海台辦正副主任不能赴台　陸委會：沒有卡關問題 | 兩岸](https://www.cna.com.tw/news/acn/202612090267.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1334,7 +1364,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1345,6 +1375,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[受賄逾百億破中國紀錄 南京經開區前官員執行死刑 | 兩岸](https://www.cna.com.tw/news/acn/202612090348.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1364,7 +1395,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1373,6 +1404,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[歐亞開發銀行：中國成中亞最大外國投資者 | 兩岸](https://www.cna.com.tw/news/acn/202612090336.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1396,9 +1428,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1407,6 +1439,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[明道、吳克群出席中國文聯大會　陸委會：持續關注 | 兩岸](https://www.cna.com.tw/news/acn/202612090291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1434,9 +1467,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1445,6 +1478,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[珠海最大國企華發償債難　中國地方債發行大量取消 | 兩岸](https://www.cna.com.tw/news/acn/202612090289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1466,9 +1500,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1477,6 +1511,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[中國傳以「貸款免還」誘台灣人辦身分證　陸委會：已移請查處 | 兩岸](https://www.cna.com.tw/news/acn/202612090287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1500,9 +1535,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1511,6 +1546,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[香港也要傳達中共20屆五中全會精神 | 兩岸](https://www.cna.com.tw/news/acn/202612090285.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1538,9 +1574,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1549,6 +1585,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[歐盟祭貿易防禦措施 中國：堅決維護自身權益 | 兩岸](https://www.cna.com.tw/news/acn/202612090239.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1576,7 +1613,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1587,6 +1624,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[德銀預測中國2027年經濟成長率4.5% | 兩岸](https://www.cna.com.tw/news/acn/202612090214.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1624,7 +1662,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1635,6 +1673,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[張忠謀哈佛商業評論專訪：台積電營運核心當然在台灣 | 產經](https://www.cna.com.tw/news/afe/202612100004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1654,7 +1693,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1663,6 +1702,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美石油庫存增緩解供應疑慮　國際油價持穩 | 產經](https://www.cna.com.tw/news/afe/202612100015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1688,9 +1728,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1699,6 +1739,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[國銀五大信賴產業放款 10月底餘額破5.12兆 | 產經](https://www.cna.com.tw/news/afe/202612090319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1734,9 +1775,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1745,6 +1786,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[聯卡中心：前1%頂級刷手　30歲以下年刷198萬元 | 產經](https://www.cna.com.tw/news/afe/202612090311.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1770,7 +1812,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1779,6 +1821,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[統一超相隔23年擬再發債　上限150億元 | 產經](https://www.cna.com.tw/news/afe/202612090309.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1806,9 +1849,9 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1817,6 +1860,7 @@ P-22的故事凸顯美洲獅在都市邊緣的生存困境，成為保育團體�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[油價回檔　台塑化避險產生未實現損失約1.65億元 | 產經](https://www.cna.com.tw/news/afe/202612090305.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1854,9 +1898,9 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1865,6 +1909,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[半導體設備銷售估連5年創新高　2028年衝2790億美元 | 產經](https://www.cna.com.tw/news/afe/202612090301.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1900,7 +1945,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1911,6 +1956,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[貨櫃三雄力甩傳統淡季　11月營收大幅年增 | 產經](https://www.cna.com.tw/news/afe/202612090296.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1942,7 +1988,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1953,6 +1999,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[財部：全年進出口可望三級跳　明年出口挑戰連40紅 | 產經](https://www.cna.com.tw/news/afe/202612090292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1982,7 +2029,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -1993,6 +2040,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美升息1碼、輝達交季報漲逾2%　台指期夜盤強彈千點 | 證券](https://www.cna.com.tw/news/afe/202612100022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2016,7 +2064,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2027,6 +2075,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[聯準會升息1碼　美股收盤互有漲跌 | 證券](https://www.cna.com.tw/news/afe/202612100014.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2048,9 +2097,9 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2059,6 +2108,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[市場靜待聯準會決策　歐股收紅 | 證券](https://www.cna.com.tw/news/afe/202612100003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2080,7 +2130,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2091,6 +2141,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[美股開低　市場靜待聯準會決策 | 證券](https://www.cna.com.tw/news/afe/202612090350.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2120,9 +2171,9 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2131,6 +2182,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[溢泰11月營收增逾2成　萬年清年減21% | 證券](https://www.cna.com.tw/news/afe/202612090317.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2158,7 +2210,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2167,6 +2219,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台積電10日除息每股配7元　影響台股指數55.53點 | 證券](https://www.cna.com.tw/news/afe/202612090278.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2194,9 +2247,9 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2205,6 +2258,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[投資人靜待聯準會利率決策　亞洲股市大多收低 | 證券](https://www.cna.com.tw/news/afe/202612090271.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2232,7 +2286,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2243,6 +2297,7 @@ SEMI預期，至2028年，中國大陸、台灣及南韓將持續位居全球前
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台股成交量5395億寫今年次低　外資連4賣提款357億 | 證券](https://www.cna.com.tw/news/afe/202612090262.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2272,9 +2327,9 @@ Google台灣總經理林雅芳在官方部落格發文表示，從榜單上可�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2283,6 +2338,7 @@ Google台灣總經理林雅芳在官方部落格發文表示，從榜單上可�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[Google台灣今年度搜尋榜出爐　世足居首Gemini衝第2 | 科技](https://www.cna.com.tw/news/ait/202612090085.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2304,7 +2360,7 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2315,6 +2371,7 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[Google發表新圖像模型　可一鍵去背精準修圖 | 科技](https://www.cna.com.tw/news/ait/202612090274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2342,7 +2399,7 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2353,6 +2410,7 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[防偷拍風險　澳洲新南威爾斯州2027學年起公校禁用智慧眼鏡 | 科技](https://www.cna.com.tw/news/ait/202612090166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2394,9 +2452,9 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2405,6 +2463,7 @@ OpenAI和Alphabet旗下的Google未回覆置評請求；這2家公司在密碼�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[防AI威脅數位加密　Anthropic禁用戶開發新破解技術 | 科技](https://www.cna.com.tw/news/ait/202612090025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2442,9 +2501,9 @@ Anthropic便認為，OpenAI的指標容易被玩弄。柯科塔伊洛更不諱�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2453,6 +2512,7 @@ Anthropic便認為，OpenAI的指標容易被玩弄。柯科塔伊洛更不諱�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[為緩AI發展 OpenAI、Anthropic揭各自計速指標 | 科技](https://www.cna.com.tw/news/ait/202612080323.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2492,9 +2552,9 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2503,6 +2563,7 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[NASA羅曼太空望遠鏡首批影像出爐　超廣角拍下宇宙全貌 | 科技](https://www.cna.com.tw/news/ait/202612080083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2536,9 +2597,9 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2547,6 +2608,7 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技](https://www.cna.com.tw/news/ait/202612083001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2574,7 +2636,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2585,6 +2647,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2638,9 +2701,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2649,6 +2712,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[泰國力拚太空自主　研議太空港發展、盼與台灣探索合作【專訪】 | 科技](https://www.cna.com.tw/news/ait/202612070203.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2690,7 +2754,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2699,6 +2763,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[早安世界》11月出口連37紅寫史上最長紀錄　1至11月破8000億美元創新高 | 生活](https://www.cna.com.tw/news/ahel/202612105001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2722,9 +2787,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2733,6 +2798,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[今彩539第115297期　頭獎2注中獎 | 生活](https://www.cna.com.tw/news/ahel/202612090345.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2780,7 +2846,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2789,6 +2855,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[LINE隱私設定怎麼調整？關閉蒐集瀏覽紀錄、相簿授權步驟一次看 | 生活](https://www.cna.com.tw/news/ahel/202612095004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2832,9 +2899,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2843,6 +2910,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[國合會歐洲首座台灣語言中心揭牌　深化台捷教育合作 | 生活](https://www.cna.com.tw/news/ahel/202612090329.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2860,7 +2928,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2869,6 +2937,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[今彩539第115297期開獎 | 生活](https://www.cna.com.tw/news/ahel/202612090321.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2898,7 +2967,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2909,6 +2978,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[禁廚餘養豬　台灣首座廚餘生質能廠量能將增至3倍 | 生活](https://www.cna.com.tw/news/ahel/202612090316.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2936,9 +3006,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2947,6 +3017,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[科技應用提升競爭力 10家農企業獲菁創獎 | 生活](https://www.cna.com.tw/news/ahel/202612090315.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2980,7 +3051,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -2991,6 +3062,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[高鐵再購12組新車2031年初全上線　700T汰換參考S0系 | 生活](https://www.cna.com.tw/news/ahel/202612090312.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3016,7 +3088,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3027,6 +3099,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[北市議員當選人張延廷被控義賣涉賄選　北檢複訊後請回 | 社會](https://www.cna.com.tw/news/asoc/202612090338.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3052,9 +3125,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3063,6 +3136,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[北檢偵辦義賣案約談後請回　張延廷：只是去說明而已 | 社會](https://www.cna.com.tw/news/asoc/202612090351.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3084,9 +3158,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3095,6 +3169,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[北竿議員、鄉代候選人賄選案　2嫌交保 | 社會](https://www.cna.com.tw/news/asoc/202612090323.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3118,7 +3193,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3129,6 +3204,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[男駕曳引車未減速右轉輾斃騎士　屏東地院：至為惡劣判刑3年 | 社會](https://www.cna.com.tw/news/asoc/202612090300.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3154,9 +3230,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3165,6 +3241,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[義賣10元關廟麵遭控賄選　北市議員當選人張延廷北檢複訊 | 社會](https://www.cna.com.tw/news/asoc/202612090299.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3208,9 +3285,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3219,6 +3296,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[防範食用油異常囤貨　法務部啟動聯合稽查 | 社會](https://www.cna.com.tw/news/asoc/202612090281.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3240,7 +3318,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3251,6 +3329,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[宜蘭礁溪當街強押討債 警2小時逮2嫌送辦 | 社會](https://www.cna.com.tw/news/asoc/202612090256.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3274,7 +3353,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3285,6 +3364,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[苗栗男隨機殺人未遂 判無期徒刑定讞 | 社會](https://www.cna.com.tw/news/asoc/202612090230.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3320,7 +3400,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3331,6 +3411,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[李四川團隊赴新北市政府　首次協商交接就職事宜【獨家】 | 地方](https://www.cna.com.tw/news/aloc/202612090328.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3356,9 +3437,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3367,6 +3448,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[新北議會正副議長選舉　藍捉對廝殺、綠暫無人登記 | 地方](https://www.cna.com.tw/news/aloc/202612090331.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3392,7 +3474,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3403,6 +3485,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[連江縣府籲小三通旅客勿任意代購醫療器材 | 地方](https://www.cna.com.tw/news/aloc/202612090324.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3424,7 +3507,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3433,6 +3516,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台南永康排水渠道大量魚隻死亡　市府連夜打撈清理 | 地方](https://www.cna.com.tw/news/aloc/202612090320.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3460,7 +3544,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3471,6 +3555,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[陳奇祿故居土橄欖樹受保護案　北市文化局：審查完7天後公布 | 地方](https://www.cna.com.tw/news/aloc/202612090318.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3498,7 +3583,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3509,6 +3594,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[食品所推動國產乳製品多元料理　法式台菜驚艷上桌 | 地方](https://www.cna.com.tw/news/aloc/202612090310.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3532,7 +3618,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3543,6 +3629,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[談宜蘭縣府人事　林國漳：一定會給韓瑩最適當職務 | 地方](https://www.cna.com.tw/news/aloc/202612090294.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3566,9 +3653,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3577,6 +3664,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台中登革熱累計29例 近3個月增11例均境外移入 | 地方](https://www.cna.com.tw/news/aloc/202612090277.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3610,7 +3698,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3621,6 +3709,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[花蓮玉里鎮清潔隊工作吃重　調整收運資源回收量提升 | 地方](https://www.cna.com.tw/news/aloc/202612090272.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3648,9 +3737,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3659,6 +3748,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[沈伯洋開直播推書　繪本、專書全擠進網路書店排行榜 | 文化](https://www.cna.com.tw/news/acul/202612090337.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3690,7 +3780,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3701,6 +3791,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[「隱隱微光」追索原住民白恐經歷　獲台北國際書展大獎 | 文化](https://www.cna.com.tw/news/acul/202612090332.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3740,7 +3831,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3751,6 +3842,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[托雷多美術館珍藏登台 莫內巨幅「睡蓮」展出 | 文化](https://www.cna.com.tw/news/acul/202612090314.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3780,9 +3872,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3791,6 +3883,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[霍內克指揮台北大師星秀音樂節管弦樂團 開啟學子國際視野 | 文化](https://www.cna.com.tw/news/acul/202612090293.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3822,9 +3915,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3833,6 +3926,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[八方藝術節聚焦土地故鄉　跨族群作品國美館展出 | 文化](https://www.cna.com.tw/news/acul/202612090235.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3862,7 +3956,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3873,6 +3967,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[鄭立彬接任台北愛樂樂團音樂總監 朝職業化目標前進 | 文化](https://www.cna.com.tw/news/acul/202612090202.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3920,7 +4015,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3931,6 +4026,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[台裔歌手史逸欣用音符譜出氣候行動 盼將力量帶回台灣 | 文化](https://www.cna.com.tw/news/acul/202612090160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -3962,7 +4058,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -3973,6 +4069,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[中興國際工藝村開幕　李遠盼10年後台灣成為工藝島 | 文化](https://www.cna.com.tw/news/acul/202612090134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -4000,9 +4097,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -4011,6 +4108,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[WTT年終賽林昀儒錯失5賽末點　惜敗張本智和止步首輪影 | 運動](https://www.cna.com.tw/news/aspt/202612090343.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -4034,7 +4132,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
 ![google news](https://imgcdn.cna.com.tw/www/website/img/google-news.png)
 
@@ -4045,6 +4143,7 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[葉宏蔚詹又蓁不敵丹麥組合　無緣BWF年終賽首勝 | 運動](https://www.cna.com.tw/news/aspt/202612090354.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -4068,9 +4167,9 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/support.svg)
+![](https://imgcdn.cna.com.tw/www/website/img/support.svg)
 
-![圖片](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
+![](https://imgcdn.cna.com.tw/www/website/img/ad300x223.jpg)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -4079,5 +4178,6 @@ NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封�
 ![iOS App下載](https://imgcdn.cna.com.tw/www/website/img/appstore.svg)
 
 ![Android App下載](https://imgcdn.cna.com.tw/www/website/img/googleplay.svg)
+
 
 > 原文出處：[球芽基金鼓勵中部小球員閱讀　陳柏瑜現身頒獎 | 運動](https://www.cna.com.tw/news/aspt/202612090335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

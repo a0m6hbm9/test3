@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/0de69fceeeb3d1c488f7efa38eb3b716.webp)
+![](https://www.aps.dz/cn/assets/article/0de69fceeeb3d1c488f7efa38eb3b716.webp)
 
 共和国总统会见美国“西方石油公司”首席执行官
 
@@ -16,7 +16,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/b0990bcf234ddfc9cf04e3753eee87bc.webp)
+![](https://www.aps.dz/cn/assets/article/b0990bcf234ddfc9cf04e3753eee87bc.webp)
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于周三会见了意大利埃尼集团（Eni）首席执行官克劳迪奥·德斯卡尔齐（Claudio Descalzi）先生及其随行代表团。
 
@@ -28,7 +28,7 @@
 
 *2026-12-08*
 
-![圖片](https://www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp)
+![](https://www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp)
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
@@ -40,7 +40,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/25ed0b500181e2ab91e05b6972754811.webp)
+![](https://www.aps.dz/cn/assets/article/25ed0b500181e2ab91e05b6972754811.webp)
 
 布鲁塞尔——比利时皇家国际关系研究所“埃格蒙特”（Egmont）近期发布的一份分析报告指出，凭借其地区影响力、与周边国家的关系以及在能源领域的实力，阿尔及利亚正成为当前萨赫勒—撒哈拉地区地缘政治格局重构中的重要战略参与方。
 
@@ -52,7 +52,7 @@
 
 *2026-12-07*
 
-![圖片](https://www.aps.dz/cn/assets/article/9306557846011fa0830d5a3433929f96.webp)
+![](https://www.aps.dz/cn/assets/article/9306557846011fa0830d5a3433929f96.webp)
 
 让公民社会参与公共事务管理：迈向巩固参与式民主的关键一步
 
@@ -66,7 +66,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/dbe7b624cc089149be0e3694be53fec3.webp)
+![](https://www.aps.dz/cn/assets/article/dbe7b624cc089149be0e3694be53fec3.webp)
 
 尚格里哈上将前往已故武元甲大将故居吊唁访问
 
@@ -80,7 +80,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/258b93ec015a64c2f43bdf88987dbfb3.webp)
+![](https://www.aps.dz/cn/assets/article/258b93ec015a64c2f43bdf88987dbfb3.webp)
 
 审议国家氢能战略以及有关发动机油生产的行动计划
 
@@ -94,7 +94,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/83137420b68a0f0da2c92333c2c33358.webp)
+![](https://www.aps.dz/cn/assets/article/83137420b68a0f0da2c92333c2c33358.webp)
 
 民族院议长会见伊朗伊斯兰共和国驻阿尔及利亚大使
 
@@ -108,7 +108,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/8bb5e782c8c387d3d181eef60399eb48.webp)
+![](https://www.aps.dz/cn/assets/article/8bb5e782c8c387d3d181eef60399eb48.webp)
 
 阿尔及尔——据阿尔及利亚新闻部发布的一份公报显示，新闻部长穆罕默德·布斯利马尼（Mohamed Bouslimani）先生于周三会见了黎巴嫩共和国驻阿尔及利亚大使阿里·穆拉（Ali Al Moula）先生。
 
@@ -120,7 +120,7 @@
 
 *2026-12-09*
 
-![圖片](https://www.aps.dz/cn/assets/article/8486ec8edff4b2c1a31cab1ec9c8f24f.webp)
+![](https://www.aps.dz/cn/assets/article/8486ec8edff4b2c1a31cab1ec9c8f24f.webp)
 
 沙伊卜出席非洲同行审议机制联络点委员会第42届常会
 

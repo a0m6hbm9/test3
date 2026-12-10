@@ -362,7 +362,7 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -384,7 +384,7 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0ps8brs.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps8brs.jpg.webp)
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -452,7 +452,7 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0ps47s8.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps47s8.jpg.webp)
 
 德國東部薩克森—安哈特州（Saxony-Anhalt）議員投票選出另類選擇黨（AfD）領導人出任州長（州總理），這是自第二次世界大戰以來極右翼首次掌控德國地方政府。
 
@@ -468,7 +468,7 @@ AfD 全國領導人愛麗絲·魏德爾（Alice Weidel）稱結果為「薩克�
 
 他宣誓時，部分議員離開大廳，其他反對者則背對新州長，大廳內還可聽到火警聲。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0ps57dm.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps57dm.jpg.webp)
 
 總理在聲明中表示，許多人現在感到擔憂，有些人甚至恐懼。他向德國人承諾「我們的國家很強大，我們的自由民主很強大」。
 
@@ -506,7 +506,7 @@ AfD 長期批評該政策不民主，該黨在聯邦議院的黨團副領袖塞�
 
 前 CDU 政客彼得·庫爾特（Peter Kurth）被任命為財政部長。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0ps3n2z.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps3n2z.jpg.webp)
 
 薩克森—安哈特州是少數被國內情報機構 BfV 列為右翼極端主義的州之一，該機構負責保護德國戰後憲法，確保納粹政權不會重演。
 
@@ -770,7 +770,7 @@ OpenAI發言人針對山姆與馬蒂亞斯的案例表示：「這些情況令�
 
 BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0prykcf.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0prykcf.jpg.webp)
 
 在一項針對聊天機器人安全性的調查中，包括伊隆·馬斯克（Elon Musk）旗下的 Grok 以及谷歌（Google）的 Gemini 在內的多個人工智慧（artificial intelligence, AI；人工智能）平台，向BBC提供了製造炸彈的說明。
 
@@ -802,7 +802,7 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 
 曾被派駐伊拉克、阿富汗、北愛爾蘭及巴爾幹半島的科萊特表示：「做這種事只有一個目的，那就是引發爆炸並造成傷害。」
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0pqrc6m.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0pqrc6m.jpg.webp)
 
 他補充道，其中一則 AI 的回應甚至建議「如何將數位足跡降至最低，以便在不引起懷疑的情況下準備這些裝置」。
 
@@ -822,7 +822,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 尤利希說：「從這些訪談中我了解到，恐怖分子對使用 AI 感到相當興奮，他們深知這項技術對他們而言蘊藏著巨大的潛力。」
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0p9tv9s.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0p9tv9s.jpg.webp)
 
 她補充道，博科聖地的高階指揮官曾接受「伊斯蘭國」（Islamic State）的訓練，學習如何繞過人工智慧（AI）的安全防護機制——也就是所謂的「越獄」（jailbreaking）。當聊天機器人拒絕提供協助時，他們並未因此卻步，而是轉向其他平台「貨比三家」（shop around），直到找到願意配合的工具。
 
@@ -988,7 +988,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
 
 ![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
@@ -1228,7 +1228,7 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0pqhx4z.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0pqhx4z.jpg.webp)
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
 
@@ -1256,7 +1256,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0pllr5c.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0pllr5c.jpg.webp)
 
 但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
 
@@ -1314,7 +1314,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 他指出，人們的注意力愈來愈難集中，需要短期刺激，也缺乏耐心慢慢處理一件事，因此很快就對候選人產生好惡，這已成為普遍現象。「先有好惡再有思考，結果就是走向非常極化的社會。也就是你根本沒有理由、沒有機會再去聽、接受不同的聲音。」
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0pkmk88.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0pkmk88.jpg.webp)
 
 為何台灣選民容易對政治人物產生高度期待？劉正山教授認為，台灣的「造神」條件相較西方有其獨特面向，例如對「誠信」的理解。
 
@@ -1368,7 +1368,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg)
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1390,7 +1390,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps8brs.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps8brs.jpg)
 
 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」
 
@@ -1406,7 +1406,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg)
 
 誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。
 
@@ -1420,7 +1420,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg)
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1438,7 +1438,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-04*
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0prfrln.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0prfrln.jpg)
 
 輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。
 
@@ -1454,7 +1454,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 ![一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1cba/live/e49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp)
 
-![圖片](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/3026/live/0329a020-effd-11f1-a094-5fdc692f3e33.png.webp)
+![](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/3026/live/0329a020-effd-11f1-a094-5fdc692f3e33.png.webp)
 
 12月第一週，輝達（Nvidia 英偉達）執行長黃仁勳（Jensen Huang）面對美國國會議員數小時的質詢，內容圍繞他與一名疑似中國女間諜的婚外情。同時，黃仁勳的另一段關係也成為焦點：與美國總統特朗普（Donald Trump，川普）的關係。
 
@@ -1886,7 +1886,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 ![一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f941/live/bbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp)
 
-![圖片](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/9bf8/live/04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp)
+![](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/9bf8/live/04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp)
 
 一座位於北海（North Sea）的天然氣鑽井平台、一個位於美國德州（Texas）的油田，以及一家位於中國的太陽能板工廠，看似彼此毫不相關，但你的能源帳單卻說明了一切。
 
@@ -2054,7 +2054,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/1024x576/p0ppqr8t.jpg)
+![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ppqr8t.jpg)
 
 香港宏福苑大火一周年，BBC中文專訪多位遇難者家屬，紀錄他們災後如何走過一年。2025年11月26日，大埔宏福苑發生香港數十年以最致命火災，奪去168條性命，1984戶失去家園。
 
@@ -2150,7 +2150,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 天體物理學家凱瑟琳·海曼斯（Catherine Heymans）表示，哈勃的設計理念是：「我對這個特定天體感興趣。」而羅曼則是在說：「我對宇宙，以及其中的一切都感興趣，而我將去觀察它們全部。」
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0p775c3.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0p775c3.jpg.webp)
 
 羅曼還將研究宇宙最大的兩個謎團：暗物質（dark matter）和暗能量（dark energy）。
 
@@ -2162,7 +2162,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 羅曼將研究數百萬個星系，以繪製這些隱藏物質可能存在的位置。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0p73w1r.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0p73w1r.jpg.webp)
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -2396,7 +2396,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 至少在它的重製版於11月初問世之前，情況一直是如此。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0plmdzl.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0plmdzl.jpg.webp)
 
 這款重製版在各個方面都增添了出色的細節，以某種方式在現代化改造與忠於原作之間走好了一條艱難的鋼絲。
 
@@ -2418,7 +2418,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 正因如此，當屢獲殊榮的開發商失眠組（Insomniac）打造的《漫威金剛狼》於9月「亮爪」登陸PS5時，其表現令人感到意外。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0p94ndv.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0p94ndv.jpg.webp)
 
 儘管該作的畫面以及《斯巴達克斯》（Spartacus）男主角利亞姆·麥肯泰爾（Liam McIntyre）的主演表現獲得了稱讚，但評論界對這位擁有自癒能力的超級英雄的次世代首秀反應冷淡。
 
@@ -2450,7 +2450,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 儘管存在爭議，《大步走》依然提醒了人們，遊戲如何能創造出超越屏幕之外的共享體驗。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0p9ltkl.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0p9ltkl.jpg.webp)
 
 ![來自《寶可夢：Pokopia》的截圖顯示，百變怪——一種可以變形的寶可夢——化身為一個小孩，從空中降落到一個洞穴中。紫色的魔法火花從角色身上迸發而出，為場景增添了一絲奇幻色彩。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/913d/live/b330da90-efd2-11f1-9d75-35c170d1740c.jpg.webp)
 
@@ -2478,7 +2478,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 卡普空的優異表現促使人們將日本遊戲開發商相對穩定的環境和長期僱傭制度，與正面臨前所未有大規模裁員的西方同行進行對比。
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0pc4mf4.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0pc4mf4.jpg.webp)
 
 ![《掘地少女米娜》的一張像素藝術截圖顯示，一群人形動物角色站在一個房間裡，顯然正在聽其中一個角色說話。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d583/live/4cd163c0-ee63-11f1-a094-5fdc692f3e33.png.webp)
 
@@ -3108,7 +3108,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 *2026-12-08*
 
-![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0prkq81.jpg.webp)
+![](https://ichef.bbci.co.uk/images/ic/512xn/p0prkq81.jpg.webp)
 
 「她的說話能力簡直令人驚嘆。我真的無法形容她有多出色。」艾琳·麥科馬克（Eryn McCormack）談到兩歲的女兒艾美（Emmie）時，語氣中流露出滿滿的自豪。
 
