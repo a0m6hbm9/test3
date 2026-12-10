@@ -42,6 +42,54 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+## 【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響
+
+*2026-12-10*
+
+原始流傳文字： 在社群平台和 LINE 流傳這樣的截圖： 查證解釋： 資料來源： LINE - 延伸閱讀：
+
+（1）預設開啟不代表照片會被公開給陌生人，親友間的私人對話也不在授權範圍內。 （2）想減少資料授權，可以自行分開關閉。「相簿項目資訊」和「聊天室資訊」是兩個獨立的開關，關閉後仍可正常使用 LINE。
+
+網傳 LINE 的相簿和聊天室設定沒關，照片和對話就會外洩的訊息和圖卡。MyGoPen 比對 LINE 官方說明，這兩個開關主要管的是「你同意 LINE 運用哪些資料」，並非讓陌生人看你的相簿，且「聊天室資訊」並不涵蓋你與親友或群組的私訊內容。若你不希望將照片的拍攝時間、地點等資訊提供給 LINE，也可以在設定中自行關閉。收到轉傳不用緊張，可以依照需求來修改設定；不過基於資安考量，仍建議避免將身分證、護照或存摺等敏感證件照片長期存放在 LINE 相簿中。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgJPKP13_4ri9rix_n2M0TjXlQoViQbiyhKTP89ro3aRBm8P52pP5l-n7idNlBuQvuyTniJTxLkiRn3is-3WrJNdQqI8BCO4iAnJSQXUpfB57e9aMCYVMTHscjOWAjqDU0n2iLdRILQbQuE7Nwe2j-5dNKyvqNy7LOyYi1B0FOn8-QVlOOC6umR_BbaSDw%2Fs1600%2Fsocial-cover-1796873922062.png&q=75)
+
+LINE 相簿與聊天室隱私設定沒關，照片與對話被看光、個資外洩？
+
+注意⚠️注意！LINE 最新使用協議還沒關掉的朋友們快去檢查！！！🛎️請花10秒鐘，立即更新設定：📍1. LINE 設定 相簿 關閉「同意提供相簿項目資訊」。📍2. LINE 設定 隱私設定 提供使用資料 關閉「聊天室資訊」。📍目前預設為開啟（超可惡😠）若沒有手動關閉，代表你同意提供授權使用。上傳的照片、影片，連拍攝時間、地點都可能被蒐集。資料可能分享至 LINE 子公司、關係企業及外包廠商。💥相簿有身分證、護照、個人文件等敏感資料，請特別留意。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgvHTS0Yi9bquJP1cgoTxYkiOMUe_JKq-ZFzcUEpnESRsy1yIOzfFi32BTqf6s15RwsmRM2G3EZ7Sj5Aq29O-cT9p29XDHD5up8qEnyCnOBj7vFoHS10IuGKYS4qcjTbRc6rehI7gaTibxzlAOGX5_tiR0MHLoq4JovrzDAumCnrI8nyySYVdnN4yEw9UQ%2Fs1600%2Fimage2.png&q=75)
+
+不會因為這兩個開關沒關，就讓陌生人看到照片。依 LINE 的，如果你同意提供相簿資訊，。這不代表 LINE 已發生外洩。 依，這項「聊天室資訊」授權不涵蓋你和親友或群組互傳的文字、照片及影片；和 LINE 官方帳號的對話則適用不同規則，內容可能被使用。 用平常收訊息的手機，自己打開 LINE，在「主頁」點右上角的齒輪： （1）想關相簿授權：點「相簿」→ 關閉「同意提供相簿項目資訊」。（2）想關聊天室授權：點「隱私設定」→「提供使用資料」→ 關閉「聊天室資訊」。 。關了仍能傳訊、通話和看相簿，但等功能可能受限。 整體而言，網傳 LINE 設定沒關就會外洩的說法並不準確。這兩個開關管理的是資料授權範圍，並非隱私漏洞，民眾可依個人習慣決定是否關閉；，才能有效降低帳號萬一遭盜用時的風險。
+
+預設開啟沒關掉，照片和私訊就會被看光嗎？
+
+LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的拍攝時間、地點等資料，並在必要範圍內與合作方共用
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgGMoeafDz7DeETpIVctofcYCBPLhBqsfo6T9uojYC_PY1HYWCxP1eBvJ6nQ__8S_irQDaboc36gA2ZwdOUW5z1hLeHdIzmxW8ZhyphenhypheneU9QhC9XwOA1rw-WB6j6W8Xre2e-4pbfTx9N8QhSq-u80PHYa_e1OSxXccGy1UE-ZXcpccve76TGQ3CG5blhmu8J0%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-10%2520%25E4%25B8%258A%25E5%258D%258810.20.33.png&q=75)
+
+關於台端資訊的使用 - 常見問題及詳細資訊
+
+在意隱私想關閉？設定步驟一次看，關掉仍可正常用 LINE
+
+![LINE 相簿與聊天室資訊的關閉步驟截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLxh-OAYwzcznpds2rdiRzBjXAZe0rJRS44OOXA79d0TYMTdoWrVo14KMa8HUWILLlCPaxIwVFn62GrsXwYgcFHzDRLCvonGiIItIF-S0yMVLK9sOEl_E3Qbu6ccKr2SkUT5aAK9wz-PbFR5rn9vQeesQzKecUSAn6tWK0QWQJJWhLUS66MbcyoOTRyRY%2Fs1600%2Fimage1.png&q=75)
+
+![LINE 支援中心的相簿排序功能說明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiAlJAymMChnNEO26H42LXOOSnaLWwhI599SHiX32ooVow36jCROW75DE5g09mXz_Af9vlox8pOUVB9H-EmnT-tuExIu5u0JOp4GMLYp4wudOxdLq0vsjtJFdufc5aWAAMTMToXBzc7l4jrArZtQqTHj6FrybWGEeTg4UBh53JtVpSTAhKc_uVcmNPVcUo%2Fs1600%2Fimage5.png&q=75)
+
+平常真正需要留意的資安習慣，是避免將身分證、護照、存摺等重要證件照片長期存放在 LINE 相簿中
+
+同意提供相簿項目資訊後可以使用哪些功能？
+
+【假LINE】要照著影片做LINE隱私設定才不會被入侵？謠言！
+
+【錯誤】七大Line假好友？竊取隱私與個資且不讓群組管理員刪除？不實謠言！
+
+【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學
+
+> 原文出處：[【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響](https://www.mygopen.com/2026/12/line.html)｜授權：公益目的無償授權（非標準 CC 條款）
+
+
+---
 ## 【查證】網傳鋁箔紙烤雞翅擠檸檬汁會溶出鋁的AI短劇？食藥署提醒：烤熟移除再調味
 
 *2026-12-09*
@@ -3656,7 +3704,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 #英國 #美軍基地 附近現爆裂物 當局查 #伊朗 是否涉案
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4%2Fs1600%2Fimage.png&q=65)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzdgXrGEHXBcCgsbCVmH83Y_pM9tgaDRrKgKp1xhZoTuH_fjC2Wf6duBToGWEXUTpCqZQRZhRZizHiUvAfjwgeowhCXrGvr11HxqT34SapFSYu9j0r0NbCSqyOatlB-_fDEGiC-08DaGomM1bPVYa2YnvMzV0LCYHQQCXgH1gWS_8jpvhssz8gZ9lvD4/s1600/image.png?w=800&ssl=1&quality=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL43elB0MUMAN1t0ghAMdph3e6pk4smyAU42Up5YFsbL1a6deu-VupRqaLywUGLNayDYsi2Yuc3SjvuK2LslMqpRuJdsQYjDawTT3nacG95dDYF8Bj-KG7I4r0-Er2f8Z9eFschMo-tipeEBX9WXVR1VCqjPuBWSO-5ExKSd-F5Nfp08lHxYHzqg2eqdo%2Fs1600%2Fimage.png&q=75)
 
@@ -3826,7 +3874,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 搭配 AI 旁白配音，加上聳動標題，藉此吸引民眾點閱，賺取流量
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec/s1600/image.jpeg?w=800&ssl=1&quality=1)
 
 公同共有和分別共有差在哪？一篇搞懂公同共有遺產分配方式
 
@@ -3896,11 +3944,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網路流傳「沒想到發黴的爛橘子還能派上這麼大用場」影片，片中將發黴橘子搗碎、加入烈酒和水發酵二天。專家表示，光是發黴的橘子上可能就有上億、上兆顆黴菌孢子，搗碎過程會高度污染空氣。臺灣環境高溫高濕，不管是食物發黴、環境物品發黴都很常見，千萬別因來路不明的影片而誤以為發黴的東西還能有用處，青黴菌產生青黴素、再製成盤尼西林的例子是科學製藥的過程，不是民眾辦家家酒就可以仿效的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ%2Fs1600%2Fsocial-cover-1791293303883.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ/s1600/social-cover-1791293303883.png?w=800&ssl=1&quality=1)
 
 我是萬萬沒想到，橘子竟然越爛越值錢，真的驚呆我了，沒想到發黴的爛橘子還能拍上這麼大的用場！！！ #爛橘子 #發黴橘子
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-06%2520%25E6%2599%259A%25E4%25B8%258A9.29.32-stamped.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4/s1600/%E6%88%AA%E5%9C%96%202026-10-06%20%E6%99%9A%E4%B8%8A9.29.32-stamped.png?w=800&ssl=1&quality=1)
 
 傳言提到「用發黴的橘子、加入兩滴烈酒和水，用保鮮膜密封兩天」。MyGoPen 致電諮詢曾任中興大學植物病理學系主任，目前為該系名譽教授的曾德賜，他表示影片中的橘子發黴的部位，上面長的黴菌根本不知道有多少種，哪些是好菌、哪些是壞菌，最後誰會變成優勢菌，整體的變數太多。曾德賜指出，黴菌是需要空氣的「好氧性」微生物、並非厭氧性，傳言說要用保鮮膜密封，這樣黴菌就會長不好，而其它喜歡酸性的細菌反而就在裡面繁殖、分解橘子的果肉和果汁，也就是說，那一團被搗碎的腐爛發黴橘子裡，可能什麼樣的菌都有，例如黴菌可能被後來長出來的厭氧菌分解掉，但也可能還留有一些黴菌。如果運氣好長出來的是酵母類的微生物，它們喜歡這樣偏酸性的環境、能適應厭氧環境，就有可能發酵、生長得比較好，拿這樣的酵母水去澆花沒什麼大問題。但如果是其它各式各樣的壞菌，天曉得會出什麼問題，沒人知道、也找不到人負責，曾德賜強調，黴菌的問題很複雜，發黴橘子水裡就像「垃圾場」一樣，學傳言影片依樣畫葫蘆只能說「願打願挨、風險自負」。。傳言提到「加入兩滴烈酒和水，用保鮮膜密封兩天，兩天後打開發酵橙水」。曾德賜強調，傳言的配方說要加一點點烈酒，主要作用只是想利用厭氧細菌怕高濃度酒精的特性來防止發臭，但實際上只加兩滴烈酒，根本無法達到壓制效果。曾德賜補充表示，如果發黴的東西本身是屬於澱粉類，像花生、米、黃豆等，則會長出屬於黴菌類的黃麴黴菌、產生民眾熟知的「黃麴毒素」，不但有肝毒性還會致命；而咖啡在高溫高濕的環境下也很容易產生具有腎毒性的「赭麴毒素」；橘子雖然沒有什麼澱粉，主要就是橘子汁裡有一些酸性成分、沒多少東西可分解，所以可以看到影片中的黴菌是先長在表皮上，往裡面爛掉時只會把裡面的果肉果汁爛成水。曾德賜指出，黴菌剛開始長的時候會變白，然後慢慢變得比較淺綠色，甚至再濃綠一點，最後會變黑色，黑色的黴菌是非常不好的。曾德賜強調，大家都知道抗生素盤尼西林是從「青黴菌」發現的，但是大家卻不知道青黴菌有好的、有壞的，青黴菌分泌青黴素，除了被做成盤尼西林抗生素的特定青黴素是萬中選一以外，青黴菌還會產生很多不明的有毒物質，這些物質成千上萬，無法一一釐清、通常也沒必要釐清；「青黴菌」不等於「青黴素」，而青黴素的特殊菌株選株、純化、量產，製藥變成「盤尼西林抗生素」又是另外一件事，千萬不能把這些事情混為一談。曾德賜提醒，光是影片中拿過發黴橘子水噴瓶的手、事後都要馬上徹底洗手，嚴禁直接摸口鼻或是食物，更遑論影片中發黴橘子上可能有上億、上兆顆黴菌孢子，傳言竟拿去搗碎，黴菌孢子早就散逸到空氣中、弄得到處都是。他強調植病系是接觸黴菌最多的科系，但都是在實驗箱、戴防護用具的情況下操作；曾德賜說他看到傳言影片中長滿黴菌的橘子時，下意識就想伸手拿口罩戴上，可見黴菌的危害對專業族群而言多麼深植人心；他建議民眾，。傳言影片示範拿「發酵橙水」去噴植物，宣稱「可以幫助植物更茂盛的生長、還可以防止根腐病」。曾德賜強調，拿這樣菌種、有毒物質不明的水去澆花、噴植物，把觀賞性植物弄死了也許無所謂，但是絕對不能拿去澆菜、澆果樹，這樣種出來的蔬果有可能殘留這些不明的有毒物質。曾德賜以一個「春蘭」外銷的南投花農為例，一直依照著過去經驗種植都沒事，但後來卻突然發生「蘭花長不起來」的問題。曾德賜到了現場發現，花農過去慣用花生殼發酵後當植料的基質，既透氣又保水，但正在用的花生殼卻黑黑軟軟的、看起來就不太正常。花農也自述以前買到的花生殼比較乾淨，近期因為雨量太多導致供應商賣的花生殼變差。曾德賜因此提醒花農如果花生殼本身已經長黴，又堆積發酵拿去種春蘭，黴菌與有毒物質混雜在一起，到底有什麼不好的東西也無法確定，要檢驗的項目太多、根本不划算，導致實務上不會去鑑定，建議花農去買乾淨一點的花生殼，後來果然就解決了。曾德賜提醒，觀賞用的蘭花況且都因為花生殼帶黴而受影響，更遑論民眾要吃進肚子裡的穀物、蔬菜、水果等作物，過去曾有人因為某些特定的「鐮刀菌」會產生有助植物生長的「勃激素」而想要走這條研發途徑，但這種真菌也可能會產生嘔吐毒素等各種不明的有毒物質，根本不是那麼簡單容易的事。曾德賜強調，對植物有益的不管是酵母類也好、勃激素也罷，實驗室尚且無法完全控制，操作過程中也充滿不可預知的變數；傳言竟然隨便拿一顆發黴的橘子就宣稱能有益植物生長，就算真的有效，也純屬運氣好、碰巧優勢菌是無害的而已。傳言將機率的結果講成普遍的情況，傳言錯誤。總結而言，傳言宣稱將發黴橘子製成發酵水拿去噴植物能有益生長。不過專家表示，這樣的做法變數極多且極具危險性，就算運氣好培養出無害的菌種，也只是機率的結果。但如果培養出壞菌與有毒物質，不僅可能傷害植物，更有可能被作物吸收而殘留；更遑論在一開始的製作過程中，黴菌孢子早就在空氣中四處散逸，直接危害到人體的呼吸道健康。
 
@@ -4054,7 +4102,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁
 
 網傳「全支付爆盜刷事件」的影片及訊息，內容聲稱全支付發生盜刷事件，共有 39 人受害，損失金額約 340 萬元，顯示銀行帳戶轉帳比信用卡危險百倍。經查證，傳言實為 2025 年 11 月發生的盜刷事件，該次事故並非全支付發生個資外洩，而是詐騙集團偽冒全支付官網，受害者進入釣魚網站輸入個資與提供驗證碼（OTP）後，隨即遭到盜刷。一般來說，消費者使用信用卡、簽帳卡（銀行轉帳）還是現金屬於個人自由，影片為誇大描述，重點是不要隨意點擊不明連結，或是將驗證碼提供給他人，才能杜絕詐騙。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g%2Fs1600%2Fsocial-cover-1790947724212.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjSBuvxdySgcqyHlvSCai0XCsw78Y51IwA54HR215C_JAEuDZ7dXtvI4WAO4hxvA3z5PPWIk-iyW2k4VuN87afBKkJhLHA68MJi3SezIZ3APzwI4TnE5qGVxBUDJqbalp9fiod5PEJ2bCi3kIRhg36DSmtC-Xz4x5ReYQGYhiaPh9svexibwnraWbpG7g/s1600/social-cover-1790947724212.png?w=800&ssl=1&quality=1)
 
 網傳影片：全支付爆發盜刷事件？39 人受害？
 
@@ -4152,66 +4200,34 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「英雄謝幕 張忠謀的告別信」、「有人說：黃仁勳可能是用另一種方式在保護台灣。」、「蔣萬安送了一把打不開門的鑰匙」的主題文章。經查證，該訊息實為拼湊內容，集結了三個不同時間點出現的網路段落。其中「張忠謀告別信」相關文字，過去已被證實為假藉贈送自傳名義誘騙個人資料的詐騙手法，並非真實訊息。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgxox7o-JxYqQIQNTSsXpfo12eEuMFUIOrAQhEyMvRoDJ1aRrFpq5bBnj93YWogGSyBzcIJXhdw5krVCFf78yhxRbqvD6ZSO_6yMr7wHUtyjbBUm7PdFfY4ChxhaeZ4o8nNdt5F0GZ8OcunbEJPLKNvzWqiEhzOWwfpOceyyrtHQkE4HOA39Ls8yr6rduw%2Fs1600%2Fsocial-cover-1790835179617.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxox7o-JxYqQIQNTSsXpfo12eEuMFUIOrAQhEyMvRoDJ1aRrFpq5bBnj93YWogGSyBzcIJXhdw5krVCFf78yhxRbqvD6ZSO_6yMr7wHUtyjbBUm7PdFfY4ChxhaeZ4o8nNdt5F0GZ8OcunbEJPLKNvzWqiEhzOWwfpOceyyrtHQkE4HOA39Ls8yr6rduw/s1600/social-cover-1790835179617.png?w=800&ssl=1&quality=1)
 
 張忠謀的告別信？講黃仁勳保護台灣和蔣萬安贈市鑰？
 
 英雄謝幕 張忠謀的告別信 我已經九十四歲了，這些年身體的訊號，越來越清楚地告訴我時間不多了，五年內我做了三次心臟手術，糖尿病讓我學會節制，也讓我明白人能留下的不是財富而是選擇。 ------～ ----- ～---- 我留給台灣的最後禮物我的自傳，不是關於成功的故事，而是關於「責任」與「選擇」的記錄，為這片土地再做一次貢獻，願每位仍在努力的“台灣人”，都能在這本書裡，看見屬於自己的信念。 ～近日影片中看到他坐著輪椅，滿臉歲月鑿出來的滄桑，此刻「金錢」顯得一如塵埃，與我輩凡人何別？～ 老話中肯「當下」才是自己真正擁有的！人生最大的公平，第一項就是每個人都會死，第二項就是沒有可以帶走，任何一切自己所擁有的東西，每個人都會經歷生老病死，唯一可以留存的就是自己的思想。 天地雖闊，但不留我身，宇宙雖大，我如微塵，我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。 我最近聽到一個很有意思的觀點。有人說：「黃仁勳可能是用另一種方式在保護台灣。」 一開始我覺得有點誇張。後來想想，好像也不完全沒道理。過去大家都說台積電是護國神山，因為全世界都需要台灣的晶片。 但現在進入 AI 時代後，台灣的重要性已經不只是晶片。從台積電、鴻海、廣達、緯創、緯穎到台達電，幾乎整條 AI 供應鏈都有台灣的身影。 而把這些企業串起來的人，正是黃仁勳。他沒有喊口號，也沒有談政治，沒跟各級政府首長碰面。但他讓全世界最熱門的產業，越來越離不開台灣。 所以我突然想到一件事，真正提升一個國家安全感的，不一定是武器。有時候是讓全世界都需要你。因為當你的存在跟全球經濟、科技和產業發展綁在一起時，你的價值自然會被看見。 當然黃仁勳首先是商人，我們不知道他是否真的把保護台灣當成使命。但有件事很現實，如果他不相信台灣的未來，就不會持續把研發資源、人才和投資放在這裡。嘴巴上的支持很容易，願意把數千億美元市值的未來押在台灣身上，才是最昂貴的表態。 有時候我甚至覺得，黃仁勳送給台灣最大的禮物，不是 AI，而是讓全世界再次看見台灣的重要性。 年輕時總以為，招商廣告要在大會議廳，招開記者說明會，生意要在酒店談，合約要在包廂簽，成功人士都要左手洋酒、右手雪茄。看見黃仁勳後才發現，真正的大老闆逛台灣庶民夜市吃小吃，坐在板凳喝台啤，談上億生意，用台啤決定世界的未來。 畢竟有實力的人，到哪裡都是會議室。沒實力的人，就算坐在總統套房打算盤，或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。 蔣萬安送了一把 「打不開門的鑰匙」、 一幅藏著玄機的書法，硬是讓黃仁勳當眾說出那句：「台灣，永遠是我的家」這短短幾分鐘的同框，外行人看的是熱鬧，內行人看的是蔣萬安那份藏都藏不住的高情商。 一個是臺北市長，一個是被全世界尊稱為「AI 教父」的黃仁勳。兩個人站在一起，你會發現，蔣萬安幾乎每一個動作，都是衝著黃仁勳這個人、量身設計的。 先說一個小細節，那天他特地用英文致詞。這不只是客套，而是一種「我願意走進你的世界、跟你站在同一個頻率上」的尊重。 兩人一見面就來了個大擁抱。但真正見真章的，是送禮。蔣萬安先遞上象徵城市最高禮遇的「臺北市市鑰」，意思是——歡迎輝達深耕臺北，也歡迎臺北成為輝達的另一個家。 黃仁勳接過手，幽默地回了一句：「那門在哪裡？」全場瞬間笑翻，換作一般人，大概就跟著乾笑帶過了。但蔣萬安想都沒想，立刻接住這顆球——他說，這可不是普通鑰匙，它是「Powered by accelerated computing」，由加速運算驅動，能開啟所有機會的大門。短短一句，把輝達最核心的 AI 精神，神不知鬼不覺地，縫進了這份禮物裡。黃仁勳秒接梗： 「那我以後，可以開啟任何一扇門了。」 你一句我一句，那節奏，漂亮得像一場排練過千百遍的對手戲。而真正的殺手鐧，是第二份禮物，一幅他親手寫的書法，上頭八個字： 「日月同輝，飛黃騰達。」「日月同輝」，是說輝達像日月一樣，照亮全世界。「飛黃騰達」，除了祝企業一飛沖天，那個「黃」，正好對上黃仁勳的姓；而「輝達」兩個字，也悄悄藏在最後。 名字、企業、祝福， 全揉進這短短八個字裡，而且，是一筆一畫，親手寫下的。一個站在世界科技頂端、什麼大場面沒見過的人，接過這份禮物時，眼神，是真的被打動了。 黃仁勳一個勁地稱讚：太美了，非常有意義，也非常令我感動。 接著，他說了那句讓無數台灣人聽了會鼻酸又驕傲的話「台灣，永遠是我的家。」蔣萬安幾乎是立刻接話：「歡迎回家，恭喜。」 短短四個字剛剛好。沒有多餘的客套，卻把那份「這裡，始終等你回來」的心意，穩穩接住。你會發現，蔣萬安真正厲害的是：讓一個世界級的人物，在眾人面前卸下身段，認認真真地說出那句：台灣是我的家。說到底，能讓人記住你的，從來不是你講了多少漂亮話，而是對方有沒有真切地感覺到— 你，是真的有把他放在心上。 換作是你，蔣萬安這次的應對，最打動你的是哪一個瞬間 ？
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-01%2520%25E4%25B8%258B%25E5%258D%25882.04.22.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY/s1600/%E6%88%AA%E5%9C%96%202026-10-01%20%E4%B8%8B%E5%8D%882.04.22.png?w=800&ssl=1&quality=75)
 
 （一）檢視網傳文章，以關鍵字反搜後可知，內容大致可以分成 3 個段落，在不同時期出現在網路上，首先，第一段是「英雄謝幕 張忠謀的告別信......我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。」這段 MyGoPen 在 2026 年 2 月就已經查證過，，只不過這次重新排列再加上一小段新的內容。（二）第二段是「我最近聽到一個很有意思的觀點......或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。」，像是 6 月 3 日就已經出現在 ，6 月 5 日再被轉傳到 。而其中最後兩段是挪用自 6 月 4 日的 Facebook 貼文。（三）第三段是「蔣萬安送了一把『打不開門的鑰匙』......蔣萬安這次的應對，最打動你的是哪一個瞬間 ？」描述台北市長蔣萬安 2026 年 5 月出席輝達（NVIDIA）台灣員工大會和黃仁勳的真實互動。根據「Cofacts 真的假的」的資料庫紀錄，這段的，開始流傳完全相同的版本；，Facebook 上出現 AI 生成的圖卡。（四），「Cofacts 真的假的」的資料庫紀錄顯示，出現了將前述一、二段結合在一起的文章；直到 9 月29 日，再度變形成一、二、三段通通混在一起的此次網傳版本。網傳文章為跨時期拼湊的虛構內容，集結了過去流傳的社群貼文與詐騙文案，並非張忠謀的告別信或公開信。其中關於「張忠謀自傳」的段落，更已被證實為假借贈書名義誘騙民眾個人資料的詐騙手法，請民眾切勿輕信或轉傳。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA?w=800&ssl=1&quality=1)
 
 最早至少在 2025 年 11 月 18 日就已經開始流傳，是以贈書為名義誘騙民眾個資的冠名文案
 
 主要敘述黃仁勳和台灣，相同內容最早至少在 2026 的 6 月就出現在社群平台
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0?w=800&ssl=1&quality=1)
 
 相似版本至少在 2026 年就出現在網路上
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc?w=800&ssl=1&quality=1)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/a/AVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs?w=800&ssl=1&quality=1)
 
 【錯誤】網傳台積電英雄張忠謀的告別信？留給台灣的最後禮物？假借冠名的虛構文章
 
 > 原文出處：[【錯誤】張忠謀告別信？講黃仁勳保護台灣和蔣萬安送鑰匙？非真實訊息！多段落拼湊文章](https://www.mygopen.com/2026/10/morris-msg.html)｜授權：公益目的無償授權（非標準 CC 條款）
-
-
----
-## 【易誤解】台北重陽敬老禮金9月7日開始靠卡？只有12天可領？僅為領取方式之一！9月1日即自動匯款入帳
-
-*2026-09-01*
-
-原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源：臺北市政府社會局 -悠遊卡 -延伸閱讀：
-
-（1）台北市敬老禮金於 9 月 1 日會自動匯入去年已提供匯款帳戶的長者，不須額外靠卡。 （2）欲使用靠卡方式領取的長者，於捷運站悠遊卡加值機、四大超商、美廉社及悠遊付 APP 皆可進行靠卡領取。
-
-網傳「敬老禮金快領只有 12 天」的訊息，內容提到台北市重陽敬老禮金，要在 2026 年 9 月 7 日至 18 日前到超商靠卡領取，只有 12 天不要錯過。經查證，2026 年台北市重陽敬老禮金有 3 種領取方式，凡是去年已提供匯款帳戶的長者，9 月 1 日就會自動入帳，不須額外靠卡。欲使用靠卡方式領取的長者，也不僅只有超商，各大捷運站悠遊卡加值機、四大超商、美廉社或透過悠遊付 APP 等方式靠卡，皆可領取敬老禮金，傳言提供的資訊過於簡化，容易造成民眾誤解。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE%2Fs1600%2Fsocial-cover-1788262970781.jpg&q=75)
-
-【重要通知】 臺北市重陽敬老卡靠卡 (check mark)嗶嗶1500(check mark) 時間：9/7-9/18 只有12天，不要錯過了，記得拿老人卡去超商靠卡
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w%2Fs1600%2Fimage%2520%25283%2529.png&q=75)
-
-以「臺北市重陽敬老卡靠卡」進行關鍵字搜索，可以找到台北市政府社會局「」專區，適用對象分為 2 大族群：65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者、99 歲（原住民為 89 歲）以上之長者。發放金額分為 3 類：（1）於當年 12 月 31 日前年滿 65 歲至 84 歲（原住民為 55 歲至 74 歲）之長者，每人 1,500 元（2）於當年 12 月 31 日前年滿 85 歲至 98 歲（原住民為 75 歲至 88 歲）之長者，每人 3,000 元（3）於當年 12 月 31 日前年滿 99 歲（原住民為 89 歲）以上之長者，每人 10,000 元及禮品1份。65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者有 3 種領取重陽節禮金的方式：（1）2026 年 9 月 1 日匯款至長者指定帳戶（2）2026 年 9 月 7 日至 9 月 18 日敬老卡及愛心卡（敬老註記）靠卡（3）2026 年 10 月 15 日至 10 月 17 日定點領取 上述可知，第（2）項即為傳言提及的內容，不過，第（1）項匯款方式有備註，。至於傳言提到的靠卡方式，其實不只有超商能靠卡，根據悠遊卡公司 8 月 7 日發布的，符合資格的長者與愛心卡持卡人，自 9 月 7 日起至 9 月 18 日止，可以至臺北捷運各車站悠遊卡加值機、四大超商、美廉社，或透過悠遊付 APP 靠卡，領取敬老禮金。MyGoPen 提醒民眾，每逢春節禮金、重陽禮金發放時，社群平台會流傳許多似是而非的內容，建議民眾對於禮金發放有疑問，應直接洽詢各鄉鎮區公所或是社會局（處），避免因接收到錯誤資訊，而對禮金金額或發放方式有所誤解。總結來說，敬老禮金並非只有靠卡才能領取，也不是只能在超商靠卡，網傳訊息過於簡化，容易造成誤解。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0&q=75)
-
-只要去年有提供匯款帳戶的長者，敬老禮金會在 9 月 1 日直接入帳，不需要再另外靠卡
-
-只需1步驟！ 1秒嗶卡即領敬老禮金 再享超低專屬優惠
-
-【錯誤】網傳各縣市的2025年重陽節敬老禮金資訊？內容有誤且不完整！務必參考各縣市官方公開資訊
-
-【易誤解】今年重陽敬老金發2萬？沒領就充公？過度簡化內容！各縣市發放計畫皆不同
-
-> 原文出處：[【易誤解】台北重陽敬老禮金9月7日開始靠卡？只有12天可領？僅為領取方式之一！9月1日即自動匯款入帳](https://www.mygopen.com/2026/09/99card.html)｜授權：公益目的無償授權（非標準 CC 條款）

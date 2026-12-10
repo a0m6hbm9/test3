@@ -1,8 +1,8 @@
-## 黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局
+## 黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T215153.680.jpg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T215153.680.jpg?w=800&ssl=1&quality=75)
 
 （古晋 9 日讯） “ 我已有一把钥匙，可开启浮罗岸发展大门，只要我获得人民委托！ ”
 
@@ -32,15 +32,15 @@
 
 他再次强调，自己已准备好推动浮罗岸发展计划与方向，手中也已有一把开启浮罗岸发展大门的 “ 钥匙 ” ，接下来就等待人民给予委托，让他有机会为选区发展付诸行动。
 
-> 原文出處：[黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e7%ac%83%e8%8d%a3%e6%89%8b%e6%8f%a1%e5%8f%91%e5%b1%95%e9%92%a5%e5%8c%99-%e7%9b%bc%e6%b0%91%e6%8e%88%e6%9d%83%e5%bc%80%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e6%96%b0%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e7%ac%83%e8%8d%a3%e6%89%8b%e6%8f%a1%e5%8f%91%e5%b1%95%e9%92%a5%e5%8c%99-%e7%9b%bc%e6%b0%91%e6%8e%88%e6%9d%83%e5%bc%80%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e6%96%b0%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 程明智：阿邦佐盼诗巫未来五年焕然一新
+## 程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T213448.400.jpg?w=800&ssl=1&quality=75)
 
 （诗巫9日讯）砂盟柏拉旺区候选人拿督程明智表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里已听取诗巫人民对发展的诉求，并希望通过推动大型发展计划，让诗巫未来五年展现不一样的面貌。
 
@@ -52,15 +52,15 @@
 
 对此，程明智呼吁选民于12月12日投票日踊跃投票，并表示诗巫未来的发展方向，需要各方共同努力。
 
-> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[程明智：阿邦佐盼诗巫未来五年焕然一新 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%af%97%e5%b7%ab%e6%9c%aa%e6%9d%a5%e4%ba%94%e5%b9%b4%e7%84%95%e7%84%b6%e4%b8%80%e6%96%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 刘可杰：经济与基建并进 推动诗巫持续发展
+## 刘可杰：经济与基建并进 推动诗巫持续发展 - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.25.28.jpeg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.25.28.jpeg?w=800&ssl=1&quality=75)
 
 （诗巫9日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年将继续以人民需求为优先，推动峇旺阿山经济发展与基础设施建设同步进行，让当地更好地融入诗巫整体发展。
 
@@ -76,17 +76,17 @@
 
 刘可杰感谢出席者的支持，并希望与人民携手合作，共同推动诗巫迈向更好的未来。
 
-> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[刘可杰：经济与基建并进 推动诗巫持续发展 - TVS](https://www.tvsarawak.my/2026/12/09/%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e7%bb%8f%e6%b5%8e%e4%b8%8e%e5%9f%ba%e5%bb%ba%e5%b9%b6%e8%bf%9b-%e6%8e%a8%e5%8a%a8%e8%af%97%e5%b7%ab%e6%8c%81%e7%bb%ad%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂政府秉持“色盲”原则 钱进一：各族一视同仁
+## 砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS
 
 *2026-12-09*
 
 砂盟武吉阿瑟区候选人钱进一指出，砂拉越政府在砂总理拿督巴丁宜丹斯里阿邦佐哈里领导下，落实各项惠民政策时秉持不分种族原则，确保马来族、马兰诺族、伊班族及华族等各族砂子民，都能公平享有政府提供的福利与援助。
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg?w=800&ssl=1&quality=75)
 
 他说，砂政府与联邦政府在政策执行方面有所不同，砂政府强调不以种族作为援助与政策受惠的区分标准，而是希望所有砂子民都能获得公平对待。
 
@@ -100,15 +100,15 @@
 
 他表示，砂未来5年仍有进一步发展的空间，并希望人民继续团结，在阿邦佐哈里领导的团队带领下，推动砂拉越迈向更高的发展水平。
 
-> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂政府秉持“色盲”原则 钱进一：各族一视同仁 - TVS](https://www.tvsarawak.my/2026/12/09/%e7%a0%82%e6%94%bf%e5%ba%9c%e7%a7%89%e6%8c%81%e8%89%b2%e7%9b%b2%e5%8e%9f%e5%88%99-%e9%92%b1%e8%bf%9b%e4%b8%80%ef%bc%9a%e5%90%84%e6%97%8f%e4%b8%80%e8%a7%86%e5%90%8c%e4%bb%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民
+## 促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-4.57.55-PM-7.jpeg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-4.57.55-PM-7.jpeg?w=800&ssl=1&quality=75)
 
 （古晋9日讯）砂盟哥打圣淘沙区候选人叶耀星促请砂行动党候选人张健仁公布担任实旦宾区国会议员期间的服务成绩单，向选民交代所争取的联邦发展拨款及落实的工程项目，以实际工作成果接受公众检验。
 
@@ -142,15 +142,15 @@
 
 他重申，砂选举与全国大选性质不同，国会议员与砂议员应专注各自职责，以实际行动推动地方发展及解决人民所面对的民生问题。
 
-> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[促张建仁公布服务成绩单 叶耀星：以实际成果回应选民 - TVS](https://www.tvsarawak.my/2026/12/09/%e4%bf%83%e5%bc%a0%e5%bb%ba%e4%bb%81%e5%85%ac%e5%b8%83%e6%9c%8d%e5%8a%a1%e6%88%90%e7%bb%a9%e5%8d%95-%e5%8f%b6%e8%80%80%e6%98%9f%ef%bc%9a%e4%bb%a5%e5%ae%9e%e9%99%85%e6%88%90%e6%9e%9c%e5%9b%9e%e5%ba%94/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit
+## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
 
 KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
 
@@ -170,65 +170,17 @@ Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari
 
 Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
 
-> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Projek RTP tingkat keselesaan penduduk kampung data Kakus
-
-*2026-12-09*
-
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png)
-
-BELAGA, 9 Dis: Pelaksanaan projek Program Transformasi Luar Bandar (RTP) memberi peluang kepada penduduk Kampung Data Kakus menikmati kediaman lebih selesa menerusi pembinaan rumah panjang baharu.
-
-Uyang Rejun berkata, bantuan kerajaan berupa bahan binaan seperti batu bata, simen dan pasir membantu mengurangkan beban kewangan penduduk, terutama di kawasan pedalaman yang berdepan cabaran pengangkutan.
-
-Katanya, kemudahan penghantaran bahan binaan oleh kontraktor turut memudahkan proses pembinaan.
-
-Nomi Rejun pula berkata, rumah baharu itu memberi ruang lebih selesa kepada keluarganya yang mempunyai ramai ahli, sekali gus membolehkan kehidupan seharian lebih teratur.
-
-Sementara itu, Otam Liling menyifatkan bantuan berkenaan sebagai peluang menyediakan kediaman untuk keluarga dan generasi akan datang.
-
-Beliau turut menzahirkan penghargaan atas bantuan yang diterima, khususnya sebagai penduduk berusia yang memerlukan sokongan dalam membina rumah.
-
-Ketiga-tiga penduduk itu ditemui pada Majlis Simbolik Perasmian Tapak dan Struktur Projek Rumah Panjang Baharu Rumah Pelasan Fasa 1 (Long Kabuk), Kampung Data Kakus.
-
-Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan kesejahteraan penduduk luar bandar menerusi penyediaan kediaman lebih selesa dan kemudahan asas. -TVS
-
-> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 郑志国团队派素食 倡导选举和平理性
-
-*2026-12-09*
-
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg)
-
-（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
-
-郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
-
-他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
-
-“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
-
-同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
-
-他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
-
-> 原文出處：[郑志国团队派素食 倡导选举和平理性](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran
+## Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS
 
 *2026-12-09*
 
 KOTA KINABALU, 9 Dis: Polis sedang mendapatkan pengesahan daripada kerajaan Filipina bagi menentukan kesahihan dakwaan tujuh individu yang ditahan selepas dikesan memasuki perairan negara di Lahad Datu, malam tadi. Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-3-2.jpg?w=800&ssl=1&quality=75)
 
 Pesuruhjaya Polis Sabah, Datuk Victor Sanjos berkata, pengesahan itu penting bagi membantu siasatan lanjut termasuk mengenal pasti identiti sebenar semua warga Filipina yang mendakwa sebagai anggota polis negara jiran berkenaan.
 
@@ -252,70 +204,54 @@ Difahamkan, hasil soal siasat awal mendapati semua individu terbabit mengaku seb
 
 Bagaimanapun, mereka mendakwa bot yang dinaiki mengalami kerosakan dan kehabisan minyak sebelum dihanyutkan arus ke pesisir pantai Tanjung Labian.-TVS
 
-> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Polis sahkan identiti tujuh warga Filipina dengan kerajaan negara jiran - TVS](https://www.tvsarawak.my/2026/12/09/polis-sahkan-identiti-tujuh-warga-filipina-dengan-kerajaan-negara-jiran/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Pendidikan percuma, impian besar enam pelajar Belaga
+## 郑志国团队派素食 倡导选举和平理性 - TVS
 
 *2026-12-09*
 
-![](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T112453.763.png)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.00.40-PM.jpeg?w=800&ssl=1&quality=75)
 
-BELAGA, 5 Dis: Peluang melanjutkan pengajian ke institusi pengajian tinggi tanpa perlu menanggung yuran menerusi Skim Pendidikan Tinggi Percuma Sarawak (FTES) menjadi harapan baharu kepada enam pelajar Sekolah Menengah Kebangsaan (SMK) Belaga untuk mengubah kehidupan keluarga masing-masing.
+（古晋9日讯）在第13届砂选举竞选期间，郑志国团队持续开展素食派发活动，向社区民众表达关怀，并送上平安与健康祝福。
 
-Bagi mereka, inisiatif Kerajaan Sarawak itu bukan sekadar membantu meringankan beban kewangan, malah membuka peluang lebih luas untuk mengejar cita-cita, membina kerjaya dan meningkatkan taraf sosioekonomi keluarga pada masa hadapan.
+郑志国表示，尽管竞选期间行程紧凑，但社区服务不应因此中断。他希望通过派发素食，让更多民众感受到社区关怀，同时祝愿砂人民身体健康、生活顺遂。
 
-Mereka menyedari bahawa pendidikan merupakan antara laluan penting untuk mengubah kehidupan, khususnya bagi masyarakat yang menetap di kawasan luar bandar dan pedalaman.
+他也期盼本届砂选举能在和平、理性与和谐氛围下顺利进行，无论民众持有何种政治立场，都应相互尊重、包容不同意见，共同维护社会团结与和谐。
 
-Peluang melanjutkan pengajian ke peringkat lebih tinggi dilihat sebagai satu pelaburan masa depan yang bukan sahaja memberi manfaat kepada diri sendiri, malah berpotensi membawa perubahan kepada keluarga dan komuniti masing-masing.
+“社区服务不应局限于特定时期，也不应因竞选活动而有所改变，而是应持续关注社区需求，为有需要民众提供帮助。”
 
-Antara pelajar yang menyimpan impian besar ialah Nicholas Ezekiel Ului dari Kejaman Lasah yang bercita-cita melanjutkan pengajian dalam bidang hospitaliti sebelum merealisasikan hasrat menjadi pemilik hotel di Belaga.
+同时，郑志国也感谢团队成员在繁忙竞选期间积极参与活动，从筹备、餐食安排到现场派发，共同落实社区服务工作。
 
-Menurutnya, Belaga mempunyai banyak lokasi menarik yang berpotensi dibangunkan sebagai tarikan pelancongan, khususnya Bukit Jayong yang sering dikunjungi pelancong dari luar kerana menawarkan pemandangan kawasan Belaga serta suasana yang menenangkan.
+他强调，尽管政治立场与选举选择各有不同，但人与人之间的关怀、善意与尊重不应因此改变。
 
-“Saya melihat FTES sebagai satu peluang yang sangat baik untuk anak Sarawak melanjutkan pengajian ke peringkat lebih tinggi. Saya bercadang memilih bidang hospitaliti kerana mempunyai impian untuk menjadi pemilik hotel di Belaga suatu hari nanti.
+> 原文出處：[郑志国团队派素食 倡导选举和平理性 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%83%91%e5%bf%97%e5%9b%bd%e5%9b%a2%e9%98%9f%e6%b4%be%e7%b4%a0%e9%a3%9f-%e5%80%a1%e5%af%bc%e9%80%89%e4%b8%be%e5%92%8c%e5%b9%b3%e7%90%86%e6%80%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
-“Belaga sebenarnya mempunyai banyak tempat menarik yang berpotensi diterokai, khususnya Bukit Jayong yang menawarkan pemandangan keseluruhan kawasan Belaga. Lokasi itu juga sering menjadi tumpuan pengunjung dari luar kerana suasananya yang tenang dan sesuai untuk merehatkan minda,” katanya.
 
-Sementara itu, Maxdixson Chim berhasrat melanjutkan pengajian dalam bidang kejuruteraan elektrik dengan matlamat membina kerjaya yang mampu meningkatkan taraf kehidupan keluarganya.
+---
+## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
 
-“Bagi saya, FTES merupakan inisiatif yang sangat bermanfaat kerana dapat membuka lebih banyak peluang kepada anak Sarawak untuk melanjutkan pengajian tanpa terlalu dibebani kos pendidikan.
+*2026-12-09*
 
-“Saya berminat mengambil bidang kejuruteraan elektrik kerana mahu membina kerjaya dalam bidang itu dan seterusnya meningkatkan taraf hidup keluarga saya,” ujarnya.
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T224059.435.jpg?w=800&ssl=1&quality=75)
 
-Pandangan sama dikongsi Christina Annie yang menyifatkan FTES sebagai langkah penting untuk memastikan lebih ramai anak Sarawak mendapat peluang melanjutkan pengajian ke peringkat lebih tinggi khususnya mereka yang berdepan kekangan kewangan.
+SRI AMAN, 9 Dis: Usaha menangani penyalahgunaan dadah, jenayah siber dan judi dalam talian dalam kalangan belia di Sarawak akan terus diperkukuh menerusi peluasan program kesedaran dan pencegahan di peringkat bahagian, daerah serta komuniti.
 
-Menurutnya, kepelbagaian pilihan kursus turut memberi ruang kepada pelajar menentukan bidang pengajian berdasarkan minat dan kecenderungan masing-masing.
+Timbalan Menteri Pembangunan Wanita, Kanak-Kanak dan Kesejahteraan Komuniti Sarawak, Datuk Dr Mohammad Razi Sitam berkata, pendekatan memberi pendedahan secara langsung kepada golongan muda penting bagi meningkatkan pemahaman mereka mengenai risiko dan kesan gejala berkenaan.
 
-“Saya berpendapat FTES merupakan satu inisiatif yang sangat baik kerana memberi peluang kepada lebih ramai anak Sarawak untuk melanjutkan pengajian ke peringkat lebih tinggi, khususnya mereka yang berdepan kekangan kewangan.
+“Kita telah mengadakan satu program khusus untuk belia di Saribas yang memberi fokus kepada isu penyalahgunaan dadah dan jenayah siber, termasuk judi dalam talian,” katanya.
 
-“Selain membantu dari segi pembiayaan pengajian, skim ini juga menawarkan pelbagai pilihan kursus yang boleh dipertimbangkan oleh pelajar berdasarkan minat dan bidang yang ingin diceburi,” jelasnya.
+Beliau berkata demikian ketika ditemui media selepas menghadiri Program Kenduri Rakyat bersama masyarakat di sini, malam ini.
 
-Bagi Bradley Balai pula, pendidikan percuma itu merupakan peluang besar kepada anak Sarawak untuk meneruskan pengajian dan membina masa depan lebih baik.
+Razi berkata, program berkenaan mendapat penyertaan lebih 300 peserta, termasuk lebih 150 belia berusia 18 tahun ke bawah.
 
-Beliau turut menyatakan hasrat memilih bidang kejuruteraan elektrik selepas menamatkan persekolahan.
+Katanya, kementerian turut memperluas usaha pencegahan menerusi pelaksanaan inisiatif One-Stop Centre for Addiction (OSCMED) di peringkat bahagian dan daerah.
 
-“Pada pandangan saya, FTES sangat menguntungkan anak Sarawak kerana dapat membantu kami meneruskan pengajian ke peringkat lebih tinggi tanpa terlalu memikirkan beban yuran pengajian.
+Menerusi inisiatif itu, peranan setiap daerah dalam menyelaras program pencegahan penyalahgunaan dadah dan judi dalam talian akan diperkukuh.
 
-“Saya bercadang memilih bidang kejuruteraan elektrik kerana melihatnya sebagai peluang untuk membina masa depan yang lebih baik, sekali gus membantu meningkatkan taraf hidup keluarga,” katanya.
+Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar bandar bagi memastikan lebih ramai belia mendapat manfaat daripada program kesedaran dan intervensi sosial yang disediakan.
 
-Seorang lagi pelajar Tingkatan Lima, Nicodemus Crossly Roni dari Kejaman Neh, pula bercadang melanjutkan pengajian dalam bidang pentadbiran perniagaan.
+“Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
 
-Menurutnya, hasrat memilih bidang itu didorong keinginan untuk membina kerjaya dan mengubah kehidupan keluarganya pada masa hadapan.
-
-“Saya bercadang melanjutkan pengajian dalam bidang pentadbiran perniagaan kerana mempunyai hasrat untuk membina kerjaya dalam bidang tersebut.
-
-“Matlamat utama saya adalah untuk mengubah kehidupan keluarga supaya suatu hari nanti saya dapat membantu mereka menikmati kehidupan yang lebih baik,” ujarnya.
-
-FTES mula dilaksanakan pada 2026 dengan menyediakan pembiayaan yuran pengajian bagi 64 program ijazah sarjana muda terpilih di empat institusi pengajian tinggi milik Kerajaan Sarawak.
-
-Kerajaan Sarawak memperuntukkan RM250 juta menerusi Belanjawan 2026 bagi pelaksanaan skim berkenaan sebagai usaha memperluas akses pendidikan tinggi kepada anak Sarawak.
-
-Inisiatif itu diharap dapat membuka lebih banyak peluang kepada generasi muda, termasuk dari kawasan luar bandar dan pedalaman, untuk melanjutkan pengajian tanpa menjadikan kekangan kewangan sebagai penghalang mencapai cita-cita.
-
-Bagi pelajar SMK Belaga, pendidikan bukan sekadar laluan untuk memperoleh kelayakan akademik, sebaliknya menjadi landasan untuk mengubah masa depan keluarga.
-
-Mereka berharap peluang melanjutkan pengajian menerusi FTES dapat melahirkan lebih ramai generasi berpendidikan dari kawasan pedalaman yang bukan sahaja mampu meningkatkan taraf sosioekonomi keluarga, malah berupaya menyumbang semula kepada pembangunan masyarakat setempat.-TVS
-
-> 原文出處：[Pendidikan percuma, impian besar enam pelajar Belaga](https://www.tvsarawak.my/2026/12/09/pendidikan-percuma-impian-besar-enam-pelajar-belaga/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

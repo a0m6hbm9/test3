@@ -1,10 +1,30 @@
-## Authorities warn adding BBC levy to council tax could see non-payment rise
+## Next year 'virtually certain' to be world's hottest on record, says Met Office
 
-*2026-12-09*
+*2026-12-10*
 
-Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
+The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
 
-> 原文出處：[Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Next year 'virtually certain' to be world's hottest on record, says Met Office](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why this super El Niño is raising new questions about our changing climate
+
+*2026-12-10*
+
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+
+> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Every pregnant woman in England to have named midwife in maternity overhaul
+
+*2026-12-10*
+
+After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.
+
+> 原文出處：[Every pregnant woman in England to have named midwife in maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -18,6 +38,36 @@ The last week has marked a real existential threat for the BBC, writes Katie Raz
 
 
 ---
+## Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
+
+*2026-12-10*
+
+Huang's conduct has led to several investigations into Nvidia's operations.
+
+> 原文出處：[Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Apprentice star made 'millions' selling unproven treatment for illness and disease
+
+*2026-12-10*
+
+Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".
+
+> 原文出處：[Apprentice star made 'millions' selling unproven treatment for illness and disease](https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: A close up look at the four Turner Prize contenders
+
+*2026-12-10*
+
+The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.
+
+> 原文出處：[Watch: A close up look at the four Turner Prize contenders](https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Andrew Tate charged in UK with sexual activity with a child
 
 *2026-12-09*
@@ -28,36 +78,6 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 
 ---
-## Next year 'virtually certain' to be world's hottest on record, says Met Office
-
-*2026-12-10*
-
-The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
-
-> 原文出處：[Next year 'virtually certain' to be world's hottest on record, says Met Office](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Named midwife for every woman in England maternity overhaul
-
-*2026-12-09*
-
-After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.
-
-> 原文出處：[Named midwife for every woman in England maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
-
-*2026-12-09*
-
-Huang's conduct has led to several investigations into Nvidia's operations.
-
-> 原文出處：[Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut
 
 *2026-12-09*
@@ -65,16 +85,6 @@ Huang's conduct has led to several investigations into Nvidia's operations.
 He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.
 
 > 原文出處：['It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut](https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Diana's 'revenge dress' sells for $5.8m at New York auction
-
-*2026-12-09*
-
-The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.
-
-> 原文出處：[Diana's 'revenge dress' sells for $5.8m at New York auction](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,13 +118,53 @@ Other personal information including names and dates of birth was compromised in
 
 
 ---
-## Why this super El Niño is raising new questions about our changing climate
+## GCHQ reveals code-cracking challenge in this year's Christmas card
 
 *2026-12-10*
 
-A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
 
-> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[GCHQ reveals code-cracking challenge in this year's Christmas card](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What can Germany's far-right AfD do with its new power in the east?
+
+*2026-12-10*
+
+The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.
+
+> 原文出處：[What can Germany's far-right AfD do with its new power in the east?](https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Is it safe for teens to lift weights? What the evidence says
+
+*2026-12-10*
+
+A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
+
+> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I started a campaign to spot fake make-up after foundation bought online felt like burning
+
+*2026-12-10*
+
+Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
+
+> 原文出處：[I started a campaign to spot fake make-up after foundation bought online felt like burning](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'
+
+*2026-12-10*
+
+New data on the number of people facing homelessness this Christmas leads Thursday's papers.
+
+> 原文出處：[The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'](https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,53 +178,33 @@ Chinese graduates have lost tens of millions of dollars to recruitment rackets, 
 
 
 ---
-## Are you one of the millions who will get a £10 Christmas bonus?
+## Militarised and fractured: 20 years of Mexico's drug war
 
-*2026-12-09*
+*2026-12-10*
 
-Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
+Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.
 
-> 原文出處：[Are you one of the millions who will get a £10 Christmas bonus?](https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'Please keep the secrets of Avengers: Doomsday', directors tell fans
-
-*2026-12-09*
-
-The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.
-
-> 原文出處：['Please keep the secrets of Avengers: Doomsday', directors tell fans](https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Militarised and fractured: 20 years of Mexico's drug war](https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Watch: What's behind the public shutdown in Iran?
+## More kids on Instagram and TikTok than before Australia's social media ban, survey shows
 
-*2026-12-09*
+*2026-12-10*
 
-Millions across Iran are observing an impromptu shutdown over fuel shortages exacerbated by war with the US and Israel and the spread of flu.
+More children reported using eight out of ten platforms than they did before the ban came into effect.
 
-> 原文出處：[Watch: What's behind the public shutdown in Iran?](https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Decade of acrimony spills out at chaotic Fury-AJ news conference
-
-*2026-12-09*
-
-A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
-
-> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[More kids on Instagram and TikTok than before Australia's social media ban, survey shows](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Peter McDougall: The screenwriter who chronicled Scotland's hard men
+## Diana's 'revenge dress' sells for $5.8m at New York auction
 
 *2026-12-09*
 
-The Greenock-born writer made his name with a series of hard-hitting plays on the BBC in the 1970s.
+The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.
 
-> 原文出處：[Peter McDougall: The screenwriter who chronicled Scotland's hard men](https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Diana's 'revenge dress' sells for $5.8m at New York auction](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -215,36 +245,6 @@ The opposition leader needs a simple majority in a confidence vote currently sch
 The former DUP leader and convicted child sex offender suffered facial injuries and required stitches following an altercation with another inmate
 
 > 原文出處：[Investigation under way as Jeffrey Donaldson treated in hospital following prison assault](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Elephant grave offers rare glimpse into life of early humans
-
-*2026-12-09*
-
-The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.
-
-> 原文出處：[Elephant grave offers rare glimpse into life of early humans](https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mother of Henry Nowak's killer refused bail
-
-*2026-12-09*
-
-Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
-
-> 原文出處：[Mother of Henry Nowak's killer refused bail](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
-
-*2026-12-09*
-
-Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
-
-> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -325,6 +325,16 @@ Arsenal conceded four goals in the first half at home for the first time in 63 y
 Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.
 
 > 原文出處：[Liverpool stunned as Porto fight back to win at Anfield](https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Decade of acrimony spills out at chaotic Fury-Joshua news conference
+
+*2026-12-09*
+
+A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
+
+> 原文出處：[Decade of acrimony spills out at chaotic Fury-Joshua news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

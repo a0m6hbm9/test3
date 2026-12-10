@@ -1,10 +1,30 @@
+## 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
+
+*2026-12-10*
+
+澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[16歲以下社交媒體禁令實施一年 有青少年指可輕易避規](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-kids-are-still-getting-around-australias-social-media-ban-as-first-penalty-issued/ilah23mb4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
+
+*2026-12-10*
+
+財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[澳洲家庭消費縮減 你的生活水平是否正在倒退 ?](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-that-your-standard-of-living-is-declining/gfn8yxk5e)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
 
 *2026-12-10*
 
-2025年12月14日，雪梨猶太社群聚集在邦迪海灘（Bondi Beach），慶祝猶太教光明節（Hanukkah）期間發生恐怖襲擊，事件造成15人死亡，超過40人受傷，事件震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese
+2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand
 
-> 原文出處：[邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》](https://www.sbs.com.au/language/chinese/yue/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS 晚間新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261127-sbscantonese-nightly-news/6xhpaunft)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【不止陽光與海灘】女咖啡師獨遊太平洋島國 見證民風文化各有特色
-
-*2026-11-27*
-
-以為南太平洋島國只有陽光與海灘？澳洲獨遊系 Youtuber 介紹島國截然不同的風貌！ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【不止陽光與海灘】女咖啡師獨遊太平洋島國 見證民風文化各有特色](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/more-than-sun-and-sand-exploring-the-distinct-cultures-of-four-pacific-island-nations/kcsuo7ocx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 氣象局警告將迎酷熱夏季 部份地區或達50度
-
-*2026-11-27*
-
-氣象局警告，今個夏天將會相當酷熱，部份地區氣溫可能接近攝氏 50 度，熱浪亦會更頻密，強度可能更高。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[氣象局警告將迎酷熱夏季 部份地區或達50度](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/meteorologists-worrying-prediction-as-australia-prepares-for-another-scorching-summer/j5tp6umga)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -736,7 +736,7 @@ During the alleged crash landing, the aircraft’s right landing gear bends unna
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
-![](https://annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3-1024x517.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3.gif?w=800&ssl=1&quality=1)
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
@@ -804,7 +804,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 经 韩联社 发布的官方照片显示，李雪主左手腕上戴有一只黑色手表，这在网传视频开头同样可见。但在20秒后、即男子试图与她自拍时，李雪主手腕上的手表消失了。
 
-![](https://annielab.org/wp-content/uploads/2026/08/image5.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image5.gif?w=800&ssl=1&quality=1)
 
 在视频的11至12秒之间，李雪主的右手中凭空出现了一个银白色物品，而在几秒前她的手中空无一物。Annie Lab在官方新闻照片中并未发现此物。
 
@@ -812,13 +812,13 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 视频中“自拍者”戴的筒帽，其帽徽两侧都缺少红色竖条纹；而在 朝鲜日报 的照片中，同一人的帽子上明显有这些条纹。
 
-![](https://annielab.org/wp-content/uploads/2026/08/image7.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image7.gif?w=800&ssl=1&quality=1)
 
 在视频的12秒处，一名身穿西装的男性出现并推开正试图自拍的男子（见下图）。他在视频中出现的时间不长，但面部始终模糊不清，且在Annie Lab翻查的该事件所有官方照片中，并未发现与之穿着相似的人。
 
 在男子靠近李雪主并试图自拍前，李雪主身后的红色条幅写有朝鲜文“계속”（意即“继续”），但在视频第12秒、军装男子被推开之后，条幅上的文字消失了。
 
-![](https://annielab.org/wp-content/uploads/2026/08/image3.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image3.gif?w=800&ssl=1&quality=1)
 
 视频中所谓的自拍者，与韩国媒体 朝鲜日报 和 韩联社 （在 此处 和 此处 存档）发布的金正恩2018年视察照片中的男子高度相似。和被指冒犯自拍的男子报道并未提及该名男子的名字
 
@@ -882,7 +882,7 @@ At 0:13, the light fixture appears detached from the pole next to a building and
 
 There is also a cut at 0:14, although the video continues to depict what appears to be the same area.
 
-![](https://annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-4.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-4.gif?w=800&ssl=1&quality=1)
 
 From 0:15 to 0:16, the camera pans back to a small building on the left (highlighted in yellow). The building, however, is not present a few seconds earlier, despite the person holding the camera seeming to run forward.
 
@@ -890,7 +890,7 @@ The truck visible at the beginning of this clip also disappears at 0:15 (highlig
 
 The other three clips appear to show airport workers and civilians evacuating through an indoor corridor.
 
-![](https://annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-5.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-5.gif?w=800&ssl=1&quality=1)
 
 A worker appears to first pull and then push a door, although it should not open in both directions because it has a device that looks like an overhead door closer or damper.
 
@@ -1054,7 +1054,7 @@ Official photographs released by Yonhap News Agency show Ri wearing a black watc
 
 It is also visible at the beginning of the video, but after 20 seconds, when the man is seen trying to take a selfie, the watch disappears.
 
-![](https://annielab.org/wp-content/uploads/2026/08/20260806_image2-1024x536.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_image2.gif?w=800&ssl=1&quality=1)
 
 Between 11 and 12 seconds, a silver object appears in Ri’s right hand even though her hand appears empty moments earlier.
 
@@ -1066,7 +1066,7 @@ The kepi-style service cap worn by the purported selfie-taker lacks vertical red
 
 The cap worn by the corresponding man in a news photo used by the Chosun Daily clearly has those stripes.
 
-![](https://annielab.org/wp-content/uploads/2026/08/20260806_4-1024x654.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_4.gif?w=800&ssl=1&quality=1)
 
 At 12 seconds into the video, a man in a business suit appears and pushes the uniformed man away.
 
@@ -1074,7 +1074,7 @@ His face remains blurred throughout the video, and Annie Lab could not find a si
 
 The Korean word “계속” (continue) is seen written on a red banner behind Ri at the beginning of the video, but the text disappears 12 seconds after the uniformed man approaches her.
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_5.gif?w=800&ssl=1&quality=1)
 
 The purported selfie-taker resembles a man visible in photographs published by the Chosun Daily and Yonhap (archived here and here ) from the 2018 visit.
 
@@ -2012,7 +2012,7 @@ Meanwhile, several posts shortly before the event captured the barriers, includi
 
 Together, they suggest the barriers were installed sometime before the rehearsal and removed after the festival.
 
-![](https://annielab.org/wp-content/uploads/2026/07/comparison-1.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/comparison-1.gif?w=800&ssl=1&quality=1)
 
 The placement of barriers on the north side of the bridge was likely a response to crowd management needs.
 
@@ -3514,7 +3514,7 @@ The comparison revealed clear physical inconsistencies.
 
 The surveillance footage shows the bridge collapsing without its arch bending inward, while the viral version depicts a distorted, inward-bending motion.
 
-![](https://annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_3.gif)
+![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_3.gif?w=800&ssl=1&quality=1)
 
 Other visual details also do not match the site’s geography.
 

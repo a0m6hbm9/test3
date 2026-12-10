@@ -1,3 +1,75 @@
+## 美国洛杉矶韩裔社团就纽约华裔遇害事件表示声援：他与我们韩裔并无不同
+
+*2026-12-10*
+
+韩国国际广播电台报道：针对美国纽约地铁内一名40多岁华裔男子遭黑人青少年等人群殴致死一事，洛杉矶韩人会表示声援。洛杉矶韩人会于当地时间9日发表声明称，强烈谴责纽约地铁群殴事件，并向不幸身亡的梁杰财先生及其家属致以深切慰问和哀悼。声明指出，梁先生是一家之主，也是一位父亲，为 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[美国洛杉矶韩裔社团就纽约华裔遇害事件表示声援：他与我们韩裔并无不同](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91505)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 青瓦台发布《国家网络安全战略》：加强主动应对和重要基础设施保护
+
+*2026-12-10*
+
+韩国国际广播电台报道：随着网络数字化转型加快，人工智能（AI）等新技术不断发展，网络威胁日趋增强，并蔓延至国家安全各领域。为应对网络威胁，韩国总统府青瓦台10日发布了《国家网络安全战略》。青瓦台国家安保室介绍称，《国家网络安全战略》由国家情报院、科学技术信息通信部、外交部、国防部 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[青瓦台发布《国家网络安全战略》：加强主动应对和重要基础设施保护](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91503)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 美国国会跨党派为战时作战指挥权移交设限 韩美达成一致也难动用预算
+
+*2026-12-10*
+
+韩国国际广播电台报道：美国国会参众两院达成的《国防授权法案》协议案中，包括可限制相关预算执行的条款。这意味着，即便韩美两国政府就战时作战指挥权移交达成一致，美国国会仍可对相关经费的使用加以限制。分析认为，这表明美国国会正对提前移交战时作战指挥权的进程进行跨党派制约。根据美 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[美国国会跨党派为战时作战指挥权移交设限 韩美达成一致也难动用预算](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91502)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 韩片《可能的爱情》获AAFCA最佳外国影片奖
+
+*2026-12-10*
+
+韩国国际广播电台报道：韩国导演李沧东执导的电影《可能的爱情》获全球规模最大的黑人影评人组织——非裔美国人影评人协会评选的年度最佳外国影片奖。当地时间9日，非裔美国人影评人协会（AAFCA）公布第18届AAFCA奖评选结果，宣布《可能的爱情》获得最佳外国影片奖。《可能的爱情 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[韩片《可能的爱情》获AAFCA最佳外国影片奖](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91501)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 韩美两国举行第七次韩美核咨商小组（NCG）会议
 
 *2026-12-10*
@@ -10,8 +82,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[韩美两国举行第七次韩美核咨商小组（NCG）会议](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91500)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -29,8 +100,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[北韩时隔39天向东海发射弹道导弹 飞行距离超过800公里](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91499)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -48,8 +118,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[韩军：北韩向东海方发射不明飞行物](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91498)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -67,8 +136,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[12月9日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91497)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -86,8 +154,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[对大法院院长曹喜大的弹劾案提交韩国国会 国民力量党高声抗议](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91496)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -105,86 +172,9 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[韩国去年人均预期寿命达84岁 女性居经合组织第二位](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91495)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 政府出台16.4万亿韩元举措 促进AI数据中心、半导体等领域企业投资
-
-*2026-12-09*
-
-韩国国际广播电台报道：韩国政府将放宽人工智能（AI）数据中心的入驻限制，支持半导体生产设施的工业用水供应，加快推进企业投资。韩国政府9日召开紧急经济部长会议，发布了第三轮以现场为中心的企业投资与创新支持方案，该方案旨在支持落实总规模达16.4万亿韩元的企业投资，以及培育新兴产业。 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
-
-> 原文出處：[政府出台16.4万亿韩元举措 促进AI数据中心、半导体等领域企业投资](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91494)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国铁路工会：9日晚9时前举行最后谈判 若破裂次日起举行总罢工
-
-*2026-12-09*
-
-韩国国际广播电台报道：韩国全国铁道劳动组合（铁路工会）预告将于10日举行总罢工，并于9日晚与资方进行最后一轮谈判。全国铁道劳动组合方面表示，将谈判至9日晚9时，若届时仍无进展，将按预告于10日上午9时起举行总罢工。工会方面介绍道，双方虽在部分问题上达成了一定共识，但在增加 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
-
-> 原文出處：[韩国铁路工会：9日晚9时前举行最后谈判 若破裂次日起举行总罢工](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91493)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 三星电子以144.6亿美元收购美国数据中心冷却企业 创公司史上最大并购规模
-
-*2026-12-09*
-
-韩国国际广播电台报道：三星电子9日宣布，该公司已批准一项合同，拟以144.6亿美元（约合19万亿韩元）收购美国数据中心冷却设备厂商Modexus Solutions公司的全部股份。该公司为纽约证券交易所的上市企业。 这一收购金额相当于2017年三星电子收购美国汽车电子企业哈曼（8 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
-
-> 原文出處：[三星电子以144.6亿美元收购美国数据中心冷却企业 创公司史上最大并购规模](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91492)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国法务部拟将触法少年年龄标准由14岁下调至13岁 推动修法“永久隔离”凶恶罪犯
-
-*2026-12-09*
-
-韩国国际广播电台报道：韩国法务部正推动立法，将可追究刑事责任的触法少年年龄标准由现行的14岁下调至13岁。 法务部9日上午10时在京畿道的政府果川办公大楼举行新闻发布会，公布了包含上述内容的刑事法制整顿方案。 法务部长官李镕喆在发布会上表示，在接受保护处分的触法少年中，1 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
-
-> 原文出處：[韩国法务部拟将触法少年年龄标准由14岁下调至13岁 推动修法“永久隔离”凶恶罪犯](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91491)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---
@@ -200,8 +190,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[12月4日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91454)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -219,8 +208,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[金正恩访华期间同时向俄罗斯派出经济高级代表团](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91448)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -238,7 +226,6 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg)
-
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[韩联参议长候选人：高度关注不断强化的北中俄安全合作](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91449)｜授權：版權屬韓國廣播公司（KBS）及公眾

@@ -2,7 +2,7 @@
 
 *2026-12-09*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1-533x300.jpg)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月9日电 巴基斯坦-中国研究所主席、参议员穆沙希德·侯赛因·赛义德周三呼吁加强巴中在工程、科学、技术和创新领域的合作，并表示两国可以共同为发展、繁荣和地区稳定做出贡献。
 
@@ -22,6 +22,22 @@
 
 他回忆说，巴基斯坦曾经是中国寻求技术和制度指导的国家之一，尤其是在基础设施建设、工程技术和可行性研究方面。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
+
 > 原文出處：[Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键](https://chinese.app.com.pk/2026/12/09/35691/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -30,7 +46,7 @@
 
 *2026-12-09*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1-664x300.png)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
 
 在纪念国际反腐败日举行的题为“公共支出透明度与问责制”的研讨会上，Ahsan Iqbal 表示，每一位巴基斯坦公民都应积极参与发现资金流失问题，并举报发展资金滥用行为，确保公共资源用于预定用途。
 
@@ -46,6 +62,22 @@
 
 他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
+
 > 原文出處：[阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为](https://chinese.app.com.pk/2026/12/09/35687/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -54,7 +86,7 @@
 
 *2026-12-09*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月9日电 巴基斯坦联邦石油部长阿里·佩尔韦兹·马利克（Ali Pervaiz Malik）会见了波兰共和国外交部国务秘书兼副外长瓦迪斯瓦夫·特奥菲尔·巴托谢夫斯基（Wladyslaw Teofil Bartoszewski），双方就加强能源和矿产领域的双边合作进行了讨论。
 
@@ -72,6 +104,22 @@
 
 双方同意保持密切沟通，探索深化巴基斯坦与波兰合作的新机遇，重点涉及能源、关键矿产和炼油厂发展等领域。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
+
 > 原文出處：[巴基斯坦与波兰同意加强能源和矿产领域的合作](https://chinese.app.com.pk/2026/12/09/35683/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -80,7 +128,7 @@
 
 *2026-12-09*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410-547x300.png)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
 
 巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
 
@@ -90,15 +138,31 @@
 
 巴基斯坦与波兰同意加强能源和矿产领域的合作
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
 
 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
@@ -110,7 +174,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 *2026-12-09*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1-450x300.jpeg)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月9日电巴基斯坦联邦石油部长Ali Pervaiz Malik与中国财政部助理部长Chang Junhong周二就加强巴中合作、探索新的合作途径，尤其是在能源领域，进行了讨论。
 
@@ -130,6 +194,22 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 巴方代表团由石油部部长、石油部副部长以及巴基斯坦国家石油公司（PSO）、巴基斯坦阿拉伯炼油有限公司（PARCO）、石油天然气开发有限公司（OGDCL）和政府控股（私人）有限公司（GHPL）的总经理组成。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
+
 > 原文出處：[巴基斯坦与中国探索能源领域合作新途径](https://chinese.app.com.pk/2026/12/09/35677/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -138,7 +218,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 *2026-12-08*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553-561x300.jpg)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
 
 巴基斯坦副总理兼外交部长参议员穆罕默德·伊沙克·达尔（Senator Mohammad Ishaq Dar）周二与澳大利亚外交部长佩妮·黄（Senator Penny Wong）通电话，对澳大利亚公民肖恩·哈德森（Shane Hudson）在雷科迪克（Reko Diq）矿业项目遭受的恐怖袭击中不幸遇难，向其家属表达深切哀悼。
 
@@ -152,13 +232,29 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
 
 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
 巴基斯坦与波兰同意加强能源和矿产领域的合作
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
 
@@ -170,7 +266,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 *2026-12-08*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/12/Australia10-533x300.jpg)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
 
@@ -190,6 +286,22 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调，此类懦弱的恐怖主义行径不会动摇巴基斯坦追求和平、稳定与经济发展的决心，尤其是在俾路支省。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
+
 > 原文出處：[巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全](https://chinese.app.com.pk/2026/12/08/35669/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -198,7 +310,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-08*
 
-![](https://chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3-413x300.jpg)
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二再次重申，巴基斯坦坚定不移地致力于彻底消除恐怖主义，并呼吁国际社会支持巴基斯坦打击这一威胁。他保证，将把Reko Diq恐怖袭击事件的所有实施者、协助者、教唆者及幕后支持者绳之以法。
 
@@ -219,5 +331,21 @@ Shehbaz Sharif向内阁成员介绍了他与澳大利亚总理Anthony Albanese�
 Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已牺牲10万人的生命，并遭受了1500亿美元的经济损失，这一事实也得到了其他国家的认可。
 
 他呼吁国际社会支持巴基斯坦消除恐怖主义，并表示沙特阿拉伯、美国、中国、澳大利亚、南非、英国、法国、俄罗斯等多个国家已发表声明，谴责此次恐怖袭击。
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-06-164203.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法](https://chinese.app.com.pk/2026/12/08/35666/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有

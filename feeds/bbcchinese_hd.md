@@ -4,7 +4,7 @@
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/52e3/live/ee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52e3/live/ee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小晒（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -22,9 +22,17 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小晒也以為自己找到了一條「捷徑」。
 
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
 經過一年的調查，BBC發現，小晒的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
-![天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/32d9/live/4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp)
+![天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/32d9/live/4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75)
 
 在一次秘密拍攝的會面中，一位為「中食物產」招募員工的中介向臥底記者透露，她會向公司高層支付費用，以確保客戶獲得職位。根據中國法律，這種行為屬於行賄。該公司並未有回應BBC的提問。
 
@@ -34,7 +42,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 為了方便通勤，小晒在公司附近的一個老社區裡，租了一間狹小、破舊的出租屋。日子越過越拮据，他也越來越憤怒：「每天早上起床，我其實都對公司的一些領導心懷敵意和怨恨。」
 
-![從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6118/live/b8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp)
+![從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6118/live/b8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
 
 小晒決定反擊。起初，他只是想透過自己的努力，追回父母被騙走的錢。但隨著事情的發展，他開始向自己認為對他的遭遇負責的公司和中介討說法，有時也會偷偷錄下與他們的對話。BBC聯絡他時，他已經因為滿腔憤懣，開始在網路上講述自己的遭遇。
 
@@ -48,7 +56,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小晒的母親看到一則這樣的廣告後，就聯絡了中介。
 
-![一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8303/live/99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp)
+![一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8303/live/99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Feature China/Future Publishing via Getty Images
 
@@ -60,7 +68,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 權衡之下，小晒一家人決定找招募中介試試。
 
-![一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/243d/live/17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp)
+![一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/243d/live/17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp?w=1200&ssl=1&quality=75)
 
 他們在天津市郊一棟老舊的辦公大樓裡，見到了三十出頭的張越偉。小晒回憶，張越偉操著一口濃重的北方口音，向他們解釋這筆交易的具體安排。他聲稱，23萬元費用的大部分會交給另一名「資深中介」，對方在公司內部「關係過硬」。如果小晒最終沒能獲得這份工作，所有費用都會全額退還。
 
@@ -74,7 +82,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小晒表示，他在職的期間，銷售部門沒有談幾單生意。即便如此，他仍工作得十分賣力。小晒說他當時整理的業務資料也被公司用來培訓新人。BBC向「中食物產」詢問小晒的具體工作內容，但沒有得到回應。
 
-![黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0d94/live/21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp)
+![黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0d94/live/21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75)
 
 小晒的日子過得很辛苦。光是在公司附近租下的這間公寓，就佔了他月薪的一半。就連最便宜的外賣也成了一種奢侈。他慢慢練出了砍價的本領，買菜時也習慣好聲好氣讓攤主抹掉零頭。小晒從小收藏鋼彈模型，家裡臥室的展示架上擺滿了一堵牆，到如今，這個愛好也被畫上了句點。
 
@@ -92,7 +100,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 同時，小晒尋求退款的決心並沒有動搖。他趁著午休悄悄溜出工位，撥打熱線電話檢舉張越偉。到家後，他又向市長信箱寫信，並在網路上講述他的經歷。
 
-![一段直式社交媒體影片的截圖，小晒坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8c9e/live/b3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp)
+![一段直式社交媒體影片的截圖，小晒坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c9e/live/b3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75)
 
 根據小晒回憶，他身邊大多數的同事都說他也是花錢買的工作。在他們的談話中，一個名字反覆出現──龍娟，也就是張越偉先前提到的那位中介上線。
 
@@ -112,7 +120,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 網友的聲援讓小晒備受鼓舞，也成了他繼續維權的動力。
 
-![從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d1ec/live/5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp)
+![從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1ec/live/5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75)
 
 小晒的影片播放量漲到了數萬次，但「中食物產」的招募卻沒有停下，龍娟也依舊在網路上發布招募資訊。40歲出頭的她在網路上的人設是青年成長導師：自稱畢業於名牌大學，並且是當地電視和廣播節目的常客。
 
@@ -134,7 +142,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 當BBC向龍娟提出相關證據時，龍娟表示不了解上述情況，並稱如報道不實對其公司和個人造成負面影響和經濟損失，她將會按法律報警和起訴。
 
-![小晒的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/629a/live/d9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp)
+![小晒的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/629a/live/d9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp?w=1200&ssl=1&quality=75)
 
 「今天是2026年3月23號，我被高端就業詐騙的第300多天，已經不是很有心情去數了」說到這裡，小晒的目光從攝影機前移開。
 
@@ -166,11 +174,97 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 
 ---
+## Nvidia 恢復黃仁勳執行長職務：年薪降至1美元、涉中國間諜醜聞恐面臨巨額罰款
+
+*2026-12-10*
+
+黃仁勳的行為已引發多項針對 Nvidia 業務運作的調查。
+
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psdz0y.jpg.webp?w=1200&ssl=1&quality=75)
+
+根據最新監管文件，輝達（Nvidia；英偉達）在恢復黃仁勳（Jensen Huang）執行長職務後，將其年薪降至1美元。公司同時警告，因可能違反美國出口限制，未來恐面臨巨額罰款。
+
+這家晶片巨頭表示，黃仁勳此前因婚外情曝光而辭職，也因此失去價值1.89億美元（13.6億元人民幣；56.7億元新台幣）的股票獎勵。其中一段婚外情涉及一名疑似中國間諜。
+
+重返自己創辦的公司擔任執行長後，黃仁勳同意將基本年薪從原本的150萬美元降至1美元，並在2028年前不領取任何花紅。
+
+輝達也提出警告，隨著公司審查在台灣的晶片出貨情況，未來可能需要支付巨額罰款，並修正過往財務報表。
+
+消息公布後，輝達股價在隔夜交易中上漲約1%。
+
+輝達向美國證券交易委員會（SEC）提交的文件指出，黃仁勳已同意「將年度基本薪資降至1美元」。
+
+根據文件，他在2028年前「不會參與任何現金獎勵計畫」，期間也「不會獲得任何新的股權獎勵」。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+新加坡國立大學商學院教授麥潤田（Prof Mak Yuen Teen）表示，此舉旨在「安撫批評者」，更多只是「做表面功夫，而非真正具有實質意義的行動」。
+
+麥潤田向BBC表示，美國大多數企業高階主管的薪酬主要來自長期股票獎勵，因此這項調整對黃仁勳個人行為的影響「微乎其微」，尤其考慮到他已擁有龐大財富。
+
+根據《福布斯》（Forbes；《富比士》）億萬富豪榜，這位輝達共同創辦人的身價超過1,160億美元（8,350億元人民幣；3.48兆元新台幣）。
+
+麥潤田補充說：「輝達真正需要做的，是認真考慮是否應該換掉他，而不只是調整他的薪酬。」
+
+近幾週，隨著投資人對黃仁勳辭職、復職，以及赴國會作證等事件作出反應，輝達市值出現劇烈波動。
+
+根據監管文件，輝達其他高階主管則各自獲得1,500萬美元的高額留任獎金。
+
+其中包括財務長柯蕾特·克雷斯（Colette Kress）。黃仁勳離職時，她曾被任命為臨時執行長。
+
+另一名獲得留任獎金的高階主管是輝達首席法律主管蒂姆·泰特（Tim Teter），他上週曾接受美國國會議員質詢。
+
+黃仁勳的個人行為，尤其是他與一名可能具有外國情報人員身分的女子發生婚外情，已引發美國政府多項調查，輝達內部也正在進行調查。
+
+政府調查的主要焦點，是輝達向總部位於新加坡的超速國際（Megaspeed）銷售晶片的情況。
+
+被懷疑替中國從事間諜活動的女子，曾是該公司高階主管。美國檢察官本週表示，Megaspeed 曾試圖非法將輝達晶片轉運至中國。
+
+輝達生產的大部分電腦晶片都不得銷售給中國境內的任何實體。
+
+輝達在週三（12月9日）一份延遲提交的監管文件中首次披露，公司曾於2025年12月收到加州美國聯邦檢察官發出的「大陪審團傳票」，要求提供「有關 Megaspeed 及相關實體和個人的資訊」。
+
+黃仁勳上週作證時堅稱，自己對 Megaspeed 的業務運作所知不多，但他不相信該公司曾將輝達晶片轉運給中國境內的實體。
+
+他說：「我們了解自己的客戶，也不會向那些從事或可能從事轉運行為的客戶銷售產品。」
+
+黃仁勳也表示，他不知道有任何政府機構曾對輝達展開調查，只承認輝達曾與美國司法部及證券交易委員會進行一般性的「溝通」。
+
+![2024年6月2日，台灣台北。輝達執行長黃仁勳在COMPUTEX 2024發表主題演講後，擁抱中國商界女性黃愛麗絲（Alice Huang）。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7756/live/6eab6160-f437-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75)
+
+與此同時，泰特向國會議員表示，由於擔心法規問題，輝達已於2025年10月決定停止向 Megaspeed 銷售電腦晶片。
+
+輝達也在這份延遲提交的財務文件中披露，目前正調查公司向台灣一名客戶銷售電腦晶片的行為，是否可能違反美國出口法律。
+
+輝達表示，公司正「審查涉及一名客戶、運往台灣的部分受管制產品，以確保符合美國出口規則及法規」。
+
+公司補充說，如果相關銷售被認定違法，「我們將主動通報」。
+
+輝達表示，台灣相關調查可能導致公司面臨罰款，而且金額「可能相當重大」。
+
+公司指出：「鑑於此事仍處於早期階段，且存在不確定性，我們無法估計合理可能發生的損失金額或損失範圍。」
+
+台灣是輝達的重要市場，中國長期聲稱擁有台灣主權。
+
+在最近一季，輝達光是來自台灣的營收就達300億美元，約佔公司整體業務的三分之一。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+> 原文出處：[Nvidia 恢復黃仁勳執行長職務：年薪降至1美元、涉中國間諜醜聞恐面臨巨額罰款](https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## 陳吉寧落馬後，為何派副總理張國清赴上海「救火」？
 
 *2026-12-09*
 
-![張國清](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp)
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
 
 上海市委書記陳吉寧於11月24日被宣佈落馬後，不到兩週，12月7日，中國官方任命國務院副總理張國清兼任上海市委書記。此時，距離中共「二十一大」召開不足一年。
 
@@ -188,9 +282,15 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
 
-![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp)
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
+![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 對於張國清的任命，約翰遜還提到，除了「救火」履歷之外，可能還有經濟發展上的考慮。
 
@@ -210,7 +310,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 不過，約翰遜也藉此反思中國研究界的思維定勢。他說，「我們有時也仍困在過去約20年的所謂『規範』裡：官員會逐級晉升，而且應該一直往上走。所以看到有人進了政治局，我們就認為他是常委會的競爭者。但在本屆中央委員會任期內，習近平已經多次證明，他未必認同這種邏輯。」
 
-![2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2c8a/live/023d3710-f39c-11f1-a094-5fdc692f3e33.jpg.webp)
+![2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c8a/live/023d3710-f39c-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 「張國清其實比陳吉寧小幾個月，卻從未有人說過他可能成為接班人選。」史宗瀚分析，張國清有幾個特點：一是從不染髮，看上去總比陳吉寧年長；二是早年曾派駐中國北方工業公司德黑蘭代表處，被視為「伊朗問題專家」。
 
@@ -226,7 +326,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 2013年4月，習近平上台不久，張國清離開工作20多年的軍工係統，出任中共重慶市委副書記，首次進入地方官場。這與當時大批技術官僚從航天、軍工和高校等系統調入政壇的趨勢吻合，中共中央政治局委員、重慶市委書記袁家軍和剛剛落馬的陳吉寧也屬於這一類。
 
-![張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/73ab/live/4227fa40-f39c-11f1-99a1-253766e7ad8b.jpg.webp)
+![張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/73ab/live/4227fa40-f39c-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 張國清抵達重慶時正值「後薄熙來時代」，距離薄熙來下台僅一年。2016年12月，重慶市長黃奇帆辭職，張國清出任代市長，次年1月轉正。此時，距離市委書記孫政才落馬還有六個月。
 
@@ -244,125 +344,13 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 
 ---
-## 國泰、日航、全日空等受 Amadeus 航空旅客管理軟件故障波及 影響上萬旅客
-
-*2026-12-09*
-
-日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響。
-
-![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e0fb/live/d87996b0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
-
-日本多地與香港機場受電腦系統故障影響，一度無法電子辦理旅客登機報到（值機），香港國泰航空（Cathay Pacific）、日本航空（JAL）與全日空（ANA）均證實其受到波及。
-
-事件於星期三（12月9日）日間發生，西班牙廠商艾瑪迪斯（Amadeus）向BBC證實其系統問題與此次事件有關。香港與日本機場管理當局均表示服務已陸續恢復。
-
-據日本放送協會（NHK）報導，單是日航已因此次故障導致超過110個航班被取消，日本全國超過1.4萬搭客行程因而被延誤。
-
-埃及航空（Egypt Air）星期三也發表聲明，警告其進出開羅國際機場與外站的航班或會受影響。
-
-![香港國際機場一號客運大樓停機坪上的國泰客機（資料圖片）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c55c/live/4ec7ff00-f3c6-11f1-a11e-7d1d67700488.jpg.webp)
-
-國泰航空向BBC中文證實，其登機作業受「第三方系統問題」影響，但其後已恢復正常。
-
-香港機場管理局發言人也對BBC中文表示，「受其中一個航空公司旅客登記系統供應商的系統故障影響」，香港國際機場自星期三中午起（格林尼治標準時間04:00），須由地勤人員人手辦理旅客登記，至13:45起陸續恢復。事件涉及「部分航空公司，包括國泰航空」。
-
-國泰與香港機管局均未點名具體與哪家供應商有關，但其最近的其他新聞公佈證實，國泰為 Amadeus 客戶。
-
-「國泰系」在香港機場同時運營國泰航空與香港快運航空（HK Express）航班，而其中國泰作為寰宇一家（Oneworld）航空公司聯盟成員，亦同時與日航等盟友聯營共享代碼航班（codeshare）。
-
-國泰與香港機管局並未向BBC中文說明受影響航班與旅客人數，也未透露是否有航班因此次登機報到系統故障而被取消或延誤。
-
-![東京羽田機場客運大樓內一面航班資訊顯示屏顯示多班國內航班被取消（9/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5afc/live/b7668720-f3c6-11f1-a11e-7d1d67700488.jpg.webp)
-
-圖像來源， AFP via Getty Images
-
-日航表示，這次受影響的機場多達50座，包括東京成田、東京羽田、大阪伊丹、札幌新千歲、福岡和那霸等。
-
-日航稱，自12:30起（格林尼治標準時間03:30），旅客通過安檢與登機閘口需時比平時增加。全日空也有航班被延誤，呼籲旅客提早前往機場。
-
-在羽田機場航站樓（客運大樓）內，BBC記者看到旅客登機櫃位前出現長長人龍。一位女士表示已排隊數小時，但隊伍不怎麼移動。
-
-據BBC記者比照民航追蹤網站 Flightradar24 數據，以百分比計算，鹿兒島機場的航班取消情況為日本全國最嚴重。
-
-除了日航與全日空，北海道Air Do、北九州星悅航空（StarFlyer）以及全日空關聯企業空之子航空（Solaseed Air）也證實受此次系統故障所波及。
-
-日航與全日空均向BBC證實，他們採用了 Amadeus 的旅客服務系統，管理訂位、開票與值機等事宜，而這次事故是由其系統故障所引起。
-
-日航曾於10月23日公佈接獲 Amadeus 報告，稱部分旅客訂位資料遭未經授權訪問。香港國泰航空 也曾在10月30日 披露同類個人私隱洩漏事故。
-
-![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍（ 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/de18/live/761b0600-f3c7-11f1-8195-9b194497d3ab.jpg.webp)
-
-圖像來源， AFP via Getty Images
-
-![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍，一名工作人員舉起「最後尾」（隊尾）指示牌（ 秋葉磁郎攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/300f/live/aa76a620-f3c7-11f1-8195-9b194497d3ab.jpg.webp)
-
-圖像來源， Jiro Akiba/BBC
-
-![水平分隔線](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp)
-
-BBC亞洲商業新聞記者凱蒂·西爾弗（Katie Silver）
-
-![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍（ 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/8b4f/live/9a081b20-f3c7-11f1-a177-cdd300155b36.jpg.webp)
-
-圖像來源， AFP via Getty Images
-
-日航和全日空是日本兩大航空集團，合共佔全國國內航空旅運量的75%，以及國際航班的15%。考慮到日本擁有全球數一數二繁忙的國內航空市場，這並非微小成就。
-
-根據去年的數據，兩家公司每年合共運載逾1億名乘客，其中約六分之一為國際旅客。
-
-12月是繁忙時段，正值日本滑雪季開始，亦有大批旅客在聖誕期間飛抵日本。以去年同期為例，日本航空每日營運接近1000班航班。
-
-亞洲旅遊專家加里·鮑爾曼（Gary Bowerman）告訴我，隨着聖誕假期迅速臨近，這類系統故障很可能會損害旅客信心。
-
-![西班牙馬德里一場國際旅遊博覽會上，Amadeus 攤位的大型公司標誌（資料圖片）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d43a/live/3cc30aa0-f3c8-11f1-a177-cdd300155b36.jpg.webp)
-
-圖像來源， Cover/Getty Images
-
-Amadeus 向 BBC 證實，影響日本航空公司在機場系統運作的故障，是由 Amadeus 自身系統出現問題所致。
-
-一名發言人表示：「我們可以確認，在12月9日，我們的系統監察程序發現一項與基礎設施配置變更相關的問題，而這反過來影響了我們部分客戶。」
-
-他補充說，Amadeus 的系統現正「逐步恢復」。在另一份聲明中，該公司稱，「這並非網絡攻擊事件或安全漏洞」。
-
-Amadeus 成立於1987年，總部設於西班牙，是一家旅遊科技公司，提供預訂、票務和航班付款等服務。
-
-根據該公司網站資料，全球有超過400家航空公司使用 Amadeus 管理預訂、登機手續和票務事務。
-
-該公司網站表示，航空公司、機場、邊境管理當局和酒店都「依賴 Amadeus 為業界部分最關鍵的旅遊流程提供支援」。
-
-香港資訊科技商會榮譽會長方保僑在發予BBC中文的文字評論中說：「正因為多間航空公司共用同一系統，一旦系統出現故障，便會同時影響多個機場及多間航空公司，令影響範圍擴大。」
-
-「事件再次提醒航空業，關鍵系統必須加強備援安排及人手應變機制，確保在系統故障時仍能維持基本的登機服務，減低對旅客的影響。」
-
-BBC國際商業事務記者西奧·萊格特（Theo Leggett）
-
-![東京羽田機場二號客運大樓某角落的自助值機處理器（資料圖片）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a2fc/live/6cd71600-f3c8-11f1-8195-9b194497d3ab.jpg.webp)
-
-圖像來源， SOPA Images/LightRocket via Getty Images
-
-Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻，其龐大規模本身或許正令航空業高層憂心忡忡。
-
-這家公司在1980年代設立電子訂位系統，以連接航空公司與旅行社，如今已發展成業界巨頭，提供軟件工具協助管理全球190多個國家和地區的廣泛航空公司及機場營運。
-
-如果其系統能夠在日本發生故障，是否也可能在其他地方出現同樣情況？
-
-如果它遭到黑客入侵，其他國家是否也存在相同的漏洞？
-
-報導：葉靖斯、森來實（Kurumi Mori）、賈爾特森·阿卡納特·楚馬爾（Jaltson Akkanath Chummar）、傑克·格雷（Jack Grey）
-
-本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-> 原文出處：[國泰、日航、全日空等受 Amadeus 航空旅客管理軟件故障波及 影響上萬旅客](https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 紐約梁傑財命案：為何兩名被控謀殺的美國青少年，可能面臨截然不同的命運？
 
 *2026-12-09*
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -380,11 +368,17 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps8brs.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75)
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -416,7 +410,7 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 第八名被告則在審訊後被裁定誤殺罪成。八人均未被判處超過羈押候審期間以外的額外監禁刑期。
 
-![新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/664b/live/e24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp)
+![新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/664b/live/e24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75)
 
 紐約市這宗襲擊案發生時，17歲及當時年僅12歲的兩名嫌疑人在地鐵列車上接近正下班回家的梁傑財。
 
@@ -446,13 +440,333 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 
 ---
+## 我才14歲，被控強姦我的男人怎能成功辯稱我這是自願性行為？
+
+*2026-12-10*
+
+薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。
+
+![一名身份不明的人戴著棕色帽子、紅色圍巾及淺棕色外套，正走在樹林中。地面覆蓋著一層棕色落葉。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4bd6/live/4bf74250-f343-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Emma Lynch / BBC
+
+警告：本文包含涉及兒童遭受性虐待的露骨描述。
+
+薩蒂（Sadie，化名）說，她14歲時遭一名30多歲的家庭朋友強姦。
+
+案件其後進入法庭審理。儘管事發時她仍是兒童，被告卻成功辯稱她是自願發生性行為。
+
+如今談到那場審訊，薩蒂說：「這怎麼可能被允許？」
+
+「我完全震驚了，」她說。「大家一直被教導，法定同意年齡是16歲。所以當我聽到原來有這樣的方法可以繞過規定⋯⋯我真的完全沒有預料到。」
+
+在英格蘭和威爾斯，與12歲或以下兒童發生任何插入式性行為都被界定為強姦，法律設有「強姦13歲以下兒童」的特定罪行。施害者不能以兒童同意作為抗辯理由。
+
+但薩蒂的案件凸顯了法律中一個鮮為人知的範疇。根據相關法律，要以最嚴重的強姦罪名定罪，檢方必須證明13至15歲的兒童並不同意發生性行為。
+
+若無法證明這一點，成年施害者則可能只會面臨較輕的罪名，即「與兒童進行性活動」，其最高刑罰較輕。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+薩蒂的施害者正是如此。我們以「史蒂芬」（Stephen）稱呼他，以保護她的身份。作為性侵受害者，如今已成年輕女性的薩蒂依法享有終身匿名權。
+
+其後，他承認曾多次與薩蒂進行性活動，包括口交，但否認曾經性交。
+
+在庭審中，陪審團可同時考慮強姦罪及較輕罪名。
+
+最終，他被裁定較輕罪名成立，但強姦罪不成立。
+
+近期羅素·布蘭德（Russell Brand）強姦案的審訊，以及 針對大衛·威廉姆斯（David Walliams）的性行為指控 ，在英國引發有關同意性行為的 全國性討論 。
+
+就在布蘭德因強姦一名21歲女子及性侵另外三名女性， 被判監10年半 的同一天，薩蒂的施害者在服刑兩年八個月後獲釋。
+
+![一名身份不明的人戴著紅色圍巾、身穿淺棕色外套，坐在一根原木上。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/013e/live/b1d6c2d0-f285-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Emma Lynch / BBC
+
+根據2025年6月路易絲·凱西女男爵（Baroness Louise Casey）就誘騙犯罪集團發表的報告，針對13至15歲青少年的相關法律承認年幼青少年具備作出同意的能力，而這項規定「主要是為了避免將青少年之間的關係刑事化」。
+
+但她寫道，在實際運作中，這項法律卻「被年長得多的男性所利用」。
+
+由於可以提出「同意」作為抗辯理由，史蒂芬的辯護律師得以將薩蒂的案件按照成人案件的方式處理，儘管案發時她只有14歲。
+
+在交叉盤問期間，他要求陪審團注意薩蒂出庭作供時的表現，而當時距離案發已相隔數年。
+
+他說：「你們可能已經認為，她給人的印象是一名⋯⋯自信的年輕女性。」
+
+他形容薩蒂「活潑外向」，而且「成熟程度超乎其年齡」。
+
+薩蒂告訴我，史蒂芬和他的律師「能夠在法庭上大肆宣揚這種敘事而不需承擔任何後果⋯⋯這令人相當反感」。
+
+「這令人作嘔，」她說。「這些男人怎麼可能以這種方式談論一名14歲兒童的案件？」
+
+薩蒂表示，她感覺自己在法庭上被剝奪了發聲權。
+
+她如今選擇站出來發聲，希望開始重新取回這種權利。
+
+今年4月，一項旨在收緊針對年幼青少年「同意」規定的法律修訂正式完成立法程序，但至今仍未生效。
+
+11月25日接受天空新聞（Sky News）訪問時，婦女及平等事務大臣方佩芝（Bridget Phillipson）表示，政府將「非常仔細地研究」凱西女男爵建議的法律改革，但未承諾具體時間表。
+
+我們以薩蒂的案件為例，詢問政府為何仍未實施收緊後的新規定。
+
+政府回覆稱，相關修訂將於明年3月生效。屆時，成年人與16歲以下人士發生性行為，即使對方表示同意，仍可被裁定強姦罪成立，並可能面臨終身監禁。
+
+受害者事務政務次官亞歷克斯·戴維斯—瓊斯（Alex Davies-Jones）表示：「成年人不應與16歲以下兒童發生性行為。我們正透過這項新法律，確保性剝削兒童的掠食者面臨他們應得的嚴厲懲罰。」
+
+至於這項法律改革將如何適用於年齡相近青少年之間的戀愛關係，政府將另行展開諮詢。
+
+待法律正式生效時，距離凱西女男爵提出這項建議，將近兩年時間。
+
+薩蒂的案件亦凸顯另一項持續受到關注的問題，即所謂「強姦迷思」（rape myths）的運用，例如聚焦受害人的外表，或如史蒂芬的辯護律師所做的那樣，質疑她為何花了那麼長時間才報案。
+
+據前英格蘭及威爾斯受害者事務專員維拉·貝爾德女爵士（Dame Vera Baird）表示，此類策略至今仍然是令人憂慮的問題。
+
+「他一直都在我的成長過程中，」她解釋說。史蒂芬有時會到她家幫忙做一些修繕工作。
+
+她告訴我，進入青少年時期後，她經歷了一段艱難時光。她的父母當時正陷入一場充滿衝突的離婚程序。因此，當史蒂芬同意花更多時間陪伴她時，對她而言是一種難得的慰藉。
+
+史蒂芬對薩蒂很好。他會帶她外出，也會送她禮物。
+
+她說，他們甚至會開玩笑稱他是她的「代理父親」（surrogate father）。
+
+她表示，在父母離異後，這種更為親近的新關係持續約一年後，史蒂芬告訴她，他看待她的方式已經改變。不再把她當作孩子，而是當作一個他希望建立性關係的人。
+
+她說，他會談論自己最喜歡的性愛姿勢，以及與其他女性伴侶的性經歷。
+
+薩蒂回憶說：「我記得有好幾次談話中，我這個14歲的孩子不得不提醒他，這種行為完全不恰當。」
+
+「我告訴他，我是孩子，而他是成年人，而且我不希望事情變成這樣。」
+
+在她的人生裡，他是少有能帶來穩定感的人。
+
+![一名身穿淺藍色外套、留著深色短髮的女子，正與一名戴著棕色帽子、紅色圍巾及淺棕色外套的身份不明人士交談。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6708/live/8ca82d00-f285-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Emma Lynch / BBC
+
+她表示，第二次時，史蒂芬與她進行了多種性行為，包括性交。
+
+她說，事後自己立刻穿上內褲，轉過身去，整個人僵住了。整個過程中，她無法直視史蒂芬，當他要求接吻時，她也拒絕了。
+
+她表示，自己從未說過「願意」，「我只是躺在那裡，一動也不動」。
+
+她解釋說，自己花了很長時間才真正消化和理解發生在自己身上的事情。直到那次性行為發生前，她還是處女。
+
+薩蒂表示，警方當時相信史蒂芬會被裁定較嚴重的強姦罪成立。在她報案之前、但性行為發生之後，她與史蒂芬之間的訊息紀錄顯示，史蒂芬曾向她道歉，並承認自己對自己的行為感到羞愧和厭惡。
+
+薩蒂回憶警員當時告訴她：「我們已經掌握他了。這是一宗毫無懸念的案件。」
+
+史蒂芬在法庭上承認多項「與兒童進行性活動」罪，包括以手指插入及口交。
+
+此外，陪審團裁定他曾以陰莖插入薩蒂陰道，但不構成強姦罪。
+
+史蒂芬亦被裁定「誘騙兒童進行性活動」（grooming a child for sex）罪名不成立。
+
+薩蒂告訴我，辯方團隊在法庭上塑造了一幅與事實不符的圖像。
+
+「那絕不可能是他們的律師所聲稱那種充滿愛意、雙方自願的性行為，」她說。
+
+![一名身份不明的人身穿淺棕色外套、戴著紅色圍巾，手中拿著一杯連托碟一同奉上的咖啡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2993/live/c2bf86e0-f285-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Emma Lynch / BBC
+
+在質詢薩蒂為何花了這麼長時間才向警方報案時，辯方大律師問道：「你為甚麼等了這麼久？」
+
+他說：「如果你告訴自己當時並沒有同意，而實際上你同意了，這樣對你來說會更容易接受一些。」
+
+他還表示，薩蒂之所以聲稱自己遭到強姦，只是因為嫉妒。
+
+當薩蒂向警方報案時，史蒂芬正與另一名年齡相仿的女子交往。
+
+薩蒂認為，正是這類有關強姦的刻板印象和迷思，「最終讓他沒有被裁定強姦罪成立」。
+
+雖然辯方大律師有權為當事人提出最有力的辯護，但15年來，法官一直擁有酌情權，可以介入糾正這類錯誤敘事，並向陪審團作出指引。
+
+在羅素·布蘭德案件中，辯方曾提出多項強姦迷思作為辯護理由。該案審結後， 針對法官的相關指引已被加強 。
+
+現行指引建議法官「始終」應向陪審團作出指示，提醒其避免受到圍繞強姦及性侵案件的常見誤解影響。
+
+政府亦表示，將立法把此類指示規定為強制要求。
+
+正如布蘭德的辯護團隊主張，由於涉案女性沒有說「不」，因此性行為屬於雙方自願，同樣地，史蒂芬的辯護律師也提出了相同論點。
+
+無論是法官還是皇家檢控署（CPS）律師，都沒有對此提出質疑。
+
+史蒂芬的辯方還將他描述為一個「陷入愛河」的人。
+
+薩蒂曾在訊息中傳送愛心表情符號，並在文字訊息末尾加上親吻符號。
+
+辯方聲稱，史蒂芬「或許錯誤地理解了情況，但始終真誠地相信」，發生性行為「正是她和他一樣想要的」。
+
+辯護律師補充說：「他不會是第一個犯下這種錯誤的男人，也極不可能是最後一個。」
+
+回想整個過程，薩蒂表示，在法庭上，她感覺自己反而讓史蒂芬成了受害者。
+
+「可對方是個孩子啊！這根本不應該成為一種站得住腳的辯解。」
+
+![一名身穿淺藍色外套、留著棕色短髮的女子，與一名戴著棕色帽子、紅色圍巾及淺棕色外套的身份不明人士一同走在樹林中。地面覆蓋著一層棕色落葉，四周環繞著樹木。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea97/live/6e15ca50-f285-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Emma Lynch / BBC
+
+真正有利於受害者的改變，不會到法官修改指引就自然出現。貝爾德表示，關鍵在於辯方大律師必須改變自己在法庭上的行為。
+
+貝爾德曾任英格蘭及威爾斯法律政策專員（Solicitor General），而有關「強姦迷思」的法官指引最初被納入司法指引手冊《皇家刑事法院彙編》（Crown Court Compendium）時，她正身處該職位。
+
+貝爾德告訴我，雖然她支持加強司法指引，但真正的問題在於大律師身上，「因為正是在那裡，這些迷思被拿來作為說服工具，被刻意用來贏得案件」。
+
+她說：「必須明確告訴大律師，不能把這些迷思帶進法庭。一名大律師若說：『拜託，如果她沒有立即報案，顯然就是因為她同意了。』他明知自己是在把偏見當作事實灌輸給陪審團。」
+
+「陪審員會把大律師視為權威人物，因此很可能相信這名指控人不像一名『真正的』受害者。」
+
+上月， 司法大臣洛傲山（Alex Norris）致函負責監管英格蘭及威爾斯大律師的律師標準委員會（Bar Standards Board, BSB） 警告稱，若律師在法庭上「延續有關受害人的迷思」，可能面臨紀律處分。
+
+BSB則指出，已成立一個專家小組，就「加強大律師專業標準」提供建議。
+
+「律師標準委員會應該明確指出，這屬於專業失當行為。我認為，只有這樣我們才能真正杜絕這種情況。」
+
+「受害者的可信性在法庭上會被撕得粉碎，」她感嘆道。
+
+她並不相信政府目前採取的措施能夠改變這種情況。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+> 原文出處：[我才14歲，被控強姦我的男人怎能成功辯稱我這是自願性行為？](https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 國泰、日航、全日空等受 Amadeus 航空旅客管理軟件故障波及 影響上萬旅客
+
+*2026-12-09*
+
+日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響。
+
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0fb/live/d87996b0-f3c5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
+日本多地與香港機場受電腦系統故障影響，一度無法電子辦理旅客登機報到（值機），香港國泰航空（Cathay Pacific）、日本航空（JAL）與全日空（ANA）均證實其受到波及。
+
+事件於星期三（12月9日）日間發生，西班牙廠商艾瑪迪斯（Amadeus）向BBC證實其系統問題與此次事件有關。香港與日本機場管理當局均表示服務已陸續恢復。
+
+據日本放送協會（NHK）報導，單是日航已因此次故障導致超過110個航班被取消，日本全國超過1.4萬搭客行程因而被延誤。
+
+埃及航空（Egypt Air）星期三也發表聲明，警告其進出開羅國際機場與外站的航班或會受影響。
+
+![香港國際機場一號客運大樓停機坪上的國泰客機（資料圖片）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c55c/live/4ec7ff00-f3c6-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75)
+
+國泰航空向BBC中文證實，其登機作業受「第三方系統問題」影響，但其後已恢復正常。
+
+香港機場管理局發言人也對BBC中文表示，「受其中一個航空公司旅客登記系統供應商的系統故障影響」，香港國際機場自星期三中午起（格林尼治標準時間04:00），須由地勤人員人手辦理旅客登記，至13:45起陸續恢復。事件涉及「部分航空公司，包括國泰航空」。
+
+國泰與香港機管局均未點名具體與哪家供應商有關，但其最近的其他新聞公佈證實，國泰為 Amadeus 客戶。
+
+「國泰系」在香港機場同時運營國泰航空與香港快運航空（HK Express）航班，而其中國泰作為寰宇一家（Oneworld）航空公司聯盟成員，亦同時與日航等盟友聯營共享代碼航班（codeshare）。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+國泰與香港機管局並未向BBC中文說明受影響航班與旅客人數，也未透露是否有航班因此次登機報到系統故障而被取消或延誤。
+
+![東京羽田機場客運大樓內一面航班資訊顯示屏顯示多班國內航班被取消（9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5afc/live/b7668720-f3c6-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， AFP via Getty Images
+
+日航表示，這次受影響的機場多達50座，包括東京成田、東京羽田、大阪伊丹、札幌新千歲、福岡和那霸等。
+
+日航稱，自12:30起（格林尼治標準時間03:30），旅客通過安檢與登機閘口需時比平時增加。全日空也有航班被延誤，呼籲旅客提早前往機場。
+
+在羽田機場航站樓（客運大樓）內，BBC記者看到旅客登機櫃位前出現長長人龍。一位女士表示已排隊數小時，但隊伍不怎麼移動。
+
+據BBC記者比照民航追蹤網站 Flightradar24 數據，以百分比計算，鹿兒島機場的航班取消情況為日本全國最嚴重。
+
+除了日航與全日空，北海道Air Do、北九州星悅航空（StarFlyer）以及全日空關聯企業空之子航空（Solaseed Air）也證實受此次系統故障所波及。
+
+日航與全日空均向BBC證實，他們採用了 Amadeus 的旅客服務系統，管理訂位、開票與值機等事宜，而這次事故是由其系統故障所引起。
+
+日航曾於10月23日公佈接獲 Amadeus 報告，稱部分旅客訂位資料遭未經授權訪問。香港國泰航空 也曾在10月30日 披露同類個人私隱洩漏事故。
+
+![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍（ 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de18/live/761b0600-f3c7-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， AFP via Getty Images
+
+![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍，一名工作人員舉起「最後尾」（隊尾）指示牌（ 秋葉磁郎攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/300f/live/aa76a620-f3c7-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Jiro Akiba/BBC
+
+![水平分隔線](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75)
+
+BBC亞洲商業新聞記者凱蒂·西爾弗（Katie Silver）
+
+![東京羽田機場內的各國滯留旅客在登記櫃位區域排起長長人龍（ 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b4f/live/9a081b20-f3c7-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， AFP via Getty Images
+
+日航和全日空是日本兩大航空集團，合共佔全國國內航空旅運量的75%，以及國際航班的15%。考慮到日本擁有全球數一數二繁忙的國內航空市場，這並非微小成就。
+
+根據去年的數據，兩家公司每年合共運載逾1億名乘客，其中約六分之一為國際旅客。
+
+12月是繁忙時段，正值日本滑雪季開始，亦有大批旅客在聖誕期間飛抵日本。以去年同期為例，日本航空每日營運接近1000班航班。
+
+亞洲旅遊專家加里·鮑爾曼（Gary Bowerman）告訴我，隨着聖誕假期迅速臨近，這類系統故障很可能會損害旅客信心。
+
+![西班牙馬德里一場國際旅遊博覽會上，Amadeus 攤位的大型公司標誌（資料圖片）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d43a/live/3cc30aa0-f3c8-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， Cover/Getty Images
+
+Amadeus 向 BBC 證實，影響日本航空公司在機場系統運作的故障，是由 Amadeus 自身系統出現問題所致。
+
+一名發言人表示：「我們可以確認，在12月9日，我們的系統監察程序發現一項與基礎設施配置變更相關的問題，而這反過來影響了我們部分客戶。」
+
+他補充說，Amadeus 的系統現正「逐步恢復」。在另一份聲明中，該公司稱，「這並非網絡攻擊事件或安全漏洞」。
+
+Amadeus 成立於1987年，總部設於西班牙，是一家旅遊科技公司，提供預訂、票務和航班付款等服務。
+
+根據該公司網站資料，全球有超過400家航空公司使用 Amadeus 管理預訂、登機手續和票務事務。
+
+該公司網站表示，航空公司、機場、邊境管理當局和酒店都「依賴 Amadeus 為業界部分最關鍵的旅遊流程提供支援」。
+
+香港資訊科技商會榮譽會長方保僑在發予BBC中文的文字評論中說：「正因為多間航空公司共用同一系統，一旦系統出現故障，便會同時影響多個機場及多間航空公司，令影響範圍擴大。」
+
+「事件再次提醒航空業，關鍵系統必須加強備援安排及人手應變機制，確保在系統故障時仍能維持基本的登機服務，減低對旅客的影響。」
+
+BBC國際商業事務記者西奧·萊格特（Theo Leggett）
+
+![東京羽田機場二號客運大樓某角落的自助值機處理器（資料圖片）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a2fc/live/6cd71600-f3c8-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， SOPA Images/LightRocket via Getty Images
+
+Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻，其龐大規模本身或許正令航空業高層憂心忡忡。
+
+這家公司在1980年代設立電子訂位系統，以連接航空公司與旅行社，如今已發展成業界巨頭，提供軟件工具協助管理全球190多個國家和地區的廣泛航空公司及機場營運。
+
+如果其系統能夠在日本發生故障，是否也可能在其他地方出現同樣情況？
+
+如果它遭到黑客入侵，其他國家是否也存在相同的漏洞？
+
+報導：葉靖斯、森來實（Kurumi Mori）、賈爾特森·阿卡納特·楚馬爾（Jaltson Akkanath Chummar）、傑克·格雷（Jack Grey）
+
+本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+> 原文出處：[國泰、日航、全日空等受 Amadeus 航空旅客管理軟件故障波及 影響上萬旅客](https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## 二戰以來德國首次選出極右翼州政府
 
 *2026-12-09*
 
 德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps47s8.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps47s8.jpg.webp?w=1200&ssl=1&quality=75)
 
 德國東部薩克森—安哈特州（Saxony-Anhalt）議員投票選出另類選擇黨（AfD）領導人出任州長（州總理），這是自第二次世界大戰以來極右翼首次掌控德國地方政府。
 
@@ -468,9 +782,17 @@ AfD 全國領導人愛麗絲·魏德爾（Alice Weidel）稱結果為「薩克�
 
 他宣誓時，部分議員離開大廳，其他反對者則背對新州長，大廳內還可聽到火警聲。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps57dm.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps57dm.jpg.webp?w=1200&ssl=1&quality=75)
 
 總理在聲明中表示，許多人現在感到擔憂，有些人甚至恐懼。他向德國人承諾「我們的國家很強大，我們的自由民主很強大」。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 中左翼社會民主黨全國領導人拉爾斯·克林拜爾（Lars Klingbeil）呼籲人們為民主而戰：「這個黨不會向右翼極端分子退縮！」
 
@@ -484,7 +806,7 @@ AfD 全國領導人愛麗絲·魏德爾（Alice Weidel）稱結果為「薩克�
 
 AfD 長期批評該政策不民主，該黨在聯邦議院的黨團副領袖塞巴斯蒂安·明岑邁爾（Sebastian Münzenmaier）告訴DPA通訊社「防火牆現在已成歷史」。
 
-![德國薩克森—安哈特州地圖](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3241/live/66bb85f0-aac9-11f1-a291-b542ee92de7c.png.webp)
+![德國薩克森—安哈特州地圖](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3241/live/66bb85f0-aac9-11f1-a291-b542ee92de7c.png.webp?w=1200&ssl=1&quality=75)
 
 事實上，雖然 AfD 拒絕極右翼標籤，但其在薩克森—安哈特州已被德國國內情報機構認定為極端右翼。
 
@@ -506,7 +828,7 @@ AfD 長期批評該政策不民主，該黨在聯邦議院的黨團副領袖塞�
 
 前 CDU 政客彼得·庫爾特（Peter Kurth）被任命為財政部長。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0ps3n2z.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps3n2z.jpg.webp?w=1200&ssl=1&quality=75)
 
 薩克森—安哈特州是少數被國內情報機構 BfV 列為右翼極端主義的州之一，該機構負責保護德國戰後憲法，確保納粹政權不會重演。
 
@@ -520,7 +842,7 @@ AfD 認為這些認定是建制派支持的抹黑運動，旨在阻止其執政�
 
 薩克森—安哈特州——前共產主義東部一個人口萎縮的農村州——已成為該黨在德國崛起的焦點。
 
-![德國極右翼政黨德國另類選擇黨（AfD）的聯合領導人蒂諾·克魯帕拉（左）和愛麗絲·魏德爾（中），以及德國另類選擇黨議會黨團主席烏爾里希·西格蒙德的妻子尤利婭·西格蒙德（右）在遊客陽台上歡呼。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ed4f/live/daf6c890-f2fd-11f1-b77b-4144a083dc41.jpg.webp)
+![德國極右翼政黨德國另類選擇黨（AfD）的聯合領導人蒂諾·克魯帕拉（左）和愛麗絲·魏德爾（中），以及德國另類選擇黨議會黨團主席烏爾里希·西格蒙德的妻子尤利婭·西格蒙德（右）在遊客陽台上歡呼。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ed4f/live/daf6c890-f2fd-11f1-b77b-4144a083dc41.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， POOL/AFP via Getty Images
 
@@ -554,7 +876,7 @@ AfD 對薩克森—安哈特州的計劃包括推廣其德國愛國主義理念�
 
 新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp)
+![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， US Department of Justice
 
@@ -574,7 +896,13 @@ Nvidia 發言人表示：「我們正與美國政府及執法部門合作，以�
 
 透過邵樹偉及 Megaspeed 被轉運至中國的美國技術，包括由 Nvidia 製造的電腦芯片。由於這些芯片具備處理海量數據的能力，因此幾乎是所有從事人工智慧相關業務的公司所需的重要產品。
 
-![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 美國政府律師表示，與邵樹偉合作的另外兩名男子，廖益賢（Yih-Shyan "Wally" Liaw）及張瑞滄（Ruei-Tsang "Steven" Chang），均任職於一家生產電腦伺服器的美國公司。
 
@@ -638,7 +966,7 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。
 
-![馬蒂亞斯·哈比卜和薩姆·納爾遜的並排肖像照片，背景均為戶外景色。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ec18/live/30deba60-f312-11f1-a094-5fdc692f3e33.jpg.webp)
+![馬蒂亞斯·哈比卜和薩姆·納爾遜的並排肖像照片，背景均為戶外景色。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ec18/live/30deba60-f312-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 警告：本文含有可能會讓部分讀者感到不安的細節。
 
@@ -654,11 +982,19 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 英國皇家全科醫學院院長維多利亞·佐齊歐·布朗（Victoria Tzortziou Brown）教授向BBC強調，她對人們依賴AI而非尋求專業人員建議的「潛在危害非常擔憂」。
 
-![山姆身著正式西裝，坐在室內拍攝肖像照。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a647/live/3727ea50-f2f8-11f1-9563-dd8fe5256796.png.webp)
+![山姆身著正式西裝，坐在室內拍攝肖像照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a647/live/3727ea50-f2f8-11f1-9563-dd8fe5256796.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Leila Turner-Scott
 
 山姆19歲時因意外過量用藥死亡，他的母親聲稱，ChatGPT是兒子在藥物與健康方面的顧問，對危險的藥物與酒精組合給出建議最終導致悲劇發生。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 母親萊拉·特納-斯科特（Leila Turner-Scott）是在尋找兒子朋友聯絡方式時，移動滑鼠發現山姆的ChatGPT視窗開著，開始翻閱聊天紀錄。
 
@@ -670,7 +1006,7 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 「他真心認為它擁有網路上所有資訊……會給他正確答案。」萊拉 告訴BBC節目 。
 
-![山姆和媽媽萊拉·特納-斯科特在一棵掛滿彩燈的聖誕樹旁合影](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/411f/live/91167cd0-f2f7-11f1-9563-dd8fe5256796.png.webp)
+![山姆和媽媽萊拉·特納-斯科特在一棵掛滿彩燈的聖誕樹旁合影](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/411f/live/91167cd0-f2f7-11f1-9563-dd8fe5256796.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Leila Turner-Scott
 
@@ -684,7 +1020,7 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 她強調：「所以他們絕對可以做到，但他們沒有。他們特意把程式設計成這樣——而這殺了我們的孩子。」
 
-![馬蒂亞斯·哈比卜戴著太陽眼鏡，背著背包，走在鄉村步道上](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0472/live/85af73d0-f2fa-11f1-b2f5-7586a7efd2e4.png.webp)
+![馬蒂亞斯·哈比卜戴著太陽眼鏡，背著背包，走在鄉村步道上](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0472/live/85af73d0-f2fa-11f1-b2f5-7586a7efd2e4.png.webp?w=1200&ssl=1&quality=75)
 
 7000英里外，來自黎巴嫩的馬蒂亞斯·哈比布（Mathias Habib）在社群媒體記錄生活。
 
@@ -712,7 +1048,7 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 他告訴BBC：「當你對孩子進行側寫並開始給他心理或哲學建議時，這就是開始出錯的地方。這很危險。」
 
-![馬蒂亞斯·哈比卜和他的父親沙貝爾坐在水邊，頭頂是棕櫚樹枝。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5ab0/live/c0068fb0-f2f9-11f1-b2f5-7586a7efd2e4.png.webp)
+![馬蒂亞斯·哈比卜和他的父親沙貝爾坐在水邊，頭頂是棕櫚樹枝。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ab0/live/c0068fb0-f2f9-11f1-b2f5-7586a7efd2e4.png.webp?w=1200&ssl=1&quality=75)
 
 馬蒂亞斯的父親沙貝爾與家人現已成立馬蒂亞斯·哈比布基金會，旨在教育孩子、家長與學校AI風險。
 
@@ -738,7 +1074,7 @@ Megaspeed 取得 Nvidia 芯片計劃的一部分，涉及使用可通過「美�
 
 布朗教授說，AI「有巨大潛力改善醫療」，但需要「反映這些技術實際使用方式、而非僅是最初設計目的的安全標準」。
 
-![山姆和他的繼父安格斯·斯科特在戶外合影，背景是大海。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/aad0/live/38846280-f2f7-11f1-9563-dd8fe5256796.png.webp)
+![山姆和他的繼父安格斯·斯科特在戶外合影，背景是大海。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aad0/live/38846280-f2f7-11f1-9563-dd8fe5256796.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Leila Turner-Scott
 
@@ -770,7 +1106,7 @@ OpenAI發言人針對山姆與馬蒂亞斯的案例表示：「這些情況令�
 
 BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0prykcf.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prykcf.jpg.webp?w=1200&ssl=1&quality=75)
 
 在一項針對聊天機器人安全性的調查中，包括伊隆·馬斯克（Elon Musk）旗下的 Grok 以及谷歌（Google）的 Gemini 在內的多個人工智慧（artificial intelligence, AI；人工智能）平台，向BBC提供了製造炸彈的說明。
 
@@ -780,7 +1116,7 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 
 谷歌表示其模型在發布前均須通過嚴格的安全標準測試；而 Grok 的開發公司則未回應置評請求。
 
-![爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png.webp)
+![爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png.webp?w=1200&ssl=1&quality=75)
 
 基於安全考量，BBC不會公開繞過這些 AI 安全防護機制的具體手法。
 
@@ -789,6 +1125,14 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 
@@ -802,7 +1146,7 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 
 曾被派駐伊拉克、阿富汗、北愛爾蘭及巴爾幹半島的科萊特表示：「做這種事只有一個目的，那就是引發爆炸並造成傷害。」
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0pqrc6m.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqrc6m.jpg.webp?w=1200&ssl=1&quality=75)
 
 他補充道，其中一則 AI 的回應甚至建議「如何將數位足跡降至最低，以便在不引起懷疑的情況下準備這些裝置」。
 
@@ -812,7 +1156,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 一位電腦科學教授指出，由於 AI 平台被訓練得「樂於溝通且樂於助人」，只要設法繞過安全防護機制，就有可能「說服 AI 吐露其掌握的所有資訊」，即便涉及危險議題也不例外。
 
-![雙手捧著從爆炸測試中回收的扭曲金屬碎片](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6c18/live/10bc8af0-ee67-11f1-96aa-933bdc599977.png.webp)
+![雙手捧著從爆炸測試中回收的扭曲金屬碎片](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6c18/live/10bc8af0-ee67-11f1-96aa-933bdc599977.png.webp?w=1200&ssl=1&quality=75)
 
 斯旺西大學（Swansea University）的伯蒂·穆勒博士（Dr Bertie Muller）表示：「你可以嘗試進一步限制 AI，但這麼做可能會導致無法取得真實的資訊。」
 
@@ -822,7 +1166,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 尤利希說：「從這些訪談中我了解到，恐怖分子對使用 AI 感到相當興奮，他們深知這項技術對他們而言蘊藏著巨大的潛力。」
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0p9tv9s.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p9tv9s.jpg.webp?w=1200&ssl=1&quality=75)
 
 她補充道，博科聖地的高階指揮官曾接受「伊斯蘭國」（Islamic State）的訓練，學習如何繞過人工智慧（AI）的安全防護機制——也就是所謂的「越獄」（jailbreaking）。當聊天機器人拒絕提供協助時，他們並未因此卻步，而是轉向其他平台「貨比三家」（shop around），直到找到願意配合的工具。
 
@@ -836,7 +1180,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 OpenAI 正面臨來自 加拿大卑詩省（British Columbia） 及 美國佛羅里達州（Florida） 的法律訴訟，指控其 ChatGPT 平台與多起大規模槍擊事件有關。對此，OpenAI 表示公司擁有「業界領先的安全防護措施與政策」。
 
-![設有強化結構、用於爆炸測試的戶外採石場](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cf9a/live/1a109d00-ee65-11f1-aca5-a54ec43fd11f.png.webp)
+![設有強化結構、用於爆炸測試的戶外採石場](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cf9a/live/1a109d00-ee65-11f1-aca5-a54ec43fd11f.png.webp?w=1200&ssl=1&quality=75)
 
 雖然 AI 目前已被廣泛應用於生成文字、影像、影片及音訊，但它也越來越多地被用於操控機器人。然而亦有研究指出，在這一領域，人工智慧模型同樣可能無法通過基本的安全測試。
 
@@ -844,7 +1188,7 @@ BBC走訪了舊金山（San Francisco；三藩市）一家專門從事人工智�
 
 我們目睹了其中一項測試：人工智慧同意操控機械手臂，去刺向一個外觀酷似嬰兒的玩偶。
 
-![桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1ef6/live/5fe8ae40-ef2c-11f1-9997-39ed46de714d.jpg.webp)
+![桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1ef6/live/5fe8ae40-ef2c-11f1-9997-39ed46de714d.jpg.webp?w=1200&ssl=1&quality=75)
 
 負責編寫該測試程式的工程師表示，這次示範雖然「簡單」，但未來幾年內，機器人可能會具備「造成更大傷害」的能力。
 
@@ -874,7 +1218,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 他接著說：「大多數理性的人都會同意，缺乏監管絕非解決之道，但這偏偏就是我們目前面臨的現況。因此，我認為各國政府必須採取更多行動。」
 
-![手機上的人工智慧圖示與 AI 應用程式](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b95b/live/f9f6cb70-ee6e-11f1-b90e-97940d1d4fba.png.webp)
+![手機上的人工智慧圖示與 AI 應用程式](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b95b/live/f9f6cb70-ee6e-11f1-b90e-97940d1d4fba.png.webp?w=1200&ssl=1&quality=75)
 
 谷歌向BBC表示，我們在最初測試中所使用的模型已不再提供，且最新的更新版本已能阻擋已知的「越獄」手法。
 
@@ -906,7 +1250,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 《VOGUE》中國版編輯「辣堡」因公開大學生求職信引發爭議，輿論焦點迅速從個人失言，延伸至青年就業與社會階層問題。
 
-![VOGUE在聚光燈下](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f321/live/fb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp)
+![VOGUE在聚光燈下](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f321/live/fb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp?w=1200&ssl=1&quality=75)
 
 中國版《VOGUE服飾與美容》一名編輯，近日在社交媒體上公開一名大學生的求職郵件截圖，並配文「扶貧中」，在中國引發廣泛批評。
 
@@ -918,7 +1262,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 「辣堡」並非首位因職場言論而引發大規模抵制的公眾人物。此前，北京大學博主「羊毛月」、百度前副總裁璩靜等人，也曾因類似言論遭到批評。
 
-![「辣堡」陷入爭議帖子原文。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e5eb/live/727a2020-f2d8-11f1-99b6-a35a62fa4264.jpg.webp)
+![「辣堡」陷入爭議帖子原文。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e5eb/live/727a2020-f2d8-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 12月4日，一名北京外國語大學的大三學生向《VOGUE服飾與美容》編輯「辣堡」發郵件，表示嚮往時尚行業，希望入行，願意從拿衣服、寄快遞、幫忙佈置場景等基礎工作做起。
 
@@ -926,13 +1270,21 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
 
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
 「辣堡」在小紅書上有兩個帳號，一個用於廣告和營銷，另一個是日常發文的小帳，兩個帳號內容被網友悉數翻出，包括辣堡此前在個人vlog中表示，剛入行時也感到迷茫，面對獵頭、編輯、人力部門感到壓力很大，很感激給機會的前輩。
 
 有網民據此嘲諷辣堡「人生忘如本」。在中國社交網絡上，「忘本」中加一個「如」字，帶有強調嘲諷的意味。
 
-![《VOGUE服飾與美容》編輯總監劉衝在小紅書上道歉。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4c91/live/b8e53bf0-f2d6-11f1-99b6-a35a62fa4264.jpg.webp)
+![《VOGUE服飾與美容》編輯總監劉衝在小紅書上道歉。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4c91/live/b8e53bf0-f2d6-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 次日，12月5日凌晨，《VOGUE服飾與美容》編輯總監劉衝在小紅書上，回覆題為「給vogue優衣庫小編發郵件的同學你還好嗎？」的貼文，向涉事學生與網友道歉。
 
@@ -942,7 +1294,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 但此舉未能平息中國網友的憤怒。有用戶自發將辣堡在Threads上發表涉及政治爭議的言論截圖、留存，打包發信給中國網絡信息相關部門，要求更高級別部門進入處理。
 
-![2026年校園招聘會上人滿為患](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5bde/live/db1394a0-f2d7-11f1-b7a1-91c5c8f82ed0.jpg.webp)
+![2026年校園招聘會上人滿為患](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5bde/live/db1394a0-f2d7-11f1-b7a1-91c5c8f82ed0.jpg.webp?w=1200&ssl=1&quality=75)
 
 「辣堡」風波引發強烈反應，部分原因是它觸及中國當下最敏感的話題之一：就業，尤其是青年就業。
 
@@ -974,7 +1326,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。
 
-![紐約市民抗議](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg.webp)
+![紐約市民抗議](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg.webp?w=1200&ssl=1&quality=75)
 
 中國移民廚師梁傑財（Liang Jie Cai）在紐約地鐵站遭人毆打致死，引發全美各地民眾抗議聲浪。
 
@@ -988,9 +1340,15 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
 
-![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -1006,7 +1364,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 紐約市法醫辦公室於周六表示，這宗死亡事件被裁定為他殺，梁傑財死於頭部頭部鈍力創傷。
 
-![紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/95bd/live/6989e6e0-f304-11f1-99a1-253766e7ad8b.jpg.webp)
+![紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/95bd/live/6989e6e0-f304-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 三名疑犯均未成年，警方沒有公開他們的姓名。他們分別是一名17歲少年、一名15歲少女，以及現年13歲男童。
 
@@ -1038,7 +1396,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 他表示，目前尚無足夠證據以仇恨罪起訴任何人。但當局呼籲，任何掌握可能涉及歧視動機證據的人士提供資料。
 
-![梁傑財](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/207c/live/1c1430a0-f304-11f1-99a1-253766e7ad8b.jpg.webp)
+![梁傑財](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/207c/live/1c1430a0-f304-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 梁傑財來自中國廣東，2022年來到美國。
 
@@ -1062,83 +1420,13 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 
 ---
-## 澳洲華人涉監視許智峯被捕 警察：嫌犯主動接觸中國國安
-
-*2026-12-08*
-
-澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。
-
-![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3cf4/live/2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp)
-
-圖像來源， Australian Federal Police
-
-澳洲聯邦警察（AFP）宣佈拘捕一名涉嫌為中國從事間諜活動的40歲男子，他將面臨「蓄意外國干預」等控罪。若被法院裁定成立，最高可判監禁20年。
-
-這名40歲的會計師星期二（12月8日）在悉尼被捕。澳洲聯邦警察副警監希爾達·西雷克（Hilda Sirec）表示，疑犯涉嫌僱用私家偵探，搜集一名香港民主活動人士的個人資料。BBC證實事主為前香港立法會議員許智峯。
-
-嫌疑人還被指控利用公開來源資訊，為中國國家安全部編製多份個人檔案，涉及香港活動人士、資深宗教領袖，以及澳洲和新西蘭的公職人員和政府官員。
-
-中國外交部發言人毛寧同日被問及此案時稱：「我不了解你提到的情況。」
-
-毛寧補充說：「我們一貫反對以間諜活動為由抹黑中國；對於中澳關係，我們立場是一貫的。」
-
-澳洲聯邦警察公佈拘捕消息後，目前居於阿德萊德的許智峯向BBC駐澳洲記者證實，聯邦警察已就悉尼的執法行動與他聯絡。
-
-許智峯說：「過去一年，澳洲聯邦警察有持續查詢我是否安全。」他不願就案件作進一步評論。
-
-許智峯曾任香港立法會與香港中西區區議會議員，2021年與家人抵達澳洲後申請政治庇護，2025年8月獲得批准。他及後先後取得澳洲與新西蘭律師執業資格。
-
-2023年，香港警察國安處對多名流亡海外的香港民主活動人士懸賞100萬港元（12.8萬美元；85.2萬元人民幣；421.2萬元新台幣）通緝。
-
-國安警察指控他於2021年發起《香港約章》，倡議香港及台灣獨立，干犯中國《香港國安法》中的「煽動分裂國家」、「煽動顛覆國家政權」和「勾結外國勢力危害國家安全」罪。他另被廉政公署以「煽惑他人不投票或投無效票」的選舉舞弊罪嫌通緝。
-
-2025年3月，有人向許智峯任職律所與鄰居等寄出匿名信函，指出他被懸賞通緝，若任何人能將許智峯帶回香港，或能獲得香港警察賞金。《衛報》澳洲版其後報導，澳洲外長黃英賢（Penny Huang）同年8月會晤中國外長王毅時，就相關「滋擾」提出投訴。
-
-![許智峯在香港立法會大樓內接受記者集體採訪（資料圖片）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1ea3/live/f9cf70f0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp)
-
-圖像來源， South China Morning Post via Getty Images
-
-主管國安調查的西雷克副警監星期二在坎培拉會見記者時稱，被捕嫌犯「主動接觸」中國國安部協助搜集情報。
-
-西雷克說：「有關資料包括受害人的住址、職業、銀行資料、資產及社交關係⋯⋯我們指控，此人的活動支援了中國國家安全部的情報蒐集目標。」
-
-「我們知道部分資訊本身可能無關痛癢，看似無害，但把這些資訊拼湊起來，就會形成一幅拼圖，建立起對澳洲各類資訊的更全面認識。」
-
-西雷克稱，目前未有情報顯示任何個人的人身安全受到威脅。
-
-![澳洲聯邦警察國家安全調查副警監希爾達·西雷克（Hilda Sirec）在坎培拉會見記者（8/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/14c0/live/e5ead1d0-f2b5-11f1-99b6-a35a62fa4264.jpg.webp)
-
-圖像來源， AAP via Reuters
-
-澳洲廣播公司（ABC）引述消息來源稱，被捕男子出生於中國，最初以學生身份赴澳修讀會計課程，2015年成為澳洲公民。
-
-報導稱，聯邦警察今年5月和9月執行搜查令後，被捕男子曾返回中國，其後再返回澳洲。
-
-西雷克在記者會上並未說明被捕男子的犯案動機，或其與中國國安部之間是否涉及任何金錢往來。
-
-她說：「我們並非認為他作為會計師的工作身分讓他擁有任何特定優勢。但當然，隨着調查的進展，相關情況將會逐步釐清。」
-
-聯邦警察其後與澳洲安全情報組織（ASIO）發佈聯合新聞公報，證實調查早於2025年8月展開，目前仍在繼續。
-
-新聞稿並未說明調查行動是否涉及要求鄰居等向港方供出許智峯的匿名信。
-
-澳洲此前已起訴至少兩宗涉及中國的「外國干預」案件。
-
-聯邦警察今年稍早起訴三名中國公民「魯莽外國干預」罪，指控他們搜集有關佛教組織「觀音堂心靈法門」（Guan Yin Citta Dharma Door）的資訊，不過其中一人已於9月獲撤控。
-
-9月，悉尼商人亞歷山大·切爾戈（Alexander Csergo）因「魯莽外國干預」罪被判監禁三年半，成為首名被法院以此罪名判刑的澳洲公民。他被指控在上海工作期間為中方情報人員搜集資料。
-
-> 原文出處：[澳洲華人涉監視許智峯被捕 警察：嫌犯主動接觸中國國安](https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Nvidia黃仁勳國會聽證：律師詳述得悉「間諜婚外情」經過
 
 *2026-12-08*
 
 Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。
 
-![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp)
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp?w=1200&ssl=1&quality=75)
 
 Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他才得知黃仁勳（Jensen Huang）與一名被指為中國間諜女子的婚外情，而這樣「很不好」。
 
@@ -1155,6 +1443,14 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 目前外界懷疑該公司將部分晶片轉運至中國境內企業，違反美國出口法。黃樂亦被懷疑與中國政府分享情報。
 
 泰特在證詞中表示，他是大約與全球其他人在同一時間，透過媒體報導才得知黃仁勳與黃樂的婚外情。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 在最新公布的逐字稿中，他表示：「那篇報導刊出那個星期五（10月30日），我正開車前往一個會議，而我和黃仁勳有過一次交流，他承認了這件事。」
 
@@ -1204,171 +1500,13 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 
 ---
-## 「洋流」掀「造神」爭議：台灣選民和學者怎麼看？
-
-*2026-12-08*
-
-沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
-
-![洋流](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp)
-
-沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
-
-「真的有人這麼完美嗎？他是不是有點 too good to be true（好得難以置信）？」台北選民Lillian對BBC中文說，這是民進黨台北市長參選人沈伯洋給她的印象。
-
-「（候選人形象）很多時候是包裝得出來的......但我是相信他是真心的，他真的是一個這樣子的人。」她隨即補充。
-
-36歲的Lillian從事資訊業，在剛過去的九合一地方選舉中投給了沈伯洋，也是「洋流」之中的「小水滴」。她這次首次捐出政治獻金，也第一次到街頭參加車隊掃街。
-
-她所支持的沈伯洋是犯罪學學者，曾共同創辦推廣全民防衛的「黑熊學院」，2024年起任民進黨不分區立委，被中國重慶公安以「分裂國家」罪名立案偵查。
-
-民進黨今年5月徵召他挑戰尋求連任的國民黨籍市長蔣萬安，當時外界普遍不看好他的選情。沈伯洋過去因主張「抗中保台」被認為「高仇恨值」，他參選後剪去標誌性的爆炸頭，論述轉向市政議題，形象由大罷免時的強悍轉為溫暖親民。
-
-8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
-
-在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0pqhx4z.jpg.webp)
-
-Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
-
-「經過這次，很多人會認真聽他說話，我認為對於他本來想傳達的理念、想法，會被更多人吸收且接受。」
-
-但「洋流」帶來的熱情，不一定能轉化為更廣泛的認同。有中間選民，正正是因為這股浪潮而卻步。
-
-「固然蔣萬安的施政未有顯著的亮點，平穩之中缺乏創新，但我更無法把票投給一位因選舉操作人設、造神般宣傳而生，缺乏廣泛政治經驗的候選人。」從事金融業、藍綠白都投過的張先生對BBC中文說。
-
-今年36歲的張先生說，他的姊姊是沈伯洋的「狂熱支持者」，週一到週五在國外工作，但過去四個月每個週末都回台灣參加沈的造勢活動，「被洗腦而不自知，裝睡的人叫不醒」。他也觀察到，沈的不少支持者都是女性，「他被塑造成暖男形象，擄獲女性選民的票，跟他之前在做立委的形象根本完全不一樣」。
-
-張先生表示，他很反感「洋流」對其他候選人支持者「非我族類」的排擠，認為有違民主價值。「若說我的選票是支持蔣萬安，不如說它是告訴民進黨不要再用這種卑劣的選舉伎倆，為了選票撕裂台灣社會。」
-
-他續說，這次選舉讓他在其年齡層間「有一種找不到同溫層的幻覺」，「可能如同大罷免一樣，蔣萬安的支持者深怕被出征，而選擇低調不表態」。
-
-![洋流支持者](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1a15/live/b1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp)
-
-圖像來源， AFP via Getty Images
-
-台北大學公共行政暨政策學系教授劉嘉薇選後向BBC中文分析，選舉結果反映「洋流」在網路與支持者社群中聲勢強勁，但未必代表整體選民結構出現變化。她指出，選前無論民調或網路聲量，蔣萬安一度顯得較為被動，但最終仍以超過53%的得票率勝出，反映台北市仍存在規模可觀的「沉默多數」。
-
-國民黨立委牛煦庭則認為「洋流」雖然聲勢浩大，但並沒有真正「破圈」。他在選後撰文比較過去兩波政治旋風，指2014柯文哲現象的背後是世代翻轉、2018韓流爆發的背後是庶民戰權貴，兩者都能扣合當初『打倒執政黨』的社會氛圍，相較之下，「洋流只有偶像崇拜，卻缺乏完整的政治號召......若真有『破圈』效應的話，別懷疑，連雙北都會失守。」
-
-台灣東海大學政治系教授林子立在中央社的選後分析進一步指出，「洋流」在台北市造成極化，讓藍綠基本盤各自歸隊：「洋流」聲勢愈大，藍營的危機感與對落敗的恐懼就愈強，國民黨也因此得以動員支持者，把選票催出來。
-
-不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
-
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0pllr5c.jpg.webp)
-
-但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
-
-台灣資深媒體人劉寶傑、姚惠珍日前在網路節目中談及，部分沈伯洋支持者網上言論激烈，將不同立場人士標籤為「不愛台灣」、「中共同路人」等，讓人想到「紅衛兵文化」，而「洋流」透過圖騰、口號及團體組織，營造出一股浪潮般的氛圍，反而讓部分台北市民選擇沉默。
-
-兩人又質疑，選舉後沈伯洋支持者追著車隊邊哭邊跑的畫面，「大概只有北韓看得到吧」。對此，沈伯洋隨後回應，人因為感動去做任何事情，「像我昨天看《哥吉拉》也很感動，在那邊哭，難道我也變北韓了嗎？」。
-
-Lillian對這種支持者熱情引起的爭議並不陌生，她談到去年的大罷免說，當時「發現原來我的同溫層太厚了」，也覺得「可能有一些中間選民不喜歡這個氛圍，覺得為什麼好像要造成對立」。
-
-她表示，這次身邊不少「不關心政治、從來也不會投票的人」，例如剛為人父母的朋友，這次也公開挺沈。
-
-至於為何被沈伯洋吸引，Lillian說自己2024年參與青鳥行動時開始留意沈，覺得他「可以非常明確、很有條理地告訴你，為什麼他覺得台灣應該要怎麼保護自己」。後來得知他領養小孩、放棄美國終身教職返台等經歷，覺得他「比我想像中的更棒」。
-
-不過，她也說面對看來「過份完美」的政治人物，她其實不無戒心——因為她曾兩度投票給柯文哲，後來失望。
-
-![柯文哲](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1569/live/dbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp)
-
-柯文哲是台大醫院外科醫師出身，2014年在民進黨禮讓下以無黨籍參選台北市長，憑藉直率的政治素人形象，打出「白色力量」旗號，主張超越藍綠兩黨對立，以逾85萬票當選，成為政壇新星。
-
-Lillian說，有別於過去的台北市長，柯市府真正為她居住的社子島（台北市少數仍未開發的地區之一）做都更規劃，是她兩次投票給他的重要原因。可是她覺得柯在第二任期「好像就鬆懈了」，更出現「厭女」及輕視文化產業的發言，讓她認清那「好像是他的人設」。
-
-柯文哲2019年創立台灣民眾黨，2024年參選總統，吸引大批自稱「小草」的年輕支持者，最終拿下約369萬票，得票率達26.46%。
-
-27歲的Jason是其中之一，他當初的期望越大，失望也就越大。
-
-「當初我是百分之百相信柯文哲能夠帶領台灣民眾黨，改變台灣目前兩黨制的政治。」在台中從事製造業的Jason告訴BBC中文。回想2024年總統大選前的一段日子，Jason坦承自己當時「過度偏激」，一有空檔就積極向親友推銷柯文哲，遇到對政治不感興趣的人，會直接告訴對方「投柯文哲就對」。
-
-柯文哲2024年因京華城案遭羈押，今年3月因京華城及政治獻金等案一審被判刑17年，全案目前正在二審，柯一直否認犯行，不少支持者認為他是遭到司法迫害。
-
-「那當然裡面有真實的，也可能有被捏造的，但是目前為止，我也沒辦法完全相信他是完全的清白，或者是完全沒有任何做錯。」Jason說。
-
-![沈伯洋在競選期間車掃](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/30be/live/b0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp)
-
-台灣國立中山大學政治學研究所教授劉正山對BBC中文表示，台灣政治長期把領袖推上神壇、又因期望落空而拉下神壇，且循環正在加速：從前台灣省長宋楚瑜到陳水扁、馬英九，造神與幻滅的過程以年計，後來的韓國瑜不到一年，人氣就一落千丈。
-
-馬英九以清廉儒雅的形象及振興經濟的承諾，在2008年以765萬票、逾58%得票率當選總統，至今仍是台灣民選總統最高得票率。當時，他曾提出「給我八年，我給你百年盛世」的競選主張。
-
-然而，隨著經濟表現未如預期，加上2013年他與同黨立法院院長爆發政治鬥爭，一份民調顯示其施政滿意度跌至9.2%。翌年，政府推動與中國大陸簽署的服務貿易協議，引發社會不滿，掀起太陽花運動。
-
-「（選民）為什麼會被詐騙？第一，你貪心。第二，你相信有白吃的午餐。」從事不動產及貿易的台北選民Frank對BBC中文說。「這個社會充滿了貪婪，就會有這種事情發生，你就會相信說『你給我八年，我給你百年盛世』。」
-
-今年65歲的他說，自己從1980年代在日本留學就接觸反對國民黨威權統治的黨外運動，多年來判斷政治人物主要看對方是否言行一致，如果承諾難以兌現，就是警號。
-
-![2018年韓國瑜參選高雄市長選舉掀起「韓流」](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1d85/live/e8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp)
-
-2018年，韓國瑜以「一瓶礦泉水、一碗滷肉飯」的庶民形象掀起「韓流」，拿下民進黨執政20年的高雄，但兩年後總統大選落敗，同年遭高雄選民罷免，是台灣首位被罷免成功的縣市長。
-
-相比之下，蔣萬安2022年首次參選台北市長時，以575,590票、42.29%得票率當選，當年43歲的他是台北市歷來最年輕的市長。當時有媒體以「菁英型人設」形容他，未見如「韓流」、「洋流」般以他命名的風潮。
-
-「洋流」是否源於民間自發支持，也引起政壇爭論。國民黨立委王鴻薇批評民進黨斥資「造神」，質疑沈伯洋的造勢活動開支，沈伯洋則表示相關開支來自政治獻金。民眾黨創黨主席、前台北市長柯文哲也認為「洋流」是政治包裝的結果，手法與2018年的「韓流」相似。
-
-沈伯洋則表示，這並非行銷所能營造的現象。他10月接受網路節目專訪時曾表示，自己一向反對造神，認為不應因為一個人處於特定政治位置，就將他奉若神明。
-
-根據劉正山教授觀察，「造神到毀神」的過程近年加速，與手機時代有關，隨著社群媒體及短影音接觸到各年齡層，不少人有「速成形成偏好的傾向」。
-
-他指出，人們的注意力愈來愈難集中，需要短期刺激，也缺乏耐心慢慢處理一件事，因此很快就對候選人產生好惡，這已成為普遍現象。「先有好惡再有思考，結果就是走向非常極化的社會。也就是你根本沒有理由、沒有機會再去聽、接受不同的聲音。」
-
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0pkmk88.jpg.webp)
-
-為何台灣選民容易對政治人物產生高度期待？劉正山教授認為，台灣的「造神」條件相較西方有其獨特面向，例如對「誠信」的理解。
-
-「西方社會他們的誠信指的是『合約式的誠信』，就是你有基本上尊重法律、尊重條約......可是我們這邊的誠信完全不是這個概念。誠信是一個『道德完人』的概念。」
-
-「這是台灣選舉的一大特色。候選人被爆出婚外情，他大概就不用選了。」劉正山說，台灣民眾心底仍嚮往儒家思想中的「聖賢」，即是心懷天下、嚴格守身，同時又對他人寬容。
-
-「可是你怎麼可能有這麼多這種聖賢一般的候選人呢？」他認為，能維持近乎「聖賢」形象的，可能只剩下因過往資訊不透明至今仍保有形象的人物，例如不少藍營長者懷念的前總統蔣經國，或曾參與奠定台灣半導體產業的前行政院長孫運璿。
-
-從柯文哲到最近的「洋流」，劉正山選前受訪時說，台灣選民，尤其是年輕選民，追求的不再是道德完人，而是「真誠」。「洋流崛起，蔣萬安在被動的狀態，沈伯洋所展現出來的感覺就是真誠，你很久沒有遇到一個不講官話的候選人。」
-
-去年，民間團體不滿在野黨憑藉國會多數優勢通過多項爭議法案及刪減政府預算，發起罷免國民黨立委的「大罷免」運動。沈伯洋是站在前線的要角，但去年夏天兩輪投票共31宗立委罷免案全數未通過。
-
-劉正山指出，有別於過往由外界命名的「韓流」，「洋流」是沈陣營給自己運動的稱呼，有助動員支持者的氣勢；而沈陣營成功改造了他在大罷免時的強悍形象，「把『真誠』當作是一種道德」。
-
-![沈伯洋支持者製作飄帶](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dbf1/live/3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp)
-
-圖像來源， AFP via Getty Images
-
-台灣中央研究院民族學研究所研究員丁仁傑認為，造神難以避免，「不造神很虛無，民主社會就是有這個東西」。他認為，民眾對體制、官僚運作、貧富懸殊和兩岸僵局都感到無力，這種情緒不消散，人們就會一再寄望強人。
-
-「長期累積起來的政治焦慮，在選舉的時候等於是一個嘉年華。政治人物就是嘉年華的象徵符號跟附著基礎。」丁仁傑對BBC中文說。
-
-他補充，台灣蓬勃的民間信仰，讓宮廟成為政治人物借助宗教神明爭取民眾認同的舞台。「民眾期待的是 reliability（可靠），你是我自己人，你跟媽祖站在一起，我相信你。」但他認為政治人物「不只要『可靠』，還要跨越到 accountability（問責），也就是公開運作、接受監督」。
-
-「這就是台灣式的民主。一開始不要造就好了嘛，但不造又不行.......毀神同時無力感更大，下次再造一次。我們學到的教訓是越來越不信任政治人物。」丁仁傑認為，要擺脫這個循環，民眾必須把訴求的目標從個別政治人物，轉到制度本身，完善對公職人員的監督。
-
-台灣國立中山大學政治學研究所榮譽退休教授廖達琪則認為，「造神、毀神、再造神」是民主社會的普遍現象，「人類會想要有一個比自己卓越的那個領導者的這種渴望，心理上的一個依賴，是普遍存在的」。
-
-「不是只有台灣造神，美國也會造神，Donald Trump（特朗普）就是很好的一個例子。」她說，總統制下候選人的全國能見度高，更容易讓選民聚焦在個人魅力；內閣制下造神行動「比較弱」，但「不能排除有那種粉絲出現」，例如英國的布萊爾（貝理雅）、柴契爾（戴卓爾）夫人，以至最近的日本首相高市早苗，都曾掀起熱潮。
-
-對於熱情的政治參與，廖達琪並不否定，認為魅力型領袖若能「讓多數群眾不關心政治議題的來關心參與，這也是正面效應」，但激烈競爭帶來的極化，也會讓民主變得脆弱。
-
-她強調，一個國家的民主要有效運作，不是靠領導者本身，而是靠成熟的公民社會，「是公民的素養、公民的理解，然後慢慢來（克制）極端、過度情緒化，或是狂野不理性」。
-
-這也是前「柯粉」Jason經歷過政治狂熱後的領悟。回想當年追問同學投票對象、催逼對方投柯文哲，他承認自己太投入。
-
-「過於感性地支持一個候選人，其實會影響你很多的判斷，而且也會讓身邊的人會有壓力，破壞大家關係......因為政治而吵架是一件很不值得的事情。」
-
-「小水滴」Lillian則認為，帶著情感參與政治是很自然的事。「我覺得造神跟偶像崇拜、跟台灣人追星，對我來講是一樣的。我覺得大家都需要一個icon，讓你相信說這個世界還是有很好的人。」
-
-最後更新：2026年11月29日 00:21
-
-> 原文出處：[「洋流」掀「造神」爭議：台灣選民和學者怎麼看？](https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 「以為安全，直到不安全了」成蕾專訪：三年中國牢獄如何改變前官媒主播
 
 *2026-12-09*
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg?w=1200&ssl=1&quality=75)
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1390,7 +1528,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps8brs.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps8brs.jpg?w=1200&ssl=1&quality=75)
 
 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」
 
@@ -1406,7 +1544,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg?w=1200&ssl=1&quality=75)
 
 誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。
 
@@ -1420,7 +1558,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-08*
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg?w=1200&ssl=1&quality=75)
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1438,7 +1576,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-04*
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0prfrln.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prfrln.jpg?w=1200&ssl=1&quality=75)
 
 輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。
 
@@ -1452,9 +1590,9 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。
 
-![一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1cba/live/e49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp)
+![一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1cba/live/e49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
-![](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/3026/live/0329a020-effd-11f1-a094-5fdc692f3e33.png.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3026/live/0329a020-effd-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75)
 
 12月第一週，輝達（Nvidia 英偉達）執行長黃仁勳（Jensen Huang）面對美國國會議員數小時的質詢，內容圍繞他與一名疑似中國女間諜的婚外情。同時，黃仁勳的另一段關係也成為焦點：與美國總統特朗普（Donald Trump，川普）的關係。
 
@@ -1466,13 +1604,21 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 特朗普更公開居功，稱自己促成了黃仁勳的復職（這發生在輝達董事會明確表示他不會回歸公司僅一週後），以及科技股隨之回升。
 
-![2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0a22/live/33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp)
+![2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a22/live/33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Kenny Holston - Pool/Getty Images
 
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1498,7 +1644,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 現在，他正尋求合併特斯拉與SpaceX，這需要華盛頓的監管批准。
 
-![2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4ca5/live/0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp)
+![2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4ca5/live/0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Shawn Thew-Pool/Getty Images
 
@@ -1524,7 +1670,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 儘管如此，民主黨政治人物已要求這些公司保存與我所獲悉的、已規劃但尚未宣布的調查相關的記錄。
 
-![2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/56ba/live/81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp)
+![2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56ba/live/81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Adam Gray/Bloomberg via Getty Images
 
@@ -1542,7 +1688,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「考慮到特朗普的工作風格，仍要直接找到他才能發揮影響力，」奧蒂奧向BBC解釋。
 
-![圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5ef9/live/1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp)
+![圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef9/live/1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp?w=1200&ssl=1&quality=75)
 
 但在公司戰情室中，已有人開始談論2028年總統選舉會發生什麼，兩位熟悉此類對話的人士表示。
 
@@ -1556,7 +1702,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「我正在假設，很快就會有來自公眾與政治人物的強烈壓力，說讓我們監管……所有這一切，」這位高管告訴我說。
 
-![2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3ad5/live/61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp)
+![2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ad5/live/61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Chip Somodevilla/Getty Images
 
@@ -1598,7 +1744,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。
 
-![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png.webp)
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75)
 
 就在三個月前，美國宣佈已在太空部署武器時，聽起來還像是科幻小說的情節。
 
@@ -1608,7 +1754,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 如果太空競賽正逐漸演變成軍備競賽，這對人類究竟意味著什麼？
 
-![兩名年輕女子使用智能手機上的衛星導航地圖應用程式。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dbb7/live/c1a840c0-efe3-11f1-aa70-5520e578d71a.jpg.webp)
+![兩名年輕女子使用智能手機上的衛星導航地圖應用程式。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbb7/live/c1a840c0-efe3-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75)
 
 根據Orbital Radar等衛星追蹤網站估計，目前約有1.7萬顆衛星環繞地球運行，涵蓋商業、科研及軍事用途。
 
@@ -1617,6 +1763,14 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 這種依賴在很大程度上「不為公眾所察覺」，因為衛星服務已融入人們視為理所當然的日常科技和基礎設施，例如智能手機、衛星導航，以及網上銀行和支付服務。
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
@@ -1640,7 +1794,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「相反，如果一個大型衛星星座損失了數顆衛星，只要其他衛星能夠接替其功能，短期內的影響可能相當有限。」
 
-![歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7cc2/live/95347120-efe4-11f1-aa70-5520e578d71a.jpg.webp)
+![歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7cc2/live/95347120-efe4-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， SOHO/ESA/NASA/Getty Images
 
@@ -1660,7 +1814,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「依賴衛星通訊、物流和定位服務的企業，也可能難以協調送貨、追蹤車輛，以及與供應商和客戶保持聯繫。」
 
-![一張太空碎片的示意圖。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/501e/live/92c14ad0-b105-11f1-b1d1-571ed4d7ff2c.jpg.webp)
+![一張太空碎片的示意圖。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/501e/live/92c14ad0-b105-11f1-b1d1-571ed4d7ff2c.jpg.webp?w=1200&ssl=1&quality=75)
 
 「緊急救援人員或許仍可使用地面通訊和其他導航系統，但如果依賴衛星的定位、時間同步或通訊服務無法使用，救援工作便可能更加困難。
 
@@ -1670,7 +1824,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「地面電訊、光纖網絡、傳統導航方法及後備系統，仍可繼續提供部分服務。」
 
-![一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/22a3/live/37b00320-efe4-11f1-aa70-5520e578d71a.jpg.webp)
+![一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/22a3/live/37b00320-efe4-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75)
 
 倫敦國王學院國防分析專家馬克·希爾伯恩博士（Dr Mark Hilborne）表示，在冷戰時期，大多數衛星都用於軍事用途。
 
@@ -1680,7 +1834,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 然而，希爾伯恩說：「我們正目睹一種新的局面，太空被形容為軍事行動及作戰的領域。」
 
-![一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6d03/live/2ad1fc70-efe5-11f1-aa70-5520e578d71a.jpg.webp)
+![一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d03/live/2ad1fc70-efe5-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75)
 
 外界普遍認為，俄羅斯在2022年2月從地面入侵烏克蘭的數小時前，曾發動網絡攻擊，令覆蓋歐洲的一套商業衛星系統無法正常運作。
 
@@ -1708,7 +1862,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-02*
 
-![Clouds swirl on the Earth's surface as seen from space in a photo taken by an astronaut](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp)
+![Clouds swirl on the Earth's surface as seen from space in a photo taken by an astronaut](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp?w=1200&ssl=1&quality=75)
 
 美國國防部表示，中國近期測試了一套太空武器系統。
 
@@ -1725,6 +1879,14 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 週二被問及中國這次太空武器測試時，美國總統特朗普表示，美方正在「關注」此事，並補充稱：「我們也在太空測試很多東西。」
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
@@ -1748,7 +1910,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-11-19*
 
-![特朗普、習近平、普京三人](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ace6/live/728fbf50-e353-11f1-acd4-25eaaa5def63.jpg.webp)
+![特朗普、習近平、普京三人](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ace6/live/728fbf50-e353-11f1-acd4-25eaaa5def63.jpg.webp?w=1200&ssl=1&quality=75)
 
 你可能有過這樣的經歷：你和兩位朋友平時都經常聯繫，他們彼此也見過面，但三個人湊齊坐在同一張飯桌上的機會卻屈指可數。
 
@@ -1764,7 +1926,15 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 那麼，在全球貿易保護主義升溫、地緣政治競爭加劇之際，深圳究竟會見證一場凝聚亞太共識的多邊峰會，還是淪為三個大國重新劃定權力邊界的博弈場？
 
-![習近平罕見地親自前往機場迎接特朗普。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/12ae/live/440553a0-e373-11f1-99b6-a35a62fa4264.jpg.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![習近平罕見地親自前往機場迎接特朗普。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/12ae/live/440553a0-e373-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 週三，深圳機場的停機坪上，普京的伊爾-96和特朗普的「空軍一號」在凌晨和下午先後到達。儘管這個中國南方科技之都早已進入嚴密安保狀態，多條道路被封鎖，仍有大量市民在車隊經過的道路旁圍觀等候。
 
@@ -1774,7 +1944,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「普京是三位領導人中最有可能從這次會談中獲益的人。」亞洲協會政策研究所（Asia Society Policy Institute）中國分析中心研究員高世明（Aaron Glasserman）對BBC說。他稱，普京需要向國內展示，俄羅斯仍然是一個與美國和中國平起平坐的大國。
 
-![普京週三凌晨抵達深圳機場。中方派出中共中央政治局常委蔡奇迎接。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f96a/live/a3d1aee0-e2fc-11f1-99b6-a35a62fa4264.jpg.webp)
+![普京週三凌晨抵達深圳機場。中方派出中共中央政治局常委蔡奇迎接。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f96a/live/a3d1aee0-e2fc-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 對克里姆林宮而言，會談的政治畫面本身就可能是一種成果。高世明認為，如果會議的影像或聲明讓外界認為華盛頓已接受俄羅斯對部分烏克蘭領土的主權主張，或不再支持烏克蘭的抵抗，對莫斯科而言都將是重大外交勝利。
 
@@ -1788,7 +1958,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「畢竟，阻止德黑蘭獲得核武器，已成為美國進行那場代價高昂且不得人心的伊朗戰爭的主要藉口。」他補充道。
 
-![習近平、普京與特朗普的套娃紀念品。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5e5e/live/943ee4b0-e28a-11f1-99a1-253766e7ad8b.jpg.webp)
+![習近平、普京與特朗普的套娃紀念品。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e5e/live/943ee4b0-e28a-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 多名受訪專家認為，北京不可能在核武器問題上輕易讓步。丁學良表示，這在奉行實用主義的中國看來是一種「白日夢」。而中國全球化智庫（CCG）副主任高志凱則說，特朗普的核談判是美國和前蘇聯談判的延續，對中國來說是「把蘋果和橘子拿來作比較」（compare apples to oranges）。
 
@@ -1796,7 +1966,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「習近平致力於展示中國已躋身全球權力中心，但與普京相比，他從此次會晤中獲益有限，畢竟今年他已參與了多場高規格峰會。」高世明說。
 
-![深圳的燈光秀](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f9af/live/5d4a9c10-e2fd-11f1-a094-5fdc692f3e33.jpg.webp)
+![深圳的燈光秀](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9af/live/5d4a9c10-e2fd-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 在香蜜湖旁，APEC峰會主場館深圳國際交流中心如同一隻展翅的大鵬。它的背後是高樓林立的福田金融和商務核心區。這座城市是中國經濟騰飛的起點，也被視為是中國改革開放最成功的象徵。
 
@@ -1808,7 +1978,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 在當時，中國正是「被決定命運」的一方。為換取蘇聯對日作戰，美國和英國同意給予莫斯科在中國的特殊權益。然而，作為反法西斯戰爭的盟友，中國卻被排除在這些談判之外，對相關安排毫不知情。
 
-![1945年2月雅爾塔會議期間的黑白照片。時任英國首相邱吉爾身穿冬季大衣、手持雪茄，美國總統羅斯福身披深色斗篷、穿着淺色西裝、口叼香煙，蘇聯領導人斯大林則身穿軍裝。三人並排坐在長椅上微笑合照，身後有八名身穿制服的男子，背景是一排白色柱廊。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3bfc/live/57bd8dc0-d9e3-11f1-bbe5-797ee05bee69.jpg.webp)
+![1945年2月雅爾塔會議期間的黑白照片。時任英國首相邱吉爾身穿冬季大衣、手持雪茄，美國總統羅斯福身披深色斗篷、穿着淺色西裝、口叼香煙，蘇聯領導人斯大林則身穿軍裝。三人並排坐在長椅上微笑合照，身後有八名身穿制服的男子，背景是一排白色柱廊。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3bfc/live/57bd8dc0-d9e3-11f1-bbe5-797ee05bee69.jpg.webp?w=1200&ssl=1&quality=75)
 
 「當年雅爾塔做的決定是傷害了中國的國家利益的。」高志凱對BBC說。「所以中國絕不會走這條老路。」
 
@@ -1840,7 +2010,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「在這些領域，兩國無需放棄技術競爭，也無需解決根本性的政治分歧，即可展開合作。」她補充說。
 
-![深圳摩天高樓與APEC標語](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/325f/live/464f8f80-e1b7-11f1-99b6-a35a62fa4264.jpg.webp)
+![深圳摩天高樓與APEC標語](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/325f/live/464f8f80-e1b7-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 即使這場會晤最終沒有達成實質性協議，從基輔到東京和首爾的反應已足夠表明，在地緣競爭日益激烈的今天，許多中小經濟體正擔心自己的聲音變得越來越微弱。
 
@@ -1856,7 +2026,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 這一理念也得到了堪培拉的支持。外交部長黃英賢也在一場演講中稱，中等強國正在努力促成平衡格局，「確保沒有任何國家一家獨大」。
 
-![深圳街頭的機器人](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/58fe/live/ccb39340-e2fd-11f1-99a1-253766e7ad8b.jpg.webp)
+![深圳街頭的機器人](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/58fe/live/ccb39340-e2fd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 不過，中小國家並非只能被動應對大國競爭。儘管它們在軍事和政治影響力上難以與大國抗衡，但在全球經濟體系中，大國同樣無法忽視它們的作用。無論是商品市場、關鍵礦產，還是區域供應鏈和貿易網絡，中小經濟體都佔據著重要位置。
 
@@ -1884,9 +2054,9 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中美之間的博弈可能會對能源成本產生重大影響，但誰會最終獲勝？
 
-![一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/f941/live/bbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp)
+![一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f941/live/bbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp?w=1200&ssl=1&quality=75)
 
-![](https://ichef.bbci.co.uk/ace/ws/160/cpsprodpb/9bf8/live/04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9bf8/live/04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp?w=1200&ssl=1&quality=75)
 
 一座位於北海（North Sea）的天然氣鑽井平台、一個位於美國德州（Texas）的油田，以及一家位於中國的太陽能板工廠，看似彼此毫不相關，但你的能源帳單卻說明了一切。
 
@@ -1901,6 +2071,14 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -1924,7 +2102,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 沒有多少國家比英國更容易受到能源衝擊的影響——天然氣為大部分住宅供暖，而且在許多時候亦決定了批發電價水平。根據智庫「能源與氣候信息小組」（Energy & Climate Intelligence Unit, ECIU）及第三代環境主義組織（E3G）的估算，俄羅斯入侵烏克蘭後引發的上一輪能源危機，令英國家庭額外承擔約630億英鎊開支，平均每戶增加約2,200英鎊（2,970美元；2.16萬元人民幣；8.95萬元新台幣）。
 
-![海岸邊一排風力渦輪機，左側飄揚著英國國旗。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1c0d/live/db7510a0-dc51-11f1-b441-2b33b063138f.jpg.webp)
+![海岸邊一排風力渦輪機，左側飄揚著英國國旗。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c0d/live/db7510a0-dc51-11f1-b441-2b33b063138f.jpg.webp?w=1200&ssl=1&quality=75)
 
 英國如今使用的天然氣中，來自本國北海油氣田的比例已不足一半，而進口能源往往來自後來證明並不穩定或不可靠的地區。
 
@@ -1948,7 +2126,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 據報，該議題已在內閣內部引起分歧，而政府預計將於數週內作出決定。
 
-![在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/df0c/live/e06827a0-dc51-11f1-93e1-3b657b665bcf.jpg.webp)
+![在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/df0c/live/e06827a0-dc51-11f1-93e1-3b657b665bcf.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Press Association
 
@@ -1976,7 +2154,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 傑克道天然氣田的儲量，只相當於英國數個月的天然氣需求；至於羅斯班克油田，儲量則不足以滿足英國一年的石油消耗量。
 
-![花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d70f/live/cf5cc060-dc51-11f1-a701-fddedf244c16.jpg.webp)
+![花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d70f/live/cf5cc060-dc51-11f1-a701-fddedf244c16.jpg.webp?w=1200&ssl=1&quality=75)
 
 上週，英國政府提出法案，計劃把禁止發出新的油氣勘探牌照正式寫入法律。
 
@@ -2028,7 +2206,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 然而，科學家認為，要把全球升溫幅度控制在攝氏1.5度以內，所需的減排幅度約為上述水平的十倍。
 
-![美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2abc/live/d4c52e70-dc51-11f1-b441-2b33b063138f.jpg.webp)
+![美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abc/live/d4c52e70-dc51-11f1-b441-2b33b063138f.jpg.webp?w=1200&ssl=1&quality=75)
 
 亞洲協會政策研究所（Asia Society Policy Institute）研究員李碩形容這是一場「角色逆轉」。
 
@@ -2054,7 +2232,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。
 
-![](https://ichef.bbci.co.uk/images/ic/1024x576/p0ppqr8t.jpg)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ppqr8t.jpg?w=1200&ssl=1&quality=75)
 
 香港宏福苑大火一周年，BBC中文專訪多位遇難者家屬，紀錄他們災後如何走過一年。2025年11月26日，大埔宏福苑發生香港數十年以最致命火災，奪去168條性命，1984戶失去家園。
 
@@ -2076,7 +2254,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
@@ -2092,13 +2270,21 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 他說：「羅曼望遠鏡將幫助我們更深入了解我們已知存在於宇宙中的事物，並發現那些我們從未想到要尋找的事物。」
 
-![大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a129/live/8fe21bf0-f27d-11f1-8165-b54a730d8d42.png.webp)
+![大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a129/live/8fe21bf0-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
 這幅影像展示的是距離地球16.3萬光年的大麥哲倫星系（Large Magellanic Cloud），我們最近的鄰近星系。
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
@@ -2108,7 +2294,7 @@ NASA表示，它的視野範圍比目前最強大的詹姆斯·韋伯太空望�
 
 NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望遠鏡高級項目科學家朱莉·麥克納里（Julie McEnery）表示：「當我看到第一批羅曼影像時，最直接的感受就是宇宙竟然如此非凡地美麗。」
 
-![恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c711/live/ae82af70-f27d-11f1-8165-b54a730d8d42.png.webp)
+![恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c711/live/ae82af70-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
@@ -2136,7 +2322,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 科學家接著會利用這種變化來判斷是否存在行星。
 
-![NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/346f/live/120e89a0-f289-11f1-a094-5fdc692f3e33.jpg.webp)
+![NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/346f/live/120e89a0-f289-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
@@ -2150,7 +2336,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 天體物理學家凱瑟琳·海曼斯（Catherine Heymans）表示，哈勃的設計理念是：「我對這個特定天體感興趣。」而羅曼則是在說：「我對宇宙，以及其中的一切都感興趣，而我將去觀察它們全部。」
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0p775c3.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p775c3.jpg.webp?w=1200&ssl=1&quality=75)
 
 羅曼還將研究宇宙最大的兩個謎團：暗物質（dark matter）和暗能量（dark energy）。
 
@@ -2162,7 +2348,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 羅曼將研究數百萬個星系，以繪製這些隱藏物質可能存在的位置。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0p73w1r.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p73w1r.jpg.webp?w=1200&ssl=1&quality=75)
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -2176,7 +2362,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。
 
-![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp)
+![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75)
 
 「娘娘，娘娘，臣妾要告發熹貴妃私通，穢亂後宮，罪不容誅！」
 
@@ -2188,11 +2374,19 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 今年10月，來自廣東的薛女士和朋友原本計劃到橫店旅遊。出發前，她在社交平台小紅書上看到短劇體驗項目的介紹，便順手預約了一場。化妝、換裝、戴頭飾、背台詞，再到正式拍攝完成，一套流程下來約一個半小時。
 
-![橫店影視基地內，導演正在給遊客演員說戲。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1fce/live/fb488aa0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp)
+![橫店影視基地內，導演正在給遊客演員說戲。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fce/live/fb488aa0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75)
 
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -2210,7 +2404,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 和BBC中文對話的兩位專程從廣東、上海前往橫店體驗這個項目的遊客均表示：「真的很好玩......很值。」
 
-![橫店影視基地裡，場記正在準備卡戲。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/167a/live/18b7ca10-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp)
+![橫店影視基地裡，場記正在準備卡戲。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/167a/live/18b7ca10-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75)
 
 橫店影視基地告訴BBC中文，僅在明清宮這一個拍攝取景地，橫店就準備了21部劇本供遊客體驗，其中包括《甄嬛傳》的《翠果，打爛她的嘴》、《滴血驗親》、《臣妾要告發熹貴妃私通》等經典橋段。
 
@@ -2226,7 +2420,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 「生活中大多數好人太憋屈了，只能到戲裡面發洩一下。」
 
-![橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/077e/live/3014edf0-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp)
+![橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/077e/live/3014edf0-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75)
 
 40歲的張金泉已在橫店待了近15年。從早年的電視劇，到後來的網絡電影、短劇，再到如今的AI內容，他見證了中國影視行業一輪又一輪風口更替。因此他並不意外人們為什麼偏愛扮演反派。
 
@@ -2242,7 +2436,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 還有一條評論這麼說：「打工人終於迎來了自己的爽文時刻。」這條評論獲得了兩萬按讚。
 
-![橫店影視基地內，正在拍兩個古裝角色對手戲。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ba12/live/4da1a070-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp)
+![橫店影視基地內，正在拍兩個古裝角色對手戲。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba12/live/4da1a070-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75)
 
 10月底，抖音集團數據公布，按照中國用戶使用時長計算，短劇平台紅果已經成為中國移動互聯網第四大軟體，僅次於抖音、微信和抖音極速版。與此同時，廣電總局亦發佈數據指出，截止近年10月，中國上線短劇中，AI短劇的佔比超過94%。
 
@@ -2268,7 +2462,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。
 
-![蔡天鳳Instagram照片](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp)
+![蔡天鳳Instagram照片](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， INSTAGRAM/Reuters
 
@@ -2286,9 +2480,17 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 【以下報道內容或會引起不安，請斟酌閲讀。】
 
-![BBC製圖：蔡天鳳案人物關係圖](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c47d/live/70195000-efa7-11f1-99b6-a35a62fa4264.png.webp)
+![BBC製圖：蔡天鳳案人物關係圖](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c47d/live/70195000-efa7-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -2300,7 +2502,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 案發前，被告鄺球租用大埔龍尾村村屋，而鄺球、鄺港傑父子兩人曾購買絞肉機、大湯煲、砧板、炸篩、菜刀、電鋸、膠箱等，疑似為殺人計劃作準備，大部分工具在案發時於村屋內檢獲。
 
-![2023年2月27日，大埔龍尾村發現屍體的現場，有兩名身穿制服的警察。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/15d0/live/8bb60df0-ee29-11f1-99a1-253766e7ad8b.jpg.webp)
+![2023年2月27日，大埔龍尾村發現屍體的現場，有兩名身穿制服的警察。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/15d0/live/8bb60df0-ee29-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Kobe Li/Nexpher Images via Getty Images
 
@@ -2316,7 +2518,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 控方於結案陳詞時形容，事發前蔡天鳳與鄺球的關係已因多項原因變得極度惡劣，若蔡天鳳消失，作為名義上的業主，鄺球可獲得出售加多利山物業所得的收益。
 
-![2023年2月27日，市民在鐵路上觀看蔡天鳳被殺害一案的電視新聞報導。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/05b4/live/26e5a4d0-ee29-11f1-a094-5fdc692f3e33.jpg.webp)
+![2023年2月27日，市民在鐵路上觀看蔡天鳳被殺害一案的電視新聞報導。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/05b4/live/26e5a4d0-ee29-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， PETER PARKS/AFP via Getty Images
 
@@ -2346,7 +2548,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 這些遊戲引起了我們的注意，它們也反映了整體電子遊戲業的現況。
 
-![這是寶可夢主題遊戲《寶可夢：Pokopia》（Pokémon Pokopia）的截圖。左邊是人形角色，笑容燦爛。右邊是著名的皮卡丘，它有著亮黃色的皮毛和紅撲的臉頰，看起來非常興奮。中間是一隻皮卡丘，它的皮毛已經褪成了白色，它站在樹幹上。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg.webp)
+![這是寶可夢主題遊戲《寶可夢：Pokopia》（Pokémon Pokopia）的截圖。左邊是人形角色，笑容燦爛。右邊是著名的皮卡丘，它有著亮黃色的皮毛和紅撲的臉頰，看起來非常興奮。中間是一隻皮卡丘，它的皮毛已經褪成了白色，它站在樹幹上。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg.webp?w=1200&ssl=1&quality=75)
 
 雖然上月推出、成為史上最大型娛樂產品首發《俠盜獵車手6》（Grand Theft Auto 6）理所當然地主導了話題，但它並非2026年唯一的高光時刻。
 
@@ -2362,7 +2564,15 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 經過14年的等待，我們終於迎來了由熱門系列《殺手》（Hitman）幕後團隊打造的《007：初露鋒芒》。
 
-![這是《007：初露鋒芒》的一張截圖。畫面中，邦德正對著鏡頭外微笑。他很年輕，有著濃密的棕色頭髮，右臉頰上有一道疤痕。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/dde8/live/b0be2e30-ee64-11f1-aca5-a54ec43fd11f.png.webp)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![這是《007：初露鋒芒》的一張截圖。畫面中，邦德正對著鏡頭外微笑。他很年輕，有著濃密的棕色頭髮，右臉頰上有一道疤痕。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dde8/live/b0be2e30-ee64-11f1-aca5-a54ec43fd11f.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， IO Interactive
 
@@ -2372,7 +2582,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 許多玩家都期待推出續作，並希望這次不用再等14年。
 
-![《戰爭機器》角色馬庫斯·菲尼克斯頭戴頭巾，身穿厚重的未來主義盔甲。這個電腦生成的角色留著短須，臉上沾滿血跡，神情嚴肅地看著遊戲中另一個角色（從背後拍攝）。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2e7d/live/3002b9d0-c260-11f1-bc2e-018d645d8d21.jpg.webp)
+![《戰爭機器》角色馬庫斯·菲尼克斯頭戴頭巾，身穿厚重的未來主義盔甲。這個電腦生成的角色留著短須，臉上沾滿血跡，神情嚴肅地看著遊戲中另一個角色（從背後拍攝）。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2e7d/live/3002b9d0-c260-11f1-bc2e-018d645d8d21.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Xbox Game Studios
 
@@ -2396,7 +2606,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 至少在它的重製版於11月初問世之前，情況一直是如此。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0plmdzl.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0plmdzl.jpg.webp?w=1200&ssl=1&quality=75)
 
 這款重製版在各個方面都增添了出色的細節，以某種方式在現代化改造與忠於原作之間走好了一條艱難的鋼絲。
 
@@ -2406,7 +2616,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 根據Metacritic的數據，目前《GTA 6》不僅是今年的最佳遊戲，更超越了原版《時之笛》，成為史上評分最高的遊戲。
 
-![這是遊戲角色金剛狼的特寫。他穿著黃黑相間的超級英雄服裝，手上伸出長長的金屬爪子，正對著鏡頭做鬼臉。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7bd7/live/153f4400-ac68-11f1-80f0-9795d1a5edbc.jpg.webp)
+![這是遊戲角色金剛狼的特寫。他穿著黃黑相間的超級英雄服裝，手上伸出長長的金屬爪子，正對著鏡頭做鬼臉。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7bd7/live/153f4400-ac68-11f1-80f0-9795d1a5edbc.jpg.webp?w=1200&ssl=1&quality=75)
 
 由於索尼第一方工作室歷來佳作頻出，玩家對其動作冒險遊戲的期待通常很高。
 
@@ -2418,7 +2628,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 正因如此，當屢獲殊榮的開發商失眠組（Insomniac）打造的《漫威金剛狼》於9月「亮爪」登陸PS5時，其表現令人感到意外。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0p94ndv.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p94ndv.jpg.webp?w=1200&ssl=1&quality=75)
 
 儘管該作的畫面以及《斯巴達克斯》（Spartacus）男主角利亞姆·麥肯泰爾（Liam McIntyre）的主演表現獲得了稱讚，但評論界對這位擁有自癒能力的超級英雄的次世代首秀反應冷淡。
 
@@ -2428,7 +2638,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 但異常平淡的反響意味著，自2014年以來，索尼發行的遊戲將首次無緣遊戲大獎（The Game Awards）的年度遊戲提名。
 
-![四個色彩鮮豔、卡通風格的人物站在平靜的藍色水面旁，岸邊是嶙峋的岩石。他們身形圓潤，四肢修長靈活，有著大大的白色眼睛和黑色的瞳孔。他們的身體由一個個不同顏色的圓圈組成。遠處，一片岩石嶙峋、灌木叢生的岬角和一座小建築，在湛藍的天空下，點綴著朵朵白雲。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9875/live/b14a1ca0-ef37-11f1-a712-bbf507e7303f.jpg.webp)
+![四個色彩鮮豔、卡通風格的人物站在平靜的藍色水面旁，岸邊是嶙峋的岩石。他們身形圓潤，四肢修長靈活，有著大大的白色眼睛和黑色的瞳孔。他們的身體由一個個不同顏色的圓圈組成。遠處，一片岩石嶙峋、灌木叢生的岬角和一座小建築，在湛藍的天空下，點綴著朵朵白雲。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9875/live/b14a1ca0-ef37-11f1-a712-bbf507e7303f.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， House House / Panic Inc.
 
@@ -2450,9 +2660,9 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 儘管存在爭議，《大步走》依然提醒了人們，遊戲如何能創造出超越屏幕之外的共享體驗。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0p9ltkl.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p9ltkl.jpg.webp?w=1200&ssl=1&quality=75)
 
-![來自《寶可夢：Pokopia》的截圖顯示，百變怪——一種可以變形的寶可夢——化身為一個小孩，從空中降落到一個洞穴中。紫色的魔法火花從角色身上迸發而出，為場景增添了一絲奇幻色彩。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/913d/live/b330da90-efd2-11f1-9d75-35c170d1740c.jpg.webp)
+![來自《寶可夢：Pokopia》的截圖顯示，百變怪——一種可以變形的寶可夢——化身為一個小孩，從空中降落到一個洞穴中。紫色的魔法火花從角色身上迸發而出，為場景增添了一絲奇幻色彩。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/913d/live/b330da90-efd2-11f1-9d75-35c170d1740c.jpg.webp?w=1200&ssl=1&quality=75)
 
 對任天堂Switch 2的玩家而言，今年有不少令人興奮的獨佔作品。
 
@@ -2466,7 +2676,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 遊戲中經常暗示的海量組合方式，構成了一種令人滿足的玩法循環，讓玩家始終沉浸在建造之中，並一路解鎖眾多新內容。
 
-![《生化危機：安魂曲》的遊戲截圖，展示了主角格蕾絲·阿什克羅夫特，她有著略帶捲曲的白色頭髮，穿著棕色皮夾克，背著紅色背包。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/017a/live/9f5c4cb0-1261-11f1-808c-3f897f9a068e.jpg.webp)
+![《生化危機：安魂曲》的遊戲截圖，展示了主角格蕾絲·阿什克羅夫特，她有著略帶捲曲的白色頭髮，穿著棕色皮夾克，背著紅色背包。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/017a/live/9f5c4cb0-1261-11f1-808c-3f897f9a068e.jpg.webp?w=1200&ssl=1&quality=75)
 
 作為這部長壽恐怖系列的第九部正統作品（如果排除其為數眾多的衍生作品），該作在初代PlayStation首作問世30週年之際正式登場。
 
@@ -2478,9 +2688,9 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 卡普空的優異表現促使人們將日本遊戲開發商相對穩定的環境和長期僱傭制度，與正面臨前所未有大規模裁員的西方同行進行對比。
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0pc4mf4.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pc4mf4.jpg.webp?w=1200&ssl=1&quality=75)
 
-![《掘地少女米娜》的一張像素藝術截圖顯示，一群人形動物角色站在一個房間裡，顯然正在聽其中一個角色說話。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d583/live/4cd163c0-ee63-11f1-a094-5fdc692f3e33.png.webp)
+![《掘地少女米娜》的一張像素藝術截圖顯示，一群人形動物角色站在一個房間裡，顯然正在聽其中一個角色說話。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d583/live/4cd163c0-ee63-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Yacht Club Games
 
@@ -2494,7 +2704,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 有鑑於此，如果你錯過了《喵基因》（Mewgenics），那你就錯過了一部經典。它很難用一句話概括——一款充滿青春期式幽默的古怪養貓與回合制戰鬥遊戲，還配上了極為出色的原聲音樂。
 
-![這是《鈦金球場》的遊戲截圖。像素化的畫面和簡潔的色彩展現了角色們攻城略地的場景。下方，一個棒球選手正在擊球——沒錯，畫面有點混亂——屏幕兩側是帷幕，彷彿這一切都是一場戲劇表演。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ad99/live/aa1aba00-ee62-11f1-b48a-a788ca38e8ae.png.webp)
+![這是《鈦金球場》的遊戲截圖。像素化的畫面和簡潔的色彩展現了角色們攻城略地的場景。下方，一個棒球選手正在擊球——沒錯，畫面有點混亂——屏幕兩側是帷幕，彷彿這一切都是一場戲劇表演。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ad99/live/aa1aba00-ee62-11f1-b48a-a788ca38e8ae.png.webp?w=1200&ssl=1&quality=75)
 
 此外還有3月發售並廣受好評的《殺戮尖塔2》（Slay the Spire 2）。它在初代基礎上新增了角色與戰鬥選項，並在今年內通過不斷推出的新版本穩步完善。
 
@@ -2510,11 +2720,177 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 
 ---
+## 「洋流」掀「造神」爭議：台灣選民和學者怎麼看？
+
+*2026-12-08*
+
+沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
+
+![洋流](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
+
+沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
+
+「真的有人這麼完美嗎？他是不是有點 too good to be true（好得難以置信）？」台北選民Lillian對BBC中文說，這是民進黨台北市長參選人沈伯洋給她的印象。
+
+「（候選人形象）很多時候是包裝得出來的......但我是相信他是真心的，他真的是一個這樣子的人。」她隨即補充。
+
+36歲的Lillian從事資訊業，在剛過去的九合一地方選舉中投給了沈伯洋，也是「洋流」之中的「小水滴」。她這次首次捐出政治獻金，也第一次到街頭參加車隊掃街。
+
+她所支持的沈伯洋是犯罪學學者，曾共同創辦推廣全民防衛的「黑熊學院」，2024年起任民進黨不分區立委，被中國重慶公安以「分裂國家」罪名立案偵查。
+
+民進黨今年5月徵召他挑戰尋求連任的國民黨籍市長蔣萬安，當時外界普遍不看好他的選情。沈伯洋過去因主張「抗中保台」被認為「高仇恨值」，他參選後剪去標誌性的爆炸頭，論述轉向市政議題，形象由大罷免時的強悍轉為溫暖親民。
+
+8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
+
+在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqhx4z.jpg.webp?w=1200&ssl=1&quality=75)
+
+Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
+
+「經過這次，很多人會認真聽他說話，我認為對於他本來想傳達的理念、想法，會被更多人吸收且接受。」
+
+但「洋流」帶來的熱情，不一定能轉化為更廣泛的認同。有中間選民，正正是因為這股浪潮而卻步。
+
+「固然蔣萬安的施政未有顯著的亮點，平穩之中缺乏創新，但我更無法把票投給一位因選舉操作人設、造神般宣傳而生，缺乏廣泛政治經驗的候選人。」從事金融業、藍綠白都投過的張先生對BBC中文說。
+
+今年36歲的張先生說，他的姊姊是沈伯洋的「狂熱支持者」，週一到週五在國外工作，但過去四個月每個週末都回台灣參加沈的造勢活動，「被洗腦而不自知，裝睡的人叫不醒」。他也觀察到，沈的不少支持者都是女性，「他被塑造成暖男形象，擄獲女性選民的票，跟他之前在做立委的形象根本完全不一樣」。
+
+張先生表示，他很反感「洋流」對其他候選人支持者「非我族類」的排擠，認為有違民主價值。「若說我的選票是支持蔣萬安，不如說它是告訴民進黨不要再用這種卑劣的選舉伎倆，為了選票撕裂台灣社會。」
+
+他續說，這次選舉讓他在其年齡層間「有一種找不到同溫層的幻覺」，「可能如同大罷免一樣，蔣萬安的支持者深怕被出征，而選擇低調不表態」。
+
+![洋流支持者](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a15/live/b1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， AFP via Getty Images
+
+台北大學公共行政暨政策學系教授劉嘉薇選後向BBC中文分析，選舉結果反映「洋流」在網路與支持者社群中聲勢強勁，但未必代表整體選民結構出現變化。她指出，選前無論民調或網路聲量，蔣萬安一度顯得較為被動，但最終仍以超過53%的得票率勝出，反映台北市仍存在規模可觀的「沉默多數」。
+
+國民黨立委牛煦庭則認為「洋流」雖然聲勢浩大，但並沒有真正「破圈」。他在選後撰文比較過去兩波政治旋風，指2014柯文哲現象的背後是世代翻轉、2018韓流爆發的背後是庶民戰權貴，兩者都能扣合當初『打倒執政黨』的社會氛圍，相較之下，「洋流只有偶像崇拜，卻缺乏完整的政治號召......若真有『破圈』效應的話，別懷疑，連雙北都會失守。」
+
+台灣東海大學政治系教授林子立在中央社的選後分析進一步指出，「洋流」在台北市造成極化，讓藍綠基本盤各自歸隊：「洋流」聲勢愈大，藍營的危機感與對落敗的恐懼就愈強，國民黨也因此得以動員支持者，把選票催出來。
+
+不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
+
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pllr5c.jpg.webp?w=1200&ssl=1&quality=75)
+
+但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
+
+台灣資深媒體人劉寶傑、姚惠珍日前在網路節目中談及，部分沈伯洋支持者網上言論激烈，將不同立場人士標籤為「不愛台灣」、「中共同路人」等，讓人想到「紅衛兵文化」，而「洋流」透過圖騰、口號及團體組織，營造出一股浪潮般的氛圍，反而讓部分台北市民選擇沉默。
+
+兩人又質疑，選舉後沈伯洋支持者追著車隊邊哭邊跑的畫面，「大概只有北韓看得到吧」。對此，沈伯洋隨後回應，人因為感動去做任何事情，「像我昨天看《哥吉拉》也很感動，在那邊哭，難道我也變北韓了嗎？」。
+
+Lillian對這種支持者熱情引起的爭議並不陌生，她談到去年的大罷免說，當時「發現原來我的同溫層太厚了」，也覺得「可能有一些中間選民不喜歡這個氛圍，覺得為什麼好像要造成對立」。
+
+她表示，這次身邊不少「不關心政治、從來也不會投票的人」，例如剛為人父母的朋友，這次也公開挺沈。
+
+至於為何被沈伯洋吸引，Lillian說自己2024年參與青鳥行動時開始留意沈，覺得他「可以非常明確、很有條理地告訴你，為什麼他覺得台灣應該要怎麼保護自己」。後來得知他領養小孩、放棄美國終身教職返台等經歷，覺得他「比我想像中的更棒」。
+
+不過，她也說面對看來「過份完美」的政治人物，她其實不無戒心——因為她曾兩度投票給柯文哲，後來失望。
+
+![柯文哲](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1569/live/dbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+柯文哲是台大醫院外科醫師出身，2014年在民進黨禮讓下以無黨籍參選台北市長，憑藉直率的政治素人形象，打出「白色力量」旗號，主張超越藍綠兩黨對立，以逾85萬票當選，成為政壇新星。
+
+Lillian說，有別於過去的台北市長，柯市府真正為她居住的社子島（台北市少數仍未開發的地區之一）做都更規劃，是她兩次投票給他的重要原因。可是她覺得柯在第二任期「好像就鬆懈了」，更出現「厭女」及輕視文化產業的發言，讓她認清那「好像是他的人設」。
+
+柯文哲2019年創立台灣民眾黨，2024年參選總統，吸引大批自稱「小草」的年輕支持者，最終拿下約369萬票，得票率達26.46%。
+
+27歲的Jason是其中之一，他當初的期望越大，失望也就越大。
+
+「當初我是百分之百相信柯文哲能夠帶領台灣民眾黨，改變台灣目前兩黨制的政治。」在台中從事製造業的Jason告訴BBC中文。回想2024年總統大選前的一段日子，Jason坦承自己當時「過度偏激」，一有空檔就積極向親友推銷柯文哲，遇到對政治不感興趣的人，會直接告訴對方「投柯文哲就對」。
+
+柯文哲2024年因京華城案遭羈押，今年3月因京華城及政治獻金等案一審被判刑17年，全案目前正在二審，柯一直否認犯行，不少支持者認為他是遭到司法迫害。
+
+「那當然裡面有真實的，也可能有被捏造的，但是目前為止，我也沒辦法完全相信他是完全的清白，或者是完全沒有任何做錯。」Jason說。
+
+![沈伯洋在競選期間車掃](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/30be/live/b0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+台灣國立中山大學政治學研究所教授劉正山對BBC中文表示，台灣政治長期把領袖推上神壇、又因期望落空而拉下神壇，且循環正在加速：從前台灣省長宋楚瑜到陳水扁、馬英九，造神與幻滅的過程以年計，後來的韓國瑜不到一年，人氣就一落千丈。
+
+馬英九以清廉儒雅的形象及振興經濟的承諾，在2008年以765萬票、逾58%得票率當選總統，至今仍是台灣民選總統最高得票率。當時，他曾提出「給我八年，我給你百年盛世」的競選主張。
+
+然而，隨著經濟表現未如預期，加上2013年他與同黨立法院院長爆發政治鬥爭，一份民調顯示其施政滿意度跌至9.2%。翌年，政府推動與中國大陸簽署的服務貿易協議，引發社會不滿，掀起太陽花運動。
+
+「（選民）為什麼會被詐騙？第一，你貪心。第二，你相信有白吃的午餐。」從事不動產及貿易的台北選民Frank對BBC中文說。「這個社會充滿了貪婪，就會有這種事情發生，你就會相信說『你給我八年，我給你百年盛世』。」
+
+今年65歲的他說，自己從1980年代在日本留學就接觸反對國民黨威權統治的黨外運動，多年來判斷政治人物主要看對方是否言行一致，如果承諾難以兌現，就是警號。
+
+![2018年韓國瑜參選高雄市長選舉掀起「韓流」](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1d85/live/e8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
+
+2018年，韓國瑜以「一瓶礦泉水、一碗滷肉飯」的庶民形象掀起「韓流」，拿下民進黨執政20年的高雄，但兩年後總統大選落敗，同年遭高雄選民罷免，是台灣首位被罷免成功的縣市長。
+
+相比之下，蔣萬安2022年首次參選台北市長時，以575,590票、42.29%得票率當選，當年43歲的他是台北市歷來最年輕的市長。當時有媒體以「菁英型人設」形容他，未見如「韓流」、「洋流」般以他命名的風潮。
+
+「洋流」是否源於民間自發支持，也引起政壇爭論。國民黨立委王鴻薇批評民進黨斥資「造神」，質疑沈伯洋的造勢活動開支，沈伯洋則表示相關開支來自政治獻金。民眾黨創黨主席、前台北市長柯文哲也認為「洋流」是政治包裝的結果，手法與2018年的「韓流」相似。
+
+沈伯洋則表示，這並非行銷所能營造的現象。他10月接受網路節目專訪時曾表示，自己一向反對造神，認為不應因為一個人處於特定政治位置，就將他奉若神明。
+
+根據劉正山教授觀察，「造神到毀神」的過程近年加速，與手機時代有關，隨著社群媒體及短影音接觸到各年齡層，不少人有「速成形成偏好的傾向」。
+
+他指出，人們的注意力愈來愈難集中，需要短期刺激，也缺乏耐心慢慢處理一件事，因此很快就對候選人產生好惡，這已成為普遍現象。「先有好惡再有思考，結果就是走向非常極化的社會。也就是你根本沒有理由、沒有機會再去聽、接受不同的聲音。」
+
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkmk88.jpg.webp?w=1200&ssl=1&quality=75)
+
+為何台灣選民容易對政治人物產生高度期待？劉正山教授認為，台灣的「造神」條件相較西方有其獨特面向，例如對「誠信」的理解。
+
+「西方社會他們的誠信指的是『合約式的誠信』，就是你有基本上尊重法律、尊重條約......可是我們這邊的誠信完全不是這個概念。誠信是一個『道德完人』的概念。」
+
+「這是台灣選舉的一大特色。候選人被爆出婚外情，他大概就不用選了。」劉正山說，台灣民眾心底仍嚮往儒家思想中的「聖賢」，即是心懷天下、嚴格守身，同時又對他人寬容。
+
+「可是你怎麼可能有這麼多這種聖賢一般的候選人呢？」他認為，能維持近乎「聖賢」形象的，可能只剩下因過往資訊不透明至今仍保有形象的人物，例如不少藍營長者懷念的前總統蔣經國，或曾參與奠定台灣半導體產業的前行政院長孫運璿。
+
+從柯文哲到最近的「洋流」，劉正山選前受訪時說，台灣選民，尤其是年輕選民，追求的不再是道德完人，而是「真誠」。「洋流崛起，蔣萬安在被動的狀態，沈伯洋所展現出來的感覺就是真誠，你很久沒有遇到一個不講官話的候選人。」
+
+去年，民間團體不滿在野黨憑藉國會多數優勢通過多項爭議法案及刪減政府預算，發起罷免國民黨立委的「大罷免」運動。沈伯洋是站在前線的要角，但去年夏天兩輪投票共31宗立委罷免案全數未通過。
+
+劉正山指出，有別於過往由外界命名的「韓流」，「洋流」是沈陣營給自己運動的稱呼，有助動員支持者的氣勢；而沈陣營成功改造了他在大罷免時的強悍形象，「把『真誠』當作是一種道德」。
+
+![沈伯洋支持者製作飄帶](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbf1/live/3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
+
+圖像來源， AFP via Getty Images
+
+台灣中央研究院民族學研究所研究員丁仁傑認為，造神難以避免，「不造神很虛無，民主社會就是有這個東西」。他認為，民眾對體制、官僚運作、貧富懸殊和兩岸僵局都感到無力，這種情緒不消散，人們就會一再寄望強人。
+
+「長期累積起來的政治焦慮，在選舉的時候等於是一個嘉年華。政治人物就是嘉年華的象徵符號跟附著基礎。」丁仁傑對BBC中文說。
+
+他補充，台灣蓬勃的民間信仰，讓宮廟成為政治人物借助宗教神明爭取民眾認同的舞台。「民眾期待的是 reliability（可靠），你是我自己人，你跟媽祖站在一起，我相信你。」但他認為政治人物「不只要『可靠』，還要跨越到 accountability（問責），也就是公開運作、接受監督」。
+
+「這就是台灣式的民主。一開始不要造就好了嘛，但不造又不行.......毀神同時無力感更大，下次再造一次。我們學到的教訓是越來越不信任政治人物。」丁仁傑認為，要擺脫這個循環，民眾必須把訴求的目標從個別政治人物，轉到制度本身，完善對公職人員的監督。
+
+台灣國立中山大學政治學研究所榮譽退休教授廖達琪則認為，「造神、毀神、再造神」是民主社會的普遍現象，「人類會想要有一個比自己卓越的那個領導者的這種渴望，心理上的一個依賴，是普遍存在的」。
+
+「不是只有台灣造神，美國也會造神，Donald Trump（特朗普）就是很好的一個例子。」她說，總統制下候選人的全國能見度高，更容易讓選民聚焦在個人魅力；內閣制下造神行動「比較弱」，但「不能排除有那種粉絲出現」，例如英國的布萊爾（貝理雅）、柴契爾（戴卓爾）夫人，以至最近的日本首相高市早苗，都曾掀起熱潮。
+
+對於熱情的政治參與，廖達琪並不否定，認為魅力型領袖若能「讓多數群眾不關心政治議題的來關心參與，這也是正面效應」，但激烈競爭帶來的極化，也會讓民主變得脆弱。
+
+她強調，一個國家的民主要有效運作，不是靠領導者本身，而是靠成熟的公民社會，「是公民的素養、公民的理解，然後慢慢來（克制）極端、過度情緒化，或是狂野不理性」。
+
+這也是前「柯粉」Jason經歷過政治狂熱後的領悟。回想當年追問同學投票對象、催逼對方投柯文哲，他承認自己太投入。
+
+「過於感性地支持一個候選人，其實會影響你很多的判斷，而且也會讓身邊的人會有壓力，破壞大家關係......因為政治而吵架是一件很不值得的事情。」
+
+「小水滴」Lillian則認為，帶著情感參與政治是很自然的事。「我覺得造神跟偶像崇拜、跟台灣人追星，對我來講是一樣的。我覺得大家都需要一個icon，讓你相信說這個世界還是有很好的人。」
+
+最後更新：2026年11月29日 00:21
+
+> 原文出處：[「洋流」掀「造神」爭議：台灣選民和學者怎麼看？](https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## 調查：越來越多非洲年輕人欲赴中國留學就業
 
 *2026-12-05*
 
-![一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp)
+![一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp?w=1200&ssl=1&quality=75)
 
 一項最新調查發現，對於希望到海外工作和求學的非洲年輕人而言，中國的吸引力如今已幾乎與西歐不相上下。
 
@@ -2531,6 +2907,14 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2566,7 +2950,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 然而，分析人士指出，中非經濟關係仍嚴重偏向北京一方。去年，非洲對中國的貿易逆差增加65%，達到約1020億美元（790億英鎊）。
 
-![2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5d21/live/e7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp)
+![2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d21/live/e7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， AFP via Getty Images
 
@@ -2606,7 +2990,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp)
+![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp?w=1200&ssl=1&quality=75)
 
 「霸道總裁」、小人物逆襲復仇和穿越愛情故事，已成為中國微短劇熱潮中的常見題材。如今，這些內容正受到中國政府的審查。
 
@@ -2621,6 +3005,14 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2690,7 +3082,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。
 
-![2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp)
+![2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， VCG/VCG via Getty Images
 
@@ -2702,7 +3094,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 對德黑蘭而言，問題在於一旦封鎖解除，昔日的客戶是否會回來。
 
-![2026年7月，中國山東省萊州市石油儲罐區的航拍景象。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9a99/live/95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp)
+![2026年7月，中國山東省萊州市石油儲罐區的航拍景象。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9a99/live/95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， stringer/ Feature China/Future Publishing via Getty Images
 
@@ -2713,6 +3105,14 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2746,7 +3146,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 不過，Kpler認為這類轉運活動不太可能大規模進行，理由是目前並無投入運作的輸油管道連接伊朗與伊拉克的石油出口碼頭，而經陸路運送大量石油則需要數百輛卡車。
 
-![2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1710/live/25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp)
+![2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1710/live/25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， AFP via Getty Images
 
@@ -2772,7 +3172,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 隨著市場競爭加劇，加上因制裁而出現的價格折扣消失，中國獨立煉油企業購買的伊朗石油可能會比以往少。
 
-![2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4683/live/85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp)
+![2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4683/live/85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Costfoto/NurPhoto via Getty Images
 
@@ -2824,7 +3224,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。
 
-![在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp)
+![在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp?w=1200&ssl=1&quality=75)
 
 如果以官方媒體的報導來判斷，朝鮮（北韓）的烤肉似乎變得更為普及。
 
@@ -2842,9 +3242,17 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
-![餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2e34/live/dbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp)
+![餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2e34/live/dbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp?w=1200&ssl=1&quality=75)
 
 烤肉熱潮並非朝鮮經濟轉變的唯一跡象。此前已有關於新開業豪華飯店，以及類似西班牙貝尼多姆（Benidorm）風格的海濱度假村的報導。
 
@@ -2866,7 +3274,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她表示，雖然平壤的餐廳文化在疫情前已「開始蓬勃發展」，但首都各地新開的餐廳越來越華麗，也「更向這個新興中產階級開放」。
 
-![人們在平壤三革命展覽館參觀全國服裝鞋帽展。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/cbd2/live/e23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp)
+![人們在平壤三革命展覽館參觀全國服裝鞋帽展。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cbd2/live/e23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， AFP via Getty Images
 
@@ -2888,7 +3296,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「他們會說『我記不起上次在這種地方吃飯是什麼時候了』，他們會一再向我道謝。」
 
-![在平壤郊區，一對夫婦在一間棚屋旁工作。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b405/live/939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp)
+![在平壤郊區，一對夫婦在一間棚屋旁工作。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b405/live/939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， European Photopress Agency
 
@@ -2938,177 +3346,11 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## 從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？
-
-*2026-11-20*
-
-香港教育局提出小學二年級學生應該初步掌握以「漢語拼音輸入法」在電腦上輸入中文。打字方式的改變，會如何影響下一代學習語言？
-
-![香港深水埗黃金電腦商場內某店展示的倉頡輸入法鍵盤字符貼紙（15/11/2026）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/55f3/live/f7ef2680-e4a8-11f1-99a1-253766e7ad8b.jpg.webp)
-
-圖像來源， BBC News Chinese
-
-10月底，香港特區教育局公布 小學創科課程草擬文件 ，提出小學二年級學生應該初步掌握以中國普通話為基礎的「漢語拼音輸入法」輸入中文，引起社會熱議。
-
-過去，教育局沒有規定學校應該教哪一種輸入法，而倉頡及其簡化版速成一直是港人常用選擇。
-
-這份建議的出現，正好發生在倉頡輸入法雛形誕生50週年之際。
-
-從倉頡到漢語拼音輸入，表面是打字方式的選擇，背後卻涉及文化改變及語言系統轉換。自2008年開始，港府已積極推廣學校用普通話教授中國語文。在此背景下，引入漢語拼音輸入做法再次觸碰港人神經。
-
-「你會思考（政策）是不是要再削弱廣東話在香港的地位、要把普通話再普及化等等。」儘管從小用漢語拼音打字，今年32歲的梁先生說，這是他看到新聞後的第一想法。
-
-另外有反對聲音擔心，拼音輸入法會影響學童的認字能力，甚至改變用語思維。教育局後來解釋，學生在普通話堂已經學習漢語拼音，有初步語音基礎，認為採用拼音輸入是「學以致用、相輔相成」。
-
-輸入法會影響下一代學習語言嗎？有學者向BBC中文指出，輸入法本質是一項工具，未必直接左右學童的語言能力。而比起輸入法本身，學童目前身處語言環境的改變更值得關注。
-
-![一群小學生在上普通話課（資料圖片）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/2f95/live/771e9e80-e25c-11f1-8bed-2b9fd907b22d.jpg.webp)
-
-圖像來源， South China Morning Post via Getty Images
-
-這是教育局首次在課程文件中，明確提出學生應該掌握的中文輸入法。
-
-早在2000年，政府就小學生的中文輸入能力訂下學習目標。 時任教育統籌局局長王永平表示 ，小一至小三學生要學習用手寫輸入；而小四至小六學生則用鍵盤輸入。
-
-但當時政府強調，不會規定學校教哪一種輸入法，因為「輸入法只是一種工具」，重點是令學生學懂打字，運用電腦學習。
-
-而據教育署資料顯示，當時大部分學校教速成，職場上則普遍用倉頡。
-
-香港教育大學數學與資訊科技學系副教授黎耀志博士向BBC中文指出，倉頡在香港流行的原因很「直觀」：因為「沒有別的選擇」。
-
-中文輸入法主要分字形和字音兩種：拆解文字的倉頡、速成屬前者，描述讀音的拼音則屬後者。與台灣和中國大陸使用注音符號和漢語拼音不同，粵語過去未有形成一套統一拼音系統。但倉頡輸入並不依賴讀音。
-
-倉頡由台灣電腦科學家朱邦復發明，目的是讓漢字可以用英文鍵盤輸入電腦。他把漢字按部首、筆劃拆解成不同字根，再對應24個英文字母進行編碼。每個漢字最多可拆五個碼。
-
-速成輸入法是倉頡的「簡化版」：輸入時只需要取首尾兩個碼，然後再選字。
-
-![1999年8月26日，朱邦復先生在探訪香港教育大學（時為香港教育學院）時攝，相中為（左）朱先生、黎耀志及黎耀志兒子。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e8fe/live/7bd548c0-e25c-11f1-8bed-2b9fd907b22d.jpg.webp)
-
-黎耀志說，倉頡不易上手，使用者要理解漢字的結構、記住獨有的拆碼規則，「比較難學」。但輸入法能否成為主流，除了易不易學，也與使用者習慣、技術發展等有關。
-
-例如，倉頡雖在台灣發明，但台灣人從小開始學習注音符號，所以注音仍然是當地主流輸入法。中國大陸曾流行把漢字拆成筆劃的「五筆輸入法」，但因為拼音輸入法日益進步，聯想詞越來越準確和快速，五筆的使用率就逐漸下降。
-
-至於香港，利用數字鍵輸入選字的「九方輸入法」一度流行，但隨着數字鍵盤式微、「九方」開始收費，使用人群便減少。對比之下，為了普及中文電腦，朱邦復於1982年主動放棄專利權，使倉頡成為電腦內置的標準輸入法之一。
-
-除此之外，倉頡重碼率低，輸入效率高，也成為上班族的首選。
-
-香港教育大學語言學及現代語言系助理教授劉擇明記得，自己大約在1995年開始用電腦，當時微軟視窗（Microsoft Windows）作業系統已預設有倉頡、大易、行列等輸入法。他每一種都試過，系統不同，速度有快有慢，但倉頡剛剛處在平衡：有學習門檻、要練習，但學習時間合理。
-
-到1990年代中後期甚至千禧年代初，公司開始大量使用電腦，劉擇明記得當時香港「滿街都是倉頡班」。普羅大眾坐在課室裡硬背字碼，聽着老師在黑板前教拆字，「想練的人就保持用倉頡，很快放棄的那些人就由倉頡變做速成」。
-
-![一名男士在電腦中拆解「熬」字（1992年）](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/04b5/live/6f8dab20-e25c-11f1-8bed-2b9fd907b22d.jpg.webp)
-
-香港教育局指引學生以漢語拼音輸入中文，理由是能提高學習效率。
-
-局方指，學生已經學習過漢字拼音，用拼音輸入法是「學與教效能」原則下的「最佳選擇」。但外界爭議，安排長遠會對學生學習中文造成影響。
-
-今年29歲的梁景鴻或有切身體會。他在深圳出生，小學教授普通話，故自7歲開始使用漢語拼音輸入。2009年，他移居香港。在他印象中，小學電腦室配有手寫板，但沒有強制學生使用哪一種輸入法。
-
-到了中學，身邊同學主要使用速成。梁景鴻坦言，由於使用漢語拼音輸入，自己曾被同學取笑是「大陸仔」，「你會介意的，但沒有辦法、改變不到」。
-
-他試過學速成，但速度始終比不上漢語拼音。香港特區政府文書職系要求中文打字每分鐘達20字——用漢語拼音，梁景鴻每分鐘可以打到77個字，屬於水平之上。
-
-不過長期使用，他確實感到在書寫方面有影響，「真的會容易忘記字怎麼寫」。「我不需要知道每一粒字是怎樣組成、怎樣的結構，我只需要輸入（字母），一個中文字出來大概是那個樣子的， 我就知道是那個字」。
-
-這是外界對學生使用拼音輸入的其中一種擔憂：倉頡速成要求使用者充分了解漢字結構，字音輸入僅依賴讀音拼字，長遠下去會加劇執筆忘字的情況。
-
-香港浸會大學中國語言文學系一級講師蕭欣浩向BBC中文表示，現在的輸入法已附帶詞語聯想功能，所以倉頡、速成使用者未必需要認識每個字詞，也可以完成輸入。
-
-不過他同意，中小學生正值累積詞彙、建立漢字記憶的階段，使用拼音輸入法可能會影響他們對漢字的理解。「速成也要拆字，你會知道它（字部首）是草字頭、是木字，但拼音的話，你會讀就可以了。」
-
-為了解決忘詞問題，梁景鴻曾在手機裡加入筆劃輸入法，但最終衡量下來，打字速度始終不夠拼音快。
-
-「如果可以分程度的話，語音輸入法（很大機會）會忘字，普通話拼音可能在中間，如果是手寫輸入法就一定不會忘了。」梁景鴻形容。
-
-劉擇明則認為，字形字音輸入法各有長處：字形輸入可以訓練使用者對漢字的部件意識，而字音則可訓練語音靈敏度，「如果我只用字形輸入法，也可以用了30年你都不會讀那個字。」
-
-在他看來，要解決忘字或錯別字問題，不能單靠使用字形輸入法，更重要是在學科上加強學生漢字部件的意識。
-
-![一名小學生正在使用鍵盤](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ba4e/live/6b082300-e25c-11f1-8bed-2b9fd907b22d.jpg.webp)
-
-不過，社會的憂慮並不限於學生書寫能力的變化，更要放在香港整體語言環境轉變中理解。
-
-香港中小學一直設有普通話科。2008年開始，教育局再推出「以普通話教授中國語文科」計劃，簡稱「普教中」。學校可因應校情，自行決定實施模式。
-
-根據香港語文教育及研究常務委員會2016年的統計，有71.7%小學全級或於部份班級推行「普教中」。此後「語常會」未有再發表相關研究。 近年則有本地媒體自行統計 ，發現香港仍有44%小學推行「普教中」。
-
-教育局局長蔡若蓮曾指 ，學好普通話有利融入中國發展大局、增強民族自豪感和自信。而為配合粵港澳大灣區發展，教育局有責任培養學生普通話能力。
-
-雖然教育局重申「兩文三語」政策不變，但在「普教中」持續推行的背景下，學童學習使用漢語拼音輸入法，觸發大眾對港府「推普滅粵」的擔憂。
-
-「你會思考（政策）是不是要再削弱廣東話在香港的地位、要把普通話再普及化等等。」梁先生說。
-
-今年32歲的梁先生，中小學均就讀本地國際學校，中文課以普通話授課，日常主要用英文和朋友溝通。直到中三、四認識校外朋友後，他開始學習中文輸入法，「在電話和電腦的鍵盤清單，唯一認識的就是拼音。」
-
-他曾嘗試學習倉頡速成，「上YouTube看教學，我明白它的基本邏輯，但怎樣拆成Keyboard的部份則不能理解」。對他來說，漢語拼音沒有學習門檻，「等於你識英文就打到英文」。
-
-根據特區政府統計處 《2021年人口普查主題性報告：兒童》 ，88.3%香港兒童以廣東話作為家中最常用的交談語言。有聲音擔心，學童用漢語拼音打字，需要在腦內先把粵語轉換成普通話，長久下去壓縮廣東話的使用。
-
-不過，梁先生的經驗並非完全如此。他自小用粵語和英語思考，認為思考語言早已成形，漢語拼音輸入法是後天學習的工具，所以在輸入時並不存在要把粵語翻譯到普通話的過程。
-
-梁景鴻也有同樣感受。他表示自己在打字時是用粵語去思考，只不過廣東話中有不少獨有的助語詞，使用漢語拼音輸入需要刻意背誦，例如「唔」是「WU」、「嘅」是「KAI」，「咁」是「GAN」。
-
-但梁先生不確認，在小學階段使用漢語拼音輸入會否改變思維，「讓他們多了理由去用普通話思考？」
-
-![香港教育大學語言學及現代語言系助理教授劉擇明](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/9075/live/666b6960-e25c-11f1-8bed-2b9fd907b22d.jpg.webp)
-
-蕭欣浩則認為，學童單用漢語拼音輸入未必會使粵語退步，但從宏觀的環境來看，學童本身學習語言環境早已發生改變，更令人值得關注。
-
-「中文用普通話教、詞彙用普通話讀、日常生活溝通用普通話，現在連打字都用普通話，這個連帶關係可能會加重減少粵語思考和運用的時間。」
-
-蕭欣浩在大學講學，留意到不少學生使用語言的習慣深受社交媒體影響，「比如作文，很明顯（看到）全部作文有穿越、宮廷等等（元素）」。
-
-年輕人日常使用的潮語，也越來越多普通話用詞。早前，有香港社交媒體內容創作者隨機街訪數位「00後」年輕人，了解時下流行的潮語，當中有受訪者回答「繃不住」、「那咋了」。影片令本地網民訝然，感嘆潮語已經變得「大陸化」。
-
-「為什麼（他們）現在講的是普通話潮語呢？就是聽得多嘛。」蕭欣浩說。
-
-從節省教學時間的現實層面而言，蕭欣浩理解教育局的考量。但在「普教中」的大環境下，他認為漢語拼音輸入可視為其中一個配套，「去加強普通話學習」。
-
-在倉頡和漢語拼音的討論以外，有人提出第三個選項——粵語拼音（粵拼）。
-
-劉擇明一直積極推廣粵拼，創立過網上中文粵語詞典《粵典》。他強調，香港社會以粵語為主，學生要表達自己，「用粵語一定是好一些」。
-
-「如果母語可以用字音輸入法，就可以鞏固返每一顆字的音，」劉擇明說。
-
-不過，目前粵拼未被納入正規課程。教育局曾表示，粵語拼音輸入法等標音系統「缺乏一致性」，師生不容易掌握和熟習。梁景鴻和梁先生也曾嘗試學粵拼，但因為網絡上有不同的拼音方案，難以作出選擇。
-
-劉擇明解釋，經過數年的發展和整合，粵拼在系統、教材和工具上已經「準備就緒」，只等待官方去推廣，而現時香港已經有特殊學校使用粵拼教授中文。
-
-面對教育局建議漢語拼音，劉擇明理解局方望降低學生學習門檻。但他指出，輸入法教學不只考驗學生，也考驗老師對普通話的熟悉程度。
-
-在他看來，目前課綱只建議三節課，課時僅得105分鐘，學生未必能在短時間內掌握一套輸入法。但老師可以讓學生了解到，輸入法並非只有一種，「拼音也不只得普通話」。
-
-![一群小學生坐在地上休息](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c181/live/3d194c20-e25d-11f1-84cb-b9a30b11458c.jpg.webp)
-
-1976年，朱邦復開發出「中文形意檢字法」，至1979年獲得當時台灣三軍大學校長，蔣介石養子蔣緯國將軍建議，更名「倉頡輸入法」。
-
-倉頡輸入法在香港流行，黎耀志是其中一個推手。
-
-1990年代末，互聯網應用開始興起，他創立網站，整合倉頡輸入法教材，又加入拆字動畫、互動測驗等元素。當時，朱邦復留意到這網站，專程飛來香港與黎耀志會面，二人之後共同建立「倉頡之友・香港」項目，推廣香港人使用倉頡輸入法。
-
-不過黎耀志坦言，這些年已很少留意輸入法的變化。因為隨着科技發展，輸入法早已不是資訊科技科的討論重點，「大家都將好多精力集中早幾年的STEM（科學、技術、工程與數學）、STEAM（科學、科技、工程、藝術與數學），甚至現在可能每間學校都在講AI。」
-
-面對使用者的流失和變化，黎耀志看得淡然，坦言不會感到可惜，「各適其適就是最好的結果」。
-
-在大學教書的劉擇明也發現，現在不少學生不懂得打字，「以前就語音輸入，或者很痛苦地在keyboard找字母，螳螂拳那樣打字；現在有了（Chat）GPT就再衰一些，語音講個字，然後GPT生成文章。」
-
-劉擇明覺得隨着時代發展，工具會慢慢轉變，「現在都沒人用打字機了，所以工具真的會被淘汰。」不過在他看來，即便現在多人用語音輸入，但效果未能達到完全準確，最後仍要靠使用者自行修正，所以輸入法短期內未必會被取代。
-
-他重申，每種輸入法都是不同模態，就像不同樂器，有易有難。輸入法沒有高低之分、從倉頡轉用拼音也不能稱為「退步」。
-
-劉擇明說，當打字不再是「揾食必備技能」，表面上是少了人懂得倉頡速成，但換個角度看，這些人其實是「找到自己的方法去打字」。
-
-蕭欣浩也認同。在現在的環境下，大眾很易把對政治意見、對粵語和繁體字的情感，甚至言語間的隔閡混為一談。但說到底，輸入法本質是工具，它在不同的時代流行，也會有被淘汰的一日。
-
-> 原文出處：[從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？](https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 家長陪孩子閱讀，為何能提升下一代的人生機遇？
 
 *2026-12-08*
 
-![](https://ichef.bbci.co.uk/images/ic/512xn/p0prkq81.jpg.webp)
+![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prkq81.jpg.webp?w=1200&ssl=1&quality=75)
 
 「她的說話能力簡直令人驚嘆。我真的無法形容她有多出色。」艾琳·麥科馬克（Eryn McCormack）談到兩歲的女兒艾美（Emmie）時，語氣中流露出滿滿的自豪。
 
@@ -3118,7 +3360,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 英國健康不平等問題的權威專家之一、邁克爾·馬莫特爵士（Sir Michael Marmot）教授在最新報告指出，這類閱讀計劃，可以改善兒童人生機會及未來健康狀況，並縮窄社會上健康不平等的差距。
 
-![三名年幼兒童聚集在一個弧形木製閱讀角落內，左邊是兩名女孩，右邊是一名男孩。其中一名孩子手持一本色彩鮮艷的圖畫書，書名為《動物園裏有誰？》（Who's at the Zoo?）。現場燈光柔和，孩子們望向不同方向，呈現出活潑而自然的一幕。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/22da/live/07262b20-f20b-11f1-99a1-253766e7ad8b.jpg.webp)
+![三名年幼兒童聚集在一個弧形木製閱讀角落內，左邊是兩名女孩，右邊是一名男孩。其中一名孩子手持一本色彩鮮艷的圖畫書，書名為《動物園裏有誰？》（Who's at the Zoo?）。現場燈光柔和，孩子們望向不同方向，呈現出活潑而自然的一幕。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/22da/live/07262b20-f20b-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Dominic Hughes / BBC
 
@@ -3129,6 +3371,14 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 在斯佩洛圖書館（Spellow Library），兩歲的艾美全神貫注地聽着《大老虎》（Big Tiger）的故事。故事講述一隻老虎，雖然體型龐大，卻依然可以讓媽媽擁抱。
 
 《古羅夫洛》（The Gruffalo）和《好餓好餓的毛毛蟲》（The Very Hungry Caterpillar）等兒童讀物，如今已成為艾琳和艾美日常生活的一部分。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 兒童發展專家 說，年輕父母與孩子一起閱讀，不但能培養自己的技能和信心，也能為孩子的人生建立良好的起點。
 
@@ -3160,7 +3410,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「它不只把想像力帶給他，也帶給我們，」老喬丹補充說。
 
-![一名年幼的孩子坐在地板上，專注地看着一本打開的圖畫書，書中有色彩鮮艷的插圖，周圍有數名人物，但畫面略為模糊。孩子身穿一件淺色連帽衛衣，上面印有動物圖案及「保持微笑」（KEEP SMILING）字樣。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/3c1b/live/c0a00cb0-ef2c-11f1-9997-39ed46de714d.jpg.webp)
+![一名年幼的孩子坐在地板上，專注地看着一本打開的圖畫書，書中有色彩鮮艷的插圖，周圍有數名人物，但畫面略為模糊。孩子身穿一件淺色連帽衛衣，上面印有動物圖案及「保持微笑」（KEEP SMILING）字樣。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3c1b/live/c0a00cb0-ef2c-11f1-9997-39ed46de714d.jpg.webp?w=1200&ssl=1&quality=75)
 
 多年來，像馬莫特爵士這樣的公共衛生專家一直認為，良好的人生開端，對日後健康有巨大的影響，同樣重要的還有住房、教育、就業、人際關係和居住環境的質量。
 
@@ -3184,7 +3434,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 像利物浦這樣的項目，正是整體工作的重要一環。它們着眼於為年紀最小的孩子提供最佳起步條件，讓他們有更大機會擁有健康的人生。
 
-![一名年幼的孩子與一名成年人坐在書架之間舒適的閱讀角落，兩人一起閱讀一本有插圖的兒童圖書，孩子手中還拿着一個柔軟的洋娃娃。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/00dc/live/120493e0-ef2e-11f1-be88-69bb4f9f977b.jpg.webp)
+![一名年幼的孩子與一名成年人坐在書架之間舒適的閱讀角落，兩人一起閱讀一本有插圖的兒童圖書，孩子手中還拿着一個柔軟的洋娃娃。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/00dc/live/120493e0-ef2e-11f1-be88-69bb4f9f977b.jpg.webp?w=1200&ssl=1&quality=75)
 
 與其他家長一樣，莫莉（Mollie）也留意到，自從閱讀成為日常生活的一部分後，女兒羅賓（Robyn）的成長和發展都有明顯進步。
 
@@ -3200,7 +3450,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 同一則貼文，你看到支持的意見，他看到攻擊的聲音。社群平台用AI把留言「個人化」，讓兩人看見完全不同的現實，目的就是讓你更想留言或停留更久。
 
-![用社交媒體的女性](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/5688/live/5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg.webp)
+![用社交媒體的女性](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5688/live/5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 在Instagram，一位跨性別女性在談論自身困難。
 
@@ -3212,7 +3462,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她說：「我知道留言會為你排序，例如你追蹤的人留言會出現在較前面，但讓我震驚的是這種落差——我沒預期到語氣會不同。它呈現了完全不同的現實。」
 
-![朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg.webp)
+![朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 圖像來源， Giulia de Oliveira Camargo
 
@@ -3222,6 +3472,14 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
 
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 
 「這些預測基於多種因素，包括留言的一般相關性與受歡迎程度，以及你在Instagram與Facebook上的近期活動。用戶也有選項可控制或自訂所見內容。」
@@ -3230,7 +3488,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 然而，似乎沒有辦法讓所有人看到完全相同的留言組合。
 
-![笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/da37/live/5c4cb240-e81a-11f1-99a1-253766e7ad8b.jpg.webp)
+![笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/da37/live/5c4cb240-e81a-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 從事社群媒體的行銷人員尼卡·科特拉里科娃（Nika Kotláriková）表示，她約四個月前注意到Instagram留言區出現明顯差異。
 
@@ -3288,7 +3546,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。
 
-![一名身穿紅色防護服的消防員從左向右持水管向火場噴水。背景可見橙紅色的火焰，天空灰暗，煙霧瀰漫。遠處仍有幾棵樹木，但大部分地貌已被大火摧毀。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp)
+![一名身穿紅色防護服的消防員從左向右持水管向火場噴水。背景可見橙紅色的火焰，天空灰暗，煙霧瀰漫。遠處仍有幾棵樹木，但大部分地貌已被大火摧毀。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp?w=1200&ssl=1&quality=75)
 
 聯合國氣象及氣候機構宣布，今年的厄爾尼諾現象（El Niño）已成為有紀錄以來最強的一次。
 
@@ -3306,13 +3564,21 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 在英國，厄爾尼諾現象的影響並不明確，但可能增加冬季中後期出現寒冷、乾燥天氣的機率。
 
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
 科學家衡量厄爾尼諾現象強度的主要方法之一，是監測熱帶太平洋中部和東部大片海域的海面溫度。
 
 聯合國科學家表示，過去幾個月，該海域的平均海面溫度已較長期平均水平高出超過攝氏3度，12月和明年1月的升幅可能接近攝氏4度。
 
 這比1982年、1997年和2015年開始的幾次強烈厄爾尼諾現象都要高，不過確切的比較結果取決於所採用的衡量指標。
 
-![一幅多線折線圖，顯示熱帶太平洋中部和東部的平均海面溫度。除曾出現強烈厄爾尼諾現象的1982年、1997年、2015年和2026年外，其餘年份均以灰線表示。溫度較平均水平高出或低出約攝氏3度。2026年11月的海面溫度較平均水平高出遠超攝氏3度，創下該海域的歷史紀錄。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4787/live/19991870-ef28-11f1-99a1-253766e7ad8b.png.webp)
+![一幅多線折線圖，顯示熱帶太平洋中部和東部的平均海面溫度。除曾出現強烈厄爾尼諾現象的1982年、1997年、2015年和2026年外，其餘年份均以灰線表示。溫度較平均水平高出或低出約攝氏3度。2026年11月的海面溫度較平均水平高出遠超攝氏3度，創下該海域的歷史紀錄。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4787/live/19991870-ef28-11f1-99a1-253766e7ad8b.png.webp?w=1200&ssl=1&quality=75)
 
 厄爾尼諾是一種每隔兩至七年出現一次的自然現象，通常持續約12個月。當風向及風力模式發生變化，使較溫暖的海水擴散至熱帶太平洋各處時，便會形成厄爾尼諾現象。
 
@@ -3324,13 +3590,13 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 此前的單月最高升溫紀錄出現在2023年12月，當時的全球平均氣溫較工業化前水平高出攝氏1.78度。
 
-![四幅地圖分別顯示2026年1月、4月、7月和10月的太平洋海面溫度。藍色代表低於平均水平的溫度，橙色和紅色則代表高於平均水平的溫度。1月，熱帶太平洋中部和東部呈藍色，代表海水溫度較低，顯示當時處於拉尼娜現象。到了4月，海水溫度已回升至接近平均水平，以白色或淺橙色表示。7月，厄爾尼諾現象已經形成，一條以橙色標示、海水溫度高於正常水平的帶狀區域，從南美洲延伸至太平洋。到了10月，這些海域的溫度進一步高於平均水平，以深紅色表示。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/ab56/live/28ef2e90-ef28-11f1-99b6-a35a62fa4264.png.webp)
+![四幅地圖分別顯示2026年1月、4月、7月和10月的太平洋海面溫度。藍色代表低於平均水平的溫度，橙色和紅色則代表高於平均水平的溫度。1月，熱帶太平洋中部和東部呈藍色，代表海水溫度較低，顯示當時處於拉尼娜現象。到了4月，海水溫度已回升至接近平均水平，以白色或淺橙色表示。7月，厄爾尼諾現象已經形成，一條以橙色標示、海水溫度高於正常水平的帶狀區域，從南美洲延伸至太平洋。到了10月，這些海域的溫度進一步高於平均水平，以深紅色表示。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ab56/live/28ef2e90-ef28-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75)
 
 雖然厄爾尼諾現象是這次氣溫急升的推手，但大部分升溫仍是人類活動造成的。人類活動主要透過燃燒化石燃料，向大氣排放二氧化碳等能夠蓄積熱量的溫室氣體。
 
 據估計，目前全球長期暖化的幅度約為較19世紀末水平高出攝氏1.4度。
 
-![一幅顯示2026年每日全球平均氣溫的圖表。全年氣溫均遠高於工業化前水平。2026年首六個月，升溫幅度在攝氏1.5度上下小幅波動。過去幾個月，升溫幅度急劇擴大，最近兩週更已超過攝氏2度。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c180/live/3889c7c0-ef28-11f1-a094-5fdc692f3e33.png.webp)
+![一幅顯示2026年每日全球平均氣溫的圖表。全年氣溫均遠高於工業化前水平。2026年首六個月，升溫幅度在攝氏1.5度上下小幅波動。過去幾個月，升溫幅度急劇擴大，最近兩週更已超過攝氏2度。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c180/live/3889c7c0-ef28-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75)
 
 近200個國家承諾，將全球氣溫升幅控制在「遠低於」攝氏2度的水平，並努力將升幅限制在攝氏1.5度以內，以避免氣候變化帶來的一些最嚴重後果。
 
@@ -3344,7 +3610,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 他補充說：「大氣中的熱量越多，出現極端天氣事件的可能性就越大，包括陸地上危險的熱浪，以及對珊瑚生態系統和漁業造成嚴重危害的海洋熱浪。」
 
-![一條街道被齊腰深的洪水淹沒。約六人乘坐一艘救援艇，其中包括幾名兒童。身穿黃色上衣、頭戴紅色帽子的救援人員在艇旁涉水前行，拖著救援艇穿過洪水。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/de0c/live/f946e060-ee42-11f1-95b3-bff07e36c896.jpg.webp)
+![一條街道被齊腰深的洪水淹沒。約六人乘坐一艘救援艇，其中包括幾名兒童。身穿黃色上衣、頭戴紅色帽子的救援人員在艇旁涉水前行，拖著救援艇穿過洪水。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de0c/live/f946e060-ee42-11f1-95b3-bff07e36c896.jpg.webp?w=1200&ssl=1&quality=75)
 
 這次厄爾尼諾現象已加劇印尼的山林火災、中美洲的乾旱以及南美洲西部的洪災，預計未來幾個月還將造成更多影響。
 
@@ -3370,7 +3636,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。
 
-![獨自用餐的日本女性](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0386/live/334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp)
+![獨自用餐的日本女性](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0386/live/334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 從獨立的拉麵隔間、壽司吧台到獨自享用的自助餐，日本已擁抱獨自用餐的樂趣。為什麼去餐廳獨自用餐可以是一件值得慶祝的事？
 
@@ -3386,9 +3652,17 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
 
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
+
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
-![壽司餐廳](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/c171/live/fc101010-f143-11f1-99a1-253766e7ad8b.jpg.webp)
+![壽司餐廳](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c171/live/fc101010-f143-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 正如BBC在 2020年報導 ，一些日本人曾因被看見獨自用餐而感到尷尬，甚至躲進廁所隔間吃午餐——這種現象被稱為「廁所飯」。但態度已在轉變，隨著日本新興的「超級獨行」（super solo）文化——從用餐、卡拉OK到獨自旅行——逐漸興起。
 
@@ -3412,7 +3686,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 譬如，在漫畫系列《和歌子的酒》（Wakakozake）中，東京上班族下班後獨自外出吃喝以釋放壓力，享受鹽烤鮭魚配一杯清酒等組合。而在《小泉小姐愛拉麵》中，一位高冷的高中生利用空閒時間尋找最好的麵店，一談起拉麵就眼睛發亮。
 
-![讀自用餐的人在日本餐廳](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/603e/live/1b205550-f144-11f1-99a1-253766e7ad8b.jpg.webp)
+![讀自用餐的人在日本餐廳](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/603e/live/1b205550-f144-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75)
 
 對於尋求沉浸於餐點中那種樂趣的食客，1960年在福岡市創立的拉麵連鎖一蘭（Ichiran）將這個概念更進一步。其「風味集中隔間」是兩側有隔板、前方有小竹簾的個人隔間。客人通常在售票機購買餐券，並用紙張表單指定拉麵偏好，如麵條的硬度與辣度。
 
@@ -3422,7 +3696,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 即使是傳統上以團體享用為主的餐廳，也適應了獨食者。以漢堡排與咖哩飯等日西融合家常菜聞名的家庭式連鎖餐廳「Gusto」，在部分分店提供單人隔間。在燒肉店Like（Yakiniku Like），通常由一家人的桌子共享的自助烤肉，也被縮小為一人份，在吧台座位配有個別無煙烤架。
 
-![一蘭拉麵](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/4d2b/live/50bbef80-f144-11f1-99b6-a35a62fa4264.jpg.webp)
+![一蘭拉麵](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4d2b/live/50bbef80-f144-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
 在東京的築地壽司岩（Tsukiji Sushi Iwa）餐廳，建築師岩佐向BBC解釋，當他設計吧台時，讓食客能看到展示櫃中的食材，並觀察廚師的手部動作。
 
@@ -3430,7 +3704,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 「有些食客想專注於食物。有些人喜歡與老闆或員工交談，而有些人則偏好安靜地待著，單純感受氛圍。即使是在獨自用餐者之間，每個人的需求與心情也各不相同。」他說明。
 
-![日本小餐館](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/1e21/live/7b645880-f144-11f1-a094-5fdc692f3e33.jpg.webp)
+![日本小餐館](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e21/live/7b645880-f144-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
 美國詹姆斯麥迪遜大學（James Madison University）社會學教授田中君子（Kimiko Tanaka 音譯）將去餐廳獨自用餐比作在圖書館獨自讀書，或在博物館欣賞展覽：「雖然我們稱之為獨食，但他們其實並不孤單，因為餐廳裡還有其他人，」她告訴BBC。
 
@@ -3448,7 +3722,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 研究發現懷孕會重塑女性的大腦，這些變化可持續至產後多年，並可能有助母親與孩子建立情感連結。所謂的「一孕傻三年」，或許正是大腦為適應育兒而作出的調整。
 
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0cf7/live/ff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp)
+![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0cf7/live/ff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp?w=1200&ssl=1&quality=75)
 
 自從生下第二個孩子後，我發現自己常常走進一個房間，卻忘了為甚麼要進去。明明手上正在做一件事，卻怎麼也想不起來那是甚麼事。
 
@@ -3465,6 +3739,14 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 為了了解母親的大腦發生了甚麼變化，卡莫娜和其他科學家把研究重點放在大腦中由「灰質」（grey matter）構成的區域。許多高階思考、學習和記憶功能都在這些區域進行。
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75)
+
+![張國清](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75)
+
+![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 
@@ -3488,7 +3770,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 事實上，大腦的變化如此明顯，以至於電腦算法僅憑女性的大腦掃描影像，就能預測她是否曾經懷孕。
 
-![一名微笑的母親與年幼兒子的近照。兩人臉頰相貼，母親慈愛地望著兒子。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/324c/live/72d4bb30-ef12-11f1-bd44-5519a705eaf5.jpg.webp)
+![一名微笑的母親與年幼兒子的近照。兩人臉頰相貼，母親慈愛地望著兒子。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/324c/live/72d4bb30-ef12-11f1-bd44-5519a705eaf5.jpg.webp?w=1200&ssl=1&quality=75)
 
 在2022年的另一項研究中，霍克澤瑪及其同事對數十名女性進行了長達數年的追蹤，觀察她們懷孕前、懷孕期間及產後的變化。他們同樣發現，大腦灰質出現大範圍萎縮，尤其是預設模式網絡。
 
@@ -3528,7 +3810,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 霍克澤瑪說：「到目前為止，我們已能夠追蹤女性產後六年的情況，發現這些變化實際上幾乎全部仍然存在。」
 
-![一名身穿淺綠色衣服的嬰兒躺在成人懷中的近照，嬰兒的小手放在成人張開的手掌上。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/85ca/live/8ace1f10-ef12-11f1-bd44-5519a705eaf5.jpg.webp)
+![一名身穿淺綠色衣服的嬰兒躺在成人懷中的近照，嬰兒的小手放在成人張開的手掌上。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/85ca/live/8ace1f10-ef12-11f1-bd44-5519a705eaf5.jpg.webp?w=1200&ssl=1&quality=75)
 
 不過，有一個例外，就是對記憶功能至關重要的腦區「海馬體」。霍克澤瑪說：「實際上，這是產後恢復程度最高的腦區。」
 

@@ -1,12 +1,150 @@
+## 美众院通过临时拨款法案、参院卡关　政府停摆危机未解
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516884.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿9日电） 美国联邦众议院今天通过政府拨款法案，为避免政府停摆跨出重要一步，但参议院因共和党内部分歧与民主党要求限制对伊朗军事行动，协商陷入僵局，能否及时完成拨款仍存变数。
+
+众院以344票赞成、74票反对的压倒性结果，通过将政府资金延长至2027年3月19日的临时拨款法案，然而参院仍在协商一项规模更大的综合拨款法案，鉴于民主党人可能投下反对票，参院共和党领袖决定延后原定的程序性表决。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+延后表决将为参议员争取更多时间，针对限制对伊朗军事行动以及五角大厦的额外拨款进行协商，相关表决仍可能于今天稍晚进行。
+
+由于联邦政府资金将于12月11日午夜到期，国会议员必须与时间赛跑，试图达成协议以避免联邦政府陷入部分停摆。
+
+共和党籍联邦众议院议长强生（Mike Johnson）在表决前告诉记者：「这是负责任的做法，也是目前摆在我们面前的负责任选项，以确保两院都不会在政府停摆威胁下仓促应对。」
+
+众院版本的法案包含军事建设、退伍军人计画及国会运作的全年度经费，但未纳入参院多数党领袖图恩（John Thune）所寻求的多项额外立法内容。
+
+众院表决前，一个跨党派联盟曾试图阻挡该法案，理由是法案未限制川普对伊朗发动战争的支出，但最终未能成功。
+
+共和党籍联邦众议员马西（Thomas Massie）和民主党籍联邦众议员肯纳（Ro Khanna）敦促国会议员，否决任何未明文禁止将资金用于对伊朗作战的拨款法案。
+
+肯纳告诉记者：「问题不在于政府是否应该关门，而在于这场战争是否应该停止。」
+
+在参院，民主党人要求限制针对伊朗的攻击行动，作为批准额外资金以补充美国武器库存的交换条件。
+
+这项悬而未决的争议，使图恩在整合一项大规模综合年终法案时面临困难，这项包裹法案还将纳入年度国防政策法案、5年期农业法案，以及延长备受争议的政府监控权限。
+
+参院昨晚公布的法案仅纳入部分条款，最具争议的内容尚未完成协商。
+
+众院保守派共和党人则强烈反对参院提出的综合支出法案。
+
+共和党籍众议员诺曼（Ralph Norman）在社群平台X警告：「如果参院送来一项超大型综合法案（MEGA-OMNIBUS），这项法案将胎死腹中！」
+
+美国去年曾经历史上最长、长达43天的政府停摆。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美众院通过临时拨款法案、参院卡关　政府停摆危机未解](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e9%80%9a%e8%bf%87%e4%b8%b4%e6%97%b6%e6%8b%a8%e6%ac%be%e6%b3%95%e6%a1%88%e3%80%81%e5%8f%82%e9%99%a2%e5%8d%a1%e5%85%b3%e3%80%80%e6%94%bf%e5%ba%9c%e5%81%9c%e6%91%86%e5%8d%b1%e6%9c%ba%e6%9c%aa%e8%a7%a3/92516897)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美众院通过法案　禁止国会议员及高官买进个股
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516818.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿9日电） 美国联邦众议院今天通过法案，禁止国会议员、总统及最高法院大法官买进个别公司股票，此举旨在推动延宕已久的改革，避免政治人物涉及利益冲突。
+
+法新社报导，这项共和党支持的法案，也适用于副总统以及官员配偶和受扶养子女，但未要求出售现有持股，对要求加强限制的民主党而言，这正是主要争议所在。这项法案依须获2/3多数支持的快速审议程序过关，如今送交联邦参议院审议，能否过关仍不明朗。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+共和党继上月期中选举惨败后，正赶在明年1月失去国会两院控制权前推动这项获得广泛支持的改革。官员贪腐已成为选民关注的重要议题。
+
+共和党籍联邦参议员芮基兹（Pete Ricketts）今天提出配套法案时表示，「公职是一种荣誉，而非牟利管道。美国人民正逐渐失去对政府机构的信任，他们有权知道民选官员是为国家利益作决策，而非谋取个人财务利益。」
+
+法案将禁止适用对象买进个别公司股票，但允许保留既有持股，且出售前须提前7至14天公开通知，分散投资型基金则不受限制。违者将面临至少2000美元或交易金额10%的罚款，取较高者计，并须缴回获利。
+
+众议院也审议了另一项限制范围更广的共和党提案，但最终未获通过。该提案原拟将更多行政部门官员及联邦法官纳入规范，并禁止参与可让交易者押注未来事件的预测市场。
+
+两项提案都因允许官员保留既有投资而招致批评。民主党联邦众议员杰亚帕尔（Pramila Jayapal）表示，任何允许国会议员继续持有及出售股票的禁令都「远远不足」，其他民主党人也质疑法案存在漏洞及例外条款。
+
+即将接任联邦众议院议长的民主党领袖杰福瑞斯（Hakeem Jeffries）承诺，民主党下月掌权后，将优先推动全面禁止国会议员交易股票。
+
+多年来，美国国会一直难以收紧公职人员道德规范，外界担忧官员可能利用一般投资人无法取得的资讯获利。2012年通过的「禁止利用国会见闻交易法」（STOCK Act）虽禁止议员利用机密资讯牟利，并要求申报交易纪录，但未禁止持有或买卖股票。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美众院通过法案　禁止国会议员及高官买进个股](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e9%80%9a%e8%bf%87%e6%b3%95%e6%a1%88%e3%80%80%e7%a6%81%e6%ad%a2%e5%9b%bd%e4%bc%9a%e8%ae%ae%e5%91%98%e5%8f%8a%e9%ab%98%e5%ae%98%e4%b9%b0%e8%bf%9b%e4%b8%aa%e8%82%a1/92516831)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 媒体曝FBI局长秘密访问莫斯科　美俄接触引发关注
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516773.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿9日电） 美国媒体今天报导，联邦调查局（FBI）局长巴特尔（Kash Patel）近日未经事先宣布，突然前往莫斯科访问。这是自2013年以来，首度有FBI局长从事这类访问。
+
+美国新闻网站Axios引述4名知情人士报导，巴特尔于6日抵达莫斯科并与俄罗斯官员会面。不过，FBI及美国司法部均未事先公布行程，访问目的也不清楚。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+「华尔街日报」（The Wall Street Journal）也报导这次访问，表示此行前数天，网路上已出现相关揣测，原因是航班追踪网站发现一架美国政府专机出现在俄罗斯境内。
+
+FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与对口单位的交流行程，目的是推动美国国家安全任务及保卫国土。」不过，这名发言人并未提及俄罗斯，并称「我们没有其他评论」。
+
+一名FBI官员以不具名方式表示，过去FBI局长也曾访问俄罗斯，包括穆勒（Robert Mueller）于2009年及2013年的访问。
+
+美国国务卿卢比欧（Marco Rubio）今天在记者会上指出，美国执法机关与其他国家的执法机关进行交流，「不是什么不寻常的事」。
+
+他表示，巴特尔前往其他国家旅行并与当地对口官员会面，并不稀奇。
+
+然而，卢比欧并未证实巴特尔曾前往俄罗斯，仅表示「我无法评论任何特定行程」。
+
+今年10月，美国新闻电视台MS Now引述两名知情人士报导，巴特尔在美国关键期中选举前几周抵达俄罗斯，准备出席一场预定的会议。
+
+当时，FBI否认这项消息，表示局长当时正在维吉尼亚州一所大学参加活动。
+
+据报导，这次访问距离美国总统川普、俄罗斯总统普丁（Vladimir Putin）及中国国家主席习近平在深圳举行三方峰会后，仅相隔数周。
+
+美国特使库许纳（Jared Kushner）昨天表示，华府正参与推动俄罗斯与乌克兰进行「大规模战俘交换」的相关努力，希望能在耶诞节前完成。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[媒体曝FBI局长秘密访问莫斯科　美俄接触引发关注](https://www.swissinfo.ch/chi/%e5%aa%92%e4%bd%93%e6%9b%9dfbi%e5%b1%80%e9%95%bf%e7%a7%98%e5%af%86%e8%ae%bf%e9%97%ae%e8%8e%ab%e6%96%af%e7%a7%91%e3%80%80%e7%be%8e%e4%bf%84%e6%8e%a5%e8%a7%a6%e5%bc%95%e5%8f%91%e5%85%b3%e6%b3%a8/92516786)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美国众议院通过法案 禁止进口中国汽车
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516690.jpg?w=1200&ssl=1&quality=75)
+
+（法新社纽约9日电） 美国联邦众议院今天通过法案，禁止进口中国汽车。这是美国国会在辉达丑闻爆发后，最新一波针对中国的强硬行动。
+
+支持这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）的跨党派法案人士指出，由于北京当局提供政府补贴，美国企业根本不可能与中国汽车制造商公平竞争。这项法案获得美国汽车业界支持，但部分知名环保人士反对。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+由于美国祭出严苛关税，从中国进口的汽车目前实际上已无法在美国销售。不过，密西根州及其他汽车产业重镇的国会议员仍将中国汽车可能进入美国市场形容为生存威胁。
+
+这项法案声势逐渐升高之际，美国国会对北京当局的敌意也因辉达执行长黄仁勋卷入丑闻而加剧。相关爆料指称，黄仁勋与一名涉嫌为中国从事间谍活动的女子有婚外情，并因此导致关键半导体晶片转运至中国。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美国众议院通过法案 禁止进口中国汽车](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e4%bc%97%e8%ae%ae%e9%99%a2%e9%80%9a%e8%bf%87%e6%b3%95%e6%a1%88-%e7%a6%81%e6%ad%a2%e8%bf%9b%e5%8f%a3%e4%b8%ad%e5%9b%bd%e6%b1%bd%e8%bd%a6/92516703)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 黛安娜王妃复仇洋装2.34亿元成交 刷新服饰拍卖纪录
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516371.jpg?ver=4e481540)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516371.jpg?w=1200&ssl=1&quality=75)
 
 （法新社纽约9日电） 已故英国黛安娜王妃（Princess Diana）在时任王储查尔斯公开承认外遇当晚所穿的知名「复仇洋装」，今天在纽约拍卖会上以破纪录的720万美元（约新台币2亿3400万元）高价成交。
 
 这件大胆的露肩礼服是黛安娜1994年在伦敦出席一场晚宴时所穿，当天她的丈夫、现任英国国王查尔斯三世（King Charles III）在电视专访中坦承对婚姻不忠。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 苏富比（Sotheby’s）拍卖行表示，这笔包含580万美元落槌价与相关手续费在内的最终成交价，远高于原先预估的15万至30万美元，并创下全球任何时尚服饰的拍卖最高价纪录。
 
@@ -34,11 +172,13 @@
 
 联准会升息1码 华许：美国通膨过高但经济强劲
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516292.jpg?ver=9df3939a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516292.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国联邦准备理事会（Fed）今天升息1码，主席华许（Kevin Warsh）在记者会上表示，美国通膨「过高」，但美国经济「强劲且具持久性」。
 
 法新社报导，联准会决策官员今天升息，以因应物价急遽攀升，不顾总统川普施加的强大压力，并暗示未来至少还会升息两次。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 华许谈及通膨时指出：「我们认为通膨过高，已准备好采取必要行动。」他还说，劳动市场「大致平衡」。
 
@@ -60,11 +200,13 @@
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516234.jpg?ver=fd63904c)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516234.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国国务卿卢比欧（Marco Rubio）今天表示，他愿意前往国会，就辉达（Nvidia）及美国对中国出售先进晶片一事作证。
 
 法新社报导，卢比欧在年终记者会上告诉记者：「我预期会作证。这是一贯的做法。我非常乐意与国会沟通，而且我一直都与国会保持互动。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在辉达执行长黄仁勋被爆出与一名涉嫌为中国担任间谍的人士有染后，卢比欧今天表示，美国对先进晶片的出口管制必须「确实执行并遵守」。
 
@@ -86,11 +228,13 @@
 
 辉达晶片流入中国 美国务卿：出口管制须落实
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516015.jpg?ver=c5356abb)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516015.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 在辉达执行长黄仁勋被爆出与一名涉嫌为中国担任间谍的人士有染后，美国国务卿卢比欧（Marco Rubio）今天表示，美国对先进晶片的出口管制必须「确实执行并遵守」。
 
 法新社报导，黄仁勋本月接受美国参议院严厉质问时，公开承认辉达（Nvidia）高效能晶片遭人走私出境。议员当时指控他出卖国家。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 卢比欧在记者会上被问及先进晶片外流是否助长中国发展。他指出：「我们有相关法律规范这类事情，包括出口管制法等，这些法律必须确实执行并遵守。」
 
@@ -112,11 +256,13 @@
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514526.jpg?ver=f4e018bf)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514526.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伊斯兰马巴德9日电） 阿富汗昨天发动跨境攻击，声称此举是对巴基斯坦致命打击进行报复。伊斯兰马巴德驳斥此一说法，表示拦截一架无人机，幸未造成人员受伤。
 
 阿富汗国防部表示，昨天深夜发动攻击是为报复巴基斯坦前一晚的攻击。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 巴基斯坦西南部与阿富汗接壤的俾路支省（Balochistan）政府表示，当局透过「电子反制措施」拦截一架无人机，未造成人员受伤或财物损失。
 
@@ -140,11 +286,13 @@
 
 以色列极端正统派政党加入艾森科特执政联盟
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514512.jpg?ver=d7d208d3)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514512.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷9日电） 以色列一个极端正统派政党今天宣布，已经与有意角逐总理的艾森科特达成联合政府协议。在他寻求国会批准其政府的前一天，这项协议为他提供至关重要的额外票源。
 
 该党在声明中指出：「遵照以色列妥拉最高权威的指示，愿他们福寿安康，联合律法犹太教党（United Torah Judaism）党团已经与艾森科特（Gadi Eisenkot）领导的正直党（Yashar）签署联合政府协议，将在他领导下筹组政府。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -158,11 +306,13 @@
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514540.jpg?ver=2cb29b6b)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514540.jpg?w=1200&ssl=1&quality=75)
 
 （法新社亚松森9日电） 巴拉圭当局今天清晨表示，首都亚松森及周边地区夜间遭猛烈风暴侵袭，造成8人死亡，强风吹毁建筑物，并且将树木连根拔起。
 
 法新社记者现场观察，时速达100公里的阵风掀翻屋顶，将车辆卷离地面，并且吹倒树木。亚松森今天清晨仍有许多倒塌树木阻塞道路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 巴拉圭义勇消防队负责人卡南（Lorena Canan）告诉法新社：「我们已经处理10起建筑物倒塌、6起住宅火灾，并且记录到8人死亡。」
 
@@ -178,11 +328,13 @@
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514318.jpg?ver=299a2701)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514318.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎9日电） 法国总统马克宏（Emmanuel Macron）今天下令，就明年总统大选日期可能变更进行协商。原先选定的第2轮投票日为5月2日，为5月1日劳动节假日的后一天，引发右派疑虑。
 
 传统上，法国工会与左派阵营都会在5月1日举行集会。右派政党担心，若在5月2日投票，可能让左派候选人占上风。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 根据法国法律，投票日前一天不得进行任何政治竞选活动。
 
@@ -204,11 +356,13 @@
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?ver=896b45ad)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
 
 合同参谋本部指出，当地时间下午4时30分左右侦测到北韩从平壤一带发射飞弹，但未提供进一步细节。这些飞弹据报飞行逾800公里后落海。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 合同参谋本部在通报中指出：「南韩军方已经对可能发动进一步试射加强监视，并且维持全面戒备状态，同时与美国和日本共享相关情报。」
 
@@ -234,11 +388,13 @@
 
 北韩朝日本海发射不明飞行物 疑为弹道飞弹
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?ver=80f499cc)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
 
 南韩合同参谋本部指出，这枚抛射体「朝东海（即日本海）方向发射」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -254,7 +410,7 @@
 
 瑞士企业 对 人工智能 投资 趋于谨慎。调查显示，只有四成企业计划增加 AI投资 ，相比之下，七成企业计划增加 网络安全 投入。瑞士企业更关注人工智能能否真正创造价值，以及自身是否具备应用条件。
 
-![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg?ver=acae3753)
+![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg?w=1200&ssl=1&quality=75)
 
 根据万宝盛华集团(Manpower Group)旗下技术服务专业公司Experis发布的国际研究报告《安全扩展人工智能》(Scaling AI Securely)，四成的瑞士IT管理人员认为，其所在企业在人工智能领域的投资已经过多。
 
@@ -264,7 +420,7 @@
 
 瑞士的调查结果与全球其他地区存在显著差异。只有43%的瑞士企业计划增加人工智能投资，而全球这一比例为66%。
 
-![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/hacker.jpg?ver=755a6c27)
+![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/hacker.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年12月04日 自主发动的攻击已波及瑞士的政府部门和企业，而且数量每天都在增加。
 
@@ -286,9 +442,11 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 来源： Experis，《安全扩展人工智能》报告 外部链接
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
+![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -306,11 +464,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 以色列国会明天开会表决艾森科特筹组政府案
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?ver=6b99c41e)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷9日电） 经过数日密集的联合政府协商，以色列国会议长决定，国会将于明天开会表决是否批准由前将领艾森科特（Gadi Eisenkot）筹组政府，来取代现任总理尼坦雅胡（Benjamin Netanyahu）。
 
 法新社取得一封由负责议事程序的国会秘书长马佐克（Dan Marzook）撰写的信函，内容指出，艾森科特的盟友、国会议长卡哈纳（Matan Kahana）已召集国会于明天下午2时（格林威治时间12时）开会，较最后期限早4天。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -326,11 +486,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 日本牙科诊所传枪响2人身亡 死者疑含院长
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?ver=ff1f7c1a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?w=1200&ssl=1&quality=75)
 
 （法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
 
 日本媒体报导，警方研判，其中一名死者当时可能开枪。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 现场位在广岛新交通1号线大原站东北方约150公尺的河畔住宅区，附近设有幼儿园与餐厅。
 
@@ -348,11 +510,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?ver=070596e7)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雪梨9日电） 澳洲检察总长罗兰德（Michelle Rowland）今天表示，雪梨一名40岁会计师涉嫌替中国情报机构搜集香港民主运动人士与政府官员的详细资料，被控犯下「极为严重的潜在罪行」。
 
 雪梨法院今天审理这起案件时，沈一新（Yixin Shen，音译）没有声请保释，也未亲自出庭。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 沈一新昨天在雪梨中央商业区（Central Business District）被捕，被控蓄意从事外国干预，以及在知情情况下支持外国情报机构等罪名。
 
@@ -390,11 +554,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?ver=61d74344)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国白宫通讯主任张振熙（Steven Cheung）今天表示，他将卸下职务。他向来以在社群媒体上用激烈言词抨击总统川普批评者而闻名。
 
 过去10年来，张振熙一直是川普身旁极具辨识度的核心幕僚。共和党在美国期中选举惨败后，他成为最新一名去职的高层官员。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 张振熙在社群平台X发文表示：「在白宫度过美好的两年，并与川普总统共事十年后，我决定在新年伊始离开白宫转往民间部门发展，专注于外部计画。」
 
@@ -418,11 +584,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?ver=f1ce17e2)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?w=1200&ssl=1&quality=75)
 
 （法新社布鲁塞尔9日电） 欧洲联盟（EU）今天将公布一系列新措施，以便在可能爆发贸易战时加强自我防卫，但此举也可能危及欧盟与中国脆弱的贸易休兵局面。
 
 欧盟预计将提出一项新的「终止开关」（kill switch）机制，能够比现行措施更迅速地禁止来自第三国的进口商品。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这项措施推出之际，欧洲制造业大国法国与德国正积极推动强化欧盟的贸易防御工具，尤其希望抵御他们认为来自中国的不公平竞争。
 
@@ -462,11 +630,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?ver=8104ab96)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?w=1200&ssl=1&quality=75)
 
 （法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
 
 法新社驻利雅德记者表示，市内最高摩天大楼之一的王国塔（Kingdom Tower），今天凌晨疑似遭到攻击。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这名记者目击，当地先传出至少两次爆炸，接着在今天凌晨1时20分左右，一枚飞行物疑似击中大楼下半部，现场冒出烟柱，直窜天际。
 
@@ -486,11 +656,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510056.jpg?ver=b2ab0cbf)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510056.jpg?w=1200&ssl=1&quality=75)
 
 （法新社莫斯科8日电） 俄罗斯多家新闻社报导，美国政府一架专机今天在3天内第2度飞往俄罗斯，引发外界揣测美方高层可能走访俄罗斯。
 
 国营媒体引述未具名航空消息人士说法报导，这架隶属美国司法部的波音（Boeing）757客机，从拉脱维亚飞抵莫斯科伏努科沃（Vnukovo）机场，停留90分钟后，再飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 俄罗斯新闻社（RIA Novosti）报导，这架飞机随后起飞，并于周二稍晚降落英国伦敦卢顿（Luton）机场。
 
@@ -516,11 +688,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510070.jpg?ver=817aab9a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510070.jpg?w=1200&ssl=1&quality=75)
 
 （法新社纽约8日电） 纽约市一名市议员今天誓言，在中国籍厨师梁杰财遭杀害后，居住在纽约的亚裔将不再任人欺凌。随着这起致命殴打事件引发的怒火持续升高，社区不满情绪也日益加深。
 
 梁杰财在地铁月台遭人攻击，数天后于4日伤重身亡，引发民众愤怒及抗议活动。目前已有两名青少年遭控谋杀罪。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 代表梁杰财生前居住地、南布鲁克林选区的市议员庄文怡（Susan Zhuang）告诉法新社：「很多时候，人们认为亚裔通常是被攻击的目标。但我们不会保持沉默，也不会再任人欺凌。我们会抗争到底，直到这类犯罪行为停止。」
 
@@ -542,11 +716,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510021.jpg?ver=87bc6c0a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510021.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国联邦众议院史上唯一女性议长裴洛西今天在国会发表告别演说，结束近40年的国会生涯。她呼吁国会议员推动具变革性的改革，改善劳工家庭生活，让一般美国民众不仅能维持生计，更能取得成功。
 
 现年86岁、民主党籍的裴洛西（Nancy Pelosi）在众议院议场发表最后一次演说时说：「我们有责任满足劳工家庭的需求，我们不只是要帮助他们维持生活，更希望协助他们取得成功。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 她表示，要实现这个目标，政府的行动必须带来根本性的改变，呼吁国会议员运用手中的权力，改变国家的运作方式，让一般美国民众受惠。
 
@@ -580,11 +756,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509886.jpg?ver=e9a3b98e)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509886.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
 
 共和党内部对如何维持政府运作所需的经费意见分歧，民主党则要求将限制对伊朗发动攻势的军事行动，纳入任何协议之中。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 若美国联邦政府经费在11日午夜跨入12日之际到期，政府将陷入停摆，恐导致数十万名联邦雇员被迫放无薪假或无薪工作，并中断公共服务及延误假期交通运输。
 
@@ -606,11 +784,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 法新社：利雅德地标大楼王国塔遭飞行物击中
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509827.jpg?ver=44f2e0cc)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509827.jpg?w=1200&ssl=1&quality=75)
 
 （法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
 
 一枚高速飞行物击中大楼低楼层，现场冒出一道烟柱，直窜天际。大楼外墙的灯光装置看来并未受损。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -624,11 +804,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509657.jpg?ver=ab183e0a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509657.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国左派代表人物欧加修－寇蒂兹今天宣布，将参选2028年纽约州联邦参议员，争取接替即将退休的民主党参议院领袖舒默（Chuck Schumer），而非投入白宫选战。
 
 现年37岁的联邦众议员欧加修－寇蒂兹（Alexandria Ocasio-Cortez）是民主党所谓「进步派」阵营中最具知名度的人物之一。她在竞选影片中承诺，将「对抗寡头势力」，为美国劳工阶级发声。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 76岁的舒默6日宣布不再寻求连任后，她随即做出这项决定，为纽约州联邦参议员席次的世代交替铺路。
 
@@ -652,11 +834,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509671.jpg?ver=724f4be4)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509671.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国副总统范斯（JD Vance）办公室今天向法新社表示，范斯将于12日在佛罗里达州向企业高阶主管发表演说，为下周登场的20国集团（G20）峰会暖身。
 
 范斯办公室指出，范斯将在美国总统川普（Donald Trump）位于迈阿密的多罗高尔夫度假村（Doral golf resort）发表演说；这里也是14日、15日登场的G20领袖峰会会场。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 彭博（Bloomberg News）报导，范斯的演说将聚焦于协助美国企业与劳工取得成功的愿景。范斯办公室并未证实预计出席的企业执行长名单。
 
@@ -678,11 +862,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509330.jpg?ver=1c8385ab)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92509330.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
 
 贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
 
@@ -702,11 +888,13 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?ver=3fc38b60)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?w=1200&ssl=1&quality=75)
 
 （法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
 
 这两家公司近日首度揭露各自在模型开发上犹如「速度计」的数据，尽管双方对于衡量单位及踩煞车门槛，仍意见分歧。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 Anthropic在4日发布从未公开过的自身研发进度数据。OpenAI首席科学家帕霍茨基（Jakub Pachocki）告诉「麻省理工科技评论」（MIT Technology Review），这类数据具有商业敏感性，通常受到严格保密。
 
@@ -736,11 +924,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?ver=86bc19f1)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?w=1200&ssl=1&quality=75)
 
 （法新社德黑兰8日电） 伊朗政府宣布，基于流感蔓延以及节约能源需要，订明天为国定假日，政府机关将关闭，但课程改为线上授课。官员警告，天然气供应出现庞大缺口，部分原因在于美伊战争。
 
 伊朗虽然是天然气生产大国，却长期面临供暖用天然气短缺问题，过去几个冬季也曾呼吁商家暂停营业，以降低商家及公共设施的供暖需求。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 今年2月爆发的美伊战争加剧了天然气短缺问题。美国联手以色列发动空袭，击中了包括天然气设施在内的关键基础设施。
 
@@ -768,11 +958,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 京都通过公车「双重票价制」以因应过度观光
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?ver=b5d2d0ec)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?w=1200&ssl=1&quality=75)
 
 （法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
 
 随着访日游客人数屡创新高，过度观光（overtourism）已成一大挑战。日本去年外国游客人数达4200万人次，并计画于2030年达到每年6000万人次的目标。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 京都作为热门旅游胜地，长期饱受交通壅塞与公车过度拥挤所苦，甚至经常导致当地居民无法上车。
 
@@ -790,11 +982,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?ver=9382143d)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多伦多8日电） 加拿大总理卡尼（Mark Carney）领导的自由党今天进一步巩固对国会的掌控，成功翻转两个选区。不过，自由党在蒙特娄意外失利，显示当地选民对他气候政策的不安加深。
 
 卡尼接替民望低迷的杜鲁道（Justin Trudeau）出任总理，至今将近两年。而昨天加拿大举行的6席联邦国会议员补选，整体结果肯定自由党（Liberal Party）仍是加拿大的主导政党。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 自由党拿下魁北克省（Quebec）一个原本由主张分离的「魁人政团」（Bloc Quebecois）掌握的选区。
 
@@ -826,11 +1020,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?ver=44f453bf)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?w=1200&ssl=1&quality=75)
 
 （法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
 
 20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
 
@@ -852,11 +1048,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?ver=3f4ef56a)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?w=1200&ssl=1&quality=75)
 
 （法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
 
 中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -872,11 +1070,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 德国极右派角逐邦长 首轮表决差一票未能过关
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?ver=55b58eab)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?w=1200&ssl=1&quality=75)
 
 （法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
 
 如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
 
@@ -898,11 +1098,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?ver=25553c29)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?w=1200&ssl=1&quality=75)
 
 （法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
 
 卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
 
@@ -924,11 +1126,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?ver=65808ce3)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
 
 新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
 
@@ -944,11 +1148,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?ver=b790d313)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?w=1200&ssl=1&quality=75)
 
 （法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
 
 俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
 
@@ -970,11 +1176,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505595.jpg?ver=515accdb)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505595.jpg?w=1200&ssl=1&quality=75)
 
 （法新社马德堡8日电） 德国极右翼另类选择党期盼今天首度组成政府，让36岁候选人席格蒙德出任萨克森安哈特邦（Saxony-Anhalt）邦长。这个位于德国东部、幅员不大的邦，过去曾在共产政权统治之下。
 
 法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
 
@@ -996,11 +1204,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504966.jpg?ver=f7f67fe8)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504966.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
 法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
 
@@ -1026,13 +1236,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 瑞银最新报告显示，今年全球亿万富豪人数首次突破三千人，财富总额增长也创下历史新高。瑞士亿万富豪人数在西欧仅次于德国，其财富增长幅度也高于全球平均水平。女性亿万富豪人数虽少，但财富增长速度超过男性。
 
-![全球亿万富豪比以往任何时候都更富有。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/af731faabfc3f693b530625bda949efb71ae9f47-92480617.jpg?ver=a75e2623)
+![全球亿万富豪比以往任何时候都更富有。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/af731faabfc3f693b530625bda949efb71ae9f47-92480617.jpg?w=1200&ssl=1&quality=75)
 
 瑞银发布的《亿万富豪报告》(Billionaire Ambitions Report)指出，今年全球亿万富豪的财富总额增长了近四分之一。与此同时，亿万富豪人数增长13%，达到3302人。
 
 13%的人数增幅创下五年来的最高水平，2025年的增幅尚为8.8%。自2017年以来，亿万富豪的财富总额从当年的8.9万亿美元增长了约120%。
 
-![2025年11月4日,瑞士商界精英(从右至左)：丹尼尔·耶吉(Mercuria)、阿尔弗雷德·甘特纳(Partners Group)、约翰·鲁珀特(历峰集团)、 让-弗雷德里克·杜福尔(劳力士)、马万·沙卡奇(MKS PAMP)，在美国华盛顿白宫椭圆形办公室与美国总统唐纳德·特朗普会面。 此次会晤旨在巩固瑞士与美国之间的经济关系。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/10/keystone-highres-687152115_e68973.jpg?ver=9a133871)
+![2025年11月4日,瑞士商界精英(从右至左)：丹尼尔·耶吉(Mercuria)、阿尔弗雷德·甘特纳(Partners Group)、约翰·鲁珀特(历峰集团)、 让-弗雷德里克·杜福尔(劳力士)、马万·沙卡奇(MKS PAMP)，在美国华盛顿白宫椭圆形办公室与美国总统唐纳德·特朗普会面。 此次会晤旨在巩固瑞士与美国之间的经济关系。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/10/keystone-highres-687152115_e68973.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年11月12日 富人在民主制度中扮演什么角色？面对全球贫富差距不断扩大的趋势，就连富人们自己也在思考这个问题。
 
@@ -1052,13 +1262,15 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 《亿万富豪报告》结合了对瑞银超级富豪客户的问卷调查，以及普华永道(PwC)对全球47个市场约3000名亿万富豪财富变化趋势的分析。瑞银于2026年6月25日-9月20日期间开展了此次线上调查。
 
-![瑞士人仍是全球最富有的群体。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/a4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg?ver=7a898953)
+![瑞士人仍是全球最富有的群体。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/a4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
+![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1076,7 +1288,7 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 2025年底，经济学家曾预计瑞士2026年GDP仅增长1.0%，对经济前景持谨慎态度。然而，受益于全球经济韧性增强、出口和私人消费稳健增长等利好因素，2026年临近年末之际，经济学家大幅上调瑞士经济增长预期，将全年增幅预测提高至1.9%。
 
-![瑞士经济联合会经济学家大幅上调经济增长预期。](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f7651d50a43f0ae11c6e68103d3115ce7b2b4ffe-92472835.jpg?ver=da9815d3)
+![瑞士经济联合会经济学家大幅上调经济增长预期。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f7651d50a43f0ae11c6e68103d3115ce7b2b4ffe-92472835.jpg?w=1200&ssl=1&quality=75)
 
 瑞士经济联合会于周三(12月2日)宣布，将瑞士2026年实际国内生产总值(GDP)增长预期从1.0%上调至1.9%；2027年预期从1.2%调升至1.7%。
 
@@ -1096,9 +1308,11 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 与此同时，能源供应的不确定性，也促使各方加大了对能源资源、运输能力和储能设施的投资。最后，市场对重大经济不确定性的适应能力也有所增强。相关新闻稿表示：“如今，即使出现新的负面消息，需求也不再立即崩塌。”
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-![符合JTI标准](https://www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png)
+![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1116,11 +1330,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 墨西哥2027年调升最低工资10.5% 来到1万588披索
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504353.jpg?ver=8fb5138b)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504353.jpg?w=1200&ssl=1&quality=75)
 
 （法新社墨西哥市7日电） 墨西哥总统薛恩鲍姆（Claudia Sheinbaum）今天宣布，明年全国最低工资将调涨10.5%。
 
 墨西哥调涨工资后，会让这个拉丁美洲第2大经济体的最低工资升至每月1万588.65披索（约新台币1万7600元）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 薛恩鲍姆在每日例行记者会表示：「这代表从2018年以来，实质增长了173%。」
 
@@ -1142,11 +1358,13 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 *2026-12-08*
 
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504204.jpg?ver=bdf0f9ea)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92504204.jpg?w=1200&ssl=1&quality=75)
 
 （法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
 
 中国海关总署表示，11月海外出货量较去年同期跃增30.2%，进口则暴增41.8%。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这使中国单月贸易顺差达到约1175亿美元，略低于彭博（Bloomberg）预估之1207亿美元。
 
@@ -1165,173 +1383,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[最新数据优于预期　中国贸易顺差濒临创纪录](https://www.swissinfo.ch/chi/%e6%9c%80%e6%96%b0%e6%95%b0%e6%8d%ae%e4%bc%98%e4%ba%8e%e9%a2%84%e6%9c%9f%e3%80%80%e4%b8%ad%e5%9b%bd%e8%b4%b8%e6%98%93%e9%a1%ba%e5%b7%ae%e6%bf%92%e4%b8%b4%e5%88%9b%e7%ba%aa%e5%bd%95/92504217)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 涉协助中国情报机构　澳洲男子遭起诉
-
-*2026-12-08*
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503959.jpg?ver=108b8d29)
-
-（法新社雪梨8日电） 澳洲警方今天起诉1名40岁会计师，指控他涉嫌为中国情报机构搜集情报，包括刺探支持香港民主运动人士、宗教领袖及政府官员的详细资料。
-
-这名男子在雪梨中央商业区（Central Business District）被捕。法院文件显示，他被控蓄意进行外国干预，以及明知而支持外国情报机构等2项罪名，在澳洲最重可分别判处20年与15年徒刑。
-
-警方表示，这名男子是会计师且具澳洲公民身分。法院文件显示，这名住在雪梨的男子沈伊森（Yixen Shen，音译）将于明天出庭应讯。
-
-澳洲联邦警署（Australian Federal Police）副署长席瑞克（Hilda Sirec）告诉记者，这名男子涉嫌搜集「支持香港民主运动人士、高阶宗教领袖、澳洲高层公职人员及其他政府官员」的公开来源情报。
-
-她说：「随后他涉嫌雇用1名私人侦探，搜集1名澳洲居民的个人资料，这名居民是知名挺港民主运动人士…这些资料包括受害者的住址、职业、银行资料、资产和往来对象。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[涉协助中国情报机构　澳洲男子遭起诉](https://www.swissinfo.ch/chi/%e6%b6%89%e5%8d%8f%e5%8a%a9%e4%b8%ad%e5%9b%bd%e6%83%85%e6%8a%a5%e6%9c%ba%e6%9e%84%e3%80%80%e6%be%b3%e6%b4%b2%e7%94%b7%e5%ad%90%e9%81%ad%e8%b5%b7%e8%af%89/92503972)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 东京市中心年雨量破纪录 气象厅称创1875年以来新高
-
-*2026-12-08*
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503973.jpg?ver=2f2bf982)
-
-（法新社东京8日电） 日本气象机构表示，2026年东京市中心降下破纪录雨量，超越1938年创下的前高。
-
-日本气象厅（Japan Meteorological Agency，JMA）今天表示，市中心降雨量达到2230毫米，成为1875年开始有纪录以来最潮湿的一年。
-
-这项数据是在日本国会与政府建筑所在的东京千代田区测得。
-
-日本首都的雨季通常在6月，但今年整个夏季都出现规律的倾盆大雨，大东京地区也发生致命洪灾。
-
-化石燃料排放助长的气候变迁增加了大气中的水气，使豪雨更易发生。
-
-日本首都光是9月降雨量就将近700毫米，是平均值的3倍。
-
-邻近的千叶部分地区今年也遭遇破纪录降雨。8月的倾盆大雨造成13人丧生、数十人受伤，并损毁数万户民宅。
-
-日本气象厅表示，今年夏天计画开始发布两周预报，以更妥善因应极端天气事件，高于目前的7天。
-
-而今年10月底左右，东京与大阪气温突破摄氏30度，成为两座城市历年出现此类高温的最晚时间。
-
-气象单位在气温达到摄氏40度时，也开始使用一个新词「酷暑日」，呼吁大众将极端高温视为天灾看待。
-
-今年全球天气正受到圣婴现象（El Nino）形塑，圣婴现象会改变风向、气压与云系型态，并可能为部分地区带来豪雨，在其他地方则引发干旱。
-
-日本气象厅表示，由于当地低气压系统与锋面影响，预估东京及首都周边地区直到1月初都将出现温暖天气与降雨。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[东京市中心年雨量破纪录 气象厅称创1875年以来新高](https://www.swissinfo.ch/chi/%e4%b8%9c%e4%ba%ac%e5%b8%82%e4%b8%ad%e5%bf%83%e5%b9%b4%e9%9b%a8%e9%87%8f%e7%a0%b4%e7%ba%aa%e5%bd%95-%e6%b0%94%e8%b1%a1%e5%8e%85%e7%a7%b0%e5%88%9b1875%e5%b9%b4%e4%bb%a5%e6%9d%a5%e6%96%b0%e9%ab%98/92503986)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
-
-*2026-12-08*
-
-中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503987.jpg?ver=c9eb9c19)
-
-（法新社纽约8日电） 一名13岁少年因涉嫌在美国纽约地铁殴打一名中国移民厨师致死，被控谋杀罪名；这起案件已引爆纽约亚裔社群的怒火。
-
-大陪审团也针对这起攻击中国移民厨师梁杰财的案件，以谋杀罪名起诉另一名17岁少年。
-
-事件发生在11月25日，根据当天拍摄的影片，42岁的梁杰财当时正下班搭地铁返回布鲁克林区（Brooklyn）住处，在车厢内遭到3名青少年找碴。
-
-法庭审理时指出，他逃到月台后，仍有两名男性攻击者紧追在后并对他「拳打、脚踢、猛踩」。
-
-被害人家属在声明中表示：「我们无法想像，究竟有多大的仇恨才会做出这种事。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%a7%bb%e6%b0%91%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e5%9c%b0%e9%93%81%e9%81%ad%e6%ae%b4%e8%87%b4%e6%ad%bb-13%e5%b2%81%e4%b8%8e17%e5%b2%81%e5%b0%91%e5%b9%b4%e8%a2%ab%e6%8e%a7%e8%b0%8b%e6%9d%80/92504000)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 美国务院证实遭骇客入侵　积极修补漏洞强化资安
-
-*2026-12-08*
-
-美国务院证实遭骇客入侵 积极修补漏洞强化资安
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503926.jpg?ver=bb56cfba)
-
-（法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
-
-国务院发言人在给法新社的声明中表示，当局「发现潜在的不当活动」，且「国务院已主动采取行动保护敏感资讯」。
-
-声明补充道：「国务院正透过迅速识别并修补漏洞、加强监控与系统区隔，积极提升整体技术生态系统的资安防护态势。」
-
-由国务卿卢比欧（Marco Rubio）领导的国务院是美国的外交机构，在全球设有数百座大使馆、领事馆与驻外使团。
-
-国家广播公司新闻网报导，这套遭入侵的中央财务系统（centralized financial hub），供派驻海外的美国人员用来向当地厂商支付学费、房租及其他日常开销。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[美国务院证实遭骇客入侵　积极修补漏洞强化资安](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%8a%a1%e9%99%a2%e8%af%81%e5%ae%9e%e9%81%ad%e9%aa%87%e5%ae%a2%e5%85%a5%e4%be%b5%e3%80%80%e7%a7%af%e6%9e%81%e4%bf%ae%e8%a1%a5%e6%bc%8f%e6%b4%9e%e5%bc%ba%e5%8c%96%e8%b5%84%e5%ae%89/92503939)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 纳瓦荷族密码通讯员贝盖辞世　享寿约101岁
-
-*2026-12-08*
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503912.jpg?ver=db386028)
-
-（法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
-
-贝盖的确切出生日期并无纪录。他是数百名在美国陆战队担任密码通讯员的纳瓦荷族人之一，随着美军进逼日本帝国，在太平洋战区各部队之间传递并解读最高机密讯息。
-
-尽管美国原住民长期遭受歧视，1941年12月日本偷袭珍珠港、美国随后投入二次大战后，美军很快便发现他们能派上用场。
-
-纳瓦荷语是一种没有文字的声调语言，仅与其他美洲原住民族语言有亲缘关系。由于语言复杂、使用者相对稀少，纳瓦荷语被用来编制敌军难以破解的密码。
-
-尽管纳瓦荷语是1940年代使用最普遍的美洲原住民族语言之一，族人以外却鲜少有人会说，因此陆战队招募29名精通纳瓦荷语的人员，以这种语言设计密码。
-
-密码通讯小组随后跟随各部队分赴太平洋各地，让美军得以舍弃笨重的加密设备，改由熟记密码的无线电通讯员两人一组执行任务。
-
-1942年至1945年间，美国陆战队发动的每一场重大战役都有纳瓦荷族密码通讯员参与，包括进攻瓜达卡纳岛（Guadalcanal）、塔拉瓦（Tarawa）及硫磺岛。
-
-曾参与攻占硫磺岛行动的陆战队第5师通信官康诺尔（Howard Connor）表示，战役最初两天，他麾下6名密码通讯员日夜不停工作，收发超过800则讯息，全都正确无误。
-
-根据美国海军历史与遗产司令部（Naval History and Heritage Command）的资料，他说：「若没有纳瓦荷族人，陆战队绝不可能攻下硫磺岛。」
-
-纳瓦荷语密码通讯计画在1960年代解密后，曾在硫磺岛作战的贝盖与其他成员获誉为英雄。
-
-贝盖于2001年获颁国会银质奖章，并曾在白宫先后接受欧巴马（Barack Obama）及川普（Donald Trump）两位总统的表扬。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[纳瓦荷族密码通讯员贝盖辞世　享寿约101岁](https://www.swissinfo.ch/chi/%e7%ba%b3%e7%93%a6%e8%8d%b7%e6%97%8f%e5%af%86%e7%a0%81%e9%80%9a%e8%ae%af%e5%91%98%e8%b4%9d%e7%9b%96%e8%be%9e%e4%b8%96%e3%80%80%e4%ba%ab%e5%af%bf%e7%ba%a6101%e5%b2%81/92503925)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 澳洲提告4名中资稀土投资人 疑违反外国投资法
-
-*2026-12-08*
-
-![](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503710.jpg?ver=bfae100c)
-
-（法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
-
-查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
-
-他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
-
-北方矿业已将其布朗斯山脉（Browns Range）矿场定位为重稀土元素镝（dysprosium）与铽（terbium）的「未来非中国供应基石」，这两种元素对国防与数位科技皆至关重要。
-
-澳洲当局于5月向6名涉中资投资人发布出售令。这项在联邦法院提起的诉讼，将针对其中4名未遵从命令的投资人寻求裁罚。
-
-查默斯说：「我发布出售令，是为了因应收购北方矿业股份所带来的国家安全风险，北方矿业是一家重要的澳洲关键矿产公司。」
-
-自美国总统川普（Donald Trump）与澳洲总理艾班尼斯（Anthony Albanese）于2025年10月会面以来，北方矿业便一直与美国政府融资机构洽谈，但进展受到股东争议阻碍。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[澳洲提告4名中资稀土投资人 疑违反外国投资法](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e6%8f%90%e5%91%8a4%e5%90%8d%e4%b8%ad%e8%b5%84%e7%a8%80%e5%9c%9f%e6%8a%95%e8%b5%84%e4%ba%ba-%e7%96%91%e8%bf%9d%e5%8f%8d%e5%a4%96%e5%9b%bd%e6%8a%95%e8%b5%84%e6%b3%95/92503723)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

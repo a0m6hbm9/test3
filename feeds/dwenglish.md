@@ -1,3 +1,23 @@
+## Colombia president says he was targeted by drone strike
+
+*2026-12-10*
+
+Colombian President Abelardo De La Espriella called the incident in Pasto a "terrorist attack," with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.
+
+> 原文出處：[Colombia president says he was targeted by drone strike](https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US
+
+*2026-12-10*
+
+Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.
+
+> 原文出處：[Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US](https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Trump lashes out at Fed after US interest rate hike
 
 *2026-12-10*
@@ -112,7 +132,7 @@ Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,80
 
 *2026-12-09*
 
-Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt. Follow DW for more.
+Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt.
 
 > 原文出處：[Germany: Merz vows to protect rights of everyone, including minorities](https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -175,26 +195,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.
 
 > 原文出處：[Deadly attacks against journalists declined in 2026 — RSF report shows](https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: Cyclone Kaani likely to intensify
-
-*2026-12-09*
-
-Cyclone Kaani continues to develop over the Indian Ocean and is likely to turn into a severe cyclonic storm. Sustained winds of 110 to 120 kph.
-
-> 原文出處：[India news: Cyclone Kaani likely to intensify](https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported
-
-*2026-12-09*
-
-The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.
-
-> 原文出處：[Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported](https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
