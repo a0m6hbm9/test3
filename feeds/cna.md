@@ -344,6 +344,74 @@
 
 
 ---
+## 美股盤中重挫　道瓊跌近1200點、標普那指下滑約2% | 證券
+
+*2026-12-11*
+
+美股盤中重挫 道瓊跌近1200點、標普那指下滑約2%
+
+（中央社紐約10日綜合外電報導）美國政府今天稍早公布的資料顯示，11月消費者物價指數（CPI）年比攀升3.7%、月減0.1%，顯示通膨仍居高不下，美股盤中重挫。
+
+美聯社報導，標準普爾500指數一度下跌2%，道瓊工業指數下跌1167點，那斯達克綜合指數下跌1.8%。
+
+華爾街絕大多數股票均走跌，包括可能受到升息衝擊的個股，因聯邦準備理事會（Fed）可能為抑制高通膨而再升息。
+
+許多人工智慧（AI）相關股票也下跌，不過博通（Broadcom）公布亮眼的獲利報告後，股價逆勢上漲。
+
+油價則在漲跌之間震盪，比特幣（bitcoin）跌回4萬8000美元以下。（編譯：）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美股盤中重挫　道瓊跌近1200點、標普那指下滑約2% | 證券](https://www.cna.com.tw/news/afe/202612110003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 營養午餐業者廠房疑有鼠害　北市教育局說明稽查時序 | 地方
+
+*2026-12-11*
+
+（中央社記者 葉蓁芸 台北10日電）營養午餐團膳業者「新北食品」廠房爆有鼠糞，有媒體報導質疑雙北市府通報時間不一致。北市教育局說，11月18日獲報後，隔日到場稽查確認無異常，於12月2日通知新北強化追蹤，新北再於12月3日、10日二度稽查。
+
+北市大附小家長11月17日發現團膳業者「新北食品」供餐環境髒亂、廠區有鼠害等食安疑慮，且該業者供應雙北學校營養午餐，引發討論。媒體報導，北市教育局稱11月18日通知新北市衛生局，新北市衛生局則表示12月2日才接獲通知，質疑雙北市府通報時間不一致。
+
+北市教育局以文字回應中央社記者，教育局11月18日接獲通報後，隨即啟動專案查核，於11月19日派員到場稽查，當場確認受影響品項已全數報廢、現場無發現鼠害痕跡，但仍立即要求業者強化庫房密閉與防鼠設施，完成校園供餐的風險控管。此外，新北市衛生局先前於11月10日進行無預警例行查核時，也未發現異常。
+
+教育局指出，11月19日查核後，確認業者初步改善情形，同步督導校方啟動契約記點及究責程序。為強化追蹤業者改善情形，教育局再於12月2日通知新北市衛生局，依食安法進行後續稽查與列管。新北市衛生局12月3日到場稽查、開立限改單；12月10日再次稽查，確認各項缺失均已改善。（編輯：楊昭彥）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[營養午餐業者廠房疑有鼠害　北市教育局說明稽查時序 | 地方](https://www.cna.com.tw/news/aloc/202612110002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 阿莫戴獲選2026風雲人物　時代雜誌：開創新型態智慧 | 國際
 
 *2026-12-10*
@@ -546,72 +614,6 @@
 
 
 ---
-## 荷蘭眾院促與台簽署貿易協定　外交部：共同打造民主供應鏈 | 政治
-
-*2026-12-10*
-
-（中央社記者 楊堯茹 台北10日電）荷蘭國會眾議院日前通過動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會。外交部今天表示歡迎，將持續深化台荷及台歐半導體合作，共同打造更具韌性的全球民主供應鏈。
-
-外交部今天發布新聞稿表示，荷蘭國會眾議院日前以136比13高票通過由正確答案21黨（JA21）眾議員胡西凡（Michiel Hoogeveen）提出的「促進歐盟與台灣簽署貿易及投資協定」動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，外交部對此表達誠摯歡迎與感謝。
-
-該動議案指出，荷蘭與台灣皆為半導體產業的重要參與者，進一步深化經濟合作將有助於建立更具韌性及多元化的供應鏈；籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，並特別聚焦半導體領域。
-
-外交部說，這是荷蘭國會繼去年通過「強化與台灣貿易關係」等5項友台動議案後，再度以具體行動力挺深化台荷及台歐經貿關係。
-
-外交部強調，荷蘭是台灣在歐洲第2大貿易夥伴及最大投資來源國，外交部將在既有良好基礎上，持續深化台荷及台歐在半導體等關鍵科技領域的合作，並積極推動台歐盟更制度化的經濟合作，以共同打造更具韌性的全球民主供應鏈。（編輯：張良知）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[荷蘭眾院促與台簽署貿易協定　外交部：共同打造民主供應鏈 | 政治](https://www.cna.com.tw/news/aipl/202612100361.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 桃機男廁水管破裂積水　已止漏未影響航班 | 地方
-
-*2026-12-10*
-
-（中央社記者 葉臻 桃園機場10日電）桃園國際機場股份有限公司今天表示，桃園機場D11候機室3樓晚間因男廁管道間消防水管閥門墊片破裂造成漏水、積水，已完成止水作業、清理中，事件未影響出境航班作業。
-
-機場公司表示，晚間8時4分獲報後立即派員到場查修及清理，副總經理孫宏彬也赴現場督導相關應變處置作業；經現場查修，於8時25分確認漏水原因為4樓男廁管道間消防水管閥門墊片破裂，導致消防用水沿管道間下洩，造成3樓男廁及鄰近區域積水，影響D12及後續候機室旅客通行。
-
-機場公司表示，經立即調度人力、沙包及清潔吸水車進行緊急處置，並彈性調整D11候機室航班使用安排，已於8時41分完成故障管線止水作業。
-
-機場公司表示，已動員維護及清潔人員全力進行積水清除及環境復原作業，待現場清理完成並確認安全無虞後，將儘速恢復相關區域使用；事件未影響出境航班作業，對於造成旅客通行不便深表歉意，後續將加強相關管線設備巡檢及維護管理。（編輯：李亨山）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[桃機男廁水管破裂積水　已止漏未影響航班 | 地方](https://www.cna.com.tw/news/aloc/202612100360.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 外交部：帛琉艾萊州長訪台　深化地方政府間合作關係 | 政治
 
 *2026-12-10*
@@ -643,6 +645,40 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[外交部：帛琉艾萊州長訪台　深化地方政府間合作關係 | 政治](https://www.cna.com.tw/news/aipl/202612100335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 荷蘭眾院促與台簽署貿易協定　外交部：共同打造民主供應鏈 | 政治
+
+*2026-12-10*
+
+（中央社記者 楊堯茹 台北10日電）荷蘭國會眾議院日前通過動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會。外交部今天表示歡迎，將持續深化台荷及台歐半導體合作，共同打造更具韌性的全球民主供應鏈。
+
+外交部今天發布新聞稿表示，荷蘭國會眾議院日前以136比13高票通過由正確答案21黨（JA21）眾議員胡西凡（Michiel Hoogeveen）提出的「促進歐盟與台灣簽署貿易及投資協定」動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，外交部對此表達誠摯歡迎與感謝。
+
+該動議案指出，荷蘭與台灣皆為半導體產業的重要參與者，進一步深化經濟合作將有助於建立更具韌性及多元化的供應鏈；籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，並特別聚焦半導體領域。
+
+外交部說，這是荷蘭國會繼去年通過「強化與台灣貿易關係」等5項友台動議案後，再度以具體行動力挺深化台荷及台歐經貿關係。
+
+外交部強調，荷蘭是台灣在歐洲第2大貿易夥伴及最大投資來源國，外交部將在既有良好基礎上，持續深化台荷及台歐在半導體等關鍵科技領域的合作，並積極推動台歐盟更制度化的經濟合作，以共同打造更具韌性的全球民主供應鏈。（編輯：張良知）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[荷蘭眾院促與台簽署貿易協定　外交部：共同打造民主供應鏈 | 政治](https://www.cna.com.tw/news/aipl/202612100361.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2190,46 +2226,6 @@ UNODC也說，貧困與流離失所迫使緬甸平民種植罌粟，主要集中
 
 
 ---
-## 士電華城中興電11月營收創同期新高　AIDC重電需求強勁 | 證券
-
-*2026-12-10*
-
-![圖為士電雙總經理郭約瑟（右）以及程相智（左）。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261210%2F1200x900_wmky_865430542083_202606170069000000.jpg&q=75)
-
-（中央社記者 鍾榮峰 台北10日電）重電廠陸續公布11月營收，士電自結11月合併營收新台幣36.31億元，月增17.7%，較2025年同期成長22.56%；累計前11月營收367.94億元，年增11.14%，均創同期新高。
-
-士電持續擴充大型電力級變壓器產品產能，因應人工智慧資料中心（AIDC）和半導體產業鏈應用需求，預估第4座變壓器新廠2027年9月完工，變壓器產能可再增加3成，2028年起逐步貢獻營收。
-
-華城電機自結11月營收26.35億元，月增39.52%、年增33.36%，創同期新高；累計前11月營收207.3億元，微幅年增0.96%，也刷同期新高。
-
-華城先前表示，AIDC基礎建設對電網基礎建設需求持續強勁，重電產品訂單能見度拉長至2030年，電力公司客戶對變壓器產能需求強勁。
-
-在新客戶布局方面，華城指出，積極與美系AI晶片大廠和AIDC客戶接洽規格和使用需求，搶攻AIDC機櫃供電系統商機，預計2027年可望明朗。
-
-中興電工自結11月營收25.15億元，月減4%、年增8.36%；累計前11月營收264.9億元，年增6.46%，均創同期新高。
-
-中興電先前表示，人工智慧（AI）算力和綠能轉型帶動成長，其中高壓氣體絕緣開關（GIS）重電設備獲半導體晶圓大廠認證，第4季逐步出貨；在AIDC應用方面，中興電涉入工程統包與建置項目。（編輯：張良知）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[士電華城中興電11月營收創同期新高　AIDC重電需求強勁 | 證券](https://www.cna.com.tw/news/afe/202612100275.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## Gemini Gem轉Skill　技能建立方式、功能說明一次看 | 科技
 
 *2026-12-10*
@@ -3254,6 +3250,38 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 
 
 ---
+## 桃機男廁水管破裂積水　已止漏未影響航班 | 地方
+
+*2026-12-10*
+
+（中央社記者 葉臻 桃園機場10日電）桃園國際機場股份有限公司今天表示，桃園機場D11候機室3樓晚間因男廁管道間消防水管閥門墊片破裂造成漏水、積水，已完成止水作業、清理中，事件未影響出境航班作業。
+
+機場公司表示，晚間8時4分獲報後立即派員到場查修及清理，副總經理孫宏彬也赴現場督導相關應變處置作業；經現場查修，於8時25分確認漏水原因為4樓男廁管道間消防水管閥門墊片破裂，導致消防用水沿管道間下洩，造成3樓男廁及鄰近區域積水，影響D12及後續候機室旅客通行。
+
+機場公司表示，經立即調度人力、沙包及清潔吸水車進行緊急處置，並彈性調整D11候機室航班使用安排，已於8時41分完成故障管線止水作業。
+
+機場公司表示，已動員維護及清潔人員全力進行積水清除及環境復原作業，待現場清理完成並確認安全無虞後，將儘速恢復相關區域使用；事件未影響出境航班作業，對於造成旅客通行不便深表歉意，後續將加強相關管線設備巡檢及維護管理。（編輯：李亨山）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[桃機男廁水管破裂積水　已止漏未影響航班 | 地方](https://www.cna.com.tw/news/aloc/202612100360.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 捷克跨黨派國會議員訪台中 盧秀燕盼拓展互惠合作 | 地方
 
 *2026-12-10*
@@ -3411,52 +3439,6 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[營養午餐業者廠房疑有鼠害　新北派員至22校督導 | 地方](https://www.cna.com.tw/news/aloc/202612100301.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 北市仁愛國小學生身體不適　教育局：3家供餐廠商午餐留樣送驗 | 地方
-
-*2026-12-10*
-
-![台北市仁愛國小。（圖取自Google地圖網頁google.com/maps）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261210%2F1234x778_wmkn_180656238942_0.jpg&q=75)
-
-（中央社記者 葉蓁芸 、劉建邦台北10日電）民進黨北市議員當選人劉品妡表示，仁愛國小營養午餐疑出狀況，多名孩子身體不適。教育局今天表示，已督導學校調查、落實防疫措施，校方也將3家供餐廠商的午餐留樣送衛生局檢驗。
-
-劉品妡透過臉書（Facebook）貼文表示，接獲民眾反映，仁愛國小營養午餐疑出狀況，多名孩子出現身體不適甚至就醫。
-
-劉品妡說，仁愛國小115學年度學校午餐採購案，得標廠商共3家，除近日被爆出廠區疑有鼠糞的「新北食品」外，這次傳出學童用餐後不適是另1家廠商。
-
-劉品妡說，同校的2家供餐業者接連有食安疑慮，讓家長怎麼能安心。她提醒北市府，針對仁愛國小學童不適案，衛生局應立即依程序採檢釐清，並與教育局第一時間啟動機制，儘速前往該供餐廠房稽查、採集食品與檢體送驗，給家長明確交代。
-
-她表示，針對供應商「新北食品」鼠害疑慮，現有SOP明顯缺乏「未中毒前」的跨校預警機制，如教育局的「學校午餐標準作業流程」，關於異常通報主要有2套規範，只要未出現學生中毒案例，容易被輕輕放下。
-
-劉品妡指出，教育局現行「異常事件處理流程」也未明確建立「24小時內同步預警所有同廠商供餐學校」的機制，絕對需要市府相關單位儘速檢討、改善。
-
-北市教育局回應，高度重視學生健康及校園食品安全，在第一時間介入了解，督導學校進行調查及落實相關防疫措施。
-
-教育局表示，校方已依規定完成衛生局流行疾病通報，為審慎釐清學生腸胃不適原因，將12月9日3家供餐廠商的午餐留樣全數送交衛生局檢驗，教育局將密切掌握檢驗進度及調查結果。
-
-教育局說明，已督導校方完成班級教室、廁所及公共區域全面環境清消，強化學童個人衛生宣導及防疫措施，並由導師與健康中心持續關心學生身體狀況及復原情形。
-
-教育局強調，學生健康及校園食品安全不容任何疏漏，將持續與衛生局合作，積極釐清原因，若查有任何違規情事，必依法嚴處，絕不寬貸。（編輯：蕭博文）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[北市仁愛國小學生身體不適　教育局：3家供餐廠商午餐留樣送驗 | 地方](https://www.cna.com.tw/news/aloc/202612100300.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

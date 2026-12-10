@@ -1,6 +1,6 @@
 ## 佳节期间人手不足 ACRES本月野生动物救援或有延误
 
-*2026-12-11*
+*2026-12-10*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_acres_wildlife_rescue_may_exp_disruption_in_dec.jpg%3Fitok%3DSjQjqnZU&q=75)
 
@@ -562,7 +562,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
 
 黄仁勋为何只领1美元年薪？专家：旨在安抚市场
 

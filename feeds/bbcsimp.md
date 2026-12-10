@@ -22,7 +22,7 @@
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -82,7 +82,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -342,8 +342,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。
 
-![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
-
 一個多世紀以來，原住民族、非洲人、亞洲人及其他遭殖民地區的居民，被當作活體展品，展示給歐洲和北美的付費觀眾觀看。這些「人類動物園」展覽經常包裝成教育或娛樂活動，實際上助長了種族主義、帝國主義及白人優越論的正當性。
 
 二戰後首個大型活動，是1958年的布魯塞爾世界博覽會（Brussels World's Fair），主辦方將其定位為展示人類進步的盛會。當時為此興建的未來主義地標「原子球塔」（Atomium），至今仍是比利時首都的主要景點之一。
@@ -359,6 +357,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 尼古拉·邦塞爾教授（Prof Nicolas Bancel）向BBC表示：「這是歷史性的一刻。」
 
 「法國過去曾歸還過人類遺骸，但這次尤其重要，因為涉及的是法國海外領地。」
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 邦塞爾指出，法國當局必須在今年7月通過特別立法，才能允許將遺骸歸還法屬圭亞那，因為原有法律框架只涵蓋外國政府提出的歸還要求。
 
@@ -650,7 +650,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 ![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
@@ -1007,8 +1007,6 @@ BSB則指出，已成立一個專家小組，就「加強大律師專業標準�
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
-
-![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 

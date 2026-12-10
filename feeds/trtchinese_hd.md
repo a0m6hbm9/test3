@@ -6,7 +6,7 @@
 
 土耳其农业和林业部宣布，中国已解除对土耳其禽肉及禽制品出口的限制。
 
-![中国已解除对土耳其禽肉及禽制品出口的限制](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75)
+![中国已解除对土耳其禽肉及禽制品出口的限制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75)
 
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 
@@ -22,23 +22,15 @@
 
 目前，土耳其和中国官员正在通过中国的“进口食品企业注册系统”简化注册和审批流程，以便尽快恢复对土耳其禽肉及相关产品的出口。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -108,17 +100,9 @@
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -248,12 +232,6 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -288,7 +266,7 @@
 
 据分析人士称，安卡拉的主要目标是防止叙利亚卷入与可能将社会拖入冲突、并可能为以色列干预创造条件的地区民兵组织或当地势力之间的冲突。
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?w=1200&ssl=1&quality=75)
+![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
 
 外交部长哈坎·菲丹指出，以色列为了将叙利亚军队卷入直接军事冲突，每周都会通过直升机向叙利亚南部的一个德鲁兹派团体提供武器和弹药。
 
@@ -360,12 +338,6 @@
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -419,12 +391,6 @@
 普京表示，在第三国正在建设的33座核电机组中，有28座由俄罗斯国家原子能公司承建，俄罗斯海外核电站项目的资金主要来自俄罗斯贷款。
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
-
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
@@ -540,12 +506,6 @@
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -580,7 +540,7 @@
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=1200&ssl=1&quality=75)
+![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -674,12 +634,6 @@
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -714,7 +668,7 @@
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-![从柏林到安塔利亚：全球气候外交31年的历程](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=1200&ssl=1&quality=75)
+![从柏林到安塔利亚：全球气候外交31年的历程](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75)
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -792,13 +746,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
 
 ![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
@@ -820,8 +768,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -830,7 +776,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30*
 
-![土耳其与利比亚的海上管辖权协议为何重要？](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=1200&ssl=1&quality=75)
+![土耳其与利比亚的海上管辖权协议为何重要？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75)
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -892,12 +838,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -932,7 +872,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=1200&ssl=1&quality=75)
+![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -1000,12 +940,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -1042,7 +976,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
-![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75)
+![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75)
 
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
@@ -1058,15 +992,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
@@ -1136,17 +1064,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
+土阿格三国内政部长将在伊斯坦布尔举行会晤
 
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
 
 ![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
@@ -1178,8 +1102,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://www.trtzhongwen.com/article/2b5e3ac7896b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1201,12 +1123,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 奇夫特奇说：“在今天的会谈中，我们分别与阿塞拜疆和格鲁吉亚探讨了在更有效打击有组织犯罪集团、引渡犯罪嫌疑人、打击毒品犯罪以及应对非正常移民等方面的合作可能性。”
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
-
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
@@ -1270,12 +1186,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
 
 ![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
@@ -1310,7 +1220,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 总统表示：“作为土耳其，我想今天再次表明，我们将凭借从历史和古老价值观中汲取的力量，继续反对暴政、不公和无法无天的行为。”
 
-![埃尔多安总统发表10月12日人权日致辞](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12d115d316702fbae7376a/original/44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg?w=1200&ssl=1&quality=75)
+![埃尔多安总统发表10月12日人权日致辞](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12d115d316702fbae7376a%2Foriginal%2F44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg&q=75)
 
 土耳其总统雷杰普·塔伊普·埃尔多安在12月10日人权日之际发表致辞。
 
@@ -1328,15 +1238,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
 
 ![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
@@ -1370,7 +1272,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其大国民议会议长努曼·库尔图尔穆什因12月10日世界人权日发表讯息。
 
-![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=1200&ssl=1&quality=75)
+![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a60175fb7c92fdd7e5b45%2Foriginal%2F2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg&q=75)
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”致辞。（TRT新闻） / TRT Haber
 
@@ -1386,15 +1288,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
@@ -1456,23 +1352,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 韩国昨天也曾通报，朝鲜向东部海域发射了数枚短程弹道导弹。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1540,23 +1426,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 为实现这一目标，联邦政府将与各州政府及市政当局合作，建设更多价格可负担的住房，并支持社会住房项目。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1610,23 +1486,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 斯柳萨尔表示，塔甘罗格发生了一场重大悲剧：“袭击造成8人死亡，78人受伤。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1674,19 +1540,41 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其总统雷杰普·塔伊普·埃尔多安，祝贺亚历山大·斯托亚诺格洛赢得摩尔多瓦共和国加告兹自治地区的主席选举。
 
-土阿格三国内政部长将在伊斯坦布尔举行会晤
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 通话中，埃尔多安就选举结果向斯托亚诺格洛表示祝贺。
 
 加告兹自治地区主席选举首轮投票于11月15日举行，第二轮投票于11月29日举行。
+
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+以军对加沙北部一难民营发动袭击 致2人死亡
+
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
+
+![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
+
+日本各机场发生的系统故障导致航班延误和取消
+
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 ![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
+
+![美国国会给以色列一记重击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=1200&ssl=1&quality=75)
 
 ![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
 
@@ -1701,32 +1589,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 ![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
-
-![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=1200&ssl=1&quality=75)
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=1200&ssl=1&quality=75)
-
-![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
-
-![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b169cd7be91838f6fddacee/original/9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png?width=512&format=webp&quality=80)
-
-土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://www.trtzhongwen.com/article/c43c6b8b976d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1758,23 +1620,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡塔通博地区自然资源丰富，但贫困率高、发展水平低。数十年来，游击队与准军事组织一直在该地区争夺控制权。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1830,23 +1682,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 声明还强调，这款具备纵深打击能力的远程导弹将有助于增强法国军队的常规作战能力。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1902,23 +1744,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1978,17 +1810,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2036,17 +1858,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2094,23 +1906,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2166,23 +1968,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 特朗普表示，民主党人要求他从该地区撤军并放弃战争。他说：“我们不能这么做，因为伊朗绝不能拥有核武器，也不会拥有核武器。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2222,8 +2014,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 会晤将讨论共同打击新型犯罪组织，以及继续开展“跨境围捕”行动。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土耳其、阿塞拜疆和格鲁吉亚内政部长将于明天在伊斯坦布尔举行会晤，讨论打击跨境犯罪及安全领域的合作。
 
 据土耳其内政部发布的声明，阿塞拜疆内政部长维拉亚特·埃瓦佐夫和格鲁吉亚内政部长苏尔汗·塔马扎什维利将出席由土耳其内政部长穆斯塔法·奇夫特奇主持的三方机制会议。
@@ -2242,15 +2032,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 会上，土耳其与保加利亚签署了开设新边境口岸的协议，三国还决定加强在打击跨境犯罪方面的联系。
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2282,8 +2064,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 袭击事件另外造成7人受伤，其中2人重伤。
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军袭击加沙北部一处营地，造成包括一名儿童在内的2人死亡。 / َAA
 
 以色列军队使用无人机袭击了加沙地带北部杰巴利耶地区东部的一个营地，造成2名巴勒斯坦人死亡，其中包括一名女童，另有7人受伤。
@@ -2298,19 +2078,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 根据加沙地带卫生部门的最新声明，自2025年10月10日停火生效以来，以色列的袭击已造成1747人死亡、6316人受伤。自2023年10月以来，以色列对加沙地带发动的袭击已累计造成74820人死亡、176457人受伤。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2350,8 +2122,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 据巴勒斯坦政府下属机构称，被捕人员中包括巴勒斯坦人民解放阵线高级官员哈利达·贾拉尔以及一些前囚犯。
 
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 巴勒斯坦一政府机构表示，以色列军队周三在被占领的约旦河西岸各地进行突袭，拘捕了至少41名巴勒斯坦人，其中包括解放巴勒斯坦人民阵线高级成员哈立达·贾拉尔和曾被关押的人员。
 
 巴勒斯坦被拘留者事务委员会表示，随着突袭在约旦河西岸各地持续进行，多座城市和城镇发生了拘捕行动，主要集中在纳布卢斯省和拉姆安拉省。
@@ -2368,15 +2138,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 根据巴勒斯坦方面的数据，在此期间，已有超过1220名巴勒斯坦人死亡、约14230人受伤，拘捕人次超过26000。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2424,21 +2186,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 韩国军方此前表示，朝鲜向朝鲜半岛东部海域发射了一枚型号不明的导弹。朝鲜则宣布，试验了一种新型防空系统，并使用远程战略巡航导弹进行了攻击演习。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2478,8 +2230,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 印度南部有关部门在特伦甘纳邦暴发尼帕病毒疫情、造成两人死亡后，已将约350人实施隔离，并加大病毒检测力度。
 
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
 印度南部一个地区暴发尼帕病毒疫情，至少两人死于这种致命感染。为遏制病毒传播，当局已隔离300多人，并开展环境卫生整治，加强检测。
 
 报告疫情的印度南部特伦甘纳邦周二晚间发布卫生通报称，已有四人死亡，其中两人的尼帕病毒检测结果呈阳性。
@@ -2496,15 +2246,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 印度时常报告尼帕病毒疫情。南部喀拉拉邦被认为是全球感染该病毒风险最高的地区之一，但当地媒体称，这次疫情是特伦甘纳邦报告的首起尼帕病毒疫情。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2534,8 +2276,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 日本各机场发生的系统故障导致航班延误和取消
 
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
-
 （资料图）日本机场系统故障导致航班延误和取消 / Reuters (Wire)
 
 据报道，日本多地机场发生系统故障，导致航班延误和取消。
@@ -2550,21 +2290,13 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 此次故障影响了安全检查、行李托运和登机等多个环节。目前，故障原因仍在调查中。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2622,23 +2354,13 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 报道认为，中央情报局此举与禁止将该局及其他情报机构收集的信息转交给美国私营企业的政策相抵触。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2704,17 +2426,7 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 该部门表示，自2025年10月以来，已寻获遗体的巴勒斯坦人总数为859人。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2756,23 +2468,13 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 声明还称，位于文尼察市和切尔尼戈夫州涅任市的两座变电站也在袭击中被列为目标，并指出这两座变电站为军工设施运行提供电力。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2832,17 +2534,7 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -2890,23 +2582,13 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 史密斯强调，人类失去对人工智能系统的控制已不再只是理论上的风险，并认为这一情况已演变为现实问题。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2960,23 +2642,13 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 埃尔多安表示，土耳其赞赏叙利亚为重振国家所作的努力，并强调面对挑衅保持理性的重要性。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -3030,17 +2702,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -3088,23 +2750,13 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -3162,17 +2814,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 公司表示正密切关注事态发展，员工安全、环境保护和资产安全是其最重要的优先事项。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -3220,23 +2862,13 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -3298,17 +2930,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -3352,17 +2974,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -3404,17 +3016,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
-![土阿格三国内政部长将在伊斯坦布尔举行会晤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75)
-
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
-
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -3466,19 +3068,13 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
-![以军对加沙北部一难民营发动袭击 致2人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75)
+土阿格三国内政部长将在伊斯坦布尔举行会晤
 
 以军对加沙北部一难民营发动袭击 致2人死亡
-
-![以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75)
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
 ![韩国在朝鲜向东海发射导弹后召开紧急会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75)
-
-![印度南部全力防范尼帕病毒传播](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75)
-
-![日本各机场发生的系统故障导致航班延误和取消](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75)
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -3507,7 +3103,5 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 ![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有

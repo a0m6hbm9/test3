@@ -48,83 +48,13 @@ Enable JavaScript and cookies to continue
 
 
 ---
-## 宏福苑大火一年｜香港人寫給災民的家書
+## Just a moment...
 
 *2026-12-09*
 
-Skip to content
+Enable JavaScript and cookies to continue
 
-![Image 2](https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png)
-
-專業傳承 在地記錄
-
-Facebook-f Spotify Telegram Youtube Instagram
-
-Search
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-關於我們
-
-訂閱支持
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* 圖解新聞 * 2026-12-09 * 7:38 pm * 集誌社記者
-
-分享：
-
-鮮花會謝，思念長存。宏福苑大火一年，花束、字條、哀思綿綿，廣福休憩處，是災民舒緩情緒的出口，也是香港人向災民致意的樞紐。 這片特定公共空間，在隨後一周，仍有市民前來鞠躬致哀，災民不時回來，駐足細閱打氣字句、為鮮花噴水保濕、坐在長椅、地上，遙望著不能再歸去的家園，在發呆、在想念逝去的家人、街坊、在思鄉⋯⋯。一周後，鮮花、字條都被移走，有心的義工，在大限前通宵守候，將香港人寫下的字句，好好記錄。《集誌社》取得這些香港人寫給災民的家書，在網上留下記錄，讓讀者細看。點擊相片可放大字條方便閱讀。
-
-![Image 5](https://thecollectivehk.com/wp-content/uploads/2026/12/cover-500x263.jpeg)
-
-![Image 6](https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-500x263.jpeg)
-
-![Image 7](https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00853-1-e1796831927997-500x263.jpeg?v=1796831936)
-
-![Image 8](https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04129-1-e1796822902345-500x263.jpeg?v=1796822906)
-
-* 宏福苑 , 宏福苑大火一年
-
-Prev Previous 膳心小館｜投房署石硤尾邨舖位突遭 DQ 膳心辦館赴立會申訴房署不公
-
-Next 中大修例｜損聲譽、刑事定罪、違道德可 DQ 學位 特首終極上訴權同被 DQ Next
-
-![Image 9](https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg)
-
-Facebook-f Spotify Telegram Youtube Instagram
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-接收新聞資訊
-
-訂閱支持
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
-接收新聞資訊
-
-訂閱支持
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
-
-> 原文出處：[宏福苑大火一年｜香港人寫給災民的家書](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e9%a6%99%e6%b8%af%e4%ba%ba%e5%af%ab%e7%b5%a6%e7%81%bd%e6%b0%91%e7%9a%84%e5%ae%b6%e6%9b%b8/)｜授權：CC BY（見官方版權聲明）
+> 原文出處：[Just a moment...](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e9%a6%99%e6%b8%af%e4%ba%ba%e5%af%ab%e7%b5%a6%e7%81%bd%e6%b0%91%e7%9a%84%e5%ae%b6%e6%9b%b8/)｜授權：CC BY（見官方版權聲明）
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-00.38.24-1.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-00.38.24-1.jpeg&q=75)
 
 （古晋10日讯）砂盟峇都吉当区候选人拿督罗克强希望选民支持砂盟候选人，在本届砂选举中取得全面胜利，让砂盟政府更有底气向联邦政府争取1963年大马建国契约下尚未落实权益。
 
@@ -22,7 +22,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.25.51.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-17.25.51.jpeg&q=75)
 
 （巴干10日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里解释，砂并非涉及日本住友商事（Sumitomo Corporation）及ENEOS Corporation氢气生产项目的股权伙伴。
 
@@ -44,7 +44,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-5.59.56-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-5.59.56-PM.jpeg&q=75)
 
 （巴干10日讯）全长35.6公里的巴干至乌鲁哥打道路（Jalan Pakan/Ulu Kota）正式启用，进一步加强木中、泗里街及诗巫省内陆地区的交通联系，同时为沿线地区开拓新的经济发展机遇。
 
@@ -74,7 +74,7 @@
 
 （古晋10日讯）副首相拿督阿玛法迪拉尤索夫希望选民不要把一切视为理所当然，也不要在砂选举中掉以轻心，大家一定要出来投票，确保砂盟获得足够的选票支持。
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-3.43.49-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-3.43.49-PM.jpeg&q=75)
 
 （古晋10日讯）副首相拿督阿玛法迪拉尤索夫提醒，尽管砂总理拿督巴丁宜丹斯里阿邦佐哈里获得人民正面支持，选民仍不应掉以轻心。
 
@@ -104,7 +104,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-16.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-16.png&q=75)
 
 （古晋10日讯）砂盟峇都吉当区候选人拿督罗克强指出，砂不应受到西马政治局势牵制，而应该以自身发展及人民利益为优先。
 
@@ -128,7 +128,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-4-2.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-4-2.png&q=75)
 
 SIBU, 10 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mahu melihat Sibu melalui transformasi pembangunan bandar yang lebih terancang, dengan menjadikan Ang Mo Kio di Singapura sebagai antara model rujukan.
 
@@ -152,11 +152,37 @@ Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyel
 
 
 ---
+## RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261210_075921.jpg-1.jpeg&q=75)
+
+SEBAUH, 10 Dis: Cadangan pembiayaan berjumlah RM1.17 bilion dikemukakan bagi membangunkan jaringan jalan raya menghubungkan kawasan Sebauh, Kakus, Tubau dan Jelalong dalam usaha meningkatkan akses perhubungan penduduk luar bandar.
+
+Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Kemena, Dato Sri Dr Stephen Rundi Utom berkata, cadangan menggunakan dana Lembaga Kemajuan Bintulu (BDA) bagi membiayai pembangunan jaringan jalan raya itu mendapat persetujuan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Kita telah mencadangkan kepada Premier supaya menggunakan dana BDA bagi menyediakan kemudahan jalan raya ini,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita pada Program Ramah Mesra Bersama Penduduk di Rumah Dato Raymond Plen, Sungai Gelam, di sini, malam tadi.
+
+Menurut Dr Rundi, BDA turut menyediakan peruntukan sebanyak RM160 juta bagi peringkat awal perancangan pembangunan berkenaan yang memerlukan penelitian dan perancangan rapi sebelum pelaksanaannya.
+
+“Untuk perancangan awal, RM160 juta disediakan oleh BDA. Sebab itulah saya membawa Datuk Amar Douglas Uggah Embas ke Ulu Binyo pagi tadi (semalam),” ujarnya.
+
+Beliau menjelaskan, lawatan bersama Timbalan Premier Sarawak itu merupakan kunjungan kali ketiga mereka ke kawasan berkenaan.
+
+Katanya, lawatan terbaharu itu memberi tumpuan kepada penerangan mengenai perancangan pembangunan jaringan jalan raya berkenaan bagi meningkatkan kemudahan perhubungan dan akses penduduk di kawasan terbabit.-TVS
+
+> 原文出處：[RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS](https://www.tvsarawak.my/2026/12/10/rm1-17-bilion-dicadang-bangunkan-jalan-sebauh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## PETROS perluas bekalan gas ke Press Metal Samalaju - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-10T093901.307.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-10T093901.307.png&q=75)
 
 KUCHING, 10 Dis: Petroleum Sarawak Berhad (PETROS) memperluas bekalan gas asli ke Taman Perindustrian Samalaju, Bintulu menerusi pemeteraian Perjanjian Jual Beli Gas (GSA) bersama Press Metal Bintulu Sdn Bhd bagi memenuhi keperluan operasi pembuatan syarikat itu yang semakin berkembang.
 
@@ -180,37 +206,11 @@ PMAH bersama anak-anak syarikatnya yang dikenali sebagai Press Metal Group merup
 
 
 ---
-## RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS
-
-*2026-12-10*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261210_075921.jpg-1.jpeg?w=800&ssl=1&quality=75)
-
-SEBAUH, 10 Dis: Cadangan pembiayaan berjumlah RM1.17 bilion dikemukakan bagi membangunkan jaringan jalan raya menghubungkan kawasan Sebauh, Kakus, Tubau dan Jelalong dalam usaha meningkatkan akses perhubungan penduduk luar bandar.
-
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Kemena, Dato Sri Dr Stephen Rundi Utom berkata, cadangan menggunakan dana Lembaga Kemajuan Bintulu (BDA) bagi membiayai pembangunan jaringan jalan raya itu mendapat persetujuan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-“Kita telah mencadangkan kepada Premier supaya menggunakan dana BDA bagi menyediakan kemudahan jalan raya ini,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita pada Program Ramah Mesra Bersama Penduduk di Rumah Dato Raymond Plen, Sungai Gelam, di sini, malam tadi.
-
-Menurut Dr Rundi, BDA turut menyediakan peruntukan sebanyak RM160 juta bagi peringkat awal perancangan pembangunan berkenaan yang memerlukan penelitian dan perancangan rapi sebelum pelaksanaannya.
-
-“Untuk perancangan awal, RM160 juta disediakan oleh BDA. Sebab itulah saya membawa Datuk Amar Douglas Uggah Embas ke Ulu Binyo pagi tadi (semalam),” ujarnya.
-
-Beliau menjelaskan, lawatan bersama Timbalan Premier Sarawak itu merupakan kunjungan kali ketiga mereka ke kawasan berkenaan.
-
-Katanya, lawatan terbaharu itu memberi tumpuan kepada penerangan mengenai perancangan pembangunan jaringan jalan raya berkenaan bagi meningkatkan kemudahan perhubungan dan akses penduduk di kawasan terbabit.-TVS
-
-> 原文出處：[RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS](https://www.tvsarawak.my/2026/12/10/rm1-17-bilion-dicadang-bangunkan-jalan-sebauh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS
 
 *2026-12-09*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg&q=75)
 
 BINTULU, 9 Dis: Peluang memiliki rumah mampu milik perlu diperluas kepada pasangan muda dan golongan berpendapatan sederhana (M40) bagi memastikan mereka tidak terus terpinggir daripada pasaran perumahan, khususnya di kawasan bandar Bintulu.
 
@@ -242,7 +242,7 @@ Beliau berkata, langkah itu bukan sahaja dapat membuka lebih banyak peluang pemi
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/PIXX-20261125-SIMANGGANG-TVS-LEONARD-LIBAU-ANOL-.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FPIXX-20261125-SIMANGGANG-TVS-LEONARD-LIBAU-ANOL-.jpg&q=75)
 
 DARIPADA mendidik generasi muda selama lebih tiga dekad kepada memikul tanggungjawab sebagai pemimpin masyarakat, perjalanan Leonard Libau Anol kini memasuki fasa baharu apabila dipilih sebagai calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Simanggang.
 

@@ -6,7 +6,7 @@
 
 土耳其农业和林业部宣布，中国已解除对土耳其禽肉及禽制品出口的限制。
 
-![中国已解除对土耳其禽肉及禽制品出口的限制](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=800&ssl=1&quality=75)
+![中国已解除对土耳其禽肉及禽制品出口的限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75)
 
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 
@@ -48,7 +48,7 @@
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-![四位土耳其物理学家跻身全球百强榜单](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=800&ssl=1&quality=75)
+![四位土耳其物理学家跻身全球百强榜单](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75)
 
 据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
 
@@ -88,7 +88,7 @@
 
 在本期播客中，我们将探讨太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一现状。从埃隆·马斯克的太空版特斯拉到凯斯勒综合征，从SpaceX旗下每年需进行355,000次避撞操作的Starlink卫星，再到2009年的铱星-科斯莫斯卫星碰撞事件，我们通过具体数据探讨这一话题， 我们同时倾听了布法罗大学的约翰·克拉西迪斯教授和哈佛-史密森尼中心的乔纳森·麦克道威尔等专家的警示。
 
-![太空中的无声威胁：54,000个物体，零规则](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b168ec97331dc7bbccbbb13/original/f7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg?w=800&ssl=1&quality=65)
+![太空中的无声威胁：54,000个物体，零规则](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75)
 
 一辆特斯拉汽车正在太空中滑行。驾驶座上坐着一个身穿宇航服的模特。车载音响里正播放着大卫·鲍伊的歌曲。
 
@@ -198,7 +198,7 @@
 
 据分析人士称，安卡拉的主要目标是防止叙利亚卷入与可能将社会拖入冲突、并可能为以色列干预创造条件的地区民兵组织或当地势力之间的冲突。
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?w=800&ssl=1&quality=75)
+![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
 
 外交部长哈坎·菲丹指出，以色列为了将叙利亚军队卷入直接军事冲突，每周都会通过直升机向叙利亚南部的一个德鲁兹派团体提供武器和弹药。
 
@@ -280,7 +280,7 @@
 
 俄罗斯总统弗拉基米尔·普京表示，土耳其总统埃尔多安为阿库尤核电站（NGS）建设设定的目标正在逐步实现。
 
-![普京：阿库尤项目正在落实埃尔多安设定的目标](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=800&ssl=1&quality=75)
+![普京：阿库尤项目正在落实埃尔多安设定的目标](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75)
 
 在莫斯科“戈斯蒂尼·德沃尔”中心举行的“年度成果”活动上，普京举行了年度新闻发布会和公众问答环节。期间，他回答了阿纳多卢通讯社记者关于阿库尤核电站投产以及与土耳其在核能领域合作的问题。
 
@@ -310,7 +310,7 @@
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=800&ssl=1&quality=75)
+![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -400,7 +400,7 @@
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=800&ssl=1&quality=75)
+![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -504,7 +504,7 @@
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-![从柏林到安塔利亚：全球气候外交31年的历程](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=800&ssl=1&quality=75)
+![从柏林到安塔利亚：全球气候外交31年的历程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75)
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -582,8 +582,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -592,7 +590,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30*
 
-![土耳其与利比亚的海上管辖权协议为何重要？](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=800&ssl=1&quality=75)
+![土耳其与利比亚的海上管辖权协议为何重要？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75)
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -664,7 +662,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=800&ssl=1&quality=75)
+![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -744,7 +742,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
-![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=800&ssl=1&quality=75)
+![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75)
 
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
@@ -788,7 +786,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其方面表示，在国防部长雅尔恰·谷莱尔访问华盛顿期间，土方已向美方传达了在战斗机采购、《以制裁对抗美国敌人法》（CAATSA）制裁以及S-400问题上取得进展的期望。
 
-![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=800&ssl=1&quality=75)
+![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75)
 
 （资料图）国防部发言人泽基·阿克图尔克表示，美国对土耳其的诉求作出了“积极回应”。 / Anadolu Agency
 
@@ -808,6 +806,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
 
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -822,8 +822,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://www.trtzhongwen.com/article/2b5e3ac7896b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -834,7 +832,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 内政部长穆斯塔法·奇夫奇：“我们认为，建立这样一个机制，可能会在打击犯罪和犯罪分子方面发挥更有效的作用。今天，我们也已将这一机制付诸实施。”
 
-![土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=800&ssl=1&quality=75)
+![土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F10%2F6b1a7baf13dfd59a645e80ad%2Foriginal%2F6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg&q=75)
 
 土耳其内政部长穆斯塔法·奇夫特奇表示，他已与阿塞拜疆和格鲁吉亚内政部长就建立类似土耳其、希腊和保加利亚之间三方机制的合作机制进行磋商。为更有效地打击犯罪及犯罪分子，三国于当天启动了这一机制。
 
@@ -856,7 +854,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安总统表示：“我呼吁国际社会加大努力，以落实两国方案为基础，制止该地区的人道主义悲剧、实现和平，尤其要确保人道主义援助畅通无阻地进入加沙地带。”
 
-![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=800&ssl=1&quality=75)
+![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75)
 
 土耳其总统雷杰普·塔伊普·埃尔多安呼吁国际社会加大力度，应对世界各地侵犯人权的行为，确保人道主义援助不间断地运抵加沙，并推动在两国方案基础上实现持久和平。
 
@@ -894,7 +892,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 总统表示：“作为土耳其，我想今天再次表明，我们将凭借从历史和古老价值观中汲取的力量，继续反对暴政、不公和无法无天的行为。”
 
-![埃尔多安总统发表10月12日人权日致辞](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12d115d316702fbae7376a/original/44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg?w=800&ssl=1&quality=75)
+![埃尔多安总统发表10月12日人权日致辞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12d115d316702fbae7376a%2Foriginal%2F44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg&q=75)
 
 土耳其总统雷杰普·塔伊普·埃尔多安在12月10日人权日之际发表致辞。
 
@@ -924,7 +922,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其大国民议会议长努曼·库尔图尔穆什因12月10日世界人权日发表讯息。
 
-![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=800&ssl=1&quality=75)
+![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a60175fb7c92fdd7e5b45%2Foriginal%2F2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg&q=75)
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”致辞。（TRT新闻） / TRT Haber
 
@@ -1108,45 +1106,33 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其总统雷杰普·塔伊普·埃尔多安，祝贺亚历山大·斯托亚诺格洛赢得摩尔多瓦共和国加告兹自治地区的主席选举。
 
-土阿格三国内政部长将在伊斯坦布尔举行会晤
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 通话中，埃尔多安就选举结果向斯托亚诺格洛表示祝贺。
 
 加告兹自治地区主席选举首轮投票于11月15日举行，第二轮投票于11月29日举行。
+
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+以军对加沙北部一难民营发动袭击 致2人死亡
+
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+日本各机场发生的系统故障导致航班延误和取消
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
-![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=800&ssl=1&quality=75)
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=800&ssl=1&quality=75)
-
-![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=800&ssl=1&quality=75)
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=800&ssl=1&quality=75)
-
-![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b169cd7be91838f6fddacee/original/9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png?width=512&format=webp&quality=80)
-
-土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=800&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=800&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://www.trtzhongwen.com/article/c43c6b8b976d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2106,6 +2092,8 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -2119,7 +2107,5 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有

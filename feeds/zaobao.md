@@ -324,9 +324,11 @@ CATSAFE此前获得全国青年理事会颁发的5000元“年轻变革者基金
 
 *2026-12-10*
 
-![本地电动车和插电式混合动力车将改用深蓝底配白色字体的专属车牌（左）。目前已有专属车牌的电动车和插电式混合动力车则须贴上右边的圆形深蓝色反白“EV”识别贴纸。 （陆路交通管理局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96fa585b868cff828e5b1be209f1eee99ab8c31194b69f7b61938fc86581f319%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46e7ff5ca6ac5e4a40d0f75c27cdd74e29f4a8491f6117dd3036962b50f30150%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 电动车 与传统汽油车外观上可能没有明显区别，可是一旦在公路上发生事故，安全风险和应对方式会很不一样。为了在紧急事故发生时让相关急救单位尽速辨认涉事车子的性质作出准确判断，新注册的电动车和插电式混合动力车2027年3月1日起须使用深蓝底白字的专属车牌。
+
+![本地电动车和插电式混合动力车将改用深蓝底配白色字体的专属车牌（左）。目前已有专属车牌的电动车和插电式混合动力车则须贴上右边的圆形深蓝色反白“EV”识别贴纸。（陆路交通管理局）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4c1051a8b6dfdf3574d855e1a46fc1621b31a926fededf44574985d5cde92d3&q=75)
 
 2027年3月1日起注册的新电动车和插电式混合动力车：
 
@@ -392,6 +394,46 @@ CATSAFE此前获得全国青年理事会颁发的5000元“年轻变革者基金
 
 
 ---
+## 中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调
+
+*2026-12-11*
+
+![中央经济工作会议12月9日至10日在北京举行，中共总书记习近平（主席台中）出席会议并发表讲话。其余六名政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希也出席会议，在台上就坐。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F241a14934dfa382853e7457cb9dd56fc5c2ed777a81f44c705736a3335deb2a2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+面对国内外挑战，中共高层为明年经济工作定调，要求保持适当的财政赤字、债务规模和支出强度，运用降准降息等工具，同时强化就业优先政策，并加强对人工智能就业影响的监测评估和有效应对。
+
+受访学者分析，今年中央经济工作会议的整体思路着重两方面：一是通过稳定就业、增加居民收入支撑消费和内需；二是通过产业升级和建设全国统一大市场，推动投资增长和动能转换；针对美国等西方国家日趋严密的技术封锁，则强调原始创新与全产业链布局。
+
+据新华社报道， 中共中央经济工作会议 星期三至星期四（12月9日至10日）在北京召开。中共总书记习近平发表讲话，总结今年经济工作，分析当前形势，部署明年任务。其他六名政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希，中央政治局委员，中央书记处书记，全国人大常委会领导，国务委员，最高法院院长，最高检察院检察长，全国政协有关领导等出席会议。
+
+会议指出，今年中国经济稳健前行，实现“十五五”（2026年至2030年）良好开局，但当前面临许多新变化，稳增长、调结构、防风险、惠民生需要克服不少困难。
+
+与去年相比，今年会议提出的财政政策从“更加积极”调整为“更加积极有效”，并将“保持必要的财政赤字”调整为“保持适当的财政赤字”；货币政策则延续适度宽松基调。会议也要求保持适当的债务规模和支出强度，优化支出结构，运用降准降息等保持流动性充裕，使资源流向消费、科技创新、基础设施和民营中小微企业等领域。
+
+会议提出做好明年经济工作的六个“重大问题”，继续将扩大内需放在首位，除促进消费扩容提质、推动投资止跌回稳外，也突出居民增收、养老和生育支持、银发经济及服务消费，显示着力点正从短期刺激延伸至收入和社会保障；同时通过“六张网”规划建设、支持民企参与国家重大项目推动内需。
+
+第二个重大问题是推动经济转型发展。面对美国持续收紧先进晶片及制造设备出口限制，会议提出强化原始创新和关键核心技术攻关，凸显增强科技自主能力的紧迫性。除深入推进“人工智能+”行动外，会议也要求整治“内卷式”竞争。房地产也归入转型框架，强调控增量、去库存，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。
+
+会议提到的第三个重大问题是统筹发展和安全，除地方债、房地产和中小金融机构风险外，也涵盖资本市场稳定与稳市机制、人工智能治理、网络数据安全及自然灾害风险。会议提出，要扎实有序化解地方政府债务风险，严肃查处违规新增隐性债务、虚假化债。
+
+中美元首下周预计将在迈阿密二十国集团（G20）峰会期间会面。会议在第四个重大问题中强调，扩大高水平自主开放，适当扩大进口，促进贸易平衡等。第五个重大问题是加强民生保障和促进共同富裕，提出提高劳动报酬和居民收入比重、稳定高校毕业生就业、保障灵活就业人员等权益、提高养老金并向困难群众发放一次性补助。
+
+第六个重大问题“统筹近中远期问题”是首次提出，贯穿近期宏观逆周期调节、中期推动新质生产力整体跃升与共同富裕，以及远期促进人口均衡可持续发展、全面提升综合国力。
+
+会议要求，落实明年经济工作部署，同时强调要加强中共对经济工作的领导，并号召全党全社会，以实际行动迎接中共二十一大召开。
+
+中国人民大学中国资本市场研究院联席院长赵锡军向《联合早报》分析，明年经济工作的一个重要着力点是通过稳就业、促增收夯实内需基础，让居民拥有稳定收入、增强消费信心，以带动企业投资形成良性循环。对于将核心技术攻关置于转型框架下，他认为，面对西方严密技术封锁，中国布局未来产业将从全产业链角度考虑，“一定要把关键技术攻下来”。
+
+至于首提统筹近中远期发展，赵锡军认为，这意味着既要通过有效投资稳住当前经济增长，也要避免盲目上项目，造成产能过剩和重复建设，投资方向应与产业升级和未来发展相结合。他也说，地方政府化债仍是长期任务，需要持续推进存量债务化解。
+
+经济学人智库高级经济学家徐天辰受访时分析，除非经济增速跌至4.5%左右或以下，或外部贸易恶化导致出口明显走弱，否则明年财政和货币政策扩张力度可能不会高于今年。他观察到，今年会议公报不再以“两新”作为整体抓手，而是提出“优化消费品以旧换新政策”，并再次强调共同富裕，“看起来还是要通过再分配和劳动力社会权益保障来最终实现扩大内需”。
+
+新加坡国立大学李光耀公共政策学院副教授顾清扬认为，明年经济工作体现“稳中求新”，例如把扩大内需和就业优先摆在突出位置，并首提应对人工智能就业影响。中共二十一大明年下半年召开，顾清扬分析，社会稳定和经济表现是重要基础，定调积极财政、适度宽松货币政策，也有为二十一大召开“做氛围烘托”的考量。
+
+> 原文出處：[中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调](https://www.zaobao.com.sg/news/china/story20261211-10137130)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ## “习特四会”登场前 特朗普称美中将延长贸易休战
 
 *2026-12-10*
@@ -406,19 +448,19 @@ CATSAFE此前获得全国青年理事会颁发的5000元“年轻变革者基金
 
 自2025年重返白宫以来，特朗普针对多个贸易伙伴加征了新关税，并与中国开打又一场关税战。双方今年9月在习近平访美期间达成协议，将特朗普与习近平在去年10月达成的贸易休战期限延长两个月至明年1月。
 
-作为协议的一部分，北京同意增加采购美国大豆及其他农产品，并暂停对稀土的出口限制。华盛顿则称，短暂延长贸易休战有利于美国监督中国对协议条款的履行情况。
+作为协议的一部分，北京同意增加采购美国大豆及其他农产品，并 暂停对稀土的出口限制 。华盛顿则称， 短暂延长贸易休战有利于美国监督中国对协议条款的履行情况 。
 
 ![G20前夕美众院通过法案拟禁中国汽车至2042年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0772b778552e195424f74dece83275e871ae5d9444580e87cc0223f3da53d7c3&q=70)
 
 ![美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd433cd8d248e88ded8037309d134ab88ccd0183ce9d90a9637a046fec5682f82&q=75)
 
-当被问到希望通过今年第四场中美峰会达成什么目标时，特朗普说：“我们与他们（中国）之间有巨量的贸易往来。他们大幅增加了对美国农产品的采购配额，包括大豆及其他各类产品。”他也重申：“我们的关系非常良好”。
+当被问到希望通过今年第四场中美峰会达成什么目标时，特朗普说：“我们与他们（中国）之间有巨量的贸易往来。他们大幅增加了对美国农产品的采购配额，包括大豆及其他各类产品。”他也重申：“我们的关系非常良好。”
 
-实际上，中美之间的摩擦一直在加剧，美国持续加码限制先进人工智能（AI）晶片对中国的出口，并指中国“产能过剩”。
+实际上，中美之间的摩擦一直在加剧， 美国持续加码限制先进人工智能（AI）晶片对中国的出口 ，并指中国“产能过剩”。
 
 特朗普本月早些时候提出对多个贸易伙伴上调关税，但仍在贸易休战协议容许的范围之内，但美国保留了进一步加征关税的空间。这不仅增加了美国在迈阿密会晤中的筹码，也增加了中国经济明年可能面临的风险。
 
-欧洲咨询机构Sinolytics的中国IT战略高级顾问陶梦萦分析：“中国半导体和人工智能行业越来越担心美国限制措施的叠加影响。”她说：“北京似乎在释放一种信号：既有意进行反制，又力求避免事态严重升级”。
+欧洲咨询机构Sinolytics的中国IT战略高级顾问陶梦萦分析：“中国半导体和人工智能行业越来越担心美国限制措施的叠加影响。”她说：“北京似乎在释放一种信号：既有意进行反制，又力求避免事态严重升级。”
 
 > 原文出處：[“习特四会”登场前 特朗普称美中将延长贸易休战](https://www.zaobao.com.sg/news/china/story20261210-10137101)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -735,34 +777,6 @@ LVMH也已宣布，路易威登副总裁贝特朗（Damien Bertrand）将从明�
 中国关税总水平也从15.3%降至7.3%，低于加入世贸组织时承诺的9.8%；服务贸易实际开放近120个分部门，金融及制造业领域的外资准入限制也已全部清零。
 
 > 原文出處：[李成钢：与其关注贸易赤字 不如关注信任赤字](https://www.zaobao.com.sg/news/china/story20261210-10135319)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-## 世界最大直径高铁盾构机“领航号”贯通穿越长江隧道
-
-*2026-12-10*
-
-![世界最大直径高铁盾构机“领航号”星期四（12月10日）从江苏太仓崇太长江隧道1号接收井破壁而出，标志着沪渝蓉高铁崇太长江隧道实现全隧贯通。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3adb5d383c227f1d028103f97b5b061ceecedffd4a8e347d2c4079bc4b951ee%3Fo%3Dzbimg%26oloc%3Dse&q=75)
-
-世界最大直径高铁盾构机“领航号”星期四（12月10日）从江苏太仓崇太长江隧道1号接收井破壁而出，标志着沪渝蓉高铁崇太长江隧道实现全隧贯通。
-
-据新华社报道，沪渝蓉高铁是中国“八纵八横”高速铁路网沿江通道主干线路之一。其中，位于长江入海口的崇太长江隧道，是沪渝蓉高铁沪宁段的控制性“咽喉”工程，连接上海崇明与江苏太仓，全长14.25公里，其中盾构段长13.2公里。
-
-这项工程是目前中国建设标准最高、施工难度最大的高铁越江隧道工程之一，由上海国铁建管公司建设，中铁隧道局施工。
-
-用于贯通穿越长江隧道的盾构机（tunnel boring machine）“领航号”，由中国自主研发，全长148米、总重约4000吨，刀盘直径15.4米（相当于约五层楼高），是目前世界最大直径高铁盾构机。自2024年4月29日从上海崇明始发，这台15米级超大直径高铁盾构机，至此实现了独头掘进13.2公里的突破。
-
-在崇太长江隧道项目中，智能掘进系统赋予盾构机“自主决策”能力，实现了关键数据实时采集、风险隐患智能预警，隧道线形控制精度稳定保持在毫米级。
-
-中铁隧道局崇太长江隧道项目总工程师李斌介绍，凭借成套技术体系的支撑，该工程建设取得15米级超大直径盾构机单日最高掘进28米、单月最高掘进758米等突破，并且最大限度降低江底土层变形和对水生态的影响，守护长江和崇明岛生态环境。
-
-中铁隧道局首席专家、隧道掘进机及智能运维全国重点实验室主任洪开荣指出，崇太长江隧道工程建设直面五大挑战：一是掘进距离“超长”，盾构机独头掘进13.2公里；二是盾构机直径“超大”，“领航号”盾构机刀盘直径15.4米，为当前全球最大直径高铁盾构机。
-
-三是行车速度“超快”，高铁列车长江水下通行不减速，具备时速350公里的运营条件；四是承受水压“超高”，最大水压达0.9兆帕（megapascal）；五是江底埋深“超深”，隧道江底最大埋深达89米。
-
-崇太长江隧道建成运营后，将结束中国第三大岛崇明岛不通高铁的历史，有望实现高铁穿越长江不减速。
-
-> 原文出處：[世界最大直径高铁盾构机“领航号”贯通穿越长江隧道](https://www.zaobao.com.sg/news/china/story20261210-10135197)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -1458,7 +1472,7 @@ OANDA高级市场分析师王绥勤受访时则指出，亚洲股市星期四盘
 
 *2026-12-11*
 
-![全国总警长秘书处反洗黑钱及反恐融资罪案调查组主任法兹里山星期四（12月10日）召开记者会说，警方自10月起陆续接获九起相关通报，经搜集情报后于星期三（9日）在全国多个地区同步展开执法行动，突击与斯里曼丹金店有关的29个场所，并在吉隆坡逮捕12人协助调查。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32e744dc60f7f7550fa80d01d123fe9e47998db37cf1cec5a07f48944d768ec8%3Fo%3Dzbimg%26oloc%3Dse&q=1)
+![全国总警长秘书处反洗黑钱及反恐融资罪案调查组主任法兹里山星期四（12月10日）召开记者会说，警方自10月起陆续接获九起相关通报，经搜集情报后于星期三（9日）在全国多个地区同步展开执法行动，突击与斯里曼丹金店有关的29个场所，并在吉隆坡逮捕12人协助调查。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32e744dc60f7f7550fa80d01d123fe9e47998db37cf1cec5a07f48944d768ec8%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 在马来西亚拥有29间分行的连锁金店被指推出高回酬黄金投资计划进行洗钱及诈骗，警方展开行动逮捕12人，并扣押总值近83万令吉（约25万8600新元）的金饰及现金。
 
@@ -1470,9 +1484,9 @@ OANDA高级市场分析师王绥勤受访时则指出，亚洲股市星期四盘
 
 警方突击检查时发现，金店陈列柜内展示的金饰，并非全部都是真金。
 
-![今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb?w=800&ssl=1&quality=75)
+![今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb&q=75)
 
-![骗受害者交出8.6公斤黄金 再有两马国男涉假冒官员骗案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18815c93f3841a4f5b799d51aff0a87b1713cd924686f5944b91cec81eb8c7f4&q=1)
+![骗受害者交出8.6公斤黄金 再有两马国男涉假冒官员骗案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18815c93f3841a4f5b799d51aff0a87b1713cd924686f5944b91cec81eb8c7f4&q=75)
 
 初步调查显示，涉案金店已营业约一年，主要向民众、投资者及会员收集黄金，并承诺在投资配套期间每月支付回酬，以及在配套期满后归还黄金。
 
@@ -1496,7 +1510,7 @@ OANDA高级市场分析师王绥勤受访时则指出，亚洲股市星期四盘
 
 *2026-12-10*
 
-![马来西亚首相安华说，内阁星期三（12月9日）在议会上讨论相关课题后，认为以模拟考试成绩替代马国教育文凭（SPM）的方案不可行。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d67b750877551c10c2a515e950841ea4dbb1495256894a3bf25b62ef60ee422?w=800&ssl=1&quality=75)
+![马来西亚首相安华说，内阁星期三（12月9日）在议会上讨论相关课题后，认为以模拟考试成绩替代马国教育文凭（SPM）的方案不可行。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d67b750877551c10c2a515e950841ea4dbb1495256894a3bf25b62ef60ee422%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 马来西亚首相安华指出，政府不赞成以模拟考试成绩作为马国教育文凭（SPM）的替代方案，并决定按照原定安排，让受影响科目进行重考。
 
@@ -1508,9 +1522,9 @@ OANDA高级市场分析师王绥勤受访时则指出，亚洲股市星期四盘
 
 他理解受考卷泄漏事件影响的家长及考生所面对的焦虑，希望他们能够保持耐心。
 
-![马国SPM因泄题须重考 明年中一新生或延迟开学](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ae6892d532f14b6d511c889a4f3b975ff8978df49745f681e37a9de6f87449a?w=800&ssl=1&quality=75)
+![马国SPM因泄题须重考 明年中一新生或延迟开学](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ae6892d532f14b6d511c889a4f3b975ff8978df49745f681e37a9de6f87449a&q=75)
 
-![马国教长为SPM泄题道歉 考试局推五大改革防重演](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/80a10cf44ed231c3b72785686f67e17d5e8de9ec7079d9e44d4c90334ec842f3?w=800&ssl=1&quality=75)
+![马国教长为SPM泄题道歉 考试局推五大改革防重演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80a10cf44ed231c3b72785686f67e17d5e8de9ec7079d9e44d4c90334ec842f3&q=75)
 
 另外，法丽娜说，明年新学年将按照原定安排，于1月4日如期开课，不会展延。
 
@@ -1556,7 +1570,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![12月10日，印尼巴布亚学生团结组织在国际人权日这天，在巴布亚省首府查亚普拉（Jayapura）主要道路以静坐方式举行和平示威，抗议当局增派军警进驻当地，并指以军事部署替代政治对话是侵犯人权。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e4dbc392c6d6c75b3f2a4dfe0b1777f16cae28e321a84f9c4e854dff0c0acad?w=800&ssl=1&quality=65)
+![12月10日，印尼巴布亚学生团结组织在国际人权日这天，在巴布亚省首府查亚普拉（Jayapura）主要道路以静坐方式举行和平示威，抗议当局增派军警进驻当地，并指以军事部署替代政治对话是侵犯人权。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e4dbc392c6d6c75b3f2a4dfe0b1777f16cae28e321a84f9c4e854dff0c0acad%3Fo%3Dzbimg%26oloc%3Dse&q=60)
 
 （雅加达／查亚普拉综合电）印度尼西亚巴布亚地区数百民众再次上街示威，要求政府从当地撤军，并彻查引发本月初致命骚乱的一起袭击事件。
 
@@ -1568,7 +1582,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 发起示威的22岁巴布亚学生阿内兹说，考虑到巴布亚的政治局势、遭受压制的程度，以及印尼政府主要把当地当成自然资源来源，因此，有必要再次举行公投。
 
-![印尼政府向巴布亚骚乱地区分发物资 逾5100人安全撤离](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8348fa009cd1118969208039bcae04c8d8f7da28e72c5822b0b1c141f464f52b?w=800&ssl=1&quality=75)
+![印尼政府向巴布亚骚乱地区分发物资 逾5100人安全撤离](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8348fa009cd1118969208039bcae04c8d8f7da28e72c5822b0b1c141f464f52b&q=75)
 
 ![印尼巴布亚骚乱余波未平 逾3600人撤离瓦梅纳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F484a5b93717844dfbab1141af745f263890ffd3bff534cf378e463312bdcdfa0&q=75)
 
@@ -1584,7 +1598,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![马来西亚电子钱包业者一触即通（TNG）宣布，从明年1月起，每月累计收款额超过4000令吉（约1248新元）的商家，每次收取的交易款项将被征收0.5%的手续费。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fabc78e410e0e3b2c1dec61ceb0f193c69d03d9cfe2744575210d9b524211a52?w=800&ssl=1&quality=75)
+![马来西亚电子钱包业者一触即通（TNG）宣布，从明年1月起，每月累计收款额超过4000令吉（约1248新元）的商家，每次收取的交易款项将被征收0.5%的手续费。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffabc78e410e0e3b2c1dec61ceb0f193c69d03d9cfe2744575210d9b524211a52%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 马来西亚电子钱包业者一触即通（TNG）宣布，从明年1月起，商家通过二维码及电子钱包链接收到的款项，将被征收0.5%的手续费，且不得将手续费转嫁给消费者，否则商家账户可能被暂停或终止。
 
@@ -1596,9 +1610,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 不过，每月累计收款额不超过4000令吉的商家，以及获批准的非政府组织及宗教场所，可免缴手续费。
 
-![YouTrip获马国央行批准在当地运营 推出抢先体验服务](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab2fb0266f7c0d0785d1dd070d28c7bf1485134df9a2b2db62f662a32d92a2b5?w=800&ssl=1&quality=75)
+![YouTrip获马国央行批准在当地运营 推出抢先体验服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab2fb0266f7c0d0785d1dd070d28c7bf1485134df9a2b2db62f662a32d92a2b5&q=75)
 
-![亚细安游客现可注册马国一触即通电子钱包](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fbcefb7c4f39518dd3dcdf5cfe36a43c5cb802db23be7f57acc7c7cf9bbd58b?w=800&ssl=1&quality=75)
+![亚细安游客现可注册马国一触即通电子钱包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fbcefb7c4f39518dd3dcdf5cfe36a43c5cb802db23be7f57acc7c7cf9bbd58b&q=75)
 
 公司指出，根据现有的税务规定，有关手续费目前获豁免征收销售及服务税（SST）。每笔符合资格的交易都会先扣除手续费，再于月底根据商家的累计收款额，确定商家是否符合回扣资格。
 
@@ -1618,7 +1632,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![马来西亚首相安华星期四（12月10日）在吉打州公务员交流活动上强硬阐明，马来西亚作为独立国家，有权自主决定商业往来及晶片出口对象。 （法新社档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dadbe1344e0fefa5b59df86fa0424fc2b36eb01adb6f0eebf4b5172ecc289782?w=800&ssl=1&quality=75)
+![马来西亚首相安华星期四（12月10日）在吉打州公务员交流活动上强硬阐明，马来西亚作为独立国家，有权自主决定商业往来及晶片出口对象。 （法新社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdadbe1344e0fefa5b59df86fa0424fc2b36eb01adb6f0eebf4b5172ecc289782%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （亚罗士打综合讯）马来西亚首相安华强硬表态，拒绝接受美国限制在马投资企业与中国的商业往来或向中国出口晶片；他强调，马来西亚是个独立国家，投资者有权自主决定投资政策。
 
@@ -1630,9 +1644,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 他说，马国目前已成为半导体、数据中心及人工智能（AI）领域的投资焦点，居林及国内多个地区都有相关投资项目，因此美国的新规定将对马国经济带来影响。
 
-![英伟达指马国阻查货运箱 马首相顾问称不知情](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78477de7cfaab2c38ad7bbfe1f12d0677eb0f73700d46ec3ccdffee0045fba46?w=800&ssl=1&quality=75)
+![英伟达指马国阻查货运箱 马首相顾问称不知情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78477de7cfaab2c38ad7bbfe1f12d0677eb0f73700d46ec3ccdffee0045fba46&q=75)
 
-![刘惟诚：晶片新规下的新柔经济特区考验](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a03cf58ea378cebc269412b90184382fdb5a2f13a43363e0aa5020474ec9b11?w=800&ssl=1&quality=75)
+![刘惟诚：晶片新规下的新柔经济特区考验](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a03cf58ea378cebc269412b90184382fdb5a2f13a43363e0aa5020474ec9b11&q=75)
 
 美国近期实施新的出口管制条例，将马来西亚、新加坡、印度尼西亚和泰国等国家列为晶片转运高风险国家，要向这些国家出口先进晶片，须先取得许可证。此举被视为遏阻先进AI晶片技术流向中国。
 
@@ -1652,7 +1666,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![马来西亚槟城州首长兼槟州希盟主席曹观友宣布，槟州巫统代表出任的官委职位将在12月31日届满后不再续任，仅保留一个行政议员职位。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa8333381c522cd3d300f5057e95b90bf99f50f477973db56cb26e077c5e2afe?w=800&ssl=1&quality=75)
+![马来西亚槟城州首长兼槟州希盟主席曹观友宣布，槟州巫统代表出任的官委职位将在12月31日届满后不再续任，仅保留一个行政议员职位。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa8333381c522cd3d300f5057e95b90bf99f50f477973db56cb26e077c5e2afe%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （槟城讯）马来西亚槟城州首席部长曹观友宣布，从明年起，仅保留一名国民阵线成员党巫统的州行政议员职位，其他由巫统代表出任的官委职位将在今年12月31日届满后不再续任。
 
@@ -1664,9 +1678,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 唯一留任的巫统槟州行政议员拉希迪说，他已收到正式通知，但尚未就此事与槟州希盟领袖直接沟通，州级或中央的巫统领袖也未要求与他会面商讨。
 
-![刘惟诚：巫统州选大胜背后的隐忧](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5eae5b06654bbe5198f5f1c611e729eb12662483b2ab67536f340a0ade4411ef?w=800&ssl=1&quality=75)
+![刘惟诚：巫统州选大胜背后的隐忧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5eae5b06654bbe5198f5f1c611e729eb12662483b2ab67536f340a0ade4411ef&q=75)
 
-![萧郡瑜：安华政府陷入政治轮回](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed0843edd5ef6e6a3632c678335a66f3667ae4a88be5c600236467f20288c3f5?w=800&ssl=1&quality=75)
+![萧郡瑜：安华政府陷入政治轮回](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed0843edd5ef6e6a3632c678335a66f3667ae4a88be5c600236467f20288c3f5&q=75)
 
 他说，他尊重槟州希盟这项决定，会继续履行州行政议员的职责至来届州选。
 
@@ -1684,7 +1698,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![印尼总统普拉博沃星期三（12月9日）在中印尼企业合建的电动车电池厂落成仪式上致辞。他说，工厂投产将推动印尼加快实现经济自主与能源独立。 （新华社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82744e7485db85dd599f4b75247f65b687f02f135df0857dc0cda051321b8a2b?w=800&ssl=1&quality=75)
+![印尼总统普拉博沃星期三（12月9日）在中印尼企业合建的电动车电池厂落成仪式上致辞。他说，工厂投产将推动印尼加快实现经济自主与能源独立。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82744e7485db85dd599f4b75247f65b687f02f135df0857dc0cda051321b8a2b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （卡拉旺综合讯）印度尼西亚总统普拉博沃呼吁中国扩大与印尼在电动车电池制造和镍加工领域的合作，认为两国通过持续合作可实现更大的里程碑。
 
@@ -1696,9 +1710,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 这个电动车电池厂去年6月动工，预计可创造多达3000个就业岗位。在星期三的落成仪式前，新厂实际上已投入生产，产品外销至印度等市场。
 
-![印尼考虑把峇淡岛或民丹岛打造成国际金融中心](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/47a6c91bdd068a9d61a26aff5da1cbef02dc98fb19045108b22d3fcf309d1ddb?w=800&ssl=1&quality=75)
+![印尼考虑把峇淡岛或民丹岛打造成国际金融中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F47a6c91bdd068a9d61a26aff5da1cbef02dc98fb19045108b22d3fcf309d1ddb&q=75)
 
-![印尼酝酿矿产资源新政 拟收七成矿业收益或股权](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61e202991cbb59d04c847cf7ee32737cae8399f3cc7ff138ddafd81d2d263b7d?w=800&ssl=1&quality=75)
+![印尼酝酿矿产资源新政 拟收七成矿业收益或股权](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61e202991cbb59d04c847cf7ee32737cae8399f3cc7ff138ddafd81d2d263b7d&q=75)
 
 此外，印尼下游产业与能源转型统筹部长巴赫里尔在落成仪式上说，新厂生产的电池不仅用于电动车，还将应用于太阳能储能系统、电单车和船舶。
 
@@ -1718,7 +1732,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![47岁的德卫乌丁被指是马来西亚空军运毒案团伙首脑，他早前潜逃至印尼亚，星期三（12月9日）晚上在北加里曼丹省落网。 （中国报）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9d510625649127704b5e6b4404f0d1b367b0dd462c4891e4bd11ecc744a77c?w=800&ssl=1&quality=75)
+![47岁的德卫乌丁被指是马来西亚空军运毒案团伙首脑，他早前潜逃至印尼亚，星期三（12月9日）晚上在北加里曼丹省落网。 （中国报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9d510625649127704b5e6b4404f0d1b367b0dd462c4891e4bd11ecc744a77c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （吉隆坡综合讯）疑是马来西亚空军运毒案团伙首脑的巫统前基层领袖已在印度尼西亚落网。马国首相安华指此案让国家蒙羞，并下令严查。
 
@@ -1730,9 +1744,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 此外，安华领导的人民公正党副总秘书西华玛拉敦促马国国防部长莫哈末卡立诺丁为此案负责，向内阁建议设立皇家调查委员会彻查，否则应引咎辞职。
 
-![空军运毒案三核心成员逃往印尼 马国向印尼求助追查](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5da88ed80de24b66c8d00ebe1f19652f58f44f9ae0b108c268be25dd84372c2f?w=800&ssl=1&quality=75)
+![空军运毒案三核心成员逃往印尼 马国向印尼求助追查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5da88ed80de24b66c8d00ebe1f19652f58f44f9ae0b108c268be25dd84372c2f&q=75)
 
-![主脑疑为巫统前基层领袖 马警通缉空军运毒案三逃犯](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/012547addf671bf75036965b4513208c99bf2c17285ee1dece228650b03493b5?w=800&ssl=1&quality=75)
+![主脑疑为巫统前基层领袖 马警通缉空军运毒案三逃犯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F012547addf671bf75036965b4513208c99bf2c17285ee1dece228650b03493b5&q=75)
 
 莫哈末卡立诺丁回应说，是否成立皇委会须由内阁审议决定，至于部长的委任与去留则全权交由安华决定。
 
@@ -1748,7 +1762,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![2026年越南国际防务展12月10日至13日在河内嘉林机场举行，越南本身在展会上展出数十种类型的国产武器和技术装备。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/956178496baded9a74911792add13758f5c78a438b7aca18129604d51e4cc41e?w=800&ssl=1&quality=75)
+![2026年越南国际防务展12月10日至13日在河内嘉林机场举行，越南本身在展会上展出数十种类型的国产武器和技术装备。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F956178496baded9a74911792add13758f5c78a438b7aca18129604d51e4cc41e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （河内综合电）越南举行历来最大规模的国际防务展，共有44个国家的80个代表团参加，展出数百种现代武器装备。越南希望借此寻求外国合作与技术转移，以巩固自身在全球供应链中的地位。
 
@@ -1760,9 +1774,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 此次展会展出多款越南本土研发的武器装备，如水陆两栖轻型坦克、巡飞弹、导弹系统及军用无人机，其中大部分由军方运营的越南军用电子电信集团及国营军工企业开发。
 
-![路透：欧盟寻求从越南获取更多关键矿产 降低对华依赖](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/173733a020b927a90e10141004b70942f90dde84dbb4fec5d241ce6737aa9920?w=800&ssl=1&quality=75)
+![路透：欧盟寻求从越南获取更多关键矿产 降低对华依赖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F173733a020b927a90e10141004b70942f90dde84dbb4fec5d241ce6737aa9920&q=75)
 
-![越南朝鲜副防长河内会晤 将深化防务合作](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93ac2a118970f9e18a3620af209e4940a18bec3f596bbd9888431f9d10693264?w=800&ssl=1&quality=75)
+![越南朝鲜副防长河内会晤 将深化防务合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93ac2a118970f9e18a3620af209e4940a18bec3f596bbd9888431f9d10693264&q=75)
 
 参展的外企约有280家，包括美国洛克希德·马丁公司和RTX公司、中国兵器工业集团、俄罗斯国防出口公司、英国宇航系统公司，以及印俄合资企业布拉莫斯。
 
@@ -1784,7 +1798,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-11*
 
-![狮城水手前锋伦纳特·蒂（左）完成双响率队取得首胜，成为球队的进球功臣。 （狮城水手提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8acc8cabd0d960e2059bc0eb45a1d3c7da5fe327dd4f702b4c7eb39fc8475ee9?w=800&ssl=1&quality=75)
+![狮城水手前锋伦纳特·蒂（左）完成双响率队取得首胜，成为球队的进球功臣。 （狮城水手提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8acc8cabd0d960e2059bc0eb45a1d3c7da5fe327dd4f702b4c7eb39fc8475ee9%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 我国足球劲旅 狮城水手 （Lion City Sailors）星期四（12月10日）在“虾皮杯”（Shopee Cup）亚细安球会足球锦标赛中，于惹兰勿刹体育场以3比0横扫印度尼西亚劲旅佩西比万隆（Persib Bandung），取得小组赛首胜。
 
@@ -1796,15 +1810,15 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 不过，水手中锋伊尔汗·范迪（Ilhan Fandi）上仗抢点时与对手球员发生碰撞，导致头部出现一道较深的伤口，被提前换下后送往医院进行缝合处理。考虑到球员安全，水手此役安排伊尔汗担任替补，由伦纳特·蒂（Lennart Thy）出任首发，而这名德国人用进球回报主帅信任。
 
-![亚冠二级联赛完胜大埔 狮城水手小组不败完美收官](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a39981f9f23579fb32c7b52097db595ec93fffdfbdf3ff97ae61bda28c44e90?w=800&ssl=1&quality=75)
+![亚冠二级联赛完胜大埔 狮城水手小组不败完美收官](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a39981f9f23579fb32c7b52097db595ec93fffdfbdf3ff97ae61bda28c44e90&q=75)
 
-![狮城水手三球大胜巴吞联 锁定亚冠二级联赛小组盟主与16强席位](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca531b9ad26cf10e9325d25316e2cc8bb2d2519b6bc9ce581eb2d9546e9b5cc9?w=800&ssl=1&quality=75)
+![狮城水手三球大胜巴吞联 锁定亚冠二级联赛小组盟主与16强席位](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca531b9ad26cf10e9325d25316e2cc8bb2d2519b6bc9ce581eb2d9546e9b5cc9&q=75)
 
 水手迟至第40分钟才打破场上僵局，法国中场哈格（Haag）角球精准开到门前，伦纳特·蒂头槌建功，将半场比分改写为1比0。
 
 易边第56分钟，水手后卫赖特（Wright）长传发起进攻的号角，伦纳特·蒂拍马赶到抽射入网，完成梅开二度好戏。佩西比万隆球员随即向裁判投诉这球有越位嫌疑，但视频助理裁判（VAR）经过近五分钟的复核后，判定水手的进球有效。
 
-![水手前锋伦纳特·蒂（中）的进球有越位嫌疑，但经VAR复核后确定有效。（狮城水手提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/99935e09d7ebcf11d49256999a8cbfc0589724b1d9b3d428d8d81fb3ca014331?w=800&ssl=1&quality=75)
+![水手前锋伦纳特·蒂（中）的进球有越位嫌疑，但经VAR复核后确定有效。（狮城水手提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99935e09d7ebcf11d49256999a8cbfc0589724b1d9b3d428d8d81fb3ca014331&q=75)
 
 佩西比万隆之后有两球被吹越位，马里亚诺·佩拉尔塔（Mariano Peralta）第68分钟赶在球出界前回传中路，卢卡·梅纳洛（Luka Menalo）在大禁区不停球射穿水手龙门，但被VAR判定越位在先，进球无效。佩拉尔塔第76分钟近距离破门也被吹越位，佩西比万隆最终未能扳回一城。
 
@@ -1828,7 +1842,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![巴西名将卡尔德拉在一度以0比2落后的情况下，以4比2逆转战胜中国选手周启豪。 （WTT世界乒联提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c88465abc753c03fd0fcebe5fab1996e1d8656a5e840f7dc1475542d1501f012?w=800&ssl=1&quality=75)
+![巴西名将卡尔德拉在一度以0比2落后的情况下，以4比2逆转战胜中国选手周启豪。 （WTT世界乒联提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc88465abc753c03fd0fcebe5fab1996e1d8656a5e840f7dc1475542d1501f012%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 继与搭档高桥·布鲁娜（Bruna Takahashi）晋级混双四强后， 巴西 名将雨果·卡尔德拉诺（Hugo Calderano）星期四（12月10日）再于男单首轮比赛中上演“让二追四”的大逆转，以4比2战胜中国选手周启豪，晋级世界乒乓球职业大联盟（WTT） 香港 年终总决赛男单八强。
 
@@ -1838,9 +1852,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 双方移师香港再战，尽管还是卡尔德拉诺笑到最后，但周启豪这次拿下了两局，只是卡尔德拉诺在关键分的处理和抗压力上仍远超周启豪，这才让他能够逆转获胜。
 
-![世界第一混双林钟勋申裕斌一轮游 香港WTT总决赛无缘卫冕](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbba1d34d4dcf81a26e124fff66476a923369e373670a2010503884ed07264c1?w=800&ssl=1&quality=75)
+![世界第一混双林钟勋申裕斌一轮游 香港WTT总决赛无缘卫冕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbba1d34d4dcf81a26e124fff66476a923369e373670a2010503884ed07264c1&q=75)
 
-![黎明映泪水之下有狠劲 成新加坡乒队混团世界杯最大收获](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c31adf52a7af86227a06630e29f604ee5593da44e5641a2aeff9390676e49db?w=800&ssl=1&quality=75)
+![黎明映泪水之下有狠劲 成新加坡乒队混团世界杯最大收获](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c31adf52a7af86227a06630e29f604ee5593da44e5641a2aeff9390676e49db&q=75)
 
 比赛开局，卡尔德拉诺一度以4比1领先，但周启豪通过发接发变化和反手近台速度扳平比分。随后他在关键分上顶住压力利用逆旋转发球，导致巴西名将以9比11先败。次局周启豪提升单板质量，卡尔德拉诺频繁退台以0比5落后。尽管通过中远台进攻追至六平，但对手长短球结合快速衔接，他以7比11告负。
 
@@ -1870,7 +1884,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![埃梅里（右）与维拉合作愉快，原本于2029年到期的合同将再延长两年至2031年。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b831c2a800354f5ecf695dc0eec905620b411805dc0758e9510e1fc5c9e4e18e?w=800&ssl=1&quality=75)
+![埃梅里（右）与维拉合作愉快，原本于2029年到期的合同将再延长两年至2031年。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb831c2a800354f5ecf695dc0eec905620b411805dc0758e9510e1fc5c9e4e18e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （伦敦法新电）英超球队阿斯顿维拉星期四（12月10日）宣布，球队与主帅埃梅里（Emery）已签下一份有效期至2031年的新合同。
 
@@ -1882,9 +1896,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 维拉在一份声明中说：“乌奈（埃梅里）与球会老板、管理团队及工作人员紧密合作，帮助球队确立了实现持续成功的清晰愿景，推动俱乐部在球场内外不断取得进步。
 
-![姆巴佩梅开二度 皇马4比2挫阿申纳锁定欧冠16强](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6818b2c4d1b6118b4d7209336eef620fa6291798dfc82ecad02de2fa0264e060?w=800&ssl=1&quality=75)
+![姆巴佩梅开二度 皇马4比2挫阿申纳锁定欧冠16强](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6818b2c4d1b6118b4d7209336eef620fa6291798dfc82ecad02de2fa0264e060&q=75)
 
-![马丁内斯称享受在维拉踢球 但伯明翰“很丑”像“墓地”](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b443b3a468484432c7b52069b82813cfccaa5eb69223e5bd39f6ad3564ca33c?w=800&ssl=1&quality=75)
+![马丁内斯称享受在维拉踢球 但伯明翰“很丑”像“墓地”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b443b3a468484432c7b52069b82813cfccaa5eb69223e5bd39f6ad3564ca33c&q=75)
 
 “阿斯顿维拉的每一个人都期待着与主帅乌奈继续这段激动人心的征程。”
 
@@ -1898,7 +1912,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![打败宫崎友花后，安洗莹（图）的连胜战绩来到57场，距离王莲香保持多年的59连胜纪录还差两场胜利。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae445898ed95ebdc3f0e2fb0628b24f79a4fa16aed3d0d83324864d17ae8e8bb?w=800&ssl=1&quality=75)
+![打败宫崎友花后，安洗莹（图）的连胜战绩来到57场，距离王莲香保持多年的59连胜纪录还差两场胜利。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae445898ed95ebdc3f0e2fb0628b24f79a4fa16aed3d0d83324864d17ae8e8bb%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 韩国好手 安洗莹 的连胜气势差点在星期四（12月10日）被终结，她在世界羽联年终总决赛第二场小组赛先衰后盛，最终成功以2比1逆转日本女将宫崎友花。
 
@@ -1910,9 +1924,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 随着安洗莹重新找回信心，比赛走势也随之逆转。第三局，宫崎友花完全无法招架安洗莹的猛烈攻势，后者此局以21比3轻松获胜。
 
-![羽联总决赛男单世界前三开门黑 安洗莹开门红冲击连胜纪录](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95d134d96d4658db1ee98a74d694a7a82b1da31ba7378cf70b7a1ff1681083f0?w=800&ssl=1&quality=75)
+![羽联总决赛男单世界前三开门黑 安洗莹开门红冲击连胜纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95d134d96d4658db1ee98a74d694a7a82b1da31ba7378cf70b7a1ff1681083f0&q=75)
 
-![连续四年荣膺年度最佳女单 安洗莹创下羽坛纪录](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af7f13f47c10bb729876555d7ea9523d370ab85ca3cfd2b54241a825296a2f70?w=800&ssl=1&quality=75)
+![连续四年荣膺年度最佳女单 安洗莹创下羽坛纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7f13f47c10bb729876555d7ea9523d370ab85ca3cfd2b54241a825296a2f70&q=75)
 
 安洗莹赛后说：“我今天第一局根本无法移动，感到很紧张，身体也非常沉重。但我努力不让自己操之过急，并在第二局保持攻击性。我不知道为什么会这么紧张。不过，这终究只是一场比赛，我也能从中学到很多。”
 
@@ -1946,7 +1960,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![在HBO发布的新版《哈利·波特与魔法石》的预告片中，梅西似乎正准备参加魁地奇比赛。 （取自互联网）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da090a671b1289f0063c47c5fd0eddbacb991007b0b28f003844c84fffd4f637?w=800&ssl=1&quality=75)
+![在HBO发布的新版《哈利·波特与魔法石》的预告片中，梅西似乎正准备参加魁地奇比赛。 （取自互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda090a671b1289f0063c47c5fd0eddbacb991007b0b28f003844c84fffd4f637%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （综合电） 阿根廷 球星 梅西 （Messi）日前在成为芭比娃娃“肯大使（Kenbassador）”系列首位拥有人偶的足球员后，又客串剧版《哈利·波特与魔法石》预告片。
 
@@ -1958,9 +1972,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 预告片中，梅西追逐着作为魁地奇比赛用球的金探子，随后为自己挑选了一把飞天扫帚。他接着穿上哈利波特所属的格兰芬多学院传统服饰，走过通道，准备进入魁地奇球场。
 
-![“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b333ce86a551a63b69b7baea81ef952a7640531bad15423412c7522499fdca47?w=800&ssl=1&quality=75)
+![“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb333ce86a551a63b69b7baea81ef952a7640531bad15423412c7522499fdca47&q=75)
 
-![美国大联盟杯：哥伦布绝杀迈阿密终结梅西卫冕路](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/841db909a83d39deec750d014f4703c010f954f247a7563fbfa191cc4ebb6f7e?w=800&ssl=1&quality=75)
+![美国大联盟杯：哥伦布绝杀迈阿密终结梅西卫冕路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F841db909a83d39deec750d014f4703c010f954f247a7563fbfa191cc4ebb6f7e&q=75)
 
 由年轻演员麦克劳克林（Dominic McLaughlin）饰演的新一代哈利·波特随后登场，询问梅西是否准备好了。梅西回答：“Vamos！（出发！）”两人随即一同走进球场，预告片也在此结束。
 
@@ -1982,7 +1996,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![阿根廷世界杯冠军门将马丁内斯表示，喜欢在维拉踢球的日子，但讨厌其所属城市伯明翰的天气。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc7bf4bd009630bcfc63fc426aa7a973df5b6ca69799fcf2b37b0a6b0c87fbb8?w=800&ssl=1&quality=75)
+![阿根廷世界杯冠军门将马丁内斯表示，喜欢在维拉踢球的日子，但讨厌其所属城市伯明翰的天气。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc7bf4bd009630bcfc63fc426aa7a973df5b6ca69799fcf2b37b0a6b0c87fbb8%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 尽管曾效力英超球队阿斯顿维拉（Aston Villa）长达六个赛季，并随队夺得2025-26赛季欧洲联赛冠军，但对于维拉所处的城市伯明翰，阿根廷门将马丁内斯（Martinez）却没有太多好感，甚至直言伯明翰“很丑”，像一座“墓地”。
 
@@ -2014,13 +2028,13 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![意大利国家队连续三届无缘世界杯正赛，成为下任意大利足总主席面对的最大挑战。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb6a07ed916701ba29f9186c06c1f03fc8cc8334d72db2911593826426d54375?w=800&ssl=1&quality=75)
+![意大利国家队连续三届无缘世界杯正赛，成为下任意大利足总主席面对的最大挑战。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb6a07ed916701ba29f9186c06c1f03fc8cc8334d72db2911593826426d54375%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （罗马路透社）意大利国家队连续三届无缘 世界杯 ，凸显国内足球体系长期积累的结构性问题。随着意大利足球总会主席选举即将举行，无论谁最终当选，都将面对重振意大利足球的艰巨任务。
 
 意大利职业俱乐部背负巨额债务、国内球场设施也日渐老化，加上意大利正与土耳其筹备联合主办2032年欧锦赛，下一任足总主席不仅需要解决眼前的财务与基础设施问题，也必须推动青训及足球体制改革。
 
-![马拉戈曾在6月当选意大利足总主席，但因资格争议于10月卸任后，获任命为特别专员。（路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/494690d890cba210ce4b09cc66908d03dfaee86f638b801b312bd7aba01693fe?w=800&ssl=1&quality=75)
+![马拉戈曾在6月当选意大利足总主席，但因资格争议于10月卸任后，获任命为特别专员。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F494690d890cba210ce4b09cc66908d03dfaee86f638b801b312bd7aba01693fe&q=75)
 
 前意大利奥委会主席马拉戈（Malago）曾在6月的选举中，以超过68%的得票率击败阿贝特（Abete）当选，但因资格争议于10月卸任。此后，他获任命为意大利足总特别专员，如今希望争取正式授权，继续推动改革。
 
@@ -2028,9 +2042,9 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 马拉戈在星期三（12月9日）公布的最新版《意大利足球报告》中承认，意大利足球面临严峻挑战，并指出过去20多年来，业界始终无法就必要的结构性改革达成共识。
 
-![重掌蓝衣军团教鞭首秀在即 曼奇尼力挺阵容大换血](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aa5151a5f92194a113b19659b8eb0125526443dee2c02f6ad22faa15789b0f08?w=800&ssl=1&quality=75)
+![重掌蓝衣军团教鞭首秀在即 曼奇尼力挺阵容大换血](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa5151a5f92194a113b19659b8eb0125526443dee2c02f6ad22faa15789b0f08&q=75)
 
-![意大利不再支持因凡蒂诺 欧洲联赛组织：他在国际足联没有未来](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/adef882dd2f9bd779f6544a55899e7c0efc55fa4973929412ea3841ba5577e74?w=800&ssl=1&quality=75)
+![意大利不再支持因凡蒂诺 欧洲联赛组织：他在国际足联没有未来](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fadef882dd2f9bd779f6544a55899e7c0efc55fa4973929412ea3841ba5577e74&q=75)
 
 他在报告中写道，意大利足球的改革已刻不容缓，过去几年作出的承诺必须转化为实际且具创新性的行动。报告显示，2024至2025赛季，意大利职业俱乐部的债务总额已增至58亿欧元（约81亿新元），年度亏损则增加4%，达到7亿6000万欧元。
 
@@ -2038,7 +2052,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 与此同时，意大利也必须加快升级老旧球场的步伐，为2032年欧锦赛做好准备。足总报告指出，意甲各队主场的平均使用年限已达66年。2007年至2025年间，意大利仅新建六座球场，远少于同期土耳其的35座。
 
-![圣西罗球场（图）自1926年投入至今已有百年历史，米兰双雄已揭晓全新的“忠利球场”设计方案，计划从2031至2032赛季启用。（路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaf6f9f35e3bd74ad69c7b0526030af361ee5b1da63fed2902f976ca8755becb?w=800&ssl=1&quality=75)
+![圣西罗球场（图）自1926年投入至今已有百年历史，米兰双雄已揭晓全新的“忠利球场”设计方案，计划从2031至2032赛季启用。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaf6f9f35e3bd74ad69c7b0526030af361ee5b1da63fed2902f976ca8755becb&q=75)
 
 针对这些问题，马拉戈希望继续推进他在任期内已启动的各项改革，包括将足总主席职务与国家队监管职责分开，并为在2032年欧锦赛前投资青训学院及球场设施的俱乐部提供税务优惠。
 
@@ -2054,7 +2068,7 @@ SPM相当于新加坡O水准考试。今年的笔试从11月23日至12月17日�
 
 *2026-12-10*
 
-![ATP主席高登兹宣布，男子巡回赛的双打奖金占比从2028年起将从20%下调至15%。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bdec9955a8deeec1dced4c7496fccae4eb4b9340242f38f3f4d447931da08d6?w=800&ssl=1&quality=75)
+![ATP主席高登兹宣布，男子巡回赛的双打奖金占比从2028年起将从20%下调至15%。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bdec9955a8deeec1dced4c7496fccae4eb4b9340242f38f3f4d447931da08d6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （伦敦综合电）男子职业网球协会（ATP）星期三（12月9日）正式公布双打改革方案，落实外界长期担忧的双打奖金削减及赛事规模缩减措施。
 
@@ -2066,9 +2080,9 @@ ATP主席高登兹（Gaudenzi）说：“董事会经过数月协商，审慎考
 
 ATP在声明中指出，2026年大满贯赛事的双打奖金平均占比为11%，自2006年达到20%以来，这一比率便逐年下降。
 
-![乔科维奇将出战澳网 老对手纳达尔不看好夺冠](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7b2463dc1913a22f5953adf4754caa01c4a9533b27fec0c8d13fd7586463d34?w=800&ssl=1&quality=75)
+![乔科维奇将出战澳网 老对手纳达尔不看好夺冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7b2463dc1913a22f5953adf4754caa01c4a9533b27fec0c8d13fd7586463d34&q=75)
 
-![全球收入最高女运动员 可可蝉联第一谷爱凌唯一跻身前五非网球员](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8f1fcd979a3c67264bf9d3ae800779fb2701b50b095905c3d90f814219f9cee?w=800&ssl=1&quality=75)
+![全球收入最高女运动员 可可蝉联第一谷爱凌唯一跻身前五非网球员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8f1fcd979a3c67264bf9d3ae800779fb2701b50b095905c3d90f814219f9cee&q=75)
 
 在新制度下，双打球员仍可享有ATP球员退休金计划。从2028年起，预计将有约600万美元（约770万新元）分配给双打球员，这相当于ATP退休金总拨款的23%。
 
@@ -2096,7 +2110,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![前NBA球员比斯利在纽约布鲁克林联邦法院承认一项串谋电信欺诈罪，可能面对约两年至两年半的监禁。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8bd7a4fa4a91d4a45e28955bc53d001235df5a52ff686a73863076a2d1ae91d?w=800&ssl=1&quality=75)
+![前NBA球员比斯利在纽约布鲁克林联邦法院承认一项串谋电信欺诈罪，可能面对约两年至两年半的监禁。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8bd7a4fa4a91d4a45e28955bc53d001235df5a52ff686a73863076a2d1ae91d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （纽约综合电）前 美国职业篮球赛 （NBA）球员比斯利（Beasley）星期三（12月9日）在纽约布鲁克林联邦法院承认一项串谋电信欺诈罪，坦承曾在比赛中操纵个人表现，让同谋者利用内幕消息下注，并以此偿还自己的赌债。
 
@@ -2108,11 +2122,11 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 比斯利在庭上承认自己的行为有错，并向篮球运动、队友及公鹿队道歉，称自己让许多人失望。他在完成认罪程序后走出法院，并对记者说：“我会回来的，就这么简单。”
 
-![马刺连续两年晋级NBA杯决赛 将和凯尔特人争冠](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a733e1d7560c4280d85a42eb419932c92e9e611165b8f842544ea44b4159b39?w=800&ssl=1&quality=75)
+![马刺连续两年晋级NBA杯决赛 将和凯尔特人争冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a733e1d7560c4280d85a42eb419932c92e9e611165b8f842544ea44b4159b39&q=75)
 
-![NBA传奇球星乔丹捐2000万美元 设立基金援助退役球员](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d9e66c1f3df4565941ccdf51f2646e216592195c6f9d5320969f2d09ce4082d?w=800&ssl=1&quality=75)
+![NBA传奇球星乔丹捐2000万美元 设立基金援助退役球员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d9e66c1f3df4565941ccdf51f2646e216592195c6f9d5320969f2d09ce4082d&q=75)
 
-![比斯利（右）在完成认罪程序后走出法院，并向记者说自己会回来的。（路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de9d278d2f0b71b82821f54f5fc2d189f8e5566f7ffa20da7e415ed7064506ee?w=800&ssl=1&quality=75)
+![比斯利（右）在完成认罪程序后走出法院，并向记者说自己会回来的。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde9d278d2f0b71b82821f54f5fc2d189f8e5566f7ffa20da7e415ed7064506ee&q=75)
 
 根据认罪协议，比斯利所承认的串谋电信欺诈罪最高可判处20年监禁。不过，控辩双方预计，他依据量刑指南可能面对约两年至两年半的监禁，最终刑期仍由法官决定。相关量刑听证会定于2027年10月21日举行。
 
@@ -2130,7 +2144,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![巴黎圣日耳曼因涉嫌非法监控与情报搜集一案，已被正式立案调查。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1216ad6414ecc966ac7391efa9ac94da1769f47436732af19b94025c559d487?w=800&ssl=1&quality=75)
+![巴黎圣日耳曼因涉嫌非法监控与情报搜集一案，已被正式立案调查。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1216ad6414ecc966ac7391efa9ac94da1769f47436732af19b94025c559d487%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （巴黎法新电）法甲豪门巴黎圣日耳曼（Paris Saint-Germain）及知情人士星期三（12月9日）向法新社透露，球会因涉嫌非法监控与情报搜集一案，已被正式立案调查。
 
@@ -2142,9 +2156,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 相关指控包括“共谋及隐瞒挪用警方档案”，以及“共谋及隐瞒违反职业保密义务”。
 
-![涉隐瞒个人肖像权收入 皇马主帅安切洛蒂被控逃税](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2389928096e6dd89b6e4cce4596b1e0eaa0fc81fe5d936e3b4a459d8f262cda?w=800&ssl=1&quality=75)
+![涉隐瞒个人肖像权收入 皇马主帅安切洛蒂被控逃税](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2389928096e6dd89b6e4cce4596b1e0eaa0fc81fe5d936e3b4a459d8f262cda&q=75)
 
-![莫里尼奥指责曼市“经济腐败” 趁机再提巴塞贿赂裁判传闻](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d3ffde4f14856cbeb155565a21b0c2b45a675364859bbb8b6202b9665cef3ff?w=800&ssl=1&quality=75)
+![莫里尼奥指责曼市“经济腐败” 趁机再提巴塞贿赂裁判传闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d3ffde4f14856cbeb155565a21b0c2b45a675364859bbb8b6202b9665cef3ff&q=75)
 
 消息人士称，此次调查还涉及法国国会前副议长于格·朗松（Hugues Renson），他涉嫌“利用影响力谋取私利”，并已于2024年9月正式被立案调查。
 
@@ -2250,7 +2264,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![国家发展部长徐芳达近日接受媒体采访时说，希望从整个生态系统的层面改变建筑环境业的运作与合作模式。 （唐家鸿摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/74a2871146a0b87e6baadd9f5f4391e53c744334cf988397ae57ce112906acd3?w=800&ssl=1&quality=75)
+![国家发展部长徐芳达近日接受媒体采访时说，希望从整个生态系统的层面改变建筑环境业的运作与合作模式。 （唐家鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74a2871146a0b87e6baadd9f5f4391e53c744334cf988397ae57ce112906acd3%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 新加坡 建筑 环境业的转型不能单靠引进科技和提高生产力，而必须从根本上改变整个行业的运作与合作模式，相关规则也须切合新情况。
 
@@ -2262,9 +2276,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 目前推动业界紧密合作的最大瓶颈是什么？徐芳达在回答《联合早报》的询问时指出，无论是政府还是私人领域，现有的合约结构往往以各自利益为先，这不利于促进合作。他引用业内人士的形容说，在现有模式下，各方常盘算着自己的利益，“如何避免被别人压榨，以及如何尽可能压榨别人”，这极易导致业者陷入冲突与对立。
 
-![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858?w=800&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858&q=75)
 
-![工料测量师逾500个职缺待补 业界发布职业发展指南吸引年轻人入行](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bee85c04a460551d34c84ca3273053058fd46baff8cb47a3e3dd3c3263a62806?w=800&ssl=1&quality=75)
+![工料测量师逾500个职缺待补 业界发布职业发展指南吸引年轻人入行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbee85c04a460551d34c84ca3273053058fd46baff8cb47a3e3dd3c3263a62806&q=75)
 
 他认为，真正的合作须着眼于整体利益和长远伙伴关系，做到“有来有去，一人一半，感情不散”，即共享收益、共担风险。政府可探讨如何提供诱因并重新设计流程，借此鼓励业界合作，逐渐改变各方长期处于对立关系的局面。
 
@@ -2292,7 +2306,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![市建局的构想图展现“创意招牌区”（Creative Signage Zone）如何为乌节路一带增添活力。 （市建局提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a73d6cab892795ef4b4e6e1fe5258460c975b47f6b27f72b0c861107f5dd9?w=800&ssl=1&quality=75)
+![市建局的构想图展现“创意招牌区”（Creative Signage Zone）如何为乌节路一带增添活力。 （市建局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a73d6cab892795ef4b4e6e1fe5258460c975b47f6b27f72b0c861107f5dd9%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 为进一步提升市中心的夜间活力， 市区重建局 明年将举办一项国际公开设计竞赛，征集优秀的创意、人才和创新照明方案，提升滨海湾和新加坡河的夜间景观。当局也将在中央区引入创意招牌监管沙盒，局部放宽招牌展示条例，以鼓励业者发挥创意，为市区增添魅力。
 
@@ -2304,9 +2318,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 “这可能包括为桥梁、滨水区和公共空间注入更炫和更富动感的灯光设计，将这些元素结合起来，营造出更协调、更生动、更具沉浸感的夜间氛围。”
 
-![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858?w=800&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858&q=75)
 
-![建筑业须改变相互挤压利益模式 政府要与业界合作推动行业转型](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9daaf6b88fd6ba525f5081583cc9d938b379d57c8d77b29afd24b1999acdbed4?w=800&ssl=1&quality=75)
+![建筑业须改变相互挤压利益模式 政府要与业界合作推动行业转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9daaf6b88fd6ba525f5081583cc9d938b379d57c8d77b29afd24b1999acdbed4&q=75)
 
 政府也希望与周边的建筑业主和其他伙伴携手，探讨如何让这些建筑为夜间增添魅力。
 
@@ -2314,9 +2328,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 这一系列计划的第一步是，市建局本月将发起招标，聘请专业照明团队评估如何发掘滨海湾周边现有建筑的照明潜力，策划能相互协调、别具一格的天际线灯光体验。
 
-![市建局的示意图展现滨海湾的基础灯光。图像由人工智能辅助生成或优化，仅作示意用途。（市建局提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/387704fa8658cf6fc38496a556acaefffc2da636d120604602ecb92e8cfde1f7?w=800&ssl=1&quality=75)
+![市建局的示意图展现滨海湾的基础灯光。图像由人工智能辅助生成或优化，仅作示意用途。（市建局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387704fa8658cf6fc38496a556acaefffc2da636d120604602ecb92e8cfde1f7&q=75)
 
-![市建局的示意图展现滨海湾的活动灯光。图像由人工智能辅助生成或优化，仅作示意用途。（市建局提供）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2497a99dee132011e838923f770e7a6a2966a97fdec472d8ca734000562d11a7?w=800&ssl=1&quality=75)
+![市建局的示意图展现滨海湾的活动灯光。图像由人工智能辅助生成或优化，仅作示意用途。（市建局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2497a99dee132011e838923f770e7a6a2966a97fdec472d8ca734000562d11a7&q=75)
 
 为让市区的夜色更具魅力，当局准备划出试验区，局部放宽区内的招牌限制。
 
@@ -2346,7 +2360,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![国家发展部长徐芳达说，政府未来仍须视需要开发一些具有生态和历史遗产价值的地段，但会审慎处理，对这方面的价值较高、情况较复杂的地段投入更多时间，深入探讨如何减轻潜在影响。 （唐家鸿摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5c13d55e9a3ba61387c5d375728ebbb6edfc38bac238db8874a2c398eea5ed4?w=800&ssl=1&quality=75)
+![国家发展部长徐芳达说，政府未来仍须视需要开发一些具有生态和历史遗产价值的地段，但会审慎处理，对这方面的价值较高、情况较复杂的地段投入更多时间，深入探讨如何减轻潜在影响。 （唐家鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5c13d55e9a3ba61387c5d375728ebbb6edfc38bac238db8874a2c398eea5ed4%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 为满足不断增长的住屋需求，我国未来仍须开发一些具有生态或历史遗产价值的地段，像马裕树林和 吉门营房 的情况不会是最后的例子。
 
@@ -2358,15 +2372,15 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 徐芳达说，政府会继续优先把土地用于发展住宅，并设法优化土地用途。
 
-![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858?w=800&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858&q=75)
 
-![建筑业须改变相互挤压利益模式 政府要与业界合作推动行业转型](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9daaf6b88fd6ba525f5081583cc9d938b379d57c8d77b29afd24b1999acdbed4?w=800&ssl=1&quality=75)
+![建筑业须改变相互挤压利益模式 政府要与业界合作推动行业转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9daaf6b88fd6ba525f5081583cc9d938b379d57c8d77b29afd24b1999acdbed4&q=75)
 
 “马裕树林和吉门营房不会是我们须开发的最后两个地段，未来还会有更多。但我们会审慎处理，在照顾住屋需求的同时，保留我们的绿地和历史遗产空间。”
 
 他指出，对于生态或历史遗产价值较高、情况较复杂的地段，当局须投入更多时间，在公开评估报告前与专家深入探讨如何减轻发展可能带来的影响，并视情况延长公众咨询时间。
 
-![建屋局今年7月公布马裕树林的住宅发展构思，在征询公众意见后于10月修订方案，将保留的绿地面积从约8公顷增至10公顷，占整个地段约45％。（档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8f57f49120d8d4aed3381f73df4082b682cf2965c5109ef7250df98b85f18de?w=800&ssl=1&quality=75)
+![建屋局今年7月公布马裕树林的住宅发展构思，在征询公众意见后于10月修订方案，将保留的绿地面积从约8公顷增至10公顷，占整个地段约45％。（档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8f57f49120d8d4aed3381f73df4082b682cf2965c5109ef7250df98b85f18de&q=75)
 
 然而，各个地段的具体情况不同，咨询程序不能采取一刀切做法。政府也不应为了不在征集意见之前仓促作决定，或担心无法获得所有人认同，而过度咨询。
 
@@ -2376,7 +2390,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 他说，政府未必能取得所有人的共识，在听取各方意见后仍须作出决定。他身为国家发展部长，有责任从国家和人民的整体利益出发而作出判断，也须准备好面对大众，在国会解释政府的立场、考量和取舍。
 
-![根据建屋局今年10月公布的修订方案，吉门营房地段划作绿地的面积从约8公顷增至12公顷，占那片绿地的大约六成。这个地段将提供约7000个住宅单位，比原计划少约800个，其中约5500个会是组屋单位。（档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/942ec3e7ece8293a7de1ade21f200e654ccafd3cc6bfb07e6033502fa31d490e?w=800&ssl=1&quality=70)
+![根据建屋局今年10月公布的修订方案，吉门营房地段划作绿地的面积从约8公顷增至12公顷，占那片绿地的大约六成。这个地段将提供约7000个住宅单位，比原计划少约800个，其中约5500个会是组屋单位。（档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F942ec3e7ece8293a7de1ade21f200e654ccafd3cc6bfb07e6033502fa31d490e&q=55)
 
 “这要求我们加强沟通，与利益相关者密切合作，但也要求我们有勇气和信念作出判断，并坚持所作的决定。”
 
@@ -2392,7 +2406,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![政府至今已宣布在大巴窑、勿洛、武吉班让和中峇鲁—红山打造四个乐龄社区。当局计划在汲取经验后再逐步增加乐龄社区，最终推广至全岛。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d25300cd8f2efa81671d0af18c4cf74356ea5c72adc0fe64b7263e573ae80727?w=800&ssl=1&quality=70)
+![政府至今已宣布在大巴窑、勿洛、武吉班让和中峇鲁—红山打造四个乐龄社区。当局计划在汲取经验后再逐步增加乐龄社区，最终推广至全岛。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd25300cd8f2efa81671d0af18c4cf74356ea5c72adc0fe64b7263e573ae80727%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 配合我国人口老龄化，政府的长远计划是希望将乐龄社区模式推广至全岛各地，让年长者在熟悉的居住环境中安享晚年。
 
@@ -2404,15 +2418,15 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 政府至今已宣布在大巴窑、勿洛、武吉班让和中峇鲁—红山打造四个乐龄社区；大巴窑已率先落实相关措施。
 
-![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858?w=800&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋单位 单身购屋条件有望放宽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F935fdb090511fbc80f43b8452333dadbe6d5ad9661f40ec60d862160f270d858&q=75)
 
-![滨海湾与新加坡河夜景将升级 市区拟划试验区放宽招牌限制](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6095534fd3eb94015914d35a8fc2879e270162d4f0728a530fead43ac58f50d9?w=800&ssl=1&quality=75)
+![滨海湾与新加坡河夜景将升级 市区拟划试验区放宽招牌限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6095534fd3eb94015914d35a8fc2879e270162d4f0728a530fead43ac58f50d9&q=75)
 
 徐芳达回答《联合早报》提问时指出，乐龄社区并非局限于特定地区，而是会分阶段落实并扩大。“我们先从几个市镇着手，汲取经验后再逐步扩大覆盖范围，最终希望推广至全岛。”
 
 不过他强调，打造乐龄社区并不意味着要将市镇变成老年市镇。
 
-![国家发展部长徐芳达日前接受新加坡媒体访问时指出，要让市镇的人口年龄结构更趋平衡，最有效的方式是兴建更多预购组屋，吸引年轻家庭迁入。（唐家鸿摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/976a4c6f4921dc77a866dc72a90613c14b5e354d7ca3b3f5cb17cd57cda09275?w=800&ssl=1&quality=75)
+![国家发展部长徐芳达日前接受新加坡媒体访问时指出，要让市镇的人口年龄结构更趋平衡，最有效的方式是兴建更多预购组屋，吸引年轻家庭迁入。（唐家鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F976a4c6f4921dc77a866dc72a90613c14b5e354d7ca3b3f5cb17cd57cda09275&q=75)
 
 他以大巴窑为例说，政府除了要为年长居民提供安全便利的居住环境，以及让他们保持活跃和健康的服务，也须让市镇成为年轻家庭愿意迁入的地方。
 
@@ -2428,7 +2442,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 徐芳达说，政府最终是希望让居民安心，组屋和邻里设施日渐老化，当局会持续投入资源进行翻新，确保居住环境安全宜居。
 
-![乐龄翻新计划将扩大至勿洛、金文泰和加冷—黄埔等市镇，在老旧组屋区增设无障碍通道、休息处等亲乐龄设施，让年长居民外出更安全便利。（档案照）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/980e1a8d0eac07e0ced09d2e932a4d2227f305e6943633bc38564e4cbbe8da44?w=800&ssl=1&quality=70)
+![乐龄翻新计划将扩大至勿洛、金文泰和加冷—黄埔等市镇，在老旧组屋区增设无障碍通道、休息处等亲乐龄设施，让年长居民外出更安全便利。（档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F980e1a8d0eac07e0ced09d2e932a4d2227f305e6943633bc38564e4cbbe8da44&q=75)
 
 除了改善邻里设施，政府也着手提升年长者住家内部的安全和便利性，乐龄易计划（Enhancement for Active Seniors，简称EASE）就是为此而设。今年4月起，这个计划逐步扩大至私人住宅。
 
@@ -2456,15 +2470,15 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 今年8月，政府宣布调高购买预购组屋的月入顶限。家庭的月入顶限从1万4000元上调至1万6000元，单身者从7000元调至8000元。新顶限从11月的预购组屋销售生效。
 
-![滨海湾与新加坡河夜景将升级 市区拟划试验区放宽招牌限制](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6095534fd3eb94015914d35a8fc2879e270162d4f0728a530fead43ac58f50d9?w=800&ssl=1&quality=75)
+![滨海湾与新加坡河夜景将升级 市区拟划试验区放宽招牌限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6095534fd3eb94015914d35a8fc2879e270162d4f0728a530fead43ac58f50d9&q=75)
 
-![乐龄社区模式将推广至全岛 老镇建新组屋可吸引年轻家庭迁入](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7e8ee62f25bfde070f4c25913a3b6332696fd9e56231d971aa045e331a61163?w=800&ssl=1&quality=75)
+![乐龄社区模式将推广至全岛 老镇建新组屋可吸引年轻家庭迁入](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7e8ee62f25bfde070f4c25913a3b6332696fd9e56231d971aa045e331a61163&q=75)
 
 月入顶限调高后，预购组屋的申购率略升。徐芳达透露，首次购屋家庭申购三房式或更大型组屋的申购率中位数从今年6月的1.4，增至11月的2.7；11月首次购屋单身者的申购率中位数更达8.8。
 
 他说，申购增加除了是因为更多国人符合申购资格，11月销售推出的项目具吸引力也带动需求。
 
-![](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/98ebaed8fe4fb5626b4e08fd5cd1212f6d9dcc208ed55845759b4b76cf3e493c?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98ebaed8fe4fb5626b4e08fd5cd1212f6d9dcc208ed55845759b4b76cf3e493c&q=75)
 
 住屋需求持续强劲，建屋局明年将维持过去三年来较高的组屋供应水平，在勿洛、碧山、红山、淡滨尼、登加和大巴窑等地段推出约2万个单位。
 
@@ -2482,7 +2496,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 “我正尽力研究我们可以怎么做，不只是年龄门槛……我也在探讨如何解决有关住屋的其他顾虑，希望通过一揽子措施，让单身者更容易买到房子，也更负担得起。”
 
-![国家发展部长徐芳达日前接受媒体访问时说，政府理解一些单身者希望能更早拥有自己的居住空间，而相较于家庭，现行政策在改善单身者住屋负担能力方面仍有改进空间。（唐家鸿摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dec1520bffbcf5539add253c3fc6234fa2c38836846e3611b0de7a1e10ec797b?w=800&ssl=1&quality=75)
+![国家发展部长徐芳达日前接受媒体访问时说，政府理解一些单身者希望能更早拥有自己的居住空间，而相较于家庭，现行政策在改善单身者住屋负担能力方面仍有改进空间。（唐家鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdec1520bffbcf5539add253c3fc6234fa2c38836846e3611b0de7a1e10ec797b&q=75)
 
 组屋供应持续增加，转售市场随之逐渐趋稳。组屋转售价格指数去年第四季持平后，今年首三个季度均小幅下跌。今年7月， 政府取消私宅屋主要买无津贴转售组屋须等候15个月的规定 。
 
@@ -2502,7 +2516,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 徐芳达说，国家发展部兼交通部高级政务部长孙雪玲正与基层顾问和建屋局合作，探讨如何翻新邻里中心的基础设施，以及优化商店与服务组合。
 
-![国家发展部目前正在探讨如何翻新邻里中心的基础设施，通过更新计划，让各邻里的历史与文化特色更鲜明。（档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0716f83e70c19b7b4d434479a964a37bead58426906d2d39d5260662913c4a5b?w=800&ssl=1&quality=75)
+![国家发展部目前正在探讨如何翻新邻里中心的基础设施，通过更新计划，让各邻里的历史与文化特色更鲜明。（档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0716f83e70c19b7b4d434479a964a37bead58426906d2d39d5260662913c4a5b&q=75)
 
 徐芳达希望这些更新计划能因地制宜，凸显各邻里的历史与文化特色，而避免让邻里中心变得千篇一律。“各邻里中心如果都各具鲜明特色，这本身就有助于吸引人们到访。”
 
@@ -2514,7 +2528,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![被告何耀德因涉嫌非法引进外籍劳工和向七名客工收取超过2万5000元的回扣，星期四（12月10日）在国家法院面控。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/17993b7567937224deaff745948e06717fda2d2d3d1393d415e46297f24985c6?w=800&ssl=1&quality=75)
+![被告何耀德因涉嫌非法引进外籍劳工和向七名客工收取超过2万5000元的回扣，星期四（12月10日）在国家法院面控。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17993b7567937224deaff745948e06717fda2d2d3d1393d415e46297f24985c6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 涉嫌以公司名义为客工申请工作准证，让他们留在本地自行找工作，并向七名客工收取超过2万5000元回扣，一家工程公司前董事被控上法庭。
 
@@ -2526,9 +2540,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 案件展至明年1月12日再度过堂，被告目前获准以2万元保释在外。
 
-![涉嫌雇用幽灵员工骗取外劳配额 四建筑公司人员被捕 另21人助查](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f6d8fb56c44f1cc50ea836dd71d1f531abd71ec327835b18a3f5673a9225e5f?w=800&ssl=1&quality=75)
+![涉嫌雇用幽灵员工骗取外劳配额 四建筑公司人员被捕 另21人助查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f6d8fb56c44f1cc50ea836dd71d1f531abd71ec327835b18a3f5673a9225e5f&q=75)
 
-![被控运营无证外劳宿舍后 胜年基建主席林钰峰辞职](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46793bbcd26f37adb672fc7cf181e99cc7f1f49120be5580f382b8f8733bf2e2?w=800&ssl=1&quality=75)
+![被控运营无证外劳宿舍后 胜年基建主席林钰峰辞职](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46793bbcd26f37adb672fc7cf181e99cc7f1f49120be5580f382b8f8733bf2e2&q=75)
 
 人力部提醒，非法引进外籍劳工，以及向客工索取或收取雇用回扣，都属严重罪行。
 
@@ -2544,7 +2558,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![答辩人声称，他们当初向发展商买下绿意庭公寓单位时，示范模型显示一楼单位外设有水泥遮棚，但公寓竣工后却没有遮棚设施，导致他们饱受从高处掉落的垃圾、烟蒂、鸟粪，以及雨水渗入单位等问题困扰。 （唐家鸿摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e267f6766f790ed00f9ef1c8dfc43f5bd41c2dbd1eb809303db8ac8c300e2a60?w=800&ssl=1&quality=75)
+![答辩人声称，他们当初向发展商买下绿意庭公寓单位时，示范模型显示一楼单位外设有水泥遮棚，但公寓竣工后却没有遮棚设施，导致他们饱受从高处掉落的垃圾、烟蒂、鸟粪，以及雨水渗入单位等问题困扰。 （唐家鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe267f6766f790ed00f9ef1c8dfc43f5bd41c2dbd1eb809303db8ac8c300e2a60%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 两名公寓业主声称饱受从高处掉落的垃圾、烟蒂及鸟粪等困扰，于是在一楼单位外进行改建，包括拆除玻璃围栏和装设顶棚，结果在公寓管理委员会入禀法庭后，被法庭谕令拆除设施和恢复公共空间原状。
 
@@ -2556,9 +2570,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 答辩人称，没有遮棚的设计导致他们饱受从高处掉落的垃圾、烟蒂、鸟粪，以及雨水渗入单位等问题困扰，同时造成隐私和安全方面的担忧。答辩人于是向原本的管理代理反映问题，后者也向市区重建局表达居民的安全顾虑。
 
-![居民六次电邮五部长投诉公寓管理 管委会主席告诽谤求偿25万元败诉](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/552749429705e7b1dc3932e4f210db2c4ffb50eddd1e9af9e4d34ecfdb7250cb?w=800&ssl=1&quality=75)
+![居民六次电邮五部长投诉公寓管理 管委会主席告诽谤求偿25万元败诉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F552749429705e7b1dc3932e4f210db2c4ffb50eddd1e9af9e4d34ecfdb7250cb&q=75)
 
-![公寓遮阳篷纠纷 管委会拆除诉求被驳回将上诉](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7bb1ea1fd1a40ad7e497c3cf5277acf54695e2890d622feb8e3e6a06fa219ccb?w=800&ssl=1&quality=75)
+![公寓遮阳篷纠纷 管委会拆除诉求被驳回将上诉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bb1ea1fd1a40ad7e497c3cf5277acf54695e2890d622feb8e3e6a06fa219ccb&q=75)
 
 答辩人向管理代理申请装修准证，获准在2024年1月动工，工程于同年5月2日前完成。尽管获准进行的装修工程范围并不包括碎石区，答辩人仍在单位外进行改建，包括拆除玻璃围栏和部分铁栏、在碎石区铺设地板及装设顶棚，以及在外围铁栏安装卷帘。
 
@@ -2584,7 +2598,7 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 *2026-12-10*
 
-![新加坡民航局强调，事件没有对机场的关键系统和航班运作造成影响。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8224df75eebb32b10c322d75919148122e849d3949110aab34a2684e471636e2?w=800&ssl=1&quality=75)
+![新加坡民航局强调，事件没有对机场的关键系统和航班运作造成影响。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8224df75eebb32b10c322d75919148122e849d3949110aab34a2684e471636e2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 樟宜机场集团 的云端计算环境遭未经授权访问，约170万名乘客的护照资料被窃取。 新加坡民航局 高度重视此事，已指示航空业者及相关单位提高警惕，加强对各自系统的监控与防护。
 
@@ -2596,9 +2610,9 @@ ATP也强调，为保障双打专业球员的发展机会，大师赛24个参赛
 
 民航局星期四晚上也发声明强调，机场的关键系统未受影响，航班运作一切正常，飞行安全和旅客出行也不受影响。樟宜机场集团已通报有关当局。集团内部的网安团队正与外部专家合作展开调查。
 
-![樟宜机场乘客资料外泄 民航局指示航空业加强网安防护](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492?w=800&ssl=1&quality=75)
+![樟宜机场乘客资料外泄 民航局指示航空业加强网安防护](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492&q=75)
 
-![餐饮运营平台遭网袭 本地多家业者顾客资料外泄](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1?w=800&ssl=1&quality=75)
+![餐饮运营平台遭网袭 本地多家业者顾客资料外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1&q=75)
 
 集团说，理解这起事件会引起乘客的担忧，并对造成的不便致歉。
 
@@ -2642,7 +2656,7 @@ IRVINS即将迈入20周年。经历多年的尝试与扩张，汤中白希望接
 
 早人物：IRVINS创办人汤中白——为保住餐厅研发小吃 咸蛋黄救场人生翻盘
 
-![早人物：IRVINS创办人汤中白——为保住餐厅研发小吃 咸蛋黄救场人生翻盘](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/becc50e9d7243b0dc1d3225a3278b141a8a9b92edd408a9eedfeecabb319607e?w=800&ssl=1&quality=75)
+![早人物：IRVINS创办人汤中白——为保住餐厅研发小吃 咸蛋黄救场人生翻盘](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbecc50e9d7243b0dc1d3225a3278b141a8a9b92edd408a9eedfeecabb319607e&q=75)
 
 樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护
 
@@ -2654,7 +2668,7 @@ IRVINS即将迈入20周年。经历多年的尝试与扩张，汤中白希望接
 
 *2026-12-10*
 
-![受害者在义顺环路第141座组屋遭陌生男子非礼。 （谷歌地图）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6be9936584d3da2a03eb4d32f231f316ec73830c1723282bcd4f012df3fbe6d6?w=800&ssl=1&quality=75)
+![受害者在义顺环路第141座组屋遭陌生男子非礼。 （谷歌地图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6be9936584d3da2a03eb4d32f231f316ec73830c1723282bcd4f012df3fbe6d6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 受害者在义顺环路第141座组屋遭陌生男子非礼。 （谷歌地图）
 
@@ -2668,11 +2682,11 @@ IRVINS即将迈入20周年。经历多年的尝试与扩张，汤中白希望接
 
 男子星期四（10日）早上被控一项非礼的控状。根据刑事案件入禀及管理系统（ICMS）资料，被告被还押在心理卫生学院接受检查。案展至12月23日。
 
-![撞见三人胡搞要加入 男遭拒后强奸女子](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c3c8a5a81889c044825a0e9a87957f79674e50cc0d6cacfd98cdc5da21f15cb6?w=800&ssl=1&quality=75)
+![撞见三人胡搞要加入 男遭拒后强奸女子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc3c8a5a81889c044825a0e9a87957f79674e50cc0d6cacfd98cdc5da21f15cb6&q=75)
 
 演出时被醉汉非礼袭胸 女歌手飞脚踢脸反击视频疯传
 
-![演出时被醉汉非礼袭胸 女歌手飞脚踢脸反击视频疯传](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a96c33c67c4639470e91ac5a24e1a536faa34109c000e73b3aac2c7b16fbff8b?w=800&ssl=1&quality=75)
+![演出时被醉汉非礼袭胸 女歌手飞脚踢脸反击视频疯传](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa96c33c67c4639470e91ac5a24e1a536faa34109c000e73b3aac2c7b16fbff8b&q=75)
 
 非礼一旦罪成，可面对长达三年监禁、罚款、鞭刑或任何组合的惩罚方式。
 
@@ -2690,7 +2704,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![多名警员出入单位调查。 （潘丰源摄）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/436f2da81ebf27211394c88fed6f43dec7076b2c346763130149057665e0599c?w=800&ssl=1&quality=75)
+![多名警员出入单位调查。 （潘丰源摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F436f2da81ebf27211394c88fed6f43dec7076b2c346763130149057665e0599c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 生前曾跟邻居说身体不适，称服药后仍会头晕，近一周没露面，24岁独居女子卧尸租赁组屋成腐尸。
 
@@ -2702,9 +2716,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 “我上完夜班回家时，偶尔会看到她在走廊乘凉，也曾见过一两名亲友上门探望。”
 
-![阿嫂登门送食物 揭25年老邻成腐尸](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/67b42ccf2b57a303cf2cf9ec3c5fb6568db63565eb82d64b84b85af6daa9fc88?w=800&ssl=1&quality=75)
+![阿嫂登门送食物 揭25年老邻成腐尸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67b42ccf2b57a303cf2cf9ec3c5fb6568db63565eb82d64b84b85af6daa9fc88&q=75)
 
-![独居父成腐尸 女儿愧疚道歉](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a577b2cafe9696d387eb0a25bc64db63c2a454b7d44ef5322537f444840e3db9?w=800&ssl=1&quality=75)
+![独居父成腐尸 女儿愧疚道歉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa577b2cafe9696d387eb0a25bc64db63c2a454b7d44ef5322537f444840e3db9&q=75)
 
 女居民也说，女子已经将近一周没有露面，起初以为对方只是出远门，后来不时闻到异味，直到警方上门调查，才得知女子卧尸家中。
 
@@ -2722,7 +2736,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![银色汽车反方向停在车道上，司机因酒驾被捕。 （取自Telegram）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0ce0689c1a1aec8ee17e3a235ee91087f057fe3bed2cc263accf4a22a2ab0cd?w=800&ssl=1&quality=75)
+![银色汽车反方向停在车道上，司机因酒驾被捕。 （取自Telegram）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0ce0689c1a1aec8ee17e3a235ee91087f057fe3bed2cc263accf4a22a2ab0cd%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 银色汽车反方向停在车道上，司机因酒驾被捕。 （取自Telegram）
 
@@ -2738,9 +2752,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 睡梦中突传巨响 马赛地直冲鱼店 车头距一缸金龙鱼仅数十厘米
 
-![睡梦中突传巨响 马赛地直冲鱼店 车头距一缸金龙鱼仅数十厘米](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70bf8381a10707c15fa9bf648dacc65f472eee4a76260de72fe391b73637dca2?w=800&ssl=1&quality=75)
+![睡梦中突传巨响 马赛地直冲鱼店 车头距一缸金龙鱼仅数十厘米](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70bf8381a10707c15fa9bf648dacc65f472eee4a76260de72fe391b73637dca2&q=75)
 
-![跑车撞停路边马赛地 男子疑酒驾被捕](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31c498bf9d65724f900ab17bce85c2a31e8cecc55f4be3ed357adc841a4408d9?w=800&ssl=1&quality=75)
+![跑车撞停路边马赛地 男子疑酒驾被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31c498bf9d65724f900ab17bce85c2a31e8cecc55f4be3ed357adc841a4408d9&q=75)
 
 今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元
 
@@ -2748,11 +2762,39 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 
 ---
+## 世界最大直径高铁盾构机“领航号”贯通穿越长江隧道
+
+*2026-12-10*
+
+![世界最大直径高铁盾构机“领航号”星期四（12月10日）从江苏太仓崇太长江隧道1号接收井破壁而出，标志着沪渝蓉高铁崇太长江隧道实现全隧贯通。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3adb5d383c227f1d028103f97b5b061ceecedffd4a8e347d2c4079bc4b951ee%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+世界最大直径高铁盾构机“领航号”星期四（12月10日）从江苏太仓崇太长江隧道1号接收井破壁而出，标志着沪渝蓉高铁崇太长江隧道实现全隧贯通。
+
+据新华社报道，沪渝蓉高铁是中国“八纵八横”高速铁路网沿江通道主干线路之一。其中，位于长江入海口的崇太长江隧道，是沪渝蓉高铁沪宁段的控制性“咽喉”工程，连接上海崇明与江苏太仓，全长14.25公里，其中盾构段长13.2公里。
+
+这项工程是目前中国建设标准最高、施工难度最大的高铁越江隧道工程之一，由上海国铁建管公司建设，中铁隧道局施工。
+
+用于贯通穿越长江隧道的盾构机（tunnel boring machine）“领航号”，由中国自主研发，全长148米、总重约4000吨，刀盘直径15.4米（相当于约五层楼高），是目前世界最大直径高铁盾构机。自2024年4月29日从上海崇明始发，这台15米级超大直径高铁盾构机，至此实现了独头掘进13.2公里的突破。
+
+在崇太长江隧道项目中，智能掘进系统赋予盾构机“自主决策”能力，实现了关键数据实时采集、风险隐患智能预警，隧道线形控制精度稳定保持在毫米级。
+
+中铁隧道局崇太长江隧道项目总工程师李斌介绍，凭借成套技术体系的支撑，该工程建设取得15米级超大直径盾构机单日最高掘进28米、单月最高掘进758米等突破，并且最大限度降低江底土层变形和对水生态的影响，守护长江和崇明岛生态环境。
+
+中铁隧道局首席专家、隧道掘进机及智能运维全国重点实验室主任洪开荣指出，崇太长江隧道工程建设直面五大挑战：一是掘进距离“超长”，盾构机独头掘进13.2公里；二是盾构机直径“超大”，“领航号”盾构机刀盘直径15.4米，为当前全球最大直径高铁盾构机。
+
+三是行车速度“超快”，高铁列车长江水下通行不减速，具备时速350公里的运营条件；四是承受水压“超高”，最大水压达0.9兆帕（megapascal）；五是江底埋深“超深”，隧道江底最大埋深达89米。
+
+崇太长江隧道建成运营后，将结束中国第三大岛崇明岛不通高铁的历史，有望实现高铁穿越长江不减速。
+
+> 原文出處：[世界最大直径高铁盾构机“领航号”贯通穿越长江隧道](https://www.zaobao.com.sg/news/china/story20261210-10135197)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ## 港记协调查：受访公众对新闻自由评分创新低
 
 *2026-12-10*
 
-![香港记协公布的一项调查显示，受访香港公众对新闻自由的评分创逾10年新低。图为今年11月26日，香港大埔宏福苑大火一周年，市民在宏福苑附近献花，悼念火灾中的168名遇难者。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aca3e3fd4fd5953673a90a622b6ad421200e25ddccfba8ea09f28fa4da127c95?w=800&ssl=1&quality=75)
+![香港记协公布的一项调查显示，受访香港公众对新闻自由的评分创逾10年新低。图为今年11月26日，香港大埔宏福苑大火一周年，市民在宏福苑附近献花，悼念火灾中的168名遇难者。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faca3e3fd4fd5953673a90a622b6ad421200e25ddccfba8ea09f28fa4da127c95%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 香港特区记者协会公布的一项调查显示，受访香港公众对新闻自由的评分创逾10年新低。
 
@@ -2764,7 +2806,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 调查还显示，受访新闻工作者对新闻自由度的平均评分为28.1分，较上年下降0.8分，仍为近五年第二高。其中记者、编辑自我审查、取得资讯容易度的评分有改善，不过，传媒老板或管理层干预、记者人身安全方面评分则跌幅较大。
 
-![戴庆成：香港传媒能否迎来第二春？](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c29c0b3bff26d3ac6b9658619eca8ec32e6e23cf03a53264513d769aca3191?w=800&ssl=1&quality=75)
+![戴庆成：香港传媒能否迎来第二春？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c29c0b3bff26d3ac6b9658619eca8ec32e6e23cf03a53264513d769aca3191&q=75)
 
 在10个细项评分中，“记者编辑自我审查”、“取得资讯的困难程度”评分按年上升，前者由1.8分升至2.2分，后者由2.7分升至2.9分。
 
@@ -2780,7 +2822,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![中国机器人企业宇树科技创始人王兴兴说，随着全球人工智能企业加速布局机器人领域，具身智能的“GPT时刻”已接近临界点。图为星期四（12月10日），智元机器人远征A3（左）和宇树科技G1人形机器人在香港举行的全球人工智能大会上与参会者互动。 （彭博社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e335a2b1881c90425b82caa2a434e3c095fc771bf4de13887cb8416e3b9382c5?w=800&ssl=1&quality=75)
+![中国机器人企业宇树科技创始人王兴兴说，随着全球人工智能企业加速布局机器人领域，具身智能的“GPT时刻”已接近临界点。图为星期四（12月10日），智元机器人远征A3（左）和宇树科技G1人形机器人在香港举行的全球人工智能大会上与参会者互动。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe335a2b1881c90425b82caa2a434e3c095fc771bf4de13887cb8416e3b9382c5%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国机器人企业宇树科技创始人、董事长兼首席执行官王兴兴说，随着全球头部人工智能（AI）大模型企业加速布局机器人领域，具身智能的“GPT时刻”已接近临界点，明年有望迎来新的突破。
 
@@ -2792,9 +2834,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 不过，他也指出，要真正实现机器人的规模化普及，进一步提高社会生产力，关键仍在于降低成本和使用门槛。
 
-![宇树王兴兴：因稳定性提升 机器人格斗不如去年精彩](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc484aca00176eda749bf8a57e39872eb7239d9143888099661ebe489e8d3740?w=800&ssl=1&quality=75)
+![宇树王兴兴：因稳定性提升 机器人格斗不如去年精彩](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc484aca00176eda749bf8a57e39872eb7239d9143888099661ebe489e8d3740&q=75)
 
-![宇树王兴兴：具身智能最快明年迎ChatGPT时刻](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d62d2eab051c15a22fa41040abbceb9dc704548e7ed7e8a2eea430699f89165e?w=800&ssl=1&quality=75)
+![宇树王兴兴：具身智能最快明年迎ChatGPT时刻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd62d2eab051c15a22fa41040abbceb9dc704548e7ed7e8a2eea430699f89165e&q=75)
 
 王兴兴也对太空算力的发展前景表示乐观，认为太空算力的价值不仅在于扩大算力供给，也在于拓展人类文明的边界。
 
@@ -2808,7 +2850,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![中国国家主席习近平的夫人彭丽媛（右一）星期二（12月8日）身穿军装，出席在北京人民大会堂举行的中国文联第十二次全国代表大会开幕式。她的肩章显示其军衔为少将，臂章则显示她隶属中央军委政治工作部。 （央视《新闻联播》视频截图）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f04a2d1071532e7044a7aa0cbfe4d0aa14fd444b5d9472ad817f94da35873fc?w=800&ssl=1&quality=75)
+![中国国家主席习近平的夫人彭丽媛（右一）星期二（12月8日）身穿军装，出席在北京人民大会堂举行的中国文联第十二次全国代表大会开幕式。她的肩章显示其军衔为少将，臂章则显示她隶属中央军委政治工作部。 （央视《新闻联播》视频截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f04a2d1071532e7044a7aa0cbfe4d0aa14fd444b5d9472ad817f94da35873fc%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国国家主席习近平的夫人彭丽媛罕见身穿军装，以中国文学艺术界联合会（中国文联）副主席身份出席文联全国代表大会开幕式。彭丽媛的肩章显示她拥有少将军衔，臂章显示她隶属中央军委政治工作部。
 
@@ -2820,9 +2862,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 报道称，彭丽媛担任中国文联副主席已逾15年，文联全国代表大会是她须身穿军装出席的固定活动。
 
-![社媒照片疑似曝光彭丽媛职务 传任中央军委干部考评专职委员](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5de0b3bc313009d57adf22c151656f85adebe6efeb1c0e8b5621658a1d405c1?w=800&ssl=1&quality=75)
+![社媒照片疑似曝光彭丽媛职务 传任中央军委干部考评专职委员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5de0b3bc313009d57adf22c151656f85adebe6efeb1c0e8b5621658a1d405c1&q=75)
 
-![习近平称赞网游网剧“走出去” 倡文艺勿沦金钱流量奴隶](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1ac6365398e8141273e08900fe902aec981c18ad2c7826777269da1cfde21e2?w=800&ssl=1&quality=75)
+![习近平称赞网游网剧“走出去” 倡文艺勿沦金钱流量奴隶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1ac6365398e8141273e08900fe902aec981c18ad2c7826777269da1cfde21e2&q=75)
 
 2024年5月，中国社交媒体流传一张彭丽媛身穿军装、在多名军队人员陪同下进行调研的照片，所附图说称：“中央军委干部考评委员会专职委员彭丽媛来校调研高层次人才队伍建设。”
 
@@ -2840,7 +2882,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![宇树科技董事长、首席执行官王兴兴本周当选浙江省科学技术协会副主席。图为王兴兴上月出席亚太经济合作组织工商领导人峰会。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9106e188338cbb6032848375d533018d11c753cdead5076bf824a2c217efa41?w=800&ssl=1&quality=75)
+![宇树科技董事长、首席执行官王兴兴本周当选浙江省科学技术协会副主席。图为王兴兴上月出席亚太经济合作组织工商领导人峰会。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9106e188338cbb6032848375d533018d11c753cdead5076bf824a2c217efa41%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国人形机器人制造商宇树科技董事长、首席执行官王兴兴，本周当选浙江省科学技术协会副主席。宇树科技的总部设在浙江杭州。
 
@@ -2852,9 +2894,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 中共浙江省委书记、省人大常委会主任王浩在会议上说，全省广大科技工作者是浙江创新发展的主力军，是推动创新浙江建设全面成势的中坚力量。
 
-![宇树王兴兴：因稳定性提升 机器人格斗不如去年精彩](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc484aca00176eda749bf8a57e39872eb7239d9143888099661ebe489e8d3740?w=800&ssl=1&quality=75)
+![宇树王兴兴：因稳定性提升 机器人格斗不如去年精彩](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc484aca00176eda749bf8a57e39872eb7239d9143888099661ebe489e8d3740&q=75)
 
-![宇树王兴兴：具身智能最快明年迎ChatGPT时刻](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d62d2eab051c15a22fa41040abbceb9dc704548e7ed7e8a2eea430699f89165e?w=800&ssl=1&quality=75)
+![宇树王兴兴：具身智能最快明年迎ChatGPT时刻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd62d2eab051c15a22fa41040abbceb9dc704548e7ed7e8a2eea430699f89165e&q=75)
 
 王浩也说，希望全省广大科技工作者积极投身、更好助力打造人工智能（AI）创新发展高地，抢抓机遇全面参与“人工智能+”行动，助力国家人工智能应用中试基地建设，推动人工智能创新成果加速转化，让人工智能成为创新浙江的最鲜明标识、最核心支撑。
 
@@ -2868,7 +2910,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 美拟禁中国车 中方批经贸问题政治化破坏全球产供链稳定
 
-![中国外交部称，美国拟禁止中国汽车的法案损害的是美国消费者的利益。图为去年11月24日，中国河北省保定市长城汽车工厂内，哈弗汽车整齐排列。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/786e9ac47138984a891b7a77f11a8f62f3e7ef03f6656cae6d598a00aaff7a6a?w=800&ssl=1&quality=75)
+![中国外交部称，美国拟禁止中国汽车的法案损害的是美国消费者的利益。图为去年11月24日，中国河北省保定市长城汽车工厂内，哈弗汽车整齐排列。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F786e9ac47138984a891b7a77f11a8f62f3e7ef03f6656cae6d598a00aaff7a6a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国外交部称，美国拟禁止中国汽车的法案损害的是美国消费者的利益。图为去年11月24日，中国河北省保定市长城汽车工厂内，哈弗汽车整齐排列。 （路透社）
 
@@ -2888,7 +2930,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 美众院通过法案 拟禁止中国汽车进入美国至少至2042年
 
-![美众院通过法案 拟禁止中国汽车进入美国至少至2042年](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f8eef431bb7d32a32415cad17a67e9b66cd7c0192780ba6b987835553d79cf8?w=800&ssl=1&quality=75)
+![美众院通过法案 拟禁止中国汽车进入美国至少至2042年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f8eef431bb7d32a32415cad17a67e9b66cd7c0192780ba6b987835553d79cf8&q=75)
 
 > 原文出處：[美拟禁中国车 中方批经贸问题政治化破坏全球产供链稳定](https://www.zaobao.com.sg/news/china/story20261210-10134832)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -2898,7 +2940,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![今年首11个月，中国汽车出口量首次突破1000万辆，其中新能源汽车出口占比过半。图为11月30日一艘发往上海海通国际汽车码头的汽车滚装船，在武汉江盛汽车码头作业点装载出口商品车。 （新华社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/59b9c7554146d915db280fd7508ebce453616c513a92c702399f082565a3a23f?w=800&ssl=1&quality=75)
+![今年首11个月，中国汽车出口量首次突破1000万辆，其中新能源汽车出口占比过半。图为11月30日一艘发往上海海通国际汽车码头的汽车滚装船，在武汉江盛汽车码头作业点装载出口商品车。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59b9c7554146d915db280fd7508ebce453616c513a92c702399f082565a3a23f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （北京综合讯） 中国汽车出口量 今年前11个月首次突破1000万辆，其中新能源汽车出口占比过半，中国汽车出海由此实现数量和结构双突破。
 
@@ -2912,7 +2954,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 ![中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F508c922a0cad191ff2691554d89778bae520469f7caf06cce1643b48eee8e73b&q=70)
 
-![中国汽车出口10月增近七成 国内销量持续低迷](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aa78b4c068df1d431af05c771100ca07578b0f7d483419f559e1c2aad6a192a0?w=800&ssl=1&quality=75)
+![中国汽车出口10月增近七成 国内销量持续低迷](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa78b4c068df1d431af05c771100ca07578b0f7d483419f559e1c2aad6a192a0&q=75)
 
 从单车均价看，2020年中国出口汽车的单车均价为1万4500美元（1万8736新元），今年前10个月出口汽车单车均价升至1万7400美元。
 
@@ -2926,7 +2968,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![美国司法部在星期二（12月8日）解封的起诉书中，公布了中国籍商人邵树伟（左）的照片。 （取自美国司法部网站）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/43b7976516eff5abdf284479c1512453e79cab1b2797c0b731d3ad422319984b?w=800&ssl=1&quality=75)
+![美国司法部在星期二（12月8日）解封的起诉书中，公布了中国籍商人邵树伟（左）的照片。 （取自美国司法部网站）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43b7976516eff5abdf284479c1512453e79cab1b2797c0b731d3ad422319984b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国商人邵树伟星期二（12月8日）被美国司法部起诉，被指涉嫌合谋将搭载英伟达先进人工智能（AI）晶片的服务器非法转运至中国，成为围绕英伟达和超速国际（Megaspeed）风波中浮现的新人物。
 
@@ -2940,7 +2982,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 ![遭美起诉后仍主持业绩发表会 中国商人邵树伟强调公司“合法经营”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f&q=75)
 
-![传超速国际高管与中国接触程度超越已知范围 美正式起诉中国籍中间商](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/786316e15a88664c038c46bc8128d050e9bf2977217d75afbe52ddf90dbf068a?w=800&ssl=1&quality=75)
+![传超速国际高管与中国接触程度超越已知范围 美正式起诉中国籍中间商](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F786316e15a88664c038c46bc8128d050e9bf2977217d75afbe52ddf90dbf068a&q=75)
 
 根据中国企业信息平台天眼查，邵树伟的职业生涯始于一家电池公司，之后曾涉足海南的一家投资公司、江苏的一家劳务外包公司，也在山东经营过内衣生意。中国各地与他有关联的企业有20多家，其中超过半数已倒闭。
 
@@ -2970,7 +3012,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![台积电11月营收同比大增63.5%，创历来单月次高纪录，今年首11个月累计营收也首次突破5万亿元新台币。图为12月4日，台积电位于美国亚利桑那州凤凰城的厂区。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/27156ce4a915307cf7e4b7e68f1cc562733c12fcdc85e810e168ffa8aff7d678?w=800&ssl=1&quality=75)
+![台积电11月营收同比大增63.5%，创历来单月次高纪录，今年首11个月累计营收也首次突破5万亿元新台币。图为12月4日，台积电位于美国亚利桑那州凤凰城的厂区。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27156ce4a915307cf7e4b7e68f1cc562733c12fcdc85e810e168ffa8aff7d678%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 受人工智能（AI）及高性能运算需求强劲带动，台湾晶圆代工巨头台积电11月营收同比大增63.5%，创历来单月次高纪录，今年首11个月累计营收也首次突破5万亿元（新台币，下同，1955亿新元）。
 
@@ -2984,7 +3026,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 ![张忠谋不认同台积电是保护台湾的“矽盾”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78b18680d1715facae389a8aa47cfba25c81a9a715d05ad68142ea107ff26e55&q=75)
 
-![特朗普借台积电新厂动土宣称制造业回流 台积电澄清未追加投资](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f676c4386119f9d178d80b83a4105c504d423f3277e8ae874c8e6c5299370434?w=800&ssl=1&quality=75)
+![特朗普借台积电新厂动土宣称制造业回流 台积电澄清未追加投资](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff676c4386119f9d178d80b83a4105c504d423f3277e8ae874c8e6c5299370434&q=75)
 
 台积电此前预计，今年第四季营收将介于523亿美元至543亿美元（676亿新元至702亿新元），全年以美元计价的营收将同比增长约44%。
 
@@ -3000,7 +3042,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![佛得角总统内韦斯（José Maria Neves，左二）11月15日晚在佛得角国家电视台现场直播的新闻发布会上讲话。 （新华社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2202940b5ad5d1a9fba05b6b01a6e30392d1baa1168013a3da7762c1478f6ab?w=800&ssl=1&quality=75)
+![佛得角总统内韦斯（José Maria Neves，左二）11月15日晚在佛得角国家电视台现场直播的新闻发布会上讲话。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2202940b5ad5d1a9fba05b6b01a6e30392d1baa1168013a3da7762c1478f6ab%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国国家主席习近平星期二（12月8日）致电西非岛国佛得角总统内韦斯，祝贺他当选连任。习近平强调，两国建交50年来，在涉及彼此核心利益和重大关切问题上相互支持，愿同内韦斯一道努力，引领双边战略伙伴关系不断走深走实。
 
@@ -3012,7 +3054,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 根据佛得角选举法，总统由选民直选产生，获逾半数选票的候选人赢得选举。总统任期五年，可连任一次。
 
-![佛得角驻华大使：全力促成中佛友谊赛](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f07a839d565dae67b396b028e01af7b81ddf4a470aef9079e20dcb2d65348e22?w=800&ssl=1&quality=75)
+![佛得角驻华大使：全力促成中佛友谊赛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff07a839d565dae67b396b028e01af7b81ddf4a470aef9079e20dcb2d65348e22&q=75)
 
 内韦斯现年66岁，2001年至2016年担任佛得角总理。2021年10月，他在总统选举中获胜，并于同年11月就任。
 
@@ -3034,7 +3076,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![台湾经济部星期四（10月12日）称，未听闻台积电提出台湾无法供给水、电、土地等问题。 （路透社档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0837b6f6a83505de56ef584a2244b0c6c8ba393f5dcbff6a365784d78276d984?w=800&ssl=1&quality=75)
+![台湾经济部星期四（10月12日）称，未听闻台积电提出台湾无法供给水、电、土地等问题。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0837b6f6a83505de56ef584a2244b0c6c8ba393f5dcbff6a365784d78276d984%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 台积电创办人张忠谋在博客节目上说，公司扩大美国等地的布局，在某种程度上对台湾而言是好事，因为台湾面临电力短缺挑战。台湾经济部对此称，未听闻台积电提出台湾无法供给水电等问题。
 
@@ -3058,7 +3100,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![中国空军首次公开运-20大型运输机在土质简易跑道起降的试飞画面，证实其具备野战起降能力。图为一架运-20在简易跑道上起飞，身后卷起大片尘土。 （央视军事视频截图）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ba288d5c2a0b0dacd02fa055a916a8beea6b9ea7d69db0dfe9028022212872f?w=800&ssl=1&quality=75)
+![中国空军首次公开运-20大型运输机在土质简易跑道起降的试飞画面，证实其具备野战起降能力。图为一架运-20在简易跑道上起飞，身后卷起大片尘土。 （央视军事视频截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ba288d5c2a0b0dacd02fa055a916a8beea6b9ea7d69db0dfe9028022212872f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国空军首次公开国产大型运输机运-20在土质简易跑道起降的试飞画面，展示这款解放军现役最大的运输机具备野战起降能力，有助于减少中国战略空运力量对高标准机场的依赖，提高空军在复杂环境下执行运输任务的灵活性。
 
@@ -3070,9 +3112,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 运-20于2013年1月首飞，2016年7月正式列装中国空军。尽管此前已有航空科研论文提及运-20具备在土质及砂石跑道起降的能力，但中国官方鲜少公开相关试飞画面。
 
-![中国展示多款新型作战无人机 分析：力求在复杂战场与美抗衡](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbd0620061d34affb0d1bae7655040cb8535d8add5be3658f0bb14fdd4290a2f?w=800&ssl=1&quality=75)
+![中国展示多款新型作战无人机 分析：力求在复杂战场与美抗衡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbd0620061d34affb0d1bae7655040cb8535d8add5be3658f0bb14fdd4290a2f&q=75)
 
-![中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a9fb1a6c5f0a4f3f8bd688cf35d49a86ac34e85369c49587693dd042faccd8eb?w=800&ssl=1&quality=75)
+![中国珠海航展展示新型反潜作战能力 力图补齐航母远洋作战短板](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9fb1a6c5f0a4f3f8bd688cf35d49a86ac34e85369c49587693dd042faccd8eb&q=75)
 
 大型运输机具备简易跑道起降能力，意味着军机执行运输任务时可减少对现代化大型机场的依赖，扩大人员、装备及物资运输的覆盖范围。
 
@@ -3092,7 +3134,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![中国驻美国大使谢锋星期二（12月8日）以视频方式，在美国中国总商会芝加哥分会第十届年度晚宴上发表致辞。 （取自中国驻美大使馆官网）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c58aa94fe9250da83f4f762d9bc1ee01bd8851219fe9d014da00003b4288d10?w=800&ssl=1&quality=75)
+![中国驻美国大使谢锋星期二（12月8日）以视频方式，在美国中国总商会芝加哥分会第十届年度晚宴上发表致辞。 （取自中国驻美大使馆官网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c58aa94fe9250da83f4f762d9bc1ee01bd8851219fe9d014da00003b4288d10%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中美两国元首将可能在本月再次会晤，中国驻美国大使谢锋形容此次会晤将为两国关系提供新的战略指引，并说把中美相互成就的愿景转变为现实，还需两国各界共同努力。
 
@@ -3104,9 +3146,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 谢锋强调，只要秉持平等、尊重、互惠的精神加强沟通，就能找到满足彼此关切的办法，并说：“希望大家继续促进中美各领域对话交流，为两国关系发展建言献策。”
 
-![中国多款先进装备首秀珠海 美空军军官到场观摩](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/357898adf2bf8559881c1f6bb33d788173ffc607185c45d472516da87caca3f2?w=800&ssl=1&quality=75)
+![中国多款先进装备首秀珠海 美空军军官到场观摩](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F357898adf2bf8559881c1f6bb33d788173ffc607185c45d472516da87caca3f2&q=75)
 
-![美对华关税可能升至40% 分析：中美贸易休战仍有望延长](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0da0388dfa5f681f40e6a6fc6944a64485bdf0b1d001879387b230d74fed508?w=800&ssl=1&quality=75)
+![美对华关税可能升至40% 分析：中美贸易休战仍有望延长](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0da0388dfa5f681f40e6a6fc6944a64485bdf0b1d001879387b230d74fed508&q=75)
 
 他认为，中美诸多领域优势互补，合作共赢大有可为，并说要用好中美300亿美元（387亿新元）对等降税等东风，广种深耕各领域合作，更好惠及两国企业界、老百姓。
 
@@ -3120,7 +3162,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
 
 中国陕西西安公安公布多起涉及大学生“翻墙”上网的警示案例，其中一名新闻专业学生被指长期浏览境外反华媒体、联络境外人员并收受经费炒作中国国内敏感事件，还出国接受培训，最终被国家安全机关抓获。
 
@@ -3138,41 +3180,11 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 
 ---
-## 徐巧芯示警2028蓝委恐不足20席 卢秀燕认同须有危机意识
-
-*2026-12-10*
-
-台湾在野的国民党立委徐巧芯警告，若党中央无法有效整合各方力量，国民党2028年不仅可能输掉总统选举，立委席次甚至可能跌破20席。台中市长卢秀燕认同国民党须有这样的危机意识，立法院副院长江启臣也强调，选后必须检讨。
-
-综合台湾《联合报》、ETtoday新闻云和Newtalk新闻报道，徐巧芯星期一（12月7日）在网络节目《谁来早餐》中说，国民党此次地方选举失利虽不完全是蓝白整合不顺所致，但蓝白在新竹县竹北市的提名争议，成为选情转折点，让对手有机可乘，“就是一直打、一直打，伤口就扩大了”。
-
-徐巧芯指出，地方选举可凭借候选人个人实力及其他党内人士辅选获胜，但2028年大选若缺乏党中央有效整合，“绝对输；而且不只是总统输，立委的席次会非常难看，可能不到20席”。
-
-她坦言，自己甚至已做好2028年无法连任立委的心理准备。
-
-针对党内检讨国民党主席郑丽文领导能力的声浪，徐巧芯强调，自己并非要逼宫或针对郑丽文，而是真心希望郑丽文能听取党内意见、改善选战策略，“不要把我们都当成是敌人”。
-
-![郑丽文：一切以胜选为最高指导原则 提名最强正副总统候选人](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c5a1119e6ce82180135df68e0fca66e3f0a59c213672218ff186cae94fea673?w=800&ssl=1&quality=75)
-
-![庄慧良：国民党败选后的双重团结难题](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=800&ssl=1&quality=75)
-
-她向郑丽文喊话：“以2028胜选为前提的人，都是你的自己人。”
-
-卢秀燕星期三（12月9日）受访时认同徐巧芯的示警。她说，国民党虽是立法院最大党，但当前整体形势对国民党不利，若不能大刀阔斧地进行调整，2028年立委改选将面临危机，国民党必须有这样的警觉。
-
-江启臣星期四（10日）受访时也说，每次选举结束后都必须检讨，面对新一轮选战则须“归零”重新出发。他相信国民党也会思考如何布局下一场选战。
-
-国民党在11月28日举行的九合一地方选举中，虽保住台北、新北和桃园三都执政权，但丢失包括台中市在内的六个原先执政县市，执政县市总数从2022年的15个缩减至11个，引发党内对郑丽文领导及选战策略的检讨。
-
-> 原文出處：[徐巧芯示警2028蓝委恐不足20席 卢秀燕认同须有危机意识](https://www.zaobao.com.sg/news/china/story20261210-10133571)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
 ## 加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损
 
 *2026-12-10*
 
-![12月10日，加沙城一栋在战事中受损的住宅楼因暴雨倒塌，巴勒斯坦民众动用重型机械清理瓦砾，搜寻失踪者。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a56801fd3447a2dc3232e0e920ed5e18855c289b623066184691489acc543e02?w=800&ssl=1&quality=70)
+![12月10日，加沙城一栋在战事中受损的住宅楼因暴雨倒塌，巴勒斯坦民众动用重型机械清理瓦砾，搜寻失踪者。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa56801fd3447a2dc3232e0e920ed5e18855c289b623066184691489acc543e02%3Fo%3Dzbimg%26oloc%3Dse&q=70)
 
 加沙地带遭遇暴雨和强风侵袭，多处建筑物倒塌。星期四至少有四名巴勒斯坦人死亡，包括一名儿童。此外，超过12万顶安置流离失所者的帐篷被淹或受损，逾22万人受影响。
 
@@ -3184,9 +3196,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 加沙居民说，尽管当局多次发出警告并呼吁民众撤离受损建筑物，但由于空间和适当的庇护设施不足，他们只能栖身于遭以军轰炸的建筑物内。
 
-![伊波拉与厄尔尼诺推高需求 联合国明年募捐目标增至370亿美元](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae546e57e04cca9c868247a0e0c594337c1475cc46a4cf178a7aa141c58ee45?w=800&ssl=1&quality=75)
+![伊波拉与厄尔尼诺推高需求 联合国明年募捐目标增至370亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae546e57e04cca9c868247a0e0c594337c1475cc46a4cf178a7aa141c58ee45&q=75)
 
-![加沙暴雨淹没数万帐篷 世卫警告呼吸道感染激增](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/326b157ca453df0017b99d071677adc5c92209f4b81987110a96a5fde5442fb4?w=800&ssl=1&quality=75)
+![加沙暴雨淹没数万帐篷 世卫警告呼吸道感染激增](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F326b157ca453df0017b99d071677adc5c92209f4b81987110a96a5fde5442fb4&q=75)
 
 以色列近期面对多国政府、国际救援机构及美国总统特朗普设立的和平委员会施压，要求以方允许更多御寒物资运入加沙。
 
@@ -3200,7 +3212,7 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 *2026-12-10*
 
-![美国联邦调查局（FBI）今年遭黑客入侵，超过10万人的资料被窃取，包括美国行政、立法和司法三大部门政府人员的敏感资料，实际受影响人数可能远超10万人。 （示意图/路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d414469de206efe188e969e5a71d99bc770ea01446dbb0c7bf9ac0c99ae2aa29?w=800&ssl=1&quality=75)
+![美国联邦调查局（FBI）今年遭黑客入侵，超过10万人的资料被窃取，包括美国行政、立法和司法三大部门政府人员的敏感资料，实际受影响人数可能远超10万人。 （示意图/路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd414469de206efe188e969e5a71d99bc770ea01446dbb0c7bf9ac0c99ae2aa29%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国联邦调查局（FBI）今年遭黑客入侵，超过10万人的资料被窃取，包括美国行政、立法和司法三大部门政府人员的敏感资料，实际受影响人数可能远超10万人。
 
@@ -3212,9 +3224,9 @@ IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
 
 他强调，这起黑客事件对美国国家安全和公共安全造成的损害难以估量。
 
-![美传中国黑客用AI攻入情报与执法机构系统](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24?w=800&ssl=1&quality=75)
+![美传中国黑客用AI攻入情报与执法机构系统](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24&q=75)
 
-![AI助黑客加速入侵美国机构 FBI促加强防范](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ef1a5da5fcfacceaab7aa973eefb5774e418bcdc3a0bddda9ff5419f8b4f164?w=800&ssl=1&quality=75)
+![AI助黑客加速入侵美国机构 FBI促加强防范](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ef1a5da5fcfacceaab7aa973eefb5774e418bcdc3a0bddda9ff5419f8b4f164&q=75)
 
 ShinyHunters是近年来网络上最活跃的犯罪黑客组织之一，多次通过窃取大量数据勒索受害者，牟取数千万美元。
 
@@ -3232,7 +3244,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 戴安娜王妃“复仇裙”拍出720万美元创纪录高价
 
-![](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/228e9f4880725f4645331e74fa5df1d6fea45144165d8259a2f13978da98ef8e?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F228e9f4880725f4645331e74fa5df1d6fea45144165d8259a2f13978da98ef8e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 英国已故王妃戴安娜的知名“复仇裙”星期三（12月9日）在纽约以720万美元（约931万新元）拍出，写下裙装拍卖最高价纪录。
 
@@ -3242,9 +3254,9 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 英国爱德华王子访新 女皇镇居民小贩中心热情相迎
 
-![英国爱德华王子访新 女皇镇居民小贩中心热情相迎](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d02e193669ec36d39951945a90e4252fc68b65a6a3c5644885ed6fa8614eed2b?w=800&ssl=1&quality=75)
+![英国爱德华王子访新 女皇镇居民小贩中心热情相迎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd02e193669ec36d39951945a90e4252fc68b65a6a3c5644885ed6fa8614eed2b&q=75)
 
-![两男闯入英国威廉王子乡间住所 被控上庭](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84eecae0c11a691a792019ac6f9a95023e896c288f89fe49d431afbb9f8a4033?w=800&ssl=1&quality=75)
+![两男闯入英国威廉王子乡间住所 被控上庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84eecae0c11a691a792019ac6f9a95023e896c288f89fe49d431afbb9f8a4033&q=75)
 
 韩国执政阵营凭国会多数 首度通过大法院院长弹劾案
 
@@ -3258,7 +3270,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![韩国在野党国民力量党议员星期四（12月10日）在国会议长赵廷植的办公室外列坐，企图阻止赵廷植前往弹劾表决会场。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e9b7ff85273cea5374815b73aa6ed8714c08d5fb4273c41a250277968954cff?w=800&ssl=1&quality=75)
+![韩国在野党国民力量党议员星期四（12月10日）在国会议长赵廷植的办公室外列坐，企图阻止赵廷植前往弹劾表决会场。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e9b7ff85273cea5374815b73aa6ed8714c08d5fb4273c41a250277968954cff%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 韩国国会星期四（12月10日）在执政党共同民主党主导下，以169票赞成通过大法院（最高法院）院长曹喜大弹劾案。这是韩国宪政史上首宗获国会通过的大法院院长弹劾案。曹喜大当晚停职，由大法官千大烨代理院长。
 
@@ -3270,11 +3282,11 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 曹喜大在表决后逐项反驳指控，称戒严期间召开的应对会议无意附和戒严，有关大法官续任的处理旨在维护司法独立。他警告，弹劾可能影响法院运作，危及民众获得及时、公正审判的权利。
 
-![尹锡悦企图挑起朝鲜军事回应案 刑期减至23年](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7010eaf35cc539935155625d3bdd70156807e81e8aa7701b844b7e19bba25a6f?w=800&ssl=1&quality=75)
+![尹锡悦企图挑起朝鲜军事回应案 刑期减至23年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7010eaf35cc539935155625d3bdd70156807e81e8aa7701b844b7e19bba25a6f&q=75)
 
-![韩国前总理韩悳洙因渎职罪一审被判三年](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c96dd98d2da8e5bf5e00048159b575bb2cd9e8e44f92e328a1b591b976e93554?w=800&ssl=1&quality=75)
+![韩国前总理韩悳洙因渎职罪一审被判三年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc96dd98d2da8e5bf5e00048159b575bb2cd9e8e44f92e328a1b591b976e93554&q=75)
 
-![曹喜大遭国会弹劾后已经停职，他是否被罢免，将由宪法法院裁决。（路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/958de74089860eeec293e89ab5a0dde84f8a0312348a0bee660f2eeb568951b2?w=800&ssl=1&quality=75)
+![曹喜大遭国会弹劾后已经停职，他是否被罢免，将由宪法法院裁决。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F958de74089860eeec293e89ab5a0dde84f8a0312348a0bee660f2eeb568951b2&q=75)
 
 民主党党首金民锡说，希望宪法法院依法作出客观判断。国民力量党党首张东赫指责，执政党意在借曹喜大停职阻挠明年2月的法官人事调整，进而阻止法院恢复审理李在明所涉案件。该党计划在宪法法院附近举行集会，要求法院驳回弹劾案。
 
@@ -3292,7 +3304,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![由于中东战事导致能源供应趋紧，伊朗周三（12月9日）宣布政府部门停工一天以节约燃料，这促使美国官员对此表示，美国的经济压力已将德黑兰逼至“崩溃边缘”。图为一名伊朗男子周三在德黑兰街头走过一家已关闭的购物中心。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c383bca7e4205a3f77d10405f7b7ec2784bb2e4350628e032d5d31100c08a70?w=800&ssl=1&quality=75)
+![由于中东战事导致能源供应趋紧，伊朗周三（12月9日）宣布政府部门停工一天以节约燃料，这促使美国官员对此表示，美国的经济压力已将德黑兰逼至“崩溃边缘”。图为一名伊朗男子周三在德黑兰街头走过一家已关闭的购物中心。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c383bca7e4205a3f77d10405f7b7ec2784bb2e4350628e032d5d31100c08a70%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （华盛顿综合电）据报道，美国和以色列今年2月底联手打击伊朗前，美国中央司令部司令库珀曾提醒总统特朗普的高级顾问们，行动需要经过严密的部署规划，以免冲突催生一个更激进的政权，或令伊朗沦为失败国家。
 
@@ -3304,7 +3316,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 不过，库珀对民众起义的可能性表示怀疑。他说，尽管这“是首选结果，也是以色列方面宣扬的结果，但根据我们对反对派极其有限的组织程度、能力和意愿的了解，这是最不可能出现的结果”。
 
-![英国指伊朗或为全球工业设备遭网攻的幕后黑手](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96?w=800&ssl=1&quality=75)
+![英国指伊朗或为全球工业设备遭网攻的幕后黑手](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96&q=75)
 
 ![美国追加制裁 贝森特：伊朗经济正加速崩溃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d&q=75)
 
@@ -3328,7 +3340,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![8月1日，希腊首都雅典西北约70公里处地区野火狂烧，引发滚滚浓烟。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3c351a7de7e443a8a989c634406b2db19609cf7eb99ab5848c8d00282c5ebe6?w=800&ssl=1&quality=75)
+![8月1日，希腊首都雅典西北约70公里处地区野火狂烧，引发滚滚浓烟。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3c351a7de7e443a8a989c634406b2db19609cf7eb99ab5848c8d00282c5ebe6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （布鲁塞尔综合电）欧盟气候监测机构称，11月全球平均气温升幅首次超过2摄氏度，这意味着今年很有可能成为有记录以来最热的一年。
 
@@ -3340,9 +3352,9 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 2024年是有记录以来最热的一年，也是全球平均气温比工业化前水平高出1.5摄氏度的首个日历年。科学家曾指出，将升温幅度控制在这个限度内，有助于避免干旱、洪水和野火等最极端的后果。
 
-![全球经历有记录以来最热11月 影响10亿人](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1caec5a8c986c202920da1843640ce11e8f94171bad282eeff9ace72a2d83678?w=800&ssl=1&quality=75)
+![全球经历有记录以来最热11月 影响10亿人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1caec5a8c986c202920da1843640ce11e8f94171bad282eeff9ace72a2d83678&q=75)
 
-![全球暖化速度比预期快 11月升温首破2摄氏度](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c744eeb31f6c2dcde462856c2ea99ca972d1824507dfdb80895c991f91cce2cb?w=800&ssl=1&quality=75)
+![全球暖化速度比预期快 11月升温首破2摄氏度](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc744eeb31f6c2dcde462856c2ea99ca972d1824507dfdb80895c991f91cce2cb&q=75)
 
 局长邦坦波表明：“上个月的情况为我们敲响警钟，清晰地预示了未来气候的走向。”
 
@@ -3362,7 +3374,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 朝鲜再向东部海域发射不明飞行器 疑连续两天试射弹道导弹
 
-![韩国军方称，朝军星期三（12月9日）下午4时30分（新加坡时间下午3时30分）从平壤一带向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a6bac98a4949f4d9a972b6b3c4dffe65a0a14ddc00f7ef9486a08db8694fe80?w=800&ssl=1&quality=75)
+![韩国军方称，朝军星期三（12月9日）下午4时30分（新加坡时间下午3时30分）从平壤一带向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a6bac98a4949f4d9a972b6b3c4dffe65a0a14ddc00f7ef9486a08db8694fe80%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 韩国军方称，朝军星期三（12月9日）下午4时30分（新加坡时间下午3时30分）从平壤一带向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。 （法新社）
 
@@ -3374,11 +3386,11 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 韩国军方称，朝军星期三（9日）下午4时30分（新加坡时间下午3时30分）从平壤一带向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”的改良版。
 
-![朝鲜向东部海域发射多枚弹道导弹](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/40b0616ccd56b4bd00d44355c9d7fbb06cf8d343ed36e46535853200ce28d1ca?w=800&ssl=1&quality=75)
+![朝鲜向东部海域发射多枚弹道导弹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40b0616ccd56b4bd00d44355c9d7fbb06cf8d343ed36e46535853200ce28d1ca&q=75)
 
 岳健勇：准备闹翻但争取不翻——朝鲜拥核与大国决断的历史教训
 
-![岳健勇：准备闹翻但争取不翻——朝鲜拥核与大国决断的历史教训](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45d2bcccf68ad73914939a18c9fd03b4b4eb1a952926ea9a7a81b463ac638ffa?w=800&ssl=1&quality=75)
+![岳健勇：准备闹翻但争取不翻——朝鲜拥核与大国决断的历史教训](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45d2bcccf68ad73914939a18c9fd03b4b4eb1a952926ea9a7a81b463ac638ffa&q=75)
 
 巴西小章鱼以塑料瓶为家 科学家忧濒临灭绝
 
@@ -3394,7 +3406,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 巴西小章鱼以塑料瓶为家 科学家忧濒临灭绝
 
-![巴西的小章鱼原本栖身于空海螺壳，但海螺壳因游客捡拾和海洋酸化而逐渐减少，迫使它们改而住进了废弃塑料瓶。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fed6fc15d5c0eb1136fc0791c7e664a20cd2987a06aea65ecd2b3d289d055945?w=800&ssl=1&quality=75)
+![巴西的小章鱼原本栖身于空海螺壳，但海螺壳因游客捡拾和海洋酸化而逐渐减少，迫使它们改而住进了废弃塑料瓶。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffed6fc15d5c0eb1136fc0791c7e664a20cd2987a06aea65ecd2b3d289d055945%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 巴西的小章鱼原本栖身于空海螺壳，但海螺壳因游客捡拾和海洋酸化而逐渐减少，迫使它们改而住进了废弃塑料瓶。 （路透社）
 
@@ -3410,7 +3422,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 过节送礼不必多买 减量重用过一个轻盈绿圣诞
 
-![过节送礼不必多买 减量重用过一个轻盈绿圣诞](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf71bba2a9992ecbed6c650a6faff0792a4ea40ebbcf8c337717bb59f44feeb0?w=800&ssl=1&quality=75)
+![过节送礼不必多买 减量重用过一个轻盈绿圣诞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf71bba2a9992ecbed6c650a6faff0792a4ea40ebbcf8c337717bb59f44feeb0&q=75)
 
 科学家尚未全面评估这对章鱼的影响，但塑料释放的有毒物质可能已对它们造成危害。
 
@@ -3428,7 +3440,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![气旋风暴逼近马尔代夫，学校关闭，水上活动停止，公务员也被要求在家办公。图为一名潜水员在马尔代夫度假村的海底潜水。 （档案照片）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63fbaf316fb669c9813d5d93b2a589206e5cd8b1358de914544fb8f68061fe61?w=800&ssl=1&quality=75)
+![气旋风暴逼近马尔代夫，学校关闭，水上活动停止，公务员也被要求在家办公。图为一名潜水员在马尔代夫度假村的海底潜水。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63fbaf316fb669c9813d5d93b2a589206e5cd8b1358de914544fb8f68061fe61%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 马尔代夫关闭学校，并要求公务员在家办公，为近150年来首次可能直接袭击这个印度洋岛国的气旋风暴做准备。
 
@@ -3460,7 +3472,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![2022年4月，法国举行总统选举第二轮投票，法国西北部城市勒阿弗尔的一个投票站外设有印着选民证图案的指示牌。 （法新社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34026078c414f7009e7e2ec58b179c359829aae6b105df2fe989739a6740e3a4?w=800&ssl=1&quality=75)
+![2022年4月，法国举行总统选举第二轮投票，法国西北部城市勒阿弗尔的一个投票站外设有印着选民证图案的指示牌。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34026078c414f7009e7e2ec58b179c359829aae6b105df2fe989739a6740e3a4%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 2022年4月，法国举行总统选举第二轮投票，法国西北部城市勒阿弗尔的一个投票站外设有印着选民证图案的指示牌。 （法新社）
 
@@ -3474,11 +3486,11 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 欧洲右翼放眼明年选战 梅洛尼与勒庞寻求修补关系
 
-![欧洲右翼放眼明年选战 梅洛尼与勒庞寻求修补关系](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ace162f44af494e60ea2f9b5e8fb5ec4c8d96925c3e704aad9f219361f941537?w=800&ssl=1&quality=75)
+![欧洲右翼放眼明年选战 梅洛尼与勒庞寻求修补关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Face162f44af494e60ea2f9b5e8fb5ec4c8d96925c3e704aad9f219361f941537&q=75)
 
 马克龙不排除2032年再竞选总统 称有信心击败极右翼
 
-![马克龙不排除2032年再竞选总统 称有信心击败极右翼](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc7cb64cde186c072030b2af23e508dd2efb58b5c9287801ab6f6ccf5fd5b92?w=800&ssl=1&quality=75)
+![马克龙不排除2032年再竞选总统 称有信心击败极右翼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc7cb64cde186c072030b2af23e508dd2efb58b5c9287801ab6f6ccf5fd5b92&q=75)
 
 卡尼气旋逼近马尔代夫 当局停课并暂停水上活动
 
@@ -3490,7 +3502,7 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 *2026-12-10*
 
-![白宫通讯主任张振熙（Steven Cheung）2026年4月12日在马里兰州安德鲁斯联合基地接受媒体采访。当时，他刚随美国副总统万斯结束在巴基斯坦伊斯兰堡举行的伊朗问题会谈后返美。 （路透社）](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a064fe675e95be6c90fe0130295babb9d839007ad4b5b089e583d3103e3e2163?w=800&ssl=1&quality=75)
+![白宫通讯主任张振熙（Steven Cheung）2026年4月12日在马里兰州安德鲁斯联合基地接受媒体采访。当时，他刚随美国副总统万斯结束在巴基斯坦伊斯兰堡举行的伊朗问题会谈后返美。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa064fe675e95be6c90fe0130295babb9d839007ad4b5b089e583d3103e3e2163%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 白宫通讯主任张振熙宣布，他将在明年初离职，转往私营部门。这是 美国 总统 特朗普 的幕僚在上个月中期选举后，最新一次人事变动。
 
@@ -3502,9 +3514,9 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 美国总统任期过半后出现人事变动并不罕见。不过，这次调整正值特朗普所属的共和党在中期选举中失去国会控制权。进入新年后，特朗普将面对由民主党掌控的国会，民主党也将针对他的政策和家族企业展开一系列调查。
 
-![获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士”](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e63e5326a970f29d5b5a5b15530052dfb03d9e829ad95a11d98ffc0cd2cde4e8?w=800&ssl=1&quality=75)
+![获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe63e5326a970f29d5b5a5b15530052dfb03d9e829ad95a11d98ffc0cd2cde4e8&q=75)
 
-![“谁会是下一位？”白宫墙面增空白相框隐喻2028年继任者“我说了算。”](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3be6d29be5afa2c30bf9d9d2751ce699b97439198fdbc5c068e22a1e901dfe97?w=800&ssl=1&quality=75)
+![“谁会是下一位？”白宫墙面增空白相框隐喻2028年继任者“我说了算。”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3be6d29be5afa2c30bf9d9d2751ce699b97439198fdbc5c068e22a1e901dfe97&q=75)
 
 特朗普星期二晚间在社交媒体Truth Social发文说，“他（张振熙）将令人深感想念”，但在特朗普政府就各种事务征求意见时，他仍会随时提供协助。
 
@@ -3526,9 +3538,9 @@ ShinyHunters此前声称窃取联邦调查局约3万5000名雇员中几乎所有
 
 此后，胡塞武装多次使用无人机和导弹袭击沙特，目标包括石油设施、机场和通信塔。
 
-![也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a?w=800&ssl=1&quality=75)
+![也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a&q=75)
 
-![胡塞再袭沙特首都 利雅得市中心传巨大爆炸](https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c47606b8dbe9e9bb9ac90a172fb28a0e345ff5baa76374e0bfde7ac96d63f15?w=800&ssl=1&quality=75)
+![胡塞再袭沙特首都 利雅得市中心传巨大爆炸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c47606b8dbe9e9bb9ac90a172fb28a0e345ff5baa76374e0bfde7ac96d63f15&q=75)
 
 萨巴通讯社星期三早些时候在Telegram发文称，沙特对萨那发动“侵略”，荷台达也遭到袭击，造成两人受伤，其中包括一名儿童。
 

@@ -18,13 +18,13 @@ From floods in California to shrinking rivers in the Amazon, damage from El Niñ
 
 
 ---
-## Jewish voices sound alarm as far-right AfD takes power in Germany
+## Jewish voices sound alarm as far-right AfD takes power in German state
 
 *2026-12-10*
 
 Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
 
-> 原文出處：[Jewish voices sound alarm as far-right AfD takes power in Germany](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Jewish voices sound alarm as far-right AfD takes power in German state](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

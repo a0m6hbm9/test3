@@ -4,7 +4,7 @@
 
 总统沙夫卡特·米尔济约耶夫在农业工作者日之际，与农业和水利部门代表举行了会晤。
 
-![审议了提高畜牧业生产率和改善饲料保障的措施](https://i3.wp.com/cdn.uza.uz/2026/11/25/20/04/Z4vxY30ceICbHv4o0XWPVruKJrBMtofg_low.jpg?w=1200&ssl=1&quality=75)
+![审议了提高畜牧业生产率和改善饲料保障的措施](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F20%2F04%2FZ4vxY30ceICbHv4o0XWPVruKJrBMtofg_low.jpg&q=75)
 
 审议了提高畜牧业生产率和改善饲料保障的措施
 
@@ -18,7 +18,7 @@
 
 在瑞士日内瓦联合国万国宫，2026年国际象棋世界冠军赛现任世界冠军古克什·多马拉朱与我国同胞贾沃希尔·辛多罗夫之间比赛的第10轮已经结束。
 
-![辛多罗夫—古克什：各方预测的解读正得到印证](https://i3.wp.com/cdn.uza.uz/files/2026/12/02/8c5f41a937622f61970fdab1153d1181_low.jpg?w=1200&ssl=1&quality=75)
+![辛多罗夫—古克什：各方预测的解读正得到印证](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F02%2F8c5f41a937622f61970fdab1153d1181_low.jpg&q=75)
 
 辛多罗夫—古克什：各方预测的解读正得到印证
 
@@ -32,7 +32,7 @@
 
 在瑞士日内瓦联合国万国宫举行的世界国际象棋冠军赛贾沃希尔·辛多罗夫与古克什·多马拉朱之间的第7轮比赛中，此前的预测几乎得到了应验。
 
-![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=1200&ssl=1&quality=75)
+![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75)
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -46,7 +46,7 @@
 
 总统沙夫卡特·米尔济约耶夫正在与乌兹别克斯坦知识分子理事会举行会晤。
 
-![现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统](https://i3.wp.com/cdn.uza.uz/2026/01/15/19/40/lb3m7MXCBuTOPvNjRHHKJILjUzEs1v3d_low.jpg?w=1200&ssl=1&quality=75)
+![现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F15%2F19%2F40%2Flb3m7MXCBuTOPvNjRHHKJILjUzEs1v3d_low.jpg&q=75)
 
 现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统
 
@@ -60,7 +60,7 @@
 
 在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
 
-![贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣](https://i3.wp.com/cdn.uza.uz/2026/11/23/10/02/crAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg?w=1200&ssl=1&quality=75)
+![贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F23%2F10%2F02%2FcrAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg&q=75)
 
 贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣
 
@@ -74,7 +74,7 @@
 
 卡塔尔知名刊物《海湾时报》刊登了一篇关于在塔什干举行的第31届“丝绸之路旅游”国际旅游博览会的文章。文章详细介绍了乌兹别克斯坦在世界旅游市场中的地位、该领域正在实施的广泛改革以及为外国投资者创造的机会。
 
-![乌兹别克斯坦跻身增长最快的旅游目的地之列](https://i3.wp.com/cdn.uza.uz/2026/01/16/15/22/0KaJyJciwzO1V7vCUZopdrl3TZqZMQna_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦跻身增长最快的旅游目的地之列](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F16%2F15%2F22%2F0KaJyJciwzO1V7vCUZopdrl3TZqZMQna_low.jpg&q=75)
 
 乌兹别克斯坦跻身增长最快的旅游目的地之列
 
@@ -88,7 +88,7 @@
 
 在首都德黑兰，由于燃料短缺，学校和银行暂停运营一天。政府在能源供应压力加剧之际，呼吁民众节约燃料。
 
-![由于能源危机，巴基斯坦正在采取严厉的紧缩措施](https://i3.wp.com/cdn.uza.uz/2026/03/11/12/50/b7ThLJ4fzS10Q6Q6InilNw5TJxOjT9rH_low.jpg?w=1200&ssl=1&quality=75)
+![由于能源危机，巴基斯坦正在采取严厉的紧缩措施](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F11%2F12%2F50%2Fb7ThLJ4fzS10Q6Q6InilNw5TJxOjT9rH_low.jpg&q=75)
 
 由于能源危机，巴基斯坦正在采取严厉的紧缩措施
 
@@ -102,7 +102,7 @@
 
 关于英国和法国领导人之间所谓会晤的虚假消息再次将人工智能辅助虚假信息在欧洲的风险推上议程。
 
-![数字操纵陷阱：如何防范虚假新闻？](https://i3.wp.com/cdn.uza.uz/files/2026/12/09/3de3f92f73bd9b01ec921e2a0d68e613_low.png?w=1200&ssl=1&quality=75)
+![数字操纵陷阱：如何防范虚假新闻？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F09%2F3de3f92f73bd9b01ec921e2a0d68e613_low.png&q=75)
 
 > 原文出處：[英国和法国的“大计划”被曝光了吗？](https://uza.uz/cn/posts/post_956184)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -114,7 +114,7 @@
 
 在埃及首都开罗举行的7、9、11、13、15和17岁以下青少年及女子国际象棋快棋和超快棋FIDE世界锦标赛首日比赛已经结束。
 
-![国际象棋：阿夫鲁扎·哈姆达莫娃 (Afruza Hamdamova) 曾两度获得世界冠军](https://i3.wp.com/cdn.uza.uz/2024/11/09/13/08/is4wZHhAUrpiBVGSGAgwFSY87z1yJIWP_low.jpg?w=1200&ssl=1&quality=75)
+![国际象棋：阿夫鲁扎·哈姆达莫娃 (Afruza Hamdamova) 曾两度获得世界冠军](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F09%2F13%2F08%2Fis4wZHhAUrpiBVGSGAgwFSY87z1yJIWP_low.jpg&q=75)
 
 国际象棋：阿夫鲁扎·哈姆达莫娃 (Afruza Hamdamova) 曾两度获得世界冠军
 
@@ -128,7 +128,7 @@
 
 12月4日，一架小型飞机未经许可穿越古巴领空，在首都哈瓦那上空散发呼吁自由与选举的传单。事件发生后，该岛国外交部警告了美国和加拿大。
 
-![默兹：美国没有理由对古巴进行军事干预](https://i3.wp.com/cdn.uza.uz/2026/04/22/14/06/yx8dxgoDABNQpqMp3NC3SKI1YsalKMEt_low.jpg?w=1200&ssl=1&quality=75)
+![默兹：美国没有理由对古巴进行军事干预](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F14%2F06%2Fyx8dxgoDABNQpqMp3NC3SKI1YsalKMEt_low.jpg&q=75)
 
 > 原文出處：[古巴警告了美国和加拿大](https://uza.uz/cn/posts/post_955871)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -140,7 +140,7 @@
 
 美国国家航空航天局官员贾里德·艾萨克曼表示，他不排除太阳系中除地球外还存在其他生命的可能性，并指出美国正在积极寻找此类迹象。
 
-![美国宇航局确认下一次前往国际空间站的飞行任务](https://i3.wp.com/cdn.uza.uz/2026/02/12/19/03/RDifMFweiLD1zhMWKQN7db6DS0O2dbLP_low.jpg?w=1200&ssl=1&quality=75)
+![美国宇航局确认下一次前往国际空间站的飞行任务](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F12%2F19%2F03%2FRDifMFweiLD1zhMWKQN7db6DS0O2dbLP_low.jpg&q=75)
 
 美国宇航局确认下一次前往国际空间站的飞行任务
 
@@ -154,7 +154,7 @@
 
 阿富汗打击了巴基斯坦在俾路支省的情报机构。
 
-![巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。](https://i3.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75)
+![巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75)
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -168,7 +168,7 @@
 
 华盛顿正在加大对德黑兰的经济施压。美国财政部长斯科特·贝森特宣布，已对与伊朗石油非法运输相关的国际网络实施新一轮制裁。与此同时，他警告称，如果伊朗袭击美国军人或其盟友，将遭到“毁灭性回应”。
 
-![贝森特：由于美国制裁，伊朗经济可能在未来几周面临危机](https://i3.wp.com/cdn.uza.uz/2026/09/03/09/55/OQ7SiPTq9uIFQb7GzWpJNpKJ5c1lmY2u_low.png?w=1200&ssl=1&quality=75)
+![贝森特：由于美国制裁，伊朗经济可能在未来几周面临危机](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F03%2F09%2F55%2FOQ7SiPTq9uIFQb7GzWpJNpKJ5c1lmY2u_low.png&q=75)
 
 贝森特：由于美国制裁，伊朗经济可能在未来几周面临危机
 
@@ -194,7 +194,7 @@
 
 德国将从2030年起在人体器官捐献领域过渡到新制度。也就是说，未表示反对该规定的公民将被视为潜在捐献者。
 
-![阿富汗人宁愿移居德国也不愿接受金钱](https://i3.wp.com/cdn.uza.uz/2026/01/23/13/55/YZsltbjpvjhEHPPjFQUaL7r81aViG8rg_low.jpg?w=1200&ssl=1&quality=75)
+![阿富汗人宁愿移居德国也不愿接受金钱](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F23%2F13%2F55%2FYZsltbjpvjhEHPPjFQUaL7r81aViG8rg_low.jpg&q=75)
 
 > 原文出處：[德国将引入新的器官捐献制度](https://uza.uz/cn/posts/post_955791)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -206,7 +206,7 @@
 
 在我国首都“奥林匹克城”体育综合体，将有来自60多个国家的代表参加，举行班卡西拉（印尼武术）青年第六届、成年第二十一届世界锦标赛。赛事期间，组织了印度尼西亚体育代表团与乌兹别克斯坦共和国体育部专家的会晤。
 
-![乌兹别克斯坦与印度尼西亚扩大民航合作](https://i3.wp.com/cdn.uza.uz/2025/08/07/14/47/GWGAa7nXrVSqqRP7eD2Ev7nXki5p59dz_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦与印度尼西亚扩大民航合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F08%2F07%2F14%2F47%2FGWGAa7nXrVSqqRP7eD2Ev7nXki5p59dz_low.jpg&q=75)
 
 > 原文出處：[乌兹别克斯坦—印度尼西亚：讨论了加强体育领域联系的问题](https://uza.uz/cn/posts/post_955496)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -218,7 +218,7 @@
 
 乌兹别克斯坦柔道学派代表迪约拉·凯尔迪约罗娃重返国际榻榻米后的成功表现，为她通往2028年洛杉矶奥运会取得了重要成果。我国运动员在更新的奥运排名中位列第9。
 
-![柔道：迪约拉·凯尔迪约罗娃 将参加阿布扎比锦标赛](https://i3.wp.com/cdn.uza.uz/2026/10/28/15/49/q7Dcea2gPCzLojIqNDfairwER9BTdBpd_low.jpg?w=1200&ssl=1&quality=75)
+![柔道：迪约拉·凯尔迪约罗娃 将参加阿布扎比锦标赛](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F28%2F15%2F49%2Fq7Dcea2gPCzLojIqNDfairwER9BTdBpd_low.jpg&q=75)
 
 柔道：迪约拉·凯尔迪约罗娃 将参加阿布扎比锦标赛
 
@@ -246,7 +246,7 @@
 
 也门胡塞武装袭击了沙特阿拉伯首都利雅得的著名摩天大楼“王国塔”。据该国民防部门消息，事件造成13人受伤，建筑受到物质损失。
 
-![沙特击落了胡塞武装的导弹和无人机](https://i3.wp.com/cdn.uza.uz/files/2026/12/01/c8e30e65b9b6cea904ce5695ab2938a2_low.webp?w=1200&ssl=1&quality=75)
+![沙特击落了胡塞武装的导弹和无人机](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F01%2Fc8e30e65b9b6cea904ce5695ab2938a2_low.webp&q=75)
 
 > 原文出處：[沙特阿拉伯首都的摩天大楼成为袭击目标](https://uza.uz/cn/posts/post_955245)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -258,7 +258,7 @@
 
 朝鲜再次进行了导弹试验。据韩国军方消息，朝鲜至少向日本海方向发射了一枚不明飞行装置。
 
-![韩国宣布朝鲜在日本海发射导弹](https://i3.wp.com/cdn.uza.uz/2024/02/14/11/28/8Fe8bt08HxI5zOk033419sCRObbEZIOY_low.jpg?w=1200&ssl=1&quality=75)
+![韩国宣布朝鲜在日本海发射导弹](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F02%2F14%2F11%2F28%2F8Fe8bt08HxI5zOk033419sCRObbEZIOY_low.jpg&q=75)
 
 > 原文出處：[朝鲜向日本海方向发射了一枚不明装置](https://uza.uz/cn/posts/post_955240)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -270,7 +270,7 @@
 
 在布哈拉区体育学校训练馆，青少年男子和女子柔道乌兹别克斯坦锦标赛拉开帷幕。
 
-![世界青年柔道锦标赛隆重开幕式已举行](https://i3.wp.com/cdn.uza.uz/2026/11/21/20/35/z0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg?w=1200&ssl=1&quality=75)
+![世界青年柔道锦标赛隆重开幕式已举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F21%2F20%2F35%2Fz0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg&q=75)
 
 > 原文出處：[柔道青年人才选拔正在进行](https://uza.uz/cn/posts/post_955211)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -294,7 +294,7 @@
 
 在印度浦那举行的赛艇U19和U23年龄组亚洲锦标赛落下帷幕。
 
-![“2026年亚运会”：我校赛艇队获得9枚奖牌](https://i3.wp.com/cdn.uza.uz/2026/09/24/15/03/tUxgSF4biyhVtRKGHqjL0NBi9IksPg5G_low.jpg?w=1200&ssl=1&quality=75)
+![“2026年亚运会”：我校赛艇队获得9枚奖牌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F03%2FtUxgSF4biyhVtRKGHqjL0NBi9IksPg5G_low.jpg&q=75)
 
 “2026年亚运会”：我校赛艇队获得9枚奖牌
 
@@ -308,7 +308,7 @@
 
 在瑞士日内瓦联合国万国宫，2026年国际象棋世界冠军头衔争夺战中，我国同胞贾沃希尔·辛多罗夫与现任世界冠军古克什·多马拉朱之间这场历史性比赛的第8轮对局已载入史册。
 
-![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=1200&ssl=1&quality=75)
+![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75)
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -322,7 +322,7 @@
 
 在瑞士日内瓦联合国万国宫举行的奖金总额为250万美元的世界冠军赛暨国际象棋王冠争夺战第3轮比赛已经结束。
 
-![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=1200&ssl=1&quality=75)
+![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75)
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -350,7 +350,7 @@
 
 据BBC报道，政府宣布自2027年5月26日起，禁止16岁以下儿童使用社交网络。
 
-![英国呼吁企业转向新的网络防护系统](https://i3.wp.com/cdn.uza.uz/files/2026/12/04/7fb4e8b8a407169d6c6d8265d807dafb_low.jpg?w=1200&ssl=1&quality=75)
+![英国呼吁企业转向新的网络防护系统](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F04%2F7fb4e8b8a407169d6c6d8265d807dafb_low.jpg&q=75)
 
 > 原文出處：[英国将禁止16岁以下儿童使用社交网络](https://uza.uz/cn/posts/16_954954)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -362,7 +362,7 @@
 
 世界跨文化对话论坛是一个旨在加强不同文化和宗教代表之间的相互尊重、信任与合作，并在共同价值观的基础上建设和平稳定未来的国际对话论坛。
 
-![乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族](https://i3.wp.com/cdn.uza.uz/2026/08/26/08/30/1MxToWyAmvv1BMYQsEBFfaiYyPBDel7u_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F26%2F08%2F30%2F1MxToWyAmvv1BMYQsEBFfaiYyPBDel7u_low.jpg&q=75)
 
 乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族
 
@@ -376,7 +376,7 @@
 
 乌兹别克斯坦伊斯兰文明中心在日内瓦联合国办事处展示了中亚的科学和精神遗产，以及旨在研究、保护和广泛推广这些遗产的现代项目。
 
-![外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代](https://i3.wp.com/cdn.uza.uz/2026/08/14/12/42/EBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg?w=1200&ssl=1&quality=75)
+![外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F14%2F12%2F42%2FEBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg&q=75)
 
 外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代
 
@@ -418,7 +418,7 @@
 
 民主党在1月掌控众议院后宣布，美国国会将就国际足联主席詹尼·因凡蒂诺出售世界杯股份的未成功计划展开调查。
 
-![美国因安全原因退出“FIFA U-17”世界杯](https://i3.wp.com/cdn.uza.uz/2026/11/13/15/06/TXVXB9Eq6frBHHwHbbhoyMnUb7UWRqnK_low.jpg?w=1200&ssl=1&quality=75)
+![美国因安全原因退出“FIFA U-17”世界杯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcdn.uza.uz%2F2026%2F11%2F13%2F15%2F06%2FTXVXB9Eq6frBHHwHbbhoyMnUb7UWRqnK_low.jpg&q=75)
 
 美国因安全原因退出“FIFA U-17”世界杯
 
@@ -472,7 +472,7 @@
 
 *2026-09-06*
 
-![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=1200&ssl=1&quality=75)
+![辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75)
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -512,7 +512,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-![美国和日本计划建造世界上最深的海底矿井](https://i3.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75)
+![美国和日本计划建造世界上最深的海底矿井](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75)
 
 > 原文出處：[厄尔布鲁士山八名登山者失踪；美国和日本计划建造世界最深海底矿——外媒新闻](https://uza.uz/cn/posts/_896818)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 

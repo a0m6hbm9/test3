@@ -686,9 +686,9 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c2e78217e9ef02942b3167bac3fecbb6.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc2e78217e9ef02942b3167bac3fecbb6.jpg&q=45)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8a8ea19b3b00471ed80b9ea85d384f07.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a8ea19b3b00471ed80b9ea85d384f07.jpg&q=65)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffe2c7ec8046199a57667b491fc5d4cd0.jpg&q=75)
 
@@ -772,7 +772,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d726d7cd7ab6145eed65e04538d79205.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd726d7cd7ab6145eed65e04538d79205.jpg&q=75)
 
 (澳門電台消息) 中國國際貿易談判代表兼商務部副部長李成鋼表示，中國全面履行加入世貿組織承諾，在實現自身發展的同時，同世界各國共用機遇、共促發展。
 
@@ -816,7 +816,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1983a8212470111bf98a47e5313f1c28.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1983a8212470111bf98a47e5313f1c28.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ddbdc349cb4839df25a8867577e6608.jpg&q=75)
 
@@ -872,7 +872,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c90f7be7275541ee3531f24b2007506.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a94e0ecd576bf9211f95e6b9972c529.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a94e0ecd576bf9211f95e6b9972c529.jpg&q=70)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbde31bb663403dc25390df765bc98b39.jpg&q=75)
 
@@ -906,7 +906,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30ea1b4bd36e7550ea8590c053319a68.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F30ea1b4bd36e7550ea8590c053319a68.jpg&q=75)
 
 (澳門電台消息) 大三巴牌坊下週三( 16日)定期除草養護，大三巴牌坊沉浸式數字體驗展、天主教藝術博物館及墓室在上午 6時至下午 6時暫停對外開放。因應施工需要及保障公眾安全，下週二(15日)下午 6時至下週三(16日)下午 6時，大三巴牌坊前的石板地台將設置圍欄分隔工作區域。
 
@@ -920,7 +920,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5863136cbcc6dc8616e8ca69afc9af4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5863136cbcc6dc8616e8ca69afc9af4.jpg&q=75)
 
 (澳門電台消息) 外交部發言人毛寧表示，日方提出所謂“拒止能力”，將防禦範圍無限擴大，以“防禦”為名提升進攻能力，降低戰爭門檻，目的是擺脫戰後體制束縛，推動軍力朝著進攻性、實戰性、擴張性的方向發展，對有關動向必須高度警惕，堅決遏制。
 
@@ -974,9 +974,9 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b8cc6a432b8cb38dd229972f7192ab9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b8cc6a432b8cb38dd229972f7192ab9.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3e00c3680cc4825141cb62a65080873.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3e00c3680cc4825141cb62a65080873.jpg&q=75)
 
 (澳門電台消息) 再有 2名本澳長者懷疑墮入電話詐騙案，司警拘捕 1名 39歲內地男子，他涉嫌受他人指使來澳收取騙款，及在新口岸店鋪換成加密貨幣轉移，司警並在相關店鋪起回全數贓款。
 
@@ -990,11 +990,11 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11719b31dbd28b249d6a9079aca00303.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11719b31dbd28b249d6a9079aca00303.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f00914827f69a0e010123819072ac0a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5f00914827f69a0e010123819072ac0a.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d22f9331e2026ff727b27282eba5cc4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d22f9331e2026ff727b27282eba5cc4.jpg&q=75)
 
 (澳門電台消息) 衛生局呼籲居民預防低溫症及注意禦寒保暖。
 
@@ -1048,17 +1048,17 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d4a246167a938056649e31386e4fb33b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd4a246167a938056649e31386e4fb33b.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/388942363b279c2988b5072a13b682dc.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F388942363b279c2988b5072a13b682dc.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ff48bb459fdb290491e77ed0e3b547c9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fff48bb459fdb290491e77ed0e3b547c9.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/50130dc8efff8c92fc48c83d3fa6da84.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F50130dc8efff8c92fc48c83d3fa6da84.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8230b93741f76e77ee0322d5fd93ef68.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8230b93741f76e77ee0322d5fd93ef68.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2dab0631f4f9e017181349cf9ba76941.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dab0631f4f9e017181349cf9ba76941.jpg&q=75)
 
 (澳門電台消息) 第 4屆華僑華人助力“一帶一路”高質量發展大會今日( 10日)赴橫琴考察，參觀中醫藥科技產業園、橫琴規劃展覽館等地，並舉行推介午宴，介紹深合區營商環境，逾 130人參與。
 
@@ -1078,7 +1078,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3aac782249cd385616931f5cd2cb218.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3aac782249cd385616931f5cd2cb218.jpg&q=55)
 
 (澳門電台消息) 巴拉圭首都亞松森等多個地區當地週三 (9日)凌晨遭受強風暴襲擊，已造成至少 12人死亡。
 
@@ -1106,7 +1106,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9018366b4e396a519ff73f261f7cd6d5.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9018366b4e396a519ff73f261f7cd6d5.jpg&q=70)
 
 (澳門電台消息) 新口岸友誼大馬路有大廈發生石屎剝落，治安警表示，現場有毀損，沒有傷者。
 
@@ -1122,23 +1122,23 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7a60cf52c3dc0c96f393f26b9425a92c.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a60cf52c3dc0c96f393f26b9425a92c.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d836db8a6522d54fcddf06274f9adb31.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd836db8a6522d54fcddf06274f9adb31.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9043265dad02ae08a687238f824e2637.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9043265dad02ae08a687238f824e2637.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f96822e4af5ec1330e984a87e1b3037f.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff96822e4af5ec1330e984a87e1b3037f.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d5ef5d7728d5a9450c4019738270064e.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd5ef5d7728d5a9450c4019738270064e.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67225cc873056b8ce9b0434956b5b26c.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67225cc873056b8ce9b0434956b5b26c.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2e6a35c6bbe51a2f74fab99f0c7495fa.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e6a35c6bbe51a2f74fab99f0c7495fa.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9e8f01a0631cc09624685d5745b752ee.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9e8f01a0631cc09624685d5745b752ee.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/594aecad0360a6fafea9c436c92358ab.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F594aecad0360a6fafea9c436c92358ab.jpg&q=75)
 
 (澳門電台消息) 立法會公共財政事務跟進委員會今日(10日)調研澳琴國際教育(大學)城，在深合區執委會副主任李翀、教育及青年發展局局長龔志明等陪同下，深入了解大學城一期的辦學情況，以及二、三期項目的建設進度，並與深合區相關部門、3間大學代表等舉行座談會，就大學城營運管理、基礎設施共建共用、人員通關等議題交流討論。
 
@@ -1228,13 +1228,13 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9704ec1d21e40dc970a22bffb4904328.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9704ec1d21e40dc970a22bffb4904328.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c17aa70c7c61677f8617abf05f4c777.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c17aa70c7c61677f8617abf05f4c777.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ef0bcecb7a280011ff903ebc36374474.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef0bcecb7a280011ff903ebc36374474.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7f4fa15c2507458a1c07894b8da308d1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7f4fa15c2507458a1c07894b8da308d1.jpg&q=75)
 
 (澳門電台消息) 歐冠聯賽階段第 6輪，利物浦主場遭波圖反勝，輸 1:2。皇家馬德里作客 4:2擊敗阿仙奴，6戰全勝，提前兩輪鎖定 16強席位。多蒙特主場 2:1反勝國際米蘭，升上積分榜第 6。
 
@@ -1282,7 +1282,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/62ff68897437b56043208e3feddc86f2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F62ff68897437b56043208e3feddc86f2.jpg&q=75)
 
 (澳門電台消息) 日本航空 1架由北海道飛往東京的客機因機艙內疑似出現煙霧，在仙台機場緊急降落，機上 119名乘客及機組人員全部安全疏散，無人受傷，國土交通省正調查具體冒煙原因。
 
@@ -1364,7 +1364,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0d0b99c7921009e1cf685c44830385a1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d0b99c7921009e1cf685c44830385a1.jpg&q=75)
 
 (澳門電台消息) 美國聯儲局加息 0.25厘後，香港基本利率升至 4.5厘。香港金管局總裁余偉文稱，香港貨幣金融市場保持有序運作，強調利率只是影響香港經濟及樓市其中一個因素，而香港經濟底氣強，政府調高全年經濟增長預測，出口、本地投資及消費都呈現較強趨勢，期望可延續至明年(2027年)，若經濟活動夠強勁，希望可抵銷利率上升的影響。
 
@@ -1378,11 +1378,11 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95d1094a380598cd39bb9497506b86d0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95d1094a380598cd39bb9497506b86d0.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ef6dc31ccd657b9e78f5167cc200e682.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef6dc31ccd657b9e78f5167cc200e682.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/08c9a43a8e74ca52a13620bda0c2d1c9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F08c9a43a8e74ca52a13620bda0c2d1c9.jpg&q=75)
 
 (澳門電台消息) 2026年澳門青年人才上海學習實踐計劃專業領域培訓舉行結業禮，共 19名學員完成為期 2個月的培訓，全國政協港澳台僑委員會副主任仇鴻、上海市政協副主席肖貴玉等出席。
 
@@ -1414,7 +1414,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8598e1c7544626f10866979d4938a831.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8598e1c7544626f10866979d4938a831.jpg&q=75)
 
 (澳門電台消息) 婦聯婦女醫療中心開辦 17周年，累計協助 9.4萬人次開展子宮頸抹片檢查，以及為逾 3.2萬名婦女提供乳健檢查服務。會長黃潔貞表示，未來會持續優化檢查服務，形成“兩癌並重”預防網絡，切實提升婦女早篩早診意識。
 
@@ -1430,7 +1430,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1fd36753d4ac74095e96fd23a1810f5.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1fd36753d4ac74095e96fd23a1810f5.jpg&q=65)
 
 (澳門電台消息) 俄烏衝突持續，俄羅斯傳媒報道，西南部塔甘羅格市當地週三( 9日)遭烏克蘭武裝部隊大規模導彈襲擊，造成 8人死亡、78人受傷，另有 4棟房屋、教學大樓受損，50多輛汽車損毀。市政府宣布受襲地區進入緊急狀態，俄羅斯聯邦偵查委員會循恐襲立案調查。
 
@@ -1446,11 +1446,11 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1af58bfd866664d483f94a1ce773758.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1af58bfd866664d483f94a1ce773758.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8de1dfd93c5e9d895f2e3ec34daee7ad.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8de1dfd93c5e9d895f2e3ec34daee7ad.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f02d1fd2ad1fefa209a41af524986f2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f02d1fd2ad1fefa209a41af524986f2.jpg&q=75)
 
 (澳門電台消息) 郵電局明年(2027年)起停止銷售及兌換國際回信券。
 
@@ -1486,17 +1486,17 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9bdac3a4e86133c6fb22e1390bfa1a2a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bdac3a4e86133c6fb22e1390bfa1a2a.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27bc72f727d739c8a369da88b5e91a63.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27bc72f727d739c8a369da88b5e91a63.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a959a78ae2ed988ba50b6219b8857d87.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa959a78ae2ed988ba50b6219b8857d87.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30361bc3bd91a8e3e42c48c2ee31dad0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F30361bc3bd91a8e3e42c48c2ee31dad0.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b21022ed61267fea7183494e5b36aa7.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b21022ed61267fea7183494e5b36aa7.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a064051941ef598e7358ff8db7a5eaf3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa064051941ef598e7358ff8db7a5eaf3.jpg&q=75)
 
 (澳門電台消息) 第 18屆海峽兩岸及港澳新聞研討會舉行，主題為“科技時代下的媒體融合”，設 4個分會場，線上線下近百人與會。下一屆研討會將由澳門承辦。
 
@@ -1516,7 +1516,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/850e0f6d69a2549c67c528f1d5d76e30.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F850e0f6d69a2549c67c528f1d5d76e30.jpg&q=75)
 
 (澳門電台消息) 議員梁普宇在書面質詢中表示，政府近年臨時利用多幅閒置土地完善氹仔區的休憩空間，但主要集中於氹仔市中心，令休憩空間不均衡。他促請當局考慮臨時使用氹仔東北馬路與高勵雅馬路之間的土地建設休憩空間，滿足氹北居民對休憩設施的需求。
 
@@ -1530,19 +1530,19 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/098c97b8e4fd3fc9241a038c54fc6849.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F098c97b8e4fd3fc9241a038c54fc6849.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f653a460f0ce14fcb25d95de9b58c02.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f653a460f0ce14fcb25d95de9b58c02.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7028338698a2fa1c3901640a86c4f40.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7028338698a2fa1c3901640a86c4f40.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bee8c28fae3189c5087207c5b7afd79b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbee8c28fae3189c5087207c5b7afd79b.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7aeb4406d9960c8e6b57364a862c825b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7aeb4406d9960c8e6b57364a862c825b.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a3db419455b4010c8e7726823ec0eb3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a3db419455b4010c8e7726823ec0eb3.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0494d53ad3927fbc188513fc5345a6b2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0494d53ad3927fbc188513fc5345a6b2.jpg&q=75)
 
 (澳門電台消息) 澳門往來廣州的客機航線今日(10日)開通，首個航班今日早上 8時許飛抵本澳，澳門國際機場以“水門禮”歡迎。
 
@@ -1558,7 +1558,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e80718316dffe23f8c700468bc7924d.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e80718316dffe23f8c700468bc7924d.jpg&q=75)
 
 (澳門電台消息) 新濠天地有餐廳凌晨起火，由消防開喉救熄，沒人受傷或不適。消防稱，火警懷疑誤觸爐頭開關引致。
 
@@ -1572,7 +1572,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0362b71f9958e8320a71d0e4a354f0c5.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0362b71f9958e8320a71d0e4a354f0c5.jpg&q=75)
 
 (澳門電台消息) 教育及青年發展局表示，2026/2027年度學費援助、膳食津貼及學習用品津貼的第 2批次有條件限制名單，有關評審結果今日(10日)公布，可透過一戶通、“學費援助、膳食津貼及學習用品津貼”專頁或到教青局查閱其申請結果。
 
@@ -1586,13 +1586,13 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d66de20ab75b46d981ce28e00b6868fe.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd66de20ab75b46d981ce28e00b6868fe.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04b1e3309c7c8948c940c4d64c423f05.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04b1e3309c7c8948c940c4d64c423f05.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42468001385114eb35371afa2eb66c73.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42468001385114eb35371afa2eb66c73.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d41f6c07d8f00ac0e5081df47e6bf483.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd41f6c07d8f00ac0e5081df47e6bf483.jpg&q=75)
 
 (澳門電台消息) 氹仔舊城區雨水泵站及下水道工程首期建造工程開標，公共建設局共收到 12份標書，全部均被接納，工程造價介乎 9,700多萬元至 1.08多億元，施工期均為 380個工作天。工程預計明年 (2027年)第 2季動工。
 
@@ -1610,7 +1610,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d69da6695463dcb16cb9a6d5f1f04d8e.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd69da6695463dcb16cb9a6d5f1f04d8e.jpg&q=75)
 
 (澳門電台消息) 美國眾議院通過臨時撥款法案，以避免部分聯邦機構因資金用盡而停擺，但仍需於週五(11日)限期前獲參議院通過，再經總統簽署才生效。
 
@@ -1624,7 +1624,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/80a24ba8d8babc083b67c8766c8c9050.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80a24ba8d8babc083b67c8766c8c9050.jpg&q=75)
 
 (澳門電台消息) 第 43屆澳門公益金百萬行將於週日( 13日)舉行，當日上午 8時至下午 2時半，孫逸仙大馬路、西灣湖廣場、西灣湖景大馬路、媽閣上街至媽閣廟前地一帶道路實施多項臨時交通管制，多個巴士站臨時停用，多條巴士路線需改道行駛並調整停靠站點。
 
@@ -1684,7 +1684,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/547467bca69b8ed6491ca6869eeacdeb.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F547467bca69b8ed6491ca6869eeacdeb.jpg&q=75)
 
 (澳門電台消息) 美國司法部長布蘭奇證實，聯邦調查局 (FBI) 局長帕特爾近日曾訪問俄羅斯，會晤俄方執法官員。
 
@@ -1702,7 +1702,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9e4143d4ad321d7a1bfe110a4010903.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9e4143d4ad321d7a1bfe110a4010903.jpg&q=75)
 
 (澳門電台消息) 國家發改委會同有關部門與澳門特區政府，在北京召開支持澳門全面參與和助力“一帶一路”建設第八次聯席會議。國家發改委副主任周海兵、澳門經濟財政司司長吳惠嫻出席並致辭。
 
@@ -1720,7 +1720,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aad64aef27b5025be5c008055b73cbc4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faad64aef27b5025be5c008055b73cbc4.jpg&q=75)
 
 (澳門電台消息) 金融管理局宣布，今日 (10日) 起基本利率上調 25個基點至 4.5%。
 
@@ -1734,7 +1734,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a4d02514d801ea6b10e5c3e7290d9818.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa4d02514d801ea6b10e5c3e7290d9818.jpg&q=75)
 
 (澳門電台消息) 美國聯邦儲備局一如市場預期加息 0.25厘。美國總統特朗普強調，應降低利率，而非加息，批評美聯儲試圖扼殺美國經濟。
 

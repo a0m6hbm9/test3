@@ -4,7 +4,7 @@
 
 尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问
 
-![尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/pIbb9nGlZQAhNIIpFww0O5DePwExQXm9OVn6hMaO.webp?w=1200&ssl=1&quality=75)
+![尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FpIbb9nGlZQAhNIIpFww0O5DePwExQXm9OVn6hMaO.webp&q=75)
 
 总理尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的访问，参加在莫斯科举行的欧亚经济联盟和独联体总理级会议。
 
@@ -20,7 +20,7 @@
 
 帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议
 
-![帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/3zJUcnI7SWwx1EIrVnrMwlCwzKd4Ziy7sRUpSgnx.webp?w=1200&ssl=1&quality=75)
+![帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F3zJUcnI7SWwx1EIrVnrMwlCwzKd4Ziy7sRUpSgnx.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬将于12月10日前往俄罗斯首都莫斯科，参加欧亚经济联盟和独立国家联合体政府首脑理事会会议。
 
@@ -38,7 +38,7 @@
 
 亚美尼亚与立陶宛将举行欧洲一体化部长级会议
 
-![亚美尼亚与立陶宛将举行欧洲一体化部长级会议](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/nw5LVGeiIZs7AjcQsm39EYn6skjjV8tS87w9Jsuh.webp?w=1200&ssl=1&quality=75)
+![亚美尼亚与立陶宛将举行欧洲一体化部长级会议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Fnw5LVGeiIZs7AjcQsm39EYn6skjjV8tS87w9Jsuh.webp&q=75)
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬将于12月10日对立陶宛共和国进行工作访问。
 
@@ -54,7 +54,7 @@
 
 亚美尼亚国防部长苏伦·帕皮基扬在河内会见了越南副总理兼国防部长潘文江大将。“我们讨论了与亚美尼亚-越南在国防领域合作的机会和前景相关的问题，”帕皮基扬在社交媒体声明中说。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/lXfxYSGAMLvhlwBgmd2oY2kRzfWeKZgtqeBMYwgW.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FlXfxYSGAMLvhlwBgmd2oY2kRzfWeKZgtqeBMYwgW.webp&q=75)
 
 亚美尼亚国防部长苏伦·帕皮基扬在河内会见了越南副总理兼国防部长潘文江大将。
 
@@ -70,7 +70,7 @@
 
 就飞地和外飞地问题已在政治层面达成协议：总理
 
-![就飞地和外飞地问题已在政治层面达成协议：总理](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/69NTnKzj0MZ7eyuQ2La4oZ3EWk4HZhMtyWdy4eLU.webp?w=1200&ssl=1&quality=75)
+![就飞地和外飞地问题已在政治层面达成协议：总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F69NTnKzj0MZ7eyuQ2La4oZ3EWk4HZhMtyWdy4eLU.webp&q=75)
 
 总理尼科尔.帕什尼扬表示，关于飞地和外飞地问题已在政治层面达成协议，而各方正朝着最终协议的方向推进。
 
@@ -92,7 +92,7 @@
 
 帕什尼扬总理称多家公司有兴趣为TRIPP融资
 
-![帕什尼扬总理称多家公司有兴趣为TRIPP融资](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/EqulMMluFcY7h5vhtOyLCdrpBm5yrbMCfNeQhjw4.webp?w=1200&ssl=1&quality=75)
+![帕什尼扬总理称多家公司有兴趣为TRIPP融资](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FEqulMMluFcY7h5vhtOyLCdrpBm5yrbMCfNeQhjw4.webp&q=75)
 
 总理尼科尔.帕什尼扬表示，“特朗普国际和平与繁荣之路”（TRIPP）项目的建设预计将于2027年开始。
 
@@ -116,7 +116,7 @@
 
 亚行预测亚美尼亚2027年实际GDP增长5.5%
 
-![亚行预测亚美尼亚2027年实际GDP增长5.5%](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/omJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp?w=1200&ssl=1&quality=75)
+![亚行预测亚美尼亚2027年实际GDP增长5.5%](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FomJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp&q=75)
 
 亚洲开发银行（ADB）发布了《亚洲发展展望》报告，预测亚美尼亚实际GDP在2026年和2027年均增长5.5%。
 
@@ -140,7 +140,7 @@
 
 亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理
 
-![亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理](https://i3.wp.com/armenpress.am/storage/images/articles/2026/08/17/kyVliuFDgDQ00oFGlVz2pj703GfXPt5J7rB4OPRG.webp?w=1200&ssl=1&quality=75)
+![亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F17%2FkyVliuFDgDQ00oFGlVz2pj703GfXPt5J7rB4OPRG.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬表示，截至2026年12月9日，亚美尼亚公民入境人数比出境人数多出44，000人。他是在议会政府质询环节回答“强大亚美尼亚”党团议员阿努什.米尔佐扬的提问时作出上述表述的。
 
@@ -162,7 +162,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/Niv5HAEoM2VDUMv0z7xm6Dq1DC5ROVOhucRH6lUG.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FNiv5HAEoM2VDUMv0z7xm6Dq1DC5ROVOhucRH6lUG.webp&q=75)
 
 亚美尼亚国防部长苏伦.帕皮基扬于12月10日在河内出席了《2026越南防务展》开幕式。
 
@@ -178,7 +178,7 @@
 
 总理打算在同一天举行宪法和欧盟成员国问题的全民公投
 
-![总理打算在同一天举行宪法和欧盟成员国问题的全民公投](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/tPhrbwii3ldSTuvJGTIZl5lEvoowEfzsoXs0XFYL.webp?w=1200&ssl=1&quality=75)
+![总理打算在同一天举行宪法和欧盟成员国问题的全民公投](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FtPhrbwii3ldSTuvJGTIZl5lEvoowEfzsoXs0XFYL.webp&q=75)
 
 总理表示，计划在同一天举行关于通过新宪法和关于亚美尼亚加入欧盟的全民公投。据亚美尼亚通讯社报道，总理尼科尔.帕什尼扬于12月9日在政府质询环节回答议员阿图尔.霍夫汉尼斯扬的提问时宣布了这一意向。
 
@@ -198,7 +198,7 @@
 
 总理尼科尔·帕什尼扬表示，应对所谓“西阿塞拜疆”言论的策略是签署并批准亚美尼亚与阿塞拜疆之间的和平协议。据亚美尼亚通讯社报道，总理于12月9日在国民议会政府质询环节回答“强大亚美尼亚”党团议员玛丽安娜·加赫拉马尼扬的提问时发表了上述言论。该议员援引外交情报局的年度报告，询问亚美尼亚正在采取哪些政治和国际法律步骤来
 
-![总理在关于“西阿塞拜疆”的声明中看到了破坏和平的目的](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/QfVnWeId6wqAbrIJ85ttbGyy5wY9WUjTno1t7anT.webp?w=1200&ssl=1&quality=75)
+![总理在关于“西阿塞拜疆”的声明中看到了破坏和平的目的](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQfVnWeId6wqAbrIJ85ttbGyy5wY9WUjTno1t7anT.webp&q=75)
 
 总理尼科尔·帕什尼扬表示，应对所谓“西阿塞拜疆”言论的策略是签署并批准亚美尼亚与阿塞拜疆之间的和平协议。据亚美尼亚通讯社报道，总理于12月9日在国民议会政府质询环节回答“强大亚美尼亚”党团议员玛丽安娜·加赫拉马尼扬的提问时发表了上述言论。
 
@@ -224,7 +224,7 @@
 
 亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性
 
-![亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/B4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp?w=1200&ssl=1&quality=75)
+![亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FB4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp&q=75)
 
 在访问斯德哥尔摩期间，亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬会见了瑞典新任外交国务秘书卡琳.奥洛夫斯多特。
 
@@ -248,7 +248,7 @@
 
 2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元
 
-![2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/IKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp?w=1200&ssl=1&quality=75)
+![2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75)
 
 亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。
 
@@ -268,7 +268,7 @@
 
 鲁比奥与菲丹讨论了推动南高加索和平的努力
 
-![鲁比奥与菲丹讨论了推动南高加索和平的努力](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/QErhlA7JWIm6tuEAV6sdHXNxtdSqtv0RvsPTuNx8.webp?w=1200&ssl=1&quality=75)
+![鲁比奥与菲丹讨论了推动南高加索和平的努力](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQErhlA7JWIm6tuEAV6sdHXNxtdSqtv0RvsPTuNx8.webp&q=75)
 
 美国国务卿马尔科.鲁比奥与土耳其外交部长哈坎.菲丹通了电话。
 
@@ -288,7 +288,7 @@
 
 亚美尼亚总统出席2026年阿布扎比金融周
 
-![亚美尼亚总统出席2026年阿布扎比金融周](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/RmNBR7xxfGETxv2S2oG0zYsnLUqevtQaR29fQ0Xj.webp?w=1200&ssl=1&quality=75)
+![亚美尼亚总统出席2026年阿布扎比金融周](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FRmNBR7xxfGETxv2S2oG0zYsnLUqevtQaR29fQ0Xj.webp&q=75)
 
 亚美尼亚总统瓦哈根·哈恰图良在访问阿拉伯联合酋长国期间出席了2026年阿布扎比金融周（ADFW 2026）。
 
@@ -308,7 +308,7 @@
 
 米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作
 
-![米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/mCul1q0E39cfdYp9eGHi2dg2Qcj0r7C1QrGKqw1h.webp?w=1200&ssl=1&quality=75)
+![米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FmCul1q0E39cfdYp9eGHi2dg2Qcj0r7C1QrGKqw1h.webp&q=75)
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬接见了伊朗副外长兼政治与国际问题研究所所长赛义德.哈提卜扎德。
 
@@ -326,7 +326,7 @@
 
 *2026-12-08*
 
-![我们准备好尽快与阿塞拜疆签署并批准和平协议：阿拉拉特.米尔佐扬](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/08/LSYACPetqMAGA4dl9myu29pURNORnAEkC1TlVRH0.webp?w=1200&ssl=1&quality=75)
+![我们准备好尽快与阿塞拜疆签署并批准和平协议：阿拉拉特.米尔佐扬](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FLSYACPetqMAGA4dl9myu29pURNORnAEkC1TlVRH0.webp&q=75)
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬表示，通信基础设施的存在、项目讨论以及贸易和过境流动显著加强了南高加索地区的安全。
 
@@ -346,7 +346,7 @@
 
 *2026-12-08*
 
-![安全委员会秘书向阿塞拜疆方面转交了1254封写给被关押在阿塞拜疆的亚美尼亚被拘留者的信件](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/07/zEnTHEciS6uRCtTnq3LYIRNwDUBPvuGol9rDBskl.webp?w=1200&ssl=1&quality=75)
+![安全委员会秘书向阿塞拜疆方面转交了1254封写给被关押在阿塞拜疆的亚美尼亚被拘留者的信件](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FzEnTHEciS6uRCtTnq3LYIRNwDUBPvuGol9rDBskl.webp&q=75)
 
 亚美尼亚安全委员会秘书阿伦.西蒙尼扬在访问阿塞拜疆期间，向阿塞拜疆方面转交了1254封写给被关押在巴库的亚美尼亚人的信件。他是在接受“自由”广播电台采访时通报这一消息的。
 
@@ -368,7 +368,7 @@
 
 *2026-12-08*
 
-![总理参观了位于约旦河畔的耶稣基督受洗处](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/07/Lywxh5N6kS83WSplFWtMNYv6QduYvL06S6JdZ9kI.webp?w=1200&ssl=1&quality=75)
+![总理参观了位于约旦河畔的耶稣基督受洗处](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FLywxh5N6kS83WSplFWtMNYv6QduYvL06S6JdZ9kI.webp&q=75)
 
 正在约旦哈希姆王国进行工作访问的亚美尼亚共和国总理尼科尔.帕什尼扬参观了位于约旦河畔的耶稣基督受洗处。
 
@@ -388,7 +388,7 @@
 
 帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品
 
-![帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/08/CfIAGkHQfvojWPbHN4o77h32w024clNtdaOlle5t.webp?w=1200&ssl=1&quality=75)
+![帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FCfIAGkHQfvojWPbHN4o77h32w024clNtdaOlle5t.webp&q=75)
 
 亚美尼亚国防部长苏伦.帕皮基扬在中国“2026中国航展”国际展览的展馆中参观了军事装备和武器的先进样品。
 
@@ -406,7 +406,7 @@
 
 帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性
 
-![帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/08/Japxba7vrfcZJPm6jZgwvoiVnSehR8eO7lPR04YR.webp?w=1200&ssl=1&quality=75)
+![帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FJapxba7vrfcZJPm6jZgwvoiVnSehR8eO7lPR04YR.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬表示，他相信亚美尼亚-土耳其边境将在不久的将来开放。
 
@@ -424,7 +424,7 @@
 
 帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接
 
-![帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/08/BCQyqBdKgI02cf6jCcafvuuHp5j2qqCRuEI2fZt7.webp?w=1200&ssl=1&quality=75)
+![帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FBCQyqBdKgI02cf6jCcafvuuHp5j2qqCRuEI2fZt7.webp&q=75)
 
 亚美尼亚总理尼科尔·帕什尼扬在《和平十字路口：全球转型中的亚美尼亚提议》论坛上表示，亚美尼亚正与阿塞拜疆就电力合作进行积极谈判。
 
@@ -444,7 +444,7 @@
 
 伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊
 
-![伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/07/a4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp?w=1200&ssl=1&quality=75)
+![伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Fa4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp&q=75)
 
 伊朗外交部官方人埃斯梅尔.巴加伊表示，德黑兰正在密切关注TRIPP项目相关事态发展。
 
@@ -478,7 +478,7 @@
 
 *2026-12-07*
 
-![亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/07/rPOkphQTCpgifluIoDi0vdjxsJZvdMPpU6iBOhJ7.webp?w=1200&ssl=1&quality=75)
+![亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FrPOkphQTCpgifluIoDi0vdjxsJZvdMPpU6iBOhJ7.webp&q=75)
 
 亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬表示，伊朗对TRIPP项目实施的所有关切已消除。
 
@@ -540,7 +540,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。据亚美尼亚通讯社报道，亚美尼亚政府发布了这一消息。约旦司法国务部长南希.纳姆鲁卡在安曼国际机场迎接了亚美尼亚总理。总理将于12月7日参加“战争条件下的人道主义”高级别国际会议。
 
-![尼科尔.帕什尼扬已抵达约旦](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/07/YnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp?w=1200&ssl=1&quality=75)
+![尼科尔.帕什尼扬已抵达约旦](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。
 
@@ -778,7 +778,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 他们中的大多数人是阿尔查赫的民选政治人物，他们在自由之家的这个地区有一个非常好的民主评级，有着真正良好的自由评级，好得多。我认为有30分的差距，就像阿塞拜疆只有9分。这确实与民主有关，因为这也与自决、民族解放、去殖民化等问题有关。我们必须改变言论，并让阿塞拜疆知道，这些人不是合法的囚犯，他们是人质，他们是俘虏，他们甚至没有被指控犯有任何实际的罪行，他们被指控想要自决。那算是什么罪行？所有这一切都是对亚美尼亚人想要主权的惩罚。
 
-![MXO_1046.JPG (730 KB)](https://i3.wp.com/armenpress.am/static/alinn/01/10/NewFolder/NewFolder/NewFolder/NewFolder/rush/MXO_1046.JPG?w=1200&ssl=1&quality=75)
+![MXO_1046.JPG (730 KB)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1046.JPG&q=75)
 
 - 阿塞拜疆当局继续摧毁和破坏纳戈尔诺-卡拉巴赫的亚美尼亚历史遗产。阿塞拜疆士兵亵渎和毁坏亚美尼亚的历史和文化遗迹，甚至是亚美尼亚的墓地。最近的破坏行为是破坏纳戈尔诺-卡拉巴赫国民议会大厦。埃莉莎博士，国际社会应该采取什么样的步骤来制止阿塞拜疆的这种侵犯和破坏行为？因为我们看到这是一场文化灭绝。
 
@@ -896,7 +896,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 ![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/OOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/mIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FmIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp&q=75)
 
 ![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/a9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp?w=1200&ssl=1&quality=75)
 

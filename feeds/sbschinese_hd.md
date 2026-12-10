@@ -8,7 +8,7 @@ News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績
 
 Published 10 December 2026 3:07 pm
 
-Updated 11 hrs ago, 4:20 pm
+Updated 12 hrs ago, 4:20 pm
 
 分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 

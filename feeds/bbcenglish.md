@@ -8,6 +8,16 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 
 
 ---
+## Watch: Moments from a broadcasting careeer spanning decades
+
+*2026-12-10*
+
+Broadcaster Eamonn Holmes, one of the UK's best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.
+
+> 原文出處：[Watch: Moments from a broadcasting careeer spanning decades](https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Eritrean nationals blocked from visiting UK after row over migrant returns
 
 *2026-12-10*
@@ -48,16 +58,6 @@ The number of patients in hospital in England with flu has hit 5,793 – the hig
 
 
 ---
-## Burnham insists Man City records will show he acted 'in the right way'
-
-*2026-12-10*
-
-The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.
-
-> 原文出處：[Burnham insists Man City records will show he acted 'in the right way'](https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
 
 *2026-12-10*
@@ -78,13 +78,13 @@ El Niño stacked on top of human-induced climate change is forecast to raise glo
 
 
 ---
-## Apprentice star made 'millions' selling unproven treatment for illness and disease
+## Burnham insists Man City records will show he acted 'in the right way'
 
 *2026-12-10*
 
-Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".
+The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.
 
-> 原文出處：[Apprentice star made 'millions' selling unproven treatment for illness and disease](https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham insists Man City records will show he acted 'in the right way'](https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,6 +95,16 @@ Experts reject Jessica Cunningham's claim that Belief Coding is "science backed"
 Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.
 
 > 原文出處：[Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony
+
+*2026-12-10*
+
+The BBC's culture editor Katie Razzall went to have a look at the artworks at the Middlesbrough Institute of Modern Art, ahead of the winner being announced this evening.
+
+> 原文出處：[Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony](https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -115,16 +125,6 @@ The veteran broadcaster was best known for his breakfast show presenting and sti
 A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
 
 > 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony
-
-*2026-12-10*
-
-The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.
-
-> 原文出處：[Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony](https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,16 +168,6 @@ Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles 
 
 
 ---
-## Burnham says BBC funding leaks were unfortunate but could help shape plans
-
-*2026-12-10*
-
-The government is set to publish a white paper on the future funding of the BBC next week.
-
-> 原文出處：[Burnham says BBC funding leaks were unfortunate but could help shape plans](https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boy fell to death in "tragic accident" after dad's window mistake, coroner rules
 
 *2026-12-10*
@@ -185,6 +175,16 @@ The government is set to publish a white paper on the future funding of the BBC 
 A coroner rules Jaxon Foster, two, died in a "tragic accident" while on holiday in Cyprus.
 
 > 原文出處：[Boy fell to death in "tragic accident" after dad's window mistake, coroner rules](https://www.bbc.co.uk/news/articles/cx0532dyp4mno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Apprentice star made 'millions' selling unproven treatment for illness and disease
+
+*2026-12-10*
+
+Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".
+
+> 原文出處：[Apprentice star made 'millions' selling unproven treatment for illness and disease](https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,33 +198,33 @@ ChatGPT noticed jumbled words in his messages and urged him to seek medical atte
 
 
 ---
-## Every pregnant woman in England to have named midwifery team in maternity overhaul
+## Burnham says BBC funding leaks were unfortunate but could help shape plans
 
 *2026-12-10*
 
-The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.
+The government is set to publish a white paper on the future funding of the BBC next week.
 
-> 原文出處：[Every pregnant woman in England to have named midwifery team in maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham says BBC funding leaks were unfortunate but could help shape plans](https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Iceland supermarket bought jet before boss was made UK cost-of-living champion
+## Luigi Mangione must face state murder trial, New York court rules
 
 *2026-12-10*
 
-Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.
+Mangione admitted to killing a health insurance executive in federal court, but his lawyers argue he should not face a second trial for the same murder.
 
-> 原文出處：[Iceland supermarket bought jet before boss was made UK cost-of-living champion](https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Luigi Mangione must face state murder trial, New York court rules](https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Auschwitz survivor Ginette Kolinka dies aged 101
+## £12m lotto winner furious with mum after winning ticket thrown in the bin
 
 *2026-12-10*
 
-She devoted the later part of her life to educating younger generations about the Holocaust.
+Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.
 
-> 原文出處：[Auschwitz survivor Ginette Kolinka dies aged 101](https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[£12m lotto winner furious with mum after winning ticket thrown in the bin](https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,16 +268,6 @@ England players are reminded to remain vigilant on their tour of South Africa fo
 
 
 ---
-## Fury v Joshua - heavyweight title fight predictions
-
-*2026-12-10*
-
-Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
-
-> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press
 
 *2026-12-10*
@@ -288,30 +278,20 @@ Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions Lea
 
 
 ---
-## McLaren to use new footage in £7.7m appeal
+## Sherrock had £36 in 'normal' account and £501,000 in another
 
 *2026-12-10*
 
-BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.
+Fallon Sherrock says she had £36 in her "normal account" and £501,000 in another after beating Luke Littler in a single-leg challenge.
 
-> 原文出處：[McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Sherrock had £36 in 'normal' account and £501,000 in another](https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Are West Ham's top-two hopes over before Christmas?
+## Fury v Joshua - heavyweight title fight predictions
 
 *2026-12-10*
 
-Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?
+Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
 
-> 原文出處：[Are West Ham's top-two hopes over before Christmas?](https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Boos turn to cheers for Cummins before NZ dig in
-
-*2026-12-10*
-
-Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.
-
-> 原文出處：[Boos turn to cheers for Cummins before NZ dig in](https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
