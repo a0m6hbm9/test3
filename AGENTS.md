@@ -139,7 +139,7 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   `git rev-list --objects --all` 冇 agents.md、每條分支樹都冇本檔。
   本機舊歷史 bundle 已刪。
 - 注意：force-push 只換分支指向，GitHub 伺服器上舊 commit 物件可能暫存做
-  dangling 直至 GC；要一百 percent purge 可能要開 GitHub Support 工單，
+  dangling 直至 GC；要一百 percent purge 可能要開 GitHub Support 工單（2026-12-10 再測舊 SHA 仍回 200，未 purge），
   git 層面做唔到嗰步。
 - 今輪 push 用嘅 fine-grained PAT 用完即棄，建議即刻 rotate／revoke（同之前
   一樣，唔好寫入任何檔案）。
