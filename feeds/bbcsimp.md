@@ -20,7 +20,7 @@
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
 ![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp)
 
@@ -212,7 +212,7 @@ Amadeus 是一家業務遍及全球的一站式航空科技供應商。而此刻
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -538,7 +538,7 @@ Nvidia 發言人表示：「我們正與美國政府及執法部門合作，以�
 
 透過邵樹偉及 Megaspeed 被轉運至中國的美國技術，包括由 Nvidia 製造的電腦芯片。由於這些芯片具備處理海量數據的能力，因此幾乎是所有從事人工智慧相關業務的公司所需的重要產品。
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
 美國政府律師表示，與邵樹偉合作的另外兩名男子，廖益賢（Yih-Shyan "Wally" Liaw）及張瑞滄（Ruei-Tsang "Steven" Chang），均任職於一家生產電腦伺服器的美國公司。
 
@@ -922,7 +922,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 ![圖片](https://ichef.bbci.co.uk/images/ic/512xn/p0prx5ks.jpg.webp)
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 

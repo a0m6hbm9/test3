@@ -1,3 +1,33 @@
+## 請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地…
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地方 要開路美其名是要舒緩交通 但是其實是背後有政商交易 如果今天是個廟 他們就不敢 這般做 因為廟是跟黑道掛勾 (像是顏清標和媽祖廟) 這件事情的曝光度不高 雖然我們不是新竹人 但是請大家為竹聖禱告 一旦路開下去 竹聖會被支解成五塊 未來也不會只是開一條路而已 也請大家讓你旁邊的基督徒或是教會(尤其是台灣基督長老教會)知道 謝謝
+
+> 原文出處：[請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地…](https://cofacts.tw/article/94xmkvghu3in)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA
+
+> 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA](https://cofacts.tw/article/1o8lnxgfizxhs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr](https://cofacts.tw/article/fyxquvqaywx8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*

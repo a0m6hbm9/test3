@@ -1,3 +1,23 @@
+## Woolworths warned of cyber attacks. Then it got shut down
+
+*2026-12-09*
+
+Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.
+
+> 原文出處：[Woolworths warned of cyber attacks. Then it got shut down](https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Volatile bushfire season warning after Sydney 'wake-up call'
+
+*2026-12-09*
+
+The RFS commissioner says with temperatures forecast to be in the 40s for Sunday and Monday, there would be an elevated fire danger right across New South Wales next week.
+
+> 原文出處：[Volatile bushfire season warning after Sydney 'wake-up call'](https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Breaking: Spirit of Tasmania II sold to Egyptian ferry operator
 
 *2026-12-09｜Sandy Powell*
@@ -178,13 +198,13 @@ Low-income Queensland households' weekly budgets are hundreds of dollars in the 
 
 
 ---
-## Live: ASX opens up after US central bank hikes rates
+## Live: Corporations called to emergency ASD briefing
 
 *2026-12-09｜Jessica Irvine*
 
-The US Federal Reserve has voted to increase interest rates in the world's largest economy for the second time this year, flagging two more rate hikes in 2027. Follow live.
+Regulators have called major entities to an emergency roundtable with the Australian Signals Directorate (ASD) this afternoon. Follow live.
 
-> 原文出處：[Live: ASX opens up after US central bank hikes rates](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Corporations called to emergency ASD briefing](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ New data reveals the most expensive and affordable areas to buy property in Canb
 Cheaper visas could be on offer to international students in a bid to push them toward the Northern Territory and Tasmania under a new higher education plan being considered by the government.
 
 > 原文出處：[Labor releases plan to improve 'quality' of international student cohort](https://www.abc.net.au/news/2026-12-10/labor-consider-plan-for-cheaper-international-student-visa/107480286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Why murderer's story was rejected by jury, police and his own children
-
-*2026-12-09｜Talissa Siganto*
-
-More than two years after his wife's death, Robert Crawford was found guilty of her murder. He continues to insist he is innocent.
-
-> 原文出處：[Why murderer's story was rejected by jury, police and his own children](https://www.abc.net.au/news/2026-12-10/robert-crawford-murder-trial/107443922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth
-
-*2026-12-09｜Jon Healy*
-
-After a smattering of boos accompanied Test captain Pat Cummins on his way to the crease in the first Test, former Australia coach Darren Lehmann calls on fans to get behind the team.
-
-> 原文出處：[Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth](https://www.abc.net.au/news/2026-12-10/pat-cummins-booed-perth-stadium-new-zealand-test/107481698)｜授權：版權屬澳洲廣播公司（ABC）及公眾

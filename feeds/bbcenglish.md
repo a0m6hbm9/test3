@@ -198,13 +198,13 @@ The opposition leader needs a simple majority in a confidence vote currently sch
 
 
 ---
-## Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison
+## Investigation under way as Jeffrey Donaldson treated in hospital following prison assault
 
 *2026-12-09*
 
-Jeffrey Donaldson was sentenced to 15 years in prison in October for 18 counts of sex abuse against two women when they were children
+The former DUP leader and convicted child sex offender suffered facial injuries and required stitches following an altercation with another inmate
 
-> 原文出處：[Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Investigation under way as Jeffrey Donaldson treated in hospital following prison assault](https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -275,6 +275,16 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for the hols
 
 > 原文出處：[Comedy road trip chaos brings together an unlikely duo](https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'King of Europe' - Mbappe stars under 'classic Mourinho'
+
+*2026-12-09*
+
+Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.
+
+> 原文出處：['King of Europe' - Mbappe stars under 'classic Mourinho'](https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

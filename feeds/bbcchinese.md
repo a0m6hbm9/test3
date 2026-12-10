@@ -538,7 +538,7 @@ Nvidia 發言人表示：「我們正與美國政府及執法部門合作，以�
 
 透過邵樹偉及 Megaspeed 被轉運至中國的美國技術，包括由 Nvidia 製造的電腦芯片。由於這些芯片具備處理海量數據的能力，因此幾乎是所有從事人工智慧相關業務的公司所需的重要產品。
 
-![藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp)
+![東京羽田機場內的各國滯留旅客（森來實攝 9/12/2026）](https://ichef.bbci.co.uk/ace/ws/660/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg.webp)
 
 美國政府律師表示，與邵樹偉合作的另外兩名男子，廖益賢（Yih-Shyan "Wally" Liaw）及張瑞滄（Ruei-Tsang "Steven" Chang），均任職於一家生產電腦伺服器的美國公司。
 

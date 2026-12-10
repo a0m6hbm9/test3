@@ -656,11 +656,11 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -708,11 +708,11 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
@@ -928,11 +928,11 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -994,11 +994,11 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1070,11 +1070,11 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1712,11 +1712,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -1944,11 +1944,11 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -2022,11 +2022,11 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
@@ -2116,11 +2116,11 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://media.rnztools.nz/rnz/image/upload/s--sqb17sWk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg)
+
 ![Ellerslie double-murder trial begins](https://media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg)
 
 ![Anna Breman and banknotes](https://media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 

@@ -8,7 +8,7 @@
 
 Published 9 December 2026 5:26 pm
 
-Updated 14 hrs ago, 8:01 pm
+Updated 15 hrs ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 

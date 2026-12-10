@@ -368,6 +368,84 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 
 
 ---
+## 英伟达警告 公司运往台湾部分晶片或违反美国出口管制条例
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--XSpAZhKG--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/08/screenshot_2026-12-08_160341.png?itok=4H2uICYn)
+
+英伟达警告，运往台湾、涉及一名客户的部分受管制晶片可能违反美国出口管制，或面临巨额罚款。
+
+公司首次披露台湾业务相关交易可能引发处罚，但未透露客户身份，也无法估计潜在损失。
+
+英伟达重申财务报告流程存在重大缺陷，正通过培训等措施纠正。
+
+Nvidia warns some chips shipped to Taiwan may breach US export controls
+
+Nvidia warned that some controlled chips shipped to Taiwan for a client may have breached US export controls and could face hefty fines. The company disclosed for the first time that a transaction related to its Taiwan business could trigger penalties, but did not identify the client and said it could not estimate the potential losses. Nvidia also reiterated that there are material weaknesses in its financial reporting process and said it is addressing them through measures including training.
+
+晶片巨头英伟达警告，公司运往台湾的部分晶片可能违反美国出口管制条例，因此可能面对巨额罚款。《彭博社》报道，英伟达在提交给美国证券交易委员会的季度财务报告中说，公司正在审查运往台湾、涉及一名客户的部分受出口管制产品。英伟达认为，美国政府可能认定公司违反出口管制条例，并处以巨额罚款和其他处罚。这是英伟达首次披露，公司同台湾业务一名客户的交易可能导致公司面对巨额罚款，但英伟达没有透露客户的身份，目前也无法估计潜在损失。在截至10月25日的季度，英伟达来自台湾客户的营收约达303亿美元，占公司总营收的四分之一以上。英伟达也重申，在首席执行官黄仁勋被揭发分别同一家客户公司的高管和英伟达一名高管搞婚外情后，公司财务报告流程中的重大缺陷也随之浮现。英伟达表示，正采取措施纠正缺陷，包括为管理层和员工提供培训，并将在实际情况允许的范围内，尽快落实相关措施。
+
+> 原文出處：[英伟达警告 公司运往台湾部分晶片或违反美国出口管制条例](https://www.8world.com/world/nvidia-taiwan-3365816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 戴安娜王妃“复仇礼服” 720万美元拍出 创最高拍卖成交纪录
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--gcAi_9df--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/10/revenge_dress_afp.jpg?itok=SktsN11p)
+
+英国已故戴安娜王妃著名的“复仇礼服”在美国纽约以720万美元，约相等于930万新元拍卖成交，创下历来时装单品的最高拍卖成交纪录。 戴安娜是在1994年时任王储查尔斯公开承认婚外情的当天晚上，穿着这件礼服出席晚宴，因此被媒体称为“复仇礼服”。 这件礼服昨天（9日）以580万美元落槌，连同手续费，最终成交价达到720万美元，远超苏富比拍卖行原先估计的15万到30万美元。 苏富比表示，共有十名收藏家竞投礼服。经过15分钟的激烈竞价后，最终由一家致力于保存礼服历史价值的机构标得。 苏富比表示，这次拍卖结果彰显戴安娜历久不衰的影响力，也体现时装无需言语就能传递信息的力量。至今仍能引起人们共鸣的，并非当年事件的背景，而是戴安娜当时展现的自信和从容。 部分拍卖所得将捐给苏格兰的慈善机构，用于援助爱丁堡皇家医院的病患、家属和医护人员。 在这之前，拍卖价格最高的礼服是美国已故影星玛丽莲·梦露（Marilyn Monroe）1962年为时任美国总统肯尼迪演唱《总统先生，生日快乐》时所穿的礼服。这套礼服在2016年以480万美元成交。
+
+> 原文出處：[戴安娜王妃“复仇礼服” 720万美元拍出 创最高拍卖成交纪录](https://www.8world.com/world/diana-revenge-dress-3365811)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 伊朗最高领袖穆杰塔巴称 以色列和美国企图在伊朗各族之间挑拨离间
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--ZvZLHCKR--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/22/2026-10-22_06h45_13.png?itok=tP5Rg3xX)
+
+伊朗最高领袖穆杰塔巴警告，以色列和美国企图挑拨伊朗族群关系、煽动叛乱。
+
+他指美以使用欺骗、阴谋和挑拨手段，制造伊朗各族团结分裂的假象。
+
+穆杰塔巴还指美以支持的“特工”袭击逊尼派神职人员等，但未提供细节。
+
+Iran's Supreme Leader Mojtaba says Israel and US are trying to sow discord among Iran's ethnic groups
+
+Iran's Supreme Leader Mojtaba warned that Israel and the United States were trying to drive a wedge between Iran's ethnic groups and incite unrest. He said the US and Israel were using deception, conspiracies and divisive tactics to create a false impression of splits in the unity among Iran's various ethnic groups. Mojtaba also said "agents" backed by the US and Israel had attacked Sunni clerics and others, but did not provide details.
+
+伊朗最高领袖穆杰塔巴警告，以色列和美国企图在伊朗各族之间挑拨离间，煽动叛乱。伊朗国家电视台引述穆杰塔巴的声明说，美、以“正诉诸各种欺骗手段、阴谋和挑拨离间的伎俩，企图制造伊朗各族团结阵营出现分裂的假象”。穆杰塔巴也指美国和以色列支持的“特工”，对逊尼派神职人员和其他人士发动袭击，但没有进一步说明。伊朗人口以什叶派回教徒为主，但也有大量逊尼派回教徒，尤其集中在边境省份。
+
+> 原文出處：[伊朗最高领袖穆杰塔巴称 以色列和美国企图在伊朗各族之间挑拨离间](https://www.8world.com/world/mojtaba-3365806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 英伟达宣布把首席执行官黄仁勋的年薪减到一美元
+
+*2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--n09UEU3m--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/11/13/20261113_nvidia_jensen_huang.jpg?itok=59CUj455)
+
+英伟达宣布把首席执行官黄仁勋年薪减至1美元。
+
+文件显示，黄仁勋放弃价值1亿8900万美元的未归属股权薪酬，并至下个财年结束前不参与股权奖励计划。
+
+黄仁勋此前因婚外情丑闻辞职，上月23日重新出任首席执行官；英伟达正受多个美国部门调查。
+
+Nvidia cuts CEO Jensen Huang's annual salary to US$1
+
+Nvidia announced that it has cut chief executive officer Jensen Huang's annual salary to US$1. Documents showed that Huang had given up US$189 million in unvested equity compensation and would not take part in the equity award scheme until the end of the next financial year. Huang had previously resigned over an extramarital affair scandal and resumed his role as chief executive officer on the 23rd of last month; Nvidia is under investigation by multiple US departments.
+
+晶片巨头英伟达宣布，把首席执行官黄仁勋的年薪减到一美元。《美国有线电视新闻网》报道，英伟达向美国证券交易委员会提交文件，披露黄仁勋的最新薪酬安排。文件显示，黄仁勋早前辞去首席执行官职务时，放弃了价值1亿8千900万美元、尚未归属的股权薪酬。他重新出任总裁后，年薪减到一美元，并同意直到下一个财年结束，都不参与股权奖励计划。黄仁勋早前卷入婚外情丑闻，辞职后在上个月23日，重新出任首席执行官。英伟达正面对美国证交会、司法部、商务部等多个政府部门的调查，调查范围包括黄仁勋的私人关系、公司的内部监控机制、公司是否遵守美国出口管制条例等。
+
+> 原文出處：[英伟达宣布把首席执行官黄仁勋的年薪减到一美元](https://www.8world.com/world/jensen-huang-salary-3365801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 美国联邦政府再次面临停摆风险
 
 *2026-12-10*
@@ -578,141 +656,13 @@ North Korea had said the earlier tests involved a new air defence missile system
 
 
 ---
-## Spotify宣布将裁减5%员工
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--NNzgf8Jl--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-24t121232z_520968724_rc2eq4agwvap_rtrmadp_3_spotify-outages.jpg?itok=FCpr5uqX)
-
-音乐串流平台Spotify宣布裁减5%的员工，相当于约400个工作岗位，作为大规模重组计划的一部分。
-
-公司也计划调整部分国家的业务，预计明年另有约250个工作岗位受到影响，但须先同员工代表委员会磋商。
-
-Spotify也计划关闭荷兰业务，并缩减德国团队规模。
-
-Spotify to cut 5% of workforce
-
-Music streaming platform Spotify announced that it will cut 5 per cent of its workforce, equivalent to about 400 jobs, as part of a major restructuring plan.
-
-The company also plans to adjust its operations in some countries, with another 250 jobs expected to be affected next year, though it must first consult employee representative committees.
-
-Spotify also plans to shut its Netherlands operations and reduce the size of its team in Germany.
-
-音乐串流平台巨头Spotify宣布，将裁减5%的员工，相当于大约400个工作岗位，作为公司大规模重组计划的一部分。
-
-Spotify发表声明说，公司也计划在部分国家进行业务调整，但须先同员工代表委员会磋商，预计明年可能有约250个工作岗位受到影响。
-
-公司也计划关闭在荷兰的业务，并缩减德国团队的规模。
-
-> 原文出處：[Spotify宣布将裁减5%员工](https://www.8world.com/world/spotify-cuts-5-of-its-jobs-3365286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## WhatsApp推防诈骗新功能 可识别并标记可疑讯息
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--YMVSYgAK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0912alert.jpg?itok=uAMioD6P)
-
-WhatsApp新推的防诈骗功能，可自动识别并标记陌生人发来的疑似诈骗讯息，向用户发出警示，协助用户辨识潜在诈骗风险。（图：WhatsApp）
-
-通讯应用程序WhatsApp陆续推出防诈骗新功能，可自动识别并标记陌生人发来的疑似诈骗讯息，向用户发出警示，协助用户辨识潜在诈骗风险。
-
-WhatsApp星期二（8日）发声明指出，这项名为“诈骗警示“（Scam Alert）的新功能，可由用户自行选择是否启用。
-
-启用功能后，若用户收到陌生人发来的疑似诈骗讯息，系统将暂停对话，并提供更多相关资料，包括发信人从哪里发送讯息，以及双方是否有共同加入的聊天群组。
-
-用户可根据这些资料，决定是否继续对话，或封锁及举报对方。
-
-常见的诈骗手法包括以轻松赚钱为诱饵，或谎称用户未曾订购的包裹因未缴付费用而遭扣留，诱骗用户付款。
-
-WhatsApp表示，启用这项功能后，所有相关检测均在用户的手机上进行，个人讯息也继续受到端对端加密技术保护，确保参与对话者以外的任何人，包括WhatsApp本身，都无法读取讯息内容。
-
-用户若要启用这项功能，可进入应用程序的“设置“（Settings），选择“账号“（Account），再点击“诈骗警示“（Scam Alert）。
-
-WhatsApp母公司Meta的发言人星期三（9日）回复媒体询问时表示，这项功能正率先在广泛使用英语的国家推出，并计划于明年扩大至更多语言版本。发言人也提醒用户，确保使用最新版本的应用。
-
-不过，WhatsApp提醒，诈骗警示功能偶尔也可能出现误判，对正常的聊天对话发出警示。若遇到这种情况，用户可将有关对话标记为可信，并选择将对话提交给WhatsApp，以协助改进这项功能。
-
-WhatsApp强调，诈骗警示功能是平台为保障用户安全而增设的另一层防护措施。用户也可通过限制他人将自己加入聊天群组、将陌生来电设为静音，以及启用两步验证功能，进一步加强账号安全。
-
-> 原文出處：[WhatsApp推防诈骗新功能 可识别并标记可疑讯息](https://www.8world.com/world/whatsapp-scam-alert-3365281)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 亚洲多国稻米产量料减少 基准米价创两年新高
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--TunF-LcI--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/2026-11-18t120421z_979086859_rc2nfmapo4qp_rtrmadp_3_india-rice.jpg?itok=pfj3eVwi)
-
-亚洲多个主要稻米生产国受干旱、水灾及生产成本上涨影响，今年产量预计减少，亚洲基准米价已升至两年来新高。
-
-印度预计出现11年来首次减产，柬埔寨产量则可能减少约两成。米价上涨也加剧通胀压力，菲律宾11月通胀率已超过7%。
-
-随着厄尔尼诺现象持续增强，加上生产成本居高不下，国际水稻研究所警告，稻米供应紧张的情况可能持续至明年较迟时候。
-
-Asian rice prices hit two-year high as production set to fall
-
-Rice production is expected to decline in several major Asian producers, including India, Thailand and Vietnam, due to droughts, floods and rising costs. India faces its first output decline in 11 years, while Cambodia's production could fall by about 20%.
-
-Rising rice prices are adding to inflationary pressure, with the Philippines' inflation rate exceeding 7% in November. India's large stockpiles have helped contain prices, but potential export restrictions could drive them higher.
-
-The International Rice Research Institute warned that intensifying El Nino, insufficient rainfall and high production costs could discourage rice planting, keeping supplies tight until later next year.
-
-亚洲多个主要稻米生产国今年的产量预计将减少，亚洲基准米价已上升到两年来的新高。随着厄尔尼诺现象持续增强，市场担心明年的稻米供应将进一步吃紧。
-
-《彭博社》报道，受干旱、水灾，以及燃料和肥料价格高涨等因素影响，印度、泰国和越南等主要稻米生产国今年的产量预计将比去年减少。
-
-其中，全球最大的白米出口国印度预计将出现11年来首次减产，柬埔寨的产量则预计减少约两成。
-
-米价上涨也进一步加剧全球通胀压力。在全球最大的白米进口国菲律宾，11月的整体通胀率已上升到7%以上，大约是去年底的四倍。
-
-目前，印度的大量库存有助抑制国际米价涨势，但如果印度因减产而限制出口，米价可能进一步上涨。
-
-国际水稻研究所也警告，厄尔尼诺现象带来的高温和降雨量不足，加上生产成本居高不下，可能导致农民减少种植水稻，使供应紧张的情况持续到明年较迟时候。
-
-> 原文出處：[亚洲多国稻米产量料减少 基准米价创两年新高](https://www.8world.com/world/asia-rice-supply-crunch-fuels-inflation-as-el-nino-persists-3365271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 日本多座机场登机系统故障 超过80趟航班取消
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--eX3p4N4S--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/airline.jpg?itok=yrTkgL-C)
-
-日本多座机场今天（9日）出现系统故障。（图：每日新闻）
-
-日本多座机场9日发生登机系统故障，东京羽田机场等受影响，逾80趟航班取消，部分航班延误。
-
-故障从中午12点30分左右影响乘客值机、安检和登机，通关及登机闸口耗时更长。
-
-日本航空正调查原因，恢复时间未定；航空公司提醒乘客提早到机场并查询最新航班信息。
-
-Boarding system outage at multiple Japan airports sees more than 80 flights cancelled
-
-A boarding system outage hit multiple airports in Japan on the 9th, affecting Tokyo's Haneda Airport and others. More than 80 flights were cancelled and some were delayed. The disruption began at about 12.30pm, affecting passenger check-in, security screening and boarding, while immigration clearance and boarding gates took longer to process. Japan Airlines is investigating the cause and it is unclear when services will be restored; airlines have advised passengers to arrive early at the airport and check the latest flight information.
-
-日本多座机场今天（9日）发生登机系统故障，影响乘客办理值机、安检及登机手续，导致超过80趟航班取消，另有部分航班延误。受影响的机场包括东京羽田机场。
-
-日本《每日新闻》（Mainichi）报道，日本航空公司（Japan Airlines）表示，从今天中午12点30分左右开始，受系统故障影响，乘客通过安检及登机闸口所需的时间比平时更长。
-
-另据日本TBS电视台报道，截至当地时间下午2点24分，日本航空和全日空航空公司（All Nippon Airways）已有超过80趟航班取消。
-
-日本航空目前正在调查系统故障的原因，系统何时能够恢复正常运作仍未确定。
-
-全日空呼吁乘客提早抵达机场，预留充足时间办理相关手续。
-
-两家航空公司也提醒乘客，在出发前查看最新航班信息。
-
-> 原文出處：[日本多座机场登机系统故障 超过80趟航班取消](https://www.8world.com/world/system-disruptions-hit-multiple-airports-in-japan-3365246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 欧冠：西班牙皇家马德里队提前报到16强
 
 *2026-12-10*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--Ws8J9oGZ--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/10/real_madrid_at_champions_afp.jpg?itok=doFHlAQ_)
+
+西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
@@ -736,7 +686,7 @@ A boarding system outage hit multiple airports in Japan on the 9th, affecting To
 
 *2026-12-10*
 
-世界羽毛球联合会年终总决赛消息：男子单打头号种子的丹麦选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
+世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--PZqaniUH--/c_crop,h_707,w_1258,x_0,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2025/10/12/2025-10-12_20h10_24.png?itok=hZsk3tFO)
 
@@ -754,7 +704,7 @@ Thailand's Kunlavut Vitidsarn also suffered an opening defeat, losing in straigh
 
 In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in straight games, as did China's Chen Yufei. Japan's Tomoka Miyazaki defeated China's Wang Zhiyi in straight games.
 
-男子单打头号种子的丹麦选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
+男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
 泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。
 

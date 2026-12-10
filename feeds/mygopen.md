@@ -3576,13 +3576,13 @@ Pneumonia of undetermined etiology - Russian Federation
 
 只有5年！親人走後這4筆錢沒領就作廢：最後一筆最多人不知道
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjAGkP4RAqE7iAawr1ikGJZEdaSHiClDvnHgcn3loVuZMTvhFyJUcp80rJXIbxUasaT3bzuKSfsl10pwnVlMhbnDt4aJrYkWhS50hEbSr0IT0eyDv1hDgTdmoUjCWOyxig89Smf9vsRcXff72w0DAItKJ0VtpuL3Q3URLQNRBVHYShKuIN5TKYqWwzml0/s1600/image.jpeg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjAGkP4RAqE7iAawr1ikGJZEdaSHiClDvnHgcn3loVuZMTvhFyJUcp80rJXIbxUasaT3bzuKSfsl10pwnVlMhbnDt4aJrYkWhS50hEbSr0IT0eyDv1hDgTdmoUjCWOyxig89Smf9vsRcXff72w0DAItKJ0VtpuL3Q3URLQNRBVHYShKuIN5TKYqWwzml0%2Fs1600%2Fimage.jpeg&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時光」於 2026 年 9 月 3 日發布的影片，經檢視後，確認即為網傳影片原始出處。「養生時光」屬於典型的農場頻道，自 2017 年 2 月 26 日創立以來，發布過 467 部影片，早期都是 AI 假醫生影片，近期則圍繞養生健康與退休規劃等議題，不過這些影片內容，並非完全正確，。 以「4 筆錢作廢、只有 5 年」等關鍵字進行搜索，可以找到雜誌於 2019 年 8 月 20 日發布的文章，提到勞工突然離世，家人有 4 筆錢可以擇領；於 2025 年 6 月 12 日也發布過類似的文章，提到勞工本人過世後，遺屬可以領 4 種津貼、補助及給付，且喪葬津貼要在死亡翌日起 5 年內提出申請。上述可知，有關「勞工過世有哪些津貼可領」的討論已流傳多年，；影片中提及的規定，也大多施行多年。傳言提到的 4 種津貼補助，分別為：（1）喪葬津貼、（2）遺屬年金、（3）遺屬津貼、（4）家屬死亡給付。第（1）筆錢（喪葬津貼）可參考「我的 E 政府」於 2024 年 12 月 19 日發布的文章，無論是勞保、國保還是農保，申請期限皆為自死亡翌日起 5 年內。至於給付標準，則依被保險人投保薪資、是否為職災、有無遺屬等因素而有所不同。 網傳影片提到的第（2）及（3）筆錢，應區分為國保及勞保 2 個不同類別，國保並沒有「遺屬津貼」，只有「遺屬年金」，相關規定可參考勞動部勞工保險局「」的請領資格說明；則有分遺屬年金跟遺屬津貼，在本人死亡給付中，應擇一領取。至於第（4）筆錢提到的「家屬死亡給付」，同樣是勞保有、國保沒有的制度，只要被保險人在保險期間，父母、配偶或子女死亡時，可以請領喪葬津貼，喪葬津貼與「本人死亡給付」相同，都是按其家屬死亡之當月（含）起前 6 個月之被保險人平均月投保薪資。上述可知，網傳影片內容長度將近 30 分鐘，提及的內容非但不會協助民眾釐清，反而是鬼打牆，把同類型的津貼混在一起，又把不同性質的保險一併討論，例如。總結來說，網傳影片是 YouTube 農場頻道，利用 AI 東拼西湊出來的資料，內容真假參雜，建議民眾想了解勞工過世後有哪些津貼可以請領，應直接洽詢勞保局，不要在網路上搜尋來路不明的影片，看完後反而有更多疑問，網傳訊息容易讓民眾誤解。
 
 且影片使用來源不明的畫面、AI 旁白配音，再搭配聳動標題，在中老年族群間散播恐慌，並非優質的資訊獲取管道
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUHxZAu-7d-DfnBAU8AkULOZRGZ6tlUvPBynpzOeXQzpUeSWMPyEvNxpWJPIaMTn781DWbg8YjlksJJxz2byCdINIlWIyrJ-8RepqaB5A5CP0GdsPBcfuvCOdK0BKrxNOtNkdC1P0Zs2q26Xzx5nYpoztbUgvmMwzEefQtJD2GIUGcHZpdH72LtfzFpZ0/s1600/image.jpeg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUHxZAu-7d-DfnBAU8AkULOZRGZ6tlUvPBynpzOeXQzpUeSWMPyEvNxpWJPIaMTn781DWbg8YjlksJJxz2byCdINIlWIyrJ-8RepqaB5A5CP0GdsPBcfuvCOdK0BKrxNOtNkdC1P0Zs2q26Xzx5nYpoztbUgvmMwzEefQtJD2GIUGcHZpdH72LtfzFpZ0%2Fs1600%2Fimage.jpeg&q=75)
 
 網傳影片只是將過去的報導，利用 AI 整理後製成影片，並非新內容
 
@@ -3728,7 +3728,7 @@ UK police make further arrest over suspected Fairford airbase plot
 
 俄羅斯的鼠疫疫情有點紙里包不住火了，民航客機已開始測體溫。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw/s1600/image%20%281%29-stamped.png)
 
 根據於 2026 年 10 月 7 日的報導，俄羅斯一座鼠疫實驗室月初發生 1 名工作人員不明肺炎死亡，俄國隔離約 200 名密切接觸者，其後又傳出有第 2 名實驗室員工同樣罹患不明肺炎。世界衛生組織（WHO）6日已向俄國當局要求提供相關資訊，社群平台則流傳俄國擔心肺炎已經擴散，開始對班機乘客量測體溫。MyGoPen 將網傳影片擷圖，利用圖片反搜工具「Google Lens」進行搜索，可以找到 Facebook 粉專「」於 2026 年 10 月 7 日發布的貼文，經檢視後，確認與網傳畫面相同。該則貼文提到，位於俄羅斯莫斯科的謝列梅捷沃國際機場（Sheremetyevo Airport），有民眾拍到衛生檢疫人員持熱像儀上機，直接在機艙內檢視是否有發燒的乘客，不過貼文。檢視清楚版本的影片畫面，發現座位螢幕上有顯示航班資訊「BKK → SVO」，SVO 是謝列梅捷沃國際機場的簡寫，BKK 則是泰國曼谷機場；另一個螢幕有出現待機畫面，經反搜後，確認是（Aeroflot）的班機，透過航班追蹤網站 Flightradar 24 進一步搜尋，可以確認影片中的班機是俄航「」（AFL273）。上述可知，。以「From Russia with Love」發布的影片進一步反搜，可以找到 Instagram 用戶「」於 10 月 5 日的影片，而檢視他過去發布的貼文，會發現在 10 月 5 日前，貼文內容與地點都是在泰國。而在他發布網傳影片後，另一則提到他們在機上滯留 10 分鐘，所幸沒人被帶到隔離區，可以得知「romchik0101」即為網傳影片原始作者。根據、、 等俄國當地媒體報導，泰國自 2026 年初以來，新冠肺炎確診案例近 14 萬例，謝列梅捷沃國際機場近期開始針對自泰國抵達的旅客進行體溫篩檢，機場新聞處向媒體透露，這項工作由羅斯聯邦消費者權益保護和福利監督局（Rospotrebnadzor）管轄。總結來說，俄羅斯近期確實出現 1 例不明肺炎死亡案例，現有公開證據還無法確認是否與鼠疫有關，而網傳影片是泰國飛抵俄羅斯的班機，機上篩檢的原因是新冠肺炎，沒有直接證據顯示兩起事件有關聯，網傳訊息容易造成民眾誤解。
 
@@ -3738,7 +3738,7 @@ From Russia with Love
 
 網傳影片是泰國飛往莫斯科的班機，若是要防範鼠疫，應該是針對離開俄羅斯的班機進行檢疫，而非抵達俄羅斯的班機
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc%2Fs1600%2Fimage.jpeg&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc/s1600/image.jpeg)
 
 俄國鼠疫實驗室傳第2人染不明肺炎 世衛要求說明
 
@@ -3780,11 +3780,11 @@ Flight history for Aeroflot flight SU273
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi6UJEiWN4fOuc8GDhzeap0mlXdcCW4V_IPQfrxRZ2Zn4Ztxh0asiJFr5WEyV7oZRVKJG7HRXJLVWZ985itpbFRNLtROzFp_7Au6hw0TooFenfufbfS6oOm0fLHy3awjPamoJIOEk3QZeSSce5WffcXpQlEXG3JtgSsSEX8v5lqLw9qX-4y7rZw3fCD7ss%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU/s1600/image.png)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk/s1600/image.png)
 
 "حقن في الزحام".. هجمات غامضة تربك مهرجان الموسيقى الفرنسي
 
@@ -4060,13 +4060,13 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「重工鲁
 
 全支付驚爆39人慘遭盜刷340萬！為什麼綁定「銀行帳戶」比信用卡危險百倍？30秒教你改設定自保 #全支付 #盜刷 #銀行帳戶#信用卡 #資安危機#帳戶被盜 #詐騙警訊#shorts
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjjflulnQaya7ECafRyA1YWY64NmkykNplFraSaWZXZRnxfptj7ERZihaNxltNoTSI1efHgCVrM96f9nH8O48Xae-cFedpnM_o6GZugTHEQFwGjeaTYlY7uFdexufa-vvzfQBKfE7ILtyCfgWL4QZQlZUNgT8ELkl28KvBUGiUKxXdQl97vdO90KK0t4Vw)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjjflulnQaya7ECafRyA1YWY64NmkykNplFraSaWZXZRnxfptj7ERZihaNxltNoTSI1efHgCVrM96f9nH8O48Xae-cFedpnM_o6GZugTHEQFwGjeaTYlY7uFdexufa-vvzfQBKfE7ILtyCfgWL4QZQlZUNgT8ELkl28KvBUGiUKxXdQl97vdO90KK0t4Vw&q=75)
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地誌」於 2026 年 9 月 27 日發布的短片，經檢視後，確認即為網傳影片原始出處。「寶島地誌」屬於內容農場頻道，自 2026 年 5 月 6 日創立以來，發布過 88 部影片，多數為短影音，主題大都圍繞台灣社會民生議題，。 以「全聯盜刷 340 萬」等關鍵字進行搜索，可以找到於 2025 年 12 月 3 日的報導，內容提到全支付於 11 月初發生釣魚盜刷事件，共有 39 名用戶受害，損失金額約 340 萬元，報導內容與傳言大致相同。根據全支付官方於 11 月 3 日發布的，，詐騙集團發送電子郵件給受害者，聲稱全支付帳號要進行安全更新，並於信中附上釣魚連結，用戶點擊後，會進到假的全支付網站，要求輸入個資，並誘導民眾完成手機驗證（OTP），一旦輸入，詐騙集團就能登入用戶帳戶進行盜刷。全支付的聲明也提到防範詐騙 4 大要點：1. 切勿點擊可疑連結，請確認網址是否為品牌官方網站或 App。2. 請勿提供任何個資或驗證碼（OTP） 給未經查證之陌生來源。3. 若發現疑似詐騙行為，請立即撥打 165 反詐騙專線或報警處理。4. 如已提供資料或遭盜刷，請儘速聯繫發卡銀行與遭偽冒單位官方客服，以利後續協助。至於網傳影片後半段的內容，可以參考當時全支付盜刷事件爆發後，「數位時代」於 11 月 6 日發布的文章，提到為何推薦使用信用卡，而非使用銀行轉帳或是即時扣款。不過，信用卡與銀行帳戶扣款的核心差異，在於信用卡是「先消費、後付款」（有信用額度上限），銀行帳戶則是「即刷即扣」（有多少錢扣多少），。於 2025 年 11 月 11 日的報導，金管會銀行局副局長王允中指出，如果消費者沒有過失但卻出現盜用，不管是綁定信用卡或綁定銀行帳戶，電子支付機構都要負責。不過，如果是選擇綁定信用卡，若出問題時，第二條路是找發卡機構，透過爭議款方式處理。但王允中也提醒，根據規定，電子支付機構都要遵守定型化契約應記載及不得記載事項，如果用戶資料被盜用，電子支付機構原則上須負責，除非可以證明沒有故意或過失；但如果是消費者自行把 OTP（一次性密碼）輸入傳給別人，那就不可歸責於電子支付機構。總結來說，網傳訊息出自 2025 年 11 月發生的事件，當時詐團利用釣魚網站，詐騙全支付用戶，並非使用全支付個資會外洩；消費綁定信用卡還是簽帳卡是個人自由，「危險百倍」的說法屬於誇大描述，重點還是不要隨意點擊不明連結，或是把驗證碼（OTP）授予他人。
 
 所有影片皆使用來源不明的畫面，並且搭配 AI 旁白配音，加上聳動標題，吸引民眾點閱，賺取流量，並非優良的資訊獲取管道
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEjKPa5BrcZIw0UJ2yVeulZWHOiWwEnGl-2f7Ku6S1_VIwWxd1I5uZ3e8bnEEqSCdRozyfyA-S58jQFL0BgFcS9iL_p8cfO5RoZm5yRxDSqHoIQraJctRqeK3DhKivzs5Becl1Uj5frtF1_RyD2_PefIk_T5xShndVHlrB8vsVWBPNh1FBotyydXgg2gpXE)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjKPa5BrcZIw0UJ2yVeulZWHOiWwEnGl-2f7Ku6S1_VIwWxd1I5uZ3e8bnEEqSCdRozyfyA-S58jQFL0BgFcS9iL_p8cfO5RoZm5yRxDSqHoIQraJctRqeK3DhKivzs5Becl1Uj5frtF1_RyD2_PefIk_T5xShndVHlrB8vsVWBPNh1FBotyydXgg2gpXE&q=75)
 
 此次盜刷事件並非全支付發生消費者個資外洩，而是典型的詐騙
 
@@ -4118,7 +4118,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 《勞工請假規則》修正後，婚假由 8 日延長為 14 日，並自同年 10 月 1 日生效
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE/s1600/828712242_1049147978107331_7808496646866585485_n.jpeg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPvn1PU-imomY_gHDL-dzORoJT3qiEQmIdqKKyMgvwRGjzpqgcgiVEmCWm7V-g9xvk9jd4vxsZtSeNIr1FzPzg4O-h_s4QNstXUBrzB1A4los0_soRKGAjf6ql79XybHEPqweOPZh4aMfwubODEac0_hK6JGF0a2wAO01lHbNmNjxuXa9cSUVQzBvPEDE%2Fs1600%2F828712242_1049147978107331_7808496646866585485_n.jpeg&q=75)
 
 （二）家庭看護工與機構看護工，適用規定不同
 
@@ -4196,15 +4196,15 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 
 網傳「敬老禮金快領只有 12 天」的訊息，內容提到台北市重陽敬老禮金，要在 2026 年 9 月 7 日至 18 日前到超商靠卡領取，只有 12 天不要錯過。經查證，2026 年台北市重陽敬老禮金有 3 種領取方式，凡是去年已提供匯款帳戶的長者，9 月 1 日就會自動入帳，不須額外靠卡。欲使用靠卡方式領取的長者，也不僅只有超商，各大捷運站悠遊卡加值機、四大超商、美廉社或透過悠遊付 APP 等方式靠卡，皆可領取敬老禮金，傳言提供的資訊過於簡化，容易造成民眾誤解。
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE/s1600/social-cover-1788262970781.jpg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiqYaz8tH6nSBeFKh4OY1CjhjBoZ7XLiYxtvMofZrYMCZpaFDsdAEcT9RChYKu4YRgvqeU3MwaamtQc5s9f3GrbLelgMv8PNwWKz-_5tppuOjKiHU0yiE0WTi1HZ7oSWDBsHMf345bFw8LNRaFZYuEdso8kl-5EquM_fY4mxlWe6DAkLYlikwuD9Y6GodE%2Fs1600%2Fsocial-cover-1788262970781.jpg&q=75)
 
 【重要通知】 臺北市重陽敬老卡靠卡 (check mark)嗶嗶1500(check mark) 時間：9/7-9/18 只有12天，不要錯過了，記得拿老人卡去超商靠卡
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w/s1600/image%20%283%29.png)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgEHZgGeckwrWyqB7cZXIHXVPW78z8PsnyjVUwFqW7A6D1Gdz-PfkcBRqv7lfXkLiwb__z1mwo3Ik4zK6pXJwEDd4a8cLf71oO-tKDJv-s3MiB9_Bl2zvTIPpLMTUOIPfORGMwCoVcl8PL79juEVLDH0PQc9ZeOOWhoxuR6PbfgPk5-4F_ynrcol_F0q_w%2Fs1600%2Fimage%2520%25283%2529.png&q=75)
 
 以「臺北市重陽敬老卡靠卡」進行關鍵字搜索，可以找到台北市政府社會局「」專區，適用對象分為 2 大族群：65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者、99 歲（原住民為 89 歲）以上之長者。發放金額分為 3 類：（1）於當年 12 月 31 日前年滿 65 歲至 84 歲（原住民為 55 歲至 74 歲）之長者，每人 1,500 元（2）於當年 12 月 31 日前年滿 85 歲至 98 歲（原住民為 75 歲至 88 歲）之長者，每人 3,000 元（3）於當年 12 月 31 日前年滿 99 歲（原住民為 89 歲）以上之長者，每人 10,000 元及禮品1份。65 歲至 98 歲（原住民為 55 歲至 88 歲）之長者有 3 種領取重陽節禮金的方式：（1）2026 年 9 月 1 日匯款至長者指定帳戶（2）2026 年 9 月 7 日至 9 月 18 日敬老卡及愛心卡（敬老註記）靠卡（3）2026 年 10 月 15 日至 10 月 17 日定點領取 上述可知，第（2）項即為傳言提及的內容，不過，第（1）項匯款方式有備註，。至於傳言提到的靠卡方式，其實不只有超商能靠卡，根據悠遊卡公司 8 月 7 日發布的，符合資格的長者與愛心卡持卡人，自 9 月 7 日起至 9 月 18 日止，可以至臺北捷運各車站悠遊卡加值機、四大超商、美廉社，或透過悠遊付 APP 靠卡，領取敬老禮金。MyGoPen 提醒民眾，每逢春節禮金、重陽禮金發放時，社群平台會流傳許多似是而非的內容，建議民眾對於禮金發放有疑問，應直接洽詢各鄉鎮區公所或是社會局（處），避免因接收到錯誤資訊，而對禮金金額或發放方式有所誤解。總結來說，敬老禮金並非只有靠卡才能領取，也不是只能在超商靠卡，網傳訊息過於簡化，容易造成誤解。
 
-![圖片](https://blogger.googleusercontent.com/img/a/AVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEig1OenQELxzQBr51qUj80QjWD8r_55Ohl2RHGm_UQs9CHN72M2ilyXOGmyYf2azrvpPemAa-SLTWYrB7ZTsxxoMTtpGaQBPRy2i_TNxkuVVyWyN5qNNXs5bZ5VetWcil19XbZfhXDeRfLQgXBMbQBTrfGZ8V7F1UuNs12QN9ZZYUEpWKtf4I7iI9yKvX0&q=75)
 
 只要去年有提供匯款帳戶的長者，敬老禮金會在 9 月 1 日直接入帳，不需要再另外靠卡
 
