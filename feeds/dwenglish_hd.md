@@ -2,7 +2,7 @@
 
 *2026-12-10*
 
-Germany's far-right Alternative for Germany (AfD) in eastern Saxony-Anhalt began steps to cancel the state's contract with the regional public broadcaster just days after taking the state permiership.
+Germany's far-right Alternative for Germany (AfD) in eastern Saxony-Anhalt began steps to cancel the state's contract with the regional public broadcaster just days after taking the state premiership.
 
 > 原文出處：[Far-right AfD moves to cancel regional broadcaster contract](https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

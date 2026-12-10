@@ -118,7 +118,7 @@
 
 ![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 ![全城紫燈！BTS開唱倒數 15萬ARMY將奔高雄朝聖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-bts-0.webp&q=75)
 
@@ -234,7 +234,7 @@
 
 ![客家勇奪亞洲電視獎！《那張照片裡的我們》刻劃台灣民主 客台《小包袱》獲殊榮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-0.webp&q=75)
 
-![彭莉惠／「你很客家」，你舒服嗎？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-1-3.webp&q=75)
+![彭莉惠／「你很客家」，你舒服嗎？](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-1-3.webp?w=800&ssl=1&quality=65)
 
 ![金馬63／獲頒年度傑出工作者 周佳聖開心喊：為後期發聲！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-29-63-1.webp&q=75)
 
@@ -258,11 +258,11 @@
 
 ![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
 
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
+![鄧君婷／科學城之外，尋轉大隘的後生人](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-hak-1-1.webp?w=800&ssl=1&quality=65)
 
-![何來美／鄭永金、鄭朝方父子的參政傳奇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75)
+![何來美／鄭永金、鄭朝方父子的參政傳奇](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2026-1.webp?w=800&ssl=1&quality=75)
 
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+![邱適珩／年輕人一直都在](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-hak-1.webp?w=800&ssl=1&quality=65)
 
 ![羅世宏／頭份竹南這次選舉的意義](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026-1-1.webp&q=75)
 
@@ -338,7 +338,7 @@
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -892,17 +892,17 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -2106,7 +2106,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 ![桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=800&ssl=1&quality=75)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 ![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1.webp?w=800&ssl=1&quality=70)
 
@@ -2114,7 +2114,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 ![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-1.webp?w=800&ssl=1&quality=75)
 
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+![邱適珩／年輕人一直都在](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-hak-1.webp?w=800&ssl=1&quality=65)
 
 ![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-202620271-41-5-1.webp?w=800&ssl=1&quality=75)
 
@@ -2318,7 +2318,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 ![決賽現場與會貴賓、參賽選手及民眾熱情合影，共同見證青年嘻哈創作能量。新竹縣政府提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-47621dc9-4b24-4a27-81f9-b4ee6971c4bf.webp?w=800&ssl=1&quality=75)
 
-![何來美／鄭永金、鄭朝方父子的參政傳奇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75)
+![何來美／鄭永金、鄭朝方父子的參政傳奇](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1.webp?w=800&ssl=1&quality=75)
 
@@ -3112,7 +3112,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=800&ssl=1&quality=60)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 > 原文出處：[客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://hakkanews.tw/2026/12/08/316576/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3144,7 +3144,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
-![何來美／鄭永金、鄭朝方父子的參政傳奇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75)
+![何來美／鄭永金、鄭朝方父子的參政傳奇](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1.webp?w=800&ssl=1&quality=75)
 
@@ -3270,7 +3270,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=800&ssl=1&quality=60)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 > 原文出處：[全國86隊角逐客家藝文競賽總決賽　苗栗縣23隊獲獎居冠](https://hakkanews.tw/2026/12/07/316376/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3318,7 +3318,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-0.webp&q=75)
 
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
+![鄧君婷／科學城之外，尋轉大隘的後生人](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-hak-1-1.webp?w=800&ssl=1&quality=65)
 
 ![羅世宏／頭份竹南這次選舉的意義](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026-1-1.webp&q=75)
 
@@ -3546,13 +3546,13 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
 
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
+![鄧君婷／科學城之外，尋轉大隘的後生人](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-hak-1-1.webp?w=800&ssl=1&quality=65)
 
 ![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
 
 ![從五歲神童到八音名家 關西祖傳隴西八音團故事出版成書](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-file-1796022384.webp?w=800&ssl=1&quality=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -4124,15 +4124,15 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -4150,7 +4150,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-07*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
 
@@ -4204,15 +4204,15 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -4254,13 +4254,13 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -4378,11 +4378,11 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 立法院大洗牌59人連任、54人新任 國民黨新人增加最多
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
@@ -4410,7 +4410,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75)
 
@@ -4482,7 +4482,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75)
 
@@ -4490,11 +4490,11 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -4726,9 +4726,9 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -4754,9 +4754,9 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
@@ -4846,17 +4846,17 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -4928,7 +4928,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=800&ssl=1&quality=75)
 
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+![邱適珩／年輕人一直都在](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-hak-1.webp?w=800&ssl=1&quality=65)
 
 ![苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-535f613a-810f-480d-bb73-38836fdc086f-e1796181424156.webp&q=75)
 
@@ -5080,17 +5080,17 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1.webp?w=800&ssl=1&quality=70)
 
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
+![鄧君婷／科學城之外，尋轉大隘的後生人](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-hak-1-1.webp?w=800&ssl=1&quality=65)
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-1.webp?w=800&ssl=1&quality=75)
 
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+![邱適珩／年輕人一直都在](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-hak-1.webp?w=800&ssl=1&quality=65)
 
 ![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -5286,7 +5286,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -5796,7 +5796,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![從五歲神童到八音名家 關西祖傳隴西八音團故事出版成書](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-file-1796022384.webp?w=800&ssl=1&quality=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -5944,7 +5944,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-10-896199365-1133492902645568-9206467748738728482-n.webp?w=800&ssl=1&quality=75)
 
-![彭莉惠／「你很客家」，你舒服嗎？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-1-3.webp&q=75)
+![彭莉惠／「你很客家」，你舒服嗎？](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-1-3.webp?w=800&ssl=1&quality=65)
 
 ![屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-file-1794362737-e1794392591337.webp?w=800&ssl=1&quality=75)
 
@@ -6160,7 +6160,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 ![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1.webp?w=800&ssl=1&quality=70)
 
@@ -6176,17 +6176,17 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -6254,7 +6254,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![「客庄市場好好玩」體驗區，不只有文化介紹、講客採買體驗，還有客食小學堂教導如何醃漬蘿蔔乾。廖晟文攝](https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-19-16.webp?w=800&ssl=1&quality=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
 ![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
 
@@ -6538,7 +6538,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
 
-![何來美／鄭永金、鄭朝方父子的參政傳奇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75)
+![何來美／鄭永金、鄭朝方父子的參政傳奇](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-1.webp?w=800&ssl=1&quality=75)
 
@@ -6734,7 +6734,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1-0.webp?w=800&ssl=1&quality=75)
 
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796606953.webp?w=800&ssl=1&quality=75)
 
 ![陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75)
 
@@ -6958,15 +6958,15 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -7048,7 +7048,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75)
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
 ![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
 
@@ -7066,15 +7066,15 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -7318,7 +7318,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-08*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
 【要聞中心／綜合報導】行政院長卓榮泰日前決定不副署普發2萬元特別條例，遭國民黨立委翁曉玲告發瀆職。卓榮泰今（8）天表示，立法院若制定違憲、違法的決議或法案，行政部門不能將錯就錯，必須站在維護國家憲政體制的立場，捍衛憲政秩序。至於立委提出告訴，他則說「人生要被告，沒有辦法選擇」。另外，針對朝野立委提案擴大國安基金規模，卓榮泰表示，只要朝野充分溝通、徵詢行政院意見並形成共識，行政院就沒有不副署的條件。
 
@@ -7340,7 +7340,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 他也呼籲，國會在審查預算前，應先確認是否履行相關法律程序，而不是等法案通過後才詢問行政院是否副署，強調這並非常態。只要經過法定程序，並由兩院充分溝通、了解，立法院提出的法案就是國家法律，也是兩院及民眾都必須遵守的法律。
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![立法院會8日繼續進行施政總質詢。行政院長卓榮泰（前右）會前受訪表示，國安基金要增加到什麼程度，只要朝野黨團談妥、徵詢過政院意見，大家形成共識後，行政院就沒有不副署的條件。中央社](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-4829c7ed1521f36fbbd8b0bc87838fccm.webp?w=800&ssl=1&quality=75)
 
@@ -7348,7 +7348,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -7372,7 +7372,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
@@ -7568,7 +7568,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![台中大拚場！何欣純合體沈伯洋車掃 江啟臣攜手侯盧組「新3子」](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-2026-1-0.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -7620,9 +7620,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 三、遇有疑慮即刻撥打165查證：若對來電內容存有懷疑，或發現疑似假借拜票名義進行不法個資情蒐與詐騙，請隨時撥打「165反詐騙諮詢專線」進行查證與檢舉，共同防止詐騙，守護個人資訊安全。
 
-![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75)
+![卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=800&ssl=1&quality=75)
 
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=800&ssl=1&quality=75)
 
 ![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
 
@@ -7650,13 +7650,13 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75)
 
@@ -7736,7 +7736,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![彭莉惠／設計都會客家：檢驗縣市長客家政見的五個問題](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-04-2026-11.webp?w=800&ssl=1&quality=75)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
 
@@ -7802,7 +7802,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65)
 
 ![【寫客文】𠊎个第一擺選務體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-2.webp&q=75)
 
@@ -7810,7 +7810,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
 
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
+![鄧君婷／科學城之外，尋轉大隘的後生人](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-hak-1-1.webp?w=800&ssl=1&quality=65)
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
@@ -8712,13 +8712,13 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+![邱適珩／年輕人一直都在](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-hak-1.webp?w=800&ssl=1&quality=65)
 
 ![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
 
 ![9語言通通有！景美人權館「手機導覽系統」上線 保障文化近用權](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796121263.webp&q=75)
 
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-2026-1.webp?w=800&ssl=1&quality=75)
 
 ![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
 

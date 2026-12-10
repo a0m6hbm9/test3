@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=15)
+![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=1)
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -2048,7 +2048,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2864,7 +2864,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 所以，我們已經知道塑膠對動物有害，也知道我們應該找出對應之道──除了限制塑膠的生產和使用，我們也該盡力地去移除自然環境裡的這些人為污染。但要找到可行的辦法，我們得先知道海裡、海邊到底有多少塑膠，而它們又是怎麼去到那裡的。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=1)
 
 波羅的海、格但斯克灣畔，格丁尼亞的海灘（攝影：Michał Karmelita／經許可使用）
 
@@ -3828,7 +3828,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75)
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 

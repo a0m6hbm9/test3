@@ -22,9 +22,7 @@ Enable JavaScript and cookies to continue
 
 *2026-12-09*
 
-![Image 1: Icon for thecollectivehk.com](https://thecollectivehk.com/favicon.ico)
-
-This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+Enable JavaScript and cookies to continue
 
 > 原文出處：[Just a moment...](https://thecollectivehk.com/%e8%87%ba%e6%97%a5%e9%9b%bb%e6%a2%af%e5%b7%a5%e5%82%b7%ef%bd%9c%f0%a8%8b%a2%e7%b3%9f%e5%a2%ae%e9%90%b5%e6%9d%bf%e8%85%b0%e6%a4%8e%e9%aa%a8%e6%8a%98%e3%80%80%e5%a4%96%e5%88%a4%e5%b7%a5%e6%8b%92/)｜授權：CC BY（見官方版權聲明）
 
@@ -164,8 +162,6 @@ Enable JavaScript and cookies to continue
 
 *2026-12-08*
 
-![Image 1: Icon for thecollectivehk.com](https://thecollectivehk.com/favicon.ico)
-
-This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+Enable JavaScript and cookies to continue
 
 > 原文出處：[Just a moment...](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83%ef%bd%9c37-%e6%88%b6%e5%87%ba%e5%b8%ad%e3%80%80%e9%97%9c%e6%b3%a8%e5%b1%8b%e8%8b%91%e9%80%80%e6%ac%be%e3%80%80%e5%b7%b2%e5%94%ae/)｜授權：CC BY（見官方版權聲明）

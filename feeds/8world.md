@@ -6,8 +6,6 @@
 
 餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
 
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
-
 > 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -33,8 +31,6 @@
 使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。
 
 陆交局表示，将继续保障所有道路使用者的安全。
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
 
 > 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -148,8 +144,6 @@ Centurion也为客工举办体育比赛、社交活动和技能培训工作坊�
 
 “事实上，要重新培养具备这些技能的员工，所需的成本远高于我们目前为客工所投入的成本。”
 
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
-
 > 原文出處：[让客工共享企业盈利 帝马合伙人推出盈利分享计划](https://www.8world.com/singapore/timah-profit-sharing-3366366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -177,8 +171,6 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 警方答复《8视界新闻网》询问时说，星期一（7日）上午10点40分左右接获通报，指亚逸拉惹快速公路（AYE）朝滨海高速公路（MCE）的方向发生车祸。
 
 一名38岁女摩托车骑士在意识清醒的情况下送院。这名骑士也正协助警方调查。案件仍在调查中。
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
 
 > 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -227,8 +219,6 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 ## 圣淘沙海域发生溺水事件 发展局正检讨安全措施
 
 *2026-12-10*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
 
 据了解，两名死者分别是17岁的Deves s/o Velukuttan（图左）和19岁的Saravanaram Kumar（图右）。（图：Facebook/Durga Devi、Instagram/shivastraz.funeral.services）
 
@@ -292,8 +282,6 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 ![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2Funtitled_design.jpg%3Fitok%3DguYlJxTR&q=75)
 
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
-
 > 原文出處：[黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”](https://www.8world.com/singapore/black-bittern-visit-hdb-unit-3366356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -348,11 +336,47 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 
 ---
+## 早前遭索约1亿新元赎金 雀巢证实数据泄露
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F18%2Fweb_4.png%3Fitok%3DVh0RIYt7&q=75)
+
+全球最大食品制造商雀巢（ Nestle ）证实遭黑客入侵，部分公司数据遭未经授权获取，涉及员工、消费者及商业伙伴的资料。公司已采取措施控制事态，并委托外部网络安全专家协助调查和应对事件。
+
+法新社报道，雀巢今天（ 10 日）发表声明，表示公司的业务运作未受影响，目前正通知有关当局，并在适当情况下通知受影响人士。
+
+彭博社则引述一份内部备忘录报道，雀巢已通知员工，公司暂时限制员工使用部分内部报告及规划工具，作为必要的预防措施。
+
+公司也提醒员工，无论内容或指示是什么，都不要回应来历不明的电邮、短信或电话。
+
+黑客组织 Emperador 较早前声称 窃取雀巢约 36 万个文件，并索要 8000 万美元（约 1 亿 340 万新元）的赎金，威胁若公司不支付赎金，就会公开有关数据。
+
+另一个名为 The Cabal 的黑客组织随后也声称窃取了雀巢的资料。
+
+两个组织均声称曾访问雀巢的内部用户名录，其中包含员工及客户的资料。
+
+两个组织也公开了部分文件样本，内容包括姓名、电邮地址及职位等，似乎与雀巢员工有关。不过，彭博社无法独立核实黑客组织的说法。
+
+> 原文出處：[早前遭索约1亿新元赎金 雀巢证实数据泄露](https://www.8world.com/world/nestle-hacked-3366616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 韩国国会通过弹劾最高法院院长曹喜大
 
 *2026-12-10*
 
 韩国国会表决通过弹劾最高法院院长曹喜大。反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。弹劾动议最终在国会以169的高票赞成获得通过。弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。这是韩国现代史上首次有最高法院院长遭弹劾。曹喜大即日起暂停职务。
+
+韩国国会通过弹劾最高法院院长曹喜大，成为韩国现代史上首名遭弹劾的最高法院院长。
+
+弹劾动议以169票赞成通过；在野国民力量党议员表决前抗议，导致表决推迟约1小时。
+
+弹劾指最高法院未在前总统尹锡悦宣布戒严期间捍卫司法权；曹喜大即日起暂停职务。
+
+South Korea's Parliament votes to impeach Supreme Court chief Cho Hee-dae
+
+South Korea's Parliament voted to impeach Supreme Court chief Cho Hee-dae, making him the first head of the Supreme Court to be impeached in South Korea's modern history. The impeachment motion was passed with 169 votes in favour. Opposition People Power Party lawmakers protested before the vote, delaying it by about an hour. The impeachment accuses the Supreme Court of failing to defend judicial power during former president Yoon Suk Yeol's declaration of martial law. Cho was suspended from duty with immediate effect.
 
 韩国国会表决通过弹劾最高法院院长曹喜大。
 
@@ -396,8 +420,6 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 普京也再次呼吁乌克兰总统泽连斯基前往莫斯科，就结束俄乌战争举行直接会谈。不过，泽连斯基在这之前已多次拒绝在莫斯科举行会谈。
 
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
-
 > 原文出處：[不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -436,7 +458,7 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_191121.png%3Fitok%3D9fde6gI2&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_191121.png?w=800&ssl=1&quality=75)
 
 调查显示，约八成大型企业认为AI增强黑客攻击能力，但仅一成使用最先进AI模型加强网络防御。
 
@@ -488,15 +510,15 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。
 
-![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
+![黄仁勋今天第三度接受美国国会议员质询](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_180355.png?w=800&ssl=1&quality=75)
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=800&ssl=1&quality=75)
 
 黄仁勋为何只领1美元年薪？专家：旨在安抚市场
 
-![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F000_d7rn6zt.jpg%3Fitok%3Dni5itLMQ&q=75)
+![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/000_d7rn6zt.jpg?w=800&ssl=1&quality=75)
 
 涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事
 
@@ -508,7 +530,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=800&ssl=1&quality=75)
 
 中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
 
@@ -550,7 +572,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 韩国指朝鲜连续两天发射多枚短程弹道导弹。外电报道，韩国联合参谋本部表示，军方今天（10日）下午探测到朝鲜向东部海域发射多枚短程弹道导弹。日本海上保安厅也在网站表示，根据国防部的消息，朝鲜发射疑似弹道导弹的物体，相信已坠落，并提醒船只如果发现任何坠落物体，切勿靠近，并向当局通报相关信息。韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_164310.png%3Fitok%3DBqE2_M7L&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_164310.png?w=800&ssl=1&quality=75)
 
 韩国指朝鲜连续两天发射多枚短程弹道导弹的相关新闻。（图：法新社）
 
@@ -580,7 +602,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20900039-7887-4531-9965-a05fd7dfe12e.png%3Fitok%3Dqwpf7GbK&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20900039-7887-4531-9965-a05fd7dfe12e.png?w=800&ssl=1&quality=75)
 
 印度阿卡萨航空2022年首航。（图：美联社）
 
@@ -640,13 +662,13 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 国民力量党在听证会上进一步要求韩俊镐退出部长提名，并质疑他的可信度及诚信。 执政党共同民主党则为韩俊镐辩护，批评在野党的攻击带有政治动机，并强调听证会应着重评估韩俊镐是否适合出任行政安全部长。 据《韩国中央日报》报道，韩俊镐也承诺，若获委任为部长，将秉持务实的施政理念，着重了解民众在日常生活中面对的问题，并及时加以解决。
 
-![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_170302.png%3Fitok%3DZsXPplGg&q=75)
+![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_170302.png?w=800&ssl=1&quality=70)
 
-![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DBxTnnjdA&q=75)
+![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_114957.png?w=800&ssl=1&quality=75)
 
-![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3D_mkadCow&q=75)
+![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/korea.jpg?w=800&ssl=1&quality=75)
 
-![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DarGOFIth&q=75)
+![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/0912koreahan.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://www.8world.com/world/south-korea-interior-minister-nominee-hearing-3366231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -658,7 +680,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 据报道，美国多个州的失业救济系统遭到网络攻击，导致网站服务中断。《路透社》报道，截至美国时间昨天（9日）晚上，得克萨斯州、马里兰州、新泽西州、威斯康星州等至少八个州负责提供失业救济金服务的劳工部门系统无法使用。相关网站发布的通知指系统正在进行紧急维护，或出现技术故障。马里兰州劳工部传播总监通过电邮表示，名为BEACON失业保险系统是因应一起网络安全事件而暂时下线，以保护用户数据及确保系统安全。在这同时，《华盛顿邮报》引述美国联邦劳工部同各州官员举行的电话会议，指至少17个州的系统遭到网络攻击，其中七个州已将系统下线。美国网络安全和基础设施安全局、联邦调查局和联邦劳工部还未对报道作出回应。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=800&ssl=1&quality=75)
 
 据报道，美国多州失业救济系统遭网络攻击，至少8州相关网站截至9日晚无法使用。
 
@@ -688,43 +710,11 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F06%2F063_2264998859.jpg%3Fitok%3DPHqYrsd5&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/06/063_2264998859.jpg?w=800&ssl=1&quality=75)
 
 美国众议院通过法案，禁止总统、副总统、国会议员和最高法院法官购买公司股票，以回应选民对政府高官涉嫌内幕交易的担忧。 法案以296票赞成、126票反对获得通过。法案也涵盖这些官员的配偶及子女，但并未强制出售现有投资。 投下赞成票除了几乎所有共和党议员之外，也包括83名民主党议员。 多数反对法案的民主党议员批评法案存在漏洞，并支持制定更严格的法律，要求官员出售所有持有的股票，同时禁止购买新股票。 目前不清楚参议院是否会在年底休会前，尝试通过法案，以及美国总统特朗普是否会签署这项法案。 根据美国倡议组织共同事业（Common Cause）的研究，美国国会议员去年共进行了1万3千324笔股票交易，交易总额达6亿3千560万美元。 特朗普今年9月在媒体开始报道晶片巨头英伟达首席执行官黄仁勋同涉嫌为中国从事间谍活动的女子存在关联之前，曾买入多达26万5千美元的英伟达股票。 根据由特朗普在11月1日签署、美国政府道德办公室公开的文件，有关英伟达股票交易是特朗普9月份数百笔投资交易的一部分。
 
 > 原文出處：[美国众议院过法案 禁高官买公司股票](https://www.8world.com/world/us-stock-ban-3366216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 马尔代夫近150年来首迎气旋风暴 当局停课并暂停水上旅游活动
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_153309.png%3Fitok%3Dn5JrmEAF&q=75)
-
-气旋“卡尼”预计最迟11日凌晨登陆马尔代夫，将是当地近150年来首场直接侵袭的气旋风暴。
-
-当局宣布学校停课、公务员居家办公，并暂停潜水、出海游览等所有水上旅游活动。
-
-气旋持续增强，预计持续风速达每小时96至104公里；若风速逾每小时64公里，连接马累和机场的唯一大桥将关闭。
-
-Maldives braces for first direct cyclone strike in nearly 150 years; schools shut and water tourism suspended
-
-Cyclone Kani is expected to make landfall in the Maldives by early on the 11th at the latest, in what would be the country's first direct cyclone strike in nearly 150 years. Authorities announced school closures, work-from-home arrangements for civil servant, and the suspension of all water-based tourism activities, including diving and sea excursions. The cyclone is continuing to strengthen, with sustained winds expected to reach 96kmh to 104kmh; if wind speeds exceed 64kmh, the only bridge linking Male and the airport will be closed.
-
-印度洋岛国马尔代夫即将迎来近150年来首场直接侵袭当地的气旋风暴。当局宣布学校停课、公务员居家办公，并暂停所有水上旅游活动。
-
-《法新社》报道，马尔代夫气象局表示，气旋“卡尼”（Kaani）预计最迟明天（11日）凌晨登陆。
-
-气旋目前位于首都马累（Male）东南方510公里处，正朝马尔代夫群岛移动，强度持续增强，预计持续风速可达每小时96到104公里，阵风时速可达114公里。
-
-马尔代夫政府表示，一旦风速超过每小时64公里，连接首都马累和机场的唯一一座大桥将关闭。
-
-旅游部也已下令酒店和旅游业者暂停潜水、出海游览和所有其他水上活动。
-
-马尔代夫由1192座地势低洼的珊瑚岛和环礁组成，旅游业是当地主要收入来源之一。气象局指出，自1878年以来，从未有低气压系统或气旋直接经过马尔代夫。
-
-> 原文出處：[马尔代夫近150年来首迎气旋风暴 当局停课并暂停水上旅游活动](https://www.8world.com/world/maldives-readies-for-first-cyclone-in-nearly-150-years-3366206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1240,7 +1230,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-1.jpeg%3Fitok%3DAgBAa3kJ&q=75)
 
@@ -1828,7 +1818,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
 
 ![（图：主办方提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_1.jpg%3Fitok%3DKH-dG75n&q=75)
 
@@ -1872,11 +1862,11 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75)
 
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75)
 
 ![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
 
 ---
 
@@ -1900,7 +1890,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -1954,7 +1944,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -2338,7 +2328,7 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DAGkIYa40&q=75)
 
@@ -2902,7 +2892,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=800&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
 

@@ -134,8 +134,6 @@
 
 缅甸长期以来毒品交易猖獗，但分析人士指出，该国2021年爆发内战造成法治不彰，助长从毒品到网路诈骗等有利可图的黑市活动。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 联合国毒品和犯罪问题办公室（UNODC）公布最新的缅甸鸦片年度调查报告显示，缅甸2026年罂粟种植面积估达5万8100公顷，较前一年增加9%，延续「自2021年开始的整体上升趋势」。
 
 UNODC东南亚及太平洋地区代表项志（Delphine Schantz）表示：「缅甸的鸦片罂粟种植面积已攀升至20多年来最高水准。」
@@ -162,8 +160,6 @@ AI当道 马克宏：相关应用开启战争新时代
 
 马克宏在培训法国高阶军官的军事学院发表谈话：「我们正一头栽进一个新时代。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 他还指出，AI正带来「如此迅速且令人眼花缭乱的变革，它们不仅改变战争的艺术…也对我们社会留下深刻的人类学断裂」。
 
 在 Google 上优先显示 Swissinfo
@@ -183,8 +179,6 @@ AI当道 马克宏：相关应用开启战争新时代
 （法新社雅加达10日电） 监测机构今天表示，印尼今年前11个月野火烧毁的面积逾350万公顷，并引发区域霾害危机。
 
 这个数字高于2019年全年的260万公顷。2019年也是印尼野火严重的一年，同时是森林砍伐监测组织「努山塔拉舆图」（Nusantara Atlas）开始透过「火情观察」（FireWatch）进行卫星火情绘制的年份。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 努山塔拉舆图创办人加沃（David Gaveau）告诉法新社，数据显示，「2026年（野火）烧毁的面积比2019年多出35%」。
 
@@ -236,8 +230,6 @@ AI当道 马克宏：相关应用开启战争新时代
 
 北韩昨天向东岸外海发射多枚短程弹道飞弹，违反联合国安理会（UN General Assembly）禁止平壤发展弹道飞弹及核武计画的决议。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 平壤因核武与弹道飞弹计画长期遭受联合国制裁，但仍将拥核地位与核武政策写入宪法，并宣称其核武库是永久且不可逆转。
 
 南韩国防部发布声明说，美韩代表于7、8日举行第7轮「核磋商小组」（Nuclear Consultative Group）会议，与会者包括负责国家安全、外交、情报及军事事务的官员。随着北韩持续提升核武与飞弹能力，南韩与美国重申将加强核吓阻承诺。
@@ -261,8 +253,6 @@ AI当道 马克宏：相关应用开启战争新时代
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天提议对小型包裹课徵新税，以加强防堵危险或仿冒商品流入。就在数月前，欧盟才刚对低价包裹徵收3欧元的费用。
 
 根据官方数据，去年进入欧盟的小型包裹将近60亿件，其中多数来自中国。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 欧洲联盟执行委员会（European Commission）产业事务执委塞儒内（Stephane Sejourne）表示，2025年各国主管机关每100万件进口商品中，仅抽查65件。
 
@@ -331,8 +321,6 @@ AI当道 马克宏：相关应用开启战争新时代
 （法新社首尔10日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。若北韩今天所射物体为弹道飞弹，则为北韩连续两天发射弹道飞弹。
 
 南韩合同参谋本部指出，北韩「朝东海（即日本海）方向发射抛射体」。南韩正在分析飞行距离与参数。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 北韩昨天傍晚从平壤一带朝东部海域发射数枚短程弹道飞弹，分析指出，很可能是射程延长型的KN-23型飞弹。
 
@@ -434,8 +422,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 泽伦斯基在6日刊出的访问中证实未获邀出席下周20国集团（G20）峰会，并公开质疑究竟是川普还是俄罗斯总统普丁（Vladimir Putin）在主导相关决定。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 卢比欧在记者会上被问到对泽伦斯基上述言论的看法时表示：「我认为这是忘恩负义的发言。」
 
 卢比欧在他的年终记者会上还说：「美国提供乌克兰的援助比世界上任何其他国家都多。」
@@ -462,8 +448,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 今井的母亲今天透过共同社发布声明表示，对于儿子被拘留感到相当震惊与难过，「我们夫妇俩各自有宿疾，也不知道自己还能活多久」，直言亟欲尽快见到儿子，并希望他尽早获释。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 今井的母亲回忆，最后一次见到儿子，是2024年元旦，当时他还没被派驻南萨哈林斯克。「我原本希望明年元旦时，大家能一起围着儿子，享用他最喜欢的鳗鱼、寿司、拉面、荞麦面等美食。但如今，不论是圣诞节还是新年，对我们来说都失去了意义。每天、每一天，脑海里都挥之不去儿子的身影」。
 
 今井遭俄国怀疑从事间谍活动，并于今年10月起持续被莫斯科当局拘留。
@@ -489,8 +473,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社首尔10日电） 北韩朝海上发射多枚弹道飞弹隔天，美国与南韩今天表示，北韩非核化仍是双方「共同目标」。
 
 尽管联合国长年实施制裁，北韩仍持续研发核武，北韩领导层也一再宣称，拥有核武的地位是永久且不可逆转的。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 美国总统川普已向北韩最高领导人金正恩（Kim Jong Un）释出对话意愿，但分析人士表示，除非华府实质承认平壤的拥核地位，否则两人不太可能会面。
 
@@ -546,8 +528,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 埃尔塔拉市（El Tarra）市长罗布雷斯（Eyder Robles）在社群媒体发布的影片中表示：「共有15人受到无人机攻击波及，其中3人死亡，包括1名未成年人。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 他表示，已要求派遣空中救援力量，将伤者紧急送医。
 
 在 Google 上优先显示 Swissinfo
@@ -567,8 +547,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社哥伦比亚巴斯托10日电） 哥伦比亚总统艾思普雷雅今天表示，他在视察暴力冲突频传的西南部时，座机直升机遭无人机攻击，所幸攻击未遂，但无人机坠落造成1死、1重伤。总统随后下令派遣军队前往当地加强维安。
 
 这起攻击事件似乎代表武装团体与这位右翼总统领导政府之间的冲突进一步升级。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这起攻击发生在哥伦比亚西南部的那里诺省（Narino），当地邻近厄瓜多，多个武装团体在此活动，包括已解散的「哥伦比亚革命军」（FARC）游击队分裂派系。
 
@@ -1477,3 +1455,39 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[美财长称伊朗若攻击美军或盟友　将招致毁灭性回应](https://www.swissinfo.ch/chi/%e7%be%8e%e8%b4%a2%e9%95%bf%e7%a7%b0%e4%bc%8a%e6%9c%97%e8%8b%a5%e6%94%bb%e5%87%bb%e7%be%8e%e5%86%9b%e6%88%96%e7%9b%9f%e5%8f%8b%e3%80%80%e5%b0%86%e6%8b%9b%e8%87%b4%e6%af%81%e7%81%ad%e6%80%a7%e5%9b%9e%e5%ba%94/92509343)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力
+
+*2026-12-08*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?w=1200&ssl=1&quality=75)
+
+（法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
+
+这两家公司近日首度揭露各自在模型开发上犹如「速度计」的数据，尽管双方对于衡量单位及踩煞车门槛，仍意见分歧。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+Anthropic在4日发布从未公开过的自身研发进度数据。OpenAI首席科学家帕霍茨基（Jakub Pachocki）告诉「麻省理工科技评论」（MIT Technology Review），这类数据具有商业敏感性，通常受到严格保密。
+
+Anthropic首席科学家凯普兰（Jared Kaplan）也在当天写道：「实验室很少分享这类数据。」他同时赞扬OpenAI公开自身资料是「宝贵贡献」。
+
+Anthropic是由OpenAI前员工在2021年创立。美国科技业podcast频道「机器神」（Machine Gods）主持人罗斯（Kevin Roose）在最近1集节目中谈到凯普兰公开赞扬前东家时表示：「考量到这2家公司的敌对历史，这意义重大。」
+
+自从今年夏天发生OpenAI开发的自主AI代理脱离测试环境、骇入AI新创公司Hugging Face的基础设施后，AI业界工程师和企业高层便此起彼落呼吁放慢开发速度，以确保有足够时间建立更多安全防护。
+
+原本没有任何公司愿意放慢脚步，因为担心这可能让行事更不谨慎的竞争者有超车机会，尤其是来自中国的对手。
+
+不过，在发生数起资安事件后，OpenAI和Anthropic近几个月已放慢步伐。其中OpenAI将其8和9月排定的训练暂停一部分，Anthropic则将其下阶段冲刺开发延后到明年1月。但两公司鉴于仍面临来自Google（谷歌）和Meta的竞争，因此并未停止推出新模型。
+
+曾与他人共同撰写1份探讨AI失控议题热门报告的OpenAI前研究员柯科塔伊洛（Daniel Kokotajlo）表示，这些努力「还不算太晚」，但迄今所做的仍「太少」，「除非他们确实达成具体共识，并遵守协议，否则不会有任何放缓」。
+
+上述「速度计」做法也还不成气候，因为各AI公司采用的衡量指标仍无法相互比较，原因是他们各自评估自家模型的方式不同。
+
+Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳言说：「如果没有Google参与，这顶多只能让进展放慢几个月。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力](https://www.swissinfo.ch/chi/openai%e3%80%81anthropic%e6%8f%ad%e5%90%84%e8%87%aaai%e5%8f%91%e5%b1%95%e8%ae%a1%e9%80%9f%e6%8c%87%e6%a0%87-%e4%b8%ba%e5%ae%89%e5%85%a8%e5%b0%bd%e5%8a%9b/92508046)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

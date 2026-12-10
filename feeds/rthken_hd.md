@@ -1,3 +1,23 @@
+## Trump says US will extend trade truce with China
+
+*2026-12-10*
+
+Trump says US will extend trade truce with China
+
+2026-12-10 HKT 22:51
+
+![Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881086_1_20261210225104.jpg&q=75)
+
+Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters
+
+US President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week. The leaders are due to meet for a fourth time this year at the Group of 20 summit in Florida. They were expected to discuss extending their trade truce, which expires on January 10. "We'll extend it, yeah," Trump said, when asked about the truce. "They’re going to buy a lot more soybeans and other things. They’ve already promised." Friction between the world's two biggest economies has been building up over US restrictions on exports of advanced AI chips made by Nvidia and other suppliers, as well as what Washington describes as Chinese industrial overcapacity which Beijing denies. Trump's proposed tariff hikes earlier this month are within the bounds of the trade truce, but the US left room for more, raising the stakes for the Miami meeting, as well as risks for China's economic performance next year. (Reuters, additional reporting by AP)
+
+Edited by Edmond Fong
+
+> 原文出處：[Trump says US will extend trade truce with China](https://news.rthk.hk/rthk/en/component/k2/1881086-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Wang Fuk residents warned of false messaging account
 
 *2026-12-10*
@@ -2079,23 +2099,3 @@ Chief Executive John Lee said the new Centre for Medical Products Regulation mar
 Edited by Edmond Fong
 
 > 原文出處：[Evaluation of drugs 'to go first tier with new centre'](https://news.rthk.hk/rthk/en/component/k2/1880577-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'US to oversee cryptography work by leading AI labs'
-
-*2026-12-07*
-
-'US to oversee cryptography work by leading AI labs'
-
-2026-12-07 HKT 13:03
-
-![Sam Altman says cryptography is such a huge national security issue that the US government is going to drive developments. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880565_1_20261207110636.jpg&q=75)
-
-Sam Altman says cryptography is such a huge national security issue that the US government is going to drive developments. File photo: Reuters
-
-The US government wants to oversee the work leading artificial intelligence companies are doing on cryptography, OpenAI chief executive Sam Altman said according to a podcast posted online. "It will require a new level of closeness in partnership between the government and the companies because the order that this happens, and how this is rolled out, and how the algorithms get verified and, you know, who sees what, when – I think this is the kind of decision that the government correctly has decided they get to make," Altman said on "The a16z Show" posted online on Sunday. The shift from the industry's apparent self-regulation comes amid media reports that US intelligence officials have requested a freeze on encryption work by AI labs as they develop a framework for cooperation with tech companies. "Cryptography is one of the – it's such a huge national security issue that I believe they're going to drive this one and they will sort of set the plan and the rules of engagement," Altman said. In a rare joint statement on Saturday, OpenAI and competitor Anthropic ruled out any immediate threats but said they "separately found weaknesses in some of the cryptography that protects the internet". "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasising the need to move responsibly and quickly," they said. In recent months OpenAI and Anthropic have touted their technology's ability to solve major mathematical problems with their most advanced AI models. In response, the scientific community raised alarm over the danger posed to the security of encryption algorithms that protect data and online communications. Altman acknowledged that reality on the podcast. "I expect lots of models around the world to get very good at math and I expect models that are very good at math to find serious flaws in current cryptographic systems," he said. "I don't know of an impending immediate crisis, I don't know of something where it's like, you know, the whole world needs to jump out the window or whatever, but I do think that this is going to be a hard move." Experts have been anticipating the discovery of flaws in elliptic curve cryptography, which is widely used to authenticate websites and secure messaging platforms. Google said on Thursday that it would no longer recognise elliptic curve cryptography certification based on the P-256 system, starting in mid-March, citing "increased urgency". On Sunday, the Ethereum Foundation, which oversees the architecture underlying its eponymous cryptocurrency, advised users of the Tornado Cash digital currency platform to withdraw their funds, citing a security alert on an elliptic curve cryptography-related structure known as BN254. (AFP)
-
-Edited by Edmond Fong
-
-> 原文出處：['US to oversee cryptography work by leading AI labs'](https://news.rthk.hk/rthk/en/component/k2/1880565-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
