@@ -204,6 +204,81 @@ class GeneratedTemplateTests(unittest.TestCase):
         self.assertIsNotNone(dt)
         self.assertEqual(dt.year, 2026)
 
+    def test_jina_list_and_article_fallback(self):
+        # 直連全滅（Belta 503 實例）時：列表經 Jina markdown 抽連結、文章經 Jina 後備成篇
+        import asyncio
+        import belta
+
+        old_retries, old_backoff = belta.MAX_RETRIES, belta.RETRY_BACKOFF
+        belta.MAX_RETRIES, belta.RETRY_BACKOFF = 1, 0.01
+        belta._DIRECT_FAIL_COUNTS.clear()
+        md_list = ("[第一篇](https://chn.belta.by/society/view/-49911-2026/)\n"
+                   "![img](https://chn.belta.by/images/banner.jpg)\n"
+                   "bare https://chn.belta.by/politics/view/-49910-2026/ end\n")
+        md_article = ("Title: 測試標題\n\nPublished Time: 2026-12-09 15:03:00\n\n"
+                      "Markdown Content:\n第一段正文內容，夠長用來測試。\n\n"
+                      "![](https://chn.belta.by/images/b.jpg)\n")
+
+        class Resp:
+            def __init__(self, text):
+                self.status_code = 200
+                self.text = text
+                self.content = text.encode()
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp(md_article if "/view/" in url else md_list)
+                raise RuntimeError("HTTP 503 simulated")
+
+        async def go():
+            url = "https://chn.belta.by/society/view/-49911-2026/"
+            items = await belta.fetch_items(FakeC())
+            item = await belta.fetch_article_page(FakeC(), url)
+            return items, item
+
+        try:
+            items, item = asyncio.run(go())
+        finally:
+            belta.MAX_RETRIES, belta.RETRY_BACKOFF = old_retries, old_backoff
+            belta._DIRECT_FAIL_COUNTS.clear()
+        self.assertEqual([i["link"] for i in items],
+                         ["https://chn.belta.by/society/view/-49911-2026/",
+                          "https://chn.belta.by/politics/view/-49910-2026/"])
+        self.assertIsNotNone(item)
+        self.assertEqual(item["published"].year, 2026)
+        self.assertIn('<img src="https://chn.belta.by/images/b.jpg">', item["content_html"])
+
+    def test_direct_article_preferred_over_jina(self):
+        import asyncio
+        import belta
+
+        calls = {"jina": 0}
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                calls["jina"] += 1
+                raise AssertionError("Jina should not be called")
+
+        async def fake_direct(client, url):
+            return belta._item("直連標題", url, None, "", "<p>直連正文</p>", "")
+
+        old = belta._fetch_article_page_direct
+        belta._fetch_article_page_direct = fake_direct
+        belta._DIRECT_FAIL_COUNTS.clear()
+        try:
+            item = asyncio.run(belta.fetch_article_page(FakeC(), "https://chn.belta.by/society/view/-1-2026/"))
+        finally:
+            belta._fetch_article_page_direct = old
+            belta._DIRECT_FAIL_COUNTS.clear()
+        self.assertEqual(item["title"], "直連標題")
+        self.assertEqual(calls["jina"], 0)
+
     def test_build_markdown_no_alt_no_invented_text(self):
         item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
                 "content_html": '<p>正文內容文字，夠長用來測試。</p><img src="https://e.com/a.jpg">',

@@ -219,3 +219,13 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   `![圖片](...)` 轉做空 alt。注意：clean_feeds 全量遷移後要跑 parity 審計——
   cofacts 曾經出現 MD 行級 substance 判斷剔走 4 篇但 XML 冇剔嘅不對稱，
   已還原 cofacts MD；再全量遷移前先抽樣睇 diff。
+
+## Jina 後備（2026-12-10 追加，Belta 503 解法）
+
+- 來源封機房／CI 出口（Belta `chn.belta.by` 連續多輪 HTTP 503）嗰陣，LIST 模式同
+  文章頁都有 Jina Reader 後備（`https://r.jina.ai/<url>`，經 hishel 快取）：
+  列表抽 markdown 連結、文章用 `Title:`／`Published Time:` 頭資訊＋markdown 轉簡易 HTML。
+  淨係直連失敗先行，`JINA_FALLBACK=0` 可停用；Jina 呼叫只試一次（`retries=1`），
+  同一主機直連連敗 3 次後跳過直連直行 Jina，防 CI 600 秒逾時。
+- 後備生成嘅內容同直連走同一清理／圖片 CDN 化管線，日期用 Jina Published Time
+  （同之前 Belta 一次性遷移用嘅值一致，唔會 flip-flop）。

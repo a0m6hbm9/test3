@@ -298,9 +298,10 @@ def _parse_date(raw):
     return None
 
 
-async def fetch_with_retry(client, url, method="GET", **kwargs):
+async def fetch_with_retry(client, url, method="GET", retries=None, **kwargs):
     last_err = None
-    for attempt in range(1, MAX_RETRIES + 1):
+    total_attempts = retries if retries is not None else MAX_RETRIES
+    for attempt in range(1, total_attempts + 1):
         headers = {
             "User-Agent": USER_AGENTS[(attempt - 1) % len(USER_AGENTS)],
             "Accept-Language": "zh-Hant,zh-HK;q=0.9,zh-TW;q=0.8,en;q=0.7",
@@ -333,7 +334,7 @@ async def fetch_with_retry(client, url, method="GET", **kwargs):
         except Exception as exc:
             last_err = exc
             wait = RETRY_BACKOFF * attempt
-            log("🔁", f"第 {attempt}/{MAX_RETRIES} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
+            log("🔁", f"第 {attempt}/{total_attempts} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
             await asyncio.sleep(wait)
     raise last_err
 
@@ -643,7 +644,7 @@ def _video_thumbnail_html(soup, page_url=""):
     return ""
 
 
-async def fetch_article_page(client, url):
+async def _fetch_article_page_direct(client, url):
     try:
         resp = await fetch_with_retry(client, url)
         resp.raise_for_status()
@@ -678,6 +679,77 @@ async def fetch_article_page(client, url):
         if summary_probe and summary_probe not in re.sub(r"\\s+", "", body):
             body = "<p>" + html_mod.escape(summary) + "</p>" + body
     return _item(title, url, published, author, body, description)
+
+
+def _jina_md_to_html(md_text):
+    # Jina Reader markdown 轉簡易 HTML：段落／標題／圖片／連結／粗體；其餘當純文字
+    blocks = []
+    for para in re.split(r"\\n\\s*\\n", md_text):
+        para = para.strip()
+        if not para:
+            continue
+        esc = html_mod.escape(" ".join(para.splitlines()), quote=False)
+        m_head = re.match(r"^(#{1,6})\\s+(.*)$", esc)
+        if m_head:
+            level = min(len(m_head.group(1)) + 1, 4)
+            blocks.append("<h%d>%s</h%d>" % (level, m_head.group(2), level))
+            continue
+
+        def _img_repl(mm):
+            alt = html_mod.unescape(mm.group(1)).strip()
+            alt_attr = (' alt="' + html_mod.escape(alt, quote=True) + '"') if alt else ""
+            return '<img src="' + mm.group(2) + '"' + alt_attr + ">"
+
+        esc = re.sub(r"!\\[([^\\]]*)\\]\\(([^)\\s]+)\\)", _img_repl, esc)
+        esc = re.sub(r"\\[([^\\]]+)\\]\\((https?://[^)\\s]+)\\)", r'<a href="\\2">\\1</a>', esc)
+        esc = re.sub(r"\\*\\*([^*]+)\\*\\*", r"<strong>\\1</strong>", esc)
+        blocks.append("<p>" + esc + "</p>")
+    return "\\n".join(blocks)
+
+
+async def _fetch_article_via_jina(client, url):
+    # 文章頁後備：來源封機房出口（Belta 503 實例）嗰陣經 Jina Reader 拎 markdown；
+    # 標題／發布時間用 Jina 頭資訊（Title:/Published Time:），正文轉簡易 HTML 行返 pipeline
+    if os.environ.get("JINA_FALLBACK", "1") == "0":
+        return None
+    try:
+        resp = await fetch_with_retry(client, "https://r.jina.ai/" + url, retries=1)
+        resp.raise_for_status()
+        text = resp.text or ""
+    except Exception as exc:
+        log("⚠️", f"Jina 文章後備失敗 {url}（{type(exc).__name__}: {exc}）")
+        return None
+    if "Markdown Content:" in text:
+        head, body_md = text.split("Markdown Content:", 1)
+    else:
+        head, body_md = text, text
+    body_md = re.sub(r"^((Title|URL Source|Final URL|Published Time):[^\\n]*\\n)+", "", body_md)
+    m_title = re.search(r"^Title:\\s*(.+)$", head, re.M)
+    m_pub = re.search(r"^Published Time:\\s*(.+)$", head, re.M)
+    title = _strip_title_suffix(m_title.group(1).strip()) if m_title else url
+    published = _parse_date(m_pub.group(1).strip()) if m_pub else None
+    body = _jina_md_to_html(body_md)
+    if not body:
+        return None
+    log("🔁", f"文章頁經 Jina 後備取得：{url}")
+    return _item(title, url, published, "", body, "")
+
+
+_DIRECT_FAIL_COUNTS = {}
+
+
+async def fetch_article_page(client, url):
+    host = urlsplit(url).netloc
+    if _DIRECT_FAIL_COUNTS.get(host, 0) >= 3 and os.environ.get("JINA_FALLBACK", "1") != "0":
+        # 同一主機直連連續失敗三次：唔好每篇再燒 3 次重試（CI 600 秒上限），直行 Jina
+        return await _fetch_article_via_jina(client, url)
+    item = await _fetch_article_page_direct(client, url)
+    if item is not None and item["content_html"]:
+        _DIRECT_FAIL_COUNTS[host] = 0
+        return item
+    _DIRECT_FAIL_COUNTS[host] = _DIRECT_FAIL_COUNTS.get(host, 0) + 1
+    jina_item = await _fetch_article_via_jina(client, url)
+    return jina_item if jina_item is not None else item
 
 
 async def process_item(client, item):
@@ -1526,19 +1598,42 @@ def _absolutize(href, page_url):
     return urljoin(page_url, href)
 
 
+async def _jina_links(client, page_url):
+    # 列表頁後備：來源封機房出口（Belta 503 實例）嗰陣，經 Jina Reader 拎 markdown 再抽連結；
+    # 淨係全部直連失敗嗰陣先行，JINA_FALLBACK=0 可停用
+    if os.environ.get("JINA_FALLBACK", "1") == "0":
+        return []
+    try:
+        resp = await fetch_with_retry(client, "https://r.jina.ai/" + page_url, retries=1)
+        resp.raise_for_status()
+        text = resp.text or ""
+    except Exception as exc:
+        log("⚠️", f"Jina 後備亦失敗 {page_url}（{type(exc).__name__}: {exc}）")
+        return []
+    hrefs = [m.group(1) for m in re.finditer(r"\\]\\((https?://[^)\\s]+)\\)", text)]
+    hrefs += [m.group(0).rstrip(".,;:!?") for m in re.finditer(r"https?://[^\\s()<>\\x22']+", text)]
+    return hrefs
+
+
 async def fetch_items(client):
     items = []
     seen = set()
     for page_url in LIST_URLS:
+        hrefs = None
         try:
             resp = await fetch_with_retry(client, page_url)
             resp.raise_for_status()
+            hrefs = [anchor["href"].strip() for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
         except Exception as exc:
             log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            hrefs = await _jina_links(client, page_url)
+            if hrefs:
+                log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
+        if not hrefs:
             continue
         links = []
-        for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True):
-            href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
+        for raw_href in hrefs:
+            href = _absolutize(raw_href, page_url).split("#")[0]
             if not href.startswith("http"):
                 continue
             if not re.search(LIST_LINK_PATTERN, href):
