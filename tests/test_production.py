@@ -143,6 +143,41 @@ class PhotonFallbackTests(unittest.TestCase):
         self.assertTrue(any("wsrv.nl" in u for u in client.calls))
 
 
+class DdgDirectTests(unittest.TestCase):
+    def test_ddg_direct_when_wsrv_fails_and_origin_small(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, code, cl=0):
+                self.status_code = code
+                self.headers = {"content-length": str(cl)}
+                self.text = ""
+
+            def raise_for_status(self):
+                pass
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                if "duckduckgo.com" in url:
+                    return Resp(200, 50000)
+                return Resp(403, 0)
+
+            async def get(self, url, **kw):
+                return Resp(403, 0)
+
+        async def go():
+            base = rss_imageopt.wsrv_base_url("https://dam.mediacorp.sg/x.jpg")
+            return await rss_imageopt.optimize_image_quality(FakeClient(), base, width=800)
+
+        chosen = asyncio.run(go())
+        self.assertIsNotNone(chosen)
+        self.assertTrue(chosen.startswith(rss_imageopt.DDG_IMAGE_PREFIX))
+
+
 class AltTextTests(unittest.TestCase):
     def test_clean_article_html_never_invents_alt(self):
         out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')

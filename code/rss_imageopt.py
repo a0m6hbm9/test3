@@ -344,16 +344,15 @@ WP_PROXY_HOST = "i3.wp.com"
 
 
 def candidate_wsrv_bases(wsrv_base, width=800):
-    # 三級候選鏈：直連 → DDG 圖片代理組合 → i3.wp.com 組合（wp.com 只收無參數圖片）
+    # weserv 候選鏈：直連 → i3.wp.com 組合（wp.com 只收無參數圖片）
+    # 注意：舊第二級「wsrv+DDG」經實測行唔通——weserv 對 duckduckgo.com 域名一律回
+    # 400 "Domain or TLD blocked by policy"（任何經 weserv 嘅 DDG URL 都被拒），
+    # DDG 改為喺 optimize_image_quality 尾段做直連候選（唔經 weserv），順序不變。
     bases = [wsrv_base]
     match = re.search(r"[?&]url=([^&]+)", wsrv_base)
     if not match:
         return bases
     original = urllib.parse.unquote(match.group(1))
-    ddg_url = DDG_IMAGE_PREFIX + urllib.parse.quote(original, safe="")
-    # 注意：呢度要用 raw 版（唔經 strip），否則 strip 會將 DDG／Photon 包裝拆返做原圖，
-    # 候選鏈會塌縮做同一條 wsrv URL，後備永遠試唔到
-    bases.append(wsrv_base_url_raw(ddg_url, width))
     parsed = urllib.parse.urlsplit(original)
     if parsed.netloc and parsed.path:
         wp_url = "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path
@@ -408,6 +407,24 @@ def _safe_int(v):
         return 0
 
 
+_ERR_PROBED = set()
+
+
+async def _probe_error_body(client, url, label):
+    # 失敗嗰陣 GET 一次候選 URL 睇錯誤 body（weserv JSON 錯誤理由／Cloudflare 挑戰頁），
+    # 每個 (label, host) 每 process 只探一次，留證據分清係邊一腿斷
+    key = (label, urllib.parse.urlparse(url).netloc)
+    if key in _ERR_PROBED:
+        return
+    _ERR_PROBED.add(key)
+    try:
+        resp = await client.get(url, timeout=15, follow_redirects=True)
+        body = (getattr(resp, "text", "") or "")[:300].replace("\n", " ")
+        _log("🔍", f"候選探測（{label}）GET HTTP {resp.status_code} body: {body}")
+    except Exception as exc:
+        _log("🔍", f"候選探測（{label}）GET 失敗 {type(exc).__name__}: {exc}")
+
+
 async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None, q_param="q"):
     # 單一候選 base 嘅 q 優化循環：成功回傳 (chosen_url, chosen_q, original_size, final_size)，
     # 候選層級失敗（網路錯誤／HTTP 拒絕）回傳 None 交由呼叫者改試下一個候選
@@ -439,6 +456,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 last_err = exc
                 await asyncio.sleep(attempt)
         if response is None or 400 <= response.status_code < 600:
+            await _probe_error_body(client, url_fixed, base_label(wsrv_base))
             _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）─ {short_url(wsrv_base)}")
             _append(failures, {
                     "url": wsrv_base,
@@ -479,6 +497,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
             if q > 1:
                 q = 1
                 continue
+            await _probe_error_body(client, url_with_q, base_label(wsrv_base))
             _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code}，{base_label(wsrv_base)}) ─ {short_url(wsrv_base)}")
             _append(failures, {
                     "url": wsrv_base,
@@ -565,9 +584,24 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
         if not last:
             _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）")
 
+    if chosen_imgUrl is None and fixed_q is None:
+        # 第二級（weserv 政策封 DDG 域名，改直連）：DDG 圖片代理回原圖尺寸，淨係 ≤100 KB 先揀
+        _ddg_match = re.search(r"[?&]url=([^&]+)", wsrv_base)
+        if _ddg_match:
+            _ddg_url = DDG_IMAGE_PREFIX + _ddg_match.group(1) + "&f=1&nofb=1"
+            try:
+                _resp = await client.head(_ddg_url, timeout=15, follow_redirects=True)
+                _cl = _safe_int(_resp.headers.get("content-length", 0))
+                if _resp.status_code < 400 and _cl and _cl <= MAX_IMAGE_BYTES:
+                    chosen_imgUrl, chosen_q, final_size = _ddg_url, 75, _cl
+                    original_size = _cl
+                    _log("ℹ️", f"圖片候選 DDG 直連成功（{_cl / 1024:.0f} KB）─ {_ddg_url[:80]}")
+            except Exception:
+                pass
+
     if chosen_imgUrl is None and photon_base:
         # 第四級：Photon 直連，繞過 weserv 前端（CI WARP 出口打 weserv 嘅 PoP 拉唔到某些來源主機時用）
-        _log("ℹ️", f"圖片候選 3/3（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）")
+        _log("ℹ️", f"圖片候選 {len(bases)}/{len(bases)}（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）")
         result = await _optimize_with_base(
             client,
             photon_base,
