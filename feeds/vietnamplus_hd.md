@@ -1,67 +1,3 @@
-## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
-
-*2026-12-09*
-
-当地时间12月9日上午，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总理奥尔扎斯·阿巴耶维奇·别克捷诺夫。
-
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
-
-马来西亚武装部队总司令对越南进行正式访问
-
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
-
-> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://zh.vietnamplus.vn/article-post272352.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
-
-*2026-12-09*
-
-越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日，越南国会主席陈青敏访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦国会副主席努尔兰·别克纳扎罗夫出席。
-
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
-
-马来西亚武装部队总司令对越南进行正式访问
-
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
-
-> 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://zh.vietnamplus.vn/article-post272348.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
-
-*2026-12-09*
-
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
-
-![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
-
-马来西亚武装部队总司令对越南进行正式访问
-
-12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
-
-> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://zh.vietnamplus.vn/article-post272345.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫
-
-*2026-12-09*
-
-越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦审计院院长阿利汗·斯迈洛夫。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫](https://zh.vietnamplus.vn/article-post272363.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
 
 *2026-12-09*
@@ -91,6 +27,96 @@
 12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://zh.vietnamplus.vn/article-post272353.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
+
+*2026-12-09*
+
+当地时间12月9日上午，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总理奥尔扎斯·阿巴耶维奇·别克捷诺夫。
+
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
+
+马来西亚武装部队总司令对越南进行正式访问
+
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
+
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://zh.vietnamplus.vn/article-post272352.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 岘港：美山世界文化遗产古塔群焕发新生
+
+*2026-12-10*
+
+自1999年12月被联合国教科文组织列入世界文化遗产名录以来，历经27年修复保护，位于岘港市的美山塔庙遗迹群重焕生机，成为越南世界文化遗产可持续保护的典范。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[岘港：美山世界文化遗产古塔群焕发新生](https://zh.vietnamplus.vn/article-post272287.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 推进标准化建设 守护会安灯笼传统工艺品牌
+
+*2026-12-07*
+
+在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 岘港：获TripAdvisor评选为亚洲最美海滩之一的大门海滩重焕生机
+
+*2026-11-15*
+
+因严重海岸侵蚀而一度面临消失危机的岘港市会安东坊大门海滩（Cửa Đại），如今已重现昔日风采。碧海金沙、风光旖旎，重新吸引大批游客前来观光休闲。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[岘港：获TripAdvisor评选为亚洲最美海滩之一的大门海滩重焕生机](https://zh.vietnamplus.vn/article-post271113.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前11个月7类商品出口额超过150亿美元
+
+*2026-12-10*
+
+2026年前11个月，越南有7类商品出口额超过150亿美元，合计占出口总额的72.03%。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[2026年前11个月7类商品出口额超过150亿美元](https://zh.vietnamplus.vn/article-post272209.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫
+
+*2026-12-09*
+
+越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦审计院院长阿利汗·斯迈洛夫。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦审计院院长阿利汗·斯迈洛夫](https://zh.vietnamplus.vn/article-post272363.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -185,22 +211,6 @@
 12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2027年APEC非正式高官会：2027年越南APEC年的开场活动
-
-*2026-12-09*
-
-2027年亚太经合组织非正式高官会（ISOM）于2026年12月7日至9日在嘉莱省举行，其间开展了多项对外交往、投资促进和文化旅游推介活动。这是越南主办的2027年APEC年的开场活动。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[2027年APEC非正式高官会：2027年越南APEC年的开场活动](https://zh.vietnamplus.vn/article-post272253.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -593,20 +603,6 @@ APEC 2027：越南提出三大重点优先事项
 苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
 
 > 原文出處：[2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://zh.vietnamplus.vn/article-post272196.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 推进标准化建设 守护会安灯笼传统工艺品牌
-
-*2026-12-07*
-
-在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

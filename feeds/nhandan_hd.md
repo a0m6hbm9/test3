@@ -2,13 +2,13 @@
 
 *2026-12-10*
 
+在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRbuLdkP3cqjYm5yoffjIymJ_qCQ0WvAxDacU64z4HPug/ai2.jpg.webp)
 
-2026年12月10日星期四 01:04
+2026年12月09日星期三 14:50
 
-越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
-
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
+东帝汶副总理弗朗西斯科·卡尔布阿迪·莱希望加强与越南在多个领域的合作与经验交流，同时强调需要将合作机遇具体化为切实可行的计划和项目，为两国人民和企业带来实实在在的利益。
 
 > 原文出處：[越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心](https://cn.nhandan.vn/article-post164081.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -58,11 +58,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR7qvUWrs2xW-DDS__ggI_tDhOO7EsLlUWa8RteqPW4Og/kyket.jpg.webp)
 
-2026年12月10日星期四 01:04
+2026年12月09日星期三 14:50
 
-越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
-
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
+东帝汶副总理弗朗西斯科·卡尔布阿迪·莱希望加强与越南在多个领域的合作与经验交流，同时强调需要将合作机遇具体化为切实可行的计划和项目，为两国人民和企业带来实实在在的利益。
 
 > 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://cn.nhandan.vn/article-post164078.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -76,9 +74,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ-rzPhBw8XdZbvbXDIPAPXjNGvLHoTm4iqV0DQ2f6sHA/qp2.png.webp)
 
-2026年12月09日星期三 14:50
+2026年12月10日星期四 01:04
 
-东帝汶副总理弗朗西斯科·卡尔布阿迪·莱希望加强与越南在多个领域的合作与经验交流，同时强调需要将合作机遇具体化为切实可行的计划和项目，为两国人民和企业带来实实在在的利益。
+越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
+
+在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
 
 > 原文出處：[潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克](https://cn.nhandan.vn/article-post164076.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -124,13 +124,15 @@
 
 *2026-12-09*
 
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTvtBWj_ezKNzo6Q5_Qhus58XG8fCSmVKghKMP9LMzuzQ/ai.jpg.webp)
 
-2026年12月09日星期三 23:12
+2026年12月07日星期一 22:32
 
-越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+越南国会主席陈青敏会见捷克共和国总理安德烈·巴比什【组图】
 
-2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
 > 原文出處：[越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】](https://cn.nhandan.vn/article-post164073.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -162,11 +164,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgKRyEme71H8q05LsHnbX_68J-EiPuD2kk4_qeYTS7rkw/ctqh.jpg.webp)
 
-2026年10月19日星期一 20:59
+2026年12月09日星期三 20:01
 
-越南国会主席陈青敏会见列支敦士登公国首相布丽吉特·哈斯【组图】
+越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
 
-10月19日下午，越南国会主席陈青敏在国会大厦会见正在对越南进行正式访问的列支敦士登公国首相布丽吉特·哈斯。
+哈萨克斯坦总理奥尔扎斯·别克捷诺夫强调，哈萨克斯坦将越南视为本地区的重要伙伴，愿在包括议会渠道在内的各层级、各渠道加强同越南的合作。哈萨克斯坦政府将努力推进落实两国高层达成的共识和承诺，推动双边关系在各领域全面发展。
 
 > 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://cn.nhandan.vn/article-post164064.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -216,11 +218,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo32ncuUYWWFDceEb3R9WmuFHkO3i02eaoDnB-9VyY4dbg/01-7236.jpg.webp)
 
-2026年10月31日星期六 07:42
+2026年12月09日星期三 17:11
 
-越共中央总书记、国家主席苏林出席太原省建省195周年纪念典礼【组图】
+越南侨胞代表团入陵瞻仰胡志明主席遗容【组图】
 
-10月30日晚，越共中央总书记、国家主席苏林出席太原省建省195周年纪念典礼、一级劳动勋章授勋仪式暨2026年太原国际茶叶节开幕式。
+在出席第五届全球海外越南人会议期间，越南侨胞代表团12月9日上午敬献花圈并入陵瞻仰胡志明主席遗容，在主席府参观胡志明主席遗迹区。
 
 > 原文出處：[圣诞节临近，河内市马行街灯火辉煌【组图】](https://cn.nhandan.vn/article-post164042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -334,11 +336,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0D7q792DbfynzHeWOcZ-7ldaJebVxR33z-kGn7hJGkAQ/001-2160.jpg.webp)
 
-2026年12月09日星期三 16:16
+2026年12月10日星期四 01:04
 
-苏林总书记、国家主席与塔吉克斯坦总统埃莫马利·拉赫蒙出席合作文件交换仪式并会见记者
+越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
 
-12月9日上午，在国会大厦举行会谈后，越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署《越南社会主义共和国与塔吉克斯坦共和国关于在新时代继续发展友好关系和互利全面合作的联合声明》。
+在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
 
 > 原文出處：[越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什](https://cn.nhandan.vn/article-post163879.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -480,11 +482,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnToa1O-EGYrNm9HbT9LCR6ZJ_qCQ0WvAxDacU64z4HPug/sro.jpg.webp)
 
-2026年12月10日星期四 01:04
+2026年12月09日星期三 14:50
 
-越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
-
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
+东帝汶副总理弗朗西斯科·卡尔布阿迪·莱希望加强与越南在多个领域的合作与经验交流，同时强调需要将合作机遇具体化为切实可行的计划和项目，为两国人民和企业带来实实在在的利益。
 
 > 原文出處：[二十国集团峰会为推动越美合作开辟更多机遇](https://cn.nhandan.vn/article-post164047.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -540,15 +540,13 @@
 
 *2026-12-08*
 
-在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
-
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g/1-7581.jpg.webp)
 
-2026年12月04日星期五 23:01
+2026年12月08日星期二 23:02
 
-越共中央政治局、书记处部署广宁、芹苴和山罗下一阶段发展任务
+越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表
 
-12月4日，越共中央政治局、中央书记处在党中央总部与广宁市委常委会、芹苴市委常委会和山罗省委常委会举行工作会议，听取三地落实越共十四大决议、党中央及政治局、书记处各项决议和结论以及2025—2030年任期地方党代会决议首年执行情况的报告，并部署下一阶段任务。
+在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
 
 > 原文出處：[越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表](https://cn.nhandan.vn/article-post163996.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -578,11 +576,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp)
 
-2026年12月09日星期三 20:59
+2026年12月08日星期二 10:56
 
-海外越南人可通过税务部门官网查询暂缓出境信息
-
-海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
+在越南民族长期进行的两次抗战中，西原地区各族同胞克服重重艰难险阻，作出巨大牺牲，弘扬爱国精神、顽强意志和团结传统，与全国人民一道铸就了辉煌战功。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -596,11 +592,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp)
 
-2026年11月27日星期五 16:48
+2026年12月09日星期三 18:34
 
-超过6000亿越盾投资建设GO! Pleiku购物中心
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
 
-Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -614,11 +610,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp)
 
-2026年11月27日星期五 15:52
+2026年11月21日星期六 22:40
 
-时评：面对网络上的'救火'言论应保持冷静
+弘扬APEC价值 共同开创自强、繁荣的新时代
 
-11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
+越共中央总书记、国家主席苏林偕夫人及越南高级代表团在出席第33次亚太经合组织（APEC）领导人会议周，并接过2027年APEC东道主接力棒。此行给地区各方留下了美好而深刻的印象，彰显了越南正以更加积极主动、负责任的姿态奋发进取，携手开创自强、繁荣的新时代。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -650,11 +646,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjlboSloTeXORzm1-TmzmWC8XG8fCSmVKghKMP9LMzuzQ/1-603.jpg.webp)
 
-2026年12月07日星期一 22:32
+2026年12月09日星期三 23:12
 
-越南国会主席陈青敏会见捷克共和国总理安德烈·巴比什【组图】
+越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
 
-越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
 
 > 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆【组图】](https://cn.nhandan.vn/article-post164053.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -664,11 +660,15 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -682,9 +682,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,9 +700,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -714,11 +718,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci/1080.jpg.avif)
 
-2026年11月12日星期四 09:43
+2026年11月09日星期一 18:09
 
-全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
-
-从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
+捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -862,9 +864,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhZ6DN3XDQ1o0TwqaAO8tVGkhV1qizgP8JW-fYfrCE6nYW2gnd0YegNvkS14ujm2lN6Mk2yvzqpTxw_paoyvCpi/hoi-nong-dan-viet-nam-mo-rong-hop-tac-voi-duc.jpg.webp)
 
-2026年12月09日星期三 11:52
+2026年12月06日星期日 15:17
 
-12月8日上午，胡志明国家政治学院公共行政与公共治理学院同加拿大国际教育局（CBIE）联合举行“越南包容性地方治理”项目（ILG）启动仪式。该项目由加拿大政府资助，于2026—2030年期间实施，旨在提升地方治理能力，使其更加高效、包容，促进性别平等并提升为民服务质量。
+在加拿大多伦多，越南面包走上了当地食客的午餐餐桌，也摆上了国际学生的交流餐桌。从一位曾赴加留学的越南人开设的越南面包店，到维加学院（Vega Academy）的体验活动，这道对越南人而言再熟悉不过的朴实美食，正帮助国际友人进一步了解越南文化。
 
 > 原文出處：[越南农民协会与德国拓展合作](https://cn.nhandan.vn/article-post164008.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -910,11 +912,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1054,10 +1054,10 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ik0nrkgLWIs4_-1pUXdHEsHkO3i02eaoDnB-9VyY4dbg/712cauvang.jpg.webp)
 
-2026年12月02日星期三 15:18
+2026年12月03日星期四 17:10
 
-广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
+2026年前11个月越南国际游客到访量达2160万人次
 
-11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
+据越南国家旅游局统计，2026年前11个月，越南接待国际游客2160万人次，同比增长12.6%。
 
 > 原文出處：[培育一批引领越南旅游业发展的企业](https://cn.nhandan.vn/article-post163891.html)｜授權：版權屬越南人民報（Nhan Dan）所有

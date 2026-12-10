@@ -1,30 +1,100 @@
-## Woolworths warned of cyber attacks. Then it got shut down
+## Hectares of Blue Mountains bushland could be cleared for bike trails
+
+*2026-12-10｜Lani Oataway*
+
+More than 70,000 square metres of vegetation would be cleared near the Blue Mountains if a bike track network is approved.
+
+> 原文出處：[Hectares of Blue Mountains bushland could be cleared for bike trails](https://www.abc.net.au/news/2026-12-10/plans-for-mountain-bike-trails-gardens-of-stone-lithgow/107477940)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Whyalla preferred bidder 'not here to be a knight in shining armour'
+
+*2026-12-10*
+
+M Resources has been confirmed as the preferred bidder for the Whyalla steelworks, with the company's boss telling local workers that he was not interested in empty promises or being a "knight in shining armour".
+
+> 原文出處：[Breaking: Whyalla preferred bidder 'not here to be a knight in shining armour'](https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## This Aussie teen has made figure skating's hardest trick her signature
+
+*2026-12-10｜Simon Smale*
+
+Hana Bath is taking the figure skating world by storm by mastering one of the sport's most difficult tricks, with her sights set on more gold at the ISU Junior Grand Prix Finals in China.
+
+> 原文出處：[This Aussie teen has made figure skating's hardest trick her signature](https://www.abc.net.au/news/2026-12-10/hana-bath-australian-figure-skating/107346736)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Adrian Basham loses appeal over murder of Samantha Fraser
+
+*2026-12-10｜Alexandra Alvaro*
+
+Samantha Fraser was due to give evidence against her estranged husband a week after she was found dead in her Phillip Island home in 2018.
+
+> 原文出處：[Adrian Basham loses appeal over murder of Samantha Fraser](https://www.abc.net.au/news/2026-12-10/vic-basham-murder-appeal-samantha-fraser/107482934)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 17yo boy charged with murder after man shot outside Sydney pub
+
+*2026-12-10*
+
+Two men were walking to their car after leaving the hotel in August 2025 when they were shot at.
+
+> 原文出處：[17yo boy charged with murder after man shot outside Sydney pub](https://www.abc.net.au/news/2026-12-10/nsw-teenager-charged-with-murder-over-forest-lodge-shooting/107483172)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Constant' cyber attacks now a part of life, home affairs minister says
+
+*2026-12-10｜Jake Evans*
+
+Tony Burke says businesses will have to prioritise security over continuity of service as AI increases the risk and frequency of data breaches.
+
+> 原文出處：['Constant' cyber attacks now a part of life, home affairs minister says](https://www.abc.net.au/news/2026-12-10/tony-burke-ai-cyber-attacks/107482572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## When the ABC visited an alleged spy’s office, nobody answered
+
+*2026-12-10｜Bang Xiao and Lucia Stein*
+
+Within an office complex located in the historic heart of Singapore's finance hub sit two offices linked to separate spy allegations in Australia and America.
+
+> 原文出處：[When the ABC visited an alleged spy’s office, nobody answered](https://www.abc.net.au/news/2026-12-10/alleged-spy-for-china-network-singapore-office-is-unoccupied/107478756)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cyber team turnover and reform preceded Woolworths attack
 
 *2026-12-09*
 
 Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.
 
-> 原文出處：[Woolworths warned of cyber attacks. Then it got shut down](https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cyber team turnover and reform preceded Woolworths attack](https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Volatile bushfire season warning after Sydney 'wake-up call'
+## Fears of a volatile bushfire season after Sydney 'wake-up call'
 
 *2026-12-09*
 
 The RFS commissioner says with temperatures forecast to be in the 40s for Sunday and Monday, there would be an elevated fire danger right across New South Wales next week.
 
-> 原文出處：[Volatile bushfire season warning after Sydney 'wake-up call'](https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Fears of a volatile bushfire season after Sydney 'wake-up call'](https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Breaking: Spirit of Tasmania II sold to Egyptian ferry operator
+## Spirit II sold, set to sail Red Sea between Egypt and Saudi Arabia
 
 *2026-12-09｜Sandy Powell*
 
 One of Tasmania's two retired Bass Strait ferries will sail the Red Sea after being renamed Kemet.
 
-> 原文出處：[Breaking: Spirit of Tasmania II sold to Egyptian ferry operator](https://www.abc.net.au/news/2026-12-10/spirit-of-tasmania-ii-sold-to-egyptian-ferry-operator/107468580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Spirit II sold, set to sail Red Sea between Egypt and Saudi Arabia](https://www.abc.net.au/news/2026-12-10/spirit-of-tasmania-ii-sold-to-egyptian-ferry-operator/107468580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +228,13 @@ A man accused of attacking a federal MP has been moved into forensic mental heal
 
 
 ---
-## Live: Woolworths investigation ongoing as cyber attacks continue
+## Live: Beauty conglomerate, aged care provider the latest to be hit with cyber attacks
 
 *2026-12-09｜Brianna Morris-Grant, Tessa Flemming, and Rudi Maxwell*
 
 Woolworths is still investigating the two cyber attacks that forced it to take its platforms offline as NAB announces it has also been targeted. Follow live.
 
-> 原文出處：[Live: Woolworths investigation ongoing as cyber attacks continue](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Beauty conglomerate, aged care provider the latest to be hit with cyber attacks](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -175,73 +245,3 @@ Woolworths is still investigating the two cyber attacks that forced it to take i
 2025 Australian Open champion Madison Keys confirms she will miss next month's tournament, while threatening to block people wrongly speculating that she is pregnant.
 
 > 原文出處：[Former champ Keys to miss Australian Open but 'not pregnant'](https://www.abc.net.au/news/2026-12-10/former-champ-keys-misses-australian-open-but-not-pregnant/107482180)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Labor MP breaks ranks to call for gas tax
-
-*2026-12-09｜Joshua Boscaini*
-
-Labor backbencher Gordon Reid says gas companies should "pay their fair share" but has stopped short of endorsing the 25 per cent figure backed by independent David Pocock. Follow live.
-
-> 原文出處：[Live: Labor MP breaks ranks to call for gas tax](https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Struggling Qld households face weekly budget shortfalls of almost $300
-
-*2026-12-09｜Alex Brewster*
-
-Low-income Queensland households' weekly budgets are hundreds of dollars in the red, as support payments and rebates fail to cover the basic cost of living.
-
-> 原文出處：[Struggling Qld households face weekly budget shortfalls of almost $300](https://www.abc.net.au/news/2026-12-10/qcoss-report-shows-weekly-budget-shortfalls/107480952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Corporations called to emergency ASD briefing
-
-*2026-12-09｜Jessica Irvine*
-
-Regulators have called major entities to an emergency roundtable with the Australian Signals Directorate (ASD) this afternoon. Follow live.
-
-> 原文出處：[Live: Corporations called to emergency ASD briefing](https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cyclist killed in collision with car in Macedon Ranges
-
-*2026-12-09｜Anna McGuinness*
-
-The cyclist died at the scene after the crash at Riddells Creek last night.
-
-> 原文出處：[Cyclist killed in collision with car in Macedon Ranges](https://www.abc.net.au/news/2026-12-10/cyclist-dies-riddells-creek-macedon-ranges/107482190)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Government backs down on proposed changes to home births
-
-*2026-12-09｜Stephanie Borys*
-
-A plan to require some private midwives to meet higher professional standards to access indemnity insurance for homebirths is scrapped by the federal government, following backlash from Australian women and midwives.
-
-> 原文出處：[Government backs down on proposed changes to home births](https://www.abc.net.au/news/2026-12-10/federal-government-backs-down-on-proposed-changes-to-homebirths/107481642)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The Canberra suburbs with the biggest drops in property prices
-
-*2026-12-09｜Caitlin Maloney*
-
-New data reveals the most expensive and affordable areas to buy property in Canberra, with median property values falling in most suburbs.
-
-> 原文出處：[The Canberra suburbs with the biggest drops in property prices](https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Labor releases plan to improve 'quality' of international student cohort
-
-*2026-12-09｜Holly Tregenza*
-
-Cheaper visas could be on offer to international students in a bid to push them toward the Northern Territory and Tasmania under a new higher education plan being considered by the government.
-
-> 原文出處：[Labor releases plan to improve 'quality' of international student cohort](https://www.abc.net.au/news/2026-12-10/labor-consider-plan-for-cheaper-international-student-visa/107480286)｜授權：版權屬澳洲廣播公司（ABC）及公眾

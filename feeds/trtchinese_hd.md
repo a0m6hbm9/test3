@@ -2034,6 +2034,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?width=512&format=webp&quality=80)
+
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击

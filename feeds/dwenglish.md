@@ -1,3 +1,13 @@
+## Trump lashes out at Fed after US interest rate hike
+
+*2026-12-10*
+
+Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.
+
+> 原文出處：[Trump lashes out at Fed after US interest rate hike](https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Israel: Eisenkot strikes deal with ultra-Orthodox party
 
 *2026-12-09*
@@ -185,16 +195,6 @@ Cyclone Kaani continues to develop over the Indian Ocean and is likely to turn i
 The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.
 
 > 原文出處：[Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported](https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nigeria allows states to form own police forces amid rising attacks
-
-*2026-12-09*
-
-Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.
-
-> 原文出處：[Nigeria allows states to form own police forces amid rising attacks](https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -584,7 +584,7 @@ A leading interpreter of the German-Jewish experience, Zimmermann was also a voc
 
 A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election.
 
-> 原文出處：[Gündogan, Götze and Özil lead push for player voice at FIFA](https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Gündogan, Götze and Özil lead push for player voice at FIFA](https://www.dw.com/en/g%C3%BCndogan-g%C3%B6tze-and-%C3%B6zil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -704,7 +704,7 @@ Azerbaijan is expanding cooperation with Kyiv while maintaining close ties with 
 
 The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious doubts over its prospects.
 
-> 原文出處：[NBA's €10-billion European bet — will it pay off?](https://www.dw.com/en/nba-s-€10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[NBA's €10-billion European bet — will it pay off?](https://www.dw.com/en/nba-s-%E2%82%AC10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
