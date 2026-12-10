@@ -1,3 +1,13 @@
+## Russia sentences investigative journalist to nearly six years prison
+
+*2026-12-10*
+
+​​​​​​​Oleg Roldugin's sentencing came a month after Novaya Gazeta, one of Russia's most prominent independent newspapers, shut its newsroom under pressure from the Kremlin.
+
+> 原文出處：[Russia sentences investigative journalist to nearly six years prison](https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## How China's WTO membership changed global trade forever
 
 *2026-12-10*
@@ -185,16 +195,6 @@ As Nigeria prepares for general elections, new digital tools promise greater tra
 What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
 
 > 原文出處：[Turkish Cypriot election result boosts federal camp ahead of UN talks](https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US winter traditions are on thin ice
-
-*2026-12-09*
-
-Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as temperatures rise?
-
-> 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

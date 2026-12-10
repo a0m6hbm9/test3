@@ -1672,7 +1672,7 @@ OTP退場，新制度何時銜接？金管會主委透露，首波先針對銀�
 
 42歲華裔廚師梁傑財上月在紐約搭乘地鐵返家途中，遭3名青少年攻擊導致傷重不治，引發美國亞裔社群大規模抗議，要求司法究責並改善地鐵治安。這起案件為何引發亞裔社群強烈憤怒？抗議群眾與聲援的名人提出什麼訴求？3名行兇的青少年可能面臨哪些司法處置與刑責？
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304357/conversions/WFQ2D2eO18sfxdKScBQvwGLliVjHBGx8XbXhJp1K-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304357%2Fconversions%2FWFQ2D2eO18sfxdKScBQvwGLliVjHBGx8XbXhJp1K-cover_lg.webp&q=75)
 
 華裔廚師梁傑財（Liang Jie Cai）11月25日在紐約布魯克林搭乘地鐵返家途中，遭3名青少年攻擊，送醫搶救後仍於本月初傷重不治，引發美國亞裔社群抗議聲浪，除要求司法究責外，也呼籲改善地鐵治安。
 
@@ -1880,7 +1880,7 @@ Trước thủ đoạn ngày càng tinh vi và biến tướng liên tục của
 
 ผลกระทบจากแม่ไก่ผลัดขนในช่วงฤดูหนาวและไข้หวัดนก ทำให้ช่วงนี้ปริมาณไข่ไก่ในไต้หวันเริ่มตึงตัว และราคาขายส่งขยับขึ้นไปอยู่ที่ 52 เหรียญไต้หวันต่อชั่ง ทางสมาคมผู้ค้าไข่ชี้ว่าเกิดจากผลผลิตไม่เพียงพอ ขณะที่กระทรวงเกษตรระบุว่า สาเหตุหลักมาจากความต้องการบริโภคเพิ่มขึ้น ซึ่งราคายังสมเหตุสมผล จึงยังไม่พิจารณานำเข้าไข่ไก่จากต่างประเทศ
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304420/cover.bmp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304420%2Fcover.bmp&q=75)
 
 เพื่อส่งเสริมไข่ไก่คัดเกรดมาตรฐาน CAS ผู้ค้าไข่จึงร่วมมือกับร้านสะดวกซื้อจำหน่ายไข่ต้มใบชา อย่างไรก็ตาม ช่วงนี้ปริมาณไข่ไก่เริ่มตึงตัวจากผลกระทบของแม่ไก่ผลัดขนและไข้หวัดนก ราคาขายส่งที่เคยอยู่ต่ำกว่า 50 เหรียญไต้หวันตั้งแต่ช่วงปลายเดือนตุลาคม ขยับเป็น 50 เหรียญไต้หวันในช่วงกลางเดือนพฤศจิกายน และเมื่อวันที่ 7 ธันวาคมที่ผ่านมา ได้ปรับขึ้นเป็น 52 เหรียญไต้หวันต่อชั่ง สมาคมผู้ค้าไข่ชี้ว่าเกิดจากผลผลิตไม่เพียงพอ ขณะที่กระทรวงเกษตรระบุว่า ผลผลิตไม่ได้ลดลง แต่ความต้องการบริโภคในฤดูหนาวสูงขึ้น โดยเตรียมนัดประชุมเพื่อจัดสมดุลตลาด พร้อมยืนยันว่ามีไข่เพียงพอ ราคาสมเหตุสมผล และยังไม่พิจารณานำเข้าไข่ไก่จากต่างประเทศ
 
@@ -1934,7 +1934,7 @@ Trước thủ đoạn ngày càng tinh vi và biến tướng liên tục của
 
 加拿大今（2026）年2月發生該國史上第二大校園槍擊事件，造成包含18歲槍手在內共9人死亡，受害者家屬事後向OpenAI提告，指控ChatGPT協助策劃槍擊案。美國法院近期公布槍手與ChatGPT的聊天紀錄，揭露槍手曾在遭停權後改用不同帳號，取得ChatGPT提供的相關建議。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304350/conversions/nARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304350%2Fconversions%2FnARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp&q=75)
 
 加拿大卑詩省塔布勒嶺中學（Tumbler Ridge Secondary School）今年2月發生校園槍擊案，造成包含槍手魯特席拉（Jesse Van Rootselaar）在內共9人死亡，是 加拿大史上第二嚴重的校園槍擊事件 。
 
@@ -2016,7 +2016,7 @@ Pakar keamanan siber memperingatkan, modus penipuan via perangkat lunak beraneka
 
 *2026-12-10*
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304414/cover.bmp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304414%2Fcover.bmp&q=75)
 
 Tarif taksi Kota Taipei, New Taipei, dan Keelung akan naik secara serentak per 1 April tahun depan. Tarif awal untuk jarak 1,25 kilometer naik dari NT$85 menjadi NT$100 pada siang hari, NT$105 menjadi NT$130 pada malam hari, rata-rata untuk jarak 5 kilometer naik dari NT$200 menjadi NT$215.
 
@@ -2066,7 +2066,7 @@ Pakar menganalisis, gelombang suhu tinggi akhir-akhir ini dipicu oleh tekanan ti
 
 目前「臺鵠」資料庫蒐集的人文知識，主要由台灣歷史博物館、國史館台灣文獻館等單位提供，文獻年代跨越至荷治時期至戰後，蒐羅範圍包含官方紀錄、社會紀實與地方文史等不同層面的文獻。
 
-![臺鵠的文獻來源（圖／臺鵠系統）](https://i3.wp.com/news-data.pts.org.tw/media/304348/conversions/01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp?w=1200&ssl=1&quality=75)
+![臺鵠的文獻來源（圖／臺鵠系統）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304348%2Fconversions%2F01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp&q=75)
 
 葉素玲也說，網路上有些資料來源可能是英文，雖然可以靠翻譯了解內容，但「語言不只是傳遞訊息，更承載價值與文化」，因此以「臺鵠」來檢索相關資訊，更能貼近台灣本地的人文脈絡。
 
@@ -2126,7 +2126,7 @@ FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表�
 
 尼泊爾北部與喜馬拉雅山脈相連，登山健行路線發展成熟，根據尼泊爾 2025 觀光報告，旅客來訪主要目的第一名是「度假休閒」，二、三名的「朝聖」和「登山健行」不相上下，各占14%，一年都吸引超過16 萬遊客。
 
-![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://i3.wp.com/news-data.pts.org.tw/media/304355/conversions/01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp?w=1200&ssl=1&quality=75)
+![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304355%2Fconversions%2F01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp&q=75)
 
 洪災發生的藍塘地區目前已重新開放，其他原本就未受影響的健行熱點安納普納、薩加瑪塔等區，仍持續吸引遊客到訪，其中也有來自台灣的旅人。Anne（亞靜）今年10月底前往尼泊爾，走的是安納普納保護區裡的健行路線，「我家人比較擔心，我是在台灣先找好嚮導，嚮導說我爬的路線沒有受到影響，不用取消。」
 

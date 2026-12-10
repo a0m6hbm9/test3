@@ -3586,6 +3586,342 @@
 
 
 ---
+## 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工
+
+*2026-12-10*
+
+[](https://chn.belta.by/economics/view/2027-49931-2026/)
+
+![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/rss "Rss")
+
+![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75)
+
+[专题](https://chn.belta.by/ "专题")
+
+[明斯克和明斯克人](http://minsk950.belta.by/hisen "明斯克和明斯克人")
+
+[便民信息](https://chn.belta.by/ "便民信息")
+
+[天气](http://www.belarus.by/cn/travel/weather "天气")
+
+[汇率](http://www.belarus.by/cn/travel/exchange-rates "汇率")
+
+[白罗斯共和国官网：belarus.by](http://www.belarus.by/cn "白罗斯共和国官网：belarus.by")
+
+[政府机构](https://chn.belta.by/ "政府机构")
+
+[白罗斯共和国政府](http://www.government.by/en/ "白罗斯共和国政府")
+
+[白罗斯共和国总统](http://president.gov.by/en/ "白罗斯共和国总统")
+
+[白罗斯共和国司法体系](https://www.court.gov.by/ru/ "白罗斯共和国司法体系")
+
+[白罗斯共和国宪法](https://www.kc.gov.by/en/ "白罗斯共和国宪法")
+
+[白罗斯共和国议会](https://house.gov.by/en/ "白罗斯共和国议会")
+
+[白罗斯共和国国家标志](https://chn.belta.by/gosudarstvennie_simvoli_rb/ "白罗斯共和国国家标志")
+
+[白罗斯共和国选举](https://chn.belta.by/vibory_v_belarusi/ "白罗斯共和国选举")
+
+[ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
+
+![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/ "BelTA")
+
+![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75)
+
+[Рус](https://belta.by/ "Рус")
+
+[Бел](https://blr.belta.by/ "Бел")
+
+[Eng](https://eng.belta.by/ "Eng")
+
+[Deu](https://deu.belta.by/ "Deu")
+
+[Esp](https://esp.belta.by/ "Esp")
+
+[Pl](https://pol.belta.by/ "Pl")
+
+[中文](https://chn.belta.by/ "中文")
+
+菜单
+
+[总统](https://chn.belta.by/president/ "总统")
+
+[政治](https://chn.belta.by/politics/ "政治")
+
+[社会/体育](https://chn.belta.by/society/ "社会/体育")
+
+[科技/经济](https://chn.belta.by/economics/ "科技/经济")
+
+显示更多
+
+[白通社简介](https://chn.belta.by/about_company/ "白通社简介")
+
+[产品与服务](https://chn.belta.by/products/ "产品与服务")
+
+[联系方式](https://chn.belta.by/additionally/ "联系方式")
+
+[白通社使用资料条件](https://chn.belta.by/copyright-zh/ "白通社使用资料条件")
+
+[伙伴机构](https://chn.belta.by/partners/ "伙伴机构")
+
+[网站广告](https://chn.belta.by/reklama/ "网站广告")
+
+[网站反馈](https://chn.belta.by/work-site/ "网站反馈")
+
+[](https://chn.belta.by/ "回主页")
+
+[新闻](https://chn.belta.by/all_news "新闻")
+
+[09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+
+")
+
+[09:00 圣彼得堡白俄罗斯技术中心创建第一阶段计划于2027年底前完成 科技/经济](https://chn.belta.by/economics/view/2027-49927-2026/ " 圣彼得堡白俄罗斯技术中心创建第一阶段计划于2027年底前完成 ")
+
+[09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
+
+09.12.26
+
+[09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+
+[09.12.26 21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+
+[09.12.26 21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+
+[09.12.26 20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+
+[09.12.26 20:35 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 社会/体育](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+
+[09.12.26 20:00 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 政治](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
+
+[09.12.26 19:41 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 政治](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
+
+[09.12.26 19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+
+[09.12.26 18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+
+[09.12.26 18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[09.12.26 17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
+
+[09.12.26 17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
+
+[09.12.26 16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
+
+[09.12.26 16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
+
+[09.12.26 15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+
+[09.12.26 15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
+
+[09.12.26 14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
+
+[09.12.26 14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
+
+[09.12.26 13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
+
+[09.12.26 13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
+
+[09.12.26 12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[09.12.26 12:13 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 社会/体育](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
+[09.12.26 11:25 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 社会/体育](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
+
+[09.12.26 11:08 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 政治](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+
+[09.12.26 11:03 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 政治](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+
+[09.12.26 10:49 戈拉谈纪念种族灭绝受害者工作的主要成果 社会/体育](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
+
+[09.12.26 10:48 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 科技/经济](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[全部新闻](https://chn.belta.by/all_news "全部新闻")
+
+[全部新闻](https://chn.belta.by/all_news "全部新闻")
+
+[科技/经济](https://chn.belta.by/economics/ "科技/经济")
+
+2026 十二月 10, 09:00
+
+[](https://chn.belta.by/printv/economics/view/2027-49931-2026/)
+
+![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_big.jpg?w=1200&ssl=1&quality=75)
+
+白通社明斯克 12 月 10 日电 白通社从工业部新闻处报道。圣彼得堡开始建设白俄罗斯机械多品牌销售和售后服务中心，该项目一期工程整套施工的承包商已确定。
+
+“玛斯 - 俄罗斯” 有限责任公司与 “白俄罗斯建设中心” 共和国单一制企业今日签署了 “白俄罗斯机械” 项目一期实施合同。
+
+一期工程计划于 2027 年底前完成。在此期间，“白俄罗斯建设中心” 的专家将整理场地并建设现代化展示场。该场地将长期陈列种类齐全的国产机械：从卡车、巴士到玛斯市政和特种车辆，以及白俄罗斯工业部其他企业的产品。场地将配备一切必要的工程基础设施和室外照明系统，并进行环境整治，方便参观者。
+
+工业部指出：“多品牌中心的建立将满足该地区对优质白俄罗斯机械的需求，在售后服务和物流领域创造新的就业岗位，并提高终端用户获得服务的便利程度。”
+
+订阅我们：
+
+![Image 9: X](https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews)
+
+[](https://x.com/beltanews) 专栏新闻 科技/经济
+
+[ ](https://chn.belta.by/economics/view/2027-49927-2026/ " 圣彼得堡白俄罗斯技术中心创建第一阶段计划于2027年底前完成 ")[圣彼得堡白俄罗斯技术中心创建第一阶段计划于2027年底前完成](https://chn.belta.by/economics/view/2027-49927-2026/ " 圣彼得堡白俄罗斯技术中心创建第一阶段计划于2027年底前完成 ")
+
+![Image 10](https://chn.belta.by/images/storage/news/with_archive/2026/000021_1796882028_49927_medium.jpg)
+
+[ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
+
+![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
+
+![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
+
+![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=1200&ssl=1&quality=75)
+
+[ ](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
+
+![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802329_49890_medium.jpg?w=1200&ssl=1&quality=75)
+
+所有新闻
+
+[ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
+
+![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=1200&ssl=1&quality=75)
+
+[沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
+
+[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
+
+[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
+
+热门新闻
+
+* 1 * 2 * 3
+
+[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+
+[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+
+[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
+
+[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
+
+[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+
+[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
+
+[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+
+["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+
+[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
+
+[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
+[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+
+[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+
+[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
+
+[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
+
+[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+
+[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
+
+[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+
+["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+
+[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
+
+[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
+[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+
+[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+
+[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
+
+[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
+
+[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+
+[了解更多](https://chn.belta.by/cookie "了解更多")
+
+接受
+
+拒绝
+
+[ ](https://chn.belta.by/ "BelTA")
+
+![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75)
+
+[白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
+
+[国家结构](http://www.belarus.by/cn/government "国家结构")[白罗斯共和国总统](http://www.belarus.by/cn/government/president "白罗斯共和国总统")[历史](http://www.belarus.by/cn/about-belarus/history "历史")[旅游](http://www.belarus.by/cn/travel/belarus-life "旅游")[文化](http://www.belarus.by/cn/about-belarus/culture "文化")[体育](http://www.belarus.by/cn/about-belarus/sport "体育")
+
+[白罗斯国家通讯社](https://chn.belta.by/our-companyn/ "白罗斯国家通讯社")
+
+[白通社简介](https://chn.belta.by/about_company/ "白通社简介")[产品与服务](https://chn.belta.by/products/ "产品与服务")[联系方式](https://chn.belta.by/additionally/ "联系方式")[伙伴机构](https://chn.belta.by/partners/ "伙伴机构")[网站广告](https://chn.belta.by/reklama/ "网站广告")[网站反馈](https://chn.belta.by/work-site/ "网站反馈")[关于 cookies处理政策的条例](https://chn.belta.by/cookie/ "关于 cookies处理政策的条例")
+
+[ ](https://chn.belta.by/rss "RSS")
+
+![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75)
+
+![Image 19](https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75)
+
+[](https://chn.belta.by/economics/view/2027-49931-2026/#top)
+
+> 原文出處：[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
 ## 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任
 
 *2026-12-09*

@@ -48,16 +48,6 @@ The £70m investment in maternity care follows a series of scandals that led to 
 
 
 ---
-## Inside the BBC funding crisis: Could it still clinch the deal it wants?
-
-*2026-12-09*
-
-The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
-
-> 原文出處：[Inside the BBC funding crisis: Could it still clinch the deal it wants?](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed
 
 *2026-12-10*
@@ -65,16 +55,6 @@ The last week has marked a real existential threat for the BBC, writes Katie Raz
 Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.
 
 > 原文出處：[Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Next year 'virtually certain' to be world's hottest on record, says Met Office
-
-*2026-12-10*
-
-The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
-
-> 原文出處：[Next year 'virtually certain' to be world's hottest on record, says Met Office](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,6 +68,36 @@ Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles 
 
 
 ---
+## 2027 already predicted to be world's hottest on record, Met Office warns
+
+*2026-12-10*
+
+El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.
+
+> 原文出處：[2027 already predicted to be world's hottest on record, Met Office warns](https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Auschwitz survivor Ginette Kolinka dies aged 101
+
+*2026-12-10*
+
+She devoted the later part of her life to educating younger generations about the Holocaust.
+
+> 原文出處：[Auschwitz survivor Ginette Kolinka dies aged 101](https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## ChatGPT spots man is having stroke in chat about tech support
+
+*2026-12-10*
+
+ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
+
+> 原文出處：[ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## FBI Director Kash Patel made unannounced Russia visit, US confirms
 
 *2026-12-10*
@@ -95,16 +105,6 @@ Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles 
 Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.
 
 > 原文出處：[FBI Director Kash Patel made unannounced Russia visit, US confirms](https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
-
-*2026-12-10*
-
-Huang's conduct has led to several investigations into Nvidia's operations.
-
-> 原文出處：[Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,13 +118,23 @@ Hundreds of officials, commandos and wildlife trackers are already looking for t
 
 
 ---
-## Chinese graduates are paying to secure office jobs - only to find they may have been scammed
+## Chinese graduates are paying to secure office jobs - only to find they are being scammed
 
 *2026-12-09*
 
 Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.
 
-> 原文出處：[Chinese graduates are paying to secure office jobs - only to find they may have been scammed](https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Chinese graduates are paying to secure office jobs - only to find they are being scammed](https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Inside the BBC funding crisis: Could it still clinch the deal it wants?
+
+*2026-12-09*
+
+The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
+
+> 原文出處：[Inside the BBC funding crisis: Could it still clinch the deal it wants?](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,6 +148,16 @@ A whopper, a monster, and on steroids. But is human-caused climate change making
 
 
 ---
+## Is it safe for teens to lift weights? What the evidence says
+
+*2026-12-10*
+
+A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
+
+> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## What can Germany's far-right AfD do with its new power in east?
 
 *2026-12-10*
@@ -145,6 +165,16 @@ A whopper, a monster, and on steroids. But is human-caused climate change making
 The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.
 
 > 原文出處：[What can Germany's far-right AfD do with its new power in east?](https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Shopping for Christmas beauty gifts? Read this to avoid buying fakes online
+
+*2026-12-10*
+
+Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
+
+> 原文出處：[Shopping for Christmas beauty gifts? Read this to avoid buying fakes online](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,33 +198,13 @@ The BBC's culture editor Katie Razzall went to have a look at the artworks, whic
 
 
 ---
-## Is it safe for teens to lift weights? What the evidence says
+## Mayor apologised for response to New York subway attack, community leaders say
 
 *2026-12-10*
 
-A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
+The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.
 
-> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'The foundation felt like burning': How to avoid buying fake cosmetics online
-
-*2026-12-10*
-
-Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
-
-> 原文出處：['The foundation felt like burning': How to avoid buying fake cosmetics online](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Auschwitz survivor Ginette Kolinka dies aged 101
-
-*2026-12-10*
-
-She devoted the later part of her life to educating younger generations about the Holocaust.
-
-> 原文出處：[Auschwitz survivor Ginette Kolinka dies aged 101](https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Mayor apologised for response to New York subway attack, community leaders say](https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,16 +218,6 @@ Ecuador's government launched a long-running security operation against gangs af
 
 
 ---
-## ChatGPT spots man is having stroke in chat about tech support
-
-*2026-12-10*
-
-ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
-
-> 原文出處：[ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Ofcom not 'shying away from fight' with tech firms on under-16s social media ban
 
 *2026-12-10*
@@ -228,26 +228,6 @@ The regulator is laying out draft guidance for sites to stop under-16s accessing
 
 
 ---
-## Data of 1.7 million passengers stolen in Singapore Changi airport hack
-
-*2026-12-10*
-
-The airport is now warning passengers to be on alert for scam calls or emails.
-
-> 原文出處：[Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mayor apologised for response to New York subway attack, community leaders say
-
-*2026-12-10*
-
-The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.
-
-> 原文出處：[Mayor apologised for response to New York subway attack, community leaders say](https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Labour Party investigating potential hack of members' details
 
 *2026-12-10*
@@ -255,6 +235,26 @@ The New York mayor said he reacted late to the fatal beating of a Chinese chef, 
 A party spokesperson said they had "taken steps" to contain the incident and reported it to authorities.
 
 > 原文出處：[Labour Party investigating potential hack of members' details](https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
+
+*2026-12-10*
+
+Huang's conduct has led to several investigations into Nvidia's operations.
+
+> 原文出處：[Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Data of 1.7 million passengers stolen in Singapore Changi airport hack
+
+*2026-12-10*
+
+The airport is now warning passengers to be on alert for scam calls or emails.
+
+> 原文出處：[Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,13 +308,13 @@ Boxing stars and pundits predict who will come out on top when Tyson Fury and An
 
 
 ---
-## Former BBC rugby union correspondent Robertson dies
+## 'Just a brilliant broadcaster living in the moment' - Robertson by his successor
 
 *2026-12-10*
 
-Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.
+Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones
 
-> 原文出處：[Former BBC rugby union correspondent Robertson dies](https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Just a brilliant broadcaster living in the moment' - Robertson by his successor](https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

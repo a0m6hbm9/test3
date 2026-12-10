@@ -2,13 +2,13 @@
 
 *2017-03-30*
 
-![Image 1: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 1: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 2: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 2: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-![Image 3: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 3: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 4: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 突發新聞
 
@@ -28,7 +28,7 @@
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html)
 
@@ -56,9 +56,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -68,9 +68,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -100,7 +100,7 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 評論 (1)
 
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -324,7 +324,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)
 
@@ -352,9 +352,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -364,9 +364,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -396,7 +396,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 美國國務院(資料圖片)](https://i3.wp.com/gdb.voanews.com/597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75)
 
 美國國務院(資料圖片)
 
@@ -570,7 +570,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html)
 
@@ -598,9 +598,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -610,9 +610,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -642,7 +642,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 武安妮(Anny Vu)](https://i3.wp.com/gdb.voanews.com/ba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
 
 武安妮(Anny Vu)
 
@@ -820,7 +820,7 @@ LG
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)
 
@@ -848,9 +848,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -860,9 +860,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -892,7 +892,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75)
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1210,7 +1210,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html)
 
@@ -1238,9 +1238,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -1250,9 +1250,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -1280,7 +1280,7 @@ Link has been copied to clipboard
 
 分享
 
-![Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）](https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg&q=75)
 
 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
 
@@ -1288,7 +1288,7 @@ Link has been copied to clipboard
 
 Audio 2
 
-![Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg?w=800&ssl=1&quality=75)
+![Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg&q=75)
 
 Video Player is loading.
 
@@ -1504,7 +1504,7 @@ LG
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html)
 
@@ -1532,9 +1532,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -1544,9 +1544,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -1574,7 +1574,7 @@ Link has been copied to clipboard
 
 分享
 
-![Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。](https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg?w=800&ssl=1&quality=75)
+![Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg&q=75)
 
 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。
 
@@ -1582,7 +1582,7 @@ Link has been copied to clipboard
 
 Audio 2
 
-![Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女](https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg?w=800&ssl=1&quality=75)
+![Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg&q=75)
 
 Video Player is loading.
 

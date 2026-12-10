@@ -82,7 +82,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小晒也以為自己找到了一條「捷徑」。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=800&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=800&ssl=1&quality=75)
 
 經過一年的調查，BBC發現，小晒的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -648,7 +648,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=800&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=800&ssl=1&quality=75)
 
 ![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp?w=800&ssl=1&quality=75)
 
@@ -920,7 +920,7 @@ BSB則指出，已成立一個專家小組，就「加強大律師專業標準�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=800&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=800&ssl=1&quality=75)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 

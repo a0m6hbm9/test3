@@ -392,6 +392,10 @@
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -426,17 +430,11 @@
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://www.trtzhongwen.com/article/c55a6af4e78e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -528,6 +526,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 ![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
@@ -550,11 +550,9 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://www.trtzhongwen.com/article/56947010642d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -776,6 +774,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 ![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
@@ -798,11 +798,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1070,13 +1068,11 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[韩国和日本称：朝鲜向东海发射导弹](https://www.trtzhongwen.com/article/2212e48fb19a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1116,6 +1112,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 为实现这一目标，联邦政府将与各州政府及市政当局合作，建设更多价格可负担的住房，并支持社会住房项目。
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -1150,17 +1150,11 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[德国约有2.8万人露宿街头](https://www.trtzhongwen.com/article/67a081e15045)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1185,80 +1179,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 斯柳萨尔表示，乌克兰军队对罗斯托夫州塔甘罗格市的袭击，导致市内4栋多层建筑、塔甘罗格机械学院的一栋建筑以及一家生产商店设备的工厂车间受损。袭击引发的火灾已被扑灭。
 
 斯柳萨尔表示，塔甘罗格发生了一场重大悲剧：“袭击造成8人死亡，78人受伤。”
-
-![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
-
-逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
-
-![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
-
-![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
-
-微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![埃尔多安总统与叙利亚总统沙拉通电话](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?w=1200&ssl=1&quality=75)
-
-![TRT合拍电影在金球奖中获得六项提名](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75)
-
-![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75)
-
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
-
-![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=1200&ssl=1&quality=75)
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=1200&ssl=1&quality=75)
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
-
-迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
-
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
-
-土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
-
-> 原文出處：[俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"](https://www.trtzhongwen.com/article/e947a08eac5c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
-*2026-12-10*
-
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
-![哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75)
-
-哥伦比亚卡塔通博地区无人机袭击致3人死亡 / AFP (Wire)
-
-哥伦比亚东北部卡塔通博地区发生一起搭载爆炸物的无人机袭击事件。据初步统计，袭击造成3人死亡、15人受伤。
-
-在北部桑坦德省埃尔塔拉镇的普里梅罗·德·埃内罗社区，发生了一起无人机携带爆炸物的袭击事件。
-
-哥伦比亚监察专员伊里斯·马林·奥尔蒂斯在社交媒体X账号上发表声明称：“根据初步报告，已有3人死亡，多人受伤。”
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
-总统阿韦拉尔多·德拉埃斯普列利亚在向媒体发表声明时谴责了埃尔塔拉发生的袭击。他说：“我坚决反对这起懦弱的恐怖袭击！这是一种野蛮行径。我已下令紧急应对，并协调必要资源，确保通过空中转运伤员并为他们提供医疗救治。”
-
-埃尔塔拉镇镇长埃德尔·罗夫莱斯·奥尔蒂斯表示，死者中有一名儿童，并请求中央政府提供支持，以便通过空中转运伤员。
-
-卡塔通博地区自然资源丰富，但贫困率高、发展水平低。数十年来，游击队与准军事组织一直在该地区争夺控制权。
 
 ![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
 
@@ -1305,6 +1225,80 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+> 原文出處：[俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"](https://www.trtzhongwen.com/article/e947a08eac5c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+*2026-12-10*
+
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+![哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75)
+
+哥伦比亚卡塔通博地区无人机袭击致3人死亡 / AFP (Wire)
+
+哥伦比亚东北部卡塔通博地区发生一起搭载爆炸物的无人机袭击事件。据初步统计，袭击造成3人死亡、15人受伤。
+
+在北部桑坦德省埃尔塔拉镇的普里梅罗·德·埃内罗社区，发生了一起无人机携带爆炸物的袭击事件。
+
+哥伦比亚监察专员伊里斯·马林·奥尔蒂斯在社交媒体X账号上发表声明称：“根据初步报告，已有3人死亡，多人受伤。”
+
+俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+总统阿韦拉尔多·德拉埃斯普列利亚在向媒体发表声明时谴责了埃尔塔拉发生的袭击。他说：“我坚决反对这起懦弱的恐怖袭击！这是一种野蛮行径。我已下令紧急应对，并协调必要资源，确保通过空中转运伤员并为他们提供医疗救治。”
+
+埃尔塔拉镇镇长埃德尔·罗夫莱斯·奥尔蒂斯表示，死者中有一名儿童，并请求中央政府提供支持，以便通过空中转运伤员。
+
+卡塔通博地区自然资源丰富，但贫困率高、发展水平低。数十年来，游击队与准军事组织一直在该地区争夺控制权。
+
+![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
+
+![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+![埃尔多安总统与叙利亚总统沙拉通电话](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?w=1200&ssl=1&quality=75)
+
+![TRT合拍电影在金球奖中获得六项提名](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75)
+
+![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75)
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75)
+
+![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=1200&ssl=1&quality=75)
+
+![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=1200&ssl=1&quality=75)
+
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=1200&ssl=1&quality=75)
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
+
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
+
+土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
+
+NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://www.trtzhongwen.com/article/005e0510b56f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1402,6 +1396,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 特朗普表示，民主党人要求他从该地区撤军并放弃战争。他说：“我们不能这么做，因为伊朗绝不能拥有核武器，也不会拥有核武器。”
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -1436,17 +1434,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[特朗普：美国正“赢得对伊战争”，不会撤出该地区](https://www.trtzhongwen.com/article/8170f81fc447)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1474,6 +1466,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -1508,17 +1504,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[马德里教师罢工进入第二个月](https://www.trtzhongwen.com/article/eeb629728db6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1940,9 +1930,9 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
 
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://www.trtzhongwen.com/article/5dc8f2905939)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2010,13 +2000,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://www.trtzhongwen.com/article/1dd70324d7b6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2074,9 +2062,9 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
 
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[美国国会给以色列一记重击](https://www.trtzhongwen.com/article/1afe2c93ce9b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2140,13 +2128,11 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2256,6 +2242,8 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 该部门表示，自2025年10月以来，已寻获遗体的巴勒斯坦人总数为859人。
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
 ![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
 
 ![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
@@ -2280,8 +2268,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 ![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
 
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://www.trtzhongwen.com/article/be88b738512c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2303,10 +2289,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 声明还称，位于文尼察市和切尔尼戈夫州涅任市的两座变电站也在袭击中被列为目标，并指出这两座变电站为军工设施运行提供电力。
-
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
-
-《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
@@ -2340,11 +2322,17 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
-
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
+
+NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[俄罗斯：“继续袭击乌克兰能源设施”](https://www.trtzhongwen.com/article/7bd9aa41b144)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2374,10 +2362,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 史密斯强调，人类失去对人工智能系统的控制已不再只是理论上的风险，并认为这一情况已演变为现实问题。
 
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
-
-《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
-
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -2408,11 +2392,17 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
-
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
+
+NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://www.trtzhongwen.com/article/0dac1f93c377)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2476,13 +2466,11 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2658,9 +2646,9 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
 
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://www.trtzhongwen.com/article/885dcdb76970)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2726,13 +2714,11 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2890,10 +2876,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克由黛博拉·纳杜尔曼·兰迪斯设计，旨在让杰克逊的肩膀显得更宽，使其身形呈现明显的V字形。它在20世纪80年代成为全球流行文化的一部分，并在时尚界掀起了一股潮流。
 
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
-
-《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
-
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -2924,11 +2906,17 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
-
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
+
+NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://www.trtzhongwen.com/article/a4128fa041ea)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2959,6 +2947,10 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 英国首相伯纳姆表示，为促使俄罗斯总统弗拉基米尔·普京走上谈判桌，乌克兰的伙伴继续加大对俄罗斯的财政压力至关重要。
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
+
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
@@ -2997,14 +2989,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://www.trtzhongwen.com/article/ea6c6c5e9d60)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3192,9 +3176,9 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 ![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75)
 
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
 
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3330,6 +3314,10 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
+![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75)
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
 ![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
@@ -3364,16 +3352,10 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75)
+
 ![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=1200&ssl=1&quality=75)
 
 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有

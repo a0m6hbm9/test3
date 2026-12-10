@@ -12,7 +12,7 @@
 
 陳振英
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700601839_f40420fb79_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700601839_f40420fb79_b.jpg&q=75)
 
 陳振英：望記者給予時間予議員與媒體打交道
 
@@ -32,13 +32,13 @@
 
 【獨媒報導】 任天堂明日起至12月21日，於尖沙咀梳士巴利花園草地舉辦「Nintendo Switch 2 Winter Holiday Experience 2026」，現場設超級瑪利歐冬日木屋，集合5 款遊戲試玩及商品販賣區。《Pikmin Bloom》首度香港舉行「MINI WALK！」活動，在尖沙咀一帶設6個「特殊地點」，玩家到達每個地點可獲得金色花苗及特別明信片，更有機會得到「雪花飾品皮克敏」。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700733625_f9a2ea44a7_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive.staticflickr.com%2F65535%2F55700733625_f9a2ea44a7_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347242_617be8698a_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347242_617be8698a_b.jpg&q=75)
 
 冬日木屋設於梳士巴利花園草地中央，屋外佈滿燈飾，配上禮物盒、聖誕樹、超級蘑菇、火之花及無敵星等裝飾，木屋兩旁的樹亦掛上級瑪利歐主題燈飾。場內分為商品販賣區及試玩區，提供5款新遊戲予市民試玩，包括《皮克敏 4 Nintendo Switch 2 Edition + 大家來挑戰! 當多慮檢定》、《 Nintendo Switch Sports Resort》、《 Pokémon Pokopia》、《超級瑪利歐派對空前盛會Nintendo Switch 2 Edition + 空前盛會TV》，以及《節奏天國奇蹟之星》，試玩後更可獲貼紙一張，有意參加須在會場接待處領取即日整理券。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700334211_a00cedd90e_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334211_a00cedd90e_b.jpg&q=75)
 
 梳士巴利花園草地至星光大道一帶，另設有5個集印點，市民試玩任何一款遊戲後，可獲得一張集印單，集齊印章可換領一支投影電筒筆，每日限量300份。而Nintendo Switch Online付費計劃玩家，完成Nintendo Account 簽到，並符合相關領取資格，可獲得限定虛擬頭像零件。
 
@@ -68,15 +68,15 @@
 
 有網民中午在社交網站Threads發文，指機場系統出現故障。《獨媒》記者下午到機場客運大樓視察，國泰航空櫃位的人龍已經散去，自助登機設施亦回復正常，機場電子屏幕未見航班有多班顯示延誤。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698629116_e33df98975_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698629116_e33df98975_b.jpg&q=75)
 
 機管局回覆表示，受其中一個航空公司旅客登記系統供應商的系統故障影響，今天中午起部分航空公司，包括國泰航空的旅客登記系統一度受影響，旅客登記服務須改為由地勤人員人手進行，所須時間較長。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697639567_f65498ff2f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive.staticflickr.com%2F65535%2F55697639567_f65498ff2f_b.jpg&q=75)
 
 不過，稱機管局系統自下午1時45分起陸續恢復，並已派員協助旅客以及於客運大樓作出相關廣播，惟由於部分航班可能延誤，旅客請瀏覽航空公司、機管局網頁及My HKG手機應用程式查閱航班最新資訊。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698811859_a346eccdcb_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698811859_a346eccdcb_b.jpg&q=75)
 
 此外，同一時間日本東京羽田、成田國際機場的國泰、日航亦出現系統故障，需要改用人手辦理登機。有網民張貼相片，顯示韓國仁川國際機場、印尼蘇加諾哈達國際機場亦出現同樣情況，外界關注今次事件涉及航空公司共用的系統 Amadeus。
 
@@ -96,7 +96,7 @@
 
 大埔宏福苑援助基金截至今年3月31日共收到約47.07億元，當中包括43.91億元捐款，3億元政府注資，及約728.3萬元利息，及885萬元兌換收益。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55674777421_0da6009af5_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674777421_0da6009af5_b.jpg&q=75)
 
 基金期內支出約7.14億元，其中2.39億元用作業主租金及搬遷補助，約1.94億元用作生活津貼，約1.87億元為業主補助。另外，4,200萬元為慰問金及殮葬金，學生、工友、受傷、外籍家庭傭工及租戶搬遷補助，分別為894萬元、632萬元、500萬元、240萬元，及195萬元。
 
@@ -126,7 +126,7 @@
 
 環生局在回覆中解釋廚餘回收計分制——不論回收次數或重量多少，每日回收廚餘只會獲得50分「綠綠賞」電子積分的安排，指目的旨在鼓勵市民養成回收習慣，避免市民為賺取積分而產生額外廚餘，或把當日廚餘分多次回收。在去年11月至今年10月期間，環保署處理「一人多戶」的個案涉約1,400個「綠綠賞」帳戶。
 
-![744E41E82CCE45DBBE23A587B001506E_O](https://i3.wp.com/live.staticflickr.com/65535/53594976285_b4f16375cb_b.jpg?w=1200&ssl=1&quality=75)
+![744E41E82CCE45DBBE23A587B001506E_O](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75)
 
 局方重申該「微調方案」，並非基於財政考慮，而是望減少少數人士刻意將廚餘分為多個小份獲取較多積分，亦回應其他熱心參與回收市民提出的爭議及投訴，對實施新措施後的情況亦感滿意。局方又指，新措施主要是避免「綠綠賞」變質成單純為累積最多積分的計劃「失去原意」，實施後整體回收量大致保持平穩，反映未有影響市民回收意欲。
 
@@ -162,7 +162,7 @@
 
 男子被記者及居民包圍，先背向鏡頭，用隨身袋遮擋臉部，拒絕回應身分、所屬身分或部門、是否警員。十多名傳媒聯絡隊制服警員及便衣警員，將記者與男子隔開，搭肩將男子帶到對面馬路。傳媒聯絡隊其後聯絡軍裝警員，將男子帶上警車。
 
-![口罩男](https://i3.wp.com/live.staticflickr.com/65535/55697603925_2ebca67349_c.jpg?w=1200&ssl=1&quality=75)
+![口罩男](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697603925_2ebca67349_c.jpg&q=75)
 
 ![3B3C1E2A-75F7-40CD-9323-53EBB3552D2F](https://i3.wp.com/live.staticflickr.com/65535/55696206952_b9f1679766_c.jpg?w=1200&ssl=1&quality=75)
 
@@ -174,7 +174,7 @@
 
 何小姐
 
-![4CCAFAAA-584F-444B-9643-560629A83915](https://i3.wp.com/live.staticflickr.com/65535/55697091563_cd11860d30_c.jpg?w=1200&ssl=1&quality=75)
+![4CCAFAAA-584F-444B-9643-560629A83915](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive.staticflickr.com%2F65535%2F55697091563_cd11860d30_c.jpg&q=75)
 
 戴帽男遊走拍攝 街坊發現後登的士
 
@@ -226,7 +226,7 @@
 
 低碳想創坊政策分析員何偉歡
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695823387_4145435bf0_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695823387_4145435bf0_b.jpg&q=75)
 
 夜間溫度超越「熱夜」門檻 基層市民面對「熱不公」困境
 
@@ -290,7 +290,7 @@
 
 陶文慧（資料圖片）
 
-![陶文慧](https://i3.wp.com/live.staticflickr.com/65535/55694395798_1d75ba93db_b.jpg?w=1200&ssl=1&quality=75)
+![陶文慧](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395798_1d75ba93db_b.jpg&q=75)
 
 主持續提到，本港居民一直可免費到訪郊野，採用與旅客有區別的「雙軌制」是否較為合適。陶文慧重申預約制只適用於周末及公眾假期的人流高峰期，平日一至五毋須預約及收費，仍有彈性。
 
@@ -330,7 +330,7 @@
 
 劉慧卿Facebook 圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696548241_42e0af6fd0_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696548241_42e0af6fd0_b.jpg&q=75)
 
 曾任元朗區議員 兩度參選立法會未能入局
 
@@ -340,7 +340,7 @@
 
 劉慧卿Facebook 圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696549781_04d0fff361_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696549781_04d0fff361_b.jpg&q=75)
 
 李永達感非常難過 讚對民主黨黨務發展及地區工作很大貢獻
 
@@ -374,9 +374,9 @@
 
 兩隊上周均在亞冠二分組賽出局，「綠戰士」今場續由盧兆崎把關，亞蘭特、馬昆奴斯、保連奴及摩連奴前場衝鋒陷陣，王顯琛病癒復出正選登場。傑志則派出艾尼卡爾·買合木提任一號守門員，一眾華將甘智健、陳丞臻及鄭展龍都在正選之列。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695091334_5970cfc780_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091334_5970cfc780_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695322245_59f9f392dc_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322245_59f9f392dc_b.jpg&q=75)
 
 ![](https://i3.wp.com/live.staticflickr.com/65535/55695322115_b0983c167f_b.jpg?w=1200&ssl=1&quality=75)
 
@@ -412,7 +412,7 @@
 
 今場入場人數為650人，在下半場末段，有傑志球迷大叫：「你同我寫低佢，大埔係華人球員墳場。」大埔球迷回敬：「傑狗。你咪一X樣。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695322615_a789da1106_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322615_a789da1106_b.jpg&q=75)
 
 李志堅：球員亞冠二後心態及狀態有所下滑
 
@@ -472,13 +472,13 @@
 
 資料圖片
 
-![觀景台仍需排隊打卡](https://i3.wp.com/live.staticflickr.com/65535/55509549459_007eb40a04_b.jpg?w=1200&ssl=1&quality=75)
+![觀景台仍需排隊打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55509549459_007eb40a04_b.jpg&q=75)
 
 漁護署於今年9月5日至10月7日期間，在周末及公眾假期於西貢東壩破邊洲段，試行實名預約制。署方今日舉行記者會公布第二階段安排，其餘改動包括取消預約的時限，由48小時前放寬至24小時前。
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694395718_1fd4d3c88a_b.jpg?w=1200&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395718_1fd4d3c88a_b.jpg&q=75)
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694395648_35fd9a303a_b.jpg?w=1200&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395648_35fd9a303a_b.jpg&q=75)
 
 ![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694461514_06a19977d4_b.jpg?w=1200&ssl=1&quality=75)
 
@@ -518,7 +518,7 @@
 
 政府新聞處圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55694564079_5a9f2e20e7_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694564079_5a9f2e20e7_b.jpg&q=75)
 
 促政府向合資格機構採購服務 再分發予中小企
 

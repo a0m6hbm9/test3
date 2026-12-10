@@ -16,11 +16,11 @@
 
 此外，韋氏字典還提及形容詞「做樣子的」（Performative），用於形容為了展現形象或獲得他人認同而刻意做出的行為，在政治、社群發文及日常形象塑造等相關情境中，查詢量也居高不下。
 
-![《劍橋詞典》年度代表字「人」 反映AI時代危機感 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/302178/M6M5oxpKomvM2QY4fQ3ShJBxn6Sdh0Fbw6A96mVM.jpg?w=800&ssl=1&quality=75)
+![《劍橋詞典》年度代表字「人」 反映AI時代危機感 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F302178%2FM6M5oxpKomvM2QY4fQ3ShJBxn6Sdh0Fbw6A96mVM.jpg&q=75)
 
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
 
-![牛津年度代表字揭曉 「Slopaganda」反映AI時代 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/303680/BVT8pNaPjRW8y7MWODKNMkvwIPXnhgLr6B55Gygk.jpg?w=800&ssl=1&quality=75)
+![牛津年度代表字揭曉 「Slopaganda」反映AI時代 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303680%2FBVT8pNaPjRW8y7MWODKNMkvwIPXnhgLr6B55Gygk.jpg&q=75)
 
 > 原文出處：[「末日滾動」成韋氏字典年度代表字 意指長時間瀏覽網路負面資訊 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839477)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -78,7 +78,7 @@ Quy định cấm ngồi, nằm, ngả lưng lần này được cho là nhắm 
 
 Tranh cãi quanh dự án nhà ở xã hội tại Qiaotou, Cao Hùng vẫn chưa hạ nhiệt, việc dự án này sử dụng ngân sách nhà nước, với mục đích ban đầu là phục vụ cho thanh niên địa phương, nhưng lại thành ký túc xá cho lao động di trú, dẫn đến ùn tắc giao thông và tiếng ồn ảnh hưởng đến sinh hoạt chung của người dân, nên đã vấp phải sự chỉ trích từ các ủy viên lập pháp. Bộ Kinh tế và Công ty Đường Đài Loan cam kết sẽ phối hợp xử lý, bố trí cho lao động di trú chuyển sang nơi khác.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304511/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304511%2Fconversions%2Fcover-cover_lg.webp&q=1)
 
 Logo của Công ty Đường Đài Loan được gắn trên mặt tiền tòa nhà, dự án này đã sử dụng ngân sách 400 triệu Đài tệ được Viện Lập pháp phê duyệt, để Công ty Đường Đài Loan xây dựng nhà ở xã hội tại Qiaotou, Cao Hùng, nhằm phục vụ nhu cầu thuê nhà cho nhân viên khu công nghệ cao Qiaotou và thanh niên địa phương. Tuy nhiên, do hồ sơ đấu thầu không giới hạn đối tượng thuê, đến tháng 9, một công ty môi giới đã trúng thầu và khai thác làm ký túc xá cho lao động di trú, dẫn đến nhiều tranh cãi.
 
@@ -102,7 +102,7 @@ Nằm ngay ngã tư đường Bai-shu và phố Zhu-lin, tòa nhà có quy mô 1
 
 Gần đây, nhiều doanh nghiệp kinh doanh dịch vụ ăn uống và tiểu thương tại các chợ phản ánh tình trạng giá dầu ăn tăng cao, thậm chí nguồn cung không đáp ứng đủ nhu cầu. Trước tình hình này, Chính phủ đã thành lập tổ công tác liên ngành để kiểm tra, tìm hiểu biến động giá dầu ăn. Trong ngày hôm qua, đoàn đã kiểm tra 41 cơ sở kinh doanh và nhà phân phối nhằm nắm bắt tình hình xuất hàng cũng như diễn biến giá cả và luồng lưu thông của mặt hàng này.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304510/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304510%2Fconversions%2Fcover-cover_lg.webp&q=1)
 
 Đoàn kiểm tra đã trực tiếp đến các khu chợ và cửa hàng tạp hoá để tìm hiểu tình hình biến động giá dầu ăn; trước phản ánh ngày càng nhiều từ các cơ sở kinh doanh về tình trạng khó mua dầu ăn và giá bán tăng liên tục, Chính phủ đã thành lập đoàn kiểm tra liên ngành với sự tham gia của nhiều cơ quan, từ Viện Kiểm sát, cơ quan bảo vệ người tiêu dùng đến Bộ Kinh tế để triển khai đồng loạt công tác kiểm tra trên phạm vi toàn quốc.
 
@@ -118,7 +118,7 @@ Vào ngày 9, đoàn kiểm tra đã đến 5 khu chợ, tiến hành kiểm tra
 
 Cục Dự trữ Liên bang Mỹ hôm qua đã tổ chức cuộc họp nhằm quyết định mức lãi suất cuối cùng trong năm nay; bất chấp những lời kêu gọi liên tiếp của Tổng thống Donald Trump về việc hạ lãi suất, Fed vẫn tăng lãi suất thêm 0,25 điểm phần trăm; đây là lần thứ hai tổ chức này tăng lãi suất trong vòng ba tháng qua.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304509/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304509%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Cục Dự trữ Liên bang Mỹ vừa công bố quyết định chính sách mới nhất. Theo đó, toàn bộ 12 quan chức có quyền biểu quyết đều nhất trí tăng lãi suất thêm 0,25 điểm phần trăm, đưa lãi suất cơ bản lên mức 4,00% đến 4,25%; đây là lần thứ hai Fed tăng lãi suất trong vòng ba tháng qua, thể hiện quyết tâm kiềm chế lạm phát. Mặc dù Tổng thống Donald Trump liên tục gây sức ép, yêu cầu hạ lãi suất trong thời gian gần đây, Fed vẫn quyết định tăng lãi suất. Ngay sau đó, ông Trump đã đăng tải bài viết chỉ trích, cho rằng Fed đang tìm cách bóp nghẹt nền kinh tế Mỹ, vốn có thể đang đứng trước cơ hội tăng trưởng mạnh mẽ nhất trong lịch sử. Ngoài ra, biểu đồ dự báo lãi suất mới nhất của Fed cũng cho thấy xu hướng chính sách ngày càng cứng rắn, với hàm ý lãi suất có thể tiếp tục tăng thêm 0,5 điểm phần trăm trước cuối năm 2027.
 
@@ -156,7 +156,7 @@ Cục Dự trữ Liên bang Mỹ vừa công bố quyết định chính sách m
 
 สถานีรถไฟไทเป ซึ่งเป็นสถานที่ที่แรงงานต่างชาตินิยมพบปะสังสรรค์กันในช่วงวันหยุด แต่เมื่อเร็ว ๆ นี้ มีประกาศแจ้งเตือนว่า นอกจากพื้นที่ตารางหมากรุกซึ่งใช้จัดกิจกรรมอเนกประสงค์ อนุญาตให้นั่งพักผ่อนได้ชั่วคราวแล้ว พื้นที่ส่วนอื่น ห้ามนั่ง นอน หรือเอนตัวบนพื้น โดยเด็ดขาด หากฝ่าฝืน ตำรวจรถไฟจะเชิญให้ออกจากพื้นที่ หากไม่เชื่อฟังและฝ่าฝืนซ้ำ มีโทษปรับสูงสุด 7,500 เหรียญไต้หวัน
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304507/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304507%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 การรถไฟไต้หวันออกประกาศ นอกจากพื้นที่จัดกิจกรรมอเนกประสงค์หรือบริเวณตารางหมากรุก ซึ่งอนุญาตให้นั่งพักผ่อนได้ชั่วคราวแล้ว พื้นที่ส่วนอื่น ห้ามนั่ง นอน เอนตัวบนพื้น หรือวางเก้าอี้และสิ่งของส่วนตัว โดยเด็ดขาด หากฝ่าฝืนมีโทษปรับสูงสุด 7,500 เหรียญไต้หวันตามกฎหมายรถไฟ
 
@@ -1036,7 +1036,7 @@ AI技術遭到不肖業者利用，不僅盜用果農肖像、聲音，還假借
 
 當視障者透過口述影像服務不斷累積視覺資料庫後，就能孰悉明眼人世界的視覺語言，甚至可能產生新的工作機會。趙又慈觀察，許多視障者想拍影片宣傳自己的訴求，但是他們不太懂明眼人說的視覺詞彙，例如特寫、蒙太奇等，「需要賦能他，讓視障者有基本的視覺素養」。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304428/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304428%2Fphoto.jpg&q=1)
 
 最後一個困擾是，如何不說破劇情，拿捏得恰到好處。電影導演潘客印的作品《我家的事》2025年放映結束後，又製作口述影像版，重新在今年高雄電影節跟觀眾見面。
 
@@ -1046,7 +1046,7 @@ AI技術遭到不肖業者利用，不僅盜用果農肖像、聲音，還假借
 
 就因為製作過程如此複雜，審聽當天，四小時才審完電影一小時的內容，相當耗時耗力。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304429/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304429%2Fphoto.jpg&q=1)
 
 「你告訴視障者有一道金光有何意義？反正他永遠看不到金光。」趙又慈分享，部分人士認為反正都看不見，講這麼多意義不大。這種想法導致政策制定、資源分配、科學研究、人才培養上有諸多障礙。
 
@@ -1070,7 +1070,7 @@ AI技術遭到不肖業者利用，不僅盜用果農肖像、聲音，還假借
 
 目前政府補助視視聽作品製作口述影像的金額，從20萬元到150萬元不等。楊聖弘表示，根據他多年與文化部的互動接觸，有些長官重視身心障礙者的文化權益，「但我都跟他們說，你們如果離開位置，不知道相關政策是否會執行下去」。沒有法源支撐，就只能靠人治，下一餐不知在哪裡，就不會有人才願意長期投入，品質也難顧及。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304431/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304431%2Fphoto.jpg&q=1)
 
 除了口述影像，電影院的無障礙設計也需要考量身心障礙者。像是導盲犬只能被「塞」在座椅下方，空間相當受限。電影院的階梯設計也不利視障者，沒有導盲犬或明眼人引導很容易跌倒。
 
@@ -1308,7 +1308,7 @@ Alphatech董事福井勝表示，「從糧食安全保障的觀點來看，日�
 
 *2026-12-09*
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304370/conversions/ZqxUyS8NBJtKg8GONwz6WrDpREfomyBJ6xDwbKKE-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304370%2Fconversions%2FZqxUyS8NBJtKg8GONwz6WrDpREfomyBJ6xDwbKKE-cover_lg.webp&q=75)
 
 日本的日航、全日空等5大航空公司，傳出從當地中午開始，辦理報到、托運行李的系統故障，導致超過100個航班取消或延誤。
 
@@ -1346,9 +1346,9 @@ Alphatech董事福井勝表示，「從糧食安全保障的觀點來看，日�
 
 此外，8日在華府一場由微軟召集的活動上，史密斯也示警，保護銀行帳戶和供水系統的加密技術正面臨被破解的威脅。他疾呼美國國會在2027年上半年通過跨黨派的AI安全法，甚至呼應英國首相柏南所提出採取全球集體行動，催生新的人工智慧安全保障措施。
 
-![歐洲超市冰箱連續遭駭客入侵 背後資安漏洞原因一次看 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/300488/fZpvplerht5UcHvOVGm65KSpPnAg8UQGGGOcVn8v.jpg?w=800&ssl=1&quality=75)
+![歐洲超市冰箱連續遭駭客入侵 背後資安漏洞原因一次看 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F300488%2FfZpvplerht5UcHvOVGm65KSpPnAg8UQGGGOcVn8v.jpg&q=75)
 
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
 
 > 原文出處：[澳洲超市伍爾沃斯遭駭 逾1400萬筆顧客個資外洩 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839356)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1388,7 +1388,7 @@ Alphatech董事福井勝表示，「從糧食安全保障的觀點來看，日�
 
 國人常搭乘的南韓廉價航空Jin Air日前發生嚴重飛安事件。韓國媒體報導，上週末從台北飛往南韓釜山的航班降落前，正駕駛被指控對副駕駛施暴，副駕駛透過無線電發出「緊急求救」。雖然班機最後平安降落，但涉及此事的正副駕駛都已被停飛，當局目前正展開調查。專家指出，這起事件發生時飛行高度已下降到「只允許與飛航必要相關操作」的「靜默駕艙」階段，嚴重威脅飛航安全。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304363/conversions/NhG3OHsVybsI8piDeJswZeUKRN7G2WlMx8jVdanQ-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304363%2Fconversions%2FNhG3OHsVybsI8piDeJswZeUKRN7G2WlMx8jVdanQ-cover_lg.webp&q=1)
 
 韓國媒體報導，就在上週末，載有187名乘客、自台灣台北飛往韓國釜山的真航空（Jin Air）客機，降落前高度約8000英尺，發生正駕駛與副駕駛肢體衝突事件。
 
@@ -1628,9 +1628,9 @@ AI興起後，高中職生在志願選填與未來就業考量，有什麼改變
 
 輝達風波也延燒到公司治理層面。一名投資人上週五（4日）控告輝達董事會，指控董事會在黃仁勳承認與黃樂有親密關係後，仍決定讓他繼續擔任執行長，未能善盡董事職責。原告主張，黃仁勳隱瞞這段關係，導致輝達股價遭到高估，也導致公司執行2900億美元庫藏股回購計畫時，以過高價格買回股票，造成損失，要求董事及黃仁勳賠償。
 
-![涉為Megaspeed掩護走私輝達晶片 中國商人遭美追加起訴 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/304341/VYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE.jpg?w=800&ssl=1&quality=75)
+![涉為Megaspeed掩護走私輝達晶片 中國商人遭美追加起訴 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304341%2FVYBc0b3h7biIssKG2T8HcLlR2AG7ujxr1gUZaerE.jpg&q=75)
 
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
 
 > 原文出處：[美追加起訴中國商人邵樹偉 涉與美超微高層轉運輝達晶片 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839335)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1660,7 +1660,7 @@ OTP退場，新制度何時銜接？金管會主委透露，首波先針對銀�
 
 ![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/304149/conversions/2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
 
 > 原文出處：[金管會擬刷卡消費、壽險業 均納入OTP驗證檢討 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839329)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -1760,7 +1760,7 @@ Theo kết quả điều tra, nữ nghi phạm chính họ Đặng (quốc tịc
 
 Do tập tính thay lông vào mùa đông của gà và dịch cúm gia cầm ảnh hưởng đến sản lượng, kéo theo giá bán sỉ trứng gà dạo gần đây tăng lên tới 52 Đài tệ mỗi 600 gram, Hội doanh nghiệp kinh doanh trứng gà giải thích, giá bán tăng do sản lượng giảm, trong khi Bộ Nông nghiệp lại cho rằng nguyên nhân chính là do nhu cầu tăng, tuy nhiên mức giá hiện tại vẫn được coi là hợp lý, nên tạm thời chưa xem xét phương án nhập khẩu trứng gà.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304411/cover.bmp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304411%2Fcover.bmp&q=1)
 
 Để quảng bá giới thiệu sản phẩm trứng đạt chuẩn CAS, Món trứng luộc trà do doanh nghiệp ngành trứng hợp tác với các cửa hàng tiện lợi trước đây nguồn cung và giá cả tương đối ổn định. Tuy nhiên, do gà thay lông vào mùa đông và xuất hiện các ổ cúm gia cầm lẻ tẻ, giá trứng bán sỉ từ mức dưới 50 Đài tệ mỗi 600g vào cuối tháng 10 đã vượt 50 Đài tệ giữa tháng 11 và chạm mốc 52 Đài tệ vào ngày 7/12. Theo Hiệp hội kinh doanh trứng cho rằng nguyên nhân là do sản lượng giảm. Trong khi Bộ Nông nghiệp lại nói rằng nhu cầu trứng vào mùa đông sẽ đạt mức đỉnh điểm, không phải vì sản lượng giảm mà do nhu cầu tăng, cũng cho biết sẽ mở cuộc họp điều phối sản xuất và tiêu thụ trứng, nhấn mạnh sản lượng trứng hiện tại đủ để cung cấp cho người dân, giá cả cũng vẫn ở mức hợp lý, vì vậy tạm thời chưa có ý định nhập khẩu trứng từ nước ngoài.
 
@@ -1918,7 +1918,7 @@ Trước thủ đoạn ngày càng tinh vi và biến tướng liên tục của
 
 ค่าแท็กซี่ในพื้นที่ไทเป นิวไทเป และจีหลง ยืนยันปรับขึ้นราคา ตั้งแต่วันที่ 1 เมษายนปีหน้าเป็นต้นไป โดยค่ามิเตอร์เริ่มต้น 1.25 กิโลเมตรแรก ช่วงกลางวันจะปรับขึ้นจาก 85 เป็น 100 เหรียญไต้หวัน ส่วนช่วงกลางคืนจะปรับขึ้นจาก 105 เป็น 130 เหรียญไต้หวัน
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304418/cover.bmp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304418%2Fcover.bmp&q=1)
 
 ตั้งแต่เดือนเมษายนปีหน้าเป็นต้นไป แท็กซี่ในพื้นที่ไทเป นิวไทเป และจีหลง จะปรับขึ้นค่าโดยสารพร้อมกัน โดยค่ามิเตอร์เริ่มต้น 1.25 กิโลเมตรแรก ช่วงกลางวันจะปรับขึ้นจาก 85 เป็น 100 เหรียญไต้หวัน ส่วนช่วงกลางคืนจะปรับขึ้นจาก 105 เป็น 130 เหรียญไต้หวัน ยกตัวอย่าง ระยะทาง 5 กิโลเมตร ค่าโดยสารจะปรับขึ้นจาก 200 เป็น 215 เหรียญไต้หวัน ซึ่งอัตราค่าโดยสารใหม่นี้ จะเริ่มใช้อย่างเป็นทางการตั้งแต่เวลาเที่ยงคืนของวันที่ 1 เมษายน พ.ศ. 2570 เป็นต้นไป
 
@@ -1934,7 +1934,7 @@ Trước thủ đoạn ngày càng tinh vi và biến tướng liên tục của
 
 加拿大今（2026）年2月發生該國史上第二大校園槍擊事件，造成包含18歲槍手在內共9人死亡，受害者家屬事後向OpenAI提告，指控ChatGPT協助策劃槍擊案。美國法院近期公布槍手與ChatGPT的聊天紀錄，揭露槍手曾在遭停權後改用不同帳號，取得ChatGPT提供的相關建議。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304350/conversions/nARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304350%2Fconversions%2FnARDAuWBtLwcEpDPpRYJtIxOiJszqRzMsMZ2QKe6-cover_lg.webp&q=75)
 
 加拿大卑詩省塔布勒嶺中學（Tumbler Ridge Secondary School）今年2月發生校園槍擊案，造成包含槍手魯特席拉（Jesse Van Rootselaar）在內共9人死亡，是 加拿大史上第二嚴重的校園槍擊事件 。
 
@@ -1994,7 +1994,7 @@ Hasil investigasi mengungkapkan, seorang wanita Vietnam bermarga Deng yang menga
 
 Komisi Pengawas Keuangan mengumumkan, verifikasi OTP via SMS untuk transfer uang ke rekening tak terdaftar akan dihentikan dan digantikan oleh sistem biometrik paling lambat akhir Maret tahun depan. Warga yang ponselnya tidak mendukung pemindaian wajah atau sidik jari, verifikasi alternatif adalah menggunakan cara "mengayunkan ponsel".
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304415/cover.bmp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304415%2Fcover.bmp&q=75)
 
 Proses transfer uang lewat layanan perbankan online dilakukan dengan memasukkan data rekening disusul dengan kode OTP yang diperoleh melalui SMS. Namun, seiring maraknya kasus keamanan siber belakangan ini, Komisi Pengawas Keuangan (FSC) mengumumkan bahwa verifikasi kode OTP via SMS untuk prosedur transfer pada rekening bank yang tidak terdaftar akan dihentikan sepenuhnya sebelum akhir Maret tahun depan. Selain itu, peninjauan terhadap mekanisme verifikasi serupa juga akan diperluas ke sektor asuransi, sekuritas, dan perdagangan berjangka.
 
@@ -2016,7 +2016,7 @@ Pakar keamanan siber memperingatkan, modus penipuan via perangkat lunak beraneka
 
 *2026-12-10*
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304414/cover.bmp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304414%2Fcover.bmp&q=1)
 
 Tarif taksi Kota Taipei, New Taipei, dan Keelung akan naik secara serentak per 1 April tahun depan. Tarif awal untuk jarak 1,25 kilometer naik dari NT$85 menjadi NT$100 pada siang hari, NT$105 menjadi NT$130 pada malam hari, rata-rata untuk jarak 5 kilometer naik dari NT$200 menjadi NT$215.
 
@@ -2032,7 +2032,7 @@ Tarif tambahan Imlek juga akan naik lebih awal. Tanggal 1-10 Februari tahun depa
 
 Kemarin pagi, warga wilayah selatan menyaksikan fenomena awan berpijar di Kota Chiayi. Awan merah merupakan fenomena optik atmosfer, tidak terkait dengan bencana seperti gempa. Sementara itu, fron awan tiba dan angin monsun timur laut menguat hari ini, suhu wilayah utara merosot hingga di bawah 20 derajat Celcius.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304413/cover.bmp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304413%2Fcover.bmp&q=75)
 
 Sejauh mata memandang, langit jingga kemerahan menyelimuti pegunungan dan tambak ikan di kejauhan. Tanggal 8 subuh, banyak warga Kaohsiung, Tainan, Chiayi, dan Yunlin mengabadikan fenomena "awan berpijar" yang menjadi buah bibir karena telah berlangsung selama tiga hari berturut-turut. Pakar meteorologi menjelaskan, hal ini terjadi karena posisi matahari subuh dan petang berada pada sudut yang lebih rendah, sehingga sinarnya harus menempuh lintasan yang lebih panjang.
 
@@ -2060,13 +2060,13 @@ Pakar menganalisis, gelombang suhu tinggi akhir-akhir ini dipicu oleh tekanan ti
 
 計畫主持人、台灣大學理學院院長葉素玲表示，台鵠（TAIHU）是以「 Tai wan Hu manities」（台灣人文）的字首來命名，民眾只要用日常提問方式，就能透過「臺鵠」了解台灣人文知識，例如可以問「台灣夜市是怎麼形成的」？
 
-![計畫主持人葉素玲說明「臺鵠系統」](https://i3.wp.com/news-data.pts.org.tw/media/304347/conversions/01M9CVVC0339TVWT8QYHER4XNV-webp.webp?w=800&ssl=1&quality=75)
+![計畫主持人葉素玲說明「臺鵠系統」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304347%2Fconversions%2F01M9CVVC0339TVWT8QYHER4XNV-webp.webp&q=75)
 
 葉素玲表示，台灣本土知識的典藏來源，過去分散在不同館藏，網路未必找的到，若詢問一般常見的AI，來源也不一定充足；而「臺鵠」則是成功整合可信資料庫所提供的資訊。
 
 目前「臺鵠」資料庫蒐集的人文知識，主要由台灣歷史博物館、國史館台灣文獻館等單位提供，文獻年代跨越至荷治時期至戰後，蒐羅範圍包含官方紀錄、社會紀實與地方文史等不同層面的文獻。
 
-![臺鵠的文獻來源（圖／臺鵠系統）](https://i3.wp.com/news-data.pts.org.tw/media/304348/conversions/01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp?w=800&ssl=1&quality=75)
+![臺鵠的文獻來源（圖／臺鵠系統）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnews-data.pts.org.tw%2Fmedia%2F304348%2Fconversions%2F01M9CVVC6XT98WXFFWACWYSH9Q-webp.webp&q=75)
 
 葉素玲也說，網路上有些資料來源可能是英文，雖然可以靠翻譯了解內容，但「語言不只是傳遞訊息，更承載價值與文化」，因此以「臺鵠」來檢索相關資訊，更能貼近台灣本地的人文脈絡。
 
@@ -2126,7 +2126,7 @@ FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表�
 
 尼泊爾北部與喜馬拉雅山脈相連，登山健行路線發展成熟，根據尼泊爾 2025 觀光報告，旅客來訪主要目的第一名是「度假休閒」，二、三名的「朝聖」和「登山健行」不相上下，各占14%，一年都吸引超過16 萬遊客。
 
-![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://i3.wp.com/news-data.pts.org.tw/media/304355/conversions/01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp?w=800&ssl=1&quality=75)
+![旅客前往尼泊爾的目的，前三名分別為：度假休閒、朝聖、登山健行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304355%2Fconversions%2F01M9D48MA2RWS9VSEC7BPZE7SW-webp.webp&q=75)
 
 洪災發生的藍塘地區目前已重新開放，其他原本就未受影響的健行熱點安納普納、薩加瑪塔等區，仍持續吸引遊客到訪，其中也有來自台灣的旅人。Anne（亞靜）今年10月底前往尼泊爾，走的是安納普納保護區裡的健行路線，「我家人比較擔心，我是在台灣先找好嚮導，嚮導說我爬的路線沒有受到影響，不用取消。」
 
@@ -2134,7 +2134,7 @@ FBI反情報與間諜部門助理局長羅扎夫斯基（Roman Rozhavsky）表�
 
 除了北部的高山健行，尼泊爾南部也有豐富的熱帶生態。在首都南邊奇旺開設手工藝品店的 Ram Krishna Bhatta，他的叔叔、阿姨因朝聖在洪災喪生，生意也受到衝擊。「現在完全不像是旺季，我覺得大概有一半的人取消了原訂的行程。」
 
-![Ram 的叔叔、阿姨在洪災喪生，在奇旺的生意也受到衝擊](https://i3.wp.com/news-data.pts.org.tw/media/304356/conversions/01M9D48MKGPMWA7ES70TZM09VX-webp.webp?w=800&ssl=1&quality=75)
+![Ram 的叔叔、阿姨在洪災喪生，在奇旺的生意也受到衝擊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304356%2Fconversions%2F01M9D48MKGPMWA7ES70TZM09VX-webp.webp&q=75)
 
 奇旺擁有最受外國遊客歡迎的國家公園，是聯合國指定的世界自然遺產。這裡並非災區，但周邊交通路線曾受影響，現在雖已恢復，遊客量仍回不來。Ram 表示，當時的新聞畫面看起來一切都被摧毀了，會讓大家不敢來尼泊爾。「我非常擔心，因為我在這裡的店非常仰賴遊客。現在還是有遊客，但多數都是國內的，或是來自鄰近國家。」
 

@@ -12,7 +12,7 @@
 
 陳振英
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700601839_f40420fb79_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700601839_f40420fb79_b.jpg&q=75)
 
 陳振英：望記者給予時間予議員與媒體打交道
 
@@ -32,23 +32,23 @@
 
 【獨媒報導】 任天堂明日起至12月21日，於尖沙咀梳士巴利花園草地舉辦「Nintendo Switch 2 Winter Holiday Experience 2026」，現場設超級瑪利歐冬日木屋，集合5 款遊戲試玩及商品販賣區。《Pikmin Bloom》首度香港舉行「MINI WALK！」活動，在尖沙咀一帶設6個「特殊地點」，玩家到達每個地點可獲得金色花苗及特別明信片，更有機會得到「雪花飾品皮克敏」。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700733625_f9a2ea44a7_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700733625_f9a2ea44a7_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347242_617be8698a_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347242_617be8698a_b.jpg&q=75)
 
 冬日木屋設於梳士巴利花園草地中央，屋外佈滿燈飾，配上禮物盒、聖誕樹、超級蘑菇、火之花及無敵星等裝飾，木屋兩旁的樹亦掛上級瑪利歐主題燈飾。場內分為商品販賣區及試玩區，提供5款新遊戲予市民試玩，包括《皮克敏 4 Nintendo Switch 2 Edition + 大家來挑戰! 當多慮檢定》、《 Nintendo Switch Sports Resort》、《 Pokémon Pokopia》、《超級瑪利歐派對空前盛會Nintendo Switch 2 Edition + 空前盛會TV》，以及《節奏天國奇蹟之星》，試玩後更可獲貼紙一張，有意參加須在會場接待處領取即日整理券。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700334211_a00cedd90e_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334211_a00cedd90e_b.jpg&q=75)
 
 梳士巴利花園草地至星光大道一帶，另設有5個集印點，市民試玩任何一款遊戲後，可獲得一張集印單，集齊印章可換領一支投影電筒筆，每日限量300份。而Nintendo Switch Online付費計劃玩家，完成Nintendo Account 簽到，並符合相關領取資格，可獲得限定虛擬頭像零件。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347392_bc4a037ef3_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347392_bc4a037ef3_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700334296_ae1f89fe73_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334296_ae1f89fe73_b.jpg&q=75)
 
 至於商品販賣區，市民除了可購買 Nintendo Switch 2 主機及遊戲軟體外，亦有多款文具精品，包括新出的「咚奇剛＆波琳」公仔、《動物森友會》的「小潤」鎖匙扣公仔、「Pikmin & Oatchi」鎖匙扣，以及Mario 賽車環保袋等。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347367_c4378f8c8d_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347367_c4378f8c8d_b.jpg&q=75)
 
 同時《Pikmin Bloom》首次香港舉辦「MINI WALK！」，尖沙咀及海旁設6個「特殊地點」，包括海港城、iSquare英皇戲院、碼頭巴士總站、梳士巴利花園草地、K11 Art Mall 露天廣場及K11 MUSEA ，玩家到達每個地點可獲得金色花苗及特別明信片，現場亦設Pikmin「AR拍照區」，市民現場領取整理券後，每張最多4人一同參與拍照體驗。
 
@@ -68,15 +68,15 @@
 
 有網民中午在社交網站Threads發文，指機場系統出現故障。《獨媒》記者下午到機場客運大樓視察，國泰航空櫃位的人龍已經散去，自助登機設施亦回復正常，機場電子屏幕未見航班有多班顯示延誤。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698629116_e33df98975_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698629116_e33df98975_b.jpg&q=75)
 
 機管局回覆表示，受其中一個航空公司旅客登記系統供應商的系統故障影響，今天中午起部分航空公司，包括國泰航空的旅客登記系統一度受影響，旅客登記服務須改為由地勤人員人手進行，所須時間較長。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697639567_f65498ff2f_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697639567_f65498ff2f_b.jpg&q=75)
 
 不過，稱機管局系統自下午1時45分起陸續恢復，並已派員協助旅客以及於客運大樓作出相關廣播，惟由於部分航班可能延誤，旅客請瀏覽航空公司、機管局網頁及My HKG手機應用程式查閱航班最新資訊。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698811859_a346eccdcb_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698811859_a346eccdcb_b.jpg&q=75)
 
 此外，同一時間日本東京羽田、成田國際機場的國泰、日航亦出現系統故障，需要改用人手辦理登機。有網民張貼相片，顯示韓國仁川國際機場、印尼蘇加諾哈達國際機場亦出現同樣情況，外界關注今次事件涉及航空公司共用的系統 Amadeus。
 
@@ -96,7 +96,7 @@
 
 大埔宏福苑援助基金截至今年3月31日共收到約47.07億元，當中包括43.91億元捐款，3億元政府注資，及約728.3萬元利息，及885萬元兌換收益。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55674777421_0da6009af5_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674777421_0da6009af5_b.jpg&q=75)
 
 基金期內支出約7.14億元，其中2.39億元用作業主租金及搬遷補助，約1.94億元用作生活津貼，約1.87億元為業主補助。另外，4,200萬元為慰問金及殮葬金，學生、工友、受傷、外籍家庭傭工及租戶搬遷補助，分別為894萬元、632萬元、500萬元、240萬元，及195萬元。
 
@@ -126,7 +126,7 @@
 
 環生局在回覆中解釋廚餘回收計分制——不論回收次數或重量多少，每日回收廚餘只會獲得50分「綠綠賞」電子積分的安排，指目的旨在鼓勵市民養成回收習慣，避免市民為賺取積分而產生額外廚餘，或把當日廚餘分多次回收。在去年11月至今年10月期間，環保署處理「一人多戶」的個案涉約1,400個「綠綠賞」帳戶。
 
-![744E41E82CCE45DBBE23A587B001506E_O](https://i3.wp.com/live.staticflickr.com/65535/53594976285_b4f16375cb_b.jpg?w=800&ssl=1&quality=75)
+![744E41E82CCE45DBBE23A587B001506E_O](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75)
 
 局方重申該「微調方案」，並非基於財政考慮，而是望減少少數人士刻意將廚餘分為多個小份獲取較多積分，亦回應其他熱心參與回收市民提出的爭議及投訴，對實施新措施後的情況亦感滿意。局方又指，新措施主要是避免「綠綠賞」變質成單純為累積最多積分的計劃「失去原意」，實施後整體回收量大致保持平穩，反映未有影響市民回收意欲。
 
@@ -136,7 +136,7 @@
 
 環生局重申，現時回收物較多的家庭，可選擇由其中一名成員負責回收，將積分集中到其「綠綠賞」帳戶，或是把全家所有成員手機上的「綠綠賞」應用程式均登入同一名家庭成員的帳戶，任何成員回收時的積分便可集中在同一帳戶。
 
-![IMG_7167](https://i3.wp.com/live.staticflickr.com/65535/50702552327_0c1ce38979_b.jpg?w=800&ssl=1&quality=75)
+![IMG_7167](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50702552327_0c1ce38979_b.jpg&q=75)
 
 > 原文出處：[禁用二維碼截圖影響市民回收？「綠綠賞」研設家庭帳戶](https://www.inmediahk.net/node/%E4%BF%9D%E8%82%B2/%E7%A6%81%E7%94%A8%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%88%AA%E5%9C%96%E5%BD%B1%E9%9F%BF%E5%B8%82%E6%B0%91%E5%9B%9E%E6%94%B6%EF%BC%9F%E3%80%8C%E7%B6%A0%E7%B6%A0%E8%B3%9E%E3%80%8D%E7%A0%94%E8%A8%AD%E5%AE%B6%E5%BA%AD%E5%B8%B3%E6%88%B6)｜授權：未見公開授權條款（預設版權保留）
 
@@ -154,7 +154,7 @@
 
 疑偷拍戴帽男子
 
-![戴帽男](https://i3.wp.com/live.staticflickr.com/65535/55697198146_d9e063820f_c.jpg?w=800&ssl=1&quality=75)
+![戴帽男](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697198146_d9e063820f_c.jpg&q=75)
 
 居民要求男子刪相、拉扯倒地
 
@@ -162,9 +162,9 @@
 
 男子被記者及居民包圍，先背向鏡頭，用隨身袋遮擋臉部，拒絕回應身分、所屬身分或部門、是否警員。十多名傳媒聯絡隊制服警員及便衣警員，將記者與男子隔開，搭肩將男子帶到對面馬路。傳媒聯絡隊其後聯絡軍裝警員，將男子帶上警車。
 
-![口罩男](https://i3.wp.com/live.staticflickr.com/65535/55697603925_2ebca67349_c.jpg?w=800&ssl=1&quality=75)
+![口罩男](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697603925_2ebca67349_c.jpg&q=75)
 
-![3B3C1E2A-75F7-40CD-9323-53EBB3552D2F](https://i3.wp.com/live.staticflickr.com/65535/55696206952_b9f1679766_c.jpg?w=800&ssl=1&quality=75)
+![3B3C1E2A-75F7-40CD-9323-53EBB3552D2F](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696206952_b9f1679766_c.jpg&q=75)
 
 何小姐：街坊互相留意可疑者
 
@@ -174,7 +174,7 @@
 
 何小姐
 
-![4CCAFAAA-584F-444B-9643-560629A83915](https://i3.wp.com/live.staticflickr.com/65535/55697091563_cd11860d30_c.jpg?w=800&ssl=1&quality=75)
+![4CCAFAAA-584F-444B-9643-560629A83915](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697091563_cd11860d30_c.jpg&q=75)
 
 戴帽男遊走拍攝 街坊發現後登的士
 
@@ -182,7 +182,7 @@
 
 葉家駒
 
-![0739D0B4-85C8-4B05-B337-ECE93A7CE5BD](https://i3.wp.com/live.staticflickr.com/65535/55697308443_c754c97556_c.jpg?w=800&ssl=1&quality=75)
+![0739D0B4-85C8-4B05-B337-ECE93A7CE5BD](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697308443_c754c97556_c.jpg&q=75)
 
 記者採訪宏福苑相關新聞時，不時會看到有陌生人在現場拍攝，昨晚其中一名男子在街坊受訪時拍照，《獨媒》記者從大埔社區中心對出過馬路，到大榮里準備離開現場時，該名男子亦尾隨記者朝同一方向離去。
 
@@ -202,7 +202,7 @@
 
 立法會環境事務委員會明早舉行今年最後一次會議，綠色和平與低碳想創坊代表11個民間團體及3名專家，周二到政府總部門外遞交《香港高溫行動計劃民間建議書》。11個民間團體包括工業傷亡權益會、同路舍、再癒市中森、低碳想創坊、社區氣候應變關注組、香港工人健康中心、思匯政策研究所、新福事工協會-拾平台、醫護行者、HK2050isNow、港大建築學院教授任超、港大公共衞生學院臨床教授貝大為及前天文台台長林超英。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697004149_b58bf67166_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697004149_b58bf67166_b.jpg&q=75)
 
 在遞交信件前，他們展示一把破洞、寫上「氣候保護傘穿窿」的大傘，並即場寫上「香港高溫行動計劃」及紅色布「修補」洞口，喻意填補《香港氣候行動藍圖2050》漏洞，要求當局參考其他地區氣候適應政策、世界衛生組織及國際高溫治理框架，並在明年5月夏季來臨前，公布香港首份《香港高溫行動計劃》，環境及生態局派員接收信件。
 
@@ -214,7 +214,7 @@
 
 綠色和平項目主任楊潔荔
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696831766_f55b5aa9c5_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696831766_f55b5aa9c5_b.jpg&q=75)
 
 質疑政府應對極端酷熱 欠缺超前部署
 
@@ -226,7 +226,7 @@
 
 低碳想創坊政策分析員何偉歡
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695823387_4145435bf0_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695823387_4145435bf0_b.jpg&q=75)
 
 夜間溫度超越「熱夜」門檻 基層市民面對「熱不公」困境
 
@@ -234,7 +234,7 @@
 
 她續指，室內中暑情況非常普遍，調查中有七成受訪住戶即使酷熱令身體不適，但因電費昂貴而不使用降溫設備，只能在「捱貴」及「捱熱」之間選擇。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695826247_e1ca5f6967_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695826247_e1ca5f6967_b.jpg&q=75)
 
 倡採用濕球黑球溫度指標 整合暑熱警告成「分級預警系統」
 
@@ -258,7 +258,7 @@
 
 梁榮武(資料圖片)
 
-![DSC_1820](https://i3.wp.com/live.staticflickr.com/65535/53871219318_ca35100d0d_b.jpg?w=800&ssl=1&quality=75)
+![DSC_1820](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53871219318_ca35100d0d_b.jpg&q=75)
 
 他提到大學有研究指，每年有數百人死於酷熱天氣，指本港近年經歷不同極端天氣，包括世紀暴雨、超強颱風等，皆沒有人死亡，「反而酷熱天氣死幾百人」。
 
@@ -290,7 +290,7 @@
 
 陶文慧（資料圖片）
 
-![陶文慧](https://i3.wp.com/live.staticflickr.com/65535/55694395798_1d75ba93db_b.jpg?w=800&ssl=1&quality=75)
+![陶文慧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395798_1d75ba93db_b.jpg&q=75)
 
 主持續提到，本港居民一直可免費到訪郊野，採用與旅客有區別的「雙軌制」是否較為合適。陶文慧重申預約制只適用於周末及公眾假期的人流高峰期，平日一至五毋須預約及收費，仍有彈性。
 
@@ -298,7 +298,7 @@
 
 葉傲冬（資料圖片）
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55587428832_0f11649cf5_b.jpg?w=800&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55587428832_0f11649cf5_b.jpg&q=75)
 
 收費料數十元
 
@@ -310,7 +310,7 @@
 
 由於去年十一黃金周期間的第一階段預約制，「甩底」率達五至六成，故第二階段引入兩項措施，包括爽約後六個月內不能再預約，以及取消預約時限縮短至24小時前。陶文慧指六個月大致覆蓋行山旺季，對旅客安排行程有一定影響，「點都有少少阻嚇性」。至於「甩底」率會減少多少？陶文慧只稱會持續觀察。她又提到根據調查，有旅客第一次到訪後認為風景優美，會再次到訪，當中約七至八成為大灣區旅客，如「甩底」會影響其再次到訪。
 
-![9732DD6A-6FE7-4D68-B4FC-6E9B46A82AA3](https://i3.wp.com/live.staticflickr.com/65535/55509550074_6960875914_b.jpg?w=800&ssl=1&quality=60)
+![9732DD6A-6FE7-4D68-B4FC-6E9B46A82AA3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55509550074_6960875914_b.jpg&q=40)
 
 民建聯立法會議員葉傲冬在同一節目指，第一階段實施期間秩序良好，亦看不到「過度旅遊」或令旅客不便的情況。收費水平方面，他認為可定於50至60元，指如太低無助減少爽約，太高則對市民及旅客造成負擔。長者或小童則提供一定程度減免。
 
@@ -330,7 +330,7 @@
 
 劉慧卿Facebook 圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696548241_42e0af6fd0_b.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696548241_42e0af6fd0_b.jpg&q=75)
 
 曾任元朗區議員 兩度參選立法會未能入局
 
@@ -340,7 +340,7 @@
 
 劉慧卿Facebook 圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696549781_04d0fff361_b.jpg?w=800&ssl=1&quality=60)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696549781_04d0fff361_b.jpg&q=55)
 
 李永達感非常難過 讚對民主黨黨務發展及地區工作很大貢獻
 
@@ -370,49 +370,49 @@
 
 【獨媒報導】 大埔晚上在旺角場迎來聯賽盃復活組第二圈賽事，以1：6慘負傑志出局。省港盃將在明年1月6日及13日舉行，被問到大埔在緊絀兵源下，有球員或仍會被港隊徵召。大埔主教練李志堅慨嘆足總「乞兒兜揦飯食」，重申假若期間沒有比賽便問題不大，球隊十分支持港隊的比賽：「如果真係有比賽，我睇唔到我哋有咩空間（球員被徵召），我哋絕對支持香港隊，但希望佢哋體諒。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695091739_d4d3a8acc6_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091739_d4d3a8acc6_b.jpg&q=75)
 
 兩隊上周均在亞冠二分組賽出局，「綠戰士」今場續由盧兆崎把關，亞蘭特、馬昆奴斯、保連奴及摩連奴前場衝鋒陷陣，王顯琛病癒復出正選登場。傑志則派出艾尼卡爾·買合木提任一號守門員，一眾華將甘智健、陳丞臻及鄭展龍都在正選之列。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695091334_5970cfc780_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091334_5970cfc780_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695322245_59f9f392dc_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322245_59f9f392dc_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695322115_b0983c167f_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322115_b0983c167f_b.jpg&q=75)
 
 比提傷出 鄭展龍取士哥
 
 上半場大埔先開波，9分鐘，比提傷出，傑志換入陳俊樂。10分鐘，李家豪禁區內用手推阿祖安，球證陸建燊直指十二碼，阿祖安操刀射入，「藍鳥」領先1：0。16分鐘，祖連奴掃跌亞蘭特，但球證未有表示。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695091349_6d966f3312_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695091349_6d966f3312_b.jpg&q=75)
 
 傑志在上半場中後段起勢狂攻，大埔門前風聲鶴唳，29分鐘，祖連奴左路開角球，杜度跳頂，盧兆崎飛身撲出。40分鐘，卡馬拉沙左路傳中，韋法頓漏頂，神田夢實近門得手，傑志贏到2：0，這亦是半場比分。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695150453_6493dc4abe_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695150453_6493dc4abe_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695148748_9871da353e_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695148748_9871da353e_b.jpg&q=75)
 
 下半場換邊，大埔換入華力臣、蔡立靖，收起張憙延、亞蘭特，傑志則派出利亞拿、奧比達，收起慈英、阿祖安。46分鐘，奧比達右路傳地波，鄭展龍近門撞入，傑志3：0遙遙領先。54分鐘，蔡立靖操刀罰球，里安納度頂入，追近1：3較接近的比分。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55694025287_149d9bcdba_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694025287_149d9bcdba_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695426735_a046e9ede8_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695426735_a046e9ede8_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695132848_b35f3b51b8_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695132848_b35f3b51b8_b.jpg&q=75)
 
 神田夢實梅開二度 陳丞臻、李兆軒表現搶鏡
 
 62分鐘，甘智健發難將皮球送前，祖連奴接應左路傳送，里安納度漏踢，奧比達得手，為「藍鳥」射成4：1。65分鐘，後備入替僅2分鐘的李兆軒，此子扭過李家豪再作傳送，神田夢實接應起腳射入，個人梅開二度，傑志這時候已5：1領前。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695132518_04d7929148_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695132518_04d7929148_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695196924_a8480ec149_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695196924_a8480ec149_b.jpg&q=75)
 
 戰至84分鐘，大埔再失守，陳丞臻傳地波，沈承賢漏踢，祖連奴輕鬆破網，傑志擴大比分至6：1，這是今場最終比分。
 
 今場入場人數為650人，在下半場末段，有傑志球迷大叫：「你同我寫低佢，大埔係華人球員墳場。」大埔球迷回敬：「傑狗。你咪一X樣。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695322615_a789da1106_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695322615_a789da1106_b.jpg&q=75)
 
 李志堅：球員亞冠二後心態及狀態有所下滑
 
@@ -420,7 +420,7 @@
 
 李志堅強調大埔一貫盡力作賽，但今場已是「盡力唔到」，球員今場失去韌力：「我都要諗清楚，佢哋係咪真係太攰。」他希望球隊能「捱過去」，現時目標是聖誕節舉行的高級組銀牌四強，希望加比爾、費蘭度及陳肇鈞可趕及復出，透露加比爾情況較令人憂慮，有機會要進行手術。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695133083_5a981f21f5_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695133083_5a981f21f5_b.jpg&q=75)
 
 大埔人手緊絀 李志堅嘆足總「乞兒兜揦飯食」
 
@@ -428,7 +428,7 @@
 
 李志堅慨嘆足總「乞兒兜揦飯食」，重申假若期間沒有比賽便問題不大，亦十分支持港隊的比賽：「如果真係有比賽，我睇唔到我哋有咩空間（球員被徵召），我哋絕對支持香港隊，但希望佢哋體諒。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695197094_315b567b17_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695197094_315b567b17_b.jpg&q=75)
 
 卡迪朗欣賞球隊表現 對年輕球員獲上陣感高興
 
@@ -436,7 +436,7 @@
 
 卡迪朗認為，年輕球員可以上場對傑志十分重要：「你明㗎，當你得12歲，見到啲師兄可以上場，呢樣會令你相信，留喺呢間球會係有希望嘅。因為只要你有表現，你就會有機會。呢條路唔易行，亦都唔係必然，但只要你夠好，你就會得到機會。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55695196679_9ca74cf888_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695196679_9ca74cf888_b.jpg&q=75)
 
 卡迪朗：省港盃非國際足協國際賽期
 
@@ -472,21 +472,21 @@
 
 資料圖片
 
-![觀景台仍需排隊打卡](https://i3.wp.com/live.staticflickr.com/65535/55509549459_007eb40a04_b.jpg?w=800&ssl=1&quality=75)
+![觀景台仍需排隊打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55509549459_007eb40a04_b.jpg&q=75)
 
 漁護署於今年9月5日至10月7日期間，在周末及公眾假期於西貢東壩破邊洲段，試行實名預約制。署方今日舉行記者會公布第二階段安排，其餘改動包括取消預約的時限，由48小時前放寬至24小時前。
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694395718_1fd4d3c88a_b.jpg?w=800&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395718_1fd4d3c88a_b.jpg&q=75)
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694395648_35fd9a303a_b.jpg?w=800&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694395648_35fd9a303a_b.jpg&q=75)
 
-![無標題](https://i3.wp.com/live.staticflickr.com/65535/55694461514_06a19977d4_b.jpg?w=800&ssl=1&quality=75)
+![無標題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694461514_06a19977d4_b.jpg&q=75)
 
 收費水平方面，當局稱既要確保為訪客所接受，亦須具備足夠的作用令訪客負責任地預約。漁護署署長黎堅明指具體金額待定，參考類似的景點，收費約60至70元，當局在定案時會諮詢：「我哋未有一個落實嘅銀碼嘅，我估大約其實係100蚊以內，50蚊、60蚊到呢個range。」
 
 黎堅明
 
-![黎堅明](https://i3.wp.com/live.staticflickr.com/65535/55694461499_0ab57d48d7_b.jpg?w=800&ssl=1&quality=75)
+![黎堅明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694461499_0ab57d48d7_b.jpg&q=75)
 
 至於為何不採用按金制，黎堅明指按金制須訂明具體及清晰的按金退還條款，行政成本較高，認為直接收費較容易獲公眾接受。
 
@@ -518,7 +518,7 @@
 
 政府新聞處圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55694564079_5a9f2e20e7_b.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694564079_5a9f2e20e7_b.jpg&q=75)
 
 促政府向合資格機構採購服務 再分發予中小企
 

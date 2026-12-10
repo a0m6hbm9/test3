@@ -1,91 +1,3 @@
-## 韩国会通过大法院院长弹劾案　创宪政史首例
-
-*2026-12-10*
-
-韩国会通过大法院院长弹劾案 创宪政史首例
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519794.jpg?w=1200&ssl=1&quality=75)
-
-（法新社首尔10日电） 韩国国会今天表决通过弹劾大法院院长曹喜大，启动宪法法院审理程序，创韩国宪政史上首例。此举正值外界对前总统尹锡悦2024年宣布戒严所引发的相关案件争论不休之际。
-
-这是韩国现代史上首次有大法院院长遭到弹劾。1985年韩国仍处于军事统治时期，国会也曾提出弹劾动议，但未能表决通过。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-这项弹劾案获得执政党共同民主党及4个友好小党支持，但遭主要在野党与司法界人士强烈反对。
-
-这项弹劾案列出包括曹喜大在2024年12月3日紧急戒严期间，未采取措施捍卫司法权；以及对当时在野党总统候选人李在明涉嫌违反公职选举法的案件，采取异常迅速的审判程序；还有长期未行使大法官任命提请权，并拒绝重新提请任命。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[韩国会通过大法院院长弹劾案　创宪政史首例](https://www.swissinfo.ch/chi/%e9%9f%a9%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e5%a4%a7%e6%b3%95%e9%99%a2%e9%99%a2%e9%95%bf%e5%bc%b9%e5%8a%be%e6%a1%88%e3%80%80%e5%88%9b%e5%ae%aa%e6%94%bf%e5%8f%b2%e9%a6%96%e4%be%8b/92519807)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 南韩军方：平壤连续两天发射多枚短程弹道飞弹
-
-*2026-12-10*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519525.jpg?w=1200&ssl=1&quality=75)
-
-（法新社首尔10日电） 南韩军方表示，北韩今天连续第二天发射多枚短程弹道飞弹。华府与首尔官员数小时前刚针对平壤无核化问题发表声明，重申双方致力于实现北韩无核化的承诺。 南韩合同参谋本部（Joint Chiefs of Staff）发表声明说，南韩军方侦测到「平壤一带朝东海（即日本海）发射多枚短程弹道飞弹」，其中至少1枚飞弹飞行超过900公里。 日本海上保安厅也说，侦测到1枚「从北韩」发射的弹道飞弹。
-
-北韩昨天向东岸外海发射多枚短程弹道飞弹，违反联合国安理会（UN General Assembly）禁止平壤发展弹道飞弹及核武计画的决议。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-平壤因核武与弹道飞弹计画长期遭受联合国制裁，但仍将拥核地位与核武政策写入宪法，并宣称其核武库是永久且不可逆转。
-
-南韩国防部发布声明说，美韩代表于7、8日举行第7轮「核磋商小组」（Nuclear Consultative Group）会议，与会者包括负责国家安全、外交、情报及军事事务的官员。随着北韩持续提升核武与飞弹能力，南韩与美国重申将加强核吓阻承诺。
-
-分析人士认为，比起提升飞弹能力，北韩此举更像是一种外交姿态。
-
-南韩军方指出，南韩、美国与日本正密切分享有关北韩弹道飞弹的情报，并维持全面战备状态。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[南韩军方：平壤连续两天发射多枚短程弹道飞弹](https://www.swissinfo.ch/chi/%e5%8d%97%e9%9f%a9%e5%86%9b%e6%96%b9%ef%bc%9a%e5%b9%b3%e5%a3%a4%e8%bf%9e%e7%bb%ad%e4%b8%a4%e5%a4%a9%e5%8f%91%e5%b0%84%e5%a4%9a%e6%9e%9a%e7%9f%ad%e7%a8%8b%e5%bc%b9%e9%81%93%e9%a3%9e%e5%bc%b9/92519538)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 欧盟拟对小型包裹课新税　加强查验危险及仿冒商品
-
-*2026-12-10*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519133.jpg?w=1200&ssl=1&quality=75)
-
-（法新社布鲁塞尔10日电） 欧洲联盟（EU）今天提议对小型包裹课徵新税，以加强防堵危险或仿冒商品流入。就在数月前，欧盟才刚对低价包裹徵收3欧元的费用。
-
-根据官方数据，去年进入欧盟的小型包裹将近60亿件，其中多数来自中国。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-欧洲联盟执行委员会（European Commission）产业事务执委塞儒内（Stephane Sejourne）表示，2025年各国主管机关每100万件进口商品中，仅抽查65件。
-
-他说：「这实在太少了。」并警告，这意味着有「相当可观」数量的商品未符合欧盟规范便进入欧盟，对消费者构成安全风险。
-
-这项新税将叠加在两项既有费用之上：欧盟自7月起对价值低于150欧元（约新台币5384元）的低价包裹课徵3欧元（约新台币108元）费用，以及自11月起对来自欧盟以外地区的包裹收取2欧元（约新台币72元）处理费。
-
-布鲁塞尔当局推出处理费，是为了支援因包裹大量涌入、相关成本随之攀升而不堪负荷的海关单位。
-
-不过，欧盟希望进一步强化单一市场监管，为所有在欧盟境内销售的商品引入「数位护照」。
-
-这项措施旨在确保商品符合严格的健康与安全规定。欧盟已查获许多在线上贩售的非法及不安全商品。
-
-欧盟执委会希望加强对电子商务平台的规范，赋予平台新的义务，以阻止不符合规定的商品上架。
-
-布鲁塞尔方面也希望取得相关权限，与各国主管机关合作，在欧盟层级展开调查。
-
-塞儒内说：「这些措施所需经费，都将由对小型包裹徵收的费用支应，用于支付查验及市场监管成本。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[欧盟拟对小型包裹课新税　加强查验危险及仿冒商品](https://www.swissinfo.ch/chi/%e6%ac%a7%e7%9b%9f%e6%8b%9f%e5%af%b9%e5%b0%8f%e5%9e%8b%e5%8c%85%e8%a3%b9%e8%af%be%e6%96%b0%e7%a8%8e%e3%80%80%e5%8a%a0%e5%bc%ba%e6%9f%a5%e9%aa%8c%e5%8d%b1%e9%99%a9%e5%8f%8a%e4%bb%bf%e5%86%92%e5%95%86%e5%93%81/92519146)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 欧盟敲定数位欧元法制架构　盼降低对美支付系统依赖
 
 *2026-12-10*
@@ -95,8 +7,6 @@
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天达成协议，敲定数位欧元法制架构，以推动数位欧元。欧盟认为，此举有助降低对美国支付系统的依赖。
 
 欧盟成员国与欧洲议会（European Parliament）历经数小时谈判后，就数位欧元法制架构达成协议。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 欧盟认为，数位欧元有助降低对Visa、万事达卡（Mastercard），以及苹果支付（Apple Pay）、Google Pay等美国支付系统的依赖。
 
@@ -206,8 +116,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 此内容发布于 2026年11月02日 根据国际品牌咨询机构Interbrand公布的最新排名，苏黎世保险(Zurich Insurance)、雀巢咖啡(Nescafé)和雀巢(Nestlé)成为仅有的三个上榜瑞士品牌。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 ![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
@@ -231,8 +139,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社华盛顿9日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）未获邀出席即将举行的G20峰会，对美国总统川普表达不满，美国国务卿卢比欧（Marco Rubio）今天批评他的言论「忘恩负义」。
 
 泽伦斯基在6日刊出的访问中证实未获邀出席下周20国集团（G20）峰会，并公开质疑究竟是川普还是俄罗斯总统普丁（Vladimir Putin）在主导相关决定。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 卢比欧在记者会上被问到对泽伦斯基上述言论的看法时表示：「我认为这是忘恩负义的发言。」
 
@@ -288,8 +194,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 尽管联合国长年实施制裁，北韩仍持续研发核武，北韩领导层也一再宣称，拥有核武的地位是永久且不可逆转的。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 美国总统川普已向北韩最高领导人金正恩（Kim Jong Un）释出对话意愿，但分析人士表示，除非华府实质承认平壤的拥核地位，否则两人不太可能会面。
 
 美韩今天分别发布声明表示，双方「确认北韩非核化仍是共同目标」。
@@ -315,8 +219,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社雪梨10日综合外电报导）法新社报导，澳洲政府文件显示，中国今年7月向南太平洋发射长程飞弹时，澳洲怀疑中方在测试大规模毁灭性武器的投送系统。
 
 中国今年7月6日在几乎未事先预警的情况下，向太平洋发射一枚未搭载实弹弹头的洲际弹道飞弹，是中国40多年来第2度在国际水域上空试射这类武器；这枚可搭载核弹头、装有模拟弹头的飞弹由一艘中国潜舰发射，时间就在澳洲与斐济签署具里程碑意义的安全条约约90分钟后。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 一份解密文件显示，协议宣布后不久，中国外交官便通知澳洲外交部，即将进行一场训练演习；不到两小时后，飞弹落入吐瓦鲁与诺鲁附近的国际水域。
 
@@ -365,8 +267,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社哥伦比亚巴斯托10日电） 哥伦比亚总统艾思普雷雅今天表示，他在视察暴力冲突频传的西南部时，座机直升机遭无人机攻击，所幸攻击未遂，但无人机坠落造成1死、1重伤。总统随后下令派遣军队前往当地加强维安。
 
 这起攻击事件似乎代表武装团体与这位右翼总统领导政府之间的冲突进一步升级。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这起攻击发生在哥伦比亚西南部的那里诺省（Narino），当地邻近厄瓜多，多个武装团体在此活动，包括已解散的「哥伦比亚革命军」（FARC）游击队分裂派系。
 
@@ -446,8 +346,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 法新社报导，这项共和党支持的法案，也适用于副总统以及官员配偶和受扶养子女，但未要求出售现有持股，对要求加强限制的民主党而言，这正是主要争议所在。这项法案依须获2/3多数支持的快速审议程序过关，如今送交联邦参议院审议，能否过关仍不明朗。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 共和党继上月期中选举惨败后，正赶在明年1月失去国会两院控制权前推动这项获得广泛支持的改革。官员贪腐已成为选民关注的重要议题。
 
 共和党籍联邦参议员芮基兹（Pete Ricketts）今天提出配套法案时表示，「公职是一种荣誉，而非牟利管道。美国人民正逐渐失去对政府机构的信任，他们有权知道民选官员是为国家利益作决策，而非谋取个人财务利益。」
@@ -477,8 +375,6 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社华盛顿9日电） 美国媒体今天报导，联邦调查局（FBI）局长巴特尔（Kash Patel）近日未经事先宣布，突然前往莫斯科访问。这是自2013年以来，首度有FBI局长从事这类访问。
 
 美国新闻网站Axios引述4名知情人士报导，巴特尔于6日抵达莫斯科并与俄罗斯官员会面。不过，FBI及美国司法部均未事先公布行程，访问目的也不清楚。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 「华尔街日报」（The Wall Street Journal）也报导这次访问，表示此行前数天，网路上已出现相关揣测，原因是航班追踪网站发现一架美国政府专机出现在俄罗斯境内。
 
@@ -515,8 +411,6 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社纽约9日电） 美国联邦众议院今天通过法案，禁止进口中国汽车。这是美国国会在辉达丑闻爆发后，最新一波针对中国的强硬行动。
 
 支持这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）的跨党派法案人士指出，由于北京当局提供政府补贴，美国企业根本不可能与中国汽车制造商公平竞争。这项法案获得美国汽车业界支持，但部分知名环保人士反对。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 由于美国祭出严苛关税，从中国进口的汽车目前实际上已无法在美国销售。不过，密西根州及其他汽车产业重镇的国会议员仍将中国汽车可能进入美国市场形容为生存威胁。
 
@@ -572,6 +466,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 法新社报导，联准会决策官员今天升息，以因应物价急遽攀升，不顾总统川普施加的强大压力，并暗示未来至少还会升息两次。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 华许谈及通膨时指出：「我们认为通膨过高，已准备好采取必要行动。」他还说，劳动市场「大致平衡」。
 
 尽管数据显示物价持续上涨，华许表示，他不认为美国通膨正在恶化；他也不认为联准会在对抗通膨方面反应太慢。
@@ -624,6 +520,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 法新社报导，黄仁勋本月接受美国参议院严厉质问时，公开承认辉达（Nvidia）高效能晶片遭人走私出境。议员当时指控他出卖国家。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 卢比欧在记者会上被问及先进晶片外流是否助长中国发展。他指出：「我们有相关法律规范这类事情，包括出口管制法等，这些法律必须确实执行并遵守。」
 
 他表示：「这攸关国家利益，也关系到保护我国的经济优势。」
@@ -649,6 +547,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社伊斯兰马巴德9日电） 阿富汗昨天发动跨境攻击，声称此举是对巴基斯坦致命打击进行报复。伊斯兰马巴德驳斥此一说法，表示拦截一架无人机，幸未造成人员受伤。
 
 阿富汗国防部表示，昨天深夜发动攻击是为报复巴基斯坦前一晚的攻击。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 巴基斯坦西南部与阿富汗接壤的俾路支省（Balochistan）政府表示，当局透过「电子反制措施」拦截一架无人机，未造成人员受伤或财物损失。
 
@@ -678,6 +578,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 该党在声明中指出：「遵照以色列妥拉最高权威的指示，愿他们福寿安康，联合律法犹太教党（United Torah Judaism）党团已经与艾森科特（Gadi Eisenkot）领导的正直党（Yashar）签署联合政府协议，将在他领导下筹组政府。」
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -695,6 +597,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社亚松森9日电） 巴拉圭当局今天清晨表示，首都亚松森及周边地区夜间遭猛烈风暴侵袭，造成8人死亡，强风吹毁建筑物，并且将树木连根拔起。
 
 法新社记者现场观察，时速达100公里的阵风掀翻屋顶，将车辆卷离地面，并且吹倒树木。亚松森今天清晨仍有许多倒塌树木阻塞道路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 巴拉圭义勇消防队负责人卡南（Lorena Canan）告诉法新社：「我们已经处理10起建筑物倒塌、6起住宅火灾，并且记录到8人死亡。」
 
@@ -715,6 +619,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社巴黎9日电） 法国总统马克宏（Emmanuel Macron）今天下令，就明年总统大选日期可能变更进行协商。原先选定的第2轮投票日为5月2日，为5月1日劳动节假日的后一天，引发右派疑虑。
 
 传统上，法国工会与左派阵营都会在5月1日举行集会。右派政党担心，若在5月2日投票，可能让左派候选人占上风。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 根据法国法律，投票日前一天不得进行任何政治竞选活动。
 
@@ -741,6 +647,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
 
 合同参谋本部指出，当地时间下午4时30分左右侦测到北韩从平壤一带发射飞弹，但未提供进一步细节。这些飞弹据报飞行逾800公里后落海。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 合同参谋本部在通报中指出：「南韩军方已经对可能发动进一步试射加强监视，并且维持全面戒备状态，同时与美国和日本共享相关情报。」
 
@@ -771,6 +679,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
 
 南韩合同参谋本部指出，这枚抛射体「朝东海（即日本海）方向发射」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 上优先显示 Swissinfo
 
@@ -818,6 +728,8 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 来源： Experis，《安全扩展人工智能》报告 外部链接
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 ![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
@@ -844,6 +756,8 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 法新社取得一封由负责议事程序的国会秘书长马佐克（Dan Marzook）撰写的信函，内容指出，艾森科特的盟友、国会议长卡哈纳（Matan Kahana）已召集国会于明天下午2时（格林威治时间12时）开会，较最后期限早4天。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -863,6 +777,8 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 （法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
 
 日本媒体报导，警方研判，其中一名死者当时可能开枪。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 现场位在广岛新交通1号线大原站东北方约150公尺的河畔住宅区，附近设有幼儿园与餐厅。
 
@@ -1383,3 +1299,159 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[加拿大总理扩大在国会优势　蒙特娄败选凸显气候政策惹议](https://www.swissinfo.ch/chi/%e5%8a%a0%e6%8b%bf%e5%a4%a7%e6%80%bb%e7%90%86%e6%89%a9%e5%a4%a7%e5%9c%a8%e5%9b%bd%e4%bc%9a%e4%bc%98%e5%8a%bf%e3%80%80%e8%92%99%e7%89%b9%e5%a8%84%e8%b4%a5%e9%80%89%e5%87%b8%e6%98%be%e6%b0%94%e5%80%99%e6%94%bf%e7%ad%96%e6%83%b9%e8%ae%ae/92506968)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 衣索比亚田径女将遭杀害　警方称丈夫轻生留信
+
+*2026-12-08*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?w=1200&ssl=1&quality=75)
+
+（法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
+
+20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
+
+衣索比亚田径协会（Ethiopian Athletics Federation）昨天表示，对葛塞塞逝世「深感悲痛」，并称她「代表国家出赛，表现杰出」。
+
+葛塞塞的丈夫随后也被发现身亡。一名警方发言人告诉英国广播公司（BBC），他死于自杀，并留下一封信。
+
+衣索比亚首都阿迪斯阿贝巴（Addis Ababa）警方尚未回应法新社的置评请求。
+
+**珍惜生命，自杀不能解决问题，生命一定可以找到出路；若需谘商或相关协助可拨生命线专线「1995」、张老师服务专线「1980」或卫福部安心专线「1925」。**
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[衣索比亚田径女将遭杀害　警方称丈夫轻生留信](https://www.swissinfo.ch/chi/%e8%a1%a3%e7%b4%a2%e6%af%94%e4%ba%9a%e7%94%b0%e5%be%84%e5%a5%b3%e5%b0%86%e9%81%ad%e6%9d%80%e5%ae%b3%e3%80%80%e8%ad%a6%e6%96%b9%e7%a7%b0%e4%b8%88%e5%a4%ab%e8%bd%bb%e7%94%9f%e7%95%99%e4%bf%a1/92506513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 波兰总理访北京　与习近平会面
+
+*2026-12-08*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?w=1200&ssl=1&quality=75)
+
+（法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
+
+中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[波兰总理访北京　与习近平会面](https://www.swissinfo.ch/chi/%e6%b3%a2%e5%85%b0%e6%80%bb%e7%90%86%e8%ae%bf%e5%8c%97%e4%ba%ac%e3%80%80%e4%b8%8e%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e9%9d%a2/92506241)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 德国极右派角逐邦长　首轮表决差一票未能过关
+
+*2026-12-08*
+
+德国极右派角逐邦长 首轮表决差一票未能过关
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?w=1200&ssl=1&quality=75)
+
+（法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
+
+如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
+
+席格蒙德希望争取其他政党议员支持，助他出任邦长。
+
+在今天首轮不记名投票中，另类选择党距离胜选仅一步之遥，在83席议员中获得41票，距离所需的过半门槛仅差一票，显示有两名其他政党议员投票支持。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[德国极右派角逐邦长　首轮表决差一票未能过关](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e6%9e%81%e5%8f%b3%e6%b4%be%e8%a7%92%e9%80%90%e9%82%a6%e9%95%bf%e3%80%80%e9%a6%96%e8%bd%ae%e8%a1%a8%e5%86%b3%e5%b7%ae%e4%b8%80%e7%a5%a8%e6%9c%aa%e8%83%bd%e8%bf%87%e5%85%b3/92506055)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 卡达控伊朗锁定攻击液化天然气运输船　斥升高情势
+
+*2026-12-08*
+
+卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?w=1200&ssl=1&quality=75)
+
+（法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
+
+卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
+
+声明并未提到这艘运输船是在何时何地遇袭。
+
+卡达并称「有权采取一切必要措施，以保护自身安全、利益与资产」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[卡达控伊朗锁定攻击液化天然气运输船　斥升高情势](https://www.swissinfo.ch/chi/%e5%8d%a1%e8%be%be%e6%8e%a7%e4%bc%8a%e6%9c%97%e9%94%81%e5%ae%9a%e6%94%bb%e5%87%bb%e6%b6%b2%e5%8c%96%e5%a4%a9%e7%84%b6%e6%b0%94%e8%bf%90%e8%be%93%e8%88%b9%e3%80%80%e6%96%a5%e5%8d%87%e9%ab%98%e6%83%85%e5%8a%bf/92506083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人
+
+*2026-12-08*
+
+巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?w=1200&ssl=1&quality=75)
+
+（法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
+
+新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e8%af%81%e5%ae%9e%e6%94%bb%e5%87%bb%e9%98%bf%e5%af%8c%e6%b1%97%e5%a2%83%e5%86%85%e6%8d%ae%e7%82%b9%e3%80%80%e7%a7%b0%e5%87%bb%e6%af%99%e9%80%be30%e4%ba%ba/92506069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 俄媒：美政府飞机3天内两度赴俄
+
+*2026-12-08*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?w=1200&ssl=1&quality=75)
+
+（法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
+
+俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
+
+官方并未公布关于这架飞机的消息，也未宣布有美国官员访俄。
+
+昨天被问及这架飞机首次短暂停留一事时，克里姆林宫发言人培斯科夫（Dmitry Peskov）拒绝置评。
+
+根据航班追踪网站资料，一架美国空军运输机8月曾从拉脱维亚飞抵莫斯科。克宫随后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾到访，进行情报机构间的会谈。
+
+美国总统川普（Donald Trump）当时称雷克里夫那趟访问是「半例行性质」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[俄媒：美政府飞机3天内两度赴俄](https://www.swissinfo.ch/chi/%e4%bf%84%e5%aa%92%ef%bc%9a%e7%be%8e%e6%94%bf%e5%ba%9c%e9%a3%9e%e6%9c%ba3%e5%a4%a9%e5%86%85%e4%b8%a4%e5%ba%a6%e8%b5%b4%e4%bf%84/92505902)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

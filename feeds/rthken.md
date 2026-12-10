@@ -1,3 +1,23 @@
+## Putin says no end in sight to Ukraine war
+
+*2026-12-10*
+
+Putin says no end in sight to Ukraine war
+
+2026-12-10 HKT 19:43
+
+![Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881070_1_20261210194312.jpg&q=75)
+
+Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters
+
+Russian President Vladimir Putin on Thursday declined to say when the Ukraine war would end, vowed to bolster defences in the Kaliningrad exclave and touted Moscow's nuclear arsenal in a hawkish warning to Kyiv and the West. The Russian leader was speaking at his traditional end-of-year news conference, as Russians ready for a fifth holiday season in wartime amid a conflict that has killed hundreds of thousands. Asked by one reporter directly when the conflict would end, Putin spoke at length about failed 2022 negotiations. He said Russia would seize Ukraine's Donetsk region in its entirety: "The question, of course, is when. And we will decide what to do after that based on a number of factors." He did not set a date or aim for when Russia would wind down its five-year offensive. The Russian leader has demanded sweeping territorial and political concessions from Ukraine and the West before agreeing to halt hostilities. He is also seeking a broad deal with the United States and Europe on "European security" as he seeks to roll back the Nato alliance's footprint on the continent. US-led talks on ending the conflict have restarted, but appear to have already stalled, with no date for another round and Russia trying to keep Europe out of negotiations. The December televised marathon – a staple of Putin's more-than-quarter-century rule – is an hours-long, tightly-controlled media show and one of the country's main annual political events. The ex-KGB officer has taken to the stage every year since 2001 – skipping it only in 2022, the first year into the offensive that the Kremlin had hoped would be over in days. Putin was speaking as the war approaches the five-year mark. The Russian economy is also under more pressure than at any time since the first weeks of the conflict, with sanctions and huge spending on the military causing economic stagnation and high inflation. At home, Russia has banned criticism of its Ukraine campaign and jailed denouncers. On state media, the Russian army is hailed as heroic with no talk of setbacks or controversy. Putin also vowed to bolster the already heavily militarised Kaliningrad exclave, wedged between Nato members Poland and Lithuania. "We will strengthen our military posture for the defence of Kaliningrad. We will deploy assets there that, I hope, will ensure no one even considers entertaining plans to annex Kaliningrad," Putin said. Tensions have repeatedly flared over the region, with Moscow angered by Nato military exercises close to its borders. The past week has seen a stand-off over a hoax transcript that the Kremlin said showed Britain and France were preparing to attack Kaliningrad. Putin also vowed to bolster military installations on the annexed Ukrainian peninsula of Crimea, which has been hit repeatedly in retaliatory attacks by Kyiv's army. In a lengthy run-through of Moscow's nuclear arsenal, Putin also hailed his country's ability to "destroy" its enemies – the latest instance of nuclear sabre-rattling amid the Ukraine conflict. "Our strategic nuclear arsenal is characterised by a very high degree of modernity," Putin said. Russia's stock of nuclear weapons were "many times larger than the combined potential of all Nato countries put together" and "capable of destroying a potential aggressor from several directions". He also dismissed France's ability to provide a so-called nuclear umbrella to protect the whole of Europe, which has long relied on an understanding that the United States would provide such protection through the Nato alliance. "The nuclear capabilities of France and the United States are simply not comparable. Only amateurs can say that a French umbrella can be deployed in place of an American one," he said. (AFP)
+
+Edited by Edmond Fong
+
+> 原文出處：[Putin says no end in sight to Ukraine war](https://news.rthk.hk/rthk/en/component/k2/1881070-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Exports tipped to grow by 10pc in 2027, says TDC
 
 *2026-12-10*
@@ -6,7 +26,7 @@ Exports tipped to grow by 10pc in 2027, says TDC
 
 2026-12-10 HKT 18:13
 
-![Bruce Pang, centre, says export growth will moderate in 2027. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881042_1_20261210183118.jpg?w=800&ssl=1&quality=75)
+![Bruce Pang, centre, says export growth will moderate in 2027. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881042_1_20261210183118.jpg&q=75)
 
 Bruce Pang, centre, says export growth will moderate in 2027. Photo: RTHK
 
@@ -30,7 +50,7 @@ Record-size machine completes tunnel excavation
 
 2026-12-10 HKT 18:04
 
-!["Linghang" completed a single tunnelling drive of 13.2km. Photo: Xinhua](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881007_1_20261210121515.jpg?w=800&ssl=1&quality=75)
+!["Linghang" completed a single tunnelling drive of 13.2km. Photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881007_1_20261210121515.jpg&q=75)
 
 "Linghang" completed a single tunnelling drive of 13.2km. Photo: Xinhua
 
@@ -50,7 +70,7 @@ China denounces US bill banning auto imports
 
 2026-12-10 HKT 17:36
 
-![Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881055_1_20261210173652.jpg?w=800&ssl=1&quality=75)
+![Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881055_1_20261210173652.jpg&q=75)
 
 Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website
 
@@ -90,7 +110,7 @@ HK stocks slip as mainland shrugs off new tech curbs
 
 2026-12-10 HKT 16:53
 
-![The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881045_1_20261210164442.jpg?w=800&ssl=1&quality=75)
+![The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881045_1_20261210164442.jpg&q=75)
 
 The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters
 
@@ -110,7 +130,7 @@ Eight held over alleged HK$18m card-laundering ring
 
 2026-12-10 HKT 16:48
 
-![Police say credit card data was transmitted remotely to the scammers. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881027_1_20261210143720.jpg?w=800&ssl=1&quality=75)
+![Police say credit card data was transmitted remotely to the scammers. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881027_1_20261210143720.jpg&q=75)
 
 Police say credit card data was transmitted remotely to the scammers. Photo: RTHK
 
@@ -130,7 +150,7 @@ Media reps get to nation's roots with Sun Yat-sen tour
 
 2026-12-10 HKT 16:40
 
-![Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881038_1_20261210164025.jpg?w=800&ssl=1&quality=75)
+![Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881038_1_20261210164025.jpg&q=75)
 
 Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK
 
@@ -150,7 +170,7 @@ HKMA 'highly concerned' about AI-driven cyberattacks
 
 2026-12-10 HKT 15:45
 
-![The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881033_1_20261210163118.jpg?w=800&ssl=1&quality=75)
+![The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881033_1_20261210163118.jpg&q=75)
 
 The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK
 
@@ -172,7 +192,7 @@ Cathay set on winning over hearts with cabin upgrade
 
 2026-12-10 HKT 15:29
 
-![Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881023_1_20261210135115.jpg?w=800&ssl=1&quality=75)
+![Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881023_1_20261210135115.jpg&q=75)
 
 Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK
 
@@ -208,7 +228,7 @@ HK businesses broadly optimistic on 2027 outlook
 
 2026-12-10 HKT 13:45
 
-![The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881012_1_20261210150141.jpg?w=800&ssl=1&quality=75)
+![The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881012_1_20261210150141.jpg&q=75)
 
 The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK
 
@@ -246,7 +266,7 @@ Ocean Park to keep Water World open this winter
 
 2026-12-10 HKT 12:36
 
-![Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881000_1_20261210151036.jpg?w=800&ssl=1&quality=75)
+![Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881000_1_20261210151036.jpg&q=75)
 
 Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK
 
@@ -282,7 +302,7 @@ Hang Seng Index falls as Fed boss eases market jitters
 
 2026-12-10 HKT 10:49
 
-![The Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348 in Hong Kong on Thursday. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880999_1_20261210104537.jpg?w=800&ssl=1&quality=75)
+![The Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348 in Hong Kong on Thursday. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880999_1_20261210104537.jpg&q=1)
 
 The Hang Seng Index opened down 94 points, or 0.42 percent, at 22,348 in Hong Kong on Thursday. File photo: Reuters
 
@@ -302,7 +322,7 @@ Fury, Joshua trade insults ahead of heavyweight clash
 
 2026-12-10 HKT 07:57
 
-![The two former heavyweight world champions traded verbal blows over past fight credentials ahead of their long-awaited bout at Cardiff's Principality Stadium. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880972_1_20261210072210.jpg?w=800&ssl=1&quality=75)
+![The two former heavyweight world champions traded verbal blows over past fight credentials ahead of their long-awaited bout at Cardiff's Principality Stadium. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880972_1_20261210072210.jpg&q=75)
 
 The two former heavyweight world champions traded verbal blows over past fight credentials ahead of their long-awaited bout at Cardiff's Principality Stadium. Photo: Reuters
 
@@ -322,7 +342,7 @@ Real down Arsenal to reach Champions League last 16
 
 2026-12-10 HKT 07:53
 
-![Two goals from Kylian Mbappe powered Real Madrid's first half scoring blitz against Arsenal. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880975_1_20261210074612.jpg?w=800&ssl=1&quality=75)
+![Two goals from Kylian Mbappe powered Real Madrid's first half scoring blitz against Arsenal. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880975_1_20261210074612.jpg&q=75)
 
 Two goals from Kylian Mbappe powered Real Madrid's first half scoring blitz against Arsenal. Photo: Reuters
 
@@ -428,7 +448,7 @@ US House approves Chinese car ban bill
 
 2026-12-10 HKT 07:33
 
-![Critics say the bill – if approved by the Senate – would keep low-cost, high-quality Chinese EVs out of US market. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880973_1_20261210073306.jpg?w=800&ssl=1&quality=75)
+![Critics say the bill – if approved by the Senate – would keep low-cost, high-quality Chinese EVs out of US market. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880973_1_20261210073306.jpg&q=75)
 
 Critics say the bill – if approved by the Senate – would keep low-cost, high-quality Chinese EVs out of US market. File photo: Reuters
 
@@ -508,7 +528,7 @@ Burst water pipe floods To Kwa Wan streets
 
 2026-12-09 HKT 23:06
 
-![The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880942_1_20261209230318.jpg?w=800&ssl=1&quality=75)
+![The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880942_1_20261209230318.jpg&q=1)
 
 The Water Supplies Department says it deployed staff to clear the site. Photo: RTHK
 
@@ -580,7 +600,7 @@ CM hospital to roll out 24-hour inpatient services
 
 2026-12-09 HKT 19:24
 
-![The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880925_1_20261209192410.jpg?w=800&ssl=1&quality=75)
+![The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880925_1_20261209192410.jpg&q=75)
 
 The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong
 
@@ -658,7 +678,7 @@ Edited by Edmond Fong
 
 2026-12-09 HKT 15:33
 
-![Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880869_1_20261209151042.jpg?w=800&ssl=1&quality=75)
+![Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880869_1_20261209151042.jpg&q=75)
 
 Tse Chin-wan says beverage suppliers must "up the ante" on rebates if they do not hit their recycling targets. Photo: RTHK
 
@@ -696,7 +716,7 @@ Edited by Edmond Fong
 
 2026-12-09 HKT 13:54
 
-![Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880872_1_20261209135409.jpg?w=800&ssl=1&quality=75)
+![Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880872_1_20261209135409.jpg&q=75)
 
 Maura Wong, right, urges the elderly to seek immediate medical assistance if they experience any discomfort. Photo: RTHK
 
@@ -798,7 +818,7 @@ HSI opens lower ahead of Fed rate decision
 
 2026-12-09 HKT 10:51
 
-![The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880845_1_20261209105148.jpg?w=800&ssl=1&quality=75)
+![The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880845_1_20261209105148.jpg&q=75)
 
 The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK
 
@@ -860,7 +880,7 @@ Alisson willing to extend Liverpool stay
 
 2026-12-09 HKT 08:05
 
-![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880822_1_20261209073831.jpg?w=800&ssl=1&quality=75)
+![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880822_1_20261209073831.jpg&q=75)
 
 Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters
 
@@ -880,7 +900,7 @@ Bayern stunned in Champions League as Barca beat City
 
 2026-12-09 HKT 07:54
 
-![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880821_1_20261209073503.jpg?w=800&ssl=1&quality=75)
+![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_20261209073503.jpg&q=75)
 
 A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters
 
@@ -906,7 +926,7 @@ Afghan strikes target Pakistan intelligence site
 
 2026-12-09 HKT 07:51
 
-![Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880824_1_20261209075145.jpg?w=800&ssl=1&quality=75)
+![Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880824_1_20261209075145.jpg&q=75)
 
 Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters
 
@@ -926,7 +946,7 @@ Iran's economy is collapsing: Scott Bessent
 
 2026-12-09 HKT 07:35
 
-![New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880797_1_20261209002245.jpg?w=800&ssl=1&quality=75)
+![New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880797_1_20261209002245.jpg&q=1)
 
 New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters
 
@@ -1050,7 +1070,7 @@ Ocasio-Cortez announces run for US Senate
 
 2026-12-08 HKT 21:54
 
-![Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880788_1_20261208215444.jpg?w=800&ssl=1&quality=75)
+![Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880788_1_20261208215444.jpg&q=1)
 
 Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters
 
@@ -1104,7 +1124,7 @@ Water pipe-replacement works loom for Fairview Park
 
 2026-12-08 HKT 18:40
 
-![The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880765_1_20261208184053.jpg?w=800&ssl=1&quality=75)
+![The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880765_1_20261208184053.jpg&q=75)
 
 The Water Supplies Department says it will not take the lead in the pipe replacement project at Fairview Park. File photo: RTHK
 
@@ -1218,7 +1238,7 @@ Govt approves higher bus fares
 
 2026-12-08 HKT 16:16
 
-![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880748_1_20261208161729.jpg?w=800&ssl=1&quality=75)
+![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880748_1_20261208161729.jpg&q=75)
 
 The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK
 
@@ -1292,7 +1312,7 @@ China Nov exports up 30.2pc, imports surge 41.8pc
 
 2026-12-08 HKT 12:04
 
-![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880704_1_20261208113551.jpg?w=800&ssl=1&quality=75)
+![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_20261208113551.jpg&q=75)
 
 The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters
 
@@ -1396,7 +1416,7 @@ Mum escapes prison by swapping clothes with daughter
 
 2026-12-08 HKT 07:58
 
-![Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880678_1_20261208075803.jpg?w=800&ssl=1&quality=75)
+![Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880678_1_20261208075803.jpg&q=75)
 
 Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters
 
@@ -1416,7 +1436,7 @@ Baseball players Clase, Ortiz guilty of pitch-rigging
 
 2026-12-08 HKT 07:39
 
-![Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880676_2_20261208073954.jpg?w=800&ssl=1&quality=75)
+![Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880676_2_20261208073954.jpg&q=75)
 
 Emmanuel Clase was found guilty in a Brooklyn federal court on all four counts he faced in a pitch-rigging gambling scheme. File photo: Reuters
 
@@ -1458,7 +1478,7 @@ Nigeria declared Ebola-free after no new cases
 
 2026-12-08 HKT 07:21
 
-![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880661_1_20261208024518.jpg?w=800&ssl=1&quality=75)
+![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880661_1_20261208024518.jpg&q=75)
 
 It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters
 
@@ -1478,7 +1498,7 @@ Edited by Cecil Wong
 
 2026-12-08 HKT 07:16
 
-![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880655_1_20261208003801.jpg?w=800&ssl=1&quality=75)
+![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880655_1_20261208003801.jpg&q=75)
 
 Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters
 
@@ -1498,7 +1518,7 @@ Gunmen attack Bolivia clinic in bid to free crime boss
 
 2026-12-08 HKT 07:12
 
-![At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880662_1_20261208032058.jpg?w=800&ssl=1&quality=75)
+![At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880662_1_20261208032058.jpg&q=1)
 
 At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP
 
@@ -1546,7 +1566,7 @@ Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader
 
 2026-12-08 HKT 06:46
 
-![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880672_1_20261208064634.jpg?w=800&ssl=1&quality=75)
+![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880672_1_20261208064634.jpg&q=75)
 
 Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP
 
@@ -1568,7 +1588,7 @@ Wall Street drops as AI growth worries mount
 
 2026-12-08 HKT 06:34
 
-![Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880665_1_20261208061229.jpg?w=800&ssl=1&quality=75)
+![Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880665_1_20261208061229.jpg&q=75)
 
 Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters
 
@@ -1744,7 +1764,7 @@ Politburo meeting highlights technological revolution
 
 2026-12-07 HKT 17:58
 
-![President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880611_1_20261207165040.jpg?w=800&ssl=1&quality=75)
+![President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880611_1_20261207165040.jpg&q=75)
 
 President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua
 
@@ -1766,7 +1786,7 @@ HK stocks rise as policy support lifts property sector
 
 2026-12-07 HKT 17:28
 
-![The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880607_1_20261207162917.jpg?w=800&ssl=1&quality=75)
+![The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880607_1_20261207162917.jpg&q=75)
 
 The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters
 
@@ -1830,7 +1850,7 @@ China raises alert as snowfall, storms to hit north
 
 2026-12-07 HKT 15:38
 
-![A snowfall gives two women an excuse to go old school in dressing up for the weather in Beijing. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880584_1_20261207133327.jpg?w=800&ssl=1&quality=75)
+![A snowfall gives two women an excuse to go old school in dressing up for the weather in Beijing. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880584_1_20261207133327.jpg&q=1)
 
 A snowfall gives two women an excuse to go old school in dressing up for the weather in Beijing. Photo: Reuters
 
@@ -1850,7 +1870,7 @@ Over 30 injured as KMB buses collide in San Po Kong
 
 2026-12-07 HKT 15:27
 
-![The crash near Rhythm Garden leaves dozens injured. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880589_2_20261207160858.jpg?w=800&ssl=1&quality=75)
+![The crash near Rhythm Garden leaves dozens injured. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880589_2_20261207160858.jpg&q=75)
 
 The crash near Rhythm Garden leaves dozens injured. Photo: RTHK
 
@@ -1896,7 +1916,7 @@ Evaluation of drugs 'to go first tier with new centre'
 
 2026-12-07 HKT 13:29
 
-![John Lee unveils the plaque for the Centre for Medical Products Regulation with other SAR and mainland officials. Photo courtesy of Information Services Dept](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880577_1_20261207121534.jpg?w=800&ssl=1&quality=75)
+![John Lee unveils the plaque for the Centre for Medical Products Regulation with other SAR and mainland officials. Photo courtesy of Information Services Dept](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880577_1_20261207121534.jpg&q=75)
 
 John Lee unveils the plaque for the Centre for Medical Products Regulation with other SAR and mainland officials. Photo courtesy of Information Services Dept
 
@@ -1936,7 +1956,7 @@ Commuters all aboard with Central Kowloon Bypass rides
 
 2026-12-07 HKT 12:53
 
-![Three franchised bus routes have already started operating along Route 6. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880571_1_20261207113734.jpg?w=800&ssl=1&quality=75)
+![Three franchised bus routes have already started operating along Route 6. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880571_1_20261207113734.jpg&q=75)
 
 Three franchised bus routes have already started operating along Route 6. Photo: RTHK
 
@@ -1977,23 +1997,3 @@ Transport minister Mable Chan said the Kowloon Bay section of the Central Kowloo
 Edited by Edmond Fong
 
 > 原文出處：[New bypass section 'diverts Kowloon East traffic'](https://news.rthk.hk/rthk/en/component/k2/1880566-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'Signage on new route needs improvement'
-
-*2026-12-07*
-
-'Signage on new route needs improvement'
-
-2026-12-07 HKT 11:17
-
-![Chan Han-pan says thanks to shortened trips, more bus routes could serve the Central Kowloon Bypass. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880559_1_20261207111727.jpg?w=800&ssl=1&quality=75)
-
-Chan Han-pan says thanks to shortened trips, more bus routes could serve the Central Kowloon Bypass. Photo: RTHK
-
-Signage along the westbound section of the newly opened Central Kowloon Bypass from Tseung Kwan O needs improvement as the directions are not clear enough and may cause confusion, according to DAB lawmaker Chan Han-pan. Chan, who chairs the Legco transport panel, said he had tried the new road and found the traffic flow generally smooth on Monday, and that he believed it would help divert traffic away from the Kwun Tong Bypass and Lung Cheung Road. He also said he would raise the signage issue with the Transport Department. "Overall, if it's eastbound, there's nothing much special, because it's just one route to Tseung Kwan O. On the other hand, coming out of Tseung Kwan O, if you're not particularly familiar with the roads, I reckon there's still room for improvement there," he said during an RTHK programme. "For instance, some spots point towards Yau Ma Tei, others towards the Western Harbour Crossing and some towards the Eastern Harbour Crossing. So between the Eastern and Western crossings, or, those destination names, it might get a bit confusing for people." he said. The Central Kowloon Bypass (Kowloon Bay section) opened on Sunday, completing the 12.5-kilometre Route 6 linking Yau Ma Tei and Tseung Kwan O. Chan noted that three franchised bus routes currently run along the full length of Route 6, and bus companies could make use of data from the first few days – including the overall time saved – to make adjustments and to have more routes serve the new road. Based on the latest figures on Monday morning, journeys from Tsuen Wan West to Tseung Kwan O save about 15 minutes, KMB's operations director Kelvin Yeung said, while the first bus out of Tseung Kwan O reached the Tsuen Wan West terminus in about 70 minutes, down from more than 90 to 100 minutes previously – about 25 minutes faster. Yeung said KMB will look at passenger numbers before reviewing whether to add trips or extend service hours.
-
-Edited by Edmond Fong
-
-> 原文出處：['Signage on new route needs improvement'](https://news.rthk.hk/rthk/en/component/k2/1880559-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

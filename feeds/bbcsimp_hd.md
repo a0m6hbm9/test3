@@ -96,7 +96,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 ![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=1200&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75)
 
 經過一年的調查，BBC發現，小晒的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -702,7 +702,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 ![紐約街頭，抗議者舉起一塊印有梁傑財照片的標語牌（5/12/2026）](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75)
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=1200&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75)
 
 ![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75)
 
@@ -988,7 +988,7 @@ BSB則指出，已成立一個專家小組，就「加強大律師專業標準�
 
 ![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp?w=1200&ssl=1&quality=75)
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png.webp?w=1200&ssl=1&quality=75)
+![谷愛凌在人群裡。](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 

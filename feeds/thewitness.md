@@ -150,7 +150,7 @@
 
 阿輝又說旁聽心情複雜，「隔咗咁耐，仍然繼續審緊、都未完，好多人話 19 年到依家都隔咗咁耐，都完咗啦，都要繼續 move on 啦，但其實喺某啲方面嚟講，47 人（案）仍然審緊，其實件事都未完結嘅，所以好似好多嘢都 move on 緊，但有啲嘢好似繼續停留緊喺度。」
 
-![47人案 終極上訴許可 囚車（Nasha Chan 攝）](https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/2026-12-10-12.png?w=800&ssl=1&quality=75)
+![47人案 終極上訴許可 囚車（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-10-12.png&q=1)
 
 > 原文出處：[47人案終極上訴　官指傾向批許可押後頒決定　被告方力陳下級法院判決嚴重不公](https://thewitnesshk.com/47%e4%ba%ba%e6%a1%88%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4-%e5%ae%98%e6%8c%87%e5%82%be%e5%90%91%e6%89%b9%e8%a8%b1%e5%8f%af%e6%8a%bc%e5%be%8c%e9%a0%92%e6%b1%ba%e5%ae%9a-%e8%a2%ab%e5%91%8a/)｜授權：CC BY 4.0
 

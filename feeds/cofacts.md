@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
+
+> 原文出處：[https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS](https://cofacts.tw/article/ehma44hpff1w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【Apple Store 購物商城｜訂單確認通知】
 
 *2026-12-10｜Cofacts 真的假的（社群查核資料）*
@@ -2203,13 +2213,3 @@ https://www.whatbrandonthinks.com/zh-TW/relationship?utm_source=meta&utm_medium=
 https://youtube.com/shorts/fqpvMVCakzc?si=xS0RiYdW-kY8_oG5
 
 > 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=xS0RiYdW-kY8_oG5](https://cofacts.tw/article/1n7ss6wfh7cvz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1VcTvYY79E/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1VcTvYY79E/
-
-> 原文出處：[https://www.facebook.com/share/v/1VcTvYY79E/](https://cofacts.tw/article/3b8d6jc69z5c7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
