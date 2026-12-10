@@ -1,3 +1,13 @@
+## New Zealand's fighting spirit gives Australia preview of tough summer ahead
+
+*2026-12-10｜Russell Jackson*
+
+In staring down a determined New Zealand on day two in Perth, Australia gets a preview of what the rest of a long and gruelling summer could look like.
+
+> 原文出處：[New Zealand's fighting spirit gives Australia preview of tough summer ahead](https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox
 
 *2026-12-10*
@@ -235,13 +245,3 @@ Former Tasmanian Labor leader Dean Winter has resigned as shadow treasurer after
 Queensland's commission of inquiry into the CFMEU has heard Michael Ravbar used a "simple contrivance" to carry out work for another union while barred from doing so.
 
 > 原文出處：[Former CFMEU boss accused of circumventing union ban](https://www.abc.net.au/news/2026-12-10/qld-cfmeu-michael-ravbar-allegations-union-work-ban/107484304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Direct Mildura to Adelaide flights to launch in early 2027
-
-*2026-12-10｜Sarah Buchecker*
-
-Regional airline provider Sharp Airlines says there is sufficient demand to reinstate the Mildura to Adelaide route, which last ran in 2023.
-
-> 原文出處：[Direct Mildura to Adelaide flights to launch in early 2027](https://www.abc.net.au/news/2026-12-10/adelaide-mildura-flights-return-sharp-airlines-regional-tourism/107483370)｜授權：版權屬澳洲廣播公司（ABC）及公眾

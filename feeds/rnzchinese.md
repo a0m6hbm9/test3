@@ -8,8 +8,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=800&ssl=1&quality=75)
 
-![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
-
 随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
 
 银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。
@@ -79,6 +77,8 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 "检查网站的安全性。在提供个人信息之前，确保对方会妥善保护这些信息。"
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=800&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=800&ssl=1&quality=75)
 
@@ -290,7 +290,7 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
+![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TckvswmZ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KS027L_RNZD9392_jpg?w=800&ssl=1&quality=75)
 
@@ -335,6 +335,8 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=800&ssl=1&quality=75)
 
@@ -432,9 +434,11 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--woTsN9m7--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
+![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
 
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fgaqBv7T--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=800&ssl=1&quality=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=800&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=800&ssl=1&quality=75)
 
@@ -499,6 +503,8 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
 
 ![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1wneg1c6--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=800&ssl=1&quality=75)
 
@@ -565,6 +571,10 @@ Westland 纪念日：11月29日周一；
 第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=800&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
@@ -854,6 +864,10 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Credit card payment EFTPOS](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=800&ssl=1&quality=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--aCVXvFcB--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4L4WSGY_212276860_l_jpg?w=800&ssl=1&quality=75)
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 > 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -984,7 +998,7 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 ![Ellerslie double-murder trial begins](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=800&ssl=1&quality=75)
 
-![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
+![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1058,7 +1072,7 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 ![Ellerslie double-murder trial begins](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=800&ssl=1&quality=75)
 
-![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TEGc68Kp--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
+![Anna Breman and banknotes](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1586,7 +1600,7 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 "Most importantly I will advocate for the benefits that come from the diverse cultures and perspectives that make up modern New Zealand. I believe it is one of our country's greatest strengths."
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=800&ssl=1&quality=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3006296%2Fdecline-in-chinese-mps-raises-representation-concerns
 
@@ -2468,7 +2482,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Uo36QUZo--/w_32/f_auto/q_auto:eco/4K4SLBM_Duoya_Lu_4F0A0366_jpg?w=800&ssl=1&quality=75)
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--tEsSMk2W--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=800&ssl=1&quality=75)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=800&ssl=1&quality=75)
 
 政界人士和社区领袖担心，下届国会中华人面孔的减少可能会让华裔新西兰人的代表性下降，并让这部分群体的声音在未来三年间很难被聆听。他们表示，这一情况在两大主要政党中尤其显著。
 

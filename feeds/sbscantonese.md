@@ -528,13 +528,13 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 邦迪恐襲一周年 澳洲安全組織警告恐襲風險或上升
+## 邦迪恐襲一周年 安全情報組織警告恐襲風險或上升
 
 *2026-12-04*
 
-澳洲安全及情報組織 (ASIO) 警告猶太團體，邦迪海灘槍擊案一周年臨近，加上猶太社區光明節開始，恐防有模仿去年恐襲的風險。 另外美國多個人工智能公司，再次呼籲透過加密形式加強限制超級電腦的運算能力， 保障敏感資料的安全。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲安全情報組織 (ASIO) 警告猶太團體，邦迪海灘槍擊案一周年臨近，加上猶太社區光明節開始，恐防有模仿去年恐襲的風險。 另外美國多個人工智能公司，再次呼籲透過加密形式加強限制超級電腦的運算能力， 保障敏感資料的安全。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[邦迪恐襲一周年 澳洲安全組織警告恐襲風險或上升](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/asio-warns-copycat-terror-attack-risk-with-bondil-attack-reaching-first-anniversay-while-ai-companies-warn-to-change-tactic-to-protect-encryted-information/l9bbno0cw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[邦迪恐襲一周年 安全情報組織警告恐襲風險或上升](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/asio-warns-copycat-terror-attack-risk-with-bondil-attack-reaching-first-anniversay-while-ai-companies-warn-to-change-tactic-to-protect-encryted-information/l9bbno0cw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

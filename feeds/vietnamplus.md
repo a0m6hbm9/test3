@@ -34,11 +34,11 @@
 
 在社交媒体蓬勃发展的背景下，任何人只需在手机上进行简单操作，就能轻松分享信息。然而，这种便利却被部分人利用，通过编造、剪辑、拼接和传播虚假信息来博取流量、增加互动或谋取私利。
 
-![越南政府总理、国家网络安全指导委员会主任黎明兴主持召开2026年委员会第二次会议 图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1RirShY4B3vCk62f9u10SEag7Wxah_UVeqLTS_MmyRF9GsBZZQCd_Ol_bqhjMLiiwXjFAipufE6jDQ8lG7IiBcCfCekh7AvHaaX2I_QZENw1OlDVYvjmKS69pdt-XqSpkA/vnanet-potal-thu-tuong-chu-tri-hop-ban-chi-dao-an-ninh-mang-quoc-gia-8936355.jpg.avif?w=800&ssl=1&quality=75)
+![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=800&ssl=1&quality=75)
 
-政府总理黎明兴：强化网络安全协同联动 筑牢国家数字安全防线
+越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
 
-8月6日，越南政府总理、国家网络安全指导委员会主任黎明兴主持召开2026年委员会第二次会议，强调全面提升全国网络安全统一指挥与协调能力，加快完善制度机制、发展自主安全技术和高素质人才队伍，为数字政府、数字经济、数字社会建设提供坚实保障。
+12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
 
 > 原文出處：[📝时评：真相——社交媒体用户的文化标尺](https://zh.vietnamplus.vn/article-post272383.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -434,11 +434,11 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 越南正式接任2027年APEC东道主
+## 越南与日本发表《共同愿景声明》
 
-*2026-11-19*
+*2026-11-09*
 
-越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
+应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
 ![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=800&ssl=1&quality=75)
 
@@ -446,7 +446,7 @@ APEC 2027：越南提出三大重点优先事项
 
 12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
 
-> 原文出處：[越南正式接任2027年APEC东道主](https://zh.vietnamplus.vn/article-post271426.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -882,9 +882,11 @@ APEC 2027：越南提出三大重点优先事项
 
 自2027年1月1日至12月31日，凡乘坐全部运营线路均在胡志明市行政区划范围内的市内公交车的乘客，均可享受100%的票价补贴。
 
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg/phoi-canh-cao-toc.png.avif?w=800&ssl=1&quality=75)
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg/vnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif?w=800&ssl=1&quality=75)
 
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
 
 > 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://zh.vietnamplus.vn/article-post272256.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

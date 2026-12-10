@@ -40,7 +40,7 @@
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Daily-essentials-scattered-1200x675.webp?w=800&ssl=1&quality=75)
+![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Daily-essentials-scattered.webp?w=800&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody-1200x675.webp?w=800&ssl=1&quality=75)
+![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=800&ssl=1&quality=70)
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -60,7 +60,7 @@
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586-1200x675.webp?w=800&ssl=1&quality=70)
+![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586.webp?w=800&ssl=1&quality=50)
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -1100,7 +1100,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM-652x600.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png?w=800&ssl=1&quality=75)
 
 在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
 
@@ -2420,7 +2420,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2-1200x675.jpg?w=800&ssl=1&quality=75)
+![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2.jpg?w=800&ssl=1&quality=75)
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2452,7 +2452,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-![Image by Kunda Dixit via Nepali Times. Used with permission.](https://globalvoices.org/wp-content/uploads/2023/04/dv5.jpg)
+![Image by Kunda Dixit via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv5.jpg?w=800&ssl=1&quality=50)
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2582,7 +2582,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Seediq-House-800x450.png?w=800&ssl=1&quality=75)
+![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Seediq-House.png?w=800&ssl=1&quality=70)
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2622,7 +2622,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Screen-Shot-2019-07-25-at-10.44.59-am-800x450.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Screen-Shot-2019-07-25-at-10.44.59-am.png?w=800&ssl=1&quality=75)
 
 描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2720,7 +2720,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 在巴西西北部的亞馬遜州，氣候變遷已經影響到當地原住民的傳統農作方式，不但威脅到他們的糧食安全、也危及他們原有的生活方式。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/produtos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1-800x448.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/produtos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1.jpg?w=800&ssl=1&quality=75)
 
 原住民在當地市場販售自己的農產品（照片來源：Paulo Desana/Agência Pública）
 
@@ -2856,7 +2856,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1-800x600.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1.jpg?w=800&ssl=1&quality=75)
 
 在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
 
@@ -3074,7 +3074,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 倘若能秉持「性別中立」與「多元共融」的精神、放寬衣著標準，職場中的少數族群──如身心障礙者、LGBTQ+ 群體──便可望迎來更多機會。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/06/image1-1-800x450.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/06/image1-1.png?w=800&ssl=1&quality=75)
 
 插畫／© Galina Hasanova（經許可使用）
 
@@ -3970,7 +3970,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22*
 
-![](https://globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png?w=800&ssl=1&quality=75)
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 
@@ -4796,7 +4796,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 因應這種情況，非政府組織和原住民組織 組成 聯盟，要求秘魯政府確保原住民能有 參與諮詢的權利 ，向相關企業問責。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR-800x600.jpeg?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpeg?w=800&ssl=1&quality=75)
 
 柲魯亞馬遜森林，靠近58號區塊。照片來自DAR。授權使用。
 
@@ -6064,7 +6064,7 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 
 針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/Zocalo8MFrase-2-800x450.jpg?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/Zocalo8MFrase-2.jpg?w=800&ssl=1&quality=75)
 
 照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
 
@@ -6212,7 +6212,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo-800x450.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo.png?w=800&ssl=1&quality=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 
@@ -6578,7 +6578,7 @@ RM： 以我們1965年的經歷來看，有各種原因造成了多個後果。�
 
 Filip Noubel：你是一名尼泊爾裔印度籍作家，成長於錫金，以英語書寫；2020年3月，你以代表印度文學的身份被邀請參加巴黎 書展 。你如何看待這種文化及語言聯繫的混合？
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/02/EC_PARAJULY_FUIR_300RVB-395x600.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/02/EC_PARAJULY_FUIR_300RVB.jpg?w=800&ssl=1&quality=70)
 
 圖為Parajuly小說《我所逃離的土地》(暫譯，Land Where I Flee)的法語版本書封。圖片經授權使用。
 

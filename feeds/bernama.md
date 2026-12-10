@@ -134,7 +134,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf?w=800&ssl=1&quality=75)
 
 （亚罗士打10日马新社讯）首相拿督斯里安华已指示国家安全理事会向边境州属进行详细汇报，以确保全面监控相关地区的局势发展和潜在安全威胁。
 
@@ -564,7 +564,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=800&ssl=1&quality=75)
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 

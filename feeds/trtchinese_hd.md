@@ -1738,6 +1738,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
+![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
+
 ![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
 
 ![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
@@ -1763,8 +1765,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75)
 
 ![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
-
-![日本发生熊袭人事件：2人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[泽连斯基称特朗普不希望乌克兰赢得战争](https://www.trtzhongwen.com/article/405fb0d2be92)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2520,13 +2520,23 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 官员指出，过去三周病例数也大幅上升，达到自2022年该疾病首次在加拿大出现以来的最高水平。
 
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 官员宣布因此认定疫情暴发，并呼吁尚未接种疫苗的人接种两剂疫苗，以防范传播风险。
 
 多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
+
+![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75)
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+![俄罗斯：“继续袭击乌克兰能源设施”](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75)
+
+![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75)
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+![埃尔多安总统与叙利亚总统沙拉通电话](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?w=1200&ssl=1&quality=75)
 
 ![TRT合拍电影在金球奖中获得六项提名](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75)
 
@@ -2557,18 +2567,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 ![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=1200&ssl=1&quality=75)
 
 NASA公开其下一代太空望远镜的首批"神奇"图像
-
-![日本发生熊袭人事件：2人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?w=1200&ssl=1&quality=75)
-
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1683c3d316702fbae7429c/original/cc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg?w=1200&ssl=1&quality=75)
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
-![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/30/6a6b7cbfcdeb3c271e88a8d2/original/9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg?w=1200&ssl=1&quality=75)
-
-卡哲尔：力争2027年前建成新的芯片生产基础设施
-
-![马来西亚将遣返约1500名缅甸公民](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1ec2854d01395e0a79dfc/original/c4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

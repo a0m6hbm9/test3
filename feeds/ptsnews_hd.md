@@ -1,3 +1,329 @@
+## Ngày Nhân quyền Thế giới: Phản đối bôi nhọ lao động nước ngoài ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Nhân Ngày Nhân quyền Thế giới, sáng nay nhiều tổ chức đoàn thể dân sự đã tập trung trước Viện Hành chính, hô vang khẩu hiệu phản đối; cho rằng nhận thức về nhân quyền trong xã hội Đài Loan đã suy giảm nghiêm trọng trong những năm gần đây; đồng thời chỉ trích một số đảng phái chính trị, các nhóm lợi ích và thế lực bảo thủ liên tục lan truyền thông tin sai lệch và kỳ thị đối với tầng lớp lao động di trú, qua đó đẩy người lao động và chủ sử dụng vào thế đối đầu.
+
+Bất chấp cơn mưa lớn đúng vào Ngày Nhân quyền Thế giới, đại diện các đoàn thể người lao động, lao động di trú, người khuyết tật cùng cộng đồng LGBT đã tập trung bên ngoài Viện Hành chính, kêu gọi chính phủ không nên để tình trạng nhân quyền tiếp tục thụt lùi. Đại diện cho nhóm những người mất khả năng tự chăm sóc chia sẻ, suốt thời gian dài, hệ thống an sinh thiếu vắng sự hỗ trợ ổn định về chăm sóc dài hạn và nhân lực, cộng thêm những phát ngôn mang tính kỳ thị nhắm vào lao động nước ngoài, thường xuyên đẩy người lao động và chủ sử dụng lao động rơi vào thế đối đầu căng thẳng.
+
+==Phó Tổng thư ký Lưu Vu Tế // Hiệp hội Thúc đẩy Quyền lợi Người khuyết tật Đài Loan== Trong tình trạng đối đầu như vậy thực sự chẳng mang lại lợi ích gì cho những gia đình có người mất năng lực hành vi.
+
+Đoàn thể lao động di trú chỉ ra rằng, lao động ngành chăm sóc bị đặt ngoài phạm vi điều chỉnh của Luật Lao động cơ bản, một khi mang thai, họ thường bị ép chấm dứt hợp đồng. Tuy nhiên, trên các nền tảng mạng xã hội lại xuất hiện nhiều thông tin sai sự thật cho rằng nhóm lao động này được hưởng nhiều phúc lợi khi mang thai, vô hình trung tạo ra sự đối đầu trong xã hội.
+
+==Chuyên viên Tiêu Dĩ Thái // Hiệp hội Phục vụ Quần chúng thành phố Đào Viên== Chúng tôi kêu gọi tất cả mọi người hãy cùng nhau chấm dứt việc bôi nhọ lao động nước ngoài từ chối hận thù và sự đối lập giữa các nhóm cộng đồng.
+
+Theo nhận định của liên minh lao động toàn quốc, dù tốc độ tăng trưởng kinh tế của Đài Loan đang ở mức cao, nhưng thành quả phát triển vẫn chưa thực sự chảy về túi người lao động, khi mức lương trung vị nhiều năm qua chỉ quanh quẩn ở ngưỡng 40.000 Đài tệ, trong khi chế độ hưu trí hơn 20 năm qua vẫn giậm chân tại chỗ. Điều này đã khiến thế hệ trẻ thiếu niềm tin vào tương lai trong khi nhóm lao động trung và cao tuổi luôn thường trực nỗi lo bị đào thải. Chính áp lực này, đã khiến một bộ phận người lao động nảy sinh tâm lý bất mãn khi cho rằng lao động nước ngoài đang nhận được những chế độ bảo đảm tốt hơn.
+
+==Ông Thi Dật Tường // Nghiên cứu viên cao cấp, Hiệp hội Thúc đẩy Nhân quyền Đài Loan== Hãy nhìn thẳng và đối diện với những phát ngôn thù địch này. Chúng ta đừng im lặng, bởi vì im lặng chính là đồng lõa.
+
+Nhân Ngày Nhân quyền Thế giới, các đoàn thể tham gia biểu tình kêu gọi xã hội xóa bỏ sự chia rẻ, đối đầu, đồng thời yêu cầu chính phủ, các chính đảng và giới chính trị gia chấm dứt hành vi kích động thù địch.
+
+> 原文出處：[Ngày Nhân quyền Thế giới: Phản đối bôi nhọ lao động nước ngoài ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839476)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Ga Đài Bắc cấm nằm, ngồi ngoài khu "ô bàn cờ" tại đại sảnh ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Ga Đài Bắc là một trong những địa điểm thường được nhiều lao động di trú lựa chọn làm nơi tụ tập vào những ngày nghỉ. Tuy nhiên, nhà ga vừa dán thông báo quy định chỉ cho phép tạm ngồi nghỉ tại khu vực triển lãm và biểu diễn đa năng, tức phạm vi "ô bàn cờ"; Các khu vực còn lại đều nghiêm cấm nằm, ngồi hoặc ngả lưng nghỉ ngơi. Nếu đã được nhắc nhở nhiều lần nhưng vẫn vi phạm, có thể bị xử phạt theo quy định, với mức tối đa lên tới 7.500 Đài tệ.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304512/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Khi tuần tra tại đại sảnh Ga Đài Bắc, phát hiện có người ngồi, nằm bên ngoài khu vực ô bàn cờ, cảnh sát liền tiến tới hỏi thăm, nhắc nhở và yêu cầu rời đi. Trước đó, Công ty Đường sắt Đài Loan (TRA) đã niêm yết thông báo tại đại sảnh, ngoại trừ khu vực triển lãm và biểu diễn đa năng, nghiêm cấm hành vi ngồi, nằm, ngả lưng trên sàn cũng như bày biện bàn ghế, đồ dùng cá nhân, nếu vi phạm có thể bị xử phạt lên tới 7.500 Đài tệ theo quy định của Luật Đường sắt.
+
+==Phó Tổng Giám đốc Lưu Song Hỏa // Công ty Đường sắt Đài Loan== Gần đây đã xảy ra tình trạng hành khách mang cả bàn và ghế bày ra ở khu vực đó, chúng tôi sẽ tiến hành khuyên nhủ, nhắc nhở.
+
+Ghi nhận thực tế tại đại sảnh Ga Đài Bắc cho thấy tình trạng người dân bày biện nhiều đồ đạc cá nhân trên sàn vẫn diễn ra khá phổ biến. Trước quy định siết chặt quản lý, Công ty Đường sắt Đài Loan (TRA) nhấn mạnh mục tiêu chính là giữ gìn mỹ quan, vệ sinh chung và đảm bảo thông thoáng luồng di chuyển cho hành khách, do đó sẽ tập trung xử lý các hành vi gây cản trở lối đi và ảnh hưởng vệ sinh chung. Riêng khu vực triển lãm và biểu diễn đa năng (tức phạm vi "ô bàn cờ"), hành khách vẫn có thể ngồi nghỉ ngơi bình thường khi không cho thuê để tổ chức sự kiện.
+
+==Hành khách== Tôi hy vọng có thể bố trí thêm một số ghế ngồi một cách hợp lý để mọi người có thể ngồi xuống nghỉ và đối với những người lớn tuổi thì có lẽ cũng phù hợp hơn.
+
+Quy định cấm ngồi, nằm, ngả lưng lần này được cho là nhắm vào người vô gia cư quanh Ga Đài Bắc, trước khi triển khai dự án cải tạo khu mua sắm và ẩm thực tại khu vực đại sảnh. Tuy nhiên, phía Đường sắt Đài Loan khẳng định quy định không nhằm vào bất kỳ nhóm đối tượng cụ thể nào. Về công tác hỗ trợ người vô gia cư, nhà ga vẫn phối hợp chặt chẽ với Cục Xã hội Thành phố Đài Bắc; khi có trường hợp cần giúp đỡ sẽ lập tức thông báo để nhân viên công tác xã hội đến thăm hỏi và bố trí nơi lưu trú.
+
+> 原文出處：[Ga Đài Bắc cấm nằm, ngồi ngoài khu "ô bàn cờ" tại đại sảnh ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839475)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Nhà xã hội thành ký túc xá lao động di trú, tranh cãi chưa dứt ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Tranh cãi quanh dự án nhà ở xã hội tại Qiaotou, Cao Hùng vẫn chưa hạ nhiệt, việc dự án này sử dụng ngân sách nhà nước, với mục đích ban đầu là phục vụ cho thanh niên địa phương, nhưng lại thành ký túc xá cho lao động di trú, dẫn đến ùn tắc giao thông và tiếng ồn ảnh hưởng đến sinh hoạt chung của người dân, nên đã vấp phải sự chỉ trích từ các ủy viên lập pháp. Bộ Kinh tế và Công ty Đường Đài Loan cam kết sẽ phối hợp xử lý, bố trí cho lao động di trú chuyển sang nơi khác.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304511/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Logo của Công ty Đường Đài Loan được gắn trên mặt tiền tòa nhà, dự án này đã sử dụng ngân sách 400 triệu Đài tệ được Viện Lập pháp phê duyệt, để Công ty Đường Đài Loan xây dựng nhà ở xã hội tại Qiaotou, Cao Hùng, nhằm phục vụ nhu cầu thuê nhà cho nhân viên khu công nghệ cao Qiaotou và thanh niên địa phương. Tuy nhiên, do hồ sơ đấu thầu không giới hạn đối tượng thuê, đến tháng 9, một công ty môi giới đã trúng thầu và khai thác làm ký túc xá cho lao động di trú, dẫn đến nhiều tranh cãi.
+
+==Người dân địa phương== Ban đầu nói vậy nhưng cuối cùng không làm được, sao lại trở thành ký túc xá của lao động nước ngoài như vậy được.
+
+==Người dân địa phương== Có tốt có xấu, như chuyện hút thuốc cũng vậy. Đôi khi họ hút thuốc ở trước các cửa hàng. Nhưng công dân Đài Loan cũng vậy, cũng hút thuốc ở trước cửa.
+
+Nằm ngay ngã tư đường Bai-shu và phố Zhu-lin, tòa nhà có quy mô 159 căn hộ, sau khi khoảng 200 lao động chuyển đến sinh sống, khu vực bắt đầu phát sinh một số vấn đề về giao thông và môi trường từ xe đưa đón đi làm, tan ca, cùng việc một số người tụ tập hút thuốc hoặc gây ồn ào.
+
+==Ủy viên Lập pháp Diệp Nguyên Chi // Đảng Quốc dân (9/12== Bất cập trong quản lý sau khi họ dọn vào ở đã gây bức xúc cho người dân xung quanh, qua đó vụ việc mới vỡ lở, nếu không thì dư luận khó nhận ra công trình trị giá 400 triệu Đài tệ do Công ty Đường Đài Loan xây dựng lại đang đi chệch mục đích ban đầu.
+
+Đại diện dân biểu chỉ trích Công ty Đường Đài Loan và Bộ Kinh tế đã làm trái mục tiêu ban đầu của chính sách, yêu cầu xử lý trong thời hạn quy định và truy cứu trách nhiệm. Trước sức ép từ dư luận, phía Công ty Đường Đài Loan cho biết đã điều phối với nhà thầu để hỗ trợ lao động di trú chuyển sang nơi ở phù hợp khác trong vòng 4 tháng; về lâu dài, doanh nghiệp sẽ thu hồi tòa nhà để tự quản lý và phục vụ cho thanh niên tại địa phương.
+
+> 原文出處：[Nhà xã hội thành ký túc xá lao động di trú, tranh cãi chưa dứt ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839474)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Giá dầu ăn tăng cao, Chính phủ thành lập đoàn kiểm tra liên ngành ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Gần đây, nhiều doanh nghiệp kinh doanh dịch vụ ăn uống và tiểu thương tại các chợ phản ánh tình trạng giá dầu ăn tăng cao, thậm chí nguồn cung không đáp ứng đủ nhu cầu. Trước tình hình này, Chính phủ đã thành lập tổ công tác liên ngành để kiểm tra, tìm hiểu biến động giá dầu ăn. Trong ngày hôm qua, đoàn đã kiểm tra 41 cơ sở kinh doanh và nhà phân phối nhằm nắm bắt tình hình xuất hàng cũng như diễn biến giá cả và luồng lưu thông của mặt hàng này.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304510/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Đoàn kiểm tra đã trực tiếp đến các khu chợ và cửa hàng tạp hoá để tìm hiểu tình hình biến động giá dầu ăn; trước phản ánh ngày càng nhiều từ các cơ sở kinh doanh về tình trạng khó mua dầu ăn và giá bán tăng liên tục, Chính phủ đã thành lập đoàn kiểm tra liên ngành với sự tham gia của nhiều cơ quan, từ Viện Kiểm sát, cơ quan bảo vệ người tiêu dùng đến Bộ Kinh tế để triển khai đồng loạt công tác kiểm tra trên phạm vi toàn quốc.
+
+Vào ngày 9, đoàn kiểm tra đã đến 5 khu chợ, tiến hành kiểm tra 41 cơ sở kinh doanh và nhà phân phối; ngoài việc khảo sát các khâu trung gian và hạ nguồn, đoàn còn làm rõ liệu giá bán lẻ các loại dầu ăn đóng can dung tích từ 18 lít trở lên mà tiểu thương sử dụng có hợp lý không, đồng thời kiểm tra dấu hiệu đầu cơ, tích trữ hàng hoá bất thường hoặc bắt tay nhau tăng giá từ phía các nhà phân phối; tính đến thời điểm hiện tại, cơ quan chức năng chưa phát hiện dấu hiệu nào bất thường.
+
+> 原文出處：[Giá dầu ăn tăng cao, Chính phủ thành lập đoàn kiểm tra liên ngành ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839473)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## "Ngó lơ" Tổng thống Donald Trump, Fed tiếp tục tăng lãi suất ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Cục Dự trữ Liên bang Mỹ hôm qua đã tổ chức cuộc họp nhằm quyết định mức lãi suất cuối cùng trong năm nay; bất chấp những lời kêu gọi liên tiếp của Tổng thống Donald Trump về việc hạ lãi suất, Fed vẫn tăng lãi suất thêm 0,25 điểm phần trăm; đây là lần thứ hai tổ chức này tăng lãi suất trong vòng ba tháng qua.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304509/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Cục Dự trữ Liên bang Mỹ vừa công bố quyết định chính sách mới nhất. Theo đó, toàn bộ 12 quan chức có quyền biểu quyết đều nhất trí tăng lãi suất thêm 0,25 điểm phần trăm, đưa lãi suất cơ bản lên mức 4,00% đến 4,25%; đây là lần thứ hai Fed tăng lãi suất trong vòng ba tháng qua, thể hiện quyết tâm kiềm chế lạm phát. Mặc dù Tổng thống Donald Trump liên tục gây sức ép, yêu cầu hạ lãi suất trong thời gian gần đây, Fed vẫn quyết định tăng lãi suất. Ngay sau đó, ông Trump đã đăng tải bài viết chỉ trích, cho rằng Fed đang tìm cách bóp nghẹt nền kinh tế Mỹ, vốn có thể đang đứng trước cơ hội tăng trưởng mạnh mẽ nhất trong lịch sử. Ngoài ra, biểu đồ dự báo lãi suất mới nhất của Fed cũng cho thấy xu hướng chính sách ngày càng cứng rắn, với hàm ý lãi suất có thể tiếp tục tăng thêm 0,5 điểm phần trăm trước cuối năm 2027.
+
+> 原文出處：["Ngó lơ" Tổng thống Donald Trump, Fed tiếp tục tăng lãi suất ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839472)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## วันสิทธิมนุษยชน ภาค ปชช. ประท้วงต้านข่าวลือทำลายภาพลักษณ์ รง. ต่างชาติ ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+คุณผู้ชมคะ วันนี้เป็นวันสิทธิมนุษยชนสากล หลายกลุ่มองค์กรจัดการประท้วงที่หน้าสภาบริหาร พร้อมระบุ จิตสำนึกด้านสิทธิมนุษยชนของสังคมไต้หวันถดถอยลงอย่างรุนแรง และวิพากษ์วิจารณ์ กลุ่มบุคคลที่เผยแพร่ข้อมูลปลอมอย่างต่อเนื่อง และสร้างภาพลักษณ์เชิงลบให้แก่แรงงานต่างชาติ ทำให้แรงงานต่างชาติกับนายจ้างเกิดความขัดแย้งและเป็นปฏิปักษ์ต่อกัน
+
+เนื่องในวันสิทธิมนุษยชนสากล ตัวแทนแรงงาน แรงงานต่างชาติ ผู้พิการ และผู้มีความหลากหลายทางเพศ รวมตัวกันหน้าสภาบริหารไต้หวัน ท่ามกลางสายฝน เพื่อเรียกร้องให้รัฐปกป้องสิทธิมนุษยชนไม่ให้ถดถอย ขณะที่ผู้ป่วยภาวะพึ่งพิงวิจารณ์ว่าปัจจุบันยังขาดระบบดูแลระยะยาวที่มั่นคงและขาดบุคลากร อีกทั้งคำพูดเลือกปฏิบัติต่อแรงงานต่างชาติยังส่งผลให้นายจ้างกับแรงงานต่างชาติเกิดความขัดแย้งกัน
+
+==หลิวอวี๋จี้ // รองเลขาธิการสมาคมส่งเสริมสิทธิผู้พิการแห่งไต้หวัน== ในภาวะที่เกิดความขัดแย้งเช่นนี้ ย่อมไม่เป็นผลดีต่อครอบครัวที่มีผู้ทุพพลภาพอย่างเราเลย
+
+กลุ่มแรงงานต่างชาติชี้ว่า ทั้งที่ผู้อนุบาลต่างชาติไม่ได้รับการคุ้มครองตามกฎหมายมาตรฐานแรงงานมาอย่างยาวนาน เมื่อตั้งครรภ์มักถูกบังคับให้เลิกจ้าง แต่กลับมีข่าวลือว่า เมื่อพวกเธอตั้งครรภ์จะได้รับสวัสดิการต่างๆ มากมาย ซึ่งยิ่งปลุกปั่นให้เกิดความขัดแย้ง
+
+==เซียวอี่ฉ่าย // เจ้าหน้าที่สมาคม SPA เถาหยวน== เราขอเรียกร้องให้ทุกคน หยุดตีตราแรงงานต่างชาติ อย่าสร้างความเกลียดชัง หรือความขัดแย้งระหว่างกลุ่มคนต่างชาติพันธุ์
+
+สหพันธ์แรงงานฯ ชี้ว่า แม้เศรษฐกิจในประเทศจะโตขึ้น แต่แรงงานต่างชาติกลับไม่ได้รับส่วนแบ่ง เงินเดือนมัธยฐานยังคงอยู่ที่ประมาณ 40,000 เหรียญไต้หวัน ระบบบำนาญแรงงานก็ไม่แก้มานานกว่า 20 ปี ทำให้คนรุ่นใหม่มองไม่เห็นอนาคต ขณะที่แรงงานท้องถิ่นวัยกลางคนถึงสูงอายุก็กังวลว่าจะถูกแทนที่ จนเกิดความไม่พอใจและมองว่าแรงงานต่างชาติได้รับการคุ้มครองดีกว่า
+
+==ชืออี้เสียง // นักวิจัยอาวุโสสมาคมส่งเสริมสิทธิมนุษยชนไต้หวัน== ต้องกล้าหันมาเผชิญหน้ากับคำพูดที่สร้างความเกลียดชังเหล่านี้ เราจะไม่นิ่งเฉย เพราะการนิ่งเฉยก็เท่ากับเป็นผู้สมรู้ร่วมคิด
+
+กลุ่มผู้ประท้วงเรียกร้องว่า เนื่องในวันสิทธิมนุษยชนสากล ควรยุติความขัดแย้ง และภาครัฐ พรรคการเมือง รวมถึงนักการเมือง ก็ควรหยุดปลุกระดมความเกลียดชัง
+
+> 原文出處：[วันสิทธิมนุษยชน ภาค ปชช. ประท้วงต้านข่าวลือทำลายภาพลักษณ์ รง. ต่างชาติ ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839471)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ประกาศ! ห้ามนั่งนอนบริเวณสถานีรถไฟไทเป ยกเว้นพื้นที่ตารางหมากรุก ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+สถานีรถไฟไทเป ซึ่งเป็นสถานที่ที่แรงงานต่างชาตินิยมพบปะสังสรรค์กันในช่วงวันหยุด แต่เมื่อเร็ว ๆ นี้ มีประกาศแจ้งเตือนว่า นอกจากพื้นที่ตารางหมากรุกซึ่งใช้จัดกิจกรรมอเนกประสงค์ อนุญาตให้นั่งพักผ่อนได้ชั่วคราวแล้ว พื้นที่ส่วนอื่น ห้ามนั่ง นอน หรือเอนตัวบนพื้น โดยเด็ดขาด หากฝ่าฝืน ตำรวจรถไฟจะเชิญให้ออกจากพื้นที่ หากไม่เชื่อฟังและฝ่าฝืนซ้ำ มีโทษปรับสูงสุด 7,500 เหรียญไต้หวัน
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304507/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+การรถไฟไต้หวันออกประกาศ นอกจากพื้นที่จัดกิจกรรมอเนกประสงค์หรือบริเวณตารางหมากรุก ซึ่งอนุญาตให้นั่งพักผ่อนได้ชั่วคราวแล้ว พื้นที่ส่วนอื่น ห้ามนั่ง นอน เอนตัวบนพื้น หรือวางเก้าอี้และสิ่งของส่วนตัว โดยเด็ดขาด หากฝ่าฝืนมีโทษปรับสูงสุด 7,500 เหรียญไต้หวันตามกฎหมายรถไฟ
+
+==หลิวซวงหั่ว // รองกรรมการผู้จัดการ การรถไฟไต้หวัน== ช่วงนี้มีผู้โดยสาร ขนทั้งเก้าอี้ทั้งโต๊ะไปวางไว้ตรงนั้น เราจึงเข้าไปตักเตือน
+
+การรถไฟไต้หวันย้ำว่า มาตรการจัดระเบียบในครั้งนี้ มีวัตถุประสงค์เพื่อรักษาความสะอาดเรียบร้อยภายในสถานีและทางเดินผู้โดยสาร อย่างไรก็ตาม ในส่วนของพื้นที่จัดกิจกรรมอเนกประสงค์หรือบริเวณตารางหมากรุก หากไม่ได้ให้เช่าจัดกิจกรรมเชิงพาณิชย์ ผู้โดยสารก็สามารถนั่งพักผ่อนชั่วคราวได้
+
+==ผู้โดยสาร== อยากให้มีเก้าอี้วางไว้บ้าง เพื่อให้ทุกคนมานั่งพักได้ รวมถึงผู้สูงอายุด้วย น่าจะเหมาะ
+
+การออกประกาศครั้งนี้ ถูกมองว่ามุ่งเป้าไปที่กลุ่มผู้ไร้บ้านรอบสถานีรถไฟไทเป ก่อนเริ่มโครงการปรับปรุงโซนห้างร้าน ด้านการรถไฟไต้หวันย้ำว่าไม่ได้เจาะจงกลุ่มใดกลุ่มหนึ่ง โดยยังร่วมมือกับฝ่ายสวัสดิการสังคมกรุงไทเปดูแลผู้ไร้บ้านต่อเนื่อง หากพบผู้ต้องการความช่วยเหลือ จะประสานนักสังคมสงเคราะห์ลงพื้นที่ตรวจสอบและจัดหาที่พักพิงทันที
+
+> 原文出處：[ประกาศ! ห้ามนั่งนอนบริเวณสถานีรถไฟไทเป ยกเว้นพื้นที่ตารางหมากรุก ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839470)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## บ.น้ำตาลฯ คว้างบสร้างบ้านรัฐเพื่อคนรุ่นใหม่ แต่กลับถูกใช้เป็นหอพัก รง. ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+รัฐบาลจัดสรรงบประมาณ 400 ล้าน ให้แก่บริษัทน้ำตาลไต้หวัน สร้างที่พักให้เยาวชนในเขตเฉียวโถว นครเกาสง เช่าอยู่อาศัย แต่กลับถูกบริษัทนายหน้า ใช้เป็นหอพักแรงงานต่างชาติ เกิดปัญหารถติดและเสียงดังรบกวนชาวบ้าน ส.ส.วิจารณ์ว่า ผิดวัตถุประสงค์เดิม ด้านกระทรวงเศรษฐการและบริษัทน้ำตาลไต้หวันให้คำมั่น จะประสานให้ย้ายแรงงานต่างชาติออกไป
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304506/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+ตึกใหม่ที่ติดชื่อบริษัทน้ำตาลไต้หวัน ในเขตเฉียวโถว นครเกาสง แห่งนี้ สร้างด้วยงบ 400 ล้านเหรียญไต้หวันตามมติของสภานิติบัญญัติไต้หวัน เดิมวางแผนใช้เป็นบ้านพักสำหรับคนรุ่นใหม่หรือผู้ทำงานในพื้นที่ แต่กลับไม่ได้จำกัดคุณสมบัติของผู้เข้าพักตอนเปิดประมูล จนเดือนกันยายนที่ผ่านมา บริษัทจัดหางานชนะประมูลและนำไปใช้เป็นหอพักแรงงานต่างชาติ จึงเกิดกระแสวิพากษ์วิจารณ์ขึ้น
+
+==ชาวบ้านในพื้นที่== ที่พูดไว้ ทำไม่ได้ ทำไมถึงกลายเป็นแบบนี้ ทำไมถึงกลายเป็นหอพักของแรงงานต่างชาติไปได้
+
+==ชาวบ้านในพื้นที่== มีทั้งข้อดีข้อเสีย อย่างเรื่องสูบบุหรี่ก็เหมือนกัน พวกเขามักสูบตรงหน้าร้าน คนไต้หวันเองก็เหมือนกัน สูบตรงหน้าร้านเลย
+
+อาคารดังกล่าวตั้งอยู่บริเวณแยกถนนไป๋ซู่ตัดกับถนนจู๋หลิน มีจำนวนทั้งสิ้น 159 ยูนิต หลังแรงงานต่างชาติราว 200 คนย้ายเข้าอยู่ไม่นาน ก็เกิดปัญหาด้านสิ่งแวดล้อมและรถติด ทั้งจากการรับส่งเข้า-ออกงาน และการรวมกลุ่มสูบบุหรี่ส่งเสียงดังของแรงงานต่างชาติบางส่วน
+
+==เย่หยวนจือ // ส.ส. พรรคก๊กมินตั๋ง (9 ธ.ค. 69)== ปัญหาเรื่องการจัดการคนเข้าอยู่ ทำให้เกิดกระแส ความไม่พอใจจากชาวบ้าน เรื่องนี้จึงปะทุขึ้นมา ไม่อย่างนั้นทุกคนคงไม่รู้เลยว่า ตึกที่บริษัทน้ำตาลไต้หวัน ใช้งบ 400 ล้านสร้างขึ้นมา ไม่ตรงวัตถุประสงค์
+
+ส.ส. ตำหนิบริษัทน้ำตาลไต้หวันและกระทรวงเศรษฐการทำผิดวัตถุประสงค์ พร้อมเรียกร้องให้เร่งแก้ไขและเอาผิดผู้รับผิดชอบ ด้านบริษัทน้ำตาลไต้หวันชี้แจงว่า ได้หารือและประสานกับผู้ประกอบการแล้ว โดยจะย้ายแรงงานต่างชาติไปยังสถานที่ที่เหมาะสมภายใน 4 เดือน และดึงตึกกลับมาบริหารเอง เพื่อให้คนรุ่นใหม่ที่ทำงานในพื้นที่เข้าพักอาศัย
+
+> 原文出處：[บ.น้ำตาลฯ คว้างบสร้างบ้านรัฐเพื่อคนรุ่นใหม่ แต่กลับถูกใช้เป็นหอพัก รง. ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839469)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ราคาน้ำมันพืชปรับขึ้น+ขาดตลาด รัฐฯ ตั้งทีมตรวจสอบร่วมหลายหน่วยงาน ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+เนื่องจากมีผู้ประกอบการร้านอาหารและพ่อค้าแม่ค้าแผงลอย สะท้อนว่า ราคาน้ำมันพืชปรับตัวสูงขึ้นและไม่เพียงพอต่อความต้องการของตลาด รัฐบาลจึงจัดตั้งคณะทำงานเพื่อตรวจสอบเรื่องนี้ขึ้น เมื่อวานนี้ ได้ลงพื้นที่ตรวจสอบผู้ประกอบการและผู้ค้าส่ง 41 ราย เพื่อรวบรวมข้อมูลการจัดส่งน้ำมันพืชออกสู่ตลาด เส้นทางการจำหน่ายและความเคลื่อนไหวของราคา
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304505/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+เจ้าหน้าที่ลงพื้นที่ตรวจสอบในตลาดและร้านขายของชำ เพื่อติดตามความเคลื่อนไหวของราคาน้ำมันพืช เนื่องจากในช่วงนี้ ผู้ประกอบการจำนวนมากขึ้นเรื่อย ๆ สะท้อนว่า หาซื้อน้ำมันพืชได้ยากขึ้น อีกทั้งราคายังปรับตัวสูงขึ้นอย่างต่อเนื่อง รัฐบาลกลางจึงได้จัดตั้งคณะทำงานตรวจสอบร่วมระหว่างหลายหน่วยงานขึ้น โดยประกอบด้วยหน่วยงานด้านการสอบสวนและดำเนินคดี เจ้าหน้าที่คุ้มครองผู้บริโภคและเจ้าหน้าที่กระทรวงเศรษฐการ โดยระดมกำลังลงพื้นที่ตรวจสอบทั่วไต้หวันอย่างเต็มที่
+
+โดยเมื่อวันที่ 9 ธันวาคม คณะทำงาน ฯ ได้ลงพื้นที่ตรวจสอบผู้ประกอบการและผู้ค้าส่งในตลาด 5 แห่ง จำนวน 41 ราย ทำการตรวจสอบ ราคาขายปลีกน้ำมันพืชบรรจุถังขนาดใหญ่ตั้งแต่ 18 ลิตรขึ้นไป ซึ่งพ่อค้าแม่ค้าตามแผงลอยซื้อไปใช้ มีความสมเหตุสมผลหรือไม่ ผู้ค้าส่งมีการกักตุนสินค้าผิดปกติ หรือร่วมมือกันปรับขึ้นราคาหรือไม่ จนถึงขณะนี้ ยังไม่พบความผิดปกติ
+
+> 原文出處：[ราคาน้ำมันพืชปรับขึ้น+ขาดตลาด รัฐฯ ตั้งทีมตรวจสอบร่วมหลายหน่วยงาน ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839468)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ไม่สนเสียงเรียกร้องของทรัมป์ Fed ปรับขึ้นดอกเบี้ย 0.25% ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+เมื่อวานนี้ ที่ประชุมของธนาคารกลางสหรัฐฯ (Fed) มีมติเป็นเอกฉันท์ ให้ปรับขึ้นอัตราดอกเบี้ย 0.25% ขึ้นสู่กรอบ 4.00–4.25% โดยไม่สนใจเสียงเรียกร้องของโดนัลด์ ทรัมป์ ที่เสนอให้ปรับลดอัตราดอกเบี้ย นับเป็นการปรับขึ้นอัตราดอกเบี้ยครั้งที่ 2 ของธนาคารกลางสหรัฐฯ ภายในเวลา 3 เดือน
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304504/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+ธนาคารกลางสหรัฐฯ (Fed) ประกาศผลการประชุมเพื่อตัดสินนโยบายการเงินล่าสุด ที่ประชุมมีมติเป็นเอกฉันท์ปรับขึ้นอัตราดอกเบี้ย 0.25% ส่งผลให้อัตราดอกเบี้ยกองทุนของรัฐบาลกลาง (Federal Funds Rate) ปรับขึ้นมาอยู่ที่ 4.00%–4.25% นับเป็นการปรับขึ้นอัตราดอกเบี้ยเป็นครั้งที่ 2 ภายในระยะเวลา 3 เดือน แสดงให้เห็นถึงความมุ่งมั่นในการควบคุมเงินเฟ้อ แม้ว่าในช่วงที่ผ่านมา โดนัลด์ ทรัมป์จะออกมากดดันหลายครั้ง โดยเรียกร้องให้ปรับลดอัตราดอกเบี้ย แต่ Fed ยังคงตัดสินใจปรับขึ้นอัตราดอกเบี้ยตามเดิม ด้านทรัมป์ได้โพสต์ข้อความวิพากษ์วิจารณ์ว่า Fed กำลังพยายามทำลายเศรษฐกิจสหรัฐฯ ที่อาจกำลังเติบโตอย่างแข็งแกร่งที่สุดในประวัติศาสตร์ นอกจากนี้ จากแผนภาพจุดคาดการณ์อัตราดอกเบี้ย (Dot Plot) ฉบับล่าสุดของ Fed ยังมีแนวโน้มเปลี่ยนไปในทิศทางเข้มงวดมากขึ้นอย่างเห็นได้ชัด โดยส่งสัญญาณว่า อาจมีการปรับขึ้นอัตราดอกเบี้ยอีก 0.50% ก่อนสิ้นปี 2570
+
+> 原文出處：[ไม่สนเสียงเรียกร้องของทรัมป์ Fed ปรับขึ้นดอกเบี้ย 0.25% ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839467)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Hari HAM Int’l, ormas kecam rumor fiktif yang berikan stigma negatif terhadap PMA ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Hari ini, 10 Desember, adalah Hari Hak Asasi Manusia Internasional. Sejumlah kelompok masyarakat mengadakan aksi unjuk rasa di Yuan Eksekutif, meneriakkan slogan protes untuk menyoroti terus mundurnya kesadaran masyarakat terhadap HAM. Mereka juga mengkritik sejumlah pihak yang terus menyebarkan informasi tidak aktual dan memberikan stigma negatif terhadap pekerja migran, yang telah memicu pertentangan antara PMA dan para pemberi kerja.
+
+Pada Hari Hak Asasi Manusia Internasional, di bawah terpaan hujan deras, perwakilan sejumlah organisasi, mencakup buruh, PMA, penyandang disabilitas, dan transgender berkumpul di depan Yuan Eksekutif sambil menyerukan slogan dalam bahasa Mandarin dan Inggris, mendesak pemerintah untuk tidak membiarkan isu HAM semakin merosot. Penyandang disabilitas bergejala akut yang bergantung pada perawatan PMA mengungkapkan, sistem yang selama ini tidak ditunjang oleh layanan perawatan jangka panjang (PJP) yang stabil dan sumber daya SDM memadai ditambah dengan anotasi diskriminatif terhadap PMA sering kali memicu konflik antara majikan dan pekerja migran.
+
+==Liu Yu-chi // Wakil Sekjen Asosiasi Hak Asasi Penyandang Disabilitas Taiwan (TADR)== Situasi konflik semacam ini Sama sekali tidak berfaedah bagi kami selaku keluarga penyandang disabilitas
+
+Serikat PMA menyampaikan, perawat migran rumah tangga dari dulu tidak tercakup dalam UU Standar Ketenagakerjaan, sehingga seandainya hamil, mereka sering dipaksa mengakhiri kontrak kerja, namun beredarnya rumor bahwa PMA hamil berhak menikmati sejumlah insentif telah memicu pertentangan.
+
+==Hsiao Yi-tsai // Staf khusus Serve the People Association== Kami mengimbau semua orang Untuk menghentikan aksi pencemaran nama baik PMA Tolak kebencian dan pertentangan antar kelompok
+
+Federasi Nasional Serikat Pekerja Independen (NAFITU) menyatakan, perekonomian Taiwan terus bertumbuh, namun hasil capaian ini tak selalu dinikmati para pekerja. Upah median tertahan di kisaran NT$40.000 per bulan, sistem pensiun juga tidak mengalami perubahan selama lebih dari 20 tahun. Hal ini membuat generasi muda putus asa dan tak berani membayangkan masa depan mereka, sedangkan para pekerja paruh baya dan lansia khawatir dilengserkan dari posisinya, yang pada akhirnya memicu ketidakpuasan karena menganggap PMA mendapatkan perlakuan dan jaminan yang lebih optimal.
+
+==Shi Yi-hsiang // Peneliti senior Asosiasi HAM Taiwan (TAHR)== Hadapi anotasi diskriminatif semacam ini Kita jangan tinggal diam, karena kebungkaman adalah komplotan kejahatan
+
+Ormas menyerukan diakhirinya konfrontasi pada Hari Hak Asasi Manusia dan mendesak pemerintah, partai politik dan politisi untuk tidak mengobarkan kebencian kepada khalayak umum.
+
+> 原文出處：[Hari HAM Int’l, ormas kecam rumor fiktif yang berikan stigma negatif terhadap PMA ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839466)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## TMS larang warga duduk dan berbaring di seluruh stasiun kecuali area papan catur ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Stasiun Utama Taipei (TMS) adalah titik yang sering dijadikan lokasi berkumpul oleh para pekerja migran pada hari libur. Namun, pihak stasiun baru-baru ini memasang pengumuman yang melarang warga duduk dan berbaring di seluruh stasiun kecuali di area multifungsi, yakni kawasan dengan lantai kotak-kotak papan catur di tengah stasiun. Bagi yang melanggar, polisi perkeretaapian akan melakukan pengusiran; dan bagi yang tidak mematuhi setelah berulang kali diperingatkan dapat dikenai denda maksimal NT$7.500.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304502/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Polisi perkeretaapian berpatroli di aula Stasiun Utama Taipei (TMS). Saat menemui warga duduk atau berbaring di luar area “papan catur”, petugas akan mengusir melalui teguran lunak. Perusahaan Perkeretaapian Taiwan (TRC) baru-baru ini memasang pengumuman di aula stasiun, melarang warga untuk duduk, berbaring, atau meletakkan barang-barang pribadi seperti kursi di lantai di dalam stasiun kecuali area multifungsi yakni lantai kotak-kotak “papan catur”. Pelanggar dapat dikenai denda maksimal NT$7.500 berdasarkan UU Perkeretaapian.
+
+==Liu Shuang-huo//Wakil Presiden Perusahaan Perkeretaapian Taiwan (TRC)== Belakangan ada penumpang Yang membawa kursi dan meja sendiri ke sana Kami akan memberikan teguran
+
+Mengamati aula utama TMS, memang terlihat sejumlah warga menempatkan banyak barang pribadi di lantai. TRC menegaskan, kebijakan ini diberlakukan untuk menjaga kebersihan dan ketertiban lingkungan stasiun, serta memastikan kelancaran arus penumpang. Khusus area multifungsi, yakni lantai kotak-kotak “papan catur”, tetap boleh digunakan warga untuk duduk dan beristirahat sementara selama tidak disewakan untuk kegiatan komersial.
+
+==Penumpang== Saya harap pihak stasiun bisa menyediakan beberapa kursi sepantasnya Agar masyarakat bisa duduk dan beristirahat Misalnya untuk kaum lansia, mungkin akan lebih sesuai
+
+Kebijakan baru ini dinilai sebagai upaya menertibkan para tunawisma di sekitar TMS menjelang dimulainya renovasi pusat perbelanjaan di dalam stasiun, namun TRC mengklaim bahwa ia tidak ditargetkan pada kelompok masyarakat tertentu. Terkait penanganan tunawisma, TRC akan terus bekerja sama dengan Departemen Kesejahteraan Sosial Taipei. Jika menemukan individu yang membutuhkan bantuan, akan segera dilaporkan kepada pekerja sosial untuk ditindaklanjuti melalui kunjungan dan penempatan di fasilitas penampungan.
+
+> 原文出處：[TMS larang warga duduk dan berbaring di seluruh stasiun kecuali area papan catur ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839465)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Persengketaan Masjid Agung Taipei berujung menjadi ajang perebutan hak kelola ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Masjid Agung Taipei adalah tempat ibadah rutin bagi banyak umat Muslim di Taiwan. Namun, kepemilikan bangunan masjid belakangan memicu perseteruan terkait hak pengelolaan. Kemarin, ratusan umat Muslim berkumpul di depan masjid untuk mengadakan aksi protes. Mereka menuding Asosiasi Muslim ROC tidak hanya mendaftarkan bangunan atas nama organisasi mereka, tetapi juga menuntut uang sewa dan meminta yayasan pengelelola untuk pindah keluar dari masjid.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304501/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Tanggal 9, sekelompok umat Muslim berkumpul di depan Masjid Agung Taipei. Mereka menuding Asosiasi Muslim R.O.C. (CMA) yang awalnya cuma menumpang predikat sebagai instansi yang mengajukan pendaftaran, kini malah meminta uang sewa dari pihak pengelola saat ini, bahkan mengajukan permohonan ke pengadilan untuk memaksa yayasan meninggalkan masjid.
+
+Masjid Agung Taipei merupakan tengara penting bagi umat Islam di Taiwan dan ditetapkan sebagai situs bersejarah oleh Pemkot Taipei. Namun, masjid ini telah lama menjadi objek sengketa hak kepemilikan. Pada 1960, CMA membentuk panitia persiapan konstruksi masjid, namun berhubung hak kepemilikannya tidak pernah didaftarkan secara resmi, lahan ini kemudian dijual kepada Perusahaan Semen Chia Hsin, yang akhirnya memicu kontroversi hingga saat ini. Yayasan Masjid Agung Taipei yang didirikan pada 2005 menyatakan, masjid ini sudah lama dikelola anggotanya, namun malah dimintai uang sewa dan bunga oleh CMA. CMA pun membalas, uang yang diklaim ini adalah keuntungan ilegal yang diraup pihak yayasan selama ini. Kedua pihak saling bersikeras atas pendirian masing-masing.
+
+Terkait konflik antara yayasan masjid dan CMA, pengadilan baru-baru ini memutuskan, kasus sengketa properti ini dimenangkan oleh CMA, yang berhak atas registrasi pembangunan gedung Masjid Agung Taipei. Namun pihak yayasan telah mengajukan permohonan kepada pengadilan untuk menunda eksekusi vonis.
+
+> 原文出處：[Persengketaan Masjid Agung Taipei berujung menjadi ajang perebutan hak kelola ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839464)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Kerusuhan di Papua menewaskan 64 korban jiwa, diduga disulut oleh berita hoaks ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+Kerusuhan besar terjadi di wilayah Papua, Indonesia setelah digelarnya peringatan 65 tahun deklarasi kemerdekaan Papua, yang mengakibatkan meninggalnya seorang mahasiswa. Berita hoaks yang kemudian beredar di media sosial pada tanggal 1 tentang tewasnya 18 mahasiswa Papua, memicu amarah publik dan berujung pada aksi unjuk rasa yang kemudian berkembang menjadi kerusuhan dan konflik kekerasan yang menewaskan hingga 64 orang.
+
+![](https://i3.wp.com/news-data.pts.org.tw/media/304500/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75)
+
+Osniati turun dari pesawat sambil tersedu. Setelah tinggal di Papua selama 13 tahun, ia dan keluarganya melarikan diri dari kerusuhan dan tiba di kampung halaman mereka di Padang tanggal 8. Tragedi traumatis ini masih membekas di benaknya.
+
+Bentrokan antara polisi dan warga sipil ini bermula tanggal 1 Desember saat mahasiswa di Kendari, Sulawesi menggelar peringatan 65 tahun deklarasi kemerdekaan Papua. Tak lama kemudian, sebuah bom molotov dilemparkan ke asrama siswa, mengakibatkan satu orang tewas dan beberapa korban cedera. Pihak kepolisian melaporkan, setelah kejadian, kabar burung mengenai kematian 18 warga Papua pun beredar di medsos, yang selanjutnya memicu amarah publik dan berujung pada aksi unjuk rasa di Papua di mana massa membakar toko, rumah, dan kendaraan. Bahkan ambulans dan warga sipil pun turut menjadi sasaran pelampiasan emosi.
+
+Kerusuhan selama beberapa hari di Papua telah menewaskan lebih dari 60 orang, terbanyak di Kota Wamena yang mencatat setidaknya 38 orang. Kendati demikian, musibah yang menimpa mahasiswa setempat telah menyulut amarah para demonstran yang melanjutkan aksi protes untuk menuntut pembebasan Papua dan meminta pertanggungjawaban aparat kepolisian.
+
+Warga Papua memproklamasikan kemerdekaan dari kolonial Belanda pada 1 Desember 1961. Namun, hal ini ditentang pemerintah Indonesia yang mengerahkan pasukan untuk mengambil alih kendali. Setelah sempat berada di bawah pemerintahan sementara PBB, lewat sebuah referendum, Papua secara resmi dimasukkan ke dalam kekuasaan adminitratif Indonesia pada 1969. Sejak saat itu, Papua terus diwarnai konflik berkepanjangan terkait tuntutan kemerdekaan. Pekan lalu, Papua dilanda kerusuhan terparah dalam satu dekade terakhir. Pemerintah mengerahkan pesawat militer untuk mengevakuasi 11.000 orang ke kota-kota lainnya. Polisi juga telah menangkap delapan oknum yang disinyalir menyebarkan berita hoaks, sementara kelompok hak asasi manusia menyerukan peluncuran investigasi tersendiri.
+
+> 原文出處：[Kerusuhan di Papua menewaskan 64 korban jiwa, diduga disulut oleh berita hoaks ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839463)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 劇場情境字幕 專為聾人.聽障者設計輔助觀賞 ｜ 公視新聞 PNN
+
+*2026-12-10*
+
+情境字幕是專門為聾人和聽障者設計的輔助文字，讓觀眾即使在無聲環境下觀賞影片或現場演出，也能分清楚說話的人是誰、有哪些環境音或音樂正在推進劇情或情緒渲染。為了讓聾人和聽障者也能走進劇場，許多演出團隊在設計演出的同時也規劃了情境字幕，有哪些呈現方式，讓我們一起來看看。
+
+聽不見音樂和對白，聾人和聽障朋友要如何走進劇場、享受演出呢？
+
+這次唐美雲歌仔戲團在國家戲劇院演出的《臥龍：永遠的彼日》，就嘗試在演出中加入情境字幕。並且用黃色和白色，區分情境字幕和演員對白。
+
+「我覺得字幕很棒的是字體很大。」聾觀眾徐曉文說。
+
+「我在看的過程中才發現，原來黃色的字是表現演員的表情，傷心或煩憂、或高亢有力的呼喊。因為我原本坐在觀眾席遠遠地看，不知道演員對話是帶著什麼樣的情感，補充了情境字幕很清楚。」聾觀眾毛芷芸也分享。
+
+國家兩廳院公共溝通部經理王統生說明「我覺得情境字幕的服務，我們常常需要跟藝術家還有所有的創作團隊做非常長期的溝通，然後這個溝通也其實會在製作的過程裡面，會需要團隊一起加入。更早的時候團隊會需要確定他的整個演出，演出之後我們會跟專業的老師，然後把這個適合的情境字幕撰寫出來。」
+
+透過專業的情境字幕設計，註明發話角色、同時以最精練的文字描述音樂與氛圍，再邀請聾朋友參與測試，希望所有觀眾都能接收到舞台所傳遞的聲音、畫面與情感。
+
+然而，如何讓觀眾能夠同時看見演員和字幕，除了舞台上的設計，跟觀眾坐哪裡也有關。
+
+「字幕在舞台的兩側，視線來來回回，很吃力。」聾觀眾林麗君提出，希望字幕可以投影在演員斜後方、隨演員移動切換，讓聾人的視線更舒適。
+
+坐得近雖然看得更清楚，但視線移動範圍要比較大；坐得遠又擔心會被前排遮擋或無法看見演出細節。
+
+除了在舞台周邊投放字幕的做法，這次複象公場在臺中國家歌劇院演出《聽見你的聲音》，選擇讓觀眾用自己的手機觀看字幕。
+
+黃色是聽人逸翔的台詞、橘色是聽人宜恩在說話，紫色是聾人大樹比手語無配音。以多種顏色區分情境字幕及主要演員的對白，甚至可以選擇最適合自己的字體大小，但字幕與舞台的距離反而可能被拉得更遠。
+
+聾觀眾陳怡靜解釋「常常手機字幕看一看，舞台上忽然進行手語對白，（在沒有被提示的情況下）聾人的視線必須一直在舞台跟手機之間轉來轉去，會來不及觀看。」
+
+也有觀眾表示，全程手持手機對照演出與字幕，對眼力、臂力都是考驗，希望能被提前告知、自備手機腳架。
+
+「自由入座，但要把手機（字幕顯示裝置）亮度調低就可以。也可以讓聽人知道這裡有聾人，不然聾人都坐在後面，聽人也不知道有聾人觀眾。」聾觀眾陳淑玲也希望在不影響其他觀眾觀影的前提下，讓聾人的需求被看見。
+
+臺中國家歌劇院副總監王柏偉表示「那未來我們希望透過這個節目，找到新的可能性，在未來持續地以聾人或者是以相應的人際關係，作為我們歌劇院思考社會平權的基礎。甚至是重新思考到底如何在歌劇院或劇場空間當中，我們重新翻轉聽人跟聾人之間的關係。」
+
+不同場館配合每檔演出內容調整不同的字幕設計與觀看方式，都是在思考如何讓不同的需求被滿足，而這也正是共融劇場形成的關鍵。
+
+> 原文出處：[劇場情境字幕 專為聾人.聽障者設計輔助觀賞 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839462)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 因應「廢非核家園」公投過關 政院修法改列溫室氣體淨零目標 ｜ 公視新聞 PNN
 
 *2026-12-10*
@@ -2191,409 +2517,3 @@ Wilson死因出現新疑點，領犬員涉嫌傷害的事證擴大，也讓外�
 目前人行道只完成西側半邊，東側勉強可通行還要等待經費優化，攸關行人安全問題，地方期盼2期工程盡快接棒，給市民完整的安全回家路。
 
 > 原文出處：[斥資1.6億修人行道僅完成單側 台南永康區公所稱成本暴漲導致 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839244)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 台東美農山區黃金杭菊盛開 農民籲遊客勿入田區影響採收 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-台東美農山區黃金杭菊盛開 農民籲遊客勿入田區影響採收
-
-國產的杭菊有白菊和黃金菊2種品種，主要產地在苗栗，不過在台東也有大約10到15公頃左右黃金菊的面積，產量不多。在台東縣卑南鄉的美農山區有農民今（2026）年首次種黃金杭菊，現在盛開，吸引不少民眾來拍照。台東地區農會表示，過去台東杭菊產量還算穩定，但近年來缺工導致種植面積萎縮。
-
-台東縣卑南鄉美農村山區有一處過去種茶的農田，農民今年改種黃金杭菊，現在開花後整片黃金花海吸引民眾經過停下來賞花，成了一處旅遊的景點。
-
-民眾李女士表示，「今天的行程看杭菊，還有到關山。」
-
-民眾康女士說道，「它是我們平常會泡的。」
-
-黃金杭菊是當做保健飲料的作物，每年11月左右開花採收，台東縣過去有15公頃種植面積，但由於杭菊花要以人工採收，近年來受到缺工影響，農田裡現在看到的都是年長的長輩在採收。
-
-台東地區農會表示，因為杭菊不耐病蟲害，採收又需要有經驗的工人，老一輩種杭菊的農民逐漸退場，目前台東杭菊面積正逐年萎縮，可能剩下10多公頃左右。
-
-採收杭菊工人指出，「我這一天好像採不到1000元。」
-
-台東地區農會總幹事李建通說明，「缺工這是最嚴重的問題，因為杭菊它需要的勞動力比較多，都是要用手工。」
-
-黃金杭菊的顏色確實很吸引人，可是數量稀少，農民呼籲遊客路過參觀就好，不要進入田區，避免影響採收工作和杭菊生長。
-
-> 原文出處：[台東美農山區黃金杭菊盛開 農民籲遊客勿入田區影響採收 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839243)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 德國極右派席格蒙德當選邦長 極端政黨防火牆正式被推倒 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-德國出現二戰結束以來第一個由極右派政黨領導的地方政府，東部薩克森安哈特邦議會8日舉行投票，36歲的另類選擇黨候選人席格蒙德（Ulrich Siegmund）在第2輪投票中獲得過半選票，成功當選地方政府首長，德國數十年來防止極端政黨掌權的防火牆也正式被推倒。
-
-議會宣布席格蒙德當選，接著他在邦議會準備宣誓就職，突然響起火警警報，現場一度廣播要求人員撤離，不過議會議長決定繼續完成程序，席格蒙德順利就任。議長事後表示，警報是誤報。第2輪投票席格蒙德在83席中獲得過半的44票，除了另類選擇黨本身的39席，至少還有5票來自其他政黨議員。德國總理梅爾茨（Friedrich Merz）形容，這對德國而言是一次深刻的轉折。
-
-梅爾茨表示，「今天有很多人感到憂慮，有些人甚至害怕，我能理解這些擔心和恐懼。但我要告訴大家，我們的國家很強大，自由民主制度也很強大。」
-
-36歲的席格蒙德當選後隨即公布新內閣，7名部長清一色男性。他表示，人事安排以專業能力為考量，與性別無關。新政府也準備推動競選承諾，包括加強移民遣返以及終止公共廣播協議。
-
-另類選擇黨薩克森安哈特邦分部，已被當地情報機關列為確定的極右極端組織。另類選擇黨在9月初邦議會選舉拿下近半席次，許多人就預料席格蒙德將主政。對德國主流政黨而言，數十年來堅持不與極端政黨合作以阻止其掌權的防火牆策略，宣告失敗。
-
-投票當天，首府馬格德堡有大批民眾上街抗議，柏林、法蘭克福和慕尼黑也舉行抗議活動。民眾反對極右派取得執政權，對德國極右勢力擴張表達憂慮。
-
-德國聯邦國防軍大學政治學教授雷雅德指出，「我認為這是一個歷史性的轉折，但對整個德國造成的實質影響程度不宜高估，不過德國在邦和聯邦層級都有明確且嚴格的《憲法》規範，對極右派政府能採取的行動形成限制。」
-
-不過，首度取得地方政府執政權，對另類選擇黨而言也是一大考驗。由於該黨在邦議會只有39席，未取得過半數，將以少數政府形式執政，推動政策仍須爭取其他政黨議員支持，新政府計畫推廣德國愛國主義理念、將難民兒童安排在獨立班級上課、加強移民遣返，並終止公共廣播協議。
-
-不過地方政府的權限仍受德國聯邦憲政體制限制，關閉國境、調整歐盟權限等全國性政策，並非地方政府可以單方面決定。
-
-> 原文出處：[德國極右派席格蒙德當選邦長 極端政黨防火牆正式被推倒 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839242)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 花檢警查搜救犬Wilson死亡案 曾姓領犬員訊後5萬元交保 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-花蓮縣消防局搜救犬Wilson去（2025）年5月在訓練期間墜樓死亡，當時認定為意外事件，不過近日網路流出相關對話截圖，再度引發外界對死因的質疑，花蓮檢警昨（8）日搜索吉安消防分隊，並且約談曾姓領犬員，訊後依涉犯《動保法》及偽造文書罪，諭知5萬元交保。
-
-刑警大隊持搜索票與拘票，8日上午8時許前往花蓮吉安消防分隊，搜索曾姓領犬員的個人備勤室，查扣筆電與手機等證物，並且約談曾姓領犬員。
-
-花蓮縣消防局主秘陳致豪說明，「曾姓領犬員是說，那是他跟他的前女友在鬧分手，前女友就把這些對話的截圖丟到網路上去。他就說還是跟之前的調查一樣，狗狗就是墜落死亡的，跟那些對話其實是沒有什麼差別的。」
-
-曾在0403花蓮地震參與搜救的搜救犬Wilson，去年5月在訓練中心死亡，消防局當時在議會專案報告中說明，Wilson是在追球過程中從3樓陽台沒有完全關閉的柵門縫隙墜落，不過近日網路再度出現疑似曾姓領犬員的對話截圖，內容提及「撞擊」與「長官施壓」，讓案情再度受到關注。
-
-陳致豪表示，「今天（12月8日）檢調去搜索，我們其實也是有點蠻錯愕的，但是我們就是全力配合調查，因為曾員的手機在他的手裡，我們就是尊重個人隱私，我們不會去調他的資料來看。」
-
-檢方複訊後，依涉犯《動保法》及《刑法》偽造文書等罪，諭知曾姓領犬員5萬元交保，後續將比對查扣的數位證物與相關事證，持續釐清Wilson的確切死因，以及是否有人涉及教唆製造不實紀錄。
-
-> 原文出處：[花檢警查搜救犬Wilson死亡案 曾姓領犬員訊後5萬元交保 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839235)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 雙城論壇12/16台北登場 聯審會准上海副市長盧山訪台 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-雙城論壇今（2026）年輪到台北舉辦，陸委會、內政部移民署等單位，昨（8）日下午召開聯合審查會，決議同意上海市副市長盧山率團訪台。不過由於中方發布「懲獨22條」，影響兩岸交流，陸委會表示我方原則上禁止中方、台辦主任、副主任來台，加上這一次上海市台辦，都沒有台商推薦，所以依慣例就是禁止來台。另外中國海警船持續在金門海域對我進行侵擾，海巡也採取併航監控驅離。
-
-海巡署廣播道，「中國海警14604，這裡是中華民國海巡署PP3556艇廣播，你未經許可進入我國水域，已違反《國際法》規定，影響我國海域秩序及安全，請立即轉向盡速離開我國水域。」
-
-中國海警8日再度襲擾我金門限制水域，海巡立即部署巡防艇併航監控、廣播驅離，堅決捍衛國家主權。不過，在中國持續透過海警船侵擾我國海域之際，兩岸城市交流也將登場。
-
-陸委會主委邱垂正表示，「我們也會以最近兩岸的情勢，以及過去兩岸互動，整個綜合考量，來做這次的雙城論壇入境的審查。」
-
-審查結果8日晚間公布，決議同意上海市副市長盧山率團訪台。而傳出上海市台辦主任、副主任也會陪同，邱垂正是先畫下紅線。
-
-邱垂正提及，「照顧我們在當地的台商，有這些事例他可以提出來，那經過我們海基會審認，海基會再送來我們陸委會。審查方面的建議，這次上海市台辦沒有獲得海基會跟台商的推薦，所以我們依慣例就原則上禁止來台。」
-
-邱垂正指出，過去兩岸專業交流活動，中方官員比例不得超過2成、「雙城論壇」是唯一特例，但中方2024年6月發布「懲獨22條」後，對兩岸交流造成負面影響，我方原則上禁止地方台辦主任、副主任來台，會以「去風險化」、「去統戰化」標準把關。
-
-台北市長蔣萬安則表示，尊重中央審查，對於論壇登場時間是否落在下週，也未正面回應。
-
-蔣萬安表示，「尊重中央相關審查的權責，那一直以來雙城論壇我們就是秉持對等、尊嚴、善意、互惠的原則，務實推動市政交流。」
-
-至於前上海市委書記陳吉寧意外落馬後，中國官媒宣布，由國務院副總理、中央政治局委員張國清接替兼任，張國清從中國軍工產業跨入政壇，過去跟台灣政要有交流經驗，包含跟前台北市長郝龍斌、新黨主席郁慕明互動，這回在雙城論壇前夕接掌上海也引起關注。
-
-> 原文出處：[雙城論壇12/16台北登場 聯審會准上海副市長盧山訪台 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839234)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 英國祭16歲以下社群媒體禁令 明年5/26上路 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-繼澳洲開出全球第一槍後，英國政府也正式祭出史上最嚴格的數位保護令。英國官方宣布，從2027年5月26日起，全面禁止未滿16歲兒少使用TikTok、Instagram、YouTube等主流社群平台，且不開放家長同意豁免。科技巨頭如果沒有落實年齡審查，最高將面臨全球年營收10%的天價罰款。
-
-英國政府8日正式向國會提交法規草案，宣布從2027年5月26日起，全面禁止未滿16歲，也就是15歲及以下的兒少族群，使用臉書、Threads、TikTok、IG、YT等主流社群平台，而且不開放家長同意豁免，平台如果沒有落實年齡驗證或防堵青少年翻牆，最高將面臨1800萬英鎊，折合約7.4億台幣，或全球年營收10%的天價罰款。
-
-英國文化大臣南迪（Lisa Nandy）說明，「這些法規給了企業一個明確的選擇，停止向未滿16歲青少年提供帳號，重新設計產品，不再依賴具有誘導性、令人上癮的機制。」
-
-根據英國政府提交的法規草案，這項禁令並非單純針對特定平台，而是鎖定具備「成癮性設計」的網路服務，包括仰賴演算法推薦、無限捲動、公開按讚數以及限時動態等高黏著性功能的平台。但是純通訊軟體或教育學習工具則可以豁免。
-
-此外，如果平台願意移除演算法、改推「純瀏覽精簡版」也有望被豁免。這項被視為幫家長當黑臉的政策獲得民間強力支持。根據民調機構8日發布的最新數字，高達75%的英國成年人支持禁止未滿16歲兒少使用社群媒體，顯示遏止演算法對青少年的心理衝擊已成為英國社會高度共識。
-
-英國民眾瑞德表示，「我認為確實應該有所作為，現在看到政府開始採取行動，我覺得是件好事。」
-
-英國民眾奧伯特認為，「根據近期發布的最新研究、法律意見以及醫療建議，這禁令只會是件好事。」
-
-在執行層面上，英國政府將陸續公布最終受限平台的名單，並要求業者採用多項身分驗證機制，但這項禁令也引發部分兒少保護與人權團體反彈。英國政府一邊推動將選舉投票年齡下修到16歲，另一邊卻全面禁止15歲以下青少年，在社群平台上看新聞與討論時事，政策邏輯明顯自相矛盾。
-
-從澳洲到歐洲多個國家，接連擬定築起數位年齡高牆，象徵過去社群平台「先衝高用戶數、事後再談自律」的野蠻生長時代已經結束，如何在商業演算法與兒少保護之間劃出新界線，正成為全球數位治理的新課題。
-
-> 原文出處：[英國祭16歲以下社群媒體禁令 明年5/26上路 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839223)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 澳洲逮華裔會計師 指控為中情蒐、監控流亡港人 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-澳洲警方今（8）日逮捕一名40歲的華裔會計師，指控他為中國國家安全部從事間諜活動，並且監控香港民運人士。這名男子目前面臨兩項重罪起訴，不准保釋，一旦罪名成立，最重可判刑20年。
-
-身穿白衣，被澳洲警方逮捕的華裔男子，就是被指控為中國從事情報活動的嫌犯。這名男子現年40歲，早年自中國到澳洲留學，2015年取得澳洲公民身分。澳洲國安單位指出，他一面從事會計師工作，一面暗中主動為中國國家安全部，蒐集敏感資訊。
-
-澳洲國家安全副局長西雷克表示，「這名男子被指控利用公開資訊，收集並提供關於支持香港民主的活躍人士，以及高級宗教領袖、澳洲高級官員和其他政府官員的檔案。」
-
-調查發現，嫌犯不只透過公開來源整理情資，更聘請私家偵探進行跟監，蒐集流亡澳洲的香港民主派人士個資，被鎖定的對象包括港府懸賞百萬港元通緝的前立法會議員許智峯。
-
-澳洲國家安全副局長西雷克指出，「這些資訊包括受害者的住址、職業、銀行帳戶資訊、資產和聯絡人，我們認為此人的目的，正是為中國國家安全部蒐集情報。」
-
-警方指出，這名共諜涉嫌觸犯《蓄意外國干預罪》以及《明知而支持外國情報機構罪》，最高可分別判處20年和15年徒刑。澳洲警方強調，雖然沒有跡象顯示受害者面臨直接的人身安全威脅，但這種行為已產生寒蟬效應，將危害民主、破壞社會凝聚力。
-
-目前嫌犯已經被拒絕保釋，預計在週三（9日）出庭。中國外交部則回應不了解具體情況，但反對以所謂間諜活動為藉口抹黑中國。
-
-> 原文出處：[澳洲逮華裔會計師 指控為中情蒐、監控流亡港人 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839205)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 華裔廚師梁傑財遭毆打致死 最小13歲嫌犯升級為謀殺罪 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-美國紐約市有一名華裔廚師，下班回家時在地鐵站被3名未成年嫌犯圍毆，傷重不治。被告當中最紀最小的才剛滿13歲，但是犯案手法極為殘暴。這一起事件引起亞裔社群的憤慨，連續幾天走上街頭示威。川普總統也公開表態，不應該因為嫌犯未成年而輕判，必須讓他付出更沈重的代價。
-
-抗議民眾高舉標語來到法庭外抗議， 他們手中海報的每個亞裔臉孔，都是與梁傑財有類似遭遇的受害者。來自中國，在中餐館打工當廚師，每天工作11個小時才返家的梁傑財，感恩節前夕下班後，在地鐵遭遇3名未成年的非裔青少年挑釁毆打，還用腳暴踩頭部，導致他在4日傷重不治。憤怒民眾幾天來持續走上街頭，要為他伸張正義。
-
-民主黨地方官員Jacky Wong表示，「我們的政府一直告訴我們，紐約市正在變得越來越好，變得越來越好意味著越來越安全，但我們並不這麼認為，很多人最近都不搭地鐵了，因為並不安全 。」
-
-這起案件7日在紐約家庭法院開庭審理，其中年紀最小犯案時才12歲，目前剛滿13歲的嫌犯，罪名被升級為謀殺。另一名17歲嫌犯被以二級謀殺起訴，他的15歲女友沒有參與月台毆打，降為攻擊未遂罪。檢方目前沒有提出仇恨犯罪的指控，但不排除加控相關罪名。紐澤西的華裔社群當天晚間齊聚一堂，點燃燭光表達哀悼，希望他們的心聲被法院聽見。
-
-高中老師周怡婷（音譯）指出，「能不能抵一條42歲大漢的命？少年法庭的門是否比地獄更寬呢？我們不要仇恨，我們要公正的判決。」
-
-梁傑財的表哥在募款平台發起捐款，目前已募得超過568萬美元，約合台幣1億8700多萬元，累計捐款人數達8.8萬人，包括奧斯卡影后楊紫瓊等人也出面響應。
-
-川普總統則在出席甘迺迪中心榮譽獎的活動現場，表示梁傑財在中國和台灣都有親屬，美方已經協助12名親屬到美國參加葬禮。他也對嫌犯因為年紀小，可能獲得輕判感到不滿，認為不管是12歲還是100歲，做出這種事就應該付出更沉重的代價。
-
-而全美華人與亞裔社群將在本週六串聯發起大規模抗議示威，要求司法當局嚴懲兇手，並且正視公共安全與仇恨犯罪問題。
-
-> 原文出處：[華裔廚師梁傑財遭毆打致死 最小13歲嫌犯升級為謀殺罪 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839204)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 印度建商推出樂齡住宅 分析師估不到1成銀髮族能負擔 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-全世界人口最多的國家印度，也正快速走向高齡化。有建商看準相關市場，推出供應三餐，還有各種運動設施和活動的樂齡住宅，房價比一般住宅高出2到5成，吸引不少退休族進住。不過分析師估計，全印度只有不到1成的銀髮族負擔得起這一類高檔養老服務，更多的老人連基本照護都難以負擔。
-
-清晨6時，72歲的退休校長已經踩著腳踏車出門，等會兒還要和朋友做瑜伽，她在教育界工作超過40年，退休後賣掉公寓，搬進印度南部清奈郊外的樂齡社區。
-
-樂齡社區住戶表示，「在這可以很獨立，自己做主，想出門隨時都能出門，想吃什麼就吃，想做什麼就做。」
-
-公園裡，有人坐著聊天，有人用健身器材活動筋骨。三餐有社區餐廳，身體不舒服，找服務台就有人來幫忙。生活有人照應，一天怎麼過，還是自己決定。
-
-樂齡社區住戶指出，「我不想回市區，住那壓力太大，所以我決定在這長住，我找不到比這更好的環境。」
-
-到了高齡生活節，住戶還換上盛裝，走上伸展台。印度政府估計，到2036年，60歲以上人口將達到2億3000萬，是2011年的兩倍多。長者越來越多，不過買得起這類樂齡住宅的人，還是少數有積蓄的退休族。
-
-印度高齡生活協會主席拉賈戈帕爾表示，「我們目前服務的長者，手上有餘錢，銀行裡也有一些積蓄，但印度有一半人口處在經濟金字塔底層，對政府是很大的社經問題。」
-
-世界銀行資料顯示，2023年印度有44%的醫療支出，得由民眾自掏腰包。業界建議，透過政府支持、公私合作或企業出資，填補照護缺口。當富裕退休族能花錢買到想要的晚年，收入有限的長輩老後誰來顧、費用怎麼付，目前仍然沒有答案。
-
-> 原文出處：[印度建商推出樂齡住宅 分析師估不到1成銀髮族能負擔 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839199)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 日本秋葉原設智慧垃圾桶 可自動壓縮垃圾體積省清運費 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-許多台灣人都遇過整條路都找不到一個垃圾桶，只好一直拿在手上的情況。而在日本東京秋葉原，最近設置了20幾個智慧垃圾桶，感測器發現垃圾快滿了，桶子就會自動壓縮垃圾、縮小體積，清潔人員也可以上網查詢，垃圾桶快滿了再來收，省錢又省力。另外還有新創公司推出付費垃圾桶，要先掃QR Code付50日圓，垃圾桶才會開門。
-
-![](https://i3.wp.com/news-data.pts.org.tw/media/304290/conversions/HBHKkn0vmqWi6iLGJJ3ehcdSSRwuMSX9uwOXUlDX-cover_lg.webp?w=1200&ssl=1&quality=75)
-
-東京秋葉原人來人往，有人拆了商品隨手丟下空盒，也有人邊走邊吃留下垃圾；千代田區上個（11）月在秋葉原周邊裝了智慧垃圾桶，分類標示還加上英文，感測器一發現桶子滿了，就把垃圾壓到原本體積的五分之一。
-
-民眾說道，「很方便，有垃圾桶就幫了大忙。」
-
-另一位民眾則表示，「有時得一路拿著寶特瓶走，有垃圾桶，我還滿高興的。」
-
-清潔人員上網就能看到桶裡裝了多少，等快滿了再來收，省得白跑。千代田區估計，一年清運費約1800萬日圓，折合新台幣約370萬元，大約是用傳統垃圾桶的一半。
-
-千代田區安全生活課長皆川指出，「我們會從垃圾桶蒐集資料、檢驗成效，再根據結果評估，能不能推廣到千代田區其他地方。」
-
-區公所想省的是清運費，東京一家新創公司則想靠收垃圾賺錢，這款垃圾桶平常鎖著，要丟垃圾，得先拿出手機。
-
-新創公司社長古堅表示，「掃這裡的QR碼付款，解鎖後就可以丟垃圾。」
-
-付50日圓，投入口就會打開，一次能丟大約3公升的垃圾；業者先前在東京鬧區試收30日圓，總共測了22個小時，有128人付錢使用。收到的錢，由新創公司和當地負責清運的人分帳。
-
-新創公司社長古堅指出，「我想如果能讓垃圾桶有收入，或許就能一直營運下去，照我的估算，這能做成一門生意。」
-
-東京大田區計畫在這個會計年度內，把付費垃圾桶設到蒲田車站周邊。從鬧區試收30日圓，到車站旁付50日圓才開門，這門生意能不能做下去，就看有多少人願意掏錢了。
-
-> 原文出處：[日本秋葉原設智慧垃圾桶 可自動壓縮垃圾體積省清運費 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839198)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 金管會擬明年3月前 銀行簡訊OTP驗證退場 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-國內銀行接連爆出網銀盜轉案件，引發各界對簡訊OTP驗證機制的質疑。金管會宣布，預計明（2027）年3月底前，全體銀行非約定轉帳的簡訊OTP驗證將全面退場，目前第一銀行、華南銀行、彰化銀行已經率先導入生物辨識。不過如果民眾的手機不支援人臉或指紋辨識，該怎麼辦？根據了解，銀行公會正在研議替代方案，其中之一就是透過搖手機進行行為驗證。
-
-手機登入行動銀行，輸入轉帳資料及簡訊驗證碼，就能將款項轉出，這就是簡訊OTP驗證機制。不過，近期金融資安事件頻傳，金管會宣布，預計明年3月底前，全體銀行非約定轉帳的簡訊OTP驗證將全面退場，相關驗證機制的檢討，也將擴及保險、證券及期貨業。
-
-![金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/304149/conversions/2qVYxv7rTWi5welK88VBPgcAZN2OMvxhQ4pOGAoq-og_jpg.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75)
-
-民眾林小姐說道，「應該比較安全，因為他就是靠臉辨識啊。」
-
-民眾蔡先生提及，「應該會比較安全吧，因為你要自己本人。」
-
-為強化非約定轉帳安全，部分銀行已率先導入生物辨識機制。其中，第一銀行從11月27日起，要求安卓手機用戶進行非約定轉帳時，必須使用生物辨識，華南銀行、彰化銀行也已上線，台灣銀行則預計12月10日跟進。
-
-但最大的障礙在於，並非每位民眾的手機裝置都有生物辨識功能。
-
-金管會銀行局副局長張嘉魁表示，「手機沒有指紋或者臉部辨識的一個硬體，銀行公會其實有些銀行也在研議中，就是有一些相關替代作法，比如說他可能是搖動手機，或者是強化交易意圖的驗證，來降低惡意程式的自動化操控，和偽冒的風險。」
-
-金融業者低調透露，銀行公會已在11月30日曾開會討論替代方案，其中之一就是搖手機。先確認民眾使用銀行官方正版App，並檢測手機是否有資安風險，再要求民眾搖動手機，進行行為驗證，降低存款遭盜轉的風險。
-
-台灣數位安全發展協會理事長劉彥伯指出，「搖手機的方式等於是多一層驗證，那因為我們在搖手機的過程，其實會直接觸發到我們手機裡頭，包含像加速器跟陀螺儀這幾個感測器，所以它等於是某種程度去驗證說，這個使用者確實是在這個手機面前。」
-
-資安專家提醒，惡意程式手法不斷翻新，建議採取多重加密驗證，例如生物辨識，再搭配搖手機的行為驗證，銀行端也應加強監控異常登入及交易行為，全面強化網銀資安防護。
-
-> 原文出處：[金管會擬明年3月前 銀行簡訊OTP驗證退場 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839197)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 北北基計程車明年4/1起 起跳價漲至100元、夜間130元 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-北北基計程車運價確定調漲，新北交通局今（8）日宣布，從明（2027）年4月1日開始，北北基計程車新運價起程1.25公里，從原來的85元調漲到100元，夜間加成從深夜11時到隔日凌晨6時，起程運價從105元調漲到130元，多元化計程車的起程運價也將跟進調漲。
-
-有些民眾趕時間或下雨天時，會選擇搭計程車出門，不過從明年4月起，在北北基搭乘計程車要變貴了。
-
-![北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/304151/conversions/eyfWBGByaNxrgwb6gdPxO1Tlhy8pAKc9gk8iZ7iR-og_jpg.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75)
-
-台北市陳小姐提及，「我想有需要的時候還是會搭啦，只是可能會比較減少吧。」
-
-台北市牟先生說道，「漲價的花費就又更高啦，這樣子的話，那就可以選擇其他交通工具嘛，可以選擇公車或者是捷運。」
-
-新北市交通局8日發布新聞稿宣布，從明年4月1日零時起，北北基將同步調整計程車運價，未來起程1.25公里，將由原來85元調漲為100元，夜間加成從深夜11時到隔日凌晨6時，起程運價從原來105元調漲為130元，舉例來說，平均每趟次5公里車資，將由200元增加到215元，調幅約7.5%。
-
-新北市交通局運輸管理科長許芫綺表示，「本次計程車運價調整，是為了兼顧市場營運的彈性，收費的合理性以及保障消費者的權益。」
-
-台北市計程車駕駛員職業工會發言人李威爾指出，「它用20幾年前的運價公式來去看，現在的運價是不是應該調整的公式，這是錯誤的，我們當時也有提醒他們，但他們就是不願意修正，讓我們覺得每一次的運價調整，地方政府的審查委員會根本就淪為菜市場一樣，工會給110元，那你就殺個價。」
-
-台北市計程車駕駛凌先生提及，「從85元調到100元，才多這15元，其實對司機根本沒有太大的調整啊。」
-
-至於春節加成運價，明年2月1日到10日將率先調漲，每趟從加收30元提高到50元；交通局指出，多元化計程車的起程運價也會同步調漲，例如Uber已證實，透過平台叫車的傳統黃色計程車「優步小黃」，起程運價將跟進漲價，但交通局強調，多元化計程車費率上限及收費資訊即時揭露等相關機制，待方案確認後另行公告。
-
-> 原文出處：[北北基計程車明年4/1起 起跳價漲至100元、夜間130元 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839196)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 蛋商公會認產量不足 農業部稱蛋價仍合理不考慮進口 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-國內蛋雞進入冬季換羽期，以及禽流感疫情，近日雞蛋供應量出現吃緊，批發蛋價攀升，蛋價昨（7）日再調漲2元，每台斤的批發價調升到52元。蛋商公會直言，目前產量確實不足，農業部強調，主要是消費者的需求量增加，目前蛋價還在合理範圍，不會考慮進口雞蛋。
-
-為了擴大CAS優良農產品的推廣，國內蛋商及收購商與便利商店業者合作，使用經過CAS驗證的洗選蛋品，透過茶葉蛋的販賣，提供民眾使用，這個洗選蛋的供應鏈以及產品售價相對穩定。不過因為國內蛋雞正值換羽期，加上零星的禽流感疫情，雞蛋供應量出現吃緊。
-
-農業部畜牧司長李宜謙表示，「國內的生產其實我們從去（2025）年到現在，比較起來，產量並沒有減少，不要有重大的疫病發生的話，後面也有價格調降的空間。」
-
-農業部強調，每年冬天都是雞蛋需求的高峰，產量其實沒有減少，是消費者的需求增加，將會召開產銷協調會議，協調季節性的產量。
-
-雞蛋供應商、大成集團蛋品業務部經理張文洲指出，「通路的需求怎樣，通路如果需求較強的，勢必就會有人想用較高的價格去買，最後還是要看供應跟需求。」
-
-近期蛋價變化顯示，至10月下旬，雞蛋批發價還沒有破每台斤50元，可是到11月中旬就來到50元，到了7日又調漲2元，來到52元，蛋商公會就直言，目前產量確實不足。
-
-台北市蛋商公會理事長林天來表示，「氣候不穩定，早晚的溫差太大，連我們人都會感冒，何況是雞，溫差太大影響到產量不穩定，蛋的產量比較減少。」
-
-中華民國養雞協會秘書長王建培指出，「前一陣子的產蛋隻數是有3770萬 ，最近我們調查是3710萬，產蛋的隻數也少，產蛋的量也之前少一些。」
-
-對此，農業部表示，目前蛋價仍在合理範圍，不會考慮進口雞蛋。至於蛋價是否還有調漲空間，農業部回應，目前蛋價都在合理區間，蛋量絕對能滿足國人的需求。
-
-> 原文出處：[蛋商公會認產量不足 農業部稱蛋價仍合理不考慮進口 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839195)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-美國收緊AI晶片出口管制，台美也聯手追查AI伺服器違規轉運案件。國內科技業者呼籲，台廠應落實客戶查核，更建議建立非紅供應鏈認證機制，讓業者有所依循。經濟部長龔明鑫強調，一旦查出違法轉運將依法嚴懲，目前尚未接獲台廠延後出貨的通報。不過學者提醒，晶片出口管制，恐為台灣明（2027）年經濟成長增添變數。
-
-經濟部長龔明鑫，8日邀集工商團體及產業界代表，召開經濟及產業發展諮詢會第2次大會，指出今年經濟成長率預估達13.28%，創48年來新高。
-
-不過，亮眼的經濟表現背後，也面臨新的挑戰，美國收緊AI晶片出口管制，加上台美聯手追查AI伺服器違規轉運案件，也讓台灣科技業面臨新挑戰。
-
-宏碁董事長陳俊聖表示，「美國政府他的監管，他其實從來都沒有放鬆，已經都在做（KYC）的公司來講，其實沒有什麼太大的影響，那我們也不斷的呼籲、強調，對電腦公會的會員來講的話，對我們客戶之間的掌握，最終用戶的掌握非常的重要。」
-
-經濟部目前也研議擴大高階晶片出口管制，部長龔明鑫強調，從事前宣導到海關邊境查驗，都已加強管控，一旦查出違法轉運，將依法嚴懲。至於台廠是否因此延後出貨，龔明鑫表示，目前尚未接獲相關通報。
-
-記者詢問，「輝達這個事件，對台廠的這個延遲出貨的影響，我們現在了解，大概是怎樣？」
-
-經濟部長龔明鑫則回應，「我還沒有接到這樣的訊息，就是至少美方沒有告訴我們這樣子。」
-
-晶片出口管制，會不會影響台灣明年產業景氣？工研院預估，受惠AI及高效能運算需求，今年製造業產值大增34%，明年仍可望成長13%，其中電子資訊業成長19.9%是主要動能，金屬機電業成長5.2%，化學及民生工業則只有1%及1.4%。
-
-中研院景氣預測小組特聘教授林常青指出，「那我自己個人的觀察，就是要看未來這些訂單能不能被消化，那如果有機會被消化，甚至超過預期，那當然我們還是有一個比較正向的看法。但是如果沒有的話呢，那很抱歉了，那可能就會變成一個下修的一個因子。」
-
-晶片出口管制疑慮，也牽動投資市場情緒。8日台股早盤一度重挫逾600點，隨後由黑翻紅，終場小漲90點，收在3萬8976點，台積電收在2130元。不過，外資仍大賣249億元，美國是否進一步收緊管制，衝擊台廠訂單及出貨，仍是市場關注焦點。
-
-> 原文出處：[經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839194)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 輝達法務長聽證會逐字稿公布 與黃仁勳證詞多處矛盾 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-輝達執行長黃仁勳美東時間10日，將出席眾議院情報委員會祕密聽證。就在此時，輝達公司法務長泰特這個（12）月2日出席眾議院聽證會，長約10小時的逐字稿，已經公開。183頁的內容顯示，泰特與黃仁勳兩人的證詞，有多處互相矛盾。同時美國副總統范斯今（8）日也在華府公開表示，美國政府已經告訴黃仁勳，他一直以來都沒有被司法調查。
-
-輝達執行長黃仁勳與法務長泰特，這個月1日、2日，分別接受眾議院外交委員會，和美中戰略競爭特別委員會閉門詢問。兩場超過10小時的聽證會逐字稿，先後公布。在法務長泰特的部分，183頁的內容中，有多處的證詞和黃仁勳呈現出入。
-
-首先是輝達的出口管制合規制度部分，泰特表示，輝達並沒有一位高階主管，全面負責出口管制，而是由銷售、財務、法律和運輸等多個部門共同承擔；黃仁勳卻表示，泰特是主要的負責人。此外針對由誰來負責監督輝達的政府事務部門，兩人的回答也相互矛盾。
-
-此外，前新加坡資料中心Megaspeed，因為拒絕配合合規查核，遭到輝達晶片禁售，黃仁勳表示自己是事後很久才知道。
-
-泰特卻說，他在2025年10月親自下令停止供貨時，已立即通知黃仁勳，當時他也沒有反對。
-
-眾院美中戰略競爭特別委員會主席穆勒納爾2日曾提及，「他(泰特)非常坦承自己知道什麼，不知道什麼。」
-
-記者詢問眾院外交事務委員會主席馬斯特，「泰特今天說的話，有跟黃仁勳昨天的說法互相矛盾嗎?」
-
-美國司法部日前向輝達發出傳票，要求協助對晶片走私到中國的刑事調查，司法部長布蘭奇證實，輝達並不是調查目標。
-
-2日的聽證會上泰特也坦承，輝達銷售管道眾多，要確切掌握晶片最終流向，已經變得相當困難。
-
-至於黃仁勳的復職，是否將持續為美國帶來國安疑慮?副總統范斯7日在被媒體問到時表示，黃仁勳過去與現在，都沒有受到司法調查。
-
-美國副總統范斯表示，「我們告訴黃仁勳的是，他沒有受到調查，事實上確實沒有，我們只是如實告知，我想提醒大家記得一件事，我們不會透過輿論審判任何人，更不會根據紐約時報的匿名消息這麼做，一切都會依據證據，我認為布蘭奇(司法部長)也會證實，黃仁勳目前沒有受到調查，先前也沒有。」
-
-泰特在眾院聽證上也提到，自己是某個週五晚上看到金融時報，才知道黃仁勳與黃樂的婚外情。至於為什麼黃仁勳訪問中國，都不使用拋棄式電子裝置，而是私人裝置。泰特表示他「不知道黃仁勳當時在想什麼」。
-
-美東時間10日，黃仁勳將前往眾院出席情報委員會的機密聽證會，屆時他與泰特證詞的矛盾，勢必面對更多的追問。
-
-![美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN](https://i3.wp.com/news-data.pts.org.tw/media/304237/heviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[輝達法務長聽證會逐字稿公布 與黃仁勳證詞多處矛盾 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839193)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 氣象站：火燒雲屬大氣光學現象 陽光斜射路徑較長導致 ｜ 公視新聞 PNN
-
-*2026-12-08*
-
-今（8）日清晨有不少南部民眾目擊到火燒雲奇景，嘉義甚至已連續出現3天，由於過去火燒雲常被誤解是地震前兆，氣象站也解釋火燒雲是大氣光學現象，無關災害。但受聖嬰現象影響，雖已經12月，各地卻沒明顯降溫，今日全台最高溫出現在台南玉井34.7℃，台北測站更是連4天高溫破30℃，創百年紀錄。不過氣象專家也預告，隨著後續鋒面報到及東北季風接力增強，屆時北部溫度將一路下滑，跌破20℃。
-
-放眼望去，天空呈現艷麗的橘紅色，就連遠方山景及魚塭也被染紅。8日清晨有多位民眾分別在高雄、台南、嘉義及雲林等地拍到火燒雲奇景，而且已經連續出現三天，引起討論，氣象站解釋這是因清晨及傍晚太陽角度較低，陽光斜射路徑較長導致。
-
-高雄氣象站主任蔡宗樺表示，「波長較短的紫光或藍光，比較容易受到大氣分子的散射掉，而波長較長的紅光或是橙光，則相對容易被保留下來，當這些紅橙色的光線，照射到中高層的雲層時，形成大家所看見的火燒雲的現象。」
-
-火燒雲雖夢幻，卻常被連結到地震等災害。氣象站強調，火燒雲是大氣光學現象，無關天災。
-
-而台灣受聖嬰現象影響，時序雖到12月，各地卻沒明顯降溫，嘉義測站7日中午測得33℃，刷新52年來同期新紀錄。台南玉井測站8日下午則測到34.7℃，全台最高溫，嘉義、高雄部分測站也測得34℃以上高溫。
-
-天氣分析師廖于霆指出，「根據2024年的這個研究報告，其實我們台灣的冬季的話，每隔十年就會縮短6到12天，所以說其實這個趨勢是滿明顯的，但這並不代表說我們就沒有，就是很冷的時候。」
-
-民眾穿著短袖短褲走在街上，不只南部，台北測站更連續4天高溫破30℃，打破2018年連3天高溫紀錄，創130年來首見。專家分析這波高溫是受太平洋高壓又近又強所影響，在冬季確實少見，但隨著8日下午鋒面報到及9日東北季風接力增強，屆時北部溫度將一路下滑，跌破20℃。
-
-> 原文出處：[氣象站：火燒雲屬大氣光學現象 陽光斜射路徑較長導致 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839192)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

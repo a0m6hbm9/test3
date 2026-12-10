@@ -2,8 +2,6 @@
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
@@ -78,8 +76,6 @@
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】備戰跨年大批人潮，台北捷運公司今（10）天於國父紀念館站及市政府站，全數啟用自主研發的LED燈通行閘門，移除原先的紅色門檔，改以綠、紅燈號顯示票卡感應結果，盼旅客更直覺及快速進出站。
@@ -120,6 +116,8 @@
 
 ![蓋定了！高鐵宜蘭段引反對聲浪 交通部：一定往前走](https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-28-0.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -138,8 +136,6 @@
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[北捷閘門新增紅綠通行燈　國父紀念館站、市政府站啟用](https://hakkanews.tw/2026/12/10/317193/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -147,8 +143,6 @@
 ## 捷報！百年客庄節慶獲國際肯定　頭份四月八奪美國MUSE創意金獎
 
 *2026-12-10*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
 
@@ -248,8 +242,6 @@
 
 北市跨年首推「續攤HIGH整晚」 露天電影院、市集玩到凌晨 【黎西荃／新竹竹北海陸腔】台北市觀傳局發布新聞稿表示，今年首度推出跨年系列活動「續攤HIGH整晚」，將活動時間拉長至元旦凌晨。跨年晚會結束後，民眾可前往國父紀念館體驗露天電影院、特色市集，再參加元旦升旗。 觀傳局指出，即日起開放事前報名「續攤HIGH整晚」，於...
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-ac6e9e7878dd5942ff98d48b134bd105.webp?w=1200&ssl=1&quality=75)
 
 【黎西荃／新竹竹北海陸腔】台北市觀傳局發布新聞稿表示，今年首度推出跨年系列活動「續攤HIGH整晚」，將活動時間拉長至元旦凌晨。跨年晚會結束後，民眾可前往國父紀念館體驗露天電影院、特色市集，再參加元旦升旗。
@@ -327,8 +319,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 *2026-12-10*
 
 文／羅世宏 畢業於倫敦政經學院，立志不做大官，也不做大事。平日最喜歡做的事是閱讀、思考和寫作。最大缺點是「好為人師」。 陸弈靜原本不會說客語。為了在《小包袱》裡演一位母親，她戴著耳機反覆聽台詞。「中秋節」、「年三十」，明明聽懂了，輪到自己開口，嘴巴卻不聽使喚。飾演女兒的吳奕蓉記得，到了拍攝現場，兩人已經能用客語聊天。電...
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-2026-1.webp?w=1200&ssl=1&quality=75)
 
@@ -412,8 +402,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-g4hehjba8aek5sx-1536x1025-1.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】科技界近來頻頻警告人工智慧（AI）快速發展可能帶來的風險，不過特斯拉（Tesla）與太空探索科技公司（SpaceX）執行長馬斯克（Elon Musk）認為，人類可能已經進入AI超越人類智慧的「奇點」時代，預估未來10至15年內全球將出現數十億個機器人，且AI與機器人將有助解決人口老化與國債難題。
@@ -496,8 +484,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】今起東北季風影響，北台灣濕涼有感，氣象專家吳德榮預測，13日有短暫回溫空檔，14、15日再一波東北季風南下，北台轉涼，雖比前一波略強，仍未符合首波大陸冷氣團標準；至16日東北季風減弱，氣溫又回升，直到17、18日再迎新一波東北季風變天。
@@ -550,6 +536,10 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![不斷更新／週五放假有望？薔琵來襲全台停班停課一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-1-3.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
 
 ![高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=1200&ssl=1&quality=75)
@@ -562,10 +552,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[北台灣濕涼有感！一週3波東北季風　僅13日、16日短暫回溫](https://hakkanews.tw/2026/12/10/317114/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -575,8 +561,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 *2026-12-10*
 
 高雄直飛神戶元旦開航 高雄人2027年可免費遊4景點 【江芮敏／苗栗市四縣腔】高雄直飛日本神戶航線將於2027年元旦開航，日本神戶市與高雄市政府今天共同宣布兩市景點互惠計畫同步啟動，2027年高雄市民造訪神戶，可免費參觀萌黃之館、風見雞之館等4大景點。互惠計畫自2027年1月1日起至12月31日，高雄市民造訪神戶，只要...
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-9576ac0745a2532386e7d0a63a812393.webp?w=1200&ssl=1&quality=75)
 
@@ -646,8 +630,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】國道1號 苗栗至台中 的火炎山，不只是知名自然地標，也是山友健行愛好路線。林保署新竹分署9日公布近期保留區及周邊植群調查紀錄， 火炎山 紅土惡地地質鬆軟、地形多樣形成豐富植物群落生態，讓這片特殊地景的生態樣貌有更全面的監測基礎。同時提醒，民眾登山臨崖路段務必遵守現場安全告示，不逗留以保自身安全。
@@ -680,6 +662,8 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![新竹分署呼籲務必遵循火炎山現場安全標誌及告示，切勿靠近崖邊拍照、跨越安全繩索，不要在臨崖路段逗留。林保署新竹分署提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796871046.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
 ![信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-202950-1.webp?w=1200&ssl=1&quality=75)
 
 ![苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-535f613a-810f-480d-bb73-38836fdc086f-e1796181424156.webp?w=1200&ssl=1&quality=75)
@@ -702,7 +686,7 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-13-802-17016.webp?w=1200&ssl=1&quality=75)
 
-![何來美／親生子毋當荷包錢](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-2.webp?w=1200&ssl=1&quality=75)
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
 
 ![桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=1200&ssl=1&quality=75)
 
@@ -722,8 +706,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[火炎山惡地奇景藏生機！林保署空拍揭林相演替　籲登山勿靠崖邊](https://hakkanews.tw/2026/12/10/317113/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -731,8 +713,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 ## 台灣11月新生兒7923人　總人口連35個月負成長
 
 *2026-12-10*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
@@ -813,8 +793,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 ## 世界人權日頒獎藏人學者嘉洛　賴清德強調「民主沒有回頭路」
 
 *2026-12-10*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
 
@@ -908,8 +886,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75)
 
 編按：客家影視正迎來從在地敘事走向全球舞台的傳播革命，論壇邀請影視業界、專家共同聚焦在影視製作、數位串流與內容傳播、從文本到IP化等議題，以深入淺出的視角帶出客家影視的挑戰與新解方。
@@ -1002,8 +978,6 @@ Meta公司宣布，旗下个個人化人工智慧（AI）代理Muse今晡日起�
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】Google今天（9日）公布 2026台灣年度搜尋榜單 ，快速竄升關鍵字總榜前5名依序為2026國際足總世界盃（世足）、Gemini、2026冬季奧運、強烈颱風薔琵、WBC；至於近期因個人私事撼動國際股市的輝達（NVIDIA）執行長「黃仁勳」，則排在榜單第9名。
@@ -1058,6 +1032,10 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 
 ![彭莉惠／「你很客家」，你舒服嗎？](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-1-3.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -1078,10 +1056,6 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[2026台灣Google竄升搜尋榜　世足排第1、黃仁勳只排第9](https://hakkanews.tw/2026/12/09/316951/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -1089,8 +1063,6 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 ## 瓜哥掌廚客家菜薑絲炒大腸　小禎笑虧「腸胃藥還沒準備好」
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-3.webp?w=1200&ssl=1&quality=75)
 
@@ -1177,8 +1149,6 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 *2026-12-09*
 
 文／陳權欣 資深媒體人，曾獲客家新聞獎、兩岸新聞報導獎、吳舜文新聞獎及曾虛白新聞獎等，目前亦是客家委員會諮詢委員。 有一次，到北埔姜家祠堂參觀，竟在積水的牆角小洞，看見美國螯蝦；後來，在湖口一所小學的水溝，也發現牠的蹤影。原本養在水族箱裡的動物，早已走進客庄日常。 美國螯蝦原產於美國及墨西哥部分地區，經水族業者引進，作...
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-2.webp?w=1200&ssl=1&quality=75)
 
@@ -1286,8 +1256,6 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】今年的雙城論壇輪到台北市主辦，台北市政府今天（9日）表示，雙城論壇將於12月16日登場，上海市政府將組團來台；陸委會表示，經聯審會審查，同意上海市副市長盧山率團訪台，今年論壇主題為「城市的未來：前瞻創新、永續發展」，另規劃3場分論壇，並簽署2項有關時尚產業、交通治理的合作備忘錄。
@@ -1369,8 +1337,6 @@ Google台灣總經理林雅芳表示，從榜單上可以看到，Gemini從去�
 ## 從剛果到加拿大全球M痘疫情再起　多倫多宣布疫情爆發並加強接種
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-fohx2yfxoaaqfo1.webp?w=1200&ssl=1&quality=75)
 
@@ -1484,8 +1450,6 @@ Both the Public Health Agency of Canada and Public Health Ontario already mandat
 
 *2026-12-08*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-nasa-1.webp?w=1200&ssl=1&quality=75)
 
 【國際中心／綜合報導】美國國家航空暨太空總署（NASA）今天（8日）公布 羅曼太空望遠鏡首批影像 ，以超廣角視野為宇宙拍下「超大尺寸」的全景，影像畫素超過100億像素，捕捉了約3億顆恆星。這座望遠鏡的視野比哈伯太空望遠鏡（Hubble Space Telescope）大100倍以上，也明顯比韋伯太空望遠鏡（James Webb Space Telescope）寬廣，科學家期盼這座望遠鏡能開啟天文學新紀元。
@@ -1574,8 +1538,6 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 
 *2026-12-10*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
@@ -1622,6 +1584,10 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 【錯誤】俄羅斯聲稱法國將派兩千名士兵支援烏克蘭？未經證實說法！法國防部澄清 【錯誤】網傳歐洲七巨頭排排坐照片？等候川普召見？非真實影像！實為AI生成圖片
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=1200&ssl=1&quality=75)
@@ -1664,10 +1630,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://i3.wp.com/gcs.hakkanews.tw/2026/12/fnet.webp?w=1200&ssl=1&quality=75)
 
-![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796381338435.webp?w=1200&ssl=1&quality=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-27-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://hakkanews.tw/2026/12/10/317104/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -1675,8 +1637,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 ## 搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=1200&ssl=1&quality=75)
 
@@ -1730,6 +1690,10 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![豪雨釀災弄丟健保卡怎看病？健保署：可例外就醫](https://i3.wp.com/gcs.hakkanews.tw/2026/06/2026-06-26-1-14.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -1746,8 +1710,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://hakkanews.tw/2026/12/09/317063/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -1755,8 +1717,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 ## 高雄眷村齊點燈！醒村12公尺耶誕樹　黃埔新村推星空電影院
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=1200&ssl=1&quality=75)
 
@@ -1785,6 +1745,10 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 ![台東客家學堂變身浪漫聖誕村！「廳下亮起來」溫暖點燈](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-291722.webp?w=1200&ssl=1&quality=75)
 
 ![花市歲末焦點！國產聖誕紅品種繽紛上市 雙色、粉紅、斑點通通有](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-file-1796188807.webp?w=1200&ssl=1&quality=75)
+
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
 
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
@@ -1828,10 +1792,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://i3.wp.com/gcs.hakkanews.tw/2026/12/fnet.webp?w=1200&ssl=1&quality=75)
 
-![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796381338435.webp?w=1200&ssl=1&quality=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-27-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[高雄眷村齊點燈！醒村12公尺耶誕樹　黃埔新村推星空電影院](https://hakkanews.tw/2026/12/09/317010/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -1839,8 +1799,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 ## 明年7月載客！高鐵新車N700ST首次全線測試　南港站同框現役列車
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-n700st-1.webp?w=1200&ssl=1&quality=75)
 
@@ -1870,6 +1828,8 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![N700ST商務車廂採用下沉暨包覆式座椅，搭配椅背護腰墊及加大腳踏墊設計，即使長時間乘坐也能維持舒適。台灣高鐵提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-n3.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-202620271-41-5-1.webp?w=1200&ssl=1&quality=75)
 
 ![高鐵「自由座閘門管制」有效！未來超尖峰時段視人潮啟動](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-03-2026-1.webp?w=1200&ssl=1&quality=75)
@@ -1892,7 +1852,9 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![1128返鄉投票！雙鐵加開110班次 選舉交通一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-1-1.webp?w=1200&ssl=1&quality=75)
 
-![30位外籍生走讀客庄佳冬 下水洗衣直呼「想起老家」](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-file-1793846446.webp?w=1200&ssl=1&quality=75)
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
 
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
@@ -1914,10 +1876,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[明年7月載客！高鐵新車N700ST首次全線測試　南港站同框現役列車](https://hakkanews.tw/2026/12/09/316876/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -1925,8 +1883,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 ## 2027年健康幣擴大兌換通路　有望納入旅宿業、連鎖店
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp?w=1200&ssl=1&quality=75)
 
@@ -1998,8 +1954,6 @@ Wayback Machine – 傳言原始出處 The Ministry of Foreign Affairs of the Ru
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796729390050.webp?w=1200&ssl=1&quality=75)
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
@@ -2031,6 +1985,10 @@ ReThink Media 委託 YouGov 在 2026 年 11 月 12 至 16 日，以網路調查�
 ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題） ReThink Media – 調查發布與方法說明 Responsible Statecraft – 民調報導與受訪者引語
 
 【易誤解】網傳8成日本人反對軍事介入台海出兵參戰？忽略原始民調脈絡與支援選項差異 【誤導】盧比歐說「忘掉台灣」？軍購交付遙遙無期？剪輯忽略語境！實為談全球軍售評估
+
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
 
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
@@ -2074,10 +2032,6 @@ ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 ![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://i3.wp.com/gcs.hakkanews.tw/2026/12/fnet.webp?w=1200&ssl=1&quality=75)
 
-![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796381338435.webp?w=1200&ssl=1&quality=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-27-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台](https://hakkanews.tw/2026/12/09/316807/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2085,8 +2039,6 @@ ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 ## 桃園市民卡乘車碼可搭桃捷　轉乘公車享優惠
 
 *2026-12-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=1200&ssl=1&quality=75)
 
@@ -2124,6 +2076,10 @@ ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 ![台北南門市場「年菜採購月」 9折買菜金吸引大批民眾搶購](https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-14-14ri9zh.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -2144,10 +2100,6 @@ ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[桃園市民卡乘車碼可搭桃捷　轉乘公車享優惠](https://hakkanews.tw/2026/12/08/316716/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2155,8 +2107,6 @@ ReThink Media – YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 ## 動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=1200&ssl=1&quality=75)
 
@@ -2250,8 +2200,6 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2027fb.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】迎接2027年，各縣市跨年卡司陸續揭曉，台中定調「最強跨年夜」，31日晚間將在水湳中央公園開唱，陣容包括周湯豪、理想混蛋、美秀集團、icyball冰球樂團、偶像男團ARKis、公館青少年及陳忻玥等。其中，2027年跨後第一唱就獻給台中的美秀集團預告，會把最滿的搖滾能量帶到現場，讓新年第一天就充滿搖滾。
@@ -2332,8 +2280,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 *2026-12-08*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1796728479651.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】天后歌聲陪迎接2027年！全台指標性跨年煙火景點台北101今（8）天宣告，跨年煙火以「一起點亮未來」為主題，將打造約6分鐘主秀，邀請天生歌姬A-Lin擔任音樂總顧問並獻聲〈幸福在歌唱〉及新歌〈愛越滾越大〉。101董事長賈永婕於受訪時大力推薦，一定要聽A-Lin的音樂，因為後面非常地瘋狂可愛。
@@ -2411,8 +2357,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 ## 全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796629780.webp?w=1200&ssl=1&quality=75)
 
@@ -2495,8 +2439,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 ## 法語版《異鄉人》映後迴響熱　學者：呼應台灣母語受壓抑歷史
 
 *2026-12-05*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-06-img-2549.webp?w=1200&ssl=1&quality=75)
 
@@ -2618,8 +2560,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-932172134-1493787019599070-4687727260515367192-n.webp?w=1200&ssl=1&quality=75)
 
 【國際中心／綜合報導】中國移民廚師梁傑財（Jacky Liang，Liang Jie Cai）日前在紐約地鐵站遭3名年僅17歲、15歲、12歲的青少年圍毆攻擊頭部，緊急送醫後9天後仍傷重不治，美國總統川普痛批被控謀殺的青少年是「畜生」。這起命案再度引起美國社會關注種族仇恨犯罪、青少年教育與都市治安等問題，周杰倫、劉亦菲、吳彥祖等人也陸續公開表達立場，全美各地將於12日舉行集會，聲援在美亞裔族群。
@@ -2720,8 +2660,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796786723.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】睽違16年重返苗栗的2027台灣燈會將以迪士尼動畫電影《動物方城市》（Zootopia）打造主題親子燈區，更規劃模擬車道讓大小朋友駕駛主題電動車穿梭其中，走入動畫世界；中央燈區主燈「昂首飛揚」以台灣長鬃山羊為主角並呼應羊年、兩座副燈分別為象徵苗栗生態的石虎「貓裏尋光」以及結合媽祖信仰與白海豚的「豚躍逐浪」。
@@ -2770,6 +2708,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![苗栗學童走入淺山農田 體驗保護石虎棲地](https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-07-2026-1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -2792,8 +2732,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
 
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[苗栗台灣燈會13大燈區揭曉　《動物方城市》可愛現身](https://hakkanews.tw/2026/12/09/316781/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2801,8 +2739,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 桃園客家文化館整修19日重新開館　邀FEniX、羅文裕、黃子軒嗨唱
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=1200&ssl=1&quality=75)
 
@@ -2858,6 +2794,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -2880,8 +2818,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[桃園客家文化館整修19日重新開館　邀FEniX、羅文裕、黃子軒嗨唱](https://hakkanews.tw/2026/12/09/316980/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2891,8 +2827,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 *2026-12-07*
 
 竹北首座森林特色公園 設竹縣最長18公尺滑梯 【鍾惠欣／桃園龍潭四縣腔】新竹縣竹北市公所表示，西區蓮花公園已改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中森林溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。 新竹縣竹北市長鄭朝方說，西區蓮花公園則以森林探索為主題，遊戲區周邊設有攀爬網、觀景平台...
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp?w=1200&ssl=1&quality=75)
 
@@ -2970,8 +2904,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】新竹縣政府舉辦2026年新竹縣原鄉經濟作物冬季高山烏龍茶優良茶評鑑頒獎典禮，揭曉第8屆「雲裳烏龍」冬季高山烏龍茶評鑑結果。首次參賽的「紀秀宜」（茶園名稱：甲子園）囊括特等獎、冠軍茶、頭等獎，成為本次評鑑最大贏家，她除了感謝評審肯定，也將規劃特等獎茶葉義賣。新竹縣府表示，12月9日至12日在新竹縣農會推廣活動中心三樓將舉辦的品茶節活動，歡迎民眾前來喝好茶。
@@ -3016,6 +2948,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![小禎金鐘串場獲好評！網友敲碗「明年主持」 胡瓜自薦當小幫手](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-29-1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-202619-fenix-1.webp?w=1200&ssl=1&quality=75)
@@ -3038,8 +2972,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
 
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[新竹「雲裳烏龍」冬茶評鑑出爐　明起連4天邀民眾免費品茶](https://hakkanews.tw/2026/12/09/317035/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -3049,8 +2981,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 *2026-12-08*
 
 高鐵新竹站月台門啟用 2028年第一季全線完工 【宋涵葳／臺中東勢大埔腔】台灣高鐵推「高鐵2.0」計畫，除新竹站月台門即日起啟用、2028年第一季全線皆設置外，車站指標、網站及售票系統陸續導入中、英、日、韓四國語言，並同步更新列車及車站設施。 其中，車站售票窗口、自動售票機及高鐵企業網站、網路訂位系統、行動購票「T-E...
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-66a1107c02e946ec9294d01c2351e673.webp?w=1200&ssl=1&quality=75)
 
@@ -3123,8 +3053,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 客庄老屋修繕添新血！客委會培育15名人才傳承瓦作
 
 *2026-12-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796700539.webp?w=1200&ssl=1&quality=75)
 
@@ -3210,8 +3138,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-01*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796096096.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】新竹縣敬老卡及愛心卡再擴大使用範圍，今（1）天起新增30家農會（直銷站）、105家藥局及21家醫療院所，合計156處據點可使用敬老卡及愛心卡點數折抵，涵蓋農產品採購、保健用品及醫療掛號費，預計近10萬名長者及身障朋友受惠。
@@ -3256,6 +3182,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-19-1-4.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -3278,8 +3206,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-602336663-900064089337150-1940267557771029443-n.webp?w=1200&ssl=1&quality=75)
 
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[竹縣敬老愛心卡再擴大156據點　涵蓋農會、藥局及醫療院所](https://hakkanews.tw/2026/12/01/315288/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -3287,8 +3213,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 全國86隊角逐客家藝文競賽總決賽　苗栗縣23隊獲獎居冠
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
 
@@ -3324,6 +3248,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![今年全國中小學客家藝文競賽總決賽共吸引71校、86隊、961人晉級角逐。客委會提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-3-1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![羅世宏／當母語走上大銀幕：語言復振影展的可貴](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-2026-1.webp?w=1200&ssl=1&quality=75)
 
 ![向盛言／從「畫圈」到「破圈」：讓世界走進客庄](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75)
@@ -3345,8 +3271,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-12-04-hak-1.webp?w=1200&ssl=1&quality=75)
 
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-27-2.webp?w=1200&ssl=1&quality=75)
-
-![陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796388761.webp?w=1200&ssl=1&quality=75)
 
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
@@ -3380,8 +3304,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-08*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-202950-1.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】信邦電子銅科新廠7日動工，投資金額約45億元，預計2028年完工、2029年產能將增加約50%， 苗栗縣 政府表示，盼先進 半導體 聚落、上下游產業鏈，能帶動在地產業發展與更多優質就業機會。
@@ -3414,6 +3336,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796712865.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
 ![馬斯克預言15年內數十億機器人問世 有助解決少子化與國債](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-g4hehjba8aek5sx-1536x1025-1.webp?w=1200&ssl=1&quality=75)
 
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
@@ -3436,7 +3360,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![曾虛白新聞獎揭曉 劉克襄：AI不可取代人的在場](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-9e5f53834fb3c145d423ec4bab669307m.webp?w=1200&ssl=1&quality=75)
 
-![科技賦能客家文化！聯大客院慶20週年 辦研討會聚焦AI客語復振](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-20-1.webp?w=1200&ssl=1&quality=75)
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
 
@@ -3458,8 +3382,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[信邦電子斥資45億苗栗銅科新廠動土　預計2029年產能增5成](https://hakkanews.tw/2026/12/08/316672/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -3467,8 +3389,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-602336663-900064089337150-1940267557771029443-n.webp?w=1200&ssl=1&quality=75)
 
@@ -3550,8 +3470,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-02*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-12.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】花蓮人運動新去處！在花蓮市區斥資3億所建造的花蓮縣全民運動館，日前迎來開幕營運，全館為地上4層樓建築，設有溫水游泳池、體適能中心、幼兒空間、韻律教室、銀髮族與身心障礙者友善健身器材等，收費方式為泳池全票每次110元，體適能中心全票每小時60元等，營業時間也從今（2）起正式改為早上6時至晚間20時止。
@@ -3629,8 +3547,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
 
@@ -3724,8 +3640,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2026-12-07*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-218.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／綜合報導】新竹縣孩子的放電新樂園！竹北市公所將占地約6600平方公尺的西區蓮花公園，改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中樹屋溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
@@ -3746,6 +3660,14 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![竹北市文興國小校舍今啟用 耗資15億為1400位兒童打造綠建築校園](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-04-2-2.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![羅世宏／當母語走上大銀幕：語言復振影展的可貴](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-2026-1.webp?w=1200&ssl=1&quality=75)
 
 ![馬斯克預言15年內數十億機器人問世 有助解決少子化與國債](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-g4hehjba8aek5sx-1536x1025-1.webp?w=1200&ssl=1&quality=75)
@@ -3762,11 +3684,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=1200&ssl=1&quality=75)
 
-![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
-
 ![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=1200&ssl=1&quality=75)
-
-![向盛言／從「畫圈」到「破圈」：讓世界走進客庄](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75)
 
 ![高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=1200&ssl=1&quality=75)
 
@@ -3790,10 +3708,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=1200&ssl=1&quality=75)
 
-![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796647904928.webp?w=1200&ssl=1&quality=75)
-
-![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-71-1.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://hakkanews.tw/2026/12/07/316439/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -3801,8 +3715,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 12月新制！飛機上禁用「電子煙、加熱菸」　最重可罰15萬
 
 *2026-12-01*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796098156.webp?w=1200&ssl=1&quality=75)
 
@@ -3846,6 +3758,10 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![小琉球2遊客觸摸海龜遭逮 海巡：最重可罰30萬](https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-20-f6d1f32850c53b27a3148536ed978733-e1784538017968.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -3866,10 +3782,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=1200&ssl=1&quality=75)
 
-![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[12月新制！飛機上禁用「電子煙、加熱菸」　最重可罰15萬](https://hakkanews.tw/2026/12/01/315279/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -3877,8 +3789,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-4.webp?w=1200&ssl=1&quality=75)
 
@@ -3916,6 +3826,8 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 新北市府今年攜手淡水將捷金鬱金香酒店、福容大飯店淡水漁人碼頭、八里福朋喜來登酒店及水灣企業等在地旅宿及餐飲業者，規劃住宿、美食體驗券等系列抽獎活動，相關優惠及抽獎辦法將於活動官網、新北市文化局或新北市水利局新北水漾臉書陸續公布。
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
 ![動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=1200&ssl=1&quality=75)
 
 ![台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2027fb.webp?w=1200&ssl=1&quality=75)
@@ -3937,8 +3849,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ![黎明學院三系聯手 打造客語青春愛情片《𠊎个雙面情人》](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-file-1794393897.webp?w=1200&ssl=1&quality=75)
 
 ![400年尋金航路解密！黃金博物館推特展 日本純金大判亮相](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-10-file-1794302935.webp?w=1200&ssl=1&quality=75)
-
-![新北第11座哈客館落腳鶯歌 串聯三鶯線與陶瓷文化](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-09-811.webp?w=1200&ssl=1&quality=75)
 
 ![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
 
@@ -3971,8 +3881,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 今晚變天！兩波鋒面接力報到　週四北台灣明顯轉涼
 
 *2026-12-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=1200&ssl=1&quality=75)
 
@@ -4016,6 +3924,10 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![薔琵11：30將發陸警 氣象署：暴風圈擴大、恐滯留打轉](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-20261130-1-0.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
 
 ![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=1200&ssl=1&quality=75)
@@ -4036,10 +3948,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[今晚變天！兩波鋒面接力報到　週四北台灣明顯轉涼](https://hakkanews.tw/2026/12/08/316579/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4047,8 +3955,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 後生文學獎投稿427件創新高　評審肯定年輕人書寫自己的時代
 
 *2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-3.webp?w=1200&ssl=1&quality=75)
 
@@ -4114,6 +4020,10 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會](https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-11-file-1789112596.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -4134,10 +4044,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=1200&ssl=1&quality=75)
 
-![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
-
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[後生文學獎投稿427件創新高　評審肯定年輕人書寫自己的時代](https://hakkanews.tw/2026/12/07/316402/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4145,8 +4051,6 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 ## 客家老山歌與平埔歌謠共樂　〈山線尋客〉12/10國家音樂廳首演
 
 *2026-12-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
 
@@ -4188,6 +4092,10 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-8.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -4208,10 +4116,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=1200&ssl=1&quality=75)
 
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[客家老山歌與平埔歌謠共樂　〈山線尋客〉12/10國家音樂廳首演](https://hakkanews.tw/2026/12/08/316664/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4219,8 +4123,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 徐佩鈴任客委會副主委盼深耕文化觀光　「客家文化已刻入身體」
 
 *2026-12-04*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=1200&ssl=1&quality=75)
 
@@ -4302,8 +4204,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2026-12-07*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=1200&ssl=1&quality=75)
 
 【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
@@ -4352,6 +4252,8 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-18-2026-12-1.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -4374,8 +4276,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-1-6.webp?w=1200&ssl=1&quality=75)
 
-![施振榮代表出席深圳APEC 總統府：若遭不公待遇將要求更正](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-apec1.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐](https://hakkanews.tw/2026/12/07/316366/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4383,8 +4283,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 2024年不分區立委名單出爐　藍綠白囊括34席次
 
 *2024-01-16*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=1200&ssl=1&quality=75)
 
@@ -4463,8 +4361,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 2024年全台區域立委　最新當選完整名單、得票率一覽表
 
 *2024-01-13*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/01/IMG_8386-jpeg.webp?w=1200&ssl=1&quality=75)
 
@@ -4592,8 +4488,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2024-04-19*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/04/hakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp?w=1200&ssl=1&quality=75)
 
 準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
@@ -4677,8 +4571,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 宋廷棟出任客傳會董事長　喊話客家共同戰線「We Are One」
 
 *2026-01-12*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-12-1-8.webp?w=1200&ssl=1&quality=75)
 
@@ -4772,8 +4664,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2026-08-21*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-21-0.webp?w=1200&ssl=1&quality=75)
 
 【要聞中心/綜合報導】2020年爆發的前太平洋流通投資公司負責人李恒隆，為爭奪SOGO百貨經營權行賄立委案，台灣高等法院二審今天改判現任立委陳超明、前立委徐永明無罪，前立委蘇震清、廖國棟涉案部分高院駁回上訴，仍判有期徒刑10年、8年6月，可上訴。
@@ -4845,8 +4735,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 台灣客社等20民團駁「兩岸和平倡議」　嚴正譴責：假和平，真統戰！
 
 *2026-11-20*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-1-6.webp?w=1200&ssl=1&quality=75)
 
@@ -4920,6 +4808,8 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![陳品安串聯「苗栗隊」路口拜票 鍾東錦出席頭份中山市場動土](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-1-3.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -4942,8 +4832,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 ![邀後生參與公共事務 客委會第2屆青年諮詢委員招募至11/20止](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-0.webp?w=1200&ssl=1&quality=75)
 
-![國安基金拍板進場護盤 金管會祭「限空令」提出五大救市措施](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[台灣客社等20民團駁「兩岸和平倡議」　嚴正譴責：假和平，真統戰！](https://hakkanews.tw/2026/11/20/313266/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4951,8 +4839,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 反抗看見愛！客委會出版曾貴海詩集　英、西語新書《黎明列車》首亮相
 
 *2024-05-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-08_16-58-34_831792-jpeg.webp?w=1200&ssl=1&quality=75)
 
@@ -5045,8 +4931,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 立院大亂鬥！沈伯洋被推墜地緊急送醫　500群眾包圍立院怒吼「拒絕黑箱」
 
 *2024-05-18*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_02-11-10_262801-jpg.webp?w=1200&ssl=1&quality=75)
 
@@ -5166,8 +5050,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2025-03-20*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-19-1.webp?w=1200&ssl=1&quality=75)
 
 【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
@@ -5278,8 +5160,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2026-02-20*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20261-1.webp?w=1200&ssl=1&quality=75)
 
 【朱愷元、李宥妍／南投報導】南投水里鄉不僅是通往日月潭、玉山的交通要道，更是全台聞名的「肉圓重鎮」之一，每到過年期間，水里街頭總能見到大排長龍的景象，這裡的肉圓不僅皮Q肉實，更有一種獨特的「洗碗湯」吃法。這次特別深入採訪水里最具代表性的三家肉圓店——「謝家」、「董家」與「田家」，一探各家門道，讓春節尋味之旅不踩雷！
@@ -5386,8 +5266,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2024-06-07*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp?w=1200&ssl=1&quality=75)
 
 【特約記者王湘仁／桃園報導】端午佳節前夕，許多家庭動起來採買或是包粽子，龍潭客庄經營超過20年的客家米食專賣店負責人葉群芳指出，客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種，這3種粽子風味和特色各有不同：客家米粽在糯米的烹煮方法上有兩種，但都是講究粒粒分明；粄粽是由粄的外皮包裹配料，再包入粽葉。對客家人而言，米粽和粄粽都會包入靈魂配料「菜脯」；鹼粽則是由糯米和鹼油攪拌後，包入粽葉並水煮，有不包餡沾糖吃的原味，還有加入蜜紅豆等的變化口味。
@@ -5490,8 +5368,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2022-03-24*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-07-jpeg-webp.webp?w=1200&ssl=1&quality=75)
 
 【生活中心/綜合報導】清明連假將至，客委會最近推出桐花時節的春遊網站「2022客庄小旅行：有閒來尞」，介紹全台客庄的新鮮事、新玩法及各地美食，其中，針對即將到來的傳統節日客家人的傳統粄食，網站上也有詳細推薦，除了一般人熟知的客家粢粑、菜包外，客家人再清明節必吃的艾粄更是美味珍品，大家可趁連假到客庄嚐嚐各式美味。
@@ -5581,8 +5457,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 從金曲歌王激推到唯一全手工　「美濃粄條地圖」帶你直攻在地人私藏名單
 
 *2026-02-17*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20261.webp?w=1200&ssl=1&quality=75)
 
@@ -5734,8 +5608,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%AE%97%E7%9B%A4%E5%AD%90-jpg.webp?w=1200&ssl=1&quality=75)
 
 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
@@ -5815,8 +5687,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 ## 台三線客家美食／堅守四代百年豆香　「豆腐只吃這家」
 
 *2025-03-18*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-10-3.webp?w=1200&ssl=1&quality=75)
 
@@ -5954,8 +5824,6 @@ NSO指出，〈山線尋客〉全曲分為3個樂章，以勝興車站海拔402.
 
 *2024-09-05*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp?w=1200&ssl=1&quality=75)
 
 【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
@@ -6012,6 +5880,8 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![乾旱加風災 文旦產量平均減少逾3成、果品依舊佳](https://i3.wp.com/gcs.hakkanews.tw/2025/10/2025-10-02-wen1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -6034,8 +5904,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-602336663-900064089337150-1940267557771029443-n.webp?w=1200&ssl=1&quality=75)
 
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[可愛爆擊！「小肚臍一口凸」　傳承40年的好滋味](https://hakkanews.tw/2024/09/05/140776/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -6043,8 +5911,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ## 從異鄉到家鄉　屏東內埔「阿萍早餐店」屹立三十年的用心美味
 
 *2026-10-20*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-20-file-1792482476.webp?w=1200&ssl=1&quality=75)
 
@@ -6174,8 +6040,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2022-07-14*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2022/07/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%9C%B0%E7%8D%84%E7%BD%90%E9%A0%AD_2080_4.jpg?w=1200&ssl=1&quality=75)
 
 【吳哲銘／台中東勢報導】還記得先前我們為大家報導有著「台版瑞典地獄罐頭」新屋海客獨門食材「鹹醢」嗎？這次，我們往山裡頭走，來到台中山城地區，一口氣來看看泰雅族、平埔噶哈巫族、東勢客家三個族群關於「醢」食材、作法，當然也有《客新聞》為大家試吃後的心得分享。
@@ -6262,6 +6126,8 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-2026-19576028-2000-1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -6284,8 +6150,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796599917.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[「地獄罐頭」台中原客版！實測試吃魚豬醃生肉　臭酸撲鼻超美味](https://hakkanews.tw/2022/07/14/24838/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -6293,8 +6157,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ## 金鐘61／大家都是偉大工作者！客家金鐘狂掃37項入圍　最小僅9歲
 
 *2026-10-15*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【簡琬真、廖晟文／台北報導】第61屆金鐘獎客家作品共16件、橫掃37項入圍，今客家委員會舉行茶會集結廣播、戲劇、節目入圍者交流齊聚，包含大家所知得熟面孔演員，及年僅9歲的小小新演員龍步晞。客委會副主委廖育珮盛讚，「大家都是影視音的偉大工作者」，自己小時候是看歌仔戲、布袋戲學的閩南語，現在聽到後生人分享也是因為看客家電視台、聽客家廣播電台才學會客語，甚至不是客家人，所以在座都是客家傳承的文藝復興幕後功臣。
 
@@ -6440,8 +6302,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-10-06*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【簡琬真、范修語、廖晟文／台北報導】客家公共傳播基金會（客傳會）、原住民族文化事業基金會（原文會）發起「交陪學母語 台灣一家親」倡議，今（6）天在台北華山文創園區舉行啟動器者會，除了三金主持人陳明珠、荒野基金會創辦人徐仁修、遠流出版公司董事長王榮文出席力挺，現場也有原住民、客語等多元音樂演出，客家公共傳播基金會董事長宋廷棟表示，台灣民主化至今已30年，「希望大家能跨族群學習對方的母語，一起用民間的力量，打造母語共和國。」
 
 ![客家公共傳播基金會董事長宋廷棟表示，發起這項運動是希望鼓勵大家，透過族群相互學習母語文化，跨出交流的第一步。范修語攝](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-06-fan09564.webp?w=1200&ssl=1&quality=75)
@@ -6516,6 +6376,8 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796387843.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -6538,8 +6400,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-301-1.webp?w=1200&ssl=1&quality=75)
 
-![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-1-6.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[打造母語共和國！客傳會、原文會號召全民「交陪學母語」](https://hakkanews.tw/2026/10/06/306052/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -6547,8 +6407,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ## 總統府前開市！「大FUN凱道」客庄市場百位兒童挑戰獨自買菜
 
 *2026-09-19*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【簡琬真、廖晟文／台北報導】客庄市場搬上凱道啦！今天總統府及凱達格蘭大道化身孩子的週末遊樂園「大FUN凱道」，打造屬於孩童的二手市集、球類運動、書物導讀、戲水區及泡泡池等基地，即使大熱天仍有許多爸媽帶孩子到場「放電」大玩特玩。其中，場場爆滿的「客庄市場好好玩」活動共吸引120位孩童挑戰獨自買菜，孩子分享「很開心可以自己買東西、選喜歡的菜。」也有家長表示，孩子在採買過程中獲得成就感，未來也很願意一起到市場買菜。
 
@@ -6657,8 +6515,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ## 客聲獎／李穎珍抱Podcast、廣播雙獎　「感謝投入客家的每個人」
 
 *2026-09-12*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【蔡依璇、廖晟文／台北報導】被視為廣播金鐘前哨戰的「客聲獎」今（12）天揭曉13項大獎，今年獲獎者呈現客家創作者的跨世代接力，從錄製2分鐘音檔得花費數小時的客語新手，到從事廣播60年的資深媒體人，所有得獎人在頒獎台上享受屬於他們的榮耀時刻！其中以Podcast、廣播雙棲入圍的李穎珍今天一口氣抱回雙獎，她激動表示，「非常開心看到這麼多創作者，一起為客家努力！」
 
@@ -6816,8 +6672,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-31*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【蔡依璇、洪藝晅、廖晟文／新竹報導】新竹縣新埔褒忠亭義民廟今（31）日下午舉行 放水燈 儀式，遶境隊伍帶著水燈排抵達褒忠橋旁的鳳山溪河畔，值年爐主、法師與信眾齊聚焚香、誦經、祈福，隨後將36座承載祈願的水燈緩緩推入水中，一盞盞水燈在波光粼粼的溪面上，隨點點火光順流而下，寄託著對先民與無主孤魂的追思，也祈求地方平安，並為明天登場的義民祭大典揭開序幕。
 
 「放水燈」是義民祭重要的傳統科儀之一，透過水燈引領水路孤魂循著燈火登岸，前往褒忠亭接受普渡、享用祭品。今年由大茅埔聯庄輪值，範圍涵蓋新竹縣新埔鎮巨埔、照門、鹿鳴、新北、清水、東平里及桃園市龍潭區三和、三水里等8個里。
@@ -6920,6 +6774,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-momo-1.webp?w=1200&ssl=1&quality=75)
 
+![捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=1200&ssl=1&quality=75)
+
 ![火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=1200&ssl=1&quality=75)
 
 ![新竹「雲裳烏龍」冬茶評鑑出爐 明起連4天邀民眾免費品茶](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-dfc1fe37-77ec-4d24-95a7-30a2682fe55d.webp?w=1200&ssl=1&quality=75)
@@ -6942,8 +6798,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796630607.webp?w=1200&ssl=1&quality=75)
 
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[義民祭／放水燈引領水路孤魂　大茅埔全庄動員：把習俗延續下去](https://hakkanews.tw/2026/08/31/300385/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -6951,8 +6805,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 客庄市場9/19總統府前擺攤　古秀妃：讓孩子看見客家原貌
 
 *2026-08-28*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【蔡依璇、范修語／台北報導】「市場是匯聚各種文化的地方，不只有食物，還有人與人之間的互動。」客家委員會將在9月19日「大FUN凱道」活動把客庄市場搬到總統府前廣場。客委會主委古秀妃今（28）天在宣傳記者會上化身攤販老闆與小小客人互動，幽默地喊出「玉米一根1元」、「喜歡就帶回家！」同時帶著小朋友用客語唸出菜名「包粟（bauˊ xiugˋ）」、「吊菜仔（diau coi eˋ）」，邊逛邊認識客家飲食文化。
 
@@ -7047,8 +6899,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 林生祥30週年邀百合花、雷光夏助陣　經典重現《大佛普拉斯》、《陽光普照》
 
 *2026-08-24*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【簡琬真／台北報導】金曲歌王林生祥出道30週年，舉辦2場「人生如電」大型演唱會，上週五在台北南港Legacy TERA舉行的台北場，邀請音樂詩人雷光夏、百合花樂團、演員莊凱勛、陳竹昇、張耀仁及頂尖爵士樂手助陣，更大篇幅演出《大佛普拉斯》、《陽光普照》、《都市開基祖》、《丟包阿公到我家》等經典電影配樂，林生祥也在演唱前受訪表示，就算音樂做了30年，心情一樣很緊張，這次主題人生如電，感受時間就像電一樣走很快，像電影鏡頭一下就轉過去。
 
@@ -7154,8 +7004,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-17*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【簡琬真、朱愷元／桃園報導】桃園市府今年在桃園海岸舉辦地景藝術節，未料，位於新屋石滬故事館旁、全長8.7公尺高的大型巨人藝術裝置「夕陽是誰的」，日前卻發生基座遭海浪嚴重掏沙情形。《客新聞》今（17）實際走訪現場，發現該作品腳部基座已被海浪掏空約一個成人高，剩下腐蝕的鋼筋裸露，還拉上黃色封鎖線；對此，桃園市政府文化局回應，每天都會派員前去檢查確認作品本身安全，並無發現任何異狀。
 
 ![桃園地景藝術節大型巨人藝術裝置「夕陽是誰的」，現正面臨基座遭海浪嚴重掏沙情形。朱愷元攝](https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-17-2-1.webp?w=1200&ssl=1&quality=75)
@@ -7260,8 +7108,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-16*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【李台源、范修語／巴西聖保羅報導】南美洲客家鄉親集資興建的「客家緣樓」，在巴西當地時間14日正式剪綵落成。這座地上3層，地下設有停車場的圓形建築，最多可提供250人入住。出席剪綵的客家委員會主委古秀妃表示，客家鄉親出錢出力，集眾人的智慧與力量自主興建緣樓，完全沒有仰賴政府資助，展現客家團結精神；同場出席典禮的聖保羅州議員，對於這座養生村能夠在人口高齡化的現在，不分族群照顧到當地長者，同樣表示高度肯定。
 
 「客家緣樓」位在巴西聖保羅莫倫比區（Morumbi），建築在2021年動土，於今年1月完工，配合今年8月13日在聖保羅舉行的海外台灣客家懇親大會，主辦單位巴西客屬崇正總會邀請全球300多位客家代表共同在14日為大樓剪綵。
@@ -7340,6 +7186,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -7362,8 +7210,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-1-6.webp?w=1200&ssl=1&quality=75)
 
-![施振榮代表出席深圳APEC 總統府：若遭不公待遇將要求更正](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-apec1.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[全球唯一！巴西僑胞集資蓋「客家緣樓」　養生村不分族群都能住](https://hakkanews.tw/2026/08/16/297637/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -7371,8 +7217,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 離台灣最遠的客家之夜！古秀妃訪巴拉圭　感謝鄉親「為母國台灣奉獻力量」
 
 *2026-08-11*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【李台源、范修語／巴拉圭東方市報導】巴拉圭邊境城市東方市的華人餐館，今（10）天夜晚響起熱烈的客語聲。客家委員會主委古秀妃出訪我國友邦巴拉圭，拜會當地台灣客家社團，當地僑胞舉辦「客家之夜」熱情歡迎。古秀妃表示，賴總統相當重視客家文化，客家鄉親不只在巴拉圭打拚，更用行動回饋當地社會，成為台灣國民外交的重要一份子，藉由此次到訪，她要向所有僑胞致上最高敬意。
 
@@ -7456,6 +7300,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-27-2.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -7478,8 +7324,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-1-6.webp?w=1200&ssl=1&quality=75)
 
-![施振榮代表出席深圳APEC 總統府：若遭不公待遇將要求更正](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-apec1.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[離台灣最遠的客家之夜！古秀妃訪巴拉圭　感謝鄉親「為母國台灣奉獻力量」](https://hakkanews.tw/2026/08/11/296600/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -7487,8 +7331,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 竹市定點臨托明年起費用減半！每小時100元、東區平日免3日前預約
 
 *2026-12-09*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796802070.webp?w=1200&ssl=1&quality=75)
 
@@ -7564,8 +7406,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-09*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-file-1796782236-1.webp?w=1200&ssl=1&quality=75)
 
 【客庄中心／台南報導】戀．土地敬．伯公「餞影 jien iangˋ典藏攝影藝術展」，移師至 台南市 南瀛客家文化會館接力展出，展覽精選臺灣客家文化館典藏作品並結合台南在地特色，透過客庄生活、歲時禮俗與 伯公信仰 等影像故事，傳遞客家人敬天惜地的精神，即日起至2027年3月10日，歡迎民眾入館感受 攝影 作品的文化溫度。
@@ -7640,8 +7480,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-08*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-11.webp?w=1200&ssl=1&quality=75)
 
 【要聞中心／綜合報導】行政院長卓榮泰日前決定不副署普發2萬元特別條例，遭國民黨立委翁曉玲告發瀆職。卓榮泰今（8）天表示，立法院若制定違憲、違法的決議或法案，行政部門不能將錯就錯，必須站在維護國家憲政體制的立場，捍衛憲政秩序。至於立委提出告訴，他則說「人生要被告，沒有辦法選擇」。另外，針對朝野立委提案擴大國安基金規模，卓榮泰表示，只要朝野充分溝通、徵詢行政院意見並形成共識，行政院就沒有不副署的條件。
@@ -7690,6 +7528,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![不斷更新／週五放假有望？薔琵來襲全台停班停課一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-1-3.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -7712,8 +7552,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![川普喊美掌握5成晶片產能 龔明鑫：2035年台積電總產能「台灣仍占7至8成」](https://i3.wp.com/gcs.hakkanews.tw/2026/04/2026-04-27-dsc09741-3.webp?w=1200&ssl=1&quality=75)
 
-![松機遷移熱議！交部：承擔全台半數國內線 顧立雄：若啟動評估「須確保防衛量能」](https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-14-1.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[卓揆：11度不副署擋下立院1兆違憲支出　行政部門不能將錯就錯](https://hakkanews.tw/2026/12/08/316620/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -7721,8 +7559,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 普發2萬行政院不副署　卓揆：違反權力分立、破壞財政紀律
 
 *2026-12-04*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2-1.webp?w=1200&ssl=1&quality=75)
 
@@ -7772,6 +7608,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-19-1-4.webp?w=1200&ssl=1&quality=75)
 
+![美麗島47週年 蕭美琴：台灣人將自由民主抱更緊](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75)
+
 ![台灣11月新生兒7923人 總人口連35個月負成長](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
@@ -7794,8 +7632,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![黃之鋒被控「勾結外國勢力」遭判囚10年 陸委會籲停止迫害](https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-04-2026-09-04-143034.webp?w=1200&ssl=1&quality=75)
 
-![勞動部提產假12週加產檢假10天 拚明年初上路](https://i3.wp.com/gcs.hakkanews.tw/2026/04/2026-04-22-pregnant-woman-holds-hands-on-belly-pregnancy-ma-2026-03-19-23-01-35-utc.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[普發2萬行政院不副署　卓揆：違反權力分立、破壞財政紀律](https://hakkanews.tw/2026/12/04/315936/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -7803,8 +7639,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 九合一選舉明登場　中選會：28日零時起LINE、臉書禁拉票助選
 
 *2026-11-27*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-1-1.webp?w=1200&ssl=1&quality=75)
 
@@ -7860,6 +7694,10 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![注意！明起不得散布民調 中選會成立專案小組抓「深偽影音」](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-file-1794894898.webp?w=1200&ssl=1&quality=75)
 
+![山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=1200&ssl=1&quality=75)
+
+![北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=1200&ssl=1&quality=75)
+
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=1200&ssl=1&quality=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=1200&ssl=1&quality=75)
@@ -7880,10 +7718,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=1200&ssl=1&quality=75)
 
-![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=1200&ssl=1&quality=75)
-
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=1200&ssl=1&quality=75)
-
 > 原文出處：[九合一選舉明登場　中選會：28日零時起LINE、臉書禁拉票助選](https://hakkanews.tw/2026/11/27/314938/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -7891,8 +7725,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 六都選前之夜一次看！張善政改開12HR直播　黃世杰熱鬧辦「前夜祭」
 
 *2026-11-26*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-5.webp?w=1200&ssl=1&quality=75)
 
@@ -8008,8 +7840,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-26*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-03-ncc-3.webp?w=1200&ssl=1&quality=75)
 
 【要聞中心／綜合報導】選戰進入最終倒數，近期有民眾收到來自境外號碼的拜票來電，行政院打詐中心今（26）天提醒，民眾若接到顯示為境外門號的不明來電，皆潛藏個資外洩與詐騙風險，接聽前需檢視號碼開頭與語音警示，且對方在通話中進一步索取姓名等個資或驗證碼，極可能為詐騙情蒐； 防範可疑電話應直接掛斷、開啟攔截、撥打165。
@@ -8087,8 +7917,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 選戰倒數！沈伯洋取消選前之夜　蔣萬安說願讓市府路
 
 *2026-11-26*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-1.webp?w=1200&ssl=1&quality=75)
 
@@ -8178,8 +8006,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-25*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=1200&ssl=1&quality=75)
 
 【簡琬真／綜合報導】選戰倒數3天！桃園市雙方陣營今（25）天針對埤塘光電、吸毒除罪化等議題交戰，國民黨候選人張善政質疑，「個人任內拒絕了六口埤塘光電，黃世杰先生，你拒絕過哪一口？」民進黨候選人黃世杰強調，「再次重申『絕不推動』埤塘光電！」此外，黃世杰將於明（26）晚在中壢舉辦「南桃園大團杰！」造勢晚會；張善政則是27日選在觀音進行聯合大團結晚會。
@@ -8268,8 +8094,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-10-21*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【廖晟文、范修語、馮容潔／桃園龜山報導】前陣子亞運賽事精彩，台灣選手也在國際舞台上大放異彩，展現堅強實力。你喜歡運動嗎？你覺得天賦和努力，哪一個比較重要？這次《客新聞》街訪節目《不要怕說出來》來到桃園龜山的國立體育大學，由主持人容潔隨機訪問大學生，聊聊他們對天賦與努力的看法，沒想到意外聽見不少體育生的甘苦談，容潔也趁著街訪和同學們交流生活中的客語。
 
 體育推廣系大一同學認為，天賦比努力更重要。他分享，自己小時候覺得跳芭蕾舞很可愛，因此開始學習，卻在練習過程中，逐漸發現自己和有天賦的人的差距。在意識到自己沒天賦後，他最後選擇放棄。他無奈地說：「你沒有天份的話，一直努力的話，就等於說你努力錯方向了！」
@@ -8340,8 +8164,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-09-04*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【廖晟文、朱愷元、馮容潔／新北板橋報導】現在外食選擇五花八門又方便，自己煮雖然耗時，但能控制食材來源、掌握烹調方式。你喜歡外食，還是自己煮呢？這次《客新聞》街訪節目《不要怕說出來》來到新北板橋黃石市場周圍，由主持人容潔訪問民眾的看法，也和大家交流生活中的客語。
 
 一對母女分享，平常比較喜歡在家裡煮，因為自己比較喜歡吃青菜，外食常常不知道要吃什麼。不少民眾也認為，因為家裡有家人和小孩，自己煮可以更好地控制食材來源和調味，相較於外食，吃得更健康也更安心。
@@ -8387,8 +8209,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 不要怕說出來／現金VS刷卡　刷兩萬只為買這個？
 
 *2026-08-24*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【廖晟文、范修語、馮容潔／台北圓山報導】現在交易、支付方式越來越多元，你是現金派，還是刷卡派？這次《客新聞》街訪節目《不要怕說出來》來到台北圓山，由主持人容潔訪問民眾。除了現金、刷卡的選擇，容潔也和大家聊客語，問問大家會哪些客語詞彙，以及如果要學一句客家話，最想學什麼，和民眾開啟有趣的語言交流。
 
@@ -8470,8 +8290,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-11*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【朱愷元、范修語／新竹新埔報導】近年國內旅遊住宿與消費價格居高不下，「國旅太貴」的話題持續引發廣泛討論。客新聞街訪團隊深入新竹縣新埔鎮的新埔市場，針對在地鄉親與遊客進行隨機街訪，詢問「喜歡在臺灣玩還是出國玩？」 隨即引發兩派民眾熱烈討論。
 
 ![剛從韓國回來年底即將前往日本的受訪者指出，既然花費差不多，不如選擇出國看異國風光。范修語攝](https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-11-file-1786441927.webp?w=1200&ssl=1&quality=75)
@@ -8547,8 +8365,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ## 不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」
 
 *2026-07-27*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【廖晟文、范修語、馮容潔／苗栗報導】隨著房價居高不下，買房對許多人來說似乎愈來愈遙不可及。究竟該選擇租房生活，還是努力存錢買房？這次客新聞街訪節目《不要怕說出來》走進苗栗南苗市場，由主持人容潔訪問民眾的想法。沒想到，除了聽見各種不同觀點，街訪過程中還頻頻被熱情的攤商和居民請吃東西，讓這場街訪意外充滿濃濃的人情味。
 
@@ -8628,9 +8444,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-07-17*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 這客語用得到／放假計畫第一步就破功 「調作息」變成「看日出」！？
+
+![點右下角播放AI客語](https://hakkanews.tw/wp-content/themes/hakkanews/assets/img/ai-label.svg?2412131)
 
 ?xml encoding="utf-8" ?
 
@@ -8744,8 +8560,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 *2026-07-08*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【廖晟文、朱愷元、馮容潔／新竹竹東報導】近年來，隨著人們愈來愈重視生活與工作間的平衡，是否應該「週休三日」也成為民眾熱烈討論的話題。這次客新聞街訪節目《不要怕說出來》，前往新竹竹東市場，由主持人容潔詢問民眾對於週休三日的看法，並進一步了解，如果實施週休三日但月薪打八折，大家是否仍願意接受。街訪結果顯示，竹東民眾的看法相當兩極，年長者認為休兩天就很夠了，而年輕受訪者則認為多一天休假能出去玩，有更多的時間休息或從事娛樂活動，較傾向多休一日。
 
 在竹東市場賣菜的阿姨認為，維持現行週休二日就已經足夠。她笑著表示，如果改成週休三天，大家放假都跑出去玩，就沒人來市場買菜了，生意勢必受到影響。她幽默地說：「不行啦！放那麼多天沒賺錢啦！」
@@ -8822,8 +8636,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 *2026-06-29*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【范修語／苗栗頭份報導】近期受颱風、鋒面及西南風影響，全台各地降下驚人雨量，這次客新聞街訪節目 《不要怕說出來》 ，前往苗栗頭份，由主持人 容潔 詢問大家下雨天最討厭什麼。有夫妻分享騎機車時突然下起暴雨，雖然不喜歡淋雨，但老公擋在前方勉強能夠撐回家。而在頭份市場攤商們都表示下雨天客人減少，有人直接不出攤在家睡覺，也有人硬著頭皮希望能賺回租金。
 
 ![甜蜜夫妻表示騎車遇到下雨還好有老公擋在前面。客新聞](https://i3.wp.com/gcs.hakkanews.tw/2026/06/2026-06-29-0610-0002.webp?w=1200&ssl=1&quality=75)
@@ -8893,8 +8705,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ## 客新聞街訪／「孝親費」 爸媽主動公定價　婚後「自動斷供」掀熱議
 
 *2026-06-12*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 【朱愷元、馮容潔／臺北報導】畢業出社會後，到底該不該給家裡「孝親費」？要給多少才算合理？這一直是大眾熱烈討論的魔王級話題。客新聞主持人容潔這次到臺北信義區街頭訪問，針對不同世代的民眾進行隨機街訪，揭露了現代年輕人在面對孝親費時的真實心聲與各種無奈 ，與父母對自己小孩未來的期待。
 
@@ -8988,8 +8798,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 *2026-05-29*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 【范修語／桃園報導】客新聞街訪節目 《不要怕說出來》 前往中央大學尋找客家人，並詢問同學們在學校住 宿舍 或是租房子的有趣故事。同學分享之前住雙人宿舍時，室友因為一些原因而中途搬離宿舍，等到自己也離開那間宿舍之後，才輾轉得知那位室友在睡覺時，一直聽到一個聲音說：「這裡是我的位置！」因而搬離。 容潔 馬上全身起雞皮疙瘩，同學表示還好是搬走後才知道，不然自己也會非常害怕。
 
 《客新聞》團隊以客語突襲民眾，測試客語能否在各個地區通行，並拍攝一系列《不要怕說出來》街訪影片，尋找客語使用者、後生人（年輕人），試圖找回客家認同，將客家推向主流。
@@ -9068,8 +8876,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 *2026-11-26*
 
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
-
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=1200&ssl=1&quality=75)
 
 【蔡依璇／綜合報導】煙波集團旗下頂級客家料理「滿月樓」將於12月1日推出冬季限定套餐「季藏獨饗宴・冬」，端出九降風烏魚子、手工冬筍餛飩、紅糟雞、胡椒客家臘肉及擂茶燒仙草等菜色。本季菜單由行政主廚蔡瑞郎操刀設計，並攜手國立陽明交通大學客家文化學院進行田調，從釀造、米食到山海食材呈現客家人順應節氣及歲末圍爐的飲食智慧。套餐每位3280元、另加10%服務費。
@@ -9143,8 +8949,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ## 跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜
 
 *2026-11-23*
-
-![2026 縣市長大選 選戰客家互動地圖](https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-election2026/assets/img/2026-election-banner.gif?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-23-2026-6bts.webp?w=1200&ssl=1&quality=75)
 

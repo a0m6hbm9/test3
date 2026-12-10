@@ -38,6 +38,16 @@ The last week has marked a real existential threat for the BBC, writes Katie Raz
 
 
 ---
+## Flu cases in hospital hit record high as NHS warns of tough winter
+
+*2026-12-10*
+
+The number of patients in hospital in England with flu has hit 5,793 – the highest since modern records began in 2021.
+
+> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Next year 'virtually certain' to be world's hottest on record, says Met Office
 
 *2026-12-10*
@@ -48,33 +58,13 @@ The warming effect of El Niño stacked on top of human-induced climate change is
 
 
 ---
-## Why this super El Niño is raising new questions about our changing climate
-
-*2026-12-10*
-
-A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
-
-> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Robert Pattinson on playing Bond: 'It doesn't feel real yet'
+## Batman filming means Bond role 'doesn't feel real yet', says Robert Pattinson
 
 *2026-12-09*
 
 The actor told the BBC it was "beyond my imagination" to be going from playing Batman to James Bond.
 
-> 原文出處：[Robert Pattinson on playing Bond: 'It doesn't feel real yet'](https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Flu cases in hospital hit record high as NHS warns of tough winter
-
-*2026-12-10*
-
-The number of patients in hospital in England with flu has hit 5,793 – the highest since modern records began in 2021.
-
-> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Batman filming means Bond role 'doesn't feel real yet', says Robert Pattinson](https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,6 +98,16 @@ The regulator is laying out draft guidance for sites to stop under-16s accessing
 
 
 ---
+## Elephants join search for Indian tiger on the loose for six days
+
+*2026-12-10*
+
+Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.
+
+> 原文出處：[Elephants join search for Indian tiger on the loose for six days](https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Former BBC rugby union correspondent Ian Robertson dies, aged 81
 
 *2026-12-10*
@@ -128,6 +128,16 @@ Chinese graduates have lost tens of millions of dollars to recruitment rackets, 
 
 
 ---
+## Why this super El Niño is raising new questions about our changing climate
+
+*2026-12-10*
+
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+
+> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## What can Germany's far-right AfD do with its new power in east?
 
 *2026-12-10*
@@ -138,13 +148,13 @@ The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day acti
 
 
 ---
-## Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'
+## 'I want to be Self, not Littler' - meet darts' new teenage prodigy
 
 *2026-12-10*
 
-Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.
+Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.
 
-> 原文出處：[Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'](https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['I want to be Self, not Littler' - meet darts' new teenage prodigy](https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,23 +188,23 @@ Giorgia Aloi details the skin reaction her mother got from a counterfeit foundat
 
 
 ---
-## The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'
+## Bodies fed to crocodiles by Ecuadorean drug gang, say officials
 
 *2026-12-10*
 
-New data on the number of people facing homelessness this Christmas leads Thursday's papers.
+Ecuador's government launched a long-running security operation against gangs after murder rates soared.
 
-> 原文出處：[The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'](https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Bodies fed to crocodiles by Ecuadorean drug gang, say officials](https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Boy, 4, found dead in pond named by police
+## Mamdani apologised for response to subway attack, community leaders say
 
-*2026-12-09*
+*2026-12-10*
 
-A man and a woman arrested on suspicion of neglect are to be held for longer by police.
+The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.
 
-> 原文出處：[Boy, 4, found dead in pond named by police](https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Mamdani apologised for response to subway attack, community leaders say](https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -215,26 +225,6 @@ Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy 
 A party spokesperson said they had "taken steps" to contain the incident and reported it to authorities.
 
 > 原文出處：[Labour Party investigating potential hack of members' details](https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
-
-*2026-12-09*
-
-In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
-
-> 原文出處：[Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Colombian president says his helicopter was targeted in fatal drone attack
-
-*2026-12-10*
-
-A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a "terrorist attack".
-
-> 原文出處：[Colombian president says his helicopter was targeted in fatal drone attack](https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,6 +268,26 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 
 
 ---
+## Boos turn to cheers for Cummins before NZ dig in
+
+*2026-12-10*
+
+Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.
+
+> 原文出處：[Boos turn to cheers for Cummins before NZ dig in](https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'
+
+*2026-12-10*
+
+Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.
+
+> 原文出處：[Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'](https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Fury v Joshua - heavyweight title fight predictions
 
 *2026-12-10*
@@ -285,16 +295,6 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
 
 > 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Australia v New Zealand - first Test scorecard
-
-*2026-12-09*
-
-Latest scorecard as Australia face New Zealand in the first Test in Perth.
-
-> 原文出處：[Australia v New Zealand - first Test scorecard](https://www.bbc.co.uk/sport/cricket/scorecard/e-237189?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

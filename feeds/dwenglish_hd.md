@@ -1,3 +1,13 @@
+## How China's WTO membership changed global trade forever
+
+*2026-12-10*
+
+The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
+
+> 原文出處：[How China's WTO membership changed global trade forever](https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## EU agrees deal to speed up military movements across the bloc
 
 *2026-12-10*
@@ -148,13 +158,13 @@ Although not mentioned by name, China appears to be the target of a package of E
 
 
 ---
-## AfD government in Saxony-Anhalt: How far-right is it?
+## AfD in Saxony-Anhalt: How far-right is the new government?
 
 *2026-12-09*
 
 The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
 
-> 原文出處：[AfD government in Saxony-Anhalt: How far-right is it?](https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[AfD in Saxony-Anhalt: How far-right is the new government?](https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Marc Marquez took fans and his team by surprise when announcing this weekend's r
 A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he is extradited to France.
 
 > 原文出處：[France seeks German man in Channel migrant boat probe](https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors
-
-*2026-11-27*
-
-A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new contemporary art museum in a former Citroen factory complex, is celebrating its opening with a free, nonstop weekend program.
-
-> 原文出處：[Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors](https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

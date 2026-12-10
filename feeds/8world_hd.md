@@ -1,3 +1,309 @@
+## 黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”
+
+*2026-11-28*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design_0.jpg?w=1200&ssl=1&quality=75)
+
+一只黑鳽星期一（7日）晚上飞入景万岸一座组屋的三楼单位，逗留约半小时。（图：Reddit/briefmister)
+
+一只黑鳽突然现身在一座三楼的组屋单位窗台，随后飞进房间，当起了“临时住客”。屋主尝试多种方法，最终利用一根长杆，成功将这只“不速之客”送出窗外。
+
+有网民星期一（7日）在网络论坛平台Reddit发布视频，拍下一只棕色大鸟驻足在组屋单位的窗台，随后径自飞入房间。
+
+网民今天（10日）在接受《8视界新闻网》访问时表示，他是在星期一（7日）晚上约8点，在自己的景万岸三楼组屋单位发现了这只鸟儿。
+
+他形容，大鸟似乎完全不怕人，即使用雨伞或长杆轻轻触碰它，它也不为所动。
+
+网民随后上网搜寻相关资料，发现这名“不速之客”可能是一只黑鳽（Black Bittern）。
+
+面对迟迟未离开的鸟儿，网民曾两度致电国家公园局热线寻求协助。
+
+不过，当国家公园局工作人员回电时，网民已成功利用一根长杆，让鸟儿站在长杆上将它移到窗外，结束了这场长达约半小时的意外插曲。
+
+网民也透露，自己平时经常在附近的沟渠看到翠鸟，也曾见过水獭的踪影，但遇见这种鸟儿还是头一回。
+
+国家公园局今天答复《8视界新闻网》询问时证实，飞入组屋单位的鸟儿是一只黑鳽（Black Bittern）。
+
+黑鳽属于候鸟，每年迁徙季节都会在我国出现，不过根据国家公园局官网的资料，黑鳽在本地属于不常见的鸟类。
+
+这已不是黑鳽首次在本地住宅区上演“迷途记”。
+
+《8视界新闻网》 早前报道 ，一只受伤的黑鳽曾在上个月19日现身裕廊西一座组屋底层，所幸在热心居民及救援人员的协助下获救，并在接受治疗后重返大自然。
+
+国家公园局也提醒公众，若遇到需要援助的野生动物，可拨打国家公园局的动物应对中心热线寻求协助。
+
+![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/untitled_design.jpg?w=1200&ssl=1&quality=75)
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
+![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
+
+![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
+
+![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
+
+![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
+
+![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
+
+![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
+
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
+
+![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
+
+![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
+
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+
+![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+
+> 原文出處：[黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”](https://www.8world.com/singapore/black-bittern-visit-hdb-unit-3366356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 明年下半年市场需求或放缓 本地AI企业仍看好增长前景
+
+*2026-12-10*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/20/istock-538036537.jpg?w=1200&ssl=1&quality=75)
+
+尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
+![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
+
+![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
+
+![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
+
+![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
+
+![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
+
+![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
+
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
+
+![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
+
+![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
+
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+
+![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+
+> 原文出處：[明年下半年市场需求或放缓 本地AI企业仍看好增长前景](https://www.8world.com/singapore/tye-singapores-big-bets-3366351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位
+
+*2026-12-10*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
+
+国家发展部长徐芳达分享明年的房屋供应计划。（图：CNA/Raydza Rahman）
+
+建屋发展局明年将推出约2万个预购组屋单位。为进一步满足单身人士和年长者的购屋需求，其中近四成将是二房式灵活单位。这将是当局历来推出最多这类组屋的一年。
+
+国家发展部长徐芳达本月2日接受媒体访问，回顾部门今年的工作，并展望明年的计划。他说，建屋局今年在20个预购组屋项目中推出超过1万9600个单位，其中近四分之一，即约4600个单位的等候时间少于三年，让更多年轻夫妇和家庭能够更早迁入新居。
+
+徐芳达表示，充足的预购组屋供应有助稳定转售组屋价格。转售组屋价格指数在去年第四季持平，之后几个季度逐季小幅下跌。
+
+“我们希望取得平衡。我们不希望组屋转售价格像冠病疫情期间及疫情后的几年那样持续上涨，同时也不希望转售价格暴跌，因为大多数新加坡人都拥有自己的住房。”
+
+徐芳达指出，未来两年将有超过3万4000个组屋单位达到最低居住年限，预计将有更多单位进入转售市场，进一步增加供应。
+
+徐芳达指出，今年11月的预购组屋销售活动中，首次购屋单身者申购二房式灵活组屋的申购率中位数高达8.8。
+
+为满足购屋需求，建屋局明年将推出约7400个二房式灵活单位，以及约3800个等候时间较短的单位。
+
+当局在2025年和2026年分别推出约1万9700个和1万9600个预购组屋单位，加上明年计划推出的约2万个单位，三年内将推出约5万9300个预购组屋单位，超出原定5万5000个单位的目标。
+
+徐芳达指出，随着组屋转售市场趋稳，政府今年取消了私宅屋主购买转售组屋的15个月等候期，也提高了申购津贴组屋的收入顶限。当局仍在探讨何时适合降低单身人士的购屋年龄门槛。
+
+他解释，当局必须先确保二房式灵活组屋供应充足，才能考虑放宽购屋资格，否则将加剧单身人士之间的竞争。
+
+“如果我们操之过急，在组屋供应量尚未充分增加之前，就过早降低单身人士的购屋年龄门槛，结果可能是许多单身人士反而无法成功申请到二房式灵活组屋，这是因为届时将有更多人进入市场，进一步推高对二房式灵活组屋的需求。”
+
+部长指出，百万元转售组屋交易增加，主要是因为一些地理位置优越或具有吸引力的组屋项目陆续达到最低居住年限，包括大巴窑等市镇的组屋。
+
+不过，从整体情况来看，百万组屋交易仍只占转售交易的一小部分，超过九成的转售组屋成交价低于100万元。
+
+他认为，只要转售市场能够提供不同价位的组屋，满足不同预算和需求的买家，就无须对个别高价交易过度担忧。
+
+“如果你是一名购屋者，因为经济条件或预算有限，希望购买价格较低的组屋，市场上仍然会有适合你的选择。但如果你是一名收入较高、对住房有更高要求的买家，希望购买地理位置更优越、条件更好的组屋，市场同样也有这样的选择。”
+
+徐芳达说，政府最终的目标是确保组屋价格维持在国人负担得起的水平。对大多数首次购屋者来说，预购组屋仍是他们的首选。
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
+![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
+
+![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
+
+![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
+
+![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
+
+![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
+
+![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
+
+![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
+
+![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
+
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+
+![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+
+> 原文出處：[建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://www.8world.com/singapore/minister-for-national-development-chee-hong-tat-year-end-interview-3363956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新加坡向全世界征集创意灯光方案 在市中心打造世界级夜间体检
+
+*2026-12-10*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/marina%20lighting.jpg?w=1200&ssl=1&quality=75)
+
+市区重建局提供为市中心打造创意灯光的构想图。
+
+为进一步提升我国的城市活力和吸引力，政府将向全球征集创意灯光设计方案，在市中心打造世界级的夜间体验。当局也将在中央区设立沙盒试验区，鼓励业者推出更具创意的招牌和展示设计。
+
+国家发展部长徐芳达宣布，市区重建局将在明年举办国际公开设计比赛，征集创新的灯光设计方案，为我国标志性的滨海湾和新加坡河一带增添夜间魅力。
+
+徐芳达指出，市中心往往是新加坡向世界展示的门面，体现了新加坡作为一个充满活力、独具特色的国际城市的形象。有鉴于新加坡炎热潮湿的气候，傍晚和夜间是人们能够更舒适地享受城市生活的时段。
+
+他进一步阐述，设计竞赛针对的是公共设施和公共基础设施，市区重建局也会与滨海湾一带的建筑物业主及其他伙伴合作，探讨他们的建筑物如何为这项工作作出贡献。
+
+他说：“作为近期的下一步行动，市区重建局将与业界伙伴合作，为滨海湾打造协调一致、独具特色的城市天际线灯光体验。 ”
+
+多家建筑物业主，包括滨海湾金沙、邦典置地集团（Pontiac Land Group）、华业集团／新加坡置地集团（UOL Group/SingLand），以及持有新加坡摩天观景轮的思达集团（Straco Corporation），都已表示支持这项计划，并有意为实现这一共同愿景作出贡献。
+
+当局将在本月展开咨询服务招标，聘请灯光设计专业人士，协助评估滨海湾一带现有建筑物的潜力，并发掘相关机会。
+
+另外，当局将会在中央区设立创意招牌区（Creative Signage Zones），沙盒试验区会暂时放宽部分条例，让相关业者和能够提出、测试和完善新的创意构想，当局也会在招牌指导原则方面给予更大的灵活性。
+
+这项计划的可能性包括允许更大面积的招牌和更高的装置，同事也可采用新的展示形式，例如动态多媒体显示屏和建筑外墙投影。
+
+徐芳达说：“试验区内的建筑物业主、发展商和街区组织，可以提出更具创意的招牌和展示设计，以体现各自街区的特色和独特形象。 ”
+
+部长表示，商家可以协调各自的数码显示屏，展示创意装置或数码艺术作品，就像纽约时代广场的“午夜时刻”（Midnight Moment）项目，为公众提供沉浸式的视觉体验。他说中国的一些城市在这方面也做得很好。
+
+市区重建局已经正式向中央区的业主和相关利益者发出通知，邀请他们提交创新且富有创意的招牌和展示设计方案。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/creative_signage_zone.png?w=1200&ssl=1&quality=75)
+
+徐芳达说，当局正在探讨如何更好地利用现有的空间如多层停车场的顶楼，如果居民不需要这么多停车位，那就会改造成绿化或社区活动空间，让居民受惠。
+
+目前已有超过40座多层停车场的顶层空间改作社区用途。
+
+此外政府接下来也将推出新一批邻里更新计划项目（Neighbourhood Renewal Programme )，并将乐龄翻新计划（Silver Upgrading Programme） 扩大到更多市镇，尤其是年长居民比例较高的市镇，包括勿洛、金文泰和加冷-黄埔。
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
+![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
+
+![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
+
+![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
+
+![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
+
+![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
+
+![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
+
+![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
+
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
+
+![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
+
+![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
+
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+
+![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+
+> 原文出處：[新加坡向全世界征集创意灯光方案 在市中心打造世界级夜间体检](https://www.8world.com/singapore/innovative-lighting-solutions-to-deliver-a-world-class-night-time-3363961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 因涉嫌偷罗厘 37岁男子被捕
 
 *2026-12-10*
@@ -18,13 +324,13 @@
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -40,9 +346,9 @@
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -50,7 +356,7 @@
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -86,13 +392,13 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -108,9 +414,9 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -118,7 +424,7 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -158,13 +464,13 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -180,7 +486,7 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -188,7 +494,7 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -232,13 +538,13 @@ Google compiled the rankings based on search data from Jan 1 to Nov 23 this year
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -254,9 +560,9 @@ Google compiled the rankings based on search data from Jan 1 to Nov 23 this year
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -264,7 +570,7 @@ Google compiled the rankings based on search data from Jan 1 to Nov 23 this year
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -310,13 +616,13 @@ duty unpaid cigarettes
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -332,9 +638,9 @@ duty unpaid cigarettes
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -342,7 +648,7 @@ duty unpaid cigarettes
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -392,13 +698,13 @@ duty unpaid cigarettes
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -414,9 +720,9 @@ duty unpaid cigarettes
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -424,7 +730,7 @@ duty unpaid cigarettes
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -462,13 +768,13 @@ duty unpaid cigarettes
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -484,335 +790,19 @@ duty unpaid cigarettes
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[三名青少年在圣淘沙海域遇险 两人不幸身亡](https://www.8world.com/singapore/tanjong-beach-teenagers-drown-3366196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 租户拒付租金或搬离 屋主可采取哪些法律行动？
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/15/istock-2241737139.jpg?w=1200&ssl=1&quality=75)
-
-近期一起涉嫌利用空壳公司拖欠租金的诉讼，以及警方对一名男子涉嫌利用公司逃避缴付租金的调查，引起外界对本地住宅租赁条例的关注。
-
-受访律师告诉新传媒亚洲新闻台CNA，拖欠租金一般属于民事违约，并不构成刑事罪行。
-
-即使租户拒绝缴付租金或在租约到期后拒绝搬离，屋主也不应擅自更换门锁或驱逐租户。相反，他们可能需要取得庭令，由执法人员收回单位。
-
-新加坡社科大学法学讲师钟秉成博士指出，本地私人住宅并没有强制采用统一的租赁协议，屋主和租户可自行协商条款。因此，屋主能否终止租约，取决于租赁协议中的条款和相关法律程序。
-
-至于拖欠租金在什么情况下构成刑事罪行，受访律师表示，取决于其中是否存在欺诈等犯罪行为。
-
-Joo Toon LLC律师事务所副董事迈克尔·卢卡姆托（Michael Lukamto）指出，如果租户提供虚假的身份、财务、就业或公司资料，或蓄意隐瞒重要事实，诱使屋主签订租约，就可能构成欺骗罪。
-
-不过，如果租户原本有意缴付租金，却因失业、生意失败或突发财务困难而违约，一般不构成欺骗罪。
-
-律师建议，屋主应先查阅租赁协议，了解有关违约、通知期限和终止租约的条款，并发出书面催款通知，列明拖欠金额、付款期限和逾期不还的后果等。
-
-如果租户仍拒绝付款，屋主可向法庭申请扣押令（Writ of Distress），扣押和变卖单位内符合法律规定的资产，以追讨申请扣押令前最多12个月的租金。
-
-屋主也可向小额索偿庭提出索偿，但住宅租约不得超过两年，索偿额顶限为2万元。如果双方同意，顶限可提高至3万元。
-
-屋主也可提出民事诉讼。如果有可靠证据显示租户涉及虚假文件和重大欺骗等行为，则可报警，但不应以报警作为追讨民事债务的手段。
-
-律师指出，如果租客是以公司名义签订租约，缴付租金的责任一般由公司承担，而非董事或股东，除非他们也是共同租户和担保人，就可能产生个人责任。
-
-律师建议，屋主在签订租约前，应查阅公司在新加坡会计与企业管制局注册的资料、股权结构，并确认签约者和实际入住者的身份。
-
-屋主也可视风险要求对方提供个人担保、银行担保或缴付更高的押金。
-
-律政部高级政务部长穆仁理11月在国会指出，强制要求以公司名义租赁住宅的租户提供个人担保，可能限制正当的租赁安排，也未必能阻止蓄意行骗的人。
-
-律师也认为，实施“一刀切”的规定可能会给租赁协议中的某些当事方带来负担，并引发意想不到的后果。
-
-例如，钟秉成指出，如果规定租户拖欠租金一段短时间后，屋主就能自动收回单位，“一个家庭可能会因为暂时的收入中断、银行操作失误或真实的纠纷而失去住所。”
-
-不过，如果强制规定的宽限期过长，也可能损害仍须偿还房贷、缴付维修费和房地产税的屋主的利益。
-
-一些司法管辖区针对处理拖欠租金制定了更明确的规定。
-
-例如，澳大利亚新南威尔士州允许屋主在租户拖欠租金超过14天后，发出限期14天搬离的通知，但租户若还清欠款或遵守还款计划，就无须搬离。
-
-苏格兰则要求屋主在采取法律行动前，尝试与租户达成还款协议。
-
-钟秉成认为，及早沟通有助于区分暂时面对经济困难和蓄意拖欠租金的租户，但繁琐的程序也可能被滥用。
-
-他认为，我国若实施类似机制，应允许屋主在租户严重或屡次违约、弃置单位或有可靠证据显示涉及欺诈的情况下，加快收回单位的程序。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
-
-![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
-
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[租户拒付租金或搬离 屋主可采取哪些法律行动？](https://www.8world.com/singapore/legal-options-when-tenants-refuse-to-pay-rent-or-move-out-3366011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 假冒政府官员要受害者当面交付财物骗案 首十个月增逾两成
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_14.42.11.jpeg?w=1200&ssl=1&quality=75)
-
-马来西亚籍钱骡到新加坡收取财务。（视频截图：新加坡警察部队）
-
-诈骗份子直接要求受害者交出现金、黄金及名表等贵重物品的案件有增加的趋势。新加坡警察部队今年初至今，接获至少1100起涉及当面交付财物的假冒政府官员诈骗案，损失金额至少8000万元，大部分受害者年龄超过50岁。
-
-单是今年首十个月，警方就接获至少920起这类案件，和去年同期相比增加了21%，受害者的损失金额也增加约18%，达7200万元。
-
-新加坡警察部队网络指挥处副司令、副助理警察总监江雨阳今天（10日）接受媒体访问时表示， 今年约有一半的冒充政府官员诈骗案涉及当面交付财物，而这类案件持续增加的趋势令人担忧。
-
-他指出，过去诈骗集团会指示受害者到实体店购买黄金，再将黄金交给指定人士。警方为此同律政部合作，提高零售业者对这类诈骗手法的警惕。但诈骗份子也不断改变手法。
-
-“我们开始发现，诈骗集团转而直接要求公众交出手中的贵重物品。我们认为，这是诈骗集团试图让受害者尽可能交出最多财物的方式之一。”
-
-虽然目前大部分诈骗所得仍通过金融机构及加密货币交易平台等渠道转移，但江雨阳指出，涉及当面交付财物的案件更难防范。
-
-银行目前设有多项防诈骗措施，包括在客户添加新收款人时设置冷静期，以及在发现可疑交易时通知警方。然而，一旦骗子绕过金融机构，直接向受害者收取财物，警方介入的机会相对有限，因此提高公众的防诈骗意识尤为重要。
-
-他也说，虽然涉及当面交付财物的案件以冒充政府官员诈骗案为主，但警方发现，诈骗集团在投资诈骗案中也采用类似手法，诱使受害者交出贵重物品，让他们误以为这些财物将用于投资，能赚取丰厚回报。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_14.40.38.jpeg?w=1200&ssl=1&quality=75)
-
-新加坡警察部队网络指挥处副司令、副助理警察总监江雨阳。（图：林映慧）
-
-《8视界新闻网》早前报道 ，警方观察到近年来有越来越多马来西亚籍人士入境我国，协助诈骗集团向受害者收取财务。今年就有至少100名马国人士因此被捕，其中22人罪成。
-
-江雨阳指出，跨国诈骗集团通过多层网络运作，并利用求职网站、Telegram群组及其他通讯平台招募人员，声称受雇者只需到我国代公司或投资平台收取财物。
-
-“诈骗集团可能会以快递或送货工作为幌子，或以轻松赚钱和高额报酬来吸引他们。不过，我们的调查也发现，不少到我国向受害者收取贵重物品的人，其实知道自己可能正在协助犯罪集团。”
-
-他也说，涉案人士的背景各异。诈骗集团主要是利用他们想赚快钱的心理，诱使他们参与这类活动。
-
-警方也发现，一些诈骗集团甚至会扣留受雇人员的护照，以确保他们按照指示完成任务。部分人员也会被指示在回国之前，将收取的财物转交给其他人。
-
-由于诈骗集团跨境运作，涉案人员、证据及犯罪所得可能分布在不同司法管辖区，及时共享信息及加强国际合作，对瓦解诈骗集团至关重要。
-
-新加坡警察部队目前同马来西亚皇家警察部队及其他国际执法机构保持紧密合作，共同调查跨国诈骗集团、追查犯罪所得，并将涉案人士绳之以法。
-
-“在2026年，我们与马方合作，新加坡警察部队得以顺利完成执行多项逮捕令并将集团成员引渡回新加坡受审。我们也通过新加坡带领的“前锋计划”（Frontier+），加强各国反诈骗中心之间的合作，让大家在发现非法资金跨境转移时能够更快采取行动。我们会继续加强这方面的合作。”
-
-江雨阳表示，警方严厉看待协助诈骗集团收取财物的行为。一旦罪成，涉案人士可被判监禁最长十年、罚款最高50万元，或两者兼施。涉及特定罪行的钱骡也可能被判鞭刑最多12下。
-
-警方提醒，政府官员不会要求公众转账，也不会派人上门收取现金、黄金或其他贵重物品。
-
-公众如果接到这类要求，应立即挂断电话，停止与对方联系，并通过相关政府机构的官方渠道，或拨打24小时防诈骗热线1799核实。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
-
-![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
-
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[假冒政府官员要受害者当面交付财物骗案 首十个月增逾两成](https://www.8world.com/singapore/spf-gois-physical-handover-of-valuables-trend-losses-increase-3366161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## BTS演唱会掀粉丝经济热潮 本地商家趁势抢占商机
-
-*2026-12-10*
-
-韩国人气男团防弹少年团（BTS）即将在本地举行四场演唱会，也在本地掀起粉丝经济热潮。从花钱举办线下应援咖啡厅，到购买户外广告位，粉丝们不惜砸下重金，打造难忘的追星体验。本地商家也趁势抢搭这股热潮，希望能分得一杯羹。 真人大小的人形立牌，满墙的偶像照片和海报。由防弹少年团粉丝自己筹办的线下应援咖啡厅，是专为粉丝而设的快闪活动。活动筹办人表示，这次活动共花费约500新元。 应援咖啡厅筹办人艾莎说：“对我来说主要是因为这个粉丝社群。没有人要求我这么做，只是我本身喜欢与人交流， 也喜欢与他们建立联系。所以某种程度上来说，对我个人成长也很有帮助。” 面对这股粉丝经济热潮，不少本地商家也纷纷推出与防弹少年团相关的特别促销活动。有本地连锁咖啡店就推出受演唱会启发的特别菜单。 Tim Hortons Singapore市场营销主管莎兹拉说：“防弹少年团拥有非常忠实的粉丝群，他们愿意尝试新事物也舍得花钱。他们有消费能力,愿意购买或尝试任何与防弹少年团有关的商品或体验。我想这也是我们决定尝试推出特别促销活动的原因。” 在这同时，各个粉丝团体还在积极准备各种应援礼物，甚至花费重金买下户外广告位，表达对偶像喜爱的同时，也希望为来到本地的同好们，打造一个难忘的回忆。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
-
-![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
-
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[BTS演唱会掀粉丝经济热潮 本地商家趁势抢占商机](https://www.8world.com/singapore/bts-fandom-and-trendjacking-3366176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 全岛多地降大雨 部分路段或出现突发性淹水
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/istock-2191736241.jpg?w=1200&ssl=1&quality=75)
-
-新加坡大雨情况。（示意图：iStock）
-
-国家环境局发布预警，指全岛多个地区今天（10日）下午1点30分到2点30分间将有大雨。
-
-公用事业局也警告，受大雨影响，部分路段可能出现突发性淹水。
-
-受影响的路段包括卡尔道（Gul Avenue）与卡尔圈（Gul Circle）的交界处，以及大士1道（Tuas Ave 1）。
-
-Heavy rain across parts of Singapore, flash floods possible on some roads
-
-The National Environment Agency issued a warning that heavy rain is expected in multiple parts of Singapore today (Oct 10) between 1.30pm and 2.30pm.
-
-PUB also warned that some locations could see flash floods due to the heavy rain.
-
-The affected roads include the junction of Gul Avenue and Gul Circle, as well as Tuas Ave 1.
-
-国家环境局发布预警，指全岛多个地区今天（10日）下午1点30分到2点30分间将有大雨。公用事业局也警告，受大雨影响，部分路段可能出现突发性淹水。受影响的路段包括：-卡尔道（Gul Avenue）与卡尔圈（Gul Circle）的交界处-大士1道（Tuas Ave 1）公用事业局呼吁民众在接下来一小时内，暂时避开受影响路段。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
-
-![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
-
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[全岛多地降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/flash-floods-pub-warning-3366156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -860,13 +850,13 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -882,9 +872,9 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -892,7 +882,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -942,13 +932,13 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -964,9 +954,9 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -974,7 +964,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1016,13 +1006,13 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1038,9 +1028,9 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1048,7 +1038,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1102,13 +1092,13 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1124,9 +1114,9 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1134,7 +1124,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1170,13 +1160,13 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1192,15 +1182,15 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
 ![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1242,13 +1232,13 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1264,9 +1254,9 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1274,7 +1264,7 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1296,13 +1286,13 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1318,9 +1308,9 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1328,7 +1318,7 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1370,13 +1360,13 @@ Cyclone Kani is expected to make landfall in the Maldives by early on the 11th a
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1392,9 +1382,9 @@ Cyclone Kani is expected to make landfall in the Maldives by early on the 11th a
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1402,7 +1392,7 @@ Cyclone Kani is expected to make landfall in the Maldives by early on the 11th a
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1444,13 +1434,13 @@ Santa Claus at Santa Claus Village in Rovaniemi, Finland, is preparing to begin 
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1466,9 +1456,9 @@ Santa Claus at Santa Claus Village in Rovaniemi, Finland, is preparing to begin 
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1476,7 +1466,7 @@ Santa Claus at Santa Claus Village in Rovaniemi, Finland, is preparing to begin 
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1508,13 +1498,13 @@ Australian government documents show Canberra suspects China's launch of a long-
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1530,9 +1520,9 @@ Australian government documents show Canberra suspects China's launch of a long-
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1540,7 +1530,7 @@ Australian government documents show Canberra suspects China's launch of a long-
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1638,13 +1628,13 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1660,15 +1650,17 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
 ![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
+
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1700,13 +1692,13 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1722,9 +1714,9 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1732,7 +1724,7 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1774,13 +1766,13 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1796,9 +1788,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1806,7 +1798,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1830,13 +1822,13 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1852,9 +1844,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1862,7 +1854,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1884,13 +1876,13 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1906,9 +1898,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1916,7 +1908,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -1962,13 +1954,13 @@ BWF World Tour Finals
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -1984,9 +1976,9 @@ BWF World Tour Finals
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -1994,7 +1986,7 @@ BWF World Tour Finals
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2040,13 +2032,13 @@ UEFA Champions League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2062,9 +2054,9 @@ UEFA Champions League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2072,7 +2064,7 @@ UEFA Champions League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2106,13 +2098,13 @@ UEFA Champions League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2128,9 +2120,9 @@ UEFA Champions League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2138,7 +2130,7 @@ UEFA Champions League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2162,13 +2154,13 @@ UEFA Champions League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2184,9 +2176,9 @@ UEFA Champions League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2194,7 +2186,7 @@ UEFA Champions League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2216,13 +2208,13 @@ UEFA Champions League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2238,9 +2230,9 @@ UEFA Champions League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2248,7 +2240,7 @@ UEFA Champions League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2290,13 +2282,13 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2312,9 +2304,9 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2322,7 +2314,7 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2348,13 +2340,13 @@ English Premier League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2370,9 +2362,9 @@ English Premier League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2380,7 +2372,7 @@ English Premier League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2404,13 +2396,13 @@ English Premier League
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2426,9 +2418,9 @@ English Premier League
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2436,7 +2428,7 @@ English Premier League
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
@@ -2478,13 +2470,13 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
 
+![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+
 ![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
 
 ![戴安娜王妃“复仇礼服”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876751-image.jpg?w=1200&ssl=1&quality=75)
 
 ![10122026_CrimeSceneVisit_VOD1](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796871954-image.jpg?w=1200&ssl=1&quality=75)
-
-![msia flood](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/1796829309-image.jpg?w=1200&ssl=1&quality=75)
 
 ![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
 
@@ -2500,9 +2492,9 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 ![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
+![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
 
-![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
+![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
 
 ![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
 
@@ -2510,7 +2502,7 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 ![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
+![电动车明年3月起换新车牌 采用深蓝底白字设计](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/ev_new_license_plate.jpg?w=1200&ssl=1&quality=75)
 
 ![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
