@@ -344,6 +344,176 @@
 
 
 ---
+## 對聯準會升息表失望　川普仍挺華許稱不願與理事會衝突 | 國際
+
+*2026-12-11*
+
+（中央社華盛頓10日綜合外電報導）美國總統川普今天批評聯準會（Fed）升息，直言「失望」，但同時為他親自任命的聯準會主席華許緩頰，稱華許「不想跟理事會正面衝突」。
+
+美國消費者新聞與商業頻道（CNBC）報導，川普（Donald Trump）在白宮對記者表示，自從聯準會昨天下午宣布最新一次升息以來，他還沒和華許（Kevin Warsh）談過話。
+
+川普昨天在升息後曾指控聯準會企圖「扼殺」經濟；被問到華許是否也想這麼做時，川普並未把矛頭指向這位聯準會主席。
+
+川普說：「這對華許來說並不容易。他不想與理事會正面衝突。」
+
+川普接著表示：「他是個好人。我的意思是，我大概知道他會怎麼做，但他不應該那樣做。」
+
+川普還說：「有勇氣的做法是，把我們的利率降下來，讓我們成為全世界利率最低的國家。」
+
+川普第2個任期以來屢屢抨擊聯準會，不斷施壓要求降息，但目前為止仍避免批評由他親自任命的華許。
+
+川普今天在離開白宮準備前往美國聯邦調查局國家學院（FBI National Academy）畢業典禮致詞途中發表上述談話。CNBC指出，這番言論顯示他仍力挺自己欽點的人選，儘管字裡行間已透露出不滿情緒。
+
+儘管川普刻意避免直接攻擊華許，他試圖影響聯準會決策的力道卻有增無減。
+
+CNBC曾於8日率先報導，川普身邊親信、白宮行政助理哈普（Natalie Harp）近日發送電子郵件給聯準會理事，轉達總統希望降息的意願。
+
+華許昨天下午在記者會上表示，他並未收到哈普的電子郵件，但收到信件的理事向他表示，他們並不認為這次接觸「具實質影響力」。
+
+華許也說，他和川普維持「非常良好」的關係，兩人會定期通話。
+
+聯準會昨天升息1碼（0.25個百分點），符合市場普遍預期，聯準會仍持續設法把通膨壓低到2%的目標。
+
+聯邦公開市場委員會（Federal Open Market Committee）全體一致投票通過調升基準利率，並暗示明年至少還會再升息2次。（編譯： 張茗喧 ）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[對聯準會升息表失望　川普仍挺華許稱不願與理事會衝突 | 國際](https://www.cna.com.tw/news/aopl/202612110007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中國移民廚師紐約遇害　川普稱曾與習近平談及此案 | 國際
+
+*2026-12-11*
+
+（中央社華盛頓10日綜合外電報導）42歲中國移民廚師梁傑財（Liang Jiecai）日前在紐約地鐵遭青少年攻擊後不治，美國總統川普（Donald Trump）今天表示，他曾與中國國家主席習近平談到這樁案件。
+
+路透社報導，川普在聯邦調查局學院（FBI Academy）發表談話時還說，他的政府協助加速核准，讓梁傑財的親屬得以從中國赴美。
+
+川普說：「我剛讓他全家人從中國過來。我打電話給中國的習主席，讓大約14、15人從中國過來…他們現在可以參加葬禮了。」
+
+川普補充道：「中國的習主席很棒。」但他未說明兩人何時談及梁傑財的事。
+
+3名青少年涉嫌於11月25日在地鐵上攻擊梁傑財，其中年紀最小者案發時年僅12歲。梁傑財於本月4日傷重不治。
+
+梁傑財被毆打致死事件引發紐約市一場集會，中國政府也提出正式抗議，呼籲美方防止中國公民遭受歧視。
+
+中國外交部發言人毛寧7日在記者會上表示：「希望此案得到依法公正處理，肇事者受到嚴懲。」
+
+紐約市長曼達尼（Zohran Mamdani）6日表示，他已致電川普，請求核發美國簽證給梁傑財的家屬，川普同意了這項請求。（編譯： 楊昭彥 ）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師紐約遇害　川普稱曾與習近平談及此案 | 國際](https://www.cna.com.tw/news/aopl/202612110006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美通膨數據強化聯準會再度升息預期　歐股收黑 | 證券
+
+*2026-12-11*
+
+美通膨數據強化聯準會再度升息預期 歐股收黑
+
+（中央社倫敦10日綜合外電報導）美國通膨數據強化市場對聯邦準備理事會（Fed）進一步升息的預期，而升息恐危及全球最大經濟體美國的經濟成長，股市今天應聲重挫，歐洲3大股市都收黑。
+
+倫敦FTSE 100指數下滑100.85點或0.92%，收報10877.32點。
+
+法蘭克福DAX指數下挫370.21點或1.43%，收在25605.05點。
+
+巴黎CAC 40指數挫跌114.97點或1.37%，收8260.81點。（編譯：）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美通膨數據強化聯準會再度升息預期　歐股收黑 | 證券](https://www.cna.com.tw/news/afe/202612110005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力 | 國際
+
+*2026-12-11*
+
+（中央社基輔10日綜合外電報導）烏克蘭總統澤倫斯基今天引述烏國情報指出，俄羅斯計劃在加里寧格勒部署超過4萬名兵力。這塊夾在北約成員國之間與波羅的海沿岸的飛地，周邊局勢正日益緊張。
+
+法新社報導，澤倫斯基（Volodymyr Zelenskyy）在社群平台X發文表示：「增兵行動已經展開，俄方計劃近期內在這個地區組建一支超過4萬人的新聯合兵種軍團。」
+
+他並說：「目前這個地區約有3000名軍事人員。」
+
+澤倫斯基指出，這項消息源自烏克蘭軍事情報單位，情報單位已「取得俄羅斯內部文件」，掌握相關計畫。
+
+根據澤倫斯基說法，原本就已高度軍事化的加里寧格勒（Kaliningrad）地區，「步兵部隊、空中兵力以及攻擊和偵察無人機」數量都將大幅增加。
+
+他將俄方傳出的部署計畫比作「全面侵略爆發前的克里米亞（Crimea）情勢，當時俄方克里在米亞半島增派兵力…隨後便被用來占領烏克蘭南部地區」。
+
+澤倫斯基發出警告前數小時，俄羅斯總統普丁（Vladimir Putin）才在年度電視轉播的馬拉松記者會上表示，將加強在加里寧格勒的軍事部署，以「保衛」這個地區。
+
+加里寧格勒的緊張情勢屢次升溫，北大西洋公約組織（NATO）在俄國邊境附近舉行軍事演習，令莫斯科相當不滿，指控北約在加里寧格勒周邊採取「挑釁」行動。
+
+與此同時，俄羅斯官員大力宣傳一份文件，聲稱內容顯示法國和英國領導人都希望俄羅斯失去對加里寧格勒的控制；法英兩國痛斥這份文件是捏造的。
+
+北約一再駁斥俄方所稱加里寧格勒面臨威脅的指控；身為烏克蘭堅定盟友的波蘭與立陶宛，則反過來警告俄羅斯可能帶來安全風險。（編譯： 張茗喧 ）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力 | 國際](https://www.cna.com.tw/news/aopl/202612110004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美股盤中重挫　道瓊跌近1200點、標普那指下滑約2% | 證券
 
 *2026-12-11*
@@ -453,164 +623,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[阿莫戴獲選2026風雲人物　時代雜誌：開創新型態智慧 | 國際](https://www.cna.com.tw/news/aopl/202612100366.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 川習下週再度會晤　川普：將延長美中貿易休戰 | 國際
-
-*2026-12-10*
-
-（中央社記者 侯姿瑩 華盛頓10日專電）美中領導人預計下週再度會晤，美國總統川普今天表示，將延長美中預計明年1月到期的貿易休戰協議，他還聲稱，中國將向美國採購更多黃豆等商品。
-
-中國國家主席習近平預計下週將赴美國佛羅里達州邁阿密參加川普（Donald Trump）主持的20國集團（G20）峰會，此為川習兩人今年第4度會面。
-
-川普今天在白宮被媒體問及這次會面希望達成的目標時表示，美中貿易往來非常龐大，中國大幅增加對黃豆及其他產品的採購配額，「我們一直保持非常好的關係」。
-
-對於是否將延長雙方貿易休戰協議，川普說，「我們會延長…我們會做得更好」。他還指出，中國將向美國採購更多黃豆及他們已經承諾的其他商品。
-
-美國財政部長貝森特（Scott Bessent）9月曾表示，美中已同意延長「原定於11月10日結束的兩國經濟緩和期」，將其延長至2027年1月10日。
-
-此外，被問及身陷醜聞風波的人工智慧（AI）晶片大廠輝達（NVIDIA）執行長黃仁勳，川普指出，支持總是有限度的。他更說，黃仁勳將推出2款新晶片，希望黃仁勳能盡快重返工作。
-
-黃仁勳先前因婚外情風波引發國安疑慮而去職，但在川普強力介入下，短短11天就回鍋。
-
-風波延燒之際，黃仁勳上週在國會公開聽證會坦承，曾和新加坡資料中心公司Megaspeed前高階主管黃樂（Alice Huang）發生婚外情。
-
-黃樂涉嫌為中國從事間諜活動，而Megaspeed為輝達客戶，疑似規避美國晶片出口管制，協助將輝達高階晶片輸入中國。
-
-黃仁勳預計今天下午還將出席聯邦眾議院情報委員會的閉門聽證會。（編輯：陳彥鈞）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[川習下週再度會晤　川普：將延長美中貿易休戰 | 國際](https://www.cna.com.tw/news/aopl/202612100365.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 花蓮縣長驗票近尾聲　張峻競辦：爭議票遠超勝負差距 | 社會
-
-*2026-12-10*
-
-（中央社記者 張祈 花蓮縣10日電）花蓮縣長選舉重新計票作業進入尾聲，僅剩最後62個票箱未查驗，無黨籍候選人張峻的競總今天晚間表示，重大違失所涉及的爭議票數已遠超357票勝負差距，原訂明天記者會延後。
-
-花蓮地方法院4日起在花蓮縣選委會進行縣長選舉重新計票作業，全縣344處投開票所、近17萬張選票採逐張認定，由法官、書記官、縣選委會人員及律師等48人，分8組執行，截至今天僅剩62個票箱未查驗，預計明天全數完成。
-
-張峻競選總部晚間表示，預估明天上午仍無法全數查驗完畢，原訂明天中午召開記者會說明驗票結果及後續法律行動，將先行順延。
-
-張峻競辦指出，連日驗票過程，揭露多起具體且嚴重的選務瑕疵，包括法定應彌封的票袋遭人為刻意拆封、選票遺落與短少及名冊領票人數與實際票數不符等，重大違失所涉及的爭議票數，已遠超過這次選舉357票的勝負差距。
-
-張峻競辦還說，將嚴密監督剩餘62個票箱的程序正當性及票數認定，逐一檢視是否隱藏更惡劣的選務違失或作票疑慮，待驗票程序結束、完整彙整事證並完成內部研議後，將統一對外說明下一步動作。（編輯：陳彥鈞）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[花蓮縣長驗票近尾聲　張峻競辦：爭議票遠超勝負差距 | 社會](https://www.cna.com.tw/news/asoc/202612100364.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國通膨數據再引發升息預期　華爾街股市開低 | 證券
-
-*2026-12-10*
-
-美國通膨數據再引發升息預期 華爾街股市開低
-
-（中央社紐約10日綜合外電報導）美國政府稍早公布資料顯示，11月消費者物價指數（CPI）年比攀升3.7%、月減0.1%，最新通膨數據加劇市場對於聯準會（Fed）之後再升息的預期，美國股市主要指數今天開盤挫跌。
-
-道瓊工業指數開盤下挫424.4點或0.84%，報50310.74點。
-
-標準普爾500指數開盤下跌52.0點或0.72%，報7206.08點。
-
-那斯達克指數開盤下滑191.4點或0.80%，報23872.02點。（編譯：）1151210
-
-美股23小時交易台股跟進？彭金隆：若無社會共識不會做
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國通膨數據再引發升息預期　華爾街股市開低 | 證券](https://www.cna.com.tw/news/afe/202612100363.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 新加坡樟宜機場遭駭　170萬旅客護照資料外洩 | 國際
-
-*2026-12-10*
-
-（中央社記者 吳昇鴻 新加坡10日專電）新加坡樟宜機場集團今天表示，一個雲端平台承載支援系統的運算環境遭未經授權存取，約170萬名旅客的護照資料遭竊。新加坡民航局強調，機場關鍵系統及航班未受影響，已指示航空業提高警惕，加強系統監控與防護。
-
-樟宜機場集團（Changi Airport Group）10日發布聲明說，正在調查一起資安事件，其雲端運算環境遭未經授權存取，事件於12月6日被發現。機場關鍵系統並未受到影響。
-
-初步調查已確認，與航班訂位相關的個人資料遭竊取並外傳，其中包括約170萬名旅客的護照資訊。信用卡及銀行相關資料則未受到影響。
-
-樟宜機場集團表示，已立即採取措施控制事件，包括隔離受影響的系統。目前航班營運一切正常，飛航安全及旅客出行均未受到影響。
-
-該集團並表示，已就此事通報相關主管機關，內部資安團隊也獲得外部專家協助。
-
-樟宜機場集團提醒旅客提高警覺，防範可能發生的身分盜用及網路釣魚詐騙，尤其應留意未經要求而收到的電子郵件、電話或訊息，特別是冒充航空公司、機場營運商或政府機關名義發出的聯繫。
-
-該集團表示，理解此次事件將引起旅客及客戶的擔憂，並對事件造成的不便致歉。
-
-聯合早報報導，新加坡民航局晚間發布聲明強調，當局高度重視這起事件，並重申機場關鍵系統未受影響，航班運作一切正常，飛安不受影響。
-
-報導說，新加坡航空樞紐的所有航空業相關單位已接獲指示，須提高對網路威脅的警惕，並加強對各自資訊科技系統和營運系統的監控與防護。
-
-樟宜機場在航空界享有極高聲譽，新加坡持續擴大機場的基礎設施。根據英國調查機構Skytrax推出的全球最佳機場排行榜，2026年第一名是樟宜機場，這是樟宜第14次獲選為全球最佳機場。（編輯：楊昇儒）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[新加坡樟宜機場遭駭　170萬旅客護照資料外洩 | 國際](https://www.cna.com.tw/news/aopl/202612100362.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1014,6 +1026,94 @@
 
 
 ---
+## 川習下週再度會晤　川普：將延長美中貿易休戰 | 國際
+
+*2026-12-10*
+
+（中央社記者 侯姿瑩 華盛頓10日專電）美中領導人預計下週再度會晤，美國總統川普今天表示，將延長美中預計明年1月到期的貿易休戰協議，他還聲稱，中國將向美國採購更多黃豆等商品。
+
+中國國家主席習近平預計下週將赴美國佛羅里達州邁阿密參加川普（Donald Trump）主持的20國集團（G20）峰會，此為川習兩人今年第4度會面。
+
+川普今天在白宮被媒體問及這次會面希望達成的目標時表示，美中貿易往來非常龐大，中國大幅增加對黃豆及其他產品的採購配額，「我們一直保持非常好的關係」。
+
+對於是否將延長雙方貿易休戰協議，川普說，「我們會延長…我們會做得更好」。他還指出，中國將向美國採購更多黃豆及他們已經承諾的其他商品。
+
+美國財政部長貝森特（Scott Bessent）9月曾表示，美中已同意延長「原定於11月10日結束的兩國經濟緩和期」，將其延長至2027年1月10日。
+
+此外，被問及身陷醜聞風波的人工智慧（AI）晶片大廠輝達（NVIDIA）執行長黃仁勳，川普指出，支持總是有限度的。他更說，黃仁勳將推出2款新晶片，希望黃仁勳能盡快重返工作。
+
+黃仁勳先前因婚外情風波引發國安疑慮而去職，但在川普強力介入下，短短11天就回鍋。
+
+風波延燒之際，黃仁勳上週在國會公開聽證會坦承，曾和新加坡資料中心公司Megaspeed前高階主管黃樂（Alice Huang）發生婚外情。
+
+黃樂涉嫌為中國從事間諜活動，而Megaspeed為輝達客戶，疑似規避美國晶片出口管制，協助將輝達高階晶片輸入中國。
+
+黃仁勳預計今天下午還將出席聯邦眾議院情報委員會的閉門聽證會。（編輯：陳彥鈞）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川習下週再度會晤　川普：將延長美中貿易休戰 | 國際](https://www.cna.com.tw/news/aopl/202612100365.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新加坡樟宜機場遭駭　170萬旅客護照資料外洩 | 國際
+
+*2026-12-10*
+
+（中央社記者 吳昇鴻 新加坡10日專電）新加坡樟宜機場集團今天表示，一個雲端平台承載支援系統的運算環境遭未經授權存取，約170萬名旅客的護照資料遭竊。新加坡民航局強調，機場關鍵系統及航班未受影響，已指示航空業提高警惕，加強系統監控與防護。
+
+樟宜機場集團（Changi Airport Group）10日發布聲明說，正在調查一起資安事件，其雲端運算環境遭未經授權存取，事件於12月6日被發現。機場關鍵系統並未受到影響。
+
+初步調查已確認，與航班訂位相關的個人資料遭竊取並外傳，其中包括約170萬名旅客的護照資訊。信用卡及銀行相關資料則未受到影響。
+
+樟宜機場集團表示，已立即採取措施控制事件，包括隔離受影響的系統。目前航班營運一切正常，飛航安全及旅客出行均未受到影響。
+
+該集團並表示，已就此事通報相關主管機關，內部資安團隊也獲得外部專家協助。
+
+樟宜機場集團提醒旅客提高警覺，防範可能發生的身分盜用及網路釣魚詐騙，尤其應留意未經要求而收到的電子郵件、電話或訊息，特別是冒充航空公司、機場營運商或政府機關名義發出的聯繫。
+
+該集團表示，理解此次事件將引起旅客及客戶的擔憂，並對事件造成的不便致歉。
+
+聯合早報報導，新加坡民航局晚間發布聲明強調，當局高度重視這起事件，並重申機場關鍵系統未受影響，航班運作一切正常，飛安不受影響。
+
+報導說，新加坡航空樞紐的所有航空業相關單位已接獲指示，須提高對網路威脅的警惕，並加強對各自資訊科技系統和營運系統的監控與防護。
+
+樟宜機場在航空界享有極高聲譽，新加坡持續擴大機場的基礎設施。根據英國調查機構Skytrax推出的全球最佳機場排行榜，2026年第一名是樟宜機場，這是樟宜第14次獲選為全球最佳機場。（編輯：楊昇儒）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新加坡樟宜機場遭駭　170萬旅客護照資料外洩 | 國際](https://www.cna.com.tw/news/aopl/202612100362.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美國初次申領失業就濟人數增至19.3萬人 | 國際
 
 *2026-12-10*
@@ -1085,120 +1185,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美國11月CPI年增3.7%、月減0.1%　均符合市場預期 | 國際](https://www.cna.com.tw/news/aopl/202612100353.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 彭博：美晶片管制新規上路　輝達B300伺服器中國黑市飆漲3成 | 國際
-
-*2026-12-10*
-
-（中央社香港10日綜合外電報導）為了阻止中國企業獲取輝達（NVIDIA）先進AI硬體，美國政府最近推出一輪新措施，導致中國黑市晶片價格飆升大約30%，並促使一些交易商調整策略。
-
-彭博（Bloomberg）援引買家、賣家及中間商報導，自美國上月宣布新規定，要求部分企業必須取得政府許可才能購買美製晶片以來，價格已大幅攀升。他們表示，過去幾週，代表中國企業的潛在買家與賣家之間流傳大量訊息，列出搭載輝達晶片且待價而沽的硬體。
-
-根據彭博看到的兩則訊息，12月初，中國熱門通訊軟體微信的私人群組內，有人以每部270萬美元的價格兜售輝達B300伺服器，最少須購買32部。知情人士表示，這個價格較他們5月見到的黑市舊紀錄210萬美元高出約30%。
-
-270萬美元的價格，也比戴爾科技（Dell Technologies）及美超微（Super Micro Computer）等原廠一般銷售的B300伺服器高數倍。B300並非輝達最先進的晶片，但可用於訓練大型語言模型，也在美國最新管制範圍內。
-
-輝達未回應置評要求。該公司在昨天提交的10-Q季度申報文件中表示，第三方可能在輝達不知情或未同意的情況下，違反出口管制規定，將其產品轉往其他市場，輝達致力嚴格遵守所有法規。中國外交部已多次批評美國限制向中國企業銷售晶片。
-
-美國於11月公布暫行規定，加強審查進口美國晶片的新加坡、馬來西亞、泰國及印尼企業。知情人士表示，這使囤放在這些國家的硬體更難流入黑市，導致整體供應減少，賣方也得以哄抬價格。（編譯：徐崇哲）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[彭博：美晶片管制新規上路　輝達B300伺服器中國黑市飆漲3成 | 國際](https://www.cna.com.tw/news/aopl/202612103004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 俄烏戰火近5年　普丁開年終記者會未提終戰時間表 | 國際
-
-*2026-12-10*
-
-![俄羅斯總統普丁10日在首都莫斯科召開年終記者會。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261210%2F1024x682_wmkn_851928633447_0.jpg&q=75)
-
-（中央社莫斯科10日綜合外電報導）俄羅斯總統普丁（Vladimir Putin）今天在首都莫斯科召開年終記者會，期間他拒絕提出結束俄烏戰爭的時間表。
-
-法新社報導，普丁於年終記者會被問及，持續將近5年的俄烏戰火何時結束，他詳細談到2022年談判破裂，並聲稱俄羅斯會奪取烏克蘭東部頓內茨克州（Donetsk）全境。
-
-普丁還說道：「當然，問題在於何時。之後我們會根據諸多因素來決定下一步行動。」
-
-另外，普丁指出，將加強俄國飛地加里寧格勒（Kaliningrad）軍事部署，此舉是為因應克里姆林宮所謂的安全威脅。
-
-加里寧格勒是俄羅斯最西端領土，並不相連俄國本土，而是接壤著北大西洋公約組織（NATO）成員國波蘭及立陶宛。
-
-普丁表示：「我們將強化加里寧格勒軍事防禦。我們會在當地部署軍力，希望藉此確保沒有人萌生併吞加里寧格勒的念頭。」
-
-普丁更提到，俄羅斯的核子武器優於北約，足以「摧毀」敵人。
-
-他宣稱，俄羅斯戰略核武庫具有高度現代化特點，戰術核武庫存規模則比北約所有國家的總和還要多，且能從多個方向摧毀潛在侵略者。（譯者： 高照芬 /核稿：陳彥鈞）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[俄烏戰火近5年　普丁開年終記者會未提終戰時間表 | 國際](https://www.cna.com.tw/news/aopl/202612100340.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 聯合國：緬甸罌粟種植面積創20年新高 | 國際
-
-*2026-12-10*
-
-（中央社仰光10日綜合外電報導）聯合國（UN）今天表示，飽受戰亂所苦的緬甸，2026年罌粟栽種面積較前一年增加9%，創下20年以來最大種植規模。
-
-法新社報導，緬甸長期以來毒品交易猖獗，但分析人士指出，該國2021年爆發內戰造成法治不彰，助長從毒品到網路詐騙等有利可圖的黑市活動。
-
-聯合國毒品和犯罪問題辦公室（UNODC）最新公布的緬甸鴉片年度調查報告顯示，緬甸2026年罌粟種植面積估達5萬8100公頃，較前一年增加9%，延續「自2021年開始的整體上升趨勢」。
-
-UNODC東南亞及太平洋地區代表項志（Delphine Schantz）表示：「緬甸的鴉片罌粟種植面積已攀升至20多年來最高水準。」
-
-UNODC也說，貧困與流離失所迫使緬甸平民種植罌粟，主要集中在緬甸東部邊境的撣邦（Shan State）。
-
-儘管國際鴉片貿易獲利豐厚，但UNODC指出，緬甸農民通報種植罌粟的「最主要」原因，單純是為了「賺錢購買糧食」。（編譯： 洪啓原 ）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[聯合國：緬甸罌粟種植面積創20年新高 | 國際](https://www.cna.com.tw/news/aopl/202612100329.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2004,6 +1990,42 @@ UNODC也說，貧困與流離失所迫使緬甸平民種植罌粟，主要集中
 
 
 ---
+## 美國通膨數據再引發升息預期　華爾街股市開低 | 證券
+
+*2026-12-10*
+
+美國通膨數據再引發升息預期 華爾街股市開低
+
+（中央社紐約10日綜合外電報導）美國政府稍早公布資料顯示，11月消費者物價指數（CPI）年比攀升3.7%、月減0.1%，最新通膨數據加劇市場對於聯準會（Fed）之後再升息的預期，美國股市主要指數今天開盤挫跌。
+
+道瓊工業指數開盤下挫424.4點或0.84%，報50310.74點。
+
+標準普爾500指數開盤下跌52.0點或0.72%，報7206.08點。
+
+那斯達克指數開盤下滑191.4點或0.80%，報23872.02點。（編譯：）1151210
+
+美股23小時交易台股跟進？彭金隆：若無社會共識不會做
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國通膨數據再引發升息預期　華爾街股市開低 | 證券](https://www.cna.com.tw/news/afe/202612100363.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 華航、長榮航11月營收登高　客運強勢AI貨運熱 | 證券
 
 *2026-12-10*
@@ -2185,44 +2207,6 @@ UNODC也說，貧困與流離失所迫使緬甸平民種植罌粟，主要集中
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[寶成11月營收微增　連續4個月維持年增 | 證券](https://www.cna.com.tw/news/afe/202612100319.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國聯準會如預期升息1碼　亞洲股市多收漲 | 證券
-
-*2026-12-10*
-
-（中央社香港10日綜合外電報導）美國聯邦準備理事會（Fed）升息1碼，並暗示2027年將進一步調高利率，投資人視此為一項正面訊號，認為聯準會有能力壓低居高不下的通膨，亞洲各國股市今天大多收漲。
-
-法新社報導，各界擔心中東戰火未有緩和跡象，物價可能持續攀升，迫使聯準會進一步升息，如今升息1碼符合市場普遍預期，緩解交易市場的疑慮。
-
-另外，晶片巨擘輝達（NVIDIA）原訂本月4日交出季報，但發現財務報告內部管控有重大缺失，便延後公布，如今這間公司趕在補交期限之前給出財報數據，也提振了市場信心。
-
-投資人將密切關注今天稍晚公布的美國消費者物價指數（CPI）數據，盼藉此更清楚掌握來年經濟前景。
-
-美國股市主要指數昨天收盤走勢分歧，亞洲各國股市在聯準會利率決策出爐後，大多有好表現。
-
-東京、首爾、上海、雪梨、新加坡、台北、雅加達與胡志明股市今天收盤皆上揚。
-
-香港、曼谷、威靈頓股市則收跌。（譯者： 高照芬 /核稿：陳彥鈞）1151210
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國聯準會如預期升息1碼　亞洲股市多收漲 | 證券](https://www.cna.com.tw/news/afe/202612100298.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2917,6 +2901,40 @@ NASA科學家表示，這些巡天觀測能讓科學家描繪宇宙的底層架�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[桃園水圳出現死魚疑工程滲漏　鐵道局：已止漏、原因待釐清 | 生活](https://www.cna.com.tw/news/ahel/202612100310.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 花蓮縣長驗票近尾聲　張峻競辦：爭議票遠超勝負差距 | 社會
+
+*2026-12-10*
+
+（中央社記者 張祈 花蓮縣10日電）花蓮縣長選舉重新計票作業進入尾聲，僅剩最後62個票箱未查驗，無黨籍候選人張峻的競總今天晚間表示，重大違失所涉及的爭議票數已遠超357票勝負差距，原訂明天記者會延後。
+
+花蓮地方法院4日起在花蓮縣選委會進行縣長選舉重新計票作業，全縣344處投開票所、近17萬張選票採逐張認定，由法官、書記官、縣選委會人員及律師等48人，分8組執行，截至今天僅剩62個票箱未查驗，預計明天全數完成。
+
+張峻競選總部晚間表示，預估明天上午仍無法全數查驗完畢，原訂明天中午召開記者會說明驗票結果及後續法律行動，將先行順延。
+
+張峻競辦指出，連日驗票過程，揭露多起具體且嚴重的選務瑕疵，包括法定應彌封的票袋遭人為刻意拆封、選票遺落與短少及名冊領票人數與實際票數不符等，重大違失所涉及的爭議票數，已遠超過這次選舉357票的勝負差距。
+
+張峻競辦還說，將嚴密監督剩餘62個票箱的程序正當性及票數認定，逐一檢視是否隱藏更惡劣的選務違失或作票疑慮，待驗票程序結束、完整彙整事證並完成內部研議後，將統一對外說明下一步動作。（編輯：陳彥鈞）1151210
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[花蓮縣長驗票近尾聲　張峻競辦：爭議票遠超勝負差距 | 社會](https://www.cna.com.tw/news/asoc/202612100364.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

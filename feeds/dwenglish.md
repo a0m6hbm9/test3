@@ -1,3 +1,13 @@
+## Israel: Knesset votes on new Eisenkot coalition government
+
+*2026-12-10*
+
+Gadi Eisenkot is seeking to become the next prime minister of Israel with a minority government. The former army chief replaces Benjamin Netanyahu, who is out of office for the first time since 2009.
+
+> 原文出處：[Israel: Knesset votes on new Eisenkot coalition government](https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## UK bans visas for Eritrean nationals over refused migrant returns
 
 *2026-12-10*
@@ -185,16 +195,6 @@ A female shooter planned her attack using ChatGPT, according to chat logs recent
 Colombian President Abelardo De La Espriella called the incident in Pasto a "terrorist attack," with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.
 
 > 原文出處：[Colombia president says he was targeted by drone strike](https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US
-
-*2026-12-10*
-
-Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.
-
-> 原文出處：[Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US](https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -552,11 +552,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g%2F1-7581.jpg.webp&q=75)
 
-2026年12月05日星期六 18:35
+2026年12月10日星期四 18:58
 
-越南政府总理黎明兴：进一步集中力量 做好党建工作
+越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
 
-越共中央政治局委员、政府党委书记、政府总理黎明兴12月5日上午主持召开2026年度政府党委常务委员会以及各级党组织和党员述职评议会。
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表](https://cn.nhandan.vn/article-post163996.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -570,11 +570,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月09日星期三 12:00
 
-发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
-
-12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
+税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -588,9 +586,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月09日星期三 12:00
+2026年12月10日星期四 23:56
 
-税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
+发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
+
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -604,11 +604,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月09日星期三 18:34
+2026年11月26日星期四 14:16
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+越南北南高速铁路项目最重要咨询标段正式签约
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
+11月25日下午，升龙项目管理委员会举行北南高速铁路项目TV-02咨询标段合同签约仪式。该标段工作内容包括项目勘察、编制可行性研究报告（包括总体技术设计，即FEED）以及编制招标文件。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -622,11 +622,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月30日星期一 12:35
+2026年12月10日星期四 23:57
 
-巩固越南与白俄罗斯传统友谊 拓展双边合作
+全国抗战80周年：与胡志明思想紧密相连的核心价值
 
-越南与白俄罗斯两国人民长期以来团结互信，在历史上相互给予宝贵支持，结下了深厚情谊，共同培育和巩固了两国传统友好关系。
+1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -640,9 +640,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月03日星期四 10:11
+2026年12月10日星期四 23:56
 
-12月2日晚，2026年第八届河内国际电影节（HANIFF VIII）在河内闭幕。越南文化、体育与旅游部部长林氏芳青以及国内外电影界代表、艺术家、导演和电影制作人出席闭幕式。
+发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
+
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -754,11 +756,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -772,11 +772,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75)
 
-2026年11月04日星期三 20:45
+2026年11月12日星期四 09:43
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
+全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
 
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -790,9 +790,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g%2F1080.jpg.avif&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -878,11 +880,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月10日星期四 23:57
+2026年12月09日星期三 23:13
 
-越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科
+第十五次越美政治、安全、国防对话在河内举行
 
-越共中央总书记、国家主席苏林12月10日在河内会见了正在对越南进行正式访问并共同主持越南—俄罗斯经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科。
+12月9日，越南外交部副部长邓黄江与美国国务院助理国务卿弗利特·怀特在河内共同主持第十五次越美政治、安全、国防对话。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -980,9 +982,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1068,13 +1072,13 @@
 
 *2026-12-09*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1671.98点和227.30点。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75)
 
-2026年12月10日星期四 19:22
+2026年11月25日星期三 22:36
 
-2026年12月10日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
+截至2026年10月底，越南境内投资者证券账户总数达1433.1814万个，其中个人投资者账户占比超过99.8%。
 
 > 原文出處：[12月9日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post164043.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

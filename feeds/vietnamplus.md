@@ -4,11 +4,11 @@
 
 越通社特派记者报道，当地时间12月10日下午，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团抵达莫斯科伏努科沃机场，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金邀请，开始对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席陈青敏及夫人开始对俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272425.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -20,11 +20,11 @@
 
 12月10日，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见正在对越南进行工作访问的新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越共中央书记处常务书记陈锦秀会见新加坡国防部政务部长朱倍庆](https://zh.vietnamplus.vn/article-post272420.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -36,11 +36,11 @@
 
 越通社特派记者报道，当地时间12月10日，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫。哈萨克斯坦库鲁尔泰（议会）议长艾别克·达德巴耶夫一同出席。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫](https://zh.vietnamplus.vn/article-post272419.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -52,11 +52,11 @@
 
 黎明兴总理表示，越南始终珍视越俄传统友谊，并特别重视与俄罗斯的全面战略伙伴关系。越南政府不断指导各部委、地方有效落实高层协议，愿与俄罗斯政府共同为可行、互利合作计划和项目创造便利条件，及时为两国企业解决困难和障碍。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南政府总理黎明兴会见俄罗斯政府副总理德米特里·切尔内申科](https://zh.vietnamplus.vn/article-post272430.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -68,11 +68,11 @@
 
 自建立外交关系以来，越南与俄罗斯始终精心培育传统友谊，不断推动多领域合作；其中，经贸合作日益彰显重要支柱作用，为双方带来了实实在在的利益。尽管全球经济和地缘政治局势复杂多变，双边贸易仍保持积极增长态势。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南—俄罗斯深入挖掘双边贸易潜力](https://zh.vietnamplus.vn/article-post272404.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -84,11 +84,11 @@
 
 12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
 
-![俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1VgXKo6u-YXdiYsuhX7jZl-ouj5KmmzvaCbOlu_MGtxdJ_HAwVmPdLSGbvL3umRH82RcQjKaNtFTm3FGCU2BarKOZeG4KJciGfWuTNpEJOo3-Sx3WeHh1BU5e17kmCK87GbBDQDm_Z3qz0QyhD4wQpNtzE8y1-NT73eJ5a95ObY0qmHXbLjluXYQnyYOcxaVIKFwXBnJYLgzc2pvtOMH7yc%2Fvnanet-potal-35-nam-quan-he-nga-asean-vai-tro-cua-viet-nam-va-hop-tac-chien-luoc-nga-asean-truoc-nhung-thach-thuc-toan-cau-8828179.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-值此越共中央总书记、国家主席苏林对俄罗斯联邦进行国事访问之际，俄罗斯外交部莫斯科国际关系学院（MGIMO）东盟中心副主任瓦列里娅·韦尔希尼娜博士接受越通社驻俄记者采访，就双边合作前景、越南在地区安全架构中的战略地位以及推动双方经济、科技、教育和民间交流等领域的合作阐述看法。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作](https://zh.vietnamplus.vn/article-post272393.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -100,11 +100,11 @@
 
 12月10日，越共中央总书记、国家主席苏林在河内会见了自12月9日至10日对越南进行正式访问并共同主持越南—俄罗斯经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科](https://zh.vietnamplus.vn/article-post272429.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -116,11 +116,11 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://zh.vietnamplus.vn/article-post272428.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -292,11 +292,11 @@ APEC 2027：越南提出三大重点优先事项
 
 12月10日，“东盟-新西兰愿景基金”正式启动仪式在位于印度尼西亚雅加达的东盟秘书处驻地举行，为对接《东盟2045年发展优先事项》的区域合作倡议开辟了新的支持机制。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南协同推动东盟—新西兰愿景基金有效运作](https://zh.vietnamplus.vn/article-post272427.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -324,11 +324,11 @@ APEC 2027：越南提出三大重点优先事项
 
 越通社特派记者报道，当地时间12月10日中午，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开阿斯塔纳，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金邀请，启程对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席陈青敏及夫人圆满结束对哈萨克斯坦共和国的正式访问](https://zh.vietnamplus.vn/article-post272421.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -340,11 +340,11 @@ APEC 2027：越南提出三大重点优先事项
 
 12月10日，在越南外交部例行记者会上，针对记者提出有关法国国会通过了允许批准《越南与欧盟投资保护协定》（EVIPA）的法律草案，越南对此有何反应的问题，外交部发言人范秋姮表示： 越南欢迎并高度评价法国国会通过允许批准《越南与欧盟投资保护协定》的法律草案。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案](https://zh.vietnamplus.vn/article-post272416.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -372,11 +372,11 @@ APEC 2027：越南提出三大重点优先事项
 
 越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[☕️ 越通社新闻下午茶（2026.12.10）](https://zh.vietnamplus.vn/article-post272410.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -906,11 +906,11 @@ APEC 2027：越南提出三大重点优先事项
 
 在对哈萨克斯坦进行正式访问期间，越南国会主席夫人阮氏清娥于当地时间12月9日下午造访哈萨克斯坦国家舞蹈学院。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席夫人访问哈萨克斯坦国家舞蹈学院](https://zh.vietnamplus.vn/article-post272366.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

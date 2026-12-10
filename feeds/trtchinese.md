@@ -964,7 +964,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 韩国此前也于昨日宣布，朝鲜向东海方向发射了数枚短程弹道导弹。
 
-![韩国和日本称：朝鲜向东海发射导弹](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7bcb13e41364dbce308f00/original/68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg?w=800&ssl=1&quality=75)
+![韩国和日本称：朝鲜向东海发射导弹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75)
 
 （资料图）韩国和日本宣布朝鲜向半岛东部海域发射导弹 / AFP (Wire)
 
@@ -1004,7 +1004,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 据报道，截至2026年初，德国约有52万人无家可归，其中约2.8万人露宿街头。
 
-![德国约有2.8万人露宿街头](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/28/6a40da0f178b887e2db52853/original/45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg?w=800&ssl=1&quality=75)
+![德国约有2.8万人露宿街头](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75)
 
 德国约有2.8万人流落街头 / AFP (Wire)
 
@@ -1058,7 +1058,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-![俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=800&ssl=1&quality=75)
+![俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75)
 
 （资料图）俄罗斯：“乌克兰对塔甘罗格市的袭击造成8人死亡” / reuters
 
@@ -1100,7 +1100,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 加告兹自治区于11月15日举行的主席选举第二轮投票于11月29日进行。
 
-![埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=800&ssl=1&quality=75)
+![埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F30%2F6b0d7b115a5bfe531fbe64ac%2Foriginal%2F98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg&q=75)
 
 埃尔多安总统祝贺赢得加告兹自治区主席选举的斯托亚诺格洛 / AP (Wire)
 
@@ -1144,7 +1144,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-![哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=800&ssl=1&quality=75)
+![哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75)
 
 哥伦比亚卡塔通博地区无人机袭击致3人死亡 / AFP (Wire)
 
@@ -1190,7 +1190,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 法国国防部已与阿丽亚娜集团（ArianeGroup）达成协议，计划于2035年前交付该型导弹。
 
-![法国将研发射程达2500公里的弹道导弹](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=800&ssl=1&quality=75)
+![法国将研发射程达2500公里的弹道导弹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75)
 
 （资料图）法国将研发射程达2500公里的弹道导弹 / Reuters (Wire)
 
@@ -1232,7 +1232,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-![马德里教师罢工进入第二个月](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=800&ssl=1&quality=75)
+![马德里教师罢工进入第二个月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75)
 
 （资料图）西班牙首都马德里教师罢工仍在继续 / Anadolu Agency (Wire)
 
@@ -1274,7 +1274,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-![泽连斯基称特朗普不希望乌克兰赢得战争](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=800&ssl=1&quality=75)
+![泽连斯基称特朗普不希望乌克兰赢得战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75)
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1304,7 +1304,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-![伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=800&ssl=1&quality=75)
+![伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75)
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1332,7 +1332,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-![英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=800&ssl=1&quality=75)
+![英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75)
 
 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕，以防备可能发生的俄罗斯袭击（资料图） / Reuters (Wire)
 
@@ -1378,7 +1378,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 美国总统表示，民主党人要求他撤出驻扎在该地区的美军，并放弃战争。
 
-![特朗普：美国正“赢得对伊战争”，不会撤出该地区](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=800&ssl=1&quality=75)
+![特朗普：美国正“赢得对伊战争”，不会撤出该地区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75)
 
 （资料图）特朗普表示，他们“正处于赢得”伊朗战争的“过程中”，且不会从该地区撤军。 / AP
 
@@ -1946,7 +1946,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=800&ssl=1&quality=75)
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75)
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基在伦敦举行会晤 / Anadolu Agency (Wire)
 
@@ -1992,7 +1992,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 "变革阵营"与Yashar党领袖艾森科特："我们将组建紧急政府，将内塔尼亚胡赶下台"
 
-![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/03/6ae94f8ba1f364824caf5b2c/original/118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG?w=800&ssl=1&quality=75)
+![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75)
 
 以色列“变革阵营”及亚沙尔党领导人加迪·艾森科特宣布，他已组建联合政府，将结束现任总理本雅明·内塔尼亚胡的执政。
 
@@ -2024,7 +2024,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 美国中情局局长在加利福尼亚州举办的里根国家国防论坛上就该议题发表了看法。
 
-![中情局局长称伊朗的石油出口将于12月底停止](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/05/14/6a063f34c1036c76a3352934/original/9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg?w=800&ssl=1&quality=75)
+![中情局局长称伊朗的石油出口将于12月底停止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75)
 
 美国中央情报局（CIA）局长约翰·拉特克利夫称，由于美国的海上封锁，伊朗石油出口将在12月底完全停止，德黑兰当局将被迫在经济压力下作出让步。
 
@@ -2048,7 +2048,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 叙利亚总统艾哈迈德·沙拉在联合国大会的表决中表示，支持戈兰高地属于叙利亚领土的国家数量已增至138个。戈兰高地目前被以色列占领。
 
-![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cb959fee9d5514906dc876/original/ddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg?w=800&ssl=1&quality=75)
+![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cb959fee9d5514906dc876%2Foriginal%2Fddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg&q=75)
 
 总统沙拉在卡塔尔首都多哈举行的2026年多哈论坛上表示，叙利亚解放前，约有80多个国家在有关戈兰问题正当性的投票中投票支持，如今这一数字已增至138个国家，其中包括英国等大国。
 
@@ -2072,7 +2072,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 乌克兰总统弗拉基米尔·泽连斯基表示，乌方袭击了俄罗斯在下诺夫哥罗德州的军事目标，但乌方与该州所属萨罗夫市核设施发生的火灾无关。
 
-![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/15/6a572e43f326b018019f8553/original/04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG?w=800&ssl=1&quality=75)
+![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75)
 
 乌克兰总统弗拉基米尔·泽连斯基 / reuters
 

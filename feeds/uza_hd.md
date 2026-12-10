@@ -182,7 +182,7 @@
 
 奥地利将义务兵役从六个月延长至九个月。议会下院批准的这一决定是在欧洲安全担忧加剧的背景下作出的。
 
-![德国计划在军队上投入数十亿美元](https://i3.wp.com/cdn.uza.uz/2025/03/24/13/02/kF3fGaVGPdGCXDkPTxIpafPbZWItRaat_low.jpg?w=1200&ssl=1&quality=75)
+![德国计划在军队上投入数十亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F03%2F24%2F13%2F02%2FkF3fGaVGPdGCXDkPTxIpafPbZWItRaat_low.jpg&q=75)
 
 > 原文出處：[奥地利正在延长兵役期限](https://uza.uz/cn/posts/post_955785)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -232,7 +232,7 @@
 
 哈萨克斯坦总理奥尔扎斯·别克捷诺夫与俄罗斯国家原子能公司总裁阿列克谢·利哈乔夫讨论了“巴尔喀什”核电站建设及项目实施期限。据哈萨克斯坦政府新闻处报道。
 
-![乌兹别克斯坦代表团学习俄罗斯核工业先进经验](https://i3.wp.com/cdn.uza.uz/2026/06/13/15/19/lsRRRDgfPlLxzYamzo6hLmgIQDl0qNzs_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦代表团学习俄罗斯核工业先进经验](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F13%2F15%2F19%2FlsRRRDgfPlLxzYamzo6hLmgIQDl0qNzs_low.jpg&q=75)
 
 乌兹别克斯坦代表团学习俄罗斯核工业先进经验
 
@@ -282,7 +282,7 @@
 
 中国在今年11月继续购买黄金。结果，中国在黄金储备规模上超过法国和意大利，位居世界第五，排在美国、德国和国际货币基金组织之后。
 
-![乌兹别克斯坦的黄金和外汇储备创下新纪录](https://i3.wp.com/cdn.uza.uz/2026/02/09/14/22/4jAowDXpGeh3NnsMRMutDnzXK5ms1C9z_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦的黄金和外汇储备创下新纪录](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F09%2F14%2F22%2F4jAowDXpGeh3NnsMRMutDnzXK5ms1C9z_low.jpg&q=75)
 
 > 原文出處：[中国黄金储备超过法国和意大利](https://uza.uz/cn/posts/post_955215)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -336,7 +336,7 @@
 
 众所周知，今年12月4日，企业家和实业家运动——乌兹别克斯坦自由民主党第二次代表大会上提出了将党更名为“新乌兹别克斯坦”的建议，该建议获得支持。
 
-![在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动](https://i3.wp.com/cdn.uza.uz/2022/06/05/08/53/OeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg?w=1200&ssl=1&quality=75)
+![在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F06%2F05%2F08%2F53%2FOeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg&q=75)
 
 在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动
 
@@ -390,7 +390,7 @@
 
 乌兹别克斯坦代表团成员在日本残奥会上取得了优异成绩，登上了领奖台的最高处。
 
-![我们的残疾人自行车运动员在世界锦标赛上获奖，受到热烈欢迎](https://i3.wp.com/cdn.uza.uz/2025/09/03/10/00/3qn4zcBXJyHljz7AfK3PXgRZknxjw1qO_low.jpg?w=1200&ssl=1&quality=75)
+![我们的残疾人自行车运动员在世界锦标赛上获奖，受到热烈欢迎](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F03%2F10%2F00%2F3qn4zcBXJyHljz7AfK3PXgRZknxjw1qO_low.jpg&q=75)
 
 我们的残疾人自行车运动员在世界锦标赛上获奖，受到热烈欢迎
 
@@ -404,25 +404,11 @@
 
 蒙古国外交部长巴特蒙赫·巴特策策格在对韩国进行正式访问期间，会见了韩国国务总理韩悳洙。据“阿纳多卢”通讯社报道。
 
-![乌兹别克斯坦总统已确定与韩国进出口银行合作的优先领域](https://i3.wp.com/cdn.uza.uz/2026/09/15/15/04/aDQIeoUTktJIOfGPdXOWqDmanB9jaupo_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦总统已确定与韩国进出口银行合作的优先领域](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F15%2F15%2F04%2FaDQIeoUTktJIOfGPdXOWqDmanB9jaupo_low.jpg&q=75)
 
 乌兹别克斯坦总统已确定与韩国进出口银行合作的优先领域
 
 > 原文出處：[蒙古——韩国：双边贸易额将达到十亿美元](https://uza.uz/cn/posts/_943806)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 因凡蒂诺、特朗普、FIFA：美国国会要调查什么？
-
-*2026-12-02*
-
-民主党在1月掌控众议院后宣布，美国国会将就国际足联主席詹尼·因凡蒂诺出售世界杯股份的未成功计划展开调查。
-
-![美国因安全原因退出“FIFA U-17”世界杯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcdn.uza.uz%2F2026%2F11%2F13%2F15%2F06%2FTXVXB9Eq6frBHHwHbbhoyMnUb7UWRqnK_low.jpg&q=75)
-
-美国因安全原因退出“FIFA U-17”世界杯
-
-> 原文出處：[因凡蒂诺、特朗普、FIFA：美国国会要调查什么？](https://uza.uz/cn/posts/fifa_948468)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
@@ -432,11 +418,39 @@
 
 今天，11月15日，在墨西哥圣胡安-德洛斯拉戈斯市，有24个国家队伍参加的截肢者足球世界锦标赛开赛。
 
-![乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯](https://i3.wp.com/cdn.uza.uz/2025/10/29/12/05/balZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg?w=1200&ssl=1&quality=75)
+![乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F29%2F12%2F05%2FbalZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg&q=75)
 
 乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯
 
 > 原文出處：[截肢者足球：今天开赛的世界锦标赛上乌兹别克斯坦队参赛](https://uza.uz/cn/posts/_938296)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
+## 因凡蒂诺、特朗普、FIFA：美国国会要调查什么？
+
+*2026-12-02*
+
+民主党在1月掌控众议院后宣布，美国国会将就国际足联主席詹尼·因凡蒂诺出售世界杯股份的未成功计划展开调查。
+
+![美国因安全原因退出“FIFA U-17”世界杯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F15%2F06%2FTXVXB9Eq6frBHHwHbbhoyMnUb7UWRqnK_low.jpg&q=75)
+
+美国因安全原因退出“FIFA U-17”世界杯
+
+> 原文出處：[因凡蒂诺、特朗普、FIFA：美国国会要调查什么？](https://uza.uz/cn/posts/fifa_948468)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
+## 古特雷斯：安理会常任理事国中有3个来自欧洲，这毫无依据
+
+*2026-12-06*
+
+“联合国安理会五个常任理事国中有三个来自欧洲，”秘书长安东尼奥·古特雷斯在第二十四届多哈论坛上表示。“我也是欧洲人，但我不为旧大陆在安理会占据3个席位辩护。”
+
+![古特雷斯表示，他不相信联合国安理会会在短期内进行改革](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F04%2F29%2F07%2F17%2FZkCNZB1g0bZ8pjEnrgYKZtNw10ogw6mK_low.PNG&q=75)
+
+古特雷斯表示，他不相信联合国安理会会在短期内进行改革
+
+> 原文出處：[古特雷斯：安理会常任理事国中有3个来自欧洲，这毫无依据](https://uza.uz/cn/posts/3_952797)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
@@ -446,25 +460,11 @@
 
 沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
 
-![在安集延，确保经济增长和人民福祉的优先任务已经确定](https://i3.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=1200&ssl=1&quality=75)
+![在安集延，确保经济增长和人民福祉的优先任务已经确定](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75)
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
 
 > 原文出處：[会议讨论了苏尔汉河地区全面发展的优先事项](https://uza.uz/cn/posts/_825161)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 住房供应将大幅增加
-
-*2025-01-23*
-
-1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
-
-![今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划](https://i3.wp.com/cdn.uza.uz/2025/01/23/16/47/tE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg?w=1200&ssl=1&quality=75)
-
-今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
-
-> 原文出處：[住房供应将大幅增加](https://uza.uz/cn/posts/_681022)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
@@ -486,7 +486,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-![每周摘要](https://i3.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75)
+![每周摘要](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75)
 
 > 原文出處：[一周详情](https://uza.uz/cn/posts/_904821)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
@@ -498,7 +498,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-![在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。](https://i3.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75)
+![在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75)
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -524,7 +524,7 @@
 
 第五届国际环境大会以“青年——未来的创造者！”为主题，在卡什卡达里亚州沙赫里萨布兹区洛钦儿童健康营举行。
 
-![迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议](https://i3.wp.com/cdn.uza.uz/2026/11/13/08/32/Aa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg?w=1200&ssl=1&quality=75)
+![迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F08%2F32%2FAa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg&q=75)
 
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
 

@@ -38,13 +38,13 @@ New data says UK women will on average live for 83 years and men 79, although pe
 
 
 ---
-## Police investigating drugging and sexual assault of 18 women in Scotland
+## Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
 
 *2026-12-10*
 
-Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
+In his annual marathon phone-in, Russia's leader vows to continue the war until victory.
 
-> 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,13 +58,23 @@ The number of patients in hospital in England with flu has hit 5,793 – the hig
 
 
 ---
-## Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
+## Police investigating drugging and sexual assault of 18 women in Scotland
 
 *2026-12-10*
 
-In his annual marathon phone-in, Russia's leader vows to continue the war until victory.
+Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
 
-> 原文出處：[Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fired-up Fury refuses to shake Joshua's hand at weigh-in
+
+*2026-12-10*
+
+A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
+
+> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,6 +108,16 @@ Danish comedian Rasmus Wallbridge was told he was the subject of a documentary b
 
 
 ---
+## GCHQ reveals code-cracking challenge in this year's Christmas card
+
+*2026-12-10*
+
+Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
+
+> 原文出處：[GCHQ reveals code-cracking challenge in this year's Christmas card](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony
 
 *2026-12-10*
@@ -128,13 +148,13 @@ A look at why gyms impose restrictions on under 16s - and whether the rules are 
 
 
 ---
-## What Germany's far-right AfD can do with its new power in east
+## How much crime is there on the New York City subway?
 
 *2026-12-10*
 
-The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.
+The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.
 
-> 原文出處：[What Germany's far-right AfD can do with its new power in east](https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[How much crime is there on the New York City subway?](https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -155,16 +175,6 @@ Giorgia Aloi details the skin reaction her mother got from a counterfeit foundat
 Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones
 
 > 原文出處：['Just a brilliant broadcaster': Ian Robertson remembered by his successor](https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## GCHQ reveals code-cracking challenge in this year's Christmas card
-
-*2026-12-10*
-
-Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
-
-> 原文出處：[GCHQ reveals code-cracking challenge in this year's Christmas card](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +208,16 @@ ChatGPT noticed jumbled words in his messages and urged him to seek medical atte
 
 
 ---
+## Canada has been quietly building its own foreign spy service, Mark Carney says
+
+*2026-12-10*
+
+Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.
+
+> 原文出處：[Canada has been quietly building its own foreign spy service, Mark Carney says](https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Burnham says BBC funding leaks were unfortunate but could help shape plans
 
 *2026-12-10*
@@ -205,16 +225,6 @@ ChatGPT noticed jumbled words in his messages and urged him to seek medical atte
 The government is set to publish a white paper on the future funding of the BBC next week.
 
 > 原文出處：[Burnham says BBC funding leaks were unfortunate but could help shape plans](https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Luigi Mangione must face state murder trial, New York court rules
-
-*2026-12-10*
-
-Mangione admitted to killing a health insurance executive in federal court, but his lawyers argue he should not face a second trial for the same murder.
-
-> 原文出處：[Luigi Mangione must face state murder trial, New York court rules](https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,16 +268,6 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## England told to stay vigilant after armed robbery near hotel
-
-*2026-12-10*
-
-England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.
-
-> 原文出處：[England told to stay vigilant after armed robbery near hotel](https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press
 
 *2026-12-10*
@@ -278,16 +278,6 @@ Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions Lea
 
 
 ---
-## Sherrock had £36 in 'normal' account and £501,000 in another
-
-*2026-12-10*
-
-Fallon Sherrock says she had £36 in her "normal account" and £501,000 in another after beating Luke Littler in a single-leg challenge.
-
-> 原文出處：[Sherrock had £36 in 'normal' account and £501,000 in another](https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Fury v Joshua - heavyweight title fight predictions
 
 *2026-12-10*
@@ -295,3 +285,23 @@ Fallon Sherrock says she had £36 in her "normal account" and £501,000 in anoth
 Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
 
 > 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## England told to stay vigilant after armed robbery near hotel
+
+*2026-12-10*
+
+England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.
+
+> 原文出處：[England told to stay vigilant after armed robbery near hotel](https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Sherrock had £36 in 'normal' account and £501,000 in another
+
+*2026-12-10*
+
+Fallon Sherrock says she had £36 in her "normal account" and £501,000 in another after beating Luke Littler in a single-leg challenge.
+
+> 原文出處：[Sherrock had £36 in 'normal' account and £501,000 in another](https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

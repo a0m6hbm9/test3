@@ -824,7 +824,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣
 
-![亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/03/7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp?w=800&ssl=1&quality=75)
+![亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75)
 
 亚美尼亚对哈萨克斯坦的新核电站建设模式感兴趣。
 
@@ -842,41 +842,41 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/qDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FqDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/i69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/YvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FYvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/vDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FvDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/bmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FbmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/i1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/nblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fnblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2F8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/CeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FCeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/f4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2Ff4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/KOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FKOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/EpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FEpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/QNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FQNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp?w=800&ssl=1&quality=45)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp&q=25)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/hrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FhrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/WmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FWmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/zSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FzSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp&q=65)
 
 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
@@ -996,7 +996,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FOpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/DfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FDfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp&q=75)
 
 2026年塔拉勒王子人类发展国际奖颁奖典礼
 
@@ -1008,7 +1008,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-12-02*
 
-![](https://i3.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2ON4ujwtxNQ%2Fhqdefault.jpg&q=75)
 
 > 原文出處：[莫斯科的帕什尼扬-普京会晤](https://armenpress.am/zh/article/1267236)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -1018,7 +1018,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-11-24*
 
-![](https://i3.wp.com/i.ytimg.com/vi/faKhOoT5TfI/hqdefault.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfaKhOoT5TfI%2Fhqdefault.jpg&q=75)
 
 亚美尼亚总理与罗马尼亚总统的单独会晤已经举行
 
@@ -1074,7 +1074,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-10-22*
 
-![英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/ka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp?w=800&ssl=1&quality=75)
+![英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75)
 
 英伟达创始人兼首席执行官黄仁勋在柏林举行的英伟达GTC（GPU Technology Conference）上发表演讲，讨论了人工智能基础设施的扩展以及新型云公司在这一进程中的作用。Firebird代表团也出席了会议。
 
@@ -1096,7 +1096,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2026-08-13*
 
-![《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://i3.wp.com/armenpress.am/storage/images/articles/2026/08/13/3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp?w=800&ssl=1&quality=75)
+![《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F13%2F3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp&q=75)
 
 美国宇航局最新月球任务，历史性的《阿耳忒弥斯二号》任务的两名成员美国宇航员维克多.格洛弗和加拿大宇航员杰里米.汉森将作为演讲嘉宾出席第八届斯塔尔慕斯（Starmus）节日。
 
@@ -1120,7 +1120,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚冻结成员资格后称重返集安组织已无可能
 
-![亚美尼亚冻结成员资格后称重返集安组织已无可能](https://i3.wp.com/armenpress.am/storage/images/articles/2026/08/11/qoRRh18DxqmE61Zw6s6vzM1kXI64Bd5g3tXU8rPK.webp?w=800&ssl=1&quality=75)
+![亚美尼亚冻结成员资格后称重返集安组织已无可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F11%2FqoRRh18DxqmE61Zw6s6vzM1kXI64Bd5g3tXU8rPK.webp&q=75)
 
 亚美尼亚冻结其在集体安全条约组织的参与已有数年，且看不到回返之路。
 
@@ -1138,19 +1138,19 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2026-07-27*
 
-![研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://i3.wp.com/armenpress.am/storage/images/articles/2026/07/27/FI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp?w=800&ssl=1&quality=75)
+![研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FFI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp&q=75)
 
 在亚美尼亚，女性每周用于工作的时间多于男性。女性因承担家务劳动，在体力上比男性负担更重。由《亚美尼亚》咨询公司受联合国人口基金亚美尼亚办事处委托、英国资助进行的研究显示，女性平均每周花费15.3小时用于家务劳动，如做饭、打扫、洗衣，并花费8.6小时用于照看子女、老一辈人等。
 
 在“亚美尼亚通讯社”新闻厅举行的记者会上，《亚美尼亚》封闭式股份公司管理咨询部门负责人提格兰·德尔巴希扬在介绍研究结果时表示，这一工作负荷的高峰期落在30至35岁的女性身上，每周达到44至49小时。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/07/27/27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2F27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp&q=75)
 
 “男性平均每周花费3.6小时用于家务劳动，2.2小时用于照料事务，其负担峰值仅在30至40岁之间达到每周8至11小时。研究表明，处于工作年龄段的女性所做的工作量约为男性的4至5倍。这是非货币化的工作，即没有报酬，但女性在从事这类劳动时创造了成果，这一成果非常重要，应当得到重视，”提格兰·德尔巴希扬解释。
 
 提格兰·德尔巴希扬在分析研究结果时指出，女性所做的工作中有78%是无偿劳动。换句话说，这是女性在家中用于照料家庭所付出的工作量占比。实际上，女性所做的工作中仅有22%获得报酬。而就男性而言，约11%的工作为无偿劳动，89%为有偿劳动。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/07/27/IS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FIS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp&q=75)
 
 发言者指出，女性在社会中的生产力要高得多，因为她们受教育程度更高。因此，发言者认为，应当为女性提供工作的机会，以免经济失去创造更高附加值的机会。
 
@@ -1164,7 +1164,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2025-11-19*
 
-![重启区域互联互通需要开展极其周密且细致的工作——专家](https://i3.wp.com/armenpress.am/storage/images/articles/2025/11/19/lcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp?w=800&ssl=1&quality=75)
+![重启区域互联互通需要开展极其周密且细致的工作——专家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2025%2F11%2F19%2FlcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp&q=75)
 
 重启南高加索地区的互联互通并协调所有区域国家的利益，需要开展极其周密且细致的工作。
 
@@ -1186,7 +1186,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2024-12-24*
 
-![专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://i3.wp.com/armenpress.am/storage/images/articles/2024/12/23/LEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp?w=800&ssl=1&quality=75)
+![专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2024%2F12%2F23%2FLEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp&q=75)
 
 埃里温，12月24日，阿尔门新闻媒体: 2024年，南高加索地区的局势始终存在某种程度的不确定性。这种不确定性仍然存在，甚至在某些方面可能有所增加。这主要与亚美尼亚和阿塞拜疆关系正常化的现实以及格鲁吉亚正在发生的进程有关。
 
@@ -1218,7 +1218,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬
 
-![我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://i3.wp.com/armenpress.am/static/news/b/2024/04/1136070.jpg?w=800&ssl=1&quality=75)
+![我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1136070.jpg&q=75)
 
 埃里温，4月30日，阿尔门新闻媒体: 亚美尼亚外交部长阿拉拉特·米尔佐扬强调，集体安全条约组织的机制必须运作，亚美尼亚不想成为一个不起作用的机制的一部分。据阿尔门新闻媒体报道，米尔佐扬在接受半岛电视台采访时发表了这番讲话。
 
@@ -1232,23 +1232,23 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2026-12-02*
 
-![阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/02/jzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp?w=800&ssl=1&quality=65)
+![阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FjzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp&q=65)
 
 亚美尼亚提交的两项提名被列入联合国教科文组织人类非物质文化遗产代表作名录。它们是《阿雷尼社区酿酒传统》和《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/02/YCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FYCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp&q=75)
 
 据亚美尼亚教育、科学、文化和体育部称，列入名录的正式确认于12月2日在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上进行，该会议于11月30日至12月5日举行。
 
 值得注意的是，两项新列入名录的遗产之一《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》是与伊朗伊斯兰共和国联合提交的多国提名。它反映了两个民族的文化中所保留传统之间的共性和联系。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/02/w7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Fw7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp&q=75)
 
 这些提名由亚美尼亚教育、科学、文化和体育部在相关社区、文化遗产传承人、专家和有关组织的参与下编制。
 
 “这两项新列入名录都是亚美尼亚非物质文化遗产获得国际认可和推广的重要里程碑。它们有助于提高亚美尼亚非物质文化遗产的国际知名度和推广，认可各社区的文化认同、其传统及传承人的作用，并确保传统知识、技能和实践的活力及其代代相传。提名列入对于提高年轻一代对自身文化遗产的兴趣、加强文化多样性、跨文化对话和各国人民之间的相互理解尤为重要。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/02/IhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FIhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp&q=75)
 
 同时，列入联合国教科文组织名录不仅是国际认可方面的重要里程碑，也是确保这些传统持续活力的长期责任。社区和遗产传承人的积极参与对这一进程至关重要，因为非物质文化遗产的真正价值在于其持续实践、传承以及在社会生活中的意义，”该部表示。
 
@@ -1280,7 +1280,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。据“亚美尼亚通讯社”报道，西班牙获得第二名，法国获得第三名。观众通过在JESC.tv上在线投票帮助决定获胜者，最多可为三首歌曲投票。在评审团投票中，亚美尼亚分别获得塞浦路斯和阿尔巴尼亚各12分，荷兰和圣马力诺各10分，葡萄牙3
 
-![亚美尼亚赢得2026年少年欧洲歌唱大赛](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/25/enr8dgji2YmLqbsA7HgFRN1npFPXbAEGpZXJLZG0.webp?w=800&ssl=1&quality=75)
+![亚美尼亚赢得2026年少年欧洲歌唱大赛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2Fenr8dgji2YmLqbsA7HgFRN1npFPXbAEGpZXJLZG0.webp&q=75)
 
 在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。
 
@@ -1302,7 +1302,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚总理与联合国教科文组织总干事举行了会晤
 
-![亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/16/eueyw5c0SgO6zB6Uaxr40B1SgE8hNuAGnX9HneYC.webp?w=800&ssl=1&quality=75)
+![亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F16%2Feueyw5c0SgO6zB6Uaxr40B1SgE8hNuAGnX9HneYC.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬会见了联合国教科文组织总干事哈立德.阿纳尼。
 
@@ -1322,7 +1322,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 总理与独联体国家元首一起参观民族文化和美食节
 
-![总理与独联体国家元首一起参观民族文化和美食节](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/08/VMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp?w=800&ssl=1&quality=75)
+![总理与独联体国家元首一起参观民族文化和美食节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F08%2FVMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp&q=75)
 
 总理尼科尔.帕什尼扬与独联体国家领导人一起参观了土库曼斯坦的阿瓦扎国家旅游区。
 
@@ -1344,7 +1344,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军
 
-![体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/25/gS44XiYFFExHPqDeGQ6oshG8cy8stqfOaqW000o4.webp?w=800&ssl=1&quality=75)
+![体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2FgS44XiYFFExHPqDeGQ6oshG8cy8stqfOaqW000o4.webp&q=75)
 
 亚美尼亚体操队成员亚瑟.达夫特扬成为世界锦标赛双料冠军。
 
@@ -1362,7 +1362,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金
 
-![亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/24/O3rU1xx7ItdggcH4PUaoBiTK19PiEsiAUkYc4T4e.webp?w=800&ssl=1&quality=75)
+![亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F24%2FO3rU1xx7ItdggcH4PUaoBiTK19PiEsiAUkYc4T4e.webp&q=75)
 
 亚美尼亚国家体操队运动员哈姆莱特.马努基扬在荷兰鹿特丹举行的世界艺术体操锦标赛鞍马决赛中夺得金牌。
 
@@ -1382,7 +1382,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌
 
-![亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://i3.wp.com/armenpress.am/storage/images/articles/2026/09/28/PW4a8J3Ugb1RL9QKWTs90xQdxOJkhqq3qGQLl11M.webp?w=800&ssl=1&quality=75)
+![亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F28%2FPW4a8J3Ugb1RL9QKWTs90xQdxOJkhqq3qGQLl11M.webp&q=75)
 
 亚美尼亚国家体操队队员在“世界挑战杯”下一阶段比赛中夺得金牌和银牌。
 
@@ -1400,7 +1400,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森
 
-![14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://i3.wp.com/armenpress.am/storage/images/articles/2026/08/19/xW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp?w=800&ssl=1&quality=75)
+![14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F19%2FxW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp&q=75)
 
 亚美尼亚国际象棋联合会在一份新闻稿中表示，14岁的国际棋联大师、亚美尼亚棋手蒂格兰.汉巴尔祖米扬在8月18日举行的“Titled Tuesday”网络国际象棋锦标赛中击败了世界排名第一的棋手马格努斯.卡尔森。
 
@@ -1416,7 +1416,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务
 
-![中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/02/JgBoTPnhAI1aENQ207orOBp12f3rmz9Lrn2sNGxq.webp?w=800&ssl=1&quality=75)
+![中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FJgBoTPnhAI1aENQ207orOBp12f3rmz9Lrn2sNGxq.webp&q=75)
 
 中国南方航空公司在埃里温-乌鲁木齐航线上正式推出国际通程中转服务，使亚美尼亚与中国主要城市之间的出行更加便捷高效。
 
@@ -1432,25 +1432,25 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2026-11-26*
 
-![中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/25/SCPZCHpuKZc5O8Yyz9aC07WYjl38daLJDcQNIs3c.webp?w=800&ssl=1&quality=75)
+![中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FSCPZCHpuKZc5O8Yyz9aC07WYjl38daLJDcQNIs3c.webp&q=75)
 
 在学习中文和中文教学方面取得突出进步和成绩的中小学生、大学生、教师和讲师获得了助学金和荣誉证书。
 
 据亚美尼亚通讯社报道，中文学习和教学竞赛获奖者颁奖仪式在中国大使馆隆重举行。仪式上，对为汉语在亚美尼亚的推广和教学作出重要贡献的人员予以表彰。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/25/pJoMgdREpW3YjqyrIPyCxOvQZKYZ6nAl21sHKZgh.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FpJoMgdREpW3YjqyrIPyCxOvQZKYZ6nAl21sHKZgh.webp&q=75)
 
 中华人民共和国驻亚美尼亚共和国特命全权大使李鑫炜祝贺竞赛参与者和获奖者，并强调中文是世界上最古老、最难的语言之一，学习中文需要付出巨大努力、持之以恒和多年的工夫。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/25/YcT364blXXF1lLR7rhQFjg8u2PbJvwj0bsuMU50O.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FYcT364blXXF1lLR7rhQFjg8u2PbJvwj0bsuMU50O.webp&q=75)
 
 “我为你们所有人感到骄傲和钦佩，因为如果我是你们，我可能没有勇气选择中文来学习或教授。我感谢亚美尼亚共和国政府和教育文化部多年来对亚美尼亚中文学习的支持。我希望在不久的将来会创造更多学习中文的平台。而这只有通过我们的共同努力才有可能，”大使指出。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/25/fiBJ4Z2vSkjaQqNqyrCyrrSN9COAGDorVA0SdbBY.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FfiBJ4Z2vSkjaQqNqyrCyrrSN9COAGDorVA0SdbBY.webp&q=75)
 
 据“布留索夫”国立大学孔子学院亚美尼亚方院长戈尔·萨尔基相介绍，此类活动不仅是对工作的认可，也是继续和发展已开始工作的重要激励。他指出，亚美尼亚对中国语言、历史和中国文化的兴趣逐年增长。汉语教学在普通教育和高等教育体系中的不断拓展，也是这种兴趣日益增长的一个体现。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/25/LzEfPm1MZnl0aSWpZrp1ydGFZzK6QtxAAbNofpN3.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FLzEfPm1MZnl0aSWpZrp1ydGFZzK6QtxAAbNofpN3.webp&q=75)
 
 “一个鲜明的例证是，目前亚美尼亚有7所学校将汉语作为主要课程进行教学。另有2所学校申请加入该项目。中文教学在高等教育体系中也在积极发展。亚美尼亚有3所大学将中文作为第一附加外语学习，”萨尔基相说。
 

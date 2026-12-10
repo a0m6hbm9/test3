@@ -1,3 +1,103 @@
+## Mozzies like you more if you drink beer and party hard, study suggests
+
+*2026-12-10｜Jacinta Bowler*
+
+In a quest to find out why some people get bitten more than others, researchers asked people at a Netherlands music festival to roll up their sleeves for science.
+
+> 原文出處：[Mozzies like you more if you drink beer and party hard, study suggests](https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Parents reflect on quick-fire labour that led to surprise home birth
+
+*2026-12-10｜Sarah Forster*
+
+Frantic phone calls and a last-minute ambulance arrival marked the unexpected home birth of baby Sophia.
+
+> 原文出處：[Parents reflect on quick-fire labour that led to surprise home birth](https://www.abc.net.au/news/2026-12-11/parents-reunite-with-paramedics-after-surprise-home-birth/107479650)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Dean Winter's made another big gamble — will it pay off this time?
+
+*2026-12-10｜Adam Langenberg*
+
+Just hours after he split from his party's stadium-supporting position, Dean Winter quit Tasmanian Labor's shadow cabinet. But what's the plan? He'll want a vastly better result than his last big throw of the dice.
+
+> 原文出處：[Dean Winter's made another big gamble — will it pay off this time?](https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How China cracked the 'quasi cartel' of the world's most powerful chips
+
+*2026-12-10｜Phoebe Hosier and Lucia Stein*
+
+Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America’s most advanced technology.
+
+> 原文出處：[How China cracked the 'quasi cartel' of the world's most powerful chips](https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## See how much of your personal information is available online
+
+*2026-12-10｜Julian Fell, Ben Spraggon, and Matt Liddy*
+
+Millions of Australians have been caught up in data breaches this week after cyber attacks on several major brands. Here's how much of your personal information is available online.
+
+> 原文出處：[See how much of your personal information is available online](https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## These three charts show how hard it is to be an Australian artist
+
+*2026-12-10｜Bhakthi Puvanenthiran and Madi Chwasta*
+
+A new report by Creative Australia and Screen Australia dives into stats behind our creative industries. Unsurprisingly, cost of living is having a massive impact.
+
+> 原文出處：[These three charts show how hard it is to be an Australian artist](https://www.abc.net.au/news/2026-12-11/state-of-australian-culture-report-2026/107474210)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Friday news quiz: Hacks, boos, LOLs and a spot of revenge
+
+*2026-12-10｜Lincoln Archer*
+
+You'll turn heads with your score in this week's news quiz, or get booed trying.
+
+> 原文出處：[Friday news quiz: Hacks, boos, LOLs and a spot of revenge](https://www.abc.net.au/news/2026-12-11/december-11-news-quiz/107483988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Heatwave sweeps back across south-east as temperatures soar
+
+*2026-12-10｜Tom Saunders*
+
+An ongoing heatwave across Australia's north and interior is now spreading back towards south-east states.
+
+> 原文出處：[Heatwave sweeps back across south-east as temperatures soar](https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## After years of failure, Indigenous policy desperately needs a reset
+
+*2026-12-10｜Michelle Grattan*
+
+The damning new report about racism and violence towards Indigenous people shows just how far the government has strayed from its ambitious aims.
+
+> 原文出處：[After years of failure, Indigenous policy desperately needs a reset](https://www.abc.net.au/news/2026-12-11/indigenous-policy-needs-reset-after-years-of-failure/107485730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The parents' guide to healthy kids' snacks
+
+*2026-12-10｜Anna Levy*
+
+Parents can feel overwhelmed by choice and marketing when it comes to choosing nutritious children's snacks. Two dietitians give their advice.
+
+> 原文出處：[The parents' guide to healthy kids' snacks](https://www.abc.net.au/news/2026-12-11/the-parents-guide-to-healthy-kids-snacks/107469604)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Judge rejects Mangione's double jeopardy claims, allowing state murder trial
 
 *2026-12-10*
@@ -145,103 +245,3 @@ Parramatta has pulled off a major recruitment coup with New South Wales and Aust
 As nations try to come to terms with a rise in cyber attacks, one of the 'Godfathers of AI' says governments must act, while issuing a warning about the "bad intentions" of some AI models.
 
 > 原文出處：['Godfather' of AI issues stark warning after swathe of cyber attacks](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The 'Australia-first' Ferrari lover set to buy ailing steelworks
-
-*2026-12-10｜Thomas Kelsall*
-
-Ferrari brand ambassador Matt Latimore made his fortune in exporting coal, but says he has the know-how to save one of Australia's last two structural steelworks.
-
-> 原文出處：[The 'Australia-first' Ferrari lover set to buy ailing steelworks](https://www.abc.net.au/news/2026-12-10/who-is-matt-latimore-whyalla-steelworks-bidder/107483104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Santos gas project set to go ahead after Federal Court dismisses appeal
-
-*2026-12-10｜Peter Sanders*
-
-A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.
-
-> 原文出處：[Santos gas project set to go ahead after Federal Court dismisses appeal](https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hackers demand Monash IVF pay ransom by Sunday or patient data will be released
-
-*2026-12-10｜Ange Lavoipierre and Rhiannon Hobbins*
-
-A new hacking group claiming to have stolen the personal details of more than 18,000 Monash IVF clients has threatened to publish them on Sunday unless a ransom is paid.
-
-> 原文出處：[Hackers demand Monash IVF pay ransom by Sunday or patient data will be released](https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nazi flags flying outside SA home lead to arrest, police say
-
-*2026-12-10*
-
-A 76-year-old man who was allegedly flying two Nazi flags outside his home has been arrested and will face court in January, police say.
-
-> 原文出處：[Nazi flags flying outside SA home lead to arrest, police say](https://www.abc.net.au/news/2026-12-10/two-nazi-flags-spotted-outside-home-police-say/107485868)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## CFMEU official wiped mobile phone after police raid, Victorian inquiry hears
-
-*2026-12-10｜Costa Haritos and Antonia O'Flaherty*
-
-Victoria's Big Build royal commission hears a senior CFMEU figure wiped his phone before he returned home to his panicked wife, as police raided their Melbourne home.
-
-> 原文出處：[CFMEU official wiped mobile phone after police raid, Victorian inquiry hears](https://www.abc.net.au/news/2026-12-10/big-build-inquiry-cfmeu-joe-myles-wiped-phone-police-raid/107484962)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man sentenced over 'appalling, outrageous' vandalism at sacred site
-
-*2026-12-10｜Philippe Perez*
-
-Jarrod Waddington will serve a year in prison after admitting to vandalising Paradise Falls, a Taungurung sacred site in Victoria's Alpine National Park.
-
-> 原文出處：[Man sentenced over 'appalling, outrageous' vandalism at sacred site](https://www.abc.net.au/news/2026-12-10/jarrod-waddington-jailed-for-graffiti-at-aboriginal-sacred-site/107484438)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Albanese cannot escape gas tax pressure as Labor MP breaks ranks
-
-*2026-12-10｜Courtney Gould*
-
-Anthony Albanese prides himself on the unity of the Labor caucus, but some within the party are starting to reassess that approach, particularly around the issue of a tax on gas exports.
-
-> 原文出處：[Albanese cannot escape gas tax pressure as Labor MP breaks ranks](https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Questions raised over future of Kati Thanda-Lake Eyre under water plan
-
-*2026-12-10｜Isabella Kelly*
-
-A draft water management plan released by the Queensland government could have devastating flow-on effects for far north South Australia and the Lake Eyre Basin, according to residents.
-
-> 原文出處：[Questions raised over future of Kati Thanda-Lake Eyre under water plan](https://www.abc.net.au/news/2026-12-10/kati-thanda-lake-eyre-water-harvesting-concerns/107469370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former Catholic priest jailed for historical child sex abuse
-
-*2026-12-10｜Emily Anderson and Isabella Garrido*
-
-A paedophile priest has been sentenced for offending against his 30th victim, nearly 50 years after the crimes.
-
-> 原文出處：[Former Catholic priest jailed for historical child sex abuse](https://www.abc.net.au/news/2026-12-10/neville-creen-sentenced-for-child-sexual-abuse/107474902)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How to navigate those awkward comments if you're avoiding alcohol
-
-*2026-12-10｜Anna Chisholm*
-
-If you’re not drinking these holidays or want to drink less, these are some ways you can manage unhelpful reactions and social pressure.
-
-> 原文出處：[How to navigate those awkward comments if you're avoiding alcohol](https://www.abc.net.au/news/2026-12-10/how-to-decline-alcohol-handle-unhelpful-awkward-responses/107474320)｜授權：版權屬澳洲廣播公司（ABC）及公眾
