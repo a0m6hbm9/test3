@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""內部產生器：由統一模板 + 每來源設定，寫出 13 個自足 .py 腳本。"""
+"""內部產生器：由統一模板 + 每來源設定，寫出各來源嘅自足 .py 腳本。"""
 import os
 
 TEMPLATE = '''#!/usr/bin/env python3
