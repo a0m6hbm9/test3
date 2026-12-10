@@ -146,32 +146,6 @@
 
 
 ---
-## Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS
-
-*2026-12-09*
-
-![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png)
-
-BELAGA, 9 Dis: Pelaksanaan projek Program Transformasi Luar Bandar (RTP) memberi peluang kepada penduduk Kampung Data Kakus menikmati kediaman lebih selesa menerusi pembinaan rumah panjang baharu.
-
-Uyang Rejun berkata, bantuan kerajaan berupa bahan binaan seperti batu bata, simen dan pasir membantu mengurangkan beban kewangan penduduk, terutama di kawasan pedalaman yang berdepan cabaran pengangkutan.
-
-Katanya, kemudahan penghantaran bahan binaan oleh kontraktor turut memudahkan proses pembinaan.
-
-Nomi Rejun pula berkata, rumah baharu itu memberi ruang lebih selesa kepada keluarganya yang mempunyai ramai ahli, sekali gus membolehkan kehidupan seharian lebih teratur.
-
-Sementara itu, Otam Liling menyifatkan bantuan berkenaan sebagai peluang menyediakan kediaman untuk keluarga dan generasi akan datang.
-
-Beliau turut menzahirkan penghargaan atas bantuan yang diterima, khususnya sebagai penduduk berusia yang memerlukan sokongan dalam membina rumah.
-
-Ketiga-tiga penduduk itu ditemui pada Majlis Simbolik Perasmian Tapak dan Struktur Projek Rumah Panjang Baharu Rumah Pelasan Fasa 1 (Long Kabuk), Kampung Data Kakus.
-
-Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan kesejahteraan penduduk luar bandar menerusi penyediaan kediaman lebih selesa dan kemudahan asas. -TVS
-
-> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
 
 *2026-12-09*
@@ -197,6 +171,32 @@ Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari
 Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
 
 > 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS
+
+*2026-12-09*
+
+![圖片](https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T103552.189.png)
+
+BELAGA, 9 Dis: Pelaksanaan projek Program Transformasi Luar Bandar (RTP) memberi peluang kepada penduduk Kampung Data Kakus menikmati kediaman lebih selesa menerusi pembinaan rumah panjang baharu.
+
+Uyang Rejun berkata, bantuan kerajaan berupa bahan binaan seperti batu bata, simen dan pasir membantu mengurangkan beban kewangan penduduk, terutama di kawasan pedalaman yang berdepan cabaran pengangkutan.
+
+Katanya, kemudahan penghantaran bahan binaan oleh kontraktor turut memudahkan proses pembinaan.
+
+Nomi Rejun pula berkata, rumah baharu itu memberi ruang lebih selesa kepada keluarganya yang mempunyai ramai ahli, sekali gus membolehkan kehidupan seharian lebih teratur.
+
+Sementara itu, Otam Liling menyifatkan bantuan berkenaan sebagai peluang menyediakan kediaman untuk keluarga dan generasi akan datang.
+
+Beliau turut menzahirkan penghargaan atas bantuan yang diterima, khususnya sebagai penduduk berusia yang memerlukan sokongan dalam membina rumah.
+
+Ketiga-tiga penduduk itu ditemui pada Majlis Simbolik Perasmian Tapak dan Struktur Projek Rumah Panjang Baharu Rumah Pelasan Fasa 1 (Long Kabuk), Kampung Data Kakus.
+
+Pelaksanaan projek itu mencerminkan komitmen kerajaan negeri dalam meningkatkan kesejahteraan penduduk luar bandar menerusi penyediaan kediaman lebih selesa dan kemudahan asas. -TVS
+
+> 原文出處：[Projek RTP tingkat keselesaan penduduk kampung data Kakus - TVS](https://www.tvsarawak.my/2026/12/09/projek-rtp-tingkat-keselesaan-penduduk-kampung-data-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

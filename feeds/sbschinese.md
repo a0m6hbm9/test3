@@ -4,11 +4,11 @@
 
 墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 日期。維州政府批評此事不屬於地方政府的職權範圍。
 
-![The Invasion Day rally in Redfern on January 26, 2018.](https://assets.sbs.com.au/dims4/default/5e19e64/2147483647/strip/true/crop/704x396+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&imwidth=1280)
+![The Invasion Day rally in Redfern on January 26, 2018.](https://assets.sbs.com.au/dims4/default/5e19e64/2147483647/strip/true/crop/704x396%2B0%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&imwidth=1280)
 
 Published 9 December 2026 5:26 pm
 
-Updated 15 hrs ago, 8:01 pm
+Updated 16 hrs ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
@@ -50,11 +50,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 全澳新冠病毒感染出現回升跡象。根據本星期公布數據，澳洲疾病控制中心 (Centre for Disease Control, CDC) 最新監測報告顯示，全國新冠確診個案按月急升超過五成。
 
-![Covid-19](https://assets.sbs.com.au/dims4/default/d80232b/2147483647/strip/true/crop/847x476+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&imwidth=1280)
+![Covid-19](https://assets.sbs.com.au/dims4/default/d80232b/2147483647/strip/true/crop/847x476%2B0%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcovid.png&imwidth=1280)
 
 Published 9 December 2026 11:39 am
 
-Updated 21 hrs ago, 1:31 pm
+Updated 23 hrs ago, 1:31 pm
 
 澳洲疾病控制中心監測報告指出，全國新冠個案由 10 月約 6,000 宗，增至 11 月近 9,200 宗，按月多 51.3%。雖然出現明顯反彈，但與過去數年相比，整體疫情仍處於較低水平。
 
@@ -90,7 +90,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
 
-![The top of a building with a logo for Nvidia](https://assets.sbs.com.au/dims4/default/30431aa/2147483647/strip/true/crop/4000x2250+0+209/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&imwidth=1280)
+![The top of a building with a logo for Nvidia](https://assets.sbs.com.au/dims4/default/30431aa/2147483647/strip/true/crop/4000x2250%2B0%2B209/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&imwidth=1280)
 
 Published 9 December 2026 9:31 am
 
@@ -140,7 +140,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://assets.sbs.com.au/dims4/default/82e684d/2147483647/strip/true/crop/8256x4644+0+430/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&imwidth=1280)
+![A police officer speaks at a press conference. The Australian Federal Police logo is behind her.](https://assets.sbs.com.au/dims4/default/82e684d/2147483647/strip/true/crop/8256x4644%2B0%2B430/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&imwidth=1280)
 
 Published 8 December 2026 5:26 pm
 
@@ -155,6 +155,8 @@ Published 8 December 2026 5:26 pm
 案件是由澳洲安全情報組織 (ASIO) 於 2025 年 8 月轉介，警方參與的反外國干預特別工作小組隨後展開調查，在今年 5 月和 9 月兩度搜查其物業。被告之後繼續來往中國。被捕前兩天他最後一次返澳時，被邊防人員沒收手機。
 
 據澳洲廣播公司及九號台報道，被告為經營投資公司的商人沈易欣，洋名 Fernando，在 2006 年來澳留學，並於 2015 年入籍。
+
+其中一宗個案中，被告涉嫌僱用私家偵探，針對一位在澳洲居住的知名香港民主人士，收集個人資訊，包括住址、職業、銀行戶口詳情、資產及社交關係 。
 
 西雷克說：「我們指控此人以協助中國國家安全部的情報收集為目的而進行活動。外國干預是一種陰險的犯罪行為，我們將與合作夥伴攜手，利用法律和能力查明要為此負上責任的人士。」
 
@@ -184,7 +186,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 巴基斯坦精銳部隊救出逾 1,000 名工人，一名澳洲人質與另外七人在襲擊中遇害。
 
-![A view of the Pakistan desert where the Reko Diq mine is situated.](https://assets.sbs.com.au/dims4/default/58afb98/2147483647/strip/true/crop/1600x900+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&imwidth=1280)
+![A view of the Pakistan desert where the Reko Diq mine is situated.](https://assets.sbs.com.au/dims4/default/58afb98/2147483647/strip/true/crop/1600x900%2B0%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&imwidth=1280)
 
 Published 6 December 2026 noon
 
@@ -203,6 +205,8 @@ Updated 7 December 2026 1:45 pm
 巴基斯坦外交部表示，兩名南非公民及五名巴基斯坦公民在襲擊中死亡，包括一名安全部隊成員。
 
 巴基斯坦政府在聲明中表示，軍方在礦場項目營地遭武裝分子襲擊後，展開救援行動，七名施襲者全部擊斃，另有一名士兵殉職。當局表示救援行動已結束。
+
+澳洲駐巴基斯坦高級專員凱恩 (Timothy Kane) 已與巴基斯坦外交秘書艾哈邁德 (Asim Iftikhar Ahmad) 會面，對方表達深切慰問。
 
 巴基斯坦政府證實，多名受襲擊事件影響的其他澳洲公民目前安全。澳洲領事官員正向他們家屬提供支援。
 
@@ -260,7 +264,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://assets.sbs.com.au/dims4/default/aa15d5e/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&imwidth=1280)
+![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://assets.sbs.com.au/dims4/default/aa15d5e/2147483647/strip/true/crop/1920x1080%2B0%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&imwidth=1280)
 
 Published 25 November 2026 10:15 am
 
@@ -356,7 +360,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 三代人、一家六口，同一屋簷下，是好是壞？當中有何好處、磨合和體會呢？
 
-![A variety of cookies shaped as houses.](https://assets.sbs.com.au/dims4/default/2825fd9/2147483647/strip/true/crop/5990x3369+0+312/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&imwidth=1280)
+![A variety of cookies shaped as houses.](https://assets.sbs.com.au/dims4/default/2825fd9/2147483647/strip/true/crop/5990x3369%2B0%2B312/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&imwidth=1280)
 
 Published 13 November 2026 3:00 pm
 
@@ -466,7 +470,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://assets.sbs.com.au/dims4/default/bd3d9d6/2147483647/strip/true/crop/4853x2730+1+26/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&imwidth=1280)
+![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://assets.sbs.com.au/dims4/default/bd3d9d6/2147483647/strip/true/crop/4853x2730%2B1%2B26/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&imwidth=1280)
 
 Published 2 December 2026 11:23 am
 
@@ -477,6 +481,8 @@ Source : AFP, Reuters
 巴菲特 1930 年出生於美國內布拉斯加州奧馬哈市，正值美國步入經濟大蕭條。其後將一間瀕臨倒閉的新英格蘭紡織廠，發展成市值超過 1.1 萬億美元的跨國企業集團巴郡公司，成為歷來最成功投資者之一，因此有「奧馬哈先知」美譽。
 
 巴菲特一直提倡價值投資理念，對全球多代投資者及企業管理層影響深遠。他以深入淺出方式講解投資哲學，形象親民，深受世界各地投資者尊敬。
+
+今年較早前，巴郡公司委任巴菲特出任榮譽主席。九個月前，他已辭任行政總裁一職，將公司管理工作交由長期副手阿貝爾 (Greg Abel) 接任。
 
 阿貝爾發表悼念聲明表示，歷史將會記錄巴菲特是有史以來最偉大的投資者，認識他的人，不論透過書信，還是親身接觸，都會記得他是一位從未停止學習和教導別人的人。又形容，巴菲特一生是一個充滿美國特色的傳奇故事。
 
@@ -504,7 +510,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-![China Visa Free](https://assets.sbs.com.au/dims4/default/5b07dac/2147483647/strip/true/crop/7399x4162+0+231/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&imwidth=1280)
+![China Visa Free](https://assets.sbs.com.au/dims4/default/5b07dac/2147483647/strip/true/crop/7399x4162%2B0%2B231/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&imwidth=1280)
 
 Published 2 December 2026 7:28 pm
 
@@ -538,7 +544,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-![Untitled.jpg](https://assets.sbs.com.au/dims4/default/8461342/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&imwidth=1280)
+![Untitled.jpg](https://assets.sbs.com.au/dims4/default/8461342/2147483647/strip/true/crop/1280x720%2B0%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&imwidth=1280)
 
 Published 20 August 2026 3:04 pm
 
@@ -553,6 +559,8 @@ Published 20 August 2026 3:04 pm
 其後兩人再次會面時，被告提出送禮，代表拒絕，並表示自己不能接受禮物，被告堅稱只是茶葉，價值不高。
 
 代表不希望令被告感到冒犯，因此接受禮物，她打開後發現，茶罐間藏有 2 萬元現金。隨即通知上司，並質問被告。法院聆悉，被告當時回答：「對不起，對不起。我知道這是違法。」
+
+辯方律師向法庭表示，被告無意透過賄賂行為「不尊重澳洲」或「不尊重澳洲文化」，稱當事人由衷感到羞愧，又指他是非常善良的人，一直在經濟上支持身在中國的家人，包括年邁父母、子女和妻子。
 
 被告向法庭提交一封信，信中表示自己沒有意識到有關行為的嚴重性，並指出：「在我的國家，這類禮物經常會被送出。」
 
@@ -580,7 +588,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 被譽為中國「國車」的紅旗車，預計明年初在澳洲銷售，長遠目標是一年全澳銷量達到 30,000 輛，力求「超越特斯拉 (Tesla)」。
 
-![Sri Lanka Politics](https://assets.sbs.com.au/dims4/default/218e5de/2147483647/strip/true/crop/711x400+44+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&imwidth=1280)
+![Sri Lanka Politics](https://assets.sbs.com.au/dims4/default/218e5de/2147483647/strip/true/crop/711x400%2B44%2B0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&imwidth=1280)
 
 Published 18 August 2026 2:31 pm
 
@@ -622,7 +630,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳洲前駐華大使表示，澳洲與中國不太可能建立真正的夥伴關係。
 
-![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://assets.sbs.com.au/dims4/default/1c1360d/2147483647/strip/true/crop/4241x2386+483+1455/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fc4%2F4a85d127441c843520f7d3d8e9a8%2F20250715113172153530-original.jpg&imwidth=1280)
+![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://assets.sbs.com.au/dims4/default/1c1360d/2147483647/strip/true/crop/4241x2386%2B483%2B1455/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fc4%2F4a85d127441c843520f7d3d8e9a8%2F20250715113172153530-original.jpg&imwidth=1280)
 
 Published 10 August 2026 10:54 am
 
@@ -674,17 +682,19 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
 
-![Personal protection equipment are seen at a facility](https://assets.sbs.com.au/dims4/default/222432b/2147483647/strip/true/crop/4928x2772+0+254/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&imwidth=1280)
+![Personal protection equipment are seen at a facility](https://assets.sbs.com.au/dims4/default/222432b/2147483647/strip/true/crop/4928x2772%2B0%2B254/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&imwidth=1280)
 
 Published 8 December 2026 9:13 am
 
-Updated 2 days ago, 11:13 am
+Updated 8 December 2026 11:13 am
 
 一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
 新州衛生部發言人周二 (12 月 8 日) 早上表示，該名男子的瘧疾檢測結果呈陽性，衛生當局將繼續為他提供適切治療及支援。
 
 男子因出現與多種傳染病相符的症狀，周一被轉送至雪梨 Westmead 醫院的生物隔離設施。
+
+這名居於新州中北部沿岸地區的男子，因公務前往剛果民主共和國，已返回澳洲。當地爆發伊波拉疫情造成逾 6,000 人死亡。
 
 伊波拉是一種病毒性出血熱，可透過直接接觸受感染人士的血液及其他體液在人與人之間傳播。患者在出現症狀前並不具傳染性，病毒不會經空氣中的飛沫傳播。
 

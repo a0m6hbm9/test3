@@ -1335,23 +1335,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[澳洲提告4名中资稀土投资人 疑违反外国投资法](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e6%8f%90%e5%91%8a4%e5%90%8d%e4%b8%ad%e8%b5%84%e7%a8%80%e5%9c%9f%e6%8a%95%e8%b5%84%e4%ba%ba-%e7%96%91%e8%bf%9d%e5%8f%8d%e5%a4%96%e5%9b%bd%e6%8a%95%e8%b5%84%e6%b3%95/92503723)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 澳洲公民涉嫌替中国搜集情报　雪梨落网
-
-*2026-12-08*
-
-![圖片](https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92503677.jpg?ver=47ba287d)
-
-（法新社雪梨8日电） 澳洲联邦警署今天表示，警方在雪梨中央商业区（CBD）逮捕一名涉嫌替中国情报机关搜集资讯的40岁男子。
-
-警方表示，这名男子是澳洲公民，涉嫌替中国国家安全部搜集情报。
-
-澳洲联邦警署将于稍后将召开记者会，说明案情。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[澳洲公民涉嫌替中国搜集情报　雪梨落网](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e5%85%ac%e6%b0%91%e6%b6%89%e5%ab%8c%e6%9b%bf%e4%b8%ad%e5%9b%bd%e6%90%9c%e9%9b%86%e6%83%85%e6%8a%a5%e3%80%80%e9%9b%aa%e6%a2%a8%e8%90%bd%e7%bd%91/92503690)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

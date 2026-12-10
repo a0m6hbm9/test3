@@ -1,3 +1,49 @@
+## 涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事
+
+*2026-12-09*
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--dAO24lKp--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/10/untitled_design.jpg?itok=TLk8Fi3y)
+
+中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
+
+涉嫌非法转运英伟达晶片、遭美国司法部起诉的中国籍商人邵树伟，曾在一家中国企业的新加坡子公司担任董事超过五年。
+
+这家中国企业据称在我国开展算力租赁业务，有助于缓解晶片短缺的问题。
+
+新传媒亚洲新闻台CNA的调查发现，52岁的邵树伟从2020年9月11日到去年11月10日，担任利通控股（新加坡）（Lettall Holding）的董事。
+
+公开资料显示，利通控股于2020年8月19日成立，主要从事电子零件批发业务，是位于中国江苏省宜兴市的江苏利通电子股份（Jiangsu Lettall Electronic）的子公司。
+
+利通控股也全资拥有电信服务转售商Letact Cloud。两家公司的注册地址都位于新达城第三大厦（Suntec Tower Three）。
+
+目前，没有公开资料显示江苏利通电子股份和旗下子公司，遭美国列入黑名单或受调查。
+
+江苏利通电子股份的审计师去年7月4日，向上海证券交易所提交的文件指出，公司在新加坡开展算力租赁业务，有助于缓解计算晶片瓶颈，也能就近为有算力需求的客户提供服务。
+
+CNA查阅Letact Cloud2024年的财务报表发现，公司在曾向一家未具名的供应商支付1亿零600万美元的订金，却没有取得任何担保或抵押品，引起审计师关注。
+
+路透社引述中国企业注册资料报道，邵树伟持有江苏利通电子股份36.23%的股权。
+
+而江苏利通电子股份，还持有一家雷达和导弹系统零件生产商80%股权。
+
+这家江苏利通电子股份旗下的人工智能算力公司世纪利通（Century Litong），此前由超速国际（Megaspeed）前高层黄乐的亲属和商业伙伴持有。被指和英伟达首席执行长黄仁勋存在婚外情的黄乐，目前正受到美国和新加坡当局调查。
+
+美国司法部长布兰奇（Todd Blanche）指出，目前仍在逃的邵树伟，涉嫌协调将英伟达晶片运往中国，并利用旗下公司掩饰他代超速国际和中国境内的客户订购电脑伺服器。
+
+美国检察官麦克唐纳（Jamie McDonald）则指出，其中一些客户同中国军方有关联。
+
+邵树伟是美国这起案件的三名被告之一。另外两人分别是美国公民Liaw Yih-Shyan和台湾人Chang Ruei-Tsang。
+
+企业注册资料并没有显示这两人曾在新加坡任何企业担任董事或其他要职。
+
+三人被控违反出口管制定、走私和欺骗美国政府的罪名。其中违反美国出口管制定的罪名一旦成立，最高可被判监禁20年。
+
+![美国指控中国商人与超速国际联手 将逾25亿美元晶片服务器转运中国](https://dam.mediacorp.sg/image/upload/s--UcuVFv9h--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/09/image_11.png?itok=-MRQXIgD)
+
+> 原文出處：[涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事](https://www.8world.com/singapore/china-us-nvidia-chip-export-singapore-3365826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 擅用女同事内衣照招揽顾客 按摩女郎判监罚款
 
 *2026-12-08*
@@ -344,27 +390,57 @@ Alina也会通过闭路电视监督店内情况、利用WhatsApp为需要的顾�
 
 
 ---
-## 餐饮营运平台遭骇客入侵 个资保护委员会：正在调查
+## 美国众议院通过法案 禁止进口中国汽车
 
-*2026-12-09*
+*2026-12-10*
 
-![圖片](https://dam.mediacorp.sg/image/upload/s--HaSTmx_T--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/design_untitled_9.png?itok=BLDtFequ)
+![圖片](https://dam.mediacorp.sg/image/upload/s--oBfwjvPk--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/03/06/063_2264998859.jpg?itok=PHqYrsd5)
 
-一站式餐饮营运平台Atlas Kitchen遭入侵，公司提供的服务包括销售点（POS）点餐、结账、网店及会员系统与设备。（图：Facebook/Atlasup）
+美国众议院9日一致通过《2026年联网汽车安全法案》，拟禁止进口中国汽车。
 
-总部设在新加坡的餐饮营运平台Atlas Kitchen遭入侵，导致本地至少四家餐饮业者的顾客个人资料及订单详情外泄。我国个人资料保护委员会受询时证实，正在调查这起事件。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 已有诈骗分子利用订单资料冒充商家，通过WhatsApp向顾客索取订金，还扬言若不付款就会取消订单。
+法案仍需参议院通过；本届国会任期将结束，前景未明。
 
-个人资料保护委员会（PDPC）在答复《8视界新闻网》询问时证实，已知悉这起事件，并正在展开调查。 新加坡网络安全局（CSA）受询时，建议机构可参考当局11月13日发布的 网络安全指引 。 当局在指引中呼吁所有机构立即加强网络安全防护，并加强对第三方供应商和服务商的网络安全监管。机构也可利用当局提供的网络安全工具包及认证框架， 评估和改善自身的网络安全状况 。 企业也可申请补助，聘请专业顾问制定网络安全计划。 根据Atlas Kitchen公司网站上的介绍，公司提供的服务包括销售点（Point-of-sale，简称POS）点餐、结账及会员系统与设备，也能为餐饮品牌衔接顾客与第三方送餐平台，一站式完成配送。 网站信息也显示有数百个餐饮品牌使用其平台，目前尚不清楚这起网络攻击事件的影响范围，以及究竟有多少餐饮业者及顾客受到影响。
+支持者称中国补贴威胁美国车企；环保组织警告禁令可能削弱美国汽车业。
 
-![餐饮营运平台遭入侵资料外泄 已有诈骗分子利用订单骗订金](https://dam.mediacorp.sg/image/upload/s--QRkodHVo--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/09/screenshot_2026-12-09_130023.png?itok=oGTxczZf)
+US House passes Bill to ban imports of Chinese cars
 
-![人工智能加速密码攻击研究 网安局促机构加快采用抗量子密码技术](https://dam.mediacorp.sg/image/upload/s--XyOgq6Q9--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2024/01/10/istock-1438080645.jpg?itok=FvB8T5-2)
+The US House of Representatives unanimously passed the Connected Vehicle Safety Bill 2026 on the 9th, proposing a ban on imports of Chinese cars. The Bill still needs Senate approval; with the current Parliament term coming to an end, its prospects remain unclear. Supporters said Chinese subsidies threaten US carmakers, while environmental groups warned the Injunction could weaken the US auto industry.
 
-![常用网站编程语言PHP曝严重漏洞 网安局：立即更新版本 展开排查](https://dam.mediacorp.sg/image/upload/s--rJxend-s--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/22/csa_alert.jpeg?itok=K7rhGh55)
+美国众议院通过法案，禁止进口中国汽车。这是晶片巨头英伟达爆出丑闻后，美国国会针对中国采取的最新措施。众议院昨天（9日）一致通过《2026年联网汽车安全法案》。不过，本届国会任期即将结束，法案能否在参议院通过，仍是未知数。众议员认为，中国政府为汽车业提供补贴，使美国汽车制造商几乎无法同中国车商竞争。美国目前对中国汽车征收高额关税，实际上已使中国汽车难以进入美国市场。不过，来自密歇根州等汽车工业重镇的议员认为，中国汽车一旦进入美国市场，将威胁美国汽车业的生存。美国环保组织生物多样性中心则警告，法案将使美国汽车业走向衰亡。组织指出，美国汽车业在上世纪70年代，也曾试图阻止日本汽车进口，但最终没有成功。
 
-![我国新版网络安全策略出炉 加大力度应对新兴网安威胁](https://dam.mediacorp.sg/image/upload/s--e1LZvaN8--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/13/sya_2919.jpg?itok=Q5u98tYW)
+> 原文出處：[美国众议院通过法案 禁止进口中国汽车](https://www.8world.com/world/usa-ban-china-car-3365831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-> 原文出處：[餐饮营运平台遭骇客入侵 个资保护委员会：正在调查](https://www.8world.com/singapore/pdpc-investigating-cyberattack-data-breach-atlas-kitchen-3365396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+---
+## 日本拟改《国家安全保障战略》 无核三原则写例外
+
+*2026-12-10*
+
+据报道，日本的安保战略“无核三原则”表述草案列明例外情况。《共同社》报道，日本政府年内将修改的《国家安全保障战略》中，同核政策基本方针“无核三原则”有关的表述草案曝光。多名相关人士透露，围绕“运进”核武器，将写明如果发生不允许临时靠港或通过疆域，就无法守护国民的生命、身体、财产和日本疆域的紧急事态，“政府将严肃做出决定，并向国民说明”。此外，当局也将在坚持把无核三原则作为“政策上的方针”的同时，列明在例外情况下，允许运进的规定。报道说，日本政府将对外强调，作为和平国家的理念等，日本的“基本立场没有变化”，并力争国内外对表述内容的理解。
+
+![圖片](https://dam.mediacorp.sg/image/upload/s--8avS5kz8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/10/12yue8rishangwuribenshouxianggaoshizaomiaozaiguandichuxineigehuiyi.gongtongshe.png?itok=szAeZ8dB)
+
+据报道，日本拟在年内修改的《国家安全保障战略》中，为“无核三原则”的“运进”核武器列明例外情况。
+
+草案称，若紧急事态下不允许临时靠港或通过疆域将无法守护国民和日本疆域，政府将严肃决定并向国民说明。
+
+日本政府仍将把无核三原则作为政策方针，并强调和平国家等基本立场没有变化。
+
+Japan to add exceptions to non-nuclear principles in security strategy overhaul
+
+Japan reportedly plans to spell out exceptions to the “bringing in” of nuclear weapons under its Three Non-Nuclear Principles in its National Security Strategy, which it aims to revise within the year. A draft said that if, in an emergency, not allowing temporary port calls or transit through Japanese territory would make it impossible to protect the public and Japan’s territory, the government would make a serious decision and explain it to the public. The Japanese government will still keep the Three Non-Nuclear Principles as a policy guideline, and stressed that its basic positions, including remaining a peaceful nation, have not changed.
+
+据报道，日本的安保战略“无核三原则”表述草案列明例外情况。
+
+《共同社》报道，日本政府年内将修改的《国家安全保障战略》中，同核政策基本方针“无核三原则”有关的表述草案曝光。
+
+多名相关人士透露，围绕“运进”核武器，将写明如果发生不允许临时靠港或通过疆域，就无法守护国民的生命、身体、财产和日本疆域的紧急事态，“政府将严肃做出决定，并向国民说明”。
+
+此外，当局也将在坚持把无核三原则作为“政策上的方针”的同时，列明在例外情况下，允许运进的规定。
+
+报道说，日本政府将对外强调，作为和平国家的理念等，日本的“基本立场没有变化”，并力争国内外对表述内容的理解。
+
+> 原文出處：[日本拟改《国家安全保障战略》 无核三原则写例外](https://www.8world.com/world/japan-nuke-3365821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -424,7 +500,7 @@ Iran's Supreme Leader Mojtaba warned that Israel and the United States were tryi
 
 
 ---
-## 英伟达宣布把首席执行官黄仁勋的年薪减到一美元
+## 英伟达宣布首席执行官黄仁勋年薪减到一美元
 
 *2026-12-10*
 
@@ -442,7 +518,7 @@ Nvidia announced that it has cut chief executive officer Jensen Huang's annual s
 
 晶片巨头英伟达宣布，把首席执行官黄仁勋的年薪减到一美元。《美国有线电视新闻网》报道，英伟达向美国证券交易委员会提交文件，披露黄仁勋的最新薪酬安排。文件显示，黄仁勋早前辞去首席执行官职务时，放弃了价值1亿8千900万美元、尚未归属的股权薪酬。他重新出任总裁后，年薪减到一美元，并同意直到下一个财年结束，都不参与股权奖励计划。黄仁勋早前卷入婚外情丑闻，辞职后在上个月23日，重新出任首席执行官。英伟达正面对美国证交会、司法部、商务部等多个政府部门的调查，调查范围包括黄仁勋的私人关系、公司的内部监控机制、公司是否遵守美国出口管制条例等。
 
-> 原文出處：[英伟达宣布把首席执行官黄仁勋的年薪减到一美元](https://www.8world.com/world/jensen-huang-salary-3365801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[英伟达宣布首席执行官黄仁勋年薪减到一美元](https://www.8world.com/world/jensen-huang-salary-3365801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -593,66 +669,6 @@ Singapore citizens travelling to South Korea next year will continue to be exemp
 大使馆也呼吁我国公民在出国前，通过外交部的电子登记系统（eRegister）登记行程，并购买旅游保险，做好出行准备。
 
 > 原文出處：[韩国电子旅行许可豁免延至明年底 我国公民继续受惠](https://www.8world.com/world/singaporeans-k-eta-exemption-3365511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国俄州小学外两少女遭枪杀 涉案女子当场被捕
-
-*2026-12-10*
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--gCeX2Og3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/0e2f7a90-fc13-4c99-b3cf-a5a97d5191a1.png?itok=yitdVtGV)
-
-警方赶赴俄亥俄州哥伦布市温兰公园小学附近的枪击案现场。(图：每日邮报）
-
-美国俄亥俄州哥伦布市（Columbus, Ohio）一所小学外，发生枪击案！两名分别12岁和14岁的少女中枪身亡，警方初步怀疑事件涉及家庭纠纷，一名成年女子已在现场被捕。
-
-据英国《每日邮报》（Daily Mail）报道，这起事件于当地时间8日下午近3点发生，地点靠近温兰公园小学（Weinland Park Elementary School）。当时三名未成年少女在街头发生争执打架，一名成年女子随后走近，掏枪射击其中两人。
-
-警方表示，两名受害者先后伤重不治，分别在现场及下午4点29分被宣告死亡。两人都不是事发小学的学生，其中一人就读于哥伦布市另一所学校。
-
-警方指出，有关枪击似乎是针对两名受害者的袭击，涉案女子与其中一人可能有亲属关系。警方已在现场逮捕一名嫌犯，并起获一把手枪。
-
-枪击事件发生后，学校一度封锁，直到下午4点左右才解除。校方安排学生只能由父母或监护人接走。
-
-哥伦布市长安德鲁·金瑟（Andrew J Ginther）形容事件令人愤怒，并表示儿童值得拥有更安全的成长环境。
-
-警方目前仍在调查事件起因，并检视现场录像。受害者及其他涉案人员的身份尚未公布。
-
-> 原文出處：[美国俄州小学外两少女遭枪杀 涉案女子当场被捕](https://www.8world.com/world/two-girls-aged-12-and-14-shot-dead-outside-of-ohio-elementary-school-3365301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 朝鲜向东部海域发射至少一枚不明飞行物
-
-*2026-12-10*
-
-朝鲜向东部海域发射至少一枚不明飞行物。《韩联社》报道，韩国联合参谋本部表示，军方侦测到有关发射活动，正在分析具体情况。这是朝鲜继11月4日从咸镜南道宣德一带试射多枚导弹后，时隔约一个月再次发射导弹。朝鲜随后表示，当时试射了新型防空导弹系统，并使用远程战略巡航导弹进行打击演习。
-
-![圖片](https://dam.mediacorp.sg/image/upload/s--6BP-vcYk--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/09/dmapekoacjmrxgvmxgp2czlwwu-ezgif.com-avif-to-jpg-converter.jpg?itok=l257x3at)
-
-朝鲜2023年2月18日发射导弹。（图：路透社/朝中社）
-
-朝鲜向东部海域发射至少一枚不明飞行物，韩国军方正分析具体情况。
-
-这是朝鲜继11月4日试射多枚导弹后，时隔约一个月再次进行发射活动。
-
-朝鲜早前表示，上次试射涉及新型防空导弹系统及远程战略巡航导弹。
-
-North Korea fires at least one unidentified projectile towards eastern waters
-
-North Korea fired at least one unidentified projectile towards its eastern waters, with South Korea's military detecting the launch and analysing the details.
-
-This marks North Korea's first reported launch in about a month, following multiple missile tests on Nov 4.
-
-North Korea had said the earlier tests involved a new air defence missile system and strike drills using long-range strategic cruise missiles.
-
-《韩联社》报道，韩国联合参谋本部表示，军方侦测到有关发射活动，正在分析具体情况。
-
-这是朝鲜继11月4日从咸镜南道宣德一带试射多枚导弹后，时隔约一个月再次发射导弹。
-
-朝鲜随后表示，当时试射了新型防空导弹系统，并使用远程战略巡航导弹进行打击演习。
-
-> 原文出處：[朝鲜向东部海域发射至少一枚不明飞行物](https://www.8world.com/world/north-korea-fires-at-least-one-unidentified-projectile-seoul-3365291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1334,7 +1350,7 @@ Tandoori烤肉、香浓咖喱、印度香料饭、烤饼和Pani Puri任你享用
 
 ![圖片](https://dam.mediacorp.sg/image/upload/s--M25HOpqG--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/09/20261127_ls_swensens_unlimited_christmas_01.jpg?itok=jcSFbNAn)
 
-Swensen’s Unlimited 即日至12月23日推出的节庆自助餐，也将于12月24日至2027年1月3日换上圣诞限定菜单。
+Swensen's Unlimited 即日至12月23日推出的节庆自助餐，也将于12月24日至2027年1月3日换上圣诞限定菜单。
 
 除了能品尝到现场切片牛肋排、烤美国火鸡、蔓越莓炖羊肉和焗三文鱼酥皮派等佳肴，还有48款轮换供应的冰淇淋和意式雪糕让你尽情开吃！
 

@@ -28,23 +28,33 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 
 ---
-## Federal Reserve hikes US interest rate and signals further rises likely in 2027
+## Next year 'virtually certain' to be world's hottest on record, says Met Office
 
-*2026-12-09*
+*2026-12-10*
 
-It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.
+The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
 
-> 原文出處：[Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Next year 'virtually certain' to be world's hottest on record, says Met Office](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Named midwife for every woman in maternity overhaul
+## Named midwife for every woman in England maternity overhaul
 
 *2026-12-09*
 
 After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.
 
-> 原文出處：[Named midwife for every woman in maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Named midwife for every woman in England maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
+
+*2026-12-09*
+
+Huang's conduct has led to several investigations into Nvidia's operations.
+
+> 原文出處：[Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,16 +88,6 @@ A man and a woman arrested on suspicion of neglect are to be held for longer by 
 
 
 ---
-## Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
-
-*2026-12-09*
-
-Huang's conduct has led to several investigations into Nvidia's operations.
-
-> 原文出處：[Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 
 *2026-12-09*
@@ -105,6 +105,16 @@ In an interview, Zelensky had accused the Trump administration of not wanting Uk
 Other personal information including names and dates of birth was compromised in the incident.
 
 > 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why this super El Niño is raising new questions about our changing climate
+
+*2026-12-10*
+
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+
+> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,16 +158,6 @@ Millions across Iran are observing an impromptu shutdown over fuel shortages exa
 
 
 ---
-## Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean
-
-*2026-12-09*
-
-Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.
-
-> 原文出處：[Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean](https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Decade of acrimony spills out at chaotic Fury-AJ news conference
 
 *2026-12-09*
@@ -175,6 +175,16 @@ A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances 
 The Greenock-born writer made his name with a series of hard-hitting plays on the BBC in the 1970s.
 
 > 原文出處：[Peter McDougall: The screenwriter who chronicled Scotland's hard men](https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Federal Reserve hikes US interest rate and signals further rises likely in 2027
+
+*2026-12-09*
+
+It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.
+
+> 原文出處：[Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,16 +248,6 @@ Opponents have accused Merz of a failure of leadership after the AfD won a vote 
 
 
 ---
-## Iranian man denies spying on UK Foreign Office staff
-
-*2026-12-09*
-
-It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
-
-> 原文出處：[Iranian man denies spying on UK Foreign Office staff](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30*
@@ -288,6 +288,16 @@ Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the
 
 
 ---
+## How Liverpool's comeback kings were dethroned
+
+*2026-12-10*
+
+Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.
+
+> 原文出處：[How Liverpool's comeback kings were dethroned](https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Real Madrid beat Arsenal in six-goal Champions League thriller
 
 *2026-12-09*
@@ -298,13 +308,23 @@ Real Madrid score four first-half goals to win a Champions League thriller at Em
 
 
 ---
-## Bowlers shine but familiar errors hurt England in warm-up
+## Arsenal equal unwanted 63-year record as winless run goes on
+
+*2026-12-10*
+
+Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?
+
+> 原文出處：[Arsenal equal unwanted 63-year record as winless run goes on](https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Liverpool stunned as Porto fight back to win at Anfield
 
 *2026-12-09*
 
-England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.
+Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.
 
-> 原文出處：[Bowlers shine but familiar errors hurt England in warm-up](https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Liverpool stunned as Porto fight back to win at Anfield](https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

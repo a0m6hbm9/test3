@@ -1,10 +1,30 @@
-## 【兩日三宗大型網絡攻擊】NAB 成新受害者 專家憂威脅陸續有來
+## 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
 
 *2026-12-10*
 
-澳洲國民銀行成為兩日內第三間遭到網絡攻擊的澳洲大型企業，針對大型企業的攻擊自今年 9 月以來大幅飆升，網絡安全專家警告，在人工智能加持下，情況將越趨嚴重。 #sbsaudiopodcast #sbscantonese #cantonese
+2025年12月14日，雪梨猶太社群聚集在邦迪海灘（Bondi Beach），慶祝猶太教光明節（Hanukkah）期間發生恐怖襲擊，事件造成15人死亡，超過40人受傷，事件震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【兩日三宗大型網絡攻擊】NAB 成新受害者 專家憂威脅陸續有來](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》](https://www.sbs.com.au/language/chinese/yue/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS廣東話新聞 (2026 年 12 月 10 日)
+
+*2026-12-10*
+
+2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞 (2026 年 12 月 10 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-10122026/1f2ojblqt)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
+
+*2026-12-10*
+
+澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -672,7 +692,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 *2026-12-02*
 
-自 11 月 28 日 (上周六) 起，部份在澳洲境內申請指定簽證人士，除原有簽證申請費用外，須額外繳付 1,500 元「境內申請費」(Onshore Application Charge)。 #sbsaudiopodcast #sbscantonese #cantonese
+自 11 月 28 日起，部份在澳洲境內申請指定簽證人士，除原有簽證申請費用外，須額外繳付 1,500 元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[澳洲境內申請特定簽證費用再加](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-visas-will-be-affected-by-australias-new-1-500-visa-fee/bk3a443ny)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 氣象局警告，今個夏天將會相當酷熱，部份地區氣溫可能接近攝氏 50 度，熱浪亦會更頻密，強度可能更高。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[氣象局警告將迎酷熱夏季 部份地區或達50度](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/meteorologists-worrying-prediction-as-australia-prepares-for-another-scorching-summer/j5tp6umga)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【馬匹身後事】賽駒遺體棄置惹眾怒 業界講解究竟責任誰屬？
-
-*2026-11-27*
-
-早前有馬匹遺體在大型垃圾斗被發現，引起迴響。一匹賽駒由離世到安葬，會經過甚麼程序？由誰決定處理方式？馬主與獸醫又有多了解遺體最終去向？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【馬匹身後事】賽駒遺體棄置惹眾怒 業界講解究竟責任誰屬？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-happens-to-a-racehorses-body-after-it-dies/ofh6120kq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【聖誕商場變泊車戰場？】車Cam片段能否成有效法律證據？
-
-*2026-11-27*
-
-臨近年底，商場停車場每日可能出現爭車位等情況，俗稱「車 Cam」的行車記錄儀，在意外發生時能構成有力證據嗎？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【聖誕商場變泊車戰場？】車Cam片段能否成有效法律證據？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/christmas-shopping-car-park-chaos-will-your-dashcam-footage-hold-up-in-court/ibfpucktc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
