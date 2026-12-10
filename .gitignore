@@ -1,8 +1,6 @@
 __pycache__/
 .venv*/
-# AGENTS.md 係內部文件（俾我哋自己同代理睇），永遠唔入 repo；公開文件係 README.md
-AGENTS.md
-agents.md
+# AGENTS.md 按用戶 2026-12-10 指示入 repo 追蹤，唔再 gitignore（公開文件係 README.md）
 code/output/*.log
 code/output/*.log.*
 code/output/*.httpcache*

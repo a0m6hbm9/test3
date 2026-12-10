@@ -1,0 +1,207 @@
+# AGENTS.md
+
+> 語言規則：請永遠用粵語（香港繁體，zh-yue-hk-hant）回覆。由而家開始，請用粵語（香港繁體）講嘢。
+> Language rule: Please always speak in lang zh-yue-hk-hant. Please speak in lang zh-yue-hk-hant from now on.
+> 文件語言規則：`AGENTS.md` 永遠用粵語（香港繁體，zh-yue-hk-hant）；公開版 `README.md` 永遠雙語並存——繁體中文（台灣，zh-hant-tw）加美式英文（us-en），兩邊內容要對應，唔好改做單一語言；`feeds/README.md` 索引標籤都係咁雙語。
+
+中文媒體 RSS 管線：61 個每源一個嘅 `code/<slug>.py` 抓取腳本，每個寫出
+`feeds/<slug>.xml`（RSS 2.0）＋ `feeds/<slug>.md`，上限 100 篇
+（`MAX_ITEMS`，每個 `CONFIGS` 入面預設都係 100）。
+
+## 指令
+
+```bash
+pip install -r code/requirements.txt
+python3 code/<slug>.py                  # 單一源；環境變數：MAX_ITEMS、TIMEOUT、
+                                        # MAX_RETRIES、RSS_WORKERS、LOG_FILE
+MAX_ITEMS=3 python3 code/<slug>.py      # 平價驗證跑法
+python3 code/_gen.py                    # 重新生成全部 61 個源腳本
+python3 code/build_index.py             # 重新生成 feeds/README.md 索引
+python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參數 = 全部）
+```
+
+每個腳本嘅結束代碼：`0` 成功、`2` 咩都抓唔到（唔寫任何檔）、`130` SIGINT/SIGTERM。
+
+## 編輯模式——陷阱位
+
+- `code/<slug>.py` 源腳本係**生成出嚟嘅，永遠唔好手改**。
+  真相來源係 `code/_gen.py`：共用 `TEMPLATE`（全部抓取、快取、組 feed/MD 邏輯）
+  ＋每個源嘅 `CONFIGS` 字典＋每種模式嘅 `fetch_items` 區塊
+  （`list`、`sitemap`、`feed`、`hybrid`、`feedpage`、`graphql`、`watchout`、
+  `tdm`、`wpjson`）。改 `_gen.py`，然之後行 `python3 code/_gen.py`。
+  改 template 應該掂到全部 61 個腳本——用 `git diff --stat -- code/` 檢查；
+  只掂到一部份即係出錯。
+- 共用模組**唔係**生成出嚟嘅，直接改就得，每個腳本運行時都會 import：
+  `code/feed_clean.py`（清理規則）、`code/rss_imageopt.py`（wsrv.nl 圖片代理／質素階梯）、
+  `code/_concurrency.py`（thread 數偵測）。
+- 加一個源 = 喺 `_gen.py` 加一個 `CONFIGS` 入目 → `python3 code/_gen.py`
+  → 喺 `.github/workflows/refresh.yml` 嘅 `SCRIPTS=` 加返個 slug
+  （要同 `CONFIGS` slugs 一對一）→ 行一次佢 → `python3 code/build_index.py`。
+- `CONFIGS` 入面嘅 `license`／`license_note`／`public_fund_note` 會流去
+  每篇文章嘅署名尾註同 `feeds/README.md`。改呢啲字眼係法律／內容層面嘅改動，
+  唔係純粹執字眼。
+
+## 產出檔——唔好手改
+
+- `feeds/<slug>.xml`、`feeds/<slug>.md`：重新生成嘅產出。應該修返抓取／清理
+  程式碼再重跑，唔好直接改呢啲檔。
+- `feeds/README.md`：由 `build_index.py` 按 `_gen.CONFIGS` ＋每個 XML 嘅
+  最新 `pubDate` 生成。
+- `code/output/<slug>.state.sqlite3`：刻意入埋 repo；記錄已處理文章，
+  當產出超過 `MAX_ITEMS` 時未處理過嘅優先出
+  （圖片失敗嘅文章唔標記已處理，會留返下輪重試）。
+- `code/output/*.httpcache*.sqlite3` 同 `*.log`：已 gitignore，淨係本機用，
+  可以隨時再生。HTTP 快取係 hishel 強制 revalidation
+  （`max-age=0, must-revalidate`），加埋 stale-on-error 後備
+  （403/429/5xx 時用返過期快取）——「成功」跑完都可能係食緊舊快取，要睇 log。
+- 產出係確定性嘅（`lastBuildDate` 由文章推出、然之後剝走）：冇變化嘅重跑
+  應該喺 `feeds/` 度零 diff。用呢個 diff 做 regression 檢查。
+- 唔好由 `feeds/` 目錄推斷源清單：入面有過時孤兒檔
+  （例如 `eightworld.*`，冇 `CONFIGS` 入目），亦可能落後過 `CONFIGS`
+  （例如 `voa*` 而家缺席）。以 `CONFIGS` 為準。
+
+## 內容規則
+
+- 清理規則淨係得一份放喺 `feed_clean.py`：樣板垃圾直接剔走，
+  廣告保留但搬去文章末尾（署名尾註之前），跨文章重複出現嘅站方圖片／文字
+  按每個源嘅門檻剔走（`CROSSDUP_*`、`TEXT_CROSSDUP_*`）。唔好喺單個腳本入面
+  複製呢套邏輯。
+- XML 要保持可讀，唔好做實體轉義：`content:encoded` 係 CDATA，
+  標題／描述就由 `unescape_feed_xml` 還原。唔好將佢「修」到用 `&lt;` 轉義。
+- Template 嘅 `main()` 會按連結去重（留第一篇），寫檔之前剔走冇實質內容嘅
+  空殼文章（冇正文、冇圖、連摘要都冇夠 20 字）；全部剔晒就 exit 2 保留舊 feed。
+  文章頁抓取失敗絕對唔可以出「標題得 URL、正文空」嘅文章。
+- 來源畸形 URL 會確定性修復：雙 scheme 黐連
+  （host 後面黐多一個 scheme）同 scheme/port 對調，
+  分別喺 `feed_clean.repair_malformed_url` 同 `rss_imageopt.normalize_original_url`
+  處理（兩份要保持同步）。來源 HTML 俾 byte 截斷出嚟嘅 U+FFFD 會喺
+  `unescape_text_deep` 剝走。只得 `<description>` 有全文 HTML 嘅 feed-mode 源，
+  會喺 `process_item` 提升做正文，先行清理同圖片優化。例外：簽名 Cloudinary URL
+  （media.rnztools.nz）要保留簽名 transform 段——剝走佢來源會回 404
+  （簽名覆蓋成段 transform 字串），所以嗰度 wsrv fallback 去原簽名 URL 係刻意嘅。
+- 圖片經 `rss_imageopt.py`：wsrv.nl `w=800,webp`、唔裁剪、等比例縮放，
+  質素由 75 每次 −5 降到 1，確保 ≤100 KB；保留 `trim=1`（剔純黑／純白邊框）；
+  拎唔到時依次 fallback 去 wsrv+DDG、再 wsrv+i3.wp.com
+  （`candidate_wsrv_bases`）。有啲 feed 係刻意純文字
+  （`CONFIGS` 入面嘅 `no_images`：RFA、NHK）——「修正」篇數偏少或者冇圖之前，
+  先睇 README 嘅注意事項一節。
+- 雙版本 feeds：現行 `feeds/<slug>.xml/.md` 係「省流」版
+  （wsrv w=800、q 75→1 階梯確保 ≤100 KB，唔變）；每輪同時生成「高清」版
+  `feeds/<slug>_hd.xml/.md`（固定 w=1200、q=75，唔行階梯、唔卡 100 KB，
+  用返同一三級後備鏈；HD 單張失敗就 fallback 返省流版張圖，
+  `_merge_hd_fallback`）。HD 會多一輪 HEAD，留意 runtime。
+- 片縮圖：如果文章有片、有縮圖／poster、正文提取出嚟冇任何圖，
+  就用片縮圖做文章圖，優先過 `og:image`
+  （`_video_thumbnail_html` 順序：YouTube iframe → `<video poster>` →
+  `og:video:image` → JSON-LD `thumbnailUrl`）。正文已經有圖就乜都唔好加喺前面。
+- `code/scan_blocked_urls.py`（braveblock）：只用以下指定清單，並停用 braveblock
+  內置預設清單（`include_easylist=False, include_easyprivacy=False`——個 binding
+  預設兩樣都係 True）：EasyPrivacy、AdGuard/uBO URL Tracking Protection
+  （`adguard-spyware-url`）、AdGuard Tracking Protection（adtidy 3）、
+  AdGuard URL Tracking（adtidy 17）、uBlock Privacy（`privacy.txt`）、
+  AdGuard Mail Tracking Protection（adtidy 25）、Legitimate URL Shortener
+  （adtidy 251）。留意 spyware-url／URL-tracking 兩條主要係 `$removeparam` 規則，
+  braveblock 匹配唔會當佢哋做 block。工具要用 Python 3.11
+  （braveblock 冇 ≥3.12 嘅 wheel；用 uv 裝，RAM 細嘅機唔好用 cargo build）；
+  `--apply` 只剔被 block 嘅圖片，永遠唔郁文章原文連結。而家 feeds 全部掃乾淨（0 blocked）。
+
+## 行同 CI 注意事項
+
+- 結果視乎出口 IP：403/429/503 通常係來源封緊 runner／沙盒 IP，唔係程式 bug。
+  CI（`.github/workflows/refresh.yml`）經 Cloudflare WARP MASQUE 出去，
+  驗證唔到 `warp=on` 會硬失敗；本機跑冇嗰條隧道。
+- CI：單 worker 接力（`concurrency: rss-refresh`，唔 cancel），
+  每批 8 個腳本平行行，每個腳本 `timeout 600`，成輪行完先一次過 commit＋push
+  `feeds/`＋`code/output/`。單個腳本非零退出只出 warning，唔可以殺成輪。
+  Push 觸發只限 `code/**`（排除 `code/output/**`）或者 workflow 本身——
+  單改 `feeds/` 唔會觸發。嗰三行重複嘅 5 分鐘 cron 係刻意冗餘。
+- 優先用 free-threaded Python `3.14t`（CI fallback 去 `3.13t`）；普通 build 都行得
+  （單 worker loop）。Template 入面壓制 lxml GIL `RuntimeWarning` 係刻意嘅——
+  唔好強行開 `PYTHON_GIL`。
+- 信可執行來源多過散文：`README.md` 同 `.devin/wiki.json` 會落後過 workflow
+  嘅腳本數量、批次大小、排程同 commit 規格。同 `_gen.py`、`refresh.yml`、
+  `requirements.txt` 有衝突時，以配置為準。
+- 本機沙盒 RAM 有限（11 GB 共用機）：本機一次只行一個腳本／測試，
+  唔好用 8 workers 平行跑 browser 審計。CI runner RAM 多啲，
+  所以嗰度 batch-8 冇問題。
+
+## AGENTS.md 存放規則（2026-12-10 用戶改主意：上傳 GitHub）
+
+- 本檔按用戶 2026-12-10 最新指示**上傳 GitHub 並入 repo 追蹤**（`.gitignore` 已移除
+  本檔嘅排除行）。下面 2026-12-10 早段「永遠唔 commit」嘅規則同歷史重寫記錄係
+  當時嘅處置同驗證結果，事實保留；由今次 commit 起，本檔重新入 repo，舊歷史
+  入面被剔走嘅版本唔會復活。公開文件繼續係 `README.md`（雙語，維持唔變），
+  本檔係俾代理睇嘅操作守則，兩邊分工唔變。
+- 2026-12-10 已做歷史重寫：用 `git filter-branch --index-filter` 由**全部**
+  歷史（`main`＋12 條 `origin/vibe/*`）剔走 `AGENTS.md`，`--prune-empty`
+  剪走淨係改過本檔嘅 commit，之後用 `--force-with-lease` 推返上去（`main`
+  新 HEAD `cfe986a`）。驗證：`git log --all -- AGENTS.md agents.md` = 0 行、
+  `git rev-list --objects --all` 冇 agents.md、每條分支樹都冇本檔。
+  本機舊歷史 bundle 已刪。
+- 注意：force-push 只換分支指向，GitHub 伺服器上舊 commit 物件可能暫存做
+  dangling 直至 GC；要一百 percent purge 可能要開 GitHub Support 工單，
+  git 層面做唔到嗰步。
+- 今輪 push 用嘅 fine-grained PAT 用完即棄，建議即刻 rotate／revoke（同之前
+  一樣，唔好寫入任何檔案）。
+
+## hishel 快取覆蓋（實測結論，唔好再寫「全部請求」）
+
+- 文章／圖片嘅 GET 同 HEAD 全部經 hishel：強制 `max-age=0, must-revalidate`，
+  304 就用快取 body；來源 403/429/5xx 或連唔到就用 stale-on-error 兜底。
+  圖片最適化嘅 HEAD 檢查同樣入快取，唔會繞過。
+- POST 例外：Cofacts GraphQL 係 POST，RFC 9111 唔存 POST 回應，實測
+  `from_cache=False`、`stored=False`——靠 `fetch_with_retry`，刻意設計。
+- hishel 初始化失敗：log 出警告一次（`_CACHE_WARNED`）先降級直連，唔准靜默。
+- 快取 DB 超過 `HTTP_CACHE_MAX_BYTES`（預設 128 MB）會自動輪換重建
+  （`_rotate_cache_if_oversized`，喺 `_gen.py` template）。
+- CI 經 `actions/cache` 跨輪保存 `code/output/*.httpcache*.sqlite3`
+  （key 綁 `_gen.py`／`requirements.txt`／`rss_imageopt.py`／`feed_clean.py`
+  hash＋run_id），唔使每輪冷啟動；快取唔入 git。
+
+## 其他生產加固（2026-12-10）
+
+- 所有寫檔經 `feed_clean.atomic_write_text`（pid tmp＋fsync＋`os.replace`＋
+  失敗清 tmp）；俾 `timeout 600` 殺死都唔會寫壞原檔。`feeds/*.tmp*` 已 gitignore。
+- 冇可信日期嘅文章：`main()` 會印警告數量，唔再靜默出冇 `pubDate` 嘅 item。
+- CI commit 前閘門：`python code/validate_feeds.py --revert-bad`——全部 XML
+  要合法、每篇有可解析 `pubDate`、省流／高清四檔配對齊全、冇 U+FFFD；
+  壞檔 revert 返 `origin/main` 版，唔入 commit。
+- `code/requirements.txt` 已加版本上限，唔好放返純 `>=`。
+- 回歸測試：`python3 -m unittest discover -s tests -v`
+  （`tests/test_production.py`，8 個測試：atomic write、日期解析、cache 輪換、feed 驗證）。
+- 2026-12-10 遠端樹驗證數字：122 XML／6958 篇／6958 pubDate／61 對 `_hd`／
+  xml_audit 0 issues；`git ls-files` 同全部歷史都冇 `AGENTS.md`。
+
+## 日期正確性 + 重複圖片審計（2026-12-10 追加）
+
+- NHK 日期 bug 根因：NHK JSON-LD 係 `2026-12-10T10:27:40 JST+0900` 格式，
+  `_parse_date` 認唔到，跌落正文日期線 fallback 撞中內文「1996年12月7日被列為世界遺產」。
+  已修：`_parse_date` 剝「縮寫+offset」再試 fromisoformat，淨縮寫只認 JST/KST/UTC/GMT；
+  `_extract_published` 將 URL 緊湊日期（YYYYMMDD）優先過正文日期線。
+- `validate_feeds.py` 新增日期合理性閘門：年份 <2000 或未來 >2 天即 FAIL
+  （deutschland 2012 等舊 evergreen 頁係真日期，唔好誤殺，門檻用 2000）。
+- 全量日期審計結論：6966 篇 0 無法解析、0 未來日期、MD 日期 vs XML pubDate
+  0 缺失／0 超過 1 日偏差（1 日差係時區邊界，正常）。
+- 重複圖片審計結論：exact／identity／同 path 唔同 host 三層都係 0 篇；
+  blogger `clipboard.jpeg` 係唔同上傳檔名撞名（md5 唔同），唔好用 basename 去重。
+  `clean_article_html` 嘅 identity 去重已有回歸測試（`tests/test_production.py`，15 測試）。
+
+## 廣告政策（2026-12-10 用戶確認：顯示真廣告，多謝來源）
+
+- 來源網站／媒體嘅真廣告要顯示喺 feed 入面（多謝佢哋嘅工作），分類做 `ad`
+  嘅內容**保留並搬去文章末尾**（署名尾註之前），加 `AD_DIVIDER`
+  「廣告說明：以下廣告由來源網站提供。Ads below are served by the source website.」
+  分隔。唔好改做剔除；`tests/test_production.py` 有 `AdShownTests` 鎖實呢個行為。
+- `junk`（logo、debug、cookie consent、追蹤圖等唔屬於文章內容嘅樣板）照剔，
+  唔好同真廣告混為一談。跨文章去重對 ad 有豁免（`classify != "ad"` 先計 crossdup），
+  唔好改。
+- `code/scan_blocked_urls.py`（braveblock）掃**全部 URL**（XML＋MD，圖片＋非圖片）：
+  圖片只盤點報告、**永遠唔剔**（顯示真廣告）；`--apply` 只過濾非圖片 URL
+  （正文連結解包保留文字、裸網址變主機名），原文連結永遠唔郁。
+  2026-12-10 全量掃描：圖片 0 blocked、非圖片 16 條（DW Chartbeat／AT Internet
+  追蹤披露網址）已過濾歸零，之後掃描結果維持 0／0。
+- 程式化廣告（AdSense 等 JS 載入）在靜態 RSS 抽取入面冇法 snapshot，
+  feed 顯示到嘅係來源頁 HTML 入面靜態存在嘅真廣告（house ads、贊助呼籲、APP 宣傳等），
+  呢個係現有抽取結果，唔好為咗「顯示廣告」去行 JS 渲染成個廣告網絡。
+- 現況數字（2026-12-10，8abbe13 樹）：592 篇文章文末有廣告區塊，XML 同 MD 都係 592 個分隔線；
+  分佈喺 cna／twreporter／8world／thecollectivehk／sbschinese／dwchinese／kbschinese 7 個源。

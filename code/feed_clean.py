@@ -109,6 +109,9 @@ JUNK_TEXT = {
         r"德國之聲版權聲明",
         r"^Time schedule:",
         r"^Measures: dw\.com is constantly being improved",
+        r"You can learn more about Chartbeat",
+        r"privacy policy of the service provider AT Internet",
+        r"opt-out procedure of the service provider",
     ),
     "twreporter": (
         r"^Copyright © The Reporter",
