@@ -134,7 +134,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 - 轉載條件 Reuse terms：文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 11:51 UTC
+- 最新文章時間 Latest article：2026-12-10 14:13 UTC
 - 訂閱 Subscribe：[XML](unnews.xml)｜[MD](unnews.md)｜[XML 高清 HD](unnews_hd.xml)｜[MD 高清 HD](unnews_hd.md)
 
 ## 香港獨立媒體網 inmediahk.net
@@ -196,7 +196,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件 Reuse terms：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明 Public-funding statement：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 02:36 UTC
+- 最新文章時間 Latest article：2026-12-11 03:53 UTC
 - 訂閱 Subscribe：[XML](cna.xml)｜[MD](cna.md)｜[XML 高清 HD](cna_hd.xml)｜[MD 高清 HD](cna_hd.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -295,7 +295,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 18:08 UTC
+- 最新文章時間 Latest article：2026-12-10 19:13 UTC
 - 訂閱 Subscribe：[XML](dwenglish.xml)｜[MD](dwenglish.md)｜[XML 高清 HD](dwenglish_hd.xml)｜[MD 高清 HD](dwenglish_hd.md)
 
 ## BBC News English（英國廣播公司英文）
@@ -304,7 +304,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件 Reuse terms：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 19:02 UTC
+- 最新文章時間 Latest article：2026-12-10 20:35 UTC
 - 訂閱 Subscribe：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)｜[XML 高清 HD](bbcenglish_hd.xml)｜[MD 高清 HD](bbcenglish_hd.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 19:00 UTC
+- 最新文章時間 Latest article：2026-12-10 20:32 UTC
 - 訂閱 Subscribe：[XML](abcenglish.xml)｜[MD](abcenglish.md)｜[XML 高清 HD](abcenglish_hd.xml)｜[MD 高清 HD](abcenglish_hd.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -430,7 +430,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 - 轉載條件 Reuse terms：RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 12:28 UTC
+- 最新文章時間 Latest article：2026-12-11 09:13 UTC
 - 訂閱 Subscribe：[XML](rnzchinese.xml)｜[MD](rnzchinese.md)｜[XML 高清 HD](rnzchinese_hd.xml)｜[MD 高清 HD](rnzchinese_hd.md)
 
 ## 蒙通社中文 MONTSAME（蒙古國家通訊社）
@@ -439,7 +439,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
 - 轉載條件 Reuse terms：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-09 09:20 UTC
+- 最新文章時間 Latest article：2026-12-10 09:47 UTC
 - 訂閱 Subscribe：[XML](montsame.xml)｜[MD](montsame.md)｜[XML 高清 HD](montsame_hd.xml)｜[MD 高清 HD](montsame_hd.md)
 
 ## 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 19:00 UTC
+- 最新文章時間 Latest article：2026-12-10 22:00 UTC
 - 訂閱 Subscribe：[XML](belta.xml)｜[MD](belta.md)｜[XML 高清 HD](belta_hd.xml)｜[MD 高清 HD](belta_hd.md)
 
 ## TRT 中文（土耳其國家公共廣播電視公司）
@@ -529,7 +529,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件 Reuse terms：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 11:05 UTC
+- 最新文章時間 Latest article：2026-12-10 17:35 UTC
 - 訂閱 Subscribe：[XML](swissinfo.xml)｜[MD](swissinfo.md)｜[XML 高清 HD](swissinfo_hd.xml)｜[MD 高清 HD](swissinfo_hd.md)
 
 ## deutschland.de 中文版（德國聯邦外交部資助）

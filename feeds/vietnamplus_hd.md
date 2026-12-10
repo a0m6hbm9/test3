@@ -164,11 +164,11 @@
 
 12月10日，越共中央政治局委员、公安部长梁三光大将在河内会见了前来辞行的联合国常驻越南协调员宝琳·塔梅西斯。
 
-![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzSwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[推动越南公安部与联合国各机构之间的合作关系](https://zh.vietnamplus.vn/article-post272435.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -180,11 +180,11 @@
 
 越通社特派记者报道，当地时间12月10日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团在莫斯科胡志明主席雕像前献花。
 
-![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzSwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席陈青敏在俄罗斯莫斯科胡志明主席雕像前献花](https://zh.vietnamplus.vn/article-post272433.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -196,11 +196,11 @@
 
 针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[外交部例行记者会：优先配置资源支持海外越南人履行纳税义务](https://zh.vietnamplus.vn/article-post272432.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -388,11 +388,11 @@ APEC 2027：越南提出三大重点优先事项
 
 1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[全国抗战80周年：与胡志明思想紧密相连的核心价值](https://zh.vietnamplus.vn/article-post272413.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

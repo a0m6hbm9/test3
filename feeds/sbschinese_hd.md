@@ -8,7 +8,7 @@ News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績
 
 Published 10 December 2026 3:07 pm
 
-Updated 14 hrs ago, 4:20 pm
+Updated 15 hrs ago, 4:20 pm
 
 分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 
@@ -362,7 +362,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 三代人、一家六口，同一屋簷下，是好是壞？當中有何好處、磨合和體會呢？
 
-![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&q=75)
+![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&q=75)
 
 Published 13 November 2026 3:00 pm
 

@@ -562,69 +562,9 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 ---
 ## 政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓
 
-*2026-12-10*
+*2026-12-10｜BERNAMA*
 
-BERNAMA.com
-
-|
-
-BERNAMA TV
-
-|
-
-BERNAMA Radio
-
-|
-
-BERNAMA Images
-
-|
-
-BLIS
-
-|
-
-NewsLink5
-
-[](https://www.facebook.com/BernamaTV.CN/)
-
-[](https://twitter.com/BMNS2015/)
-
-[](https://www.instagram.com/btvchinese/)
-
-[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ/)
-
-[](https://www.tiktok.com/@bernamaofficial)
-
-![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
-
-English
-
-Malay
-
-中文
-
-Arabic
-
-Español
-
-தமிழ்
-
-* [](https://bernama.com/man/index.php) * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
-
-* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
-
-![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
-
-* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
-
-* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
-
-更多新闻
-
-10/12/2026 03:50 PM
-
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75)
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -649,84 +589,6 @@ Español
 “正如我常说的，如果有人对我好一次，我会加倍回报。这就是我的为人。”
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
-
-KEYWORDS
-
-推荐阅读
-
-9h ago
-
-![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75)
-
-9h ago
-
-10h ago
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
-
-Close
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-Close
-
-![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
-
-Close
-
-###### Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2646336#) helpdesk[at]bernama.com
-
-[](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
-
-• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
-
-• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
-
-• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
-
-© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
-
-Share
-
-![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
-
-Post
-
-![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
-
-Share
-
-![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
-
-![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
-
-![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓](https://bernama.com/man/news.php?id=2646336)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 

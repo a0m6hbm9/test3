@@ -562,7 +562,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
 
 黄仁勋为何只领1美元年薪？专家：旨在安抚市场
 
@@ -576,7 +576,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
 
 中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
 

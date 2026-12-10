@@ -1,3 +1,163 @@
+## Live: Bunnings latest business to report cyber attack
+
+*2026-12-10｜Brianna Morris-Grant and Elissa Fitzgerald*
+
+Bunnings is the latest organisation cybercriminals have targeted, as Woolworths services remain offline. Follow live.
+
+> 原文出處：[Live: Bunnings latest business to report cyber attack](https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Sea of red across global share markets as Aussie dollar drops to 65 US cents
+
+*2026-12-10｜Adelaide Miller*
+
+The ASX is set to drop more than 1 per cent at the market open, following steep losses across Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+> 原文出處：[Live: Sea of red across global share markets as Aussie dollar drops to 65 US cents](https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Unlikely friendship forged in aftermath of Bondi terror attack
+
+*2026-12-10｜Sean Tarek Goodwin*
+
+It seems unlikely a Pakistani Muslim international student, and the legal director of Australia's peak Jewish body would have ever met had it not been for the Bondi terror attack.
+
+> 原文出處：[Unlikely friendship forged in aftermath of Bondi terror attack](https://www.abc.net.au/news/2026-12-11/nsw-unlikely-friendship-aftermath-bondi-terror-attack/107480840)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Malicious actor' targets Qld justice department in cyber attack
+
+*2026-12-10｜Claudia Williams*
+
+The state government said the attack happened after a “phishing scam and human error”, not a system breach.
+
+> 原文出處：['Malicious actor' targets Qld justice department in cyber attack](https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Rum distillery revives spirit of abandoned Mossman sugar mill
+
+*2026-12-10｜Sophie Johnson*
+
+For almost three years, the rollers at Mossman Mill have sat idle, but a plan to use part of the site as a distillery hopes to revive its 127-year cane industry legacy.
+
+> 原文出處：[Rum distillery revives spirit of abandoned Mossman sugar mill](https://www.abc.net.au/news/2026-12-11/mossman-mill-site-repurposed-distillery/107484098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Treasurer to hand down mid-year budget update
+
+*2026-12-10｜Joshua Boscaini and Annabel Bowles*
+
+Treasurer Jim Chalmers will hand down the government's much-anticipated mid-year budget update this morning. Follow live.
+
+> 原文出處：[Live: Treasurer to hand down mid-year budget update](https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The Steve Smith demand that gave rookie Test spinner career hope
+
+*2026-12-10*
+
+Corey Rocchiccioli snares his maiden Test wicket, saying encouragement from Steve Smith seven years ago gave him the confidence to become an international.
+
+> 原文出處：[The Steve Smith demand that gave rookie Test spinner career hope](https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Two dead, four injured in car crash near Wagga
+
+*2026-12-10｜Melinda Hayter*
+
+Police say the two vehicles collided head-on just north of the city last night.
+
+> 原文出處：[Two dead, four injured in car crash near Wagga](https://www.abc.net.au/news/2026-12-11/two-dead-four-injured-in-head-on-collision-near-wagga-wagga/107487368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Israeli parliament backs new Eisenkot government, ending Netanyahu rule
+
+*2026-12-10｜Matthew Doran*
+
+Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.
+
+> 原文出處：[Breaking: Israeli parliament backs new Eisenkot government, ending Netanyahu rule](https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Upper Murrumbidgee River in 'abysmal' state, independent review finds
+
+*2026-12-10｜Charlie Gore*
+
+An independent review has found the Upper Murrumbidgee River is in an "abysmal" state, warning the major waterway faces a "gradual death" without government intervention.
+
+> 原文出處：[Upper Murrumbidgee River in 'abysmal' state, independent review finds](https://www.abc.net.au/news/2026-12-11/act-upper-murrumbidge-river-health-abysmal-independent-review/107484268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woman critical after being hit by allegedly stolen motorcycle
+
+*2026-12-10*
+
+Police allege the motorcycle was stolen from a shopping centre shortly before a female pedestrian was hit at Broadmeadows.
+
+> 原文出處：[Woman critical after being hit by allegedly stolen motorcycle](https://www.abc.net.au/news/2026-12-11/vic-woman-hit-by-stolen-motorcycle-broadmeadows/107487366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Company drops appeal to work near Cape York Aboriginal cultural heritage sites
+
+*2026-12-10｜Rory Callinan, Jessica Black, and Christopher Testa*
+
+A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.
+
+> 原文出處：[Company drops appeal to work near Cape York Aboriginal cultural heritage sites](https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Doctors warn of struggle to stay afloat as 4000 aged care patients stranded
+
+*2026-12-10｜Stephanie Dalzell*
+
+The number of older Australians left languishing in public hospitals around the country has increased to almost 4,000, and doctors warn they are struggling to stay afloat.
+
+> 原文出處：[Doctors warn of struggle to stay afloat as 4000 aged care patients stranded](https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## High Country radio station broadcasts Neo-Nazi messages
+
+*2026-12-10｜Philippe Perez*
+
+A pirate radio station transmitting in Victoria's High Country has been broadcasting offensive and racist content, including racist and Neo-Nazi messaging and discussion justifying killing police officers.
+
+> 原文出處：[High Country radio station broadcasts Neo-Nazi messages](https://www.abc.net.au/news/2026-12-11/ovens-valley-radio-station-neo-nazi-messaging/107443844)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Triumphalism toned down for Whyalla steelworks 3.0 reveal
+
+*2026-12-10｜Thomas Kelsall*
+
+Burned before, Whyalla locals have plenty of reasons to doubt the "knight in shining armour" narrative that's haunted their steelworks.
+
+> 原文出處：[Triumphalism toned down for Whyalla steelworks 3.0 reveal](https://www.abc.net.au/news/2026-12-11/matt-latimore-says-no-empty-promises-for-whyalla-steelworks/107484710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ex-patient of banned psychiatrist calls out regulator action
+
+*2026-12-10｜Antonia O'Flaherty*
+
+A former patient of a Victorian psychiatrist disciplined over inappropriate behaviour says the regulator never told her about its investigation, despite using her own patient experience to inform its allegations.
+
+> 原文出處：[Ex-patient of banned psychiatrist calls out regulator action](https://www.abc.net.au/news/2026-12-11/psychiatrist-henry-caudle-ahpra-health-regulator-concerns/107479832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Mozzies like you more if you drink beer and party hard, study suggests
 
 *2026-12-10｜Jacinta Bowler*
@@ -18,13 +178,13 @@ Frantic phone calls and a last-minute ambulance arrival marked the unexpected ho
 
 
 ---
-## Dean Winter's made another big gamble — will it pay off this time?
+## What's Winter thinking with big gamble over Hobart stadium?
 
 *2026-12-10｜Adam Langenberg*
 
 Just hours after he split from his party's stadium-supporting position, Dean Winter quit Tasmanian Labor's shadow cabinet. But what's the plan? He'll want a vastly better result than his last big throw of the dice.
 
-> 原文出處：[Dean Winter's made another big gamble — will it pay off this time?](https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[What's Winter thinking with big gamble over Hobart stadium?](https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +228,13 @@ You'll turn heads with your score in this week's news quiz, or get booed trying.
 
 
 ---
-## Heatwave sweeps back across south-east as temperatures soar
+## Heatwave to hit south-east states this weekend
 
 *2026-12-10｜Tom Saunders*
 
 An ongoing heatwave across Australia's north and interior is now spreading back towards south-east states.
 
-> 原文出處：[Heatwave sweeps back across south-east as temperatures soar](https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Heatwave to hit south-east states this weekend](https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -85,163 +245,3 @@ An ongoing heatwave across Australia's north and interior is now spreading back 
 The damning new report about racism and violence towards Indigenous people shows just how far the government has strayed from its ambitious aims.
 
 > 原文出處：[After years of failure, Indigenous policy desperately needs a reset](https://www.abc.net.au/news/2026-12-11/indigenous-policy-needs-reset-after-years-of-failure/107485730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The parents' guide to healthy kids' snacks
-
-*2026-12-10｜Anna Levy*
-
-Parents can feel overwhelmed by choice and marketing when it comes to choosing nutritious children's snacks. Two dietitians give their advice.
-
-> 原文出處：[The parents' guide to healthy kids' snacks](https://www.abc.net.au/news/2026-12-11/the-parents-guide-to-healthy-kids-snacks/107469604)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Judge rejects Mangione's double jeopardy claims, allowing state murder trial
-
-*2026-12-10*
-
-Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.
-
-> 原文出處：[Judge rejects Mangione's double jeopardy claims, allowing state murder trial](https://www.abc.net.au/news/2026-12-11/luigi-mangione-has-double-jeopardy-claim-dismissed/107487254)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Anthropic CEO Dario Amodei named Time's 'Person of the Year'
-
-*2026-12-10*
-
-The magazine says Dario Amodei is the most influential person of 2026 because he is "willing humanity into a new reality of his making".
-
-> 原文出處：[Anthropic CEO Dario Amodei named Time's 'Person of the Year'](https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Putin says he will bolster military assets on Russia's border with Europe
-
-*2026-12-10｜Riley Stuart*
-
-Russian President Vladimir Putin says his country will deploy additional military resources in its Kaliningrad exclave, amid rising tensions between the Kremlin and European nations.
-
-> 原文出處：[Putin says he will bolster military assets on Russia's border with Europe](https://www.abc.net.au/news/2026-12-11/vladimir-putin-holds-end-of-year-press-conference/107486996)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Government to cut spending by $13 billion, but almost none of it this year
-
-*2026-12-10｜Tom Crowley*
-
-Exact details of the savings are not yet known, but there have been hints at public service cuts, delays to infrastructure and a review of the home battery discount.
-
-> 原文出處：[Government to cut spending by $13 billion, but almost none of it this year](https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New Zealand's fighting spirit gives Australia preview of tough summer ahead
-
-*2026-12-10｜Russell Jackson*
-
-In staring down a determined New Zealand on day two in Perth, Australia gets a preview of what the rest of a long and gruelling summer could look like.
-
-> 原文出處：[New Zealand's fighting spirit gives Australia preview of tough summer ahead](https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox
-
-*2026-12-10*
-
-A tight replay denies Corey Rocchiccioli his first Test wicket and some crucial technology fails at an inopportune moment. Here are the quick hits from day two of the first Test between Australia and New Zealand in Perth.
-
-> 原文出處：[Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox](https://www.abc.net.au/news/2026-12-10/australia-new-zealand-test-cricket-first-test-day-two-quick-hits/107484058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mayor reprimanded for questioning councillor's day off
-
-*2026-12-10*
-
-A council has reprimanded its own mayor — twice — after she questioned if a councillor's leave was legitimate on the day he was due to make a public apology for sexist comments.
-
-> 原文出處：[Mayor reprimanded for questioning councillor's day off](https://www.abc.net.au/news/2026-12-10/mayor-reprimanded-or-questioning-councillors-leave/107486734)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Trailblazing Liberal MP Sharman Stone remembered
-
-*2026-12-10｜Andrew Mangelsdorf*
-
-Former Howard-era minister Sharman Stone was remembered for a life devoted to helping others and for being a trailblazer for women.
-
-> 原文出處：[Trailblazing Liberal MP Sharman Stone remembered](https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man dies in crash after attempting to flee police on e-bike
-
-*2026-12-10*
-
-A man riding an e-bike has died after colliding with a van while attempting to flee a highway patrol officer in Hervey Bay, and a second man has been seriously injured in a separate e-device crash.
-
-> 原文出處：[Man dies in crash after attempting to flee police on e-bike](https://www.abc.net.au/news/2026-12-10/man-dies-fleeing-police-e-bike-second-incident/107486604)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Helicopter company appeals permanent grounding decision by CASA
-
-*2026-12-10｜Nikki Bailey*
-
-A helicopter company working from WA and Queensland has been permanently banned from operating after allegedly ignoring a suspension from the Civil Aviation Safety Authority.
-
-> 原文出處：[Helicopter company appeals permanent grounding decision by CASA](https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Family of Marilyn Wallman asks if police will lay charges over 'disgraceful acts'
-
-*2026-12-10｜Bryn Wakefield*
-
-A detective has not ruled out charging a man who found part of the skull of the missing Queensland schoolgirl two years after her disappearance and used it as an ashtray.
-
-> 原文出處：[Family of Marilyn Wallman asks if police will lay charges over 'disgraceful acts'](https://www.abc.net.au/news/2026-12-10/wallman-family-asks-if-man-who-found-her-skull-will-be-charged/107485312)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australians share unease about digital reliance amid cyber attacks
-
-*2026-12-10｜Lauren Smith and Courtney Withers*
-
-Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a "lump sum" of cash to avoid online transactions.
-
-> 原文出處：[Australians share unease about digital reliance amid cyber attacks](https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NT minister opens up about personal experience of coercive control
-
-*2026-12-10｜Courtney Barrett Peters*
-
-NT Domestic Violence Prevention Minister Robyn Cahill has opened up about her personal experience with coercive control while unveiling a new campaign to address the issue. However, she stopped short of joining other states in making it a standalone criminal offence.
-
-> 原文出處：[NT minister opens up about personal experience of coercive control](https://www.abc.net.au/news/2026-12-10/nt-coercive-control-campaign-standalone-dv-offence/107484370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Best heads to Eels and Turbo brothers re-sign with Manly
-
-*2026-12-10*
-
-Parramatta has pulled off a major recruitment coup with New South Wales and Australian centre Bradman Best to join the club from Newcastle in 2028.
-
-> 原文出處：[Best heads to Eels and Turbo brothers re-sign with Manly](https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Godfather' of AI issues stark warning after swathe of cyber attacks
-
-*2026-12-10｜Paul Johnson*
-
-As nations try to come to terms with a rise in cyber attacks, one of the 'Godfathers of AI' says governments must act, while issuing a warning about the "bad intentions" of some AI models.
-
-> 原文出處：['Godfather' of AI issues stark warning after swathe of cyber attacks](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322)｜授權：版權屬澳洲廣播公司（ABC）及公眾

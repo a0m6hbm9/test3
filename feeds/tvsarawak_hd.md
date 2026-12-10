@@ -206,38 +206,6 @@ PMAH bersama anak-anak syarikatnya yang dikenali sebagai Press Metal Group merup
 
 
 ---
-## Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg&q=75)
-
-BINTULU, 9 Dis: Peluang memiliki rumah mampu milik perlu diperluas kepada pasangan muda dan golongan berpendapatan sederhana (M40) bagi memastikan mereka tidak terus terpinggir daripada pasaran perumahan, khususnya di kawasan bandar Bintulu.
-
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Jepak, Iskandar Turkee, berkata golongan berkenaan turut berdepan kesukaran memiliki kediaman sendiri apabila pendapatan mereka melebihi had kelayakan skim perumahan untuk golongan berpendapatan rendah (B40).
-
-Menurutnya, pendekatan lebih menyeluruh perlu diambil dengan meneroka kawasan di luar bandar Bintulu sebagai lokasi alternatif pembangunan perumahan mampu milik.
-
-“Pasangan muda dan golongan M40 agak terpinggir kerana mereka mungkin tidak layak di bawah skim B40 disebabkan pendapatan lebih tinggi, tetapi pada masa sama masih berdepan cabaran untuk memiliki rumah sendiri.
-
-“Jadi, perkara ini perlu kita perjuangkan supaya mereka juga berpeluang memiliki kediaman sendiri,” katanya.
-
-Beliau berkata demikian ketika ditemui pada Majlis Makan Malam Sejambak Kasih anjuran Pertubuhan Pengurusan Jenazah Ummah Bintulu (PPJUB), di sini, hari ini.
-
-Iskandar berkata, kawasan pesisir serta laluan ke Sebauh dan Tatau wajar diteroka sebagai lokasi alternatif pembangunan perumahan mampu milik bagi mengurangkan kebergantungan kepada kawasan bandar yang mempunyai kos hartanah lebih tinggi.
-
-Kemudahan jaringan jalan raya sedia ada, termasuk Lebuh Raya Pan Borneo, katanya menjadi antara faktor yang boleh menyokong pembangunan penempatan baharu di kawasan berkenaan.
-
-“Kita tidak seharusnya hanya menumpukan pembangunan perumahan di bandar Bintulu sehingga menyebabkan kosnya tinggi.
-
-“Kawasan pesisir atau laluan ke Sebauh dan Tatau juga boleh dipertimbangkan kerana walaupun agak jauh, kawasan berkenaan sudah mempunyai jaringan jalan raya yang menghubungkannya dengan Bintulu,” katanya.
-
-Beliau berkata, langkah itu bukan sahaja dapat membuka lebih banyak peluang pemilikan rumah kepada pasangan muda dan M40, malah berpotensi merancakkan pembangunan kawasan pesisir serta pertumbuhan penempatan baharu.-TVS
-
-> 原文出處：[Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS](https://www.tvsarawak.my/2026/12/10/peluang-miliki-rumah-mampu-milik-perlu-diperluas-kepada-pasangan-muda-dan-m40/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 30 tahun mendidik, kini bawa aspirasi Simanggang - TVS
 
 *2026-12-10*
@@ -305,3 +273,35 @@ Namun, cabaran sebenar adalah memastikan setiap perancangan dan aspirasi tersebu
 Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jawatan kepada jawatan lain, sebaliknya kesinambungan tanggungjawab untuk terus berbakti dan membawa aspirasi masyarakat Simanggang.-TVS
 
 > 原文出處：[30 tahun mendidik, kini bawa aspirasi Simanggang - TVS](https://www.tvsarawak.my/2026/12/10/30-tahun-mendidik-kini-bawa-aspirasi-simanggang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS
+
+*2026-12-09*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg&q=75)
+
+BINTULU, 9 Dis: Peluang memiliki rumah mampu milik perlu diperluas kepada pasangan muda dan golongan berpendapatan sederhana (M40) bagi memastikan mereka tidak terus terpinggir daripada pasaran perumahan, khususnya di kawasan bandar Bintulu.
+
+Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Jepak, Iskandar Turkee, berkata golongan berkenaan turut berdepan kesukaran memiliki kediaman sendiri apabila pendapatan mereka melebihi had kelayakan skim perumahan untuk golongan berpendapatan rendah (B40).
+
+Menurutnya, pendekatan lebih menyeluruh perlu diambil dengan meneroka kawasan di luar bandar Bintulu sebagai lokasi alternatif pembangunan perumahan mampu milik.
+
+“Pasangan muda dan golongan M40 agak terpinggir kerana mereka mungkin tidak layak di bawah skim B40 disebabkan pendapatan lebih tinggi, tetapi pada masa sama masih berdepan cabaran untuk memiliki rumah sendiri.
+
+“Jadi, perkara ini perlu kita perjuangkan supaya mereka juga berpeluang memiliki kediaman sendiri,” katanya.
+
+Beliau berkata demikian ketika ditemui pada Majlis Makan Malam Sejambak Kasih anjuran Pertubuhan Pengurusan Jenazah Ummah Bintulu (PPJUB), di sini, hari ini.
+
+Iskandar berkata, kawasan pesisir serta laluan ke Sebauh dan Tatau wajar diteroka sebagai lokasi alternatif pembangunan perumahan mampu milik bagi mengurangkan kebergantungan kepada kawasan bandar yang mempunyai kos hartanah lebih tinggi.
+
+Kemudahan jaringan jalan raya sedia ada, termasuk Lebuh Raya Pan Borneo, katanya menjadi antara faktor yang boleh menyokong pembangunan penempatan baharu di kawasan berkenaan.
+
+“Kita tidak seharusnya hanya menumpukan pembangunan perumahan di bandar Bintulu sehingga menyebabkan kosnya tinggi.
+
+“Kawasan pesisir atau laluan ke Sebauh dan Tatau juga boleh dipertimbangkan kerana walaupun agak jauh, kawasan berkenaan sudah mempunyai jaringan jalan raya yang menghubungkannya dengan Bintulu,” katanya.
+
+Beliau berkata, langkah itu bukan sahaja dapat membuka lebih banyak peluang pemilikan rumah kepada pasangan muda dan M40, malah berpotensi merancakkan pembangunan kawasan pesisir serta pertumbuhan penempatan baharu.-TVS
+
+> 原文出處：[Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS](https://www.tvsarawak.my/2026/12/10/peluang-miliki-rumah-mampu-milik-perlu-diperluas-kepada-pasangan-muda-dan-m40/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

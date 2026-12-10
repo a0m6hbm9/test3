@@ -1,20 +1,20 @@
-## TV presenter Eamonn Holmes dies aged 67
+## Gadi Eisenkot is Israel's new PM – how could it change Israel?
+
+*2026-12-10*
+
+The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+
+> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change Israel?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
 
 *2026-12-10*
 
 Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
 
-> 原文出處：[TV presenter Eamonn Holmes dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: Moments from a broadcasting careeer spanning decades
-
-*2026-12-10*
-
-Broadcaster Eamonn Holmes, one of the UK's best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.
-
-> 原文出處：[Watch: Moments from a broadcasting careeer spanning decades](https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,23 +38,23 @@ New data says UK women will on average live for 83 years and men 79, although pe
 
 
 ---
-## Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
+## Watch: What Russians wanted to know from Putin at his press conference
 
 *2026-12-10*
 
-In his annual marathon phone-in, Russia's leader vows to continue the war until victory.
+The Russian president answered questions from the public at his annual televised press conference.
 
-> 原文出處：[Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: What Russians wanted to know from Putin at his press conference](https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Flu cases in hospital hit record high as NHS warns of tough winter
+## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
 
 *2026-12-10*
 
-The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
+Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.
 
-> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,13 +68,23 @@ Three men have been arrested and charged in connection with organised drug-facil
 
 
 ---
-## Fired-up Fury refuses to shake Joshua's hand at weigh-in
+## Flu cases in hospital hit record high as NHS warns of tough winter
 
 *2026-12-10*
 
-A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
+The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
 
-> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ukrainian strike on Russian city of Taganrog kills 14, authorities say
+
+*2026-12-10*
+
+Nine people were still missing following the attack on Wednesday, local authorities said.
+
+> 原文出處：[Ukrainian strike on Russian city of Taganrog kills 14, authorities say](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,16 +98,6 @@ El Niño stacked on top of human-induced climate change is forecast to raise glo
 
 
 ---
-## Burnham insists Man City records will show he acted 'in the right way'
-
-*2026-12-10*
-
-The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.
-
-> 原文出處：[Burnham insists Man City records will show he acted 'in the right way'](https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed
 
 *2026-12-10*
@@ -108,23 +108,13 @@ Danish comedian Rasmus Wallbridge was told he was the subject of a documentary b
 
 
 ---
-## GCHQ reveals code-cracking challenge in this year's Christmas card
+## See if you can solve the GCHQ Christmas card challenge
 
 *2026-12-10*
 
 Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
 
-> 原文出處：[GCHQ reveals code-cracking challenge in this year's Christmas card](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony
-
-*2026-12-10*
-
-The BBC's culture editor Katie Razzall went to have a look at the artworks at the Middlesbrough Institute of Modern Art, ahead of the winner being announced this evening.
-
-> 原文出處：[Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony](https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[See if you can solve the GCHQ Christmas card challenge](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,13 +138,13 @@ A look at why gyms impose restrictions on under 16s - and whether the rules are 
 
 
 ---
-## How much crime is there on the New York City subway?
+## President Trump is now an FBI Special Agent - but what does that mean?
 
 *2026-12-10*
 
-The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.
+The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.
 
-> 原文出處：[How much crime is there on the New York City subway?](https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[President Trump is now an FBI Special Agent - but what does that mean?](https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +158,53 @@ Giorgia Aloi details the skin reaction her mother got from a counterfeit foundat
 
 
 ---
-## 'Just a brilliant broadcaster': Ian Robertson remembered by his successor
+## AI firms want Australia to change copyright laws - artists are crying foul
 
 *2026-12-10*
 
-Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones
+Artists fear the changes could weaken copyright laws , tunring the county into "a kind of pariah".
 
-> 原文出處：['Just a brilliant broadcaster': Ian Robertson remembered by his successor](https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## How much crime is there on the New York City subway?
+
+*2026-12-10*
+
+The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.
+
+> 原文出處：[How much crime is there on the New York City subway?](https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## £12m lotto winner furious with mum after winning ticket thrown in the bin
+
+*2026-12-10*
+
+Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.
+
+> 原文出處：[£12m lotto winner furious with mum after winning ticket thrown in the bin](https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Construction jobs shielded as visa rules tightened further
+
+*2026-12-10*
+
+It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.
+
+> 原文出處：[Construction jobs shielded as visa rules tightened further](https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fired-up Fury refuses to shake Joshua's hand at weigh-in
+
+*2026-12-10*
+
+A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
+
+> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,16 +228,6 @@ Experts reject Jessica Cunningham's claim that Belief Coding is "science backed"
 
 
 ---
-## ChatGPT spots man is suffering a stroke in chat about tech support
-
-*2026-12-10*
-
-ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
-
-> 原文出處：[ChatGPT spots man is suffering a stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Canada has been quietly building its own foreign spy service, Mark Carney says
 
 *2026-12-10*
@@ -218,33 +238,13 @@ Canada is the only G7 nation without its own dedicate foreign spy service, and h
 
 
 ---
-## Burnham says BBC funding leaks were unfortunate but could help shape plans
+## Burnham insists Man City records will show he acted 'in the right way'
 
 *2026-12-10*
 
-The government is set to publish a white paper on the future funding of the BBC next week.
+The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.
 
-> 原文出處：[Burnham says BBC funding leaks were unfortunate but could help shape plans](https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## £12m lotto winner furious with mum after winning ticket thrown in the bin
-
-*2026-12-10*
-
-Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.
-
-> 原文出處：[£12m lotto winner furious with mum after winning ticket thrown in the bin](https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Strictly Come Dancing's Neil Jones to leave show after 11 series
-
-*2026-12-10*
-
-He is one of the show's longest-serving professional dancers and will bow out in this year's Christmas special.
-
-> 原文出處：[Strictly Come Dancing's Neil Jones to leave show after 11 series](https://www.bbc.co.uk/news/articles/c69vw2ek217do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham insists Man City records will show he acted 'in the right way'](https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,23 +268,13 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## 'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press
+## McLaren to use new footage in £7.7m appeal
 
 *2026-12-10*
 
-Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions League.
+BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.
 
-> 原文出處：['We knew how to exploit their DNA' - how Mourinho undid Arsenal's press](https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fury v Joshua - heavyweight title fight predictions
-
-*2026-12-10*
-
-Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
-
-> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
