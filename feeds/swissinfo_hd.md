@@ -1,3 +1,293 @@
+## 金与正批美韩两国 称北韩拥核地位不可侵犯
+
+*2026-12-10*
+
+金与正批美韩两国 称北韩拥核地位不可侵犯
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521342.jpg?w=1200&ssl=1&quality=75)
+
+（法新社平壤10日综合外电报导）北韩领导人金正恩的胞妹金与正今天指出，北韩永远不会放弃核武，此事不可逆转且永远不会改变。
+
+美国与韩国的国防部门近日在华盛顿举行核谘商小组第7次会议，重申实现北韩无核化为韩美两国坚定不移的共同目标。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+金与正在北韩中央通信社发布的声明中表示：「我受国家元首的委托，再次重申并确认，我们国家坚定的拥核意志在任何情况下、用任何东西都不可逆转并永远不会改变。」
+
+金与正还说：「美国和韩国再次召开所谓延伸威慑协议机制的『核谘商小组』第7次会议，以惯用的藉口主张朝鲜民主主义人民共和国的『无核化』是他们共同的目标，表明了单方面而不现实的立场。」
+
+她更声称，北韩的拥核国家地位作为绝对不可侵犯的实体永恒存在，「这是不会改变的当今现实」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[金与正批美韩两国 称北韩拥核地位不可侵犯](https://www.swissinfo.ch/chi/%e9%87%91%e4%b8%8e%e6%ad%a3%e6%89%b9%e7%be%8e%e9%9f%a9%e4%b8%a4%e5%9b%bd-%e7%a7%b0%e5%8c%97%e9%9f%a9%e6%8b%a5%e6%a0%b8%e5%9c%b0%e4%bd%8d%e4%b8%8d%e5%8f%af%e4%be%b5%e7%8a%af/92521355)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 普丁开年终记者会　称俄罗斯核子武器足以「摧毁」敌人
+
+*2026-12-10*
+
+普丁开年终记者会 称俄罗斯核子武器足以「摧毁」敌人
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521357.jpg?w=1200&ssl=1&quality=75)
+
+（法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天表示，俄罗斯的核子武器优于北约（NATO），足以「摧毁」敌人。
+
+法新社报导，普丁于首都莫斯科召开年终记者会。他宣称，俄罗斯战略核武库具有高度现代化特点，战术核武库存规模则比北约所有国家的总和还要多，且能从多个方向摧毁潜在侵略者。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+普丁对法国的核武实力不以为然。他说：「法国根本无法和美国核武能力相提并论，只有外行人才会说，法国的核保护伞可以取代美国的核保护伞。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[普丁开年终记者会　称俄罗斯核子武器足以「摧毁」敌人](https://www.swissinfo.ch/chi/%e6%99%ae%e4%b8%81%e5%bc%80%e5%b9%b4%e7%bb%88%e8%ae%b0%e8%80%85%e4%bc%9a%e3%80%80%e7%a7%b0%e4%bf%84%e7%bd%97%e6%96%af%e6%a0%b8%e5%ad%90%e6%ad%a6%e5%99%a8%e8%b6%b3%e4%bb%a5%e3%80%8c%e6%91%a7%e6%af%81%e3%80%8d%e6%95%8c%e4%ba%ba/92521370)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 普丁：加强军事部署加里宁格勒　防范飞地遭并吞
+
+*2026-12-10*
+
+普丁：加强军事部署加里宁格勒 防范飞地遭并吞
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521045.jpg?w=1200&ssl=1&quality=75)
+
+（法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天指出，将加强俄国飞地加里宁格勒（Kaliningrad）的军事部署，此举是为因应克里姆林宫所谓的安全威胁。
+
+法新社报导，加里宁格勒是俄罗斯最西端领土，并不相连俄国本土，而是接壤着北大西洋公约组织（NATO）成员国波兰及立陶宛。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+普丁今天在首都莫斯科召开年终记者会，他说：「我们将强化加里宁格勒军事防御。我们会在当地部署军力，希望藉此确保没有人萌生并吞加里宁格勒的念头。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[普丁：加强军事部署加里宁格勒　防范飞地遭并吞](https://www.swissinfo.ch/chi/%e6%99%ae%e4%b8%81%ef%bc%9a%e5%8a%a0%e5%bc%ba%e5%86%9b%e4%ba%8b%e9%83%a8%e7%bd%b2%e5%8a%a0%e9%87%8c%e5%ae%81%e6%a0%bc%e5%8b%92%e3%80%80%e9%98%b2%e8%8c%83%e9%a3%9e%e5%9c%b0%e9%81%ad%e5%b9%b6%e5%90%9e/92521058)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 俄乌战争近5年　普丁拒绝提出终战时间表
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521031.jpg?w=1200&ssl=1&quality=75)
+
+（法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天在首都莫斯科召开年终记者会，期间他拒绝提出结束俄乌战争的时间表。
+
+法新社报导，普丁于年终记者会被问及，持续将近5年的俄乌战火何时结束，他详细谈到2022年谈判破裂，并声称俄罗斯会夺取乌克兰东部顿内茨克州（Donetsk）全境。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+普丁还说道：「当然，问题在于何时。之后我们会根据诸多因素来决定下一步行动。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[俄乌战争近5年　普丁拒绝提出终战时间表](https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e6%88%98%e4%ba%89%e8%bf%915%e5%b9%b4%e3%80%80%e6%99%ae%e4%b8%81%e6%8b%92%e7%bb%9d%e6%8f%90%e5%87%ba%e7%bb%88%e6%88%98%e6%97%b6%e9%97%b4%e8%a1%a8/92521044)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美媒：美国失业救济系统遭网攻　至少7州被迫关闭网站
+
+*2026-12-10*
+
+美媒：美国失业救济系统遭网攻 至少7州被迫关闭网站
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521059.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿9日电） 美国媒体今天报导，美国至少17州的失业救济系统遭到大规模网路攻击，其中约7个州被迫关闭相关网站。
+
+「华盛顿邮报」（The Washington Post）报导，包括德州、纽泽西州、堪萨斯州、密苏里州、威斯康辛州及马里兰州等，至少7州被迫暂停供劳工申请失业给付的线上平台服务。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+马里兰州州长摩尔（Wes Moore）证实，美国多州失业救济系统大规模中断，但未使用「骇客入侵」或「网路攻击」等字眼。
+
+摩尔在社群平台X写道：「全美多州，包括马里兰州，目前正处理失业保险系统服务中断的问题。」
+
+报导称，美国劳工部（Department of Labor）已展开调查。针对公共服务、政府部门及其他关键领域的网路攻击日益频繁，攻击者往往藉助人工智慧（AI）工具发动攻势。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[美媒：美国失业救济系统遭网攻　至少7州被迫关闭网站](https://www.swissinfo.ch/chi/%e7%be%8e%e5%aa%92%ef%bc%9a%e7%be%8e%e5%9b%bd%e5%a4%b1%e4%b8%9a%e6%95%91%e6%b5%8e%e7%b3%bb%e7%bb%9f%e9%81%ad%e7%bd%91%e6%94%bb%e3%80%80%e8%87%b3%e5%b0%917%e5%b7%9e%e8%a2%ab%e8%bf%ab%e5%85%b3%e9%97%ad%e7%bd%91%e7%ab%99/92521072)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 联合国：缅甸罂粟种植面积写下20年最高水准
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520443.jpg?w=1200&ssl=1&quality=75)
+
+（法新社仰光10日电） 联合国（UN）今天表示，饱受战乱所苦的缅甸，2026年罂粟种植面积较前一年增加9%，创下20年以来最大种植规模。
+
+缅甸长期以来毒品交易猖獗，但分析人士指出，该国2021年爆发内战造成法治不彰，助长从毒品到网路诈骗等有利可图的黑市活动。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+联合国毒品和犯罪问题办公室（UNODC）公布最新的缅甸鸦片年度调查报告显示，缅甸2026年罂粟种植面积估达5万8100公顷，较前一年增加9%，延续「自2021年开始的整体上升趋势」。
+
+UNODC东南亚及太平洋地区代表项志（Delphine Schantz）表示：「缅甸的鸦片罂粟种植面积已攀升至20多年来最高水准。」
+
+UNODC也说，贫困与流离失所迫使缅甸平民种植罂粟，主要集中在缅甸东部边境的掸邦（Shan State）。
+
+尽管国际鸦片贸易获利丰厚，但UNODC指出，缅甸农民通报种植罂粟的「最主要」原因，单纯是为了「赚钱购买粮食」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[联合国：缅甸罂粟种植面积写下20年最高水准](https://www.swissinfo.ch/chi/%e8%81%94%e5%90%88%e5%9b%bd%ef%bc%9a%e7%bc%85%e7%94%b8%e7%bd%82%e7%b2%9f%e7%a7%8d%e6%a4%8d%e9%9d%a2%e7%a7%af%e5%86%99%e4%b8%8b20%e5%b9%b4%e6%9c%80%e9%ab%98%e6%b0%b4%e5%87%86/92520456)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## AI当道　马克宏：相关应用开启战争新时代
+
+*2026-12-10*
+
+AI当道 马克宏：相关应用开启战争新时代
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520208.jpg?w=1200&ssl=1&quality=75)
+
+（法新社巴黎10日电） 法国总统马克宏（Emmanuel Macron）今天表示，人工智慧（AI）的应用预示着战争新时代来临，这会改变冲突进行方式。
+
+马克宏在培训法国高阶军官的军事学院发表谈话：「我们正一头栽进一个新时代。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+他还指出，AI正带来「如此迅速且令人眼花缭乱的变革，它们不仅改变战争的艺术…也对我们社会留下深刻的人类学断裂」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[AI当道　马克宏：相关应用开启战争新时代](https://www.swissinfo.ch/chi/ai%e5%bd%93%e9%81%93%e3%80%80%e9%a9%ac%e5%85%8b%e5%ae%8f%ef%bc%9a%e7%9b%b8%e5%85%b3%e5%ba%94%e7%94%a8%e5%bc%80%e5%90%af%e6%88%98%e4%ba%89%e6%96%b0%e6%97%b6%e4%bb%a3/92520221)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 印尼今年野火烧毁面积逾350万公顷　相当台湾大小
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520178.jpg?w=1200&ssl=1&quality=75)
+
+（法新社雅加达10日电） 监测机构今天表示，印尼今年前11个月野火烧毁的面积逾350万公顷，并引发区域霾害危机。
+
+这个数字高于2019年全年的260万公顷。2019年也是印尼野火严重的一年，同时是森林砍伐监测组织「努山塔拉舆图」（Nusantara Atlas）开始透过「火情观察」（FireWatch）进行卫星火情绘制的年份。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+努山塔拉舆图创办人加沃（David Gaveau）告诉法新社，数据显示，「2026年（野火）烧毁的面积比2019年多出35%」。
+
+截至11月底的统计数据显示，野火烧毁的面积相当于台湾大小，高于10月底记录约290万公顷。
+
+加沃说，卫星「侦测到我们在9月和10月因天空满是浓烟而未能侦测到的火情」，这些火情主要集中在印尼所属婆罗洲（Borneo）的中加里曼丹省（Central Kalimantan）。
+
+他说：「我们在11月通报这些火情，但我猜其中许多其实是在10月和9月燃烧的。这就是为什么即使野火季已经趋缓，我们仍不断看到火情。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[印尼今年野火烧毁面积逾350万公顷　相当台湾大小](https://www.swissinfo.ch/chi/%e5%8d%b0%e5%b0%bc%e4%bb%8a%e5%b9%b4%e9%87%8e%e7%81%ab%e7%83%a7%e6%af%81%e9%9d%a2%e7%a7%af%e9%80%be350%e4%b8%87%e5%85%ac%e9%a1%b7%e3%80%80%e7%9b%b8%e5%bd%93%e5%8f%b0%e6%b9%be%e5%a4%a7%e5%b0%8f/92520191)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 韩国会通过大法院院长弹劾案　创宪政史首例
+
+*2026-12-10*
+
+韩国会通过大法院院长弹劾案 创宪政史首例
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519794.jpg?w=1200&ssl=1&quality=75)
+
+（法新社首尔10日电） 韩国国会今天表决通过弹劾大法院院长曹喜大，启动宪法法院审理程序，创韩国宪政史上首例。此举正值外界对前总统尹锡悦2024年宣布戒严所引发的相关案件争论不休之际。
+
+这是韩国现代史上首次有大法院院长遭到弹劾。1985年韩国仍处于军事统治时期，国会也曾提出弹劾动议，但未能表决通过。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+这项弹劾案获得执政党共同民主党及4个友好小党支持，但遭主要在野党与司法界人士强烈反对。
+
+这项弹劾案列出包括曹喜大在2024年12月3日紧急戒严期间，未采取措施捍卫司法权；以及对当时在野党总统候选人李在明涉嫌违反公职选举法的案件，采取异常迅速的审判程序；还有长期未行使大法官任命提请权，并拒绝重新提请任命。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[韩国会通过大法院院长弹劾案　创宪政史首例](https://www.swissinfo.ch/chi/%e9%9f%a9%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e5%a4%a7%e6%b3%95%e9%99%a2%e9%99%a2%e9%95%bf%e5%bc%b9%e5%8a%be%e6%a1%88%e3%80%80%e5%88%9b%e5%ae%aa%e6%94%bf%e5%8f%b2%e9%a6%96%e4%be%8b/92519807)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 南韩军方：平壤连续两天发射多枚短程弹道飞弹
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519525.jpg?w=1200&ssl=1&quality=75)
+
+（法新社首尔10日电） 南韩军方表示，北韩今天连续第二天发射多枚短程弹道飞弹。华府与首尔官员数小时前刚针对平壤无核化问题发表声明，重申双方致力于实现北韩无核化的承诺。 南韩合同参谋本部（Joint Chiefs of Staff）发表声明说，南韩军方侦测到「平壤一带朝东海（即日本海）发射多枚短程弹道飞弹」，其中至少1枚飞弹飞行超过900公里。 日本海上保安厅也说，侦测到1枚「从北韩」发射的弹道飞弹。
+
+北韩昨天向东岸外海发射多枚短程弹道飞弹，违反联合国安理会（UN General Assembly）禁止平壤发展弹道飞弹及核武计画的决议。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+平壤因核武与弹道飞弹计画长期遭受联合国制裁，但仍将拥核地位与核武政策写入宪法，并宣称其核武库是永久且不可逆转。
+
+南韩国防部发布声明说，美韩代表于7、8日举行第7轮「核磋商小组」（Nuclear Consultative Group）会议，与会者包括负责国家安全、外交、情报及军事事务的官员。随着北韩持续提升核武与飞弹能力，南韩与美国重申将加强核吓阻承诺。
+
+分析人士认为，比起提升飞弹能力，北韩此举更像是一种外交姿态。
+
+南韩军方指出，南韩、美国与日本正密切分享有关北韩弹道飞弹的情报，并维持全面战备状态。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[南韩军方：平壤连续两天发射多枚短程弹道飞弹](https://www.swissinfo.ch/chi/%e5%8d%97%e9%9f%a9%e5%86%9b%e6%96%b9%ef%bc%9a%e5%b9%b3%e5%a3%a4%e8%bf%9e%e7%bb%ad%e4%b8%a4%e5%a4%a9%e5%8f%91%e5%b0%84%e5%a4%9a%e6%9e%9a%e7%9f%ad%e7%a8%8b%e5%bc%b9%e9%81%93%e9%a3%9e%e5%bc%b9/92519538)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 欧盟拟对小型包裹课新税　加强查验危险及仿冒商品
+
+*2026-12-10*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519133.jpg?w=1200&ssl=1&quality=75)
+
+（法新社布鲁塞尔10日电） 欧洲联盟（EU）今天提议对小型包裹课徵新税，以加强防堵危险或仿冒商品流入。就在数月前，欧盟才刚对低价包裹徵收3欧元的费用。
+
+根据官方数据，去年进入欧盟的小型包裹将近60亿件，其中多数来自中国。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
+欧洲联盟执行委员会（European Commission）产业事务执委塞儒内（Stephane Sejourne）表示，2025年各国主管机关每100万件进口商品中，仅抽查65件。
+
+他说：「这实在太少了。」并警告，这意味着有「相当可观」数量的商品未符合欧盟规范便进入欧盟，对消费者构成安全风险。
+
+这项新税将叠加在两项既有费用之上：欧盟自7月起对价值低于150欧元（约新台币5384元）的低价包裹课徵3欧元（约新台币108元）费用，以及自11月起对来自欧盟以外地区的包裹收取2欧元（约新台币72元）处理费。
+
+布鲁塞尔当局推出处理费，是为了支援因包裹大量涌入、相关成本随之攀升而不堪负荷的海关单位。
+
+不过，欧盟希望进一步强化单一市场监管，为所有在欧盟境内销售的商品引入「数位护照」。
+
+这项措施旨在确保商品符合严格的健康与安全规定。欧盟已查获许多在线上贩售的非法及不安全商品。
+
+欧盟执委会希望加强对电子商务平台的规范，赋予平台新的义务，以阻止不符合规定的商品上架。
+
+布鲁塞尔方面也希望取得相关权限，与各国主管机关合作，在欧盟层级展开调查。
+
+塞儒内说：「这些措施所需经费，都将由对小型包裹徵收的费用支应，用于支付查验及市场监管成本。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[欧盟拟对小型包裹课新税　加强查验危险及仿冒商品](https://www.swissinfo.ch/chi/%e6%ac%a7%e7%9b%9f%e6%8b%9f%e5%af%b9%e5%b0%8f%e5%9e%8b%e5%8c%85%e8%a3%b9%e8%af%be%e6%96%b0%e7%a8%8e%e3%80%80%e5%8a%a0%e5%bc%ba%e6%9f%a5%e9%aa%8c%e5%8d%b1%e9%99%a9%e5%8f%8a%e4%bb%bf%e5%86%92%e5%95%86%e5%93%81/92519146)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 欧盟敲定数位欧元法制架构　盼降低对美支付系统依赖
 
 *2026-12-10*
@@ -7,6 +297,8 @@
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天达成协议，敲定数位欧元法制架构，以推动数位欧元。欧盟认为，此举有助降低对美国支付系统的依赖。
 
 欧盟成员国与欧洲议会（European Parliament）历经数小时谈判后，就数位欧元法制架构达成协议。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 欧盟认为，数位欧元有助降低对Visa、万事达卡（Mastercard），以及苹果支付（Apple Pay）、Google Pay等美国支付系统的依赖。
 
@@ -116,6 +408,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 此内容发布于 2026年11月02日 根据国际品牌咨询机构Interbrand公布的最新排名，苏黎世保险(Zurich Insurance)、雀巢咖啡(Nescafé)和雀巢(Nestlé)成为仅有的三个上榜瑞士品牌。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 ![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
@@ -139,6 +433,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社华盛顿9日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）未获邀出席即将举行的G20峰会，对美国总统川普表达不满，美国国务卿卢比欧（Marco Rubio）今天批评他的言论「忘恩负义」。
 
 泽伦斯基在6日刊出的访问中证实未获邀出席下周20国集团（G20）峰会，并公开质疑究竟是川普还是俄罗斯总统普丁（Vladimir Putin）在主导相关决定。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 卢比欧在记者会上被问到对泽伦斯基上述言论的看法时表示：「我认为这是忘恩负义的发言。」
 
@@ -194,6 +490,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 尽管联合国长年实施制裁，北韩仍持续研发核武，北韩领导层也一再宣称，拥有核武的地位是永久且不可逆转的。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 美国总统川普已向北韩最高领导人金正恩（Kim Jong Un）释出对话意愿，但分析人士表示，除非华府实质承认平壤的拥核地位，否则两人不太可能会面。
 
 美韩今天分别发布声明表示，双方「确认北韩非核化仍是共同目标」。
@@ -219,6 +517,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社雪梨10日综合外电报导）法新社报导，澳洲政府文件显示，中国今年7月向南太平洋发射长程飞弹时，澳洲怀疑中方在测试大规模毁灭性武器的投送系统。
 
 中国今年7月6日在几乎未事先预警的情况下，向太平洋发射一枚未搭载实弹弹头的洲际弹道飞弹，是中国40多年来第2度在国际水域上空试射这类武器；这枚可搭载核弹头、装有模拟弹头的飞弹由一艘中国潜舰发射，时间就在澳洲与斐济签署具里程碑意义的安全条约约90分钟后。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 一份解密文件显示，协议宣布后不久，中国外交官便通知澳洲外交部，即将进行一场训练演习；不到两小时后，飞弹落入吐瓦鲁与诺鲁附近的国际水域。
 
@@ -267,6 +567,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社哥伦比亚巴斯托10日电） 哥伦比亚总统艾思普雷雅今天表示，他在视察暴力冲突频传的西南部时，座机直升机遭无人机攻击，所幸攻击未遂，但无人机坠落造成1死、1重伤。总统随后下令派遣军队前往当地加强维安。
 
 这起攻击事件似乎代表武装团体与这位右翼总统领导政府之间的冲突进一步升级。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这起攻击发生在哥伦比亚西南部的那里诺省（Narino），当地邻近厄瓜多，多个武装团体在此活动，包括已解散的「哥伦比亚革命军」（FARC）游击队分裂派系。
 
@@ -346,6 +648,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 法新社报导，这项共和党支持的法案，也适用于副总统以及官员配偶和受扶养子女，但未要求出售现有持股，对要求加强限制的民主党而言，这正是主要争议所在。这项法案依须获2/3多数支持的快速审议程序过关，如今送交联邦参议院审议，能否过关仍不明朗。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 共和党继上月期中选举惨败后，正赶在明年1月失去国会两院控制权前推动这项获得广泛支持的改革。官员贪腐已成为选民关注的重要议题。
 
 共和党籍联邦参议员芮基兹（Pete Ricketts）今天提出配套法案时表示，「公职是一种荣誉，而非牟利管道。美国人民正逐渐失去对政府机构的信任，他们有权知道民选官员是为国家利益作决策，而非谋取个人财务利益。」
@@ -375,6 +679,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社华盛顿9日电） 美国媒体今天报导，联邦调查局（FBI）局长巴特尔（Kash Patel）近日未经事先宣布，突然前往莫斯科访问。这是自2013年以来，首度有FBI局长从事这类访问。
 
 美国新闻网站Axios引述4名知情人士报导，巴特尔于6日抵达莫斯科并与俄罗斯官员会面。不过，FBI及美国司法部均未事先公布行程，访问目的也不清楚。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 「华尔街日报」（The Wall Street Journal）也报导这次访问，表示此行前数天，网路上已出现相关揣测，原因是航班追踪网站发现一架美国政府专机出现在俄罗斯境内。
 
@@ -411,6 +717,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社纽约9日电） 美国联邦众议院今天通过法案，禁止进口中国汽车。这是美国国会在辉达丑闻爆发后，最新一波针对中国的强硬行动。
 
 支持这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）的跨党派法案人士指出，由于北京当局提供政府补贴，美国企业根本不可能与中国汽车制造商公平竞争。这项法案获得美国汽车业界支持，但部分知名环保人士反对。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 由于美国祭出严苛关税，从中国进口的汽车目前实际上已无法在美国销售。不过，密西根州及其他汽车产业重镇的国会议员仍将中国汽车可能进入美国市场形容为生存威胁。
 
@@ -493,6 +801,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社华盛顿9日电） 美国国务卿卢比欧（Marco Rubio）今天表示，他愿意前往国会，就辉达（Nvidia）及美国对中国出售先进晶片一事作证。
 
 法新社报导，卢比欧在年终记者会上告诉记者：「我预期会作证。这是一贯的做法。我非常乐意与国会沟通，而且我一直都与国会保持互动。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在辉达执行长黄仁勋被爆出与一名涉嫌为中国担任间谍的人士有染后，卢比欧今天表示，美国对先进晶片的出口管制必须「确实执行并遵守」。
 
@@ -1167,291 +1477,3 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[美财长称伊朗若攻击美军或盟友　将招致毁灭性回应](https://www.swissinfo.ch/chi/%e7%be%8e%e8%b4%a2%e9%95%bf%e7%a7%b0%e4%bc%8a%e6%9c%97%e8%8b%a5%e6%94%bb%e5%87%bb%e7%be%8e%e5%86%9b%e6%88%96%e7%9b%9f%e5%8f%8b%e3%80%80%e5%b0%86%e6%8b%9b%e8%87%b4%e6%af%81%e7%81%ad%e6%80%a7%e5%9b%9e%e5%ba%94/92509343)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92508033.jpg?w=1200&ssl=1&quality=75)
-
-（法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
-
-这两家公司近日首度揭露各自在模型开发上犹如「速度计」的数据，尽管双方对于衡量单位及踩煞车门槛，仍意见分歧。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-Anthropic在4日发布从未公开过的自身研发进度数据。OpenAI首席科学家帕霍茨基（Jakub Pachocki）告诉「麻省理工科技评论」（MIT Technology Review），这类数据具有商业敏感性，通常受到严格保密。
-
-Anthropic首席科学家凯普兰（Jared Kaplan）也在当天写道：「实验室很少分享这类数据。」他同时赞扬OpenAI公开自身资料是「宝贵贡献」。
-
-Anthropic是由OpenAI前员工在2021年创立。美国科技业podcast频道「机器神」（Machine Gods）主持人罗斯（Kevin Roose）在最近1集节目中谈到凯普兰公开赞扬前东家时表示：「考量到这2家公司的敌对历史，这意义重大。」
-
-自从今年夏天发生OpenAI开发的自主AI代理脱离测试环境、骇入AI新创公司Hugging Face的基础设施后，AI业界工程师和企业高层便此起彼落呼吁放慢开发速度，以确保有足够时间建立更多安全防护。
-
-原本没有任何公司愿意放慢脚步，因为担心这可能让行事更不谨慎的竞争者有超车机会，尤其是来自中国的对手。
-
-不过，在发生数起资安事件后，OpenAI和Anthropic近几个月已放慢步伐。其中OpenAI将其8和9月排定的训练暂停一部分，Anthropic则将其下阶段冲刺开发延后到明年1月。但两公司鉴于仍面临来自Google（谷歌）和Meta的竞争，因此并未停止推出新模型。
-
-曾与他人共同撰写1份探讨AI失控议题热门报告的OpenAI前研究员柯科塔伊洛（Daniel Kokotajlo）表示，这些努力「还不算太晚」，但迄今所做的仍「太少」，「除非他们确实达成具体共识，并遵守协议，否则不会有任何放缓」。
-
-上述「速度计」做法也还不成气候，因为各AI公司采用的衡量指标仍无法相互比较，原因是他们各自评估自家模型的方式不同。
-
-Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳言说：「如果没有Google参与，这顶多只能让进展放慢几个月。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力](https://www.swissinfo.ch/chi/openai%e3%80%81anthropic%e6%8f%ad%e5%90%84%e8%87%aaai%e5%8f%91%e5%b1%95%e8%ae%a1%e9%80%9f%e6%8c%87%e6%a0%87-%e4%b8%ba%e5%ae%89%e5%85%a8%e5%b0%bd%e5%8a%9b/92508046)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 伊朗宣布明天为国定假日
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507783.jpg?w=1200&ssl=1&quality=75)
-
-（法新社德黑兰8日电） 伊朗政府宣布，基于流感蔓延以及节约能源需要，订明天为国定假日，政府机关将关闭，但课程改为线上授课。官员警告，天然气供应出现庞大缺口，部分原因在于美伊战争。
-
-伊朗虽然是天然气生产大国，却长期面临供暖用天然气短缺问题，过去几个冬季也曾呼吁商家暂停营业，以降低商家及公共设施的供暖需求。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-今年2月爆发的美伊战争加剧了天然气短缺问题。美国联手以色列发动空袭，击中了包括天然气设施在内的关键基础设施。
-
-政府发言人莫哈杰拉尼（Fatemeh Mohajerani）在国营电视台转播的记者会上表示：「鉴于流感蔓延，加上节省燃料的需要，明天，也就是星期三…是全国国定假日。」
-
-政府办公室明天虽然会关闭，但课程改为线上授课，军事和执法机关也将维持开放。
-
-伊朗冬季气温经常降至摄氏零度以下，尤其是北部地区。
-
-伊朗国家天然气公司（NIGC）总经理塔瓦科利（Saeed Tavakoli）上个月曾告诉伊朗学生通讯社（ISNA），全国天然气供应缺口在用量高峰期间，每天约达2亿5000万至3亿立方公尺。
-
-他警告，在冬季最寒冷的日子，每日供应缺口可能达到4亿3000万立方公尺。
-
-官员近几周已呼吁伊朗民众减少用量，以确保供应稳定。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[伊朗宣布明天为国定假日](https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e5%ae%a3%e5%b8%83%e6%98%8e%e5%a4%a9%e4%b8%ba%e5%9b%bd%e5%ae%9a%e5%81%87%e6%97%a5/92507796)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 京都通过公车「双重票价制」以因应过度观光
-
-*2026-12-08*
-
-京都通过公车「双重票价制」以因应过度观光
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92507469.jpg?w=1200&ssl=1&quality=75)
-
-（法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
-
-随着访日游客人数屡创新高，过度观光（overtourism）已成一大挑战。日本去年外国游客人数达4200万人次，并计画于2030年达到每年6000万人次的目标。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-京都作为热门旅游胜地，长期饱受交通壅塞与公车过度拥挤所苦，甚至经常导致当地居民无法上车。
-
-根据京都市政府说法，新制度将调整原本一律230日圆的公车成人票价：游客票价调涨至360日圆，当地居民则调降至200日圆。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[京都通过公车「双重票价制」以因应过度观光](https://www.swissinfo.ch/chi/%e4%ba%ac%e9%83%bd%e9%80%9a%e8%bf%87%e5%85%ac%e8%bd%a6%e3%80%8c%e5%8f%8c%e9%87%8d%e7%a5%a8%e4%bb%b7%e5%88%b6%e3%80%8d%e4%bb%a5%e5%9b%a0%e5%ba%94%e8%bf%87%e5%ba%a6%e8%a7%82%e5%85%89/92507482)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 加拿大总理扩大在国会优势　蒙特娄败选凸显气候政策惹议
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506955.jpg?w=1200&ssl=1&quality=75)
-
-（法新社多伦多8日电） 加拿大总理卡尼（Mark Carney）领导的自由党今天进一步巩固对国会的掌控，成功翻转两个选区。不过，自由党在蒙特娄意外失利，显示当地选民对他气候政策的不安加深。
-
-卡尼接替民望低迷的杜鲁道（Justin Trudeau）出任总理，至今将近两年。而昨天加拿大举行的6席联邦国会议员补选，整体结果肯定自由党（Liberal Party）仍是加拿大的主导政党。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-自由党拿下魁北克省（Quebec）一个原本由主张分离的「魁人政团」（Bloc Quebecois）掌握的选区。
-
-此外，自由党也从保守党（Conservative Party）手中夺下安大略省（Ontario）一个席次，终结保守党在当地长达18年的掌控。这项结果可能引发逼宫行动，要求处境艰难的保守党党魁博励治（Pierre Poilievre）下台，而博励治两年前还被视为笃定出任加拿大下任总理的人选。
-
-但最受瞩目的结果，莫过于自由党在蒙特娄（Montreal）一个选区败选。该席次原属杜鲁道任内的环境部长吉尔伯（Steven Guilbeault），如今吉尔伯已成为卡尼气候变迁政策的批评者。
-
-吉尔伯是杜鲁道环保政策的主要推手之一，但他在去年底辞去卡尼内阁职务，指控气候保护措施正遭到「瓦解」。
-
-卡尼表态支持兴建一条从亚伯达省（Alberta）通往太平洋沿岸的新管线，希望藉此增加对亚洲的沥青出口，吉尔伯随后宣布辞职。
-
-卡尼也废除杜鲁道针对个别家户课徵的碳税，并于上周确认，加拿大将无法达成杜鲁道2015年订定的温室气体减排目标。
-
-自由党将吉尔伯原本代表的罗利亚─圣玛丽（Laurier-Sainte-Marie）选区席次，拱手让给左翼的新民主党（New Democratic Party）。自由党候选人柯米尔（Guy Cormier）今晨承认败选，确认这项令人震惊的结果。
-
-卡尼坚称自己致力对抗气候变迁，但表示将透过不妨碍经济成长的政策达成目标。
-
-政治分析家特内克（Kory Teneycke）告诉加拿大电视公司新闻网（CTV News），自由党在蒙特娄的败选显示，部分关注气候议题的进步派选民，开始对卡尼失去好感。
-
-他说，这项结果显示吉尔伯辞职「在地方上」造成的影响。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[加拿大总理扩大在国会优势　蒙特娄败选凸显气候政策惹议](https://www.swissinfo.ch/chi/%e5%8a%a0%e6%8b%bf%e5%a4%a7%e6%80%bb%e7%90%86%e6%89%a9%e5%a4%a7%e5%9c%a8%e5%9b%bd%e4%bc%9a%e4%bc%98%e5%8a%bf%e3%80%80%e8%92%99%e7%89%b9%e5%a8%84%e8%b4%a5%e9%80%89%e5%87%b8%e6%98%be%e6%b0%94%e5%80%99%e6%94%bf%e7%ad%96%e6%83%b9%e8%ae%ae/92506968)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 衣索比亚田径女将遭杀害　警方称丈夫轻生留信
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506500.jpg?w=1200&ssl=1&quality=75)
-
-（法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
-
-20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
-
-衣索比亚田径协会（Ethiopian Athletics Federation）昨天表示，对葛塞塞逝世「深感悲痛」，并称她「代表国家出赛，表现杰出」。
-
-葛塞塞的丈夫随后也被发现身亡。一名警方发言人告诉英国广播公司（BBC），他死于自杀，并留下一封信。
-
-衣索比亚首都阿迪斯阿贝巴（Addis Ababa）警方尚未回应法新社的置评请求。
-
-**珍惜生命，自杀不能解决问题，生命一定可以找到出路；若需谘商或相关协助可拨生命线专线「1995」、张老师服务专线「1980」或卫福部安心专线「1925」。**
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[衣索比亚田径女将遭杀害　警方称丈夫轻生留信](https://www.swissinfo.ch/chi/%e8%a1%a3%e7%b4%a2%e6%af%94%e4%ba%9a%e7%94%b0%e5%be%84%e5%a5%b3%e5%b0%86%e9%81%ad%e6%9d%80%e5%ae%b3%e3%80%80%e8%ad%a6%e6%96%b9%e7%a7%b0%e4%b8%88%e5%a4%ab%e8%bd%bb%e7%94%9f%e7%95%99%e4%bf%a1/92506513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 波兰总理访北京　与习近平会面
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506228.jpg?w=1200&ssl=1&quality=75)
-
-（法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
-
-中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[波兰总理访北京　与习近平会面](https://www.swissinfo.ch/chi/%e6%b3%a2%e5%85%b0%e6%80%bb%e7%90%86%e8%ae%bf%e5%8c%97%e4%ba%ac%e3%80%80%e4%b8%8e%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e9%9d%a2/92506241)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 德国极右派角逐邦长　首轮表决差一票未能过关
-
-*2026-12-08*
-
-德国极右派角逐邦长 首轮表决差一票未能过关
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506042.jpg?w=1200&ssl=1&quality=75)
-
-（法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
-
-如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
-
-席格蒙德希望争取其他政党议员支持，助他出任邦长。
-
-在今天首轮不记名投票中，另类选择党距离胜选仅一步之遥，在83席议员中获得41票，距离所需的过半门槛仅差一票，显示有两名其他政党议员投票支持。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[德国极右派角逐邦长　首轮表决差一票未能过关](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e6%9e%81%e5%8f%b3%e6%b4%be%e8%a7%92%e9%80%90%e9%82%a6%e9%95%bf%e3%80%80%e9%a6%96%e8%bd%ae%e8%a1%a8%e5%86%b3%e5%b7%ae%e4%b8%80%e7%a5%a8%e6%9c%aa%e8%83%bd%e8%bf%87%e5%85%b3/92506055)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 卡达控伊朗锁定攻击液化天然气运输船　斥升高情势
-
-*2026-12-08*
-
-卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506070.jpg?w=1200&ssl=1&quality=75)
-
-（法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
-
-卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
-
-声明并未提到这艘运输船是在何时何地遇袭。
-
-卡达并称「有权采取一切必要措施，以保护自身安全、利益与资产」。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[卡达控伊朗锁定攻击液化天然气运输船　斥升高情势](https://www.swissinfo.ch/chi/%e5%8d%a1%e8%be%be%e6%8e%a7%e4%bc%8a%e6%9c%97%e9%94%81%e5%ae%9a%e6%94%bb%e5%87%bb%e6%b6%b2%e5%8c%96%e5%a4%a9%e7%84%b6%e6%b0%94%e8%bf%90%e8%be%93%e8%88%b9%e3%80%80%e6%96%a5%e5%8d%87%e9%ab%98%e6%83%85%e5%8a%bf/92506083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人
-
-*2026-12-08*
-
-巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92506056.jpg?w=1200&ssl=1&quality=75)
-
-（法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
-
-新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e8%af%81%e5%ae%9e%e6%94%bb%e5%87%bb%e9%98%bf%e5%af%8c%e6%b1%97%e5%a2%83%e5%86%85%e6%8d%ae%e7%82%b9%e3%80%80%e7%a7%b0%e5%87%bb%e6%af%99%e9%80%be30%e4%ba%ba/92506069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 俄媒：美政府飞机3天内两度赴俄
-
-*2026-12-08*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92505889.jpg?w=1200&ssl=1&quality=75)
-
-（法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
-
-俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
-同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
-
-官方并未公布关于这架飞机的消息，也未宣布有美国官员访俄。
-
-昨天被问及这架飞机首次短暂停留一事时，克里姆林宫发言人培斯科夫（Dmitry Peskov）拒绝置评。
-
-根据航班追踪网站资料，一架美国空军运输机8月曾从拉脱维亚飞抵莫斯科。克宫随后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾到访，进行情报机构间的会谈。
-
-美国总统川普（Donald Trump）当时称雷克里夫那趟访问是「半例行性质」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[俄媒：美政府飞机3天内两度赴俄](https://www.swissinfo.ch/chi/%e4%bf%84%e5%aa%92%ef%bc%9a%e7%be%8e%e6%94%bf%e5%ba%9c%e9%a3%9e%e6%9c%ba3%e5%a4%a9%e5%86%85%e4%b8%a4%e5%ba%a6%e8%b5%b4%e4%bf%84/92505902)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

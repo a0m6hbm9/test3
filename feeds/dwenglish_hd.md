@@ -1,3 +1,53 @@
+## Far-right AfD moves to cancel regional broadcaster contract
+
+*2026-12-10*
+
+Germany's far-right Alternative for Germany (AfD) in eastern Saxony-Anhalt began steps to cancel the state's contract with the regional public broadcaster just days after taking the state permiership.
+
+> 原文出處：[Far-right AfD moves to cancel regional broadcaster contract](https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Can India's rare earth industry challenge China's dominance?
+
+*2026-12-10*
+
+India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
+
+> 原文出處：[Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Why India and Bangladesh walked away from Ganges water sharing pact
+
+*2026-12-10*
+
+India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.
+
+> 原文出處：[Why India and Bangladesh walked away from Ganges water sharing pact](https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Guggenheim Abu Dhabi opens its doors
+
+*2026-12-10*
+
+Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
+
+> 原文出處：[Guggenheim Abu Dhabi opens its doors](https://www.dw.com/en/guggenheim-abu-dhabi-opens-its-doors/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Women's football: Study finds 1 in 5 players unpaid for country
+
+*2026-12-10*
+
+As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
+
+> 原文出處：[Women's football: Study finds 1 in 5 players unpaid for country](https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Russia sentences investigative journalist to nearly six years prison
 
 *2026-12-10*
@@ -78,23 +128,23 @@ Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinsta
 
 
 ---
-## How Russia's war in Ukraine is changing life in Kaliningrad
+## How Russia's war against Ukraine is changing life in Kaliningrad
 
 *2026-12-10*
 
 Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
 
-> 原文出處：[How Russia's war in Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[How Russia's war against Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
-## What part did ChatGPT play in Canadian mass shooting?
+## What role did ChatGPT play in Canadian school shooting?
 
 *2026-12-10*
 
 A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.
 
-> 原文出處：[What part did ChatGPT play in Canadian mass shooting?](https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[What role did ChatGPT play in Canadian school shooting?](https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -158,16 +208,6 @@ Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind 
 
 
 ---
-## EU announces economic protection measures
-
-*2026-12-09*
-
-Although not mentioned by name, China appears to be the target of a package of European Union economic protection proposals. The EU insists that it is "not seeking revenge" on anybody and is merely looking to diversify.
-
-> 原文出處：[EU announces economic protection measures](https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## AfD in Saxony-Anhalt: How far-right is the new government?
 
 *2026-12-09*
@@ -175,16 +215,6 @@ Although not mentioned by name, China appears to be the target of a package of E
 The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
 
 > 原文出處：[AfD in Saxony-Anhalt: How far-right is the new government?](https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nigeria: Can technology deliver credible 2027 elections?
-
-*2026-12-09*
-
-As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?
-
-> 原文出處：[Nigeria: Can technology deliver credible 2027 elections?](https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -918,16 +948,6 @@ Two injections a year can now protect people from HIV. But the same drug can't r
 
 
 ---
-## Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?
-
-*2026-11-29*
-
-The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.
-
-> 原文出處：[Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?](https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## How East Germany turbocharged Vietnam's coffee industry
 
 *2026-11-29*
@@ -958,16 +978,6 @@ German courts are being overwhelmed by AI-generated lawsuits, many riddled with 
 
 
 ---
-## Ukraine's expertise comes in handy for international drone alliances
-
-*2026-11-28*
-
-Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
-
-> 原文出處：[Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Indian workers fill Germany's labor gaps but face hurdles and risks
 
 *2026-11-28*
@@ -985,13 +995,3 @@ The number of Indians working in Germany has grown rapidly in recent years. But 
 Marc Marquez took fans and his team by surprise when announcing this weekend's race in Valencia will be his last. The 33-year-old won a record eight MotoGP titles, including his rookie and retirement seasons.
 
 > 原文出處：[Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title](https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## France seeks German man in Channel migrant boat probe
-
-*2026-11-27*
-
-A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he is extradited to France.
-
-> 原文出處：[France seeks German man in Channel migrant boat probe](https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

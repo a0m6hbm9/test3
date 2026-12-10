@@ -1,46 +1,16 @@
-## 越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
+## 越南国会主席陈青敏会见哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫
 
 *2026-12-10*
 
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
+越通社特派记者报道，当地时间12月10日，在对哈萨克斯坦进行正式访问期间，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫。哈萨克斯坦库鲁尔泰（议会）议长艾别克·达德巴耶夫一同出席。
 
-![俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质](https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1VgXKo6u-YXdiYsuhX7jZl-ouj5KmmzvaCbOlu_MGtxdJ_HAwVmPdLSGbvL3umRH82RcQjKaNtFTm3FGCU2BarKOZeG4KJciGfWuTNpEJOo3-Sx3WeHh1BU5e17kmCK87GbBDQDm_Z3qz0QyhD4wQpNtzE8y1-NT73eJ5a95ObY0qmHXbLjluXYQnyYOcxaVIKFwXBnJYLgzc2pvtOMH7yc/vnanet-potal-35-nam-quan-he-nga-asean-vai-tro-cua-viet-nam-va-hop-tac-chien-luoc-nga-asean-truoc-nhung-thach-thuc-toan-cau-8828179.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
-俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
-值此越共中央总书记、国家主席苏林对俄罗斯联邦进行国事访问之际，俄罗斯外交部莫斯科国际关系学院（MGIMO）东盟中心副主任瓦列里娅·韦尔希尼娜博士接受越通社驻俄记者采访，就双边合作前景、越南在地区安全架构中的战略地位以及推动双方经济、科技、教育和民间交流等领域的合作阐述看法。
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
-> 原文出處：[越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作](https://zh.vietnamplus.vn/article-post272393.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 世界人权日：以务实政策切实保障人权
-
-*2026-12-10*
-
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等相关领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
-
-![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg/vnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif?w=1200&ssl=1&quality=75)
-
-500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
-
-截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
-
-> 原文出處：[世界人权日：以务实政策切实保障人权](https://zh.vietnamplus.vn/article-post272385.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年越南国际防务展开幕式在河内开幕
-
-*2026-12-10*
-
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[2026年越南国际防务展开幕式在河内开幕](https://zh.vietnamplus.vn/article-post272389.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫](https://zh.vietnamplus.vn/article-post272419.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -60,45 +30,13 @@
 
 
 ---
-## 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
-
-*2026-12-09*
-
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
-
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
-
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
-
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
-
-> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://zh.vietnamplus.vn/article-post272345.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
-
-*2026-12-10*
-
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
-
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
-
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
-
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
-
-> 原文出處：[越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）](https://zh.vietnamplus.vn/article-post272396.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南—俄罗斯深入挖掘双边贸易潜力
 
 *2026-12-10*
 
 自建立外交关系以来，越南与俄罗斯始终精心培育传统友谊，不断推动多领域合作；其中，经贸合作日益彰显重要支柱作用，为双方带来了实实在在的利益。尽管全球经济和地缘政治局势复杂多变，双边贸易仍保持积极增长态势。
 
-![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -108,11 +46,27 @@
 
 
 ---
-## 越南国会主席陈青敏在哈萨克斯坦会见部分典范企业领导
+## 越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
 
 *2026-12-10*
 
-当地时间12月10日上午，在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏在首都阿斯塔纳会见了若干典范企业领导及合作伙伴。
+苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://zh.vietnamplus.vn/article-post272428.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
+
+*2026-12-09*
+
+越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
 
 ![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
@@ -120,7 +74,103 @@
 
 12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
-> 原文出處：[越南国会主席陈青敏在哈萨克斯坦会见部分典范企业领导](https://zh.vietnamplus.vn/article-post272395.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://zh.vietnamplus.vn/article-post272345.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 苏林总书记、国家主席与塔吉克斯坦总统拉赫蒙出席合作文件交换仪式并会见记者
+
+*2026-12-09*
+
+12月9日上午，在国会大厦举行会谈后，越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署《越南社会主义共和国与塔吉克斯坦共和国关于在新时代继续发展友好关系和互利全面合作的联合声明》。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[苏林总书记、国家主席与塔吉克斯坦总统拉赫蒙出席合作文件交换仪式并会见记者](https://zh.vietnamplus.vn/article-post272324.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏及夫人开始对俄罗斯进行正式访问
+
+*2026-12-10*
+
+越通社特派记者报道，当地时间12月10日下午，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团抵达莫斯科伏努科沃机场，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金邀请，开始对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越南国会主席陈青敏及夫人开始对俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272425.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央书记处常务书记陈锦秀会见新加坡国防部政务部长朱倍庆
+
+*2026-12-10*
+
+12月10日，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见正在对越南进行工作访问的新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越共中央书记处常务书记陈锦秀会见新加坡国防部政务部长朱倍庆](https://zh.vietnamplus.vn/article-post272420.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南协同推动东盟—新西兰愿景基金有效运作
+
+*2026-12-10*
+
+12月10日，“东盟-新西兰愿景基金”正式启动仪式在位于印度尼西亚雅加达的东盟秘书处驻地举行，为对接《东盟2045年发展优先事项》的区域合作倡议开辟了新的支持机制。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越南协同推动东盟—新西兰愿景基金有效运作](https://zh.vietnamplus.vn/article-post272427.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 欢迎法国国会通过允许批准EVIPA的法律草案
+
+*2026-12-10*
+
+越南欢迎并高度评价法国国会通过允许批准《越南与欧盟投资保护协定》的法律草案。
+
+![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
+
+APEC 2027：越南提出三大重点优先事项
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+> 原文出處：[欢迎法国国会通过允许批准EVIPA的法律草案](https://zh.vietnamplus.vn/article-post272424.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏及夫人圆满结束对哈萨克斯坦共和国的正式访问
+
+*2026-12-10*
+
+越通社特派记者报道，当地时间12月10日中午，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开阿斯塔纳，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金邀请，启程对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越南国会主席陈青敏及夫人圆满结束对哈萨克斯坦共和国的正式访问](https://zh.vietnamplus.vn/article-post272421.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -130,11 +180,11 @@
 
 12月10日，在越南外交部例行记者会上，针对记者提出有关法国国会通过了允许批准《越南与欧盟投资保护协定》（EVIPA）的法律草案，越南对此有何反应的问题，外交部发言人范秋姮表示： 越南欢迎并高度评价法国国会通过允许批准《越南与欧盟投资保护协定》的法律草案。
 
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案](https://zh.vietnamplus.vn/article-post272416.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -156,61 +206,13 @@
 
 
 ---
-## ☕️ 越通社新闻下午茶（2026.12.10）
-
-*2026-12-10*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
-
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
-
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.10）](https://zh.vietnamplus.vn/article-post272410.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 全国抗战80周年：与胡志明思想紧密相连的核心价值
-
-*2026-12-10*
-
-1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
-
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/NZKylzS-zcQXynWO9yyT_MiuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
-
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
-
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
-
-> 原文出處：[全国抗战80周年：与胡志明思想紧密相连的核心价值](https://zh.vietnamplus.vn/article-post272413.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 按实际需求对接越加科技资源
-
-*2026-12-10*
-
-在前6个月内确定约10至15个潜在项目，选择3至5个领域开展试点，并在3年内扩大推广成效良好的项目。这是加拿大越南专家与科学家网络（CVSEA）主席武越兴副教授提出的越加科技合作路线图。他认为，每个项目都需要明确牵头单位、配套资源和具体成果，从而有助于提升国内科研能力、技术自主掌握能力和技术应用能力。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ/vnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif?w=1200&ssl=1&quality=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[按实际需求对接越加科技资源](https://zh.vietnamplus.vn/article-post272412.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -233,22 +235,6 @@
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
 > 原文出處：[2026年前11个月7类商品出口额超过150亿美元](https://zh.vietnamplus.vn/article-post272209.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕
-
-*2026-12-10*
-
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
-
-![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕](https://zh.vietnamplus.vn/article-post272398.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -281,6 +267,54 @@ APEC 2027：越南提出三大重点优先事项
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## ☕️ 越通社新闻下午茶（2026.12.10）
+
+*2026-12-10*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[☕️ 越通社新闻下午茶（2026.12.10）](https://zh.vietnamplus.vn/article-post272410.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 全国抗战80周年：与胡志明思想紧密相连的核心价值
+
+*2026-12-10*
+
+1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
+
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[全国抗战80周年：与胡志明思想紧密相连的核心价值](https://zh.vietnamplus.vn/article-post272413.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 按实际需求对接越加科技资源
+
+*2026-12-10*
+
+在前6个月内确定约10至15个潜在项目，选择3至5个领域开展试点，并在3年内扩大推广成效良好的项目。这是加拿大越南专家与科学家网络（CVSEA）主席武越兴副教授提出的越加科技合作路线图。他认为，每个项目都需要明确牵头单位、配套资源和具体成果，从而有助于提升国内科研能力、技术自主掌握能力和技术应用能力。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ/vnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif?w=1200&ssl=1&quality=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[按实际需求对接越加科技资源](https://zh.vietnamplus.vn/article-post272412.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -330,13 +364,29 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕
+
+*2026-12-10*
+
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
+
+![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
+
+APEC 2027：越南提出三大重点优先事项
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+> 原文出處：[主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕](https://zh.vietnamplus.vn/article-post272398.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 哈萨克斯坦专家：越南国会主席陈青敏访哈为双边关系注入新动力
 
 *2026-12-10*
 
 越南国会主席陈青敏偕夫人率越南高级代表团访问哈萨克斯坦，将为推动新时代越哈战略伙伴关系不断发展注入强劲动力。这是欧亚国立大学国际关系学院院长、国际关系专业哲学博士古尔苏姆·肯扎利娜（Gulsum Kenzhalina）在接受越通社驻哈萨克斯坦记者采访时作出的评价。
 
-![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -346,59 +396,13 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## “古螺”导弹：越南自主研发导弹体系再添重要一环
-
-*2026-12-10*
-
-“古螺”导弹系统彰显了越南国防工业朝着自主、自强、现代化方向迈进的成果，为维护和平、捍卫祖国神圣主权作出积极贡献。
-
-![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[“古螺”导弹：越南自主研发导弹体系再添重要一环](https://zh.vietnamplus.vn/article-post272407.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越捷航空开通赴欧新航线 连接河内、阿拉木图和柏林
-
-*2026-12-10*
-
-12月10日，越捷航空在哈萨克斯坦阿斯塔纳国际金融中心（AIFC）正式宣布开通河内—阿拉木图（哈萨克斯坦）—柏林（德国）新航线，进一步拓展欧洲航线网络，强化越南与亚欧重要目的地之间的航空连接。
-
-![越航飞机。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/NZKylzS-zcQXynWO9yyT_HVyTp_ErMnAV7NPkQc2XrHadCIOpVyM0q3RQFlXv5S86TrdzumjtIXxqvDe-FzsN1RL2RX8E6Vz3_9_GiTGN7nHioJQqvmQn7nuIzskzsp_/vnanet_potal-vaeco-dam-bao-an-toan-cho-cac-chuyen-bay-8000169.jpg.avif?w=1200&ssl=1&quality=75)
-
-越南航空在河内至伦敦航线上试点展开一系列绿色解决方案
-
-9月18日，越南航空公司（Vietnam Airlines）使用波音787-9客机在河内至英国伦敦航线上执行了“2026年可持续挑战飞行”（Showcase Flight 2026）。这是越航参与天合联盟（SkyTeam）主题为“共同势能”（Collective Momentum）的2026年“航空挑战赛”（TAC）的一项活动。
-
-> 原文出處：[越捷航空开通赴欧新航线 连接河内、阿拉木图和柏林](https://zh.vietnamplus.vn/article-post272405.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-*2026-12-10*
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif?w=1200&ssl=1&quality=75)
-
-12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
-
-> 原文出處：[越南为海外侨胞知识分子掌握核心技术创造便利条件](https://zh.vietnamplus.vn/article-post272392.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -458,7 +462,7 @@ APEC 2027：越南提出三大重点优先事项
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSEEVokO71jlnfdBV2CteZ9tyrv2E2zU7DKsLKEtCkdL/npn-3.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -474,11 +478,11 @@ APEC 2027：越南提出三大重点优先事项
 
 越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
 
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[让海外越南人的智慧与经验为河内发展作出切实贡献](https://zh.vietnamplus.vn/article-post272360.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -560,6 +564,20 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+*2026-12-10*
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif?w=1200&ssl=1&quality=75)
+
+12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
+
+> 原文出處：[越南为海外侨胞知识分子掌握核心技术创造便利条件](https://zh.vietnamplus.vn/article-post272392.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南与希腊加强金融领域合作关系
 
 *2026-12-10*
@@ -605,6 +623,20 @@ APEC 2027：越南提出三大重点优先事项
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
 > 原文出處：[越南榴莲、大米跃居领先地位](https://zh.vietnamplus.vn/article-post272374.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年越南国际防务展开幕式在河内开幕
+
+*2026-12-10*
+
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[2026年越南国际防务展开幕式在河内开幕](https://zh.vietnamplus.vn/article-post272389.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -746,6 +778,22 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 世界人权日：以务实政策切实保障人权
+
+*2026-12-10*
+
+“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等相关领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
+
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg/vnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif?w=1200&ssl=1&quality=75)
+
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
+
+> 原文出處：[世界人权日：以务实政策切实保障人权](https://zh.vietnamplus.vn/article-post272385.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南车手在国际拉力短道赛中表现亮眼
 
 *2026-12-07*
@@ -824,11 +872,11 @@ APEC 2027：越南提出三大重点优先事项
 
 在对哈萨克斯坦进行正式访问期间，越南国会主席夫人阮氏清娥于当地时间12月9日下午造访哈萨克斯坦国家舞蹈学院。
 
-![越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu8iuzLkB9mWN1sgjJfyhrDbqBCCK99lZQLapF8AxeWKVmd2Hdvh5DQ_-_jsqLUBBhLbdCkCoXFBwFZeSerjEvK5pxwbgUPVu2izcx1ezDvkFwWKWRf6eK_UglO2KJdtwfg/vnanet_potal-khoa-hop-lan-thu-26-uy-ban-lien-chinh-phu-viet-nam-nga-9211909-2.jpg.avif?w=1200&ssl=1&quality=75)
+![越南外交部发言人范秋姮。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLn0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75)
 
-越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
-12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范家足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南国会主席夫人访问哈萨克斯坦国家舞蹈学院](https://zh.vietnamplus.vn/article-post272366.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

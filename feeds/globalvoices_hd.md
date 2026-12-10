@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75)
+![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Survivors-still-come.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75)
+![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75)
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -56,11 +56,11 @@
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-![蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75)
+![蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75)
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75)
+![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75)
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -482,7 +482,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75)
+![](https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75)
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -1870,7 +1870,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 隨著真主黨和以色列之間的衝突不斷升溫，中東北非地區的情勢如今是一觸即發，隨時可能將黎巴嫩和周邊國家捲入戰火。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1.png&q=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png?w=1200&ssl=1&quality=75)
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
@@ -2018,7 +2018,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75)
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2048,7 +2048,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345-scaled.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2582,7 +2582,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75)
+![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75)
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -3074,7 +3074,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 倘若能秉持「性別中立」與「多元共融」的精神、放寬衣著標準，職場中的少數族群──如身心障礙者、LGBTQ+ 群體──便可望迎來更多機會。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=75)
 
 插畫／© Galina Hasanova（經許可使用）
 
@@ -3828,7 +3828,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75)
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 
@@ -4908,7 +4908,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 *2021-05-03*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=75)
 
 以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
 
@@ -6212,7 +6212,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 

@@ -30,9 +30,7 @@ MySiren是在首相拿督斯里安华于2025年10月提呈2026年财政预算案
 
 早期预警系统的执行方面，已在通讯委会、相关政府机构、移动网络运营商、国家数码公司、早期预警系统提供商，以及智能设备软件提供商之间协调。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[政府扩大MySiren执行范围 · 11机构协力加强灾害预警](https://bernama.com/man/news.php?id=2646435)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -64,13 +62,9 @@ SPM泄题：安华指重考照原定安排 · 以预考成绩替代不可行
 
 RelatedNews Recommended
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
 政府扩大MySiren执行范围 · 11机构协力加强灾害预警
 
 Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控
 
@@ -82,7 +76,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a)
 
 （吉隆坡10日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，昨天在印尼北加里曼丹省的打拉根（Tarakan）落网。
 
@@ -98,10 +92,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 他指出，幕后主谋为47岁的从政者兼商人大卫乌丁，另外，充当协调人的两人则是34岁的努鲁艾达和纳兹里布，负责协调毒品运入国内，以及在国内外的分销活动。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[空军基地运毒案：主嫌在加里曼丹落网 · 印警近日将移交大马](https://bernama.com/man/news.php?id=2646320)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -110,7 +100,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/8afc4fb13beb6c964e93cea76fda7ae76b1a49c3c6f4f?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/8afc4fb13beb6c964e93cea76fda7ae76b1a49c3c6f4f)
 
 （亚罗士打10日马新社讯）首相拿督斯里安华说，政府首席秘书丹斯里三苏阿兹里将在下周的内阁会议，提呈加强公共服务体系廉正的建议措施。
 
@@ -135,10 +125,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 “有人正在接受调查，之后逃往边境。感谢真主，今早我接获消息，在印尼警方的配合，受查人士已移交给大马警方。”
 
 不过，首相没有进一步说明涉及者的身份及人数。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[安华：严查公仆犯罪问题 · 政府首秘下周呈廉正建议](https://bernama.com/man/news.php?id=2646287)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -174,9 +160,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 他也说，小马可斯保证，有关发展旨在应对中国军事实力增强的情况。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控](https://bernama.com/man/news.php?id=2646370)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -210,10 +194,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 通讯部也指出，根据统计局的报告，文化和创意领域在2024年为国内生产总值（GDP）贡献1307亿令吉，占比达6.8%。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[国家橙色经济蓝图明年初出炉 · 拟探讨调整电影戏剧等娱乐税](https://bernama.com/man/news.php?id=2646357)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -226,7 +206,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 大马家庭拥屋率达78% · 倪可敏：高于英美德瑞
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/b9cf7900b852ce8216d219c99ea3b29d63d4de334efa4?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/b9cf7900b852ce8216d219c99ea3b29d63d4de334efa4)
 
 （吉隆坡10日马新社讯）房屋及地方政府部长倪可敏指出，在马来西亚的家庭拥屋率已达78%，高于多个先进国家，包括瑞士、德国、英国及美国。
 
@@ -244,13 +224,9 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 RelatedNews Recommended
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
 政府扩大MySiren执行范围 · 11机构协力加强灾害预警
 
 Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控
 
@@ -294,10 +270,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 欲掌握第13届砂州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[联邦砂州紧密合作推动发展 · 扎希：国阵不竞选体现信任](https://bernama.com/man/news.php?id=2646260)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -310,7 +282,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 砂州选29席不战而胜 · 选委会预测投票率仍可达60%
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/57c3fd78134a7558ec181bf3117064ff6af7e61df0f61?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/57c3fd78134a7558ec181bf3117064ff6af7e61df0f61)
 
 （西连10日马新社讯）尽管在82个砂拉越州议席当中，砂拉越政党联盟有29席不战而胜，惟选举委员会对本周六投票日的投票率保持乐观，预计可达60%。
 
@@ -332,13 +304,9 @@ https://election.bernama.com/prn/sarawak/2026/
 
 RelatedNews Recommended
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
 政府扩大MySiren执行范围 · 11机构协力加强灾害预警
 
 Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控
 
@@ -352,7 +320,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 MA63是国家契约而非沙砂课题 · 安华：执政4年75%事项已解决
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/874f60414ccbb48554e00a03c2529d566afed5bccecb8?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/874f60414ccbb48554e00a03c2529d566afed5bccecb8)
 
 （吉隆坡10日马新社讯）首相拿督斯里安华说，昌明政府执政4年以来，已解决1963年马来西亚协议（MA63）下16项悬而未决事项中的12项。
 
@@ -368,13 +336,9 @@ MA63是国家契约而非沙砂课题 · 安华：执政4年75%事项已解决
 
 RelatedNews Recommended
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
 政府扩大MySiren执行范围 · 11机构协力加强灾害预警
 
 Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控
 
@@ -388,7 +352,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 2026年统计法令下周生效 · 统计局更名
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/44fa6cc1891f87e96fcba0931e77adbe6aa7d7532840c?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/44fa6cc1891f87e96fcba0931e77adbe6aa7d7532840c)
 
 （布城10日马新社讯）经济部长阿克玛说，随着2026年统计法令将于下周生效，统计局将从“Jabatan Perangkaan Malaysia”更名为“Jabatan Statistik Malaysia”。
 
@@ -411,10 +375,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 随后通过1965年统计法令废除1949年统计条例，并更名为“Jabatan Perangkaan Malaysia”，统计收集范围扩大至经济和社会领域。
 
 该法令于1989年修订，并成为统计局履行职能的法律依据，即作为负责收集、诠释和发布官方统计数据的主要机构，为国家政策制定和发展规划提供支持。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[2026年统计法令下周生效 · 统计局更名配合职能强化](https://bernama.com/man/news.php?id=2646228)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -458,10 +418,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 他提到，内阁今日也讨论有关修改2012年国家安全罪行（特别措施）法令（SOSMA）第13及第30条条文的建议，并交由相关部长视需要提供进一步详情。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[阿米尔韩沙本周五卸任·法米：内阁赞扬其贡献【视频】](https://bernama.com/man/news.php?id=2645885)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -498,10 +454,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 该跨境铁路服务专为每个方向每小时运载最多1万名乘客而设计，两站之间的车程约为5分钟。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[柔警方获增设107职位·加强柔新捷运安全部署](https://bernama.com/man/news.php?id=2645834)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -529,10 +481,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 军方同时起获多支枪械和其他装备，包括M16步枪、IWI Galil ACE-N 22步枪、M4榴弹发射器、3支手枪、手枪弹匣、3件防弹背心和一把巴冷刀。
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制](https://bernama.com/man/news.php?id=2646317)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -563,10 +511,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -612,10 +556,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -624,7 +564,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85)
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -649,10 +589,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 “正如我常说的，如果有人对我好一次，我会加倍回报。这就是我的为人。”
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓](https://bernama.com/man/news.php?id=2646336)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -697,10 +633,6 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 他说，当前的事态发展不应改变我国的中长期发展方向，反而应继续推动来源多元化，并强化大马在全球产业生态系统中的作用。
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[阿克玛：不能安于下游优势 · 大马须推动自主研发晶片](https://bernama.com/man/news.php?id=2646245)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -750,11 +682,7 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件](https://bernama.com/man/news.php?id=2646433)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -786,10 +714,6 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 
 SOURCE: YYForce Inc.
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
-
 > 原文出處：[YYForce (NASDAQ: YFOR) 赢得总值 264 万新加坡元的新加坡酒店两年期设施服务合同](https://bernama.com/man/news.php?id=2646354)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
@@ -800,9 +724,9 @@ SOURCE: YYForce Inc.
 
 MyOKU Fest登场：巴生巨盟为残障群体搭
 
-![](https://web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491)
 
 （吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
 
@@ -825,9 +749,5 @@ GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群
 本次活动内容包括残障创业者产品展销、残疾人士乐队特别表演、雪州国家文化与艺术局呈献的文化表演，以及艺术活动和创意工作坊。
 
 其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5c36c3c6465999d3776869ad0e164d6a6b0d30fb6edc3-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台](https://bernama.com/man/news.php?id=2646233)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

@@ -10,7 +10,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国国会表决通过大法院院长弹劾动议案 曹喜大随即停职](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91517)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -28,7 +28,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91516)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -46,7 +46,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[北韩向东海发射不明发射体 若确认为导弹 将是连续两天射弹](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91515)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -64,7 +64,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[12月10日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91514)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -82,7 +82,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91513)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -100,7 +100,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91512)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -118,7 +118,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国铁路劳资双方就工资和集体协议达成初步共识 暂缓总罢工](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91511)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -136,7 +136,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国外交部长官候选人出席国会人事听证会 称“韩美同盟为外交安保基石”](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91510)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -154,7 +154,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[李在明：延长退休年龄议题应充分听取青年意见](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91509)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -172,7 +172,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[美国《国防授权法案》协议案保留总统豁免权 为韩国造舰留有余地](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91508)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -190,7 +190,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[12月4日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91454)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -208,7 +208,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[金正恩访华期间同时向俄罗斯派出经济高级代表团](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91448)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -226,7 +226,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩联参议长候选人：高度关注不断强化的北中俄安全合作](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91449)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
@@ -244,6 +244,6 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&ssl=1&quality=75)
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国国家数据处：2075年韩国总人口将跌至3691万](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91506)｜授權：版權屬韓國廣播公司（KBS）及公眾

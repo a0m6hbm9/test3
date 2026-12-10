@@ -124,34 +124,6 @@
 
 
 ---
-## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=1200&ssl=1&quality=75)
-
-KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
-
-Premier Sarawak Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelaksanaan projek itu memerlukan masa dan pihaknya sedang meneliti usaha mendapatkan peruntukan yang diperlukan.
-
-“Jambatan itu telah dimasukkan dalam program pembangunan kerajaan Sarawak. Ia akan mengambil masa untuk direalisasikan. Jumlah kosnya melebihi RM300 juta. Saya sedang meneliti usaha mendapatkan dana bagi melaksanakan projek ini.
-
-“Cadangan projek ini juga pernah disampaikan oleh pemimpin terdahulu di kawasan ini (Pelagus),” katanya ketika berucap dalam Majlis Pemimpin Bersama Rakyat Bagi Kawasan Dewan Undangan Negeri (DUN) Pelagus di Rumah Rantai, Nanga Semunte di sini, hari ini.
-
-Menurut Pengerusi Gabungan Parti Sarawak (GPS) itu, tindakan selanjutnya bagi projek memerlukan mandat baharu yang diperoleh kerajaan selepas Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13, memandangkan beliau tidak dapat membuat keputusan sepanjang memimpin kerajaan sementara.
-
-Dalam perkembangan berasingan, Abang Johari berkata Kerajaan Sarawak bersama Menteri Kerja Raya, Datuk Seri Alexander Nanta Linggi, sedang meneliti cadangan pembinaan sebuah lagi jambatan merentasi Sungai Rajang berhampiran bandar Kapit.
-
-Menurutnya, jambatan yang dicadangkan itu akan menghubungkan rangkaian jalan raya di kedua-dua tebing sungai, sekali gus meningkatkan akses dan kesalinghubungan bagi memudahkan urusan harian masyarakat setempat di kawasan tersebut.
-
-Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari Kanowit ke kawasan di seberang sungai, yang pernah dibincangkan ketika lawatan terdahulunya ke Ngemah.
-
-Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
-
-> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
 
 *2026-12-09*
@@ -218,54 +190,82 @@ Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar b
 
 
 ---
-## Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS
+## Abang Johari mahu Sibu jadi ‘Ang Mo Kio’ Sarawak - TVS
 
-*2026-12-09*
+*2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-20.35.04.jpeg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-4-2.png?w=1200&ssl=1&quality=75)
 
-SONG, 9 Dis: Seorang wanita warga emas berusia 84 tahun yang dilaporkan hilang berhampiran Kem Pembalakan Hariwood, Song, ditemukan selamat pada hari kedua operasi mencari dan menyelamat (SAR), hari ini.
+SIBU, 10 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mahu melihat Sibu melalui transformasi pembangunan bandar yang lebih terancang, dengan menjadikan Ang Mo Kio di Singapura sebagai antara model rujukan.
 
-Miah Anak Beti ditemukan pasukan SAR pada kira-kira 11.27 pagi di kawasan berhampiran Sungai Tenggangai, Jalan Kem Pembalakan Hariwood.
+Beliau berkata, kerajaan Sarawak telah melantik perunding antarabangsa, Ramboll, untuk meneliti perancangan pembangunan Sibu, termasuk aspek pengurusan air dan sistem saliran bagi menangani cabaran kawasan bandar yang berisiko mengalami masalah banjir.
 
-Ketua Polis Daerah Song, DSP Benedict Faris Jimoy berkata, mangsa ditemukan dalam keadaan lemah ketika sedang menuju ke jalan raya dari arah hulu sungai.
+Menurutnya, pengalaman pembangunan Ang Mo Kio yang dahulunya merupakan kawasan berpaya menunjukkan bagaimana perancangan serta pengurusan air yang berkesan mampu mengubah sesuatu kawasan menjadi persekitaran bandar yang lebih tersusun.
 
-“Mangsa kemudiannya dibawa ke Klinik Kesihatan Song untuk menjalani pemeriksaan dan menerima rawatan lanjut,” katanya dalam kenyataan, hari ini.
+“Ang Mo Kio dahulunya merupakan kawasan berpaya, sama seperti Sibu. Namun, menerusi perancangan dan pengurusan air yang baik, kawasan itu berjaya dibangunkan.
 
-Benedict memaklumkan, operasi SAR hari kedua melibatkan 25 anggota terdiri daripada lima anggota Polis Diraja Malaysia (PDRM), empat anggota Jabatan Bomba dan Penyelamat Malaysia (JBPM), lima anggota Angkatan Pertahanan Awam Malaysia (APM) serta 11 ahli keluarga dan penduduk rumah panjang.
+“Ramboll yang bertanggungjawab membantu kerajaan Singapura menguruskan air melalui pendekatan baharu,” katanya ketika berucap pada majlis ‘A Night With YAB Premier’ Together For A Prosperous Future, di sini malam tadi.
 
-Menurut beliau, pencarian meliputi kawasan lereng bukit, laluan jalan balak dan kawasan rumah panjang berhampiran dengan radius kira-kira 17 kilometer.
+Beliau menjelaskan antara pendekatan yang digunakan ialah konsep kolam takungan kering yang boleh berfungsi sebagai kawasan rekreasi ketika cuaca kering sebelum digunakan untuk menampung air ketika musim hujan.
 
-Susulan penemuan mangsa, operasi SAR ditamatkan pada 12 tengah hari atas arahan Ketua Polis Daerah Song. – TVS
+Justeru, Abang Johari mahu melihat pendekatan seumpama itu diterapkan dalam perancangan pembangunan Sibu, termasuk kemungkinan mewujudkan tasik dan terusan bagi mencantikkan landskap bandar serta menjadi tarikan pelancongan baharu dengan mengambil contoh di Amsterdam, Belanda.
 
-> 原文出處：[Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS](https://www.tvsarawak.my/2026/12/09/wanita-warga-emas-hilang-ketika-ke-rumah-cucu-di-song-ditemukan-selamat-2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+“Saya mahu melihat Sibu menjadi Ang Mo Kio baharu di Sarawak. Jika boleh, kita wujudkan tasik dan terusan supaya Sibu dapat dibangunkan seperti Amsterdam serta menjadi tarikan kepada pelancong. Mi kampua pun jadi laku,” katanya.
+
+Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyeluruh serta kerjasama semua pihak bagi memastikan pembangunan yang dilaksanakan dapat memenuhi keperluan penduduk dan meningkatkan kualiti persekitaran bandar. – TVS
+
+> 原文出處：[Abang Johari mahu Sibu jadi ‘Ang Mo Kio’ Sarawak - TVS](https://www.tvsarawak.my/2026/12/10/abang-johari-mahu-sibu-jadi-ang-mo-kio-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS
+## GPS utamakan layanan adil tanpa mengira kaum – Joseph Chieng - TVS
 
 *2026-12-09*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T195013.450.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg?w=1200&ssl=1&quality=75)
 
-KANOWIT, 9 Dis: Tiga projek pembinaan dan naik taraf jalan raya bernilai RM46 juta dengan keseluruhan jajaran sepanjang 6.5 kilometer (km) disenaraikan di bawah Agensi Pembangunan Wilayah Rajang Tengah (MiRRDA) bagi kawasan Dewan Undangan Negeri (DUN) Machan.
+SIBU, 9 Dis: Prinsip kesaksamaan tanpa mengira kaum menjadi asas pelaksanaan dasar dan penyaluran bantuan kerajaan Gabungan Parti Sarawak (GPS) bagi memastikan manfaatnya dapat dinikmati segenap lapisan masyarakat.
 
-Timbalan Premier Sarawak, Datuk Amar Douglas Uggah Embas, berkata projek berkenaan antara usaha kerajaan Gabungan Parti Sarawak (GPS) untuk meningkatkan taraf hidup masyarakat, khususnya di luar bandar.
+Calon GPS bagi Dewan Undangan Negeri (DUN) Bukit Assek, Joseph Chieng Jin Ek berkata, kerajaan negeri di bawah kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sentiasa mengutamakan kebajikan rakyat tanpa membezakan latar belakang kaum.
 
-“Di sini kita nampak banyak pembangunan dan bukti-bukti kemajuan yang telah dibawa oleh GPS. Rakyat memang berterima kasih kepada GPS dan mereka juga mempunyai harapan yang tinggi supaya masa depan mereka terjamin,” katanya.
+“Bagi kerajaan Sarawak, kita tidak melihat perbezaan kaum. Sama ada Melayu, Melanau, Iban atau Cina, semuanya merupakan rakyat Sarawak dan perlu mendapat layanan yang adil,” katanya pada Majlis Makan Malam Persatuan Penjaja Pusat Pasar Sentral Sibu, di sini, malam ini.
 
-Beliau berkata demikian ketika ditemui TVS selepas menghadiri program kempen calon GPS bagi kerusi DUN Machan di Rumah Joseph James, Rantau Kemiding di sini, hari ini.
+Dalam pada itu, Joseph Chieng berkata, lebih RM42,000 diperuntukkan bagi membiayai caruman Skim Keselamatan Sosial Pekerjaan Sendiri (SKSPS) untuk 302 penjaja di kawasan Bukit Assek sepanjang tempoh 2024 hingga 2026.
 
-Uggah berkata tiga projek itu merangkumi pembinaan jalan baharu sepanjang 3.3 km dari Nanga Machan ke Nanga Semedang dengan kos RM24 juta serta cadangan menaik taraf jalan sepanjang 1.2 km dari Jalan Kanowit-Ngungun ke Sekolah Kebangsaan (SK) Poi dan Nanga Sepanas bernilai RM7 juta.
+Katanya, inisiatif itu antara usaha menjaga kebajikan penjaja dengan memastikan golongan berkenaan mendapat perlindungan sosial sewajarnya.
 
-Turut disenaraikan ialah pembinaan jalan baharu sepanjang dua kilometer dari Stapang, Batu Luking, ke Rumah Jalai Saing di Ulu Mam dengan kos RM15 juta.
+Beliau turut berharap rakyat pelbagai kaum terus memelihara perpaduan dalam usaha membangunkan Sarawak.
 
-Hadir sama Ahli Parlimen Kanowit, Dato Sri Aaron Ago Dagang, Ahli Parlimen Betong, Dato Dr Richard Rapu, dan calon GPS bagi kerusi DUN Machan, Allan Siden Gramong.
+“Matlamat utama program ini adalah untuk memberikan perlindungan kepada penjaja dan keluarga mereka sekiranya berlaku kemalangan, kecederaan atau masalah kesihatan, supaya kehidupan mereka tidak terjejas,” katanya.
 
-Allan berdepan calon Parti Bansa Dayak Sarawak (PBDS), Satia Brain, dalam pertandingan satu lawan satu bagi kerusi itu pada Pilihan Raya Umum (PRU) DUN Sarawak.
+> 原文出處：[GPS utamakan layanan adil tanpa mengira kaum – Joseph Chieng - TVS](https://www.tvsarawak.my/2026/12/09/gps-utamakan-layanan-adil-tanpa-mengira-kaum-joseph-chieng/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
-Uggah yang juga Menteri Infrastruktur dan Pembangunan Pelabuhan Sarawak berkata usaha pembangunan kerajaan negeri turut merangkumi bidang pendidikan, sosial dan ekonomi.
 
-“Kita bukan hanya berjanji, tetapi janji kita telah ditunjukkan dengan bukti yang nyata di seluruh negeri ini,” katanya. – TVS
+---
+## Pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin - TVS
 
-> 原文出處：[Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS](https://www.tvsarawak.my/2026/12/09/tiga-projek-jalan-raya-rm46-juta-dalam-senarai-mirrda-di-machan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+*2026-12-09*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T221357.667.jpg?w=1200&ssl=1&quality=75)
+
+SERIAN, 9 Dis: Sebuah pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin bagi memperluas akses golongan muda kepada program pembangunan kemahiran, teknologi digital dan robotik.
+
+Calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Balai Ringin, Datuk Snowdan Lawan berkata, cadangan itu membabitkan penggunaan sebahagian daripada tapak seluas 20 ekar yang diluluskan bagi pembangunan stadium berkenaan dan masih belum dimanfaatkan sepenuhnya.
+
+“Jika kita mempunyai pusat belia itu nanti, kita boleh membuat banyak program contohnya Pendidikan dan Latihan Teknikal dan Vokasional (TVET) dan Tabung Gagasan Ekonomi Sarawak (TEGAS) kerana saya merupakan ahli lembaga TEGAS.
+
+“Kita boleh membawa program yang berbentuk digital dan robotik, dan itu merupakan pendekatan untuk golongan belia,” katanya ketika ditemui TVS selepas berkempen di Kampung Telagus, di sini, hari ini.
+
+Dalam pada itu, Snowdan turut menyambut baik cadangan golongan belia Kampung Gawang supaya sebuah pejabat gerakan belia disediakan di kampung berkenaan.
+
+Katanya, kemudahan itu boleh dijadikan tempat bermesyuarat, berbincang serta merancang pelbagai aktiviti pembangunan belia mengikut keperluan masyarakat setempat.
+
+Beliau turut menyarankan supaya setiap kampung menubuhkan biro belia yang diketuai pemimpin dalam kalangan golongan muda sendiri bagi menyelaras pelaksanaan program di peringkat kampung.
+
+Menurutnya, menerusi biro berkenaan, golongan belia boleh menyediakan kertas kerja dan mengemukakan cadangan program serta memohon peruntukan bagi melaksanakan pelbagai aktiviti, termasuk pertandingan sukan dan program kemasyarakatan.
+
+Mengulas lanjut cadangan penyediaan pejabat gerakan belia di Kampung Gawang, Snowdan berkata, lokasi yang sesuai perlu dikenal pasti terlebih dahulu.
+
+“Cadangan itu merupakan satu idea yang baik. Cuma mereka perlu mengenal pasti lokasi yang sesuai terlebih dahulu sebelum kita boleh membantu menyediakan peruntukan untuk membinanya,” katanya.
+
+> 原文出處：[Pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin - TVS](https://www.tvsarawak.my/2026/12/09/pusat-belia-dicadang-dibina-berhampiran-stadium-mini-balai-ringin/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

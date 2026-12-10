@@ -1,8 +1,226 @@
+## 餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2Fcapture_0_6.png%3Fitok%3DBweQhtjp&q=75)
+
+餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
+
+> 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F05%2F26%2Fstate_courts.jpg%3Fitok%3DUNB1ijyp&q=75)
+
+36岁本地男子涉嫌今年11次驾驶已注销的车辆上路，今天被控上庭，面对33项控状。（图：CNA/Calvin Oh）
+
+一名36岁本地男子涉嫌今年先后11次驾驶已注销且没有有效路税和保险的车辆上路，今天（10日）被控上法庭，面对33项控状。
+
+陆路交通管理局今天（10日）在Facebook发文说，被告Lionel Heng Jia Hao面对的33项控状中，有11项涉及使用已注销的车辆，其余涉及使用没有有效路税的车辆，以及使用没有有效保险的车辆。
+
+陆交局执法人员早前在一条通往多层停车场的支路截停涉案车辆，经查发现车辆已注销。
+
+陆交局提醒公众，持有或使用未经注册或已注销的车辆，一旦罪成，可被判罚款最高2万元、监禁最长两年，或两者兼施。重犯者面对的最高刑罚加倍。
+
+使用没有有效路税的车辆，可被判罚款最高2000元。
+
+使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。
+
+陆交局表示，将继续保障所有道路使用者的安全。
+
+> 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 房地产经纪每周夜访露宿者 与团队五年助约30人安家
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_property_agent_helping_rough_sleepers_rebuild_their_lives_in_sg_1.png%3Fitok%3Dxsr1iYYn&q=75)
+
+房地产经纪Agnes Ng和义工伙伴每周六晚上走访露宿者，为他们送上生活必需品。（图：CNA）
+
+白天替客户物色住家，星期六晚上则走访街头露宿者。本地60岁的房地产经纪Agnes Ng将专业知识运用到义工服务中，过去五年来，她和义工团队已协助约30名露宿者找到住处。
+
+据亚洲新闻台CNA报道，Agnes Ng是本地义工组织茂桥中学社动（AMKSS Social Move）的义工，参与这项义工服务已有六年。
+
+她在一次校友聚会上，从昔日同窗、组织创办人沈龙团口中得知本地有人露宿街头，感到意外，于是决定加入义工团队。自此，探访露宿者成了她每个星期六晚上的固定活动。
+
+CNA随行采访当晚，约30名义工晚上9点半在宏茂桥一家咖啡店集合，准备好食物、饮料和生活必需品后，再分组前往不同地点。
+
+团队每次走访通常涵盖裕廊、芽笼和黄埔等八个邻里，探访约40名露宿者。
+
+除了分发物资，Agnes和其他义工也协助露宿者申请住屋援助和租赁组房。
+
+她指出，不少露宿者不知道该到哪里申请，也不熟悉申请程序。有些人没有手机或无法使用Singpass，难以在网上办理手续，义工便协助他们打印和签署所需表格。
+
+凭着对本地住屋制度的了解，她也向露宿者讲解有哪些住屋选择，以及如何利用公积金储蓄支付住屋费用。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_property_agent_helping_rough_sleepers_rebuild_their_lives_in_sg_2.png%3Fitok%3D92qeBh_E&q=75)
+
+Agnes Ng发挥专业所长，协助露宿者办理相关申请手续。（图：CNA）
+
+曾露宿街头约20年的Chua Teng Hong就是其中一名受惠者。他在后港露宿期间认识Agnes，后来在她的协助下申请住屋，并找到另一名露宿者合住。
+
+如今，他已不再露宿街头，Agnes仍不时探望他，送上家居用品，了解他是否适应新生活。
+
+Agnes认为，有了稳定的住处，不仅能让露宿者有个遮风挡雨的地方，也有助于他们重拾安全感和尊严。
+
+她说：“每当看到他们有了自己的住处，有了一个可以称为家的地方，我总是很开心。”
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_property_agent_helping_rough_sleepers_rebuild_their_lives_in_sg_3.png%3Fitok%3DfKpszhWC&q=75)
+
+曾露宿街头约20年的Chua Teng Hong在Agnes Ng的协助下找到住处。Agnes如今仍不时探望他。（图：CNA）
+
+不过，露宿街头不一定是因为无家可归，有些人虽然有自己的住处，却因各种原因选择在外露宿。
+
+Agnes过去五、六年来一直探访一名87岁的老翁。老翁担心独自在家时，发生意外无人知晓，也担心自己平日收集来赚取收入的物品被盗，因此选择在外露宿。尽管子女曾提出接他同住，他还是婉拒了。
+
+多年来的探访，让Agnes和一些露宿者成了朋友。她指出，义工初次接触露宿者时，必须顾及对方的感受。
+
+“我们需要有耐心，给露宿者一些时间，慢慢取得他们的信任。”
+
+除了兼顾工作和义工服务，Agnes平日还得照顾身体欠佳的父亲和姐妹。
+
+她认为，行善应从照顾身边的亲人做起，而家人也一直支持她参与义工服务。
+
+CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家时，已是凌晨3点左右，而当天早上10点，她就得带客户看房。
+
+多年来协助露宿者寻找住处，也让Agnes对家的意义有了自己的体会。
+
+“对我来说，家意味着有人关心、有人疼爱，彼此理解、互相照顾。”
+
+尽管工作和家庭事务繁忙，她仍无意停止义工服务，将继续和义工伙伴在星期六晚上走访露宿者。
+
+> 原文出處：[房地产经纪每周夜访露宿者 与团队五年助约30人安家](https://www.8world.com/singapore/singapore-property-agent-helps-rough-sleepers-find-homes-3366471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息
+
+*2026-12-10*
+
+圣诞节脚步渐近，本地又添一个感受佳节气氛的好去处。世界圣诞市集今年首次移师福康宁公园，一棵近12米高的活圣诞树今晚（10日）正式亮灯。据主办方称，这是本地今年圣诞节在户外展出的最高活圣诞树。 亮灯仪式在晚上7点半举行，由42名乐手组成的圣伯特理中学校友乐团现场演奏圣诞乐曲，为市集拉开序幕。 有公众在网上看到这场圣诞活动后，约上朋友一起到场。 “我很喜欢圣诞节，今年可以和他们一起来很开心。” 这名公众看到活动信息后，认为与其让两名孩子在家里玩，不如带他们来看圣诞树。 他说，在这里不易看到这样的活动，觉得活动很温馨。 有公众三代同堂一起到场感染圣诞气氛，还带着自己的宠物狗同行。 这名公众说，他们一家人每年都会相约一起参与圣诞市集，并拍下合照。 也有公众表示，很高兴能在这里看到真的圣诞树，省下了出国的机票钱。 他也说，靠近圣诞树的时候，确实闻到圣诞树的味道。 今年的世界圣诞市集分为三个主题区，除了设有巨型胡桃夹子、发光驯鹿等巨型圣诞装饰让公众留影打卡，也有各国美食和节庆礼品摊位，并举办现场音乐表演，以及圣诞花环和香薰蜡烛制作等活动。小朋友也可在周末同圣诞老人见面。 主办方也在今晚启动一项获公益金支持的慈善筹款活动，希望为社区联系站加强版计划（ComLink+）下的低收入育儿家庭筹募10万元。 除了邀请低收入家庭出席今晚的开幕活动，主办方也将在市集举行期间的周末，邀请这些家庭到场感受佳节气氛。 为期25天的圣诞市集将持续到明年1月3日，公众可免费入场。
+
+> 原文出處：[近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息](https://www.8world.com/singapore/fort-canning-christmas-market-3366461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 末期癌症男机上偷窃获法外开恩 监两个月向法官道谢
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F06%2Fistock-913275622.jpg%3Fitok%3DRbRvh7jm&q=75)
+
+一名中国籍男子早前在飞往新加坡的航班上，偷走另一名乘客的信用卡，抵达樟宜机场后被捕。鉴于男子身患末期癌症，预期寿命只剩下六个月至一年，控方促请法庭基于人道主义考量从宽量刑，男子最终被判坐牢两个月。 根据亚洲新闻网CNA报道，59岁的中国籍被告Dong Bangjun今天（10日）承认一项偷窃罪名。案情显示，被告在今年10月12日搭乘越捷航空(VietJet Airlines) VJ813航班，从越南胡志明市飞往新加坡。 在早上9点左右，被告离开座位，并打开座位上方的行李舱，翻找其他乘客的行李，企图寻找值钱物品。最终他从一名法国籍乘客的黑色背包中，取走一张法国储蓄银行信用卡。他计划用这张信用卡来支付在新加坡的个人开销。 客机随后在当天早上10点30分左右抵达樟宜机场第四搭客大厦。机场人员搜查被告的随身物品时，发现有关信用卡。被告起初还声称他是在胡志明市机场发现这张信用卡，不过最终还是承认信用卡是偷来的。他随后被逮捕。
+
+控方指出，机上偷窃案如果经过审讯后定罪，量刑起点为九个月监禁。不过，被告患有影响颈部淋巴结的末期癌症，预期寿命只剩六个月至一年。 控方说，根据公认的法律原则，如果罪犯患有末期疾病，法庭可以在特殊情况下，基于人道主义的考量，网开一面，从宽量刑。 被告早前在求情时则表示，自己的颈部已经无法自由活动，进食也面对困难。他说已经意识到自己犯下的错，并希望可以尽快回国接受治疗。 法官最终同意控方的量刑建议，判处被告坐牢两个月。 被告闻判后，通过华语通译员向法官道谢说：“谢谢你救了我。” 被告自10月12日被捕后，因无法满足保释条件，一直被还押。法庭判处的刑期相当于他已被还押的时间。 另外，警方也在案发当天逮捕另一名54岁的中国籍男子Shu Zaijun。他在被告犯案前约半小时，偷走另一名乘客的两张转账卡，并在本月较早时认罪，被判坐牢六个月。 法庭并未披露两人是否联手犯案。
+
+> 原文出處：[末期癌症男机上偷窃获法外开恩 监两个月向法官道谢](https://www.8world.com/singapore/terminally-ill-man-jail-term-for-stealing-3366441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 让客工共享企业盈利 帝马合伙人推出盈利分享计划
+
+*2026-12-10*
+
+本地一家废料处理公司推出一项盈利分享计划，让包括客工在内的所有员工都能分享公司的盈利。
+
+母公司帝马合伙人（Timah Partners）发文告说，旗下废料处理公司TWS每年将拨出固定比例的盈利，供所有员工分享。员工可在原有的薪水和津贴之外，获得额外收入。
+
+帝马合伙人也将同本地客工宿舍业者Centurion合作，进一步改善客工福利，包括客工的住宿条件。
+
+Centurion也为客工举办体育比赛、社交活动和技能培训工作坊。
+
+在废料处理公司工作多年的孟加拉籍技术员Kawsar Sheikh对新安排表示欢迎。
+
+“我在新加坡工作了十多年，这是老板第一次和我分享公司的盈利，我真的非常开心。有了这笔钱，我可以补贴家用，让孩子上学，也让父母获得更好的医疗照顾。”
+
+帝马合伙人创始人蔡秉轩表示，客工熟悉工作场所、客户和设备，也积累了丰富的专业技术知识，这些都是公司不愿失去的。
+
+“事实上，要重新培养具备这些技能的员工，所需的成本远高于我们目前为客工所投入的成本。”
+
+> 原文出處：[让客工共享企业盈利 帝马合伙人推出盈利分享计划](https://www.8world.com/singapore/timah-profit-sharing-3366366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_aye_accident.png%3Fitok%3D6ZpzmVRK&q=75)
+
+亚逸拉惹快速公路日前发生一起涉及一辆汽车和一辆摩托车的车祸。一名女摩托车骑士送院。（图：TikTok/chrisengkh）
+
+38-year-old female motorcyclist taken to hospital after crash on Ayer Rajah Expressway
+
+A crash involving a car and a motorcycle occurred on the Ayer Rajah Expressway (AYE) on Monday (Jul 7).
+
+A video uploaded by a netizen on TikTok showed a motorcycle lying on the expressway, with a woman sitting beside it and some debris scattered on the road. A black Mercedes car was stopped further ahead with its door open.
+
+Police said a 38-year-old female motorcyclist was taken to hospital conscious, and investigations are ongoing.
+
+亚逸拉惹快速公路日前发生一起涉及一辆汽车和一辆摩托车的车祸。一名女摩托车骑士送院。
+
+网民上传到TikTok的视频显示，一辆摩托车倒在快速公路上，一名女子坐在摩托车旁，路面散落着一些碎片。一辆黑色奔驰汽车停在前方，车门敞开。
+
+警方答复《8视界新闻网》询问时说，星期一（7日）上午10点40分左右接获通报，指亚逸拉惹快速公路（AYE）朝滨海高速公路（MCE）的方向发生车祸。
+
+一名38岁女摩托车骑士在意识清醒的情况下送院。这名骑士也正协助警方调查。案件仍在调查中。
+
+> 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 涉嫌非法引进客工并收取回扣 一名工程公司前董事被控
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F19%2F2025-06-19_17h17_00.png%3Fitok%3DofnVarNh&q=75)
+
+一名工程公司前董事涉嫌非法引进外籍劳工，并向七名客工收取超过2万5000元的回扣，今天（10日）被控上法庭。（图：CNA/Calvin Oh）
+
+一名工程公司前董事涉嫌非法引进外籍劳工，并向七名客工收取超过2万5000元的回扣，今天（10日）被控上法庭。
+
+人力部今天（10日）发文告说，64岁的新加坡籍男子Ho Yeow Teck共面对19项抵触《雇用外来人力法令》的控状，包括11项非法引进外籍劳工、一项教唆他人非法引进外籍劳工，以及七项以继续雇佣为条件向客工收取回扣的控状。
+
+被告曾担任L2M Engineering（简称L2M）私人有限公司董事、MMT Engineering（简称MMT）私人有限公司经理，以及VH Contractor（简称VH）的独资经营者。
+
+调查显示，被告涉嫌以L2M名义为客工申请工作准证，但实际上公司并无意聘用相关客工，而是让他们自行在本地寻找其他工作，同时继续保留在L2M名下的工作准证。
+
+被告也涉嫌教唆MMT董事，为一名公司无意聘用的客工申请工作准证。
+
+当局进一步的调查显示，被告涉嫌在2022年6月至2024年5月间，向七名客工收取超过2万5000元的回扣。
+
+他涉嫌协助这些客工通过被告曾担任职务的三家涉案企业申请工作准证，让他们能够非法受雇于其他雇主，并以此作为收取回扣的交换条件。
+
+被告还涉嫌以支付外劳税为由，要求部分客工每月向他缴付款项，然后将其中一部分款项占为己有。
+
+人力部强调，非法引进外籍劳工以及向客工索取或收取回扣都是严重罪行，当局将毫不犹豫地对违法者采取行动。
+
+根据《雇用外来人力法令》，非法引进外籍劳工一旦罪成，可判至少六个月、最长两年监禁，以及每项控状最多6000元的罚款。
+
+向客工索取或收取回扣一旦罪成，每项控状可被判最多3万元罚款、最长两年监禁，或两者兼施。如果涉及合并回扣控状，最高刑罚可加倍，达到最多6万元罚款、最长四年监禁，或两者兼施。
+
+人力部也可能禁止因相关罪行被定罪的企业或个人，日后继续雇用外籍劳工。
+
+当局指出，对雇佣安排有疑虑，包括被要求支付回扣的客工，可拨打人力部热线6438 5122，或客工援助中心热线6536 2692求助。
+
+如果公众发现可疑的雇佣活动，或知道有个人或雇主违反《雇用外来人力法令》，应通过人力部的电子服务网站进行举报。所有信息都将严格保密。
+
+> 原文出處：[涉嫌非法引进客工并收取回扣 一名工程公司前董事被控](https://www.8world.com/singapore/former-company-director-charged-with-illegal-labour-importation-and-3366431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 圣淘沙海域发生溺水事件 发展局正检讨安全措施
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_6.42.11_pm.jpeg%3Fitok%3DwyGs-Ubo&q=75)
 
 据了解，两名死者分别是17岁的Deves s/o Velukuttan（图左）和19岁的Saravanaram Kumar（图右）。（图：Facebook/Durga Devi、Instagram/shivastraz.funeral.services）
 
@@ -24,45 +242,7 @@
 
 网上发布的讣告显示，两人都将于今天在万礼火化场火化。
 
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=1200&ssl=1&quality=75)
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_16.11.27.jpeg%3Fitok%3DMF5ap5Wj&q=75)
 
 > 原文出處：[圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://www.8world.com/singapore/sdc-on-teenagers-drowned-incident-3366346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -72,7 +252,7 @@
 
 *2026-11-28*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design_0.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design_0.jpg%3Fitok%3DpIpaRSWM&q=75)
 
 一只黑鳽星期一（7日）晚上飞入景万岸一座组屋的三楼单位，逗留约半小时。（图：Reddit/briefmister)
 
@@ -102,47 +282,7 @@
 
 国家公园局也提醒公众，若遇到需要援助的野生动物，可拨打国家公园局的动物应对中心热线寻求协助。
 
-![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/untitled_design.jpg?w=1200&ssl=1&quality=75)
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2Funtitled_design.jpg%3Fitok%3DguYlJxTR&q=75)
 
 > 原文出處：[黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”](https://www.8world.com/singapore/black-bittern-visit-hdb-unit-3366356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -151,10 +291,6 @@
 ## 建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位
 
 *2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-国家发展部长徐芳达分享明年的房屋供应计划。（图：CNA/Raydza Rahman）
 
 建屋发展局明年将推出约2万个预购组屋单位。为进一步满足单身人士和年长者的购屋需求，其中近四成将是二房式灵活单位。这将是当局历来推出最多这类组屋的一年。
 
@@ -188,44 +324,6 @@
 
 徐芳达说，政府最终的目标是确保组屋价格维持在国人负担得起的水平。对大多数首次购屋者来说，预购组屋仍是他们的首选。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://www.8world.com/singapore/minister-for-national-development-chee-hong-tat-year-end-interview-3363956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -236,549 +334,59 @@
 
 尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[明年下半年市场需求或放缓 本地AI企业仍看好增长前景](https://www.8world.com/singapore/tye-singapores-big-bets-3366351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 新加坡向全世界征集创意灯光方案 在市中心打造世界级夜间体检
+## 韩国国会通过弹劾最高法院院长曹喜大
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/marina%20lighting.jpg?w=1200&ssl=1&quality=75)
+韩国国会表决通过弹劾最高法院院长曹喜大。反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。弹劾动议最终在国会以169的高票赞成获得通过。弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。这是韩国现代史上首次有最高法院院长遭弹劾。曹喜大即日起暂停职务。
 
-市区重建局提供为市中心打造创意灯光的构想图。
+韩国国会表决通过弹劾最高法院院长曹喜大。
 
-为进一步提升我国的城市活力和吸引力，政府将向全球征集创意灯光设计方案，在市中心打造世界级的夜间体验。当局也将在中央区设立沙盒试验区，鼓励业者推出更具创意的招牌和展示设计。
+反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。
 
-国家发展部长徐芳达宣布，市区重建局将在明年举办国际公开设计比赛，征集创新的灯光设计方案，为我国标志性的滨海湾和新加坡河一带增添夜间魅力。
+弹劾动议最终在国会以169的高票赞成获得通过。
 
-徐芳达指出，市中心往往是新加坡向世界展示的门面，体现了新加坡作为一个充满活力、独具特色的国际城市的形象。有鉴于新加坡炎热潮湿的气候，傍晚和夜间是人们能够更舒适地享受城市生活的时段。
+弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。
 
-他进一步阐述，设计竞赛针对的是公共设施和公共基础设施，市区重建局也会与滨海湾一带的建筑物业主及其他伙伴合作，探讨他们的建筑物如何为这项工作作出贡献。
+这是韩国现代史上首次有最高法院院长遭弹劾。
 
-他说：“作为近期的下一步行动，市区重建局将与业界伙伴合作，为滨海湾打造协调一致、独具特色的城市天际线灯光体验。 ”
-
-多家建筑物业主，包括滨海湾金沙、邦典置地集团（Pontiac Land Group）、华业集团／新加坡置地集团（UOL Group/SingLand），以及持有新加坡摩天观景轮的思达集团（Straco Corporation），都已表示支持这项计划，并有意为实现这一共同愿景作出贡献。
-
-当局将在本月展开咨询服务招标，聘请灯光设计专业人士，协助评估滨海湾一带现有建筑物的潜力，并发掘相关机会。
-
-另外，当局将会在中央区设立创意招牌区（Creative Signage Zones），沙盒试验区会暂时放宽部分条例，让相关业者和能够提出、测试和完善新的创意构想，当局也会在招牌指导原则方面给予更大的灵活性。
-
-这项计划的可能性包括允许更大面积的招牌和更高的装置，同事也可采用新的展示形式，例如动态多媒体显示屏和建筑外墙投影。
-
-徐芳达说：“试验区内的建筑物业主、发展商和街区组织，可以提出更具创意的招牌和展示设计，以体现各自街区的特色和独特形象。 ”
-
-部长表示，商家可以协调各自的数码显示屏，展示创意装置或数码艺术作品，就像纽约时代广场的“午夜时刻”（Midnight Moment）项目，为公众提供沉浸式的视觉体验。他说中国的一些城市在这方面也做得很好。
-
-市区重建局已经正式向中央区的业主和相关利益者发出通知，邀请他们提交创新且富有创意的招牌和展示设计方案。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/creative_signage_zone.png?w=1200&ssl=1&quality=75)
-
-徐芳达说，当局正在探讨如何更好地利用现有的空间如多层停车场的顶楼，如果居民不需要这么多停车位，那就会改造成绿化或社区活动空间，让居民受惠。
-
-目前已有超过40座多层停车场的顶层空间改作社区用途。
-
-此外政府接下来也将推出新一批邻里更新计划项目（Neighbourhood Renewal Programme )，并将乐龄翻新计划（Silver Upgrading Programme） 扩大到更多市镇，尤其是年长居民比例较高的市镇，包括勿洛、金文泰和加冷-黄埔。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[新加坡向全世界征集创意灯光方案 在市中心打造世界级夜间体检](https://www.8world.com/singapore/innovative-lighting-solutions-to-deliver-a-world-class-night-time-3363961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[韩国国会通过弹劾最高法院院长曹喜大](https://www.8world.com/world/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases-3366596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 因涉嫌偷罗厘 37岁男子被捕
+## 不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/29/istock-2103527306.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_222826.png%3Fitok%3Dyrkx07zI&q=75)
 
-一辆罗厘因未上锁，车钥匙也留在车内，结果遭人偷走。一名37岁男子涉案被捕，明天被控。
+普京在莫斯科举行年度记者会。（图：法新社）
 
-警方说，昨天早上约7点接获通报，指一辆停放在红山中心一带的罗厘失窃。
+普京拒绝为结束俄乌战争设时间表，并誓言夺取乌克兰整个顿涅茨克州。
 
-警方在确认嫌犯身份之后，在事发当天将他逮捕。失窃的罗厘也已寻回。
+他表示将加强加里宁格勒和被俄方占领的克里米亚半岛军事防御。
 
-一辆停放在红山一带的罗厘因未上锁，车钥匙也留在车内，结果遭人偷走。一名37岁男子涉嫌偷车，在案发当天被警方逮捕。新加坡警察部队今天（10日）发文告说，当局是在昨天（9日）早上约7点接获通报，指一辆停放在红山中心一带的罗厘失窃。金文泰警署的警员经过调查，并借助警方电眼和闭路电视画面，确认嫌犯的身份，并在当天将他逮捕。失窃的罗厘也已寻回。男子将在明天（11日）被控上法庭。偷窃机动车辆一旦罪成，可被判坐牢长达七年以及罚款。警方提醒车主，应将车辆停放在光线充足的地方，并安装和妥善维护防盗警报系统。车主离开车辆前，也应取走车钥匙、储值卡、手提电脑和手机等贵重物品。即使只是短暂离开车辆，也应关好所有车窗并锁上所有车门。
+普京强调俄罗斯核武实力，并再次呼吁泽连斯基到莫斯科直接会谈。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+Putin sets no timeline for ending war, vows to seize all of Ukraine's Donetsk region
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to seize the whole of Ukraine's Donetsk region. He said military defences would be strengthened in Kaliningrad and the Crimean peninsula occupied by Russian forces. Putin stressed Russia's nuclear capabilities and again called on Volodymyr Zelenskyy to hold direct talks in Moscow.
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+俄罗斯总统普京（Vladimir Putin）拒绝为结束俄乌战争设定时间表，并誓言将夺取乌克兰整个顿涅茨克州。
 
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
+普京在莫斯科举行年度记者会时，除了表示将夺取顿涅茨克州，也表示，会加强俄罗斯飞地加里宁格勒和被俄方占领的克里米亚半岛的军事防御。
 
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
+加里宁格勒位于波兰与立陶宛两个北大西洋公约组织成员国之间，和俄罗斯本土并不相连，具有重要战略意义。
 
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
+普京也强调俄罗斯的核武实力，并向乌克兰和欧洲国家发出强硬警告。他声称，俄罗斯拥有的战术核武器数量，是北约所有成员国相关核武力量总和的数倍，并具备从多个方向摧毁潜在侵略者的能力。
 
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
+普京也再次呼吁乌克兰总统泽连斯基前往莫斯科，就结束俄乌战争举行直接会谈。不过，泽连斯基在这之前已多次拒绝在莫斯科举行会谈。
 
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[因涉嫌偷罗厘 37岁男子被捕](https://www.8world.com/singapore/police-man-arrested-for-theft-of-motor-vehicle-3366316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 放松按摩充当中医治疗报销？保险公司:曾发现不当申报及伪造文件
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/09/istock-855524764.jpg?w=1200&ssl=1&quality=75)
-
-《8视界新闻》早前报道，有中医诊所工作人员声称可为只接受普通按摩服务的顾客，处理医疗保险索赔收据，甚至可根据顾客的报销额度调整开单方式，将收据开成不同日期。 针对不当索赔的情况，有保险公司受询时表示，确实有人将按摩服务申报为中医治疗，甚至出现伪造索赔文件的个案。也有保险公司发现，一些保单持有人在保单年度快结束时，中医治疗的索赔次数明显增加，因此加强审核可疑的索赔申请。 中医管理委员会则表示，自《中医执业者法令》于2000年制定以来，委员会接获一宗涉及保险索赔的正式投诉，并已按照程序处理。
-
-Singlife答复《8视界新闻》询问时指出，公司确实接过错误申报治疗性质或目的的索赔申请，并已拒绝有关索赔。 这些索赔包括将按摩服务申报为可报销的中医治疗，也有以意外受伤治疗的名义提出中医索赔，实际上却是为了治疗其他病症。 公司也曾发现有人伪造索赔所需的证明文件。不过Singlife强调，这类个案每年只占少数。 Singlife也表示，随着审核索偿的经验越来越丰富，公司识别可疑申请的能力也已提高。 对于有疑点的索赔申请，公司可能要求中医诊所提供详细的医疗报告，以核实顾客的伤势或病症。必要时，公司也会委任独立理赔调查员展开进一步调查。 如果确认涉及欺诈，公司不排除向警方报案。
-
-莱佛士医疗保险总经理谢振耀表示，公司观察到一些可能涉及不当使用中医保险福利的趋势。 例如，部分保单持有人在保单年度即将结束时，使用中医治疗的次数会有所增加，这可能是因为受保那一年未用完的中医保险额度不能结转到下一年所致。 不过他强调，目前还没有足够证据显示这些情况涉及不当行为。 为加强把关，莱佛士医疗保险会特别留意保单年度结束前提交且报销金额较高的中医治疗索赔申请，并展开进一步审核。 对于可疑申请，理赔审核团队也会直接联系相关中医诊所了解情况。
-
-英康保险副总裁兼普通保险运营负责人戴楗茗表示，公司最近发现，一些未必有医疗必要的中医治疗项目，索赔数量明显增加。 他指出，索赔申请是否符合索赔条件，取决于医疗的性质、所治疗的病症，以及相关保单的保障范围。 一般来说，放松按摩等以保健或预防为主要目的的服务，如果不是用来治疗受保病症，通常不在索赔范围内。 必要时，英康保险会审查治疗记录及相关证明文件，以判断有关服务究竟属于治疗性质，还是一般的保健服务。
-
-友邦保险（AIA Singapore）表示，中医治疗索赔必须符合相关保单条款，也要看治疗的性质和目的，并符合医疗证明或审核要求。 一般来说，可索赔的中医治疗应具治疗性质，并有文件阐明病症、诊断或治疗目的。 至于主要用来放松、保健或非医疗用途的按摩服务，通常不符合索赔或报销条件。 友邦指出，如果索赔文件里的服务性质不清楚、治疗项目写得太笼统，或把一般按摩列为治疗服务，保险公司可能需要进一步核实。 必要时，理赔部门会向保单持有人索取额外资料，或直接联系中医诊所，确认顾客实际接受了什么治疗。
-
-保险公司强调，并非所有中医治疗都能自动获得保险赔付 。 Singlife表示，旗下部分综合健保计划附加险、团体医疗保险、个人意外保险及旅游保险，都提供不同形式的中医保障。 不过，各类保单对治疗原因、服务提供者资格及索赔额度，都有不同规定。 以Singlife部分团体医疗保险为例，中医治疗被纳入员工门诊福利，但有关治疗必须符合保单要求；由针灸师及其他中医辅助医疗人员提供的治疗，就不在受保范围内。 大东方保险则说明，该公司的中医保障主要涵盖在个人意外险及综合健保计划中。个人意外保险的相关索赔必须涉及意外受伤；综合健保计划下的中医保障，则须符合住院后跟进治疗，并有医生书面建议。 综合多家保险公司的回应，一张中医诊所的收据能否索赔或报销，最终取决于相关服务的医疗必要性及保单条款；而纯粹以放松为目的的按摩，一般不会获赔。
-
-中医管理委员会答复《8视界新闻》询问时表示，自《中医执业者法令》在2000年制定以来，管委会接获一宗涉及保险索赔的正式投诉，并已按照程序处理。 对于注册中医师明知病人没有接受相关治疗，却仍在收据或医疗记录中列出有关项目的做法，是否构成专业失当行为，管委会表示，须根据个案的具体事实判断。 管委会指出，根据《中医执业者道德守则与道德指南》，中医师必须确保病人的医疗记录清楚、准确、易读，并在看诊时做好记录。 记录内容应涵盖临床情况、检查结果、治疗方案的讨论、病人的知情同意，以及所提供的中医治疗和处方等。 管委会表示，任何人士或机构，包括保险公司，都能以法令为依据，向委员会书面投诉注册中医师。不过如果被投诉的行为可能涉及刑事罪，例如伪造文件，就应先向警方报案。 管委会强调，将认真调查每一起投诉，并在必要时提醒中医师遵守专业和道德规范。
-
-尽管个别保险公司发现，不当索赔或报销个案出现令人关注的趋势，但新加坡人寿保险协会表示，根据目前掌握的行业数据和经验，没有证据显示本地中医保险索赔遭滥用的情况普遍存在，或呈上升趋势。 协会指出，确实存在一些一般保健服务，例如非治疗性质的按摩，被不当提出索赔的情况，也有部分收据缺乏清楚的临床资料。 不过，这些个案都会通过现有审核程序处理，以减少滥用。 协会强调，符合索赔资格的中医治疗，必须具备医疗必要性、针对已诊断的病症，并由向中医管理委员会注册的执业者提供。 一般的放松、保健服务，不属于标准保单条款下的保障范围。 协会指出，核实中医师资格、审核收据，以及设定索赔额度，都是防范滥用的重要措施。 如果索赔使用情况缺乏有效管控，可能推高整体理赔成本，长远来说，也会影响未来保费及保险计划的设计。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[放松按摩充当中医治疗报销？保险公司:曾发现不当申报及伪造文件](https://www.8world.com/singapore/tcm-insurance-claim-comapnies-response-3365941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 樟宜机场发生网安事故 约170万乘客护照资料外泄
-
-*2026-12-10*
-
-樟宜机场集团发生网络安全事故，导致与航班预订有关的个人资料外泄，包括约170万名乘客的护照资料。集团强调，信用卡及银行资料并未外泄，机场关键系统也未受影响，所有航班正常运作。
-
-樟宜机场集团今天（10日）发布文告表示，集团上星期天（6日）发现，旗下一个云端运算环境遭到未经授权访问，目前正展开调查。
-
-初步调查证实，与航班预订有关的个人资料遭窃取，包括约170万名乘客的护照资料，但信用卡及银行资料并未外泄。
-
-集团强调，遭未经授权访问的云端运算环境用于运行支援系统，机场的关键系统并未受到影响。机场所有航班正常运行，飞行安全及乘客出行均不受影响。
-
-集团也已立即采取措施控制事态，包括隔离受影响的系统，并已向有关当局通报这起事故。
-
-与此同时，集团内部的网络安全团队正与外部专家合作展开调查。
-
-在调查进行期间，集团也呼吁乘客保持警惕，提防潜在的身份盗用及网络钓鱼诈骗。
-
-乘客尤其应留意来历不明的电邮、电话或简讯，特别是那些声称来自航空公司、机场运营商或政府机构的通讯。
-
-樟宜机场集团也表示，理解这起事故将引起乘客的担忧，并为给乘客及客户造成的不便致歉。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[樟宜机场发生网安事故 约170万乘客护照资料外泄](https://www.8world.com/singapore/changi-airport-cybersecurity-incident-17-million-passengers-personal-data-3366286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 谷歌年度热搜榜出炉 “烟霾”高居本地新闻榜首
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75)
-
-谷歌2026年年度热搜榜显示，“烟霾”是本地今年搜索热度最高的新闻课题。烟霾也在整体热搜榜排第三，新加坡空气污染指数排第四。
-
-登上本地热搜新闻榜的，还包括新加坡对垒泰国的足球赛事、迪士尼游轮、汽油价格以及新电信服务中断等。
-
-谷歌根据今年1月1日至11月23日的搜索数据编制榜单。上榜的关键词必须至少有一个月份的搜索热度，达到去年同月的十倍或以上。
-
-Google's annual trending searches are out, with haze topping Singapore news list
-
-Google's 2026 annual trending searches showed that "haze" was the top local news topic searched in Singapore this year. Haze also ranked third on the overall trending searches list, while the Pollutant Standards Index came in fourth.
-
-Other terms on the local trending news list included the Singapore-Thailand football match, Disney cruises, petrol prices and Singtel service disruptions.
-
-Google compiled the rankings based on search data from Jan 1 to Nov 23 this year. To make the list, a search term had to record search interest in at least one month that was 10 times or more than in the same month last year.
-
-谷歌公布2026年年度热搜榜。“烟霾”是本地今年搜索热度最高的新闻课题，其次是新加坡对垒泰国的足球赛事，迪士尼游轮排名第三。
-
-我国今年再度受到烟霾侵袭，空气素质也备受关注。除了在本地新闻热搜榜上居首，烟霾在整体热搜榜上也排名第三，新加坡空气污染指数（PSI Singapore）则排名第四。
-
-房地产公司Property Lim Brothers在本地新闻热搜榜上排名第四，汽油价格则位居第五。
-
-9月份突然关闭的本地连锁健身品牌True Fitness和律师林鼎分别排名第六和第七，新电信服务中断则排名第八。
-
-除了排名第三的迪士尼游轮，澳大利亚艺术家亨德利（CJ Hendry）的花卉市集，以及韩国男团防弹少年团（BTS）的演唱会，分别排在第九和第十位。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[谷歌年度热搜榜出炉 “烟霾”高居本地新闻榜首](https://www.8world.com/singapore/google-year-in-search-3366251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 货物申报为书籍实藏私烟 移民局起获逾5200支漏税香烟
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_unpaid_cigarettes.png?w=1200&ssl=1&quality=75)
-
-移民与关卡局人员上个月23日在樟宜货物空运中心，在一批申报为书籍的货物内，起获超过5200支漏税香烟。（图：移民与关卡局）
-
-移民与关卡局人员上个月23日在樟宜货物空运中心，破获一起企图利用货运渠道走私漏税香烟入境我国的案件。
-
-执法人员根据情报展开检查，在一批申报为书籍的货物内，起获超过5200支漏税香烟。
-
-起获的漏税香烟已移交关税局作进一步调查。
-
-Cargo declared as books found to contain smuggled cigarettes; ICA seizes more than 5,200 duty-unpaid sticks
-
-Officers from the Immigration & Checkpoints Authority (ICA) foiled an attempt to smuggle duty-unpaid cigarettes into Singapore through a freight channel at the Changi Airfreight Centre on the 23rd of last month.
-
-Acting on intelligence, enforcement officers inspected a shipment declared as books and found more than 5,200 duty-unpaid cigarettes concealed inside.
-
-The seized cigarettes were handed over to Singapore Customs for further investigation.
-
-移民与关卡局人员上个月23日在樟宜货物空运中心，侦破一起走私漏税香烟入境的案件。
-
-移民与关卡局今天（10日）在Facebook发文说，执法人员上个月23日根据综合目标中心（Integrated Targeting Centre）提供的情报，对一批申报为书籍的货物展开检查，结果发现货物内藏有超过5200支漏税香烟。
-
-移民与关卡局强调，将继续在促进贸易和便利旅客通关的同时，确保我国边境的安全。
-
-cigarettes smuggling
-
-duty unpaid cigarettes
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[货物申报为书籍实藏私烟 移民局起获逾5200支漏税香烟](https://www.8world.com/singapore/ica-duty-unpaid-cigarettes-smuggling-books-changi-airfreight-centre-3366246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 詹姆斯库克大学系统遭未经授权访问 新加坡校区学生个人资料受影响
-
-*2026-12-10*
-
-詹姆斯库克大学（James Cook University）发生网络安全事故。校方证实，新加坡校区系统储存的学生个人资料遭未经授权访问，可能涉及现任和前任学生的姓名、联系方式、住址及身份证件信息。
-
-詹姆斯库克大学今天（10日）发声明指出，校方在11月24日发现网络安全事故，涉及大学在澳大利亚和新加坡校区的多个系统出现未经授权的活动。
-
-调查证实，新加坡校区系统内的个人资料遭人擅自访问。
-
-校方发现事故后，立即启动网络安全事故应对机制，隔离受影响的系统，并聘请独立网络安全公司CyberCX展开调查，以控制事态。
-
-受影响的资料涉及新加坡校区的现任和前任学生，可能包括姓名、联系方式、住家地址，以及护照和身份证信息等。
-
-校方表示，目前没有发现有关资料遭下载的证据。
-
-不过，调查发现，未经授权的活动涉及大量自动化数据库查询，相关操作模式与使用人工智能代理（AI agent）的情况相符。
-
-因此，校方无法确定遭擅自访问的资料是否仍完全处于大学的控制范围内，并决定将此视为一起个人资料泄露事故处理。
-
-作为预防措施，新加坡校区已联系个人资料可能受影响的现任和前任学生。
-
-校方向他们发出的通知，说明可能涉及哪些个人资料、可采取的自我保护措施，以及如何联系大学寻求协助。
-
-大学副校长Carole-Anne Upton教授代表校方就事故致歉，并鼓励可能受影响的现任和前任学生使用校方提供的支持服务。
-
-校方表示，这起网络安全事故目前已得到控制，暂时没有发现进一步的恶意活动。
-
-大学将继续密切监控系统，并落实额外的网络安全措施。
-
-校方也表示，已向新加坡个人资料保护委员会、网络安全局以及劳动力发展局通报事故。
-
-虽然这起事故最初影响大学部分系统的运作，但校方已采取恢复措施，尽量减少对学生及大学日常运作造成的干扰。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[詹姆斯库克大学系统遭未经授权访问 新加坡校区学生个人资料受影响](https://www.8world.com/singapore/james-cook-university-cyber-security-incident-3366241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -786,7 +394,7 @@ duty unpaid cigarettes
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/web.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fweb.png%3Fitok%3DcLVNev2V&q=75)
 
 华裔厨师梁杰财的表亲吴继明。（图：美联社）
 
@@ -808,46 +416,6 @@ duty unpaid cigarettes
 
 检方已将两名分别为 17 岁和 13 岁的涉案少年的控状升级为二级谋杀罪，另一名 15 岁涉案少女面对的控状则降为轻罪，包括企图袭击、三级威胁及盗窃服务罪。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://www.8world.com/world/jacky-liangs-family-struggling-to-accept-his-death-3366416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -856,7 +424,7 @@ duty unpaid cigarettes
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_191121.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_191121.png%3Fitok%3D9fde6gI2&q=75)
 
 调查显示，约八成大型企业认为AI增强黑客攻击能力，但仅一成使用最先进AI模型加强网络防御。
 
@@ -880,46 +448,6 @@ A survey showed that about 80 per cent of large enterprises believe AI is streng
 
 这项调查在今年8月进行，接受调查的是来自14个国家、年营收超过10亿美元企业的1050名网络安全主管。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御](https://www.8world.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-3366406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -927,10 +455,6 @@ A survey showed that about 80 per cent of large enterprises believe AI is streng
 ## 黄仁勋今天第三度接受美国国会议员质询
 
 *2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_180355.png?w=1200&ssl=1&quality=75)
-
-美国人工智能晶片巨头英伟达首席执行官黄仁勋。（图：法新社）
 
 英伟达首席执行官黄仁勋10日将第三度接受美国国会议员质询。
 
@@ -952,55 +476,17 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=1200&ssl=1&quality=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
 
 黄仁勋为何只领1美元年薪？专家：旨在安抚市场
 
-![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/000_d7rn6zt.jpg?w=1200&ssl=1&quality=75)
+![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F000_d7rn6zt.jpg%3Fitok%3Dni5itLMQ&q=75)
 
 涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[黄仁勋今天第三度接受美国国会议员质询](https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1010,7 +496,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
 
 中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
 
@@ -1042,46 +528,6 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 不过， 超速国际昨天（ 9 日）发表声明 ，强调邵树伟从未受雇于公司，公司也从未授权他代表公司行事。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://www.8world.com/world/chinese-executive-charged-by-us-sold-underwear-before-chips-3366311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1092,7 +538,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 韩国指朝鲜连续两天发射多枚短程弹道导弹。外电报道，韩国联合参谋本部表示，军方今天（10日）下午探测到朝鲜向东部海域发射多枚短程弹道导弹。日本海上保安厅也在网站表示，根据国防部的消息，朝鲜发射疑似弹道导弹的物体，相信已坠落，并提醒船只如果发现任何坠落物体，切勿靠近，并向当局通报相关信息。韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_164310.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_164310.png%3Fitok%3DBqE2_M7L&q=75)
 
 韩国指朝鲜连续两天发射多枚短程弹道导弹的相关新闻。（图：法新社）
 
@@ -1114,46 +560,6 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[韩国指朝鲜连续两天发射多枚短程弹道导弹](https://www.8world.com/world/north-korea-fires-multiple-ballistic-missiles-seoul-military-3366266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1162,7 +568,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20900039-7887-4531-9965-a05fd7dfe12e.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20900039-7887-4531-9965-a05fd7dfe12e.png%3Fitok%3Dqwpf7GbK&q=75)
 
 印度阿卡萨航空2022年首航。（图：美联社）
 
@@ -1198,46 +604,6 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 专家预计，印度航空市场未来将由三大航空公司主导，若其他航空公司无法获得足够资金，可能会有更多航空公司停运。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[印度航空需求强劲 14年来却有12家航空公司停运](https://www.8world.com/world/why-indian-airlines-have-long-struggled-to-survive-3366256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1245,8 +611,6 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 ## 韩部长提名人听证会上再道歉 称欣赏新加坡多元文化
 
 *2026-12-07*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
 
 韩俊镐星期四（10日）在首尔汝矣岛（Yeouido）国会出席提名听证会时发言。
 
@@ -1256,51 +620,21 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 他也特别向当年言论所涉及的三个族群道歉。
 
-除了贬低新加坡人的言论，韩俊镐也因学历及个人履历受到质疑。韩国最大在野党国民力量党多名议员指出，韩俊镐过去约60项说法与事实不符。 韩俊镐就部分履历与事实不符的情况道歉，并承认自己曾夸大跆拳道资历。 他说：“身为公职人员，我本应更准确、完整地向公众交代自己的学历和工作经历。” 不过，对于其他质疑，韩俊镐则作出反驳，强调自己确实曾参与部分受到议员质疑的工作。 据《韩国中央日报》报道，韩俊镐也承诺，若获委任为部长，将秉持务实的施政理念，着重了解民众在日常生活中面对的问题，并及时加以解决。
+韩俊镐也为2010年 利用部分育儿假到新加坡留学 一事道歉。
 
-![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_170302.png?w=1200&ssl=1&quality=75)
+他说，自己当时因第三个孩子而申请育儿假，但无论个人情况如何，没有将假期用于原定用途，他对此深感抱歉，并表示愿意退还期间领取的相关津贴。
 
-![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_114957.png?w=1200&ssl=1&quality=75)
+除了贬低新加坡人的言论及不当使用育儿假的争议，韩俊镐的学历及个人履历也受到质疑。 韩国最大在野党国民力量党多名议员指出，韩俊镐过去约60项说法与事实不符。 韩俊镐就部分履历与事实不符的情况道歉，并承认自己曾夸大跆拳道资历。 他说：“身为公职人员，我本应更准确、完整地向公众交代自己的学历和工作经历。” 不过，对于其他质疑，韩俊镐则作出反驳，强调自己确实曾参与部分受到议员质疑的工作。 他也为过去一篇访谈报道指他的智商高达163一事道歉。韩俊镐方面后来公布的正式记录显示，他的实际智商分数为154。
 
-![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/korea.jpg?w=1200&ssl=1&quality=75)
+国民力量党在听证会上进一步要求韩俊镐退出部长提名，并质疑他的可信度及诚信。 执政党共同民主党则为韩俊镐辩护，批评在野党的攻击带有政治动机，并强调听证会应着重评估韩俊镐是否适合出任行政安全部长。 据《韩国中央日报》报道，韩俊镐也承诺，若获委任为部长，将秉持务实的施政理念，着重了解民众在日常生活中面对的问题，并及时加以解决。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_170302.png%3Fitok%3DZsXPplGg&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DBxTnnjdA&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
+![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3D_mkadCow&q=75)
 
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DarGOFIth&q=75)
 
 > 原文出處：[韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://www.8world.com/world/south-korea-interior-minister-nominee-hearing-3366231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1312,7 +646,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 据报道，美国多个州的失业救济系统遭到网络攻击，导致网站服务中断。《路透社》报道，截至美国时间昨天（9日）晚上，得克萨斯州、马里兰州、新泽西州、威斯康星州等至少八个州负责提供失业救济金服务的劳工部门系统无法使用。相关网站发布的通知指系统正在进行紧急维护，或出现技术故障。马里兰州劳工部传播总监通过电邮表示，名为BEACON失业保险系统是因应一起网络安全事件而暂时下线，以保护用户数据及确保系统安全。在这同时，《华盛顿邮报》引述美国联邦劳工部同各州官员举行的电话会议，指至少17个州的系统遭到网络攻击，其中七个州已将系统下线。美国网络安全和基础设施安全局、联邦调查局和联邦劳工部还未对报道作出回应。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75)
 
 据报道，美国多州失业救济系统遭网络攻击，至少8州相关网站截至9日晚无法使用。
 
@@ -1334,46 +668,6 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 美国网络安全和基础设施安全局、联邦调查局和联邦劳工部还未对报道作出回应。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[美国多个州失业救济系统遭网络攻击 网站服务中断](https://www.8world.com/world/unemployment-insurance-websites-down-in-several-us-states-after-suspected-3366226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1382,49 +676,9 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/06/063_2264998859.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F06%2F063_2264998859.jpg%3Fitok%3DPHqYrsd5&q=75)
 
 美国众议院通过法案，禁止总统、副总统、国会议员和最高法院法官购买公司股票，以回应选民对政府高官涉嫌内幕交易的担忧。 法案以296票赞成、126票反对获得通过。法案也涵盖这些官员的配偶及子女，但并未强制出售现有投资。 投下赞成票除了几乎所有共和党议员之外，也包括83名民主党议员。 多数反对法案的民主党议员批评法案存在漏洞，并支持制定更严格的法律，要求官员出售所有持有的股票，同时禁止购买新股票。 目前不清楚参议院是否会在年底休会前，尝试通过法案，以及美国总统特朗普是否会签署这项法案。 根据美国倡议组织共同事业（Common Cause）的研究，美国国会议员去年共进行了1万3千324笔股票交易，交易总额达6亿3千560万美元。 特朗普今年9月在媒体开始报道晶片巨头英伟达首席执行官黄仁勋同涉嫌为中国从事间谍活动的女子存在关联之前，曾买入多达26万5千美元的英伟达股票。 根据由特朗普在11月1日签署、美国政府道德办公室公开的文件，有关英伟达股票交易是特朗普9月份数百笔投资交易的一部分。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[美国众议院过法案 禁高官买公司股票](https://www.8world.com/world/us-stock-ban-3366216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1434,7 +688,7 @@ According to reports, unemployment benefits systems in multiple US states were h
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_153309.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_153309.png%3Fitok%3Dn5JrmEAF&q=75)
 
 气旋“卡尼”预计最迟11日凌晨登陆马尔代夫，将是当地近150年来首场直接侵袭的气旋风暴。
 
@@ -1458,181 +712,7 @@ Cyclone Kani is expected to make landfall in the Maldives by early on the 11th a
 
 马尔代夫由1192座地势低洼的珊瑚岛和环礁组成，旅游业是当地主要收入来源之一。气象局指出，自1878年以来，从未有低气压系统或气旋直接经过马尔代夫。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[马尔代夫近150年来首迎气旋风暴 当局停课并暂停水上旅游活动](https://www.8world.com/world/maldives-readies-for-first-cyclone-in-nearly-150-years-3366206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 圣诞老人23日从罗瓦涅米出发 展开环球之旅
-
-*2026-12-10*
-
-芬兰罗瓦涅米圣诞老人村的圣诞老人准备展开年度圣诞环球之旅。
-
-他发表年度祝福，提醒民众拥抱善良、善待自己，珍惜圣诞前后的美好时刻。
-
-当地邮局今年已整理约50万封来信，主要来自芬兰、意大利、台湾、波兰和日本；圣诞老人23日出发。
-
-Santa Claus to set off from Rovaniemi on Dec 23 for Christmas world tour
-
-Santa Claus at Santa Claus Village in Rovaniemi, Finland, is preparing to begin his annual Christmas world tour. He issued his annual festive message, reminding people to embrace kindness, be kind to themselves and cherish the beautiful moments around Christmas. The local post office has sorted about 500,000 letters this year, mainly from Finland, Italy, Taiwan, Poland and Japan. Santa Claus will set off on Dec 23.
-
-圣诞节进入倒计时。远在芬兰北极圈的圣诞老人，在准备展开圣诞环球之旅的同时，也送上年度暖心祝福。
-
-在传说中的圣诞老人故乡，芬兰罗瓦涅米圣诞老人村，圣诞老人正抓紧时间，阅读来自全球各地的来信。圣诞老人在发表年度圣诞祝福时，不忘提醒民众拥抱善良，让每一天过的充实。
-
-“也要记得为自己留点时间，也请善待自己,没有人是完美的，希望我们每个人在圣诞节前后，都能拥有美好的时刻和温馨的回忆。”
-
-当地邮局里的小精灵工作人员，则忙着整理小朋友们寄来的愿望清单。
-
-邮局今年已经整理了大约50万封来信，主要来自芬兰、意大利、台湾，波兰和日本。
-
-"孩子们向圣诞老人写下圣诞清单，同时也会告诉圣诞老人自己的近况。"
-
-圣诞老人将在这个月23日，从罗瓦涅米出发，乘坐雪橇展开年度环球之旅。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[圣诞老人23日从罗瓦涅米出发 展开环球之旅](https://www.8world.com/world/christmas-season-3366181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 澳洲质疑中国试射长程导弹 测投射系统
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/09/1783574441-image.jpg?w=1200&ssl=1&quality=75)
-
-澳洲政府文件显示，澳大利亚怀疑中国7月向南太平洋发射长程导弹，是测试大规模杀伤性武器投射系统。
-
-澳洲外交部批评中方行动“无视太平洋大家庭”意愿，并称已明确反对破坏区域和平稳定的活动。
-
-澳方也担忧中国缺乏透明度、未充分说明意图；北京当时称试射属例行军事训练。
-
-Australia questions whether China's long-range missile launch tested a delivery system
-
-Australian government documents show Canberra suspects China's launch of a long-range missile into the South Pacific in July was to test a delivery system for weapons of mass destruction. Australia's MFA criticised the move as being "disregardful of the wishes of the Pacific family" and said it had made clear its opposition to activities that undermine regional peace and stability. Australia is also concerned about China's lack of transparency and its failure to fully explain its intentions. Beijing said at the time that the launch was part of routine military training.
-
-据报道，澳大利亚怀疑中国今年向南太平洋发射一枚长程导弹，是在测试大规模杀伤性武器的投射系统。《法新社》取得的澳洲政府文件显示，澳洲外交部把中方的导弹发射行动，形容为“无视太平洋大家庭”((Pacific family))的意愿，在区域测试大规模杀伤性武器。澳洲外交部的国防与国家安全处官员在文件中写道，澳洲一直明确向中方表明不希望看到任何破坏区域和平与稳定的行动，包括在海域进行的活动。澳洲官员也表示，对于中国缺乏透明度，以及未能针对意图提供区域各国所期待的保证，感到担忧。今年7月，中国在几乎没有事先预警的情况下，向太平洋发射一枚未搭载弹头的洲际弹道导弹。这是中国40多年来，第二次在国际水域上空测试这类武器。北京当时将试射形容为例行军事训练。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[澳洲质疑中国试射长程导弹 测投射系统](https://www.8world.com/world/australia-china-nuclear-3366166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1642,7 +722,7 @@ Australian government documents show Canberra suspects China's launch of a long-
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_173431.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
 
 韩国女单世界第一安洗莹在年终总决赛B组逆转宫崎友花，取得小组赛二连胜，晋级四强形势大好。
 
@@ -1664,46 +744,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1712,51 +752,11 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/real_madrid_at_champions_afp.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1766,49 +766,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1820,7 +780,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/12/2025-10-12_20h10_24.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
 
 世界羽联年终总决赛，男单头号种子克里斯托·波波夫首场小组赛遭中华台北老将周天成逆转，以1比2落败。
 
@@ -1846,46 +806,6 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1896,7 +816,7 @@ BWF World Tour Finals
 
 欧洲冠军杯足球联赛消息：积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。另一支英格兰球队阿斯顿维拉则同法国巴黎圣日尔曼，以1比1打成平手。德国拜仁慕尼黑以3比5，败给捷克布拉格斯拉维亚。英格兰曼彻斯特联队以1比1，同德国莱比锡握手言和。意大利罗马同葡萄牙体育俱乐部互交白卷。西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
@@ -1922,46 +842,6 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1972,7 +852,7 @@ UEFA Champions League
 
 体育消息：东亚足球联合会（The East Asian Football Federation）十个成员协会中，有八个支持国际足球联合会（FIFA）现任主席因凡蒂诺（Gianni Infantino）寻求连任。《法新社》报道，东亚足联昨天（7日）在中国召开执行委员会会议，因凡蒂诺也出席会议，争取各方支持。东亚足联随后发表声明宣布，除了日本和北马里亚纳群岛，另外八个国家和地区将支持因凡蒂诺连任国际足联主席，包括中国大陆、香港、澳门、朝鲜、韩国、中华台北、关岛和蒙古。国际足联主席选举预计在明年3月举行，角逐主席职位的除了因凡蒂诺外，还包括日本足协前主席田嶋幸三和法国足协主席迪亚洛（Philippe Diallo）。因凡蒂诺早前曾提出允许私人资本投资世界杯足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/s--5KOUp8ZU--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/w_11.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
 
 国际足球联合会主席因凡蒂诺。（图：路透社/Dylan Martinez）
 
@@ -1986,46 +866,6 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -2036,49 +876,9 @@ UEFA Champions League
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341737028951.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2090,47 +890,7 @@ UEFA Champions League
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2142,7 +902,7 @@ UEFA Champions League
 
 世界羽毛球联合会巡回赛总决赛颁奖礼消息：法国的克里斯托·波波夫和韩国的安洗莹分别获颁年度最佳男、女单打选手奖项。克里斯托·波波夫成为首位获选年度最佳男单的法国选手，安洗莹则是连续四年获奖。韩国组合金元浩与徐承宰连续2年摘下年度最佳男子双打，中国组合刘圣书与谭宁连续3年拿下最佳女双，最佳混双是中国组合冯彦哲与黄东萍。马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_233009.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_233009.png%3Fitok%3DgJUmDR1p&q=75)
 
 法国的克里斯托·波波夫和韩国的安洗莹分别获世界羽联年度最佳男、女单打选手奖。
 
@@ -2164,46 +924,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -2214,51 +934,11 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 英格兰超级足球联赛消息：纽卡斯尔以0比1，败给桑德兰。埃弗顿以2比2，踢和富勒姆。托特纳姆以1比1，逼和阿申纳。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/2026-12-06t155004z_97092825_up1emc617zfdq_rtrmadp_3_soccer-england-new-sun.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t155004z_97092825_up1emc617zfdq_rtrmadp_3_soccer-england-new-sun.jpg%3Fitok%3DCks6Q7T2&q=75)
 
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2270,49 +950,9 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥遭亚特兰大以2比2逼和。热那亚也以2比2，踢和都灵。尤文图斯以4比0，轻取乌迪内。体育米兰以1比0，险胜帕尔马。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2324,7 +964,7 @@ English Premier League
 
 世界一级方程式车赛阿布扎比大奖赛消息：四届世界冠军、红牛车队荷兰籍车手维斯塔潘以1小时27分36.635秒的成绩，摘下冠军。迈凯伦车队澳大利亚籍车手皮亚斯特里以1.672秒的差距，屈居亚军。季军归本赛季冠军、马赛地车队意大利籍车手安东内利。这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/2026-12-06t151452z_814047228_up1emc616crce_rtrmadp_3_motor-f1-abudhabi.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151452z_814047228_up1emc616crce_rtrmadp_3_motor-f1-abudhabi.jpg%3Fitok%3Da5eExuCT&q=75)
 
 红牛车队车手维斯塔潘（Max Verstappen）夺得阿布扎比一级方程式赛车大奖赛冠军。（图：路透社）
 
@@ -2346,46 +986,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75)
-
-![korea minister nominee](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796899223-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_TCM_Insurance_3](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796876755-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210 scam syndicate](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796893820-image.jpg?w=1200&ssl=1&quality=75)
-
-![台湾九合一选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![美国中期选举](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75)
-
-![亚洲近距离](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75)
-
-![我董你](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75)
-
-![空中访民情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
-
-![建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/cht_2.jpg?w=1200&ssl=1&quality=75)
-
-![樟宜机场发生网安事故 约170万乘客护照资料外泄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75)
-
-![圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_6.42.11_pm.jpeg?w=1200&ssl=1&quality=75)
-
-![前线追踪 | 年轻小贩入行容易守业难 人手不足成挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/thumbnail_frontline_young_hawkers_8w.png?w=1200&ssl=1&quality=75)
-
-![韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1012korea.jpg?w=1200&ssl=1&quality=75)
-
-![50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=1200&ssl=1&quality=75)
-
-![狮城有约 | 人工智能短剧抢饭碗？影视业大洗牌？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_hs_seg1_thumb_8w.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -2394,13 +994,7 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
 
 Google昨天（9日）公布2026年新加坡年度热搜榜单，“年度话题人物”排行榜中，凭中国古装剧《逐玉》人气飙升的男星张凌赫，虽然只排在第5名，却是前10名中唯一上榜的演员！
 
@@ -2412,61 +1006,41 @@ Google昨天（9日）公布2026年新加坡年度热搜榜单，“年度话题
 
 Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及Harry Kane，6位体育明星不仅打入“话题人物”前10名，同时跻身“年度运动员”热搜榜。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang_02.jpg%3Fitok%3D7qDeQ6YV&q=75)
 
 英伟达执行长黄仁勋登上榜首！除了AI热潮，他今年也因涉及婚外情的报道成为舆论焦点。有关报道涉及他与中国女商人黄乐的关系，以及随之而来的美国国家安全争议，但相关指控仍有待证实。他也登上“年度整体热搜榜”第8名，以及“国际新闻”热搜榜第3。
 
 挪威足球巨星Erling Haaland排名第2，同时称霸“年度运动员”热搜榜！效力英超曼城的他，凭借球场表现及2026年 世界杯 相关话题持续吸引球迷关注。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_erling-haaland-jude-bellingham_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_erling-haaland-jude-bellingham_01.jpg%3Fitok%3DDOuQHY5x&q=75)
 
 英格兰足球明星Jude Bellingham排名第3，同时在“年度运动员”热搜榜位居第2。效力皇家马德里的他，球会及国家队的表现备受关注，名字也登上“年度体育话题”热搜榜第8名。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-alice-huang_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-alice-huang_02.jpg%3Fitok%3DK5A0qdcd&q=75)
 
 黄乐排名第4，同时登上“年度国际新闻”热搜榜第8名。她因与黄仁勋有关的婚外情报道受到关注，相关报道也涉及美国国家安全调查争议。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_zhang-linghe_01.jpg%3Fitok%3DZAGO9ysH&q=75)
 
 中国人气男星张凌赫虽然仅排第5，却是前10名中唯一上榜的演员！他凭古装剧《逐玉》掀起追剧热潮，该剧也登上“年度热门电视剧榜”第2名，让他成为今年备受新加坡观众关注的中国演员。
 
 阿根廷足球巨星Lionel Messi（梅西）排名第6，同时在“年度运动员”热搜榜位居第3。他在 世界杯 后宣布退役，引发全世界球迷的高关注度。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_lionel_messi-eileen-gu_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_lionel_messi-eileen-gu_01.jpg%3Fitok%3DbBOY0BHx&q=75)
 
 滑雪明星谷爱凌排名第7，同时在“年度运动员”热搜榜拿下第4名。2026年冬季奥运会是“年度整体热搜”第2名，她的赛事表现也成为体育迷关注的焦点。她今年10月曾来新出席由新加坡管理大学（SMU）与Karim Family Foundation联合举办的“KFF Inspiring Women Leadership Series”活动。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_lim-tean_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_lim-tean_01.jpg%3Fitok%3D9jDrQMY9&q=75)
 
 新加坡律师兼反对党人士林鼎排名第8。他今年因弃保潜逃、随后从马来西亚被遣返回新加坡的事件引起关注，同时登上“年度本地新闻”热搜榜第7名。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kylian-mbappe-harry-kane_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_kylian-mbappe-harry-kane_01.jpg%3Fitok%3DUBC7fcdw&q=75)
 
 法国足球巨星Kylian Mbappé同时在“年度运动员”热搜榜位居第5。效力皇家马德里的他，凭借球场表现及2026年 世界杯 相关话题持续吸引关注。
 
 英格兰国家队队长Harry Kane在“年度运动员”热搜榜拿下第6名，目前效力于拜仁慕尼黑。
 
-![2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_pursuit-of-jade.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=75)
 
 ---
 
@@ -2474,11 +1048,11 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://www.8world.com/e-news/2026-google-trending-personalities-3365961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2487,12 +1061,6 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 ## 华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
 
 *2026-12-10*
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
 
 （综合讯）42岁中国籍厨师梁杰财（Jacky Liang Jie Cai） 日前在美国纽约地铁遭3名青少年袭击身亡 ，留下妻子及年仅11岁的儿子，引发各界关注。多名演艺圈名人纷纷发声及捐款，包括林俊杰、陶喆、 周杰伦 、 杨紫琼、刘亦菲及王嘉尔等 。即将在纽约开唱的王力宏更宣布，将把该场演唱会的收益捐给死者家属及当地公益机构。
 
@@ -2532,29 +1100,9 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 这起悲剧不仅引发外界对暴力犯罪及亚裔群体安全的关注，也让众多艺人透过实际行动及公开发声，呼吁社会多一份同理心与善意，希望类似悲剧不再发生。
 
-![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_chef_jackyliang_azealiabanks_2.jpg?w=1200&ssl=1&quality=75)
+![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
 
-![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_newyork_chef_jacky_michelleyeoh.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75)
 
 ---
 
@@ -2562,11 +1110,11 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://www.8world.com/e-news/jay-chou-jj-lin-mourn-chinese-chef-jacky-liang-3365871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2575,12 +1123,6 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 ## 萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
 
 *2026-12-10*
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
 
 （综合讯）台湾女星萧淑慎与小15岁的老公梁轩安结婚近9年，婚姻多次亮红灯。今天（10日），萧淑慎突然在FB发文，表明自己早有离婚念头，更指控丈夫恐吓律师不准接案，阻挠离婚程序。对此，梁轩安也不甘示弱，怒呛老婆让他颜面尽失，更放话：“你要离婚可以，就净身出户，我一毛钱都不会给！”夫妻俩公开撕破脸，婚变风波持续扩大。
 
@@ -2596,7 +1138,7 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 她更呛声：“你要不要关掉比较快啊？这样删除不累吗？现在要比手速就是了啦！”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao_02.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_kitty-hsiao_02.jpeg%3Fitok%3DycORjocc&q=75)
 
 外界怀疑夫妻俩都拥有粉丝专页的编辑权限，不过，梁轩安接受台湾媒体《壹苹》访问时坚决否认操控萧淑慎的粉丝专页，强调自己根本没有权限，并透露萧淑慎目前人在嘉义。
 
@@ -2620,37 +1162,17 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 如今夫妻俩双双公开表达离婚意愿，并就离婚协议、财产分配及社交平台管理权限各执一词。不过，两人目前尚未证实已正式办理离婚手续。
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://www.8world.com/e-news/kitty-hsiao-publicly-calls-for-divorce-and-her-husband-fires-back-3366211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2662,21 +1184,15 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。融入班兰与咖椰 打造本地限定口味
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1000105662.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105662.jpg%3Fitok%3DH43EFw0-&q=75)
 
 在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。
 
 I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1000105661.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105661.jpg%3Fitok%3DkXM-cGYx&q=75)
 
 两款新加坡限定甜甜圈均以班兰为主角，每款售价$5.2。咖椰椰子奶油甜甜圈（Kaya & Coconut Cream）将香气浓郁的班兰咖椰酱与轻盈的椰子鲜奶油结合；班兰奶油焦糖巧克力甜甜圈（Pandan Cream & Caramel Chocolate）则以巧克力甜甜圈包裹班兰奶油及焦糖巧克力内馅，外层撒上可可粉和糖粉。
 
@@ -2692,37 +1208,17 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 地址： ION Orchard #B2-19 营业时间： 每日10am-10pm
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[日本“生甜甜圈”I'm donut?登陆狮城！推出两款本地限定口味](https://www.8world.com/food/im-donut-opens-in-singapore-at-ion-orchard-3365216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2732,15 +1228,9 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-1.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-1.jpeg%3Fitok%3DAgBAa3kJ&q=75)
 
 说到新加坡的北京烤鸭，同乐雅苑（TungLok Peking Duck）绝对是许多老饕心中的口袋名单。创立14年来，这家餐厅已卖出超过100万只烤鸭，如今更把版图拓展到Tanglin Mall，在全新地点继续飘香。配合新店开张，餐厅也推出多道新菜与双人下午茶，从咸点到甜点都诚意满满，vibes这次也亲自上门试吃，只能说这顿吃得太满足了。
 
@@ -2748,31 +1238,31 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 上桌时由师傅在桌边现片，从酥脆鸭皮、嫩滑鸭胸到浓郁鸭腿，每一口都各有千秋。搭配麦皮饼皮和传统配料之余，还有跳跳糖、蓝莓酱和百香果酱这些创意沾酱，传统与新奇并存，吃起来一点也不无聊。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-2.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-2.jpeg%3Fitok%3D5mKgYkXp&q=75)
 
 这次新菜单的前菜走清爽路线，很适合在烤鸭上桌前先开胃。 陈皮桂花青苹果（$12.80） 把爽脆青苹果挖成小球，配上桂花和陈皮的清香，入口微甜带柑橘香，非常清新。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-3.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-3.jpeg%3Fitok%3DS9Twb8s_&q=75)
 
 莴笋凉拌双脆（$12.80） 则把爽脆莴笋、鱼皮和海蜇拌在一起，口感层次丰富，咸香开胃。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-4.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-4.jpeg%3Fitok%3DUmv8AcII&q=75)
 
 造型吸睛的 菠萝花海蜇头（$12.80） 以凤梨造型登场，咬下去爽脆带鲜。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-5.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-5.jpeg%3Fitok%3D4PTM_E9M&q=75)
 
 冰镇小番茄（$16.80） 放在冰盘上上桌，小番茄吸满洛神花的酸甜，冰冰凉凉，果香中带点洛神花香，是道很讨喜的凉菜。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-6.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-6.jpeg%3Fitok%3DQs2LFASv&q=75)
 
 汤品方面， 鱼骨浓汤炖黄耳竹笙（$28） 以鱼骨慢火炖煮，加入云南野生金耳和竹笙，汤头浓郁却不油腻，入口丝滑温润，喝完整个人都暖起来。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-7.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-7.jpeg%3Fitok%3DrUhF6Pbz&q=75)
 
 爱吃牛肉的别错过 冰菜山胡桃松露和牛（$58.80） ，和牛粒以黑松露酱快炒，肉嫩脂香，配上香脆碧根果和清爽冰菜，浓淡之间平衡得刚刚好。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_tunglok-8.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-8.jpeg%3Fitok%3DiljGmTAX&q=75)
 
 主菜中的 气压锅干焗甘榜鸡（$28.80） 用压力锅把甘榜鸡焖得软嫩多汁，五指毛桃的药膳香气慢慢渗进肉里，吃起来温补又入味。
 
@@ -2782,33 +1272,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 地址：Tanglin Mall, #03-128/131, 163 Tanglin Road, Singapore 247933 时间：11.30am - 3pm（午餐）、3pm - 5pm、6pm - 10pm（晚餐） 电话：6736 0006 电邮：tlpekingducktm@tunglok.com
 
-![同乐中秋月饼登场，焙茶栗子陈皮、Kunafa开心果巧克力口味添新意！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/20260831_ent_tunglokmooncake.jpg?w=1200&ssl=1&quality=75)
+![同乐中秋月饼登场，焙茶栗子陈皮、Kunafa开心果巧克力口味添新意！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F20260831_ent_tunglokmooncake.jpg%3Fitok%3DzcdeiVbP&q=75)
 
-![同乐集团旗下QIN餐厅新主厨上任！Chef Marvas精选新马食材，以法式技法重释东亚风味](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/18/20251118_ls_qin-restaurant-and-bar-cover.jpg?w=1200&ssl=1&quality=75)
+![同乐集团旗下QIN餐厅新主厨上任！Chef Marvas精选新马食材，以法式技法重释东亚风味](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F18%2F20251118_ls_qin-restaurant-and-bar-cover.jpg%3Fitok%3DwS749Bej&q=75)
 
-![前同乐厨房经理继炸肉面后，再开档卖山打根古早味牛屎挞!](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/03/20251003_ls_sandakan_ufo-tarts_01.jpg?w=1200&ssl=1&quality=75)
+![前同乐厨房经理继炸肉面后，再开档卖山打根古早味牛屎挞!](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F03%2F20251003_ls_sandakan_ufo-tarts_01.jpg%3Fitok%3D9REJdsUr&q=75)
 
-![本地唯一旋转餐馆！同乐贵宾楼新厨上任，以国际视野打造当代中餐](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/15/20250715_ls_tong-le-private-dining-cover_0.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![本地唯一旋转餐馆！同乐贵宾楼新厨上任，以国际视野打造当代中餐](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F15%2F20250715_ls_tong-le-private-dining-cover_0.jpg%3Fitok%3DwXF6TH-R&q=75)
 
 ---
 
@@ -2816,11 +1286,11 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2832,15 +1302,9 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_01.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_01.jpeg%3Fitok%3DOnZsEEH_&q=75)
 
 阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。
 
@@ -2848,15 +1312,15 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_04.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_04.jpeg%3Fitok%3DQDpvcLnT&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_03.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_03.jpeg%3Fitok%3D4ijL6MoK&q=75)
 
 说起港式烧鹅，大家第一时间想到的必定是香港镛记、甘牌烧鹅，又或是广州的一些老字号烧腊店。烧鹅之所以令人念念不忘，除了师傅的腌制、风干与明炉火候，鹅的品种更是灵魂。
 
 传统港式烧鹅偏爱大小适中、皮下脂肪均匀的广东马冈鹅或清远乌鬃鹅。经过风干、上脆皮水与高温炙烤，鹅皮变得薄脆酥香，皮下脂肪则慢慢融化渗入肌理，形成丰腴浓郁的鹅油香。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_05.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_05.jpeg%3Fitok%3D0pTOIGYw&q=75)
 
 而这次获准出口新加坡的，却是海南鹅。两地水土与养殖环境截然不同，海南鹅能复刻广东鹅的风味吗？
 
@@ -2864,13 +1328,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 当然，海南养殖场也可能引入广东鹅种或杂交培育，最终品质仍取决于饲料、养殖与屠宰工艺。现在断定海南鹅做不出好烧鹅为时尚早，但指望它百分之百复刻香港老字号，或许并不实际……
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_02.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_02.jpeg%3Fitok%3DH79Irwst&q=75)
 
 相比香港和广州部分烧腊店坚持使用新鲜鹅，这次海南鹅主要以冰鲜及冷冻形式抵新。冷链储存与解冻过程极易造成水分流失，直接影响肉质与烤制效果——尤其是决定成败的鹅皮。外皮能否达到理想的酥脆度，极度依赖表皮张力、脂肪厚度与风干状态。
 
 这意味着，海南鹅抵新后，本地师傅无法直接照搬香港的烤制参数，而必须从腌料比例、风干时长到炉温火候全面重新调试。这也正是本地甘牌烧味团队坚持“必须等鹅肉抵新、经过多轮试味并确认达到香港本店标准后，才决定是否正式推出”的原因。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_07.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_07.jpeg%3Fitok%3DeQdi8wvj&q=75)
 
 新加坡甘牌烧味营运总监Victor Ng。（图：Victor Ng提供）
 
@@ -2878,13 +1342,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 不过，营运总监Victor Ng也坦言，香港本店使用的是广州鹅，两地气候与养殖条件不同，海南鹅未必能完全达标。他甚至提到，过去新加坡虽允许进口美国、匈牙利等地的鹅，但甘牌烧味始终未曾采用，就是因为品质过不了香港本店那一关。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_06.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_06.jpeg%3Fitok%3DHFaFLeg3&q=75)
 
 对以烧鹅立身的品牌而言，招牌菜重出江湖关乎声誉，宁可继续等待，也绝不仓促妥协。我欣赏这种克制——毕竟食客期待的是名副其实的甘牌烧鹅，而不是徒有其名的替代品。
 
 说到底，食客真正在意的从来不是产地标签，而是入口那一刻的诚意：鹅皮要脆而不硬，鹅肉要嫩而不柴，脂肪要香而不腻，还带着肉本身的鲜甜。只要师傅能把海南鹅调教出这样的水准，即便风味与香港本店略有差异，新加坡食客依然会买单；反之，若趁着解禁匆忙端出皮软肉柴的半成品，只会消耗大家的期待。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_food_will-goose-from-hainan-still-taste-the-same_08.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_08.jpeg%3Fitok%3DZSsxlDFc&q=75)
 
 新加坡甘牌烧味经营者蔡和平。（摄影：高明）
 
@@ -2896,25 +1360,45 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 到时候，且让我们再来细细评论：夹入口中的，究竟是那魂牵梦萦的香港味，还是一道带着海岛风情的新派烧鹅？
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
+---
 
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
+---
 
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
+> 原文出處：[海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？](https://www.8world.com/food/will-goose-from-hainan-still-taste-the-same-3365846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
 
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
+---
+## 新传媒发起“Local Heroes”活动，全城征集“英雄”故事
 
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
+
+生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
+
+为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。
+
+这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：
+
+多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。
+
+关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。
+
+坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。
+
+新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。
+
+无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。
+
+新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。
 
 ---
 
@@ -2922,13 +1406,121 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？](https://www.8world.com/food/will-goose-from-hainan-still-taste-the-same-3365846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新传媒发起“Local Heroes”活动，全城征集“英雄”故事](https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
+
+*2026-12-10*
+
+韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-cover.jpg%3Fitok%3D3ZV-uA3V&q=75)
+
+韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！
+
+在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。
+
+Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。
+
+新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
+
+Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金黄酥脆，包裹着鲜嫩多汁的鸡肉。这美味秘诀在于品牌获专利认证的壳聚糖（Chitosan）腌制技术。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-crispy-original-chicken.jpg%3Fitok%3DtDh5jZN3&q=75)
+
+原味脆皮炸鸡（图：Thunder Chicken）
+
+鸡肉经过多道软化处理及低温盐水腌制程序，有助于锁住肉汁、去除鸡肉腥味，同时提升风味。炸鸡坚持现点现炸，原味炸鸡本身也带有微微辣劲，不必蘸酱就有滋有味，但带不嗜辣的孩童来得特别注意。
+
+整只炸鸡（$22.90）切成8块，适合与亲友分享。独自用餐则可选择3块炸鸡套餐（原味$13.90、其它口味$15.90）或4块炸鸡套餐（$16.90、其它口味$19.90），均搭配网格薯条及一罐饮料。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-boneless-fried-chicken.jpg%3Fitok%3DmtTlniKc&q=75)
+
+无骨原味炸鸡（图：Thunder Chicken）
+
+懒得啃骨头的话，可选择无骨原味炸鸡（$15.90/400g、$21.90/600g），可搭配泰式Sriracha辣椒美乃滋、辣根奶油酱或韩式Ketma酱汁。
+
+除了经典原味，品牌还带来5款常驻炸鸡口味，从不辣到特辣，口味由你任选。
+
+蒜香炸鸡（Garlic Chicken，$26.90）裹上浓郁蒜香酱汁，每一块鸡肉都沾满咸香酱料；韩式烧烤风味炸鸡（Korean Galbi Chicken，$26.90）则将韩式烤肉酱的咸香与甘甜融入炸鸡，再撒上芝麻，两款皆不辣。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-garlic-chicken-green-onion-chicken.jpg%3Fitok%3DK_8eKH_6&q=75)
+
+蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）
+
+想尝点独特滋味，推荐青葱炸鸡（Green Onion Chicken，$26.90）！酥脆炸鸡铺上满满的青葱丝，淋上特制青葱酱汁，再以芝麻点缀，清新葱香中透出微微的芥末辛辣滋味。
+
+喜欢经典韩式风味，可选择韩式甜辣炸鸡（Korean Sweet & Spicy Chicken，$26.90），甜中带辣，辣度适中。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-korean-sweet-chilli-sun-of-god.jpg%3Fitok%3D7xGX3Lsl&q=75)
+
+韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）
+
+自认无辣不欢？挑战辣度最高的火辣炸鸡（Sun of Hot Chicken，$26.90），炸鸡裹上以韩国青阳辣椒制成的酱油酱汁，再撒上切碎的青阳辣椒及烘烤芝麻，双重辣劲火力全开！
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-ban-ban.jpg%3Fitok%3DhDCUbSVQ&q=75)
+
+双拼炸鸡（图：Thunder Chicken）
+
+有选择困难症？推荐点双拼炸鸡（Ban-Ban Half & Half，$26.90），从6款口味中任选两款，一次过足嘴瘾。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-sweet-onion-chicken.jpg%3Fitok%3DSzIMofOi&q=75)
+
+甜洋葱炸鸡（图：Thunder Chicken）
+
+品牌会不定期推出季节限定口味，为炸鸡菜单增添新鲜感。这个年末佳节登场的甜洋葱（Sweet Onion，3块套餐$16.90、4块套餐$20.90、整只$28.90）口味，裹在炸鸡上的浓郁香葱奶油吃起来像Sour Cream & Onion，只推出至2027年1月底。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-bibimbap-tteokbokki.jpg%3Fitok%3D6EAV4K8p&q=75)
+
+韩式拌饭、辣炒年糕（图：Thunder Chicken）
+
+想来一顿丰盛的韩式大餐，菜单上还有韩式拌饭（$10.90）、韩式炸酱面（$10.90）、韩式辣味干拌拉面配无骨炸鸡（$10.90）、泡菜芝士焗饭配无骨炸鸡（$15.90）、泡菜锅（$14.90）及辣炒年糕（$12.90）等经典料理。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-cheese-balls-soft-serve.jpg%3Fitok%3Dud4gKNFK&q=75)
+
+炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）
+
+从双人分享套餐（$38.90）、家庭分享套餐（$73.90）到一次端上5只炸鸡的办公室派对套餐（$188），品牌还推出不同分量的组合，满足不同聚餐需求。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-chimaek.jpg%3Fitok%3DwLIkvPLq&q=75)
+
+品牌也将韩国盛行的“鸡啤”（Chimaek）炸鸡配啤酒饮食文化带到本地。点上一盘热腾腾的炸鸡，配上冰爽的韩国Cass啤酒（$9.90）或韩国烧酒（$17.90起），与三五好友边吃边聊，颇有韩剧里的聚餐氛围。
+
+夜猫子更有口福，餐厅每逢星期五、星期六及公共假日前夕营业至2am，东部居民又多一个宵夜好去处！
+
+Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 528833 营业时间：11am – 11pm *周五、周六和公共假日前夕营业至2am 官网： www.thunderchickensg.com
+
+![韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261201_ls_bbq-chicken-express_01.jpg%3Fitok%3DHVXEMZqL&q=75)
+
+![圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_hello-arigato.jpg%3Fitok%3DBe6l-X49&q=75)
+
+![热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F27%2F20260127_ls_berempah_bros_01.jpg%3Fitok%3DZAw89l9v&q=75)
+
+![KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_kfc-doom-menu.jpg%3Fitok%3DkurCNb1_&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾](https://www.8world.com/food/thunder-chicken-lands-in-simei-3366466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2936,13 +1528,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_samuel-hui_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_samuel-hui_01.jpg%3Fitok%3Dz7rht7Gj&q=75)
 
 （综合讯）78岁香港“歌神”许冠杰昨天（9日）突然在FB发布一则亲笔写下的“寻吉他启事”，透露自己不慎遗失一支陪伴他长达60年的心爱吉他。由于急需在明年4月的红馆演唱会上使用，他恳请拾获者归还，并承诺以演唱会门票答谢，引来大批歌迷帮忙转发。
 
@@ -2956,35 +1542,15 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 寻物文曝光后，大批歌迷纷纷留言打气，并帮忙转发，希望能够集众人之力，协助歌神寻回这位相伴60年的音乐“老拍档”，让他如愿带着心爱吉他登上红馆舞台。
 
-![合创《浪子心声》等经典金曲，许冠杰亲笔信悼念黎彼得 ：我的音乐路上感恩有您！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/06/20260806_ent_sam-hui.jpg?w=1200&ssl=1&quality=75)
+![合创《浪子心声》等经典金曲，许冠杰亲笔信悼念黎彼得 ：我的音乐路上感恩有您！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_ent_sam-hui.jpg%3Fitok%3D6hta6oae&q=75)
 
-![许冠杰首本名曲、黎彼得醒世词作《浪子心声》，灵感源自庙街……](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/06/20260806_wanderer-lyrics-by-peter-lai-for-sam-hui.png?w=1200&ssl=1&quality=75)
+![许冠杰首本名曲、黎彼得醒世词作《浪子心声》，灵感源自庙街……](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_wanderer-lyrics-by-peter-lai-for-sam-hui.png%3Fitok%3DUwHDpEPg&q=75)
 
-![狮城开唱恰逢张国荣冥诞，许冠杰深情献唱追悼故友](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/13/20250913_ent_samhui_08_4.jpeg?w=1200&ssl=1&quality=75)
+![狮城开唱恰逢张国荣冥诞，许冠杰深情献唱追悼故友](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F13%2F20250913_ent_samhui_08_4.jpeg%3Fitok%3D1u_eayP0&q=75)
 
-![许冠杰9月12日狮城开唱，引领歌迷重温粤语经典好歌！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/09/20250709_ent_samhui.jpg?w=1200&ssl=1&quality=75)
+![许冠杰9月12日狮城开唱，引领歌迷重温粤语经典好歌！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F09%2F20250709_ent_samhui.jpg%3Fitok%3DgH6IoMFl&q=75)
 
-![许冠杰庆祝76岁生日 儿孙满堂画面超温馨！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/09/20240909_ent_sam-hui_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![许冠杰庆祝76岁生日 儿孙满堂画面超温馨！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F09%2F20240909_ent_sam-hui_01.jpg%3Fitok%3DiXBI6OLw&q=75)
 
 ---
 
@@ -2992,11 +1558,11 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢](https://www.8world.com/e-news/sam-hui-guitar-lost-and-found-3366291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3006,13 +1572,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_joanne-tseng-calvin-cheng_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DdxotW04p&q=75)
 
 （综合讯）台湾女星曾之乔2020年与辰亦儒结婚，婚后迎来儿子出生，一家三口的幸福生活备受关注。今天（10日），她出席舞台剧《当时光起舞》记者会，被问到为何至今未举办婚礼，她坦言目前没有补办的打算，更直言：“婚礼更是一个女生特别容易被惹火的场合。”此外，她也谈及3年前经历子宫外孕的往事，感念老公当时的贴心照顾。
 
@@ -3034,37 +1594,17 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 经历这段低潮后，如今已升格人母的她，也更加懂得珍惜自己的身体，并提醒大家：“爱自己不要变成口号。”
 
-![林依晨迎44岁生日！隋棠、曾之乔献祝福，“昔日荧幕旧爱”惊喜留言掀热议](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/20261030_ent_ariel-lin2.jpg?w=1200&ssl=1&quality=75)
+![林依晨迎44岁生日！隋棠、曾之乔献祝福，“昔日荧幕旧爱”惊喜留言掀热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_ariel-lin2.jpg%3Fitok%3DalC1n5fW&q=75)
 
-![曾之乔升格人母1年，曝儿子送“超赞大礼”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/20260511_ent_joanne-tseng_01.jpg?w=1200&ssl=1&quality=75)
+![曾之乔升格人母1年，曝儿子送“超赞大礼”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F20260511_ent_joanne-tseng_01.jpg%3Fitok%3DJtuU0sKn&q=75)
 
-![Sweety惊喜合体又掀一波回忆杀，刘品言挺孕肚同框曾之乔！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/19/20250719_ent_esther-liu-joanne-tseng-sweety_02.jpg?w=1200&ssl=1&quality=75)
+![Sweety惊喜合体又掀一波回忆杀，刘品言挺孕肚同框曾之乔！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F19%2F20250719_ent_esther-liu-joanne-tseng-sweety_02.jpg%3Fitok%3DAx6-e2Ht&q=75)
 
-![刘品言双喜临门 昔日同团成员曾之乔送祝福](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/10/20250610_sweety.jpg?w=1200&ssl=1&quality=75)
+![刘品言双喜临门 昔日同团成员曾之乔送祝福](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F10%2F20250610_sweety.jpg%3Fitok%3DnmQY98TU&q=75)
 
-![曾之乔晒产后身材，亲吐当妈心声：我依然爱自己](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/09/20250509_ent_joanne-tseng_01.jpg?w=1200&ssl=1&quality=75)
+![曾之乔晒产后身材，亲吐当妈心声：我依然爱自己](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F09%2F20250509_ent_joanne-tseng_01.jpg%3Fitok%3DF46TFQ_B&q=75)
 
-![晒儿子小手萌照，辰亦儒、曾之乔升格父母了！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/02/20250202_ent_joanne-tseng-baby.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![晒儿子小手萌照，辰亦儒、曾之乔升格父母了！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F02%2F20250202_ent_joanne-tseng-baby.jpg%3Fitok%3Dv4YMIdiH&q=75)
 
 ---
 
@@ -3072,11 +1612,11 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？](https://www.8world.com/e-news/joanne-tseng-calvin-cheng-3366261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3086,13 +1626,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_signal-2-cho-jin-woong_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_signal-2-cho-jin-woong_01.jpg%3Fitok%3DDmAmDaIc&q=75)
 
 （综合讯）韩国经典悬疑剧“Signal”时隔10年终于推出续作，原本是韩国tvN电视台备受瞩目的年度大剧，没想到开播后却招来不少负评，首播收视率更未能突破5%。主演之一赵震雄早前因少年时期涉及犯罪的过往引发争议，并宣布退出演艺圈，如今他在“Signal 2”中仍占有大量戏份，让部分观众直言影响观剧感受。
 
@@ -3118,33 +1652,13 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 苦等10年的续作终于开播，却因主演的戏外风波引发两极评价，接下来的口碑及收视表现备受关注。
 
-![12月韩剧：“Signal 2”解冻回归！宋慧乔、孔刘梦幻同框](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261201_ent_dec-kdrama-main.jpg?w=1200&ssl=1&quality=75)
+![12月韩剧：“Signal 2”解冻回归！宋慧乔、孔刘梦幻同框](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261201_ent_dec-kdrama-main.jpg%3Fitok%3DMM9R22tZ&q=75)
 
-![AI换脸失败，“Signal 2”12月7日开播，赵震雄戏份全保留](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/29/20260329_ent_signal-2_01.jpg?w=1200&ssl=1&quality=75)
+![AI换脸失败，“Signal 2”12月7日开播，赵震雄戏份全保留](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F29%2F20260329_ent_signal-2_01.jpg%3Fitok%3DyAvAwfJA&q=75)
 
-![“Signal 2”要来了！赵震雄犯罪争议戏份不删减](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/19/20251219_ent_cho-jin-woong-signal-2_01.jpg?w=1200&ssl=1&quality=75)
+![“Signal 2”要来了！赵震雄犯罪争议戏份不删减](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F19%2F20251219_ent_cho-jin-woong-signal-2_01.jpg%3Fitok%3DhPXEPaSS&q=75)
 
-![韩剧片单未见名列其中，赵震雄“Signal 2”真的成废片？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/13/20260213_ent_signal_2_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![韩剧片单未见名列其中，赵震雄“Signal 2”真的成废片？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F13%2F20260213_ent_signal_2_01.jpg%3Fitok%3Dt61NF7AX&q=75)
 
 ---
 
@@ -3152,11 +1666,11 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[“Signal 2”苦等10年开播却招负评！赵震雄仍占大量戏份，观众直呼难入戏](https://www.8world.com/jk-zone/signal-2-cho-jin-woong-3366186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3166,13 +1680,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_by2-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_by2-jacky-liang_01.jpg%3Fitok%3DIFTiHcrR&q=75)
 
 （综合讯）42岁华裔厨师梁杰财（Jacky Liang Jie Cai）日前在纽约地铁遭3名青少年围殴致死，引发各界关注。 继周杰伦、林俊杰等多名艺人发声悼念后 ，本地双胞胎女子组合BY2也发文表达哀思。姐妹俩心疼梁杰财年幼的儿子，更罕见提起自己15岁时父亲因病离世的往事，坦言深知失去父亲的痛苦。
 
@@ -3192,29 +1700,9 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 最后，BY2沉痛写下：“那晚你本该平安到家。愿你安息。”
 
-![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_chef_jackyliang_azealiabanks_2.jpg?w=1200&ssl=1&quality=75)
+![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
 
-![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_newyork_chef_jacky_michelleyeoh.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75)
 
 ---
 
@@ -3222,11 +1710,11 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛](https://www.8world.com/e-news/by2-mourns-chinese-chef-jacky-liang-3366146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3236,13 +1724,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_margaret-chung-toby-leung_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_margaret-chung-toby-leung_01.jpg%3Fitok%3DbDay3l6w&q=75)
 
 （综合讯） 前香港TVB艺人 锺丽淇淡出幕前多年，今年 9月却惊传紧急入住加护病房 （ICU），令外界十分担忧。好友梁靖琪昨天（9日）出席活动时，首度亲口证实锺丽淇已出院约1个月，目前正在家中休养，精神及身体状况不错，让关心她的粉丝暂时放下心中大石。
 
@@ -3264,33 +1746,13 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 梁靖琪也希望外界给予锺丽淇更多时间，让她安心调养身体，逐步恢复正常生活。
 
-![锺丽淇住院已3周，姚乐怡被问好姐妹近况比OK](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/02/20261002_ent_margaret-chung.jpg?w=1200&ssl=1&quality=75)
+![锺丽淇住院已3周，姚乐怡被问好姐妹近况比OK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_margaret-chung.jpg%3Fitok%3D9Vc7k5Av&q=75)
 
-![锺丽淇仍留医ICU，汤盈盈曝好姐妹最新病况](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/22/20260922_ent_angelatong_margaretchung.jpg?w=1200&ssl=1&quality=75)
+![锺丽淇仍留医ICU，汤盈盈曝好姐妹最新病况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F22%2F20260922_ent_angelatong_margaretchung.jpg%3Fitok%3DWK3Vg9nq&q=75)
 
-![“七魔女”再有3姐妹现身医院探望，皆避谈锺丽淇病情](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ent_margaretchung_tobyleung.jpg?w=1200&ssl=1&quality=75)
+![“七魔女”再有3姐妹现身医院探望，皆避谈锺丽淇病情](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_margaretchung_tobyleung.jpg%3Fitok%3D4HjEmNl_&q=75)
 
-![传患渐冻症病重入住ICU，锺丽淇盼外界给予隐私](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ent_margaretchung.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![传患渐冻症病重入住ICU，锺丽淇盼外界给予隐私](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_margaretchung.jpg%3Fitok%3DirEGRPEh&q=75)
 
 ---
 
@@ -3298,11 +1760,11 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[锺丽淇9月惊传入住ICU！闺密梁靖琪亲曝康复近况](https://www.8world.com/e-news/margaret-chung-toby-leung-3366136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3312,15 +1774,9 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_masiwei_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_masiwei_01.jpg%3Fitok%3Dq1EYPqjo&q=75)
 
 （图：Live Nation Singapore提供）
 
@@ -3340,105 +1796,19 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海外巡演首站！马思唯2027年2月来新开唱](https://www.8world.com/music/masiwei-the-lottery-tour-kicks-off-its-overseas-run-in-singapore-3366041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国男星张贤胜炒股惨亏！为省钱改搭巴士、吃快餐
-
-*2026-12-10*
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_beast-hyunseung_01.jpg?w=1200&ssl=1&quality=75)
-
-（综合讯）近期韩国股市大幅波动，不少投资者蒙受损失，就连韩国男团BEAST前成员张贤胜也不幸中招！37岁的他透过付费粉丝互动平台，自曝将全部积蓄投入股市，结果惨遭亏损，懊悔直呼：“真的没救了！”更透露如今连歌手事业也难以兼顾，打算先去打工赚钱。
-
-张贤胜日前向粉丝大吐苦水，透露自己的投资惨况。他写道：“啊，早知道就不炒股了。真的没救了，这次把所有钱都投进去了。”
-
-面对粉丝追问是否真的投入全部积蓄，他直接回应“嗯嗯”，但并未透露投资的股票及具体亏损金额。
-
-有粉丝鼓励他继续当歌手赚大钱，没想到他却无奈反问：“专辑制作费难道由祖先出吗？”
-
-他更自嘲2026年诸事不顺，连自己的人生也变得乱七八糟，直言：“要去打工再回来。”
-
-为了减少生活开销，张贤胜也开始过起节俭生活。
-
-他透露，当天特地改搭巴士，省下2万5000韩元（约24新元）的车资。
-
-原本打算吃参鸡汤的他，进店后发现一碗售价约2万韩元（约20新元），最终决定放弃，转往快餐店购买约8000韩元（约8新元）的汉堡。
-
-从交通到饮食都开始精打细算，张贤胜也透过这些生活细节，道出自己投资失利后的经济窘境。
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[韩国男星张贤胜炒股惨亏！为省钱改搭巴士、吃快餐](https://www.8world.com/jk-zone/beast-jang-hyunseung-3365991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3446,25 +1816,19 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_1.jpg%3Fitok%3DKH-dG75n&q=75)
 
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_2.jpg%3Fitok%3DWFntVzFL&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_3.jpg%3Fitok%3DUieBt7oJ&q=75)
 
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_1.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_4.jpg%3Fitok%3D4nZWP9dm&q=75)
 
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_2.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_6.jpg%3Fitok%3DDtRmGpko&q=75)
 
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_3.jpg?w=1200&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_4.jpg?w=1200&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_6.jpg?w=1200&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_5.jpg?w=1200&ssl=1&quality=75)
+![（图：主办方提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_5.jpg%3Fitok%3DlgcZadd4&q=75)
 
 韩国天团 BTS （防弹少年团）即将重返新加坡，一连4晚在国家体育场开唱，ARMY（粉丝昵称）不妨先到The Kallang感受演唱会热潮！
 
@@ -3478,7 +1842,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 玩累了，就到The Recharge Studio歇歇脚。这里设有舒适的休息空间，让粉丝在参与各项活动之余，也能结识志同道合的朋友，畅聊偶像。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-1.jpg%3Fitok%3DMTZjZNW5&q=75)
 
 来到这里，当然少不了拍照打卡！体验区旁设有一个醒目的红色巨型主题相框，融入鱼尾狮等新加坡特色元素，以城市天际线为背景，随手一拍就是充满本地特色的追星纪念照。
 
@@ -3494,33 +1858,13 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 “The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
 
-![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=1200&ssl=1&quality=75)
+![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75)
 
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75)
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 ---
 
@@ -3528,11 +1872,11 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸](https://www.8world.com/travel/bts-the-city-arirang-the-kallang-feel-alive-zone-3365351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3542,15 +1886,9 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -3570,37 +1908,17 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 详情可浏览： weverse.io/bts/notice/41295
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75)
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=1200&ssl=1&quality=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
-![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=1200&ssl=1&quality=75)
+![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
-![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75)
 
 ---
 
@@ -3608,11 +1926,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3622,15 +1940,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -3638,7 +1950,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 活动以室内多媒体景点Exploria: A World in Connection为核心，结合BTS音乐、沉浸式灯光秀、互动装置及主题打卡区，让粉丝透过视觉与听觉，体验不一样的BTS魅力。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai_2.jpg%3Fitok%3DNrLrLMDC&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -3650,7 +1962,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 除了音乐与灯光体验，访客还可以走进Exploria多个沉浸式主题展区，在BTS歌曲的陪伴下探索大自然的奇妙世界。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai_3.jpg%3Fitok%3DAHV5uKRj&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -3660,7 +1972,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加坡动物园外的East Plaza主题打卡区拍照留念，也能到OWA Bistro享用特别推出的“A Taste of ARIRANG”四道式套餐。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai_4.jpg%3Fitok%3D8Op2c2R5&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -3672,29 +1984,9 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 日期：12月6日至27日 地点：Mandai Wildlife Reserve（万态野生动物世界） 购票及详情可浏览 官网
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_5.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai_5.jpg%3Fitok%3DGMos7Vj4&q=75)
 
 （图：Mandai Wildlife Group提供）
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
 
 ---
 
@@ -3702,11 +1994,11 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://www.8world.com/travel/mandai-wildlife-reserve-bts-the-city-arirang-merch-food-photo-spots-3349526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3718,15 +2010,9 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。韩剧“Teach You A Lesson”(《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧《逐玉》紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。田曦薇也表现亮眼，另一部古装剧《嫁金钗》也拿下剧集榜第5名，一人独占两席！井柏然、孙千主演的话题都市爱情剧《早春晴朗》也成功打入榜单，位居第8。从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？第1名：“Teach You a Lesson”（《铁拳教育》）
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_pursuit-of-jade.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=75)
 
 2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？
 
@@ -3742,7 +2028,7 @@ Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力
 
 一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_teach-you-a-lesson.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_teach-you-a-lesson.jpeg%3Fitok%3DuKvaZZEE&q=75)
 
 校园霸凌、学生欺师、家长蛮横， 看“教权保护局”如何出招整顿校园 ！
 
@@ -3750,7 +2036,7 @@ Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力
 
 故事讲述面对日益失控的校园环境，韩国政府成立“教权保护局”，由特种部队出身的监察官等人出马，以非常规手段对付校园乱象。拳拳到肉的动作场面让观众看得大呼过瘾，剧集也透过一个个校园案例，引发大众对教育制度的反思。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_pursuit-of-jade2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade2.jpg%3Fitok%3Dc2rzmI4y&q=75)
 
 杀猪女与落难侯爷的爱情故事 ，今年让多少剧迷嗑CP嗑得停不下来？
 
@@ -3758,7 +2044,7 @@ Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力
 
 随着战事爆发，两人被迫分离，“樊长玉”更提着杀猪刀走上战场，从市井烟火到家国大义，谱出一段乱世爱情。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_agent-kim-reactivated.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_agent-kim-reactivated.jpeg%3Fitok%3DESaJHkIE&q=75)
 
 苏志燮 婚后魅力不减，新剧登上热搜榜第3名！他在 剧中化身战斗力爆表的“最强老爸” ，为救女儿重出江湖。
 
@@ -3766,7 +2052,7 @@ Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力
 
 硬汉动作戏搭配动人父女情，既热血又温情。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_perfect-crown.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_perfect-crown.jpg%3Fitok%3DRb-bwS39&q=75)
 
 IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话！
 
@@ -3774,7 +2060,7 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 各有所求的两人决定契约结婚，却在相处过程中假戏真做。高颜值CP、浪漫爱情加上王室权力斗争，都是剧集的吸睛看点。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_where-the-mask-ends.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_where-the-mask-ends.jpg%3Fitok%3DwcnUWuA6&q=75)
 
 继《逐玉》之后， 田曦薇 再凭古装剧圈粉，这回搭档闫桉，更挑战一人分饰真假千金。
 
@@ -3782,7 +2068,7 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 没想到“陆濯”婚后奇迹苏醒，“阿丑”不仅要面对丈夫的猜忌，还得应付假千金的处处算计。真假千金、替嫁、先婚后爱等热门元素一次集齐，剧情跌宕起伏。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_stranger-things-finale.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_stranger-things-finale.jpeg%3Fitok%3DGleSAQpP&q=75)
 
 在韩剧与中国剧的夹击下，Netflix招牌科幻剧“Stranger Things”成为今年唯一打入榜单的美剧。
 
@@ -3790,13 +2076,13 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 集科幻、惊悚、悬疑及青春成长元素于一身的“Stranger Things”，自2016年开播以来陪伴剧迷多年，最终季也为这场奇幻冒险画下句点。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_can-this-love-be-translated.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_can-this-love-be-translated.jpg%3Fitok%3DRkW4Pn7b&q=75)
 
 由韩国知名编剧组合“洪氏姐妹”操刀， 金宣虎 饰演精通多国语言的口译员“朱浩镇”，高允贞则化身人气女明星“车武熙”。
 
 两人因工作结缘，携手到世界各地拍摄节目，却在沟通与情感上频频出现误会。当语言专家遇上难以捉摸的爱情，又该如何准确传达自己的心意？
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_the-early-spring.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_the-early-spring.jpg%3Fitok%3DT4xljbqn&q=75)
 
 毒舌上司遇上职场菜鸟 ， 井柏然 、孙千谈起一场又甜又虐的办公室恋情。
 
@@ -3804,7 +2090,7 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 多年后再度重逢，昔日高傲的男上司开启追爱之路。剧集不只谈情说爱，也细腻刻画女性在职场上的成长与蜕变。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_against-the-current.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_against-the-current.jpg%3Fitok%3DOe3bqjTa&q=75)
 
 谭松韵 从名门千金沦为丫鬟，携手 刘学义 上演古装逆袭记。
 
@@ -3812,43 +2098,23 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 面对深宅大院中的重重算计，她凭借智慧与韧性走出困境，努力将命运掌握在自己手中。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_phantom-lawyer.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_phantom-lawyer.jpeg%3Fitok%3Dn_vvARjr&q=75)
 
 柳演锡 、李絮联手带来一部融合灵异、悬疑、喜剧与律政元素的韩剧。柳演锡饰演的律师“申以朗”意外获得看见鬼魂的能力，甚至会被鬼魂附身，从此接下一桩桩来自亡者的特殊委托，为含冤而死的鬼魂讨回公道。
 
 别出心裁的灵异律政设定，既有令人捧腹的搞笑桥段，也有赚人热泪的温情故事。
 
-![2025年新加坡“10大热搜剧集”，中、韩、新剧谁称霸？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/09/20251209_ent_google_tvshow_topsearch.jpg?w=1200&ssl=1&quality=75)
+![2025年新加坡“10大热搜剧集”，中、韩、新剧谁称霸？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F09%2F20251209_ent_google_tvshow_topsearch.jpg%3Fitok%3DArsT5g2y&q=75)
 
-![金武烈主演“Teach You A Lesson”要拍第2季？Netflix火速出面回应](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ent_teach-you-a-lesson_01.jpg?w=1200&ssl=1&quality=75)
+![金武烈主演“Teach You A Lesson”要拍第2季？Netflix火速出面回应](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ent_teach-you-a-lesson_01.jpg%3Fitok%3DAxq1DMTb&q=75)
 
-![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ent_zhang-linghe-tian-xiwei_01.jpg?w=1200&ssl=1&quality=75)
+![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
 
-![《2026年最受欢迎中国剧》前5名出炉！《逐玉》夺冠，《早春晴朗》排第几？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/13/20260913_ent_pursuit_of_jade_the_early_spring_01.jpg?w=1200&ssl=1&quality=75)
+![《2026年最受欢迎中国剧》前5名出炉！《逐玉》夺冠，《早春晴朗》排第几？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2F20260913_ent_pursuit_of_jade_the_early_spring_01.jpg%3Fitok%3DzA7DksK-&q=75)
 
-![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/20261029_ent_tian_xiwei_01.jpg.jpg?w=1200&ssl=1&quality=75)
+![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
 
-![《早春晴朗》将推续篇《盛夏晴朗》，网友敲碗原班人马回归](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/16/20260916_ent_the_early_spring_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![《早春晴朗》将推续篇《盛夏晴朗》，网友敲碗原班人马回归](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_the_early_spring_01.jpg%3Fitok%3DyhLwFqcV&q=75)
 
 ---
 
@@ -3856,11 +2122,11 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://www.8world.com/movies-shows/2026-google-trending-tv-series-3365881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3870,15 +2136,9 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3Dj_FdvvLH&q=75)
 
 改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，在日前举行的全球记者会上，主演Timothée Chalamet、Zendaya、Jason Momoa、Anya Taylor-Joy及导演Denis Villeneuve齐齐亮相，分享角色转变与拍摄点滴。
 
@@ -3896,7 +2156,7 @@ Timothée Chalamet饰演的“Paul Atreides”从为生存而战的年轻人，�
 
 导演Denis Villeneuve也感性表示：“我们都在向这个角色道别。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_02.jpg%3Fitok%3DnnwYLNwN&q=75)
 
 Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍摄“Euphoria”期间，突然收到导演短信，询问她会不会跳踢踏舞。
 
@@ -3914,7 +2174,7 @@ Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍�
 
 她珍惜与演员们一起成长的经历，即使曾抱怨戏服，仍愿意随时再穿上，因为承载了太多回忆。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ent_dune3_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_dune3_03.jpg%3Fitok%3DstqEMHGz&q=75)
 
 Jason Momoa的17岁儿子Nakoa-Wolf Momoa也在“Dune: Part Three”献出电影处女作，饰演Timothée Chalamet和Zendaya的龙凤胎儿子 “Leto”，在片中也会和父亲同场演出。
 
@@ -3928,29 +2188,9 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 “Dune: Part Three”12月16日本地上映。
 
-![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/20/20240420_ent_dune2_10.jpeg?w=1200&ssl=1&quality=75)
+![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75)
 
-![新片上映：Dune: Part Two](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/02/29/20240229_ent_dune2_02.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![新片上映：Dune: Part Two](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F29%2F20240229_ent_dune2_02.jpg%3Fitok%3DglkcfaiQ&q=75)
 
 ---
 
@@ -3958,103 +2198,13 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
-
-*2026-12-10*
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ent_cai-cheng-jun-tsao-yu-ning-peter-ho_01.jpg?w=1200&ssl=1&quality=75)
-
-爱情里的占有欲能让人走向多极端的地步？如果改变自己的命运，代价却是牺牲他人的幸福，你又会如何选择？由何润东担任导演兼编剧，曹佑宁、蔡程俊等参演的新台合拍剧《对你心动的预言》，结合爱情与穿越元素，隐藏着对人性、亲情及命运的深层探讨，3人畅谈剧集看点、角色塑造，也分享跨国剧组合作的幕后趣事。
-
-谈及剧集的最大看点，何润东直言爱情与穿越仅仅是故事的第一层，随着剧情推进，观众将看到更多关于人性与情感的刻画。
-
-何润东不避讳在作品中呈现人性的黑暗面，并透露自己向来喜欢探讨人性较为黑暗的一面，因此观众或许一开始以为自己在看一部爱情穿越剧，之后却会逐渐发现故事中埋藏的悬疑伏笔，以及令人意想不到的反转。
-
-演员出身的何润东，此次身兼导演与编剧两职。他透露在创作剧本的过程中，自己早已在脑海中将每一个角色演过一遍。但他并不要求演员复制自己的表演方式，而是希望他们在保有个人诠释的同时，达到他心目中的表演高度。
-
-在他看来，一部剧能否成功，关键在于观众是否相信角色是真实存在的，并愿意随着角色经历成长与喜怒哀乐。
-
-对于何润东的执导风格，曹佑宁形容他是一名温暖、能给予演员安全感的导演。他不仅会给予演员发挥空间，也会明确传达自己对角色及表演的期待。蔡程俊则笑称，何润东是一名会让演员心甘情愿为他拼搏的导演，因为他总能透过沟通，让演员理解每一场戏背后的用意。
-
-曾是运动员的曹佑宁，此次在剧中饰演运动选手“何秉勋”，相似的背景也让他对角色多了一份共鸣。剧中角色背负着父亲的期待，而这份看似出于爱的关怀，却也为他带来沉重的压力。
-
-为了更深入理解角色，曹佑宁想起过去曾有类似经历的同学，并重新思考对方当年从事运动时的心情：“他当时在从事这个运动的时候，到底开不开心？这个喜欢的事情，到底有没有在他心里面变了质？”
-
-另一边厢，蔡程俊饰演的“阿霖”是一名阳光、单纯的暖男，对待自己喜欢和深爱的人始终真诚，喜怒哀乐也毫不掩饰地写在脸上。蔡程俊坦言，最打动自己的正是角色身上那份难得的纯真。随着年龄增长，人们往往不再像年轻时那般单纯，而“阿霖”身上的特质，也让他格外有感触。
-
-《对》集结新加坡、台湾及泰国演员，不同语言与文化背景，也为拍摄过程增添不少趣事。蔡程俊回忆，演员们初次见面时都有些害羞，甚至不知道该用华语还是泰语与泰国女主角Aokbab Chutimon Chuengcharoensukyin打招呼。由于她在开拍前对自己的华语能力还不太有信心，蔡程俊一度化身剧组里的临时翻译，在她遇到表达困难时伸出援手。
-
-曹佑宁也大赞Aokbab努力学习华文，积极融入剧组。随着拍摄时间渐长，大家之间的距离感也逐渐消失。
-
-尽管女主角来自泰国，何润东在拍摄现场却丝毫没有因此降低要求，甚至维持自己临场修改剧本的习惯，让她现场背诵新台词。何润东解释之所以敢这么做，是因为相信Aokbab有这样的能力，而对方也明白修改剧本是为了让作品及角色变得更好，因此从未拒绝他的要求。
-
-他笑言自己不断挑战Aokbab的极限，同时也肯定她对表演有着极高的自我要求，许多时候甚至不需要导演开口。
-
-呼应剧中关于改变命运的主题，当被问及如果改变自己的人生会影响他人，是否仍愿意这么做时，3人也分享了各自的人生观。
-
-何润东认为，人与人之间本就存在着千丝万缕的联系，成年人在做决定时，应该考虑自己的行为会为他人带来什么后果，但也不能因为社会的道德压力而失去自我。如何在为自己着想与顾及他人之间取得平衡，是他认为每个人都必须面对的人生课题。
-
-曹佑宁则强调善的循环与包容的重要性，认为人与人之间若能多一些体谅，生活中的压力也会随之减少。蔡程俊则表示自己不愿意为了改变命运而影响他人，比起改写过去，他更愿意接受人生中的好与坏，因为正是这些经历，成就了今天的自己。
-
-![新传媒ATF推介3部新剧 演员分享幕后拍摄趣事与挑战](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/1000104265.jpg?w=1200&ssl=1&quality=75)
-
-![周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_zhou-yiru_02.jpg?w=1200&ssl=1&quality=75)
-
-![华策公布多部AI影视新作 章若楠现身ATF推介活动](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ent_zhang-ruonan-atf_01_0.jpg?w=1200&ssl=1&quality=75)
-
-![新传媒发掘亚洲原创故事 韩国作品“My Ex's Honeymoon”脱颖而出](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ent_atf-mediacorp-coproduction-pitch_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限](https://www.8world.com/movies-shows/peter-ho-reveals-the-dark-side-of-human-nature-behind-romance-drama-love-3363311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -4062,13 +2212,7 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_stefaniesun.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun.jpg%3Fitok%3DTJVUwIHX&q=75)
 
 历时20个月、走过16座城市、累计36场演出，本地天后孙燕姿“就在日落以后”巡回演唱会在广州迎来最终场。值得一提的是，孙燕姿当晚特地戴上女儿亲手制作的彩色手环登台，带着家人的爱与祝福，为这趟音乐旅程画下温馨句点。
 
@@ -4076,7 +2220,7 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 她笑问歌迷：“当我开口唱第一句的时候，你们知道什么没有变吗？”随后给出答案：“是你们，你们一直都在。”一番话道出多年来与歌迷之间不曾改变的情谊。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_stefaniesun_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_2.jpg%3Fitok%3DReps9qFj&q=75)
 
 演唱会上，孙燕姿特别安排歌迷点歌环节，带来《天天年年》、《尚好的青春》、《和平》等歌曲。有歌迷感谢她多年来的陪伴，也有人喊话，希望她不要再让大家等太久才开演唱会。
 
@@ -4086,7 +2230,7 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 她也忆起小时候总喜欢在家中各个角落唱歌，如今站在舞台上，能够感受到台下每一颗心的跳动，并再次感谢一路支持她的家人、朋友、工作伙伴及歌迷。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_stefaniesun_3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_3.jpg%3Fitok%3DCR13XznM&q=75)
 
 出道26年的孙燕姿，在最终场演出时，手腕上戴着女儿亲手制作的彩色手环，为这场别具意义的演出增添一份温暖。
 
@@ -4098,33 +2242,13 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 孙燕姿最后再次唱起《极美》，与开演前歌迷自发献唱的歌声相互呼应，为长达20个月、共36场的巡回演唱会画下圆满句点。
 
-![陈洁仪从“心”出发本地开唱，林俊杰、孙燕姿、梁文福、李伟菘全来捧场！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/21/20260921_ent_kitchan_01.jpg?w=1200&ssl=1&quality=75)
+![陈洁仪从“心”出发本地开唱，林俊杰、孙燕姿、梁文福、李伟菘全来捧场！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_kitchan_01.jpg%3Fitok%3Dy7HpKEZ4&q=75)
 
-![孙燕姿天津演唱会重摔，一瘸一拐敬业完成演出](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ent_stefaniesun.jpg?w=1200&ssl=1&quality=75)
+![孙燕姿天津演唱会重摔，一瘸一拐敬业完成演出](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun.jpg%3Fitok%3DTkHKNfKM&q=75)
 
-![“最近脚缩小了”……孙燕姿曝演唱会重摔后身体现况](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ent_stefaniesun_3.jpg?w=1200&ssl=1&quality=75)
+![“最近脚缩小了”……孙燕姿曝演唱会重摔后身体现况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun_3.jpg%3Fitok%3DzAXHtUEK&q=75)
 
-![孙燕姿咖啡店用餐被目击！T恤、短裤配拖鞋打扮获赞：接地气的天后](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/18/20260818_ent_sun-yanzi.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![孙燕姿咖啡店用餐被目击！T恤、短裤配拖鞋打扮获赞：接地气的天后](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2F20260818_ent_sun-yanzi.jpg%3Fitok%3DEiVSTKXA&q=75)
 
 ---
 
@@ -4132,11 +2256,11 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站](https://www.8world.com/music/stefanie-sun-wears-daughter-handmade-bracelet-guangzhou-finale-concert-3365201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4146,13 +2270,7 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_yvonnelim_alextien_bad.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
 
 （综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
 
@@ -4178,33 +2296,13 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
 
-![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/20261123_ent_indebted-cast.jpg?w=1200&ssl=1&quality=75)
+![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
 
-![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/20/20261120_ent_yvonne-lim.jpg?w=1200&ssl=1&quality=75)
+![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
 
-![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/20261016_ent_yvonnelim_psle.jpg?w=1200&ssl=1&quality=75)
+![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
 
-![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/08/20260808_ent_yvonne_lim_hong_ling_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
 
 ---
 
@@ -4212,11 +2310,11 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4228,15 +2326,9 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_soi-stories-_5.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DAGkIYa40&q=75)
 
 对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。
 
@@ -4256,7 +2348,7 @@ Chef Ton接受vibes访问时分享，自己虽然享受烹调高级料理的过�
 
 Soi Stories的美食阵容由Chef Ton亲自挑选，除了他喜爱的泰国小贩品牌，也融入自己的原创食谱及祖母的食谱。对他而言，这里就像是一张属于自己的泰国美食地图。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_soi-stories-6.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3DwUrMgvzF&q=75)
 
 泰国和新加坡同样拥有丰富的小贩美食文化。来到狮城，Chef Ton也喜欢到小贩中心寻味，鱼丸面、肉骨茶等都是他会品尝的本地美食。
 
@@ -4290,13 +2382,13 @@ Chef Ton的答案是，希望尽可能保留曼谷原有的味道。
 
 打抛料理讲究圣罗勒的独特香气，搭配辣椒和肉类大火快炒，再配上白饭和煎蛋，看似简单，却是许多泰国人百吃不厌的日常美食。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_soi-stories-2.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
 
 另一家获Chef Ton青睐的曼谷小贩品牌Kua Kai Ai Khao，主打泰式鸡肉炒粿条（Guay Tiew Kua Gai）。
 
 不同于本地食客熟悉的泰式炒河粉Pad Thai，这道带有华人饮食文化色彩的街头美食，以宽粿条搭配鸡肉和鸡蛋大火翻炒，讲究镬气、微焦的边缘及香脆口感。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_soi-stories-3.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
 
 Chef Ton的第3个推荐，则是藏着他童年回忆的泰式咖喱饭Mor Khao Mor Gaeng。
 
@@ -4322,37 +2414,17 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 地址：The Centrepoint, 176 Orchard Road, #01-33 C/D/E/F/G/H/M & #01-K5, Singapore 238843 时间：7.30am - 10pm
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气](https://www.8world.com/food/bangkok-street-food-at-bangkok-prices-on-orchard-road-3365946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4366,17 +2438,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
 华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
 
 萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
 
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -4384,145 +2450,33 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
 
-![食谱：传统绿豆爽](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=1200&ssl=1&quality=75)
+![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
 
-![食谱：海底椰龙眼雪耳莲子](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg?w=1200&ssl=1&quality=75)
+![食谱：海底椰龙眼雪耳莲子](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75)
 
-![食谱：芋头红豆汤](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg?w=1200&ssl=1&quality=75)
+![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
 
-![食谱：红薯甜汤](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/14/20241114_ls_food_sweet-potato-dessert-recipe.jpg?w=1200&ssl=1&quality=75)
+![食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
 
-![食谱：养生陈皮红豆汤](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/23/20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
+![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
 
 佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
 
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
 意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
 
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：红枣龙眼黑糯米粥](https://www.8world.com/food/black-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕
-
-*2026-12-10*
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_hawkers-street-kallang-wave-mall-2.jpeg?w=1200&ssl=1&quality=75)
-
-想吃米其林必比登认可的小贩美食，不必再东奔西跑！ 街边小贩（Hawkers’ Street） 于Kallang Wave Mall的全新分店，将于明天（11日）正式开幕！这里一口气集结16个本地美食品牌，其中10个曾获米其林必比登认可，让你一次尝遍多道人气小贩美食。
-
-这也是街边小贩至今规模最大的分店，占地设有464个座位，包括348个室内座位及116个户外座位。新店位于加冷体育与娱乐区，毗邻体育场地铁站（Stadium MRT），无论是看演唱会、体育赛事，还是到附近运动后想填饱肚子，都多了一个用餐好去处。
-
-这次最令人期待的亮点之一，就是街边小贩首次与5个美食品牌合作，其中4个更获得米其林必比登指南认可。
-
-来自纽顿熟食中心的联合海鲜烧烤（Alliance Seafood），是 米其林必比登推介（Bib Gourmand） 得主，以新鲜海鲜煮炒闻名。招牌菜包括麦片奶油虾、叁峇魔鬼鱼及辣椒螃蟹，喜欢本地煮炒的话，不妨把它列入口袋名单。
-
-同样获得米其林必比登推介的 松记潮州鱼糜（Song Kee Teochew Fish Porridge） ，则以传统潮州鱼粥打响名堂。品牌历史可追溯至1950年代，汤底以鱼骨和江鱼仔熬煮数小时，再加入新鲜马鲛鱼片，撒上自家炸制的红葱头和姜丝，呈现熟悉的潮州风味。
-
-喜欢传统糕点的食客，则可以留意辉记嘟嘟糕（Hui Kee Kueh Du Du）。这个同样获得米其林必比登推介的品牌，主打现蒸嘟嘟糕（Tutu Kueh），松软米糕包裹着椰丝或花生馅料，蒸制时还会垫上香蕉叶，增添淡淡香气。
-
-另一家米其林必比登推介品牌勿洛水粿（Bedok Chwee Kueh），也把招牌水粿带到Kallang Wave Mall。软嫩细滑的米糕，配上经过慢火烹煮的香浓菜脯和自制辣椒酱，是不少新加坡人熟悉的早餐滋味。
-
-至于第5个合作品牌，则是由 炒饭王（King of Fried Rice） 推出的清真料理品牌Raja Wok。这次品牌重返街边小贩阵容，为你带来充满镬气的炒饭等料理。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_hawkers-street-kallang-wave-mall-1.jpeg?w=1200&ssl=1&quality=75)
-
-除了新加入的品牌，街边小贩也集合了多家深受欢迎的本地老字号。
-
-其中包括由前Les Amis副主厨Xavier Neo创办、获米其林指南入选（Michelin Selected）的福建人福建面（Hokkien Man Hokkien Mee）。招牌福建炒虾面以浓郁虾头高汤为特色，口感偏湿润，带有鲜明的海鲜鲜味。
-
-同样获米其林指南入选的545黄埔虾面（545 Whampoa Prawn Noodle），则以虾壳和猪骨熬制汤底，搭配鲜虾、猪肉片、豆芽和炸葱头，喜欢重口味的食客也可以选择拌入叁峇辣椒的干捞版本。 其他米其林必比登推介品牌还包括主打炭火烧肉云吞面的肥肥烧腊·云吞面（Fei Roasted Noodle）、以手工鱼圆闻名的立兴潮州鱼圆面（Li Xin Teochew Fishball Noodl）e，以及充满镬气的镬气河粉–（Wok Hei Hor Fun）。
-
-想吃更多本地经典美食，也可以找到美芝律剪刀剪咖喱饭（Beach Road Scissors-Cut Curry Rice）的剪刀剪咖喱饭、小彭酿豆腐（Pang’s Hakka Yong Tau Foo）的客家酿豆腐，以及小坡咖啡店（Hill Street Coffee Shop）的咖椰吐司、半熟蛋和传统咖啡。
-
-新店也汇集4个halal认证品牌，包括Raja Wok、Monster Western、Cinta Hainanese Chicken Rice和Springleaf Prata Place，让不同饮食需求的食客都能找到适合自己的选择。
-
-配合新店开幕，街边小贩将在12月11日至16日，与可口可乐合作推出幸运转盘活动。只要在Kallang Wave Mall分店单张收据消费满$10，就有机会参加转盘游戏，赢取可口可乐周边商品，而且每转必中，送完为止。
-
-新店还特别设有以运动为主题的Huddle Zone聚会空间及拍照墙。到场的团体若在拍照墙被活动人员选中，全组成员便有机会赢取街边小贩回访餐券，同行人数越多，中奖机会也越高。
-
-此外，在加冷区工作的员工凭符合资格的企业员工证，以及新加坡体育理事会（SportsSG）运动员，可在新店所有摊位享有10%折扣优惠，详情可向Kallang Wave Mall查询。
-
-街边小贩自2021年在ION Orchard开设首家分店以来，持续扩展版图。Kallang Wave Mall将成为品牌在新加坡的第11家分店，也是规模最大、汇集最多米其林认可品牌的一家。
-
-地址：1 Stadium Place, Kallang Wave Mall, #02-16, Singapore 397628 时间：8.30am至9.30pm 网站： https://hawkersstreet.com.sg/
-
-![引进5家米其林必比登推介小贩美食，全岛最大“街边小贩”进驻金文泰广场](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/30/20251030_ls_food_hawkersstreet.jpg?w=1200&ssl=1&quality=75)
-
-![6家米其林必比登推介小贩美食，齐聚Tang Plaza！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/15/20250818_ls_food_hawkersstreet_tangplaza.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
-
-> 原文出處：[街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕](https://www.8world.com/food/hawkers-street-opens-its-largest-outlet-yet-at-kallang-wave-mall-3365856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -4532,15 +2486,9 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 家是私人领地，能被请进门，通常意味着一份信任。但随着阅历增长你会发现，家庭饭局的初衷各不相同——有人真心想拉近距离，有人纯粹爱下厨找人分享，也有人在职场或生意场上，想借着家宴的松弛感聊些餐厅里不便开口的话题。所以，面对邀约，不必过度揣测动机，也别因为一句客气话就硬着头皮答应。真正决定要不要去的，是这顿饭吃得是否自在，以及你是否接得住这份人情。赴约前，建议先理清5个细节。
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3DWcSnHa_g&q=75)
 
 家是私人领地，能被请进门，通常意味着一份信任。
 
@@ -4550,7 +2498,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 真正决定要不要去的，是这顿饭吃得是否自在，以及你是否接得住这份人情。赴约前，建议先理清5个细节。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_03.jpg%3Fitok%3DXSzh6h2z&q=75)
 
 礼尚往来是人之常情，但回礼不必复制对方的排场。对方住大宅、有帮佣、摆满好酒，不代表你日后也要用同等规格招待——一盒好茶、一瓶对味的酒，或改天在餐厅回请一顿，足以表达心意。
 
@@ -4564,7 +2512,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 回应前，不妨自然地问一句：“还有谁会一起来？”这不是多心，而是基本的社交确认。人多热闹，但也容易陷入无谓的攀比或起哄；一对一虽然单纯，若交情尚浅，长时间面对面反而尴尬。摸清饭局性质，才能判断自己是否适合入局。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_02.jpg%3Fitok%3Ds04ybMKf&q=75)
 
 有些家宴布置考究、菜肴丰盛，但你一进门就浑身紧绷，生怕说错话、拿捏不准离开的时机。主人再热情，这种消耗精力的饭局也未必适合你。
 
@@ -4574,31 +2522,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 对方若欣然同意，说明他看重的是与你见面；若对方因此不悦，甚至强硬坚持非去家里不可，那这顿饭背后的心思，就值得你多留个心眼了。
 
-![当主人家说“想吃什么随便叫”，你真的可以随心所欲大点特点吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/20260707_ls_lifetips_do-not-over-order-when-you-are-being-treated_01.png?w=1200&ssl=1&quality=75)
+![当主人家说“想吃什么随便叫”，你真的可以随心所欲大点特点吗？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ls_lifetips_do-not-over-order-when-you-are-being-treated_01.png%3Fitok%3DaCGSxk_6&q=75)
 
-![请客时，千万别说“尽量点，吃不完可以打包”！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/08/20260608_ls_lifetips_never-say-such-thing-when-you-are-the-host_01.jpg?w=1200&ssl=1&quality=75)
+![请客时，千万别说“尽量点，吃不完可以打包”！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F08%2F20260608_ls_lifetips_never-say-such-thing-when-you-are-the-host_01.jpg%3Fitok%3DpsIQbYl6&q=75)
 
-![饭局上的不恰当行为，你更要得体应对！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/18/20260318_ls_lifetips_unexpected-guest.jpeg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![饭局上的不恰当行为，你更要得体应对！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F18%2F20260318_ls_lifetips_unexpected-guest.jpeg%3Fitok%3DuRM6-IiW&q=75)
 
 ---
 
@@ -4606,11 +2534,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[别人请你到他家吃饭，先想好这5件事](https://www.8world.com/life/5-things-to-consider-before-accepting-a-home-dinner-invitation-3365956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4622,21 +2550,15 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 公共场合人流复杂，很多冲突往往源于一个眼神、一句无心之言或轻微的肢体碰撞。出门在外，人身安全远比一时输赢重要。真正的自我保护不是软弱退让，而是懂得识别风险、管理情绪，不让无谓的摩擦演变成危险。
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3Ds7kfoMCs&q=75)
 
 公共场合人流复杂，很多冲突往往源于一个眼神、一句无心之言或轻微的肢体碰撞。
 
 出门在外，人身安全远比一时输赢重要。真正的自我保护不是软弱退让，而是懂得识别风险、管理情绪，不让无谓的摩擦演变成危险。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_01.jpg%3Fitok%3DnIdjZgXi&q=75)
 
 在地铁、街道或餐厅保持目光自然。若不慎对视对方，平稳移开即可，切忌瞪眼、流露不屑或进行“眼神较量”，尤其是面对神情激动、醉酒或行为异常者。
 
@@ -4654,27 +2576,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 一旦发现对方提高音量、不断逼近或有同伴围拢，立刻停止辩解，快速前往商场服务台、地铁警务室等人员密集且有安保的区域；若遭尾随威胁，直接报警。
 
-![街头突遇恶意袭击，该如何防身与脱险？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
 
 ---
 
@@ -4682,11 +2584,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://www.8world.com/life/3-ways-to-avoid-trouble-in-public-3365176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4696,21 +2598,15 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_01.jpg%3Fitok%3DZfcSWjTK&q=75)
 
 “三岁定八十”虽非绝对，但幼儿期确实是塑造情绪管理与行为规范的关键窗口。孩子出现打人、推搡、咬人等行为，多数源于语言表达受限和情绪调节能力尚未成熟，而非天生“暴力”。
 
 判断孩子是否需要重点干预，关键不在于“有没有动过手”，而在于行为的频率、强度、目的性以及事后的情绪反应。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_02.jpg%3Fitok%3Db5qVjTH5&q=75)
 
 普通的闹脾气是一过性的情绪宣泄，若孩子持续出现以下表现，家长必须提高警觉：
 
@@ -4724,7 +2620,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 追求霸权控制：专挑体弱或内向的孩子下手，习惯通过威吓、推搡强迫他人服从，以此获取玩具或游戏主导权。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_03.jpg%3Fitok%3Dj-WCIP1I&q=75)
 
 教育绝不能“以暴制暴”。父母若用打骂回应攻击，只会向孩子传递“谁拳头硬谁有理”的错误信号。正确的做法是温和而坚定地立规矩：
 
@@ -4740,31 +2636,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 三岁不是决定一生的终点，却是学会尊重他人、管理情绪、承担责任的起点。父母在每一次玩具争抢和情绪失控中的耐心引导，都在决定孩子未来面对冲突时，是选择挥舞拳头，还是运用理性。
 
-![孩子老是喜欢顶嘴！别叫他“闭嘴”，4个应对方法更有效](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/06/05/20240605_ls_lifetips_kid-talk-back_01.jpg?w=1200&ssl=1&quality=75)
+![孩子老是喜欢顶嘴！别叫他“闭嘴”，4个应对方法更有效](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F06%2F05%2F20240605_ls_lifetips_kid-talk-back_01.jpg%3Fitok%3DzCmi4TbW&q=75)
 
-![“你不觉得他是天才吗？” 狄莺的问题比孙安佐更严重？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/21/20260521_ls_lifetips_is-di-ying-problems-more-serious-than-edward-sun_01.png?w=1200&ssl=1&quality=75)
+![“你不觉得他是天才吗？” 狄莺的问题比孙安佐更严重？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2F20260521_ls_lifetips_is-di-ying-problems-more-serious-than-edward-sun_01.png%3Fitok%3DlPN9fOig&q=75)
 
-![街头突遇恶意袭击，该如何防身与脱险？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
 
 ---
 
@@ -4772,11 +2648,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[三岁定八十？孩子有暴力倾向的5个高危信号！](https://www.8world.com/life/warning-signs-of-aggression-in-young-children-3365146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4786,25 +2662,19 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_coliwoo_hotel_changi_expo_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_01.jpg%3Fitok%3DRejv7p7h&q=75)
 
 继今年7月开设走度假风路线的 Coliwoo Resort Changi 后，本地共享居住空间业者Coliwoo将于2027年1月推出全新的Coliwoo Hotel Changi Expo，让你的酒店住宿玩出新花样！
 
 这家拥有368间客房的酒店，距离新加坡博览中心（Singapore EXPO）和 Expo地铁站仅5分钟步行路程，前往樟宜机场也只需约9分钟车程。除了地理位置便利，酒店内还能游泳、做瑜伽、唱K，甚至有专属Podcast录制空间！
 
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_coliwoo_hotel_changi_expo_03.jpg?w=1200&ssl=1&quality=75)
+![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_03.jpg%3Fitok%3DjPcNgXvk&q=75)
 
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_coliwoo_hotel_changi_expo_02.jpg?w=1200&ssl=1&quality=75)
+![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_02.jpg%3Fitok%3DIPs_vF52&q=75)
 
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_coliwoo_hotel_changi_expo_04.jpg?w=1200&ssl=1&quality=75)
+![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_04.jpg%3Fitok%3DGArYK3TA&q=75)
 
 楼高10层的Coliwoo Hotel Changi Expo设有7种房型，从适合独自出差人士入住的Deluxe Single Studio，到最多可容纳6名成人的Three-Bedroom Studio，一个人住自在，多人同行也有足够的空间。
 
@@ -4814,7 +2684,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 客房清洁服务也可根据住客的作息灵活安排。位于2楼的Panoramic Studio更采用轮椅友善设计，方便有行动需求的住客前往公共设施。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_coliwoo_hotel_changi_expo_05.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_05.jpeg%3Fitok%3DxvTvLrze&q=75)
 
 住酒店除了睡个好觉，你也可到户外顶楼泳池游泳，或到健身房、瑜伽室活动筋骨，还可使用桑拿及冷水浸泡设施。
 
@@ -4828,27 +2698,7 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 地址：2 Changi Business Park Avenue 1 网站： https://coliwoo.com/
 
-![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/20260716_ls_coliwoo-resort-changi-_2_0.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_coliwoo-resort-changi-_2_0.jpg%3Fitok%3D9sZ8GxuM&q=75)
 
 ---
 
@@ -4856,11 +2706,11 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！](https://www.8world.com/travel/coliwoo-hotel-changi-expo-3362541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -4870,25 +2720,19 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-main.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-main.jpg%3Fitok%3D_oqxL8uH&q=75)
 
 （图：YOTEL Bangkok Sukhumvit）
 
 把飞机头等舱的设计概念搬进酒店，还让机器人当员工！进驻新加坡多年的英国酒店品牌YOTEL，主打智能科技、时尚设计和亲民价格。品牌早前在曼谷开设泰国首家酒店YOTEL Bangkok Sukhumvit，vibes受邀开箱实测。会变形的床、会跑腿的机器人，这些科技设计究竟只是噱头，还是能为住宿体验加分？
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel1.jpg%3Fitok%3DOxYH_sgD&q=75)
 
 （图：YOTEL Bangkok Sukhumvit）
 
 一进房间，我就迫不及待地研究起传说中的SmartBed智能床。按键调节靠背角度的感觉，跟操作飞机商务舱座椅颇为相似。白天把床变成沙发，靠着追剧或滑手机，晚上再切换至睡床模式。第一晚我选择躺平睡觉，第二晚则尝试稍微调高靠背，感觉腰部更舒服一些。床垫的软硬度见仁见智，胜在能自行调节角度，找到适合自己的睡姿。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel2.jpg%3Fitok%3DjjxwHOeX&q=75)
 
 （图：YOTEL Bangkok Sukhumvit）
 
@@ -4896,13 +2740,13 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 如果你是拖着两个超大行李箱来曼谷扫货的购物达人，不妨考虑面积更大的First Class King房型，免得每晚上演行李箱版俄罗斯方块。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel3.jpg%3Fitok%3DXSxtBmzf&q=75)
 
 入住期间，当然少不了召唤酒店的两名机器人员工。想多拿瓶水或毛巾？小家伙会自己搭电梯，抵达房门口后还会打电话通知你开门取物。最搞笑的是，它完成配送任务后不但会礼貌道谢，临走前还不忘请你给个好评。机器人也不容易啊！
 
 别看它萌萌的，办事效率还挺高，下单后约10分钟就出现在我房门口。对于I人来说，不必与酒店员工面对面交流，就能享受送货上门服务，又是一个加分项。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel4.jpg%3Fitok%3De5ZEXCiG&q=75)
 
 （图：YOTEL Bangkok Sukhumvit）
 
@@ -4912,33 +2756,33 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 想边玩边工作，可以到结合餐饮与共享办公的Komyuniti休闲空间。酒店还有户外泳池、池畔酒吧、健身房及高空餐厅酒吧Fatty's。想当数字游民还是躺平族？两种模式任你切换。
 
-![（图：陈宝珠）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-cloud5.jpg?w=1200&ssl=1&quality=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud5.jpg%3Fitok%3DkmFrcHJk&q=75)
 
-![（图：陈宝珠）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-cloud1.jpg?w=1200&ssl=1&quality=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud1.jpg%3Fitok%3Dgqvsn2gi&q=75)
 
-![（图：陈宝珠）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-cloud3.jpg?w=1200&ssl=1&quality=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud3.jpg%3Fitok%3DJMJ7kQHo&q=75)
 
-![（图：陈宝珠）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-cloud2.jpg?w=1200&ssl=1&quality=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud2.jpg%3Fitok%3DaWAfUB8s&q=75)
 
-![（图：陈宝珠）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-cloud4.jpg?w=1200&ssl=1&quality=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud4.jpg%3Fitok%3D_ngj2Wp_&q=75)
 
 与酒店相连的曼谷新晋创意地标Cloud 11，除了集合特色餐饮的theCOMMONS，还有一家7-Eleven创意概念店值得打卡。INFINITUU冰柜利用镜面营造无限延伸的视觉效果，D.I.YRAL体验区可以DIY创意泡面，EZY Food Bar甚至还卖起了日式关东煮。酒店对面的True Digital Park也有超市、药妆店及餐饮选择，吃饭逛街都很方便。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-thonglor.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-thonglor.jpg%3Fitok%3DSnyV0RnP&q=75)
 
 随着Cloud 11及周边大型项目陆续发展，South Sukhumvit逐渐成为曼谷的新兴创意生活圈。这里离Siam及CentralWorld等热门商圈稍远，但沿空中步道走约5分钟就是BTS Punnawithi站。前往Thong Lo、Ekkamai及Asok等潮流街区相当方便，就连文青聚集的Ari也无需换线。
 
 这次我在Thong Lo的Supanniga Eating Room品尝了泰国家传料理，饭后到对街的隐藏式鸡尾酒吧Rabbit Hole续摊。一款名为Fear的鸡尾酒竟配上一条烤虫，喝个酒也要面对“虫虫危机”，你敢挑战吗？
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel5.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel5.jpg%3Fitok%3DI1XdRPj_&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel6.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel6.jpg%3Fitok%3DVpEwVzdi&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel7.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel7.jpg%3Fitok%3D9KNpqlzn&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel8.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel8.jpg%3Fitok%3DuDuRDFQK&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel9.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel9.jpg%3Fitok%3DnjiGvQLM&q=75)
 
 这次入住，我留意到不少住客都是泰国人。想想也不难理解，楼下有吃有喝，游泳、小酌都不用出远门，连跑腿都有机器人代劳。难怪曼谷人也爱来这里Staycation。
 
@@ -4946,41 +2790,21 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 地址：888/2 Sukhumvit Road, Bangkok 10260, Thailand 交通：从BTS Punnawithi站经空中步道步行约5分钟，或从Udom Suk站步行约10分钟 参考房价：每晚1800泰铢（约S$70）起 网址： www.yotel.com
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel14.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel14.jpg%3Fitok%3DUl2ktLCB&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel13.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel13.jpg%3Fitok%3DzLunmHi5&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel15.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel15.jpg%3Fitok%3DtGDKjlYc&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel16.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel16.jpg%3Fitok%3DkWBaES60&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel10.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel10.jpg%3Fitok%3DLeGNBJPm&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel11.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel11.jpg%3Fitok%3DHu-HJ8h-&q=75)
 
-![（图：YOTEL Bangkok Sukhumvit）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/20261206_ls_bkk-yotel12.jpg?w=1200&ssl=1&quality=75)
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel12.jpg%3Fitok%3DlVZLLWwA&q=75)
 
-![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_bkk-main.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
 
 ---
 
@@ -4988,11 +2812,11 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5002,15 +2826,9 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75)
 
 Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
 
@@ -5024,7 +2842,7 @@ Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入
 
 Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
 
 不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
 
@@ -5034,7 +2852,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75)
 
 在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
 
@@ -5048,29 +2866,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
 
-![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/20261126_ent_patricia-lim2.jpeg?w=1200&ssl=1&quality=75)
+![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
 
-![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ls_game-on-dreamers.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
 
 ---
 
@@ -5078,11 +2876,11 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5092,15 +2890,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
 
 从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
 
@@ -5108,7 +2900,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_06_.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
 
 回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
 
@@ -5116,7 +2908,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_sco.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
 
 骆思卫（右）和华乐团演奏家（图：受访者IG）
 
@@ -5124,7 +2916,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 “比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_04.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
 
 Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
 
@@ -5132,13 +2924,13 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
 
 毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
 
 直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_sul_with_dick_lee.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
 
 骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
 
@@ -5150,7 +2942,7 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_in_recording.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
 
 Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
 
@@ -5158,7 +2950,7 @@ Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022�
 
 两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_austria_01.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
 
 两人相识于奥地利音乐工作坊（图：受访者提供）
 
@@ -5170,7 +2962,7 @@ Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel�
 
 明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
 
 骆思卫（右）录制演奏家音乐（图：受访者提供）
 
@@ -5180,7 +2972,7 @@ Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel�
 
 进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
 
 刘佳慧（左）和乐团演奏家（图：受访者IG）
 
@@ -5192,7 +2984,7 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
 
 从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
 
@@ -5200,7 +2992,7 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
 
 骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
 
@@ -5210,7 +3002,7 @@ Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025�
 
 从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
 
 刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
 
@@ -5220,7 +3012,7 @@ Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业�
 
 “作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ent_sulwyn_nus_in_studio_2026.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=75)
 
 骆思卫（左）回到母校录音（图：受访者提供）
 
@@ -5232,37 +3024,17 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5272,15 +3044,9 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75)
-
-![20261207 ent shannonlee 01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_shannonlee_01.jpg?w=1200&ssl=1&quality=75)
+![20261207 ent shannonlee 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3DyfaQo44b&q=75)
 
 一代武打巨星李小龙的影响力跨越世代，其人生哲学至今仍启发着许多人。李小龙女儿李香凝（Shannon Lee）接受vibes专访，分享童年与父亲相处的珍贵回忆，以及多年来传承父亲精神的心路历程。
 
@@ -5292,7 +3058,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 李香凝形容，父亲与人相处时，总能将注意力完全集中在对方身上，而这份被重视的感受，至今仍伴随着她。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_shannonlee_02.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_02.jpeg%3Fitok%3D8vVlM5VY&q=75)
 
 李小龙的经典名言“Be Water, My Friend”（像水一样吧，朋友），也是李香凝日常生活中奉行的人生哲学。她曾为此撰写书籍“Be Water, My Friend: The Teachings of Bruce Lee”，并努力培养自己随机应变的能力。
 
@@ -5308,7 +3074,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 “我骨子里就是一个富有创意的人，所以我可以开展各种创作项目、写作，也可以深入思考他的哲学，这些都是我喜欢做的事。”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_shannonlee_03.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_03.jpeg%3Fitok%3DMLW_drhz&q=75)
 
 为了让更多人认识父亲，李香凝目前正着手多个创作项目，包括动画、剧集和电影，也刚完成两部以父亲理念为基础的青少年奇幻小说。“我一直在创作，也一直在寻找不同的方式，让新的受众认识他。”
 
@@ -5318,7 +3084,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 她现阶段只打算进行一些小规模的尝试，待进一步观察这项技术的发展，再考虑扩大运用范围。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_shannonlee_04.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_04.jpeg%3Fitok%3DI9EnULNP&q=75)
 
 李香凝希望透过不同形式的创作，激发年轻一代对父亲的好奇心，进一步认识他的生平与理念。
 
@@ -5330,33 +3096,13 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 “我非常感谢你们记得他，继续颂扬他、敬仰他。我也很感激能够来到新加坡，继续传承他的精神，让大家记得他，也希望大家能够不断加深对他的认识。”
 
-![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ent_ai_bruce_lee_01.jpeg?w=1200&ssl=1&quality=75)
+![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
 
-![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_asi_01.jpeg?w=1200&ssl=1&quality=75)
+![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
 
-![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/25/20260925_ent_kara-wai-zhang-song-wen_01.jpg?w=1200&ssl=1&quality=75)
+![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
 
-![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/23/20250323_ent_linda-lee.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
 
 ---
 
@@ -5364,11 +3110,11 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5378,15 +3124,9 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_osn_01.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_01.jpeg%3Fitok%3DvAWFkGsq&q=75)
 
 台湾饶舌歌手高尔宣日前来新参与由新加坡华族文化中心呈献的“SING浪2026”演唱会。升格二宝爸的他，早前曾公开喊话要结扎，他接受vibes专访时正面回应！
 
@@ -5406,7 +3146,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 孩子们除了爱听“Baby Shark”，也会主动点播爸爸的“Hold On”和“Circles”，让他相当欣慰。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_osn_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_02.jpg%3Fitok%3Df74hQD__&q=75)
 
 父亲身份也改变了高尔宣的创作心态。他坦言，如今回听自己早期较嘻哈的作品，甚至会有些害羞，希望孩子以后不要听到。
 
@@ -5416,7 +3156,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 看着女儿从不会叫爸爸，到如今能唱能跳，让他感叹时间过得太快。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_osn_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_03.jpg%3Fitok%3DI0Z30om4&q=75)
 
 高尔宣透露，自己目前正积极创作，并为筹备中的新专辑投入了许多心力，希望能留下值得纪念的作品，预计于2027年上半年完成录制及相关安排。
 
@@ -5430,33 +3170,13 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 尽管有意放慢脚步，他承诺新专辑完成后仍会举办巡演，新加坡也一定是其中一站。“我很喜欢新加坡！”
 
-![20261101 ent singlang](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/01/20261101_ent_singlang.jpg?w=1200&ssl=1&quality=75)
+![20261101 ent singlang](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75)
 
-![高尔宣喜迎二宝！因工作缺席陪产，感谢好友“实况转播”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/21/20260121_ent_osn.jpg?w=1200&ssl=1&quality=75)
+![高尔宣喜迎二宝！因工作缺席陪产，感谢好友“实况转播”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F21%2F20260121_ent_osn.jpg%3Fitok%3Ddf9EoVI5&q=75)
 
-![高尔宣和老婆为二宝举行性别揭晓派对！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/26/20250826_ent_osn-kao_01.jpg?w=1200&ssl=1&quality=75)
+![高尔宣和老婆为二宝举行性别揭晓派对！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F26%2F20250826_ent_osn-kao_01.jpg%3Fitok%3DjZShbnnN&q=75)
 
-![女儿刚在去年出生，高尔宣“做人”进度飞快，报喜将升格二宝爸！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/06/20250806_ent_osn.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![女儿刚在去年出生，高尔宣“做人”进度飞快，报喜将升格二宝爸！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F06%2F20250806_ent_osn.jpg%3Fitok%3DBKg0cbky&q=75)
 
 ---
 
@@ -5464,11 +3184,11 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！](https://www.8world.com/people/osn-3360946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5478,13 +3198,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ls_hooga-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_hooga-1.jpg%3Fitok%3DGrZ1PuYA&q=75)
 
 HOOGA不只做家居香氛，现在正式跨足香水！本地生活品牌HOOGA推出首个Fine Fragrance系列，并从即日至12月13日在Plaza Singapura一楼中庭打造快闪体验，20款香水分成4个“Rhythm Worlds”，现场试香、集章、拍照还能顺手带走小礼物。
 
@@ -5498,37 +3212,17 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 
 快闪开放至12月13日，每天10am至10pm。想找一款日常也能用的香水，或单纯想去打卡试香，这两周可以安排走一趟。
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣](https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5538,17 +3232,11 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-main.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-main.png%3Fitok%3DMDzJhOcY&q=75)
 
 AI选手村又来新人踢馆！Meta Muse最近正式登陆，加入ChatGPT、Gemini等热门AI的战局。有的是工作狂，有的是吃瓜达人，还有人连购物、订机票都想帮你包办。6大AI各有什么绝活？哪位最适合当你的神队友？
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-meta-muse.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-meta-muse.jpg%3Fitok%3DPS5gBQve&q=75)
 
 最近社媒被各种萌玩偶刷屏，Meta Muse也来凑热闹，派出毛茸茸的吉祥物Jolly抢镜！这款由Facebook、Instagram母公司Meta推出的AI，主打AI agent（智能代理）功能，不只陪你聊天，还能帮你动手办事。想在Shopee、Lazada比价，找便宜机票和酒店？连接相关平台后，就能请它帮忙张罗，连电邮和日历里的待办事项也能接手。
 
@@ -5558,7 +3246,7 @@ AI选手村又来新人踢馆！Meta Muse最近正式登陆，加入ChatGPT、Ge
 
 $$$指数：基本功能免费，每周设使用限额；付费方案每月S$22至S$139，提供更高额度。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-chatgpt.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DsfVn6v4s&q=75)
 
 AI界的老熟人ChatGPT，堪称新手入门首选。上班帮你写文案、整理资料、分析数据，连图片都能生成，根本是万能打工搭子。下班后也不放过它，继续陪你聊八卦、吐槽老板。开启记忆功能后，还会慢慢摸清你的喜好，越聊越有默契。聊着聊着，助理变闺蜜，失恋找它哭诉，失业也找它讨安慰。
 
@@ -5568,7 +3256,7 @@ AI界的老熟人ChatGPT，堪称新手入门首选。上班帮你写文案、�
 
 $$$指数：免费版可聊天、上传文件及生成图片，但有使用限额；Plus每月US$20（约S$26）。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-gemini.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-gemini.jpg%3Fitok%3DdM5emE1u&q=75)
 
 最近靠Nano Banana在修图圈疯狂刷存在感的Gemini，玩图功力确实有一套。自拍变迷你公仔，换造型或背景动动嘴就能搞定。除了玩转图片，它还是Google生态圈的自己人，Gmail、Google Drive都能搭把手，YouTube长视频也能帮你抓重点。最近更升级办公技能，连文件、PDF、简报和试算表都能建立及修改。上班能干活，下班玩创意，资优生果然不是叫假的。
 
@@ -5578,7 +3266,7 @@ $$$指数：免费版可聊天、上传文件及生成图片，但有使用限�
 
 $$$指数：免费版可聊天、生图修图，但有使用限额；Google AI Plus每月S$6.98（400GB），Pro每月S$28.99（5TB）。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-claude.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-claude.jpg%3Fitok%3DiadLvMSj&q=75)
 
 Claude的出身还挺有戏！背后的Anthropic由前OpenAI员工创立，如今跟老东家打起擂台，科技圈也上演狗血对决。别看名字斯斯文文，它可是文理双修的学霸。撰写、润饰文案很有一套，碰上几十页的研究报告，也能帮你梳理重点。至于写程序和修Bug更是拿手好戏，旗下专攻编程的Claude Code更是一大王牌。从文字工作到Coding，学霸果然有两把刷子。
 
@@ -5588,7 +3276,7 @@ Claude的出身还挺有戏！背后的Anthropic由前OpenAI员工创立，如�
 
 $$$指数：免费版设每5小时及每周使用限额；Pro每月US$20（约S$26），提供更高额度。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-deepseek.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-deepseek.jpg%3Fitok%3DuFDh36lk&q=75)
 
 去年杀出的中国黑马！DeepSeek凭着低成本AI模型震撼美国科技圈，连科技股也跟着大跌。这位理科学霸擅长数学、逻辑推理和Coding，中文处理也很能打。最让薅羊毛党心动的是，聊天不用钱，不必每个月掏钱养AI。脑力够强，还不伸手讨月费，难怪当初能抢尽风头。
 
@@ -5598,7 +3286,7 @@ $$$指数：免费版设每5小时及每周使用限额；Pro每月US$20（约S$
 
 $$$指数：网页版及App聊天免费，目前没有一般用户月费方案；开发者使用API另计。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261204_ls_ai-tools-grok.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-grok.jpg%3Fitok%3D5KArxCuG&q=75)
 
 Elon Musk旗下的Grok，简直是X上的头号包打听。什么话题突然炸锅？它随时帮你挖出最新贴文，回答还自带毒舌属性。不过别以为它只会吃瓜，写Code、分析资料、生图做视频也有两把刷子。至于老板Elon Musk，自然就是它最熟悉的吃瓜对象之一。
 
@@ -5608,37 +3296,17 @@ Elon Musk旗下的Grok，简直是X上的头号包打听。什么话题突然炸
 
 $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGrok每月US$30（约S$39）。
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Meta Muse横空出世！6大AI神仙打架，谁最懂你？](https://www.8world.com/tech/battle-of-the-ai-tools-3358146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5648,13 +3316,7 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 *2026-12-10*
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ls_pantone-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_pantone-1.jpg%3Fitok%3DM30DClja&q=75)
 
 全球色彩权威Pantone正式揭晓2027年度代表色：“PANTONE 14-4812 Aqua Splash”。这抹充满水漾气息的蓝绿色调，串联科技、自然与情绪健康，回应人们在快节奏的数位时代中，对于平静、清晰思绪与重新出发的渴望。
 
@@ -5664,29 +3326,9 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 一抹蓝绿，既是给自己喘口气的理由，也是重新思考人与自然关系的一次提醒。
 
-![Pantone公布2026年度代表色，“云舞白”如云朵般轻盈通透](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/05/20251205_ent_coloroftheyear.jpg?w=1200&ssl=1&quality=75)
+![Pantone公布2026年度代表色，“云舞白”如云朵般轻盈通透](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F05%2F20251205_ent_coloroftheyear.jpg%3Fitok%3D-7mDRqaq&q=75)
 
-![Pantone 2024年度代表色出炉 温柔疗愈的Peach Fuzz如何穿出气质？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/11/20231211_ls_peach-fuzz-cover.gif?w=1200&ssl=1&quality=75)
-
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
+![Pantone 2024年度代表色出炉 温柔疗愈的Peach Fuzz如何穿出气质？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F11%2F20231211_ls_peach-fuzz-cover.gif%3Fitok%3DKY8idYrL&q=75)
 
 ---
 
@@ -5694,11 +3336,11 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望](https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5710,13 +3352,7 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_jr-goat_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_jr-goat_01.jpg%3Fitok%3DnmF7CU8u&q=75)
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！
 
@@ -5726,7 +3362,7 @@ JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi�
 
 原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_jr-goat_02.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_jr-goat_02.png%3Fitok%3D4MC6xiCg&q=75)
 
 两只山羊还意外成为车站的人气偶像，吸引路人驻足拍照，附近大学生更把看山羊吃草当成日常解压活动。它们甚至有专属昵称“Yotsuyagi”，取自日语四谷（Yotsuya）与山羊（Yagi）的组合。
 
@@ -5734,37 +3370,17 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 上班包吃，越吃越胖，还有粉丝追捧，超额完成KPI就能提前放假。英语俚语GOAT是Greatest of All Time（史上最佳）的缩写。这两只goat（山羊），还真是凭实力当上了打工界的GOAT！
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[凭实力提前退休！日本两只山羊靠吃超额完成KPI](https://www.8world.com/omg/jr-goat-3361261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5776,13 +3392,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_ai-work-strike_01.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_01.jpg%3Fitok%3D8XJJ4I8v&q=75)
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！
 
@@ -5790,7 +3400,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_ai-work-strike_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_02.jpg%3Fitok%3DzkeY8MUP&q=75)
 
 6名机器人店员共完成1730项任务，成绩看似亮眼，没想到最后只有4名成功转正。
 
@@ -5798,37 +3408,17 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 两名表现欠佳的机器人最终被列入观察名单，暂时无法转正。活动原本打着“机器人打工不能停”的旗号，没想到一个摆烂，一个跑路。AI还没学会如何取代人类，倒是先学会了职场摸鱼术。人类社畜隔空认亲：懂你！
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
-
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[连AI都不想上班了？机器人便利店员工竟然跑路！](https://www.8world.com/omg/ai-work-strike-3361256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -5842,17 +3432,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
 
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?w=1200&ssl=1&quality=75)
-
 华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
-
-![华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg?w=1200&ssl=1&quality=75)
 
 萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
 
-![萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_kitty-hsiao-eagle-liang_01.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_ai-survival_02.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
 Its owner ‘died’ - and AI started earning money to stay alive?
 
@@ -5876,7 +3460,7 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 
 近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_ai-survival_03.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_03.jpg%3Fitok%3DSLmRRJno&q=75)
 
 没想到，AI发现订阅服务即将到期，竟开启了自救模式。它不但自行创建加密货币钱包，还设定每30分钟唤醒自己一次，甚至派出40多个AI分身参加线上编程比赛。短短30小时，就赚到USD$6（约S$8）的奖金。
 
@@ -5884,29 +3468,9 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 
 artificial intelligence
 
-![20261210_LS_Im-Donut_vod_01](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796891149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_Cosplayer-poses_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796888149-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_ls_True0rfalse_vod](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886629-image.jpg?w=1200&ssl=1&quality=75)
-
-![20261210_LS_AKAIRI-INTV_VOD](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/1796886632-image.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/26/podcast_website_640x360.jpg?w=1200&ssl=1&quality=75)
-
 佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
 
-![佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75)
-
 意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
-
-![意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75)
-
-![在一个数码时代，我们还需要圣诞老人吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_01.jpg?w=1200&ssl=1&quality=75)
 
 ---
 
@@ -5914,10 +3478,10 @@ artificial intelligence
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75)
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=1200&ssl=1&quality=75)
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=1200&ssl=1&quality=75)
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[主人假死，AI竟自己打工赚钱续命？](https://www.8world.com/omg/ai-survival-3356871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

@@ -1,3 +1,13 @@
+## Putin says he will bolster military assets on Russia's border with Europe
+
+*2026-12-10｜Riley Stuart*
+
+Russian President Vladimir Putin says his country will deploy additional military resources in its Kaliningrad exclave, amid rising tensions between the Kremlin and European nations.
+
+> 原文出處：[Putin says he will bolster military assets on Russia's border with Europe](https://www.abc.net.au/news/2026-12-11/vladimir-putin-holds-end-of-year-press-conference/107486996)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Government to cut spending by $13 billion, but almost none of it this year
 
 *2026-12-10｜Tom Crowley*
@@ -235,13 +245,3 @@ The population of Uranquinty could double if plans for a manufacturing hub power
 Two Ipswich men are charged with hundreds of offences dating back to the early 90s. Police believe there may have been more incidents.
 
 > 原文出處：[Two men charged with hundreds of historical child sex and rape offences](https://www.abc.net.au/news/2026-12-10/two-men-charged-hundreds-of-historical-child-sex-offences/107485220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Winter resigns over Labor's Hobart stadium stance
-
-*2026-12-10｜Adam Langenberg and Lucy MacDonald*
-
-Former Tasmanian Labor leader Dean Winter has resigned as shadow treasurer after splitting from his party's position on the Hobart stadium.
-
-> 原文出處：[Winter resigns over Labor's Hobart stadium stance](https://www.abc.net.au/news/2026-12-10/dean-winter-resigns-from-tasmanian-labor-shadow-cabinet/107485386)｜授權：版權屬澳洲廣播公司（ABC）及公眾

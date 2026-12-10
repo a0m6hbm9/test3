@@ -30,7 +30,7 @@ MySiren是在首相拿督斯里安华于2025年10月提呈2026年财政预算案
 
 早期预警系统的执行方面，已在通讯委会、相关政府机构、移动网络运营商、国家数码公司、早期预警系统提供商，以及智能设备软件提供商之间协调。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[政府扩大MySiren执行范围 · 11机构协力加强灾害预警](https://bernama.com/man/news.php?id=2646435)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -76,7 +76,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a)
 
 （吉隆坡10日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，昨天在印尼北加里曼丹省的打拉根（Tarakan）落网。
 
@@ -100,7 +100,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/8afc4fb13beb6c964e93cea76fda7ae76b1a49c3c6f4f?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/8afc4fb13beb6c964e93cea76fda7ae76b1a49c3c6f4f)
 
 （亚罗士打10日马新社讯）首相拿督斯里安华说，政府首席秘书丹斯里三苏阿兹里将在下周的内阁会议，提呈加强公共服务体系廉正的建议措施。
 
@@ -160,7 +160,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 他也说，小马可斯保证，有关发展旨在应对中国军事实力增强的情况。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控](https://bernama.com/man/news.php?id=2646370)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -206,7 +206,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 大马家庭拥屋率达78% · 倪可敏：高于英美德瑞
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/b9cf7900b852ce8216d219c99ea3b29d63d4de334efa4?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/b9cf7900b852ce8216d219c99ea3b29d63d4de334efa4)
 
 （吉隆坡10日马新社讯）房屋及地方政府部长倪可敏指出，在马来西亚的家庭拥屋率已达78%，高于多个先进国家，包括瑞士、德国、英国及美国。
 
@@ -282,7 +282,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 砂州选29席不战而胜 · 选委会预测投票率仍可达60%
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/57c3fd78134a7558ec181bf3117064ff6af7e61df0f61?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/57c3fd78134a7558ec181bf3117064ff6af7e61df0f61)
 
 （西连10日马新社讯）尽管在82个砂拉越州议席当中，砂拉越政党联盟有29席不战而胜，惟选举委员会对本周六投票日的投票率保持乐观，预计可达60%。
 
@@ -320,7 +320,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 MA63是国家契约而非沙砂课题 · 安华：执政4年75%事项已解决
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/874f60414ccbb48554e00a03c2529d566afed5bccecb8?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/874f60414ccbb48554e00a03c2529d566afed5bccecb8)
 
 （吉隆坡10日马新社讯）首相拿督斯里安华说，昌明政府执政4年以来，已解决1963年马来西亚协议（MA63）下16项悬而未决事项中的12项。
 
@@ -352,7 +352,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 2026年统计法令下周生效 · 统计局更名
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/44fa6cc1891f87e96fcba0931e77adbe6aa7d7532840c?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/44fa6cc1891f87e96fcba0931e77adbe6aa7d7532840c)
 
 （布城10日马新社讯）经济部长阿克玛说，随着2026年统计法令将于下周生效，统计局将从“Jabatan Perangkaan Malaysia”更名为“Jabatan Statistik Malaysia”。
 
@@ -564,7 +564,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-10｜BERNAMA*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85)
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -682,7 +682,7 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/d34815d3ac122b4ebca4d9b89056375c6a7ec9f39ea44-medium)
 
 > 原文出處：[Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件](https://bernama.com/man/news.php?id=2646433)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -724,9 +724,9 @@ SOURCE: YYForce Inc.
 
 MyOKU Fest登场：巴生巨盟为残障群体搭
 
-![](https://web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491)
 
 （吉隆坡10日马新社讯）配合国际残障人士日，巴生巨盟批发城（GM Klang）举办MyOKU Fest 2026，汇集24名残障创业者展示各自的产品与创意，展现他们的多元才能与创业潜力。
 
