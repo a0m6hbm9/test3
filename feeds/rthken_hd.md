@@ -1,3 +1,205 @@
+## China denounces US bill banning auto imports
+
+*2026-12-10*
+
+China denounces US bill banning auto imports
+
+2026-12-10 HKT 17:36
+
+![Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881055_1_20261210173652.jpg?w=1200&ssl=1&quality=75)
+
+Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website
+
+China slammed as "protectionist" on Thursday legislation approved by the US House of Representatives to ban imports of Chinese automobiles. "Such protectionist measures harm the interests of American consumers," Foreign Ministry spokeswoman Mao Ning told a regular briefing a day after the "Connected Vehicle Security Act of 2026" passed. "Politicising and securitising economic and trade issues does nothing to foster the development of US industries; instead, it only serves to undermine the stability of global industrial chains," Mao said. The bill would ban Chinese cars until at least 2042 in America, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds. It now requires Senate approval. Separately, data from an industry group showed China exported a record of more than 10 million vehicles in the first 11 months of this year, including nearly 9 million passenger cars. The China Association of Automobile Manufacturers said passenger vehicle exports jumped 66.5 percent year-on-year in January-November. In November, China exported 891,000 passenger vehicles, up 42.8 percent from the same month last year. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[China denounces US bill banning auto imports](https://news.rthk.hk/rthk/en/component/k2/1881055-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Local banks raise interest rates
+
+*2026-12-10*
+
+Local banks raise interest rates
+
+2026-12-10 HKT 17:12
+
+![For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881052_1_20261210171231.jpg?w=1200&ssl=1&quality=75)
+
+For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK
+
+Leading local banks HSBC, Bank of China (Hong Kong) and Standard Chartered on Thursday announced higher interest rates following a 0.25 percent rate hike by the US Federal Reserve overnight. HSBC said it will raise both prime lending and savings rates, the first time since 2023. From Friday, its prime lending rate will go up by 12.5 basis points to 5.125 percent, while its Hong Kong dollar savings rate will be raised by 12.4 basis points. Savings accounts with balances of HK$5,000 and above will earn 0.125 percent per annum, while those holding below HK$5,000 will earn no interest. "Our decision takes account of the latest US rates move and Hong Kong funding conditions. We'll continue to monitor market developments and the local economic outlook and adjust as appropriate," said Maggie Ng, CEO of HSBC Hong Kong. Bank of China (Hong Kong) and Standard Chartered also announced increases of 12.5 basis points in their prime lending rates, effective Monday. The key lending rate at Bank of China (Hong Kong) will be raised from 5 percent to 5.125 percent per annum, while at Standard Chartered it will go up from 5.25 percent to 5.375 percent.
+
+Edited by Edmond Fong
+
+> 原文出處：[Local banks raise interest rates](https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK stocks slip as mainland shrugs off new tech curbs
+
+*2026-12-10*
+
+HK stocks slip as mainland shrugs off new tech curbs
+
+2026-12-10 HKT 16:53
+
+![The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881045_1_20261210164442.jpg?w=1200&ssl=1&quality=75)
+
+The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters
+
+Mainland stocks rose on Thursday as investors shrugged off US rate hikes and intensified bets on local chipmakers after Washington prepared to tighten tech curbs against Beijing. In Hong Kong, the benchmark Hang Seng Index ended 18 points, or 0.1 percent, lower at 22,424 on turnover of HK$181.67 billion. The tech index rose 26 points, or 0.7 percent, to 3,549 while the China enterprises index gained 22 points, or 0.3 percent, to 7,541. AI and semiconductor stocks rose while energy and financial plays fell. On the mainland, the Shanghai Composite Index rose 17 points, or 0.49 percent, to close at 3,652 on turnover of 803.78 billion yuan. The Shenzhen Component Index was 127 points, or 1.2 percent, higher at 10,795 on turnover of 863.49 billion yuan while the ChiNext Index rose 35 points or 1.52 percent, to 2,339 on turnover of 396.88 billion yuan. The tech-focused Star Composite Index rose 1.2 percent. The mainland rebound adds to signs of stabilisation after Beijing unveiled a series of measures to steady share prices. Despite lingering weakness in the domestic economy, Chinese investors found solace in Beijing's recent stabilisation efforts, including calls for state-backed "national team" investors to buy stocks and an easing of margin financing rules. "Many investors see potential for a tradable rally," Goldman Sachs said in a note, citing low valuations and an earnings recovery from a low base this year. "Longer term, however, investors remain concerned about where to find good, persistent earnings growth." Tech shares led gains in China on Thursday, after a senior US House Republican released the text of a more than 4,000-page annual defence bill on Tuesday that would curb China's access to American AI chips and strengthen a ban on Chinese vehicles in the US. The bill includes the Match Act, which ⁠would require US allies to restrict more sales of chipmaking equipment to China, including ASML's DUV immersion chipmaking machines. An index tracking China's chipmaking materials and equipment companies gained nearly 3 percent on bets the sector will benefit from tighter US restrictions. In Tokyo, the Nikkei rose 459 points, or 0.77 percent, to end at 59,814 as investors looked past the Federal Reserve's interest-rate hike and returned to riskier assets, bringing gains of 4.79 percent for SoftBank Group, 2.55 percent for Ibiden and 1.59 percent for Kioxia Holdings. The broader Topix index climbed 0.61 percent to 3,894.61. In Seoul, the Kospi ended 90 points, or 1.71 percent, higher at 5,351, bringing gains of 2.47 percent for chipmaker Samsung Electronics and 3.17 percent for peer SK Hynix. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[HK stocks slip as mainland shrugs off new tech curbs](https://news.rthk.hk/rthk/en/component/k2/1881045-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Eight held over alleged HK$18m card-laundering ring
+
+*2026-12-10*
+
+Eight held over alleged HK$18m card-laundering ring
+
+2026-12-10 HKT 16:48
+
+![Police say credit card data was transmitted remotely to the scammers. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881027_1_20261210143720.jpg?w=1200&ssl=1&quality=75)
+
+Police say credit card data was transmitted remotely to the scammers. Photo: RTHK
+
+Police said eight people have been arrested after officers dismantled a money-laundering syndicate suspected of processing over HK$18 million in crime proceeds obtained through stolen credit card information. The six men and two women are suspected of conspiracy to defraud and money laundering. They are made up of two alleged syndicate masterminds, four holders of fake merchant accounts and two people responsible for recruitment, officers said. Senior Inspector Choi Ho-yin, of the Hong Kong Island regional intelligence unit, said the police had received reports from multiple victims whose credit cards had not been lost but were suspected of being misused, involving more than HK$2 million. Investigators found that scammers posing as customer service or bank staff persuaded victims to download unknown mobile apps and enable the near-field communication function on their phones, then got them to place their credit cards near the scammers’ phones to enable malware to read the card data. "This data was then transmitted remotely to the scammers over the network," Choi said. "At the other end, in the money-laundering centre, the scammers used simulation devices to perform transaction verification on point-of-sale terminals. The whole method was like remote card swiping." The syndicate also recruited "mule" account holders and rented shop premises and made them look operational, deceiving financial institutions into issuing payment terminals for purported business use. The stolen card data was then used to conduct remote transactions, police said. Michael Chan, security and risk director at electronic payment platform AsiaPay, called on the industry to ensure terminals are issued only to contracted merchants and handed over to appropriate personnel. He said banks should watch out for inconsistencies in merchants’ operating patterns, transaction amounts and business hours. Chan also urged the public not to disclose personal information or respond to unknown text messages or emails.
+
+Edited by Edmond Fong
+
+> 原文出處：[Eight held over alleged HK$18m card-laundering ring](https://news.rthk.hk/rthk/en/component/k2/1881027-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Media reps get to nation's roots with Sun Yat-sen tour
+
+*2026-12-10*
+
+Media reps get to nation's roots with Sun Yat-sen tour
+
+2026-12-10 HKT 16:40
+
+![Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881038_1_20261210164025.jpg?w=1200&ssl=1&quality=75)
+
+Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK
+
+A delegation of Hong Kong media representatives visited Zhongshan on Thursday in a trip organised by the government's Working Group on Patriotic Education as part of events marking the 160th anniversary of the birth of Sun Yat-sen. The delegation visited the Memorial Hall of Sun Yat-sen's Former Residence and the Sun Yat-sen Memorial Hall. The working group said the trip was intended to deepen the patriotic sentiment of frontline journalists and to strengthen Hong Kong society's sense of national identity. Eliza Chan, convenor of the working group and an Executive Council member, said Sun had devoted his life to revitalising China and made outstanding contributions to the Chinese people and the nation. She noted that Zhongshan is Sun's hometown and preserves rich and precious historical relics and sites. Hong Kong has deep ties with Sun – it provided an important base for his studies and his revolutionary thinking, she pointed out, reflecting the city's shared destiny with the motherland. Chan said she hoped the media delegation would encourage more Hong Kong residents, teachers, students and organisations to travel to the Greater Bay Area and other mainland cities to gain a full understanding of the country's history and development achievements. She said the working group would continue to closely follow the national development agenda and to arrange educational study routes around important historical and cultural themes. Director of Information Services John Tse said the SAR government had held a number of commemorative events this year for Sun's birth anniversary and that the Zhongshan media delegation echoed those local activities. He said many schools and groups plan to hold one-day Greater Bay Area study trips at weekends to experience patriotic education and national history and culture, and that the media's own one-day trip could serve as a reference for their itineraries.
+
+Edited by Edmond Fong
+
+> 原文出處：[Media reps get to nation's roots with Sun Yat-sen tour](https://news.rthk.hk/rthk/en/component/k2/1881038-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HKMA 'highly concerned' about AI-driven cyberattacks
+
+*2026-12-10*
+
+HKMA 'highly concerned' about AI-driven cyberattacks
+
+2026-12-10 HKT 15:45
+
+![The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881033_1_20261210163118.jpg?w=1200&ssl=1&quality=75)
+
+The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK
+
+The Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence. HKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the world. He reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests. The use of AI models to carry out attacks this year may increase cyber risks, Yue said, adding that the HKMA will keep working to strengthen the industry's defences as a whole. On a separate note, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function. That's after reports that several HSBC customers in Hong Kong had money withdrawn from their accounts at overseas ATMs without their consent. "To be clear, this was not a cyberattack," Yue stressed. The HKMA head said fraudsters appeared to have obtained victims' magnetic stripe data and made withdrawals at older ATMs abroad. He suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders. In another case, involving Standard Chartered, Yue said the bank detected abnormal activity on its network on Saturday and carried out preventive and emergency cybersecurity work. Electronic banking services were suspended as a result. Mobile banking was restored on Sunday, and online banking on Tuesday. Yue said there was no loss of customers' money and no leakage of customer data, though a review is still under way. The HKMA would follow up with the bank, particularly to see if its contingency, response and communication arrangements could be further strengthened and improved. On quantum readiness, Yue said the HKMA will announce a post-quantum expert group within days, made up of banks, leading academics and cybersecurity and technology firms, to study how best and quickly it can carry out the transition to post-quantum cryptography.
+
+Edited by Raymond Yeung
+
+> 原文出處：[HKMA 'highly concerned' about AI-driven cyberattacks](https://news.rthk.hk/rthk/en/component/k2/1881033-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Cathay set on winning over hearts with cabin upgrade
+
+*2026-12-10*
+
+Cathay Group is aiming to become customers' most loved service brand, as it doubles down on a long-term investment...
+
+Cathay set on winning over hearts with cabin upgrade
+
+2026-12-10 HKT 15:29
+
+![Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881023_1_20261210135115.jpg?w=1200&ssl=1&quality=75)
+
+Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK
+
+Cathay Group is aiming to become customers' most loved service brand, as it doubles down on a long-term investment aimed at upgrading its cabin products and passenger experience. Chief executive Ronald Lam announced the goal on Thursday at a ceremony unveiling the airline's new regional business-class cabin. He said the group's five-year plan forms part of a longer investment horizon. "In the next 10 years, that is from 2026 to 2035, the Cathay Group has already committed to investing more than HK$150 billion in the future," he said. "This investment includes our new aircraft, new cabin products, as well as our lounges and some digital innovations." Erica Peng, director of customer travel, said the investment would deliver new products and services, including a new regional business class cabin to be retrofitted into its Airbus A330 fleet. Called Aria Studio, the cabin will be rolled out in phases from next month. It features seats that convert fully into beds, movable dividers, storage space and a 4K resolution in-flight entertainment screen. Peng said the cabin is designed for short-haul routes, where passengers may want to either rest or work in a private space. On passenger services, Cathay Pacific and its low-cost subsidiary HK Express now serve more than 100 destinations worldwide. The group is aiming to expand to 150 destinations by 2035 by exploring both traditional and emerging markets. Lam cited HK Express' new service to Hefei and an upcoming one to Nantong, while Cathay Pacific will fly to Harbin from early January, months after launching a service to Almaty in Kazakhstan. Describing HK Express as a growth engine for the group's passenger business, the CEO said the budget carrier now operates more than 40 aircraft serving close to 40 destinations – more than double its pre-pandemic scale. On its cargo business, Lam said Cathay ranks among the world's top five carriers by capacity. The group's freighter fleet consists of 20 Boeing 747s and 15 Airbus A330s operating under the guise of Air Hong Kong. Airbus A350 freighters are on the way, he said, with the first to enter service from 2028.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Cathay set on winning over hearts with cabin upgrade](https://news.rthk.hk/rthk/en/component/k2/1881023-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## John Lee says HK to help forge I&T centre in GBA
+
+*2026-12-10*
+
+John Lee says HK to help forge I&T centre in GBA
+
+2026-12-10 HKT 14:18
+
+![John Lee (centre) says Hong Kong is investing at scale, citing the Northern Metropolis as an example. Photo courtesy of Information Services Dept](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881021_1_20261210134621.jpg?w=1200&ssl=1&quality=75)
+
+John Lee (centre) says Hong Kong is investing at scale, citing the Northern Metropolis as an example. Photo courtesy of Information Services Dept
+
+Chief Executive John Lee said Hong Kong aims to help build an international innovation and technology centre in the Greater Bay Area that serves the entire country while remaining connected to the world. This came in his opening speech on Thursday at the 2027 WAIC Hong Kong Global AI Conference, a flagship event for the global AI community. Lee said hosting the event in Hong Kong not only highlights the rising global significance of artificial intelligence but also the international community's confidence in the city as a hub for innovation, collaboration and growth. Lee pointed to Hong Kong's five-year plan, saying the blueprint supports its transformation into an international I&T centre and a hub for high-calibre talent. "We are investing at scale, advancing the development of three major I&T parks: the Science Park, where we are now; Cyberport on Hong Kong Island; as well as the Loop Hong Kong Park in the Hetao Shenzhen-Hong Kong Science and Technology Innovation Co-operation Zone and its neighbouring San Tin Technopole, both in our burgeoning Northern Metropolis," he said. Lee also emphasised Hong Kong's goal of accelerating AI development and promoting its safe and orderly application across industries so business can build and prosper responsibly.
+
+Edited by Raymond Yeung
+
+> 原文出處：[John Lee says HK to help forge I&T centre in GBA](https://news.rthk.hk/rthk/en/component/k2/1881021-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK businesses broadly optimistic on 2027 outlook
+
+*2026-12-10*
+
+HK businesses broadly optimistic on 2027 outlook
+
+2026-12-10 HKT 13:45
+
+![The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881012_1_20261210150141.jpg?w=1200&ssl=1&quality=75)
+
+The Hong Kong General Chamber of Commerce is predicting a GDP growth of three percent in 2027. Photo: RTHK
+
+Businesses in Hong Kong remain broadly optimistic about the city's economic outlook amid some moderation in its growth potential, with strong turnover expected in the IT and telecommunications sectors, according to an annual survey by the Hong Kong General Chamber of Commerce (HKGCC). The chamber also forecast Hong Kong's GDP to grow by three percent in 2027, moderating from an estimated 4.9 percent in 2026. It also projected a four percent rise in retail sales and a year-end unemployment rate of 3.7 percent. The chamber's director of business policy and research, Xiong Weibo, explained the lower anticipated growth next year. "Now, why three percent for 2027? Why does it look lower than the previous year?" he asked. "Because we believe this year we have an exceptional boom in the export sector and also AI-driven demand. So, against such a high base, three percent is already very solid economic growth. "In fact, if we compare the level of 2027 not to 2026 but to 2025, we still see Hong Kong's economy will grow by about eight percent, which is very impressive." Of 245 companies polled, 42.9 percent expressed confidence in the coming year's economic prospects, versus 20.8 percent holding a negative view. Over 48 percent of firms expressed optimism in the same survey last year. Some 39.2 percent of respondents reported higher turnover over the past year, compared to 28 percent in 2025. Around 46 percent expect higher turnover in 2027, marking the third consecutive year that figure has risen. HKGCC chief executive Patrick Yeung said the chamber expected economic recovery to be uneven with a clear divergence across sectors. "Heading into 2027, the strongest turnover expectation comes from innovation – IT and telecommunications with a net balance of 73.3 percent – followed by financial services at 57.1 percent, (and) consumer-facing businesses at 44.4 percent," he said. "Traditional traders and non-AI manufacturers remain far more cautious, reflecting both the narrow AI-led export boom and tighter cash flow among smaller firms." Yeung noted that high operating costs topped the list of business concerns, followed by a global economic slowdown and geopolitical tensions. Companies, he said, see Asean and the Greater Bay Area as their leading regional expansion destinations, noting that nearly two-thirds of businesses are ramping up AI investment next year to drive productivity. Those investing the most in AI, Yeung pointed out, are also the ones hiring and raising pay the most. Overall, 26 percent of firms are planning to expand their headcount over the next 12 months, compared with 22.5 percent in 2025. Nearly 81 percent expect to either grow or maintain their current workforce.
+
+Edited by Raymond Yeung
+
+> 原文出處：[HK businesses broadly optimistic on 2027 outlook](https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Cyberattackers stronger than HK's defences: Sun Dong
+
+*2026-12-10*
+
+Cyberattackers stronger than HK's defences: Sun Dong
+
+2026-12-10 HKT 13:09
+
+![Sun Dong says he has issued urgent instructions to his team to deploy specialised AI agents to protect government systems. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881011_1_20261210122238.jpg?w=1200&ssl=1&quality=75)
+
+Sun Dong says he has issued urgent instructions to his team to deploy specialised AI agents to protect government systems. Photo: RTHK
+
+Hong Kong is in a very difficult position in terms of fending off AI-driven cyberattacks because the hackers are currently stronger than the city's defences, Secretary for Innovation, Technology and Industry Sun Dong said on Thursday. His comments came as he revealed that 500 small and medium enterprises have so far signed up for a one-off AI cybersecurity scan offered by the government free of charge. The vulnerability scan is one of 18 measures the government announced last month in response to a wave of cyberattacks and data leaks blamed on AI-driven automation. Sun added that a pilot programme designed to help affected SMEs patch technical vulnerabilities would be launched ahead of schedule. Originally planned for after April 1 next year, the programme is being fast-tracked with details to be announced by Cyberport. But the battle is far from over, the IT chief stressed, so longer-term fixes are essential with AI being used to counter AI. Sun said in the meantime, he had asked his team to deploy special AI agents to protect the government's internal systems. "Right now, the overall situation is [that] the attack ability is stronger than our defending ability. This is the situation," he said. "In this regard, I also suggest some organisations... as long as they find out some potential dangers, they may need to adopt immediate action, including temporarily shutting down their online services." Sun said he believed that the AI cybersecurity scans would find that many problems were not high-level technical issues but are rather management problems, including structural flaws that date back to when the IT systems were designed. He urged organisations to act as soon as vulnerabilities are identified, stressing that cybersecurity and personal data protection are a shared responsibility of the government and society.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Cyberattackers stronger than HK's defences: Sun Dong](https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Ocean Park to keep Water World open this winter
 
 *2026-12-10*
@@ -6,7 +208,7 @@ Ocean Park to keep Water World open this winter
 
 2026-12-10 HKT 12:36
 
-![Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881000_1_20261210113532.jpg?w=1200&ssl=1&quality=75)
+![Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881000_1_20261210151036.jpg?w=1200&ssl=1&quality=75)
 
 Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK
 
@@ -26,11 +228,11 @@ HKMA raises base rate by 0.25pc, in line with US Fed
 
 2026-12-10 HKT 11:19
 
-![Eddie Yue says that local banks will consider a basket of factors when deciding whether to adjust their lending rates. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881002_1_20261210111948.jpg?w=1200&ssl=1&quality=75)
+![Eddie Yue says that local banks will consider a basket of factors when deciding whether to adjust their lending rates. Photo: RTHK](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881002_1_20261210151506.jpg?w=1200&ssl=1&quality=75)
 
 Eddie Yue says that local banks will consider a basket of factors when deciding whether to adjust their lending rates. Photo: RTHK
 
-The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 per cent with immediate effect on Thursday, tracking a hike by the US Federal Reserve. HKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner. He told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band. He added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors. "On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment," Yue said. "US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions." Turning to card fraud, Yue urged members of the public to exercise caution if they have activated their bank card's overseas withdrawal function. That's after reports that several HSBC customers in Hong Kong have had money withdrawn from their accounts at ATMs overseas without their consent. Yue said these weren't cyberattacks, and the fraudsters appeared to have obtained magnetic stripe data from victims and made withdrawals at older ATMs abroad. He suggested that travellers set their overseas withdrawal limit back to zero upon returning to Hong Kong – which is the default for ordinary cardholders. The HKMA head reassured the public that it always treats cybersecurity as a supervisory priority, with banks instructed to conduct periodic self-assessments and stress tests. Additional guidance was issued to lenders in June to strengthen prevention, detect and patch vulnerabilities faster and improve system recovery and contingency readiness, in view of rising risks from AI-enabled attacks.
+The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent with immediate effect on Thursday, tracking a hike by the US Federal Reserve. HKMA Chief Executive Eddie Yue said Hong Kong's monetary and financial markets continue to operate in an orderly manner. He told reporters that if the interest rate differential between the Hong Kong dollar and the US dollar widens, carry trade activity may gradually push the local currency towards the weak side of the band. He added that the near-term direction of the Hong Kong dollar and interbank rates can vary because of local factors. "On Hong Kong dollar deposits and lending rates, banks will normally take into account factors such as the funding supply and demand, the level of interest rates, and their own funding cost structure to assess the merit and extent of adjustment," Yue said. "US interest rate adjustments are subject to considerable uncertainty and may influence the interest rate environment in Hong Kong. The public should carefully manage interest rate risk when making financial decisions."
 
 Edited by Raymond Yeung
 
@@ -136,7 +338,7 @@ Diana's 'revenge dress' sells for US$5.8mn at auction
 
 Princess Diana wore the daring off-the-shoulder gown in 1994 on the day that then-Prince Charles publicly admitted to being unfaithful. File photo: Reuters
 
-Princess Diana's famous "revenge dress" that she wore on the evening that then-Prince Charles made a public admission of adultery sold for US$5.8 million on Wednesday at a New York auction. Diana wore the daring off-the-shoulder gown to a gala dinner in London in 1994 on the day that her husband, now Britain's king, admitted during a TV interview to being unfaithful. The final sale price, which is recorded before taxes, far surpassed the US$150,000 to US$300,000 expected by Sotheby's, which said it was a world auction record for any fashion garment. The dress, designed by Greek-born Christina Stambolian, was previously auctioned for cancer and Aids charities in 1997, shortly before Diana died in a car accident in Paris at the age of 36. "Princess Diana turned the dress into one of the most powerful messages she ever made, during one of the most scrutinised and emotionally charged episodes of her life," Morgane Halimi of Sotheby's said in September. It "gave license to anyone, but especially women, to use fashion beyond adornment and much more intentionally and meaningfully: as a shield, a weapon or both," she said. Born on July 1, 1961, Diana hailed from the aristocratic Spencer family with close ties to the monarchy. Her father worked for King George VI and Queen Elizabeth II. Aged 20, she married Charles in 1981 after what the media portrayed as a fairy-tale romance. Heir to the throne Prince William was born the following year, followed by Prince Harry two years later. But in 1992 rumours stirred that the marriage was in trouble. Biographer Andrew Morton lifted the lid on Diana's misery with a revelatory book, based on audiotapes made by the princess in response to his questions via a mutual friend. The scandal deepened with further recriminations and allegations appearing in the media, before first Charles and then Diana admitted to being unfaithful. Queen Elizabeth publicly expressed her sadness and wrote to both Charles and Diana urging them to seek a divorce. On August 28, 1996, the divorce was granted and Diana was stripped of the title "royal highness." Still bearing the title Diana, Princess of Wales, she remained in the public eye. She had a summer fling with Egyptian tycoon Mohamed Al-Fayed's son Dodi Fayed, who was killed in the same crash that took Diana's life on August 31, 1997, as their car was pursued by paparazzi through Paris. Her death prompted an outpouring of public grief. Vast quantities of flowers piled up outside Buckingham Palace, and more than a million people lined London's streets to pay their respects at her funeral. (AFP)
+Princess Diana's famous "revenge dress" that she wore on the evening that then-Prince Charles made a public admission of adultery sold for US$5.8 million on Wednesday at a New York auction. Diana wore the daring off-the-shoulder gown to a gala dinner in London in 1994 on the day that her husband, now Britain's king, admitted during a TV interview to being unfaithful. The final sale price, which is recorded before taxes, far surpassed the US$150,000 to US$300,000 expected by Sotheby's, which said it was a world auction record for any fashion garment. The dress, designed by Greek-born Christina Stambolian, was previously auctioned for cancer and Aids charities in 1997, shortly before Diana died in a car accident in Paris at the age of 36. "Princess Diana turned the dress into one of the most powerful messages she ever made, during one of the most scrutinised and emotionally charged episodes of her life," Morgane Halimi of Sotheby's said in September. It "gave licence to anyone, but especially women, to use fashion beyond adornment and much more intentionally and meaningfully: as a shield, a weapon or both," she said. Born on July 1, 1961, Diana hailed from the aristocratic Spencer family with close ties to the monarchy. Her father worked for King George VI and Queen Elizabeth II. Aged 20, she married Charles in 1981 after what the media portrayed as a fairy-tale romance. Heir to the throne Prince William was born the following year, followed by Prince Harry two years later. But in 1992 rumours stirred that the marriage was in trouble. Biographer Andrew Morton lifted the lid on Diana's misery with a revelatory book, based on audiotapes made by the princess in response to his questions via a mutual friend. The scandal deepened with further recriminations and allegations appearing in the media, before first Charles and then Diana admitted to being unfaithful. Queen Elizabeth publicly expressed her sadness and wrote to both Charles and Diana urging them to seek a divorce. On August 28, 1996, the divorce was granted and Diana was stripped of the title "royal highness." Still bearing the title Diana, Princess of Wales, she remained in the public eye. She had a summer fling with Egyptian tycoon Mohamed Al-Fayed's son Dodi Fayed, who was killed in the same crash that took Diana's life on August 31, 1997, as their car was pursued by paparazzi through Paris. Her death prompted an outpouring of public grief. Vast quantities of flowers piled up outside Buckingham Palace, and more than a million people lined London's streets to pay their respects at her funeral. (AFP)
 
 Edited by Cecil Wong
 
@@ -156,7 +358,7 @@ ECB's Lagarde urges ramping up of security over AI
 
 The ECB's outgoing head, Christine Lagarde, is warning that the central bank needs to be prepared for future threats. File photo: Reuters
 
-The European Central Bank must make its encryption systems "as threat-proof as possible," the ECB's outgoing head Christine Lagarde said on Wednesday. Rapid advancements in artificial intelligence and the anticipated arrival of ultra-powerful quantum computers are fuelling concerns that the protocols used to protect communications, payments and banking data could be compromised. "We need to anticipate, we need to prepare," Lagarde, who leaves her role as ECB president in February, told a London conference. "That means that we have to review our own systems," she added. Lagarde reiterated that the ECB has an obligation to ensure that its 65 key vendors with access to its systems – as well as the banks it supervises – "are also equipped and...on alert." An ECB spokesperson said on Wednesday that the central bank is "closely monitoring the implications of advanced AI and quantum-related technologies for the banking sector." The institution's banking supervisor plans to send a letter – no earlier than 2027 – to the approximately 110 banking groups in the eurozone under its direct supervision, requesting they report on risks related to quantum computing and what action they are taking. The computing power required to break banking encryptions "is so massive that at least for the moment... it can only be engineered by state actors, not by the rogue guy who wants to break down the system and bring about chaos," added Lagarde, set to be replaced in the new year by Spanish former central bank chief Pablo Hernandez de Cos. Separately on Wednesday, the Bank of England said the first meeting of its Systemic Resilience Council last week agreed action for "enhancing cryptographic agility in preparation for post-quantum cryptography and developments in AI capability." Chaired by the BoE, "the Council brings together senior leaders from industry and the public sector to strengthen the cyber and operational resilience of the UK financial system," it added in a statement. (AFP)
+The European Central Bank must make its encryption systems "as threat-proof as possible," the ECB's outgoing head Christine Lagarde said on Wednesday. Rapid advancements in artificial intelligence and the anticipated arrival of ultra-powerful quantum computers are fuelling concerns that the protocols used to protect communications, payments and banking data could be compromised. "We need to anticipate, we need to prepare," Lagarde, who leaves her role as ECB president in February, told a London conference. "That means that we have to review our own systems," she added. Lagarde reiterated that the ECB has an obligation to ensure that its 65 key vendors with access to its systems – as well as the banks it supervises – "are also equipped and... on alert." An ECB spokesperson said on Wednesday that the central bank is "closely monitoring the implications of advanced AI and quantum-related technologies for the banking sector." The institution's banking supervisor plans to send a letter – no earlier than 2027 – to the approximately 110 banking groups in the eurozone under its direct supervision, requesting they report on risks related to quantum computing and what action they are taking. The computing power required to break banking encryptions "is so massive that at least for the moment... it can only be engineered by state actors, not by the rogue guy who wants to break down the system and bring about chaos," added Lagarde, set to be replaced in the new year by Spanish former central bank chief Pablo Hernandez de Cos. Separately on Wednesday, the Bank of England said the first meeting of its Systemic Resilience Council last week agreed action for "enhancing cryptographic agility in preparation for post-quantum cryptography and developments in AI capability." Chaired by the BoE, "the Council brings together senior leaders from industry and the public sector to strengthen the cyber and operational resilience of the UK financial system," it added in a statement. (AFP)
 
 Edited by Cecil Wong
 
@@ -172,11 +374,11 @@ US House votes to avert shutdown
 
 2026-12-10 HKT 07:43
 
-![While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880974_1_20261210074334.jpg?w=1200&ssl=1&quality=75)
+![While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880974_1_20261210074334.jpg?w=1200&ssl=1&quality=75)
 
-While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File Photo: Reuters
+While the House has passed legislation to continue funding the majority of the US federal government into late March, the Senate has postponed its vote as it works on a larger package. File photo: Reuters
 
-The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but the Senate postponed its own vote as lawmakers struggled to assemble a competing package that would wrap in other items. The different approaches in the two chambers, both controlled by Republicans, raised questions about whether Congress would be able to keep the government running past a midnight Friday deadline, or stumble into the fourth shutdown since President Donald Trump returned to office in January 2025. The House voted 344-74 to extend funding through March 19, 2027, drawing support from Republicans and Democrats alike. Such broad support could be hard to ignore in the Senate, where lawmakers are trying to put together a broader package that could limit funding for the Iran war and tackle other items from Congress' year-end to-do list. "It probably makes getting the bigger deal over here more challenging, I would say. But we'll see," Senate Majority Leader John Thune told reporters after the House vote. Senate Republicans were forced to postpone a procedural vote for a second time on Wednesday, when it became clear that they lacked the votes to move forward. Democrats said they would not back the effort until the actual text of the package had been released. Thune, a South Dakota Republican, held out hope that Democrats wanted to make a broader deal. But he added: "Our goal, as I've said all along, is to make sure that we fund the government." Senate negotiations appear to have hit a hurdle over Democratic demands to limit funding for the Iran war. The unpopular conflict has spiked energy costs and helped Democrats to win control of Congress in last month's midterm elections. Democrats will take over the House and Senate in January. US Senator Tim Kaine, Democrat of Virginia, said Senate negotiators were nearing a potential deal. “The other side was not interested in this months ago. They’re very interested in it now,” he told reporters. Aside from the broader issues that the Senate is trying to incorporate, both the House and Senate would largely continue funding at current levels, with additional money for Navy shipbuilding and military cyber and AI programs. The Senate bill adds US$12.5 billion for the Federal Aviation Administration, which sought additional funds after a national ground stop last month. (Reuters)
+The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but the Senate postponed its own vote as lawmakers struggled to assemble a competing package that would wrap in other items. The different approaches in the two chambers, both controlled by Republicans, raised questions about whether Congress would be able to keep the government running past a midnight Friday deadline, or stumble into the fourth shutdown since President Donald Trump returned to office in January 2025. The House voted 344-74 to extend funding through March 19, 2027, drawing support from Republicans and Democrats alike. Such broad support could be hard to ignore in the Senate, where lawmakers are trying to put together a broader package that could limit funding for the Iran war and tackle other items from Congress' year-end to-do list. "It probably makes getting the bigger deal over here more challenging, I would say. But we'll see," Senate Majority Leader John Thune told reporters after the House vote. Senate Republicans were forced to postpone a procedural vote for a second time on Wednesday, when it became clear that they lacked the votes to move forward. Democrats said they would not back the effort until the actual text of the package had been released. Thune, a South Dakota Republican, held out hope that Democrats wanted to make a broader deal. But he added: "Our goal, as I've said all along, is to make sure that we fund the government." Senate negotiations appear to have hit a hurdle over Democratic demands to limit funding for the Iran war. The unpopular conflict has spiked energy costs and helped Democrats to win control of Congress in last month's midterm elections. Democrats will take over the House and Senate in January. Senator Tim Kaine, Democrat of Virginia, said Senate negotiators were nearing a potential deal. “The other side was not interested in this months ago. They’re very interested in it now,” he told reporters. Aside from the broader issues that the Senate is trying to incorporate, both the House and Senate would largely continue funding at current levels, with additional money for Navy shipbuilding and military cyber and AI programmes. The Senate bill adds US$12.5 billion for the Federal Aviation Administration, which sought additional funds after a national ground stop last month. (Reuters)
 
 Edited by Cecil Wong
 
@@ -196,7 +398,7 @@ US House approves Chinese car ban bill
 
 Critics say the bill – if approved by the Senate – would keep low-cost, high-quality Chinese EVs out of US market. File photo: Reuters
 
-The US House of Representatives on Wednesday unanimously passed legislation by voice vote that would ban Chinese cars until at least 2042 in the US, the most significant auto legislation in decades, but it still faces an uncertain future in the Senate. Lawmakers have warned that Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers. Republican Senator Bernie Moreno of Ohio and Democrat Elissa Slotkin of Michigan are trying to get fast-track approval in the Senate, where the measure has overwhelming support. But Republican Senator Rand Paul of Kentucky remains opposed, and the bill may not be able to get approval before the current Congress adjourns this month. The legislation could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. A regulation imposed by former US President Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China. "If we allow Chinese-made cars into America, there will be devastating job losses and factory closures that ensure we will never again have an arsenal of democracy," said Representative John Moolenaar, a Michigan Republican who chairs the House Select Committee on China. Representative Debbie Dingell, a Michigan Democrat, added: "This legislation blocks Chinese vehicles and automotive technology from flooding our market." Lawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement last week it would close its century-old factory in Germany. The Chinese Embassy in Washington did not immediately respond to a request for comment. The bill would ban Chinese cars until at least 2042 in the United States, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models. "US automakers and their congressional buddies are afraid Americans will prefer better made, higher tech and money-saving Chinese EVs over American gas guzzlers. So rather than compete, they’re banning them,” said Dan Becker, director of the Center for Biological Diversity’s Safe Climate Transport Campaign. (Reuters)
+The US House of Representatives on Wednesday unanimously passed legislation by voice vote that would ban Chinese cars until at least 2042 in the US, the most significant auto legislation in decades, but it still faces an uncertain future in the Senate. Lawmakers have warned that Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers. Republican Senator Bernie Moreno of Ohio and Democrat Elissa Slotkin of Michigan are trying to get fast-track approval in the Senate, where the measure has overwhelming support. But Republican Senator Rand Paul of Kentucky remains opposed, and the bill may not be able to get approval before the current Congress adjourns this month. The legislation could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. A regulation imposed by former US president Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China. "If we allow Chinese-made cars into America, there will be devastating job losses and factory closures that ensure we will never again have an arsenal of democracy," said Representative John Moolenaar, a Michigan Republican who chairs the House Select Committee on China. Representative Debbie Dingell, a Michigan Democrat, added: "This legislation blocks Chinese vehicles and automotive technology from flooding our market." Lawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement last week it would close its century-old factory in Germany. The Chinese Embassy in Washington did not immediately respond to a request for comment. The bill would ban Chinese cars until at least 2042 in the United States, but would allow the US Commerce Department to extend the ban indefinitely on national security grounds. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models. "US automakers and their congressional buddies are afraid Americans will prefer better made, higher tech and money-saving Chinese EVs over American gas guzzlers. So rather than compete, they’re banning them,” said Dan Becker, director of the Center for Biological Diversity’s Safe Climate Transport Campaign. (Reuters)
 
 Edited by Cecil Wong
 
@@ -236,7 +438,7 @@ US Fed raises rates, sees more hikes coming
 
 US Federal Reserve Chair Kevin Warsh said inflation is "too high" but the US economy is "strong and durably so". Photo: Reuters
 
-The US Federal Reserve on Wednesday hiked interest rates by a quarter of a percentage point and signalled more increases next year, as policymakers brushed off US President Donald Trump's demands for a rate cut and pressed on with efforts to contain inflation that Trump's hand-picked central bank chief flatly decried as "too high." The hike, which pushed the central bank's overnight interest rate to the 4.00-4.25 percent range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer. New projections show the Fed hiking rates by at least another half of a percentage point in 2027, and 8 of 18 officials see a third quarter-percentage-point increase over the year. Fed Chairman Kevin Warsh does not submit projections, but at his post-meeting press conference said: "Inflation is too high, and it's our job to bring it down." "We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed," Warsh said. "The trends going into today's meeting show that further action was needed. So, by unanimous vote just earlier today, we removed a second dose of accommodation. We're using our tools to lower inflation." Warsh noted that 52 percent of the individual components of the Personal Consumption Expenditures Price Index used by the Fed for its 2 percent inflation target were still rising at annual rates exceeding 3 percent. "The dot plot points to 50 basis points of tightening next year, and inflation forecasts were revised higher," said Seema Shah, chief global strategist at Principal Asset Management, referring to the chart that maps out Fed policymakers' policy rate projections. "This Fed intends to finish the job." "The real risk is that markets – and the Fed itself – are still underpricing the hiking cycle. Inflation has sat above target for almost six years, and the forces that were meant to pull it back down look less reliable by the day. Upgraded growth forecasts give the Fed cover to keep tightening, and its reaction function is tilting hawkish. The short, shallow cycle priced in today may not be enough," Shah said. US stocks initially moved lower after the rate decision but rebounded to finish the day little changed. CME Group rate futures showed the chance of another quarter-percentage-point hike in January at about 70 percent, with roughly even odds of a third increase in March. Trump, who selected Warsh for the top Fed job earlier this year and expected him to lower borrowing costs, had pushed for a "giant" rate cut ahead of the central bank's decision. A Trump aide had emailed the individual members of the Fed's Board of Governors over the weekend with Trump's detailed demand, news media reported, a missive that Warsh said he had not received. "None of them took it as that consequential of news," Warsh said in his press conference. Inflation has been above the Fed's 2 percent target for more than five years. After falling in the first months of the second Trump administration, it has risen steadily and now sits more than a percentage point above the targeted level. "Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal," the US central bank's Federal Open Market Committee said in its latest policy statement. It was issued along with new economic projections showing officials anticipate the policy rate will rise by another half of a percentage point, at least, by the end of 2027, before falling over the course of 2028. "Inflation remains elevated," the Fed said. "Economic activity is expanding at a strong pace.... Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce." Trump bemoaned the Fed's decision in a late-afternoon posting on his Truth Social platform. "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America," Trump wrote. "Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt – Our Interest Costs would be lowered, and our Economy would soar." The updated Fed policymaker projections boosted the outlook for the economy in coming years, with overall growth expected to end this year at 2.9 percent versus the 2.3 percent seen in the previous projections in September, and at 2.5 percent next year versus the previously projected 2.4 percent. The unemployment rate is seen remaining at 4.2 percent next year, with inflation ebbing from 3.7 percent to 2.4 percent. Long-term trend growth was marked up to 2.2 percent from 2 percent, a possible acknowledgment of improvements in the supply side of the economy. The estimated long-term "neutral" rate of interest was boosted to 3.4 percent from 3.2 percent, another nod to structural changes that may be underway in the economy. (Reuters)
+The US Federal Reserve on Wednesday hiked interest rates by a quarter of a percentage point and signalled more increases next year, as policymakers brushed off US President Donald Trump's demands for a rate cut and pressed on with efforts to contain inflation that Trump's hand-picked central bank chief flatly decried as "too high." The hike, which pushed the central bank's overnight interest rate to the 4.00-4.25 percent range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer. New projections show the Fed hiking rates by at least another half of a percentage point in 2027, and 8 of 18 officials see a third quarter-percentage-point increase over the year. Fed Chairman Kevin Warsh does not submit projections, but at his post-meeting press conference said: "Inflation is too high, and it's our job to bring it down." "We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed," Warsh said. "The trends going into today's meeting show that further action was needed. So, by unanimous vote just earlier today, we removed a second dose of accommodation. We're using our tools to lower inflation." Warsh noted that 52 percent of the individual components of the Personal Consumption Expenditures Price Index used by the Fed for its 2 percent inflation target were still rising at annual rates exceeding 3 percent. "The dot plot points to 50 basis points of tightening next year, and inflation forecasts were revised higher," said Seema Shah, chief global strategist at Principal Asset Management, referring to the chart that maps out Fed policymakers' policy rate projections. "This Fed intends to finish the job." "The real risk is that markets – and the Fed itself – are still underpricing the hiking cycle. Inflation has sat above target for almost six years, and the forces that were meant to pull it back down look less reliable by the day. Upgraded growth forecasts give the Fed cover to keep tightening, and its reaction function is tilting hawkish. The short, shallow cycle priced in today may not be enough," Shah said. US stocks initially moved lower after the rate decision but rebounded to finish the day little changed. CME Group rate futures showed the chance of another quarter-percentage-point hike in January at about 70 percent, with roughly even odds of a third increase in March. Trump, who selected Warsh for the top Fed job earlier this year and expected him to lower borrowing costs, had pushed for a "giant" rate cut ahead of the central bank's decision. A Trump aide had emailed the individual members of the Fed's Board of Governors over the weekend with Trump's detailed demand, news media reported, a missive that Warsh said he had not received. "None of them took it as that consequential of news," Warsh said in his press conference. Inflation has been above the Fed's 2 percent target for more than five years. After falling in the first months of the second Trump administration, it has risen steadily and now sits more than a percentage point above the targeted level. "Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal," the US central bank's Federal Open Market Committee said in its latest policy statement. It was issued along with new economic projections showing officials anticipate the policy rate will rise by another half of a percentage point, at least, by the end of 2027, before falling over the course of 2028. "Inflation remains elevated," the Fed said. "Economic activity is expanding at a strong pace... Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce." Trump bemoaned the Fed's decision in a late-afternoon posting on his Truth Social platform. "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America," Trump wrote. "Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt – Our Interest Costs would be lowered, and our Economy would soar." The updated Fed policymaker projections boosted the outlook for the economy in coming years, with overall growth expected to end this year at 2.9 percent versus the 2.3 percent seen in the previous projections in September, and at 2.5 percent next year versus the previously projected 2.4 percent. The unemployment rate is seen remaining at 4.2 percent next year, with inflation ebbing from 3.7 percent to 2.4 percent. Long-term trend growth was marked up to 2.2 percent from 2 percent, a possible acknowledgment of improvements in the supply side of the economy. The estimated long-term "neutral" rate of interest was boosted to 3.4 percent from 3.2 percent, another nod to structural changes that may be underway in the economy. (Reuters)
 
 Edited by Cecil Wong
 
@@ -1805,207 +2007,3 @@ A dramatic goal-line defensive stand gave New England a thrilling 26-24 NFL vict
 Edited by Nazvi Careem
 
 > 原文出處：[Patriots beat Bills again as Purdy sparks 49ers win](https://news.rthk.hk/rthk/en/component/k2/1880556-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'Man City officials misled inquiry into club finances'
-
-*2026-12-07*
-
-'Man City officials misled inquiry into club finances'
-
-2026-12-07 HKT 08:12
-
-![The independent commission probing Man City's finances said a "disguised funding scheme" overstated the club's revenue by more than £830 million. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880542_1_20261207081240.jpg?w=1200&ssl=1&quality=75)
-
-The independent commission probing Man City's finances said a "disguised funding scheme" overstated the club's revenue by more than £830 million. File photo: Reuters
-
-Manchester City board member Simon Pearce and chief executive Ferran Soriano misled an independent commission investigating the club's finances, according to a 958-page ruling published by the English Premier League on Sunday. The league released the independent commission's full decision and 37 appendices weeks after announcing that City had been found guilty of 114 breaches of its financial rules over a nine-season period, accusing the club of using "sham contracts" to artificially inflate revenue. The commission also said it had "no doubt" that chairman Khaldoon Al Mubarak had approved the arrangement, adding that it could not have operated without his authorisation. It identified Al Mubarak as one of nine members of City's leadership, including Soriano and Pearce, that had "knowledge and approval" of the "disguised funding scheme". Responding to the publication of the full ruling, City said it strengthened the club's appeal, arguing that newly public evidence showed its owner did not fund sponsorship agreements scrutinised during the proceedings. The commission identified Pearce as "one of the architects" of what it described as a disguised funding scheme and a driving force behind its implementation. It concluded Pearce had not been truthful about his knowledge and understanding of sponsorship funding arrangements and had sought to mislead the panel. The ruling was also highly critical of Soriano. While it found his evidence reliable on factual matters such as chronology, the commission concluded he had not been truthful about his knowledge of sponsorship funding issues and had attempted to mislead the panel. The commission concluded that City owner Sheikh Mansour bin Zayed Al Nahyan was unaware of the disguised funding scheme, saying it had found no direct evidence that he knew about or authorised the arrangement. The charges primarily concerned the misstatement of financial information, non-compliance with Uefa Club Licensing and Financial Fair Play regulations, breaches of Premier League Profitability and Sustainability Rules and a failure to cooperate fully with the league's investigation. The commission found that City operated a "Disguised Funding Scheme" from 2009-10 to 2017-18, under which equity contributions from owner Abu Dhabi United Group, routed through third-party or state-linked arrangements, were recorded as commercial sponsorship revenue. It concluded that the practice overstated the club's revenue by more than £830 million. Former City manager Roberto Mancini also features prominently throughout the ruling, which found the club understated his remuneration by more than £8 million. According to the commission, a significant portion of Mancini's pay, under the so-called "Mancini Agreement", was not recorded as a liability of the club in his employment contract or elsewhere. Instead, it was structured through a consultancy arrangement, meaning the full cost of his remuneration was not reflected in City's accounts. Manchester City deny wrongdoing and lodged an appeal on October 1. The Premier League said it expects the appeal to be heard "shortly" and resolved in 2027. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：['Man City officials misled inquiry into club finances'](https://news.rthk.hk/rthk/en/component/k2/1880542-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Verstappen ends season with win at Abu Dhabi
-
-*2026-12-07*
-
-Verstappen ends season with win at Abu Dhabi
-
-2026-12-07 HKT 08:01
-
-![Red Bull's Max Verstappen pays tribute to his late uncle Johan after winning the Abu Dhabi Grand Prix. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880540_1_20261207080115.jpg?w=1200&ssl=1&quality=75)
-
-Red Bull's Max Verstappen pays tribute to his late uncle Johan after winning the Abu Dhabi Grand Prix. Photo: Reuters
-
-An emotional Max Verstappen secured a record sixth victory at the season-ending Abu Dhabi Grand Prix on Sunday with one of the most audacious and rousing late-braking triumphs of his career in a nail-biting conclusion to the year. After declaring his Red Bull car to be falling apart mid-race, the Dutchman recovered from sixth to scythe to the front and pass McLaren's Oscar Piastri on the penultimate lap and seize a tearful victory. Verstappen lost his uncle Johan during the week while his father Jos had suffered an accident while competing in a rally in Belgium. "A crazy race," he said. "It's been such a very emotional week, losing a family member, which was very tough to take. I promised my family that I was going to win for him – and I did that, so I am incredibly proud of that." Verstappen, whose helmet bore the words "Always in our hearts", was also taking part in his final outing with his McLaren-bound race engineer Gianpiero "GP" Lambiase, who has been with him since 2016 and who guided him to his four world titles. "At the same time, I also know it is my final race with GP, so there are a lot of emotions coming together and also really wanting to win today so to be able to do that was just incredible." This was Verstappen's 76th win of his career and his fifth this year. The 29-year-old, who has now won the final race of the year at the Yas Marina Circuit six times in seven years, came home 1.672 seconds clear of Piastri with new world champion Kimi Antonelli of Mercedes finishing third. Verstappen, who also announced this week that his partner Kelly is expecting their second child, and team-mate Isack Hadjar, who could only finish eighth after taking his first pole position, also managed to secure third place for Red Bull in the constructors' championship. Lando Norris looked to have sealed it for McLaren after crossing the line in fourth but post-race the 2025 champion was handed a five-second penalty for leaving the track at Turn 6 and gaining an advantage as he battled with the Mercedes of George Russell. That saw him drop to fifth and meant that Red Bull pipped McLaren by a single point which also means an estimated US$10 million in prize money. "I'd have loved to have hung on for the win," said Piastri, who has reeled off three consecutive podium finishes at the end of the season. "It's not been the easiest of years, but I think that was by far the best race I've had this year. I wish it had ended two laps earlier." Russell's fourth place secured him third place in the drivers' championship behind Antonelli and Verstappen. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Verstappen ends season with win at Abu Dhabi](https://news.rthk.hk/rthk/en/component/k2/1880540-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Arsenal earn draw as Sunderland down Newcastle
-
-*2026-12-07*
-
-Gabriel Magalhaes rode to Arsenal's rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday...
-
-Arsenal earn draw as Sunderland down Newcastle
-
-2026-12-07 HKT 07:55
-
-![Gabriel Magalhaes equalised for Arsenal to restore their four-point lead at the top of the Premier League table. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880539_1_20261207075502.jpg?w=1200&ssl=1&quality=75)
-
-Gabriel Magalhaes equalised for Arsenal to restore their four-point lead at the top of the Premier League table. Photo: Reuters
-
-Gabriel Magalhaes rode to Arsenal's rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday as Sunderland inflicted another painful derby defeat on Newcastle. Arsenal restored their four-point lead after the leading contenders all dropped points, but four successive league draws have stopped the Gunners from opening up a more commanding advantage. Tottenham were made to rue a missed opportunity themselves as their wait for a first north London derby win since 2022 goes on. Mohammed Kudus's stunning overhead kick opened the scoring for Roberto De Zerbi's men just before half-time. Gabriel powered home a header from Declan Rice's free-kick to bring the Gunners level. But Tottenham were twice inches away from a winner when Pedro Porro hit the post and then the crossbar from outside the box. A point does at least halt Spurs' five-game losing run against their local rivals. Tottenham remain in 10th, but just four points outside the top four after a run of one defeat in nine games. Sunderland boosted their chances of Premier League survival by extending their derby dominance over Newcastle with a 1-0 win at St James' Park. The injury-ravaged Black Cats began the day second bottom of the table but moved above Manchester United thanks to Trai Hume's penalty and Amar Dedic's red card in first-half stoppage time. Newcastle had turned a corner after a difficult start under Matthias Jaissle with impressive victories over Brighton and United in the past week. But the Magpies undid that good work in the fixture that matters most on Tyneside, as Sunderland stretched their unbeaten run in league fixtures between the sides to 12 games stretching back to 2011. First-half substitute Dedic received his first yellow card for wrestling Wilson Isidor to the ground, and a spot-kick was awarded after a VAR review. Lukas Hornicek got a hand to Hume's penalty, but the Northern Irishman put just enough power on the shot to beat the Czech goalkeeper. Moments later Dedic dived in foolishly on Chemsdine Talbi and was shown a second booking. Sunderland remain in the relegation zone but only on goal difference behind Ipswich, closing to within one point of Fulham in the battle for survival. "Important win for two reasons. We need points in the Premier League, with nine players sidelined, important players," said Sunderland boss Regis Le Bris. Fulham twice came from behind to hold Everton to a 2-2 draw at the Hill Dickinson Stadium. Thierno Barry scrambled home the opening goal from a corner but the lead lasted only three minutes before Hugo Larsson equalised. Kiernan Dewsbury-Hall restored Everton's advantage in the second half, but the Toffees are now winless in their last four games after failing to hold on for the three points. Kenny Tete, a longtime target for Everton, headed in to rescue a fifth draw in six games for Fulham. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Arsenal earn draw as Sunderland down Newcastle](https://news.rthk.hk/rthk/en/component/k2/1880539-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Betis snatch victory over Atletico in 11-goal thriller
-
-*2026-12-07*
-
-Betis snatch victory over Atletico in 11-goal thriller
-
-2026-12-07 HKT 07:45
-
-![Real Betis earned a thrilling 6-5 victory over Atletico Madrid in a La Liga clash for the ages. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880531_1_20261207071106.jpg?w=1200&ssl=1&quality=75)
-
-Real Betis earned a thrilling 6-5 victory over Atletico Madrid in a La Liga clash for the ages. Photo: Reuters
-
-Ez Abde earned Real Betis an astonishing 6-5 victory at Atletico Madrid on Sunday in an all-time great La Liga clash. Hosts Atletico, third, took an early two goal lead on Betis, fourth, who pulled one back before half-time in the high-octane thriller. Three Betis goals in 10 minutes at the start of the second half gave them the advantage but Atletico then netted three in a row to go back ahead. Troy Parrott tied the score at five each and Abde scored his second of the night in the 100th minute to earn his team the three points on a wild night in the Spanish capital. "It was a crazy game... we effectively won it twice, and what's happened to us just can't happen," Atletico captain Koke told Movistar. "At 2-0 up they put four goals past us, we turned the game around and then let them turn it around again, and that can't happen." Betis moved four points behind Atletico with a game in hand on Diego Simeone's side, once famed for their defensive strength. "Above all (I'm feeling) euphoria, I can't think straight now, it was crazy," match-winner Abde told Movistar. "It was a really crazy match and honestly we're very happy to win here above all, because it's a very tough place to go." Marc Pubill volleyed home superbly from a corner to give Atletico the lead in the sixth minute. Giuliano Simeone doubled his team's advantage after Jonathan David's cushioned header into his path. Former Real Madrid playmaker Isco pulled one back for the visitors before the interval with a precise curling finish into the top corner from just inside the area. Betis scored within seconds after the break, with Morocco international Abde breaking in behind and coolly slotting past Jan Oblak. It was the first of three goals in a 10-minute blitz for the visitors, with Cucho Hernandez finishing an excellent team move to put Betis ahead. Nelson Deossa lashed home from long range to extend their lead to 4-2 after 55 minutes. However Atletico pulled level with two goals inside four minutes from Alex Baena and then David from point-blank range after Julian Alvarez set him up. Canada international David then won a penalty for Atletico under a clumsy foul by Marc Bartra. Alvaro Valles saved Alejandro Grimaldo's spot kick but the defender was able to take it again because of encroachment, and slotted home at the second time of asking for Atletico's fifth. The Rojiblancos could not hold on and Irish striker Parrott pulled Betis level with a neat low finish, becoming the 10th different goalscorer of the night, before nine minutes of stoppage time were added on. With just seconds remaining Abde secured Betis the three points with a precise finish into the bottom corner. Betis's win cemented a fine weekend for La Liga leaders Barcelona after they thrashed Celta Vigo 4-1 on Saturday, with second place Real Madrid drawing 1-1 at Athletic Bilbao earlier Sunday. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Betis snatch victory over Atletico in 11-goal thriller](https://news.rthk.hk/rthk/en/component/k2/1880531-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Meloni and Le Pen meet to mend ties
-
-*2026-12-07*
-
-Meloni and Le Pen meet to mend ties
-
-2026-12-07 HKT 07:43
-
-![Marine Le Pen is attending the Atreju gathering hosted by Brothers of Italy, the party of Italian Prime Minister Giorgia Meloni, in Rome. Photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880537_1_20261207074338.jpg?w=1200&ssl=1&quality=75)
-
-Marine Le Pen is attending the Atreju gathering hosted by Brothers of Italy, the party of Italian Prime Minister Giorgia Meloni, in Rome. Photo: Reuters
-
-Italian Prime Minister Giorgia Meloni and French far-right leader Marine Le Pen met in Rome on Sunday after years of strained relations, as both look ahead to elections next year that could reshape Europe's political balance. The leader of France's National Rally (RN) party, who leads opinion polls ahead of the French presidential vote in April, was in the Italian capital to address Atreju, the annual festival of Meloni's Brothers of Italy party. Meloni and Le Pen met privately beforehand at a lunch where they talked about possible areas of cooperation. "It was a very pleasant lunch, with no language barrier, as Giorgia Meloni speaks perfect French," Le Pen told reporters. "We discussed all the issues that concern us, as well as the pressing topics of the moment," she said. Budget constraints were a "critical" issue for both countries, added Le Pen, who this week heaped praise on Meloni while at the same time acknowledging political differences. Le Pen had previously signalled she would seek Italy's support in delaying an agreement on the European Union's next seven-year budget and tightening immigration policies. Sunday's meeting marks a significant thaw in relations between the two. Tensions flared during the 2023 migration crisis, when Le Pen suggested Meloni was a coward for allowing migrants to land on the Italian island of Lampedusa. "I thank Marine Le Pen for taking part in Atreju. Her presence offered a valuable opportunity to meet and exchange views. Thank you for sharing this occasion with us," Meloni said in a Facebook post. Carlo Fidanza, head of Brothers of Italy's delegation in the European Parliament, said elections in Spain and Poland were encouraging closer ties among right-wing parties, potentially steering the EU back towards "pragmatism and common sense". Brothers of Italy traces its roots to a neo-fascist group set up after World War Two, but Meloni has looked to distance herself from the far right in recent years. Meloni, who says her party is mainstream conservative, will be seeking a second term in a general election due next year. Le Pen repeatedly invoked the idea of a European "renaissance", the historical and cultural movement that began in Italy, in a speech lasting around 20 minutes. With Meloni looking on from the front row, Le Pen appealed for closer political cooperation, urging Europe's nationalist forces to unite and reshape the balance of power in Brussels. "It is up to us to bring about a new democratic majority among the peoples and nations of Europe. A new majority in Brussels, driven by the strength of our peoples, will chart a new course for our entire continent," she said. The two previously failed to unite their rival political groups in the European Parliament in 2024. Brothers of Italy belongs to the European Conservatives and Reformists (ECR) group and has pursued a strategy of working with EU institutions to maximise Italian influence in Brussels, while RN belongs to the more eurosceptic Patriots for Europe. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Meloni and Le Pen meet to mend ties](https://news.rthk.hk/rthk/en/component/k2/1880537-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Pakistan accuses India of orchestrating mine attack
-
-*2026-12-07*
-
-Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project i...
-
-Pakistan accuses India of orchestrating mine attack
-
-2026-12-07 HKT 07:37
-
-![Eight hostages died in the attack on the Reko Diq copper-gold mine before Pakistani soldiers killed the hostage-takers. Photo: handout via Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880536_1_20261207073745.jpg?w=1200&ssl=1&quality=75)
-
-Eight hostages died in the attack on the Reko Diq copper-gold mine before Pakistani soldiers killed the hostage-takers. Photo: handout via Reuters
-
-Jamie Clarke reports
-
-Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project in southwestern Pakistan, where militants killed eight hostages, including an Australian and two South Africans. Interior Minister Mohsin Naqvi said he had no doubt India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation. India’s Ministry of External Affairs dismissed Pakistan’s allegations as “baseless” and urged Islamabad to address its own problems and stop blaming others. Naqvi spoke during a televised news conference in Islamabad hours after Canadian mining company Barrick said it was suspending all operations at the site. The company gave no timeline for resuming work. Separatist groups have largely targeted smaller mines and transportation routes in Balochistan, with few attacks on major projects such as Reko Diq. Some analysts said the attack marked a significant escalation in the insurgency and could jeopardise efforts to attract foreign investment. Naqvi said the attack began on Saturday when a vehicle packed with explosives blew up near the mining camp in Chagai district and militants drove into the compound in a second vehicle. Pakistani officials said the gunmen took about two dozen people hostage and recorded propaganda videos before killing eight of the captives. The Balochistan Liberation Front, one of several separatist groups in the province, has claimed responsibility. Naqvi alleged that a representative of India’s intelligence agency met in Afghanistan’s Kandahar Province in August with Pakistani militant commander Hafiz Gul Bahadur and Baloch Liberation Army commander Bashir Zeb. Naqvi said Zeb sought help because his group was struggling to recruit fighters and that the Pakistani Taliban were told at the meeting to assist the separatists. He said intercepted communications indicated that the attackers were in touch during the assault with a handler he identified as an Indian intelligence operative. Pakistan’s Foreign Ministry said late on Saturday that security forces killed all seven attackers during a rescue operation. A Pakistani soldier was also killed. Naqvi said security forces rescued 1,693 people, including foreign nationals. The Pakistani government said a swift response prevented the gunmen from taking more hostages and that army commandos secured the camp and evacuated employees. In a statement late Saturday, Barrick said four of its employees and four contractors were killed and their families had been notified. “We condemn this horrific attack and are devastated by the loss of our colleagues,” said Mark Hill, Barrick’s chief executive officer. “No words can express the heartbreak of the families who have lost those they love, and we are doing everything we can to support them.” South Africa’s Foreign Ministry confirmed that two South Africans were killed. Ministry spokesperson Nelson Kgwete condemned the “cold-blooded and heinous act of terror in the strongest possible terms.” Australia initially said two of its citizens had been kidnapped and later confirmed that one was killed. Foreign Minister Penny Wong said “a number of other Australians affected by the attack” were safe, citing Pakistani officials. Officials in Canberra put the number of hostages at 30 but did not say where that figure came from. (AP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Pakistan accuses India of orchestrating mine attack](https://news.rthk.hk/rthk/en/component/k2/1880536-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'F16 brought down by another US aircraft'
-
-*2026-12-07*
-
-'F16 brought down by another US aircraft'
-
-2026-12-07 HKT 07:28
-
-![US Central Command said an F-16 was "incorrectly targeted" by another US aircraft near the Strait of Hormuz on Friday. File photo: AFP](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880535_1_20261207072854.jpg?w=1200&ssl=1&quality=75)
-
-US Central Command said an F-16 was "incorrectly targeted" by another US aircraft near the Strait of Hormuz on Friday. File photo: AFP
-
-A preliminary assessment indicates that "incorrect targeting" by another American aircraft brought down a US Air Force F-16 jet near the Strait of Hormuz on Friday, the US military said on Sunday. The statement posted to social media by US Central Command represented the first public explanation of the downing offered by the American military. "Centcom's preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft," Central Command stated. "The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz," it added, referring to Iran's Islamic Revolutionary Guard Corps. A full investigation into the circumstances of the incident is ongoing, it said. The F-16 pilot was rescued and was "in good condition," the US military said on Friday. US President Donald Trump told reporters on Saturday that the rescued pilot was "in great shape." Iran gave conflicting accounts on Saturday, with its armed forces saying the American jet had been mistakenly shot down by another US F-16 while the semi-official Mehr news agency said the aircraft was downed by the Iranian army's 15 Khordad air defense system. A US F-15E jet was shot down ⁠over Iran in April, and one of the crewmen was rescued within hours, while US special forces recovered another days later. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：['F16 brought down by another US aircraft'](https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Riyadh skyscraper struck by drone in Houthi attack
-
-*2026-12-07*
-
-Riyadh skyscraper struck by drone in Houthi attack
-
-2026-12-07 HKT 07:27
-
-![The Faisaliah Tower in Riyadh was hit by a drone strike attributed to Yemen's Houthis. Photo: Saudi Press Agency via Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880534_1_20261207072747.jpg?w=1200&ssl=1&quality=75)
-
-The Faisaliah Tower in Riyadh was hit by a drone strike attributed to Yemen's Houthis. Photo: Saudi Press Agency via Reuters
-
-A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and no injuries, according to Saudi civil defense, in the fifth Houthi strike on an office tower in the Saudi capital since November. Yemen's Houthis claimed responsibility on the Iran-backed group's Telegram channel, a day after they threatened to strike the more than 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Yemeni capital Sanaa. Saudi authorities said they had intercepted several Houthi drones launched at Riyadh on Sunday but added a projectile had hit a tower. A Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure bearing a large glass orb that contains a restaurant and observation area. Faisaliah is Riyadh's oldest skyscraper and hosts a mixed-use complex, including an office block and a luxury shopping mall, as well as residences. Fighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also firing at Saudi cities. Attacks have caused damage to five Riyadh office towers in less than a month, with the Houthis declaring Saudi airspace and business hubs military areas, while Saudi authorities affirm their efforts to defend their infrastructure. A strike damaged a little-known office building just a few blocks from the Faisaliah Tower a few days ago, while the headquarters of the Saudi sovereign wealth fund was struck twice and state oil giant Aramco's offices once in November. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Riyadh skyscraper struck by drone in Houthi attack](https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Israel's Eisenkot announces new government
-
-*2026-12-07*
-
-Israel's Eisenkot announces new government
-
-2026-12-07 HKT 07:15
-
-![A minority government led by Gadi Eisenkot is widely expected to be backed by most of the 19 members of Israel's Arab-led parties. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880532_1_20261207071514.jpg?w=1200&ssl=1&quality=75)
-
-A minority government led by Gadi Eisenkot is widely expected to be backed by most of the 19 members of Israel's Arab-led parties. File photo: Reuters
-
-Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days. The confidence vote by the parliament, or Knesset, must be held within a week and will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners. That could set the stage for a turn in Israeli policy toward the Palestinians and in the region. Eisenkot has pledged to crack down on surging settler violence in the occupied West Bank and vowed to cooperate with US President Donald Trump's postwar Gaza plan. He has also stated that he does not see an imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied. Eisenkot was tapped to form a government after Israel's inconclusive October 27 election, in which neither he and his allies, nor Netanyahu and his partners, won a majority in the 120-seat Knesset. However, Eisenkot is betting he can form a minority government with just the 47 seats secured by his centre-right Yashar party and its allies. "We have no choice but to form a new government first – an emergency government – and then continue negotiations to broaden it from a position of stability and strength," Eisenkot said. "We will make every effort to broaden the government, both before it is sworn in and afterward." Eisenkot said on Friday that he will seek another election if he fails to broaden his ruling coalition after taking office. A minority government would be inherently fragile, but it would allow Eisenkot to take ⁠office and end Netanyahu's premiership. To do that, his new government would need to win a simple majority in a parliament confidence vote – meaning more votes in favour than against. While the prime minister's Likud party is still the largest in parliament, Netanyahu faces a Knesset majority intent on unseating him after one of the country's most tumultuous eras. An Eisenkot-led minority government is widely expected to be backed by most of the 19 members of Israel's Arab-led parties, giving him enough votes. After Eisenkot's announcement, both Arab parties offered congratulations. Likud said that Eisenkot has opted to form a government backed by Israel's enemies. To shore up further support, Eisenkot has been negotiating a coalition deal with ultra-Orthodox United Torah Judaism (UTJ). Eisenkot's Yashar is also set to match Likud's 27 seats by absorbing a smaller allied faction. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Israel's Eisenkot announces new government](https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## US Senate Democratic leader Schumer to retire in '28
-
-*2026-12-06*
-
-US Senate Democratic leader Schumer to retire in '28
-
-2026-12-06 HKT 22:17
-
-![Chuck Schumer oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate. File photo: Reuters](https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880512_1_20261206221715.jpg?w=1200&ssl=1&quality=75)
-
-Chuck Schumer oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate. File photo: Reuters
-
-US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he told the New York Times in an interview published on Sunday. “It’s time to pass the torch,” Schumer said. Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top. Still, despite a push from some progressives to oust him from leadership, the US Senate Democrats chose him on Tuesday to be their majority leader beginning in January, as he fought off a challenge from the more progressive Democratic Senator Chris Van Hollen of Maryland. “I wanted to do it on my own terms,” he said in the interview. “I wanted to show that my colleagues supported me, period – and they did, overwhelmingly.” Schumer, a 76-year-old New York Democrat, oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate, but also raised party calls for a leadership change. While supporters pointed to Schumer's fundraising prowess, legislative experience and winning election strategy, backers of Van Hollen said they expected him to be more aggressive on legislation and to push progressive policies on healthcare costs and wages. After the US Senate Democrats' midterm election win, progressives responded to Schumer with a collective "thank you, next," arguing that he should now make way for a successor. Critics said Schumer's decades in Washington, his age, and his close ties to the party establishment make him ill-suited to lead a Senate Democratic caucus increasingly shaped by younger, anti-establishment lawmakers. "We write first to thank you," leaders of the Working Families Party, which backs like-minded Democratic candidates in elections, said in a November 13 letter to Schumer that called for a generational leadership change. In his interview with the New York Times, Schumer pointed to two numbers, the 38 votes he received to return as majority leader and the 56-seat majority Senate Democrats will hold next year, as providing an opportune moment to step aside from a position of strength. Schumer said he intended to use his remaining months to push his party’s economic initiatives. “America really needs lots of change,” he said. “And when I push it, I don’t want anyone to think I’m doing it for my reelection, whether as leader here or in New York.”
-
-> 原文出處：[US Senate Democratic leader Schumer to retire in '28](https://news.rthk.hk/rthk/en/component/k2/1880512-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

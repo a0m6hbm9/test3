@@ -3874,7 +3874,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 搭配 AI 旁白配音，加上聳動標題，藉此吸引民眾點閱，賺取流量
 
-![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec/s1600/image.jpeg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75)
 
 公同共有和分別共有差在哪？一篇搞懂公同共有遺產分配方式
 
@@ -3904,11 +3904,11 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 
 網傳「一把黑木耳能穩住全身癌細胞，成本不到五塊錢」影片，提到「黑木耳＋山楂＋陳皮」能「抑制腫瘤細胞增殖」。但專家表示，以 2025 年為例，臺灣一年總死亡人數為 19 萬 9576 人，其中連續 44 年蟬聯十大死因首位的就是「癌症」，死亡人數 5 萬 4838 人，約佔 27.5%；包括臺灣在內全世界都深受癌症所苦，癌症受到先天、後天因素共同複雜地機轉，醫界全力研究、治療癌症的同時，竟有人宣稱一把 OOO 能抑制癌細胞，不管 OOO 是什麼，民眾都千萬不要輕易相信，以免延誤病情，錯過早期發現、早期治療的時機。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU%2Fs1600%2Fsocial-cover-1791364919241.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3zE7aRWNevMG24Gdyyye1DewJL0G-bwPJ0pWTz2Ef2WgzCqN4PkzPLqDNKR-fqeNloOOs-jtu4vZ6msHkPbI57CsQFspxlZ-3qiNEq6X140jxr14H2zJGXl0CBPz3pN347VY2f-oB1NLDfHMKlO70-UoClI92NJZyGN_ul3BnBCASiVdR2bTtWWkOWtU/s1600/social-cover-1791364919241.png?w=800&ssl=1&quality=1)
 
 一把黑木耳 能稳住全身癌细胞 成本不到5块钱
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU%2Fs1600%2Fimage.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQeNNNe06kbMQLsE3TRTwZrxLW24URTZpM-8adOMfogDyeMaDPac6KOD9I0edgfhp6cgDopcV3GZVPO9YDoQQ2j8P_HRvPF4VuyBd3PiHqJL2C1tyuiNiKSLD0Y5uC4zV9Izyd21hLaG6LHIKCyQaAz2Wz0s5V9Vfq5PW2bLvM7_Xz_MrgRrJLPJ0tkAU/s1600/image.png?w=800&ssl=1&quality=1)
 
 傳言提到「研究發現黑木耳含有的木耳多醣，膳食纖維等營養成分，能幫著調理身體代謝、增強免疫力，抑制腫瘤細胞增殖」。MyGoPen 致電諮詢中醫師張家蓓，她表示李時珍在《本草綱目·菜部》的「木耳」條目下，指的就是現代人說的黑木耳，記載黑木耳能「益氣不飢，輕身強志」，也就是增益補血，最常見的用途就是活血、涼血，主要就是「食療」，而不是「中藥」，並沒有像「白木耳」也就是俗稱的「銀耳」那樣，是真的有放到中藥方劑裡，黑木耳入藥非常少、幾乎沒有。但傳言說「黑木耳抑制腫瘤細胞增殖」，意思是治療癌症、抑制癌細胞，張家蓓強調，「黑木耳沒有這樣的功效，沒有看過這樣的記載或說法」。張家蓓進一步解釋，民眾可能因為靈芝多醣體被研究認為具有免疫、癌症抑制的功效，就誤以為同屬真菌類的黑木耳所含的多醣體，也可能等同於靈芝多醣體的抗癌效果，但實際上一物歸一物，不能因為都是真菌類、都有多醣體，就認為兩者具有相同的功效，黑木耳終究不是中藥，不能看到多醣體就直接認為可能有靈芝的各種效果。張家蓓補充指出，。黑木耳雖然沒有什麼藥性，只能當作食療，但張家蓓提醒民眾，黑木耳因為會活血，所以在吃阿斯匹靈等抗血小板凝集用藥的病人，通常中醫師也會交代「盡量少吃黑木耳」，以免產生加乘效應、增加出血風險。傳言提到「山楂能改善體內氣血瘀滯的問題」。張家蓓指出，比起黑木耳只能算是食療，山楂則屬「中藥」，但也是一般民眾非常熟悉的中藥，根據記載，山楂「性微溫，味酸、甘，歸脾、胃、肝經」，山楂主要是「消食藥」與「活血藥」，例如著名的消食配方「保和丸」就是以山楂為主藥，如果吃太多肉在肚子裡，吃一些山楂能幫助胃裡的肉消化掉；而活血的部分，以婦科調理為例，則能緩解因為氣滯血瘀所引起的痛經、產後惡露等，或是用於子宮肌瘤、卵巢囊腫等「癥瘕」；此外現代藥理研究也發現山楂還有軟化血管、降血壓、調節血脂、防血栓的功能。張家蓓指出，臨床上有分生山楂、焦山楂，上述都是指生山楂，而焦山楂還有止瀉的效果。但從上述的典籍記載和臨床用法就能知道，山楂主要二大功能就是消化、活血和心血管，。傳言提到「陳皮能幫把體內的痰濕化解掉」。張家蓓表示，陳皮主要是「理氣」，有「氣滯」的人容易胃脹、不消化，陳皮除了助消化之外，還有行氣的效果，讓局部的循環好一點，。此外，中國也曾發生過炒作陳皮，強調是多少年的陳年陳皮，張家蓓強調，陳皮雖然有黃酮類化合物，但是很多蔬果當中也都有，而且陳皮的揮發油檸檬烯怕熱，傳言說煮 20 分鐘煮成茶水，這樣的煮法會損失揮發油，通常這樣特性的藥材都是「後下」、最後才下鍋，其他都煮完了才下這一味、再短短煮幾分鐘就關火，以保留揮發油的行氣功效。傳言陳皮煮 20 分鐘的說法為錯誤資訊。傳言提到「一起放進鍋裡煮20分鐘，每天早晚各喝一碗，就能幫全身抑制癌細胞」。張家蓓指出，傳言沒有提到黑木耳幾克、山楂幾錢、陳皮要用多少，甚至也沒講水量，煮 20 分鐘是指冷水下鍋煮 20 分鐘、還是水滾煮 20 分鐘，這麼不精確的說法竟然宣稱能抑制癌細胞，傳言可信度非常低。張家蓓補充說明，如果把癌細胞這些壞東西比喻成水溝的青苔，把水溝的水量變多一點、循環變好，會不會把青苔帶走？如果水是清的，會不會就不生青苔？這些可能都和青苔是多是少有關，如果壞東西已經把出口都堵住了，一直加水量反而淹水。相同地，。傳言說「腫瘤說白了就是正氣不足、氣血堵的慌」、「把體內的毒液化開」。張家蓓指出，癌症病人也有可能氣血兩虛，就算原本不虛的，經過各種治療之後也可能變得氣血兩虛，「山楂＋陳皮」會走血、行氣，雖然藥性不至於到破氣血的程度，但是無法滋養氣血，山楂、陳皮雖然很常見，但癌症病患並不能隨意自行吃這二種中藥。傳言「化開堵住的氣血」說法為不管病患狀態的錯誤資訊。張家蓓強調，中醫的癌症治療是「輔助治療」，當病人因為化療、放療、生物製劑、基因治療而有不適症狀時，中醫藥或許是加強這些療效，或許是把副作用降低，。總結而言，傳言自稱是一名中醫，但在中醫藥的典籍記載及現代臨床中，並沒有將黑木耳作為治療癌症的用途；而西醫的研究是用「黑木耳萃取物」，並非日常飲食吃二、三朵黑木耳所能比擬，且相關研究還只是細胞實驗、動物實驗的階段而已，傳言為誇大、缺乏脈絡背景的錯誤資訊。
 
@@ -4030,13 +4030,13 @@ Angus Dalgleish 的重要經歷
 
 網傳「台灣離婚比率超過 9 成」的圖片及訊息，內容聲稱 2026 年 8 月台灣的結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，並列出各縣市的詳細數據，當月離婚比率達 92.6%。經查證，傳言確實與內政部戶政司公布的數據相同，但是各縣市的詳細數據皆錯誤，與實際數字不符。一般來說，8 月登記結婚的夫妻，有明確的時間區段（8 月 1 日至 31 日）；登記離婚的夫妻，結婚時間確有可能 1 年、5 年、10 年甚至 30 年等，並非 8 月結婚又馬上離婚，兩者比較基準不同，所謂「當月離婚比率」，並不具統計意義。此外，結婚會受到月份長短（2 月天數少）、特殊紀念日（5 月 20 日）、傳統習俗（鬼月）等因素影響，只以單月數據計算離婚比率，只會得出錯誤結論，無法反映台灣婚姻市場現況，網傳訊息不正確。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0%2Fs1600%2Fsocial-cover-1791008219772.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuGC02rpIHhBFi2zDoP9APDBuTBLvXj1WzOjNrSHPd2oOg8XiPwUq7lSAuuYz46p29yFHEJDU4ojomvCiVAAVzR0xR0Y48HfVFWOrrPGNvEEoypuxvgbN_oa7fQ44-rXjnJdfOjPjF1XW8WSgFnSvvnA1WKacs_Fzi8e8dLxM0xUmPXTmXci5vr-0jKu0/s1600/social-cover-1791008219772.png?w=800&ssl=1&quality=1)
 
 網傳圖卡：台灣 8 月份結離婚比率超過 9 成？
 
 內政部統計數據 115年8月 全台結婚與離婚登記對數表暨比率分析 統計時間:民國115年8月 當月比率：92.6%
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk%2Fs1600%2Fimage.png&q=75)
+![](https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY0vDfNLMYHhpWzUw-xiWNvlXgi4MDQTmpx2o8VZOI_c4e_tm4jkjduAhmhlf01Jg8qiSXD5AVVP-8KERZeRCVsgTBtKR55K9LdQCbymdt5KUPPLW6cdhi1m9B0_WeRCAG8tUeH5dadAdHrW1Qff9-tcuhAkqInkk1Bw7-9WEP3Cgb56oyhJNmq68dUDk/s1600/image.png?w=800&ssl=1&quality=1)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 TikTok 用戶「best.buy5907」於 2026 年 9 月 27 日發布的短片，經檢視後確認即為網傳訊息原始出處。該圖表顯示根據內政部戶政司統計，2026 年 8 月全台結婚登記對數為 4,452 對，離婚登記對數為 4,122 對，當月比例達 92.6%。實際檢視內政部戶政司在「」公布的數據，第二項「歷月人口統計資料」的《05. 縣市出生死亡結婚離婚(按登記)(8701)》，有列出自民國 87 年 1 月以來，台灣的結婚對數與離婚／終止對數。根據 115 年公布的資料顯示，8 月份結婚對數為 4,452 對，離婚／終止對數為 4,122 對，與網傳圖表提供的資訊相同。 雖然傳言提到的結婚與離婚總數，與內政部戶政司公布的數據相同，但圖表列出的各縣市數據，例如新北市 8 月份結婚對數為 796 對，離婚／終止對數為 684 對，網傳圖表卻顯示865 對與 780 對。。 傳言提到 8 月份結婚與離婚比率達 92.6%，這是人口統計學理上的謬誤，因為單月結婚對數屬於特定時間（8 月 1 日至 31 日）新增流量，但單月前往戶政機關登記離婚的夫妻，不可能全部都是 8 月結婚又離婚，他們的結婚時間可能分散於過去 1 年、5 年、10 年甚至 30 年等，兩者之間並無法簡單化為分子與分母的關係，因此所謂「8 月份結婚、離婚比率 92.6%」的說法，在統計學上並不具備意義。舉例來說，以戶政司公布的真實數據來看，8 月份桃園市結婚對數 494 對，離婚對數 517 對，如果以簡單分子、分母相除，便會得出「桃園市離婚率超過 100%」的錯誤結論。此外，今年農曆 7 月始於國曆 8 月 13 日，這意味 8 月份有超過一半以上的日子都在農曆 7 月，傳統民俗觀念中，鬼月不適合結婚，離婚則沒有這類禁忌，因此部分縣市才會呈現離婚對數大於結婚對數的情況。事實上，如果逐月檢視 2026 年的數據，會發現，因此，只看單月的結婚與離婚數，並無法反映台灣的婚姻情況。舉例來說，2 月天數最少，加上遇到春節，結婚與離婚的數量皆最少。5 月則應「520」音近「我愛你」，不少新人會選在這天登記，例如 2026 年 5 月 20 日當天就有 657 對新人登記，創下 4 年來紀錄。 總結來說，網傳圖表只有結婚與離婚總數正確，其餘各縣市詳細數據皆錯誤；結婚會受到月份天數、紀念日、傳統民俗等影響，結婚與離婚比率，並無法以單一個月進行計算，網傳訊息不正確。
 

@@ -1,3 +1,33 @@
+## SBS 晚間新聞 (2026 年 12 月 10 日)
+
+*2026-12-10*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 10 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261210-sbs-cantonese-nightly-news/1l9xh23vq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 新一輪熱浪將至 新州火災風險上升
+
+*2026-12-10*
+
+新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[新一輪熱浪將至 新州火災風險上升](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sydney-bushfire-threatens-homes-ahead-of-new-heatwave/zawg4cxwd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【維州選舉】三位華人當選州議員 悉數代表自由黨
+
+*2026-12-10*
+
+今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【維州選舉】三位華人當選州議員 悉數代表自由黨](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chinese-candidates-result-in-victorian-state-election-2026/i87f99ubk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
 
 *2026-12-10*
@@ -965,33 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 紅咖哩三文魚以泰式紅咖哩醬烹調，融合椰奶的香滑與香料的濃郁氣息，帶出微辣、香甜的層次。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【香濃鮮味交織】泰式紅咖哩遇上三文魚](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/thai-red-curry-salmon/k75m9duy4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## Underreported but empowered: How can communities address racism? - 【SBS Examines】種族歧視舉報率偏低 如何鼓勵社區發聲及應對？
-
-*2026-11-28*
-
-Experts say racism is still underreported in Australia, but recent research shows communities are feeling more empowered to speak out about their experiences. - 最新研究顯示，社區越來越多人有勇氣發聲，分享遭遇種族歧視的經歷。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
-
-> 原文出處：[Underreported but empowered: How can communities address racism? - 【SBS Examines】種族歧視舉報率偏低 如何鼓勵社區發聲及應對？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-can-communities-address-racism-western-melbourne-study/g1ic5jfdw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞（2026 年 11 月 28 日）
-
-*2026-11-28*
-
-2026 年 11 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。
-
-> 原文出處：[SBS廣東話新聞（2026 年 11 月 28 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-2026-november-26/gbvomqp8i)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 27 日)
-
-*2026-11-27*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 27 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261127-sbscantonese-nightly-news/6xhpaunft)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

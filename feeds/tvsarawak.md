@@ -1,126 +1,146 @@
-## 【第13届砂选举】选委会预测投票率达六成 - TVS
+## 罗克强巡视晋11哩风灾民宅重建进度 - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.33.56-AM.jpeg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-4.57.38-PM.jpeg?w=800&ssl=1&quality=65)
 
-（西连10日讯）选举委员会预测，第13届砂选举投票日当天的投票率，能够在本周六投票日达到60%的目标。
+（古晋10日讯）砂盟峇都吉当选区候选人拿督罗克强今日上午趁天气良好，率领团队前往晋连路十一哩，巡视早前遭强风吹倒的民宅重建工程进展。
 
-选委会主席拿督斯里南兰哈伦指出，尽管已经有29个议席不战而胜，导致符合资格的选民人数减少，的那选委会仍对投票率目标保持信心。
+随行者包括市议员林良纪及庄育华、十哩乡村发展暨治安委员会（JKKK）主席甲必丹林应国，以及十哩慈善社主席本固鲁林应发。
 
-他说，在扣除这29个不战而胜的议席后，目前符合资格投票的选民人数，估计约有140万人，相较原本的205万人有所减少。
+拥有丰富工程经验的罗克强在巡视重建工程后，欣慰所需的建筑材料已准备就绪，而由他率领的团队为屋主陈云清筹募重建家园所需的经费及建筑材料，也已达到目标。
 
-他是今日在西连会议中心与武吉舍慕惹选区选举工作人员进行选举工作汇报时，这么表示。
+罗克强表示，此次筹募行动充分体现华社充满爱心及关怀的一面，也彰显华社守望相助、患难与共的精神。
 
-谈及投票率目标时，南兰表示，选委会有信心投票率能够达到60%。
+他说，无论彼此是否相识，只要有人面对困难，大家都愿意出钱出力，伸出援手，协助有需要者渡过难关。
 
-有鉴于此，他希望所有合格选民把握机会，在投票日当天履行公民责任，并提早规划行程，以确保投票过程顺利进行。
+他也感谢十哩乡村发展暨治安委员会及十哩慈善社，在甲必丹林应国及本固鲁林应发的努力与配合下，成功为陈云清筹获重建家园所需的经费。
 
-> 原文出處：[【第13届砂选举】选委会预测投票率达六成 - TVS](https://www.tvsarawak.my/2026/12/10/%e3%80%90%e7%ac%ac13%e5%b1%8a%e7%a0%82%e9%80%89%e4%b8%be%e3%80%91%e9%80%89%e5%a7%94%e4%bc%9a%e9%a2%84%e6%b5%8b%e6%8a%95%e7%a5%a8%e7%8e%87%e8%be%be%e5%85%ad%e6%88%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+他认为，民间组织与政府携手合作，凝聚社会各界的力量，将有助于共同缔造一个充满关怀、温暖及幸福的社会。
+
+罗克强表示，砂拉越是一个幸福且备受上天眷顾的地方，鲜少遭遇严重地震及大型风灾。尽管古晋日前遭遇狂风暴雨，造成部分民宅受损，所幸无人受伤，可谓不幸中的大幸。
+
+他希望有关民宅重建工程能够早日竣工，让陈云清及家人尽快恢复正常生活，并在安全舒适的家园里，开心迎接即将来临的农历新年。
+
+> 原文出處：[罗克强巡视晋11哩风灾民宅重建进度 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%bd%97%e5%85%8b%e5%bc%ba%e5%b7%a1%e8%a7%86%e6%99%8b11%e5%93%a9%e9%a3%8e%e7%81%be%e6%b0%91%e5%ae%85%e9%87%8d%e5%bb%ba%e8%bf%9b%e5%ba%a6/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂盟领袖为沈桂贤站台 力挺延续石角发展 - TVS
+## 竞选进入最后冲刺阶段 刘可杰：走访范围已覆盖近九成选区 - TVS
 
 *2026-12-10*
 
-（古晋10日讯）第13届砂选举进入倒数阶段，砂盟石角区候选人拿督阿玛沈桂贤在石角Pines Mall举行政治讲座会，获得砂总理政治秘书阿都沙末加尼，以及砂盟摩拉端候任议员达央诺菲扎瓦蒂到场支持为其站台演讲，并呼吁选民支持沈桂贤延续石角发展 。
+砂盟峇旺阿山区候选人刘可杰表示，其竞选团队目前已走访近九成选区范围，涵盖大部分长屋及华裔、马兰诺族和马来族聚居区，接下来将继续把握竞选最后阶段，争取更多选民支持。
 
-阿都沙末加尼在演讲时指出，沈桂贤过去两届担任石角区议员期间，为当地推动多项发展计划，包括改善排水系统、社区发展及基础设施建设，尤其是2016年至2026年期间，石角经历了多项大型发展。
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-5.06.39-PM.jpeg?w=800&ssl=1&quality=75)
 
-他说，这些发展成果有目共睹，为了确保现有发展项目和工程能够持续落实，必须确保沈桂贤继续中选，让他能够延续服务，继续为人民争取福祉。
+他说，团队已尽可能走访各个地区，与居民面对面交流，聆听他们的心声，同时争取每一张选票。
 
-他也提到，人联党目前已有两名候选人不战而胜，认为这反映人民对人联党的信心，并相信砂盟有能力赢得所有出战的议席。
+“目前我们估计已经覆盖近90%的选区，但仍有一些地区需要进一步关注，这也是我们今天和明天的工作重点。”
 
-针对反对党提出的监督与制衡论述，阿都沙末则质疑，反对党究竟为砂拉越带来了什么实际发展，并指反对党没有提出竞选宣言，也没有为砂拉越的发展制定明确规划。
+他表示，自己将留在选区直到明天，继续进行走访活动，尽最大努力争取选民支持。
 
-他表示，砂盟政府拥有明确的发展目标及长远计划，致力于带领砂拉越迈向更加繁荣的未来。
+针对原任峇旺阿山区议员拿督斯里黄顺舸亲自陪同走访并给予支持，刘可杰表示，这体现了团结精神，无论来自不同种族或宗教背景，大家都有共同目标，即为峇旺阿山争取发展，并让该区继续由砂盟代表。
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-00.38.23-1.jpeg?w=800&ssl=1&quality=75)
+他说，团队走访各地时发现，不同族群居民对于未来发展的期待相当一致，尤其希望当地基础设施和经济能够进一步提升。
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-00.38.23.jpeg?w=800&ssl=1&quality=75)
+“我们接触的每一位居民，都希望峇旺阿山能够继续向前发展，包括基础设施和经济方面。因此，每一个人的支持对我们都非常重要，我们将继续携手向前迈进。”
 
-另一方面，砂盟摩拉端候任议员达央诺菲扎瓦蒂指出，她能够不战而胜，反映人民对砂盟政府落实各项惠民政策的支持，也显示人民切实感受到相关政策所带来的实际效益。
+同时，刘可杰表示，黄顺舸拥有丰富的政治经验，尤其在与人民沟通及凝聚群众方面，有许多值得学习之处。
 
-她强调，砂盟秉持“砂拉越优先”（Sarawak First）的理念，所有政策都以砂人民的利益和福祉为出发点，并朝着明确的发展方向前进。
+他说，黄顺舸多次赢得选举，长期以来也为峇旺阿山打下发展基础，包括道路连接、电力供应及水供设施等。
 
-她也为砂多元种族团结和谐的社会感到自豪，呼吁人民继续维护团结，不让外来因素破坏砂的和谐。
+“从我们一路走访所看到的情况，可以发现许多道路已经连接，电力供应也已覆盖大部分地区，而水供覆盖率则已提升至约80%。这些都是他过去所建立的基础。”
 
-她强调，只有砂人才能照顾好砂拉越，确保砂人民的利益始终摆在首位。
+他认为，未来重要的是在现有基础上继续努力，确保人民获得妥善照顾，同时让居民对未来发展拥有清晰愿景。
 
-> 原文出處：[砂盟领袖为沈桂贤站台 力挺延续石角发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%a0%82%e7%9b%9f%e9%a2%86%e8%a2%96%e4%b8%ba%e6%b2%88%e6%a1%82%e8%b4%a4%e7%ab%99%e5%8f%b0-%e5%8a%9b%e6%8c%ba%e5%bb%b6%e7%bb%ad%e7%9f%b3%e8%a7%92%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+对于目前获得的选民支持程度，刘可杰表示，整体反应良好，但团队不会因此掉以轻心。
+
+他说，选举最后几天往往是关键时期，因此竞选团队必须继续努力，争取选民的信任。
+
+“我们不能把任何支持视为理所当然，每一份支持对我们来说都非常重要。接下来的几天，我们必须更加努力，让选民对我们有信心。”
+
+> 原文出處：[竞选进入最后冲刺阶段 刘可杰：走访范围已覆盖近九成选区 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%ab%9e%e9%80%89%e8%bf%9b%e5%85%a5%e6%9c%80%e5%90%8e%e5%86%b2%e5%88%ba%e9%98%b6%e6%ae%b5-%e5%88%98%e5%8f%af%e6%9d%b0%ef%bc%9a%e8%b5%b0%e8%ae%bf%e8%8c%83%e5%9b%b4%e5%b7%b2%e8%a6%86%e7%9b%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 阿邦佐肯定前议员贡献 吁继续肩负发展使命 - TVS
+## “一艘船、两具引擎” 黄顺舸承诺幕后力挺刘可杰 - TVS
 
 *2026-12-10*
 
-（加帛讯）砂盟（GPS）前议员受促继续支持接班团队及新候选人，确保砂发展议程得以延续。
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-9-2.png?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
+（诗巫10日讯）原任峇旺阿山区议员拿督斯里黄顺舸强调，尽管自己即将退出活跃政坛，但仍会继续与峇旺阿山人民站在一起，并承诺在幕后全力支持砂盟峇旺阿山区候选人刘可杰，协助他为当地人民服务。
 
-（加帛10日讯）砂盟（GPS）前议员受促继续支持接班团队及新候选人，确保砂发展议程得以延续。
+黄顺舸今日陪同刘可杰走访巴西马士（Pasir Mas）长屋时表示，希望选民在12月12日投票日给予刘可杰支持，让他有机会当选砂议员，并在未来5年服务峇旺阿山人民。
 
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，砂盟前议员的贡献将受到铭记，并呼吁他们在领导层交替后，继续为砂发展贡献力量。
+他说，虽然自己即将告别活跃政坛，但这并不意味着离开峇旺阿山，未来仍会继续关心当地事务，并在幕后给予刘可杰全力支持。
 
-“我们专注于发展。我谨代表砂盟领导层，衷心感谢所有曾经服务的民选代议士所作出的贡献，也希望他们继续为砂奋斗。”
+“我不会离开大家，我会继续站在刘可杰身边，全力支持他，并与他合作，继续为峇旺阿山推动所需要的工作。”
 
-身兼砂盟主席的阿邦佐哈里，周三在南甲瑟蒙德兰泰长屋出席柏拉固选区领袖与民同在活动时，如是表示。
+黄顺舸以“一艘船、两具引擎”（One boat, two engines）形容两人未来的合作关系，强调刘可杰将在前方带领，而自己则在幕后提供支持，双方携手合作，共同推动峇旺阿山的发展。
 
-在本届砂选举中，砂盟派出的82名候选人当中，有11张新面孔。
+他表示，自己虽然不再站在政治前线，但仍会尽力协助刘可杰，让峇旺阿山继续向前迈进。
 
-阿邦佐哈里指出，候选人更替也涉及砂土保党，部分资深领袖在服务多年后决定退位，其中一些是基于健康因素。
-
-他说，领导层交替为年轻候选人提供崭露头角的机会，让他们成为新一代接班人，延续砂发展议程。
-
-> 原文出處：[阿邦佐肯定前议员贡献 吁继续肩负发展使命 - TVS](https://www.tvsarawak.my/2026/12/10/%e9%98%bf%e9%82%a6%e4%bd%90%e8%82%af%e5%ae%9a%e5%89%8d%e8%ae%ae%e5%91%98%e8%b4%a1%e7%8c%ae-%e5%90%81%e7%bb%a7%e7%bb%ad%e8%82%a9%e8%b4%9f%e5%8f%91%e5%b1%95%e4%bd%bf%e5%91%bd/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[“一艘船、两具引擎” 黄顺舸承诺幕后力挺刘可杰 - TVS](https://www.tvsarawak.my/2026/12/10/%e4%b8%80%e8%89%98%e8%88%b9%e3%80%81%e4%b8%a4%e5%85%b7%e5%bc%95%e6%93%8e-%e9%bb%84%e9%a1%ba%e8%88%b8%e6%89%bf%e8%af%ba%e5%b9%95%e5%90%8e%e5%8a%9b%e6%8c%ba%e5%88%98%e5%8f%af%e6%9d%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 阿邦佐盼获新委托 推进加帛建桥计划 - TVS
+## 美里旧市政局大楼转型 成复旦医学研究首个据点 - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-19.21.47.jpeg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-10T143000.179.jpg?w=800&ssl=1&quality=75)
 
-（加帛10日讯）砂政府将研究在加帛地区兴建桥梁的建议，其中包括一座耗资逾3亿令吉的桥梁，以进一步完善当地陆路交通网络。
+（美里10日讯）美里市政局旧大楼获赋予新功能，成为复旦大学整合医学研究院在美里设立的首个据点，为当地教育、医疗及创新发展掀开新篇章。
 
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，有关建桥工程早已纳入前领导提出的发展计划，但落实仍需时间，政府目前正研究如何筹措所需资金。
+美里市长俞小珊透露，这座昔日作为美里市政局行政中心的大楼，如今成为该研究院第一阶段的发展基地。
 
-“若将所有费用计算在内，桥梁的建设成本将超过3亿令吉，我必须设法筹措这笔资金。”
+他说，引进中国复旦大学的计划始于2024年，由美里市政局与战略合作伙伴共同推动。
 
-他也希望在本届砂选举中获选民给予新委托，以推进有关建桥计划。
+期间，他与砂副总理拿督阿玛沈桂贤先后前往北京、上海、吉隆坡及古晋，与相关单位展开多轮磋商，并表明美里推动这项计划的决心。
 
-身兼砂盟主席的阿邦佐哈里，周三在南甲瑟蒙德兰泰长屋出席柏拉固选区领袖与民同在活动时，如是表示。
+“这座大楼是第一阶段的发展基地，也为未来数年的发展奠定基础。今天，我们兑现了承诺，让美里市政局旧大楼成为复旦大学在美里的首个据点。”
 
-另一方面，阿邦佐哈里透露，砂政府正与工程部共同研究在加帛镇附近兴建另一座横跨拉让江的桥梁。
+他今日在美里Kingsway路市政局旧大楼出席OMCC Fudan-Imasa人工智能（AI）体验中心软启动仪式时，如是表示。
 
-他说，拟议中的桥梁将连接拉让江两岸的道路网络，进一步改善当地交通条件，便利居民日常出行。
+俞小珊指出，该研究院计划分三个阶段落实，首阶段将提供多项现代化设施，包括人工智能演示厅（AI Theatre）及多学科诊疗室（MDT），以支持相关领域的学习及专业人才培养。
 
-> 原文出處：[阿邦佐盼获新委托 推进加帛建桥计划 - TVS](https://www.tvsarawak.my/2026/12/10/%e9%98%bf%e9%82%a6%e4%bd%90%e7%9b%bc%e8%8e%b7%e6%96%b0%e5%a7%94%e6%89%98-%e6%8e%a8%e8%bf%9b%e5%8a%a0%e5%b8%9b%e5%bb%ba%e6%a1%a5%e8%ae%a1%e5%88%92/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+这些设施将让医生、学生及青年无需离开美里，即可获得国际水平的学习机会。
+
+他说，这项计划也将进一步深化砂大、复旦大学及Imasa之间的合作，推动美里朝教育、医疗及创新城市的目标迈进。
+
+他希望各方继续携手合作，确保后续阶段顺利落实，最终让复旦大学医学研究院在美里拥有永久院址。
+
+> 原文出處：[美里旧市政局大楼转型 成复旦医学研究首个据点 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%be%8e%e9%87%8c%e6%97%a7%e5%b8%82%e6%94%bf%e5%b1%80%e5%a4%a7%e6%a5%bc%e8%bd%ac%e5%9e%8b-%e6%88%90%e5%a4%8d%e6%97%a6%e5%8c%bb%e5%ad%a6%e7%a0%94%e7%a9%b6%e9%a6%96%e4%b8%aa%e6%8d%ae%e7%82%b9/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 砂总理关注圣淘沙建设 叶耀星盼延续发展进程 - TVS
+## 【砂选举】投票日上午料放晴 7省午后或迎雷雨 - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-11.45.23-AM.jpeg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/PIXX-20260801-SEREMBAN-BERNAMA-PRNN9-PILIHANRAYA-01.jpg?w=800&ssl=1&quality=75)
 
-（ 古晋10日讯）砂盟哥打圣淘沙区候选人叶耀星表示，砂总理拿督巴丁宜丹斯里阿邦佐哈里关注当地发展，并多次主动了解民生需求，探讨如何加快发展步伐。
+（布拉甲10日讯）大马气象局预测，本周六（12月12日）砂选举投票日，全砂各地上午天气晴朗，惟部分地区午后预计将迎来雷雨。
 
-他说，当地仍有多项基础设施有待改善，包括提升排水系统、改善道路及增设路灯，以满足居民需求。
+砂气象局官员艾努瓦蒂表示，投票日上午全砂天气良好，预计不会下雨。
 
-叶耀星昨晚在哥打圣淘沙举行选民集会，吸引大批民众到场。砂副总理兼砂人联党主席拿督阿玛沈桂贤也到场为叶耀星助选。
+不过，古晋、西连、三马拉汉、斯里阿曼、木中、泗里街及诗巫7省，预计将在午后迎来雷雨。
 
-其他到场助选者包括砂人联党前中央领袖拿督叶金来、砂总理政治秘书许德婉、巴达旺市议会主席陈开，以及多名社团领袖和地方闻人。
+至于沐胶、民都鲁、加帛、美里及林梦5省，预计全天无雨。
 
-另一方面，沈桂贤在致词时指出，砂应继续维护多元族群和谐、政治稳定及建设性的发展环境，让各族人民共同参与砂的发展。
+他说，全砂最低气温预计介于摄氏23至24度，最高气温则介于摄氏33至35度。
 
-他强调，本届砂选举关系砂拉越未来的发展方向及争取自主权的进程，并呼吁选民理性思考、审慎抉择，选出能够推动砂稳健发展的砂盟候选人。
+他也建议选民提早出门投票，以避免天气变化带来的不便，同时携带雨伞，以应对午后可能出现的降雨。
 
-> 原文出處：[砂总理关注圣淘沙建设 叶耀星盼延续发展进程 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%a0%82%e6%80%bb%e7%90%86%e5%85%b3%e6%b3%a8%e5%9c%a3%e6%b7%98%e6%b2%99%e5%bb%ba%e8%ae%be-%e5%8f%b6%e8%80%80%e6%98%9f%e7%9b%bc%e5%bb%b6%e7%bb%ad%e5%8f%91%e5%b1%95%e8%bf%9b%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+“尤其是预计午后将出现雷雨地区的选民，受促提前规划行程，尽量在上午完成投票。”
+
+砂议会于2026年10月26日正式解散，为第13届砂选举铺路。
+
+随后，选举委员会将12月12日定为投票日，以选出新一届议员。
+
+> 原文出處：[【砂选举】投票日上午料放晴 7省午后或迎雷雨 - TVS](https://www.tvsarawak.my/2026/12/10/%e3%80%90%e7%a0%82%e9%80%89%e4%b8%be%e3%80%91%e6%8a%95%e7%a5%a8%e6%97%a5%e4%b8%8a%e5%8d%88%e6%96%99%e6%94%be%e6%99%b4-7%e7%9c%81%e5%8d%88%e5%90%8e%e6%88%96%e8%bf%8e%e9%9b%b7%e9%9b%a8/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -177,34 +197,6 @@ Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar b
 “Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
 
 > 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Japan welcomes SoftBank, Grab and PETROS AI push in Sarawak - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-09T165628.921.jpg?w=800&ssl=1&quality=75)
-
-TOKYO, Dec 9: Japan’s Ministry of Foreign Affairs has welcomed plans by Tokyo-based technology conglomerate SoftBank Group Corp, Grab Holdings Limited and Petroleum Sarawak Berhad (PETROS) to jointly invest in artificial intelligence (AI) infrastructure in Sarawak, describing the collaboration as a positive step forward for bilateral technology ties between Malaysia and Japan.
-
-Ministry of Foreign Affairs of Japan Deputy Director, Kenta Kawamura said the initiative reflects shared values and strong momentum in cutting-edge technology cooperation.
-
-“This is very positive news for both Malaysia and Japan. Meeting the technology standards in Japan is highly evaluated, and I believe this is why the investment took place.
-
-“We share common values, we are getting into cutting-edge tech and we are moving in a stronger direction,” Kawamura said through an interpreter during a Q&A session under the ministry’s JENESYS 2026 programme here on Tuesday (Dec 8).
-
-The remarks follow a Joint Development Agreement announced on Nov 9, 2026, by SoftBank, Grab and PETROS involving plans for US$1 billion (approximately RM4.07 billion) in initial combined seed capital to build AI infrastructure in Sarawak, advancing a Framework Agreement signed in Kuching on Oct 8, 2026.
-
-Under the agreement, the Japanese investment holding company will contribute US$800 million as lead developer and majority shareholder, while Grab and PETROS will contribute US$100 million each, working towards a long-term target of 5 gigawatts of AI compute capacity.
-
-According to joint statements issued by the companies, the collaboration combines SoftBank’s global AI and technology capabilities, Grab’s digital expertise and PETROS’ energy and infrastructure role under the Sarawak Gas Roadmap and Kuching Low-Carbon Hub.
-
-The project is being developed in coordination with Malaysia’s Federal Government and the Sarawak Government, aligning with the National AI Action Plan 2026–2030 (AI Nation 2030) and Sarawak’s Post COVID-19 Development Strategy 2030.
-
-The session in Tokyo was part of the JENESYS 2026 media exchange organised by the Japan International Cooperation Center (JICE) from Dec 8 to Dec 15, 2026, bringing together 20 young media professionals and aspiring media students from Indonesia, Malaysia, Thailand and Timor-Leste. – TVS
-
-> 原文出處：[Japan welcomes SoftBank, Grab and PETROS AI push in Sarawak - TVS](https://www.tvsarawak.my/2026/12/09/japan-welcomes-softbank-grab-and-petros-ai-push-in-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -267,3 +259,33 @@ Menurut beliau, pencarian meliputi kawasan lereng bukit, laluan jalan balak dan 
 Susulan penemuan mangsa, operasi SAR ditamatkan pada 12 tengah hari atas arahan Ketua Polis Daerah Song. – TVS
 
 > 原文出處：[Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS](https://www.tvsarawak.my/2026/12/09/wanita-warga-emas-hilang-ketika-ke-rumah-cucu-di-song-ditemukan-selamat-2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS
+
+*2026-12-09*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T195013.450.jpg?w=800&ssl=1&quality=75)
+
+KANOWIT, 9 Dis: Tiga projek pembinaan dan naik taraf jalan raya bernilai RM46 juta dengan keseluruhan jajaran sepanjang 6.5 kilometer (km) disenaraikan di bawah Agensi Pembangunan Wilayah Rajang Tengah (MiRRDA) bagi kawasan Dewan Undangan Negeri (DUN) Machan.
+
+Timbalan Premier Sarawak, Datuk Amar Douglas Uggah Embas, berkata projek berkenaan antara usaha kerajaan Gabungan Parti Sarawak (GPS) untuk meningkatkan taraf hidup masyarakat, khususnya di luar bandar.
+
+“Di sini kita nampak banyak pembangunan dan bukti-bukti kemajuan yang telah dibawa oleh GPS. Rakyat memang berterima kasih kepada GPS dan mereka juga mempunyai harapan yang tinggi supaya masa depan mereka terjamin,” katanya.
+
+Beliau berkata demikian ketika ditemui TVS selepas menghadiri program kempen calon GPS bagi kerusi DUN Machan di Rumah Joseph James, Rantau Kemiding di sini, hari ini.
+
+Uggah berkata tiga projek itu merangkumi pembinaan jalan baharu sepanjang 3.3 km dari Nanga Machan ke Nanga Semedang dengan kos RM24 juta serta cadangan menaik taraf jalan sepanjang 1.2 km dari Jalan Kanowit-Ngungun ke Sekolah Kebangsaan (SK) Poi dan Nanga Sepanas bernilai RM7 juta.
+
+Turut disenaraikan ialah pembinaan jalan baharu sepanjang dua kilometer dari Stapang, Batu Luking, ke Rumah Jalai Saing di Ulu Mam dengan kos RM15 juta.
+
+Hadir sama Ahli Parlimen Kanowit, Dato Sri Aaron Ago Dagang, Ahli Parlimen Betong, Dato Dr Richard Rapu, dan calon GPS bagi kerusi DUN Machan, Allan Siden Gramong.
+
+Allan berdepan calon Parti Bansa Dayak Sarawak (PBDS), Satia Brain, dalam pertandingan satu lawan satu bagi kerusi itu pada Pilihan Raya Umum (PRU) DUN Sarawak.
+
+Uggah yang juga Menteri Infrastruktur dan Pembangunan Pelabuhan Sarawak berkata usaha pembangunan kerajaan negeri turut merangkumi bidang pendidikan, sosial dan ekonomi.
+
+“Kita bukan hanya berjanji, tetapi janji kita telah ditunjukkan dengan bukti yang nyata di seluruh negeri ini,” katanya. – TVS
+
+> 原文出處：[Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS](https://www.tvsarawak.my/2026/12/09/tiga-projek-jalan-raya-rm46-juta-dalam-senarai-mirrda-di-machan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

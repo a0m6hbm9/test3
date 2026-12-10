@@ -1,3 +1,201 @@
+## https://www.threads.com/share/BAmXi5ijXB
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAmXi5ijXB
+
+> 原文出處：[https://www.threads.com/share/BAmXi5ijXB](https://cofacts.tw/article/1ru3ksoirvpku)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 台海若衝突，77%美國民眾支持台灣，23%不確定。
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+台海若衝突，77%美國民眾支持台灣，23%不確定。
+
+甚至11%支持派兵保台往死裡打，中美衝突在所不惜。
+
+台灣媒體：「美國只有11%支持派兵台灣」
+
+有這樣的媒體，還需要敵人？ #國民黨立委 #羅明才 説有洋流的時侯要用 “下流” 藍色天空 ？ #蔣萬安銀髮, 內情不單存？ 搭配 選前 #中國ai短劇 銀髮主角 抹黑醜化？！ 殷瑋1句話洩「國民黨主旋律」 他預言：未來一年繼續攻擊 沈伯洋?!
+
+不要把「兩岸路線」全部歸咎給鄭麗文主席? 蔣萬安 盧秀燕 傅崐萁 徐巧芯⋯ 一窩子賊 不也是助攻中共武統台灣嗎？花蓮驗票驚傳「投票比領票多」！空白票名冊失蹤就是做票?！這是鐵律！地方縣政府選舉委員會要做票給誰很清楚了?！ 選完一個飛北京、一個砍國防!
+
+海鯤號預算「凍結100%」，網友：這就是藍白合的「愛台灣」? #國民黨地方黑金派系 綁樁失敗了！國民黨 #藍色天空 源頭在國內（新竹開始？）？ 有 #境外詐騙機房？ #境外IP 中國新加坡省小粉紅網軍？ 通常會在星期五晚上開始放 抹黑謠言？可以避開公務員上班時間查詢，擴散拖到星期一 ,謠言已經傳了2天來不及澄清！ 有中國直銷假消息供應鏈？反台積電？反美光？有毒品幫派？ 有秋鬥工會？不宜外商投資？國民黨 #藍色天空 不會（光明正大）選舉？ 選前 空氣，食物，水 的台中抹黑套路？ 奇摩東森標提同步即刻帶風向？ 可能是盧秀燕（台中空氣）會做的套路？ 非常的台中快速謠言選舉？台北+新北 網路抹黑成功？#中國台北 #藍色天空 假消息內容農場？國民黨奧步借光場地、沈伯洋取消選前之夜！可減少洋流外溢效應，可能救到台中？ 國民黨網軍+ 中國 藍色天空 內容農場 套路？
+
+台北市府官員 蔡詩萍AI生成故宮光電圖造謠）#新竹妙天宗教 徐欣瑩 女助理涉「散佈抹黃片」被抓?
+
+台北市府 光電謠言產業鏈？松山機場假議題沒放在政見上？羅智強 + 徐巧芯 （國民黨 立法院 傅坤琪派系？） 斷章取義後？奇摩東森網路標題開始硬幹帶風向了？這跟蔣不聽過去也提過解散國會與搬離松山機場，同樣是假議題政治操作！！回覆經濟部的普查也能當政績，真的是夠了
+
+> 原文出處：[台海若衝突，77%美國民眾支持台灣，23%不確定。](https://cofacts.tw/article/3m3xvs02csmsq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡
+
+📦 貨件查詢｜掌握貨件進度
+
+🚚 預約託運｜運費試算、快速寄件
+
+🤖 AI 智慧客服｜輸入問題，即時為您解答
+
+⚠️ 防詐提醒
+
+請認明嘉里大榮官方管道，本公司未授權非關係企業使用本公司名義招攬或提供託運服務，請勿透過不明平台寄件。
+
+🔗 加入官方 LINE 好友，讓物流服務更便利！
+
+https://liff.line.me/1657484324-PbgU5dXR?ref=SZHRHPWE
+
+> 原文出處：[歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡](https://cofacts.tw/article/12bzq1ergojmj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
+
+https://m.facebook.com/story.php?story_fbid=pfbid0APCkpPWpVCfce1B4M79PEHXBGo88qNtaiSnUyYCSzq77Kj2qkz6oXRHrVzxo4Q8bl&id=100044573580122&mibextid=wwXIfr
+
+可惜立法院刪除了媒體宣傳費，很少人知道，希望大家轉傳這連結，我們真的要好好珍惜這塊美麗寶島。
+
+> 原文出處：[台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。](https://cofacts.tw/article/39ycvegbiqxtf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&data=AUylCEv2_bXTwptLk_bHUQ9wl4zUeHCqkLwXkVEJ081tRr3frLCvqrTDxS2tu1wG1i3ryvyG84NE_2nx&si=YjTTmZ3RgYVn_H8o
+
+> 原文出處：[https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…](https://cofacts.tw/article/9aa9qy7bmwyp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr](https://cofacts.tw/article/i9s92da0avih)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。
+
+如果聊過之後覺得不適合，也可以免費更換約愛對象，或申請退款。
+
+另外，配對次數是以雙方成功約定並完成見面為準，不會只是聊聊天就扣除一次喔！😊
+
+> 原文出處：[是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。](https://cofacts.tw/article/3ct4bjm6uraqe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！
+
+拜託大家一起「手動」幫忙宣傳！
+
+請大家在公共場合別忘了戴好口罩，並且家中要備好酒精，時時做好消毒，希望大家都健健康康！
+
+> 原文出處：[高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！](https://cofacts.tw/article/3abjqx4970s2o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 各位好朋友
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+各位好朋友
+
+人多的地方，記得帶口罩喔。
+
+台灣首例！新冠PJ.2.1變異株
+
+現蹤 30多歲男自印尼入境確診
+
+請務必口罩、酒精不離身
+
+大家互相提醒，好好保護自己。
+
+> 原文出處：[各位好朋友](https://cofacts.tw/article/313w8oapurk2q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1CWynoftd1/
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CWynoftd1/
+
+> 原文出處：[https://www.facebook.com/share/r/1CWynoftd1/](https://cofacts.tw/article/12ymo7k3bey4i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY
+
+https://liff.line.me/1454987169-1WAXAP3K/v3/article/j790Z23?utm_source=lineshare
+
+> 原文出處：[你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY](https://cofacts.tw/article/3w1pjgcxvba3f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 口罩請戴好❗️酒精準備好❗️
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+口罩請戴好❗️酒精準備好❗️
+
+不要怪衛福部沒有宣傳❗️
+
+因為宣傳費被立法委員刪光光了
+
+外國護理師都在報導有更強的COVID變異株已經開始擴散了（現在進行式了）‼️‼️‼️￼
+
+> 原文出處：[口罩請戴好❗️酒精準備好❗️](https://cofacts.tw/article/1gqhiogu6liia)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://winterooodnxyu.com/#/
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://winterooodnxyu.com/#/
+
+> 原文出處：[https://winterooodnxyu.com/#/](https://cofacts.tw/article/1hz7uectb1d00)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/p/1HzC3ToZTi/
+
+*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1HzC3ToZTi/
+
+> 原文出處：[https://www.facebook.com/share/p/1HzC3ToZTi/](https://cofacts.tw/article/rpzei05i3mds)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://vt.tiktok.com/ZSG8wEHJ8/
 
 *2026-12-10｜Cofacts 真的假的（社群查核資料）*
@@ -2069,275 +2267,3 @@ iMessage
 回報垃圾訊息
 
 > 原文出處：[9:42](https://cofacts.tw/article/ITnmVaIBEY7yIwhpmXGD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ
-
-> 原文出處：[https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ](https://cofacts.tw/article/1yfpgnqow4owu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
-
-> 原文出處：[https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy](https://cofacts.tw/article/36qgu56nk6fun)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 您好，依您目前的需求，為您試算以下貸款方案
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-您好，依您目前的需求，為您試算以下貸款方案：
-
-貸款金額：新臺幣 120 萬元
-
-貸款期間：10 年（共 120 期）
-
-還款方式：本利平均攤還
-
-每月應繳金額：約新臺幣 11,754 元。
-
-再請您協助確認每月還款金額是否符合您的財務規劃及還款能力。
-
-本方案綁約期間為 3 年，相關提前清償規定如下：
-
-綁約期間 3 年內提前清償，將依約收取貸款本金 0.5%～1% 之違約金。
-
-綁約期滿 3 年後提前清償，則免收提前清償違約金。
-
-> 原文出處：[您好，依您目前的需求，為您試算以下貸款方案](https://cofacts.tw/article/kjy7a7udvp0y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/19poDWqHZY/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/19poDWqHZY/
-
-> 原文出處：[https://www.facebook.com/share/v/19poDWqHZY/](https://cofacts.tw/article/3qoxx5eg08kt0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs
-
-> 原文出處：[https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs](https://cofacts.tw/article/3f4dsrcwl1rki)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr](https://cofacts.tw/article/392qkxal5sudg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## ❤️♻️ 第三波愛心募集｜讓二手袋子，成為尼泊爾家庭的守護！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-❤️♻️ 第三波愛心募集｜讓二手袋子，成為尼泊爾家庭的守護！
-
-🇳🇵 2027尼泊爾國際醫療義診｜募集7,000個二手袋子
-
-你家裡是不是也有一些用不到，卻還很乾淨、完整的袋子呢？
-
-這次，我們想邀請大家一起讓閒置的袋子重新發揮價值！
-
-2027年3月28日至4月6日，俠醫會將前往尼泊爾進行國際醫療義診，希望將基本的醫療照護用品送到有需要的家庭手中。
-
-為了方便當地居民收納、保存與使用這些物資，我們需要募集 7,000個袋子，製作家庭急救包（傷口照護包）。
-
-🎒 我們需要什麼樣的袋子？
-
-✅ 二手提袋、環保袋
-
-✅ 拉鍊收納袋、夾鏈袋
-
-✅ 透明塑膠袋（最推薦！方便辨識內容物）
-
-✅ 尺寸至少A4大小（21 × 29.7公分）
-
-✅ 任何顏色、材質、款式都可以！
-
-最重要的是：
-
-❤️ 二手袋子必須乾淨、完整、無異味、沒有發霉或破損，並請先清洗乾淨、完全晾乾後再寄送。
-
-不需要特別購買全新的袋子，我們希望透過資源再利用，讓原本閒置的物品延續價值。
-
-🩺 袋子裡會裝什麼？
-
-我們規劃放入醫療口罩、生理食鹽水棉片、純水清淨棉、滅菌紗布、2吋及3吋醫療繃帶、醫療膠帶、人工淚液、衛生棉2包，以及傷口清潔液與消毒液各1瓶。
-
-這也是為什麼我們需要至少A4大小的袋子，希望每一份醫療用品都能完整收納，方便尼泊爾家庭帶回家使用。
-
-🙏 特別感謝愛心贊助企業
-
-❤️ 台灣康匠
-
-❤️ 中衛 CSD
-
-❤️ 昭惠實業股份有限公司
-
-❤️ 五福化學製藥
-
-❤️ 加恩醫藥開發有限公司
-
-❤️ 一協記股份有限公司
-
-感謝各位善心企業慷慨支持，讓我們能一步步完成這份跨越國界的醫療關懷。
-
-衷心祝福所有愛心贊助者與企業夥伴，平安健康、福壽綿長、長命百歲！❤️
-
-📦 二手袋子寄送資訊
-
-📍 地址：台北市中山區農安街26號2樓
-
-🏥 收件單位：聖璽中醫診所
-
-👩🏻‍⚕️ 收件人：劉夢薇中醫師 收
-
-☎️ 聯絡電話：02-2599-4386
-
-📌 募集截止日期：2027年3月1日
-
-💌 如果有大量袋子願意捐贈，也歡迎先與我們聯繫。
-
-我們不需要全新的袋子，只希望一個還能使用的袋子，能繼續守護另一個家庭。
-
-或許對我們而言，只是一個閒置的袋子；但對尼泊爾的家庭來說，裡面裝著的是一份實實在在的醫療關懷。
-
-謝謝每一位願意分享、願意付出愛心的朋友。
-
-🇹🇼❤️🇳🇵 讓我們一起，把台灣的溫暖送到尼泊爾！
-
-#俠醫會 #2027尼泊爾國際醫療義診 #第三波愛心募集 #二手袋子募集 #家庭急救包 #傷口照護 #資源再利用 #公益義診
-
-> 原文出處：[❤️♻️ 第三波愛心募集｜讓二手袋子，成為尼泊爾家庭的守護！](https://cofacts.tw/article/3bigcuz7n61st)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1HAtoexfze/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1HAtoexfze/
-
-> 原文出處：[https://www.facebook.com/share/v/1HAtoexfze/](https://cofacts.tw/article/2g1qywq3fgo9j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 如果未來照著劇情走，這些逃逸外勞會抗議要求合法居留權。
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-如果未來照著劇情走，這些逃逸外勞會抗議要求合法居留權。
-
-然後會因為勞動市場缺工嚴重，為了名正言順，會開始有民權團體呼籲體諒他們出國來到異鄉工作的聲音，然後會有賺人熱淚的故事。
-
-接著就會有政客以「友善包容」之名，響應民權團體，行「圖利金主」之實，甚至修法、修憲想辦法給予投票權來獲取更多選票支持。
-
-Btw，現在這些逃逸外勞的人數已達9萬，已經遠遠超越一般幫派的人數。而且一旦鬧事他們可以逃逸，警察很難抓到他們。
-
-而且他們沒有合法身分只能打黑工，所以這對於販毒、走私集團來說非常方便，因為出事的時候可以快速切割。這也給那些政客另一個給予合法居留權的理由，他們會主張給予合法居留權就能降低犯罪率（這有研究，但效果有限）。
-
-另一方面，這些逃逸外勞對境外的策反組織，也是非常好利用的工具。俄羅斯、白俄羅斯當初就是利用類似的手法，把人推到邊境製造危機。
-
-不過即使這樣，對方國家還是要有管道接收這些人才行，像歐盟的庇護制度，再加上民權團體出面協助，才能達到「製造混亂」的目的。所以曾經公開主張歐洲應該收容難民的索羅斯，被許多人認為是幕後主使者。
-
-在台灣不用像他們一樣麻煩，現在的移工制度就是個很方便的路徑：先合法入境，再失聯。
-
-https://www.facebook.com/share/p/1F2nh2ZqoH/?mibextid=wwXIfr
-
-> 原文出處：[如果未來照著劇情走，這些逃逸外勞會抗議要求合法居留權。](https://cofacts.tw/article/wef09w6pn14r)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/1QXmpiEVwd/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1QXmpiEVwd/
-
-> 原文出處：[https://www.facebook.com/share/1QXmpiEVwd/](https://cofacts.tw/article/cx66b2hb7wot)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://vt.tiktok.com/ZSsEqdVgF/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSsEqdVgF/
-
-> 原文出處：[https://vt.tiktok.com/ZSsEqdVgF/](https://cofacts.tw/article/3ebd1hh2mfprk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 小鬼36歲猝逝、郭瑤琪裝葉克膜仍救不回！主動脈剝離有多凶險？胸背痛如刀割、脈搏摸不到…醫揭4致命警訊 | 幸福熟齡 X 今周刊 | LINE TODAY
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-小鬼36歲猝逝、郭瑤琪裝葉克膜仍救不回！主動脈剝離有多凶險？胸背痛如刀割、脈搏摸不到…醫揭4致命警訊 | 幸福熟齡 X 今周刊 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/7NrO2gM?utm_source=lineshare
-
-> 原文出處：[小鬼36歲猝逝、郭瑤琪裝葉克膜仍救不回！主動脈剝離有多凶險？胸背痛如刀割、脈搏摸不到…醫揭4致命警訊 | 幸福熟齡 X 今周刊 | LINE TODAY](https://cofacts.tw/article/hp5hsn9zhj03)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1AN1kn2gSM/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AN1kn2gSM/
-
-> 原文出處：[https://www.facebook.com/share/v/1AN1kn2gSM/](https://cofacts.tw/article/2bmf6ku03d0jn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1JGGkCZjBe/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1JGGkCZjBe/
-
-> 原文出處：[https://www.facebook.com/share/r/1JGGkCZjBe/](https://cofacts.tw/article/1fwhwa666k2i2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 您已被邀請加入「narrators流量推播」！請點選以下連結加入社群！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-您已被邀請加入「narrators流量推播」！請點選以下連結加入社群！
-
-https://line.me/ti/g2/r2FxUIIu7uGN8Flt0Xz7ahLjbc8dl9bzqPOTMw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-
-> 原文出處：[您已被邀請加入「narrators流量推播」！請點選以下連結加入社群！](https://cofacts.tw/article/10e1myn3a5gq8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/p/1A9EVZvWc2/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1A9EVZvWc2/
-
-> 原文出處：[https://www.facebook.com/share/p/1A9EVZvWc2/](https://cofacts.tw/article/395hdl7xws0yu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

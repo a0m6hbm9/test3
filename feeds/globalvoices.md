@@ -48,11 +48,11 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=800&ssl=1&quality=70)
+![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody-1200x675.webp?w=800&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window.webp?w=800&ssl=1&quality=65)
+![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window-1200x675.webp?w=800&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
@@ -1100,7 +1100,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM-652x600.png?w=800&ssl=1&quality=75)
 
 在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
 
@@ -1870,7 +1870,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 隨著真主黨和以色列之間的衝突不斷升溫，中東北非地區的情勢如今是一觸即發，隨時可能將黎巴嫩和周邊國家捲入戰火。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png?w=800&ssl=1&quality=75)
+![](https://globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png)
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
@@ -1938,7 +1938,7 @@ The location and nature of the response cannot be determined because it is linke
 
 緬懷 Ignacio Tomichá Chuvé ── 一位利用數位工具推動 Bésiro 復振的玻利維亞語言工作者。他所留下的影音內容，將會透過數位的方式被永久地保留下來，成為後人據以推廣 Bésiro 語及其文化的重要資產。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha-1200x873.png?w=800&ssl=1&quality=75)
 
 Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
 
@@ -2018,7 +2018,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28*
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324-scaled.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324.jpg?w=800&ssl=1&quality=75)
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2420,7 +2420,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2.jpg?w=800&ssl=1&quality=75)
+![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2-1200x675.jpg?w=800&ssl=1&quality=75)
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2452,7 +2452,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-![Image by Kunda Dixit via Nepali Times. Used with permission.](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv5.jpg?w=800&ssl=1&quality=50)
+![Image by Kunda Dixit via Nepali Times. Used with permission.](https://globalvoices.org/wp-content/uploads/2023/04/dv5.jpg)
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2622,7 +2622,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Screen-Shot-2019-07-25-at-10.44.59-am.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Screen-Shot-2019-07-25-at-10.44.59-am-800x450.png?w=800&ssl=1&quality=75)
 
 描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2720,7 +2720,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 在巴西西北部的亞馬遜州，氣候變遷已經影響到當地原住民的傳統農作方式，不但威脅到他們的糧食安全、也危及他們原有的生活方式。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/produtos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/produtos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1-800x448.jpg?w=800&ssl=1&quality=75)
 
 原住民在當地市場販售自己的農產品（照片來源：Paulo Desana/Agência Pública）
 
@@ -2766,7 +2766,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2-800x448.jpg?w=800&ssl=1&quality=75)
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
@@ -2846,7 +2846,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 從「海鳥為什麼愛吃塑膠？」到收穫滿滿的公民科學計畫
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-7.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-7-800x450.jpg?w=800&ssl=1&quality=75)
 
 小孩子喜歡大自然，對於事情的前因後果也充滿好奇，所以潛力無窮（攝影：Michał Karmelita／經許可使用）
 
@@ -2856,7 +2856,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita1-800x600.jpg?w=800&ssl=1&quality=75)
 
 在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
 
@@ -2874,7 +2874,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4-800x600.jpg?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=70)
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3828,7 +3828,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01*
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png?w=800&ssl=1&quality=75)
+![](https://globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png)
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 
@@ -3886,7 +3886,7 @@ Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進�
 
 而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1625-scaled.jpeg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1625.jpeg?w=800&ssl=1&quality=75)
 
 音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
 
@@ -3970,7 +3970,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22*
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png?w=800&ssl=1&quality=75)
+![](https://globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png)
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 
@@ -4024,7 +4024,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 北京抵制金馬獎，反為香港獨立電影打入國際市場起到助攻之效
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/12/golden-horse.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/12/golden-horse-800x421.png?w=800&ssl=1&quality=75)
 
 由左至右分別為：導演羅卓瑤、李駿碩、周冠威。圖像來自 立場新聞（Stand News） ，經授權使用。
 
@@ -4818,7 +4818,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR-800x600.jpg?w=800&ssl=1&quality=75)
 
 Photo from DAR activists showing maps of Block 58, used with permission
 
@@ -5862,7 +5862,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 在新冠肺炎的疫情中，世界各地的民眾利用敲擊鍋碗瓢盆的方式，吸引政治人物和決測者的注意力......
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/Bolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34-800x450.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/Bolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png?w=800&ssl=1&quality=75)
 
 3月24日，巴西總統在電視上舉行全國性演說時，巴西民眾在自家陽台上抗議的畫面。 圖片:德國之聲(Deutsche Welle)在Youtube頻道上的新聞截圖。
 
@@ -6064,7 +6064,7 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 
 針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/Zocalo8MFrase-2.jpg?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/Zocalo8MFrase-2-800x450.jpg?w=800&ssl=1&quality=65)
 
 照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
 
@@ -6212,7 +6212,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo.png?w=800&ssl=1&quality=75)
+![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo-800x450.png?w=800&ssl=1&quality=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 

@@ -1,3 +1,83 @@
+## EU agrees deal to speed up military movements across the bloc
+
+*2026-12-10*
+
+The European Union has reached a provisional agreement to simplify cross-border military transport. The deal comes amid uncertainty over future US military support for Europe and Ukraine.
+
+> 原文出處：[EU agrees deal to speed up military movements across the bloc](https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## EU reaches key agreement on digital euro
+
+*2026-12-10*
+
+The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.
+
+> 原文出處：[EU reaches key agreement on digital euro](https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Russia's Putin responds to questions in annual press conference
+
+*2026-12-10*
+
+Usually an hourslong event, Russian President Vladimir Putin faces questions on a range of domestic and international issues. The annual press conference comes as the invasion of Ukraine drags on toward its fifth year.
+
+> 原文出處：[Russia's Putin responds to questions in annual press conference](https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany news: Far-right state premier makes Berlin debut
+
+*2026-12-10*
+
+State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians. DW has more.
+
+> 原文出處：[Germany news: Far-right state premier makes Berlin debut](https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India news: Modi kicks off 4-nation tour with trip to Czech Republic
+
+*2026-12-10*
+
+Indian Prime Minister Modi will visit leaders of the Czech Republic, Canada, the US and Belgium during his tour to deepen India's strategic and economic partnerships. Follow DW for more.
+
+> 原文出處：[India news: Modi kicks off 4-nation tour with trip to Czech Republic](https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Nvidia chief Jensen Huang's salary slashed to $1
+
+*2026-12-10*
+
+Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.
+
+> 原文出處：[Nvidia chief Jensen Huang's salary slashed to $1](https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## How Russia's war in Ukraine is changing life in Kaliningrad
+
+*2026-12-10*
+
+Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
+
+> 原文出處：[How Russia's war in Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What part did ChatGPT play in Canadian mass shooting?
+
+*2026-12-10*
+
+A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.
+
+> 原文出處：[What part did ChatGPT play in Canadian mass shooting?](https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Colombia president says he was targeted by drone strike
 
 *2026-12-10*
@@ -98,13 +178,13 @@ What does Sunday's election victory for the Turkish Cypriot left mean for talks 
 
 
 ---
-## What disappears when US winters warm
+## US winter traditions are on thin ice
 
 *2026-12-09*
 
-Winter is now the fastest-warming season across much of the US, and in most major cities it's getting shorter. As snow and ice give way, US-Americans are losing more than cold weather.
+Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as temperatures rise?
 
-> 原文出處：[What disappears when US winters warm](https://www.dw.com/en/what-disappears-when-us-winters-warm/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -118,46 +198,6 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 
 
 ---
-## Rohingya fear return to Myanmar as Malaysia ramps up deportations
-
-*2026-12-09*
-
-Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.
-
-> 原文出處：[Rohingya fear return to Myanmar as Malaysia ramps up deportations](https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany: Merz vows to protect rights of everyone, including minorities
-
-*2026-12-09*
-
-Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt.
-
-> 原文出處：[Germany: Merz vows to protect rights of everyone, including minorities](https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India boasts growth in 2026 report card, but who benefits?
-
-*2026-12-09*
-
-The government's year-end review highlighted strong economic growth and advances in green energy, but critics said progress on paper still does not trickle down to many households.
-
-> 原文出處：[India boasts growth in 2026 report card, but who benefits?](https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Meta loses appeal against EU's ban on targeted advertising
-
-*2026-12-09*
-
-The European Union's second-highest court rejected Meta's challenge to the bloc's limits on targeted advertising. The judges cited the scale and intrusive nature of the data processing affecting millions of users.
-
-> 原文出處：[Meta loses appeal against EU's ban on targeted advertising](https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## G20 summit: Can it overcome growing geopolitical divisions?
 
 *2026-12-09*
@@ -168,16 +208,6 @@ As trade disputes and geopolitical tensions deepen, experts say the G20 remains 
 
 
 ---
-## Iran shuts down public facilities over fuel shortages, flu outbreak
-
-*2026-12-09*
-
-Iranians are facing an unexpected shutdown after authorities announced a public holiday to conserve energy and prevent the spread of the flu.
-
-> 原文出處：[Iran shuts down public facilities over fuel shortages, flu outbreak](https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Far-right AfD threatens to cut funding for 'modern-thinking' culture
 
 *2026-12-09*
@@ -185,16 +215,6 @@ Iranians are facing an unexpected shutdown after authorities announced a public 
 The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.
 
 > 原文出處：[Far-right AfD threatens to cut funding for 'modern-thinking' culture](https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Deadly attacks against journalists declined in 2026 — RSF report shows
-
-*2026-12-09*
-
-A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.
-
-> 原文出處：[Deadly attacks against journalists declined in 2026 — RSF report shows](https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -975,23 +995,3 @@ A German businessman is accused of supplying equipment to smugglers organizing m
 A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new contemporary art museum in a former Citroen factory complex, is celebrating its opening with a free, nonstop weekend program.
 
 > 原文出處：[Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors](https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs
-
-*2026-11-27*
-
-The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.
-
-> 原文出處：[Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs](https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Russia sports ban: Ukraine's Heraskevych hails EU pushback
-
-*2026-11-27*
-
-As European countries challenge Russia's sporting return, Ukrainian Olympian Vladyslav Heraskevych believes the IOC is facing a "very big crisis."
-
-> 原文出處：[Russia sports ban: Ukraine's Heraskevych hails EU pushback](https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

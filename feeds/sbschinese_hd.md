@@ -8,7 +8,7 @@ News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績
 
 Published 10 December 2026 3:07 pm
 
-Updated 17 min ago, 4:20 pm
+Updated 5 hrs ago, 4:20 pm
 
 分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 
@@ -50,7 +50,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 9 December 2026 5:26 pm
 
-Updated 21 hrs ago, 8:01 pm
+Updated 1 day ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
@@ -83,46 +83,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[三個月內兩度轉軚 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 全澳新冠感染急升 11月確診個案增至逾9,000宗
-
-*2026-12-09*
-
-全澳新冠病毒感染出現回升跡象。根據本星期公布數據，澳洲疾病控制中心 (Centre for Disease Control, CDC) 最新監測報告顯示，全國新冠確診個案按月急升超過五成。
-
-![Covid-19](https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/covid.png?w=1200&ssl=1&quality=75)
-
-Published 9 December 2026 11:39 am
-
-Updated 1 day ago, 1:31 pm
-
-澳洲疾病控制中心監測報告指出，全國新冠個案由 10 月約 6,000 宗，增至 11 月近 9,200 宗，按月多 51.3%。雖然出現明顯反彈，但與過去數年相比，整體疫情仍處於較低水平。
-
-全澳 2026 年至今錄得約 90,000 宗新冠病毒確診個案，較 2025 年超過 176,000 宗大幅減少。疾病控制中心表示，與近年相比，新冠確診數字在 2026 年大致維持低位及穩定。
-
-有公共衛生專家認為，新冠確診個案按月上升超過五成，升幅相當大，提醒民眾新冠病毒成為持續在社區流行的疾病，預計未來仍出現周期性反彈，呼籲保持良好衛生習慣，包括勤洗手、人多擠迫或通風欠佳地方佩戴口罩，以及在身體不適時接受檢測。
-
-報告同時顯示，75 歲或以上人士是今年受疫情影響最嚴重的年齡組別，錄得超過 20,000 宗確診個案。其次是零至 4 歲幼童，感染個案約 12,300 宗。
-
-又提到，全國今年 8 月底及上月均錄得輕微升幅，主要與新州、昆州、南澳、塔州、維州及西澳個案增加有關。有別於過往多年，今年未有出現明顯的全國冬季疫情高峰。
-
-疫苗接種方面，過去 12 個月有 7.9% 成年人接種新冠疫苗，低於 2025 年的 10.1%。各年齡組別的疫苗接種率亦有所下降，其中 75 歲或以上長者跌幅最大，由 35.5 % 跌至不足 30%。
-
-另外，疾病控制中心指出，今年 10 月與流感相關的死亡個案，數目多於與新冠病毒或呼吸道合胞病毒 (Respiratory Syncytial Virus, RSV) 死亡個案，反映流感仍是全澳公共衛生的重要威脅之一。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

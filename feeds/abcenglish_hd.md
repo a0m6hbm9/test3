@@ -1,3 +1,153 @@
+## Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox
+
+*2026-12-10*
+
+A tight replay denies Corey Rocchiccioli his first Test wicket and some crucial technology fails at an inopportune moment. Here are the quick hits from day two of the first Test between Australia and New Zealand in Perth.
+
+> 原文出處：[Quick hits: Rookie Rocchiccioli denied first wicket, then denies Fox](https://www.abc.net.au/news/2026-12-10/australia-new-zealand-test-cricket-first-test-day-two-quick-hits/107484058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mayor reprimanded for questioning councillor's day off
+
+*2026-12-10*
+
+A council has reprimanded its own mayor — twice — after she questioned if a councillor's leave was legitimate on the day he was due to make a public apology for sexist comments.
+
+> 原文出處：[Mayor reprimanded for questioning councillor's day off](https://www.abc.net.au/news/2026-12-10/mayor-reprimanded-or-questioning-councillors-leave/107486734)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Trailblazing Liberal MP Sharman Stone remembered
+
+*2026-12-10｜Andrew Mangelsdorf*
+
+Former Howard-era minister Sharman Stone was remembered for a life devoted to helping others and for being a trailblazer for women.
+
+> 原文出處：[Trailblazing Liberal MP Sharman Stone remembered](https://www.abc.net.au/news/2026-12-10/sharman-stone-state-memorial-liberal-party-mp-shepparton/107483664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man dies in crash after attempting to flee police on e-bike
+
+*2026-12-10*
+
+A man riding an e-bike has died after colliding with a van while attempting to flee a highway patrol officer in Hervey Bay, and a second man has been seriously injured in a separate e-device crash.
+
+> 原文出處：[Man dies in crash after attempting to flee police on e-bike](https://www.abc.net.au/news/2026-12-10/man-dies-fleeing-police-e-bike-second-incident/107486604)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Helicopter company appeals permanent grounding decision by CASA
+
+*2026-12-10｜Nikki Bailey*
+
+A helicopter company working from WA and Queensland has been permanently banned from operating after allegedly ignoring a suspension from the Civil Aviation Safety Authority.
+
+> 原文出處：[Helicopter company appeals permanent grounding decision by CASA](https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Family of Marilyn Wallman asks if police will lay charges over 'disgraceful acts'
+
+*2026-12-10｜Bryn Wakefield*
+
+A detective has not ruled out charging a man who found part of the skull of the missing Queensland schoolgirl two years after her disappearance and used it as an ashtray.
+
+> 原文出處：[Family of Marilyn Wallman asks if police will lay charges over 'disgraceful acts'](https://www.abc.net.au/news/2026-12-10/wallman-family-asks-if-man-who-found-her-skull-will-be-charged/107485312)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australians share unease about digital reliance amid cyber attacks
+
+*2026-12-10｜Lauren Smith and Courtney Withers*
+
+Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a "lump sum" of cash to avoid online transactions.
+
+> 原文出處：[Australians share unease about digital reliance amid cyber attacks](https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## NT minister opens up about personal experience of coercive control
+
+*2026-12-10｜Courtney Barrett Peters*
+
+NT Domestic Violence Prevention Minister Robyn Cahill has opened up about her personal experience with coercive control while unveiling a new campaign to address the issue. However, she stopped short of joining other states in making it a standalone criminal offence.
+
+> 原文出處：[NT minister opens up about personal experience of coercive control](https://www.abc.net.au/news/2026-12-10/nt-coercive-control-campaign-standalone-dv-offence/107484370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Best heads to Eels and Turbo brothers re-sign with Manly
+
+*2026-12-10*
+
+Parramatta has pulled off a major recruitment coup with New South Wales and Australian centre Bradman Best to join the club from Newcastle in 2028.
+
+> 原文出處：[Best heads to Eels and Turbo brothers re-sign with Manly](https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Godfather' of AI issues stark warning after swathe of cyber attacks
+
+*2026-12-10｜Paul Johnson*
+
+As nations try to come to terms with a rise in cyber attacks, one of the 'Godfathers of AI' says governments must act, while issuing a warning about the "bad intentions" of some AI models.
+
+> 原文出處：['Godfather' of AI issues stark warning after swathe of cyber attacks](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The 'Australia-first' Ferrari lover set to buy ailing steelworks
+
+*2026-12-10｜Thomas Kelsall*
+
+Ferrari brand ambassador Matt Latimore made his fortune in exporting coal, but says he has the know-how to save one of Australia's last two structural steelworks.
+
+> 原文出處：[The 'Australia-first' Ferrari lover set to buy ailing steelworks](https://www.abc.net.au/news/2026-12-10/who-is-matt-latimore-whyalla-steelworks-bidder/107483104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Santos gas project set to go ahead after Federal Court dismisses appeal
+
+*2026-12-10｜Peter Sanders*
+
+A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.
+
+> 原文出處：[Santos gas project set to go ahead after Federal Court dismisses appeal](https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hackers demand Monash IVF pay ransom by Sunday or patient data will be released
+
+*2026-12-10｜Ange Lavoipierre and Rhiannon Hobbins*
+
+A new hacking group claiming to have stolen the personal details of more than 18,000 Monash IVF clients has threatened to publish them on Sunday unless a ransom is paid.
+
+> 原文出處：[Hackers demand Monash IVF pay ransom by Sunday or patient data will be released](https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Nazi flags flying outside SA home lead to arrest, police say
+
+*2026-12-10*
+
+A 76-year-old man who was allegedly flying two Nazi flags outside his home has been arrested and will face court in January, police say.
+
+> 原文出處：[Nazi flags flying outside SA home lead to arrest, police say](https://www.abc.net.au/news/2026-12-10/two-nazi-flags-spotted-outside-home-police-say/107485868)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## CFMEU official wiped mobile phone after police raid, Victorian inquiry hears
+
+*2026-12-10｜Costa Haritos and Antonia O'Flaherty*
+
+Victoria's Big Build royal commission hears a senior CFMEU figure wiped his phone before he returned home to his panicked wife, as police raided their Melbourne home.
+
+> 原文出處：[CFMEU official wiped mobile phone after police raid, Victorian inquiry hears](https://www.abc.net.au/news/2026-12-10/big-build-inquiry-cfmeu-joe-myles-wiped-phone-police-raid/107484962)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Man sentenced over 'appalling, outrageous' vandalism at sacred site
 
 *2026-12-10｜Philippe Perez*
@@ -28,13 +178,13 @@ A draft water management plan released by the Queensland government could have d
 
 
 ---
-## Former Catholic priest jailed for historic child sex abuse
+## Former Catholic priest jailed for historical child sex abuse
 
 *2026-12-10｜Emily Anderson and Isabella Garrido*
 
 A paedophile priest has been sentenced for offending against his 30th victim, nearly 50 years after the crimes.
 
-> 原文出處：[Former Catholic priest jailed for historic child sex abuse](https://www.abc.net.au/news/2026-12-10/neville-creen-sentenced-for-child-sexual-abuse/107474902)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Former Catholic priest jailed for historical child sex abuse](https://www.abc.net.au/news/2026-12-10/neville-creen-sentenced-for-child-sexual-abuse/107474902)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -70,7 +220,7 @@ Two Ipswich men are charged with hundreds of offences dating back to the early 9
 ---
 ## Winter resigns over Labor's Hobart stadium stance
 
-*2026-12-10｜Adam Langenberg*
+*2026-12-10｜Adam Langenberg and Lucy MacDonald*
 
 Former Tasmanian Labor leader Dean Winter has resigned as shadow treasurer after splitting from his party's position on the Hobart stadium.
 
@@ -95,153 +245,3 @@ Queensland's commission of inquiry into the CFMEU has heard Michael Ravbar used 
 Regional airline provider Sharp Airlines says there is sufficient demand to reinstate the Mildura to Adelaide route, which last ran in 2023.
 
 > 原文出處：[Direct Mildura to Adelaide flights to launch in early 2027](https://www.abc.net.au/news/2026-12-10/adelaide-mildura-flights-return-sharp-airlines-regional-tourism/107483370)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## High Court finds Melbourne tower demolition plan breached duty to residents
-
-*2026-12-10｜Jesse Thompson and Jade Toomey*
-
-Australia’s highest court has found the Victorian government failed in its duties to public housing tenants when it made a sudden announcement to demolish their homes.
-
-> 原文出處：[High Court finds Melbourne tower demolition plan breached duty to residents](https://www.abc.net.au/news/2026-12-10/high-court-rules-on-melbourne-public-housing-tower-lawsuit/107484632)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Customers lose millions as major caravan manufacturer enters liquidation
-
-*2026-12-10｜Josh Dye*
-
-Australian Off Road will be wound up and liquidators will investigate allegations the directors breached their duties.
-
-> 原文出處：[Customers lose millions as major caravan manufacturer enters liquidation](https://www.abc.net.au/news/2026-12-10/australian-off-road-liquidation-customers-lose-millions/107482612)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## WA hit by freak thunderstorm with more than 800,000 lightning strikes
-
-*2026-12-10｜John Dobson, Olivia Thorn, Andrew Chounding, and Rachel Jennings*
-
-Residents in southern WA are assessing damage after a series of thunderstorms struck the region.
-
-> 原文出處：[WA hit by freak thunderstorm with more than 800,000 lightning strikes](https://www.abc.net.au/news/2026-12-10/thunderstorms-leave-trail-of-destruction-in-southern-wa/107483632)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## O'Callaghan set for swimming comeback
-
-*2026-12-10*
-
-After four months out of the pool, Australian star Mollie O'Callaghan is set for a comeback to competitive swimming at the Queensland championships this weekend.
-
-> 原文出處：[O'Callaghan set for swimming comeback](https://www.abc.net.au/news/2026-12-10/mollie-o-callaghan-set-for-competitive-swimming-comeback/107484696)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The alterations 'sneakily' made to Old Parliament House over the decades
-
-*2026-12-10｜Niki Burnside and Lish  Fejer*
-
-It was the home of democracy in Australia for many years, and now a new exhibition takes a closer look at the place and people of Old Parliament House.
-
-> 原文出處：[The alterations 'sneakily' made to Old Parliament House over the decades](https://www.abc.net.au/news/2026-12-10/many-hands-exhibition-opens-at-old-parliament-house-/107483688)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Banks, super funds and insurers called to emergency cyber attack briefing
-
-*2026-12-10｜Nassim Khadem*
-
-The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.
-
-> 原文出處：[Banks, super funds and insurers called to emergency cyber attack briefing](https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mine attack victim's harrowing final phone call to family
-
-*2026-12-10｜Rachel Clayton*
-
-The brother of a South African man killed in an attack on a mine site in Pakistan describes the man's final, harrowing phone call with his family before he was killed.
-
-> 原文出處：[Mine attack victim's harrowing final phone call to family](https://www.abc.net.au/news/2026-12-10/reko-diq-mine-attack-victim-juan-enslin-final-phone-call-family/107480524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nvidia chief Jensen Huang cuts yearly pay to $1
-
-*2026-12-10*
-
-The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.
-
-> 原文出處：[Nvidia chief Jensen Huang cuts yearly pay to $1](https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Massive moment': Tour Down Under lures Belgian great Kopecky
-
-*2026-12-10*
-
-The Tour Down Under will have its biggest-ever female star, with Belgian two-time road and seven-time track world champion Lotte Kopecky confirmed to take part.
-
-> 原文出處：['Massive moment': Tour Down Under lures Belgian great Kopecky](https://www.abc.net.au/news/2026-12-10/massive-moment-tour-down-under-lures-belgian-great-kopecky/107483984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Media baron Antony Catalano admits imprisoning his wife
-
-*2026-12-10*
-
-Prosecutors drop several assault charges against media mogul Antony Catalano after he strikes a plea deal and admits to falsely imprisoning his wife.
-
-> 原文出處：[Media baron Antony Catalano admits imprisoning his wife](https://www.abc.net.au/news/2026-12-10/antony-catalano-court-admits-imprisoning-wife/107484312)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Detainee raised concerns for his safety before alleged five-hour bashing
-
-*2026-12-10｜Emily Baker*
-
-The alleged victim says he asked for access to his phone under the pretence of asking relatives overseas for money to give his attackers. Instead, he emailed Villawood Immigration Detention Centre saying he was "being held hostage".
-
-> 原文出處：[Detainee raised concerns for his safety before alleged five-hour bashing](https://www.abc.net.au/news/2026-12-10/villawood-immigration-detainee-emailed-centre-for-help-assault/107481052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Murder-accused Simon Carman describes fight with Thai teen
-
-*2026-12-10｜Karishma Vyas and Supattra Vimonsuknopparat*
-
-Taking the stand in his own defence on the final day of the two-day trial in Pattaya, Simon Carman gave a graphic account of the violent physical struggle he said led to a teenager's sudden death.
-
-> 原文出處：[Murder-accused Simon Carman describes fight with Thai teen](https://www.abc.net.au/news/2026-12-10/simon-peter-carman-testifies-murder-trial-pattaya/107481794)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police officer thrown from bike in crash with car
-
-*2026-12-10*
-
-In an incident captured on CCTV, a police motorcycle and a car have collided on a main road in Adelaide's north-eastern suburbs.
-
-> 原文出處：[Police officer thrown from bike in crash with car](https://www.abc.net.au/news/2026-12-10/sa-police-officer-injured-in-crash-captured-on-cctv/107483592)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police investigating third Alice Springs machete attack this week
-
-*2026-12-10｜Elsie Lange and Jason Walls*
-
-Northern Territory Police is calling for the community not to take the law into their own hands following a spate of alleged bashings on teenagers that they believe are related.
-
-> 原文出處：[Police investigating third Alice Springs machete attack this week](https://www.abc.net.au/news/2026-12-10/arrests-alice-springs-teenage-girl-machete-baseball-bat-attacks/107480936)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Five works to see at Circus exhibition
-
-*2026-12-10｜Christine Flatley*
-
-Joe Furlonger was "in the doldrums" when he took his kids to a circus, and it inspired him to spend years creating art about the theatrics. Here are five works to see at his exhibition.
-
-> 原文出處：[Five works to see at Circus exhibition](https://www.abc.net.au/news/2026-12-10/five-circus-artworks-to-see-pine-rivers-joe-furlonger/107428462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
