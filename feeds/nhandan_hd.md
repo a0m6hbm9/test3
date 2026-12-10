@@ -1,3 +1,73 @@
+## 越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
+
+*2026-12-10*
+
+12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范嘉足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7h8y0d9nI-2jD-xQvqsAhos8J-EiPuD2kk4_qeYTS7rkw/1012tuc.jpg.webp?w=1200&ssl=1&quality=75)
+
+2026年12月09日星期三 18:00
+
+越南国会主席陈青敏参观哈萨克斯坦国家博物馆
+
+在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
+
+> 原文出處：[越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作](https://cn.nhandan.vn/article-post164113.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 发挥妇女在银发经济发展中的作用
+
+*2026-12-10*
+
+人口老龄化正在催生一个新的市场，同时也要求人们重新审视妇女在经济社会发展中的作用。妇女不仅是主要的照护力量，也是产品和服务的创造者，能够继续为社会贡献知识与经验。对于河内而言，发挥这一资源优势，也是将人口老龄化带来的挑战转化为发展机遇的途径。
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jXg4h8id19ltYspatP32XJJ_qCQ0WvAxDacU64z4HPug/1012phunu.jpg.webp?w=1200&ssl=1&quality=75)
+
+2026年12月08日星期二 17:23
+
+德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力
+
+国际律师、财务会计与审计专家、德茂律师事务所 (Duane Morris)越南分公司总经理奥利弗·马斯曼（Oliver Massmann）建议，越南应重点推进输电系统建设，完善电力交易机制，扩大绿电供应范围，从而提升高科技产业吸引外资能力。
+
+> 原文出處：[发挥妇女在银发经济发展中的作用](https://cn.nhandan.vn/article-post164109.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 胡志明市出台专项决议 激发夜间经济发展新活力
+
+*2026-12-10*
+
+12月9日，胡志明市人民议会通过了关于推动夜间经济与文化、体育和旅游深度融合发展的专项决议，为2027—2030年胡志明市夜间经济发展建立统一的法律框架。
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i2aeDZezS4PRAnUCqbDb50J_qCQ0WvAxDacU64z4HPug/hcm-v-dem.jpg.webp?w=1200&ssl=1&quality=75)
+
+2026年12月04日星期五 21:08
+
+安江省旅游业积极筹备服务2027年APEC会议
+
+2026年前11月，安江省旅游总收入超过68.268万亿越盾，同比增长34.2%；游客人数增长16.8%。这一成绩为该省筹备2027年APEC年相关活动所需的基础设施、人力资源和服务质量提供了更多资源。
+
+> 原文出處：[胡志明市出台专项决议 激发夜间经济发展新活力](https://cn.nhandan.vn/article-post164108.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南推动与哈佛大学深化科技和公共政策合作
+
+*2026-12-10*
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6n3BeWGI88_uV6XG5rZPtBiMPxKfGrLicezgvjo_HiMw/26-12-10-a01.png.webp?w=1200&ssl=1&quality=75)
+
+2026年12月10日星期四 18:42
+
+越南推动与哈佛大学深化科技和公共政策合作
+
+越南政府副总理胡国勇12月10日上午在政府驻地会见哈佛大学国际事务副教务长欧立德（Mark C. Elliott）教授，双方就加强教育培训、科学技术和科研合作交换意见。
+
+> 原文出處：[越南推动与哈佛大学深化科技和公共政策合作](https://cn.nhandan.vn/article-post164116.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
 
 *2026-12-10*
@@ -12,83 +82,15 @@
 
 
 ---
-## 240名中国游客乘坐越南南北包租旅游专列抵达嘉莱省
-
-*2026-12-10*
-
-12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrJeamdjyBe4VPH0TsTEIahv5rc2vLu5kbi0Lmvto9PdA/a1-7580.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月02日星期三 15:18
-
-广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
-
-11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
-
-> 原文出處：[240名中国游客乘坐越南南北包租旅游专列抵达嘉莱省](https://cn.nhandan.vn/article-post164104.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 推动越南与印度木制品及家具企业对接
-
-*2026-12-10*
-
-12月8日，越南驻印度大使郑明孟出席了由Worldex公司主办的2026年国际家具展（World Furniture Expo，WOFX 2026）开幕式。
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToi6qmC7kCvHqZjUGEipRlf8XG8fCSmVKghKMP9LMzuzQ/a1.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月09日星期三 10:20
-
-淡水水产养殖业正在为越南北部地区，特别是中游和山区的众多农户创造就业机会、增加收入。然而，该产业仍面临诸多亟待解决的发展瓶颈，需要进一步提高生产效益，朝着专业化、安全化和可持续发展的方向迈进。
-
-> 原文出處：[推动越南与印度木制品及家具企业对接](https://cn.nhandan.vn/article-post164103.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南将排放标准纳入规划 推动建筑和交通领域绿色转型
-
-*2026-12-10*
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hYoXFwiXEf10L1kUf9j-k2hJLbT73HrvYMTlh05P_9_Q/1112hoinghi.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月10日星期四 14:55
-
-越南将排放标准纳入规划 推动建筑和交通领域绿色转型
-
-越南建设部副部长黎鸿荣12月9日表示，目前全国已有910栋建筑获得绿色建筑认证，电动公交车占公交车总量的23%。下一步，越南将把能耗和排放标准纳入规划、投资及运营全过程，推动绿色建筑和低排放交通规模化发展。
-
-> 原文出處：[越南将排放标准纳入规划 推动建筑和交通领域绿色转型](https://cn.nhandan.vn/article-post164099.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 2027年APEC“越南年”：进一步提升越南在区域合作进程中的影响力和地位
-
-*2026-12-10*
-
-值此越南正式担任2027年亚太经合组织（APEC）东道主之际，越南知识分子和旅华越南人社群对此寄予厚望，期待越南充分把握这一重要机遇，积极展示国家形象，进一步提升国际地位和影响力。
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jRFgWnJxZePAlnywYkMzhF8J-EiPuD2kk4_qeYTS7rkw/1112lan.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月09日星期三 10:20
-
-淡水水产养殖业正在为越南北部地区，特别是中游和山区的众多农户创造就业机会、增加收入。然而，该产业仍面临诸多亟待解决的发展瓶颈，需要进一步提高生产效益，朝着专业化、安全化和可持续发展的方向迈进。
-
-> 原文出處：[2027年APEC“越南年”：进一步提升越南在区域合作进程中的影响力和地位](https://cn.nhandan.vn/article-post164100.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 越南海警加强与国际海上执法力量合作
 
 *2026-12-10*
 
-12月9日，在第三届“越南海警与朋友们”交流活动（2026年）框架内，越南海警与来自10个国家的海上执法力量及《亚洲地区反海盗及武装劫船合作协定》信息共享中心（ReCAAP ISC）举行双边会谈和礼节性会见。
-
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g0b_wgPOMECtlYOMK7Lnwr/a1.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月07日星期一 10:42
+2026年12月10日星期四 14:54
 
-越通社驻东京记者采访了在公共财政、基础设施融资以及越南政策咨询领域经验丰富的专家——东京大学高级研究员、亚洲开发银行研究所（ADBI）研究员西泽利郎（Toshiro Nishizawa），共同回顾过去一年越南经济发展的突出成就，并探讨面向2027年的战略重点。
+12月9日，在第三届“越南海警与朋友们”交流活动（2026年）框架内，越南海警与来自10个国家的海上执法力量及《亚洲地区反海盗及武装劫船合作协定》信息共享中心（ReCAAP ISC）举行双边会谈和礼节性会见。
 
 > 原文出處：[越南海警加强与国际海上执法力量合作](https://cn.nhandan.vn/article-post164101.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -144,13 +146,15 @@
 
 *2026-12-10*
 
+在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫（Alikhan Smailov）。
+
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7izbouoiXTcdoTcqL-7zsVQico8TvfzZUE-Vh7go75uag/1012tangqua.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:53
+2026年12月10日星期四 18:43
 
-越南国会主席陈青敏会见哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫
+越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
 
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫（Alikhan Smailov）。
+12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范嘉足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
 
 > 原文出處：[越南国会主席陈青敏会见哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫](https://cn.nhandan.vn/article-post164083.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -164,11 +168,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ior4EIw1N12aOM8K_WeuMFHRENMX9mU-Ydl_FhzBKEwaQpNUTXwnc3_YHeYBVO3ek/10112trienlamquocphong.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月04日星期五 23:26
+2026年12月10日星期四 11:38
 
-越南国会主席陈青敏将主持关于创新立法思维的论坛
+越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
 
-据越南国会办公厅的消息，12月7日上午，越南国会常务委员会将在河内举行以“为国家快速可持续发展目标创新立法思维”为主题的第二次立法论坛。越共中央政治局委员、国会主席陈青敏和各位越共中央委员主持论坛。
+值此全国抗战80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越南国际国防展体现独立、自主、和平、友好、合作与发展的一贯主张](https://cn.nhandan.vn/article-post164086.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -182,11 +186,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icPQZ8TLw5QEfx8_1gyHqJ8J-EiPuD2kk4_qeYTS7rkw/1012nga.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:53
+2026年12月09日星期三 18:00
 
-越南国会主席陈青敏会见哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫
+越南国会主席陈青敏参观哈萨克斯坦国家博物馆
 
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫（Alikhan Smailov）。
+在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
 
 > 原文出處：[越南国会主席夫人访问哈萨克斯坦国家舞蹈学院](https://cn.nhandan.vn/article-post164084.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -200,67 +204,31 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRbuLdkP3cqjYm5yoffjIymJ_qCQ0WvAxDacU64z4HPug/ai2.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月09日星期三 17:56
+2026年12月10日星期四 18:43
 
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
+越南—俄罗斯政府间委员会第26次会议全体会议：推动21个重点领域合作
 
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
+12月10日上午，越南—俄罗斯经贸与科技合作政府间委员会第26次会议全体会议在河内举行。越共中央政治局委员、政府常务副总理、越方分委会主席范嘉足与俄罗斯联邦政府副总理、俄方分委会主席德米特里·切尔内申科（Dmitry Chernyshenko）共同主持会议。
 
 > 原文出處：[越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心](https://cn.nhandan.vn/article-post164081.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-## 为越捷战略伙伴关系注入新动力
+## 240名中国游客乘坐越南南北包租旅游专列抵达嘉莱省
 
 *2026-12-10*
 
-应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
 
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQpt8Me8AZLcIMi-xqyXxJYJ_qCQ0WvAxDacU64z4HPug/sec.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrJeamdjyBe4VPH0TsTEIahv5rc2vLu5kbi0Lmvto9PdA/a1-7580.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:53
+2026年12月04日星期五 21:08
 
-越南国会主席陈青敏会见哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫
+安江省旅游业积极筹备服务2027年APEC会议
 
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫（Alikhan Smailov）。
+2026年前11月，安江省旅游总收入超过68.268万亿越盾，同比增长34.2%；游客人数增长16.8%。这一成绩为该省筹备2027年APEC年相关活动所需的基础设施、人力资源和服务质量提供了更多资源。
 
-> 原文出處：[为越捷战略伙伴关系注入新动力](https://cn.nhandan.vn/article-post164080.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 让海外越南人的智慧与经验为河内发展作出切实贡献
-
-*2026-12-10*
-
-越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtyoMNiBuSzbxlbpaBk45Znwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月09日星期三 17:56
-
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
-
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
-
-> 原文出處：[让海外越南人的智慧与经验为河内发展作出切实贡献](https://cn.nhandan.vn/article-post164079.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
-
-*2026-12-09*
-
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR7qvUWrs2xW-DDS__ggI_tDhOO7EsLlUWa8RteqPW4Og/kyket.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月10日星期四 10:53
-
-越南国会主席陈青敏会见哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫
-
-在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏在阿斯塔纳会见了哈萨克斯坦最高审计院院长阿利汗·斯迈洛夫（Alikhan Smailov）。
-
-> 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://cn.nhandan.vn/article-post164078.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[240名中国游客乘坐越南南北包租旅游专列抵达嘉莱省](https://cn.nhandan.vn/article-post164104.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -280,19 +248,37 @@
 
 
 ---
-## 世界人权日：以务实政策切实保障人权
+## 越南将排放标准纳入规划 推动建筑和交通领域绿色转型
 
 *2026-12-10*
 
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
+越南建设部副部长黎鸿荣12月9日表示，目前全国已有910栋建筑获得绿色建筑认证，电动公交车占公交车总量的23%。下一步，越南将把能耗和排放标准纳入规划、投资及运营全过程，推动绿色建筑和低排放交通规模化发展。
 
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7io-fgdhcraiu4o3MaOtQGaV_QZIDELNG_DkuWF7wlZNUztq07yoeaB7G8C4GToniY4uoim8xmsLX-UnVp1tD6kMmIxKoJOokyF_81nmJNUFQ/vnanet-potal-cu-tri-sa-pa-phan-khoi-den-cac-khu-vuc-bo-phieu.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hYoXFwiXEf10L1kUf9j-k2hJLbT73HrvYMTlh05P_9_Q/1112hoinghi.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月08日星期二 10:56
+2026年10月28日星期三 08:51
 
-在越南民族长期进行的两次抗战中，西原地区各族同胞克服重重艰难险阻，作出巨大牺牲，弘扬爱国精神、顽强意志和团结传统，与全国人民一道铸就了辉煌战功。
+CCUS：越南实现2050年净零排放的关键举措
 
-> 原文出處：[世界人权日：以务实政策切实保障人权](https://cn.nhandan.vn/article-post164097.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+国际能源署（IEA）指出，要将净零排放目标从2070年提前至2050年，全球必须将碳捕集、利用与封存（CCUS）规模扩大一倍。随着越南加快能源、工业和废弃物处理等领域的减排工作，CCUS正成为实现这一目标的重要技术路径。
+
+> 原文出處：[越南将排放标准纳入规划 推动建筑和交通领域绿色转型](https://cn.nhandan.vn/article-post164099.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 2027年APEC“越南年”：进一步提升越南在区域合作进程中的影响力和地位
+
+*2026-12-10*
+
+值此越南正式担任2027年亚太经合组织（APEC）东道主之际，越南知识分子和旅华越南人社群对此寄予厚望，期待越南充分把握这一重要机遇，积极展示国家形象，进一步提升国际地位和影响力。
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jRFgWnJxZePAlnywYkMzhF8J-EiPuD2kk4_qeYTS7rkw/1112lan.jpg.webp?w=1200&ssl=1&quality=75)
+
+2026年12月10日星期四 15:15
+
+12月8日，越南驻印度大使郑明孟出席了由Worldex公司主办的2026年国际家具展（World Furniture Expo，WOFX 2026）开幕式。
+
+> 原文出處：[2027年APEC“越南年”：进一步提升越南在区域合作进程中的影响力和地位](https://cn.nhandan.vn/article-post164100.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -304,11 +290,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg/hson9877.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月02日星期三 23:26
+2026年12月10日星期四 10:54
 
-纪念越南与联合国教科文组织建立合作关系50周年
+为2027年文化产业与旅游业发展注入强劲动力
 
-12月1日晚，在拜订寺国际会议中心，宁平省与越南外交部、越南联合国教科文组织全国委员会及文化体育和旅游部联合举办纪念越南与联合国教科文组织建立合作关系50周年暨在越南启动“文化促进可持续发展国际十年”活动。
+越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
 > 原文出處：[“V2纯净之美”：传递对自然的热爱，弘扬人文价值](https://cn.nhandan.vn/article-post163962.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -382,6 +368,20 @@
 
 
 ---
+## 推动越南与印度木制品及家具企业对接
+
+*2026-12-10*
+
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToi6qmC7kCvHqZjUGEipRlf8XG8fCSmVKghKMP9LMzuzQ/a1.jpg.webp?w=1200&ssl=1&quality=75)
+
+2026年12月10日星期四 15:15
+
+12月8日，越南驻印度大使郑明孟出席了由Worldex公司主办的2026年国际家具展（World Furniture Expo，WOFX 2026）开幕式。
+
+> 原文出處：[推动越南与印度木制品及家具企业对接](https://cn.nhandan.vn/article-post164103.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 建筑业迈向净零排放目标
 
 *2026-12-10*
@@ -408,9 +408,9 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j91MRK5XV6WeKsK3jqaEkZ8J-EiPuD2kk4_qeYTS7rkw/1012vna.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月09日星期三 10:20
+2026年12月10日星期四 15:15
 
-淡水水产养殖业正在为越南北部地区，特别是中游和山区的众多农户创造就业机会、增加收入。然而，该产业仍面临诸多亟待解决的发展瓶颈，需要进一步提高生产效益，朝着专业化、安全化和可持续发展的方向迈进。
+12月8日，越南驻印度大使郑明孟出席了由Worldex公司主办的2026年国际家具展（World Furniture Expo，WOFX 2026）开幕式。
 
 > 原文出處：[越南航空：从越南迈向世界的绿色之旅](https://cn.nhandan.vn/article-post164087.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -424,11 +424,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg/vanhoa.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月01日星期二 19:46
+2026年12月10日星期四 10:54
 
-越南芒族'芒巫'正式被列入《UNESCO急需保护的非物质文化遗产名录》
+为2027年文化产业与旅游业发展注入强劲动力
 
-据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
+越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
 > 原文出處：[越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动](https://cn.nhandan.vn/article-post164077.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -456,11 +456,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:54
+2026年12月01日星期二 20:43
 
-为2027年文化产业与旅游业发展注入强劲动力
+2026年河内创意设计节创意空间释放持久活力
 
-越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
+据越通社报道，以“创意经济”为主题的2026年河内创意设计节吸引近1000名工匠、艺术家、建筑师、设计师和创意主体参与，其中包括来自21个国家的近100名国际艺术家，通过将创意融入与城市生活密切相关的空间留下了深刻印象，为开发首都文化资源开辟了新思路。
 
 > 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://cn.nhandan.vn/article-post164062.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -474,9 +474,9 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSeFfaJoHBb-ndEECNXoyd8HkO3i02eaoDnB-9VyY4dbg/etax.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 14:54
+2026年12月10日星期四 18:42
 
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
+人口老龄化正在催生一个新的市场，同时也要求人们重新审视妇女在经济社会发展中的作用。妇女不仅是主要的照护力量，也是产品和服务的创造者，能够继续为社会贡献知识与经验。对于河内而言，发挥这一资源优势，也是将人口老龄化带来的挑战转化为发展机遇的途径。
 
 > 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://cn.nhandan.vn/article-post164059.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -486,13 +486,13 @@
 
 *2026-12-09*
 
-12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
-
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQfBo71jw9OgxnIwaaeWhmCnSiyQenwNArSajAvtIuhQBOkPoYV82__Sgasx_dzLii1wIkndlo13KSdB5MNvZiEYLac6W899eHeVuDVjZVeEQ/vnanet-potal-isom-apec-2027-be-mac-phien-hop-som-toan-the.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年11月23日星期一 22:51
+2026年12月09日星期三 20:58
 
-古巴《波希米亚》（Bohemia）杂志近日刊登了作者玛丽亚·维多利亚·巴尔德斯·罗达（Maria Victoria Valdes Rodda）的文章，高度赞扬了越南始终砥砺前行、不断谋求发展与革新以及凝聚团结力量的精神。
+越南多项倡议在2027年APEC非正式高官会上获广泛支持
+
+12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
 
 > 原文出處：[越南多项倡议在2027年APEC非正式高官会上获广泛支持](https://cn.nhandan.vn/article-post164055.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -506,11 +506,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iletwdhkdlgEy3PVnRneZCHkO3i02eaoDnB-9VyY4dbg/912giunhip.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 15:15
+2026年12月10日星期四 18:42
 
-240名中国游客乘坐越南南北包租旅游专列抵达嘉莱省
+胡志明市出台专项决议 激发夜间经济发展新活力
 
-12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
+12月9日，胡志明市人民议会通过了关于推动夜间经济与文化、体育和旅游深度融合发展的专项决议，为2027—2030年胡志明市夜间经济发展建立统一的法律框架。
 
 > 原文出處：[从国际游客接待量创新高到保持市场发展势头](https://cn.nhandan.vn/article-post164054.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -556,9 +556,9 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 14:54
+2026年12月10日星期四 18:42
 
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
+人口老龄化正在催生一个新的市场，同时也要求人们重新审视妇女在经济社会发展中的作用。妇女不仅是主要的照护力量，也是产品和服务的创造者，能够继续为社会贡献知识与经验。对于河内而言，发挥这一资源优势，也是将人口老龄化带来的挑战转化为发展机遇的途径。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -572,9 +572,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 14:54
+2026年12月10日星期四 18:42
 
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
+越南推动与哈佛大学深化科技和公共政策合作
+
+越南政府副总理胡国勇12月10日上午在政府驻地会见哈佛大学国际事务副教务长欧立德（Mark C. Elliott）教授，双方就加强教育培训、科学技术和科研合作交换意见。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -588,11 +590,11 @@
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年11月27日星期五 16:48
+2026年12月09日星期三 18:34
 
-超过6000亿越盾投资建设GO! Pleiku购物中心
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
 
-Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -606,9 +608,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月08日星期二 21:52
+2026年11月27日星期五 15:52
 
-越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
+时评：面对网络上的'救火'言论应保持冷静
+
+11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -622,11 +626,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:54
+2026年12月01日星期二 20:34
 
-为2027年文化产业与旅游业发展注入强劲动力
+2026年越南文化、体育与旅游十大新闻评选活动正式启动
 
-越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
+2026年越南文化、体育与旅游十大新闻评选新闻发布会12月1日上午在河内举行。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -640,11 +644,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo32ncuUYWWFDceEb3R9WmuFHkO3i02eaoDnB-9VyY4dbg/01-7236.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年10月31日星期六 07:42
+2026年12月09日星期三 17:11
 
-越共中央总书记、国家主席苏林出席太原省建省195周年纪念典礼【组图】
+越南侨胞代表团入陵瞻仰胡志明主席遗容【组图】
 
-10月30日晚，越共中央总书记、国家主席苏林出席太原省建省195周年纪念典礼、一级劳动勋章授勋仪式暨2026年太原国际茶叶节开幕式。
+在出席第五届全球海外越南人会议期间，越南侨胞代表团12月9日上午敬献花圈并入陵瞻仰胡志明主席遗容，在主席府参观胡志明主席遗迹区。
 
 > 原文出處：[圣诞节临近，河内市马行街灯火辉煌【组图】](https://cn.nhandan.vn/article-post164042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -658,11 +662,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTvtBWj_ezKNzo6Q5_Qhus58XG8fCSmVKghKMP9LMzuzQ/ai.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月08日星期二 15:47
+2026年12月10日星期四 15:15
 
-塔吉克斯坦共和国总统向英雄烈士敬献花圈并入陵瞻仰胡志明主席遗容
+越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
 
-12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙前往河内北山路英雄烈士纪念碑敬献花圈，并在胡志明主席陵敬献花圈和瞻仰胡志明主席遗容。
+值此全国抗战80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行主题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】](https://cn.nhandan.vn/article-post164073.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -694,11 +698,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=1200&ssl=1&quality=75)
 
-2026年05月30日星期六 15:41
+2026年06月01日星期一 22:21
 
-香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -728,11 +732,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif?w=1200&ssl=1&quality=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -746,11 +748,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci/1080.jpg.avif?w=1200&ssl=1&quality=75)
 
-2026年11月12日星期四 09:43
+2026年12月09日星期三 10:33
 
-全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
 
-从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -772,19 +774,19 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 
 ---
-## 胡志明市推出系列优惠套餐 激发数字消费活力
+## 世界人权日：以务实政策切实保障人权
 
 *2026-12-10*
 
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hix0uDOFGa89xsC9F2fXs08J-EiPuD2kk4_qeYTS7rkw/1112hcm.jpg.webp?w=1200&ssl=1&quality=75)
+“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
 
-2026年12月10日星期四 11:37
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7io-fgdhcraiu4o3MaOtQGaV_QZIDELNG_DkuWF7wlZNUztq07yoeaB7G8C4GToniY4uoim8xmsLX-UnVp1tD6kMmIxKoJOokyF_81nmJNUFQ/vnanet-potal-cu-tri-sa-pa-phan-khoi-den-cac-khu-vuc-bo-phieu.jpg.webp?w=1200&ssl=1&quality=75)
 
-胡志明市推出系列优惠套餐 激发数字消费活力
+2026年12月10日星期四 18:42
 
-12月9日下午，胡志明市数字化转型中心与越南胡志明市国际金融中心（VIFC-HCMC）联合举行数字产品和服务促消费优惠套餐发布仪式。这是“Vibrant Ho Chi Minh City - 体验精彩每一刻”综合促销计划框架内的活动之一。该计划旨在拓宽公众以合理成本获取数字产品和服务的渠道，同时支持企业和个体经营户应用技术，并刺激2026年底及2027年春节期间的消费需求。
+人口老龄化正在催生一个新的市场，同时也要求人们重新审视妇女在经济社会发展中的作用。妇女不仅是主要的照护力量，也是产品和服务的创造者，能够继续为社会贡献知识与经验。对于河内而言，发挥这一资源优势，也是将人口老龄化带来的挑战转化为发展机遇的途径。
 
-> 原文出處：[胡志明市推出系列优惠套餐 激发数字消费活力](https://cn.nhandan.vn/article-post164094.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[世界人权日：以务实政策切实保障人权](https://cn.nhandan.vn/article-post164097.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -792,15 +794,13 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-12-10*
 
-越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
-
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg/1112vanhoa.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月02日星期三 23:26
+2026年12月10日星期四 10:54
 
-纪念越南与联合国教科文组织建立合作关系50周年
+为2027年文化产业与旅游业发展注入强劲动力
 
-12月1日晚，在拜订寺国际会议中心，宁平省与越南外交部、越南联合国教科文组织全国委员会及文化体育和旅游部联合举办纪念越南与联合国教科文组织建立合作关系50周年暨在越南启动“文化促进可持续发展国际十年”活动。
+越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
 > 原文出處：[为2027年文化产业与旅游业发展注入强劲动力](https://cn.nhandan.vn/article-post164091.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -846,13 +846,15 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w/u17.png.webp?w=1200&ssl=1&quality=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -866,9 +868,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjyH_PjyhRQ9O1ma0B4taMPpCk1RNfCdzf9gd5gFU7d6Q/img.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月07日星期一 10:42
+2026年12月10日星期四 14:54
 
-越通社驻东京记者采访了在公共财政、基础设施融资以及越南政策咨询领域经验丰富的专家——东京大学高级研究员、亚洲开发银行研究所（ADBI）研究员西泽利郎（Toshiro Nishizawa），共同回顾过去一年越南经济发展的突出成就，并探讨面向2027年的战略重点。
+12月9日，在第三届“越南海警与朋友们”交流活动（2026年）框架内，越南海警与来自10个国家的海上执法力量及《亚洲地区反海盗及武装劫船合作协定》信息共享中心（ReCAAP ISC）举行双边会谈和礼节性会见。
 
 > 原文出處：[越南海关与国际货币基金组织就海关现代化问题交换意见](https://cn.nhandan.vn/article-post164092.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -882,11 +884,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjBISDVl6PwSDBpcGdghqPz8eoTv0Y75whsSt0MpVYHTg/un-tourism.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月09日星期三 20:58
+2026年11月19日星期四 22:44
 
-越南多项倡议在2027年APEC非正式高官会上获广泛支持
-
-12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
+值安德里斯·库尔贝格斯（Andris Kulbergs）再次当选拉脱维亚总理、爱德华兹·斯米尔滕斯（Edvards Smiltens）再次当选拉脱维亚议会议长之际，2026年11月19日，越南政府总理黎明兴和国会主席陈青敏分别致电表示祝贺。
 
 > 原文出處：[2026年前9个月全球国际游客人数增长1.3%](https://cn.nhandan.vn/article-post164045.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -914,11 +914,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年08月11日星期二 20:04
+2026年06月01日星期一 17:02
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
 
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1006,11 +1006,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD06hQSwev-QMYTZRPkUPkhOMtLe9Q3pzHUycOogX1wAFw/img-1338.jpg.webp?w=1200&ssl=1&quality=75)
 
-2026年12月10日星期四 10:56
+2026年11月30日星期一 09:00
 
 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年12月10日上午，越南国家银行所公布的越盾对美元的中心汇率为25692。
+2026年11月30日上午，越南国家银行所公布的越盾对美元的中心汇率为25682。
 
 > 原文出處：[2026年前11个月越南旅游业全景图【图表新闻】](https://cn.nhandan.vn/article-post164057.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1020,28 +1020,14 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-12-09*
 
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp?w=1200&ssl=1&quality=75)
-
-2026年12月09日星期三 15:37
-
-12月9日越南证券市场数据一览 【图表新闻】
-
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1671.98点和227.30点。
 
+![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp?w=1200&ssl=1&quality=75)
+
+2026年11月25日星期三 10:00
+
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年11月25日上午，越南国家银行所公布的越盾对美元的中心汇率为25679。
+
 > 原文出處：[12月9日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post164043.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
-
-*2026-12-09*
-
-![](https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRU15xH7ZsAAkWECVVt6zUWZ1nYUea9xGjWBM_UgFfklw/dulich.jpg.webp?w=1200&ssl=1&quality=75)
-
-2026年12月09日星期三 10:33
-
-越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
-
-在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
-
-> 原文出處：[越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次](https://cn.nhandan.vn/article-post164010.html)｜授權：版權屬越南人民報（Nhan Dan）所有

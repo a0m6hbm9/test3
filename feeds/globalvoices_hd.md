@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Survivors-still-come-1200x675.webp?w=1200&ssl=1&quality=75)
+![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Survivors-still-come.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -52,7 +52,7 @@
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window-1200x675.webp?w=1200&ssl=1&quality=75)
+![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/A-viral-house-broken-window.webp?w=1200&ssl=1&quality=75)
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
@@ -920,7 +920,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 為了深入了解身為紀錄片工作者在尼泊爾所要面臨到的挑戰與喜悅，全球之聲對加德滿都電影工作者 Rajan Kathet 進行了採訪
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/09/Screenshot-2024-09-02-at-6.18.20-AM-800x420.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/09/Screenshot-2024-09-02-at-6.18.20-AM.png?w=1200&ssl=1&quality=75)
 
 來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
 
@@ -1870,7 +1870,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 隨著真主黨和以色列之間的衝突不斷升溫，中東北非地區的情勢如今是一觸即發，隨時可能將黎巴嫩和周邊國家捲入戰火。
 
-![](https://globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png?w=1200&ssl=1&quality=75)
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
@@ -1938,7 +1938,7 @@ The location and nature of the response cannot be determined because it is linke
 
 緬懷 Ignacio Tomichá Chuvé ── 一位利用數位工具推動 Bésiro 復振的玻利維亞語言工作者。他所留下的影音內容，將會透過數位的方式被永久地保留下來，成為後人據以推廣 Bésiro 語及其文化的重要資產。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha-1200x873.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=1200&ssl=1&quality=75)
 
 Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
 
@@ -2766,7 +2766,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2-800x448.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/08/Alcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg?w=1200&ssl=1&quality=75)
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
@@ -2846,7 +2846,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 從「海鳥為什麼愛吃塑膠？」到收穫滿滿的公民科學計畫
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-7-800x450.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-7.jpg?w=1200&ssl=1&quality=75)
 
 小孩子喜歡大自然，對於事情的前因後果也充滿好奇，所以潛力無窮（攝影：Michał Karmelita／經許可使用）
 
@@ -2864,7 +2864,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 所以，我們已經知道塑膠對動物有害，也知道我們應該找出對應之道──除了限制塑膠的生產和使用，我們也該盡力地去移除自然環境裡的這些人為污染。但要找到可行的辦法，我們得先知道海裡、海邊到底有多少塑膠，而它們又是怎麼去到那裡的。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-5-800x600.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-5.jpg?w=1200&ssl=1&quality=75)
 
 波羅的海、格但斯克灣畔，格丁尼亞的海灘（攝影：Michał Karmelita／經許可使用）
 
@@ -3828,7 +3828,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01*
 
-![](https://globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png?w=1200&ssl=1&quality=75)
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 
@@ -4024,7 +4024,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 北京抵制金馬獎，反為香港獨立電影打入國際市場起到助攻之效
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/12/golden-horse-800x421.png?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/12/golden-horse.png?w=1200&ssl=1&quality=75)
 
 由左至右分別為：導演羅卓瑤、李駿碩、周冠威。圖像來自 立場新聞（Stand News） ，經授權使用。
 
@@ -4818,7 +4818,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR-800x600.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpg?w=1200&ssl=1&quality=75)
 
 Photo from DAR activists showing maps of Block 58, used with permission
 
@@ -4908,7 +4908,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 *2021-05-03*
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/3-RTF_Collage-800x580.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/3-RTF_Collage.jpg?w=1200&ssl=1&quality=75)
 
 以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
 

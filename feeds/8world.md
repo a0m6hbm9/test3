@@ -1,3 +1,33 @@
+## 圣淘沙海域发生溺水事件 发展局正检讨安全措施
+
+*2026-12-10*
+
+据了解，两名死者分别是17岁的Deves s/o Velukuttan（图左）和19岁的Saravanaram Kumar（图右）。（图：Facebook/Durga Devi、Instagram/shivastraz.funeral.services）
+
+圣淘沙海域近日发生溺水事件，导致三名遇险青少年中两人身亡。圣淘沙发展局表示，正检讨现有的安全措施，以探讨是否有进一步加强安全措施的空间。
+
+《8视界新闻网》早前报道，事件于前天（8日）下午3点左右发生在丹戎滨径120号附近的海域。 一名17岁少年遇险后当天被救起，但送院后宣告不治。另一名19岁少年则下落不明，遗体昨天被寻获，打捞上岸。
+
+圣淘沙发展局（Sentosa Development Corporation）在答复《8视界新闻网》询问时表示，对12月8日发生在丹戎海滩的不幸事件深感悲痛，并向受影响的家属致以深切慰问。
+
+发展局一直在为有关当局提供支持，并全力协助当局展开调查。
+
+发言人说，发展局高度重视所有访客的安全和福祉。
+
+现有的安全措施包括在海滩提供水上安全指引、在潟湖内设置清晰的水深标示、安排人员在海滩巡逻，以及采用国际认可的海滩安全旗帜系统（Beach Safety Flag system），实时向海滩访客传达当前的天气状况。
+
+两名死者的身份曝光，今天（10日）火化。网民纷纷留言悼念死者。
+
+据了解，两名死者分别是17岁的Deves s/o Velukuttan和19岁的Saravanaram Kumar。
+
+网上发布的讣告显示，两人都将于今天在万礼火化场火化。
+
+![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_16.11.27.jpeg?w=800&ssl=1&quality=75)
+
+> 原文出處：[圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://www.8world.com/singapore/sdc-on-teenagers-drowned-incident-3366346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”
 
 *2026-11-28*
@@ -6,7 +36,7 @@
 
 一只黑鳽星期一（7日）晚上飞入景万岸一座组屋的三楼单位，逗留约半小时。（图：Reddit/briefmister)
 
-一只黑鳽突然现身在一座三楼的组屋单位窗台，随后飞进房间，当起了“临时住客”。屋主尝试多种方法，最终利用一根长杆，成功将这只“不速之客”送出窗外。
+一只黑 鳽 突然现身在一座三楼的组屋单位窗台，随后飞进房间，当起了“临时住客”。屋主尝试多种方法，最终利用一根长杆，成功将这只“不速之客”送出窗外。
 
 有网民星期一（7日）在网络论坛平台Reddit发布视频，拍下一只棕色大鸟驻足在组屋单位的窗台，随后径自飞入房间。
 
@@ -14,7 +44,7 @@
 
 他形容，大鸟似乎完全不怕人，即使用雨伞或长杆轻轻触碰它，它也不为所动。
 
-网民随后上网搜寻相关资料，发现这名“不速之客”可能是一只黑鳽（Black Bittern）。
+网民随后上网搜寻相关资料，发现这名“不速之客”可能是一只黑 鳽 （Black Bittern）。
 
 面对迟迟未离开的鸟儿，网民曾两度致电国家公园局热线寻求协助。
 
@@ -22,31 +52,19 @@
 
 网民也透露，自己平时经常在附近的沟渠看到翠鸟，也曾见过水獭的踪影，但遇见这种鸟儿还是头一回。
 
-国家公园局今天答复《8视界新闻网》询问时证实，飞入组屋单位的鸟儿是一只黑鳽（Black Bittern）。
+国家公园局今天答复《8视界新闻网》询问时证实，飞入组屋单位的鸟儿是一只黑 鳽 （Black Bittern）。
 
-黑鳽属于候鸟，每年迁徙季节都会在我国出现，不过根据国家公园局官网的资料，黑鳽在本地属于不常见的鸟类。
+黑 𫛚 属于候鸟，每年迁徙季节都会在我国出现，不过根据国家公园局官网的资料，黑 鳽 在本地属于不常见的鸟类。
 
-这已不是黑鳽首次在本地住宅区上演“迷途记”。
+这已不是黑 𫛚 首次在本地住宅区上演“迷途记”。
 
-《8视界新闻网》 早前报道 ，一只受伤的黑鳽曾在上个月19日现身裕廊西一座组屋底层，所幸在热心居民及救援人员的协助下获救，并在接受治疗后重返大自然。
+《8视界新闻网》 早前报道 ，一只受伤的黑 鳽 曾在上个月19日现身裕廊西一座组屋底层，所幸在热心居民及救援人员的协助下获救，并在接受治疗后重返大自然。
 
 国家公园局也提醒公众，若遇到需要援助的野生动物，可拨打国家公园局的动物应对中心热线寻求协助。
 
 ![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/untitled_design.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”](https://www.8world.com/singapore/black-bittern-visit-hdb-unit-3366356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 明年下半年市场需求或放缓 本地AI企业仍看好增长前景
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/20/istock-538036537.jpg?w=800&ssl=1&quality=75)
-
-尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。
-
-> 原文出處：[明年下半年市场需求或放缓 本地AI企业仍看好增长前景](https://www.8world.com/singapore/tye-singapores-big-bets-3366351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -89,6 +107,16 @@
 徐芳达说，政府最终的目标是确保组屋价格维持在国人负担得起的水平。对大多数首次购屋者来说，预购组屋仍是他们的首选。
 
 > 原文出處：[建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://www.8world.com/singapore/minister-for-national-development-chee-hong-tat-year-end-interview-3363956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 明年下半年市场需求或放缓 本地AI企业仍看好增长前景
+
+*2026-12-10*
+
+尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。
+
+> 原文出處：[明年下半年市场需求或放缓 本地AI企业仍看好增长前景](https://www.8world.com/singapore/tye-singapores-big-bets-3366351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -183,8 +211,6 @@ Singlife答复《8视界新闻》询问时指出，公司确实接过错误申�
 ## 樟宜机场发生网安事故 约170万乘客护照资料外泄
 
 *2026-12-10*
-
-樟宜机场集团发生网络安全事故，约170万名乘客的个人资料外泄，包括护照资料。（图：iStock）
 
 樟宜机场集团发生网络安全事故，导致与航班预订有关的个人资料外泄，包括约170万名乘客的护照资料。集团强调，信用卡及银行资料并未外泄，机场关键系统也未受影响，所有航班正常运作。
 
@@ -282,8 +308,6 @@ duty unpaid cigarettes
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/grab_20261210_160758_1938.jpg?w=800&ssl=1&quality=75)
-
 詹姆斯库克大学（James Cook University）发生网络安全事故。校方证实，新加坡校区系统储存的学生个人资料遭未经授权访问，可能涉及现任和前任学生的姓名、联系方式、住址及身份证件信息。
 
 詹姆斯库克大学今天（10日）发声明指出，校方在11月24日发现网络安全事故，涉及大学在澳大利亚和新加坡校区的多个系统出现未经授权的活动。
@@ -318,29 +342,35 @@ duty unpaid cigarettes
 
 
 ---
-## 三名青少年在圣淘沙海域遇险 两人不幸身亡
+## 调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御
 
 *2026-12-10*
 
-三名年龄介于17岁到19岁的青少年，星期二（8日）在圣淘沙丹戎滨径（Tanjong Beach Walk）120号附近的海域遇险，其中两人不幸身亡。
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_191121.png?w=800&ssl=1&quality=75)
 
-根据谷歌地图的信息，丹戎滨径120号是丹戎海滩俱乐部（Tanjong Beach Club）的地址。
+调查显示，约八成大型企业认为AI增强黑客攻击能力，但仅一成使用最先进AI模型加强网络防御。
 
-警方答复《8视界新闻网》询问时证实，12月8日下午3点左右接获通报，指三名青少年在丹戎滨径120号附近的海域遇险。
+在已采用、测试或等待使用AI模型的企业中，71%称若模型受限，将自行开发同等技术。
 
-圣淘沙海滩巡逻人员在一名热心公众的协助下，将两名分别为17岁和19岁的青少年救上岸，并送往医院。
+人才不足、技术复杂和部署成本是主要障碍；87%最担心敏感信息外泄。
 
-其中，19岁少年在清醒的情况下送院，17岁少年则在昏迷的情况下送院，随后在医院不治。
+Survey: 80% of large firms say AI is fuelling cyberattacks, but only 10% use advanced AI for defence
 
-民防部队灾难拯救队在失踪少年最后出现的水域附近展开水下搜寻行动，并出动手持声呐设备（Handheld sonar equipment）协助搜寻。
+A survey showed that about 80 per cent of large enterprises believe AI is strengthening hackers' attack capabilities, but only 10 per cent are using the most advanced AI models to bolster cyber defences. Among companies that have adopted, tested or are waiting to use AI models, 71 per cent said they would develop equivalent technology themselves if access to such models was restricted. A lack of talent, technological complexity and deployment costs were the main obstacles, while 87 per cent were most concerned about sensitive information being leaked.
 
-经过四个多小时的搜寻，随着天色渐暗，能见度降低，当局出于安全考量暂停搜寻行动。
+调查显示，尽管约八成大型企业认为，人工智能技术增强黑客的攻击能力，但只有一成大型企业借助最先进的人工智能模型，来加强网络安全防御。
 
-失踪少年的遗体在昨天（9日）早上10点45分左右被寻获，并被打捞上岸。民防部队医护人员当场宣告他死亡。
+凯捷研究院（Capgemini Research Institute）公布的调查也指出，在已经采用、正在测试人工智能模型或等待使用权限的企业中，71%表示，如果模型受到限制、无法广泛开放使用，他们将自行开发具备同等能力的技术。
 
-警方根据初步调查，排除他杀的可能性。调查仍在进行中。
+这显示，对人工智能模型实施限制，可能只是改变相关技术的开发地点，而不是抑制市场需求。
 
-> 原文出處：[三名青少年在圣淘沙海域遇险 两人不幸身亡](https://www.8world.com/singapore/tanjong-beach-teenagers-drown-3366196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+此外，缺乏专业人才、技术复杂性及部署成本，是企业采用这类模型加强网络防御的主要障碍。
+
+87%的受访者指出，敏感信息外泄是企业使用这类模型时最担心的问题。73%则对前沿人工智能模型供应商的可信度，表示关注。
+
+这项调查在今年8月进行，接受调查的是来自14个国家、年营收超过10亿美元企业的1050名网络安全主管。
+
+> 原文出處：[调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御](https://www.8world.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-3366406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -660,8 +690,6 @@ Australian government documents show Canberra suspects China's launch of a long-
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/whatsapp_image_2026-12-10_at_13.01.00.jpeg?w=800&ssl=1&quality=75)
-
 Luke Tan卖掉盛港的组屋，和日籍妻子到日本买房养老。（图：受访者提供）
 
 ![](https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/0cd874a5-019a-4f71-9ee8-b51c005f49df/image.jpg?w=800&ssl=1&quality=75)
@@ -741,28 +769,6 @@ Luke Tan平时会通过社交媒体分享养生知识及在日本的生活。上
 在他看来，无论身在何处，退休生活是否精彩，不在于居住的地方，而在于自己如何生活。
 
 > 原文出處：[50万元卖组屋赴日买房养老 狮城男子与妻月花不到千元](https://www.8world.com/world/singaporean-man-retired-in-japan-3366131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 澳洲禁16岁以下用社媒满一年 TikTok被罚逾36万澳元
-
-*2026-12-10*
-
-澳大利亚禁止16岁以下孩童使用社交媒体的禁令落实满一周年之际，澳洲政府向没有提交合规文件的短视频平台TikTok开罚36万4000澳元，相等于约31万2000新元，成为首个在禁令下被罚款的社交媒体平台。
-
-澳洲网络安全专员透露，已向TikTok发出违规通知，指公司没有按要求，提交遵守相关禁令的文件。 澳洲总理阿尔巴尼斯表示，这是当局首次对没有采取行动的科技巨头追究法律责任。他强调科技企业要在澳洲经商，就必须遵守当地法律。 TikTok发言人则回应说，公司非常重视法律义务，同时会继续同澳洲当局合作，以满足提交文件的要求。
-
-根据网络安全专员的一份报告显示，去年上半年时，有三分之一的孩童因为年龄限制，社交媒体账号被停用。
-
-澳洲政府在今年9月时将企业违反禁令的最高罚款额，提高一倍到9900万澳元，并扩大监管机构的执法权限。
-
-澳大利亚通讯部长韦尔斯受访时表示，距离业者全面遵守禁令仍有很大差距。当局也不排除进一步收紧法规。
-
-“这项政策不分党派。老实说这是我们这个时代最迫切需要关注的政策课题，以不同的方式影响每一个家庭。我们是第一个采取行动的国家,正为其他国家探路。这项政策不会十全十美,但养育孩子也是如此。”
-
-韦尔斯也透露澳洲政府也不排除在未来，对人工智能聊天机器人落实年龄限制。
-
-> 原文出處：[澳洲禁16岁以下用社媒满一年 TikTok被罚逾36万澳元](https://www.8world.com/world/australia-tiktok-fined-3366111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1754,319 +1760,59 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 
 ---
-## 佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
 
 *2026-12-10*
-
-聚餐最怕众口难调？自助餐就是不错的选择，既能满足不同口味，也能兼顾不同预算。今年各大酒店和餐厅纷纷推出节庆自助餐，从价格亲民的吃到饱到犒赏自己的奢华盛宴，应有尽有，还有1对1和多人同行优惠，让聚餐吃得尽兴又划算。vibes为你搜罗10家圣诞聚餐好去处，快约上亲朋好友，带着好心情和空腹赴约，尽情开吃吧！
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=800&ssl=1&quality=75)
-
-聚餐最怕众口难调？自助餐就是不错的选择，既能满足不同口味，也能兼顾不同预算。
-
-今年各大酒店和餐厅纷纷推出节庆自助餐，从价格亲民的吃到饱到犒赏自己的奢华盛宴，应有尽有，还有1对1和多人同行优惠，让聚餐吃得尽兴又划算。
-
-vibes为你搜罗10家圣诞聚餐好去处，快约上亲朋好友，带着好心情和空腹赴约，尽情开吃吧！
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_suki_suki_hotpot_01.jpg?w=800&ssl=1&quality=75)
-
-圣诞节来围炉吃火锅如何？今年火锅自助餐厅Suki Suki Hot Pot推出两款节庆新汤底，分别是泰式Khao Soi咖喱汤底和松露菌菇汤底，每款只需额外支付$2。
-
-选择升级版自助晚餐的食客，还可获赠芝士焗扇贝，并尽情享用无限量供应的和牛、虎虾、三文鱼等食材！
-
-日期： 即日起至2027年1月7日 价格：（普通自助餐午餐）$23.90起、（晚餐）$28.90起，（升级版自助午餐）$34.80起、（晚餐）$39.80起。星期五至星期日、公共假日、特别节庆日和前夕，每人另加$3。
-
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_gupshup_01.jpg?w=800&ssl=1&quality=50)
-
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_gupshup_02.jpg?w=800&ssl=1&quality=75)
-
-今年为你的圣诞节增添一抹印度香料风情！藏身小印度The Serangoon House地下楼层的GupShup，由曾担任“MasterChef India”评审的名厨Chef Surjan Singh精心打造节庆单点式自助餐。
-
-Tandoori烤肉、香浓咖喱、印度香料饭、烤饼和Pani Puri任你享用，午餐还有买一送一优惠，两人同行每人只需$29起。
-
-价格：（星期五至星期日）午餐每人$58起（买一送一优惠，两人同行每人$29），晚餐每人$58起。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261127_ls_swensens_unlimited_christmas_01.jpg?w=800&ssl=1&quality=75)
-
-Swensen's Unlimited 即日至12月23日推出的节庆自助餐，也将于12月24日至2027年1月3日换上圣诞限定菜单。
-
-除了能品尝到现场切片牛肋排、烤美国火鸡、蔓越莓炖羊肉和焗三文鱼酥皮派等佳肴，还有48款轮换供应的冰淇淋和意式雪糕让你尽情开吃！
-
-日期： 即日起至12月23日，圣诞限定菜单12月24日至2027年1月3日 价格： 每人$40起
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_ginger_buffet_spread_01.jpg?w=800&ssl=1&quality=75)
-
-无肉不欢的你，不妨锁定PARKROYAL on Beach Road属下的Ginger！
-
-节庆自助餐主打无限量供应的现点现烤优质牛排，搭配牛脂炸薯条和自制松露酱，以及慢炖6小时的仁当和牛，搭配蝶豆花椰浆饭
-
-Pan Pacific DISCOVERY会员可享高达25%折扣。
-
-日期： 即日起至2027年1月1日 价格： （午餐）每人$60起、（晚餐）每人$75起，（指定圣诞自助餐午餐）$85起、（晚餐）$108起
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_conrad-singapore-marina-bay-oscars-festive2026-buffet-spread.jpg?w=800&ssl=1&quality=75)
-
-（图：Conrad Singapore Marina Bay）
-
-想一次满足圣诞打卡、逛街和美食3个愿望？ Conrad Singapore Marina Bay酒店属下的Oscar's 推出佳节自助餐，以选择丰富的新鲜海鲜、节庆烤肉和各式诱人甜点迎接食客，每人$70起。
-
-喜欢悠闲午后时光的人，则可到Lobby Lounge享用圣诞主题下午茶。平日有精致的三层下午茶点心架，每人$55起。周末则换成丰盛的下午茶自助餐，每人$68起。
-
-吃饱后，还可到酒店大厅逛逛开放至12月26日的德式圣诞集市，以及真人大小的姜饼屋合照，把节庆氛围感拉满！
-
-日期： 即日起至2027年1月6日 价格： （平日下午茶点心架）每人$55起，（周末下午茶自助餐）每人$68起，（佳节自助餐）每人$70起
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/20261119_ls_parkroyal_collection_pickering_01.jpg?w=800&ssl=1&quality=65)
-
-PARKROYAL COLLECTION Pickering属下的Lime Restaurant ，除了无限量供应冰镇海鲜波士顿龙虾、韩国雪蟹、虎虾和扇贝等，还有炭烤肉类和黑果鸡、仁当牛肉等娘惹风味佳肴。
-
-除了即日起至2027年1月3日供应的节庆自助餐，平安夜、圣诞节及跨年夜场次还特别加码限定菜单，加入龙虾叻沙、砂拉越白胡椒龙虾及鲍鱼龙虾砂锅饭等豪华升级版美食轮番上桌！
-
-日期： 即日起至2027年1月3日 价格： （午餐和下午茶）每人$78起，（晚餐）每人$98起，（特别节庆菜单）每人$128起
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_fullerton-town-buffet.jpg?w=800&ssl=1&quality=75)
-
-Town佳节自助餐美味（图：Fullerton Hotels）
-
-一边欣赏滨海湾美景，一边享用圣诞大餐，仪式感满满！ 富丽敦海湾酒店属下的La Brasserie ，今年新增圣诞晚餐自助餐，丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排等。
-
-甜点也藏着惊喜！现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
-
-日期： 12月24日和25日晚餐 价格： 成人$138起，儿童$69起
-
-富丽敦酒店属下的Town Restaurant 于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
-
-喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。
-
-日期： 12月24日和25日 价格：成人$198起，6至11岁儿童$118起，（圣诞节Brunch）成人$288起、儿童$138起
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_mosella_01.jpg?w=800&ssl=1&quality=75)
-
-Pan Pacific Orchard属下的Mosella今年带来地中海风情圣诞盛宴，菜单亮点包括熟成48个月的伊比利亚橡果火腿，以及搭配Oscietra鱼子酱的咸味吉拿棒（Churros），颠覆你对这款甜点的传统印象！
-
-圣诞Brunch： 12月12日、19日、25日及26日 12.30pm至3pm 平安夜晚餐： 12月24日 6.30pm至9pm 价格： 每人$148起
-
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_21_on_rajah_01.jpg?w=800&ssl=1&quality=75)
-
-![（图：商家提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_xmas_2026_buffet_21_on_rajah_02.jpg?w=800&ssl=1&quality=75)
-
-火鸡遇上沙爹，会擦出怎样的美味火花？位于Aloft by Marriott Singapore Novena的Halal自助餐厅21 on Rajah，今年推出沙爹腌制烤火鸡，搭配红咖喱花生酱，还有亚参辣椒酱烤龙虾，让圣诞大餐充满东南亚风情。
-
-约上亲友聚餐更划算，午餐4人同行2人免费，晚餐4人同行1人免费！（优惠不适用于12月24日及25日）
-
-日期： 即日起至2027年1月1日 价格： 午餐（星期一至五）成人$60起、儿童$30起，（星期六、日、公共假日及前夕）成人$70起、儿童$35起。 晚餐（星期日至四）成人$70起、儿童$35起，（星期五、六、公共假日及前夕）成人$80起、儿童$40起。
-
-![主餐、甜点、自助餐、节庆外带大餐……Swensen’s圣诞美味总动员！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_swensens_christmas_grp_01.jpg?w=800&ssl=1&quality=75)
-
-![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_fullerton-kam-heong-turkey.jpg?w=800&ssl=1&quality=75)
-
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg?w=800&ssl=1&quality=75)
-
-![Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-14.jpg?w=800&ssl=1&quality=75)
-
-![圣诞聚餐怎么吃？Select Group从8人好友趴到百人派对都有好选择！](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/20/20261120_ls_stamford_all_star.jpg?w=800&ssl=1&quality=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
-
-> 原文出處：[佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！](https://www.8world.com/food/christmas-buffet-2026-3365371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 在一个数码时代，我们还需要圣诞老人吗？
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75)
-
-在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
-
-过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
-
-正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg?w=800&ssl=1&quality=60)
-
-数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
-
-然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
-
-今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
-
-因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg?w=800&ssl=1&quality=75)
-
-人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
-
-圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
-
-或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
-
-因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
-
-只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
-
-![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_music_jean-danker-christmas-song_01.jpeg?w=800&ssl=1&quality=75)
-
-![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg?w=800&ssl=1&quality=75)
-
-![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_suntec-city-_5.jpg?w=800&ssl=1&quality=70)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
-
-> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-*2026-12-10*
-
-今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。圣诞树变寿司拼盘！还有火腿马铃薯沙拉
 
 ![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-14.jpg?w=800&ssl=1&quality=75)
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_1.jpg?w=800&ssl=1&quality=75)
 
-今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_2.jpg?w=800&ssl=1&quality=75)
 
-今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_3.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-1.jpeg?w=800&ssl=1&quality=75)
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_4.jpg?w=800&ssl=1&quality=75)
 
-圣诞节少不了圣诞树，但你看过可以吃的圣诞树吗？
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_6.jpg?w=800&ssl=1&quality=75)
 
-今年RE&S集团特别推出两款圣诞树造型的节庆料理，让熟悉的美食换上可爱的圣诞装扮。
+![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_5.jpg?w=800&ssl=1&quality=75)
 
-其中， “Christmas Tree Merry Maki Sushi Platter”（$48.90） 将多款人气寿司排列成圣诞树造型，搭配色彩缤纷的寿司卷，让整盘料理充满节庆气息。由于拼盘中的大部分寿司都采用熟食食材，也特别适合一家大小一起享用。
+韩国天团 BTS （防弹少年团）即将重返新加坡，一连4晚在国家体育场开唱，ARMY（粉丝昵称）不妨先到The Kallang感受演唱会热潮！
 
-另一款 “Christmas Tree Smoked Virginia Ham with Potato Salad”（$28.90） ，则把经典的烟熏火腿与马铃薯沙拉装进圣诞树造型餐盘中，为传统圣诞料理增添趣味。
+配合 BTS“ARIRANG” 巡演新加坡站，The Kallang即日起至12月22日推出 “BTS THE CITY ARIRANG Singapore”系列活动 ，不仅设有3大互动体验区、主题拍照打卡点，还能免费领取限定贴纸，就连国家体育场的屋顶也将亮起红灯，为BTS助阵！
 
-两款料理不仅适合圣诞聚餐，也能成为餐桌上的拍照亮点。
+位于Stadium Riverside Walk的“The Kallang Feel Alive Zone”今天（9日）正式登场。以红白为主色调的体验区设有The Fan Chant Studio、The Groove Studio和The Recharge Studio，让粉丝从应援、跳舞到休闲交流，全方位感受追星乐趣。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-2.jpeg?w=800&ssl=1&quality=75)
+担心演唱会当天跟不上其他ARMY的应援节奏？不妨先到The Fan Chant Studio练练嗓子！现场备有“ARIRANG”主题应援指南，让粉丝提前熟悉应援口号，为演唱会做好准备。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-3.jpeg?w=800&ssl=1&quality=75)
+喜欢跳舞的粉丝则可到The Groove Studio大展舞技。这个开放式舞蹈空间让你练习舞步、拍摄Reels短视频，也能和其他ARMY即兴共舞。
 
-喜欢日本料理的朋友，今年也有多款适合分享的寿司及海鲜拼盘可以选择。
+玩累了，就到The Recharge Studio歇歇脚。这里设有舒适的休息空间，让粉丝在参与各项活动之余，也能结识志同道合的朋友，畅聊偶像。
 
-其中， “Jolly Sushi Platter”（$56.90） 集合48件寿司，包括鳗鱼、玉子烧及明太子三文鱼等人气口味，中央还以三文鱼片摆成玫瑰花造型，精致又吸睛。
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-1.jpg?w=800&ssl=1&quality=75)
 
-三文鱼爱好者则可以选择 “Ultimate Salmon Sushi Platter”（$69.90） ，一盒集合42件寿司，适合与亲友一起分享。
+来到这里，当然少不了拍照打卡！体验区旁设有一个醒目的红色巨型主题相框，融入鱼尾狮等新加坡特色元素，以城市天际线为背景，随手一拍就是充满本地特色的追星纪念照。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-4.jpeg?w=800&ssl=1&quality=50)
+想把这份追星回忆带回家？The Kallang也推出了“BTS THE CITY ARIRANG”限定贴纸。只须下载The Kallang App，注册成为The Kallang Kaki会员，并提前预约领取时段，即可免费兑换。
 
-想吃得更精致，不妨试试 “Truffle Somen with Ikura & Hotate”（$58.90） 。
+除了互动体验区，The Kallang其他角落也洋溢着浓浓的BTS气息。
 
-这道料理以冰凉的日式素面搭配松露、海胆酱、北海道扇贝、三文鱼卵及真正的蟹肉，结合浓郁鲜味与清爽口感，为圣诞餐桌增添一份高级日式风味。
+从即日至12月22日，国家体育场的屋顶将在指定夜晚亮起红灯，呼应“ARIRANG”的主题色彩，为本地夜空增添一抹亮丽色彩。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-5.jpg?w=800&ssl=1&quality=75)
+位于OCBC Square、号称新加坡最大的户外LED球体The Deloitte Sphere，同期也将播放“BTS THE CITY ARIRANG”主题影像，为粉丝增添另一个打卡好去处。
 
-想让圣诞聚餐多一点互动乐趣？今年还有一款可以让你亲手制作的特别料理！
+无论是想提前练习应援、和好友拍摄舞蹈短视频，还是收集限定纪念品，ARMY不妨相约到The Kallang走一趟，为这场期待已久的音乐盛事留下更多美好回忆！
 
-“DIY Self-Heating Ikura & Mango Seafood Kueh Pie Tee”（$58.90） 将本地熟悉的小金杯重新演绎成日式海鲜版本。
+“The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
 
-这款料理附有自热装置，可将萝卜馅料加热，再由你自行把温热的馅料放入酥脆的小金杯中。
+![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=800&ssl=1&quality=75)
 
-接着加入融合芒果的海鲜沙拉，里面有油甘鱼、蟹肉、虾、三文鱼、章鱼、扇贝及飞鱼卵等丰富食材，最后再铺上晶莹剔透的三文鱼卵。
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75)
 
-一口咬下，可以同时品尝到酥脆外壳、温热萝卜及清爽海鲜的不同口感，也让大家在聚餐时多了一项有趣的DIY体验。
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-6.jpg?w=800&ssl=1&quality=75)
-
-除了寿司，RE&S集团也准备了一系列热腾腾的日式主菜，让圣诞大餐更加丰盛。
-
-其中一大亮点，就是 “Kichi Kichi Kyoto Beef Stew”（$75.90） 。
-
-这道京都风味炖牛肉由日本知名厨师Motokichi Yukimura创作。他正是凭借独特蛋包饭料理及表演风格在网络爆红的京都Kichi Kichi Omurice主厨。
-
-今年圣诞节，不用飞到日本，也能把这位人气主厨创作的炖牛肉带回家享用。
-
-其他节庆主菜还包括明太子焗海鲜意大利面 “Baked Seafood Mentaiko Pasta”（$43.90） 、日式叉烧炒饭 “Japanese Chashu Fried Rice”（$43.90） ，以及搭配杏鲍菇酱汁的烤鸡 “Roasted Chicken with Eringi Mushroom Sauce”（$59.90） 。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-7.jpg?w=800&ssl=1&quality=75)
-
-喜欢猪肉料理的朋友，可以选择焦糖苹果酱猪颈肉 “Pork Collar in Caramelised Apple Sauce”（$66.90） ；海鲜爱好者则可品尝柚子芥末酱焗三文鱼 “Baked Salmon with Yuzu Mustard Sauce” （$72.90）。
-
-如果不想烦恼要搭配什么菜色，也可以直接选择RE&S集团推出的5款圣诞外带套餐，价格从$138至$238。
-
-适合小型聚会的 “Santa Delight”（$138） ，包含烟熏火腿马铃薯沙拉、三文鱼卵芒果海鲜小金杯，以及杏鲍菇酱烤鸡。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-8.jpg?w=800&ssl=1&quality=75)
-
-“Seasonal Treat”（$148） 则以烟熏火腿马铃薯沙拉，搭配48件Jolly寿司拼盘及柚子芥末酱焗三文鱼。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-9.jpg?w=800&ssl=1&quality=75)
-
-如果家里有更多人一起庆祝，可以考虑 “Merry Party”（$178） ，集合火腿马铃薯沙拉、海鲜小金杯、烤鸡及明太子焗海鲜意大利面。
-
-“Magical Moments”（$188） 则以火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及焗三文鱼组成。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-10.jpg?w=800&ssl=1&quality=75)
-
-想准备更丰盛的圣诞大餐，还有 “X'mas Xtravaganza”（$238） ，一次集合5道料理，包括圣诞树寿司拼盘、烟熏火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及京都炖牛肉，让亲友聚餐更加热闹。
-
-今年Mister Donut Singapore首次携手KITKAT推出3款圣诞限定甜甜圈，以圣诞花环及节庆装饰为灵感，打造充满圣诞气息的甜蜜新品。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-11.jpeg?w=800&ssl=1&quality=75)
-
-“Holly Berry Wreath” 采用Mister Donut招牌Q弹甜甜圈，裹上草莓巧克力，再搭配香脆的KITKAT巧克力威化棒，呈现红色圣诞花环般的可爱造型。
-
-“Frosty Choco Bauble” 则以松软甜甜圈包裹浓郁KITKAT巧克力酱，再裹上一层雪白巧克力，仿佛一颗覆满白雪的圣诞装饰球。
-
-喜欢薄荷巧克力的朋友，可以试试 “Merry Mint Garland” ，以Q弹甜甜圈夹入薄荷风味KITKAT巧克力酱，外层再裹上薄荷巧克力，带来清凉香甜的滋味。
-
-3款限定甜甜圈在Mister Donut门店单个售价 $3.50 ，也可以通过Ichiban Boshi及Kuriya Japanese Market的圣诞外带订购渠道，购买6件装圣诞组合（$21），每种口味各有两件。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-12.jpg?w=800&ssl=1&quality=75)
-
-今年最有趣的圣诞甜点，莫过于Mister Donut推出的 “Christmas Donut Tree” ！
-
-只要购买售价$8.80的圣诞甜甜圈树展示架（Christmas Donut Tree Stand），就可以把自己喜欢的Mister Donut甜甜圈层层摆放，组装成一棵可以吃的圣诞树。
-
-展示架采用DIY组装设计，可以搭配圣诞限定甜甜圈或其他经典口味，自由打造专属的甜甜圈圣诞树。建议使用4盒6件装甜甜圈，让整棵圣诞树看起来更加丰盛。
-
-无论是作为圣诞派对的甜点中心装饰，还是与家人朋友一起动手组装，都能为聚餐增添乐趣！
-
-要注意的是，甜甜圈树展示架须另外购买，并不包含在6件装甜甜圈组合内。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_re-s-13.jpeg?w=800&ssl=1&quality=75)
-
-喜欢日式烘焙甜点的朋友，也可以留意Gokoku Japanese Bakery的圣诞限定系列。
-
-今年品牌推出3款圣诞树桐蛋糕（Log Cake），每款售价 $52.90 ，包括巧克力口味的 “Chocolate Noël” 、草莓风味的 “Strawberry Velvet” ，以及带有清新柚子香气的 “Yuzu Meringue” 。
-
-此外，还有适合聚餐分享的 “Mochi Fruit Parade”（$15.90） ，以小巧的水果麻糬为圣诞餐桌增添甜蜜滋味。
-
-RE&S集团的圣诞外带系列已开放预订，订购截止日期为12月31日，取餐日期则从11月10日至2027年1月3日。
-
-Gokoku Japanese Bakery推出圣诞树桐蛋糕早鸟优惠，只要在12月10日或之前订购，即可享有15%折扣。
-
-&Rewards会员则可获得一张$5圣诞礼券，在12月10日或之前购买符合条件的圣诞商品时使用，无最低消费要求，但不适用于套餐及甜点。
-
-DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200减$20，消费满$250则可减$30，优惠适用于符合条件的线上及实体店订单。
-
-想在家轻松准备一场日式圣诞派对，可以浏览 RE&S圣诞外带订购网站 ，或前往参与活动的Ichiban Boshi及Kuriya Japanese Market门店了解详情。
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
 
 ---
 
@@ -2080,7 +1826,129 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
 
-> 原文出處：[Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://www.8world.com/food/res-group-serves-up-more-than-20-ways-to-feast-this-christmas-3362741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸](https://www.8world.com/travel/bts-the-city-arirang-the-kallang-feel-alive-zone-3365351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
+
+*2026-12-10*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=800&ssl=1&quality=75)
+
+韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
+
+率先登场的是“BTS POP-UP: ARIRANG”旗舰快闪店，于今天（4日）起至12月31日，在国家美术馆的最高法院露台举行，每天10am至7pm开放。
+
+快闪店以BTS全新专辑“ARIRANG”为主题，除了设有沉浸式视觉展示及拍照打卡空间，也汇集多款官方演唱会周边、专辑及特色商品，让“ARMY”（粉丝昵称）尽情选购心仪的收藏品！
+
+快闪店售卖的周边商品种类相当丰富，包括印有BTS成员肖像的T恤、海报、连帽卫衣、球衣、帽子、肩背包、手提袋、钥匙圈、卡套及发饰等，满足粉丝的日常穿搭需求。
+
+除了服饰，现场也推出不少实用又具收藏价值的生活用品，包括马克杯、毛毯、拖鞋、抱枕、镜子、香薰蜡烛、台灯、折扇及筷子等，让粉丝将BTS元素融入日常生活。
+
+ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官方应援棒，还有应援棒造型钥匙圈、装饰配件和专用收纳袋等，让粉丝进一步丰富自己的应援装备。
+
+专辑方面，现场也有BTS第5张专辑“ARIRANG”的多个版本，包括Weverse Albums版、Rooted in Music版、Rooted in Korea版、Living Legend版，以及标准黑胶唱片和豪华黑胶唱片版本，供粉丝选购收藏。
+
+从最新专辑、服饰配件到居家用品，各式周边应有尽有，绝对让ARMY逛得过瘾！
+
+详情可浏览： weverse.io/bts/notice/41295
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02.jpeg?w=800&ssl=1&quality=75)
+
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
+
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75)
+
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75)
+
+![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75)
+
+![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
+
+> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食
+
+*2026-12-10*
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
+
+（图：Mandai Wildlife Group提供）
+
+配合韩国人气男团BTS（防弹少年团）在东南亚新加坡唯一一站的“BTS THE CITY ARIRANG”演唱会热潮，新加坡万态野生动物世界（Mandai Wildlife Reserve）将于12月6日至27日期间，推出一系列限定活动，让粉丝在迎接偶像演唱会之际，还能沉浸在BTS的音乐世界中。
+
+活动以室内多媒体景点Exploria: A World in Connection为核心，结合BTS音乐、沉浸式灯光秀、互动装置及主题打卡区，让粉丝透过视觉与听觉，体验不一样的BTS魅力。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_2.jpg?w=800&ssl=1&quality=75)
+
+（图：Mandai Wildlife Group提供）
+
+访客一踏入Exploria，就能在入口处的大型沉浸式屏幕欣赏BTS的完整音乐录影带，瞬间感受偶像的音乐魅力。
+
+另一亮点是位于Our Interconnected World展区、高达4m的LED球形屏幕。现场将呈现以BTS歌曲“SWIM”为背景音乐的特别视觉体验“One Heartbeat, One Rhythm”，透过灯光与影像打造震撼的沉浸式效果。
+
+这项特别演出每天12.30pm至7.30pm，每小时上演一次；周末及公共假期则加开11.30am及8.30pm的场次。Exploria原有的招牌灯光秀“The Planet Awakens”照常举行。
+
+除了音乐与灯光体验，访客还可以走进Exploria多个沉浸式主题展区，在BTS歌曲的陪伴下探索大自然的奇妙世界。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_3.jpg?w=800&ssl=1&quality=75)
+
+（图：Mandai Wildlife Group提供）
+
+其中，Bitdeer AI Extreme Frontiers将带领访客穿越炙热沙漠、冰冷极光景观等极端环境，搭配“Feel the World”主题音乐；Infinite Wonderland则以“Hidden Stories”为主题，让访客探索地球上生物多样性丰富的生态环境，寻找擅长伪装的自然界生物。
+
+在Micro Worlds展区，访客还可以参与“Brighter Together”的互动体验。大家可拿起发光球体，探索肉眼难以看见的微生物及无脊椎动物生态系统，再将球体放入集体装置中，逐步点亮演唱会的动态标志。
+
+BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加坡动物园外的East Plaza主题打卡区拍照留念，也能到OWA Bistro享用特别推出的“A Taste of ARIRANG”四道式套餐。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_4.jpg?w=800&ssl=1&quality=60)
+
+（图：Mandai Wildlife Group提供）
+
+此外，现场还将发售限定黑胶风格贴纸套装，仅供持有Exploria门票的访客购买，极具收藏意义。
+
+活动门票现已开放销售，成人票价为$38，儿童票价为$28。新加坡居民可享优惠价，成人票$36，儿童及学生票$26，Friends of Mandai会员还可享有额外折扣。
+
+值得一提的是，每张门票还附赠一面“BTS THE CITY ARIRANG Singapore”限定版凸面自拍镜，数量有限，送完为止。
+
+日期：12月6日至27日 地点：Mandai Wildlife Reserve（万态野生动物世界） 购票及详情可浏览 官网
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai_5.jpg?w=800&ssl=1&quality=75)
+
+（图：Mandai Wildlife Group提供）
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75)
+
+![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75)
+
+![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
+
+> 原文出處：[BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://www.8world.com/travel/mandai-wildlife-reserve-bts-the-city-arirang-merch-food-photo-spots-3349526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2865,76 +2733,6 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 ![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
 
 > 原文出處：[三岁定八十？孩子有暴力倾向的5个高危信号！](https://www.8world.com/life/warning-signs-of-aggression-in-young-children-3365146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_1.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_2.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_3.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_4.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_6.jpg?w=800&ssl=1&quality=75)
-
-![（图：主办方提供）](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-_5.jpg?w=800&ssl=1&quality=75)
-
-韩国天团 BTS （防弹少年团）即将重返新加坡，一连4晚在国家体育场开唱，ARMY（粉丝昵称）不妨先到The Kallang感受演唱会热潮！
-
-配合 BTS“ARIRANG” 巡演新加坡站，The Kallang即日起至12月22日推出 “BTS THE CITY ARIRANG Singapore”系列活动 ，不仅设有3大互动体验区、主题拍照打卡点，还能免费领取限定贴纸，就连国家体育场的屋顶也将亮起红灯，为BTS助阵！
-
-位于Stadium Riverside Walk的“The Kallang Feel Alive Zone”今天（9日）正式登场。以红白为主色调的体验区设有The Fan Chant Studio、The Groove Studio和The Recharge Studio，让粉丝从应援、跳舞到休闲交流，全方位感受追星乐趣。
-
-担心演唱会当天跟不上其他ARMY的应援节奏？不妨先到The Fan Chant Studio练练嗓子！现场备有“ARIRANG”主题应援指南，让粉丝提前熟悉应援口号，为演唱会做好准备。
-
-喜欢跳舞的粉丝则可到The Groove Studio大展舞技。这个开放式舞蹈空间让你练习舞步、拍摄Reels短视频，也能和其他ARMY即兴共舞。
-
-玩累了，就到The Recharge Studio歇歇脚。这里设有舒适的休息空间，让粉丝在参与各项活动之余，也能结识志同道合的朋友，畅聊偶像。
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_bts-1.jpg?w=800&ssl=1&quality=75)
-
-来到这里，当然少不了拍照打卡！体验区旁设有一个醒目的红色巨型主题相框，融入鱼尾狮等新加坡特色元素，以城市天际线为背景，随手一拍就是充满本地特色的追星纪念照。
-
-想把这份追星回忆带回家？The Kallang也推出了“BTS THE CITY ARIRANG”限定贴纸。只须下载The Kallang App，注册成为The Kallang Kaki会员，并提前预约领取时段，即可免费兑换。
-
-除了互动体验区，The Kallang其他角落也洋溢着浓浓的BTS气息。
-
-从即日至12月22日，国家体育场的屋顶将在指定夜晚亮起红灯，呼应“ARIRANG”的主题色彩，为本地夜空增添一抹亮丽色彩。
-
-位于OCBC Square、号称新加坡最大的户外LED球体The Deloitte Sphere，同期也将播放“BTS THE CITY ARIRANG”主题影像，为粉丝增添另一个打卡好去处。
-
-无论是想提前练习应援、和好友拍摄舞蹈短视频，还是收集限定纪念品，ARMY不妨相约到The Kallang走一趟，为这场期待已久的音乐盛事留下更多美好回忆！
-
-“The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
-
-![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=800&ssl=1&quality=75)
-
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75)
-
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=800&ssl=1&quality=75)
-
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75)
-
-![下载《8视界》应用程序](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75)
-
-![加入Telegram群组](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75)
-
-> 原文出處：[ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸](https://www.8world.com/travel/bts-the-city-arirang-the-kallang-feel-alive-zone-3365351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

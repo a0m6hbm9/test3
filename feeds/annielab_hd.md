@@ -708,7 +708,7 @@ Annie Lab reviewed Egyptian news reporting and formal communication material dis
 
 Aviation records do not confirm a jetliner incident matching the video’s description. The clip was made using an AI tool.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-cover.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-cover.png&q=75)
 
 A viral X post published in Hindi on Aug. 5 claimed that a passenger plane was forced to make an emergency landing on a highway after an in-flight emergency in the U.S. state of Georgia.
 
@@ -728,11 +728,11 @@ Its caption falsely said a Boeing aircraft had overshot a runway in Atlanta, Geo
 
 We have identified multiple signs of AI generation, including physical impossibilities, visual distortions, and inconsistent lighting and shadows.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-1.jpg&q=75)
 
 During the alleged crash landing, the aircraft’s right landing gear bends unnaturally.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-2.jpg&q=75)
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
@@ -740,7 +740,7 @@ The aircraft’s windows vary in shape and size along the fuselage.
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-4.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-4.png&q=75)
 
 The traffic sign on the right side of the highway resembles a Type 3 Right Object Marker (OM3-R) used in the United States.
 
@@ -752,7 +752,7 @@ A standard Type 3 Object Marker is a vertical rectangle measuring 12 by 36 inche
 
 However, the sign in the video appears wider and closer to a 1:2 width-to-height ratio, suggesting that it may be an inaccurately generated element.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-5.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-5.jpg&q=75)
 
 From 0:08 to 0:09, the aircraft disappears entirely after the explosion. In a real crash, aircraft debris would typically remain visible through the smoke.
 
@@ -762,7 +762,7 @@ We find the steady camera framing also implausible. A bystander near a crashing 
 
 This camera angle resembles other AI-generated plane crash videos ( here and here ).
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-6.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-6.png&q=75)
 
 A Hive AI detector analysis (archived here ) assessed the video as likely AI-generated and suggested that it may have been created using Sora 2, OpenAI’s video-generation model. The result is consistent with other videos uploaded by the same creator.
 
@@ -784,7 +784,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 这段视频似乎是以朝鲜最高领导人金正恩和夫人李雪主2018年视察一個渔场的照片为基础制作的。
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image8.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage8.png&q=75)
 
 8月3日，一个粉丝量超22.8万的X平台（前称推特）账号发帖， 声称 视频中一名身穿军装的男子接近朝鲜最高领导人金正恩的夫人李雪主，并试图在视察期间与其自拍。该帖称金正恩“死死地盯着他”，而李雪主则用“乞求的眼神”看着金正恩。帖子还调侃地询问这名男子后来的处境。
 
@@ -796,7 +796,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 金正恩和李雪主在网传影片中的着装、以至室内布局和其他物品，均与八年前金正恩视察朝鲜黄海南道的三泉鲇鱼厂时拍摄的照片一致。这些照片于2018年8月6日向外国媒体发布。根据朝鲜国家通讯社 朝鲜中央通讯社 、以及 韩国联合通讯社 （在 此处 和 此处 存档）报道，李雪主当时在随行人员之列。
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image6-1.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage6-1.png&q=75)
 
 官方照片中，金正恩戴着一顶宽檐帽，身穿白色汗衫与灰色长裤，李雪主则身着褐灰色西装套裙。两人的着装与网传视频中的一致。
 
@@ -822,15 +822,15 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 视频中所谓的自拍者，与韩国媒体 朝鲜日报 和 韩联社 （在 此处 和 此处 存档）发布的金正恩2018年视察照片中的男子高度相似。和被指冒犯自拍的男子报道并未提及该名男子的名字
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image4-1.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage4-1.png&q=75)
 
 亲朝网站 Explore DPRK （在 此处 存档）转发同一次视察的照片中可见，多数随行官员佩戴大檐帽，该男子是少数头戴圆筒帽而身穿制服的人。
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image1-2.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-2.png&q=75)
 
 根据韩国媒体的报道，金正恩曾于 2015 、 2017 及2018年（在 此处 以及 此处 存档）三次访问三泉鲇鱼厂，而该男子在历次视察的新闻照片中均有出现，但报道未曾提及其姓名。
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/image9.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage9.png&q=75)
 
 > 原文出處：[虚假：网传军服男子与李雪主自拍视频疑似AI生成](https://annielab.org/2026/08/25/%e8%99%9a%e5%81%87%ef%bc%9a%e7%bd%91%e4%bc%a0%e5%86%9b%e6%9c%8d%e7%94%b7%e5%ad%90%e4%b8%8e%e6%9d%8e%e9%9b%aa%e4%b8%bb%e8%87%aa%e6%8b%8d%e8%a7%86%e9%a2%91%e7%96%91%e4%bc%bcai%e7%94%9f%e6%88%90/)｜授權：CC BY-ND 4.0
 
@@ -842,7 +842,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 No verified information supports the claim that Iran recently struck Ben Gurion Airport. The video was posted before a later missile-related incident at the airport.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-cover.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-cover.png&q=75)
 
 On Aug. 9, an X account named “Iran Mil Updates” posted a video , claiming it shows Iran bombed the Ben Gurion Airport, Israel’s main international airport near Tel Aviv.
 
@@ -860,13 +860,13 @@ The video comprises five clips that allegedly show an Iranian attack on the airp
 
 The first clip shows an airport apron being bombed.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-1.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-1.png&q=75)
 
 A streetlight pole in the viral video is plain grey. By contrast, photos available on Google Maps and Getty Images show red-and-white poles at Ben Gurion Airport.
 
 The design of the streetlights is also different.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-2-e1787544062859.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-2-e1787544062859.png&q=75)
 
 At the 0:06 mark, an airbridge is visible as the first explosion appears in the distance, suggesting the footage was filmed near the terminal.
 
@@ -876,7 +876,7 @@ The second clip shows several people, some wearing reflective safety vests, runn
 
 From 0:10 to 0:13, the footage shows a parked truck near single-story buildings.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-3.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-3.png&q=75)
 
 At 0:13, the light fixture appears detached from the pole next to a building and seems to unnaturally extend, or bleed, downward.
 
@@ -898,7 +898,7 @@ There is a large gap (highlighted in blue) between the right side of the door an
 
 The video also contains apparent inconsistencies in the workers’ clothing.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-6.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-6.png&q=75)
 
 In the corridor scene, a ground staff member wears a yellow safety vest and a dark beanie.
 
@@ -906,7 +906,7 @@ At 0:19, the same person is wearing shorts and a watch on his right wrist.
 
 Three seconds later, he appears to be wearing tights underneath the shorts, while the watch and his wrist are visibly distorted.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260811_Iran-airport-7.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-7.png&q=75)
 
 The back of the vest in the footage bears the word “FLORA” in capital letters. Annie Lab was unable to find any connection between that name and airport services companies or airport operations.
 
@@ -1026,7 +1026,7 @@ In October 2022, MyGoPen published a fact-check addressing claims about thimeros
 
 The digitally altered footage appears to be based on photographs from a 2018 event attended by North Korean leader Kim Jong Un and his wife Ri Sol Ju
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_cover.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_cover.png&q=75)
 
 An X account with more than 228,000 followers posted a video on Aug. 3 claiming that it shows a man in military uniform approaching, and attempting to take a selfie with, Ri Sol Ju, the wife of the North Korean leader Kim Jong Un.
 
@@ -1042,7 +1042,7 @@ The clothing worn by Kim and Ri in the viral video, as well as the room layout a
 
 Photos of Kim’s inspection visit were distributed to the foreign press on Aug. 6, 2018. The North Korean news agency Korean Central News Agency and South Korea’s Yonhap News Agency (archived here and here ) reported that Ri was among the delegates.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_image-1.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image-1.png&q=75)
 
 Kim wore a wide brim hat, a white undershirt, and gray trousers, while Ri wore a dark gray skirt suit. Their outfits are identical to those shown in the viral footage.
 
@@ -1078,17 +1078,17 @@ The Korean word “계속” (continue) is seen written on a red banner behind R
 
 The purported selfie-taker resembles a man visible in photographs published by the Chosun Daily and Yonhap (archived here and here ) from the 2018 visit.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_image6.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image6.png&q=75)
 
 The man wearing a kepi-style service cap stands out because many other officials shown in the photos published by pro-North Korea website Explore DPRK (archived here ) wore wide-topped dress caps.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_image7.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image7.png&q=75)
 
 Korean media reports indicate that the North Korean leader visited the Samchon Catfish Farm in 2015 , 2017 , and 2018 (archived here and here ).
 
 The same man appeared in news photographs from each visit, although he was not identified in the reports.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_image8.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image8.png&q=75)
 
 > 原文出處：[False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated](https://annielab.org/2026/08/14/false-video-of-man-taking-a-selfie-with-ri-sol-ju-is-manipulated-likely-ai-generated/)｜授權：CC BY-ND 4.0
 
@@ -1972,7 +1972,7 @@ Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invi
 
 The barriers were temporary crowd-control measures, while other nearby viewing areas remained open. No admission fee for the parade was required.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/Cover-image-1400x600_%E5%89%AF%E6%9C%AC.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2FCover-image-1400x600_%E5%89%AF%E6%9C%AC.png&q=75)
 
 On June 20, a Chinese-language post on X claimed that a tourist attraction in China has been enclosed with steel plates to boost ticket sales, and that tourists could only capture the view inside by pointing their smartphones through tiny holes in the plates.
 
@@ -1992,11 +1992,11 @@ We located the exact shooting spot on Baidu Maps . By searching keywords “苏�
 
 The pattern of small holes in the barriers and the streetlights in these posts match what appears in the video.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/image1-1-e1782965760513.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage1-1-e1782965760513.png&q=75)
 
 An iconic arched building in Suzhou, the Gate of the Orient (东方之门), is also visible near the center of the frame about eight seconds into the viral clip, further confirming the location.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/image5-1-e1782966293909.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage5-1-e1782966293909.png&q=75)
 
 Annie Lab learned that the barriers were only temporarily installed.
 
@@ -2006,7 +2006,7 @@ A photo compilation by a local blogger on Douyin (archived here ) dated June 24 
 
 Geolocation using Baidu Maps confirms that these images we gathered all depict the same location.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/image3-e1782966427459.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
 
 Meanwhile, several posts shortly before the event captured the barriers, including a Douyin clip (archived here ) that discussed the recent installation, and other posts on Xiaohongshu and Douyin (archived here and here ) showing the parade rehearsal on June 18.
 
@@ -2030,7 +2030,7 @@ According to the municipal tourism bureau , the recommended viewing area for the
 
 Footage from different viewing points on social media platforms confirms multiple areas remained open to visitors, including the west bank near the city wall, the south side of the bridge , and the recommended best viewing spot on Moye Road (archived here , here , and here ).
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/image7-e1782966838735.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage7-e1782966838735.png&q=75)
 
 Contrary to the claim on X, official notices for the Suzhou Dragon Boat Festival events make no mention of tickets or ticket gates.
 
@@ -2038,7 +2038,7 @@ The closest designated scenic area near Xiangmen Bridge is the Xiangmen City Wal
 
 A local user on Xiaohongshu (archived here ) shared photos and directions from the metro exit to the Xiangmen City Wall scenic area that show no ticket gate along the route.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/07/image6-e1782966532874.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage6-e1782966532874.png&q=75)
 
 All information we gathered indicates that the festival’s water parade along the moat, and viewing from public streets and riverbanks, were free of charge.
 
@@ -3498,7 +3498,7 @@ The fabricated version is also missing Troy’s age, which should be displayed n
 
 The viral footage was likely generated from a photo taken during the bridge’s construction. It does not depict the real incident.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_1.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_1.png&q=75)
 
 On Feb. 2, an under-construction bridge spanning 95 meters collapsed into the Tongyu River in eastern China’s Jiangsu province, killing five people.
 
@@ -3506,7 +3506,7 @@ The following day, a Douyin user posted a video , claiming it shows the moment t
 
 The social media account of a local TV station in Arun Banner , Inner Mongolia, later shared the same video and included parts of it in a news segment before deleting the post.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_2.jpg&q=75)
 
 Annie Lab compared the viral clip with verified surveillance footage of the incident obtained and published by the Chinese news outlet Jimu News. We can confirm that the viral video does not show the real incident.
 
@@ -3520,7 +3520,7 @@ Other visual details also do not match the site’s geography.
 
 The viral clip shows a wide waterway with large vessels in the background, but satellite images from Google Earth , updated in November 2025, show the actual site is surrounded by land and villages. Although several small streams run nearby, none of them matches the scale.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_4.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_4.png&q=75)
 
 Chronological and archival evidence further indicate the clip is inauthentic.
 
@@ -3530,7 +3530,7 @@ The photo, possibly a promotional material showing the bridge, is identical to t
 
 The original photo seemed to have been removed from the construction company’s official WeChat account after the accident, meanwhile.
 
-![](https://i3.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_5.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_5.png&q=75)
 
 Lighting discrepancies also suggest AI-generated manipulation.
 

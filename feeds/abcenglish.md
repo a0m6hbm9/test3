@@ -1,3 +1,13 @@
+## Government to cut spending by $13 billion, but almost none of it this year
+
+*2026-12-10｜Tom Crowley*
+
+Exact details of the savings are not yet known, but there have been hints at public service cuts, delays to infrastructure and a review of the home battery discount.
+
+> 原文出處：[Government to cut spending by $13 billion, but almost none of it this year](https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## New Zealand's fighting spirit gives Australia preview of tough summer ahead
 
 *2026-12-10｜Russell Jackson*
@@ -235,13 +245,3 @@ Two Ipswich men are charged with hundreds of offences dating back to the early 9
 Former Tasmanian Labor leader Dean Winter has resigned as shadow treasurer after splitting from his party's position on the Hobart stadium.
 
 > 原文出處：[Winter resigns over Labor's Hobart stadium stance](https://www.abc.net.au/news/2026-12-10/dean-winter-resigns-from-tasmanian-labor-shadow-cabinet/107485386)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former CFMEU boss accused of circumventing union ban
-
-*2026-12-10｜Will Murray*
-
-Queensland's commission of inquiry into the CFMEU has heard Michael Ravbar used a "simple contrivance" to carry out work for another union while barred from doing so.
-
-> 原文出處：[Former CFMEU boss accused of circumventing union ban](https://www.abc.net.au/news/2026-12-10/qld-cfmeu-michael-ravbar-allegations-union-work-ban/107484304)｜授權：版權屬澳洲廣播公司（ABC）及公眾

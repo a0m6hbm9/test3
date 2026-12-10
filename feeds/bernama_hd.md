@@ -470,7 +470,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 
 *2026-12-09｜BERNAMA*
 
-![](https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=1200&ssl=1&quality=75)
 
 （新山9日马新社讯）柔佛州总警长拿督阿都拉哈曼指出，公共服务局（JPA）已批准柔州警方增设107个新职位，以加强公共安全与秩序，应对预计于2027年2月全面运作的柔新捷运系统（RTS Link）。
 
@@ -800,7 +800,7 @@ SOURCE: YYForce Inc.
 
 MyOKU Fest登场：巴生巨盟为残障群体搭
 
-![](https://web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/57d8451a4c3fd8db90a2812e891d67476b1a26a720f6a?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/5bacd0d8ce43e152483be5750aaf78bb6b1a272ee1491?w=1200&ssl=1&quality=75)
 
