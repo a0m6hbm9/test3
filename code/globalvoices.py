@@ -341,11 +341,14 @@ def _parse_date(raw):
 async def fetch_with_retry(client, url, method="GET", retries=None, **kwargs):
     last_err = None
     total_attempts = retries if retries is not None else MAX_RETRIES
+    _extra_headers = kwargs.pop("headers", None)
     for attempt in range(1, total_attempts + 1):
         headers = {
             "User-Agent": USER_AGENTS[(attempt - 1) % len(USER_AGENTS)],
             "Accept-Language": "zh-Hant,zh-HK;q=0.9,zh-TW;q=0.8,en;q=0.7",
         }
+        if _extra_headers:
+            headers.update(_extra_headers)
         try:
             if method == "GET":
                 resp = await client.get(url, headers=headers, **kwargs)
@@ -377,6 +380,12 @@ async def fetch_with_retry(client, url, method="GET", retries=None, **kwargs):
             log("🔁", f"第 {attempt}/{total_attempts} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
             await asyncio.sleep(wait)
     raise last_err
+
+
+def _jina_headers():
+    # Jina Reader 匿名由部分機房出口會撞 401；有 key 嗰陣帶 Authorization（環境變數 JINA_API_KEY）
+    key = os.environ.get("JINA_API_KEY", "")
+    return {"Authorization": "Bearer " + key} if key else None
 
 
 _CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
@@ -753,7 +762,7 @@ async def _fetch_article_via_jina(client, url):
     if os.environ.get("JINA_FALLBACK", "1") == "0":
         return None
     try:
-        resp = await fetch_with_retry(client, "https://r.jina.ai/" + url, retries=1)
+        resp = await fetch_with_retry(client, "https://r.jina.ai/" + url, retries=1, headers=_jina_headers())
         resp.raise_for_status()
         text = resp.text or ""
     except Exception as exc:

@@ -229,3 +229,5 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   同一主機直連連敗 3 次後跳過直連直行 Jina，防 CI 600 秒逾時。
 - 後備生成嘅內容同直連走同一清理／圖片 CDN 化管線，日期用 Jina Published Time
   （同之前 Belta 一次性遷移用嘅值一致，唔會 flip-flop）。
+- CI 出口匿名打 Jina 撞過 401（2026-12-10 實測）；有 Jina API key 嗰陣 set
+  環境變數 `JINA_API_KEY` 就會帶 Authorization header，冇 key 行為不變。
