@@ -64,7 +64,7 @@
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75)
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -85,6 +85,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 ![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 ![天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75)
 
@@ -1432,7 +1434,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 *2026-12-10*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75)
 
 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人
 
@@ -1470,7 +1472,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-08*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75)
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1490,7 +1492,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75)
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1510,7 +1512,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-08*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps1sxg.jpg&q=75)
 
 誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。
 

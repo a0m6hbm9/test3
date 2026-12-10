@@ -390,24 +390,6 @@
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-![法国将研发射程达2500公里的弹道导弹](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=800&ssl=1&quality=75)
-
-![特朗普：美国正“赢得对伊战争”，不会撤出该地区](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=800&ssl=1&quality=75)
-
-![哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=800&ssl=1&quality=75)
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=800&ssl=1&quality=75)
-
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1683c3d316702fbae7429c/original/cc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg?w=800&ssl=1&quality=75)
-
-![日本发生熊袭人事件：2人受伤](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?w=800&ssl=1&quality=75)
-
-![马来西亚将遣返约1500名缅甸公民](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1ec2854d01395e0a79dfc/original/c4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg?w=800&ssl=1&quality=75)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1356856f649c4aa3fd9ea0/original/3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png?w=800&ssl=1&quality=75)
-
-![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b150c597331dc7bbccbb6a8/original/17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG?w=800&ssl=1&quality=75)
-
 > 原文出處：[从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://www.trtzhongwen.com/article/56947010642d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -512,8 +494,6 @@
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://www.trtzhongwen.com/article/fcc6414f3cf5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -601,6 +581,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 最终文本指出，为支持各国加快落实《国家自主贡献》和国家适应计划，已启动基于自愿原则的“全球实施加速器”（Global Implementation Accelerator）。声明称，该机制将在缔约方会议主席的指导下运作，并将在2026年全年通过公开且包容的说明会予以支持。
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
+
+![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -778,6 +760,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
 
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -791,8 +775,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://www.trtzhongwen.com/article/75dae9dc3e63)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -826,65 +808,21 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
 
-![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=800&ssl=1&quality=75)
+以军对加沙北部一难民营发动袭击 致2人死亡
 
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
-![埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=800&ssl=1&quality=75)
+日本各机场发生的系统故障导致航班延误和取消
 
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
-土阿格三国内政部长将在伊斯坦布尔举行会晤
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
 ![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=800&ssl=1&quality=75)
-
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
-
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=800&ssl=1&quality=75)
-
-![土耳其就北塞选举发表声明](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?w=800&ssl=1&quality=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/05/6b13e1b0c50a863289a513a0/original/41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg?w=800&ssl=1&quality=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b1529acbe91838f6fdda877/original/ca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp?w=800&ssl=1&quality=75)
-
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-![外长菲丹就美伊核问题解决方案发表评论](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/17/6a329235c2de51fdb66caf82/original/91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg?w=800&ssl=1&quality=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/12/6a030f3cb0e29f3f0b93caf7/original/e1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg?w=800&ssl=1&quality=75)
-
-外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b13b93216a1426db9e5f0c3/original/6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg?w=800&ssl=1&quality=75)
-
-埃尔多安：我们正努力使我国成为全球经济的强大力量之一
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8e829a577b9c7fe624aa9/original/2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg?w=800&ssl=1&quality=75)
-
-埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ce83fbffb6012db4b845e6/original/5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg?w=800&ssl=1&quality=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/02/6b0fcca0f25e0d27a04803e1/original/d7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp?w=800&ssl=1&quality=75)
-
-土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/03/6b11324616a1426db9e5e9f0/original/a442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg?w=800&ssl=1&quality=75)
-
-土耳其国防部：我们在采取各项措施时，始终以国家利益为重
-
-![外交部长菲丹出席了北约外长会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/22/6a10b8c4d57f6b2c1b7d032a/original/ea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg?w=800&ssl=1&quality=75)
-
-![土耳其：重返F-35项目是我们最重要的战略目标之一](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/22/6a10d3c208e931208d849e0c/original/99875c9a-774a-42bb-97d4-a19a111ae3f9-1779487682082.jpg?w=800&ssl=1&quality=75)
-
-土耳其：重返F-35项目是我们最重要的战略目标之一
-
-![土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/01/6b0edea0f94b3d13b41d7867/original/014d6807-c511-4672-b135-209cf5e14cb6-1796136608601.jpg?w=800&ssl=1&quality=75)
-
-土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂
 
 > 原文出處：[土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://www.trtzhongwen.com/article/2b5e3ac7896b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -973,42 +911,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 今天，我愿再次表示，土耳其将从我们的历史和悠久的价值观中汲取力量，继续反对压迫、不公和违法行为。我们今后也将坚定履行责任，为受压迫者发声，表达全人类的共同良知。
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
-
-![土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=800&ssl=1&quality=75)
-
-![埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=800&ssl=1&quality=75)
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=800&ssl=1&quality=75)
-
-![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=800&ssl=1&quality=75)
-
-![土耳其就北塞选举发表声明](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?w=800&ssl=1&quality=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/05/6b13e1b0c50a863289a513a0/original/41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg?w=800&ssl=1&quality=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b1529acbe91838f6fdda877/original/ca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp?w=800&ssl=1&quality=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/17/6a329235c2de51fdb66caf82/original/91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg?w=800&ssl=1&quality=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/12/6a030f3cb0e29f3f0b93caf7/original/e1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg?w=800&ssl=1&quality=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b13b93216a1426db9e5f0c3/original/6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg?w=800&ssl=1&quality=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8e829a577b9c7fe624aa9/original/2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg?w=800&ssl=1&quality=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/02/69ce83fbffb6012db4b845e6/original/5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg?w=800&ssl=1&quality=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/02/6b0fcca0f25e0d27a04803e1/original/d7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp?w=800&ssl=1&quality=75)
-
-![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/03/6b11324616a1426db9e5e9f0/original/a442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg?w=800&ssl=1&quality=75)
-
-![外交部长菲丹出席了北约外长会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/22/6a10b8c4d57f6b2c1b7d032a/original/ea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg?w=800&ssl=1&quality=75)
-
-![土耳其：重返F-35项目是我们最重要的战略目标之一](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/22/6a10d3c208e931208d849e0c/original/99875c9a-774a-42bb-97d4-a19a111ae3f9-1779487682082.jpg?w=800&ssl=1&quality=75)
-
-![土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/01/6b0edea0f94b3d13b41d7867/original/014d6807-c511-4672-b135-209cf5e14cb6-1796136608601.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1206,33 +1108,45 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其总统雷杰普·塔伊普·埃尔多安，祝贺亚历山大·斯托亚诺格洛赢得摩尔多瓦共和国加告兹自治地区的主席选举。
 
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
 
 通话中，埃尔多安就选举结果向斯托亚诺格洛表示祝贺。
 
 加告兹自治地区主席选举首轮投票于11月15日举行，第二轮投票于11月29日举行。
-
-土阿格三国内政部长将在伊斯坦布尔举行会晤
-
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-日本各机场发生的系统故障导致航班延误和取消
-
-《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
+
+![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=800&ssl=1&quality=75)
+
+中国就南海局势紧张问题对菲律宾发出严厉警告
+
+![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b16ba9d16a1426db9e5fa28/original/b437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg?w=800&ssl=1&quality=75)
+
+![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=800&ssl=1&quality=75)
+
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
+
+![埃尔多安总统主持内阁会议](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16b468c50a863289a5b910/original/f50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg?w=800&ssl=1&quality=75)
+
+![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b169cd7be91838f6fddacee/original/9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png?width=512&format=webp&quality=80)
+
+土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=800&ssl=1&quality=75)
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/07/6b172a63c50a863289a5da1c/original/fc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg?w=800&ssl=1&quality=75)
+
+NASA公开其下一代太空望远镜的首批"神奇"图像
 
 > 原文出處：[埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://www.trtzhongwen.com/article/c43c6b8b976d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1602,10 +1516,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 根据巴勒斯坦方面的数据，在此期间，已有超过1220名巴勒斯坦人死亡、约14230人受伤，拘捕人次超过26000。
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
-![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://www.trtzhongwen.com/article/9fa1fff7b631)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1860,8 +1770,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[美国国会给以色列一记重击](https://www.trtzhongwen.com/article/1afe2c93ce9b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1930,6 +1838,8 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 
 埃尔多安表示，土耳其赞赏叙利亚为重振国家所作的努力，并强调面对挑衅保持理性的重要性。
 
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -1943,12 +1853,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
-![中国就南海局势紧张问题对菲律宾发出严厉警告](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/11/6af3d548403787eddf803a2d/original/559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg?w=800&ssl=1&quality=75)
-
-中国就南海局势紧张问题对菲律宾发出严厉警告
 
 > 原文出處：[埃尔多安总统与叙利亚总统沙拉通电话](https://www.trtzhongwen.com/article/c96f5d6d82b7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2002,6 +1906,8 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
 
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -2013,8 +1919,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2124,8 +2028,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
-
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2204,8 +2106,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
-土阿格三国内政部长将在伊斯坦布尔举行会晤
-
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
@@ -2219,5 +2119,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+![埃尔多安总统就博兹达逝世致哀](https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17b76abe91838f6fddaf34/original/35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg?w=800&ssl=1&quality=75)
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有

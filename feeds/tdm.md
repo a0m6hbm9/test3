@@ -74,68 +74,6 @@
 
 
 ---
-## 個資局出台大廈外牆安裝錄像系統指引
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F177f83b4a040edadfcaa8f60a3892cdf.jpg&q=75)
-
-(澳門電台消息) 個人資料保護局表示，有意在建築物大廈外牆安裝錄像系統的大厦管理機關或物業管理公司，即日起可提出相關許可申請。
-
-個資局指出，近年本澳高空墜物事件偶有發生，不僅嚴重威脅市民人身及財物安全，事故更是突如其來，後果難以預估。當局已完成編制相關《研究報告》，並制訂《監察分層建築物外牆的錄像系統個人資料處理和相關許可申請指引》。
-
-有關指引規定，錄像系統須經大廈所有人大會議決及個資局批准後方可使用，違者可涉行政違法，甚至犯罪；系統用途限於外牆保護與大廈保安。指引同時規定需保障私隱與非歧視原則，包括鏡頭須固定位置、焦距及角度、禁止錄音、不能拍攝單位內部，必要時須作技術遮蓋，且僅能作非故意及偶然的影像收集，並尤其考慮對低層或距離鏡頭較近的住宅單位的影響。
-
-至於資料安全與保存期，指引規定錄像保存期一般不超過 60日，並須網絡隔離、禁止遠端查看及境外轉移，由專人上鎖管理並留存日誌，另須張貼攝錄公告保障住戶權益。
-
-個資局與相關社團將於短期內舉辦講解會，向業界及公眾介紹相關研究報告及指引。 (黃翠婷 雷翠雲)
-
-> 原文出處：[個資局出台大廈外牆安裝錄像系統指引](https://www.tdm.com.mo/zh-hant/news/1271181)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 本澳基本利率升至4.5厘
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faad64aef27b5025be5c008055b73cbc4.jpg&q=75)
-
-(澳門電台消息) 金融管理局宣布，今日 (10日) 起基本利率上調 25個基點至 4.5%。
-
-美國聯儲局加息 0.25厘後，香港基本利率升至 4.5厘，在聯繫匯率制度下，澳門基本利率與香港保持一致。 (鄭家賜 梁舒婷)
-
-> 原文出處：[本澳基本利率升至4.5厘](https://www.tdm.com.mo/zh-hant/news/1271076)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 穗澳往返客機航線開通 對接國際中轉擴客源
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F098c97b8e4fd3fc9241a038c54fc6849.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f653a460f0ce14fcb25d95de9b58c02.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7028338698a2fa1c3901640a86c4f40.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbee8c28fae3189c5087207c5b7afd79b.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7aeb4406d9960c8e6b57364a862c825b.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a3db419455b4010c8e7726823ec0eb3.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0494d53ad3927fbc188513fc5345a6b2.jpg&q=75)
-
-(澳門電台消息) 澳門往來廣州的客機航線今日(10日)開通，首個航班今日早上 8時許飛抵本澳，澳門國際機場以“水門禮”歡迎。
-
-新航線每日往返 1班，每天早上由廣州飛往澳門，傍晚由本澳飛往廣州，單程飛行時間約 1小時。民航局局長潘華健在首航儀式致辭表示，新航線的開通， 進一步加密澳門和內地城市之間的空中橋樑，更充分發揮廣州的樞紐優勢，進一步拓展澳門和內地以至國際的聯繫，有助配合特區政府推動“一程多站”旅遊模式的施政方針。澳門國際機場專營公司執行委員會主席張允指出，透過對接廣州龐大的國際航線網路，讓國際旅客可高效中轉來澳，擴大本地國際客源，同時為本地居民提供便捷的中轉選擇，經廣州銜接各國航班，有效整合兩地航空資源。
-
-中國南方航空澳門分公司總經理姜輝受訪時稱，首航的乘客包括有來自歐洲、澳洲及內地等，目前銷情符合預期，其中 12月週末及聖誕假期的部分航班已售出 9成，當中以遊客佔多，未來航空公司將持續優化航班時刻，縮短中轉銜接時間，逐步實現旅客隨到隨轉。 (蔡宛凌 雷翠雲)
-
-> 原文出處：[穗澳往返客機航線開通 對接國際中轉擴客源](https://www.tdm.com.mo/zh-hant/news/1271130)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
 ## 李成鋼:入世以來中國經濟總量增11倍多
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
@@ -170,11 +108,137 @@
 
 
 ---
+## 普京年度記招談俄烏戰事及大國關係
+
+*2026-12-11｜澳廣視 TDM（澳門廣播電視）*
+
+俄羅斯總統普京舉行年度記者會，聲稱俄軍在俄烏戰事中完全掌握戰略主動權，必定能全面控制頓涅茨克地區。普京又稱俄中關係是俄羅斯外交政策的重要方向，俄方亦願意與美國加強合作。
+
+俄羅斯總統普京周四在莫斯科舉行年度記者會及與民眾直接連線活動。克里姆林宮指，活動事前收到超過200萬條提問。
+
+普京率先談及俄烏戰事，聲稱俄軍進攻速度正在加快，已全面控制盧甘斯克地區，而烏軍目前控制的頓涅茨克地區面積已由年初的一成八減至目前的百分之八。他認為俄軍全面控制頓涅茨克只是時間問題，屆時將視乎各項因素決定下一步行動，但未有交代戰事何時結束。對於俄方船隻遭到襲擊，普京指責烏克蘭在部分歐洲國家支持下企圖擴大戰事，警告若襲擊持續，俄方將採取對等反制措施，範圍不僅限於波羅的海，更可能擴展至其他海域。
+
+談及俄中關係，普京高度評價兩國合作，形容中國國家主席習近平是值得信賴的夥伴和好朋友，又肯定習近平提出舉行中俄美三國元首會晤的倡議，不排除未來再次舉行三方會晤。
+
+至於俄美關係，普京指雙方在經濟領域有廣泛合作空間，包括共同建設數據中心、在阿拉斯加開發液態天然氣項目。兩國作為全球兩大核武國家，維持穩定和透明的安全關係對全球至關重要，俄方已準備好開展合作，目前取決於美方的態度。
+
+> 原文出處：[普京年度記招談俄烏戰事及大國關係](https://www.tdm.com.mo/zh-hant/news/1271472)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 中央經濟工作會議部署明年經濟
+
+*2026-12-11｜澳廣視 TDM（澳門廣播電視）*
+
+中央經濟工作會議在北京舉行，會議強調明年要把擴大內需戰略和就業優先戰略擺在突出位置，深入推進“人工智能+”行動，整治“內卷式”競爭。
+
+中央經濟工作會議周三起一連兩日在北京舉行，國家主席習近平出席並發表重要講話，總結今年經濟工作，分析當前經濟形勢，並部署明年經濟工作。會議強調，明年要堅持穩中求進，實施積極有為的宏觀政策，着力推動高質量發展，加力穩就業、穩企業、穩市場、穩預期，以實際行動迎接黨的二十一大勝利召開。會議指出，要實施更加積極有效的財政政策，提高資金使用效益；實施適度寬鬆的貨幣政策，綜合運用降準降息等政策工具，保持流動性充裕。
+
+在擴大內需方面，要推動消費擴容提質，促進投資止跌回穩，制定促進居民增收的政策措施，落實養老和生育支持政策，培育銀髮經濟等消費增長點，支持民營企業參與國家重大項目。要因地制宜發展新質生產力，深入推進“人工智能+”行動，整治“內卷式”競爭，完善住房需求支持政策，努力穩住房地產市場，有序化解地方政府債務風險。
+
+會議亦提出，要推進高水平對外開放，適當擴大進口，促進貿易平衡發展，穩步推進人民幣國際化。會議強調，要加強黨對經濟工作的全面領導，為經濟社會發展提供根本保證。
+
+> 原文出處：[中央經濟工作會議部署明年經濟](https://www.tdm.com.mo/zh-hant/news/1271469)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 中方不滿美國防法案脅迫第三方配合對華設限
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe271f81fbd34f777d4b48893f7b9ac6c.jpg&q=75)
+
+(澳門電台消息) 商務部指，注意到美國國會公佈《2027財年國防授權法案》審議文本，納入多項涉華消極法案。發言人稱，相關法案是計劃進一步加嚴晶片和算力對華出口管制，脅迫第三方配合美對華設限，並炮製所謂“模型提取攻擊行為”，威脅施加制裁和限制，性質極其惡劣。中方強烈不滿，堅決反對。
+
+發言人稱，如美方一意孤行，中方必將堅決採取措施予以反制，堅定維護國家主權、安全、發展利益，保護中國企業正當權益。(鄭婉英 林智文)
+
+> 原文出處：[中方不滿美國防法案脅迫第三方配合對華設限](https://www.tdm.com.mo/zh-hant/news/1271466)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 展覽冀展現澳門多元融合城市魅力
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+澳門的建築融合了中西文化風格，文化體育局與休企合辦作品展，以建築語言對澳門的城市景觀進行探索，展現澳門城市的獨特魅力。
+
+文化體育局與休企合辦作品展，展出曾在第十九屆威尼斯國際建築雙年展中國澳門展區展出的作品。展覽以“平行世界”為題，透過攝影、模型和裝置並置對話，以建築語言對澳門的城市景觀進行詩意探索，展期至明年1月31日。文化體育局局長梁惠敏表示，期望展覽能再次點燃觀眾對澳門城市未來的想像。
+
+文化體育局局長梁惠敏：“讓我們可以立足故土，重新審視這座城市如何在歷史與現代、日常與奇觀之間，維繫著獨特而富有創造力的平行世界，再次點燃我們對澳門城市未來的想像，也讓澳門故事以更自信、更開放的姿態繼續走向世界。”
+
+同日亦舉行座談會，策展人王澍受訪時表示，澳門的獨特之處在於歷史老城、綜合度假酒店、現代新城、數字化無形城市四個“平行世界”共存，期望澳門觀眾重新發現自身城市的獨特魅力。
+
+> 原文出處：[展覽冀展現澳門多元融合城市魅力](https://www.tdm.com.mo/zh-hant/news/1271463)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 赴青海師生教育交流團冀推兩地教育交流
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+多個團體將於本月下旬組織本澳青年師生赴青海省，展開為期五天的教育交流與文化探訪。
+
+“2026澳門青年師生教育交流團”一共組織30位來自澳門非高等教育學校的青年教師及澳門大學教育學院在讀師範生，於本月20日至24日赴青海省開展為期五天的教育交流與文化探訪。主辦單位期望活動能夠推動青澳兩地在教育領域的交流與合作，為特區繁榮穩定及國家發展大局培育英才。
+
+> 原文出處：[赴青海師生教育交流團冀推兩地教育交流](https://www.tdm.com.mo/zh-hant/news/1271457)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 基推會辦憲法基本法講座
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+有團體舉辦憲法基本法講座，期望為參加者樹立國家觀、法治觀和憲制觀。
+
+基本法推廣協會舉辦“憲法和基本法共同構成特別行政區憲制基礎”專題講座，會長崔世昌表示，準確把握特區憲制基礎具有重要現實意義。
+
+基本法推廣協會會長崔世昌：“憲法是國家的根本大法，具有最高的法律地位。基本法依據憲法的制定，是落實‘一國兩制’的憲制性法律。憲法和基本法共同構成特別行政區的憲制基礎，是‘一國兩制’實踐的法理根基，亦是維護國家主權、安全、發展利益，保障特區長治久安的根本保障。”
+
+活動邀請法律專家解讀法律知識，期望透過講座，牢固樹立國家觀、法治觀和憲制觀。
+
+> 原文出處：[基推會辦憲法基本法講座](https://www.tdm.com.mo/zh-hant/news/1271460)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 本學年29所學校提供“一條龍”融合教育
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+教育及青年發展局表示，2026/2027學年有54所學校實施融合教育，當中有29所學校提供“一條龍”融合教育服務。
+
+教育及青年發展局局長龔志明回覆議員陳禮祺的書面質詢時表示，近年實施融合教育的學校持續增加。從2023/2024學年的47所，增加至2026/2027學年的54所，當中共有29所提供“一條龍”融合教育服務。對於即將完成小學教育階段，而原校未有開設中學部的融合生，透過學校間的合作機制，學校將升讀中學階段的融合生進行轉介入學，倘學生在升學過程中有困難，教青局將提供尋求學位諮詢及安排服務。
+
+教青局亦於2026/2027學年推出個別化教育計劃系統平台，進一步協助教學人員記錄、追蹤及協助學生的學習情況。
+
+而2025/2026學年高中畢業的融合生升學率接近九成。
+
+> 原文出處：[本學年29所學校提供“一條龍”融合教育](https://www.tdm.com.mo/zh-hant/news/1271454)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 國家金牌運動員抵澳周五起開展系列活動
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+國家金牌運動員訪澳系列活動周五起一連三日舉行，多位運動員及團隊抵達澳門。有參與歡迎儀式的學生表示，能夠近距離見到一眾國家金牌運動員感到開心和興奮。
+
+與一眾國家金牌運動員握手並獻上鮮花，拿到簽名。多位國家金牌運動員及團隊抵達澳門，周五起一連三日開展系列訪澳活動。今次訪澳的中國體操代表團，由國家體操隊、藝術體操隊及技巧隊一眾冠軍選手組成。在歡迎儀式上，有學生認為能夠近距離見到一直欣賞和支持的運動員，感到開心和興奮。
+
+學生林同學：“（剛和誰合照和拿了簽名？）小鵬哥哥，每次在電視上見到他，今天可以親身見面很開心。”
+
+學生麥同學：“獻花的時候我覺得很自豪，覺得自己很驕傲，可以跟一些優秀國家運動員一起拍照和互動。”
+
+國家金牌運動員訪澳期間，將在綜藝館呈獻“騰風展藝體操大匯演”，並走進校園及社區，與市民近距離交流。
+
+> 原文出處：[國家金牌運動員抵澳周五起開展系列活動](https://www.tdm.com.mo/zh-hant/news/1271373)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ## 金與正稱朝鮮擁核地位不可侵犯
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53dad87ae75e0d21cf5064231372c1a7.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53dad87ae75e0d21cf5064231372c1a7.jpg&q=75)
 
 (澳門電台消息) 朝鮮勞動黨中央委員會總務部長金與正發表談話，指朝鮮的擁核地位絕對不可侵犯。
 
@@ -190,7 +254,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85159fc940342bc76001f5675d4dab95.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85159fc940342bc76001f5675d4dab95.jpg&q=75)
 
 (澳門電台消息) 6間學校及 1間托兒所共 73人集體感染流感樣疾病，當中 34人甲型流感病毒陽性，2人副流感病毒陽性；其中 1名學生需住院治療，目前情況穩定。
 
@@ -206,7 +270,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3d1eca9a3b08055e3687b974fec48a0e.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3d1eca9a3b08055e3687b974fec48a0e.jpg&q=75)
 
 (澳門電台消息) 新加坡樟宜機場集團公布，輔助系統運作的雲端計算系統遭未經授權存取，導致大量與航班預訂相關個人資料外洩，包括約 170萬名乘客的護照信息。
 
@@ -222,13 +286,13 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3abcf7fac4d51d6a8facb035475ff9b9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3abcf7fac4d51d6a8facb035475ff9b9.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/83dbfdb7024f184e5a09c27c638a3ddd.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F83dbfdb7024f184e5a09c27c638a3ddd.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/139b6b7ae11df287483b31510f9424fc.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F139b6b7ae11df287483b31510f9424fc.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b076ea7b20c3ea3100eaa9bfdf46c98c.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb076ea7b20c3ea3100eaa9bfdf46c98c.jpg&q=75)
 
 (澳門電台消息) 海關在祐漢一帶商鋪搗破 “水客”散貨點，查獲 325部舊手提電話、96件舊電子零件及 66部舊平板電腦，總值約 20萬元。
 
@@ -242,11 +306,11 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cea1a46c3fd592a9c7423a5efb376027.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcea1a46c3fd592a9c7423a5efb376027.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e0ceca26b27d26835323e93b7b49801f.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe0ceca26b27d26835323e93b7b49801f.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/29a7a82e46b18abaec761de99ff02132.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F29a7a82e46b18abaec761de99ff02132.jpg&q=75)
 
 (澳門電台消息) 珠海邊檢總站表示，今年 (2026年)截至昨日 (9日)累計查驗2.26億人次出入境，提前 22天超過去年全年總量，同比增長 7.1%。
 
@@ -262,7 +326,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5283a9e56faaa0ccff6549047be6945f.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5283a9e56faaa0ccff6549047be6945f.jpg&q=75)
 
 (澳門電台消息) 俄羅斯總統普京舉行年度總結記者會，指出俄羅斯在烏克蘭戰場取得進展，俄方最終會得勝利，又提到發展對華關係是俄羅斯外交優先方向。
 
@@ -278,7 +342,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a74f2dcdcc968eeca01db12d23f1d5b3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa74f2dcdcc968eeca01db12d23f1d5b3.jpg&q=75)
 
 (澳門電台消息) 韓國軍方指，朝鮮連續2天向東部海域發射多枚短程彈道導彈。
 
@@ -294,7 +358,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fe68d70775007ecfce9a71d3218586b8.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffe68d70775007ecfce9a71d3218586b8.jpg&q=75)
 
 (澳門電台專稿) 國際標準化組織(ISO)發佈全球首個榨菜領域國際標準，正式確立漢語拼音“Zhacai”為榨菜世界通用名稱，令榨菜建立統一的品質規格、檢測方法及包裝標示規範，標誌著中國榨菜從“產品輸出”邁入“標準輸出”新階段。請點撃收聽郭錦冰的報道。
 
@@ -306,11 +370,11 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c8122066eeca9d2a786a5e610b6328da.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc8122066eeca9d2a786a5e610b6328da.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a31d32b6f8ffe214c30e90d359d7b0c8.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa31d32b6f8ffe214c30e90d359d7b0c8.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f05c403cdc02588b526d2ce22d11848.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f05c403cdc02588b526d2ce22d11848.jpg&q=75)
 
 (澳門電台消息) 衛生局因應接獲 1例由內地通報曾訪澳的登革熱確診病例，近日將在路氹威尼斯人、倫敦人及鏡湖醫院附近一帶風險區域採取滅蚊措施。
 
@@ -358,13 +422,13 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6308aa73de4c0231a2782b3fb94a927a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6308aa73de4c0231a2782b3fb94a927a.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e333d9591814f297f0e1dd0f806e739.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e333d9591814f297f0e1dd0f806e739.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e50f262acfc27280c978dfe60c6156a6.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe50f262acfc27280c978dfe60c6156a6.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53e59dc8f664dc6764aa3f86ff0b154e.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53e59dc8f664dc6764aa3f86ff0b154e.jpg&q=75)
 
 (澳門電台消息) 澳門基本法推廣協會舉辦專題講座，主題是憲法和基本法共同構成特區憲制基礎，邀請全國人大常委會委員、全國人大憲法和法律委員會委員、中國法學會香港基本法澳門基本法研究會會長張勇來澳演講，共同探討實踐“一國兩制”的成功經驗，約 300人出席。
 
@@ -378,9 +442,9 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/be231d2aff611c2fa08341d0269f7424.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbe231d2aff611c2fa08341d0269f7424.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/50e2d808398ece848b437f75cc4691f3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F50e2d808398ece848b437f75cc4691f3.jpg&q=75)
 
 (澳門電台消息) 中央經濟工作會議一連 2天（9日至10日）在北京舉行。中共中央總書記、國家主席、中央軍委主席習近平出席會議並發表重要講話。
 
@@ -586,13 +650,13 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84cc54ce7c507fb7c19bab427f7bef32.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84cc54ce7c507fb7c19bab427f7bef32.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9192de2842a0d1cb7fa908dfdeef4299.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9192de2842a0d1cb7fa908dfdeef4299.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9bdc169678320fab648b92f9b08741bc.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bdc169678320fab648b92f9b08741bc.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f421ae7d90c213e1b69dd659c6acbeb5.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff421ae7d90c213e1b69dd659c6acbeb5.jpg&q=75)
 
 (澳門電台消息) 國家金牌運動員訪澳系列活動明日(11日)起一連 3天舉行。國家體操隊、藝術體操隊及技巧隊的冠軍選手組成中國體操代表團，以及大會特邀 10位奧運冠軍及體壇名將今日(10日)下午抵澳，本澳多名師生在酒店迎接代表團並獻花。
 
@@ -608,7 +672,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3306988e0b8c5088d98ca14cd6649f83.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3306988e0b8c5088d98ca14cd6649f83.jpg&q=75)
 
 (澳門電台消息) 律師公會舉行全體會員大會，選出2027至2028年度公會架構成員及律師業高等委員會(CSA)成員。公會稱，新一屆團隊匯聚本澳法律界執業逾 30載的資深律師及具備跨境執業資格的青年骨幹，充分體現薪火相傳與廣泛代表性。
 
@@ -626,13 +690,13 @@
 
 ![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8a8ea19b3b00471ed80b9ea85d384f07.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fe2c7ec8046199a57667b491fc5d4cd0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffe2c7ec8046199a57667b491fc5d4cd0.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6d74fbaa11da753a6293c5cb05691862.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6d74fbaa11da753a6293c5cb05691862.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/008b6187df88fa6528b962ac5f8c0740.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F008b6187df88fa6528b962ac5f8c0740.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/73e0ada90583f86dc036384a10a1b488.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F73e0ada90583f86dc036384a10a1b488.jpg&q=75)
 
 (澳門電台消息) “社區賞樂”消費優惠活動將配合 12月多項大型文體盛事聯動，包括“國家金牌運動員訪澳系列活動─騰風展藝體操大匯演”、《樂動濠江》澳門國際音樂文化嘉年華，向持票觀眾提供社區消費優惠，為中小企業創造更多營商機遇。
 
@@ -646,7 +710,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/73e101fe6e1c45125de556ed633c52ed.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F73e101fe6e1c45125de556ed633c52ed.jpg&q=75)
 
 (澳門電台消息) 由中國自主研發、世界最大直徑高鐵盾構機“領航號”，今日 (10日)從江蘇太倉崇太長江隧道破壁而出，標誌著滬渝蓉高鐵崇太長江隧道實現全隧貫通。隧道建成運營後，將結束中國第三大島崇明島不通高鐵的歷史，有望實現高鐵穿越長江不減速。
 
@@ -662,7 +726,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/597199d2ce762dec7c2c91e7752fd93d.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F597199d2ce762dec7c2c91e7752fd93d.jpg&q=75)
 
 (澳門電台消息) 教育及青年發展局表示，近年實施融合教育的學校持續增加，從2023/2024學年的 47所，增加至 2026/2027學年的 54所，當中共有 29 所提供“一條龍”融合教育服務。
 
@@ -678,7 +742,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f86ed0b309558286af3274da5bf5490.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f86ed0b309558286af3274da5bf5490.jpg&q=75)
 
 (澳門電台消息) 司警局發出警情通告，指近日鄰近地區及本澳接連有機構遭受網絡攻擊，鑑於當前網絡安全形勢嚴峻，網安中心呼籲本澳各企業及機構提高警覺，從管理及技術層面強化防禦，確保系統與數據安全。
 
@@ -694,7 +758,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a32d1ab53dc4b70ae52ed5553fb86aaf.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa32d1ab53dc4b70ae52ed5553fb86aaf.jpg&q=75)
 
 (澳門電台消息) 市政署表示，祐漢小販大樓成衣區及祐漢街市小販區公開競投的 22個攤位，共收到 60份標書，將根據競投者營運策略、經驗及資格、攤位每日經營時間、貨品種類的多元性、支付工具的便利性等主要標準評審。
 
@@ -724,7 +788,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d3955cf41134c631589ed5c3788e599.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d3955cf41134c631589ed5c3788e599.jpg&q=75)
 
 (澳門電台消息) 1名男外僱感染猴痘。衛生局稱，根據流行病學調查資料，患者於潛伏期內僅在澳門發生一次高風險性行為，否認曾接觸齧齒類和靈長類動物，並否認發病後曾發生高風險性行為，列作本地猴痘病例。
 
@@ -754,7 +818,7 @@
 
 ![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1983a8212470111bf98a47e5313f1c28.jpg?w=800&ssl=1&quality=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8ddbdc349cb4839df25a8867577e6608.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ddbdc349cb4839df25a8867577e6608.jpg&q=75)
 
 (澳門電台消息) 司警拘捕 3名涉嫌在娛樂場不法匯兌的內地男女，移送檢察院偵辦。
 
@@ -806,11 +870,11 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9c90f7be7275541ee3531f24b2007506.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c90f7be7275541ee3531f24b2007506.jpg&q=75)
 
 ![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a94e0ecd576bf9211f95e6b9972c529.jpg?w=800&ssl=1&quality=70)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bde31bb663403dc25390df765bc98b39.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbde31bb663403dc25390df765bc98b39.jpg&q=75)
 
 (澳門電台消息) 旅遊大學舉行澳門職業技能認可基準(MORS)金襟針比賽頒獎典禮，共 35名選手獲獎。
 
@@ -826,7 +890,7 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/99a6912fdd51fdc6cee9d579a51a66ad.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99a6912fdd51fdc6cee9d579a51a66ad.jpg&q=75)
 
 (澳門電台消息) 2名本澳居民懷疑墮入訂貨騙局，他們同樣收到自稱是中學主任的騙徒來電，共損失逾 14萬元。
 
@@ -870,9 +934,9 @@
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70b0db65a5d5e63f3ca008771f24e736.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70b0db65a5d5e63f3ca008771f24e736.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e771c6e3f9caf6fcc3f16e84ce17887.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e771c6e3f9caf6fcc3f16e84ce17887.jpg&q=75)
 
 (澳門電台消息) 立法會第二常設委員會完成審議 2027年財政年度預算案，並簽署意見書，將送交立法會全體會議細則性審議。
 
@@ -946,7 +1010,7 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a800abc112d558cba64a079b1a3a139.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a800abc112d558cba64a079b1a3a139.jpg&q=75)
 
 (澳門電台消息) 新批發市場有貨車撞到檔口工人，傷者為本地男長者，右腳掌裂傷，清醒送往鏡湖醫院治理。事故原因仍在調查。
 
@@ -1250,6 +1314,26 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 
 ---
+## 個資局出台大廈外牆安裝錄像系統指引
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F177f83b4a040edadfcaa8f60a3892cdf.jpg&q=75)
+
+(澳門電台消息) 個人資料保護局表示，有意在建築物大廈外牆安裝錄像系統的大厦管理機關或物業管理公司，即日起可提出相關許可申請。
+
+個資局指出，近年本澳高空墜物事件偶有發生，不僅嚴重威脅市民人身及財物安全，事故更是突如其來，後果難以預估。當局已完成編制相關《研究報告》，並制訂《監察分層建築物外牆的錄像系統個人資料處理和相關許可申請指引》。
+
+有關指引規定，錄像系統須經大廈所有人大會議決及個資局批准後方可使用，違者可涉行政違法，甚至犯罪；系統用途限於外牆保護與大廈保安。指引同時規定需保障私隱與非歧視原則，包括鏡頭須固定位置、焦距及角度、禁止錄音、不能拍攝單位內部，必要時須作技術遮蓋，且僅能作非故意及偶然的影像收集，並尤其考慮對低層或距離鏡頭較近的住宅單位的影響。
+
+至於資料安全與保存期，指引規定錄像保存期一般不超過 60日，並須網絡隔離、禁止遠端查看及境外轉移，由專人上鎖管理並留存日誌，另須張貼攝錄公告保障住戶權益。
+
+個資局與相關社團將於短期內舉辦講解會，向業界及公眾介紹相關研究報告及指引。 (黃翠婷 雷翠雲)
+
+> 原文出處：[個資局出台大廈外牆安裝錄像系統指引](https://www.tdm.com.mo/zh-hant/news/1271181)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ## 本澳基本利率升至4.5厘
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
@@ -1314,9 +1398,9 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1410293487bfc0324d7c073ea1c1bd3d.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1410293487bfc0324d7c073ea1c1bd3d.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c20912ab380ee38974c5fd2518cbfcaa.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc20912ab380ee38974c5fd2518cbfcaa.jpg&q=75)
 
 (澳門電台消息)有旅客涉嫌走私 22件角珊瑚目製品和玳瑁製品前往內地，被拱北海關截獲。
 
@@ -1380,13 +1464,13 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c42949021e71197e335f1e0f0602e303.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc42949021e71197e335f1e0f0602e303.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84b1781a7df1f01cbfb2896ad810cc6d.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84b1781a7df1f01cbfb2896ad810cc6d.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1aa25c97f74cb09637cae5a5c14fa7a3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1aa25c97f74cb09637cae5a5c14fa7a3.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/63a632fe4d60f55aad2d56d028d651bd.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F63a632fe4d60f55aad2d56d028d651bd.jpg&q=75)
 
 (澳門電台消息) 招商投資促進局本月(12月)初一連 3天在越南峴港開展經貿交流活動，包括參加研討會、專題推介、拜訪當地政府部門及考察產業園區，加強與越南地方政府、內地及越南企業交流聯繫，推介澳琴發展機遇，促進貿易、會展等領域雙向合作機遇。
 
@@ -1439,6 +1523,34 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 梁普宇指出，政府積極推動臨時使用回收土地，但部分地點存在設施較為單一，又或與原來周邊空間整體配套不夠完善等，與市民期望存在落差，建議當局在條件允許下，盡早提供土地利用的詳細資料，更好吸納市民對回收土地應用的需求。他又提到部分未有具體規劃用途的回收土地存在環境衛生問題，希望當局加強閒置土地的圍封管理，減少有關問題。 (林梓宏 黃翠婷)
 
 > 原文出處：[梁普宇倡臨時利用氹北土地增休憩空間](https://www.tdm.com.mo/zh-hant/news/1271127)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 穗澳往返客機航線開通 對接國際中轉擴客源
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/098c97b8e4fd3fc9241a038c54fc6849.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f653a460f0ce14fcb25d95de9b58c02.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7028338698a2fa1c3901640a86c4f40.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bee8c28fae3189c5087207c5b7afd79b.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7aeb4406d9960c8e6b57364a862c825b.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a3db419455b4010c8e7726823ec0eb3.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0494d53ad3927fbc188513fc5345a6b2.jpg?w=800&ssl=1&quality=75)
+
+(澳門電台消息) 澳門往來廣州的客機航線今日(10日)開通，首個航班今日早上 8時許飛抵本澳，澳門國際機場以“水門禮”歡迎。
+
+新航線每日往返 1班，每天早上由廣州飛往澳門，傍晚由本澳飛往廣州，單程飛行時間約 1小時。民航局局長潘華健在首航儀式致辭表示，新航線的開通， 進一步加密澳門和內地城市之間的空中橋樑，更充分發揮廣州的樞紐優勢，進一步拓展澳門和內地以至國際的聯繫，有助配合特區政府推動“一程多站”旅遊模式的施政方針。澳門國際機場專營公司執行委員會主席張允指出，透過對接廣州龐大的國際航線網路，讓國際旅客可高效中轉來澳，擴大本地國際客源，同時為本地居民提供便捷的中轉選擇，經廣州銜接各國航班，有效整合兩地航空資源。
+
+中國南方航空澳門分公司總經理姜輝受訪時稱，首航的乘客包括有來自歐洲、澳洲及內地等，目前銷情符合預期，其中 12月週末及聖誕假期的部分航班已售出 9成，當中以遊客佔多，未來航空公司將持續優化航班時刻，縮短中轉銜接時間，逐步實現旅客隨到隨轉。 (蔡宛凌 雷翠雲)
+
+> 原文出處：[穗澳往返客機航線開通 對接國際中轉擴客源](https://www.tdm.com.mo/zh-hant/news/1271130)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -1604,6 +1716,20 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 
 
 ---
+## 本澳基本利率升至4.5厘
+
+*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aad64aef27b5025be5c008055b73cbc4.jpg?w=800&ssl=1&quality=75)
+
+(澳門電台消息) 金融管理局宣布，今日 (10日) 起基本利率上調 25個基點至 4.5%。
+
+美國聯儲局加息 0.25厘後，香港基本利率升至 4.5厘，在聯繫匯率制度下，澳門基本利率與香港保持一致。 (鄭家賜 梁舒婷)
+
+> 原文出處：[本澳基本利率升至4.5厘](https://www.tdm.com.mo/zh-hant/news/1271076)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ## 特朗普批聯儲局試圖扼殺美國經濟
 
 *2026-12-10｜澳廣視 TDM（澳門廣播電視）*
@@ -1617,129 +1743,3 @@ A組方面，黑衫國家隊的陳雨菲，第二輪對泰國球手蘇祖旺，�
 聯儲局主席沃什在議息會議後的記者會上確認，多位理事收到特朗普的電郵，內容同特朗普之前公開表達的觀點無大分別，沃什重申聯儲局維持獨立性。 (鄭家賜 梁舒婷)
 
 > 原文出處：[特朗普批聯儲局試圖扼殺美國經濟](https://www.tdm.com.mo/zh-hant/news/1271073)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 本澳氣溫顯著下降 晚間雨勢漸轉頻密
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-氣象局表示，一股東北季風正影響本澳天氣，今日氣溫顯著下降，晚間雨勢漸轉頻密。
-
-氣象局氣象技術員潘知行：“受到一股東北季風影響，現時一道廣闊的雲帶正覆蓋廣東沿岸，當中也夾雜著一些雨區。預料本澳今天會是多雲，間中有雨。受東北季風影響，今早本澳各區氣溫比12月9日早上大約低了5至6度。而隨著高空擾動靠近，今日（12月10日）晚間雨勢漸轉頻密，明日（12月11日）雨勢有時頗大，最低氣溫大約攝氏14度。展望下周初，受到東北季風補充影響，本澳早晚天氣仍然清涼。”
-
-> 原文出處：[本澳氣溫顯著下降 晚間雨勢漸轉頻密](https://www.tdm.com.mo/zh-hant/news/1271070)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 以正直黨與猶太宗教政黨簽聯合執政協議
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdf7d82e482d7445634dd6bf2c28232b.jpg?w=800&ssl=1&quality=75)
-
-(澳門電台消息) 受命組建政府的以色列正直黨黨魁埃森科特，與極端正統派猶太教政黨聖經猶太教聯盟簽署聯合執政協議。以色列傳媒報道，協議打破看守總理內塔尼亞胡與聖經猶太教聯盟長期的政治聯盟，令埃森科特出任總理機會大增。
-
-埃森科特早前宣布，已成功籌組新政府，將於當地週四 (10日) 下午接受國會信任投票，一旦獲逾半數議員支持組閣方案，埃森科特將隨即宣誓就職，結束內塔尼亞胡執政。
-
-報道稱，隨著聖經猶太教聯盟加入，埃森科特陣營在國會 120個議席中，所佔席位增至 54個，加上共有 19席的 2個阿拉伯裔政黨已表明會支持埃森科特，只要埃森科特陣營內部沒大規模倒戈，新政府有望在信任投票過關。(梁舒婷 鄭家賜)
-
-> 原文出處：[以正直黨與猶太宗教政黨簽聯合執政協議](https://www.tdm.com.mo/zh-hant/news/1271067)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 歐冠：利物浦 1-2 波爾圖
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-歐洲冠軍聯賽，波爾圖作客2比1反勝利物浦，排積分榜第十四位
-
-紅衫的利物浦主場出擊，入球在下半場出現，韋特斯窄角度破門，紅軍領先1比0，波爾圖今季狀態火熱，葡超聯賽錄得十二勝一和不敗戰績，反擊相當具威脅，哥沙的射門射中防守球員，改變方向入網，扳平1比1，取得入球後波爾圖氣勢如虹，完場前2分鐘，辛斯第一腳被門將艾利臣碧卡撲出，親自補射得手，最終波爾圖作客2比1，反勝利物浦，排積分榜第十四位，利物浦則位列第七
-
-至於黃衫的多蒙特同樣上演反勝戲碼，主場對國際米蘭先失守，被迪馬高攻破大門，換邊後多蒙特大舉反攻，比亞在禁區被門將撞跌，球證判罰十二碼，古拉斯操刀射入，扳平1比1，僵局維持到補時最後一刻，法比奧施華送出關鍵助攻，比亞一射入網上演絕殺，最終多蒙特主場2比1反勝國際米蘭，升上第六位，國際米蘭跌至十三
-
-另一場橙衫的薩克達作客斯洛伐克的巴迪斯拉華，薩克達反客為主，艾利臣辛坦拿後上補射入網，半場領先1比0，換邊後再多兩球進帳，馬龍高美斯接應角球頭鎚頂成2比0，這位入球功臣稍後還交出助攻，傳給門前的美利尼斯破門，最終薩克達作客3比0擊敗巴迪斯拉華，排第二十一位
-
-至於綠白衫的貝迪斯主場對科木，兩隊合共製造超過20次攻門，但都未能換化成入球，古圖的射門偏離目標，換邊後洛迪高列基美試射一腳被門將保迪斯撲出，結果兩隊賽和0比0，科木排第四位，貝迪斯則排第五
-
-> 原文出處：[歐冠：利物浦 1-2 波爾圖](https://www.tdm.com.mo/zh-hant/news/1271064)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 氣溫顯著下降 今晚料雨勢頻密
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/474def137c9f71748babafd23c85a5d7.jpg?w=800&ssl=1&quality=75)
-
-(澳門電台消息) 受東北季風影響，本澳氣溫顯著下降。氣象局稱，今早 (10日)本澳各區氣溫較昨日早上下跌 5至 6°C；預測隨著高空擾動靠近，今晚雨勢漸轉頻密，明日雨勢有時頗大，最低氣溫約 14°C。
-
-氣象局展望下週初受東北季風補充影響，本澳早晚天氣仍然清涼，下週一至下週三 (14日至16日) 氣溫介乎 15°C至 22°C。 (鄭家賜 梁舒婷)
-
-> 原文出處：[氣溫顯著下降 今晚料雨勢頻密](https://www.tdm.com.mo/zh-hant/news/1271055)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 遭俄控間諜日本記者延長羈押至明年3月
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9fca752591e1e980419dd2e517c84241.jpg?w=800&ssl=1&quality=75)
-
-(澳門電台消息) 在俄羅斯涉及間諜案被捕的日本記者，羈押期延長至明年 (2027年) 3月。
-
-國際文傳電訊社報道，俄羅斯調查機構已正式指控涉案的日本《北海道新聞》記者從事間諜活動，消息人士透露，涉案記者不認罪，供稱在俄羅斯只從事新聞工作。地區法院應調查機構要求，裁定把這名記者延長羈押至明年 3月 13日。
-
-俄羅斯聯邦安全局今年 10月通報，在薩哈林州逮捕《北海道新聞》駐當地 1名記者，涉嫌按日本情報機構指示收集、存儲並傳遞與俄羅斯防務能力有關的信息，危害俄羅斯安全。日本政府則要求立即釋放涉案記者，提供人道和公平待遇。 (梁舒婷 鄭家賜)
-
-> 原文出處：[遭俄控間諜日本記者延長羈押至明年3月](https://www.tdm.com.mo/zh-hant/news/1271052)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 美聯儲加息0.25厘 料明年至少加息2次
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/88b115614f5dbb82eb8cda954d432769.jpg?w=800&ssl=1&quality=75)
-
-(澳門電台消息) 美國聯邦儲備局結束今年 (2026年)最後一次議息會議，一致決定加息 0.25厘，聯邦基金利率目標區間上調到 4厘至 4.25厘，是美聯儲繼 9月中旬後今年第 2次加息，符合市場預期。
-
-會後聲明表示，經濟活動正以強勁的速度擴張，就業增長與勞動力保持同步，失業率變化不大，通脹仍然偏高，今次政策行動將有助促使通脹及時回落至委員會設定的 2%目標。委員會將致力實現物價穩定。
-
-聯儲局主席沃什表示，美國經濟強勁，接近充分就業，但通脹仍居高不下，是美聯儲決定加息的原因。
-
-美聯儲點陣圖顯示，公開市場委員會 18名委員中，有 9人預計明年會加息 2次，8人預期會加息 3次。 (鄭家賜 梁舒婷)
-
-> 原文出處：[美聯儲加息0.25厘 料明年至少加息2次](https://www.tdm.com.mo/zh-hant/news/1271049)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 謝鋒: 中美相互成就需兩國各界共同努力
-
-*2026-12-10｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/185885ff927309ed500d65025776de04.jpg?w=800&ssl=1&quality=75)
-
-(澳門電台消息) 美國中國總商會芝加哥分會年會舉行，中國駐美大使謝鋒以視像致辭稱，今年 (2026年) 是中美關係“大年”，國家主席習近平同美國總統特朗普年內已 3次會晤，引領中美關係總體穩定向好。把中美相互成就的願景轉變為現實，還需兩國各界共同努力。
-
-謝鋒指出，中美各界要繼續促進各領域對話交流，為兩國關係發展建言獻策；用好中美 300億美元對等降稅等東風，廣種深耕各領域合作，更好惠及兩國企業界和老百姓；繼續拓展青年、教育、文化、旅遊、體育等領域交流，深化友好省州、友好城市對接合作。謝鋒又稱，20國集團峰會即將在邁阿密舉辦，中美元首有機會實現年內第 4次會晤，為兩國關係提供新的戰略指引。(梁舒婷 鄭家賜)
-
-> 原文出處：[謝鋒: 中美相互成就需兩國各界共同努力](https://www.tdm.com.mo/zh-hant/news/1271046)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 李強:願同波蘭做大做優貿易“蛋糕”
-
-*2026-12-09｜澳廣視 TDM（澳門廣播電視）*
-
-國務院總理李強同訪華的波蘭總理圖斯克會談，李強指，中方願同波蘭持續做大做優兩國貿易“蛋糕”，深化新能源、人工智能等產業合作；圖斯克表示，波蘭支持中歐通過對話協商化解分歧。
-
-國務院總理李強周二在北京人民大會堂，同來華進行正式訪問的波蘭總理圖斯克會談，李強表示，中波經濟有較強互補性，中方願同波蘭持續做大做優兩國貿易“蛋糕”，積極培育雙向投資新增長點，深化新能源、人工智能等產業合作，全力保障中歐班列安全穩定運營，提升互聯互通水平，更好推動共同發展。中方願從波蘭進口更多優質產品，支持更多中國企業赴波蘭投資，希望波蘭為企業提供公平、公正、非歧視的營商環境，也希望波蘭作為歐盟重要成員，為推動中歐關係穩健發展發揮積極作用。
-
-圖斯克表示，波蘭願同中國推進中歐班列等“一帶一路”項目，深化經貿、投資、新能源、人工智能等領域合作，波蘭支持中歐通過對話協商化解分歧，尋找妥善解決方案，實現共贏。
-
-報道指，歐盟計劃本周推出新的貿易工具，在北京，外交部發言人毛寧回應指，希望歐方恪守市場開放承諾和公平競爭原則，避免出台限制性、歧視性措施，為中歐經貿合作創造有利條件，中方將密切關注歐盟相關工具的推進動向，堅決維護自身的正當權益。
-
-據報圖斯克訪華期間，轉達了烏克蘭總統澤連斯基致中方的重要信息，是關於中方在應對核威脅方面所能發揮的重要作用。毛寧指，中方已經發布了消息，沒有更多信息可以補充。烏克蘭傳媒引述圖斯克表示，中方領導人重申了中方一貫立場，堅決反對俄羅斯或其他任何一方使用核武器。
-
-> 原文出處：[李強:願同波蘭做大做優貿易“蛋糕”](https://www.tdm.com.mo/zh-hant/news/1271043)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾

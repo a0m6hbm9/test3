@@ -124,72 +124,6 @@
 
 
 ---
-## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T224059.435.jpg?w=1200&ssl=1&quality=75)
-
-SRI AMAN, 9 Dis: Usaha menangani penyalahgunaan dadah, jenayah siber dan judi dalam talian dalam kalangan belia di Sarawak akan terus diperkukuh menerusi peluasan program kesedaran dan pencegahan di peringkat bahagian, daerah serta komuniti.
-
-Timbalan Menteri Pembangunan Wanita, Kanak-Kanak dan Kesejahteraan Komuniti Sarawak, Datuk Dr Mohammad Razi Sitam berkata, pendekatan memberi pendedahan secara langsung kepada golongan muda penting bagi meningkatkan pemahaman mereka mengenai risiko dan kesan gejala berkenaan.
-
-“Kita telah mengadakan satu program khusus untuk belia di Saribas yang memberi fokus kepada isu penyalahgunaan dadah dan jenayah siber, termasuk judi dalam talian,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Program Kenduri Rakyat bersama masyarakat di sini, malam ini.
-
-Razi berkata, program berkenaan mendapat penyertaan lebih 300 peserta, termasuk lebih 150 belia berusia 18 tahun ke bawah.
-
-Katanya, kementerian turut memperluas usaha pencegahan menerusi pelaksanaan inisiatif One-Stop Centre for Addiction (OSCMED) di peringkat bahagian dan daerah.
-
-Menerusi inisiatif itu, peranan setiap daerah dalam menyelaras program pencegahan penyalahgunaan dadah dan judi dalam talian akan diperkukuh.
-
-Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar bandar bagi memastikan lebih ramai belia mendapat manfaat daripada program kesedaran dan intervensi sosial yang disediakan.
-
-“Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
-
-> 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T215153.680.jpg?w=1200&ssl=1&quality=75)
-
-（古晋 9 日讯） “ 我已有一把钥匙，可开启浮罗岸发展大门，只要我获得人民委托！ ”
-
-砂盟浮罗岸区候选人黄笃荣指出，他已为浮罗岸准备好推动发展方向与计划，只要获得选民支持及委托，将积极推动地方建设，为选区争取更多发展机会。
-
-黄笃荣今日在砂人联党总部召开记者会时，针对砂行动党浮罗岸区候选人江峰年有关发展蓝图的言论，作出上述回应。
-
-他强调，政党即使身为反对党，也不应以制衡政府为由，忽略提出发展建议及规划责任。
-
-黄笃荣指出，江峰年早前发表文告，认为提出发展蓝图或计划并非行动党职责，而是砂政府责任，但他认为，这种说法并不完全正确。
-
-“联邦政府固然有责任推动砂发展，但若联邦政府认为发展砂完全是砂政府自身责任，为何还需要向砂政府借贷 10 亿令吉，以建设砂癌症中心？”
-
-他指出，既然联邦政府需要向砂借款来推动有关建设，这也说明砂在发展过程中拥有自身资源与贡献，而联邦政府同样有责任履行发展承诺。
-
-黄笃荣也提到，砂行动党是联邦政府一员，并拥有 40 个国会议席，在联邦政府中具有一定影响力，因此不应仅强调监督与制衡政府，也应积极提出政策建议和发展方案。
-
-他认为，如果砂行动党始终将自身角色局限于提出指控、监督及制衡政府，却没有具体发展规划，那么选民也有必要检视其对地方发展的实际贡献。
-
-此外，黄笃荣提醒砂人民，对将外来政治议程带入砂的政党保持警惕，尤其是那些将其他地区利益置于砂利益之前的政治力量。
-
-“砂政治方向应由砂人民根据自身需求、价值观及未来愿景来决定，而不应受到外来议程左右。”
-
-他强调，这项提醒是希望所有砂人民提高警觉，确保砂利益始终获得优先考量。
-
-黄笃荣希望，有关发展承诺不会随着 12 月 12 日投票日结束而停止，相关政党和候选人都应持续兑现对人民的承诺。
-
-他再次强调，自己已准备好推动浮罗岸发展计划与方向，手中也已有一把开启浮罗岸发展大门的 “ 钥匙 ” ，接下来就等待人民给予委托，让他有机会为选区发展付诸行动。
-
-> 原文出處：[黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e7%ac%83%e8%8d%a3%e6%89%8b%e6%8f%a1%e5%8f%91%e5%b1%95%e9%92%a5%e5%8c%99-%e7%9b%bc%e6%b0%91%e6%8e%88%e6%9d%83%e5%bc%80%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e6%96%b0%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Abang Johari mahu Sibu jadi ‘Ang Mo Kio’ Sarawak - TVS
 
 *2026-12-10*
@@ -218,54 +152,156 @@ Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyel
 
 
 ---
-## GPS utamakan layanan adil tanpa mengira kaum – Joseph Chieng - TVS
+## PETROS perluas bekalan gas ke Press Metal Samalaju - TVS
 
-*2026-12-09*
+*2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-21.28.28.jpeg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-10T093901.307.png?w=1200&ssl=1&quality=75)
 
-SIBU, 9 Dis: Prinsip kesaksamaan tanpa mengira kaum menjadi asas pelaksanaan dasar dan penyaluran bantuan kerajaan Gabungan Parti Sarawak (GPS) bagi memastikan manfaatnya dapat dinikmati segenap lapisan masyarakat.
+KUCHING, 10 Dis: Petroleum Sarawak Berhad (PETROS) memperluas bekalan gas asli ke Taman Perindustrian Samalaju, Bintulu menerusi pemeteraian Perjanjian Jual Beli Gas (GSA) bersama Press Metal Bintulu Sdn Bhd bagi memenuhi keperluan operasi pembuatan syarikat itu yang semakin berkembang.
 
-Calon GPS bagi Dewan Undangan Negeri (DUN) Bukit Assek, Joseph Chieng Jin Ek berkata, kerajaan negeri di bawah kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sentiasa mengutamakan kebajikan rakyat tanpa membezakan latar belakang kaum.
+Perjanjian berkenaan dimeterai hari ini antara PETROS dengan Press Metal Bintulu, anak syarikat Press Metal Aluminium Holdings Berhad (PMAH) bagi membekalkan gas asli untuk menyokong operasi kumpulan berkenaan di kawasan perindustrian itu.
 
-“Bagi kerajaan Sarawak, kita tidak melihat perbezaan kaum. Sama ada Melayu, Melanau, Iban atau Cina, semuanya merupakan rakyat Sarawak dan perlu mendapat layanan yang adil,” katanya pada Majlis Makan Malam Persatuan Penjaja Pusat Pasar Sentral Sibu, di sini, malam ini.
+Kerjasama itu mencerminkan komitmen berterusan PETROS dalam membangunkan infrastruktur gas bagi memenuhi peningkatan permintaan sektor industri, sekali gus menyokong perkembangan Samalaju sebagai hab perindustrian utama di Sarawak.
 
-Dalam pada itu, Joseph Chieng berkata, lebih RM42,000 diperuntukkan bagi membiayai caruman Skim Keselamatan Sosial Pekerjaan Sendiri (SKSPS) untuk 302 penjaja di kawasan Bukit Assek sepanjang tempoh 2024 hingga 2026.
+Antara infrastruktur utama yang dibangunkan ialah Saluran Paip Samalaju (SPL) yang menghubungkan Bintulu dengan Samalaju, dengan kapasiti penghantaran sehingga 300 juta kaki padu standard sehari (MMscf/d).
 
-Katanya, inisiatif itu antara usaha menjaga kebajikan penjaja dengan memastikan golongan berkenaan mendapat perlindungan sosial sewajarnya.
+Selain itu, Saluran Paip Gelang Utama Taman Perindustrian Samalaju (SIPR) berfungsi mengagihkan bekalan gas asli kepada pengguna industri di kawasan berkenaan.
 
-Beliau turut berharap rakyat pelbagai kaum terus memelihara perpaduan dalam usaha membangunkan Sarawak.
+Pembangunan kedua-dua infrastruktur itu dijangka meningkatkan keupayaan dan keterhubungan sistem bekalan gas, sekali gus menyokong keperluan sektor industri yang terus berkembang di Samalaju.
 
-“Matlamat utama program ini adalah untuk memberikan perlindungan kepada penjaja dan keluarga mereka sekiranya berlaku kemalangan, kecederaan atau masalah kesihatan, supaya kehidupan mereka tidak terjejas,” katanya.
+Usaha itu turut selari dengan matlamat Pelan Hala Tuju Gas Sarawak (SGR) untuk memaksimumkan nilai sumber gas asli negeri serta menyokong pertumbuhan ekonomi Sarawak.
 
-> 原文出處：[GPS utamakan layanan adil tanpa mengira kaum – Joseph Chieng - TVS](https://www.tvsarawak.my/2026/12/09/gps-utamakan-layanan-adil-tanpa-mengira-kaum-joseph-chieng/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Majlis pemeteraian menyaksikan perjanjian berkenaan ditandatangani oleh Timbalan Ketua Pegawai Eksekutif PMAH, Ooi Beng Guan dan Naib Presiden Kanan PETROS bagi Aset, Victor Maiyor.
+
+PMAH bersama anak-anak syarikatnya yang dikenali sebagai Press Metal Group merupakan pengeluar aluminium bersepadu terbesar di Asia Tenggara.-TVS
+
+> 原文出處：[PETROS perluas bekalan gas ke Press Metal Samalaju - TVS](https://www.tvsarawak.my/2026/12/10/petros-perluas-bekalan-gas-ke-press-metal-samalaju/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin - TVS
+## RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261210_075921.jpg-1.jpeg?w=1200&ssl=1&quality=75)
+
+SEBAUH, 10 Dis: Cadangan pembiayaan berjumlah RM1.17 bilion dikemukakan bagi membangunkan jaringan jalan raya menghubungkan kawasan Sebauh, Kakus, Tubau dan Jelalong dalam usaha meningkatkan akses perhubungan penduduk luar bandar.
+
+Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Kemena, Dato Sri Dr Stephen Rundi Utom berkata, cadangan menggunakan dana Lembaga Kemajuan Bintulu (BDA) bagi membiayai pembangunan jaringan jalan raya itu mendapat persetujuan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Kita telah mencadangkan kepada Premier supaya menggunakan dana BDA bagi menyediakan kemudahan jalan raya ini,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita pada Program Ramah Mesra Bersama Penduduk di Rumah Dato Raymond Plen, Sungai Gelam, di sini, malam tadi.
+
+Menurut Dr Rundi, BDA turut menyediakan peruntukan sebanyak RM160 juta bagi peringkat awal perancangan pembangunan berkenaan yang memerlukan penelitian dan perancangan rapi sebelum pelaksanaannya.
+
+“Untuk perancangan awal, RM160 juta disediakan oleh BDA. Sebab itulah saya membawa Datuk Amar Douglas Uggah Embas ke Ulu Binyo pagi tadi (semalam),” ujarnya.
+
+Beliau menjelaskan, lawatan bersama Timbalan Premier Sarawak itu merupakan kunjungan kali ketiga mereka ke kawasan berkenaan.
+
+Katanya, lawatan terbaharu itu memberi tumpuan kepada penerangan mengenai perancangan pembangunan jaringan jalan raya berkenaan bagi meningkatkan kemudahan perhubungan dan akses penduduk di kawasan terbabit.-TVS
+
+> 原文出處：[RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS](https://www.tvsarawak.my/2026/12/10/rm1-17-bilion-dicadang-bangunkan-jalan-sebauh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS
 
 *2026-12-09*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T221357.667.jpg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg?w=1200&ssl=1&quality=75)
 
-SERIAN, 9 Dis: Sebuah pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin bagi memperluas akses golongan muda kepada program pembangunan kemahiran, teknologi digital dan robotik.
+BINTULU, 9 Dis: Peluang memiliki rumah mampu milik perlu diperluas kepada pasangan muda dan golongan berpendapatan sederhana (M40) bagi memastikan mereka tidak terus terpinggir daripada pasaran perumahan, khususnya di kawasan bandar Bintulu.
 
-Calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Balai Ringin, Datuk Snowdan Lawan berkata, cadangan itu membabitkan penggunaan sebahagian daripada tapak seluas 20 ekar yang diluluskan bagi pembangunan stadium berkenaan dan masih belum dimanfaatkan sepenuhnya.
+Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Jepak, Iskandar Turkee, berkata golongan berkenaan turut berdepan kesukaran memiliki kediaman sendiri apabila pendapatan mereka melebihi had kelayakan skim perumahan untuk golongan berpendapatan rendah (B40).
 
-“Jika kita mempunyai pusat belia itu nanti, kita boleh membuat banyak program contohnya Pendidikan dan Latihan Teknikal dan Vokasional (TVET) dan Tabung Gagasan Ekonomi Sarawak (TEGAS) kerana saya merupakan ahli lembaga TEGAS.
+Menurutnya, pendekatan lebih menyeluruh perlu diambil dengan meneroka kawasan di luar bandar Bintulu sebagai lokasi alternatif pembangunan perumahan mampu milik.
 
-“Kita boleh membawa program yang berbentuk digital dan robotik, dan itu merupakan pendekatan untuk golongan belia,” katanya ketika ditemui TVS selepas berkempen di Kampung Telagus, di sini, hari ini.
+“Pasangan muda dan golongan M40 agak terpinggir kerana mereka mungkin tidak layak di bawah skim B40 disebabkan pendapatan lebih tinggi, tetapi pada masa sama masih berdepan cabaran untuk memiliki rumah sendiri.
 
-Dalam pada itu, Snowdan turut menyambut baik cadangan golongan belia Kampung Gawang supaya sebuah pejabat gerakan belia disediakan di kampung berkenaan.
+“Jadi, perkara ini perlu kita perjuangkan supaya mereka juga berpeluang memiliki kediaman sendiri,” katanya.
 
-Katanya, kemudahan itu boleh dijadikan tempat bermesyuarat, berbincang serta merancang pelbagai aktiviti pembangunan belia mengikut keperluan masyarakat setempat.
+Beliau berkata demikian ketika ditemui pada Majlis Makan Malam Sejambak Kasih anjuran Pertubuhan Pengurusan Jenazah Ummah Bintulu (PPJUB), di sini, hari ini.
 
-Beliau turut menyarankan supaya setiap kampung menubuhkan biro belia yang diketuai pemimpin dalam kalangan golongan muda sendiri bagi menyelaras pelaksanaan program di peringkat kampung.
+Iskandar berkata, kawasan pesisir serta laluan ke Sebauh dan Tatau wajar diteroka sebagai lokasi alternatif pembangunan perumahan mampu milik bagi mengurangkan kebergantungan kepada kawasan bandar yang mempunyai kos hartanah lebih tinggi.
 
-Menurutnya, menerusi biro berkenaan, golongan belia boleh menyediakan kertas kerja dan mengemukakan cadangan program serta memohon peruntukan bagi melaksanakan pelbagai aktiviti, termasuk pertandingan sukan dan program kemasyarakatan.
+Kemudahan jaringan jalan raya sedia ada, termasuk Lebuh Raya Pan Borneo, katanya menjadi antara faktor yang boleh menyokong pembangunan penempatan baharu di kawasan berkenaan.
 
-Mengulas lanjut cadangan penyediaan pejabat gerakan belia di Kampung Gawang, Snowdan berkata, lokasi yang sesuai perlu dikenal pasti terlebih dahulu.
+“Kita tidak seharusnya hanya menumpukan pembangunan perumahan di bandar Bintulu sehingga menyebabkan kosnya tinggi.
 
-“Cadangan itu merupakan satu idea yang baik. Cuma mereka perlu mengenal pasti lokasi yang sesuai terlebih dahulu sebelum kita boleh membantu menyediakan peruntukan untuk membinanya,” katanya.
+“Kawasan pesisir atau laluan ke Sebauh dan Tatau juga boleh dipertimbangkan kerana walaupun agak jauh, kawasan berkenaan sudah mempunyai jaringan jalan raya yang menghubungkannya dengan Bintulu,” katanya.
 
-> 原文出處：[Pusat belia dicadang dibina berhampiran Stadium Mini Balai Ringin - TVS](https://www.tvsarawak.my/2026/12/09/pusat-belia-dicadang-dibina-berhampiran-stadium-mini-balai-ringin/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Beliau berkata, langkah itu bukan sahaja dapat membuka lebih banyak peluang pemilikan rumah kepada pasangan muda dan M40, malah berpotensi merancakkan pembangunan kawasan pesisir serta pertumbuhan penempatan baharu.-TVS
+
+> 原文出處：[Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS](https://www.tvsarawak.my/2026/12/10/peluang-miliki-rumah-mampu-milik-perlu-diperluas-kepada-pasangan-muda-dan-m40/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 30 tahun mendidik, kini bawa aspirasi Simanggang - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/PIXX-20261125-SIMANGGANG-TVS-LEONARD-LIBAU-ANOL-.jpg?w=1200&ssl=1&quality=75)
+
+DARIPADA mendidik generasi muda selama lebih tiga dekad kepada memikul tanggungjawab sebagai pemimpin masyarakat, perjalanan Leonard Libau Anol kini memasuki fasa baharu apabila dipilih sebagai calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Simanggang.
+
+Pada usia 64 tahun, pengalaman luas dalam bidang pendidikan dan kepimpinan masyarakat menjadi bekalan utama Leonard untuk melangkah ke arena politik serta membawa aspirasi penduduk di kawasan berkenaan.
+
+Beliau memulakan kerjaya dalam sektor pendidikan dan menabur bakti selama lebih tiga dekad sebelum bersara sebagai guru besar pada usia 60 tahun.
+
+Bagaimanapun, persaraan daripada dunia pendidikan pada 2022 bukan noktah kepada perjalanan khidmatnya kepada masyarakat.
+
+Sebaliknya, beliau meneruskan tanggungjawab dalam kepimpinan komuniti apabila dilantik sebagai Penghulu Bandar Simanggang selama tiga tahun sebelum seterusnya diberi kepercayaan sebagai Temenggong Iban bagi Bahagian Sri Aman sebelum beliau melepaskan jawatan setelah beliau diberi amanat oleh kepimpinan GPS sebagai calon rasmi DUN N.32 Simanggang.
+
+Melalui kedua-dua peranan itu, Leonard berpeluang mendekati masyarakat dengan lebih rapat, memahami keperluan penduduk serta mengikuti isu yang memberi kesan kepada kehidupan komuniti setempat.
+
+Pengalaman sebagai penghulu dan Temenggong Iban turut memberinya pemahaman lebih mendalam mengenai landskap pembangunan Simanggang, termasuk perkembangan kepimpinan wakil rakyat terdahulu, Datuk Francis Harden Hollis.
+
+Kini, daripada seorang pendidik kepada pemimpin masyarakat dan seterusnya calon GPS, Leonard membawa pengalaman tersebut sebagai asas untuk mengetengahkan agenda pembangunan yang memenuhi keperluan penduduk.
+
+Keperluan asas jadi keutamaan
+
+Dalam menawarkan agenda pembangunan, beliau memberi penekanan kepada keperluan asas rakyat, khususnya bekalan air bersih, infrastruktur jalan raya dan kemudahan telekomunikasi.
+
+Antara isu yang mendapat perhatiannya ialah gangguan bekalan air, tekanan air rendah serta kebocoran paip yang masih menjejaskan penduduk Bandar Simanggang dan kawasan sekitarnya.
+
+Beliau mahu masalah berkenaan ditangani menerusi kerjasama dengan agensi berkaitan bagi memastikan penduduk menikmati bekalan air yang lebih stabil dan boleh diharapkan.
+
+Bagi Leonard, pembangunan tidak seharusnya dinilai berdasarkan jumlah projek fizikal semata-mata, sebaliknya perlu memberikan kesan langsung terhadap keselesaan dan kesejahteraan kehidupan seharian rakyat.
+
+Usaha menaik taraf jalan raya juga menjadi antara keutamaannya bagi memastikan perjalanan penduduk lebih selamat dan selesa, termasuk memperbaiki laluan yang mengalami kerosakan.
+
+Pendidikan dan ekonomi generasi muda
+
+Berlatarbelakangkan pengalaman lebih tiga dekad dalam bidang pendidikan, pembangunan modal insan kekal sebagai agenda yang dekat dengan perhatian beliau.
+
+Leonard melihat pendidikan sebagai asas penting dalam membentuk masa depan generasi muda. Justeru, akses kepada bantuan pendidikan, peluang melanjutkan pengajian serta latihan kemahiran perlu terus diperluas.
+
+Dalam masa sama, peluang pekerjaan dan keusahawanan perlu dipertingkatkan bagi membolehkan golongan belia membina kehidupan serta menjana pendapatan tanpa bergantung sepenuhnya kepada peluang pekerjaan di luar kawasan.
+
+Beliau turut melihat potensi pelancongan berasaskan komuniti dengan mengetengahkan keunikan alam semula jadi dan warisan budaya tempatan sebagai sumber ekonomi tambahan kepada penduduk.
+
+Kemudahan sukan dan rekreasi perlu diperkasa
+
+Di sebalik agenda pembangunan asas dan ekonomi, Leonard turut memberi perhatian kepada kemudahan sukan dan rekreasi, khususnya kolam renang awam di Bahagian Sri Aman yang sudah lama tidak beroperasi.
+
+Beliau menyifatkan keadaan itu sebagai sesuatu yang mengecewakan memandangkan kemudahan berkenaan penting untuk dimanfaatkan oleh pelajar sekolah, golongan belia dan masyarakat setempat.
+
+Sehubungan itu, beliau menyuarakan hasrat untuk memperluas kemudahan sukan seperti gelanggang pickleball, badminton dan futsal di kawasan kampung serta taman perumahan.
+
+Pada masa sama, kemudahan sukan sedia ada perlu diselenggara dan dibaik pulih supaya terus dapat digunakan serta memberi manfaat kepada masyarakat.
+
+Kesinambungan khidmat kepada masyarakat
+
+Perjalanan Leonard daripada dunia pendidikan kepada kepimpinan masyarakat sebelum dipilih sebagai calon GPS memperlihatkan kesinambungan khidmatnya dalam ruang dan tanggungjawab yang berbeza.
+
+Pengalaman sebagai guru besar, penghulu dan Temenggong Iban menjadi antara asas yang dibawanya ketika menawarkan diri untuk memikul tanggungjawab lebih besar kepada penduduk Simanggang.
+
+Dengan agenda yang merangkumi bekalan air, jalan raya, pendidikan, peluang ekonomi serta kemudahan sukan dan rekreasi, beliau meletakkan keperluan masyarakat sebagai antara teras utama perancangan pembangunan yang diketengahkan.
+
+Namun, cabaran sebenar adalah memastikan setiap perancangan dan aspirasi tersebut dapat diterjemahkan kepada pelaksanaan menerusi kerjasama kerajaan, agensi berkaitan dan masyarakat.
+
+Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jawatan kepada jawatan lain, sebaliknya kesinambungan tanggungjawab untuk terus berbakti dan membawa aspirasi masyarakat Simanggang.-TVS
+
+> 原文出處：[30 tahun mendidik, kini bawa aspirasi Simanggang - TVS](https://www.tvsarawak.my/2026/12/10/30-tahun-mendidik-kini-bawa-aspirasi-simanggang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

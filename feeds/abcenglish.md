@@ -1,3 +1,23 @@
+## Judge rejects Mangione's double jeopardy claims, allowing state murder trial
+
+*2026-12-10*
+
+Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.
+
+> 原文出處：[Judge rejects Mangione's double jeopardy claims, allowing state murder trial](https://www.abc.net.au/news/2026-12-11/luigi-mangione-has-double-jeopardy-claim-dismissed/107487254)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Anthropic CEO Dario Amodei named Time's 'Person of the Year'
+
+*2026-12-10*
+
+The magazine says Dario Amodei is the most influential person of 2026 because he is "willing humanity into a new reality of his making".
+
+> 原文出處：[Anthropic CEO Dario Amodei named Time's 'Person of the Year'](https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Putin says he will bolster military assets on Russia's border with Europe
 
 *2026-12-10｜Riley Stuart*
@@ -225,23 +245,3 @@ A paedophile priest has been sentenced for offending against his 30th victim, ne
 If you’re not drinking these holidays or want to drink less, these are some ways you can manage unhelpful reactions and social pressure.
 
 > 原文出處：[How to navigate those awkward comments if you're avoiding alcohol](https://www.abc.net.au/news/2026-12-10/how-to-decline-alcohol-handle-unhelpful-awkward-responses/107474320)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Small village could be home to $3b hydrogen-powered steel plant
-
-*2026-12-10｜Melinda Hayter and Sally Bryant*
-
-The population of Uranquinty could double if plans for a manufacturing hub powered by a hydrogen plant become a reality.
-
-> 原文出處：[Small village could be home to $3b hydrogen-powered steel plant](https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Two men charged with hundreds of historical child sex and rape offences
-
-*2026-12-10｜Rosanne Maloney*
-
-Two Ipswich men are charged with hundreds of offences dating back to the early 90s. Police believe there may have been more incidents.
-
-> 原文出處：[Two men charged with hundreds of historical child sex and rape offences](https://www.abc.net.au/news/2026-12-10/two-men-charged-hundreds-of-historical-child-sex-offences/107485220)｜授權：版權屬澳洲廣播公司（ABC）及公眾

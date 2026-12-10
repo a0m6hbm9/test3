@@ -22,7 +22,7 @@
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -64,7 +64,7 @@
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75)
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -85,6 +85,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 ![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
+
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 ![天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75)
 
@@ -1006,7 +1008,7 @@ BSB則指出，已成立一個專家小組，就「加強大律師專業標準�
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 

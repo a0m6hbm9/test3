@@ -1,8 +1,38 @@
+## UK bans visas for Eritrean nationals over refused migrant returns
+
+*2026-12-10*
+
+It marks the first time Britain has imposed a visitor visa ban on nationals of an entire country over a lack of cooperation on deportations.
+
+> 原文出處：[UK bans visas for Eritrean nationals over refused migrant returns](https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Record El Niño unleashes floods, drought and heat
+
+*2026-12-10*
+
+From floods in California to shrinking rivers in the Amazon, damage from El Niño is spreading around the world, and it is expected to last well into 2027.
+
+> 原文出處：[Record El Niño unleashes floods, drought and heat](https://www.dw.com/en/record-el-ni%C3%B1o-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Jewish voices sound alarm as far-right AfD takes power in Germany
+
+*2026-12-10*
+
+Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
+
+> 原文出處：[Jewish voices sound alarm as far-right AfD takes power in Germany](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Far-right AfD moves to cancel regional broadcaster contract
 
 *2026-12-10*
 
-Germany's far-right Alternative for Germany (AfD) in eastern Saxony-Anhalt began steps to cancel the state's contract with the regional public broadcaster just days after taking the state premiership.
+The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding.
 
 > 原文出處：[Far-right AfD moves to cancel regional broadcaster contract](https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -28,13 +58,13 @@ India and Bangladesh's landmark water-sharing treaty is set to expire on Decembe
 
 
 ---
-## Guggenheim Abu Dhabi opens its doors
+## Guggenheim Abu Dhabi set to open after two decades in the making
 
 *2026-12-10*
 
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
-> 原文出處：[Guggenheim Abu Dhabi opens its doors](https://www.dw.com/en/guggenheim-abu-dhabi-opens-its-doors/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Guggenheim Abu Dhabi set to open after two decades in the making](https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -165,36 +195,6 @@ Colombian President Abelardo De La Espriella called the incident in Pasto a "ter
 Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.
 
 > 原文出處：[Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US](https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Trump lashes out at Fed after US interest rate hike
-
-*2026-12-10*
-
-Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.
-
-> 原文出處：[Trump lashes out at Fed after US interest rate hike](https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Israel: Eisenkot strikes deal with ultra-Orthodox party
-
-*2026-12-09*
-
-Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.
-
-> 原文出處：[Israel: Eisenkot strikes deal with ultra-Orthodox party](https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Former ICC judge Pillay to collect Nobel Peace Prize in Oslo
-
-*2026-12-09*
-
-South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.
-
-> 原文出處：[Former ICC judge Pillay to collect Nobel Peace Prize in Oslo](https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

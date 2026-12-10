@@ -1,3 +1,87 @@
+## 佳节期间人手不足 ACRES本月野生动物救援或有延误
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_acres_wildlife_rescue_may_exp_disruption_in_dec.jpg%3Fitok%3DSjQjqnZU&q=75)
+
+年底佳节期间人手不足，关爱动物研究协会本月的野生动物救援服务可能出现延误。（图：Facebook/ACRES，摄影：Shintaro Tay）
+
+年底佳节期间救援人手减少，ACRES本月的野生动物救援服务可能受到影响，公众或需等候更长时间才获回应。
+
+救援团队可能需要视可调配的资源，优先处理情况较紧急的个案。
+
+协会去年处理了1万6000多通来电，救助了3800多只动物，目前正招聘野生动物救援员。
+
+ACRES warns of possible delays to wildlife rescues during festive season staff shortage
+
+With fewer rescue staff available during the year-end festive season, ACRES' wildlife rescue services may be affected this month and the public may have to wait longer for a response.
+
+Depending on available resources, the rescue team may have to prioritise more urgent cases.
+
+The group handled more than 16,000 calls and rescued more than 3,800 animals last year, and is now hiring wildlife rescue officers.
+
+由于年底佳节期间救援人手减少，关爱动物研究协会（ACRES）提醒公众，本月通报野生动物遇险后，可能需要比平时等候更长时间，才能获得救援团队的回应。
+
+关爱动物研究协会今天（10日）在Facebook发文说，救援团队可能须视可调配的资源，优先处理较紧急的个案。
+
+协会呼吁公众耐心等候，并表示会尽快回复求助者。
+
+协会指出，它是本地唯一从事野生动物救援工作的动物保护慈善机构。
+
+去年，协会共处理了1万6000多通来电，救助了3800多只动物。
+
+协会一直在资源有限的情况下开展救援工作，主要依靠职员和义工的付出，以及公众的支持。
+
+协会目前也在招聘野生动物救援员，有意者可通过网站申请。
+
+> 原文出處：[佳节期间人手不足 ACRES本月野生动物救援或有延误](https://www.8world.com/singapore/acres-wildlife-rescue-december-delays-3366601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 冬海集团斥资逾12亿元在裕廊岛设AI数据中心
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
+
+冬海集团（Sea Limited)将在未来十年投资超过12亿元，在我国建设集团首个人工智能数据中心。（图：冬海集团）
+
+本地科技巨头冬海集团（Sea Limited）将在未来十年投资超过12亿元，在我国建设集团首个人工智能数据中心，预计最迟在2029年投入运作，创造超过90个新就业机会。
+
+新传媒亚洲新闻台CNA报道，冬海集团今天（10日）同新加坡经济发展局签署意向备忘录，在裕廊岛数据中心园区建设人工智能数据中心。
+
+数码发展及新闻部长杨莉明见证了该签署仪式。
+
+新数据中心预计将在2027年初动工，其资讯科技负载容量将达40兆瓦，以支持集团未来十年的人工智能应用。
+
+集团预计，新设施会创造超过90个就业机会，包括工程师、技术专家、技术人员及项目经理等职位。
+
+冬海集团董事长兼首席执行长李小冬表示，数据中心能帮助驱动面向消费者的人工智能应用，改善消费者及小型企业的生活与营运。
+
+“新数据中心也将为我们提供一个跳板，使集团能够通过Sea Cloud满足企业的人工智能需求，尤其是涉及数据主权及监管要求、必须在新加坡境内进行运算的应用。”
+
+冬海集团是游戏公司Garena、电商平台Shopee及数码支付与金融服务公司Monee的母公司，目前通过遍布不同市场的40多个数据中心，为核心业务提供支持。
+
+集团表示，自行建设数据中心能让集团全面掌控数据中心的设计及运作，包括建筑、数据机房、专用运算设备及自主开发的人工智能运算任务，帮助集团提高营运效率，确保基础设施符合长期运算需求。
+
+新数据中心的设计及营运将着重于能源效率及可持续发展，采用节能资讯科技设备及更环保的电力来源。
+
+新设施也将采用液冷技术，有效处理高密度人工智能运算系统产生的热量，同时提高能源使用效率。
+
+> 原文出處：[冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://www.8world.com/singapore/sea-to-invest-billions-in-ai-data-centre-3366621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 两家棕榈油公司先后披露 接获环境局进一步调查通知
+
+*2026-12-10*
+
+两家在本地挂牌的棕榈油生产商布米达马农业和金光农业先后披露，国家环境局向公司发出进一步调查通知，其中布米达马农业仍有部分文件和资料尚未提交。 布米达马农业（Bumitama Agri）今天（10日）发布公告向股东交代说，公司前天（8日）接获环境局的通知，指当局正在调查公司是否触犯了《跨境烟霾污染法令》下的三项罪行。 这些罪行分别是： 1）公司是否在境外从事导致林火的行为，或纵容他人从事这类行为，以致国内出现烟霾污染， 2）是否在无正当理由情况下，拒绝根据法令提供文件或信息，以及 3）妨碍授权官员履行法令下的职责。 布米达马农业透露，环境局在审查公司11月2日就早前通知所提交的回复后，指出公司仍有部分文件和资料尚未提交。环境局因此要求公司在12月18日之前提交这些文件和资料。 金光农业（Golden Agri-Resources）则在星期一（7日）发布公告说，旗下子公司Golden Agri International于本月5日接获环境局有关类似调查的进一步通知。 布米达马农业和金光农业旗下子公司是在今年10月接获环境局法定通知的十家本地企业中的两家。 《8视界新闻网》早前报道 ，国家环境局根据《跨境烟霾污染法令》第10条文，向有关企业发出法定通知，要求它们提供资料，以配合调查。
+
+> 原文出處：[两家棕榈油公司先后披露 接获环境局进一步调查通知](https://www.8world.com/singapore/nea-investigating-possible-haze-related-offences-3366591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄
 
 *2026-12-10*
@@ -166,11 +250,13 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 亚逸拉惹快速公路日前发生一起涉及一辆汽车和一辆摩托车的车祸。一名女摩托车骑士送院。
 
-网民上传到TikTok的视频显示，一辆摩托车倒在快速公路上，一名女子坐在摩托车旁，路面散落着一些碎片。一辆黑色奔驰汽车停在前方，车门敞开。
+网民上传到TikTok的视频显示，一辆摩托车倒在快速公路上，一名女子坐在摩托车旁，路面散落着一些碎片。一辆黑色汽车停在前方，车门敞开。
 
 警方答复《8视界新闻网》询问时说，星期一（7日）上午10点40分左右接获通报，指亚逸拉惹快速公路（AYE）朝滨海高速公路（MCE）的方向发生车祸。
 
 一名38岁女摩托车骑士在意识清醒的情况下送院。这名骑士也正协助警方调查。案件仍在调查中。
+
+民防部队受询时表示，一人被送往新加坡中央医院。
 
 > 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -246,93 +332,51 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 
 ---
-## 黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”
-
-*2026-11-28*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design_0.jpg%3Fitok%3DpIpaRSWM&q=75)
-
-一只黑鳽星期一（7日）晚上飞入景万岸一座组屋的三楼单位，逗留约半小时。（图：Reddit/briefmister)
-
-一只黑 鳽 突然现身在一座三楼的组屋单位窗台，随后飞进房间，当起了“临时住客”。屋主尝试多种方法，最终利用一根长杆，成功将这只“不速之客”送出窗外。
-
-有网民星期一（7日）在网络论坛平台Reddit发布视频，拍下一只棕色大鸟驻足在组屋单位的窗台，随后径自飞入房间。
-
-网民今天（10日）在接受《8视界新闻网》访问时表示，他是在星期一（7日）晚上约8点，在自己的景万岸三楼组屋单位发现了这只鸟儿。
-
-他形容，大鸟似乎完全不怕人，即使用雨伞或长杆轻轻触碰它，它也不为所动。
-
-网民随后上网搜寻相关资料，发现这名“不速之客”可能是一只黑 鳽 （Black Bittern）。
-
-面对迟迟未离开的鸟儿，网民曾两度致电国家公园局热线寻求协助。
-
-不过，当国家公园局工作人员回电时，网民已成功利用一根长杆，让鸟儿站在长杆上将它移到窗外，结束了这场长达约半小时的意外插曲。
-
-网民也透露，自己平时经常在附近的沟渠看到翠鸟，也曾见过水獭的踪影，但遇见这种鸟儿还是头一回。
-
-国家公园局今天答复《8视界新闻网》询问时证实，飞入组屋单位的鸟儿是一只黑 鳽 （Black Bittern）。
-
-黑 𫛚 属于候鸟，每年迁徙季节都会在我国出现，不过根据国家公园局官网的资料，黑 鳽 在本地属于不常见的鸟类。
-
-这已不是黑 𫛚 首次在本地住宅区上演“迷途记”。
-
-《8视界新闻网》 早前报道 ，一只受伤的黑 鳽 曾在上个月19日现身裕廊西一座组屋底层，所幸在热心居民及救援人员的协助下获救，并在接受治疗后重返大自然。
-
-国家公园局也提醒公众，若遇到需要援助的野生动物，可拨打国家公园局的动物应对中心热线寻求协助。
-
-![裕廊组屋“稀客”黑鳽来访 受伤无法飞 民众召ACRES施援](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2Funtitled_design.jpg%3Fitok%3DguYlJxTR&q=75)
-
-> 原文出處：[黑鳽不请自来闯入组屋房间 网民花半小时成功“送客”](https://www.8world.com/singapore/black-bittern-visit-hdb-unit-3366356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位
+## 沙特地标建筑遭胡塞武装袭击后 联军空袭也门多地
 
 *2026-12-10*
 
-建屋发展局明年将推出约2万个预购组屋单位。为进一步满足单身人士和年长者的购屋需求，其中近四成将是二房式灵活单位。这将是当局历来推出最多这类组屋的一年。
+据报道，在沙特阿拉伯的地标建筑王国中心大厦（Kingdom Tower）遭也门胡塞武装袭击受损，造成13人受伤后，沙特领导的联军对也门多个地区发动大规模空袭。《法新社》援引胡塞武装旗下媒体报道，联军的空袭目标包括首都萨那、重要港口城市荷台达，以及塔伊兹省和扎马尔省。胡塞武装控制的卫生部门发言人在社交平台X发文表示，萨那大学供兽医学学生使用的应用实验室被击中，导致实验室被毁，供电系统受损。他表示，初步报告显示有人伤亡，但具体人数仍在核实。沙特方面还未对有关报道作出回应。
 
-国家发展部长徐芳达本月2日接受媒体访问，回顾部门今年的工作，并展望明年的计划。他说，建屋局今年在20个预购组屋项目中推出超过1万9600个单位，其中近四分之一，即约4600个单位的等候时间少于三年，让更多年轻夫妇和家庭能够更早迁入新居。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_230959.png%3Fitok%3DPRom0NcW&q=75)
 
-徐芳达表示，充足的预购组屋供应有助稳定转售组屋价格。转售组屋价格指数在去年第四季持平，之后几个季度逐季小幅下跌。
+在沙特阿拉伯的地标建筑王国中心大厦遭也门胡塞武装袭击受损。（图：路透社）
 
-“我们希望取得平衡。我们不希望组屋转售价格像冠病疫情期间及疫情后的几年那样持续上涨，同时也不希望转售价格暴跌，因为大多数新加坡人都拥有自己的住房。”
+沙特领导的联军据报对也门多地发动大规模空袭。
 
-徐芳达指出，未来两年将有超过3万4000个组屋单位达到最低居住年限，预计将有更多单位进入转售市场，进一步增加供应。
+空袭发生在沙特王国中心大厦遭胡塞武装袭击受损、13人受伤后。
 
-徐芳达指出，今年11月的预购组屋销售活动中，首次购屋单身者申购二房式灵活组屋的申购率中位数高达8.8。
+胡塞方面称萨那大学一实验室被击中并有人伤亡；沙特尚未回应。
 
-为满足购屋需求，建屋局明年将推出约7400个二房式灵活单位，以及约3800个等候时间较短的单位。
+After Houthis attack Saudi landmark building, coalition launches air strikes across Yemen
 
-当局在2025年和2026年分别推出约1万9700个和1万9600个预购组屋单位，加上明年计划推出的约2万个单位，三年内将推出约5万9300个预购组屋单位，超出原定5万5000个单位的目标。
+The Saudi-led coalition reportedly launched large-scale air strikes across multiple areas in Yemen. The strikes came after Al Faisaliah Tower in Saudi Arabia was damaged in a Houthi attack that injured 13 people. The Houthis said a laboratory at Sana'a University was hit and there were casualties, but Saudi Arabia has yet to respond.
 
-徐芳达指出，随着组屋转售市场趋稳，政府今年取消了私宅屋主购买转售组屋的15个月等候期，也提高了申购津贴组屋的收入顶限。当局仍在探讨何时适合降低单身人士的购屋年龄门槛。
+据报道，在，造成13人受伤后，沙特领导的联军对也门多个地区发动大规模空袭。
 
-他解释，当局必须先确保二房式灵活组屋供应充足，才能考虑放宽购屋资格，否则将加剧单身人士之间的竞争。
+沙特阿拉伯的地标建筑王国中心大厦（Kingdom Tower）遭也门胡塞武装袭击受损
 
-“如果我们操之过急，在组屋供应量尚未充分增加之前，就过早降低单身人士的购屋年龄门槛，结果可能是许多单身人士反而无法成功申请到二房式灵活组屋，这是因为届时将有更多人进入市场，进一步推高对二房式灵活组屋的需求。”
+《法新社》援引胡塞武装旗下媒体报道，联军的空袭目标包括首都萨那、重要港口城市荷台达，以及塔伊兹省和扎马尔省。
 
-部长指出，百万元转售组屋交易增加，主要是因为一些地理位置优越或具有吸引力的组屋项目陆续达到最低居住年限，包括大巴窑等市镇的组屋。
+胡塞武装控制的卫生部门发言人在社交平台X发文表示，萨那大学供兽医学学生使用的应用实验室被击中，导致实验室被毁，供电系统受损。
 
-不过，从整体情况来看，百万组屋交易仍只占转售交易的一小部分，超过九成的转售组屋成交价低于100万元。
+他表示，初步报告显示有人伤亡，但具体人数仍在核实。
 
-他认为，只要转售市场能够提供不同价位的组屋，满足不同预算和需求的买家，就无须对个别高价交易过度担忧。
-
-“如果你是一名购屋者，因为经济条件或预算有限，希望购买价格较低的组屋，市场上仍然会有适合你的选择。但如果你是一名收入较高、对住房有更高要求的买家，希望购买地理位置更优越、条件更好的组屋，市场同样也有这样的选择。”
-
-徐芳达说，政府最终的目标是确保组屋价格维持在国人负担得起的水平。对大多数首次购屋者来说，预购组屋仍是他们的首选。
-
-> 原文出處：[建屋局明年推出约2万个预购组屋 近四成是二房式灵活单位](https://www.8world.com/singapore/minister-for-national-development-chee-hong-tat-year-end-interview-3363956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[沙特地标建筑遭胡塞武装袭击后 联军空袭也门多地](https://www.8world.com/world/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack-3366631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 明年下半年市场需求或放缓 本地AI企业仍看好增长前景
+## 怕母亲发现与男友通话 印度少女竟吞下手机
 
 *2026-12-10*
 
-尽管有预测显示，明年下半年的市场需求可能放缓，本地人工智能企业仍然对增长前景保持乐观。受访专家指出，要维持人工智能行业蓬勃发展的势头，关键在于企业如何善用这项科技，同时协助员工掌握所需技能以适应变化。 利用人工智能科技，监督工作场所安全。本地企业Ailytics凭借这项技术，不仅实现营收翻倍，还让公司业务版图从原本的八个国家扩大到15个国家。 Ailytics创办人兼总裁陈威妆说：“我认为人们现在更了解人工智能能发挥什么作用了。它不一定局限于视觉识别技术。大家因此更积极地探索如何利用人工智能改善日常运营，尤其是在工作安全和生产力方面。随着这方面的需求增加，我们也开始接到来自各类项目的咨询。” 经济发展局的数据显示，今年首十个月，已有至少15家跨国企业承诺扩大在我国的业务规模。受访专家认为，企业如何运用人工智能科技，将成为未来几年的关键。 新加坡国立大学商学院教授艾格华说：“人工智能不一定带来营收增长，当然你可以说,在短期内，引入任何新技术都能带来一定收益，但如果要取得长期效益，企业就必须审视自身的商业模式，并思考如何进一步拓展业务。” 专家也说，企业必须帮助员工，在现有专业知识和技能的基础上，进一步掌握人工智能技能。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1012india.jpg%3Fitok%3DJGliFnZ8&q=75)
 
-> 原文出處：[明年下半年市场需求或放缓 本地AI企业仍看好增长前景](https://www.8world.com/singapore/tye-singapores-big-bets-3366351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+医生检查发现，少女的胃里竟然有一部手机。（图：NDTV）
+
+印度北方邦（Uttar Pradesh）一名15岁少女偷偷与男友通电话时，母亲突然走进房间。少女担心手机被发现后遭没收，情急之下竟吞下整部按键式手机，随后因腹痛难忍送院接受手术。 印度新德里电视台（NDTV）报道，这起事件于星期天（6日）发生在北方邦戈勒克布尔（Gorakhpur）。 少女与同村一名男生交往，平时通过手机保持联系。事发当天早上，少女外出与男友见面。当地居民称，两人当天在一座寺庙举行婚礼。 少女的母亲得知消息后，四处寻找女儿，最终说服她回家。 当天傍晚，少女在房内偷偷与男友通电话时，母亲突然走进房间。少女担心手机被没收，情急之下竟将手机吞下。 少女随后出现腹痛症状，起初自行服药，但疼痛不但没有缓解，反而越来越剧烈。在母亲追问下，她才坦承自己吞下了手机。 家人担心少女的身体状况，于隔天（7日）早上将她送院检查。 医生通过X光检查，发现少女胃里有一部手机，随即于当天傍晚为她进行紧急手术，成功取出手机。
+
+> 原文出處：[怕母亲发现与男友通话 印度少女竟吞下手机](https://www.8world.com/world/india-teen-swallows-mobile-phone-3366626)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -458,7 +502,7 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_191121.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_191121.png%3Fitok%3D9fde6gI2&q=75)
 
 调查显示，约八成大型企业认为AI增强黑客攻击能力，但仅一成使用最先进AI模型加强网络防御。
 
@@ -510,17 +554,19 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。
 
-![黄仁勋今天第三度接受美国国会议员质询](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_180355.png?w=800&ssl=1&quality=75)
+黄仁勋再赴国会作证 美国聚焦先进晶片流入中国
+
+![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
+
+![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=800&ssl=1&quality=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
 
 黄仁勋为何只领1美元年薪？专家：旨在安抚市场
 
-![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/000_d7rn6zt.jpg?w=800&ssl=1&quality=75)
-
-涉英伟达晶片转运案 中国商人曾任中企新加坡子公司董事
+![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F000_d7rn6zt.jpg%3Fitok%3Dni5itLMQ&q=75)
 
 > 原文出處：[黄仁勋今天第三度接受美国国会议员质询](https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -530,7 +576,7 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/untitled_design.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
 
 中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
 
@@ -572,10 +618,6 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 韩国指朝鲜连续两天发射多枚短程弹道导弹。外电报道，韩国联合参谋本部表示，军方今天（10日）下午探测到朝鲜向东部海域发射多枚短程弹道导弹。日本海上保安厅也在网站表示，根据国防部的消息，朝鲜发射疑似弹道导弹的物体，相信已坠落，并提醒船只如果发现任何坠落物体，切勿靠近，并向当局通报相关信息。韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_164310.png?w=800&ssl=1&quality=75)
-
-韩国指朝鲜连续两天发射多枚短程弹道导弹的相关新闻。（图：法新社）
-
 韩国称朝鲜连续两天发射多枚短程弹道导弹，10日下午再向东部海域发射。
 
 日本海上保安厅称疑似弹道导弹物体相信已坠落，提醒船只勿靠近坠落物。
@@ -602,7 +644,7 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20900039-7887-4531-9965-a05fd7dfe12e.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20900039-7887-4531-9965-a05fd7dfe12e.png%3Fitok%3Dqwpf7GbK&q=75)
 
 印度阿卡萨航空2022年首航。（图：美联社）
 
@@ -646,6 +688,8 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 *2026-12-07*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1012korea.jpg%3Fitok%3DieSZMZ_5&q=75)
+
 韩俊镐星期四（10日）在首尔汝矣岛（Yeouido）国会出席提名听证会时发言。
 
 曾因发表贬低新加坡人言论而引发争议的韩国行政安全部长提名人韩俊镐，今天（10日）在国会听证会上再次为有关言论道歉，并强调自己欣赏新加坡的多元文化，也喜欢新加坡这个国家。 《韩国时报》报道，韩俊镐在听证会上解释，他2011年发表有关言论时，原意是想突出新加坡推行的全国环保运动“清洁与绿色新加坡“（Clean & Green Singapore）。 他当时在电视台内部访谈中，将新加坡的华族、马来族及印度族形容为“ 世界上最肮脏的种族 “，却指出新加坡的环境十分干净。
@@ -662,59 +706,43 @@ South Korea said North Korea had launched multiple short-range ballistic missile
 
 国民力量党在听证会上进一步要求韩俊镐退出部长提名，并质疑他的可信度及诚信。 执政党共同民主党则为韩俊镐辩护，批评在野党的攻击带有政治动机，并强调听证会应着重评估韩俊镐是否适合出任行政安全部长。 据《韩国中央日报》报道，韩俊镐也承诺，若获委任为部长，将秉持务实的施政理念，着重了解民众在日常生活中面对的问题，并及时加以解决。
 
-![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_170302.png?w=800&ssl=1&quality=70)
+![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_170302.png%3Fitok%3DZsXPplGg&q=75)
 
-![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_114957.png?w=800&ssl=1&quality=75)
+![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DBxTnnjdA&q=75)
 
-![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/korea.jpg?w=800&ssl=1&quality=75)
+![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3D_mkadCow&q=75)
 
-![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/0912koreahan.jpg?w=800&ssl=1&quality=75)
+![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DarGOFIth&q=75)
 
 > 原文出處：[韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://www.8world.com/world/south-korea-interior-minister-nominee-hearing-3366231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 美国多个州失业救济系统遭网络攻击 网站服务中断
+## 羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强
 
 *2026-12-10*
 
-据报道，美国多个州的失业救济系统遭到网络攻击，导致网站服务中断。《路透社》报道，截至美国时间昨天（9日）晚上，得克萨斯州、马里兰州、新泽西州、威斯康星州等至少八个州负责提供失业救济金服务的劳工部门系统无法使用。相关网站发布的通知指系统正在进行紧急维护，或出现技术故障。马里兰州劳工部传播总监通过电邮表示，名为BEACON失业保险系统是因应一起网络安全事件而暂时下线，以保护用户数据及确保系统安全。在这同时，《华盛顿邮报》引述美国联邦劳工部同各州官员举行的电话会议，指至少17个州的系统遭到网络攻击，其中七个州已将系统下线。美国网络安全和基础设施安全局、联邦调查局和联邦劳工部还未对报道作出回应。
+世界羽毛球联合会年终总决赛消息：男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
 
-据报道，美国多州失业救济系统遭网络攻击，至少8州相关网站截至9日晚无法使用。
+年终总决赛男单B组，印度的叻斯亚·森逆转击败丹麦安东森，取得2连胜，晋级四强在望。
 
-马里兰州称BEACON失业保险系统因网络安全事件暂时下线，以保护用户数据和系统安全。
+泰国昆拉武特直落两局战胜法国拉尼耶，两人同为1胜1负，出线要看明天最后一场小组赛。
 
-《华盛顿邮报》引述会议称，至少17州系统受攻击，其中7州已下线；美国相关联邦机构尚未回应。
+女单头号种子山口茜击败辛德胡，与中国陈雨菲同获2连胜提前出线，明天争夺小组第一。
 
-Cyberattack hits unemployment benefits systems in multiple US states, disrupting websites
+BWF World Tour Finals: India's Lakshya Sen rallies to beat Antonsen, closes in on semis
 
-According to reports, unemployment benefits systems in multiple US states were hit by a cyberattack, with related websites in at least eight states still unavailable as of the 9th. Maryland said its BEACON unemployment insurance system had been temporarily taken offline due to a cybersecurity incident to protect user data and system security. The Washington Post, citing a briefing, said systems in at least 17 states had been attacked, with seven already taken offline. Relevant US federal agencies have yet to respond.
+In men's singles Group B at the season-ending finals, India's Lakshya Sen came from behind to beat Denmark's Anders Antonsen for his second straight win and is on the verge of reaching the semi-finals. Thailand's Kunlavut Vitidsarn beat France's Alex Lanier in straight games, leaving both men with one win and one loss, with qualification to be decided in their final group match tomorrow. In the women's singles, top seed Akane Yamaguchi beat P V Sindhu to join China's Chen Yufei on two straight wins and seal early qualification, with the two set to battle for top spot in the group tomorrow.
 
-据报道，美国多个州的失业救济系统遭到网络攻击，导致网站服务中断。
+男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
-《路透社》报道，截至美国时间昨天（9日）晚上，得克萨斯州、马里兰州、新泽西州、威斯康星州等至少八个州负责提供失业救济金服务的劳工部门系统无法使用。相关网站发布的通知指系统正在进行紧急维护，或出现技术故障。
+泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
-马里兰州劳工部传播总监通过电邮表示，名为BEACON失业保险系统是因应一起网络安全事件而暂时下线，以保护用户数据及确保系统安全。
+女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-在这同时，《华盛顿邮报》引述美国联邦劳工部同各州官员举行的电话会议，指至少17个州的系统遭到网络攻击，其中七个州已将系统下线。
-
-美国网络安全和基础设施安全局、联邦调查局和联邦劳工部还未对报道作出回应。
-
-> 原文出處：[美国多个州失业救济系统遭网络攻击 网站服务中断](https://www.8world.com/world/unemployment-insurance-websites-down-in-several-us-states-after-suspected-3366226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国众议院过法案 禁高官买公司股票
-
-*2026-12-10*
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/06/063_2264998859.jpg?w=800&ssl=1&quality=75)
-
-美国众议院通过法案，禁止总统、副总统、国会议员和最高法院法官购买公司股票，以回应选民对政府高官涉嫌内幕交易的担忧。 法案以296票赞成、126票反对获得通过。法案也涵盖这些官员的配偶及子女，但并未强制出售现有投资。 投下赞成票除了几乎所有共和党议员之外，也包括83名民主党议员。 多数反对法案的民主党议员批评法案存在漏洞，并支持制定更严格的法律，要求官员出售所有持有的股票，同时禁止购买新股票。 目前不清楚参议院是否会在年底休会前，尝试通过法案，以及美国总统特朗普是否会签署这项法案。 根据美国倡议组织共同事业（Common Cause）的研究，美国国会议员去年共进行了1万3千324笔股票交易，交易总额达6亿3千560万美元。 特朗普今年9月在媒体开始报道晶片巨头英伟达首席执行官黄仁勋同涉嫌为中国从事间谍活动的女子存在关联之前，曾买入多达26万5千美元的英伟达股票。 根据由特朗普在11月1日签署、美国政府道德办公室公开的文件，有关英伟达股票交易是特朗普9月份数百笔投资交易的一部分。
-
-> 原文出處：[美国众议院过法案 禁高官买公司股票](https://www.8world.com/world/us-stock-ban-3366216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -960,38 +988,6 @@ English Premier League
 
 
 ---
-## F1阿布扎比大奖赛：维斯塔潘夺冠
-
-*2026-12-07*
-
-世界一级方程式车赛阿布扎比大奖赛消息：四届世界冠军、红牛车队荷兰籍车手维斯塔潘以1小时27分36.635秒的成绩，摘下冠军。迈凯伦车队澳大利亚籍车手皮亚斯特里以1.672秒的差距，屈居亚军。季军归本赛季冠军、马赛地车队意大利籍车手安东内利。这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151452z_814047228_up1emc616crce_rtrmadp_3_motor-f1-abudhabi.jpg%3Fitok%3Da5eExuCT&q=75)
-
-红牛车队车手维斯塔潘（Max Verstappen）夺得阿布扎比一级方程式赛车大奖赛冠军。（图：路透社）
-
-红牛车手维斯塔潘夺得一级方程式阿布扎比大奖赛冠军。
-
-这是维斯塔潘第6次在阿布扎比赛道称王，创下纪录，也是职业生涯第76胜。
-
-迈凯伦车手皮亚斯特里获亚军；马赛地车手安东内利获季军。
-
-F1 Abu Dhabi Grand Prix: Verstappen wins
-
-Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was Verstappen's sixth victory at the Abu Dhabi circuit, a record, and the 76th win of his career. McLaren driver Oscar Piastri came in second, while Mercedes-Benz driver Antonelli finished third.
-
-四届世界冠军、红牛车队荷兰籍车手维斯塔潘以1小时27分36.635秒的成绩，摘下冠军。
-
-迈凯伦车队澳大利亚籍车手皮亚斯特里以1.672秒的差距，屈居亚军。
-
-季军归本赛季冠军、马赛地车队意大利籍车手安东内利。
-
-这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
-
-> 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
 
 *2026-12-10*
@@ -1230,7 +1226,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-1.jpeg%3Fitok%3DAgBAa3kJ&q=75)
 
@@ -1818,7 +1814,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
 ![（图：主办方提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_1.jpg%3Fitok%3DKH-dG75n&q=75)
 
@@ -1862,11 +1858,11 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75)
 
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75)
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 ---
 
@@ -1890,7 +1886,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -1944,7 +1940,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -2328,7 +2324,7 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 
 如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DAGkIYa40&q=75)
 
@@ -2892,7 +2888,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 *2026-12-10*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
 

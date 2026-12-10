@@ -5058,7 +5058,7 @@ ABS补充，表格的其他问题可以帮助衡量澳大利亚的文化和种�
 
 ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席简·潘（Jane Poon）等活跃人士感到不满，五年前上次人口普查时，她主张澳大利亚统计局祖源选项对此进行改革。
 
-![a woman sitting down and facing the camera](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive-production.wcms.abc-cdn.net.au%2F840bbcf0684667e3ed863593c1539da9&q=75)
+![a woman sitting down and facing the camera](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F840bbcf0684667e3ed863593c1539da9&q=75)
 
 出生于香港的简·潘女士希望澳大利亚统计局在人口普查中将香港人作为一个单独的祖源类别予以认可。 ( Supplied )
 
@@ -5140,7 +5140,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 ABS发言人表示：“中国是一个例外，不作为勾选选项。” 并说，自1991年以来就一直如此。
 
-![A screenshot of the country of birth question, where China does not appear on the list.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive-production.wcms.abc-cdn.net.au%2F1e7fad16e327a00bb492696d75288161&q=75)
+![A screenshot of the country of birth question, where China does not appear on the list.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1e7fad16e327a00bb492696d75288161&q=75)
 
 尽管中国是2021年人口普查中出生人数第三多的国家，却没有出现在2026年人口普查名单上。 ( Supplied: ABS )
 
@@ -6918,7 +6918,7 @@ ABC中文《头条》在继续更新，敬请关注！
 
 在长达15年的时间里，国家向这一新兴产业累计投入逾2300亿美元（约合3280亿澳元），确立中国的领先地位，并在这一过程中推动中国向电动化社会全面转型。
 
-![中国大街上使用绿色车牌的一辆汽车](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive-production.wcms.abc-cdn.net.au%2Fe1b91778e20e8509dbfdecbfa8d81c45&q=75)
+![中国大街上使用绿色车牌的一辆汽车](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1b91778e20e8509dbfdecbfa8d81c45&q=75)
 
 在中国，可以靠绿色的车牌来认出电动汽车。 ( Foreign Correspondent: Angus Llewellyn )
 
@@ -8972,7 +8972,7 @@ CCTV footage shows two men ordering from Weipa bakery. ( Supplied: Weipa bakery 
 
 边境执法部门的统计数据显示，去年2月至10月期间，共有四艘船只成功抵达澳大利亚大陆。
 
-![Family ashes ceremony](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Flive-production.wcms.abc-cdn.net.au%2Fb94e48d2a9a591205d207aebc5f28a03&q=75)
+![Family ashes ceremony](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb94e48d2a9a591205d207aebc5f28a03&q=75)
 
 唐查诺克·东洪拉的遗体被火化，并由其家人安葬在当地寺庙。 ( ABC News: Natalie Whiting )
 
