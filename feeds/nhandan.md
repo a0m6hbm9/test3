@@ -350,24 +350,6 @@
 
 
 ---
-## 社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
-
-*2026-12-08*
-
-应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRo7t4pbIXVFXkt6Na2Kgg0CWYL5YYPz_bRbm-7PaGa0Q%2Ftranthanhman.jpg.webp&q=75)
-
-2026年12月10日星期四 23:57
-
-全国抗战80周年：与胡志明思想紧密相连的核心价值
-
-1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
-
-> 原文出處：[社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展](https://cn.nhandan.vn/article-post163952.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
 
 *2026-12-10*
@@ -397,6 +379,24 @@
 值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式](https://cn.nhandan.vn/article-post164095.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
+
+*2026-12-08*
+
+应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRo7t4pbIXVFXkt6Na2Kgg0CWYL5YYPz_bRbm-7PaGa0Q%2Ftranthanhman.jpg.webp&q=75)
+
+2026年12月10日星期四 23:57
+
+全国抗战80周年：与胡志明思想紧密相连的核心价值
+
+1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
+
+> 原文出處：[社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展](https://cn.nhandan.vn/article-post163952.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -584,11 +584,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年11月27日星期五 16:48
+2026年12月09日星期三 18:34
 
-超过6000亿越盾投资建设GO! Pleiku购物中心
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
 
-Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -602,11 +602,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月10日星期四 23:57
+2026年11月30日星期一 12:35
 
-全国抗战80周年：与胡志明思想紧密相连的核心价值
+巩固越南与白俄罗斯传统友谊 拓展双边合作
 
-1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
+越南与白俄罗斯两国人民长期以来团结互信，在历史上相互给予宝贵支持，结下了深厚情谊，共同培育和巩固了两国传统友好关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -620,9 +620,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月03日星期四 10:11
+2026年12月10日星期四 23:56
 
-12月2日晚，2026年第八届河内国际电影节（HANIFF VIII）在河内闭幕。越南文化、体育与旅游部部长林氏芳青以及国内外电影界代表、艺术家、导演和电影制作人出席闭幕式。
+发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
+
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -722,11 +724,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -774,11 +774,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -874,13 +872,15 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -942,11 +942,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1048,13 +1046,13 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-12-09*
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1671.98点和227.30点。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjzqNeIPzQfw9e9pueW-2jRbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75)
 
-2026年11月25日星期三 22:36
+2026年12月10日星期四 19:22
 
-截至2026年10月底，越南境内投资者证券账户总数达1433.1814万个，其中个人投资者账户占比超过99.8%。
+2026年12月10日越南证券市场数据一览 【图表新闻】
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
 
 > 原文出處：[12月9日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post164043.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

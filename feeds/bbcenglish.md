@@ -1,10 +1,20 @@
-## Gadi Eisenkot is Israel's new PM – how could it change Israel?
+## Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+
+*2026-12-10*
+
+The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+
+> 原文出處：[Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Gadi Eisenkot is Israel's new PM – how could it change the country?
 
 *2026-12-10*
 
 The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
 
-> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change Israel?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -15,16 +25,6 @@ The former military chief has led the most diverse coalition in Israel's history
 Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
 
 > 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eritrean nationals blocked from visiting UK after row over migrant returns
-
-*2026-12-10*
-
-This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to "take back criminals and failed asylum seekers".
-
-> 原文出處：[Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,23 +58,23 @@ Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his
 
 
 ---
-## Police investigating drugging and sexual assault of 18 women in Scotland
+## Buyer of Princess Diana's $5.8m 'revenge dress' revealed
 
 *2026-12-10*
 
-Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
+The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
 
-> 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Buyer of Princess Diana's $5.8m 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Flu cases in hospital hit record high as NHS warns of tough winter
+## Don McLean, singer of American Pie, dies at 81
 
 *2026-12-10*
 
-The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
+US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
 
-> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Don McLean, singer of American Pie, dies at 81](https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -85,6 +85,16 @@ The number of patients in hospital in England with flu has hit 5,793 – the hig
 Nine people were still missing following the attack on Wednesday, local authorities said.
 
 > 原文出處：[Ukrainian strike on Russian city of Taganrog kills 14, authorities say](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Police investigating drugging and sexual assault of 18 women in Scotland
+
+*2026-12-10*
+
+Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
+
+> 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +188,26 @@ The death of Liang Jie Cai, who was attacked at a subway station, has led to a r
 
 
 ---
+## Flu cases in hospital hit record high as NHS warns of tough winter
+
+*2026-12-10*
+
+The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
+
+> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Eritrean nationals blocked from visiting UK after row over migrant returns
+
+*2026-12-10*
+
+This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to "take back criminals and failed asylum seekers".
+
+> 原文出處：[Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## £12m lotto winner furious with mum after winning ticket thrown in the bin
 
 *2026-12-10*
@@ -185,26 +215,6 @@ The death of Liang Jie Cai, who was attacked at a subway station, has led to a r
 Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.
 
 > 原文出處：[£12m lotto winner furious with mum after winning ticket thrown in the bin](https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Construction jobs shielded as visa rules tightened further
-
-*2026-12-10*
-
-It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.
-
-> 原文出處：[Construction jobs shielded as visa rules tightened further](https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fired-up Fury refuses to shake Joshua's hand at weigh-in
-
-*2026-12-10*
-
-A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
-
-> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -218,13 +228,13 @@ A coroner rules Jaxon Foster, two, died in a "tragic accident" while on holiday 
 
 
 ---
-## Apprentice star made 'millions' selling unproven treatment for illness and disease
+## Construction jobs shielded as visa rules tightened further
 
 *2026-12-10*
 
-Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".
+It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.
 
-> 原文出處：[Apprentice star made 'millions' selling unproven treatment for illness and disease](https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Construction jobs shielded as visa rules tightened further](https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -232,7 +242,7 @@ Experts reject Jessica Cunningham's claim that Belief Coding is "science backed"
 
 *2026-12-10*
 
-Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.
+Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.
 
 > 原文出處：[Canada has been quietly building its own foreign spy service, Mark Carney says](https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -265,6 +275,16 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 
 > 原文出處：[Deadly Drinks: Who Killed Greta & Arno?](https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fired-up Fury refuses to shake Joshua's hand at weigh-in
+
+*2026-12-10*
+
+A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
+
+> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -276,32 +276,20 @@ Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jaw
 
 
 ---
-## Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS
+## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
 
-*2026-12-09*
+*2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-09-at-11.56.31-PM.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-17.04.06-2.jpeg&q=75)
 
-BINTULU, 9 Dis: Peluang memiliki rumah mampu milik perlu diperluas kepada pasangan muda dan golongan berpendapatan sederhana (M40) bagi memastikan mereka tidak terus terpinggir daripada pasaran perumahan, khususnya di kawasan bandar Bintulu.
+（古晋10日讯）砂盟峇都林当区候选人施志豪也质疑行动党候选人的过去表现，尤其是部分候选人曾担任国会议员或人民代议士，却未向选民清楚交代任期内取得了哪些实际成果。
 
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Jepak, Iskandar Turkee, berkata golongan berkenaan turut berdepan kesukaran memiliki kediaman sendiri apabila pendapatan mereka melebihi had kelayakan skim perumahan untuk golongan berpendapatan rendah (B40).
+他认为，竞选期间提出的承诺必须具备明确方向及实际内容，而不是只依靠口号争取选民支持。
 
-Menurutnya, pendekatan lebih menyeluruh perlu diambil dengan meneroka kawasan di luar bandar Bintulu sebagai lokasi alternatif pembangunan perumahan mampu milik.
+施志豪强调，选民有权了解候选人过去做过什么、为选区争取了什么，以及未来准备如何推动地方发展。
 
-“Pasangan muda dan golongan M40 agak terpinggir kerana mereka mungkin tidak layak di bawah skim B40 disebabkan pendapatan lebih tinggi, tetapi pada masa sama masih berdepan cabaran untuk memiliki rumah sendiri.
+他认为，候选人应该通过实际政绩及具体规划接受人民检验，而不是只在选举期间强调政治立场。
 
-“Jadi, perkara ini perlu kita perjuangkan supaya mereka juga berpeluang memiliki kediaman sendiri,” katanya.
+因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
 
-Beliau berkata demikian ketika ditemui pada Majlis Makan Malam Sejambak Kasih anjuran Pertubuhan Pengurusan Jenazah Ummah Bintulu (PPJUB), di sini, hari ini.
-
-Iskandar berkata, kawasan pesisir serta laluan ke Sebauh dan Tatau wajar diteroka sebagai lokasi alternatif pembangunan perumahan mampu milik bagi mengurangkan kebergantungan kepada kawasan bandar yang mempunyai kos hartanah lebih tinggi.
-
-Kemudahan jaringan jalan raya sedia ada, termasuk Lebuh Raya Pan Borneo, katanya menjadi antara faktor yang boleh menyokong pembangunan penempatan baharu di kawasan berkenaan.
-
-“Kita tidak seharusnya hanya menumpukan pembangunan perumahan di bandar Bintulu sehingga menyebabkan kosnya tinggi.
-
-“Kawasan pesisir atau laluan ke Sebauh dan Tatau juga boleh dipertimbangkan kerana walaupun agak jauh, kawasan berkenaan sudah mempunyai jaringan jalan raya yang menghubungkannya dengan Bintulu,” katanya.
-
-Beliau berkata, langkah itu bukan sahaja dapat membuka lebih banyak peluang pemilikan rumah kepada pasangan muda dan M40, malah berpotensi merancakkan pembangunan kawasan pesisir serta pertumbuhan penempatan baharu.-TVS
-
-> 原文出處：[Peluang miliki rumah mampu milik perlu diperluas kepada pasangan muda dan M40 - TVS](https://www.tvsarawak.my/2026/12/10/peluang-miliki-rumah-mampu-milik-perlu-diperluas-kepada-pasangan-muda-dan-m40/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

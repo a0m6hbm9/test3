@@ -1,3 +1,65 @@
+## 又到了孩子在海边玩沙的季节，家长请注意洗衣机维护
+
+*2026-12-11*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
+当一个家住海边的客户请Daniel Jang修理洗衣机时，他相当确信问题出在哪里：沙子，大量的沙子。如果家里还有个小孩子，那"罪魁祸首"就更明确了--小魔丸们会把口袋里装满沙子带回家。
+
+"这些沙子会进入排水泵，洗衣机排水靠得就是它。"基督城家电维修企业"Repair Mate"的Jang说。
+
+![Teenage boy watching washing machine (Photo by ANSGAR WERRELMANN / Image Source / Image Source via AFP)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--W77jUGhw--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KMS9VH_045_IS076_004_jpg&q=75)
+
+"沙子会堵住排水泵的电机，因为它们排不掉，并且除非你把泵拆下来，否则你也很难自己清除这些沙子。"
+
+Jang表示，避免机器故障的最好方式就是一开始就不要让沙子进入洗衣机，并且这也是新西兰消协对于洗衣机日用保养的建议。
+
+"在洗衣服之前先把衣物和毛巾抖一下，如果比较潮湿很难抖落，那就等它们先晾干再说。"
+
+"如果洗衣机里已经有了沙子，用湿巾把洗衣机门的密封圈擦一下，然后用热水空转清洗，让机体和过滤装置得到充分冲洗。"
+
+![Daniel Jang from Repair Mate in Christchurch.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--UHHiqHlH--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JE78HW_2beed442_c487_4747_864f_34155823d9cf_jfif&q=75)
+
+基督城家电修理行业的Daniel Jang。
+
+Jang表示，现在大多数洗衣机都有排水过滤装置，这个装置需要每三到四个月清理一次。
+
+"……你只要把旋盖拧开，然后把它抽出来好好清理一下就行了。"
+
+沙子进入洗衣机会把排水泵堵住，导致排水不畅并可能损坏电机。Jang表示，他为客户更换新排水泵的费用在200纽元至300纽元之间，具体价格取决于洗衣机品牌。
+
+Jang表示，烘干机中进沙子的后果"不如洗衣机那么糟糕，但也不是什么好事"。
+
+如果沙子附着在滚筒表面，用湿巾擦干即可。
+
+Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无论是冷凝式还是热泵式烘干机都有两个需要清洁的过滤器：一个用于过滤棉絮，另一个用于过滤水分和其他杂物。
+
+他表示，如果不小心让很多沙子进入烘干机的机械部件中，处理起来比处理洗衣机"难十倍"。
+
+奥克兰管道工Marc Brouwer介绍，与家用电器一样，在洗澡前把沙子冲掉也很重要。可以在淋浴或浴缸的管道中，甚至主下水管道系统中安装一个过滤器。
+
+如果没有过滤，沙子就会顺着下水道流走，然后滞留在容易沉积的地方，并最终与肥皂末、油脂以及其他脏东西混合导致管道堵塞。
+
+"一旦沙子进入排水管，除非用高水压将其冲走，否则你很难彻底清除。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QYAy01nw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
+
+> 原文出處：[又到了孩子在海边玩沙的季节，家长请注意洗衣机维护](https://www.rnz.co.nz/news/chinese/3162744/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷
 
 *2026-12-10*
@@ -7,6 +69,8 @@ RNZ / News / 中文 / 精选新闻
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
+
+![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
 
 随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
 
@@ -108,9 +172,11 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
@@ -123,6 +189,8 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 *2026-12-10*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 机遇党党魁Qiulae Wong表示，该党的国会议员和工作人员本周已与国家党的相关人员多次会面，以期寻求共识、努力化解分歧。
 
@@ -150,99 +218,15 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
 ![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
-
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
 > 原文出處：[机遇党与国家党已举行“多次”会谈，Wong对进展感到满意](https://www.rnz.co.nz/news/chinese/3139328/wong)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
-
-*2026-12-10*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
-
-![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75)
-
-By Xiaoning Mo 和 Echo Hui
-
-据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为"Fernando"。
-
-这名40岁的悉尼男子12月8日被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
-
-一个以"Fernando Shen"为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
-
-以下是公开记录中有关沈易欣的资料。他目前被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。
-
-澳大利亚广播公司（ABC）了解到，沈易欣出生于中国，后来以国际学生身份来到澳大利亚学习会计。
-
-商业记录显示，2014年至2015年期间，沈易欣曾担任一家澳大利亚公司--上海建工集团有限公司（Shanghai Construction Group Pty Ltd）的总监和秘书。
-
-这家澳大利亚公司的名称与中国国有建筑企业上海建工集团完全相同。后者在澳大利亚也设有业务。
-
-2019年，一篇刊登在微信公众号上的采访称，沈易欣是FCS集团的创办人。称该集团已经为数十名投资移民提供移民、财务和税务咨询服务。
-
-在采访中，沈易欣谈到了人们移民的原因，并就如何满足澳大利亚188C重大投资移民签证的申请条件提供建议。该签证类别要求申请人在澳大利亚至少投资500万澳元，目前已关闭。
-
-商业登记资料还显示，沈易欣于2013年至2022年期间担任悉尼公司FCS Business Service Pty Ltd的董事。
-
-一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为"Fernando"。
-
-"Fernando Shen"的领英个人页面头像是他和澳大利亚前总理阿博特的合影。阿博特向ABC表示，他对沈易欣"毫无印象"，也"不认识"此人。
-
-阿博特说："公众人物每天都会被人拦下来要求自拍十几次。我通常也很乐意与公众合影，但之后这张照片会被怎样使用，我实在无法负责。"
-
-沈易欣还被列为WMOA Fund Management Pty Ltd的创办人。该公司于2017年成立。
-
-根据公司网站介绍，WMOA澳亚集团是一家财富管理公司，在悉尼、新加坡和上海设有办公室。
-
-网站称，该公司主要服务中国超高净值家族和企业家。
-
-公司表示，其业务包括协助这些客户"进入澳大利亚和新加坡，及海外资金投资中国"。
-
-该公司的中文网站介绍，沈易欣是在澳大利亚、新西兰和新加坡均获得认可的特许会计师。
-
-网站还称，他经手的房地产交易总额超过40亿澳元。
-
-该公司的英文网站则没有刊登有关沈易欣的任何介绍。
-
-澳大利亚联邦警察（AFP）指称，沈易欣曾"主动联系"中国国家安全部，协助其收集情报。
-
-澳大利亚联邦警察副局长希尔达·西雷克（Hilda Sirec）表示，在澳大利亚安全情报组织（ASIO）展开调查后，警方于2025年8月启动了相关调查。
-
-她说，沈易欣涉嫌"利用公开来源的信息，收集并提供有关支持香港民主活动人士、宗教界高级领袖、澳大利亚要职人员及其他政府官员的详细资料"。
-
-警方还指称，沈易欣曾雇用一名私人调查员，收集一名澳大利亚居民的个人信息，此人是知名的支持香港民主的活动人士。
-
-ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、公务员、一名佛教领袖，以及澳大利亚和新西兰多名高级公职人员。
-
-当被问及这些指控时，中国外交部发言人毛宁表示，她"不了解"有关情况。
-
-但是ABC在外交部每日例行记者会举行前数小时就已向中国外交部提出相关问题。
-
-西雷克表示，沈易欣可能是单独行动，而非某个更大间谍网络的一部分。
-
-周三，沈易欣的案件在法庭上简短提及，但他本人并未出庭。
-
-代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
-
-案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
-
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
-
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
-
-> 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -322,8 +306,6 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
-
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
@@ -339,8 +321,6 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
-
-![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 一名中国涉外干预领域的新西兰专家日前指出，那些有机会接触到涉密信息的新西兰人应该考虑远离社交媒体。
 
@@ -367,8 +347,6 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
@@ -466,8 +444,6 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
-
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
@@ -531,8 +507,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -622,7 +596,11 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -670,13 +648,99 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
 > 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?
+
+*2026-12-10*
+
+RNZ / News / 中文 / 英语新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
+
+![ABC News](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&q=75)
+
+![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75)
+
+Shen Yixin, the alleged lone-wolf spy for China charged with foreign interference, has spent years in Australia directing businesses and is also known as "Fernando", according to public records.
+
+Business documents show the 40-year-old Sydney man, arrested by the Australian Federal Police today, is listed as a former director of construction and wealth management companies.
+
+A LinkedIn page under the name "Fernando Shen" features a profile photo of him with former Prime Minister Tony Abbott.
+
+Here's what public records say about Shen, who has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency.
+
+The ABC understands Shen, born in China, came to Australia as an international student to study accounting.
+
+He became an Australian citizen in 2015.
+
+Business records indicate that Shen served as a director and secretary of an Australian company, Shanghai Construction Group Pty Ltd, between 2014 and 2015.
+
+The Australian company has a name identical to that of China's state enterprise and construction firm, Shanghai Construction Group, which maintains an overseas presence in Australia.
+
+An interview published on a WeChat public account in 2019 described Shen as the founder of FCS Group, which it said provided migration, finance and tax advice to dozens of investor migrants.
+
+In the interview, Shen discussed why people migrate and gave advice on meeting the requirements for the 188C Significant Investor Visa, a now-closed visa stream requiring applicants to put at least $5 million in Australian investments.
+
+Business registers also indicate that Shen was a director of FCS Business Service Pty Ltd in Sydney from 2013 to 2022.
+
+A Fair Work unfair dismissal case said that Shen was the boss of the Sydney firm and was also known as "Fernando".
+
+Abbott told the ABC he had "no recollection" or "knowledge" of Shen, whom he was pictured alongside in the profile picture of Fernando Shen's LinkedIn page.
+
+"People in the public eye are stopped for selfies a dozen times a day, and I'm normally only too happy to be snapped with members of the public, but can hardly be accountable for what subsequently happens to the pic," he said.
+
+Shen is also listed as the founder of WMOA Fund Management Pty Ltd, set up in 2017.
+
+According to its website, WMOA, also called Aoya Group, is a wealth management firm with offices in Sydney, Singapore and Shanghai.
+
+The website says it serves mainly ultra-high-net-worth Chinese families and entrepreneurs.
+
+It says it facilitates "their entry into the Australian and Singaporean markets, as well as overseas investment in China".
+
+The firm's Chinese-language website describes Shen as a chartered accountant recognised in Australia, New Zealand and Singapore.
+
+It also says he has handled property transactions worth more than $4 billion.
+
+The ABC has not verified these claims.
+
+The firm's English-language website does not carry any description of him.
+
+The AFP alleges Shen "proactively reached out" to China's Ministry of State Security (MSS) to help it gather intelligence.
+
+AFP Deputy Commissioner Hilda Sirec said its investigation began in August 2025 after an ASIO investigation.
+
+She said Shen had allegedly "compiled and provided dossiers using open source information on pro-Hong Kong democracy activists, senior religious leaders, Australian office holders and other government officials".
+
+Police also allege Shen hired a private investigator to collect personal details of an Australian resident who is a known pro-Hong Kong democracy activist.
+
+The ABC understands Shen was also being paid to spy on senior government officials, public servants, a Buddhist leader and a mix of Australian and New Zealand high office holders.
+
+When asked about the allegations, Chinese Foreign Ministry spokesperson Mao Ning said she was "not familiar" with the matter.
+
+The ABC had put questions to the ministry several hours before a daily press briefing in Beijing.
+
+Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than operating as part of a broader network.
+
+* This article first appeared in the ABC .
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
+
+> 原文出處：[Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?](https://www.rnz.co.nz/news/chinese/3136630/who-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -738,8 +802,6 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
 > 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -786,13 +848,101 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
 > 原文出處：[央行加息25个基点，OCR升至3%；明年或将继续加息](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
+
+*2026-12-10*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
+
+![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75)
+
+By Xiaoning Mo 和 Echo Hui
+
+据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为"Fernando"。
+
+这名40岁的悉尼男子12月8日被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
+
+一个以"Fernando Shen"为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
+
+以下是公开记录中有关沈易欣的资料。他目前被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。
+
+澳大利亚广播公司（ABC）了解到，沈易欣出生于中国，后来以国际学生身份来到澳大利亚学习会计。
+
+商业记录显示，2014年至2015年期间，沈易欣曾担任一家澳大利亚公司--上海建工集团有限公司（Shanghai Construction Group Pty Ltd）的总监和秘书。
+
+这家澳大利亚公司的名称与中国国有建筑企业上海建工集团完全相同。后者在澳大利亚也设有业务。
+
+2019年，一篇刊登在微信公众号上的采访称，沈易欣是FCS集团的创办人。称该集团已经为数十名投资移民提供移民、财务和税务咨询服务。
+
+在采访中，沈易欣谈到了人们移民的原因，并就如何满足澳大利亚188C重大投资移民签证的申请条件提供建议。该签证类别要求申请人在澳大利亚至少投资500万澳元，目前已关闭。
+
+商业登记资料还显示，沈易欣于2013年至2022年期间担任悉尼公司FCS Business Service Pty Ltd的董事。
+
+一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为"Fernando"。
+
+"Fernando Shen"的领英个人页面头像是他和澳大利亚前总理阿博特的合影。阿博特向ABC表示，他对沈易欣"毫无印象"，也"不认识"此人。
+
+阿博特说："公众人物每天都会被人拦下来要求自拍十几次。我通常也很乐意与公众合影，但之后这张照片会被怎样使用，我实在无法负责。"
+
+沈易欣还被列为WMOA Fund Management Pty Ltd的创办人。该公司于2017年成立。
+
+根据公司网站介绍，WMOA澳亚集团是一家财富管理公司，在悉尼、新加坡和上海设有办公室。
+
+网站称，该公司主要服务中国超高净值家族和企业家。
+
+公司表示，其业务包括协助这些客户"进入澳大利亚和新加坡，及海外资金投资中国"。
+
+该公司的中文网站介绍，沈易欣是在澳大利亚、新西兰和新加坡均获得认可的特许会计师。
+
+网站还称，他经手的房地产交易总额超过40亿澳元。
+
+该公司的英文网站则没有刊登有关沈易欣的任何介绍。
+
+澳大利亚联邦警察（AFP）指称，沈易欣曾"主动联系"中国国家安全部，协助其收集情报。
+
+澳大利亚联邦警察副局长希尔达·西雷克（Hilda Sirec）表示，在澳大利亚安全情报组织（ASIO）展开调查后，警方于2025年8月启动了相关调查。
+
+她说，沈易欣涉嫌"利用公开来源的信息，收集并提供有关支持香港民主活动人士、宗教界高级领袖、澳大利亚要职人员及其他政府官员的详细资料"。
+
+警方还指称，沈易欣曾雇用一名私人调查员，收集一名澳大利亚居民的个人信息，此人是知名的支持香港民主的活动人士。
+
+ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、公务员、一名佛教领袖，以及澳大利亚和新西兰多名高级公职人员。
+
+当被问及这些指控时，中国外交部发言人毛宁表示，她"不了解"有关情况。
+
+但是ABC在外交部每日例行记者会举行前数小时就已向中国外交部提出相关问题。
+
+西雷克表示，沈易欣可能是单独行动，而非某个更大间谍网络的一部分。
+
+周三，沈易欣的案件在法庭上简短提及，但他本人并未出庭。
+
+代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
+
+案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
+
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
+
+![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
+
+> 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -886,8 +1036,6 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 > 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -918,9 +1066,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -952,9 +1102,11 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1016,9 +1168,11 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1034,7 +1188,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75)
 
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
+![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cYbXtAA--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 尽管有关部长希望对RNZ的财务审计能够在圣诞节前给出结果，但最新进展显示，这份近1200万纽元财务亏损的审计结果预计要等到明年第一季度末才能得出。
 
@@ -1090,9 +1244,11 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1110,7 +1266,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eo09tCft--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 解释性报道 -- 新西兰保育部（Department of Conservation）将在南北岛另外八个热门旅游景点开始收取停车费。
 
@@ -1214,7 +1370,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eo09tCft--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 Explainer - The Department of Conservation will start to charge car park fees at an additional eight popular tourist sites across the North and South Islands from mid-December.
 
@@ -1462,7 +1618,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
 
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 Audio player for " Representation of Chinese NZers in Parliament drops to just two " removed for printing
 
@@ -1730,9 +1886,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
 
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -1782,7 +1940,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75)
 
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--iAF46hE4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zNgz3Wpa--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
 
 一场涉及四个党派的执政谈判可能会发生什么差错？
 
@@ -1798,7 +1956,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 但行动党不同意这项改革，不但完全反对强制参缴，甚至还希望取消对KiwiSaver收益扣税。
 
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YnDCN5x4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--goXJQtIL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
 
 RNZ/Samuel Rillstone
 
@@ -1960,179 +2118,15 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
 > 原文出處：[Peters的沉默无声胜有声，优先党与工党合作本身就是幻想](https://www.rnz.co.nz/news/chinese/2953352/peters)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 移民局四成认证雇主申请无人工介入，中介行业担心应用 AI 存在隐患
-
-*2026-12-02*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IpZOTOjJ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
-
-新西兰移民局有关人员表示，向移民局申请雇佣移民工人并获得批准的新西兰企业当中，有近四成企业的资质审批是通过自动化决策系统来实现的。
-
-也就是说，今年截至目前，共有6766家用人企业（占总数的39%）的申请没有经过人工核验即获批。
-
-认证雇主工签（AEWV）自三年前推出以来，一直饱受劳动剥削问题的诟病。
-
-移民局发言人Peter Elms在RNZ的早间新闻节目中表示，雇主资质的相关流程并未使用人工智能。
-
-移民局主管部委在两年前开始使用自动化决策流程。
-
-该部每年需要处理两万份认证雇主资质申请，资质获批后，将抽检2500份进行人工核验，确保合规性。
-
-审核人员可能会对雇主进行上门走访，或进行资料重审。
-
-此外，每年还会对自动化决策系统进行深入调查，虽然该系统并不完美，但该部相信其决策质量"至少与人类做出的决策一样好"。
-
-所有申请雇主都必须按要求提供信息，并使用"一系列风险规则"来查看是否触发任何存在风险的因素。
-
-过往合规记录不佳可能是触发移民局人工核验的一个因素，不过Elms不愿对流程细节进行详细说明。
-
-他表，风险因素一直处于监控中，如果将风险相关规则公开，可能会让某些雇主钻空子。
-
-"我们的目标是确保那39%的经过自动化决策的雇主都是风险较低、复杂程度较低的雇主。"
-
-Elms表示，这部分雇主中很多申请者是资质到期的续认证申请。
-
-移民中介公司Into NZ的创始人Katy Armstrong对RNZ表示，虽然自动化有其存在的必要，但它的效果取决于提问的质量。
-
-她表达了对签证审批领域使用人工智能技术的担忧，但移民局已经排除这种担忧。
-
-移民局过去曾经有过"犯错"记录，因此需要进行进一步的保证--尤其是在该局IT项目透明度不够的情况下。
-
-"如果你要使用高信任度的模型，你就必须进行严格审计，并与业界深入沟通，确保规则设置正确。"她说。
-
-Armstrong担心，移民局工作人员并没有完全掌握已经应用的新技术工具。
-
-"如果你要把（决策权）交给机器人，你必须要完全清楚你交出去的是什么，不能让它们脱离监管。我不是说它现在是不受控制的，我只是说我们需要理解相关设置。"
-
-她认为，如果不介入监管，新西兰将再次面临疫情后初期那种大规模剥削移民的局面。
-
-移民局则认为，虽然违规行为的数量不断增加，但移民局对雇主的追究力度越来越大，并且拥有更好的起诉工具。
-
-不过Armstrong表示，移民局工作人员内部仍然需要更好的沟通。
-
-移民局签证业务主管Catherine L'Estrange说，相关申请需要满足特定要求才能自动获批。
-
-"将更多常规标准自动化--比如判断雇主认证资质申请是否符合某些获批标准--可以提高签证处理效率，并有助于为客户提供更稳定、更高效的服务。"她说，"（自动化）让我们的工作人员能够把工作重心放在需要人类经验的、更复杂的申请上面。"
-
-"大多数申请的决策过程仍然由人工主导，自动化则在不需要专家判断和干预的情况下辅助简化决策流程。移民局的一线工作人员仍然是签证处理系统的重要组成部分。"
-
-据了解，移民局去年对违规企业开出的违规通知上升至163份，而合规与调查团队则展开了151起涉嫌移民剥削的调查，与前一年数字类似。
-
-移民部长Erica Stanford表示，2024年，主管部门曾成立一个"专项小组"专门负责缩短工签等待时间超过6个月的情况。
-
-目前，工签申请的平均等待时间为两周，而雇主认证需要两天时间。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
-
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
-
-> 原文出處：[移民局四成认证雇主申请无人工介入，中介行业担心应用 AI 存在隐患](https://www.rnz.co.nz/news/chinese/2955707/ai)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 王书来遇害案两名从犯今日定罪，分获一年、半年居家监禁
-
-*2026-12-01*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
-
-![Xiuyun Liu and Jingui Liu outside of the court](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--FLWYtiC1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEAY9G_Image_9_jfif&q=75)
-
-警告：本文中涉及可能引起读者不适的内容。
-
-一个小众信仰团体领袖的父母Xiuyun Li、Jinggui Liu分别领刑12个月和6个月，并以居家监禁形式执行。
-
-12月1日，王书来遇害案主审法官Mathew Downs在奥克兰高院落锤裁决，并在量刑意见中表示，两名被告应当"感到羞愧"--在奥克兰Gulf Harbour发现的受害者遗体正是他们儿子的追随者。
-
-63岁的Xiuyun Li和65岁的Jingui Liu在6月时被定罪，在这起涉及中国籍被害人王书来的死亡案中，Li被裁定绑架罪成立，Liu被裁定侮辱尸体罪成立。
-
-不过有陪审团没能对Li的非预谋杀人罪指控达成一致意见，也未能对Liu的绑架罪和非预谋杀人罪指控达成一致意见，检方因此撤销了上述指控。
-
-2024年3月，70岁的中国籍老人王书来的遗体被人在奥克兰Gulf Harbour发现，发现时遗体被多层黑色垃圾袋包裹。
-
-她来自中国海南，来新西兰是为了向两名从犯被告的儿子刘凯潇寻求信仰方面的指导。在新西兰期间，王书来与刘凯潇夫妇、子女、父母以及另外五名女性共同居住，这栋位于Ōrewa住所被称为"方舟"（the Ark）。
-
-![Xiuyun Li](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--h2oMssaH--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEAZYJ_Media_4_jfif&q=75)
-
-控方表示，王书来因为未能遵守住所内的规定而遭到惩罚，并在一次逃跑失败后死亡。
-
-Li、Liu二人此前都寻求不予定罪的结案结果。
-
-Li的代理律师Hunter de Groot表示，他的当事人犯罪情节轻微，并强调Li在该住所中的主要职责是照顾孩子。
-
-他辩称，Li对绑架的罪责在于准备阶段，而非实施阶段。
-
-"Li女士涉案程度有限，并且据我所知，仅限于早期阶段。"de Groot说，"基于以上原因可以认定，其涉案的实际严重性很低。"
-
-Liu的代理律师Shane Tait表示，Liu在被告家庭中的话语权和地位也很低。
-
-"没有证据显示他参与了任何对受害者的绑架或约束行为。"Tait说。
-
-Downs法官对此表示，"那更可能是因为'脏活儿'已经被住所内的另外五名女性做完了。"
-
-![Jingui Liu](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--8k5LIVzZ--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEAZYJ_Media_jfif&q=75)
-
-他说，Li参与了对王书来的非法拘禁，并强调Li在中国时有多年从医经验，因此可以判定Li完全清楚对王书来进行食物、饮水等基础消耗予以剥夺必然会带来巨大痛苦。
-
-"鉴于非法拘禁的性质和持续时间，以及你对王女士人权的漠视，你的罪责更为严重。"Downs说。
-
-此外法官还指出，Li曾在日记中写道"感谢上帝让她死去"，并表示这些内容本身已经"说明了一切"。
-
-Liu在庭审报告中提到，王书来是自然原因死亡，而自己只是在遵照"传统习俗"来"送一位老人走完人生最后一程"。
-
-![Seven months after the discovery of a body in a bag found in Gulf Harbour, Police can now reveal the identity of the victim. She was Shulai Wang, 70, of China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AkDKGiDn--%2Ft_kt-crop-16x10%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KHR8WR_mrs_shulai_wang_jpg&q=75)
-
-他表示，这就是他前往海边参加王书来"葬礼"的理由，但他并不知道这本身是一种犯罪行为。
-
-法官驳斥了Liu的说法，并表示他十分清楚王书来被非法拘禁以及人身自由被限制的情况，因为他参与了该住所内的所有讨论。
-
-法官称，Liu的罪行因他对王书来的遗体采取漠视态度，以及他们明知王书来被非法拘禁数小时后死亡的事实而加重。
-
-"总结来说，你十分清楚自己当时是在毁尸灭迹。"法官说，"你在3月8日的会议上强调，妥善处理她的遗体非常重要，这样才不会与你的家人联系起来。"
-
-de Groot要求对Li以两年以内监禁作为量刑起点，Tait要求对Liu判处 12 个月的监禁，不过代表检方的公诉人Henry Steele则要求对Li和Liu分别以7年、2年监禁作为量刑起点。
-
-Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui Liu为18个月。
-
-由于两名被告此前品行良好，同时考虑到孙辈需要照顾的现实情况，分别给二人进行了减刑。
-
-两人的儿子刘凯潇在今年8月时被裁定非预谋杀人罪、绑架罪成立，并处以10年5个月监禁。
-
-![Kaixiao Liu. The leader of a fringe religious group Kaixiao Liu has been sentenced to 10 years and 5 months imprisonment for the manslaughter and kidnapping of one of his followers - 70 year old Shulai Wang. His wife Lanyue Xiao has been sentenced to 7 years and 11 months imprisonment. Both Liu and Xiao’s sentences also covered their convictions for perverting the course of justice and interfering with human humans. Justice Mathew Downs handed down his decision at the Auckland High Court this morning.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Lmipi7m_--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JJCLDE_Media_15_jpg&q=75)
-
-此外，他还被认定犯有侮辱尸体罪和妨碍司法公正。
-
-刘凯潇的妻子Lanyue Xiao与刘凯潇本人罪名相同，并被判处7年11个月监禁。
-
-法官称，Li、Liu二人犯罪性质严重，本应判处监内服刑，但让被告全家成年人入狱服刑对未成年人子女不利，因此对祖父母二人从轻处置，实施居家监禁。
-
-"请牢记这最后的宽恕，并跟随法警退庭。"Downs说，"你们俩之前没有对王女士表现出任何同情心，但今天你们却获得了宽恕。希望你们能感到羞愧。"
-
-据悉，刘凯潇夫妇已经对定罪和量刑提出上诉，但重新开庭日期尚未确定。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
-
-> 原文出處：[王书来遇害案两名从犯今日定罪，分获一年、半年居家监禁](https://www.rnz.co.nz/news/chinese/2926408/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2218,9 +2212,11 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
-![Anna Breman and banknotes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TEGc68Kp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75)
+![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
+
+![Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -2732,7 +2728,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 但行动党不同意这项改革，不但完全反对强制参缴，甚至还希望取消对KiwiSaver收益扣税。
 
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YnDCN5x4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--goXJQtIL--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
 
 RNZ/Samuel Rillstone
 
@@ -3164,8 +3160,6 @@ RNZ / Samuel Rillstone
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
 > 原文出處：[Luxon的“办公室保卫战”：复杂的四党谈判是必经之路](https://www.rnz.co.nz/news/chinese-featured/2835604/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -3302,8 +3296,6 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
 > 原文出處：[活到老学到老，华人长者通过学英语开启新生活](https://www.rnz.co.nz/news/chinese-featured/2799403/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -3339,8 +3331,6 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 不过他强调，任何计划赶海的人都应该熟悉相关规定，包括任何现有的特定区域规定。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3399,8 +3389,6 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 她表示，即使整个国际展览不能回到新西兰，展览中的绿玉也将成为坎特伯雷博物馆全新绿玉体验的一部分。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
@@ -3560,8 +3548,6 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
 > 原文出處：[是厌倦政治还是厌倦政客？时政专家：传统大党如不反思，选民将进一步流失](https://www.rnz.co.nz/news/chinese-featured/2772524/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -3673,8 +3659,6 @@ Walsh表示，儿童及青少年的安全与福祉是首要考虑因素。任何
 【教育与培训法】及教师委员会相关规则，也对严重不当行为作出了界定。
 
 Walsh说："教师委员会及其纪律机构审理的所有案件，都会根据行为准则以及严重不当行为的认定标准进行评估。"
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
@@ -3848,8 +3832,6 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
 > 原文出處：[奥克兰市长接受中国官媒专访：惠灵顿支持美国，但我们支持中国](https://www.rnz.co.nz/news/chinese-featured/2684719/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -4002,8 +3984,6 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
 > 原文出處：[“民主的辉煌时代已经过去”：奥克兰市长结束中国访问后呼吁新西兰重新审视MMP制度](https://www.rnz.co.nz/news/chinese-featured/2653053/mmp)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -4056,8 +4036,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
 > 原文出處：[公关专家分析黄仁勋婚外情风波：道德瑕疵或要为股东利益让步](https://www.rnz.co.nz/news/chinese-featured/2634753/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -4101,8 +4079,6 @@ ANZ资深经济师Miles Workman说，统计局相关数据支持他早前季度�
 "总体来说，今天发布的数据总体上对我们对央行下一步动作的预判影响有限。我们仍然认为央行将在12月加息。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 

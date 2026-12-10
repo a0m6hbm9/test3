@@ -1,3 +1,23 @@
+## Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu
+
+*2026-12-10*
+
+Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.
+
+> 原文出處：[Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu](https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Gadi Eisenkot: A former IDF general and Israel's new prime minister
+
+*2026-12-10*
+
+Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
+
+> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's new prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Why India and Bangladesh walked away from Ganges water sharing pact
 
 *2026-12-10*
@@ -5,16 +25,6 @@
 India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.
 
 > 原文出處：[Why India and Bangladesh walked away from Ganges water sharing pact](https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gadi Eisenkot becomes Israel's new Prime Minister, ousting Netanyahu
-
-*2026-12-10*
-
-Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.
-
-> 原文出處：[Gadi Eisenkot becomes Israel's new Prime Minister, ousting Netanyahu](https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +195,6 @@ Kaliningrad was long thought of as the most "European" part of Russia. But since
 A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.
 
 > 原文出處：[What role did ChatGPT play in Canadian school shooting?](https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Colombia president says he was targeted by drone strike
-
-*2026-12-10*
-
-Colombian President Abelardo De La Espriella called the incident in Pasto a "terrorist attack," with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.
-
-> 原文出處：[Colombia president says he was targeted by drone strike](https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

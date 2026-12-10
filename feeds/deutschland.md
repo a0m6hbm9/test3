@@ -2058,7 +2058,7 @@ http://filmstadt.goerlitz-real.de/
 
 *2013-06-11*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/geschichte-ddr-berlin-volksaufstand_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgeschichte-ddr-berlin-volksaufstand_a.jpg&q=75)
 
 60年前，当时分裂的德国的东部有1百万人示威抗议共产主义独裁。
 
@@ -2156,7 +2156,7 @@ www.lutherstadt-wittenberg.de
 
 *2013-06-25*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_199854_Modernes-Leben-Christopher-Street-Day-Homosexuelle-Koeln_A.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_199854_Modernes-Leben-Christopher-Street-Day-Homosexuelle-Koeln_A.jpg&q=75)
 
 男女同性恋者在“克里斯托弗街游行日”争取同等权利
 
@@ -2206,7 +2206,7 @@ www.fashion-week-berlin.com
 
 *2013-07-03*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/austausch_deutsch-franzoesisches-jugendwerk_elysee-vertrag_jugendaustausch_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Faustausch_deutsch-franzoesisches-jugendwerk_elysee-vertrag_jugendaustausch_a.jpg&q=75)
 
 德国-法国青少年协会（DFJW）庆祝成立50周年，它是民族和解的榜样。
 
@@ -2246,7 +2246,7 @@ www.fashion-week-berlin.com
 
 *2013-07-09*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/demografie_internationaler_weltbevoelkerung_tag_senior_experten_service_ses_stiftung-weltbevoelkerung_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fdemografie_internationaler_weltbevoelkerung_tag_senior_experten_service_ses_stiftung-weltbevoelkerung_a.jpg&q=75)
 
 “退休专家服务”把各代人、各国人联系在一起
 
@@ -2286,7 +2286,7 @@ www.unfpa.org/public/
 
 *2013-07-15*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/reise-tourismus-muenster-eduardo-chillida_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Freise-tourismus-muenster-eduardo-chillida_a.jpg&q=75)
 
 © Stadt Münster - Markus Lewe
 
@@ -2326,7 +2326,7 @@ www.muensterland-tourismus.de
 
 *2013-07-17*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/weltraumforschung-deutsches-zentrum-luft-raumfahrt-internationaler-weltraumforschungstag_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fweltraumforschung-deutsches-zentrum-luft-raumfahrt-internationaler-weltraumforschungstag_a.jpg&q=75)
 
 1969年7月20日，全世界屏住了呼吸：尼尔·阿姆斯特朗（Neil Armstrong）和埃德温·“巴兹”·奥尔德林（Edwin „Buzz“ Aldrin）成为第一批踏上月球的人， 5亿多人在电视屏幕前观看了“人类一大步”的实况转播。美国以“阿波罗11号”行动赢得了太空赛跑，7月20日成为纪念日，被命名为“国际空间研究日”。空间研究是对宇宙的研究，研究手段诸如对天体的观察、遥感和探测，但也进行模拟太空条件的地面实验。
 
@@ -2344,7 +2344,7 @@ www.muensterland-tourismus.de
 
 *2013-07-22*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/menschenrechte_behindertenrechtskonvention_inklusion_wheelmap_a1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fmenschenrechte_behindertenrechtskonvention_inklusion_wheelmap_a1.jpg&q=75)
 
 创新的互联网门户网站Wheelmap（轮椅地图）为建设一个无障碍社会而努力。
 
@@ -2368,7 +2368,7 @@ www.gemeinsam-einfach-machen.de
 
 *2013-07-25*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/energiewende_pumpspeicher_steinkohle-bergbau_erneuerbare_energie_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fenergiewende_pumpspeicher_steinkohle-bergbau_erneuerbare_energie_a.jpg&q=75)
 
 德国对扩展可再生能源有着雄心勃勃的目标。我们在我们的系列里介绍实际促进能源转向的项目。deutschland.de系列“能源转向”，第7部分
 
@@ -2392,7 +2392,7 @@ www.uni-due.de/wasserbau/upw.php
 
 *2013-07-29*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/reise_braunschweig_konrad_koch_eintracht_braunschweig_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Freise_braunschweig_konrad_koch_eintracht_braunschweig_a.jpg&q=75)
 
 “DE发现之旅”系列带领大家进行一次横穿德国的旅行：德甲新赛季开赛之际来到不伦瑞克。
 
@@ -2412,7 +2412,7 @@ www.uni-due.de/wasserbau/upw.php
 
 *2013-08-05*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/mediendialoge-internationale-beziehungen-transformationslaender-interkultureller-dialog_a2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fmediendialoge-internationale-beziehungen-transformationslaender-interkultureller-dialog_a2.jpg&q=75)
 
 德国外交部15年来一直资助国际媒体对话。这里向对外关系研究所秘书长Ronald Grätz提三个问题:
 
@@ -2436,7 +2436,7 @@ Grätz 先生，媒体对话的意义和目的何在？
 
 *2013-08-06*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/gartenarchitektur-patrick-blanc-kulturkaufhaus-dussmann-vertikale-gaerten_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgartenarchitektur-patrick-blanc-kulturkaufhaus-dussmann-vertikale-gaerten_a.jpg&q=75)
 
 Patrick Blanc, 垂直花园的先锋，在德国也引起了关注。
 
@@ -2486,7 +2486,7 @@ www.musictours-berlin.com
 
 *2013-08-15*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/welterbe_kulturerhalt_angkor_wat_ayutthaya_hans_leisen_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fwelterbe_kulturerhalt_angkor_wat_ayutthaya_hans_leisen_a.jpg&q=75)
 
 30多年来，德国在全世界致力于文物保护。
 
@@ -2514,7 +2514,7 @@ http://whc.unesco.org/en/list/208
 
 *2013-08-16*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/travel_tourism_-freiburg_-fraunhofer_institute_for_solar_energy_systems_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ftravel_tourism_-freiburg_-fraunhofer_institute_for_solar_energy_systems_a.jpg&q=75)
 
 在deutschland.de“我的城市”系列里，市长们透露他们的独家建议。第四部分：弗赖堡市长Dieter Salomon（迪特•萨洛蒙）谈论他的城市。
 
@@ -2542,7 +2542,7 @@ Salomon先生，您的城市有什么独特之处？
 
 *2013-08-26*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/european-energy-exchange-energy-system-transformation-green-power-renewable_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Feuropean-energy-exchange-energy-system-transformation-green-power-renewable_a.jpg&q=75)
 
 德国为扩建可再生能源制定了雄心勃勃的目标。我们本系列中介绍促进能源转向政策的项目。Deutschland.de系列“能源转向”，第8部分
 
@@ -2562,7 +2562,7 @@ Salomon先生，您的城市有什么独特之处？
 
 *2018-08-27*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/video_burgenland_a_0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fvideo_burgenland_a_0.jpg&q=75)
 
 这里是有关骑士、决斗和奢靡生活的各种传奇故事诞生的地方。尽管城堡里的真实历史可能并没有那么惊心动魄，但那古老的建筑却让神秘的传说变得栩栩如生。位于摩泽尔河畔的埃尔兹城堡就是这样一个充满故事的地方。
 
@@ -2578,7 +2578,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 *2013-08-27*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/video_riesling_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fvideo_riesling_a.jpg&q=75)
 
 它曾经遭到嘲笑、轻视，甚至差点被人遗忘：然而近年来，雷司令这种最能代表德国特色的葡萄酒品种，却前所未有地受到欢迎——尤其在国外。
 
@@ -2594,7 +2594,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 *2013-08-28*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/field_visuals/peer-steinbrueck-spd_ccsusieknollspd_a.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpeer-steinbrueck-spd_ccsusieknollspd_a.jpg&q=75)
 
 © Susie Knoll/SPD Peer Steinbrück
 

@@ -1,3 +1,123 @@
+## Alleged stair-pushing assault on police officers condemned
+
+*2026-12-10｜Ruby Littler and Natasha Clark*
+
+A Fitzroy Crossing community leader says the alleged assault against two police officers does not reflect the values of the community.
+
+> 原文出處：[Alleged stair-pushing assault on police officers condemned](https://www.abc.net.au/news/2026-12-11/police-assault-fitzroy-crossing-condemned/107485888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Don McLean, American Pie singer, dies aged 81
+
+*2026-12-10*
+
+Don McLean has died of a heart attack in a Palm Springs hospital, a representative has announced.
+
+> 原文出處：[Breaking: Don McLean, American Pie singer, dies aged 81](https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Olympic champion Khelif considered quitting boxing amid gender row
+
+*2026-12-10*
+
+Olympic champion boxer Imane Khelif admits she considered quitting the sport after controversy over her gender eligibility, as she prepares for her professional debut.
+
+> 原文出處：[Olympic champion Khelif considered quitting boxing amid gender row](https://www.abc.net.au/news/2026-12-11/olympic-champion-khelif-considered-quitting-boxing-gender-row/107487550)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man survives two tiger snake bites while cleaning chook pen
+
+*2026-12-10｜Danielle Pope and Jack Colantuono*
+
+Russell Miller had caught plenty of snakes in his time and thought he could safely dispatch the visitor to his chook pen. He was wrong.
+
+> 原文出處：[Man survives two tiger snake bites while cleaning chook pen](https://www.abc.net.au/news/2026-12-11/snake-bite-safety-warning-increase-ambulance-victoria/107372062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man shot in early morning attack at house in Drouin
+
+*2026-12-10｜Jack Colantuono*
+
+Armed Crime Squad detectives are investigating after a man was injured in a shooting at Drouin.
+
+> 原文出處：[Man shot in early morning attack at house in Drouin](https://www.abc.net.au/news/2026-12-11/man-shot-at-drouin-in-victorias-east/107487572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Higher taxes, NDIS freeze drive 'responsible' mid-year budget
+
+*2026-12-10｜Tom Crowley*
+
+Treasurer Jim Chalmers and Finance Minister Katy Gallagher have delivered the mid-year budget update in Canberra.
+
+> 原文出處：[Higher taxes, NDIS freeze drive 'responsible' mid-year budget](https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Chess has new world champion as Sindarov completes brilliant victory
+
+*2026-12-10｜Michael Doyle*
+
+Javokhir Sindarov has won the World Chess Championship match, defeating Gukesh Dommaraju.
+
+> 原文出處：[Chess has new world champion as Sindarov completes brilliant victory](https://www.abc.net.au/news/2026-12-11/javokhir-sindarov-becomes-new-fide-world-chess-champion/107486836)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 15-year-old e-bike rider dies in Hervey Bay van collision
+
+*2026-12-10｜Grace Whiteside*
+
+Police say they attempted to intercept the teenage boy before the e-bike accelerated away in Hervey Bay.
+
+> 原文出處：[15-year-old e-bike rider dies in Hervey Bay van collision](https://www.abc.net.au/news/2026-12-11/15yo-e-bike-rider-dies-hervey-bay/107487396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Finniss River fishing access dispute could test Aboriginal land council powers
+
+*2026-12-10｜Jane Bardon*
+
+A bitter dispute develops over tourism access to Aboriginal waters on one of the NT's premier barramundi fishing rivers, after a traditional owners' body signed its own agreement with tour operators in a challenge to land council powers.
+
+> 原文出處：[Finniss River fishing access dispute could test Aboriginal land council powers](https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Gigantic beer bottle among big, weird things celebrated at exhibition
+
+*2026-12-10｜Ned Hammond*
+
+Stubbies, pineapples, cows, gargantuan reptiles, items of clothing. In Queensland, anything can be made huge and plopped on the edge of a highway.
+
+> 原文出處：[Gigantic beer bottle among big, weird things celebrated at exhibition](https://www.abc.net.au/news/2026-12-11/queensland-big-things-state-library-house-of-bottles/107479372)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## K'Gari holiday visitors warned about 'aggressive' dingo behaviour
+
+*2026-12-10｜Johanna Marie*
+
+Dingoes on K'Gari are learning "pack rules" and testing dominance during the coming months. Traditional owners are urging visitors to carry a stick as a deterrent.
+
+> 原文出處：[K'Gari holiday visitors warned about 'aggressive' dingo behaviour](https://www.abc.net.au/news/2026-12-11/kgari-dingo-safety-summer-holidays-warning/107480708)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Tiafoe, Paul to swap racquets for paddles for pickleball event
+
+*2026-12-10*
+
+Frances Tiafoe and Tommy Paul are taking their tennis rivalry to a different court next year, with both players leading teams in the televised Pickleball Slam event.
+
+> 原文出處：[Tiafoe, Paul to swap racquets for paddles for pickleball event](https://www.abc.net.au/news/2026-12-11/frances-tiafoe-to-swap-racquet-for-paddle-for-pickleball-event/107487454)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Live: Bunnings latest business to report cyber attack
 
 *2026-12-10｜Brianna Morris-Grant and Elissa Fitzgerald*
@@ -18,11 +138,21 @@ The ASX is set to drop more than 1 per cent at the market open, following steep 
 
 
 ---
+## Kangaroo Island's new ferries are finally up and running
+
+*2026-12-10｜Caroline Horn and Narelle Graham*
+
+Farmers on Kangaroo Island, which has a sheep-to-person ratio that makes New Zealand's look "pathetic", are celebrating the long-awaited arrival of bigger, faster ferries to get their produce to the mainland.
+
+> 原文出處：[Kangaroo Island's new ferries are finally up and running](https://www.abc.net.au/news/2026-12-11/kangaroo-island-ferries-finally-operating/107478220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Unlikely friendship forged in aftermath of Bondi terror attack
 
 *2026-12-10｜Sean Tarek Goodwin*
 
-It seems unlikely a Pakistani Muslim international student, and the legal director of Australia's peak Jewish body would have ever met had it not been for the Bondi terror attack.
+It seems unlikely a Pakistani Muslim international student and the legal director of Australia's peak Jewish body would have ever met had it not been for the Bondi terror attack.
 
 > 原文出處：[Unlikely friendship forged in aftermath of Bondi terror attack](https://www.abc.net.au/news/2026-12-11/nsw-unlikely-friendship-aftermath-bondi-terror-attack/107480840)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -48,13 +178,13 @@ For almost three years, the rollers at Mossman Mill have sat idle, but a plan to
 
 
 ---
-## Live: Treasurer to hand down mid-year budget update
+## Live: Treasurer hands down mid-year budget update
 
 *2026-12-10｜Joshua Boscaini and Annabel Bowles*
 
-Treasurer Jim Chalmers will hand down the government's much-anticipated mid-year budget update this morning. Follow live.
+Treasurer Jim Chalmers has defended the timeline of spending cuts as he hands down the government's much-anticipated mid-year budget update. Follow live.
 
-> 原文出處：[Live: Treasurer to hand down mid-year budget update](https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Treasurer hands down mid-year budget update](https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,13 +208,13 @@ Police say the two vehicles collided head-on just north of the city last night.
 
 
 ---
-## Breaking: Israeli parliament backs new Eisenkot government, ending Netanyahu rule
+## Israeli parliament backs new Eisenkot government, ending Netanyahu rule
 
 *2026-12-10｜Matthew Doran*
 
 Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.
 
-> 原文出處：[Breaking: Israeli parliament backs new Eisenkot government, ending Netanyahu rule](https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Israeli parliament backs new Eisenkot government, ending Netanyahu rule](https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -115,133 +245,3 @@ Police allege the motorcycle was stolen from a shopping centre shortly before a 
 A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.
 
 > 原文出處：[Company drops appeal to work near Cape York Aboriginal cultural heritage sites](https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Doctors warn of struggle to stay afloat as 4000 aged care patients stranded
-
-*2026-12-10｜Stephanie Dalzell*
-
-The number of older Australians left languishing in public hospitals around the country has increased to almost 4,000, and doctors warn they are struggling to stay afloat.
-
-> 原文出處：[Doctors warn of struggle to stay afloat as 4000 aged care patients stranded](https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## High Country radio station broadcasts Neo-Nazi messages
-
-*2026-12-10｜Philippe Perez*
-
-A pirate radio station transmitting in Victoria's High Country has been broadcasting offensive and racist content, including racist and Neo-Nazi messaging and discussion justifying killing police officers.
-
-> 原文出處：[High Country radio station broadcasts Neo-Nazi messages](https://www.abc.net.au/news/2026-12-11/ovens-valley-radio-station-neo-nazi-messaging/107443844)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Triumphalism toned down for Whyalla steelworks 3.0 reveal
-
-*2026-12-10｜Thomas Kelsall*
-
-Burned before, Whyalla locals have plenty of reasons to doubt the "knight in shining armour" narrative that's haunted their steelworks.
-
-> 原文出處：[Triumphalism toned down for Whyalla steelworks 3.0 reveal](https://www.abc.net.au/news/2026-12-11/matt-latimore-says-no-empty-promises-for-whyalla-steelworks/107484710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ex-patient of banned psychiatrist calls out regulator action
-
-*2026-12-10｜Antonia O'Flaherty*
-
-A former patient of a Victorian psychiatrist disciplined over inappropriate behaviour says the regulator never told her about its investigation, despite using her own patient experience to inform its allegations.
-
-> 原文出處：[Ex-patient of banned psychiatrist calls out regulator action](https://www.abc.net.au/news/2026-12-11/psychiatrist-henry-caudle-ahpra-health-regulator-concerns/107479832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mozzies like you more if you drink beer and party hard, study suggests
-
-*2026-12-10｜Jacinta Bowler*
-
-In a quest to find out why some people get bitten more than others, researchers asked people at a Netherlands music festival to roll up their sleeves for science.
-
-> 原文出處：[Mozzies like you more if you drink beer and party hard, study suggests](https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Parents reflect on quick-fire labour that led to surprise home birth
-
-*2026-12-10｜Sarah Forster*
-
-Frantic phone calls and a last-minute ambulance arrival marked the unexpected home birth of baby Sophia.
-
-> 原文出處：[Parents reflect on quick-fire labour that led to surprise home birth](https://www.abc.net.au/news/2026-12-11/parents-reunite-with-paramedics-after-surprise-home-birth/107479650)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What's Winter thinking with big gamble over Hobart stadium?
-
-*2026-12-10｜Adam Langenberg*
-
-Just hours after he split from his party's stadium-supporting position, Dean Winter quit Tasmanian Labor's shadow cabinet. But what's the plan? He'll want a vastly better result than his last big throw of the dice.
-
-> 原文出處：[What's Winter thinking with big gamble over Hobart stadium?](https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How China cracked the 'quasi cartel' of the world's most powerful chips
-
-*2026-12-10｜Phoebe Hosier and Lucia Stein*
-
-Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America’s most advanced technology.
-
-> 原文出處：[How China cracked the 'quasi cartel' of the world's most powerful chips](https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## See how much of your personal information is available online
-
-*2026-12-10｜Julian Fell, Ben Spraggon, and Matt Liddy*
-
-Millions of Australians have been caught up in data breaches this week after cyber attacks on several major brands. Here's how much of your personal information is available online.
-
-> 原文出處：[See how much of your personal information is available online](https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## These three charts show how hard it is to be an Australian artist
-
-*2026-12-10｜Bhakthi Puvanenthiran and Madi Chwasta*
-
-A new report by Creative Australia and Screen Australia dives into stats behind our creative industries. Unsurprisingly, cost of living is having a massive impact.
-
-> 原文出處：[These three charts show how hard it is to be an Australian artist](https://www.abc.net.au/news/2026-12-11/state-of-australian-culture-report-2026/107474210)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Friday news quiz: Hacks, boos, LOLs and a spot of revenge
-
-*2026-12-10｜Lincoln Archer*
-
-You'll turn heads with your score in this week's news quiz, or get booed trying.
-
-> 原文出處：[Friday news quiz: Hacks, boos, LOLs and a spot of revenge](https://www.abc.net.au/news/2026-12-11/december-11-news-quiz/107483988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Heatwave to hit south-east states this weekend
-
-*2026-12-10｜Tom Saunders*
-
-An ongoing heatwave across Australia's north and interior is now spreading back towards south-east states.
-
-> 原文出處：[Heatwave to hit south-east states this weekend](https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## After years of failure, Indigenous policy desperately needs a reset
-
-*2026-12-10｜Michelle Grattan*
-
-The damning new report about racism and violence towards Indigenous people shows just how far the government has strayed from its ambitious aims.
-
-> 原文出處：[After years of failure, Indigenous policy desperately needs a reset](https://www.abc.net.au/news/2026-12-11/indigenous-policy-needs-reset-after-years-of-failure/107485730)｜授權：版權屬澳洲廣播公司（ABC）及公眾

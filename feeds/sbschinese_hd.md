@@ -8,7 +8,7 @@ News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績
 
 Published 10 December 2026 3:07 pm
 
-Updated 15 hrs ago, 4:20 pm
+Updated 17 hrs ago, 4:20 pm
 
 分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 
@@ -50,7 +50,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 9 December 2026 5:26 pm
 
-Updated 1 day ago, 8:01 pm
+Updated 2 days ago, 8:01 pm
 
 墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
 
