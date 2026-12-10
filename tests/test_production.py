@@ -70,6 +70,30 @@ class DedupImageTests(unittest.TestCase):
         self.assertEqual(out.count("<img"), 2)
 
 
+class AdShownTests(unittest.TestCase):
+    # 用戶政策：來源網站嘅真廣告要顯示（多謝來源媒體），分類做 ad 嘅內容搬去文末保留，唔好剔除
+    def test_ad_text_kept_at_end_with_divider(self):
+        html = ('<p>正常段落內容，講述事件經過同背景資料，夠長先叫合格。</p>'
+                '<p>獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。</p>')
+        out = clean_article_html("twreporter", html)
+        self.assertIn("獨立的精神，是自由思想的條件", out)
+        self.assertLess(out.index("正常段落內容"), out.index("廣告說明"))
+        self.assertLess(out.index("廣告說明"), out.index("獨立的精神"))
+
+    def test_ad_image_kept_at_end(self):
+        html = ('<p>正常段落內容，講述事件經過同背景資料。</p>'
+                '<p><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></p>')
+        out = clean_article_html("cna", html)
+        self.assertIn("support.svg", out)
+        self.assertLess(out.index("正常段落內容"), out.index("support.svg"))
+
+    def test_legit_similar_text_kept_inline(self):
+        html = '<p>獨立調查顯示，事件經過多個單位交叉確認，資料來源完整可信。</p>'
+        out = clean_article_html("twreporter", html)
+        self.assertIn("獨立調查顯示", out)
+        self.assertNotIn("廣告說明", out)
+
+
 class MdUrlEncodeTests(unittest.TestCase):
     def test_space_and_parens_encoded(self):
         # hakkanews 實例：blogger 檔名含空格同括號，唔編碼會令 GitHub render 變殘缺文字
