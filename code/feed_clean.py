@@ -10,7 +10,7 @@
 import html as html_mod
 import os
 import re
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 _ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
 _TAG_RE = re.compile(r"<[^>]+>")
@@ -720,3 +720,13 @@ def atomic_write_text(path, text):
         except OSError:
             pass
         raise
+
+
+def md_url_encode(url):
+    """Markdown 連結目的地專用編碼：空格、括號、角括號等會令 parser 斷 syntax 嘅字元轉做 %XX。
+
+    例如 blogger 檔案名 `merged-images-stamped (1).png` 含空格同括號，原文入
+    `![alt](url)` 會俾 GitHub 當文字顯示（leftover syntax）；編碼後先識 render 做圖片。
+    已有嘅 %XX 唔會雙重編碼（% 喺 safe 入面）。HTML（XML）唔使行呢個，quoted attr 本身安全。
+    """
+    return quote(url, safe=":/?#[]@!$&'*,;=%-._~")

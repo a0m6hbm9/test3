@@ -76,7 +76,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
-from feed_clean import atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, unescape_feed_xml, unescape_text_deep
+from feed_clean import atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, md_url_encode, unescape_feed_xml, unescape_text_deep
 from _concurrency import detect_cpu_cores, worker_count
 
 SOURCE = 'ABC News English（澳洲廣播公司英文）'
@@ -996,7 +996,7 @@ def build_markdown(items, hd=False):
                     if img_src.startswith("http"):
                         alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
                         lines.append("")
-                        lines.append("![" + (alt_txt or "圖片") + "](" + img_src + ")")
+                        lines.append("![" + (alt_txt or "圖片") + "](" + md_url_encode(img_src) + ")")
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not _is_junk_text(text):
@@ -1009,7 +1009,7 @@ def build_markdown(items, hd=False):
                     lines.append("")
                     lines.append(bare)
         lines.append("")
-        lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
+        lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + LICENSE)
         lines.append("")
     return "\n".join(lines)
 

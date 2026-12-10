@@ -16,7 +16,7 @@
 
 歐洲瞬間啞火! 俄羅斯核武威脅英法德: 我管你真假, 美國敢下場核戰? [閱讀全文: https://is.gd/FFa4SF] 一場英法領導人通話拱火俄烏衝突，拖延戰爭到2029年的錄音把整個歐洲架在火上烤了！現在事情鬧大了，英法都不敢承認真假，俄羅斯暴怒，從梅德韋傑夫的發言來看，老毛子才不管你真的假的，直接核武威脅拱火最積極的英法德，就算用核武炸了英法德又如何？美國敢下場與俄羅斯打一場核戰？
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimCHnZh8Oxk4UeXa0-IRkdTYbYmCNZpqTUcLWqIxB33GuF-ibUtyVlWopt5NnMd6d_xPvdCOkQF5_vfvxp-qm9glgWxBPUyhRsqtNWG10rD7tMrQZdKzuZlOTlQZLtd60XdKT02I-v3beYEfOWAErhNUJgENib5P14A9Cma32fyypHULbNYoM3Yh4sUVI/s1600/merged-images-stamped (1).png)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimCHnZh8Oxk4UeXa0-IRkdTYbYmCNZpqTUcLWqIxB33GuF-ibUtyVlWopt5NnMd6d_xPvdCOkQF5_vfvxp-qm9glgWxBPUyhRsqtNWG10rD7tMrQZdKzuZlOTlQZLtd60XdKT02I-v3beYEfOWAErhNUJgENib5P14A9Cma32fyypHULbNYoM3Yh4sUVI/s1600/merged-images-stamped%20%281%29.png)
 
 ![社群流傳的英法領導人通話貼文截圖](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbxh-Ncq4eXTnEvsa7wqAoDRPCW47iXI5I5F85SN-JDLd6cvvFBdSdKK_tSHG4W85RV6t2dpAn6ZO6GnyXSlReVzSBzEwAzsE3jrfFug2VdeK_KB2B5qP2B_whItcCZ_fySnToIdQxsuO1Y1FLquKlyC7iLdhiGB-YHLyd-PSvdwTCzI3EMWNjfiUe_e0/s1600/clipboard.jpeg)
 
@@ -1730,13 +1730,13 @@ IP的影視化所要投注的心力和曠日費時，不亞於新創。火紅的
 
 「不值得為台灣開戰」民調：僅11%美選民支持出兵保台
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjBTwGjqXj7CgrN0cbKYW3bhM_GLWvOtV_ew4r9JKspLv_N_FySv5yBNOYbpCrgLfZ9BXBjUYJzzxKs5IZpNBD4KQjGksI95DuZWDAq4uK90Os6b-g8HCW2Ofha1OEws2FQ9CpzqtXzz2GSHZ6HPF1dioApS4lBeJTN0Q3awMk6o9sLPblzxvkEoCALPM/s1600/截圖 2026-12-08 下午6.54.31-stamped.png)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjBTwGjqXj7CgrN0cbKYW3bhM_GLWvOtV_ew4r9JKspLv_N_FySv5yBNOYbpCrgLfZ9BXBjUYJzzxKs5IZpNBD4KQjGksI95DuZWDAq4uK90Os6b-g8HCW2Ofha1OEws2FQ9CpzqtXzz2GSHZ6HPF1dioApS4lBeJTN0Q3awMk6o9sLPblzxvkEoCALPM/s1600/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8B%E5%8D%886.54.31-stamped.png)
 
 ReThink Media 委託 YouGov 在 2026 年 11 月 12 至 16 日，以網路調查訪問 1,800 名美國登記選民； 發布方 列出的誤差範圍為正負 2.6 個百分點。 原始資料第 4 頁第 24 題 假設中國對台灣發動軍事攻擊，請受訪者選最接近自己看法的美國應對方式。結果如下：
 
 （1）31%：僅以外交與經濟措施支持台灣，不採取軍事介入。 （2）35%：在外交與經濟措施之外，提供軍事援助，但不派遣美軍。 （3）11%：在軍援之外派遣美軍防衛台灣，即使這意味著與中國開戰。 （4）23%：不確定。
 
-![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZunHUCE23yN6Dj09ZCsxXZi_H0qN6ewfIfNqfQPHgJyZginCkiTkJTv2yRZKPBZ_rat3gvIFvVteW110ktV2084-QSx1MbVOKrKNVtShjAUSasHVy95mI_1Wiov9XhChyphenhyphenkprLLyRRmnEiTqxKOQiCU6OnRDQExer0i1-babYH5u-CK0JmA5dLvplchOk/s1600/MyGoPen-YouGov-選擇援台方案.png)
+![圖片](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZunHUCE23yN6Dj09ZCsxXZi_H0qN6ewfIfNqfQPHgJyZginCkiTkJTv2yRZKPBZ_rat3gvIFvVteW110ktV2084-QSx1MbVOKrKNVtShjAUSasHVy95mI_1Wiov9XhChyphenhyphenkprLLyRRmnEiTqxKOQiCU6OnRDQExer0i1-babYH5u-CK0JmA5dLvplchOk/s1600/MyGoPen-YouGov-%E9%81%B8%E6%93%87%E6%8F%B4%E5%8F%B0%E6%96%B9%E6%A1%88.png)
 
 前三項合計 77%，是選擇題目所列任一援台方式的比例 ；其中 66% 選的是援台但不派兵的兩種方案。這題沒有提供「完全不援助台灣」的選項，也不是逐一詢問是否贊成每種做法。因此，77% 不宜解讀為所有美國民眾無條件支持台灣，23% 也不能算成反對援台。
 

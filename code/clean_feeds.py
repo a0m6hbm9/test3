@@ -32,6 +32,7 @@ from feed_clean import (  # noqa: E402
     crossdup_srcs,
     crossdup_texts,
     img_identity,
+    md_url_encode,
     real_src,
     repair_malformed_url,
     unescape_feed_xml,
@@ -58,7 +59,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS_DIR = os.path.join(ROOT, "feeds")
 
 META_LINE_RE = re.compile(r"^\*([^*]+)\*$")
-IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)$")
+IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\((.+)\)$")
 ATTR_LINE_RE = re.compile(r"^> 原文出處：")
 CONTENT_RE = re.compile(r"(<content:encoded>)(.*?)(</content:encoded>)", re.S)
 ITEM_BLOCK_RE = re.compile(r"<item>.*?</item>", re.S)
@@ -139,7 +140,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         if line.startswith(IMAGE_LINE_PREFIX):
             m = IMG_LINE_RE.match(line)
             if m:
-                line = "![" + m.group(1) + "](" + repair_malformed_url(m.group(2)) + ")"
+                line = "![" + m.group(1) + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
                 src = real_src(m.group(2))
                 ident = img_identity(m.group(2))
                 if ident in seen_img_ids:
@@ -190,12 +191,21 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         for ad in ads:
             result = result + [ad, ""]
     result = result + [""]
+    def _encode_attr_url(line):
+        # URL 含未編碼括號嗰陣，[^)] 會截斷；用「)｜」做終止符先啱
+        m = re.match(r"^(> 原文出處：\[.*?\]\()(.+?)(\)｜.*)$", line)
+        if m:
+            return m.group(1) + md_url_encode(m.group(2).strip()) + m.group(3)
+        return re.sub(r"\]\(([^)]*)\)", lambda mm: "](" + md_url_encode(mm.group(1).strip()) + ")", line, count=1)
+
     tail = [
-        re.sub(
-            r"(^> 原文出處：\[)(.*?)(\]\()",
-            lambda m: m.group(1) + _clean_t(slug, m.group(2)) + m.group(3),
-            l,
-            count=1,
+        _encode_attr_url(
+            re.sub(
+                r"(^> 原文出處：\[)(.*?)(\]\()",
+                lambda m: m.group(1) + _clean_t(slug, m.group(2)) + m.group(3),
+                l,
+                count=1,
+            )
         )
         if ATTR_LINE_RE.match(l)
         else l
@@ -208,8 +218,9 @@ def _article_link(lines):
     for line in lines:
         if ATTR_LINE_RE.match(line):
             # 注意：標題本身可以有括號（如「SBS新聞 (2026 年 12 月 9 日)」），
-            # 要抽 markdown 連結嘅 ](...)，唔可以抽第一組括號
-            m = re.search(r"\]\(([^)]+)\)", line)
+            # 要抽 markdown 連結嘅 ](...)，唔可以抽第一組括號；URL 本身都可能有未編碼括號，
+            # 用「)｜」做終止符（授權尾註分隔）先唔會截斷
+            m = re.search(r"\]\((.+?)\)｜", line) or re.search(r"\]\(([^)]+)\)", line)
             return m.group(1).strip() if m else ""
     return ""
 
@@ -421,7 +432,8 @@ def main():
     slugs = set(sys.argv[1:])
     md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
     if slugs:
-        md_files = [p for p in md_files if os.path.splitext(os.path.basename(p))[0] in slugs]
+        expanded = slugs | {s + "_hd" for s in slugs}
+        md_files = [p for p in md_files if os.path.splitext(os.path.basename(p))[0] in expanded]
     md_files = [p for p in md_files if os.path.basename(p) != "README.md"]
     for md_path in md_files:
         slug = os.path.splitext(os.path.basename(md_path))[0]

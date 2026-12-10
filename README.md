@@ -1,7 +1,5 @@
 # 可轉載中文媒體 RSS 管線 · Reproducible Chinese Media RSS Pipeline
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a0m6hbm9/test3)
-
 61 個 Python 腳本，抓取 13 個獨立／公民媒體與 48 個公帑資助公共媒體來源（繁體、簡體、粵語與英文版本）的可全文轉載中文文章，產生 RSS 2.0（`feeds/<slug>.xml`）與 Markdown 彙總（`feeds/<slug>.md`），每個 feed 上限 100 篇、含完整全文。圖片經 wsrv.nl 等比例壓縮（不裁剪，w=800、webp，每張 ≤100 KB），位置依原文排版。各來源資訊集中於 [`feeds/README.md`](feeds/README.md) 索引。
 
 61 Python scripts that fetch fully-reproducible Chinese articles from 13 independent/citizen media outlets and 48 publicly funded public-media sources (Traditional, Simplified, Cantonese, and English editions), producing RSS 2.0 (`feeds/<slug>.xml`) plus Markdown digests (`feeds/<slug>.md`), at most 100 full-text items per feed. Images are proxied through wsrv.nl with proportional scaling only (no cropping, w=800, WebP, ≤100 KB each), placed as in the original pages. Per-source details are collected in the [`feeds/README.md`](feeds/README.md) index.

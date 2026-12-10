@@ -350,7 +350,7 @@
 
 *2026-12-01*
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252F9v5ToPDzslaF7sIKxtcSWmedia%2520(10).jpeg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252F9v5ToPDzslaF7sIKxtcSWmedia%2520%2810%29.jpeg)
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -488,7 +488,7 @@
 
 蒙通社乌兰巴托12月2日电，蒙古国功勋运动员额·索德诺木皮勒杰在巴林首都麦纳麦举行的世界残疾人力量举锦标赛中夺得了冠军。
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252F4gaTB9QPudOOyOVEyXwf9media%2520(1).jpeg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252F4gaTB9QPudOOyOVEyXwf9media%2520%281%29.jpeg)
 
 蒙古国功勋运动员额·索德诺木皮勒杰成为两届世界冠军
 
@@ -510,7 +510,7 @@
 
 蒙通社乌兰巴托12月1日电，亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。目前，已有来自21个国家的370余名运动员报名参赛。蒙古国将派出约70名运动员参加比赛。
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252Fow3lWTJwAcEfuJikGPW7Ymedia%2520(1).jpg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252Fow3lWTJwAcEfuJikGPW7Ymedia%2520%281%29.jpg)
 
 亚洲成人组及大师组力量举锦标赛将于12月2日至10日在乌兰巴托市举行。
 
@@ -1016,7 +1016,7 @@
 
 *2026-12-02*
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FF4DIr6qebo7LvL5whdRUw3-165814-193642700%2520(1).jpg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FF4DIr6qebo7LvL5whdRUw3-165814-193642700%2520%281%29.jpg)
 
 蒙通社乌兰巴托12月2日电， 联合国教科文组织保护非物质文化遗产政府间委员会第21届常会于11月30日在中国厦门开幕。
 
@@ -1038,7 +1038,7 @@
 
 蒙通社乌兰巴托11月29日电，“Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FVmxuRhHNgxyTid6kTzn5pmedia%2520(9).jpeg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FVmxuRhHNgxyTid6kTzn5pmedia%2520%289%29.jpeg)
 
 **“草原之少女”舞蹈团第三次夺得世界冠军**
 
@@ -1062,7 +1062,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
-![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FjVvCVmLK1QpJJCTUdQmq4media%2520(4).jpeg)
+![圖片](https://montsame.mn/cn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FjVvCVmLK1QpJJCTUdQmq4media%2520%284%29.jpeg)
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 

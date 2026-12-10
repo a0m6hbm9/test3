@@ -14,7 +14,7 @@ from unittest import mock
 CODE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code")
 sys.path.insert(0, CODE_DIR)
 
-from feed_clean import atomic_write_text  # noqa: E402
+from feed_clean import atomic_write_text, md_url_encode  # noqa: E402
 
 
 def _load(name):
@@ -54,6 +54,19 @@ class AtomicWriteTests(unittest.TestCase):
                     atomic_write_text(p, "broken")
             self.assertEqual(open(p, encoding="utf-8").read(), "original")
             self.assertEqual([f for f in os.listdir(d) if ".tmp" in f], [])
+
+
+class MdUrlEncodeTests(unittest.TestCase):
+    def test_space_and_parens_encoded(self):
+        # hakkanews 實例：blogger 檔名含空格同括號，唔編碼會令 GitHub render 變殘缺文字
+        self.assertEqual(
+            md_url_encode("https://e.com/merged-images-stamped (1).png"),
+            "https://e.com/merged-images-stamped%20%281%29.png",
+        )
+
+    def test_normal_and_preencoded_untouched(self):
+        self.assertEqual(md_url_encode("https://e.com/a.jpg?w=800&trim=1"), "https://e.com/a.jpg?w=800&trim=1")
+        self.assertEqual(md_url_encode("https://e.com/a%20b.png"), "https://e.com/a%20b.png")
 
 
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
