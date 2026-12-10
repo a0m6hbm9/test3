@@ -14,7 +14,7 @@ from unittest import mock
 CODE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code")
 sys.path.insert(0, CODE_DIR)
 
-from feed_clean import atomic_write_text, md_url_encode  # noqa: E402
+from feed_clean import atomic_write_text, clean_article_html, md_url_encode  # noqa: E402
 
 
 def _load(name):
@@ -56,6 +56,20 @@ class AtomicWriteTests(unittest.TestCase):
             self.assertEqual([f for f in os.listdir(d) if ".tmp" in f], [])
 
 
+class DedupImageTests(unittest.TestCase):
+    def test_same_image_variants_deduped_within_article(self):
+        html = ('<p>序文</p><img src="https://e.com/a.jpg?w=600">'
+                '<p>中段</p><img src="https://e.com/a.jpg?w=1200">'
+                '<img src="https://e.com/a.jpg?w=600">')
+        out = clean_article_html("yahoo", html)
+        self.assertEqual(out.count("<img"), 1)
+
+    def test_different_images_kept(self):
+        html = '<img src="https://e.com/a.jpg"><img src="https://e.com/b.jpg">'
+        out = clean_article_html("yahoo", html)
+        self.assertEqual(out.count("<img"), 2)
+
+
 class MdUrlEncodeTests(unittest.TestCase):
     def test_space_and_parens_encoded(self):
         # hakkanews 實例：blogger 檔名含空格同括號，唔編碼會令 GitHub render 變殘缺文字
@@ -89,6 +103,29 @@ class GeneratedTemplateTests(unittest.TestCase):
                 generated._rotate_cache_if_oversized(p)
             self.assertFalse(os.path.exists(p))  # 超限輪換
 
+    def test_parse_date_tz_abbrev_formats(self):
+        # NHK JSON-LD 實例：JST+0900 唔識認就跌落正文 fallback 撞中 1996 年歷史日期
+        dt = generated._parse_date("2026-12-07T13:56:50 JST+0900")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day, dt.utcoffset().total_seconds()), (2026, 12, 7, 32400))
+        dt2 = generated._parse_date("2026-12-07 13:56:50 JST")
+        self.assertIsNotNone(dt2)
+        self.assertEqual(dt2.utcoffset().total_seconds(), 32400)
+        dt3 = generated._parse_date("2026-12-07T13:56:50+0900")
+        self.assertIsNotNone(dt3)
+        self.assertEqual(dt3.utcoffset().total_seconds(), 32400)
+
+    def test_extract_published_prefers_meta_over_body_history_date(self):
+        from bs4 import BeautifulSoup
+        html = ('<html><head><meta property="article:published_time" '
+                'content="2026-12-07T13:56:50 JST+0900"></head><body>'
+                '<p>广岛原爆圆顶屋在1996年12月7日被列为世界遗产，到12月7日已整整30年。</p>'
+                '</body></html>')
+        soup = BeautifulSoup(html, "lxml")
+        dt = generated._extract_published(soup, "https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87458/")
+        self.assertIsNotNone(dt)
+        self.assertEqual(dt.year, 2026)
+
     def test_atomic_write_delegates(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "out.xml")
@@ -121,6 +158,16 @@ class ValidateFeedsTests(unittest.TestCase):
             self.assertEqual(bad, set())
             self.assertEqual(stats["items"], 2)
             self.assertEqual(stats["pubdates"], 2)
+
+    def test_implausible_dates_flagged(self):
+        with tempfile.TemporaryDirectory() as d:
+            _write_pair(d, pub="<pubDate>Sat, 07 Dec 1996 00:00:00 +0000</pubDate>")
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+        with tempfile.TemporaryDirectory() as d:
+            _write_pair(d, pub="<pubDate>Wed, 09 Dec 2099 01:02:03 +0000</pubDate>")
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
 
     def test_missing_pubdate_and_pair_flagged(self):
         with tempfile.TemporaryDirectory() as d:

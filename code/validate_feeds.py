@@ -13,6 +13,7 @@ import os
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,10 +66,19 @@ def validate(feeds_dir):
                 bad.add(base)
             else:
                 try:
-                    parsedate_to_datetime(pub)
-                    stats["pubdates"] += 1
+                    dt = parsedate_to_datetime(pub)
                 except Exception:
                     print(f"FAIL {stem}: pubDate 無法解析：{pub!r}")
+                    bad.add(base)
+                    continue
+                stats["pubdates"] += 1
+                # 日期合理性：<2000 年多數係正文歷史日期誤抽（NHK 1996 年事件實例），未來日期同理
+                dt_utc = dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+                if dt_utc.year < 2000:
+                    print(f"FAIL {stem}: pubDate 年份不合理（可能誤抽內文歷史日期）：{pub!r}（{link or title[:30]}）")
+                    bad.add(base)
+                elif dt_utc > datetime.now(timezone.utc) + timedelta(days=2):
+                    print(f"FAIL {stem}: pubDate 係未來日期：{pub!r}（{link or title[:30]}）")
                     bad.add(base)
         if n_items == 0:
             print(f"FAIL {stem}: 冇任何 item")

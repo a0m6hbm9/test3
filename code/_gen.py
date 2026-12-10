@@ -250,6 +250,25 @@ def _parse_date(raw):
         return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
     except Exception:
         pass
+    # JST+0900 類「時區縮寫+offset」格式（NHK JSON-LD）：標準 parser 都唔認縮寫，
+    # 剝走縮寫、offset 補冒號再試；唔修會跌落正文日期線 fallback 撞中內文歷史日期（1996 年事件）
+    norm = re.sub(r"\\s*([A-Z]{2,5})([+-]\\d{2}:?\\d{2}(?::\\d{2})?)\\s*$", r"\\2", raw)
+    norm = re.sub(r"([+-]\\d{2})(\\d{2})$", r"\\1:\\2", norm)
+    if norm != raw:
+        try:
+            dt = datetime.fromisoformat(norm.replace("Z", "+00:00"))
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
+        except Exception:
+            pass
+    # 淨縮寫冇 offset：只認無歧義嘅亞洲時區縮寫（CST 有歧義唔好亂估）
+    m_abbr = re.match(r"^(\\d{4}-\\d{1,2}-\\d{1,2})[T ](\\d{1,2}:\\d{2}(?::\\d{2})?)\\s+([A-Z]{2,5})$", raw)
+    _TZ_ABBR = {"JST": "+09:00", "KST": "+09:00", "UTC": "+00:00", "GMT": "+00:00"}
+    if m_abbr and m_abbr.group(3) in _TZ_ABBR:
+        try:
+            dt = datetime.fromisoformat(m_abbr.group(1) + "T" + m_abbr.group(2) + _TZ_ABBR[m_abbr.group(3)])
+            return dt
+        except Exception:
+            pass
     raw = re.sub(r"(\\d)\\s+(年|月|日)", r"\\1\\2", raw)
     raw = re.sub(r"(年|月)\\s+(\\d)", r"\\1\\2", raw)
     m_cn = re.search(r"((?:19|20)\\d\\d)年([一二三四五六七八九十]{1,3})月(\\d{1,2})日", raw)
@@ -544,6 +563,14 @@ def _extract_published(soup, url):
             parsed = _parse_date(m.group(0))
             if parsed:
                 return parsed
+    # URL 入面嘅緊湊日期（NHK /20261207de.../ 嗰種）優先過正文日期線：
+    # 正文第一個完整日期好可能係內文提到嘅歷史事件日期（例：NHK 文章內文「1996年12月7日被列為世界遺產」）
+    url_compact = re.search(r"[-_/]((?:19|20)\\d\\d)(\\d\\d)(\\d\\d)(?:[_\\-./a-zA-Z]|$)", url)
+    if url_compact:
+        try:
+            return datetime(int(url_compact.group(1)), int(url_compact.group(2)), int(url_compact.group(3)), tzinfo=timezone.utc)
+        except ValueError:
+            pass
     # 正文開頭嘅撰稿日期線（例如「金边2026年12月8日」）
     head_text = " ".join(p.get_text(" ", strip=True) for p in soup.find_all("p")[:8])
     head_text = re.sub(r"(\\d)\\s+(年|月|日)", r"\\1\\2", head_text)
@@ -567,12 +594,6 @@ def _extract_published(soup, url):
     if url_date:
         try:
             return datetime(int(url_date.group(1)), int(url_date.group(2)), 1, tzinfo=timezone.utc)
-        except ValueError:
-            pass
-    url_compact = re.search(r"[-_/]((?:19|20)\\d\\d)(\\d\\d)(\\d\\d)(?:[_\\-./a-zA-Z]|$)", url)
-    if url_compact:
-        try:
-            return datetime(int(url_compact.group(1)), int(url_compact.group(2)), int(url_compact.group(3)), tzinfo=timezone.utc)
         except ValueError:
             pass
     return None
