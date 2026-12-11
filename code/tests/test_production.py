@@ -11,7 +11,7 @@ import tempfile
 import unittest
 from unittest import mock
 
-CODE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code")
+CODE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CODE_DIR)
 
 from feed_clean import atomic_write_text, clean_article_html, md_url_encode  # noqa: E402

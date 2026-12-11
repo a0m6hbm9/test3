@@ -18,6 +18,7 @@ MAX_ITEMS=3 python3 code/<slug>.py      # 平價驗證跑法
 python3 code/_gen.py                    # 重新生成全部 61 個源腳本
 python3 code/build_index.py             # 重新生成 feeds/README.md 索引
 python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參數 = 全部）
+python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/）
 ```
 
 每個腳本嘅結束代碼：`0` 成功、`2` 咩都抓唔到（唔寫任何檔）、`130` SIGINT/SIGTERM。
@@ -167,8 +168,8 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   要合法、每篇有可解析 `pubDate`、省流／高清四檔配對齊全、冇 U+FFFD；
   壞檔 revert 返 `origin/main` 版，唔入 commit。
 - `code/requirements.txt` 已加版本上限，唔好放返純 `>=`。
-- 回歸測試：`python3 -m unittest discover -s tests -v`
-  （`tests/test_production.py`，8 個測試：atomic write、日期解析、cache 輪換、feed 驗證）。
+- 回歸測試：`python3 -m unittest discover -s code/tests -v`
+  （`code/tests/test_production.py`，8 個測試：atomic write、日期解析、cache 輪換、feed 驗證）。
 - 2026-12-10 遠端樹驗證數字：122 XML／6958 篇／6958 pubDate／61 對 `_hd`／
   xml_audit 0 issues；`git ls-files` 同全部歷史都冇 `AGENTS.md`。
 
@@ -184,14 +185,14 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   0 缺失／0 超過 1 日偏差（1 日差係時區邊界，正常）。
 - 重複圖片審計結論：exact／identity／同 path 唔同 host 三層都係 0 篇；
   blogger `clipboard.jpeg` 係唔同上傳檔名撞名（md5 唔同），唔好用 basename 去重。
-  `clean_article_html` 嘅 identity 去重已有回歸測試（`tests/test_production.py`，15 測試）。
+  `clean_article_html` 嘅 identity 去重已有回歸測試（`code/tests/test_production.py`，15 測試）。
 
 ## 廣告政策（2026-12-10 用戶確認：顯示真廣告，多謝來源）
 
 - 來源網站／媒體嘅真廣告要顯示喺 feed 入面（多謝佢哋嘅工作），分類做 `ad`
   嘅內容**保留並搬去文章末尾**（署名尾註之前），加 `AD_DIVIDER`
   「廣告說明：以下廣告由來源網站提供。Ads below are served by the source website.」
-  分隔。唔好改做剔除；`tests/test_production.py` 有 `AdShownTests` 鎖實呢個行為。
+  分隔。唔好改做剔除；`code/tests/test_production.py` 有 `AdShownTests` 鎖實呢個行為。
 - `junk`（logo、debug、cookie consent、追蹤圖等唔屬於文章內容嘅樣板）照剔，
   唔好同真廣告混為一談。跨文章去重對 ad 有豁免（`classify != "ad"` 先計 crossdup），
   唔好改。

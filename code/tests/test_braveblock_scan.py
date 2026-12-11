@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 
-CODE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code")
+CODE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CODE_DIR)
 
 import scan_blocked_urls as scan  # noqa: E402
