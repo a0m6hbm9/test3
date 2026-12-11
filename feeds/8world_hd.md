@@ -1,3 +1,33 @@
+## 网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Funtitled_design_1.jpg%3Fitok%3D1YNoaDJr&q=75)
+
+一名网红拍到三名年轻人在鱼尾狮雕像旁的石阶上违规钓鱼。（图：Facebook/托哥Torres）
+
+有外国网红在本地鱼尾狮公园拍摄视频时，将三名年轻人违规钓鱼的行为也拍入片中。公用事业局对此表示，将加强在鱼尾狮公园的巡逻执法工作。
+
+一名网红昨天（10日）在Facebook发布的视频中，拍到三名年轻人各自手持鱼竿，在鱼尾狮雕像旁的石阶上钓鱼。
+
+其中一人还成功钓到了一条身上带有黑白相间条纹的鱼。
+
+网红随后也用夹鱼器将鱼高高举起，面带笑容地向镜头展示钓获的“战利品”。
+
+公用事业局（PUB）答复《8视界新闻网》询问时表示，当局将加强在鱼尾狮公园的巡逻执法工作。
+
+鱼尾狮公园旁的滨海蓄水池虽然是其中一个获准垂钓的蓄水池，但公众必须在划定的区域内钓鱼。而根据公用局网站资料，鱼尾狮公园周边水域并不在指定钓鱼区域内。 在指定钓鱼区以外的地方钓鱼，初犯者可能接获警告信或被罚款。重犯者则可能被控上法庭，一旦罪成，可被罚款最高3000元。
+
+公用局也呼吁公众，若目睹违规钓鱼活动，可拨打24小时热线1800 2255 782，或通过当局的 网上反馈表格举报 。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
+> 原文出處：[网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法](https://www.8world.com/singapore/youths-caught-fishing-illegally-3367456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 首届大型游戏盛会本地登场 旅游局看好电竞旅游潜力
 
 *2026-12-11*
@@ -11,6 +41,8 @@
 活动执行制作人郭展飞认为：“只要展览内容具有独特性，就有望受到本地市场欢迎。” 受访卡牌收藏业者也表示，这类活动有助他们开拓新商机，甚至已有其他活动主办方邀请他们参与海外活动。
 
 我国明年将迎来多项国际电竞和游戏赛事，包括1月的EVO新加坡站、3月的BLAST Premier公开赛，以及8月的宝可梦世界锦标赛。 除了竞技赛事，旅游局也看好综合性质的游戏嘉年华的发展潜力，并会继续同本地和国际活动主办方合作，探讨引进具有独特体验、能够吸引海外游客的活动。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -54,15 +86,13 @@
 
 婚姻与生育政策检讨工作小组将在2027年初公布完整建议。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
-
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[育儿假新制后年生效 政府明年起承担全部育儿假费用](https://www.8world.com/singapore/enhanced-childcare-leave-implementation-3367451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖
+## 《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖
 
 *2026-12-11*
 
@@ -82,13 +112,17 @@ Formerly known as the Promax Awards, the GEMA Awards Global recognises outstandi
 
 "Tuesday Report: Shophouses Through the Ages"" is a six-part Chinese-language documentary series launched by Mediacorp, focusing on conserved local shophouses built between the 1840s and the 1960s. Through visits to conservation areas in Chinatown, Jalan Besar, Little India, Joo Chiat and Kampong Glam, the programme explores the human landscape amid old and new, the emotional bonds between people and shophouses, and fresh stories.
 
+新传媒时事节目《星期二特写：店屋话今昔》片头和片尾拿下全球娱乐营销学院奖（GEMA Awards Global）银奖。
+
 获奖名单今天（11日）出炉，由新传媒和威旺制作室WOWstudio Production参与制作的《星期二特写：店屋话今昔》片头赢得银奖肯定。
 
 Shophouses Through The Ages
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
-> 原文出處：[《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -112,7 +146,7 @@ Shophouses Through The Ages
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -148,7 +182,7 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 
 public utilities board
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -198,7 +232,7 @@ public utilities board
 
 推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -213,6 +247,8 @@ public utilities board
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fcourt.jpg%3Fitok%3DckajKPOl&q=75)
 
 一名56岁本地男子涉嫌向社会及家庭发展部职员行贿，试图促使自己的社区关怀计划援助申请获批，今天（11日）在国家法院被控。 新传媒亚洲新闻台CNA报道，被告Ashraf Azelde Mohammed共面对四项控状，包括一项贪污罪名和三项向公职人员提供虚假资料的罪名。 他在庭上表示有意认罪，案件定于12月29日再次开庭。 根据贪污调查局的资料，被告涉嫌在今年4月6日，向一名社会援助经理提供至少20元，试图促使对方协助批准他的社区关怀计划援助申请。不过，这名职员拒绝收钱，警方随后将案件转交贪污调查局调查。 被告也涉嫌在今年2月到4月间，向同一名社会援助经理提交一封信，谎称自己的收入为750元。他知道，这份资料可能促使对方处理他的援助申请，以供审批。 此外，被告涉嫌在今年9月4日向警方虚报，声称自己遗失了一个黑色袋子，里面装有新加坡护照和200元现金。他当时知道，警方会因此展开调查。 四天后，也就是9月8日，他涉嫌将这份虚假报案记录提交给移民与关卡局职员，试图让对方处理他的护照补发申请。 社区关怀计划是社会及家庭发展部提供的援助计划，为有需要的个人和家庭提供经济援助和社会支持，帮助他们应付日常生活开销。 根据现行法律，如果贪污罪名成立，被告可被判最长五年监禁、罚款最高10万元，或两者兼施。 至于提供虚假资料的罪名，一旦罪成，可被判最长两年监禁、罚款，或两者兼施。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -246,7 +282,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -300,7 +336,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 我国铁人三项国家运动员 李康正（Russell Lee）最近在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 > 原文出處：[陆路交通管理局将加大执法力度 取缔重型车辆超载](https://www.8world.com/singapore/lta-overload-vehicle-enforcement-3367021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -346,7 +382,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 《水獭小分队》则是面向年轻观众的互动剧目，而《十二怒汉》将在明年由全新的12名演员阵容演出。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -364,57 +400,11 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 另一名应届毕业生是新加坡国立大学电脑科学系的Samuel Cheong。他通过人工智能学徒培训计划累积工作经验，有机会参与企业的人工智能项目，提出解决方案。 不过，由于所参与的培训计划即将结束，他也开始积极寻找全职工作，接受职业导师的指导。 人力资源顾问Maira Jamall指出，虽然Samuel的简历内容相当全面，但雇主更希望看到求职者过去取得的实际成果，以及能够为企业带来的价值。 她因此建议Samuel在选择工作时，除了考虑薪金，也关注职业发展前景，以及有关职位能否帮助他实现长远目标。 Samuel在听取意见后，改变原本广撒网的求职方式，针对不同职位调整简历，并更积极地参与招聘会和业界交流活动，争取直接同招聘主管接触的机会，僚机企业对人才的需求。 此外，他还利用技能及人力发展局推出的工具CareersFinder，根据自身所具备的技能和目标，配对合适的工作。 经过数月摸索，两名毕业生都逐渐改变了求职方式。Priscilla不再只是通过网上平台提交申请，而是更主动向雇主跟进申请进度，并向其他人了解不同的职业发展途径。她最终在大众传播领域找到了工作。 Samuel也成功获得人工智能领域的全职工作。他说：“现在回想起整个求职过程，我认为除了掌握专业技能，保持热忱和愿意学习的态度也非常重要。”
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[应届毕业生投简历频碰壁 年轻求职者该如何突围？](https://www.8world.com/singapore/fresh-graduate-job-search-strategy-3367036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 平安夜和元旦前夕 地铁及56条巴士路线延长服务时间
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fbus.jpg%3Fitok%3Dn4QidVGD&q=75)
-
-本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间。（图：TODAY/Ooi Boon Keong）
-
-本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间，方便晚归的公众。
-
-新捷运今天（11日）发新闻稿表示，滨海市区线、东北线和盛港—榜鹅轻轨将在平安夜延长服务约一小时15分钟，元旦前夕则延长约两小时15分钟。
-
-SMRT运营的南北线、东西线、环线和汤申—东海岸线，也将在这两个节日前夕延长服务。
-
-平安夜，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（25日）凌晨1点04分和1点06分发车。
-
-东北线从港湾和榜鹅海岸站出发的末班车，则分别在凌晨1点17分和12点43分出发。
-
-盛港和榜鹅轻轨的末班车，分别在凌晨1点54分和1点56分发车。
-
-SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车；东西线从政府大厦站出发的末班车，则在凌晨1点22分发车。
-
-环线从滨海湾站出发的双向末班车，分别在凌晨1点01分和1点21分发车。汤东线从兀兰北站和碧湾站出发的末班车，则分别在凌晨12点48分和1点发车。
-
-元旦前夕，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（2027年1月1日）凌晨2点02分和2点04分发车。
-
-东北线从港湾站开往榜鹅海岸站的末班车，将在凌晨2点16分出发；反方向则在凌晨1点43分发车。盛港和榜鹅轻轨的末班车，分别在凌晨2点53分和2点56分发车。
-
-南北线从政府大厦站开往裕廊东站和滨海南码头站的末班车，将分别在凌晨2点15分和1点55分出发。东西线从政府大厦站双向出发的末班车，则均在凌晨2点15分发车。
-
-环线从滨海湾站出发的双向末班车，分别在凌晨2点08分和2点13分发车。汤东线从兀兰北站和双溪勿洛站出发的末班车，则分别在凌晨1点48分和1点56分发车。
-
-不过，武吉班让轻轨和樟宜机场支线的服务时间保持不变。
-
-巴士方面，配合地铁服务延长，56条巴士路线也将在平安夜和元旦前夕延长服务时间。
-
-另外，由于不少公司在这两个节日前夕提早结束办公，59条巴士路线的傍晚班次将提前运行，早上班次则保持不变。
-
-公众可查阅各公共交通业者公布的时间表，确认个别路线及车站的末班车时间。
-
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
-
-![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
-
-> 原文出處：[平安夜和元旦前夕 地铁及56条巴士路线延长服务时间](https://www.8world.com/singapore/train-and-bus-service-changes-on-xmas-and-new-year-eve-3366956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -472,6 +462,8 @@ SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车�
 
 若认定内坦亚胡负有个人责任，委员会可能建议禁止其在特定时期担任权力职位，虽然委员会的结论和证词不能直接作为刑事审判证据，但却能引发刑事调查。
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？](https://www.8world.com/world/netanyahu-explainer-3367441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -483,6 +475,8 @@ SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车�
 *2026-07-25*
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 网红日本猕猴 Punch。（图：路透社）
 
@@ -520,6 +514,8 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -545,6 +541,8 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 俄罗斯外交部指有关部署将直接威胁俄罗斯的国家安全，严重影响东北亚地区的和平与稳定，并警告如果日本执意落实计划，俄方将采取反制措施。
 
 日本内阁秘书长木原稔（Minoru Kihara）驳斥俄方的指控，表示有关部署旨在加强日本的威慑能力，降低日本遭受武装攻击的风险。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -586,7 +584,7 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 高塔姆过后被送往医院后被证实死亡，受伤警员目前仍在接受治疗。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -628,6 +626,8 @@ Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streetin
 
 他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -660,7 +660,7 @@ The protest is set to take place at a location that previously hosted large demo
 
 anti government protest
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -699,6 +699,8 @@ anti government protest
 ![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
 
 ![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -758,7 +760,7 @@ Chinese chef subway murder
 
 ![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -800,6 +802,8 @@ Chinese chef subway murder
 
 本地死刑案件须经过司法程序，被判死刑者有权上诉及向总统申请赦免。
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩](https://www.8world.com/world/trump-seeks-adult-prosecution-of-minors-for-violent-crimes-3367031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -814,7 +818,7 @@ Chinese chef subway murder
 
 人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -839,6 +843,8 @@ IMF approves more than US$100 million in emergency aid for Nepal after floods
 The International Monetary Fund has approved US$100.5 million in emergency aid for Nepal to ease the economic and fiscal pressure following severe floods. On Aug 26, a collapsing alpine glacier on the Nepal-China border triggered flooding that killed more than 4,000 people and left hundreds missing, while hydropower facilities, transport links and farmland were badly hit. The IMF said the aid would help Nepal secure more concessional loans and grants, and that reconstruction and the blow to tourism are expected to weigh on the economy.
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -866,7 +872,7 @@ The US House of Representatives rejected a key procedural motion, blocking progr
 
 National Defense Authorization Act
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -893,6 +899,8 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -924,7 +932,7 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -960,6 +968,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -976,7 +986,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -992,7 +1002,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1032,7 +1042,7 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1072,6 +1082,8 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -1098,7 +1110,7 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1116,7 +1128,7 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1132,7 +1144,7 @@ UEFA Champions League
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1168,7 +1180,7 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
@@ -1188,7 +1200,7 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 

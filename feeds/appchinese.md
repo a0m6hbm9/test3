@@ -16,6 +16,10 @@
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75)
+
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -33,6 +37,10 @@
 英国-巴基斯坦工商会领导层以及苏格兰政府、英美烟草公司、科奇集团、BSQ资本、Fodere Critical Minerals和Tech & Over的代表也出席了会议。
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75)
 
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -55,6 +63,10 @@
 扎尔达里总统强调人权的切实落实，指出衡量承诺的真正标准在于确保遭受暴力的妇女得到保护，儿童享有不受歧视的受教育权，残疾人享有公共服务，以及所有信仰的人享有宗教自由。
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75)
 
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -92,6 +104,10 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg&q=75)
+
 > 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -118,6 +134,10 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他回忆说，巴基斯坦曾经是中国寻求技术和制度指导的国家之一，尤其是在基础设施建设、工程技术和可行性研究方面。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75)
+
 > 原文出處：[Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键](https://chinese.app.com.pk/2026/12/09/35691/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -139,6 +159,10 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 对于发展项目中长期存在的腐败问题，他估计，在1000亿卢比的发展预算中，至少可能有1000亿卢比通过不同层级的佣金和回扣流失。
 
 他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg&q=75)
 
 > 原文出處：[阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为](https://chinese.app.com.pk/2026/12/09/35687/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -164,6 +188,10 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 双方同意保持密切沟通，探索深化巴基斯坦与波兰合作的新机遇，重点涉及能源、关键矿产和炼油厂发展等领域。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg&q=75)
+
 > 原文出處：[巴基斯坦与波兰同意加强能源和矿产领域的合作](https://chinese.app.com.pk/2026/12/09/35683/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -171,6 +199,8 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 ## 总统扎尔达里祝贺坦桑尼亚独立日
 
 *2026-12-09*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
 
 巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
 
@@ -191,5 +221,7 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg&q=75)
 
 > 原文出處：[总统扎尔达里祝贺坦桑尼亚独立日](https://chinese.app.com.pk/2026/12/09/35680/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有

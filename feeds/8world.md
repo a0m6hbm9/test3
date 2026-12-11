@@ -1,3 +1,29 @@
+## 网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Funtitled_design_1.jpg%3Fitok%3D1YNoaDJr&q=75)
+
+一名网红拍到三名年轻人在鱼尾狮雕像旁的石阶上违规钓鱼。（图：Facebook/托哥Torres）
+
+有外国网红在本地鱼尾狮公园拍摄视频时，将三名年轻人违规钓鱼的行为也拍入片中。公用事业局对此表示，将加强在鱼尾狮公园的巡逻执法工作。
+
+一名网红昨天（10日）在Facebook发布的视频中，拍到三名年轻人各自手持鱼竿，在鱼尾狮雕像旁的石阶上钓鱼。
+
+其中一人还成功钓到了一条身上带有黑白相间条纹的鱼。
+
+网红随后也用夹鱼器将鱼高高举起，面带笑容地向镜头展示钓获的“战利品”。
+
+公用事业局（PUB）答复《8视界新闻网》询问时表示，当局将加强在鱼尾狮公园的巡逻执法工作。
+
+鱼尾狮公园旁的滨海蓄水池虽然是其中一个获准垂钓的蓄水池，但公众必须在划定的区域内钓鱼。而根据公用局网站资料，鱼尾狮公园周边水域并不在指定钓鱼区域内。 在指定钓鱼区以外的地方钓鱼，初犯者可能接获警告信或被罚款。重犯者则可能被控上法庭，一旦罪成，可被罚款最高3000元。
+
+公用局也呼吁公众，若目睹违规钓鱼活动，可拨打24小时热线1800 2255 782，或通过当局的 网上反馈表格举报 。
+
+> 原文出處：[网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法](https://www.8world.com/singapore/youths-caught-fishing-illegally-3367456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 首届大型游戏盛会本地登场 旅游局看好电竞旅游潜力
 
 *2026-12-11*
@@ -56,7 +82,7 @@
 
 
 ---
-## 《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖
+## 《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖
 
 *2026-12-11*
 
@@ -76,11 +102,13 @@ Formerly known as the Promax Awards, the GEMA Awards Global recognises outstandi
 
 "Tuesday Report: Shophouses Through the Ages"" is a six-part Chinese-language documentary series launched by Mediacorp, focusing on conserved local shophouses built between the 1840s and the 1960s. Through visits to conservation areas in Chinatown, Jalan Besar, Little India, Joo Chiat and Kampong Glam, the programme explores the human landscape amid old and new, the emotional bonds between people and shophouses, and fresh stories.
 
+新传媒时事节目《星期二特写：店屋话今昔》片头和片尾拿下全球娱乐营销学院奖（GEMA Awards Global）银奖。
+
 获奖名单今天（11日）出炉，由新传媒和威旺制作室WOWstudio Production参与制作的《星期二特写：店屋话今昔》片头赢得银奖肯定。
 
 Shophouses Through The Ages
 
-> 原文出處：[《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -103,8 +131,6 @@ Shophouses Through The Ages
 《8视界新闻网》 早前报道 ，陆交局在2024年12月宣布展开招标，在红山、加冷、市中心和武吉知马一带增建总长60公里的脚踏车道，工程预计2029年前逐步完成。
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
-
-![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 > 原文出處：[中部地区将增建12公里脚踏车道 预计2030年完工](https://www.8world.com/singapore/lta-12km-new-cycling-paths-kallang-orchard-cbd-3367361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -234,6 +260,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 *2026-12-11*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
 交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
 
 樟宜机场第五搭客大厦的建筑工程逐步展开，越来越多重型车辆驶入丹那美拉海岸路，导致发生意外的风险增加。为确保安全，当局将加强执法力度，取缔违例行为。
@@ -336,52 +364,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 
 ---
-## 平安夜和元旦前夕 地铁及56条巴士路线延长服务时间
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fbus.jpg%3Fitok%3Dn4QidVGD&q=75)
-
-本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间。（图：TODAY/Ooi Boon Keong）
-
-本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间，方便晚归的公众。
-
-新捷运今天（11日）发新闻稿表示，滨海市区线、东北线和盛港—榜鹅轻轨将在平安夜延长服务约一小时15分钟，元旦前夕则延长约两小时15分钟。
-
-SMRT运营的南北线、东西线、环线和汤申—东海岸线，也将在这两个节日前夕延长服务。
-
-平安夜，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（25日）凌晨1点04分和1点06分发车。
-
-东北线从港湾和榜鹅海岸站出发的末班车，则分别在凌晨1点17分和12点43分出发。
-
-盛港和榜鹅轻轨的末班车，分别在凌晨1点54分和1点56分发车。
-
-SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车；东西线从政府大厦站出发的末班车，则在凌晨1点22分发车。
-
-环线从滨海湾站出发的双向末班车，分别在凌晨1点01分和1点21分发车。汤东线从兀兰北站和碧湾站出发的末班车，则分别在凌晨12点48分和1点发车。
-
-元旦前夕，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（2027年1月1日）凌晨2点02分和2点04分发车。
-
-东北线从港湾站开往榜鹅海岸站的末班车，将在凌晨2点16分出发；反方向则在凌晨1点43分发车。盛港和榜鹅轻轨的末班车，分别在凌晨2点53分和2点56分发车。
-
-南北线从政府大厦站开往裕廊东站和滨海南码头站的末班车，将分别在凌晨2点15分和1点55分出发。东西线从政府大厦站双向出发的末班车，则均在凌晨2点15分发车。
-
-环线从滨海湾站出发的双向末班车，分别在凌晨2点08分和2点13分发车。汤东线从兀兰北站和双溪勿洛站出发的末班车，则分别在凌晨1点48分和1点56分发车。
-
-不过，武吉班让轻轨和樟宜机场支线的服务时间保持不变。
-
-巴士方面，配合地铁服务延长，56条巴士路线也将在平安夜和元旦前夕延长服务时间。
-
-另外，由于不少公司在这两个节日前夕提早结束办公，59条巴士路线的傍晚班次将提前运行，早上班次则保持不变。
-
-公众可查阅各公共交通业者公布的时间表，确认个别路线及车站的末班车时间。
-
-![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
-
-> 原文出處：[平安夜和元旦前夕 地铁及56条巴士路线延长服务时间](https://www.8world.com/singapore/train-and-bus-service-changes-on-xmas-and-new-year-eve-3366956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
 
 *2026-12-11*
@@ -446,6 +428,8 @@ SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车�
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 网红日本猕猴 Punch。（图：路透社）
 
 曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
@@ -481,6 +465,8 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼
 
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 

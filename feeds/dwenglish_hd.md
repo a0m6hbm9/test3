@@ -1,3 +1,13 @@
+## India news: New H-1B visa salary requirements could hit Indian workers
+
+*2026-12-11*
+
+The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.
+
+> 原文出處：[India news: New H-1B visa salary requirements could hit Indian workers](https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Immigration systems breach exposes high-profile travel documents
 
 *2026-12-11*
@@ -65,16 +75,6 @@ A tiger that escaped from an Indian rescue center has continued to evade some 30
 Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
 
 > 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: New H-1B visa salary requirements could hit Indian workers
-
-*2026-12-11*
-
-The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.
-
-> 原文出處：[India news: New H-1B visa salary requirements could hit Indian workers](https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

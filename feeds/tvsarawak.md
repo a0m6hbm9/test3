@@ -1,3 +1,27 @@
+## ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+
+（三马拉汉11日讯）正在建设的智轨列车（ART）公共交通系统，将充分考量残障人士及乐龄人士的出行需求，通过完善无障碍设施及加强安全措施，打造更具包容性、安全及便利的公共交通服务。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，智轨列车将配备自动伸缩坡道（Automatic Ramp）等无障碍设施，方便残障人士，尤其是轮椅使用者顺利上下车。
+
+他说，当局也将安排保安人员，以维持乘车秩序及保障乘客安全，确保公共交通服务顺畅运作。
+
+“针对残障人士需求，我们将设置无障碍坡道。这些坡道会自动伸出，方便残障人士乘车，整个过程均采用自动化技术。”
+
+阿邦佐哈里今日巡视智轨列车项目，并参与从三马拉汉冷布斯至Summer Mall购物广场的试运行后，如是表示。
+
+他指出，设置相关设施对于打造具包容性的公共交通系统至关重要，确保各阶层民众都能享有公共交通服务，同时兼顾有特殊辅助需求乘客的出行便利。
+
+他也强调，乘客安全是智轨列车公共交通服务的重要考量，必须确保民众享有舒适、安全及便捷的乘车体验。
+
+> 原文出處：[ART打造无障碍设施 兼顾乐龄残障人需求 - TVS](https://www.tvsarawak.my/2026/12/11/art%e6%89%93%e9%80%a0%e6%97%a0%e9%9a%9c%e7%a2%8d%e8%ae%be%e6%96%bd-%e5%85%bc%e9%a1%be%e4%b9%90%e9%be%84%e6%ae%8b%e9%9a%9c%e4%ba%ba%e9%9c%80%e6%b1%82/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 智轨列车料明年3或4月启用 - TVS
 
 *2026-12-11*
@@ -98,28 +122,6 @@
 
 
 ---
-## 布拉甲17选务团队出动 水空两路深入内陆选区 - TVS
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T164441.143.jpg&q=75)
-
-（布拉甲11日讯）为迎接第13届砂选举，共有17支选务团队分别乘搭直升机及快艇，前往布拉甲内陆地区14个投票中心，展开投票前的各项准备工作。
-
-布拉甲新闻局发文告指出，其中8支选务团队乘搭直升机前往6个地点，其余9支团队则乘搭快艇前往另外8个地点。
-
-空中运输行动以阿奔玛都国小（SK Abun Matu）操场为主要起降地点，将选务人员运送至多个长屋聚落，以及弄布桑国小（SK Long Busang）。
-
-至于通过水路抵达的投票地点，则包括SK Ng. Merit、Rumah Berundang、Rumah Entili及SK Ng. Metah等。
-
-鉴于布拉甲内陆地区地形复杂，部分居民聚落位置偏远，难以通过陆路抵达，因此，当局采用空中及水路运输方式，将选务人员送往各投票中心，确保选前准备工作顺利进行。
-
-在本届砂选举中，布拉甲选区共设有48条投票渠道，而姆伦选区则设有54条投票渠道。
-
-> 原文出處：[布拉甲17选务团队出动 水空两路深入内陆选区 - TVS](https://www.tvsarawak.my/2026/12/11/%e5%b8%83%e6%8b%89%e7%94%b217%e9%80%89%e5%8a%a1%e5%9b%a2%e9%98%9f%e5%87%ba%e5%8a%a8-%e6%b0%b4%e7%a9%ba%e4%b8%a4%e8%b7%af%e6%b7%b1%e5%85%a5%e5%86%85%e9%99%86%e9%80%89%e5%8c%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
 
 *2026-12-10*
@@ -163,26 +165,6 @@ Dalam pada itu, beliau menyifatkan Program Santai Belia Batang Ai sebagai platfo
 Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan ekonomi, malah berpotensi menjadi pemimpin masa depan serta menyumbang kepada aktiviti kemasyarakatan. –TVS
 
 > 原文出處：[Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS](https://www.tvsarawak.my/2026/12/10/belia-lubok-antu-mahu-lebih-banyak-peluang-bina-masa-depan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-17.04.06-2.jpeg&q=75)
-
-（古晋10日讯）砂盟峇都林当区候选人施志豪也质疑行动党候选人的过去表现，尤其是部分候选人曾担任国会议员或人民代议士，却未向选民清楚交代任期内取得了哪些实际成果。
-
-他认为，竞选期间提出的承诺必须具备明确方向及实际内容，而不是只依靠口号争取选民支持。
-
-施志豪强调，选民有权了解候选人过去做过什么、为选区争取了什么，以及未来准备如何推动地方发展。
-
-他认为，候选人应该通过实际政绩及具体规划接受人民检验，而不是只在选举期间强调政治立场。
-
-因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
-
-> 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -289,3 +271,31 @@ Pasukan itu dibimbing Aaron bersama Coach Florante Acuna, Jurulatih Sofbol Elit 
 Kejayaan itu turut mendapat sokongan Jabatan Pendidikan Negeri Sarawak dan Pejabat Pendidikan Daerah Miri yang membantu urusan pelepasan pelajar, selain bantuan kewangan Sarawak Sports Corporation bagi tiket penerbangan serta sumbangan ibu bapa dan komuniti. – TVS
 
 > 原文出處：[Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS](https://www.tvsarawak.my/2026/12/10/sofbol-b-16-sarawak-cipta-sejarah-raih-perak-kebangsaan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Nicholas Kudi pemimpin pelapis berpotensi - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-21.08.42.jpeg&q=75)
+
+KAPIT, 10 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai disifatkan sebagai pemimpin pelapis berpotensi memikul tanggungjawab lebih besar berdasarkan prestasi perkhidmatannya sepanjang sepenggal lalu.
+
+Setiausaha Agung GPS, Datuk Seri Alexander Nanta Linggi berkata, kepercayaan Pengerusi GPS merangkap Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg untuk menamakan Nicholas sekali lagi sebagai calon bagi DUN Baleh mencerminkan keyakinan terhadap kepimpinannya.
+
+“Abang Johari sudah memberi kepercayaan kepada Nicholas menjadi calon sekali lagi di kawasan ini. Jadi, tidak ada alasan mengapa kita sebagai pengundi tidak memilih beliau untuk menjadi wakil rakyat pada 12 Disember 2026 ini,” katanya ketika menyertai kempen Nicholas Kudi di Rumah Tani Kudi, Skim Tunoh, Bukit Mabong hari ini.
+
+Alexander yang juga Menteri Kerja Raya berkata, kepercayaan yang diberikan kepada pemimpin muda merupakan amanah besar yang perlu dilaksanakan dengan penuh dedikasi dan tanggungjawab.
+
+“Sebagai contoh, sekiranya wakil kita ini (Nicholas) berpeluang dilantik menjadi Timbalan Menteri di dalam kabinet, maka tanggungjawab yang dipikul menjadi lebih berat dan besar daripada sebelum ini.
+
+“Sebab itu kita di dalam GPS memberi penekanan kepada pembaharuan kepimpinan dengan memberi peluang kepada calon muda menjadi pemimpin sekali gus mengekalkan kestabilan pentadbiran serta kesinambungan pembangunan negeri,” jelasnya.
+
+Beliau yang juga merupakan Ahli Parlimen Kapit berkata, barisan pemimpin muda berupaya mengangkat suara dan menyelami aspirasi generasi muda yang perlu diberi perhatian oleh pihak kerajaan.
+
+Pada PRU DUN Sarawak ke-13, Nicholas berdepan saingan dua penjuru dengan calon Parti Bansa Dayak Sarawak (PBDS), Leighton Manjah.
+
+Untuk rekod, Nicholas memenangi kerusi DUN Baleh pada PRU DUN Sarawak ke-12 dengan memperoleh 3,541 undi dan majoriti 1,909 undi. TVS
+
+> 原文出處：[Nicholas Kudi pemimpin pelapis berpotensi - TVS](https://www.tvsarawak.my/2026/12/10/nicholas-kudi-pemimpin-pelapis-berpotensi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -988,6 +988,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
 
+![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
+
 > 原文出處：[土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://www.trtzhongwen.com/article/ee2a809beb4a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1798,8 +1800,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 此次故障影响了安全检查、行李托运和登机等多个环节。目前，故障原因仍在调查中。
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
@@ -1813,6 +1813,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
