@@ -426,6 +426,46 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 
 
 ---
+## 特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t180323z_1194291623_rc245pa2mm6k_rtrmadp_3_usa-trump.jpg%3Fitok%3DwEpDgrJe&q=75)
+
+特朗普签署行政命令，推动各州打击暴力罪犯力度。（图：路透社）
+
+美国总统特朗普签署行政命令，推动联邦政府与各州州长及立法人员合作打击暴力犯罪，包括推动司法改革，让涉及严重暴力犯罪的未成年人按照成人刑事司法程序接受审判。
+
+路透社报道，特朗普星期四（10日）在弗吉尼亚州出席联邦调查局（FBI）国家学院毕业典礼时宣布这项行政命令，并提及多起暴力犯罪事件，包括中国籍厨师梁杰财在纽约地铁遇袭身亡的案件，目前已有三名青少年被提控。他认为，这起案件显示美国必须改革少年司法制度，让犯下恶劣罪行的青少年可被判处终身监禁。
+
+根据行政命令提出的改革措施，犯下严重暴力重罪或屡犯严重重罪的成年罪犯，将面临至少30年监禁至终身监禁，或不得假释的终身监禁。
+
+至于未成年罪犯，犯下严重暴力罪行者将以成人刑事司法程序接受审判，在校园内或学校主办的活动中犯下暴力罪行者，则将被开除学籍。
+
+特朗普也要求司法部拟定立法范本，对过度宽待惯犯或蓄意窝藏非法移民的州及地方民选官员和法官实施惩罚。
+
+为鼓励各州落实相关改革，联邦政府将优先向这些州提供援助，包括拨款、调派联邦执法人员及提供培训。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t153527z_527173153_rc235pa40ec3_rtrmadp_3_usa-trump.jpg%3Fitok%3DLAON4o2n&q=75)
+
+特朗普致词时赞扬新加坡严惩毒贩的手法，称新加坡“完全没有毒品”。（图：路透社）
+
+美国总统特朗普赞扬新加坡严厉打击毒品犯罪的手法，包括对毒贩处以死刑，并声称新加坡“完全没有毒品”。
+
+数字新闻平台Clash Report报道，根据美国有线卫星公共事务电视网（C-SPAN）发布的视频，特朗普在同一场合致词时声称，新加坡的毒品犯罪率为零，也完全没有毒品问题。
+
+但他也表示不确定美国是否已准备好效仿新加坡，指美国的司法程序可能长达20年，因此呼吁加快处理死刑案件。
+
+根据新加坡《滥用毒品法令》，贩运超过15克纯海洛因、超过250克冰毒或超过500克大麻，可被判处死刑。符合特定法定条件的运毒者则可能获判终身监禁。
+
+本地死刑案件须经过司法程序，被判死刑者有权上诉及向总统申请赦免。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
+> 原文出處：[特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩](https://www.8world.com/world/trump-seeks-adult-prosecution-of-minors-for-violent-crimes-3367031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Anthropic经济学家：AI能力或在2028年底前远超人类
 
 *2026-12-11*
@@ -699,28 +739,6 @@ US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federa
 ![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国将延长同中国贸易休战协议
-
-*2026-12-11*
-
-美国总统特朗普证实，美国将延长同中国的贸易休战协议。
-
-协议下月10日到期；若失效，美国对华新增关税可能从20%上限升至40%。
-
-特朗普和中国国家主席习近平预计将在下周佛罗里达二十国集团峰会场边会晤，讨论延长协议。
-
-US to extend trade truce with China
-
-US President Donald Trump confirmed that the United States will extend its trade truce with China. The agreement expires on the 10th of next month; if it lapses, new US tariffs on Chinese goods could rise from the current cap of 20 per cent to 40 per cent. Donald Trump and Chinese President Xi Jinping are expected to meet on the sidelines of the G20 summit in Florida next week to discuss extending the agreement.
-
-美国将延长同中国的贸易休战协议。美国总统特朗普是在答复媒体询问时，证实这点。二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。
-
-![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
-
-> 原文出處：[美国将延长同中国贸易休战协议](https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1106,7 +1124,7 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲](https://www.8world.com/movies-shows/tr-tides-of-our-islands-theme-song-3366816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲](https://www.8world.com/movies-shows/tr-tides-of-the-islands-theme-song-3366816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1413,6 +1431,94 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_park-jinyoung-kim-you-jung.jpg%3Fitok%3D9Opb98Li&q=75)
+
+（综合讯）凭韩剧 《百日谎言》 （“ 100 Days of Deception ”）人气再攀高峰的韩国演员兼GOT7成员朴珍荣，因拍戏深刻体会韩国独立运动人士的牺牲与奉献，慷慨捐出5100万韩元（约4万9800新元）。女主角 金裕贞 也被曝曾两度低调捐款，善举获赞。
+
+综合韩媒报道，朴珍荣除了自掏腰包捐出5000万韩元（约4万8800新元），也将日前参加综艺节目《刘QUIZ ON THE BLOCK》赢得的100万韩元（约980新元）奖金一并捐出。善款将用于资助生活困难的韩国独立功臣后代，为他们提供奖学金、生活费及医疗援助。
+
+朴珍荣曾在节目中透露，拍摄期间看到搭档金裕贞高喊“大韩独立万岁”时，内心深受震撼，对过去未能真正体会的历史故事有了更深刻的感受，也因此希望尽一份心力，帮助独立运动人士的后代。
+
+韩媒“Dispatch”今天（11日）揭露，金裕贞在《百日谎言》播出前后分别捐出5000万韩元，累计捐款达1亿韩元（约9万7600新元）。
+
+据报道，金裕贞在为角色做准备时深入了解韩国历史，得知韩国独立纪念馆正在推动教育项目，便主动捐款支持。她当时还特别叮嘱馆方不要在剧集播出前公开此事，以免善举被误解为替新剧宣传。
+
+剧集播毕后，金裕贞再次低调捐款，帮助独立运动人士的后代改善生活。
+
+《百日谎言》以1932年日本殖民统治下的京城（现首尔）为背景，讲述顶尖扒手“李佳景”（金裕贞饰）潜入总督府担任密探，却与总督儿子“金泰雄”（朴珍荣饰）产生感情，并卷入独立运动的故事。
+
+该剧在韩国收视率节节攀升，大结局全国平均收视率达14.3%，刷新自身纪录，跻身今年韩剧收视前列。不过，后半段剧情及男主角的角色设定，也曾引发部分韩国网民质疑剧集“美化亲日派”。
+
+![每天吃6颗蛋，胆固醇超标遭医生劝停！金裕贞真实反应笑翻全场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_kim-you-jung_01.png%3Fitok%3D83WmEfj9&q=75)
+
+![金智媛、金裕贞新剧片尾突现悼念字幕 韩媒证实动作演员金贤伊8月车祸离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F13%2F20261013_ent_doctor-x-mafia-in-white-1.jpg%3Fitok%3D-h_Jsorp&q=75)
+
+![演到观众恨得牙痒痒！“100 Days of Deception”陈善圭反派演太好 遭当街问“何时才会死”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_100-days-of-deception-jin-seon-kyu-1.jpg%3Fitok%3D4IOQRPXe&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代](https://www.8world.com/jk-zone/kim-you-jung-park-jin-young-make-donation-after-filming-100-days-of-3367066)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3DgstaTMpR&q=75)
+
+（综合讯）台湾女星 伊能静 近日带着与前夫庾澄庆所生的儿子 庾恩利 （小哈利）到中国大陆沈阳，探望现任丈夫秦昊的父母。虽然秦昊因工作无法同行，但两老依旧热情招待母子俩，对庾恩利更是疼爱有加，温馨互动引发网民热议。
+
+秦昊父母当天早早就在门口等候，见到伊能静和庾恩利后，分别给了两人一个大大的拥抱。秦昊妈妈更亲昵地称呼庾恩利为“哈儿”，临别时还不忘叮嘱：“有事就联系我。”
+
+庾恩利在逛沈阳夜市时，也很自然地称呼秦昊妈妈为“秦妈”，可见彼此关系相当亲近。
+
+两老不仅安排母子俩体验东北特色澡堂文化，还陪他们打桌球、吃火锅。伊能静在直播中感动透露，70岁的公公甚至亲自当司机接送两人，让她心疼得连忙阻止，直呼：“爸不能这样！”公公却表示没关系。
+
+伊能静也大赞“东北人真的很宠孩子”，并分享一段游乐园趣事。当时游乐园已经关门，但工作人员见庾恩利很想玩，竟特地为他开启游乐设施，另一名工作人员也不甘示弱，接连启动过山车和跳楼机，让庾恩利独享“包场”待遇。
+
+庾恩利独自乘坐跳楼机升至高空时，还兴奋地大喊：“沈阳！”让伊能静忍不住笑称，东北人简直“宠孩子宠起了胜负欲”。
+
+相关画面曝光后，不少中国网民纷纷点赞，认为即使秦昊不在场，两老依然把庾恩利当成亲孙般疼爱，这份真心接纳尤其难得，也让人看见重组家庭超越血缘关系的温暖亲情。
+
+![伊能静想与庾澄庆同台为儿子伴唱！庾恩利打枪：不可能](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2F20260904_ent_harry-annie-yi.jpg%3Fitok%3D8Ezj8NIA&q=75)
+
+![小哈利“用吸管喝别人嘴里饮料”掀两极化反应，伊能静替儿子道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F30%2F20260430_ent_harrison-yu-annie-yi_01.jpg%3Fitok%3DgtqFxFJX&q=75)
+
+![伊能静发文庆小哈利24岁生日，谢他“对妹妹全然接纳”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_harrison-yu-annie-yi_01.jpg%3Fitok%3D2Pev6to4&q=75)
+
+![小哈利回台北过年看伊能静上春晚，笑庾澄庆“有点难懂”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F19%2F20260219_ent_harrison-yu_01_0.jpg%3Fitok%3DBycL7z_A&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏](https://www.8world.com/e-news/annie-yi-in-laws-dotes-on-her-son-with-ex-husband-like-own-grandson-3367056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1743,54 +1849,6 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手](https://www.8world.com/life/get-official-bts-lightsticks-in-an-hour-without-queuing-3366836)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 冯德伦试镜“Spider-Man 2”惨碰壁！连小角色都没拿下，一度陷入事业低潮
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_stephun-fung.jpg%3Fitok%3DiR-8WbiD&q=75)
-
-（综合讯）香港导演兼演员 冯德伦 日前接受香港网络节目访问时，罕见分享事业低潮，透露当年曾争取演出好莱坞电影“Spider-Man 2”的机会，没想到最终连一个小角色也没拿下，让他大受打击，甚至一度陷入自我怀疑。
-
-冯德伦表示，自己与近期主演的电影《第四幕》角色一样，都曾经历过演艺事业的低谷。
-
-他忆述，当年人在美国时，得知“Spider-Man 2”正在招募演员，便通过担任该片动作指导的香港资深武术指导林迪安牵线，争取到试镜机会，岂料最终连一个小角色也没争取到。
-
-这次碰壁对事业向来顺遂的冯德伦而言，犹如当头棒喝，不仅让他承受巨大心理压力，更开始质疑自己的能力。
-
-他坦言：“我记得那时候晚上睡觉，心跳会很快，醒来时觉得自己很没用，有点惊恐。”
-
-除了畅谈事业低潮，冯德伦也聊起爱妻 舒淇 近年来跨界当导演的亮眼成绩。
-
-舒淇凭首部自编自导的电影《女孩》赢得各界好评，更在多个颁奖礼上获奖，并拿下第63届金马奖最佳新导演奖。
-
-谈起老婆的成绩，冯德伦难掩骄傲，大赞舒淇很懂得如何引导演员，也愿意花大量时间与演员沟通。
-
-同样身为导演的他，更谦虚直言自己未必能拍出《女孩》这类情感细腻的文艺作品，言语间尽显对老婆才华的欣赏与肯定。
-
-![舒淇夺金马“最佳新导演”，冯德伦坐电视机前一脸无奈](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ent_shuqi_stephenfung.jpg%3Fitok%3DkSNd3hI3&q=75)
-
-![冯德伦庆生，舒淇同框放闪！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_shu-qi-stephen-fung_01.png%3Fitok%3DF6OJdwJ_&q=75)
-
-![夺金像奖“新晋导演”，舒淇与冯德伦同框庆功放闪](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F20%2F20260420_ent_e-news_shu-qi-celebrates-after-winning-awards_01.png%3Fitok%3D9pHxlJA9&q=75)
-
-![舒淇50岁生日晒透视装美照！老公冯德伦又来放闪](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F17%2F20260417_ent_shu-qi.jpg%3Fitok%3D0JKr279W&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[冯德伦试镜“Spider-Man 2”惨碰壁！连小角色都没拿下，一度陷入事业低潮](https://www.8world.com/e-news/stephen-fung-talks-about-unsuccessful-audition-for-spiderman-2-3366791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

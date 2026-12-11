@@ -1,3 +1,13 @@
+## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
+
+*2026-12-11*
+
+The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
+
+> 原文出處：[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
 
 *2026-12-11*
@@ -18,13 +28,13 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
+## UK economy sees no growth in October
 
 *2026-12-11*
 
-The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
+Growth in the production and construction sectors was offset by a fall in the dominant services sector.
 
-> 原文出處：[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[UK economy sees no growth in October](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -35,16 +45,6 @@ The security researcher at the centre of the breach has shared redacted document
 Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
 
 > 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Scientists try to solve mystery of skeletons unearthed at Tower of London
-
-*2026-12-11*
-
-The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
-
-> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,13 +68,13 @@ US folk singer Don McLean, whose songs include the 1971 hit American Pie, has di
 
 
 ---
-## Is a white Christmas forecast for the UK this year?
+## Scientists try to solve mystery of skeletons unearthed at Tower of London
 
 *2026-12-11*
 
-With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.
+The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
 
-> 原文出處：[Is a white Christmas forecast for the UK this year?](https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,13 +108,13 @@ The BBC row, Manchester City meetings and social care are among the unresolved i
 
 
 ---
-## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+## Is a white Christmas forecast for the UK this year?
 
-*2026-12-10*
+*2026-12-11*
 
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.
 
-> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is a white Christmas forecast for the UK this year?](https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,26 @@ Chinese social media users want celebrities to speak up for Liang Jie Cai - or f
 
 
 ---
+## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+
+*2026-12-10*
+
+Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+
+> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
+
+*2026-12-10*
+
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
+
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## More than £9bn lost to Covid fraud still to be recovered, MPs warn
 
 *2026-12-11*
@@ -218,16 +238,6 @@ A crowd of more than 70,000 is expected for the heavyweight clash between the tw
 
 
 ---
-## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-
-*2026-12-10*
-
-There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
-
-> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
 
 *2026-12-10*
@@ -238,23 +248,13 @@ Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his
 
 
 ---
-## Who is Time Person of The Year Dario Amodei?
+## Watch: Thomas Markle pleads not guilty at LA court
 
 *2026-12-11*
 
-It comes as advances made by AI are triggering increased concerns about the technology.
+The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
 
-> 原文出處：[Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-
-*2026-12-11*
-
-Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
-
-> 原文出處：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Thomas Markle pleads not guilty at LA court](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,13 +308,13 @@ After another dramatic Europa League away win, Celtic give themselves a chance t
 
 
 ---
-## Fired-up Fury refuses to shake Joshua's hand at weigh-in
+## 'Today might be the last day' - the bond between Bronze & Putellas
 
-*2026-12-10*
+*2026-12-11*
 
-A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
+Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.
 
-> 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Today might be the last day' - the bond between Bronze & Putellas](https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

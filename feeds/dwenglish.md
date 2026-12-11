@@ -1,3 +1,13 @@
+## Can humans have babies on Mars? Why science isn't ready yet
+
+*2026-12-11*
+
+Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
+
+> 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## India news: Modi in Canada as New Delhi, Ottawa seek closer ties
 
 *2026-12-11*
@@ -965,16 +975,6 @@ When East Germany could no longer afford to import coffee, it introduced a subst
 We live in an era of overlapping crises, from wars and inflation to climate change and energy shortages. Researchers say the resulting sense of powerlessness is driving support for more radical political change.
 
 > 原文出處：[Wars, climate crisis, energy insecurity fuel support for disruptive politics](https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## AI-generated lawsuits flood German courts
-
-*2026-11-28*
-
-German courts are being overwhelmed by AI-generated lawsuits, many riddled with errors and running to huge lengths. Some state justice ministers want to introduce a fee to stem the flow, but that brings its own problems.
-
-> 原文出處：[AI-generated lawsuits flood German courts](https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

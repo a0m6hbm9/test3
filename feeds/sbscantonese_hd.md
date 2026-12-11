@@ -12,7 +12,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 *2026-12-11*
 
-政府在上月底宣布，在澳洲境內申請特定簽證，包括485畢業生簽證，須額外繳付境內申請費。有移民仲介指，485簽證不能境外申請，實變相加價。有準備申請簽證港人，一家三口申請費預料將近1.5萬元。 #sbsaudiopodcast #sbscantonese #cantonese
+政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/graduate-visa-fees-for-hong-kong-families-rises/1c0xwsii4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 

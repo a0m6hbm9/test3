@@ -1,10 +1,10 @@
-## Celebrated Aussie athletes immortalised in new portraits
+## Aussie sports legends immortalised in portraits
 
 *2026-12-11｜Lily Nothling*
 
 Two celebrated Australian athletes and advocates have been immortalised with new artworks at the National Portrait Gallery.
 
-> 原文出處：[Celebrated Aussie athletes immortalised in new portraits](https://www.abc.net.au/news/2026-12-11/athletes-dylan-alcott-patty-mills-national-portrait-gallery/107489120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Aussie sports legends immortalised in portraits](https://www.abc.net.au/news/2026-12-11/athletes-dylan-alcott-patty-mills-national-portrait-gallery/107489120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -28,13 +28,13 @@ The Anindilyakwa Land Council is refusing to say why it has sacked Kupa Teao fro
 
 
 ---
-## Mother demands answers over 11-year-old's eight-week lunchtime isolation
+## An 11-year old ate lunch alone for eight weeks. Her parents were never told
 
 *2026-12-11｜Nadia Mitsopoulos and Alicia  Hanson*
 
 A Perth mother says her 11-year-old daughter was made to eat lunch alone in a corridor for eight weeks as punishment, and the school did not tell her family.
 
-> 原文出處：[Mother demands answers over 11-year-old's eight-week lunchtime isolation](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[An 11-year old ate lunch alone for eight weeks. Her parents were never told](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
