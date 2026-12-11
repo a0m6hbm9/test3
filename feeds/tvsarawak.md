@@ -148,7 +148,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-10T202644.105.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T202644.105.jpg&q=75)
 
 KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
 
@@ -180,101 +180,79 @@ Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
 
 
 ---
-## PETROS perluas bekalan gas ke Press Metal Samalaju - TVS
+## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-10T093901.307.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T223443.146.jpg&q=75)
 
-KUCHING, 10 Dis: Petroleum Sarawak Berhad (PETROS) memperluas bekalan gas asli ke Taman Perindustrian Samalaju, Bintulu menerusi pemeteraian Perjanjian Jual Beli Gas (GSA) bersama Press Metal Bintulu Sdn Bhd bagi memenuhi keperluan operasi pembuatan syarikat itu yang semakin berkembang.
+LUBOK ANTU, 10 Dis: Penambahbaikan kemudahan sukan, peluasan peluang pendidikan dan penyediaan lebih banyak peluang pekerjaan menjadi antara harapan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai menjelang hari pengundian pada Sabtu, 12 Disember ini.
 
-Perjanjian berkenaan dimeterai hari ini antara PETROS dengan Press Metal Bintulu, anak syarikat Press Metal Aluminium Holdings Berhad (PMAH) bagi membekalkan gas asli untuk menyokong operasi kumpulan berkenaan di kawasan perindustrian itu.
+Golongan muda di kawasan itu berharap pembangunan yang dilaksanakan bukan sahaja memberi tumpuan kepada infrastruktur asas, malah turut menyediakan ruang untuk mereka mengembangkan bakat, melanjutkan pendidikan dan membina kerjaya tanpa perlu berhijrah ke kawasan lain.
 
-Kerjasama itu mencerminkan komitmen berterusan PETROS dalam membangunkan infrastruktur gas bagi memenuhi peningkatan permintaan sektor industri, sekali gus menyokong perkembangan Samalaju sebagai hab perindustrian utama di Sarawak.
+Wakil belia lelaki Batang Ai, Ervin Levenson Liah berkata, beliau bersedia menunaikan tanggungjawab sebagai pengundi dan berharap lebih ramai golongan muda keluar mengundi pada hari berkenaan.
 
-Antara infrastruktur utama yang dibangunkan ialah Saluran Paip Samalaju (SPL) yang menghubungkan Bintulu dengan Samalaju, dengan kapasiti penghantaran sehingga 300 juta kaki padu standard sehari (MMscf/d).
+“Sebagai belia di DUN Batang Ai, khususnya saya, memang sudah bersedia untuk mengundi. Mengundi merupakan tanggungjawab belia selepas mencapai umur 18 tahun,” katanya ketika ditemui TVS pada Program Santai Belia Batang Ai, hari ini.
 
-Selain itu, Saluran Paip Gelang Utama Taman Perindustrian Samalaju (SIPR) berfungsi mengagihkan bekalan gas asli kepada pengguna industri di kawasan berkenaan.
+Mengulas mengenai kemudahan sukan, beliau berkata penyediaan padang bola sepak khusus yang dilengkapi kemudahan latihan perlu diberi perhatian bagi menyokong pembangunan sukan dalam kalangan belia.
 
-Pembangunan kedua-dua infrastruktur itu dijangka meningkatkan keupayaan dan keterhubungan sistem bekalan gas, sekali gus menyokong keperluan sektor industri yang terus berkembang di Samalaju.
+Katanya, pasukan bola sepak yang diusahakan SABERKAS Batang Ai pernah menyertai Liga Sri Aman, selain menghantar pasukan bawah 14 tahun ke Liga DaTOs.
 
-Usaha itu turut selari dengan matlamat Pelan Hala Tuju Gas Sarawak (SGR) untuk memaksimumkan nilai sumber gas asli negeri serta menyokong pertumbuhan ekonomi Sarawak.
+Dedahnya lagi dua pemain daripada pasukan berkenaan kini berpeluang mewakili Malaysia dalam kejohanan bola sepak.
 
-Majlis pemeteraian menyaksikan perjanjian berkenaan ditandatangani oleh Timbalan Ketua Pegawai Eksekutif PMAH, Ooi Beng Guan dan Naib Presiden Kanan PETROS bagi Aset, Victor Maiyor.
+Bagaimanapun, ujar anak muda itu kekurangan kemudahan latihan masih menjadi cabaran apabila pasukan berkenaan terpaksa menggunakan padang Sekolah Menengah Kebangsaan (SMK) Lubok Antu berikutan keadaan padang di Kompleks Sukan Lubok Antu yang kurang memuaskan.
 
-PMAH bersama anak-anak syarikatnya yang dikenali sebagai Press Metal Group merupakan pengeluar aluminium bersepadu terbesar di Asia Tenggara.-TVS
+“Harapan kami adalah supaya dapat menyediakan sebuah padang bola sepak khas yang lengkap dengan kemudahan latihan untuk belia di sini berlatih,” katanya.
 
-> 原文出處：[PETROS perluas bekalan gas ke Press Metal Samalaju - TVS](https://www.tvsarawak.my/2026/12/10/petros-perluas-bekalan-gas-ke-press-metal-samalaju/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Sementara itu, wakil belia wanita Batang Ai, Shalicia Sidi berkata, pembangunan pendidikan dan peluang pekerjaan turut perlu diberi perhatian bagi memastikan golongan muda di Lubok Antu mempunyai lebih banyak pilihan untuk membina masa depan.
+
+Menurutnya, peluang melanjutkan pendidikan perlu diperluas memandangkan kawasan berkenaan masih belum mempunyai kolej atau institusi pendidikan tinggi.
+
+“Kita lihat sendiri di Lubok Antu, kita belum mempunyai kolej atau institusi pendidikan tinggi. Setakat ini, hanya terdapat sekolah menengah dan sekolah kebangsaan,” katanya.
+
+Beliau turut berkongsi pengalaman menerima bantuan pendidikan menerusi Tabung Pendidikan Anak Batang Ai pada 2024 yang disifatkannya sebagai sokongan penting kepada golongan muda.
+
+“Sebagai belia, kami berharap calon yang dipilih dapat membawa perubahan dalam bidang pendidikan, khususnya untuk masyarakat di Lubok Antu,” katanya.
+
+Selain pendidikan, Shalicia berharap lebih banyak peluang pekerjaan dapat diwujudkan di kawasan itu supaya anak muda tempatan tidak perlu mencari pekerjaan di luar.
+
+“Macam saya sendiri, kini terpaksa mencari kerja di tempat lain, sedangkan saya mahu berbakti di Lubok Antu sendiri,” katanya.
+
+Dalam pada itu, beliau menyifatkan Program Santai Belia Batang Ai sebagai platform untuk mengeratkan hubungan, bertukar pandangan dan membina jaringan dalam kalangan anak muda dari beberapa rumah panjang.
+
+Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan ekonomi, malah berpotensi menjadi pemimpin masa depan serta menyumbang kepada aktiviti kemasyarakatan. –TVS
+
+> 原文出處：[Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS](https://www.tvsarawak.my/2026/12/10/belia-lubok-antu-mahu-lebih-banyak-peluang-bina-masa-depan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 30 tahun mendidik, kini bawa aspirasi Simanggang - TVS
+## Kemajuan projek air Batang Ai cecah 99 peratus - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FPIXX-20261125-SIMANGGANG-TVS-LEONARD-LIBAU-ANOL-.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T213724.782.jpg&q=75)
 
-DARIPADA mendidik generasi muda selama lebih tiga dekad kepada memikul tanggungjawab sebagai pemimpin masyarakat, perjalanan Leonard Libau Anol kini memasuki fasa baharu apabila dipilih sebagai calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Simanggang.
+LUBOK ANTU, 10 Dis: Projek bekalan air di kawasan Batang Ai yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus, dengan beberapa kerja akhir masih perlu diselesaikan sebelum penyempurnaan.
 
-Pada usia 64 tahun, pengalaman luas dalam bidang pendidikan dan kepimpinan masyarakat menjadi bekalan utama Leonard untuk melangkah ke arena politik serta membawa aspirasi penduduk di kawasan berkenaan.
+Calon Gabungan Parti Sarawak (GPS) bagi DUN Batang Ai, Datuk Dr Malcolm Mussen Lamoh berkata, baki kerja melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan pengagihan air.
 
-Beliau memulakan kerjaya dalam sektor pendidikan dan menabur bakti selama lebih tiga dekad sebelum bersara sebagai guru besar pada usia 60 tahun.
+“Saat ini mungkin 99 peratus, cuma ia perlu disambungkan kepada setiap kediaman dari segi pemasangan meter dan pelarasan tekanan pengagihan air. Sebab paip ini kebanyakkan disambung kepada paip yang sedia ada itu banyak kerja-kerja penyelanggaraan yang perlu dibuat supaya penghantaran air ini berkekalan.
 
-Bagaimanapun, persaraan daripada dunia pendidikan pada 2022 bukan noktah kepada perjalanan khidmatnya kepada masyarakat.
+“Jadi saya rasa kebanyakkan isu ini memang diwar-warkan oleh pembangkang yang tidak tahu kenapa ianya lewat dilaksana,”katanya ketika ditemmui pada Program Santai Belia Batang Ai, hari ini.
 
-Sebaliknya, beliau meneruskan tanggungjawab dalam kepimpinan komuniti apabila dilantik sebagai Penghulu Bandar Simanggang selama tiga tahun sebelum seterusnya diberi kepercayaan sebagai Temenggong Iban bagi Bahagian Sri Aman sebelum beliau melepaskan jawatan setelah beliau diberi amanat oleh kepimpinan GPS sebagai calon rasmi DUN N.32 Simanggang.
+Malcolm menjelaskan kerja pelarasan sistem pengagihan air penting memandangkan sebahagian paip baharu disambungkan kepada rangkaian paip sedia ada, sekali gus memerlukan beberapa penyesuaian bagi memastikan tekanan air berada pada tahap sesuai.
 
-Melalui kedua-dua peranan itu, Leonard berpeluang mendekati masyarakat dengan lebih rapat, memahami keperluan penduduk serta mengikuti isu yang memberi kesan kepada kehidupan komuniti setempat.
+Katanya, langkah berkenaan penting supaya sistem bekalan air yang dibangunkan dapat berfungsi dengan baik dan memberikan manfaat berterusan kepada penduduk.
 
-Pengalaman sebagai penghulu dan Temenggong Iban turut memberinya pemahaman lebih mendalam mengenai landskap pembangunan Simanggang, termasuk perkembangan kepimpinan wakil rakyat terdahulu, Datuk Francis Harden Hollis.
+Dalam perkembangan berkaitan, beliau turut memaklumkan dua projek pembinaan jalan raya sedang dilaksanakan di kawasan Batang Ai, iaitu jalan ke Ulu Batang Ai yang melibatkan kos melebihi RM165 juta dan jalan di Ulu Lemanak dari Sebeliau ke Bilararap dengan anggaran kos RM215 juta.
 
-Kini, daripada seorang pendidik kepada pemimpin masyarakat dan seterusnya calon GPS, Leonard membawa pengalaman tersebut sebagai asas untuk mengetengahkan agenda pembangunan yang memenuhi keperluan penduduk.
+Menurutnya, projek jalan Ulu Batang Ai turut merangkumi pembinaan dua jambatan bagi meningkatkan hubungan perhubungan penduduk, manakala kedua-dua projek dilaksanakan menggunakan kaedah design and build.
 
-Keperluan asas jadi keutamaan
+Projek jalan Ulu Batang Ai dijangka siap pada 2028, manakala projek jalan Ulu Lemanak disasarkan selesai pada 2029.
 
-Dalam menawarkan agenda pembangunan, beliau memberi penekanan kepada keperluan asas rakyat, khususnya bekalan air bersih, infrastruktur jalan raya dan kemudahan telekomunikasi.
+Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat meningkatkan kemudahan asas serta memudahkan kehidupan penduduk, khususnya komuniti rumah panjang dan kawasan pedalaman Batang Ai. – TVS
 
-Antara isu yang mendapat perhatiannya ialah gangguan bekalan air, tekanan air rendah serta kebocoran paip yang masih menjejaskan penduduk Bandar Simanggang dan kawasan sekitarnya.
-
-Beliau mahu masalah berkenaan ditangani menerusi kerjasama dengan agensi berkaitan bagi memastikan penduduk menikmati bekalan air yang lebih stabil dan boleh diharapkan.
-
-Bagi Leonard, pembangunan tidak seharusnya dinilai berdasarkan jumlah projek fizikal semata-mata, sebaliknya perlu memberikan kesan langsung terhadap keselesaan dan kesejahteraan kehidupan seharian rakyat.
-
-Usaha menaik taraf jalan raya juga menjadi antara keutamaannya bagi memastikan perjalanan penduduk lebih selamat dan selesa, termasuk memperbaiki laluan yang mengalami kerosakan.
-
-Pendidikan dan ekonomi generasi muda
-
-Berlatarbelakangkan pengalaman lebih tiga dekad dalam bidang pendidikan, pembangunan modal insan kekal sebagai agenda yang dekat dengan perhatian beliau.
-
-Leonard melihat pendidikan sebagai asas penting dalam membentuk masa depan generasi muda. Justeru, akses kepada bantuan pendidikan, peluang melanjutkan pengajian serta latihan kemahiran perlu terus diperluas.
-
-Dalam masa sama, peluang pekerjaan dan keusahawanan perlu dipertingkatkan bagi membolehkan golongan belia membina kehidupan serta menjana pendapatan tanpa bergantung sepenuhnya kepada peluang pekerjaan di luar kawasan.
-
-Beliau turut melihat potensi pelancongan berasaskan komuniti dengan mengetengahkan keunikan alam semula jadi dan warisan budaya tempatan sebagai sumber ekonomi tambahan kepada penduduk.
-
-Kemudahan sukan dan rekreasi perlu diperkasa
-
-Di sebalik agenda pembangunan asas dan ekonomi, Leonard turut memberi perhatian kepada kemudahan sukan dan rekreasi, khususnya kolam renang awam di Bahagian Sri Aman yang sudah lama tidak beroperasi.
-
-Beliau menyifatkan keadaan itu sebagai sesuatu yang mengecewakan memandangkan kemudahan berkenaan penting untuk dimanfaatkan oleh pelajar sekolah, golongan belia dan masyarakat setempat.
-
-Sehubungan itu, beliau menyuarakan hasrat untuk memperluas kemudahan sukan seperti gelanggang pickleball, badminton dan futsal di kawasan kampung serta taman perumahan.
-
-Pada masa sama, kemudahan sukan sedia ada perlu diselenggara dan dibaik pulih supaya terus dapat digunakan serta memberi manfaat kepada masyarakat.
-
-Kesinambungan khidmat kepada masyarakat
-
-Perjalanan Leonard daripada dunia pendidikan kepada kepimpinan masyarakat sebelum dipilih sebagai calon GPS memperlihatkan kesinambungan khidmatnya dalam ruang dan tanggungjawab yang berbeza.
-
-Pengalaman sebagai guru besar, penghulu dan Temenggong Iban menjadi antara asas yang dibawanya ketika menawarkan diri untuk memikul tanggungjawab lebih besar kepada penduduk Simanggang.
-
-Dengan agenda yang merangkumi bekalan air, jalan raya, pendidikan, peluang ekonomi serta kemudahan sukan dan rekreasi, beliau meletakkan keperluan masyarakat sebagai antara teras utama perancangan pembangunan yang diketengahkan.
-
-Namun, cabaran sebenar adalah memastikan setiap perancangan dan aspirasi tersebut dapat diterjemahkan kepada pelaksanaan menerusi kerjasama kerajaan, agensi berkaitan dan masyarakat.
-
-Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jawatan kepada jawatan lain, sebaliknya kesinambungan tanggungjawab untuk terus berbakti dan membawa aspirasi masyarakat Simanggang.-TVS
-
-> 原文出處：[30 tahun mendidik, kini bawa aspirasi Simanggang - TVS](https://www.tvsarawak.my/2026/12/10/30-tahun-mendidik-kini-bawa-aspirasi-simanggang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Kemajuan projek air Batang Ai cecah 99 peratus - TVS](https://www.tvsarawak.my/2026/12/10/kemajuan-projek-air-batang-ai-cecah-99-peratus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -282,7 +260,7 @@ Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jaw
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/hands-of-senior-man-2025-03-08-09-10-33-utc-scaled-e1791534800462.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2Fhands-of-senior-man-2025-03-08-09-10-33-utc-scaled-e1791534800462.jpg&q=75)
 
 KUALA LUMPUR, 10 Dis: Kerajaan menerusi kini giat mengkaji kebolehlaksanaan pemberian pencen sosial kepada semua warga emas berumur 60 tahun ke atas sebagai persediaan menghadapi peningkatan populasi golongan itu yang mencecah 4.2 juta orang atau 12.3 peratus pada 2026.
 

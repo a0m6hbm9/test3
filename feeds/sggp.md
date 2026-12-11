@@ -96,6 +96,20 @@
 
 
 ---
+## 党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
+
+*2026-12-11*
+
+苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+
+外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+> 原文出處：[党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%B6%8A%E5%8D%97%E4%B8%8E%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E7%BB%A7%E7%BB%AD%E6%9C%89%E6%95%88%E8%90%BD%E5%AE%9E%E5%B7%B2%E8%BE%BE%E6%88%90%E7%9A%84%E5%8D%8F%E8%AE%AE-post147540.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 党中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科
 
 *2026-12-11*
@@ -152,20 +166,6 @@
 
 
 ---
-## 越南—俄罗斯深入挖掘双边贸易潜力
-
-*2026-12-11*
-
-自建立外交关系以来，越南与俄罗斯始终精心培育传统友谊，不断推动多领域合作；其中，经贸合作日益彰显重要支柱作用，为双方带来了实实在在的利益。尽管全球经济和地缘政治局势复杂多变，双边贸易仍保持积极增长态势。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
-
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-> 原文出處：[越南—俄罗斯深入挖掘双边贸易潜力](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%BF%84%E7%BD%97%E6%96%AF%E6%B7%B1%E5%85%A5%E6%8C%96%E6%8E%98%E5%8F%8C%E8%BE%B9%E8%B4%B8%E6%98%93%E6%BD%9C%E5%8A%9B-post147526.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩
 
 *2026-12-10*
@@ -175,6 +175,34 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩](https://cn.sggp.org.vn/%E9%BE%99%E5%8D%8E%E5%AF%BA%E5%B8%B8%E5%85%89%E5%AF%BA%E5%89%8D%E5%BE%80%E8%A5%BF%E5%AE%81%E7%9C%81%E4%B8%BA%E7%8E%AF%E7%90%83%E6%A1%A5%E7%BE%8E%E9%80%9A%E6%A1%A5%E8%90%BD%E6%88%90%E5%89%AA%E5%BD%A9-post147498.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义
+
+*2026-12-11*
+
+据越通社报道，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏和夫人于12月10日至13日率领越南高级代表团对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+
+外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+> 原文出處：[俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义](https://cn.sggp.org.vn/%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E8%B6%8A%E5%A4%A7%E4%BD%BF%E8%B6%8A%E4%BF%84%E8%AE%AE%E4%BC%9A%E5%90%88%E4%BD%9C%E5%AF%B9%E6%88%90%E5%8A%9F%E8%90%BD%E5%AE%9E%E9%AB%98%E5%B1%82%E5%8D%8F%E8%AE%AE%E5%85%B7%E6%9C%89%E9%87%8D%E8%A6%81%E6%84%8F%E4%B9%89-post147541.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026年12月10日越南经济要闻
+
+*2026-12-11*
+
+2026年12月10日，越南经济领域有多项值得关注的消息。
+
+![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
+
+Online Friday 2026线上购物周：促进网络消费，推广越南国货
+
+> 原文出處：[2026年12月10日越南经济要闻](https://cn.sggp.org.vn/2026%E5%B9%B412%E6%9C%8810%E6%97%A5%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E8%A6%81%E9%97%BB-post147542.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -206,6 +234,20 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 
 ---
+## 越南—俄罗斯深入挖掘双边贸易潜力
+
+*2026-12-11*
+
+自建立外交关系以来，越南与俄罗斯始终精心培育传统友谊，不断推动多领域合作；其中，经贸合作日益彰显重要支柱作用，为双方带来了实实在在的利益。尽管全球经济和地缘政治局势复杂多变，双边贸易仍保持积极增长态势。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+
+外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+> 原文出處：[越南—俄罗斯深入挖掘双边贸易潜力](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%BF%84%E7%BD%97%E6%96%AF%E6%B7%B1%E5%85%A5%E6%8C%96%E6%8E%98%E5%8F%8C%E8%BE%B9%E8%B4%B8%E6%98%93%E6%BD%9C%E5%8A%9B-post147526.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
 *2026-12-11*
@@ -226,7 +268,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 目前，在富国国际机场扩建项目的大型施工现场，工人们正集中力量加快施工进度。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
@@ -245,48 +287,6 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
 > 原文出處：[马来西亚驻胡志明市总领事任期届满辞行](https://cn.sggp.org.vn/%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E9%A9%BB%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%80%BB%E9%A2%86%E4%BA%8B%E4%BB%BB%E6%9C%9F%E5%B1%8A%E6%BB%A1%E8%BE%9E%E8%A1%8C-post147534.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
-
-*2026-12-10*
-
-据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
-
-![警方在演唱会现场做调查。 图：新华社](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_23/image-1-349-9615.jpg?w=800&ssl=1&quality=75)
-
-英国一演唱会发生不明物质释放 逾1.2万人被疏散
-
-> 原文出處：[新加坡樟宜机场集团网络安全事件致百万护照信息外泄](https://cn.sggp.org.vn/%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%A8%9F%E5%AE%9C%E6%9C%BA%E5%9C%BA%E9%9B%86%E5%9B%A2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E8%87%B4%E7%99%BE%E4%B8%87%E6%8A%A4%E7%85%A7%E4%BF%A1%E6%81%AF%E5%A4%96%E6%B3%84-post147535.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市市委常务副书记阮文得：主动参谋，引导思想工作
-
-*2026-12-10*
-
-12月10日下午，党中央委员、胡志明市市委常务副书记阮文得与市委宣教处就2026年工作结果以及2027年方向与任务举行会议。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
-
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-> 原文出處：[胡志明市市委常务副书记阮文得：主动参谋，引导思想工作](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E5%B8%B8%E5%8A%A1%E5%89%AF%E4%B9%A6%E8%AE%B0%E9%98%AE%E6%96%87%E5%BE%97%E4%B8%BB%E5%8A%A8%E5%8F%82%E8%B0%8B%E5%BC%95%E5%AF%BC%E6%80%9D%E6%83%B3%E5%B7%A5%E4%BD%9C-post147530.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案
-
-*2026-12-10*
-
-据越通社报道， 12月10日，在越南外交部例行记者会上，针对记者提出有关法国国会通过了允许批准《越南与欧盟投资保护协定》（EVIPA）的法律草案，越南对此有何反应的问题，外交部发言人范秋姮表示：
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
-
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-> 原文出處：[外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案](https://cn.sggp.org.vn/%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BE%8B%E8%A1%8C%E8%AE%B0%E8%80%85%E4%BC%9A%E6%AC%A2%E8%BF%8E%E6%B3%95%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E5%85%81%E8%AE%B8%E6%89%B9%E5%87%86evipa%E7%9A%84%E6%B3%95%E5%BE%8B%E8%8D%89%E6%A1%88-post147531.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -310,7 +310,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 12月10日清晨，冷空气已影响北部东面大部分地区及河内，气温较前几天下降约3至4摄氏度。预计今天白天至夜间，冷空气将继续扩散至中部北区和北部西区，气温进一步下降。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
@@ -338,7 +338,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 胡志明市建设厅日前发布通知，告知有关在胡志明市以安坊和富利坊两个项目登记购买及租赁社会住房的申请受理事宜。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
@@ -374,13 +374,55 @@ T-1轻型坦克是越南人民军干部、工程师队伍完全不依照原型�
 
 
 ---
+## 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
+
+*2026-12-10*
+
+据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
+
+![警方在演唱会现场做调查。 图：新华社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_23%2Fimage-1-349-9615.jpg&q=75)
+
+英国一演唱会发生不明物质释放 逾1.2万人被疏散
+
+> 原文出處：[新加坡樟宜机场集团网络安全事件致百万护照信息外泄](https://cn.sggp.org.vn/%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%A8%9F%E5%AE%9C%E6%9C%BA%E5%9C%BA%E9%9B%86%E5%9B%A2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E8%87%B4%E7%99%BE%E4%B8%87%E6%8A%A4%E7%85%A7%E4%BF%A1%E6%81%AF%E5%A4%96%E6%B3%84-post147535.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市市委常务副书记阮文得：主动参谋，引导思想工作
+
+*2026-12-10*
+
+12月10日下午，党中央委员、胡志明市市委常务副书记阮文得与市委宣教处就2026年工作结果以及2027年方向与任务举行会议。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+
+外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+> 原文出處：[胡志明市市委常务副书记阮文得：主动参谋，引导思想工作](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E5%B8%B8%E5%8A%A1%E5%89%AF%E4%B9%A6%E8%AE%B0%E9%98%AE%E6%96%87%E5%BE%97%E4%B8%BB%E5%8A%A8%E5%8F%82%E8%B0%8B%E5%BC%95%E5%AF%BC%E6%80%9D%E6%83%B3%E5%B7%A5%E4%BD%9C-post147530.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案
+
+*2026-12-10*
+
+据越通社报道， 12月10日，在越南外交部例行记者会上，针对记者提出有关法国国会通过了允许批准《越南与欧盟投资保护协定》（EVIPA）的法律草案，越南对此有何反应的问题，外交部发言人范秋姮表示：
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+
+外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+> 原文出處：[外交部例行记者会：欢迎法国国会通过允许批准EVIPA的法律草案](https://cn.sggp.org.vn/%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BE%8B%E8%A1%8C%E8%AE%B0%E8%80%85%E4%BC%9A%E6%AC%A2%E8%BF%8E%E6%B3%95%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E5%85%81%E8%AE%B8%E6%89%B9%E5%87%86evipa%E7%9A%84%E6%B3%95%E5%BE%8B%E8%8D%89%E6%A1%88-post147531.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 南部提前出现高温天气，多地气温达36摄氏度
 
 *2026-12-10*
 
 南部气象水文台12月10日下午预报，受轴线经过中部的副热带高压影响，12月11日至13日，南部地区普遍晴朗炎热。胡志明市、同奈市部分地区气温可能达到36摄氏度。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
@@ -408,7 +450,7 @@ T-1轻型坦克是越南人民军干部、工程师队伍完全不依照原型�
 
 12月10日，文体与旅游部颁布第3471号《决定》，公布2026年新闻数字化转型成熟度评估及排名结果。《西贡解放报》是获评出色等级的15家新闻机构之一。
 
-![党中央书记处书记、政府副总理、国家指委会主任范氏清茶主持召开会议。图自越通社](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_09/potal-so-ket-chien-dich-500-ngay-dem-tim-kiem-quy-tap-va-xac-dinh-danh-tinh-hai-cot-liet-si-1-4723-7608.jpg?w=800&ssl=1&quality=75)
+![党中央书记处书记、政府副总理、国家指委会主任范氏清茶主持召开会议。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_09%2Fpotal-so-ket-chien-dich-500-ngay-dem-tim-kiem-quy-tap-va-xac-dinh-danh-tinh-hai-cot-liet-si-1-4723-7608.jpg&q=75)
 
 政府副总理范氏清茶：“500个昼夜行动”取得全面成果，弘扬饮水思源传统美德
 
@@ -422,7 +464,7 @@ T-1轻型坦克是越南人民军干部、工程师队伍完全不依照原型�
 
 12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越南共产党中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
-![越南外交部副部长阮明姮。图自越通社](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_10/img-8574-6395-8865.jpeg?w=800&ssl=1&quality=75)
+![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
 
 越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
 
@@ -436,53 +478,11 @@ T-1轻型坦克是越南人民军干部、工程师队伍完全不依照原型�
 
 2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[2026年越南近9000万人接受健康检查](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E8%BF%919000%E4%B8%87%E4%BA%BA%E6%8E%A5%E5%8F%97%E5%81%A5%E5%BA%B7%E6%A3%80%E6%9F%A5-post147525.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 世界人权日：以务实政策切实保障人权
-
-*2026-12-10*
-
-据越通社报道，“作为一个中等收入国家，越南在人类发展、性别平等以及多维脱贫等相关领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
-
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-> 原文出處：[世界人权日：以务实政策切实保障人权](https://cn.sggp.org.vn/%E4%B8%96%E7%95%8C%E4%BA%BA%E6%9D%83%E6%97%A5%E4%BB%A5%E5%8A%A1%E5%AE%9E%E6%94%BF%E7%AD%96%E5%88%87%E5%AE%9E%E4%BF%9D%E9%9A%9C%E4%BA%BA%E6%9D%83-post147511.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 提升越南茶品牌价值
-
-*2026-12-10*
-
-近日，日本历史悠久的人寿保险公司 Asahi Life（朝日生命，创立于1888年）在胡志明市签署合同，进口并分销DOIDEP品牌茶叶产品，合同金额预计达520万美元，涵盖抹茶和乌龙茶两大主要产品。这是越南高端茶首次以较大商业价值通过正贸渠道出口日本，为越南茶产品进一步深入日本市场，凭借品牌信誉和文化深度赢得日本消费者青睐开辟了机遇。
-
-![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
-
-Online Friday 2026线上购物周：促进网络消费，推广越南国货
-
-> 原文出處：[提升越南茶品牌价值](https://cn.sggp.org.vn/%E6%8F%90%E5%8D%87%E8%B6%8A%E5%8D%97%E8%8C%B6%E5%93%81%E7%89%8C%E4%BB%B7%E5%80%BC-post147527.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 各地方须于12月20日前完成2027—2028学年教科书订购登记
-
-*2026-12-10*
-
-教育与培训部于12月9日向各省、市教育与培训厅发文，要求通过教育部门数据库系统登记订购教科书。
-
-![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[各地方须于12月20日前完成2027—2028学年教科书订购登记](https://cn.sggp.org.vn/%E5%90%84%E5%9C%B0%E6%96%B9%E9%A1%BB%E4%BA%8E12%E6%9C%8820%E6%97%A5%E5%89%8D%E5%AE%8C%E6%88%9020272028%E5%AD%A6%E5%B9%B4%E6%95%99%E7%A7%91%E4%B9%A6%E8%AE%A2%E8%B4%AD%E7%99%BB%E8%AE%B0-post147522.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -528,17 +528,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 胡志明市将推出东医文化体验旅游线路
+## 提升越南茶品牌价值
 
 *2026-12-10*
 
-12月10日，胡志明市旅游厅与胡志明市卫生厅配合举行关于发展、推广结合传统医药的医疗旅游之会议。
+近日，日本历史悠久的人寿保险公司 Asahi Life（朝日生命，创立于1888年）在胡志明市签署合同，进口并分销DOIDEP品牌茶叶产品，合同金额预计达520万美元，涵盖抹茶和乌龙茶两大主要产品。这是越南高端茶首次以较大商业价值通过正贸渠道出口日本，为越南茶产品进一步深入日本市场，凭借品牌信誉和文化深度赢得日本消费者青睐开辟了机遇。
 
 ![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
 
 Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
-> 原文出處：[胡志明市将推出东医文化体验旅游线路](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B0%86%E6%8E%A8%E5%87%BA%E4%B8%9C%E5%8C%BB%E6%96%87%E5%8C%96%E4%BD%93%E9%AA%8C%E6%97%85%E6%B8%B8%E7%BA%BF%E8%B7%AF-post147516.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[提升越南茶品牌价值](https://cn.sggp.org.vn/%E6%8F%90%E5%8D%87%E8%B6%8A%E5%8D%97%E8%8C%B6%E5%93%81%E7%89%8C%E4%BB%B7%E5%80%BC-post147527.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -548,7 +548,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-![西贡三十载 粤菜精髓传](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75)
+![西贡三十载 粤菜精髓传](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75)
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -562,7 +562,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-![西贡三十载 粤菜精髓传](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75)
+![西贡三十载 粤菜精髓传](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75)
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -640,6 +640,20 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 
 ---
+## 各地方须于12月20日前完成2027—2028学年教科书订购登记
+
+*2026-12-10*
+
+教育与培训部于12月9日向各省、市教育与培训厅发文，要求通过教育部门数据库系统登记订购教科书。
+
+![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[各地方须于12月20日前完成2027—2028学年教科书订购登记](https://cn.sggp.org.vn/%E5%90%84%E5%9C%B0%E6%96%B9%E9%A1%BB%E4%BA%8E12%E6%9C%8820%E6%97%A5%E5%89%8D%E5%AE%8C%E6%88%9020272028%E5%AD%A6%E5%B9%B4%E6%95%99%E7%A7%91%E4%B9%A6%E8%AE%A2%E8%B4%AD%E7%99%BB%E8%AE%B0-post147522.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 拥有30间教室的丰富小学正式落成启用
 
 *2026-12-09*
@@ -674,7 +688,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 据越通社报道，国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-![11月26日举行越南金球奖2026新闻发布会。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_11_26/img-7921-5084-2405.jpeg?w=800&ssl=1&quality=75)
+![11月26日举行越南金球奖2026新闻发布会。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_11_26%2Fimg-7921-5084-2405.jpeg&q=75)
 
 11月26日越南金球奖2026评选启动新闻发布会：期待精彩角逐
 
@@ -730,7 +744,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_10/2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg?w=800&ssl=1&quality=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
@@ -786,7 +800,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 据越通社报道，人工智能（AI）正被民众广泛用于获取症状查询、疾病咨询等信息，甚至寻求治疗建议。然而，在国际医学研究中关于越南人的数据仍较为匮乏的情况下，这项技术给出的看似精准的答案，是否真的契合越南患者的实际情况？
 
-![越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/z63-4679-1962.jpeg?w=800&ssl=1&quality=75)
+![越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fz63-4679-1962.jpeg&q=75)
 
 Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
@@ -812,7 +826,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 *2026-12-10*
 
-![《璀璨的胡志明市》曾原健/摄](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zdjwptrnw/2026_06_29/img-9565-1953-9928.jpeg?w=800&ssl=1&quality=70)
+![《璀璨的胡志明市》曾原健/摄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_06_29%2Fimg-9565-1953-9928.jpeg&q=75)
 
 记西贡-嘉定市正式以胡志明主席名字命名50周年庆二首 （1976.7.2-2026.7.2）
 
@@ -882,11 +896,25 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 据庆和省文体与旅游厅统计，2026年初至今，该省共接待47艘次国际邮轮，上岸观光游客逾8.507万人次。根据各邮轮公司的注册航期，预计今年剩余时间内当地还将迎来7艘次邮轮。
 
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_02/da-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg?w=800&ssl=1&quality=50)
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=60)
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
 > 原文出處：[庆和省接待国际邮轮游客逾8.5万人次](https://cn.sggp.org.vn/%E5%BA%86%E5%92%8C%E7%9C%81%E6%8E%A5%E5%BE%85%E5%9B%BD%E9%99%85%E9%82%AE%E8%BD%AE%E6%B8%B8%E5%AE%A2%E9%80%BE85%E4%B8%87%E4%BA%BA%E6%AC%A1-post147523.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市将推出东医文化体验旅游线路
+
+*2026-12-10*
+
+12月10日，胡志明市旅游厅与胡志明市卫生厅配合举行关于发展、推广结合传统医药的医疗旅游之会议。
+
+![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
+
+Online Friday 2026线上购物周：促进网络消费，推广越南国货
+
+> 原文出處：[胡志明市将推出东医文化体验旅游线路](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B0%86%E6%8E%A8%E5%87%BA%E4%B8%9C%E5%8C%BB%E6%96%87%E5%8C%96%E4%BD%93%E9%AA%8C%E6%97%85%E6%B8%B8%E7%BA%BF%E8%B7%AF-post147516.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -896,7 +924,7 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 12月9日，胡志明市人民议会通过了关于推动夜间经济与文化、体育和旅游深度融合发展的专项决议，为2027—2030年阶段胡志明市夜间经济发展建立统一的法律框架。
 
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_02/da-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg?w=800&ssl=1&quality=50)
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=60)
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -907,6 +935,8 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 ## 華文西貢解放日報—31/07/2025
 
 *2025-07-31*
+
+党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
 
 越南国际国防展体现独立、自主、和平、友好、合作与发展的一贯主张
 
@@ -925,8 +955,6 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 胡志明市市委书记陈留光：从2027年伊始便全面提速
 
 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
@@ -962,6 +990,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-30*
 
+党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
+
 越南国际国防展体现独立、自主、和平、友好、合作与发展的一贯主张
 
 越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
@@ -979,8 +1009,6 @@ quangcaohoavan09@gmail.com;
 胡志明市市委书记陈留光：从2027年伊始便全面提速
 
 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
@@ -1016,6 +1044,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29*
 
+党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
+
 越南国际国防展体现独立、自主、和平、友好、合作与发展的一贯主张
 
 越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
@@ -1033,8 +1063,6 @@ quangcaohoavan09@gmail.com;
 胡志明市市委书记陈留光：从2027年伊始便全面提速
 
 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 

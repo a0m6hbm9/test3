@@ -28,16 +28,6 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 
 
 ---
-## Drivers charged up to 12p more per litre for petrol in 'blackspots'
-
-*2026-12-11*
-
-The competition regulator said garages charged more in areas where there were fewer retailers competing.
-
-> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Professional footballers face 'double the risk' of motor neurone disease
 
 *2026-12-11*
@@ -58,23 +48,13 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
-## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
+## Watch: BBC inside court as Thomas Markle pleads not guilty
 
-*2026-12-10*
+*2026-12-11*
 
-Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.
+The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
 
-> 原文出處：[Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-
-*2026-12-10*
-
-There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
-
-> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: BBC inside court as Thomas Markle pleads not guilty](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,6 +68,36 @@ With a two weeks to go until Christmas Day, Simon King explains what the chances
 
 
 ---
+## Drivers charged up to 12p more per litre for petrol in 'blackspots'
+
+*2026-12-11*
+
+The competition regulator said garages charged more in areas where there were fewer retailers competing.
+
+> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More than £9bn lost to Covid fraud still to be recovered, MPs warn
+
+*2026-12-11*
+
+MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
+
+> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
+
+*2026-12-10*
+
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
+
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Don McLean, singer of American Pie, dies at 81
 
 *2026-12-11*
@@ -98,63 +108,53 @@ US folk singer Don McLean, whose songs include the 1971 hit American Pie, has di
 
 
 ---
-## Buyer of Princess Diana's $5.8m 'revenge dress' revealed
+## Buyer of Princess Diana's 'revenge dress' revealed
 
 *2026-12-10*
 
 The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
 
-> 原文出處：[Buyer of Princess Diana's $5.8m 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Buyer of Princess Diana's 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Watch: Inside court as Thomas Markle pleads not guilty
+## I was in excruciating pain for years but doctors asked if it was all in my head
 
 *2026-12-11*
 
-The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
+Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.
 
-> 原文出處：[Watch: Inside court as Thomas Markle pleads not guilty](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast
-
-*2026-12-10*
-
-El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.
-
-> 原文出處：[Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast](https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I was in excruciating pain for years but doctors asked if it was all in my head](https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
+## Should you always go to work socials?
 
-*2026-12-10*
+*2026-12-11*
 
-Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
+Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.
 
-> 原文出處：['We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef](https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## See if you can solve the GCHQ Christmas card challenge
-
-*2026-12-10*
-
-Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
-
-> 原文出處：[See if you can solve the GCHQ Christmas card challenge](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Eamonn Holmes: The Belfast charmer who made broadcasting look effortless
+## Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?
 
 *2026-12-10*
 
-The veteran broadcaster was best known for his breakfast show presenting and stint on ITV's This Morning.
+How much attention did you pay to what happened in the world over the past seven days?
 
-> 原文出處：[Eamonn Holmes: The Belfast charmer who made broadcasting look effortless](https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?](https://www.bbc.co.uk/news/articles/c6174ywj1dxyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chris Mason: Five big moments for PM before Christmas break
+
+*2026-12-11*
+
+The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+
+> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,23 +168,33 @@ Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-kno
 
 
 ---
-## Is it safe for teens to lift weights? What the evidence says
+## Justice: 'We made more music for GTA 6 than all our previous albums combined'
 
-*2026-12-10*
+*2026-12-11*
 
-A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
+The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.
 
-> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Justice: 'We made more music for GTA 6 than all our previous albums combined'](https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## President Trump is now an FBI Special Agent - but what does that mean?
+## 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
 
 *2026-12-10*
 
-The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.
+Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
 
-> 原文出處：[President Trump is now an FBI Special Agent - but what does that mean?](https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef](https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
+
+*2026-12-10*
+
+Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.
+
+> 原文出處：[Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -245,16 +255,6 @@ The number of patients in hospital in England with flu has hit 5,793 – the hig
 This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to "take back criminals and failed asylum seekers".
 
 > 原文出處：[Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## £12m lotto winner furious with mum after winning ticket thrown in the bin
-
-*2026-12-10*
-
-Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.
-
-> 原文出處：[£12m lotto winner furious with mum after winning ticket thrown in the bin](https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -2908,7 +2908,7 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![高鐵端午連假加開92班次 5/21開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-20-ebc0e0f82a3a65a2dce04b5c3cb5133f.webp&q=75)
 
-![屏東兒童節「包圍縣府」 4/3、4/4封街擴大歡慶](https://i3.wp.com/gcs.hakkanews.tw/2026/03/2026-03-25-2026-03-25-2602250716525664358030.webp?w=800&ssl=1&quality=75)
+![屏東兒童節「包圍縣府」 4/3、4/4封街擴大歡慶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-25-2026-03-25-2602250716525664358030.webp&q=75)
 
 ![統一發票11-12月千萬獎7張未領 繳11元服務費中大獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-24-2026030.webp&q=75)
 
@@ -3108,13 +3108,13 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 高齡長照處指出，敬老卡及愛心卡每月補助點數已於今年10月從500點提高至1000點，並納入「長照交通車」點數折抵服務。此次再擴大使用範圍，新增的三項補助服務各有不同的點數折抵上限，其中，簽約農會每月最高可折抵200點、合作藥局每月最高折抵200點、合作醫療院所則可於就醫時折抵掛號費，每次扣抵50點，1點等同新台幣1元。卡片仍可持續搭乘既有客運、台鐵、計程車、幸福巴士及使用國民運動中心。
 
-![新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-2-1.webp?w=800&ssl=1&quality=60)
+![新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2-1.webp&q=60)
 
 高齡長照處提醒，民眾若有申辦卡片需求，可備妥國民身分證正本、最近半年內2吋半身照片一張及印章，55歲至64歲原住民請另附戶口名簿或戶籍謄本影本，身心障礙者請附身心障礙證明正本，就近至戶籍所在地鄉鎮市公所臨櫃辦理，製卡約需7個工作天；若直接前往縣府W棟1樓聯合服務中心申辦，則可享隨辦隨取服務。
 
 此外，竹縣府亦提供「線上申辦」服務，無論首次申辦或遺失補發，民眾皆可透過「新竹縣雲端聯合服務中心」點選「敬老卡愛心卡」項目，上傳身分證及身心障礙證明正反面與2吋半身照片即可申辦，審核通過後約7至10個工作天即可至指定公所領卡。
 
-![新竹縣雲端聯合服務中心操作系統示意圖。竹縣府提供](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-1-1.webp?w=800&ssl=1&quality=75)
+![新竹縣雲端聯合服務中心操作系統示意圖。竹縣府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-1.webp&q=75)
 
 ![新竹縣雲端聯合服務中心操作系統圖片。竹縣府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2-2.webp&q=75)
 
@@ -3534,9 +3534,9 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 ![首條進入桃園市中心捷運 桃捷綠線北段7站拚年底通車](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-29-2026zh-711.webp&q=75)
 
-![省錢達人必看！悠遊付「即食救援行動」精準推播附近優惠餐點](https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-20-2601161441400.webp?w=800&ssl=1&quality=75)
+![省錢達人必看！悠遊付「即食救援行動」精準推播附近優惠餐點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-20-2601161441400.webp&q=75)
 
-![台北南門市場「年菜採購月」 9折買菜金吸引大批民眾搶購](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-14-14ri9zh.webp&q=1)
+![台北南門市場「年菜採購月」 9折買菜金吸引大批民眾搶購](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-14-14ri9zh.webp&q=75)
 
 ![【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75)
 
@@ -3824,11 +3824,11 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 「如果要跟中國經濟統合，無論是共同市場或者是貨幣的統一，都和目前台灣經濟發展的方向是相抵觸的。」薛化元進一步指出，新台幣若消失，也意味著主權自我削弱，一旦兩岸貨幣統合，台灣將失去透過貨幣政策調節經濟市場的能力。
 
-![針對2032年統一貨幣的主張，薛化元更警告，一旦兩岸貨幣同整，台灣將喪失透過貨幣政策調整經濟的自主力。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-gma36-2282.webp?w=800&ssl=1&quality=75)
+![針對2032年統一貨幣的主張，薛化元更警告，一旦兩岸貨幣同整，台灣將喪失透過貨幣政策調整經濟的自主力。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-gma36-2282.webp&q=75)
 
 針對2032年統一貨幣的主張，薛化元更警告，一旦兩岸貨幣同整，台灣將喪失透過貨幣政策調整經濟的自主力，直言「這不僅是主權的自我削弱，同時也是對台灣經濟活力的自我削弱。」更以台灣史為鑑，指出在1945年至1949年時期，台灣曾被捲入中國惡性通貨膨脹的漩渦，最終不得不以「四萬換一塊」慘痛收場。
 
-![當時臺幣兌換金圓券匯率1：2,000。案名：省外匯款，來源機關：臺灣銀行。取自國家發展委員會檔案管理局](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-f1731556042178.webp?w=800&ssl=1&quality=75)
+![當時臺幣兌換金圓券匯率1：2,000。案名：省外匯款，來源機關：臺灣銀行。取自國家發展委員會檔案管理局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-f1731556042178.webp&q=75)
 
 國立台北教育大學榮譽教授李筱峰呼應薛化元所言，舉例「歐元」之所以有許多國家共同使用，前提是入會（歐盟）必須實行民主體制並尊重自由人權。他引述自由之家（Freedom House）評比資料，怒斥「你（台灣）一個94、93分自由度的國家，要去找一個自由度只有9分的國家（中國），要實行貨幣統一？你是頭殼壞去！」
 
@@ -4046,13 +4046,13 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2024-05-18*
 
-![](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_02-11-10_262801-jpg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_02-11-10_262801-jpg.webp&q=75)
 
 【要聞中心/台北報導】立法院會17日表決立法院職權行使法等相關法案，朝野立委爆發激烈衝突，造成6位立委送醫，晚間有近500百名民眾到議場外抗議，高喊「沒有討論、不是民主」口號，並要求停止表決、實質審查、拒絕黑箱；直到18日凌晨0時，立法院長韓國瑜宣布休息，21日繼續開會，而抗議民眾至今天（18日）凌晨一時許，仍在立院前聚集。
 
 立法院會17日處理國會等法案，由於修法內容中的藐視國會罪、國會調查權、總統國情報告等，朝野歧見極大，進入逐條討論時，晚間7時左右爆發激烈衝突。
 
-![立法院會17日處理藍白所提立法院職權行使法相關法案，朝野為搶遞案權雙方一早在議場門口爆發激烈肢體衝突。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-40_766041-jpg.webp?w=800&ssl=1&quality=75)
+![立法院會17日處理藍白所提立法院職權行使法相關法案，朝野為搶遞案權雙方一早在議場門口爆發激烈肢體衝突。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-40_766041-jpg.webp&q=75)
 
 立院從昨早七時起，藍綠白立委就衝突不斷，到了昨午2時50分許，藍綠立委爆發推擠衝突。韓國瑜表示，因各黨團還在溝通，院會繼續休息協商，並在下午3時30分第3度召集朝野協商。
 
@@ -4060,31 +4060,31 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 在嚴重肢體衝突中，計有民進黨立委沈伯洋、鍾佳濱、邱志偉、莊瑞雄、郭國文與國民黨立委吳宗憲等6位立委，受傷緊急送醫。
 
-![朝野衝突中，圖為民進黨立委鍾佳濱（前右2）衝上主席台時，國民黨立委陳菁徽上前阻擋，鍾佳濱因腳踩到桌上的A4紙往前滑倒，一把抱住陳菁徽雙雙跌下主席台。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-43-05_153860-jpg.webp?w=800&ssl=1&quality=75)
+![朝野衝突中，圖為民進黨立委鍾佳濱（前右2）衝上主席台時，國民黨立委陳菁徽上前阻擋，鍾佳濱因腳踩到桌上的A4紙往前滑倒，一把抱住陳菁徽雙雙跌下主席台。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-43-05_153860-jpg.webp&q=75)
 
-![立法院會17日欲處理藍白所提國會法案，但朝野衝突不斷。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-42_336819-jpg.webp?w=800&ssl=1&quality=75)
+![立法院會17日欲處理藍白所提國會法案，但朝野衝突不斷。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-42_336819-jpg.webp&q=75)
 
-![民進黨立委沈伯洋（中摔落者）等人欲搶占主席台但遭國民黨立委推落，沈伯洋倒栽蔥摔下，頭顱直接墜地受傷，隨後被救護車送往醫院就醫。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-51_062298-jpg.webp?w=800&ssl=1&quality=75)
+![民進黨立委沈伯洋（中摔落者）等人欲搶占主席台但遭國民黨立委推落，沈伯洋倒栽蔥摔下，頭顱直接墜地受傷，隨後被救護車送往醫院就醫。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-51_062298-jpg.webp&q=75)
 
-![民進黨立委沈伯洋（中摔落者）被國民黨立委推落主席台，沈伯洋倒栽蔥摔下，頭部墜地受傷送醫。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-49_072306-jpg.webp?w=800&ssl=1&quality=75)
+![民進黨立委沈伯洋（中摔落者）被國民黨立委推落主席台，沈伯洋倒栽蔥摔下，頭部墜地受傷送醫。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-49_072306-jpg.webp&q=75)
 
-![民進黨立委郭國文（卡其色長褲者）嘗試占領主席台以阻止會議繼續進行，朝野立委爆發衝突，過程中郭國文意外摔下主席台。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-44_362215-jpg.webp?w=800&ssl=1&quality=75)
+![民進黨立委郭國文（卡其色長褲者）嘗試占領主席台以阻止會議繼續進行，朝野立委爆發衝突，過程中郭國文意外摔下主席台。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-44_362215-jpg.webp&q=75)
 
-![晚間朝野立委再度上演激烈攻防，各方人馬推擠拉扯，民進黨立委吳秉叡（前中白襯衫者）一度勒著脖子。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-53_871662-jpg.webp?w=800&ssl=1&quality=75)
+![晚間朝野立委再度上演激烈攻防，各方人馬推擠拉扯，民進黨立委吳秉叡（前中白襯衫者）一度勒著脖子。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-53_871662-jpg.webp&q=75)
 
-![立法院長韓國瑜（後中低頭者）發言時被民進黨立委潑水，一旁國民黨立委們趕緊以手牌遮擋。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-48_227327-jpg.webp?w=800&ssl=1&quality=75)
+![立法院長韓國瑜（後中低頭者）發言時被民進黨立委潑水，一旁國民黨立委們趕緊以手牌遮擋。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-48_227327-jpg.webp&q=75)
 
-![藍白兩黨挾人數優勢舉手表決通過。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-50-21_162567-jpg.webp?w=800&ssl=1&quality=75)
+![藍白兩黨挾人數優勢舉手表決通過。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-50-21_162567-jpg.webp&q=75)
 
-![民進黨立委高舉「民主已死」標語抗議。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-46_382673-jpg.webp?w=800&ssl=1&quality=75)
+![民進黨立委高舉「民主已死」標語抗議。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-46_382673-jpg.webp&q=75)
 
-![民眾高舉標語呼籲公開法案條文、拒絕黑箱等。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-54_693515-jpg.webp?w=800&ssl=1&quality=75)
+![民眾高舉標語呼籲公開法案條文、拒絕黑箱等。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-54_693515-jpg.webp&q=75)
 
-![晚間近兩百名民眾聚集在立院外青島東路上抗議，要求停止表決、實質審查等，有人在場高舉自製看板表達立場。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-55_568611-jpg.webp?w=800&ssl=1&quality=75)
+![晚間近兩百名民眾聚集在立院外青島東路上抗議，要求停止表決、實質審查等，有人在場高舉自製看板表達立場。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-55_568611-jpg.webp&q=75)
 
-![立院深夜持續挑燈夜戰，晚間場外陸續有民眾到場集結，透過呼口號、舉標語等方式表達意見。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-43_387406-jpg.webp?w=800&ssl=1&quality=75)
+![立院深夜持續挑燈夜戰，晚間場外陸續有民眾到場集結，透過呼口號、舉標語等方式表達意見。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-43_387406-jpg.webp&q=75)
 
-![直到深夜仍持續挑燈夜戰，逐條審議立法院職權行使法等修法，但場外陸續有群眾聚集表達抗議，現場亦有大批警力進駐戒備。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-47_274104-jpg.webp?w=800&ssl=1&quality=75)
+![直到深夜仍持續挑燈夜戰，逐條審議立法院職權行使法等修法，但場外陸續有群眾聚集表達抗議，現場亦有大批警力進駐戒備。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-47_274104-jpg.webp&q=75)
 
 民進黨多名立委受傷消息傳出後，有民進黨雙北市議員及網紅，分別在臉書和網路平台上表達不滿情緒，並號召支持民眾到立法院聚集，也有網友自發性在網路上召前網友到立法院抗議。晚間9時許，近百名民眾陸續集結在立法院外的青島東路上，高喊「沒有討論、不是民主」等口號。
 
@@ -4096,17 +4096,17 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 今凌晨0時許，韓國瑜宣布休息，並於21日繼續開會；而場外的群眾至凌晨1時許，仍不願離去，支持者在現場高喊口號，要求立法院立即終止審查。
 
-![晚間場外群眾聚集表達立場，不少到場民眾激動呼喊口號、揮動手中標語，要求場內停止表決、實質審查。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_02-11-11_417331-jpg.webp?w=800&ssl=1&quality=75)
+![晚間場外群眾聚集表達立場，不少到場民眾激動呼喊口號、揮動手中標語，要求場內停止表決、實質審查。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_02-11-11_417331-jpg.webp&q=75)
 
-![晚間大批民眾在院外集結要求停止表決、實質審查，民進黨立委邱議瑩（右）、黃捷（右2）、吳思瑤（右7）等人都到門口向群眾致意。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-51_987222-jpg.webp?w=800&ssl=1&quality=75)
+![晚間大批民眾在院外集結要求停止表決、實質審查，民進黨立委邱議瑩（右）、黃捷（右2）、吳思瑤（右7）等人都到門口向群眾致意。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-51_987222-jpg.webp&q=75)
 
-![17日晚間立法院會審理時朝野發生多起激烈衝突，院外也有大量關注民眾聚集、呼口號表立場。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-52_993884-jpg.webp?w=800&ssl=1&quality=75)
+![17日晚間立法院會審理時朝野發生多起激烈衝突，院外也有大量關注民眾聚集、呼口號表立場。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-52_993884-jpg.webp&q=75)
 
-![大批民眾17日晚間聚集到立法院外青島東路上，表達對國民黨意圖強推各種法案的不滿與抗議，與會者隨現場氣氛紛紛高呼口號，要求法案應有實質審查等。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-45_350268-jpg.webp?w=800&ssl=1&quality=75)
+![大批民眾17日晚間聚集到立法院外青島東路上，表達對國民黨意圖強推各種法案的不滿與抗議，與會者隨現場氣氛紛紛高呼口號，要求法案應有實質審查等。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-45_350268-jpg.webp&q=75)
 
-![眾人齊呼口號、比出倒讚手勢表達對國民黨意圖強渡關山、硬推國會改革相關法案的不滿。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-56_446869-jpg.webp?w=800&ssl=1&quality=75)
+![眾人齊呼口號、比出倒讚手勢表達對國民黨意圖強渡關山、硬推國會改革相關法案的不滿。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-56_446869-jpg.webp&q=75)
 
-![藍綠爆發激烈衝突，雙方均有立委送醫，民眾陸續集結到青島東路上，表達「拒絕黑箱」的訴求。中央社](https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-18_01-27-50_159588-jpg.webp?w=800&ssl=1&quality=75)
+![藍綠爆發激烈衝突，雙方均有立委送醫，民眾陸續集結到青島東路上，表達「拒絕黑箱」的訴求。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-18_01-27-50_159588-jpg.webp&q=75)
 
 ![世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
 
@@ -4710,67 +4710,67 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 *2025-03-18*
 
-![](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-10-3.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-10-3.webp&q=75)
 
 【蔡依璇、李宥妍、洪藝晅／新竹報導】在「浪漫台三線」上的新竹縣新埔鎮，居民九成是客家人，當地除了客庄最知名的各式粄條外，從興建於1897年、鎮上最古老的「第一公有零售市場」步行約5分鐘，位於新埔國小旁，坐落著一間開業至今近120年的「錦興豆腐店」。
 
 《客新聞》記者冒著小雨，一走進豆腐店，濃郁豆香撲鼻而來。小小的店面乾淨明亮，寒意瞬間被熱氣蒸騰的鍋爐驅散。只見10幾名員工忙進忙出。早上約10點半左右，架上豆腐幾乎完售，櫃台人員充滿朝氣地招呼著絡繹不絕的客人。
 
-![店內環境明亮，員工忙碌著。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1249.webp?w=800&ssl=1&quality=75)
+![店內環境明亮，員工忙碌著。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1249.webp&q=75)
 
-![豆腐9格為30元。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1253.webp?w=800&ssl=1&quality=75)
+![豆腐9格為30元。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1253.webp&q=75)
 
 除了鎮店之寶、傳統板豆腐，錦興豆腐店還販售豆漿、豆花、白豆干、紅豆干和豆腐乳。堅持初代手工古法、每日新鮮現做、不添加防腐劑。價格落在15至30元不等，真材實料又物美價廉，還有仿間市售吃不到的古早味，是在地人的健康首選，時常一口氣購買多樣產品。
 
 「他們家豆腐吃起來比較紮實，豆漿味道也特別濃。」特地從龍潭來的顧客鍾淑嬌說，他和家人吃這家的豆腐好多年了，只要想吃的時候，就會開車來買，再順便到附近的義民廟和吊橋走走。
 
-![顧客鍾淑嬌是豆腐店的常客。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1245.webp?w=800&ssl=1&quality=75)
+![顧客鍾淑嬌是豆腐店的常客。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1245.webp&q=75)
 
-![顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1255.webp?w=800&ssl=1&quality=75)
+![顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1255.webp&q=75)
 
 顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝
 
 《客新聞》記者品嘗加入黑糖薑汁的豆花，入口質地綿密、軟嫩地恰到好處，微微的粉感中，吃得到濃郁豆香，搭配甜而不膩的黑糖薑汁，滑順好入喉，讓人忍不住一杓接一杓，吃完口齒留有天然豆香。一大碗純豆花只要25元，顧客買回家可依照自身喜好調味。店員推薦加入豆漿、花生牛奶、黑糖水、薑汁或八寶粥。冬季一天做100碗；夏季一天做250碗。
 
-![加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1248.webp?w=800&ssl=1&quality=75)
+![加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1248.webp&q=75)
 
-![老闆在豆花上加入薑汁。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1246.webp?w=800&ssl=1&quality=75)
+![老闆在豆花上加入薑汁。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1246.webp&q=75)
 
 天色漸亮的清晨5點，錦興豆腐店開門營業。1958年出身新埔的第四代老闆詹統森，凌晨3點就開始洗豆、磨豆、煮豆，過濾掉豆渣，製成原汁原味的豆漿；豆漿加入石膏粉凝固後，靜置變成豆花；倒進模具壓出水分，就變成豆腐、豆干。
 
 詹統森說，店內最熱銷的是豆腐、豆漿；其次是豆花、豆腐乳。豆腐平日一天要做80板、假日做100板。豆漿只賣無糖口味，顧客可依自身習慣，添加砂糖或蜂蜜。豆腐乳則有原味與辣味。
 
-![第四代老闆詹統森熱情分享開店故事。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1236.webp?w=800&ssl=1&quality=75)
+![第四代老闆詹統森熱情分享開店故事。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1236.webp&q=75)
 
 第四代老闆詹統森熱情分享開店故事。洪藝晅攝
 
-![店內員工用模具壓製豆腐。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1243.webp?w=800&ssl=1&quality=75)
+![店內員工用模具壓製豆腐。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1243.webp&q=75)
 
 看著十分吸睛的，還有一塊塊堆疊擺放、如磚塊般赭紅色的紅豆干。詹統森說，白豆干適合煎；紅豆干適合炒，傳統美食客家小炒就是用這種紅豆干。兩者口感差異，來自重壓的時間不同，白豆干壓15到20分；紅豆干壓20到30分，且紅豆干會另外用焦糖熬煮20分鐘，直至染上磚紅色。
 
-![紅豆干適合以炒入菜。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1234.webp?w=800&ssl=1&quality=75)
+![紅豆干適合以炒入菜。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1234.webp&q=75)
 
-![白豆干適合以煎的方式烹調。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1235.webp?w=800&ssl=1&quality=75)
+![白豆干適合以煎的方式烹調。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1235.webp&q=75)
 
 豆腐乳則要先將豆腐壓出水分，經過新竹九降風自然風乾，清洗並蒸過，再加入鹽巴發酵兩個月。店內員工依照流程，按部就班地把一顆顆小小的黃豆，變成美味又健康的豆類製品。
 
-![豆腐乳有分辣味和原味，一罐180元。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1238.webp?w=800&ssl=1&quality=75)
+![豆腐乳有分辣味和原味，一罐180元。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1238.webp&q=75)
 
 豆腐乳有分辣味和原味，一罐180元。洪藝晅攝
 
 「最重要的是品質好的黃豆、水質以及石膏粉的比例。」詹統森說，他只用加拿大的非基改黃豆，一天需要用350到400斤。比例以豆花來說，氣溫冷熱和溼度高低，都會影響添加石膏粉的量，因此沒有一定的公式，全憑詹統森從小身在豆腐之家、刻在身體裡的經驗，也是老店歷久彌新的最大關鍵。
 
-![老闆堅持用加拿大的非基改黃豆。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1254.webp?w=800&ssl=1&quality=75)
+![老闆堅持用加拿大的非基改黃豆。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1254.webp&q=75)
 
-![員工細心照料每一板豆腐。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1241.webp?w=800&ssl=1&quality=75)
+![員工細心照料每一板豆腐。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1241.webp&q=75)
 
 已經做10幾年的老員工表示，來這邊工作後，每天都吃自家豆腐，「因為實際參與製作過程，知道很有料、很乾淨、而且沒有防腐劑。」他喜歡豆腐沾醬油膏或煮蔬菜湯，「這樣最能吃出食材純粹的味道。」平日顧客以在地人居多，假日會有許多外地人慕名而來。
 
-![店內員工分享自家豆腐的美味吃法。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1251.webp?w=800&ssl=1&quality=75)
+![店內員工分享自家豆腐的美味吃法。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1251.webp&q=75)
 
 店內員工分享自家豆腐的美味吃法。洪藝晅攝
 
-![豆腐壓製後過濾出豆渣。洪藝晅攝](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1240.webp?w=800&ssl=1&quality=75)
+![豆腐壓製後過濾出豆渣。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1240.webp&q=75)
 
 現年67歲的詹統森說，他原先在亞東化纖廠工作，35歲時父親去世，決定回家接手，把祖傳老味道傳承下去，「想做到做不動為止。」
 
@@ -4778,17 +4778,17 @@ Download the FOX News app or go to https://t.co/4HIEkxByeM for more.
 
 一間樸實無華的豆腐小店，含藏當代難得一見的傳統味道，不論颳風下雨都陪伴著顧客，也為不起眼的平凡街角，增添溫暖又幸福的人情味。
 
-![樸實無華的小店含藏難得的好滋味。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1250.webp?w=800&ssl=1&quality=75)
+![樸實無華的小店含藏難得的好滋味。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1250.webp&q=75)
 
-![早上10點半，豆腐已幾乎完受。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1237.webp?w=800&ssl=1&quality=75)
+![早上10點半，豆腐已幾乎完受。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1237.webp&q=75)
 
-![員工堆疊壓制豆腐的模具。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1242.webp?w=800&ssl=1&quality=75)
+![員工堆疊壓制豆腐的模具。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1242.webp&q=75)
 
-![白豆干20元。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1252.webp?w=800&ssl=1&quality=75)
+![白豆干20元。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1252.webp&q=75)
 
-![豆花也是店內人氣商品，夏天更是要搶要快。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1233.webp?w=800&ssl=1&quality=75)
+![豆花也是店內人氣商品，夏天更是要搶要快。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1233.webp&q=75)
 
-![豆花一大碗25元。洪藝晅攝](https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-errrrr-1247.webp?w=800&ssl=1&quality=75)
+![豆花一大碗25元。洪藝晅攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-errrrr-1247.webp&q=75)
 
 ![從剛果到加拿大全球M痘疫情再起 多倫多宣布疫情爆發並加強接種](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-fohx2yfxoaaqfo1.webp&q=75)
 
@@ -5196,7 +5196,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 ![頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-momo-1.webp&q=75)
 
-![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-13-1-4.webp?w=800&ssl=1&quality=60)
+![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
 
 ![中秋連假天氣出爐！全台晴朗微熱 八月半賞月機率高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-23-file-1790132554.webp&q=75)
 

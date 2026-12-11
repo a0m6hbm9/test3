@@ -1,3 +1,143 @@
+## 近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力
+
+*2026-10-05*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fmadam_rosita_mohamad_noor.jpg%3Fitok%3DNKdhX1cQ&q=75)
+
+罗西塔从心理卫生学院转入圣安德烈疗养院后，结交了新朋友，并重拾生活乐趣。（图：亚洲新闻台/Raydza Rahman）
+
+随着我国扩大社区护理服务，从2024年到今年10月，超过250名心理卫生学院的病患转入疗养院或其他护理机构接受照护。
+
+学院的长期住院病患人数也从约900人，减少到约650人。
+
+心理卫生学院答复新传媒亚洲新闻台CNA询问时表示，许多长期住院病患的精神状况已经稳定，也不再需要复杂的专科治疗。转入疗养院能让他们获得更适合的护理，也能腾出医院资源，照顾更有需要的病患。
+
+心理卫生学院康复护理部门主管陈忠强医生说：“我们的目标是让病患有康复的机会，尽可能过上有意义的生活。”
+
+先锋保健集团（Vanguard Healthcare）今年10月在后港设立结合精神科疗养院和住宿式康复中心的新设施 ，分别设有257张和48张床位。
+
+截至今年10月，这家疗养院已接收151名来自心理卫生学院的病患，其中约九成是长期住院病患。部分病患此前住院多年，最长达33年半。
+
+这些长期住院病患的年龄介于40多岁到90多岁，中位数年龄为67岁。
+
+除了先锋保健集团，心理卫生学院也将病患转介到其他疗养院，包括位于达曼裕廊的圣安德烈疗养院（St Andrew's Nursing Home），以及位于伊丽沙白通道的爱心康复中心（United Medicare Centre）等。
+
+不过，对于心理卫生学院的长期病患来说，适应新的生活环境并不是一件容易的事。
+
+62岁的罗西塔（Rosita Mohamad Noor）曾住院近五年，一开始转入圣安德烈疗养院时，除了要适应陌生的环境和生活作息，也因为思念儿女而不时流泪。
+
+如今，她喜欢烹饪、制作手工艺品，也结交了新朋友，并曾参加疗养院的活动，到河川生态园和滨海湾花园游玩。
+
+尽管已经适应疗养院的生活，罗西塔仍希望有一天能回到儿女身边。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Flily_seah.jpg%3Fitok%3DeDgrZkL8&q=75)
+
+69岁的Lily Seah如今在疗养院可自由走动。（图：亚洲新闻台/Raydza Rahman）
+
+同样住院约五年，并在2019年转入同一家疗养院的Lily Seah说，最让她惊喜的是，过去在医院只能在指定范围内活动，如今在疗养院却能更自由地走动。
+
+69岁的她说：“一开始我很紧张……但我慢慢学会适应。”
+
+圣安德烈疗养院设有咖啡店和迷你超市等公共活动空间，让住户尝试当收银员、准备食物和饮料等，重拾自信和自主生活能力。
+
+圣安德烈疗养院估计，至少约两到四成的住户可能已做好重返社区的准备，但缺乏所需的家庭支持。
+
+疗养院指出，照顾者身心疲惫、家庭关系紧张、住户年迈体弱，以及仍须接受精神医疗护理等因素，都可能阻碍住户回家。
+
+一些家属虽然愿意了解亲人的近况，却没有能力承担照护责任。因此，协助家属做好照顾亲人的准备，也是康复过程中重要的一环。
+
+先锋保健集团也指出，并非所有住户都能重返家庭生活。对于仍需要全天候护理的人来说，能够维持身体机能、更有信心表达自己的意愿，以及参与日常活动，同样是康复的重要成果。
+
+![先锋保健集团新设施启用 为精神病患提供不同护理选项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fgrab_20261005_153141_1825.jpg%3Fitok%3D7R2EoU1K&q=75)
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
+
+> 原文出處：[近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力](https://www.8world.com/singapore/psychiatric-hospital-imh-nursing-home-mental-health-3366741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭
+
+*2026-12-11*
+
+示意图：iStock/Alicja Nowakowska
+
+一名身家约8000万元的76岁单身富婆患上失智症，由于她终身未婚、没有子女，也没有订立持久授权书，结果81岁的姐姐和医生侄女因互不信任，为争夺照顾她及管理巨额财产的权力闹上法庭。
+
+根据家事司法法院昨天（10日）发布的判词，富婆有两名哥哥和一名姐姐，她和其中一名哥哥尤其亲近。
+
+争议双方分别是富婆的医生侄女，以及富婆81岁的姐姐和她的媳妇。医生侄女原本希望获委任为富婆的代理人，负责她的个人福利及财产事务。
+
+富婆的姐姐反对医生侄女担任代理人，质疑她的动机和可能存在的利益冲突，并同媳妇一起申请担任富婆的共同代理人。
+
+支持医生侄女的人包括富婆的两名哥哥、一名在家族住家服务数十年的看护，以及另一名相信曾负责园艺及家务工作的人士。富婆的两名哥哥早前已通过各自的持久授权书，委任医生侄女为受权人。
+
+医生侄女和富婆的姐姐并非首次闹上法庭。原来，富婆和其中一名哥哥原本是已故父母遗产的受托人，医生侄女和其丈夫后来获委任为共同受托人。
+
+富婆的姐姐也是父母遗产的受益人。她指医生侄女没有完整交代遗产账目，已另行采取法律行动，要求医生侄女和其丈夫交代有关账目。
+
+她也担心，如果由医生侄女推荐的信托公司管理妹妹的巨额财产，信托公司的决定可能受到医生侄女影响。 双方后来修改申请，医生侄女只要求负责富婆的个人福利，并推荐信托公司Padang Trust Singapore管理富婆的财产。富婆姐姐一方则推荐一名律师和一名会计师管理财产事务。
+
+法官最终委任医生侄女为富婆个人福利的代理人，至于富婆价值约8000万元的资产，则交由富婆姐姐一方推荐的律师和会计师管理，以避免潜在的利益冲突。
+
+判词揭露，富婆身家约8000万元，包括在澳大利亚的五处房地产，以及本地的银行存款和俱乐部会员籍等。她也有权从已故父母的遗产中继承相当可观的财产。
+
+富婆过去曾经营宠物店，仍有员工照看一家动物诊所和一些仓库。
+
+不过，富婆没有订立持久授权书，也没有立下遗嘱。
+
+2024年12月，富婆和一名哥哥擅自进入邻近的私人产业时，富婆不慎跌倒，随后被送往新加坡中央医院。
+
+医生评估后证实，富婆患有混合型失智症，包括阿尔茨海默症和血管性失智症，并出现同失智症有关的行为和心理症状。
+
+2025年1月，富婆和哥哥一起入住一家提供高端护理服务的疗养院，两人住在相邻房间。
+
+尽管疗养院提供全面的护理服务，富婆仍有两名女佣日夜陪伴和照顾她，相信是轮班工作。她的住宿费、护理费和两名女佣的薪金，每月约2万元。
+
+此外，富婆还有一名私人看护。这名男子早在2008年就在富婆经营的宠物店工作。宠物店在2020年停止营业后，富婆安排他照看一家动物诊所和一些仓库，后来他成为富婆的私人看护。
+
+男子每周五天、每天早上10点到下午3点到疗养院照顾富婆，每月获得约6000元报酬。
+
+换言之，富婆的护理安排，每月开支合计约2万6000元。富婆的医生侄女则每周探望她一次，负责同疗养院人员沟通，女佣和看护也向她汇报情况。
+
+一名在家族住家服务数十年的看护对富婆的姐姐提出多项指控，包括她到疗养院探望时引起骚动、只对弟妹的钱财感兴趣，以及强迫妹妹到银行查询资产等。
+
+富婆的姐姐否认大部分指控，并解释自己陪妹妹到银行，是为了整合银行户头，方便管理资产。
+
+她也强调，自己本身拥有相当可观的财富，没有理由觊觎妹妹的钱财。
+
+不过，法官指出，拥有财富并不代表一个人不会渴望获得更多财富，在某些情况下，甚至可能助长这种欲望。
+
+尽管如此，法官没有给予看护的指控太大分量，因为有关指控缺乏充分证据，看护也可能因为雇佣关系或不了解全部事实，而偏向某些家庭成员。
+
+法官认为，虽然医生侄女过去没有经常参与富婆的生活，但这并不意味着她不关心富婆，重要的是她在富婆入院后主动站出来照顾她。
+
+富婆的两名哥哥也支持医生侄女的申请，而她的医学背景有助于她了解富婆的病情和医疗需求。
+
+相比之下，富婆的姐姐已81岁，姐姐的媳妇过去同富婆的接触也相当有限。
+
+法官也质疑，富婆既然入住提供高端护理服务的疗养院，是否还有必要同时聘请两名女佣和私人看护。不过，考虑到富婆有足够的经济能力，法官将此事交由医生侄女获委任后重新评估。
+
+至于财产管理，医生侄女认为，她推荐的信托公司拥有17年提供信托服务的经验，更有能力管理富婆在本地和海外的巨额资产。
+
+判词也揭露，这家信托公司曾因违反新加坡金融管理局的反洗钱规定，在今年5月缴付30万元销案罚款。不过，法官认为有关违规行为的性质不足以令人质疑公司的诚信。
+
+法官指出，信托公司虽然拥有多年信托服务经验，但担任专业代理人的经验似乎有限。此外，两名个人专业代理人提出的资产管理计划和信托公司的计划相当，而信托公司的收费结构不够清楚。
+
+法官主要担心的是，医生侄女身兼多职，加上同富婆姐姐之间仍有遗产诉讼，如果再委任她推荐的信托公司管理富婆的财产，可能引发对信托公司独立性的质疑，甚至导致更多诉讼。
+
+法官最终委任富婆姐姐一方推荐的一名64岁女律师和一名63岁会计师为专业代理人，管理富婆的财产。两人处理澳大利亚房地产时，也须咨询当地律师。
+
+法官强调，代理人的职责是保障丧失心智能力者本人的利益，而非其家人的利益。他们不仅必须以富婆的最佳利益行事，也必须让人看得出他们确实如此行事。
+
+双方都已针对法庭裁决提出上诉，但没有针对讼费裁决提出上诉。
+
+![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
+
+> 原文出處：[76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://www.8world.com/singapore/relatives-fight-over-80m-assets-of-woman-with-dementia-3366746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 维文芬兰会晤三国外长 强调保持合作重要性
 
 *2026-12-07*
@@ -64,6 +204,8 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 协会目前也在招聘野生动物救援员，有意者可通过网站申请。
 
+![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
+
 > 原文出處：[佳节期间人手不足 ACRES本月野生动物救援或有延误](https://www.8world.com/singapore/acres-wildlife-rescue-december-delays-3366601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -71,6 +213,8 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ## 冬海集团斥资逾12亿元在裕廊岛设AI数据中心
 
 *2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
 
 冬海集团（Sea Limited)将在未来十年投资超过12亿元，在我国建设集团首个人工智能数据中心。（图：冬海集团）
 
@@ -96,6 +240,8 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 新设施也将采用液冷技术，有效处理高密度人工智能运算系统产生的热量，同时提高能源使用效率。
 
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
+
 > 原文出處：[冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://www.8world.com/singapore/sea-to-invest-billions-in-ai-data-centre-3366621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -104,7 +250,11 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 *2026-12-11*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Dtihfl3Ct&q=75)
+
 两家在本地挂牌的棕榈油生产商布米达马农业和金光农业先后披露，国家环境局向公司发出进一步调查通知，其中布米达马农业仍有部分文件和资料尚未提交。 布米达马农业（Bumitama Agri）今天（10日）发布公告向股东交代说，公司前天（8日）接获环境局的通知，指当局正在调查公司是否触犯了《跨境烟霾污染法令》下的三项罪行。 这些罪行分别是： 1）公司是否在境外从事导致林火的行为，或纵容他人从事这类行为，以致国内出现烟霾污染， 2）是否在无正当理由情况下，拒绝根据法令提供文件或信息，以及 3）妨碍授权官员履行法令下的职责。 布米达马农业透露，环境局在审查公司11月2日就早前通知所提交的回复后，指出公司仍有部分文件和资料尚未提交。环境局因此要求公司在12月18日之前提交这些文件和资料。 金光农业（Golden Agri-Resources）则在星期一（7日）发布公告说，旗下子公司Golden Agri International于本月5日接获环境局有关类似调查的进一步通知。 布米达马农业和金光农业旗下子公司是在今年10月接获环境局法定通知的十家本地企业中的两家。 《8视界新闻网》早前报道 ，国家环境局根据《跨境烟霾污染法令》第10条文，向有关企业发出法定通知，要求它们提供资料，以配合调查。
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[两家棕榈油公司先后披露 接获环境局进一步调查通知](https://www.8world.com/singapore/nea-investigating-possible-haze-related-offences-3366591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -117,6 +267,8 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2Fcapture_0_6.png%3Fitok%3DBweQhtjp&q=75)
 
 餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -143,6 +295,10 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。
 
 陆交局表示，将继续保障所有道路使用者的安全。
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
+
+![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
 
 > 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -208,6 +364,8 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 尽管工作和家庭事务繁忙，她仍无意停止义工服务，将继续和义工伙伴在星期六晚上走访露宿者。
 
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
+
 > 原文出處：[房地产经纪每周夜访露宿者 与团队五年助约30人安家](https://www.8world.com/singapore/singapore-property-agent-helps-rough-sleepers-find-homes-3366471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -217,6 +375,8 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 *2026-12-11*
 
 圣诞节脚步渐近，本地又添一个感受佳节气氛的好去处。世界圣诞市集今年首次移师福康宁公园，一棵近12米高的活圣诞树今晚（10日）正式亮灯。据主办方称，这是本地今年圣诞节在户外展出的最高活圣诞树。 亮灯仪式在晚上7点半举行，由42名乐手组成的圣伯特理中学校友乐团现场演奏圣诞乐曲，为市集拉开序幕。 有公众在网上看到这场圣诞活动后，约上朋友一起到场。 “我很喜欢圣诞节，今年可以和他们一起来很开心。” 这名公众看到活动信息后，认为与其让两名孩子在家里玩，不如带他们来看圣诞树。 他说，在这里不易看到这样的活动，觉得活动很温馨。 有公众三代同堂一起到场感染圣诞气氛，还带着自己的宠物狗同行。 这名公众说，他们一家人每年都会相约一起参与圣诞市集，并拍下合照。 也有公众表示，很高兴能在这里看到真的圣诞树，省下了出国的机票钱。 他也说，靠近圣诞树的时候，确实闻到圣诞树的味道。 今年的世界圣诞市集分为三个主题区，除了设有巨型胡桃夹子、发光驯鹿等巨型圣诞装饰让公众留影打卡，也有各国美食和节庆礼品摊位，并举办现场音乐表演，以及圣诞花环和香薰蜡烛制作等活动。小朋友也可在周末同圣诞老人见面。 主办方也在今晚启动一项获公益金支持的慈善筹款活动，希望为社区联系站加强版计划（ComLink+）下的低收入育儿家庭筹募10万元。 除了邀请低收入家庭出席今晚的开幕活动，主办方也将在市集举行期间的周末，邀请这些家庭到场感受佳节气氛。 为期25天的圣诞市集将持续到明年1月3日，公众可免费入场。
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息](https://www.8world.com/singapore/fort-canning-christmas-market-3366461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -231,6 +391,8 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 一名中国籍男子早前在飞往新加坡的航班上，偷走另一名乘客的信用卡，抵达樟宜机场后被捕。鉴于男子身患末期癌症，预期寿命只剩下六个月至一年，控方促请法庭基于人道主义考量从宽量刑，男子最终被判坐牢两个月。 根据亚洲新闻网CNA报道，59岁的中国籍被告Dong Bangjun今天（10日）承认一项偷窃罪名。案情显示，被告在今年10月12日搭乘越捷航空(VietJet Airlines) VJ813航班，从越南胡志明市飞往新加坡。 在早上9点左右，被告离开座位，并打开座位上方的行李舱，翻找其他乘客的行李，企图寻找值钱物品。最终他从一名法国籍乘客的黑色背包中，取走一张法国储蓄银行信用卡。他计划用这张信用卡来支付在新加坡的个人开销。 客机随后在当天早上10点30分左右抵达樟宜机场第四搭客大厦。机场人员搜查被告的随身物品时，发现有关信用卡。被告起初还声称他是在胡志明市机场发现这张信用卡，不过最终还是承认信用卡是偷来的。他随后被逮捕。
 
 控方指出，机上偷窃案如果经过审讯后定罪，量刑起点为九个月监禁。不过，被告患有影响颈部淋巴结的末期癌症，预期寿命只剩六个月至一年。 控方说，根据公认的法律原则，如果罪犯患有末期疾病，法庭可以在特殊情况下，基于人道主义的考量，网开一面，从宽量刑。 被告早前在求情时则表示，自己的颈部已经无法自由活动，进食也面对困难。他说已经意识到自己犯下的错，并希望可以尽快回国接受治疗。 法官最终同意控方的量刑建议，判处被告坐牢两个月。 被告闻判后，通过华语通译员向法官道谢说：“谢谢你救了我。” 被告自10月12日被捕后，因无法满足保释条件，一直被还押。法庭判处的刑期相当于他已被还押的时间。 另外，警方也在案发当天逮捕另一名54岁的中国籍男子Shu Zaijun。他在被告犯案前约半小时，偷走另一名乘客的两张转账卡，并在本月较早时认罪，被判坐牢六个月。 法庭并未披露两人是否联手犯案。
+
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[末期癌症男机上偷窃获法外开恩 监两个月向法官道谢](https://www.8world.com/singapore/terminally-ill-man-jail-term-for-stealing-3366441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -260,73 +422,51 @@ Centurion也为客工举办体育比赛、社交活动和技能培训工作坊�
 
 
 ---
-## 亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院
+## 以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_aye_accident.png%3Fitok%3D6ZpzmVRK&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
 
-亚逸拉惹快速公路日前发生一起涉及一辆汽车和一辆摩托车的车祸。一名女摩托车骑士送院。（图：TikTok/chrisengkh）
+以色列新任总理艾森科特同美国总统特朗普通电话，强调美以战略同盟和双边关系。
 
-38-year-old female motorcyclist taken to hospital after crash on Ayer Rajah Expressway
+艾森科特感谢特朗普对以色列安全的承诺，并称美国是应对区域安全和外交挑战的关键伙伴。
 
-A crash involving a car and a motorcycle occurred on the Ayer Rajah Expressway (AYE) on Monday (Jul 7).
+Axios报道，特朗普邀请艾森科特访问白宫但日期未定；美国国务卿卢比奥也祝贺拉皮德出任以色列外长。
 
-A video uploaded by a netizen on TikTok showed a motorcycle lying on the expressway, with a woman sitting beside it and some debris scattered on the road. A black Mercedes car was stopped further ahead with its door open.
+Israel's new Prime Minister Eisenkot speaks to Donald Trump, stresses importance of US-Israel strategic alliance
 
-Police said a 38-year-old female motorcyclist was taken to hospital conscious, and investigations are ongoing.
+Israel's new Prime Minister Eisenkot spoke by phone with US President Donald Trump and stressed the US-Israel strategic alliance and bilateral ties. Eisenkot thanked Donald Trump for his commitment to Israel's security and said the United States was a key partner in addressing regional security and diplomatic challenges. Axios reported that Donald Trump had invited Eisenkot to visit the White House, though no date has been set; US Secretary of State Marco Rubio also congratulated Lapid on becoming Israel's foreign minister.
 
-亚逸拉惹快速公路日前发生一起涉及一辆汽车和一辆摩托车的车祸。一名女摩托车骑士送院。
+以色列新任总理艾森科特（Gadi Eisenkot）和美国总统特朗普通电话，强调以美战略同盟的重要性。根据白宫和以色列驻华盛顿大使馆的声明，特朗普祝贺艾森科特出任以色列总理。以色列使馆说，两位领导人讨论的课题包括：两国战略同盟和双边友好关系。艾森科特对特朗普在以色列安全问题上的承诺，表示感谢，并强调以色列视美国为应对区域安全和外交挑战的关键伙伴。两人也同意保持密切沟通。最先报道两人通话的美国新闻网站Axios说，特朗普邀请艾森科特访问白宫，但还未敲定日期。另外，美国国务卿卢比奥在X社交平台推文，祝贺拉皮德（Yair Lapid）在以色列新内阁中，担任外交部长。卢比奥重申，美国坚定不移地致力于保障以色列的安全，并期待同拉皮德展开合作，加强美以关系。
 
-网民上传到TikTok的视频显示，一辆摩托车倒在快速公路上，一名女子坐在摩托车旁，路面散落着一些碎片。一辆黑色汽车停在前方，车门敞开。
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
-警方答复《8视界新闻网》询问时说，星期一（7日）上午10点40分左右接获通报，指亚逸拉惹快速公路（AYE）朝滨海高速公路（MCE）的方向发生车祸。
-
-一名38岁女摩托车骑士在意识清醒的情况下送院。这名骑士也正协助警方调查。案件仍在调查中。
-
-民防部队受询时表示，一人被送往新加坡中央医院。
-
-> 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://www.8world.com/world/israels-eisenkot-trump-vow-closer-ties-in-first-call-3366756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 涉嫌非法引进客工并收取回扣 一名工程公司前董事被控
+## 微软紧急发布安全更新 修补视窗伺服器软件严重漏洞
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F19%2F2025-06-19_17h17_00.png%3Fitok%3DofnVarNh&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fscreenshot_2026-11-13_124938.png%3Fitok%3D2oH5Tawt&q=75)
 
-一名工程公司前董事涉嫌非法引进外籍劳工，并向七名客工收取超过2万5000元的回扣，今天（10日）被控上法庭。（图：CNA/Calvin Oh）
+微软提前发布紧急安全更新，修补视窗伺服器网站和网络应用软件的严重漏洞。
 
-一名工程公司前董事涉嫌非法引进外籍劳工，并向七名客工收取超过2万5000元的回扣，今天（10日）被控上法庭。
+微软称漏洞已公开，并被一些黑客利用发动攻击，促请用户尽快安装更新。
 
-人力部今天（10日）发文告说，64岁的新加坡籍男子Ho Yeow Teck共面对19项抵触《雇用外来人力法令》的控状，包括11项非法引进外籍劳工、一项教唆他人非法引进外籍劳工，以及七项以继续雇佣为条件向客工收取回扣的控状。
+美国网络安全与基础设施安全局数据显示，截至9日，今年已知遭利用漏洞达337个，年比增104个。
 
-被告曾担任L2M Engineering（简称L2M）私人有限公司董事、MMT Engineering（简称MMT）私人有限公司经理，以及VH Contractor（简称VH）的独资经营者。
+Microsoft issues emergency security update to fix serious Windows Server software flaw
 
-调查显示，被告涉嫌以L2M名义为客工申请工作准证，但实际上公司并无意聘用相关客工，而是让他们自行在本地寻找其他工作，同时继续保留在L2M名下的工作准证。
+Microsoft issued an emergency security update ahead of schedule to fix a serious flaw in Windows Server software used for websites and web applications. It said the vulnerability had been publicly disclosed and had been exploited by some hackers to launch attacks, and urged users to install the update as soon as possible. Data from the US Cybersecurity and Infrastructure Security Agency showed that, as of the 9th, 337 vulnerabilities known to have been exploited had been identified this year, up 104 from a year earlier.
 
-被告也涉嫌教唆MMT董事，为一名公司无意聘用的客工申请工作准证。
+科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
 
-当局进一步的调查显示，被告涉嫌在2022年6月至2024年5月间，向七名客工收取超过2万5000元的回扣。
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
-他涉嫌协助这些客工通过被告曾担任职务的三家涉案企业申请工作准证，让他们能够非法受雇于其他雇主，并以此作为收取回扣的交换条件。
-
-被告还涉嫌以支付外劳税为由，要求部分客工每月向他缴付款项，然后将其中一部分款项占为己有。
-
-人力部强调，非法引进外籍劳工以及向客工索取或收取回扣都是严重罪行，当局将毫不犹豫地对违法者采取行动。
-
-根据《雇用外来人力法令》，非法引进外籍劳工一旦罪成，可判至少六个月、最长两年监禁，以及每项控状最多6000元的罚款。
-
-向客工索取或收取回扣一旦罪成，每项控状可被判最多3万元罚款、最长两年监禁，或两者兼施。如果涉及合并回扣控状，最高刑罚可加倍，达到最多6万元罚款、最长四年监禁，或两者兼施。
-
-人力部也可能禁止因相关罪行被定罪的企业或个人，日后继续雇用外籍劳工。
-
-当局指出，对雇佣安排有疑虑，包括被要求支付回扣的客工，可拨打人力部热线6438 5122，或客工援助中心热线6536 2692求助。
-
-如果公众发现可疑的雇佣活动，或知道有个人或雇主违反《雇用外来人力法令》，应通过人力部的电子服务网站进行举报。所有信息都将严格保密。
-
-> 原文出處：[涉嫌非法引进客工并收取回扣 一名工程公司前董事被控](https://www.8world.com/singapore/former-company-director-charged-with-illegal-labour-importation-and-3366431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -350,6 +490,8 @@ Nvidia chief executive Jensen Huang attended another closed-door hearing at the 
 
 深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
 
+![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
+
 > 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -371,6 +513,8 @@ Donald Trump blames Fed rate hikes for US stock plunge, calls interest rate poli
 US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federal Reserve for raising interest rates. He said the Fed’s policies had caused the market to fall by more than 1,500 points and wiped out US$230 billion in market value, and criticised its interest rate policy as “crazy”. Donald Trump also criticised Fed chair Warsh for not standing up to the board, and said rate cuts could save money, stimulate the property market and help repay debt.
 
 美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
+
+![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
 
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -571,80 +715,6 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 检方已将两名分别为 17 岁和 13 岁的涉案少年的控状升级为二级谋杀罪，另一名 15 岁涉案少女面对的控状则降为轻罪，包括企图袭击、三级威胁及盗窃服务罪。
 
 > 原文出處：[华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://www.8world.com/world/jacky-liangs-family-struggling-to-accept-his-death-3366416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_191121.png%3Fitok%3D9fde6gI2&q=75)
-
-调查显示，约八成大型企业认为AI增强黑客攻击能力，但仅一成使用最先进AI模型加强网络防御。
-
-在已采用、测试或等待使用AI模型的企业中，71%称若模型受限，将自行开发同等技术。
-
-人才不足、技术复杂和部署成本是主要障碍；87%最担心敏感信息外泄。
-
-Survey: 80% of large firms say AI is fuelling cyberattacks, but only 10% use advanced AI for defence
-
-A survey showed that about 80 per cent of large enterprises believe AI is strengthening hackers' attack capabilities, but only 10 per cent are using the most advanced AI models to bolster cyber defences. Among companies that have adopted, tested or are waiting to use AI models, 71 per cent said they would develop equivalent technology themselves if access to such models was restricted. A lack of talent, technological complexity and deployment costs were the main obstacles, while 87 per cent were most concerned about sensitive information being leaked.
-
-调查显示，尽管约八成大型企业认为，人工智能技术增强黑客的攻击能力，但只有一成大型企业借助最先进的人工智能模型，来加强网络安全防御。
-
-凯捷研究院（Capgemini Research Institute）公布的调查也指出，在已经采用、正在测试人工智能模型或等待使用权限的企业中，71%表示，如果模型受到限制、无法广泛开放使用，他们将自行开发具备同等能力的技术。
-
-这显示，对人工智能模型实施限制，可能只是改变相关技术的开发地点，而不是抑制市场需求。
-
-此外，缺乏专业人才、技术复杂性及部署成本，是企业采用这类模型加强网络防御的主要障碍。
-
-87%的受访者指出，敏感信息外泄是企业使用这类模型时最担心的问题。73%则对前沿人工智能模型供应商的可信度，表示关注。
-
-这项调查在今年8月进行，接受调查的是来自14个国家、年营收超过10亿美元企业的1050名网络安全主管。
-
-> 原文出處：[调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御](https://www.8world.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-3366406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 黄仁勋今天第三度接受美国国会议员质询
-
-*2026-12-11*
-
-英伟达首席执行官黄仁勋10日将第三度接受美国国会议员质询。
-
-质询将涉及他与一名疑似中国间谍的婚外情，以及受出口管制先进晶片流入中国的问题。
-
-听证将在众议院情报委员会闭门进行，重点预计仍是敏感技术外流和国家安全风险。
-
-Jensen Huang faces US lawmakers' questioning for the third time today
-
-Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for the third time on the 10th. The questioning will cover his extramarital affair with a suspected Chinese spy, as well as the issue of advanced chips under export controls flowing into China. The hearing will be held behind closed doors at the House Intelligence Committee, with the focus expected to remain on the leakage of sensitive technology and national security risks.
-
-美国人工智能晶片巨头英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）今天（10日）将第三度接受美国国会议员质询。
-
-《法新社》报道，这次质询内容将是涉及他与一名疑似中国间谍的婚外情，以及受到严格出口管制的先进晶片流入中国的问题。
-
-这次质询将在美国众议院情报委员会闭门进行，同上一次全国电视直播的听证会不同。
-
-委员会共和党籍主席克劳福德（Rick Crawford）表示，由于背景不同，因此提出的问题也会不同。
-
-委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。
-
-黄仁勋再赴国会听证 为国家安全问题判断失误道歉
-
-![黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t220157z_1842109335_rc295pa8ztds_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D6naKwPtM&q=75)
-
-黄仁勋再赴国会作证 美国聚焦先进晶片流入中国
-
-![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
-
-![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
-
-被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
-
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
-
-> 原文出處：[黄仁勋今天第三度接受美国国会议员质询](https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1008,6 +1078,60 @@ Google前天（9日）公布2026年Year in Search搜索排行榜，其中“生�
 
 
 ---
+## David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
+
+*2026-12-11*
+
+（图：IG @gandavid_davidgan）
+
+（综合讯）本地明星发型师 David Gan （颜天发）日前宣布 将结束经营44年的发廊Passion Hair Salon ，接着这几天接连在IG晒出合作过的艺人合照与心得。昨天（10日），他更发长文感性细数与电视阿姐 郑惠玉 的40年友情，揭露阿姐鲜为人知的重情重义一面。颜天发透露自己在人生最困难的时候，阿姐甚至主动提出无条件借钱给他渡过难关！
+
+颜天发向阿姐感性告白：“你是天生的明星，但大家一般只看到你光鲜亮丽的一面，不知道你为人是如何的重情重义。”
+
+他分享，每当自己经历人生低潮，郑惠玉总会陪在他身边，即使本身也面对不少挑战和压力，却从未忘记为他加油打气。
+
+颜天发与 郑惠玉 的缘分始于1986年，当时两人的事业都才刚起步。
+
+这些年来，颜天发看着郑惠玉承受无数批评、经历被人看扁的日子，甚至饱受所谓“被包养”、“被照顾”等莫名其妙的流言困扰；郑惠玉也见证了他在事业上摸爬滚打，经历被人欺负、出卖的委屈。
+
+一路走来，两人彼此扶持，不轻易认输，更不让谣言打倒自己，用行动证明实力。
+
+“所以，我们不只是好朋友，更是一路并肩作战的战友。”
+
+见惯娱乐圈人情冷暖的颜天发坦言，这些年来遇过不少带着目的接近自己、刻意套交情的人，但郑惠玉的一份情义，让他至今难忘。
+
+他揭露：“在我最困难的时候，你主动地来问我，甚至愿意无条件地借钱给我。试问，这世上又有多少人能够做到这一点？”
+
+除了是交心好友，郑惠玉更是他事业上的贵人。颜天发透露，正是因为有机会与阿姐合作，才让他真正认识“什么是艺人，什么叫明星”，从此一脚踏进娱乐圈，事业也迈上另一个台阶。
+
+如今即将告别经营44年的发廊Passion Hair Salon，站在人生新转折点的颜天发不忘感恩一路走来有真心相待的朋友，给予他支持、鼓励和提携。
+
+他最后也不忘向阿姐送上暖心告白：“谢谢你一直以来的陪伴与支持，这份友情，我会好好珍惜。”
+
+![红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DG50VhxE2&q=75)
+
+![没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3DaUP6CKHw&q=75)
+
+![颜天发感慨社会生病，李荣达矛头转向谢韵仪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F15%2F20250515_ent_davingan_addylee.jpg%3Fitok%3D9pKBoFc7&q=75)
+
+![李凯馨卷辱华风波！明星发型师颜天发力挺：以实力征服观众](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F10%2F20250510_ent_eleanor-lee-david-gan.jpg%3Fitok%3DV_0MpIGm&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关](https://www.8world.com/e-news/david-gan-recounts-40-years-friendship-with-zoe-tay-3366751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## “American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
 *2026-12-11*
@@ -1055,6 +1179,8 @@ Don McLean今年才宣布将于2027年5月在英国及爱尔兰举行告别巡�
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-cover.jpg%3Fitok%3D3ZV-uA3V&q=75)
 
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！
 
@@ -1269,86 +1395,6 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？
-
-*2026-12-11*
-
-阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_01.jpeg%3Fitok%3DOnZsEEH_&q=75)
-
-阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。
-
-我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。
-
-如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_04.jpeg%3Fitok%3DQDpvcLnT&q=45)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_03.jpeg%3Fitok%3D4ijL6MoK&q=75)
-
-说起港式烧鹅，大家第一时间想到的必定是香港镛记、甘牌烧鹅，又或是广州的一些老字号烧腊店。烧鹅之所以令人念念不忘，除了师傅的腌制、风干与明炉火候，鹅的品种更是灵魂。
-
-传统港式烧鹅偏爱大小适中、皮下脂肪均匀的广东马冈鹅或清远乌鬃鹅。经过风干、上脆皮水与高温炙烤，鹅皮变得薄脆酥香，皮下脂肪则慢慢融化渗入肌理，形成丰腴浓郁的鹅油香。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_05.jpeg%3Fitok%3D0pTOIGYw&q=35)
-
-而这次获准出口新加坡的，却是海南鹅。两地水土与养殖环境截然不同，海南鹅能复刻广东鹅的风味吗？
-
-海南当地的鹅肉料理以白切、卤水为主，讲究皮爽肉滑、滋味清甜。以海南白莲鹅为例，它的脂肪含量通常低于广东烧鹅专用品种，肉质风味也相对清爽。这对烧鹅来说是个关键变量：鹅皮固然要脆，但真正勾魂的，是鹅皮、鹅油到鹅肉层层释放的丰腴香气。如果鹅本身脂肪不足，即便师傅手艺再高超，也很难完全复制传统广东烧鹅的浓郁口感。
-
-当然，海南养殖场也可能引入广东鹅种或杂交培育，最终品质仍取决于饲料、养殖与屠宰工艺。现在断定海南鹅做不出好烧鹅为时尚早，但指望它百分之百复刻香港老字号，或许并不实际……
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_02.jpeg%3Fitok%3DH79Irwst&q=75)
-
-相比香港和广州部分烧腊店坚持使用新鲜鹅，这次海南鹅主要以冰鲜及冷冻形式抵新。冷链储存与解冻过程极易造成水分流失，直接影响肉质与烤制效果——尤其是决定成败的鹅皮。外皮能否达到理想的酥脆度，极度依赖表皮张力、脂肪厚度与风干状态。
-
-这意味着，海南鹅抵新后，本地师傅无法直接照搬香港的烤制参数，而必须从腌料比例、风干时长到炉温火候全面重新调试。这也正是本地甘牌烧味团队坚持“必须等鹅肉抵新、经过多轮试味并确认达到香港本店标准后，才决定是否正式推出”的原因。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_07.jpeg%3Fitok%3DeQdi8wvj&q=75)
-
-新加坡甘牌烧味营运总监Victor Ng。（图：Victor Ng提供）
-
-甘牌烧味自2016年开业以来，因一直无法进口符合标准的鹅肉，只能以烧鸭暂代招牌烧鹅。随着海南鹅解禁，品牌表示有望在2027年农历新年前后，于星耀樟宜旗舰店率先重推烧鹅。
-
-不过，营运总监Victor Ng也坦言，香港本店使用的是广州鹅，两地气候与养殖条件不同，海南鹅未必能完全达标。他甚至提到，过去新加坡虽允许进口美国、匈牙利等地的鹅，但甘牌烧味始终未曾采用，就是因为品质过不了香港本店那一关。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_06.jpeg%3Fitok%3DHFaFLeg3&q=75)
-
-对以烧鹅立身的品牌而言，招牌菜重出江湖关乎声誉，宁可继续等待，也绝不仓促妥协。我欣赏这种克制——毕竟食客期待的是名副其实的甘牌烧鹅，而不是徒有其名的替代品。
-
-说到底，食客真正在意的从来不是产地标签，而是入口那一刻的诚意：鹅皮要脆而不硬，鹅肉要嫩而不柴，脂肪要香而不腻，还带着肉本身的鲜甜。只要师傅能把海南鹅调教出这样的水准，即便风味与香港本店略有差异，新加坡食客依然会买单；反之，若趁着解禁匆忙端出皮软肉柴的半成品，只会消耗大家的期待。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_08.jpeg%3Fitok%3DZSsxlDFc&q=75)
-
-新加坡甘牌烧味经营者蔡和平。（摄影：高明）
-
-说来也巧，我的生日就在明年1月。甘牌烧味老板蔡和平得知后，笑说届时海南鹅试烧时，可以安排我一起参与品尝，当作一份特别的生日礼物。
-
-不过他也幽默地补了一句：“不要抱太大期待，因为那还只是测试。”
-
-我当然盼着能吃到一口令人惊艳的海南烧鹅，但我也明白，试味归试味，不能因为满怀期待就提前替它打满分。毕竟我们等了22年，等的不是一纸进口批文，而是一口真正值得回味的港式烧鹅。
-
-到时候，且让我们再来细细评论：夹入口中的，究竟是那魂牵梦萦的香港味，还是一道带着海岛风情的新派烧鹅？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？](https://www.8world.com/food/will-goose-from-hainan-still-taste-the-same-3365846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1594,50 +1640,6 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 
 ---
-## 遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_samuel-hui_01.jpg%3Fitok%3Dz7rht7Gj&q=75)
-
-（综合讯）78岁香港“歌神”许冠杰昨天（9日）突然在FB发布一则亲笔写下的“寻吉他启事”，透露自己不慎遗失一支陪伴他长达60年的心爱吉他。由于急需在明年4月的红馆演唱会上使用，他恳请拾获者归还，并承诺以演唱会门票答谢，引来大批歌迷帮忙转发。
-
-许冠杰上载一张年轻时的黑白旧照，照片中的他正在弹奏琵琶，身旁的沙发上则摆放着一支木吉他。
-
-他在启事中亲笔写道：“我最近不慎遗失一支陪伴了我60年的心爱吉他，因急于4月红馆演出之用，恳请拾获的好心人归还，必当重谢演出门票！许冠杰启。”
-
-这支吉他陪伴许冠杰走过大半辈子的音乐岁月，对他而言意义非凡，如今不慎遗失，字里行间流露出焦急与不舍。
-
-另一方面，这则寻物启事也意外透露，许冠杰将于2027年4月在香港红馆举行演唱会，让不少歌迷惊喜不已。
-
-寻物文曝光后，大批歌迷纷纷留言打气，并帮忙转发，希望能够集众人之力，协助歌神寻回这位相伴60年的音乐“老拍档”，让他如愿带着心爱吉他登上红馆舞台。
-
-![合创《浪子心声》等经典金曲，许冠杰亲笔信悼念黎彼得 ：我的音乐路上感恩有您！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_ent_sam-hui.jpg%3Fitok%3D6hta6oae&q=75)
-
-![许冠杰首本名曲、黎彼得醒世词作《浪子心声》，灵感源自庙街……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_wanderer-lyrics-by-peter-lai-for-sam-hui.png%3Fitok%3DUwHDpEPg&q=75)
-
-![狮城开唱恰逢张国荣冥诞，许冠杰深情献唱追悼故友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F13%2F20250913_ent_samhui_08_4.jpeg%3Fitok%3D1u_eayP0&q=75)
-
-![许冠杰9月12日狮城开唱，引领歌迷重温粤语经典好歌！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F09%2F20250709_ent_samhui.jpg%3Fitok%3DgH6IoMFl&q=75)
-
-![许冠杰庆祝76岁生日 儿孙满堂画面超温馨！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F09%2F20240909_ent_sam-hui_01.jpg%3Fitok%3DiXBI6OLw&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢](https://www.8world.com/e-news/sam-hui-guitar-lost-and-found-3366291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
 
 *2026-12-11*
@@ -1688,9 +1690,9 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 ---
 
@@ -1714,7 +1716,7 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -1736,11 +1738,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
@@ -1768,7 +1770,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -1827,6 +1829,50 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://www.8world.com/travel/mandai-wildlife-reserve-bts-the-city-arirang-merch-food-photo-spots-3349526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_samuel-hui_01.jpg%3Fitok%3Dz7rht7Gj&q=75)
+
+（综合讯）78岁香港“歌神”许冠杰昨天（9日）突然在FB发布一则亲笔写下的“寻吉他启事”，透露自己不慎遗失一支陪伴他长达60年的心爱吉他。由于急需在明年4月的红馆演唱会上使用，他恳请拾获者归还，并承诺以演唱会门票答谢，引来大批歌迷帮忙转发。
+
+许冠杰上载一张年轻时的黑白旧照，照片中的他正在弹奏琵琶，身旁的沙发上则摆放着一支木吉他。
+
+他在启事中亲笔写道：“我最近不慎遗失一支陪伴了我60年的心爱吉他，因急于4月红馆演出之用，恳请拾获的好心人归还，必当重谢演出门票！许冠杰启。”
+
+这支吉他陪伴许冠杰走过大半辈子的音乐岁月，对他而言意义非凡，如今不慎遗失，字里行间流露出焦急与不舍。
+
+另一方面，这则寻物启事也意外透露，许冠杰将于2027年4月在香港红馆举行演唱会，让不少歌迷惊喜不已。
+
+寻物文曝光后，大批歌迷纷纷留言打气，并帮忙转发，希望能够集众人之力，协助歌神寻回这位相伴60年的音乐“老拍档”，让他如愿带着心爱吉他登上红馆舞台。
+
+![合创《浪子心声》等经典金曲，许冠杰亲笔信悼念黎彼得 ：我的音乐路上感恩有您！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_ent_sam-hui.jpg%3Fitok%3D6hta6oae&q=75)
+
+![许冠杰首本名曲、黎彼得醒世词作《浪子心声》，灵感源自庙街……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_wanderer-lyrics-by-peter-lai-for-sam-hui.png%3Fitok%3DUwHDpEPg&q=75)
+
+![狮城开唱恰逢张国荣冥诞，许冠杰深情献唱追悼故友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F13%2F20250913_ent_samhui_08_4.jpeg%3Fitok%3D1u_eayP0&q=75)
+
+![许冠杰9月12日狮城开唱，引领歌迷重温粤语经典好歌！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F09%2F20250709_ent_samhui.jpg%3Fitok%3DgH6IoMFl&q=75)
+
+![许冠杰庆祝76岁生日 儿孙满堂画面超温馨！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F09%2F20240909_ent_sam-hui_01.jpg%3Fitok%3DiXBI6OLw&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢](https://www.8world.com/e-news/sam-hui-guitar-lost-and-found-3366291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2284,9 +2330,9 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
-“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
+David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
 
-韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
+“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
@@ -3174,9 +3220,9 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
-“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
+David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
 
-韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
+“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

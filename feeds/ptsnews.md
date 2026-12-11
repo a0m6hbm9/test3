@@ -1,3 +1,59 @@
+## 雲林驗票尚有190開票所待清點 張嘉郡陣營稱雙方差距縮小 ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+雲林縣長選舉重新計票進入第4天，已驗完448個投開票所，進度達到7成。針對外傳國民黨張嘉郡陣營，可能提起選舉無效訴訟，民進黨劉建國陣營呼籲對手務必慎思；張嘉郡陣營則透過律師回應，強調當前首要任務，是確實清點每張選票，並無刻意刁難之意。至於花蓮縣長選舉重新計票作業進入尾聲，預計最快今（11）日將能完成查驗。
+
+雲林縣長選舉重新計票第4天，雲林地方法院昨（10）日公布最新進度，已完成全縣638個投開票所中的448個，累計清點24萬9006張選票，整體進度達70.22％，目前還有190個投開票所尚待清點。
+
+針對外傳國民黨張嘉郡團隊，可能提起選舉無效訴訟，民進黨劉建國陣營喊話，提醒對手務必慎思，切勿為了個人輸贏繼續紛擾社會。
+
+民進黨中央黨部組織部主任劉厚承說，「我要奉勸張嘉郡團隊以及整個張家，好好思考清楚，你們如果提告最後輸了面子，甚至輸了裡子，會輸得一塌糊塗，不要再浪費社會資源。」
+
+張嘉郡陣營對此回應，聲請驗票主要希望真實反映每張票投給誰，也判斷雙方差距有縮小。
+
+張嘉郡委任律師朱啟仁回應，「我們在某個投開票所，我們跟劉建國委員的差距，有縮小了7張，其他投開票所也都有陸續有收穫，所以我們今天（10日）判斷，我們跟劉建國委員的差距，應該是有縮小的。」
+
+雲林地方法院表示，在合議庭最終審查認定前，暫不公布雙方候選人具體得票數，及相關明細，預計將於法定期限內完成全數作業。
+
+至於花蓮縣長選舉重新計票作業進入尾聲，只剩62個票箱未查驗，預計最快11日完成重新計票程序；無黨籍候選人張峻競總10日晚間表示，由於重大違失所涉及的爭議票數，已遠超357票勝負差距，原訂11日的記者會延後。
+
+> 原文出處：[雲林驗票尚有190開票所待清點 張嘉郡陣營稱雙方差距縮小 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839568)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 梁傑財案13歲嫌犯獲裁定免出庭 川普擬修法加重未成年刑責 ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+紐約華裔廚師梁傑財遇害案，布魯克林家事法庭10日針對其中兩名未成年被告開庭，法官不僅免除13歲被告到庭，更駁回將他轉入封閉式拘留所的請求，引爆場外數百名抗議民眾怒火。美國總統川普10日證實，他已為此案致電中國國家主席習近平，將合力促成梁傑財的中國親屬赴美奔喪，川普更呼籲必須修法，重判未成年重犯終身監禁。
+
+華裔廚師梁傑財案，10日在紐約布魯克林家事法庭開庭，涉案的15歲少女，被控企圖襲擊、威脅與逃票等輕罪，進行審前聽證，開庭結束後，少女的母親離開法院時遭大批媒體包圍。
+
+而案發時12歲，現已滿13歲的被告，被控二級謀殺與一級過失殺人罪，法官裁定他免除到庭，同時駁回檢方將其轉移到封閉式少年拘留所的聲請，維持原本的非封閉式少年安置狀態，引發場外示威民眾不滿。
+
+示威民眾說道，「我們認為任何人犯下謀殺罪，我或是他，都將面臨25年到終身監禁，我不想看到比這個刑期短的判決，任何比這個短的，我都不認為是正義。」
+
+示威民眾指出，「對我而言，他（13歲被告）被定罪才算是正義，無論他年齡多大，我認為那些害死梁傑財的人都該被定罪，我們需要正義。」
+
+美國極右翼激進人士傑克朗恩，10日也出現在法庭外，高舉挑起種族仇恨的相關標語，也引發單純關注梁傑財案的民眾不滿，痛批他到場模糊焦點。
+
+而美國總統川普10日表示，他已針對這起案件跟中國國家主席習近平通話，兩人合力安排梁傑財在中國的家屬儘快赴美。
+
+美國總統川普說，「我致電中國的習主席，我們得知約有14或15個人要從中國過來，我與相關人員協調好了，讓他們非常迅速地獲得了批准。」
+
+川普在台上直接還原案發監視器的細節，更痛批最年輕的13歲被告病態，必須重判。
+
+美國總統川普指出，「我不管他是12歲還是100歲，他就是個病態，非常病態的孩子，而且他也不會改變的。」
+
+川普抨擊紐約州現行法律，指出該名13歲被告即便謀殺罪名成立，在家事法庭最高也只會被關在感化學校18個月就能出來，痛批簡直是恥辱。
+
+川普表示，他將簽署行政命令，讓犯下嚴重暴力重罪的未成年人，也應該以成人身分在刑事法院受審，甚至面臨終身監禁，不能再以年紀小作為逃避重罰的保護傘。
+
+> 原文出處：[梁傑財案13歲嫌犯獲裁定免出庭 川普擬修法加重未成年刑責 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839567)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡 ｜ 公視新聞 PNN
 
 *2026-12-10*
@@ -566,7 +622,7 @@
 
 *2026-12-10*
 
-Nhân Ngày Nhân quyền Thế giới, sáng nay nhiều tổ chức đoàn thể dân sự đã tập trung trước Viện Hành chính, hô vang khẩu hiệu phản đối; cho rằng nhận thức về nhân quyền trong xã hội Đài Loan đã suy giảm nghiêm trọng trong những năm gần đây; đồng thời chỉ trích một số đảng phái chính trị, các nhóm lợi ích và thế lực bảo thủ liên tục lan truyền thông tin sai lệch và kỳ thị đối với tầng lớp lao động di trú, qua đó đẩy người lao động và chủ sử dụng vào thế đối đầu.
+Nhân Ngày Nhân quyền Thế giới, sáng ngày 10 tháng 12 nhiều tổ chức đoàn thể dân sự đã tập trung trước Viện Hành chính, hô vang khẩu hiệu phản đối; cho rằng nhận thức về nhân quyền trong xã hội Đài Loan đã suy giảm nghiêm trọng trong những năm gần đây; đồng thời chỉ trích một số đảng phái chính trị, các nhóm lợi ích và thế lực bảo thủ liên tục lan truyền thông tin sai lệch và kỳ thị đối với tầng lớp lao động di trú, qua đó đẩy người lao động và chủ sử dụng vào thế đối đầu.
 
 Bất chấp cơn mưa lớn đúng vào Ngày Nhân quyền Thế giới, đại diện các đoàn thể người lao động, lao động di trú, người khuyết tật cùng cộng đồng LGBT đã tập trung bên ngoài Viện Hành chính, kêu gọi chính phủ không nên để tình trạng nhân quyền tiếp tục thụt lùi. Đại diện cho nhóm những người mất khả năng tự chăm sóc chia sẻ, suốt thời gian dài, hệ thống an sinh thiếu vắng sự hỗ trợ ổn định về chăm sóc dài hạn và nhân lực, cộng thêm những phát ngôn mang tính kỳ thị nhắm vào lao động nước ngoài, thường xuyên đẩy người lao động và chủ sử dụng lao động rơi vào thế đối đầu căng thẳng.
 
@@ -2501,47 +2557,3 @@ Pemirsa, kini Anda tengah mengikuti Warta Berita PTS tanggal 9 Desember. Terpeng
 Guna mempromosikan telur steril bersertifikasi CAS, pedagang telur dan toko swalayan bekerja sama dalam menjual telur teh, sehingga pasokan dan harganya relatif stabil. Namun, seiring dampak pergantian bulu pada ayam petelur dan wabah flu burung sporadis, pasokan telur belakangan ini pun merosot. Harga grosir di bawah NT$50 pada akhir Oktober menembus NT$50 pada pertengahan November, lalu naik NT$2 lagi menjadi NT$52/jin pada tanggal 7. Asosiasi Pedagang Telur menyatakan bahwa pasokan tidak memadai, namun menurut Kementerian Pertanian (MOA), musim dingin merupakan masa puncak permintaan di mana produksi tidak mengalami penurunan tapi permintaan meningkat, dan akan menggelar rapat koordinasi guna membahas produksi dan penjualan produk. Ditegaskan, stok telur yang dijual dengan harga wajar dapat memenuhi kebutuhan domestik, sehingga pihaknya tidak mempertimbangkan pembelian telur impor.
 
 > 原文出處：[Pengaruh pergantian bulu dan flu burung, harga grosir telur naik hingga NT$52 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839297)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Kedai makanan Vietnam jual+edarkan narkoba, polisi sita 150 bungkus kopi narkoba ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-Polisi Kaohsiung melakukan razia di sebuah kedai makanan Vietnam di Kota Pingtung dan menahan oknum wanita yang terlibat transaksi narkoba. Polisi juga menyita 150 bungkus kopi narkoba dan mengamankan 23 oknum, 5 di antaranya adalah PMA kaburan. Seluruh kasus telah diserahkan ke kejaksaan.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304416%2Fcover.bmp&q=75)
-
-Satgas mendobrak dan menggeledah kamar. Pelanggan dan beberapa wanita di lokasi sempat berupaya melarikan diri, namun langsung dicegat polisi.
-
-==Huang Jin-fu // Ketua tim korps ke-2 Departemen Kepolisian Kota Kaohsiung== Selain menyediakan layanan gadis penghibur, pelaku usaha Juga terlibat penjualan kemasan kopi katinon oleh staf (kedai makanan)
-
-Saat menyelidiki kasus pengedaran narkoba, satgas kepolisian kriminal Kota Kaohsiung menemukan sebuah kedai makanan Vietnam di Kota Pingtung yang diduga terlibat transaksi narkoba. Setelah mengumpulkan bukti, polisi menggeledah toko pada akhir Oktober dan menyita 150-an bungkus kopi katinon serta menahan total 23 orang mencakup tersangka bermarga Deng, 6 warga Taiwan, 9 warga Vietnam, dan 8 warga Vietnam lain yang memegang KTP Taiwan.
-
-Hasil investigasi mengungkapkan, seorang wanita Vietnam bermarga Deng yang mengambil alih bisnis kedai sejak setahun lalu disinyalir merekrut dua wanita lain untuk menjual kemasan kopi narkoba kepada pelanggan dan gadis penghibur. Lima di antara oknum yang diamankan petugas merupakan PMA kaburan, termasuk wanita bermarga Guo yang menjadi buronan selama tujuh tahun. Kasus ini telah dialihkan ke Kantor Kejaksaan Distrik Pingtung atas dugaan pelanggaran UU Pencegahan Bahaya Narkotika. Tersangka bermarga Deng dibebaskan lewat jaminan NT$60.000, sementara kelima PMA tersebut ditampung oleh Ditjen Imigrasi Nasional (NIA).
-
-> 原文出處：[Kedai makanan Vietnam jual+edarkan narkoba, polisi sita 150 bungkus kopi narkoba ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839296)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Kasus pembobolan rekening merajalela, verifikasi OTP via SMS disetop Maret 2027 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-Komisi Pengawas Keuangan mengumumkan, verifikasi OTP via SMS untuk transfer uang ke rekening tak terdaftar akan dihentikan dan digantikan oleh sistem biometrik paling lambat akhir Maret tahun depan. Warga yang ponselnya tidak mendukung pemindaian wajah atau sidik jari, verifikasi alternatif adalah menggunakan cara "mengayunkan ponsel".
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304415%2Fcover.bmp&q=75)
-
-Proses transfer uang lewat layanan perbankan online dilakukan dengan memasukkan data rekening disusul dengan kode OTP yang diperoleh melalui SMS. Namun, seiring maraknya kasus keamanan siber belakangan ini, Komisi Pengawas Keuangan (FSC) mengumumkan bahwa verifikasi kode OTP via SMS untuk prosedur transfer pada rekening bank yang tidak terdaftar akan dihentikan sepenuhnya sebelum akhir Maret tahun depan. Selain itu, peninjauan terhadap mekanisme verifikasi serupa juga akan diperluas ke sektor asuransi, sekuritas, dan perdagangan berjangka.
-
-Guna meningkatkan keamanan transfer ke rekening yang tidak terdaftar, per 27 November, sejumlah bank, mencakup First Bank, Hua Nan Bank, dan Chang Hwa Bank mewajibkan nasabah yang menggunakan sistem Android untuk beralih ke protokol autentikasi biometrik. Sementara Bank of Taiwan akan mengadopsi sistem serupa per 10 Desember. Namun, kendalanya adalah tidak semua perangkat seluler dilengkapi sistem autentikasi biometrik.
-
-==Chang Chia-Kuei // Wakil Dirjen Biro Perbankan, Komisi Pengawas Keuangan== Asosiasi Perbankan dan beberapa bank juga tengah mempertimbangkan Metode substitusi terkait Misalnya lewat cara mengayunkan ponsel Atau memperkuat autentikasi terhadap maksud/tujuan transaksi
-
-Asosiasi Perbankan pernah mengkaji solusi alternatif, salah satunya adalah dengan "mengayunkan ponsel". Setelah memastikan warga mengakses aplikasi resmi milik bank, sistem akan meminta pengguna untuk mengayunkan ponsel mereka beberapa kali selama beberapa detik untuk memastikan perangkat ini dioperasikan oleh orang secara fisik, sehingga mengurangi risiko penyalahgunaan rekening.
-
-==Liu Yan-bo // Ketua Asosiasi Pengembangan Kemanan Digital Taiwan== Karena saat kita mengayunkan ponsel Hal ini akan memicu beberapa detektor seperti akselerometer dan giroskop Yang berada dalam perangkat seluler kita
-
-Pakar keamanan siber memperingatkan, modus penipuan via perangkat lunak beraneka ragam, sehingga menyarankan penerapan verifikasi berlapis antara autentikasi biometrik dan verifikasi perilaku, misalnya dengan mengayunkan ponsel.
-
-> 原文出處：[Kasus pembobolan rekening merajalela, verifikasi OTP via SMS disetop Maret 2027 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839295)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

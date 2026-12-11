@@ -132,7 +132,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 ---
 ## 安华关注泰南及沙菲边境安全 · 下令国安会向数州汇报与监控
 
-*2026-12-10｜BERNAMA*
+*2026-12-11｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F45394d2eb58a7afd29fe6ea2b4024fbc5f12c3dc86ebf&q=75)
 
@@ -276,7 +276,7 @@ Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件
 ---
 ## 砂州选29席不战而胜 · 选委会预测投票率仍可达60%
 
-*2026-12-10｜BERNAMA*
+*2026-12-11｜BERNAMA*
 
 砂州选29席不战而胜 · 选委会预测投
 

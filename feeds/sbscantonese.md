@@ -1,3 +1,33 @@
+## 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
+
+*2026-12-11*
+
+被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖（Vanuatu），對獨遊女生李越芙（Mavis）卻暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## Koorie Krismas以原住民文化特色迎接聖誕
+
+*2026-12-11*
+
+除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[Koorie Krismas以原住民文化特色迎接聖誕](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/koorie-krismas-2026-melbourne-with-koorie-heritage-trust-ceo-tom-mosby/uymmn3szo)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
+
+*2026-12-11*
+
+兩大投資基金Shield Master Fund 與 First Guardian 近年先後清盤倒閉，觸發逾千宗索償，所餘波持續發酵，導致整個個人財務資詢業要共同承擔過億賠償，澳洲投資者日後是否要為此「埋單」？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/industry-to-foot-the-170m-bill-after-major-fund-collapses-will-financial-advice-cost-more/ene5bc732)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS廣東話新聞 (2026 年 12 月 11 日)
 
 *2026-12-11*
@@ -965,33 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 看牙醫，要動用退休公積金？澳洲上個財政年度有 8.92 億元獲批提早提取，用於牙科治療，是七年前的 13 倍。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【一年獲批8.92億元】澳洲人提早動用退休公積金 只為這事？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ato-approved-892m-in-early-superannuation-access-for-dental-treatment-in-2025-26-13-times-the-amount-approved-seven-years-earlier/lb3m2pevj)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【潮玩科技】AI拍戲以假亂真？從荷里活大片到微短劇的銀幕大洗牌
-
-*2026-11-30*
-
-近年人工智能 (AI) 強勢進軍影視娛樂界，從荷里活大型製作到手機流行微短劇，背後離不開 AI。究竟現代影像生成技術已發展到哪個地步？又會如何改寫未來的娛樂模式與製作格局？點擊收聽，了解科技如何重新定義我們眼前的影像世界。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【潮玩科技】AI拍戲以假亂真？從荷里活大片到微短劇的銀幕大洗牌](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-ai-tvshow-30112026/l3nl7yk3f)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 30 日)
-
-*2026-11-30*
-
-2026 年 11 月 30 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-30112026/mtksoxclr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【文化360】《老竇》
-
-*2026-11-29*
-
-廣東人經常稱呼父親為「老竇」，但這個親切的稱呼究竟從何而來？原來其中一個流傳甚廣的說法，與《三字經》記載的一位歷史人物有關。亦有研究者認為，「老豆」可能與「老頭」的語音演變有關。本集《文化360》，陳玉清將帶大家講解「老竇」的起源說法，認識這個日常稱呼背後的歷史與文化。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【文化360】《老竇》](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-why-do-cantonese-people-call-their-fathers-lou-dau/5ru6hwgi9)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

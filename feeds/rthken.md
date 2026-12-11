@@ -1,3 +1,265 @@
+## Uzbekistan's Sindarov wins World Chess Championship
+
+*2026-12-11*
+
+Uzbekistan's Sindarov wins World Chess Championship
+
+2026-12-11 HKT 08:02
+
+![Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881114_1_20261211074449.jpg&q=75)
+
+Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters
+
+Uzbek challenger Javokhir Sindarov won the World Chess Championship on Thursday, beating Indian defending champion Gukesh Dommaraju by securing a draw in game 13 out of 14. Needing a win to have any hope of retaining his title, Gukesh conceded a draw after more than five hours of play in Thursday's game, with 21-year-old Sindarov winning the title by a score of 7.5 to 5.5. Sindarov went into Thursday's game 7-5 ahead in the best-of-14 match. A win secures a point, while a drawn game is worth half a point each. The first to 7.5 points wins. With Sindarov only needing a draw from the remaining two games to secure the title, Gukesh had to come out fighting, needing to win both just to force a tiebreak. Gukesh, starting second with the black pieces, quickly got himself into a more promising setup and opened up a significant time advantage. However, that evaporated on move 28 when he had the longest think of the entire match, taking 39 minutes to nudge a pawn one square forward. At the 40-move time control, both players still had their queens and six pawns each, with Gukesh retaining a bishop and Sindarov a knight. With the tension ratcheting up, Gukesh went on the attack with his queen, unlocking an epic endgame battle. Sindarov's rock-solid defence gradually turned the tide in his favour, having been on the back foot throughout the game. The match was staged at the Fondation Martin Bodmer museum and library in the plush Geneva suburb of Cologny. The total prize fund is US$2.5 million. The players earn US$200,000 for each game they win, with the remainder split equally. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Uzbekistan's Sindarov wins World Chess Championship](https://news.rthk.hk/rthk/en/component/k2/1881114-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Rushdie attacker gets 10 more years in prison
+
+*2026-12-11*
+
+Rushdie attacker gets 10 more years in prison
+
+2026-12-11 HKT 07:48
+
+![Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881115_1_20261211074857.jpg&q=75)
+
+Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters
+
+The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges. Hadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye. The assault at a New York cultural festival came three decades after Iran put a bounty on his head for his depiction of the Prophet Mohammed in his 1988 book "The Satanic Verses," deemed blasphemous by some Muslims. Prosecutors said that Matar had followed that fatwa calling for Rushdie's execution, first issued in 1989 by the late Iranian leader Ayatollah Ruhollah Khomeini. He was found guilty earlier this year of terror offences, including supporting the Lebanese militant group Hezbollah. Matar will spend a total of 35 years in prison following Thursday's sentencing, Barbara Burns, a spokesperson for the US Attorney's Office for the Western District of New York, told AFP. A federal judge sentenced him to 30 years for the terror charges, ten of which he will serve after his 25-year state sentence, Burns said. The rest of the prison-term will be served concurrently. "Today's sentence reflects the seriousness of his crimes and sends a clear message: those who commit acts of terrorism or provide support to terrorist organisations will be found, prosecuted, and held fully accountable," said US Attorney Michael DiGiacomo. He said that Matar "spent years embracing and promoting a terrorist cause before attempting to carry out a brutal act of violence in furtherance of a fatwa endorsed by Hezbollah." Rushdie, 79, told AFP in an interview in November that he was initially unable to write fiction after the stabbing, which he recounted in his 2024 memoir "Knife." "It became clear to me that in order to get back to my normal life, I had to deal with this abnormal event," said Rushdie, who wears a dark glasses lens to conceal the loss of a right eye. Over the years, Rushdie had defied a multitude of death threats that turned him into a global symbol of freedom of speech. He lived in seclusion in London for a decade after the 1989 fatwa, but for the past 20 years – until the attack – lived relatively normally in New York. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Rushdie attacker gets 10 more years in prison](https://news.rthk.hk/rthk/en/component/k2/1881115-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## US House demands end to Iran war in rebuke to Trump
+
+*2026-12-11*
+
+US House demands end to Iran war in rebuke to Trump
+
+2026-12-11 HKT 07:42
+
+![The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881113_1_20261211074238.jpg&q=75)
+
+The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters
+
+The US House of Representatives voted on Thursday to demand an end to President Donald Trump's war with Iran, delivering a fresh, largely symbolic rebuke in the first congressional verdict on the conflict since his party's crushing midterm defeat. The resolution passed by 213 votes to 208, with four Republicans joining Democrats to challenge the president over a war now in its tenth month. The bipartisan measure, championed by Republican Thomas Massie and Democrat Ro Khanna, directs Trump to withdraw US forces from hostilities against Iran unless Congress explicitly authorises military action. It allows military operations necessary to defend the United States or its allies from imminent attack. But because it is a concurrent resolution, the measure does not go to Trump's desk for signature and its legal force remains disputed. Congress delivered a similar rebuke in June when both chambers adopted a resolution demanding an end to the war, which began with US and Israeli strikes against Iran in February. The White House has argued that such resolutions unconstitutionally restrict the president's authority as commander-in-chief. Thursday's vote was the first test of congressional opposition to the war since Democrats swept November's midterm elections, winning control of both chambers from January. "This is not a partisan question. It is a constitutional one," Democratic congressman Gregory Meeks said in remarks prepared for the debate. "The American people deserve relief. Our troops deserve to come home." Meeks accused Trump of prolonging an unauthorised conflict that has killed American service members and driven up living costs. The vote came as Democrats also pressed to restrict funding for offensive operations against Iran during negotiations to avert a US government shutdown. The war has disrupted global energy markets and plunged the wider Middle East into violence, with US and Iranian forces enforcing competing restrictions on shipping through the Strait of Hormuz. On Thursday, the International Monetary Fund said Iran's seaborne oil exports had effectively fallen to zero under a US naval blockade, while inflation in the country had exceeded 80 percent for seven months. Despite months of fighting and diplomatic efforts, no lasting settlement has been reached. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[US House demands end to Iran war in rebuke to Trump](https://news.rthk.hk/rthk/en/component/k2/1881113-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Bournemouth made to wait for Europa League last 16
+
+*2026-12-11*
+
+Bournemouth made to wait for Europa League last 16
+
+2026-12-11 HKT 07:41
+
+![Defeat for Bournemouth snaps their perfect start in Europe's second-tier competition. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881112_1_20261211073830.jpg&q=75)
+
+Defeat for Bournemouth snaps their perfect start in Europe's second-tier competition. Photo: Reuters
+
+Bournemouth missed the chance to book a last-16 place in the Europa League losing 3-2 to Viktoria Plzen on Thursday, while AC Milan boosted their knock-out stage hopes by brushing aside sorry Sunderland. Marco Rose's Cherries saw their 12-match unbeaten run ended by Hull last weekend and they slipped to a second straight home defeat to lose their 100-per cent record in their maiden European campaign. Bournemouth drop from first to fourth in the standings, one point behind new leaders Juventus, who thrashed Hapoel Beer Sheva 5-1. "We didn't show the energy we had shown in other matches," midfielder Lewis Cook told TNT Sports. "The games come thick and fast and we will try to turn it around. We've done really well this season but we have to keep going." The English club forged ahead in only the sixth minute as Eli Kroupi jinked inside a defender and slotted home his first goal of an injury-disrupted season. Plzen equalised just 11 minutes later when Czech Republic international Christophe Kabongo tapped into an empty net after Patrik Hrosovsky's shot hit the post. The home team restored their lead five minutes before half-time, though, through Amine Adli's leaping header. But the away side bounced back again, in the first minute after the restart, thanks to Filip Prebsl's superb volley. Plzen then moved in front for the first time when teenager Tobias Paliscak curled into the top corner midway through the second half. Milan made it back-to-back Europa League victories to climb to 14th spot, just three points outside the top eight, by downing Sunderland 3-0. The seven-time European champions never looked back after Goncalo Ramos's thumping long-range strike gave them an early advantage. Further first-half goals from Ardon Jashari and 18-year-old Francesco Camarda killed off a sorry Sunderland who slipped to 22nd and are facing a fight just to reach the knock-out play-off round. "I think we are improving a lot, some things are coming fast, results are happening now, but again I want to warn my players and fans, that it won't be like that all the time," said Milan coach Ruben Amorim. Earlier, Luciano Spalletti's Juve eased to their fifth win from six league-phase matches. Jeff Ekhator tapped Juve in front from close range in the first minute in Bucharest, before Nicolas Gonzalez doubled the lead only six minutes later after Hapoel gave the ball away in calamitous fashion. Randal Kolo Muani killed the game as a contest just after the half-hour mark with a fine finish, and Ekhator slotted in his second early in the second period. France forward Kolo Muani completed a double with his fifth goal in the competition this season, before Joao Victor's late consolation for Israel's Hapoel. Last season's Conference League winners Palace, who are bottom of the Premier League this term, sit 13th in the table after a 2-2 draw at Polish club Jagiellonia. Jorgen Strand Larsen fired Palace ahead in the 16th minute after Jagiellonia failed to clear a corner, but the hosts hit back through Ousmane Sow's header. Jagiellonia grabbed the lead in the fifth minute of first-half added time, as Kajetan Szmyt calmly converted a penalty awarded for a foul by Anan Khalaili. But Thomas Frank's visitors levelled in the 64th minute through Eddie Nketiah's superb header from substitute Jean-Philippe Mateta's cross. Bayer Leverkusen sit second in the table, one point behind Juve and ahead of third-placed Benfica on goal difference, after a 4-0 home win over Besiktas in which Jarell Quansah scored twice. Benfica made short work of OFI Crete in Lisbon, cruising to a 6-1 victory in Lisbon. In the Conference League, Brighton ended Monaco's 100-percent start despite blowing a two-goal lead to draw 2-2. Ibrahim Osman and Yasin Ayari scored in either half to put Brighton in command, but Edan Diop scored twice in the space of three minutes to keep Monaco top ahead of surprise packages Sint-Truidense on goals scored. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Bournemouth made to wait for Europa League last 16](https://news.rthk.hk/rthk/en/component/k2/1881112-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Bye bye, American Pie: Don McLean dead at 81
+
+*2026-12-11*
+
+Bye bye, American Pie: Don McLean dead at 81
+
+2026-12-11 HKT 07:31
+
+![Singer-songwriter Don McLean, whose hit "American Pie" become a nostalgic anthem for generations, died of cardiac arrest in a California hospital. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881111_1_20261211073156.jpg&q=75)
+
+Singer-songwriter Don McLean, whose hit "American Pie" become a nostalgic anthem for generations, died of cardiac arrest in a California hospital. File photo: Reuters
+
+Don McLean, the US singer whose anthemic 1971 hit "American Pie" chronicled a generational loss of innocence with the death of Buddy Holly, has died in California, his manager said on Thursday. He was 81. The singer-songwriter died at a hospital in Palm Springs, California, of cardiac arrest brought on by complications of heart disease, his brand manager Kirt Webster said in a statement. “Don was more than a songwriter, he was a musical genius. His stylistic ways and approach to crafting a song was unparalleled,” Webster's statement said. McLean's career spanned more than half a century, including other hits like "And I Love You So," and "Castles in the Air," as well as his version of Roy Orbison's "Crying." But it is with "American Pie," which ran to nearly nine minutes, that he will forever be linked in the public imagination. McLean said the song was partly inspired by his childhood memory of delivering newspapers in 1959 and learning that Buddy Holly, Ritchie Valens and JP "The Big Bopper" Richardson had died in a plane crash. The phrase that sprang from the song – "the day the music died" – entered the popular lexicon and has become an oft-quoted description of the tragedy. But the lyrically dense track, which spent four weeks on the Billboard Hot 100 in 1972, also touches on a litany of musical, religious and political images that reflect the upheaval of the United States in the 1960s after the optimism of the 1950s. In the decades since its release, the track has been the subject of endless discussions in student dorm rooms as listeners have searched for hidden missives. Donald McLean III was born on October 2, 1945, in New Rochelle, New York, to Elizabeth and Donald McLean. His interest in music was nurtured in a home that listened to the radio and to records, and he began playing as a teenager when he bought his first guitar. As a young man, he befriended folk musicians including Fred Hellerman and Erik Darling, who gave him his first studio experience. After a brief stint at university, McLean spent several years performing in clubs and concert halls all over the US, as well as at the Newport Folk Festival. His debut album was released in 1970, helping to establish McLean on the burgeoning folk circuit, but it was the release of "American Pie" the following year that cemented him as a commercial and artistic phenomenon. McLean continued to perform and record throughout his life, though nothing ever topped the success of his early years. In July of 2016 he pleaded guilty to hitting his ex-wife, in a plea deal in Maine which saw him agree to pay US$1,000 each for several misdemeanor counts including domestic violence assault. Patrisha McLean had filed for divorce in March of that year, accusing her husband of 30-years of "controlling every aspect of (my life) through violence and fear of violence." McLean had this year announced what he called a "farewell tour" of the United Kingdom and Ireland, which was set to take place in May next year, culminating in a performance at London's Royal Albert Hall, where he first performed in 1972. He is survived by his longtime partner, Paris Dylan; his children, Jackie McLean and Wyatt McLean; and his grandchildren. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Bye bye, American Pie: Don McLean dead at 81](https://news.rthk.hk/rthk/en/component/k2/1881111-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## English football cup to trial manager challenge system
+
+*2026-12-11*
+
+English football cup to trial manager challenge system
+
+2026-12-11 HKT 07:16
+
+![Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881095_1_20261211013119.jpg&q=75)
+
+Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP
+
+English football chiefs on Thursday announced a trial of a potential VAR alternative that allows managers to challenge referees' decisions. Football video support (FVS) technology will be used in the English Football League (EFL) Trophy, a competition largely featuring lower-league clubs, from January. It allows two challenges for each team per match on incidents deemed reviewable, with challenges kept if the initial decision was incorrect. Under FVS, the referee is able to review potential game-changing incidents from inside the stadium, without the need for remote monitoring by a separate team of officials, as happens under the controversial video assistant referee system. It is currently being trialled in several European leagues and has been used in Fifa youth tournaments. The system is intended as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. "The participation in the trial reflects the EFL's ongoing commitment to exploring developments in officiating technology that have the potential to improve decision-making, while also balancing cost, infrastructure requirements and supporter experience," the EFL said in a statement. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[English football cup to trial manager challenge system](https://news.rthk.hk/rthk/en/component/k2/1881095-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Villa boss Emery signs new deal until 2031
+
+*2026-12-11*
+
+Villa boss Emery signs new deal until 2031
+
+2026-12-11 HKT 07:15
+
+![Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75)
+
+Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters
+
+Aston Villa manager Unai Emery has signed a new contract that runs until 2031, the Premier League club announced on Thursday. The 55-year-old Spaniard, whose previous deal was set to expire in 2029, was linked with the Manchester United job before Mauricio Pochettino succeeded Michael Carrick last month. The former Arsenal and Paris Saint-Germain boss ended Villa's 30-year wait for a major trophy by winning the Europa League in May. The Birmingham-based team has qualified for Europe in every season since his appointment in November 2022. "Working closely with the club's owners, management team and staff, Unai has helped establish a clear vision for sustained success, driving continued progress both on and off the pitch," a club statement said. "Everyone at Aston Villa looks forward to continuing this exciting journey with Unai as manager." Tuesday's 1-1 draw with PSG means Villa have taken 10 points from their opening six Champions League games this season and are just one point outside the eight automatic qualification spots for the knockout stage. The 1982 European champions are 11th in the Premier League. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Villa boss Emery signs new deal until 2031](https://news.rthk.hk/rthk/en/component/k2/1881089-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## US consumer inflation slows in November, as expected
+
+*2026-12-11*
+
+US consumer inflation slows in November, as expected
+
+2026-12-11 HKT 07:13
+
+![Food prices remain a concern for US households, and the data showed grocery prices were up 3.1 percent year-on-year. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881090_1_20261211004637.jpg&q=75)
+
+Food prices remain a concern for US households, and the data showed grocery prices were up 3.1 percent year-on-year. File photo: Reuters
+
+US consumer inflation slowed slightly in November compared to the previous month, government data released on Thursday showed, in line with analyst expectations. The consumer price index (CPI) for November decreased by 0.1 percent compared to the previous month, data from the Bureau of Labour Statistics (BLS) showed, with the year-on-year figure coming in at 3.7 percent. October's data did not feature a year-on-year figure because there was no report a year earlier due to a government shutdown. November's CPI data shows a slowing in price increases but inflation remains well above the US Federal Reserve's long-term two-percent target. US households and businesses have been battered by years of higher-than-target inflation, with consumer prices up more than 30 percent since the start of the pandemic almost seven years ago. The new data showed a 4.6 percent drop in energy prices from the preceding month, in line with falling global oil and natural gas prices. Energy prices remain above the levels seen before US President Donald Trump launched the war on Iran, which has plunged the Middle East into violence and sent oil and gas prices skyrocketing. Year-on-year, energy prices are up 13.9 percent, the data showed. Food prices remain a concern for households, and the data showed grocery prices were up 3.1 percent year-on-year. The US Federal Reserve on Wednesday raised interest rates for the second time this year as it seeks to claw inflation back to its two-percent target. The Fed's preferred inflation gauge, based on the Personal Consumption Expenditures (PCE) index, hit a three-year high of 3.8 percent in October. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[US consumer inflation slows in November, as expected](https://news.rthk.hk/rthk/en/component/k2/1881090-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Anthropic CEO Dario Amodei named 'Person of the Year'
+
+*2026-12-11*
+
+Anthropic CEO Dario Amodei named 'Person of the Year'
+
+2026-12-11 HKT 07:12
+
+![Time magazine said Amodei is the author of this "dizzying moment" and a "prophet of the AI age". File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881087_1_20261211002402.jpg&q=75)
+
+Time magazine said Amodei is the author of this "dizzying moment" and a "prophet of the AI age". File photo: Reuters
+
+Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly expanding AI capabilities. "Again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself," the magazine's editor-in-chief Sam Jacobs wrote in a letter to readers. "More than anyone else, Amodei is the author of this dizzying moment. "For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year." Time's Person of the Year selection is an acknowledgement of the year's most influential figure. The title last year went to "Architects of AI," highlighting the US tech titans whose work on cutting-edge artificial intelligence is transforming the world. The magazine, which is owned by Silicon Valley billionaire Marc Benioff, justified its selection by noting that AI had emerged as the most impactful technology in the world. In previous years, the title went to US President Donald Trump, singer Taylor Swift and Ukrainian leader Volodymyr Zelensky. Time noted that Anthropic, the maker of Claude and one of the world's leading AI companies, had emerged as "one of the most successful startups in history" in less than six years. "Claude, its family of AI models, is now used in warfare and classrooms, in boardrooms and biolabs; it is a fixation of spies and militaries, investors and policymakers," the magazine said. "In recent months, its capabilities have accelerated at frightening speed, outsmarting the best human mathematicians and finding vulnerabilities in the encryption systems that undergird the internet." Last month, a mathematician at Anthropic said that he had used the firm's Claude chatbot to prove the Riemann Hypothesis, a problem that has eluded mathematicians for more than 160 years. But Amodei's selection comes as pressure to rein in AI is mounting amid growing fears that artificial intelligence tools could slip out of human control – from autonomous bots going rogue online to people using the technology to create bioweapons. AI models are growing more powerful, including some that escaped their testing environments this summer and others that have exposed weaknesses in the encryption that keeps everyday online activity secure. Last month, Amodei rejected claims that he wanted humanity to give up its free will to AI. "No, I do not believe that we should 'surrender human free will' to AI systems, and it's absurd to suggest that I do," Amodei wrote in a lengthy post on X. "We should never sacrifice legitimacy or self-determination at the altar of efficiency or security," he added in the post, which came a week after Anthropic's record-setting stock market debut. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Anthropic CEO Dario Amodei named 'Person of the Year'](https://news.rthk.hk/rthk/en/component/k2/1881087-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## IMF says war taking 'heavy toll' on Iranian economy
+
+*2026-12-11*
+
+IMF says war taking 'heavy toll' on Iranian economy
+
+2026-12-11 HKT 07:08
+
+![Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881097_1_20261211035422.jpg&q=75)
+
+Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters
+
+The International Monetary Fund said on Thursday the US-Israeli war against Iran had taken a "heavy toll" on that country's economy, with seaborne oil exports now non-existent amid a US naval blockade. "Our assessment is that it is at zero, that it is effectively stopped," IMF chief spokesperson Julie Kozack said of Iran's oil exports by sea, noting volumes had earlier dropped from around 1.8 million barrels per day before the war to around 0.3 million barrels per day from May to August. Kozack said Iranians were facing "extremely high" inflation of more than 80 percent for the last seven months and that the country's currency had lost 60 percent of its value against the US dollar in the last year. Iran has faced increasing economic pressure as part of the US-Israel war on the country, which began in February and plunged the region into violence. Tehran's retaliatory action targeted Washington's allies in the region and effectively blocked a key energy trading waterway, the Strait of Hormuz. Control of the strait remains contested, with both sides claiming they are operating a blockade. US naval forces routinely disable tankers that attempt to use Iranian ports. And Iran continues to fire on shipping that uses routes it hasn't approved – although US naval escorts successfully accompany at least some of the traffic through the strait. In August, Washington launched plans for the "economic asphyxiation" of Iran using sanctions and other measures. The sanctions have aimed to squeeze the country's economic lifelines, including its key energy export sector. The economic pain has begun to hit Iranians hard, with state TV reporting on Thursday that schools and universities across half of the country would be closed for more than a week to conserve energy. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices and public institutions for the day. Despite its substantial resources, Iran has long experienced shortages of natural gas, which is essential for heating systems in the country. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[IMF says war taking 'heavy toll' on Iranian economy](https://news.rthk.hk/rthk/en/component/k2/1881097-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Quake jolts Venezuela, no major damage reported
+
+*2026-12-11*
+
+Quake jolts Venezuela, no major damage reported
+
+2026-12-11 HKT 07:05
+
+![Acting President Delcy Rodriguez said the shallow tremor was felt strongly, but no significant damage was immediately reported. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881109_1_20261211070547.jpg&q=75)
+
+Acting President Delcy Rodriguez said the shallow tremor was felt strongly, but no significant damage was immediately reported. File photo: Reuters
+
+A low-magnitude but shallow earthquake, lasting seconds, shook Venezuela's capital Caracas and several other locations around the country on Thursday, though acting President Delcy Rodriguez said there were no reports of significant damage. Twin earthquakes struck the country in June, killing at least 6,500 people and causing billions of dollars in damage. The US Geological Survey said the 4.6-magnitude quake struck offshore at a depth of 10 kilometres just opposite La Guaira state, which suffered widespread damage and deaths in the June quakes. The Venezuela Seismological Investigations Foundation had earlier registered the quake as 4.3 magnitude at 1.6 kilometres deep. Rodriguez in a call broadcast on state television cited the metrics from the local seismological agency and said the shallow depth meant the quake was felt strongly. "So far, we do not have reports of any significant damage but we continue following and are permanently monitoring," Rodriguez said. Reuters witnesses in Caracas reported communications and electricity were working. Zulay Barrios, 64, said she clutched a table to steady herself as the ground shook in Caracas. "It was horrible. The table moved, I grabbed onto it, and I heard a horrible noise in the earth," she said. Thursday's quake epicentre was 19.6 km from Caraballeda, according to the USGS. That coastal town is about 15 km from Caracas. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Quake jolts Venezuela, no major damage reported](https://news.rthk.hk/rthk/en/component/k2/1881109-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Nvidia unveils AI chip supply overhaul
+
+*2026-12-11*
+
+Nvidia unveils AI chip supply overhaul
+
+2026-12-11 HKT 06:52
+
+![Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881107_1_20261211065239.jpg&q=75)
+
+Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters
+
+Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US technology giant supplies advanced artificial intelligence systems to cloud providers, retaining ownership of the equipment to prevent restricted chips from being diverted to China. The pledge came in remarks prepared for a closed-door House Intelligence Committee hearing. "Let me be clear: we comply with export control laws and we have fully cooperated with the Justice Department... But compliance alone is not enough," Huang said in a statement released as he arrived for the hearing. "That is why we are making a significant change in how we do business, to stop diversion and better protect our national security." Under the plan, Nvidia would supply regional cloud providers – companies offering computing power to other businesses – with complete AI computer systems while retaining ownership throughout their working lives. The company would conduct periodic physical inspections and deploy technology to verify the identity and location of its graphics processing units, the powerful chips used to run AI applications. Cloud providers would have to disclose their end users and obtain any required US government licenses before granting access. Nvidia would also share intelligence with Washington to help detect unauthorised use. Huang said the new arrangements would apply immediately to the company's latest Vera Rubin systems offered to regional cloud providers, in coordination with US authorities. "A cloud provider cannot resell systems it does not own," he said, arguing that the proposed safeguards would have addressed concerns surrounding Singapore-based Megaspeed International. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it," he said. The hearing marked Huang's third congressional grilling in little more than a week. The billionaire also apologised for his affair with Alice Huang, a former Megaspeed executive who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations. "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices," he said. "I have seen no evidence that they were compromised, but that is not the standard." Huang resigned as chief executive on November 12 after the scandal erupted, only to return 11 days later following pressure from US President Donald Trump on Nvidia's board. Huang left at the end of the session without commenting. (Agencies)
+
+Edited by Cecil Wong
+
+> 原文出處：[Nvidia unveils AI chip supply overhaul](https://news.rthk.hk/rthk/en/component/k2/1881107-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Wall St tumbles as AI fears jolt tech
+
+*2026-12-11*
+
+Wall Street's main indexes tumbled about 3 percent on Thursday as a selloff in AI-aligned stocks gathered momentum...
+
+Wall St tumbles as AI fears jolt tech
+
+2026-12-11 HKT 06:38
+
+![The Dow sank 3.1 percent in its biggest one-day drop since early November. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881106_1_20261211063830.jpg&q=75)
+
+The Dow sank 3.1 percent in its biggest one-day drop since early November. Photo: Reuters
+
+Wall Street's main indexes tumbled about 3 percent on Thursday as a selloff in AI-aligned stocks gathered momentum over renewed financing concerns, while the latest inflation data did little to soothe worries about further US interest-rate hikes. The S&P 500 information technology sector fell 3.8 percent, the biggest drag on the benchmark index during the session after Nvidia-backed Nscale announced it was pausing work at its West Virginia data centre while it sought financing. Shares in Caterpillar tumbled 7.8 percent, pressuring the blue-chip Dow because the construction equipment giant is a key supplier for data centre builders. The news also pressured neocloud companies. CoreWeave fell 6.4 percent and Nebius dived 9.9 percent. Investors were still digesting the US Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The latest inflation report showed US consumer prices fell in November as gasoline prices retreated. But it also showed stubbornly high inflation, which kept traders anxious about interest rates. "The broad-based selling that we're seeing is a function of slower growth concerns because of a tighter Fed monetary policy path. That is being amplified by fears of the sustainability of the AI build-out right now and the access to capital," said Jeff Schulze, head investment strategist at Franklin Templeton Institute. Several factors, rather than a singular worry, drove the market's decline, along with a lack of positive catalysts, according to Carol Schleif, chief market strategist at BMO Private Wealth. "The worry-closet door is wide open. It's like opening a messy hall closet where any potential concern people had in the past few months all came flooding out together," said Schleif, noting that concerns about AI and inflation were exacerbated by the sale of money-losing stocks close to year-end to reduce investors' tax bills. "It's year-end, so you've also got some tax-loss trading going on, so anything that's down is going to get extra pressure between here and year-end as people sell to realise the loss," she said. Shares in AI-chip leader Nvidia sank 5.5 percent for its sixth losing session of the last seven. The company's delayed regulatory filings on Wednesday showed it slashed CEO Jensen Huang's salary to US$1 a year following revelations of his affairs. Also, the chipmaker said data-centre partners were struggling to secure financing, land and power for projects, its first warning about rising AI financing risks. Meanwhile, after the Fed meeting, brokerages including Morgan Stanley and Barclays raised rate-hike forecasts for next year to at least two. Separately, data showed initial jobless claims rose to 193,000 in the week ended December 5, above an expected 191,000. The Dow Jones Industrial Average fell 1,586.58 points, or 3.1 percent, to 49,148.59, its biggest one-day drop since November 5. The S&P 500 lost 211.50 points, or 2.9 percent, to close at 7,046.57 for its deepest daily drop since November 20. This was also the case for the Nasdaq Composite, which lost 729.04 points, or 3 percent, to finish at 23,334.34. The Cboe volatility index added 5.5 points to finish at 26.23, its highest close since November 26. Going against the trend was Broadcom, whose shares rallied 2 percent, the only tech stock up for the day after the chip designer raised its fiscal 2027 AI semiconductor revenue forecast. Adobe fell just under 2 percent after the midpoint of the Photoshop maker's 2027 revenue forecast fell short of estimates. And networking technology firm Ciena's shares plunged 11.6 percent after its fourth-quarter profit missed expectations. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Wall St tumbles as AI fears jolt tech](https://news.rthk.hk/rthk/en/component/k2/1881106-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Eisenkot ousts Netanyahu as PM, promises 'new chapter'
 
 *2026-12-11*
@@ -9,6 +271,8 @@ Eisenkot ousts Netanyahu as PM, promises 'new chapter'
 ![Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881099_1_20261211050915.jpg&q=75)
 
 Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters
+
+Jamie Clarke reports
 
 Gadi Eisenkot ousted the polarising Benjamin Netanyahu as Israel's prime minister on Thursday, promising to get to work healing the country's divisions and rehabilitating an international image battered by the Gaza war and settler violence in the West Bank. Right-wing lawmakers loudly and persistently heckled Eisenkot as he calmly read out a speech to parliament, which hours later approved his diverse left-to-right government backed by members of Israel's Arab minority. Refusing to acknowledge the shouts, the former general deplored the tensions that proliferated under Netanyahu, Israel's longest-serving prime minister whose tenure will be remembered for Hamas's attack on October 7, 2023, the deadliest day in the country's history. "Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history," Eisenkot said. "A chapter in which we put things right, heal and strengthen the bonds that unite us." Under the combative Netanyahu, Israel has faced intensifying criticism around the world including in its historic defender, the United States, where Democrats will likely take a tougher line when they assume control of Congress next month. Israel's relentless attacks in retaliation for October 7 have reduced Gaza to rubble, and European powers have imposed targeted sanctions in outrage over widespread violence by extremist settlers in the occupied West Bank. "The government will begin the long and complex task of restoring Israel's international standing, with particular emphasis on our standing in the community of democracies and among our allies in Europe," Eisenkot said. "To our friends around the world, and particularly in the United States, I say: we hear your concerns." The son of working-class Moroccan immigrants, the 66-year-old Eisenkot is the first Israeli prime minister who is not Ashkenazi, Jews who trace their recent heritage to Europe. After inconclusive elections on October 27, Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews, and enjoys outside support from Arab-Israelis. Netanyahu – who has been in and out of power for three decades, governing for the last four years with the far right – became opposition leader and vowed to topple the government based on "fraud and lies." "I will lead you in a daily struggle against this bad, dangerous left-wing government to bring it down, and with God's help, it will happen much sooner than you think," Netanyahu said in remarks boycotted by a number of lawmakers. Netanyahu's allies chanted during the parliamentary vote "there is no Jewish majority" after Eisenkot received votes from Arab-Israelis – descendants of Palestinians who stayed after Israel's creation in 1948. The community had voted in record numbers fuelled by anger over the outgoing government. Eisenkot in his speech denounced the "ugly" rhetoric against Arab citizens in recent weeks, saying it went against Israel's core values. Hoping to reduce reliance on Arab-Israeli lawmakers, Eisenkot aligned with an ultra-Orthodox party whose near-singular focus is on preserving an exemption for religious students from military service. The alliance led to "no" votes from several members of Eisenkot's bloc who resent the exemption at a time when reservists are stretched thin. The bloc is mostly united around intense dislike towards Netanyahu. In liberal Tel Aviv, hundreds threw a public dance party, beating drums and waving flags to celebrate his fall. Since the Hamas attack, Netanyahu has ordered strikes in Gaza, the West Bank, Iran, Lebanon, Syria, Yemen and Qatar. Netanyahu kept Israel on a knife's edge in the weeks since the election with repeated threats to resume the war on Iran. Eisenkot, and apparently US President Donald Trump, refused to back an attack in the immediate term. Trump, who had endorsed Netanyahu and joined his war on Iran, said on Thursday he believed Eisenkot, to whom he spoke by phone last week, would make an "excellent" prime minister. Eisenkot in his speech vowed to prevent Iran from obtaining nuclear capabilities and warned that the Gaza war was not over. He named as defence minister and his number two Avigdor Liberman, a veteran hawk who resigned from the same position under Netanyahu in 2018, calling him too soft on Hamas. By contrast, Eisenkot put Israel's most prominent liberal, Yair Golan, in charge of internal security, a role in which he can try to crack down on settler violence in the West Bank. Yair Lapid, an urbane former television presenter, returns as foreign minister. "There's a new dawn of leadership in Israel," said Yonatan Shalev, an Eisenkot ally who at 24 is the youngest-ever member of parliament. "We want to reconnect to the world once again and not to be an isolated pariah state." Netanyahu faces an arrest warrant from the International Criminal Court over alleged war crimes in Gaza, as well as a corruption trial at home in which he loses his political leverage upon leaving office. Netanyahu denies all the charges. Keeping a longstanding promise, Eisenkot vowed to move quickly with an independent commission into security failures that allowed the October 7 attack, a move long resisted by Netanyahu. (AFP)
 
@@ -29,6 +293,8 @@ Trump says US will extend trade truce with China
 ![Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881086_1_20261210225104.jpg&q=75)
 
 Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters
+
+Jamie Clarke reports
 
 US President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week. The leaders are due to meet for a fourth time this year at the Group of 20 summit in Florida. They were expected to discuss extending their trade truce, which expires on January 10. "We'll extend it, yeah," Trump said, when asked about the truce. "They’re going to buy a lot more soybeans and other things. They’ve already promised." Friction between the world's two biggest economies has been building up over US restrictions on exports of advanced AI chips made by Nvidia and other suppliers, as well as what Washington describes as Chinese industrial overcapacity which Beijing denies. Trump's proposed tariff hikes earlier this month are within the bounds of the trade truce, but the US left room for more, raising the stakes for the Miami meeting, as well as risks for China's economic performance next year. (Reuters, additional reporting by AP)
 
@@ -203,6 +469,8 @@ Putin says no end in sight to Ukraine war
 ![Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881070_1_20261210194312.jpg&q=75)
 
 Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters
+
+Jamie Clarke reports
 
 Russian President Vladimir Putin on Thursday declined to say when the Ukraine war would end, vowed to bolster defences in the Kaliningrad exclave and touted Moscow's nuclear arsenal in a hawkish warning to Kyiv and the West. The Russian leader was speaking at his traditional end-of-year news conference, as Russians ready for a fifth holiday season in wartime amid a conflict that has killed hundreds of thousands. Asked by one reporter directly when the conflict would end, Putin spoke at length about failed 2022 negotiations. He said Russia would seize Ukraine's Donetsk region in its entirety: "The question, of course, is when. And we will decide what to do after that based on a number of factors." He did not set a date or aim for when Russia would wind down its five-year offensive. The Russian leader has demanded sweeping territorial and political concessions from Ukraine and the West before agreeing to halt hostilities. He is also seeking a broad deal with the United States and Europe on "European security" as he seeks to roll back the Nato alliance's footprint on the continent. US-led talks on ending the conflict have restarted, but appear to have already stalled, with no date for another round and Russia trying to keep Europe out of negotiations. The December televised marathon – a staple of Putin's more-than-quarter-century rule – is an hours-long, tightly-controlled media show and one of the country's main annual political events. The ex-KGB officer has taken to the stage every year since 2001 – skipping it only in 2022, the first year into the offensive that the Kremlin had hoped would be over in days. Putin was speaking as the war approaches the five-year mark. The Russian economy is also under more pressure than at any time since the first weeks of the conflict, with sanctions and huge spending on the military causing economic stagnation and high inflation. At home, Russia has banned criticism of its Ukraine campaign and jailed denouncers. On state media, the Russian army is hailed as heroic with no talk of setbacks or controversy. Putin also vowed to bolster the already heavily militarised Kaliningrad exclave, wedged between Nato members Poland and Lithuania. "We will strengthen our military posture for the defence of Kaliningrad. We will deploy assets there that, I hope, will ensure no one even considers entertaining plans to annex Kaliningrad," Putin said. Tensions have repeatedly flared over the region, with Moscow angered by Nato military exercises close to its borders. The past week has seen a stand-off over a hoax transcript that the Kremlin said showed Britain and France were preparing to attack Kaliningrad. Putin also vowed to bolster military installations on the annexed Ukrainian peninsula of Crimea, which has been hit repeatedly in retaliatory attacks by Kyiv's army. In a lengthy run-through of Moscow's nuclear arsenal, Putin also hailed his country's ability to "destroy" its enemies – the latest instance of nuclear sabre-rattling amid the Ukraine conflict. "Our strategic nuclear arsenal is characterised by a very high degree of modernity," Putin said. Russia's stock of nuclear weapons were "many times larger than the combined potential of all Nato countries put together" and "capable of destroying a potential aggressor from several directions". He also dismissed France's ability to provide a so-called nuclear umbrella to protect the whole of Europe, which has long relied on an understanding that the United States would provide such protection through the Nato alliance. "The nuclear capabilities of France and the United States are simply not comparable. Only amateurs can say that a French umbrella can be deployed in place of an American one," he said. (AFP)
 
@@ -1833,269 +2101,3 @@ Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nomi
 Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy "The Invite" and the ambitious Spanish production "La Bola Negra" will head into the gala with seven nods, organisers announced on Monday. The nominations, which are determined by a body of more than 300 international entertainment journalists, fall a month before the January 10 ceremony in Los Angeles, the first major show of the glitzy awards season. The Globes honour both film and television and are seen as a potential bellwether for the Oscars, whose nominations are set to be announced January 21. Nolan's adaptation of Homer's Greek epic notched a spate of nominations including for its cast, with Matt Damon, Anne Hathaway, Samantha Morton, and John Leguizamo all securing chances at a prize. Nolan meanwhile is up for best director. The ambitious Spanish production "La Bola Negra" ("The Black Ball") has been heavily promoted, generated significant buzz and posted a strong showing, earning seven nominations. The film from Javier Calvo and Javier Ambrossi – the duo known as "Los Javis," who will compete for best director – spans the period from the lead-up to the Spanish Civil War to the present day, exploring the connections between three gay men across time. "La Bola Negra" will be in play for best drama as well as best screenplay, while artist Guitarricadelafuente earned an acting nod, as well as a nomination for the film's song "La Nieve." It is also in the running for the best non-English language film. And "The Invite" – which centres on two married couples at a dinner party that spirals out of control – will also enter next month's gala with seven nominations, including for best comedy, best screenplay and best director, which Olivia Wilde will compete for. Wilde also earned an acting nomination for her performance in the film, as did co-stars Penelope Cruz, Seth Rogen and Edward Norton. (AFP)
 
 > 原文出處：['The Odyssey' leads Golden Globe nominations with nine](https://news.rthk.hk/rthk/en/component/k2/1880646-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Broadway Circuit cyberattack affects 30,000 members
-
-*2026-12-07*
-
-Broadway Circuit cyberattack affects 30,000 members
-
-2026-12-07 HKT 21:52
-
-![The cinema chain says its website and mobile app ticketing services are operating normally. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880642_1_20261207212321.jpg&q=75)
-
-The cinema chain says its website and mobile app ticketing services are operating normally. File photo: RTHK
-
-Hong Kong cinema chain Broadway Circuit on Monday said that a cyberattack on its membership system involved the personal data of about 30,000 members. The most recent company to report that it had been hacked said it detected the data leak last Saturday. The affected information includes members’ names, phone numbers, email addresses and dates of birth. Some records may also include member numbers, points balances and ticket-purchase histories. Broadway Circuit said no financial data, such as credit card details, was involved. All credit card transactions are processed by banks and payment gateways, and the company does not store credit card information, it said. A spokesperson said Broadway Circuit immediately took action to contain the incident. As an initial step, it will reset the passwords of all affected members, who will need to set a new password before logging in again. The cinema chain advised customers to remain vigilant, monitor their accounts for unusual activity and be cautious about suspicious calls, text messages, emails or links. The spokesperson said Broadway Circuit attaches great importance to protecting customer data and is conducting a comprehensive investigation. The company has notified police and the Office of the Privacy Commissioner for Personal Data, and said it will cooperate with authorities and update its assessment as the probe progresses. Broadway Circuit’s website and mobile app ticketing services are operating normally, though a small number of functions may be temporarily affected. The company apologised to affected members and said it would take all feasible measures to reduce the impact on them.
-
-> 原文出處：[Broadway Circuit cyberattack affects 30,000 members](https://news.rthk.hk/rthk/en/component/k2/1880642-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Incoming HKBU head to put community trust first
-
-*2026-12-07*
-
-Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his first priority will be to build tru...
-
-Incoming HKBU head to put community trust first
-
-2026-12-07 HKT 21:17
-
-![Francis Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880640_1_20261207210012.jpg&q=75)
-
-Francis Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU. File photo: RTHK
-
-Hong Kong Baptist University (HKBU)’s incoming president Francis Chan said his first priority will be to build trust among staff, students and alumni so the institution can agree on a shared direction for its future. Chan was named the new head of the university in Kowloon Tong on Monday following a global search for its next chief. The former dean of the Chinese University of Hong Kong (CUHK)’s Faculty of Medicine will succeed current president Alexander Wai, whose term ends on July 31. In an interview with RTHK on Monday, Chan said he would adopt a humble attitude and work with all stakeholders. "I have a great deal to learn from them. Taking on this important responsibility should not depend on my direction alone," he said. "I need to understand their views and build consensus so that we can move forward together." Chan said his recent campus visits with stakeholders had been brief, but he found them "very friendly" and "down-to-earth". He said he felt everyone was "of one mind" in wanting HKBU to build on its 70 years of achievements and make a greater contribution in teaching, research and other areas. Asked why he had sought the HKBU post despite his long association with CUHK and no prior ties to HKBU, Chan said he saw similarities between HKBU and CUHK’s Faculty of Medicine. "When both were first established, they were not widely known. You could even say their circumstances were very humble, and they grew from there," he said. "At this stage, I saw that everyone had faced many difficulties, but step by step they moved forward and grew." He added that his grassroots background had not held him back or limited his development, and that HKBU’s whole-person education closely matched his own philosophy. Chan, who is a world-renowned clinician-scientist, believes he can bring fresh perspectives and thinking to HKBU and help its research and other achievements flourish. He said he felt both apprehensive and grateful about his new responsibilities, and thanked the presidential search committee and the university council for their trust.
-
-> 原文出處：[Incoming HKBU head to put community trust first](https://news.rthk.hk/rthk/en/component/k2/1880640-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## SpaceX, Tesla 'terminate discussions' on merger
-
-*2026-12-07*
-
-SpaceX, Tesla 'terminate discussions' on merger
-
-2026-12-07 HKT 20:57
-
-![Elon Musk has said that Tesla and SpaceX could gain from working together on AI software, chip design, robotics and space-based computing. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880638_1_20261207205735.jpg&q=75)
-
-Elon Musk has said that Tesla and SpaceX could gain from working together on AI software, chip design, robotics and space-based computing. File photo: Reuters
-
-SpaceX and Tesla were unable to reach an agreement on a merger and have terminated talks, a US filing said on Monday, calling off what could have been one of the largest corporate tie-ups ever. Tech billionaire Elon Musk said in October that special committees had been formed in his two biggest companies to study a merger. But those committees "have been unable to reach agreement on the terms, including among other things, with respect to valuation," according to a US Securities and Exchange Commission filing by Tesla. "Accordingly, the companies have terminated discussions regarding a potential business combination," the EV maker said, adding that it has dissolved the special committee and terminated the engagement of advisors. Musk is chief executive of both companies, and also serves as chairman and chief technology officer of SpaceX. He earlier said the two companies could gain from working together on AI software, chip design, robotics and space-based computing. Musk founded SpaceX in 2002 to cut the cost of reaching space and one day bring humans to Mars, and a year later established Tesla, which became one of the world's best-known electric carmakers. (AFP)
-
-> 原文出處：[SpaceX, Tesla 'terminate discussions' on merger](https://news.rthk.hk/rthk/en/component/k2/1880638-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Evening News on TV32 - Dec 7
-
-*2026-12-07*
-
-Top stories for Monday, Dec 7, 2026 <...
-
-Evening News on TV32 - Dec 7
-
-2026-12-07 HKT 20:26
-
-- Officials say the opening of the Kowloon Bay section of the Central Kowloon Bypass has been effective in diverting traffic. - No-showers will be barred from making new bookings to visit the Po Pin Chau trail from Christmas. - Around 33 people were hurt in a collision involving two KMB buses.
-
-Top stories for Monday, Dec 7, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 7](https://news.rthk.hk/rthk/en/component/k2/1880632-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Police remove two cluster munition remnants
-
-*2026-12-07*
-
-Police remove two cluster munition remnants
-
-2026-12-07 HKT 20:21
-
-![The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880631_1_20261207194534.jpg&q=75)
-
-The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK
-
-Explosives officers removed two suspected cluster munition remnants found on Monday at a Sham Shui Po construction site, the Urban Renewal Authority (URA) said. The find came after earlier discoveries of shell fragments at the same site near Sham Shui Po Sports Ground. According to the URA, the contractor had been carrying out 3D underground scanning there as a precaution following the earlier finds. On Monday morning, workers noticed two cylinder-shaped objects at the edge of a pile of excavated soil. The URA said they resembled the cluster munition debris found at the site on November 27, prompting the contractor to alert police at about 2.30pm. Officers arrived and sealed off the area before calling in explosives specialists. At around 4.30pm, the Explosive Ordnance Disposal Bureau removed the two suspected cluster munition remnants along with 20 bullet heads. The cordon was then lifted. The URA said no one was injured in the incident.
-
-> 原文出處：[Police remove two cluster munition remnants](https://news.rthk.hk/rthk/en/component/k2/1880631-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Groundwork laid out for Muslim-friendly tourism push
-
-*2026-12-07*
-
-Groundwork laid out for Muslim-friendly tourism push
-
-2026-12-07 HKT 18:05
-
-![The Polytechnic University research team surveyed 726 Muslim travellers to pinpoint gaps in Hong Kong's Muslim tourism infrastructure. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880618_1_20261207180554.jpg&q=75)
-
-The Polytechnic University research team surveyed 726 Muslim travellers to pinpoint gaps in Hong Kong's Muslim tourism infrastructure. Photo: RTHK
-
-Catherine Cheung speaks to Elvis Yu
-
-Researchers from the School of Hotel and Tourism Management at Polytechnic University have developed a framework to help Hong Kong evaluate how well it serves Muslim travellers and pinpoint gaps in tourism infrastructure. In the nine months spent on the project, the team first reviewed academic literature and engaged stakeholders through interviews and focus groups, including the Hong Kong Tourism Board and the Incorporated Trustees of the Islamic Community Fund of Hong Kong. Between August and October, the team surveyed 726 Muslim travellers, asking them about their experiences in Hong Kong. Analysing the survey results, the researchers established seven major indicators to assess a city's Muslim-friendliness: policy and halal certification governance; destination accessibility and digital access to Muslim travel-related information; halal dining and certification ecosystem; prayer facilities and religious infrastructure; accommodation and physical facilities; social cultural and recreational environment; as well as service culture and inclusivity cues. Principal investigator Catherine Cheung said respondents generally spoke positively of their experience in Hong Kong, noting the city has the potential to establish itself as a leading Muslim-friendly destination. "Our key finding is that Hong Kong is already perceived positively by Muslim travellers, and Hong Kong also demonstrates strength in policy and certification governance, a safe and clean environment, destination accessibility and overall visitor experience using our Muslim-friendly tourism indicators," the professor said. "Hong Kong can establish itself as a leading Muslim-friendly destination in a Muslim-minority context by combining policy leadership, infrastructure investment, service excellence and service innovation." Pointing to areas for improvement, Cheung stressed that the service industry needs to provide more staff training to build halal knowledge. She stressed that Muslim travellers also want more halal dining options, alongside more prayer and washroom facilities at tourist attractions and transport hubs, adding that authorities should think of ways to differentiate the city.
-
-Edited by Edmond Fong
-
-> 原文出處：[Groundwork laid out for Muslim-friendly tourism push](https://news.rthk.hk/rthk/en/component/k2/1880618-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Politburo meeting highlights technological revolution
-
-*2026-12-07*
-
-Politburo meeting highlights technological revolution
-
-2026-12-07 HKT 17:58
-
-![President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880611_1_20261207165040.jpg&q=75)
-
-President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua
-
-China has promised to lead a new round of technological revolution and industrial transformation, according to a Politburo meeting on Monday. The meeting was chaired by President Xi Jinping – also general secretary of the Communist Party of China Central Committee – to analyse and study the economic work of 2027 and make arrangements to improve Party conduct and combat corruption. The Politburo also stressed the need to give priority to the strategies of expanding domestic demand and putting employment first, and implement proactive and impactful macro policies, according to Xinhua News Agency. It said Beijing will pursue a more "proactive and effective" fiscal policy, along with an appropriately accommodative monetary policy. In a symposium held on Friday, Xi said the world's second-largest economy "has posted generally stable performance, made progress while ensuring stability, and advanced toward innovation-driven, high-quality development" this year, and that "the major targets for economic and social development will be successfully accomplished". The Politburo meeting said the country was off to a good start for the 15th Five-Year Plan period (2026-2030), and that in the next year more efforts should be put into keeping employment, enterprise operations, markets and expectations stable; promoting innovation-driven, high-quality and sound economic development; and maintaining social harmony and stability, to set the stage for the upcoming Party Congress. (Reporting by Xinhua) _____________________________
-
-Last updated: 2026-12-07 HKT 19:07
-
-Edited by Altis Wong
-
-> 原文出處：[Politburo meeting highlights technological revolution](https://news.rthk.hk/rthk/en/component/k2/1880611-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK stocks rise as policy support lifts property sector
-
-*2026-12-07*
-
-HK stocks rise as policy support lifts property sector
-
-2026-12-07 HKT 17:28
-
-![The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880607_1_20261207162917.jpg&q=75)
-
-The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters
-
-Mainland real estate stocks jumped on Monday after the country's top leaders pledged to arrest the deepening property slowdown that for years has dragged on the economy, the stock market and consumer confidence. In Hong Kong, the benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351 on turnover of HK$197.31 billion. The tech index rose 33 points, or one percent, to 3,502 while the China enterprises index was 36 points, or 0.5 percent, up at 7,495. The Politburo pledge on the property sector followed last month's cabinet order for state-backed investors to play a bigger role in the market, and reassured investors that authorities are stepping in to steady Chinese equities following a months-long selloff. Property shares sharply outperformed the market, with an index tracking the sector closing up 4.4 percent in its sharpest one-day gain for a month. A Hong Kong index tracking mainland developers rose 1.75 percent and shares of some of the more beaten-down mainland-listed developers surged. Taken together with the cabinet move, the Politburo statement was yet another high-level signal of support, said Laura Wang, chief China equity strategist at Morgan Stanley. "We should be confident about the commitment of the regulators and policymakers to developing a more sustainable, healthy, developing equity market, with a long-term potentially upward trend," she said. The Shanghai Composite Index pared earlier losses to end 18 points, or 0.5 percent, down at 3,600 on turnover of 733.22 billion yuan. The Shenzhen Component Index dropped 101 points, or 0.95 percent, to 10,599 on turnover of 841.09 billion yuan while the ChiNext Index declined 53 points, or 2.25 percent, to 2,301 on turnover of 382 billion yuan. The Politburo said China would adopt a "more proactive and effective" fiscal policy and an "appropriately loose" monetary policy as policymakers prioritise stabilising employment and stimulating domestic demand, according to a state media readout. "The guidance on the property and capital markets was notably more supportive, signalling a clear intent to stabilise market expectations through targeted policy measures," said Xing Zhaopeng, senior China strategist at ANZ. But Xing said changes in the wording from previous Politburo meetings pointed to "a somewhat more cautious policy stance, suggesting aggregate easing measures may remain restrained and reducing the likelihood of a near-term interest rate cut". That seemed to limit market gains, and tech shares remained a drag on the market amid simmering concerns over the AI boom. By the close, the startup board ChiNext Composite index fell 2.3 percent and Shanghai's tech-focused Star50 index dropped 2.4 percent. "We need to wait for more messages" from the Central Economic Work Conference when it meets later this month, said Zhang Zhiwei, chief economist at Pinpoint Asset Management. The conference typically comes in the days after the Politburo meeting and sets the tone for economic policy ahead of the National People's Congress in March, when major growth targets are usually unveiled. In Tokyo, the Nikkei reversed early gains to close 321 points, or 0.54 percent, lower at 59,623, extending Friday's 2.7 percent slide, although shares in Kioxia surged 4.07 percent after the chipmaker said it would buy back up to 2.2 trillion yen in stock and that it had registered to list in the US. The broader Topix slipped 23 points, or 0.6 percent, to 3,892. In Seoul, the Kospi edged down 17 points, or 0.34 percent, to 5,223 as Samsung Electronics fell 1.75 percent while chipmaking peer SK Hynix lost 1.52 percent. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[HK stocks rise as policy support lifts property sector](https://news.rthk.hk/rthk/en/component/k2/1880607-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Ex-CUHK dean takes over Baptist University reins
-
-*2026-12-07*
-
-Ex-CUHK dean takes over Baptist University reins
-
-2026-12-07 HKT 17:11
-
-![Francis Chan is said to have told Baptist University stakeholders he hopes to bring together the smartest and most capable talents. Photo courtesy of CUHK website](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880602_2_20261207165337.jpg&q=75)
-
-Francis Chan is said to have told Baptist University stakeholders he hopes to bring together the smartest and most capable talents. Photo courtesy of CUHK website
-
-A former dean of medicine has been named the new head of Hong Kong Baptist University. Francis Chan, former dean of the Chinese University of Hong Kong’s faculty of medicine, had emerged as the final candidate after the Kowloon Tong institution conducted a global search for its next head. His appointment was approved by the university’s council following a unanimous recommendation by its search committee. Chan will succeed current president Alexander Wai, who became the university’s sixth president and vice-chancellor in February 2021 and would be finishing his term on July 31. Baptist University said in a statement: “Beyond his exceptional academic and research achievements, Professor Chan brings a stellar record of institutional leadership. "He served a highly successful decade-long tenure as Dean of the Faculty of Medicine at CUHK, during which he spearheaded numerous strategic initiatives that significantly elevated the Faculty’s global standing and research capabilities. "In recent years, he has remained committed to translating gut microbiome research into real-world applications through collaboration with industry partners. His contributions support Hong Kong’s development as an international innovation and technology hub." Kennedy Wong, chairman of the university’s Council, called Chan a “visionary leader” capable of institutional advancement. "His remarkable achievements at CUHK, strategic foresight, extensive networks and collaborative leadership style, coupled with his dedication to blending science with the humanities, make him the ideal person to steer the University into its next phase of development," Wong said in a statement. "We are thrilled to welcome a leader of his calibre to the HKBU family.” Before his appointment was announced on Monday morning, Chan met with various stakeholders, including alumni and council members, at the Kowloon Tong campus. After the meeting, Chow Sak-ying, a member of the Hong Kong Baptist University Foundation, described Chan as humble and said his medical background could support the institution’s future development. She quoted Chan as saying he "is not the smartest or most capable person" but hopes to bring together the smartest and most capable talents around him, and that the work requires teamwork and cannot be handled by one person alone. ____________________________
-
-Last updated: 2026-12-07 HKT 17:44
-
-Edited by Edmond Fong
-
-> 原文出處：[Ex-CUHK dean takes over Baptist University reins](https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Think tank calls for solar power boost in NM
-
-*2026-12-07*
-
-Think tank calls for solar power boost in NM
-
-2026-12-07 HKT 16:01
-
-![The Our Hong Kong Foundation said solar farms could be developed in the Northern Metropolis. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880599_1_20261207153745.jpg&q=75)
-
-The Our Hong Kong Foundation said solar farms could be developed in the Northern Metropolis. Photo: RTHK
-
-Andy Wong of the Our Hong Kong Foundation speaks to Wallis Wang
-
-The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in the Northern Metropolis in a bid to boost renewable energy generated in the SAR. The think tank said local renewable energy currently only accounts for less than one percent of the city's fuel mix for electricity generation – far lower than the government’s target of 7.5 - 10 percent by 2035. "Developing local renewable energy actually is an indispensable strategy because it would help Hong Kong to strengthen our energy security," said Pascal Siu, the head of green and sustainability at the foundation. "The other point is to diversify electricity transmission risk. "At the same time, I think local [renewable energy] can also help hedge against fuel price volatility and also help meet an increasing need from data centres or corporates to have more like green energy and to fulfil their ESG goals." The think tank said the Northern Metropolis brings opportunities to the development of large-scale solar power plants. Around 500 hectares of land across the Northern Metropolis have the potential for developing solar farms, where more than 400 million kilowatt-hours of electricity could be generated per year, it said. The foundation called on the government to offer preferential policies to encourage land owners or private developers to build solar farms. Authorities are also urged to set up a cross-departmental task force on solar power development, streamlining approval procedures and providing technical guidelines.
-
-Edited by Edmond Fong
-
-> 原文出處：[Think tank calls for solar power boost in NM](https://news.rthk.hk/rthk/en/component/k2/1880599-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## China raises alert as snowfall, storms to hit north
-
-*2026-12-07*
-
-China raises alert as snowfall, storms to hit north
-
-2026-12-07 HKT 15:38
-
-![A snowfall gives two women an excuse to go old school in dressing up for the weather in Beijing. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880584_1_20261207133327.jpg&q=75)
-
-A snowfall gives two women an excuse to go old school in dressing up for the weather in Beijing. Photo: Reuters
-
-The National Meteorological Center issued a blue alert for snowstorms on Monday, forecasting heavy snowfalls across multiple regions of the country. From 8am on Monday to the same time on Tuesday, heavy snow is expected to hit parts of Heilongjiang, Jilin, Liaoning, Shaanxi, Gansu, Shanxi, Shandong, Henan, Qinghai and Xizang, it said. Snowstorms are forecast for parts of Jilin, Shaanxi, Shanxi, Henan and Qinghai. New snow cover depths of three to 10 centimetres are expected in some of the affected areas, with certain parts forecast to see more than 15 centimetres. The centre urged governments and departments to make preparations for snow disasters and freezing damage in line with their responsibilities. Farming and pastoral areas as well as the breeding industry should stockpile feed and make preparations for snow disasters and freezing damage, it stressed. China has a four-tier, colour-coded weather warning system, with red representing the most severe warning, followed by orange, yellow and blue. (Xinhua)
-
-Edited by Edmond Fong
-
-> 原文出處：[China raises alert as snowfall, storms to hit north](https://news.rthk.hk/rthk/en/component/k2/1880584-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Over 30 injured as KMB buses collide in San Po Kong
-
-*2026-12-07*
-
-Over 30 injured as KMB buses collide in San Po Kong
-
-2026-12-07 HKT 15:27
-
-![The crash near Rhythm Garden leaves dozens injured. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880589_2_20261207160858.jpg&q=75)
-
-The crash near Rhythm Garden leaves dozens injured. Photo: RTHK
-
-Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured. The crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road. At least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene. The route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate. Online photos showed that the windscreen of the 11C bus was dented and cracked. KMB said both drivers have been suspended with immediate effect and that it will cooperate with the police investigation into the cause of the accident. The bus company also said staff were dispatched to provide assistance to the affected passengers. _____________________________
-
-Last updated: 2026-12-07 HKT 18:29
-
-Edited by Edmond Fong
-
-> 原文出處：[Over 30 injured as KMB buses collide in San Po Kong](https://news.rthk.hk/rthk/en/component/k2/1880589-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## PLA flying high as Airshow China opens
-
-*2026-12-07*
-
-PLA flying high as Airshow China opens
-
-2026-12-07 HKT 14:22
-
-![A J-20A pilot prepares to take to the air in Zhuhai in a demonstration of the stealth fighter jet's capabilities. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880586_1_20261207140902.jpg&q=75)
-
-A J-20A pilot prepares to take to the air in Zhuhai in a demonstration of the stealth fighter jet's capabilities. Photo: Reuters
-
-![The CH-7 drone is set to be deployed as a wingman for fighter jets in combat operations. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880586_2_20261207140902.jpg&q=75)
-
-The CH-7 drone is set to be deployed as a wingman for fighter jets in combat operations. Photo: Reuters
-
-The 16th China International Aviation and Aerospace Exhibition, widely known as Airshow China, opened on Monday in Zhuhai. Running through December 13, the weeklong event showcases China's advances in defence technology with a range of equipment from the People's Liberation Army on display. These include the PLA Air Force's Y-20B large transport aircraft and J-20A stealth fighter and the GJ-12 wingman drone, the Navy's Type 055 destroyer and the Army's Z-20T helicopter. The show marks the debut of Y-20B, a new-generation military transport aircraft powered by domestically developed high-thrust engines that offers longer range and greater payload capacity. Also making its debut at Airshow China is a PLA Navy's Type 055 guided-missile destroyer, with the 10,000-tonne-class warship officially named Zhuhai on Sunday in honour of the host city. Developed and built domestically, the destroyer is equipped with advanced weapons and radar systems and features sophisticated information and automation capabilities. It serves as a core, multirole combat node in naval task forces, supporting command and coordination, area air defence and anti-submarine operations. The airshow also marks the first time the PLA Navy has established a dedicated maritime equipment display area at the event and organised public visits to its active-service warships. Its programme also includes flight demonstrations featuring three types of helicopters: the Z-10, Z-20 and Z-20T. The demonstrations mark the Z-20T's debut at Airshow China. Helicopters carrying assault troops are to conduct coordinated operations with ground equipment, simulating fire strikes and air assault missions to seize and secure key positions. First held in 1996, Airshow China this year brings together more than 1,100 exhibitors, over 3,000 pieces of equipment and more than 170 aircraft. (Xinhua)
-
-Edited by Edmond Fong
-
-> 原文出處：[PLA flying high as Airshow China opens](https://news.rthk.hk/rthk/en/component/k2/1880586-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
