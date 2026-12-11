@@ -1,13 +1,3 @@
-## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
-
-*2026-12-11*
-
-The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
-
-> 原文出處：[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
 
 *2026-12-11*
@@ -28,13 +18,13 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## UK economy sees no growth in October
+## UK economy stalls in October but overall growth robust
 
 *2026-12-11*
 
-Growth in the production and construction sectors was offset by a fall in the dominant services sector.
+The economy failed to grow in October, which was weaker than analysts had expected.
 
-> 原文出處：[UK economy sees no growth in October](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,13 +38,13 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
-## Professional footballers face 'double the risk' of motor neurone disease
+## Professional footballers face double the risk of motor neurone disease, long-term study finds
 
 *2026-12-11*
 
 Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
 
-> 原文出處：[Professional footballers face 'double the risk' of motor neurone disease](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

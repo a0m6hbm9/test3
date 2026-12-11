@@ -1,3 +1,19 @@
+## 开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题
+
+*2026-12-11*
+
+在第5届全球海外越南人会议举行期间，12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行与侨胞见面交流活动，就与纳税义务相关的暂缓出境规定及支持解决困难、为海外越南人回国探亲并返回所在国创造便利的措施进行交流。
+
+![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkCwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
+
+外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
+
+针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
+
+> 原文出處：[开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题](https://zh.vietnamplus.vn/article-post272451.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南2026年国际防务展首次公开展示多款新型武器装备
 
 *2026-12-11*
@@ -12,19 +28,51 @@
 
 
 ---
-## 以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远
+## “500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 *2026-12-11*
 
-应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏偕夫人率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+“500个昼夜行动”第二阶段力争搜寻、归集约7000具烈士遗骸，对约1.8万份烈士遗骸样本进行DNA鉴定；同时，完善革命有功人员国家数据库，建立并同步完善烈士亲属基因库，为加快烈士身份确认工作奠定基础。
 
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-岘港入选全球十大圣诞与新年理想旅游目的地
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
-> 原文出處：[以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远](https://zh.vietnamplus.vn/article-post272414.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定](https://zh.vietnamplus.vn/article-post272460.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+
+*2026-12-11*
+
+胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸](https://zh.vietnamplus.vn/article-post272448.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南政府副总理范氏清茶：“500个昼夜行动”取得全面成果，弘扬饮水思源传统美德
+
+*2026-12-09*
+
+截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[越南政府副总理范氏清茶：“500个昼夜行动”取得全面成果，弘扬饮水思源传统美德](https://zh.vietnamplus.vn/article-post272338.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -44,36 +92,6 @@
 
 
 ---
-## Viettel启用两座AI专用数据中心，进一步完善数字基础设施
-
-*2026-12-09*
-
-12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
-
-![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es%2Fanh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif&q=75)
-
-12月11日，越南军队电信工业集团（Viettel）宣布，其刚荣获三项权威国际奖项，包括2025年世界通信奖（World Communication Awards - WCA 2025）的 “人与文化” 和 “增长市场的最佳运营商” 奖项，以及2025年全球电信奖（Global Telecoms Awards - Glotel 2025）的 “最佳数字化转型项目” 奖项。
-
-> 原文出處：[Viettel启用两座AI专用数据中心，进一步完善数字基础设施](https://zh.vietnamplus.vn/article-post272293.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南迈向数字基础设施自主化
-
-*2026-12-03*
-
-由越南企业发起并主导的首条国际海缆正式开工建设，是越南迈向全面掌握信息技术基础设施、推动高技术产业发展进程中的重要里程碑。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南迈向数字基础设施自主化](https://zh.vietnamplus.vn/article-post271920.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 2026年越南国际防务展：传递一个现代、热爱和平的越南形象
 
 *2026-12-11*
@@ -90,19 +108,35 @@
 
 
 ---
-## 开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题
+## 将越南三地美食与OCOP产品推向国际友人
 
 *2026-12-11*
 
-在第5届全球海外越南人会议举行期间，12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行与侨胞见面交流活动，就与纳税义务相关的暂缓出境规定及支持解决困难、为海外越南人回国探亲并返回所在国创造便利的措施进行交流。
+在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
 
-![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkCwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
 
-外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
+国际合作在顺化遗产保护工作中发挥重要作用
 
-针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-> 原文出處：[开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题](https://zh.vietnamplus.vn/article-post272451.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[将越南三地美食与OCOP产品推向国际友人](https://zh.vietnamplus.vn/article-post272456.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 莱州参标准制定工作完成 将补充纳入《越南药典》
+
+*2026-12-11*
+
+12月10日，莱州省委宣教部与莱州省人民委员会联合举行新闻发布会，通报完成将莱州参标准补充纳入《越南药典》中“越南人参”专论有关情况。
+
+![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+> 原文出處：[莱州参标准制定工作完成 将补充纳入《越南药典》](https://zh.vietnamplus.vn/article-post272459.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -154,38 +188,6 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 知识产权——企业发展的新动力
-
-*2026-12-11*
-
-在以知识和创新为驱动的经济中，企业的价值不仅体现在厂房、设备和投资资本上，更日益取决于技术、专利、品牌及科研成果等无形资产。因此，加强知识产权保护、推动其有效开发利用，正成为企业发展的重要课题。
-
-![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM2aO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
-
-APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
-
-越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
-
-> 原文出處：[知识产权——企业发展的新动力](https://zh.vietnamplus.vn/article-post272342.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南参加国际青少年科学奥林匹克竞赛的6名学生全部获得奖牌
-
-*2026-12-11*
-
-12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
-
-![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
-
-500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
-
-截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
-
-> 原文出處：[越南参加国际青少年科学奥林匹克竞赛的6名学生全部获得奖牌](https://zh.vietnamplus.vn/article-post272452.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -199,6 +201,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远
+
+*2026-12-11*
+
+应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏偕夫人率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远](https://zh.vietnamplus.vn/article-post272414.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -232,6 +250,38 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
+## 知识产权——企业发展的新动力
+
+*2026-12-11*
+
+在以知识和创新为驱动的经济中，企业的价值不仅体现在厂房、设备和投资资本上，更日益取决于技术、专利、品牌及科研成果等无形资产。因此，加强知识产权保护、推动其有效开发利用，正成为企业发展的重要课题。
+
+![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM2aO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
+
+APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
+
+越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
+
+> 原文出處：[知识产权——企业发展的新动力](https://zh.vietnamplus.vn/article-post272342.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南参加国际青少年科学奥林匹克竞赛的6名学生全部获得奖牌
+
+*2026-12-11*
+
+12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
+
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
+
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
+
+> 原文出處：[越南参加国际青少年科学奥林匹克竞赛的6名学生全部获得奖牌](https://zh.vietnamplus.vn/article-post272452.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 科技赋能越南安全工业发展
 
 *2026-12-11*
@@ -261,22 +311,6 @@ APEC 2027：越南提出三大重点优先事项
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南积极推动东盟—新西兰展望基金发挥实效](https://zh.vietnamplus.vn/article-post272440.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-*2026-12-11*
-
-胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸](https://zh.vietnamplus.vn/article-post272448.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -325,38 +359,6 @@ APEC 2027：越南提出三大重点优先事项
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆](https://zh.vietnamplus.vn/article-post272443.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☀️ 越通社早安咖啡（2026.12.11）
-
-*2026-12-11*
-
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[☀️ 越通社早安咖啡（2026.12.11）](https://zh.vietnamplus.vn/article-post272439.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 潘文江大将会见出席2026年越南国际国防展的各国国防部长
-
-*2026-12-11*
-
-12月10日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在国防部总部会见了出席2026年越南国际国防展的各国国防部长。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[潘文江大将会见出席2026年越南国际国防展的各国国防部长](https://zh.vietnamplus.vn/article-post272438.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -482,6 +484,20 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## Viettel启用两座AI专用数据中心，进一步完善数字基础设施
+
+*2026-12-09*
+
+12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
+
+![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es%2Fanh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif&q=75)
+
+12月11日，越南军队电信工业集团（Viettel）宣布，其刚荣获三项权威国际奖项，包括2025年世界通信奖（World Communication Awards - WCA 2025）的 “人与文化” 和 “增长市场的最佳运营商” 奖项，以及2025年全球电信奖（Global Telecoms Awards - Glotel 2025）的 “最佳数字化转型项目” 奖项。
+
+> 原文出處：[Viettel启用两座AI专用数据中心，进一步完善数字基础设施](https://zh.vietnamplus.vn/article-post272293.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
 *2026-12-10*
@@ -511,22 +527,6 @@ APEC 2027：越南提出三大重点优先事项
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
 > 原文出處：[越南与希腊加强金融领域合作关系](https://zh.vietnamplus.vn/article-post272384.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年越南可持续发展百强企业：彰显越南内生动力
-
-*2026-12-10*
-
-12月9日下午，越南工商联合会（VCCI）越南可持续发展企业理事会（VBCSD-VCCI）在河内举行主题为“CSI 2026——基于可持续内生力量实现突破性增长” 的2026年越南可持续发展企业（CSI 2026）公布仪式。
-
-![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
-
-越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-> 原文出處：[2026年越南可持续发展百强企业：彰显越南内生动力](https://zh.vietnamplus.vn/article-post272375.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -769,22 +769,6 @@ APEC 2027：越南提出三大重点优先事项
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席夫人访问哈萨克斯坦国家舞蹈学院](https://zh.vietnamplus.vn/article-post272366.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 巨型灯笼上的500张竹根雕刻人脸
-
-*2026-12-09*
-
-由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://zh.vietnamplus.vn/article-post272337.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

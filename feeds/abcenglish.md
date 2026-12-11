@@ -1,3 +1,13 @@
+## Residents given unsuitable lifejackets in fatal flood evacuation, inquest told
+
+*2026-12-11｜Christopher Testa*
+
+A coroner is examining the death of Jessie Billy, 63, who drowned after an SES flood boat capsized during an evacuation in the north Queensland town of Ingham in February 2025.
+
+> 原文出處：[Residents given unsuitable lifejackets in fatal flood evacuation, inquest told](https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Liberals claim Ivanhoe as final Victorian lower house results roll in
 
 *2026-12-11｜Casey Briggs and Alex Sinnott*
@@ -235,13 +245,3 @@ The government drew focus to the mid-year budget to prove it was taking the econ
 An NT government backbencher has spoken out against her own party's ban on Women's Studies classes in high schools, asking the education minister to "reconsider" her decision.
 
 > 原文出處：[Government backbencher breaks ranks over NT Women's Studies ban](https://www.abc.net.au/news/2026-12-11/nt-government-backbencher-breaks-ranks-on-women-s-studies-ban/107488472)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Shoppers rethink loyalty cards as consumer advocates push for law reform
-
-*2026-12-11｜Michael Atkin*
-
-Millions of Australians trade personal data for cheaper shopping and perks but after the Woolworths hack, consumer advocates want tougher privacy laws and a right to have data erased.
-
-> 原文出處：[Shoppers rethink loyalty cards as consumer advocates push for law reform](https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830)｜授權：版權屬澳洲廣播公司（ABC）及公眾

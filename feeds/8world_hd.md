@@ -406,6 +406,42 @@ Secondary 1 students
 
 
 ---
+## 英伟达宣布推出新措施 防止先进AI晶片流入中国
+
+*2026-12-11*
+
+美国晶片巨头英伟达宣布推出新措施，防止公司的先进人工智能晶片被转运到中国。《路透社》报道，英伟达首席执行官黄仁勋昨天（10日）出席美国众议院情报委员会闭门听证会时宣布，公司将保留供应给部分海外云端服务供应商的晶片所有权，并定期进行检查，以防止客户擅自转售晶片。英伟达也要求部分海外客户使用能够追踪晶片位置的软件，并在公司内部增设职位，加强监督。不过，美国国会议员认为有关措施力度不足，也为时已晚。众议院情报委员会首席民主党议员海姆斯在近三个小时的闭门听证会结束后，形容整起事件是一场反情报灾难，并批评美国政府未能保护国家重要的战略资产。委员会主席、共和党籍众议员克劳福德也对黄仁勋无法回答部分问题感到失望，并强调英伟达有责任保护美国的先进科技。美国和新加坡目前正在调查英伟达前主要客户Megaspeed是否涉嫌违反美国出口管制条例，将先进晶片走私到中国。黄仁勋已经承认同Megaspeed前高管黄乐有婚外情，同时承认这段婚外情是严重的个人错误，也反映出他在安全问题上判断失当。不过，黄仁勋仍主张维持对中国的大规模晶片出口，以确保中国继续依赖美国科技。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t202746z_823297147_rc201pah0oct_rtrmadp_3_megaspeed-nvidia-shao.jpg%3Fitok%3DEOvxtnfM&q=75)
+
+美国晶片巨头英伟达宣布推出新措施，防止公司的先进人工智能晶片被转运到中国。
+
+《路透社》报道，英伟达首席执行官黄仁勋昨天（10日）出席美国众议院情报委员会闭门听证会时宣布，公司将保留供应给部分海外云端服务供应商的晶片所有权，并定期进行检查，以防止客户擅自转售晶片。
+
+英伟达也要求部分海外客户使用能够追踪晶片位置的软件，并在公司内部增设职位，加强监督。
+
+不过，美国国会议员认为有关措施力度不足，也为时已晚。
+
+众议院情报委员会首席民主党议员海姆斯在近三个小时的闭门听证会结束后，形容整起事件是一场反情报灾难，并批评美国政府未能保护国家重要的战略资产。
+
+委员会主席、共和党籍众议员克劳福德也对黄仁勋无法回答部分问题感到失望，并强调英伟达有责任保护美国的先进科技。
+
+美国和新加坡目前正在调查英伟达前主要客户Megaspeed是否涉嫌违反美国出口管制条例，将先进晶片走私到中国。
+
+黄仁勋已经承认同Megaspeed前高管黄乐有婚外情，同时承认这段婚外情是严重的个人错误，也反映出他在安全问题上判断失当。
+
+不过，黄仁勋仍主张维持对中国的大规模晶片出口，以确保中国继续依赖美国科技。
+
+![黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t220157z_1842109335_rc295pa8ztds_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3Dm3qRJggA&q=75)
+
+![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
+
+![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
+
+> 原文出處：[英伟达宣布推出新措施 防止先进AI晶片流入中国](https://www.8world.com/world/s-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling-3367091)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手
 
 *2026-12-11*
@@ -693,26 +729,6 @@ Microsoft issued an emergency security update ahead of schedule to fix a serious
 科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
 
 > 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 黄仁勋再赴国会听证 为国家安全问题判断失误道歉
-
-*2026-12-11*
-
-英伟达首席执行官黄仁勋10日再次到美国国会出席闭门听证会，为国家安全判断失误道歉。
-
-黄仁勋承认与被指是中国间谍的女商人黄乐发生婚外情，并在访华期间不当使用个人设备，称绝不再犯。
-
-英伟达此前披露，当局正调查公司晶片流入中国事件；公司也面临多起官司和潜在巨额罚款。
-
-Nvidia's Jensen Huang returns to Parliament hearing, apologises for misjudgement on national security
-
-Nvidia chief executive Jensen Huang attended another closed-door hearing at the US Parliament on the 10th, apologising for misjudgement on national security. Huang admitted to an extramarital affair with businesswoman Huang Le, who has been accused of being a Chinese spy, and to improperly using personal devices during a visit to China, saying he would never do so again. Nvidia had earlier disclosed that authorities were investigating the flow of the company's chips into China; the company is also facing multiple lawsuits and potentially hefty fines.
-
-深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
-
-> 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1778,7 +1794,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -1904,7 +1920,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 

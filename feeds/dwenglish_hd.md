@@ -1,3 +1,13 @@
+## India searches for escaped tiger with drones, elephants and commandos
+
+*2026-12-11*
+
+A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.
+
+> 原文出處：[India searches for escaped tiger with drones, elephants and commandos](https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Can humans have babies on Mars? Why science isn't ready yet
 
 *2026-12-11*
@@ -88,13 +98,13 @@ It marks the first time Britain has imposed a visitor visa ban on nationals of a
 
 
 ---
-## Record El Niño unleashes floods, drought and heat
+## El Niño has hit hard, and it's not over yet
 
 *2026-12-10*
 
-From floods in California to shrinking rivers in the Amazon, damage from El Niño is spreading around the world, and it is expected to last well into 2027.
+As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
 
-> 原文出處：[Record El Niño unleashes floods, drought and heat](https://www.dw.com/en/record-el-ni%C3%B1o-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[El Niño has hit hard, and it's not over yet](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-and-it-s-not-over-yet/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +195,6 @@ The European Union has reached a provisional agreement to simplify cross-border 
 The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.
 
 > 原文出處：[EU reaches key agreement on digital euro](https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Russia's Putin responds to questions in annual press conference
-
-*2026-12-10*
-
-Usually an hourslong event, Russian President Vladimir Putin faces questions on a range of domestic and international issues. The annual press conference comes as the invasion of Ukraine drags on toward its fifth year.
-
-> 原文出處：[Russia's Putin responds to questions in annual press conference](https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

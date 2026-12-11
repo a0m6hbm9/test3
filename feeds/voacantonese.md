@@ -72,16 +72,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "後退")[前進](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "前進")
 
 突發新聞
@@ -92,15 +82,25 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
 
 分享
 
-評論 (1)
+分享
 
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75)
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
+
+分享
+
+評論
+
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -146,7 +146,7 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 分享
 
-評論 (1)
+評論
 
 Follow us
 
@@ -864,16 +864,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
-
-突發新聞
-
-國際
-
-* 美國之音
-
-2025年3月15日
-
 [](https://www.voacantonese.com/)
 
 克里姆林宮：有理由對停火協議感到樂觀
@@ -884,6 +874,16 @@ Link has been copied to clipboard
 
 分享
 
+[後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
+
+突發新聞
+
+國際
+
+* 美國之音
+
+2025年3月15日
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
@@ -892,7 +892,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75)
+![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75)
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
