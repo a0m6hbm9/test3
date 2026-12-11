@@ -1,3 +1,13 @@
+## 'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing
+
+*2026-12-11*
+
+A car bombing in central Kyiv has killed four people, including a senior Ukrainian military commander, a law enforcement official says, while Russian strikes on buses in a south-eastern Ukrainian city killed 25 people.
+
+> 原文出處：['Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing](https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Prince Harry's and Meghan's passports leaked in data breach
 
 *2026-12-11*
@@ -235,13 +245,3 @@ Family law practitioners have been advised to consider their safety as a registe
 A former police officer who served in the 1990s has been charged with a dozen historical sex offences.
 
 > 原文出處：[Ex-police officer charged with historical sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer
-
-*2026-12-11｜Olivia Jenkins*
-
-A pregnant teenager has avoided jail over her role in the fatal bashing of a Sunshine grocer in August.
-
-> 原文出處：[Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer](https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416)｜授權：版權屬澳洲廣播公司（ABC）及公眾

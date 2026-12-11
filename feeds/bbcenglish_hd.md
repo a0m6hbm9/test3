@@ -58,13 +58,13 @@ The children found the jewellery hidden inside a glass jar wrapped in two plasti
 
 
 ---
-## Catherine to host annual royal carol service at Westminster Abbey
+## Catherine hosts annual royal carol service at Westminster Abbey
 
 *2026-12-11*
 
 The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
 
-> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Catherine hosts annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,6 +128,16 @@ The remains span 600 years, from when the Tower was built in the 11th Century to
 
 
 ---
+## Will there be clear skies for the peak of the Geminid meteor shower?
+
+*2026-12-11*
+
+The Geminids are set to peak soon, so what are your chances of catching a glimpse?
+
+> 原文出處：[Will there be clear skies for the peak of the Geminid meteor shower?](https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Chris Mason: Five big moments for PM before Christmas break
 
 *2026-12-11*
@@ -155,16 +165,6 @@ Beth Smith shares her story of battling to get a diagnosis for her symptoms of p
 Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.
 
 > 原文出處：[From Christmas parties to leaving dos: Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?
-
-*2026-12-10*
-
-How much attention did you pay to what happened in the world over the past seven days?
-
-> 原文出處：[Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?](https://www.bbc.co.uk/news/articles/c6174ywj1dxyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
