@@ -1,3 +1,21 @@
+## 国际原子能机构总干事：北韩核武器数量接近100枚 随时可能进行第七次核试验
+
+*2026-12-11*
+
+韩国国际广播电台报道：国际原子能机构总干事拉斐尔·马里亚诺·格罗西（Rafael Mariano Grossi）日前表示，北韩的核武器拥有量已接近100枚，并已做好随时进行第七次核试验的准备。据报道，格罗西在美国华盛顿举行的一场安全论坛对谈中评估称，北韩核武器项目正在迅速扩大，核 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[国际原子能机构总干事：北韩核武器数量接近100枚 随时可能进行第七次核试验](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91528)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 韩国盖勒普：李在明支持率降至35% 执政党支持率同步触底
 
 *2026-12-11*
@@ -157,24 +175,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[大法院长曹喜大：弹劾理由不成立 深感遗憾](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91519)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国国会表决通过大法院院长弹劾动议案 曹喜大随即停职
-
-*2026-12-10*
-
-韩国国际广播电台报道：韩国国会10日下午6时许表决通过对大法院（最高法院）院长曹喜大的弹劾动议案。这是韩国宪政史上国会首次通过对大法院院长的弹劾案。此次弹劾案由共同民主党等5个执政阵营的政党主导推动。当天表决以无记名投票方式进行。在总计180张投票中，赞成169票，反对4 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[韩国国会表决通过大法院院长弹劾动议案 曹喜大随即停职](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91517)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

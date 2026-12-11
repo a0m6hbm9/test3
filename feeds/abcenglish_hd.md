@@ -1,3 +1,13 @@
+## Celebrated Aussie athletes immortalised in new portraits
+
+*2026-12-11｜Lily Nothling*
+
+Two celebrated Australian athletes and advocates have been immortalised with new artworks at the National Portrait Gallery.
+
+> 原文出處：[Celebrated Aussie athletes immortalised in new portraits](https://www.abc.net.au/news/2026-12-11/athletes-dylan-alcott-patty-mills-national-portrait-gallery/107489120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Bystanders disarm knife-wielding man on busy Melbourne street
 
 *2026-12-11*
@@ -8,23 +18,23 @@ Police say witnesses reported a man acting erratically while armed with the knif
 
 
 ---
-## NT land council boss sacked after less than a year in role
+## Former Kiwi cop sacked from NT land council CEO role after 10 months
 
 *2026-12-11｜Matt Garrick*
 
 The Anindilyakwa Land Council is refusing to say why it has sacked Kupa Teao from the chief executive role after just 10 months.
 
-> 原文出處：[NT land council boss sacked after less than a year in role](https://www.abc.net.au/news/2026-12-11/alc-ceo-kupa-teao-sacked-after-less-than-year-in-role/107486634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Former Kiwi cop sacked from NT land council CEO role after 10 months](https://www.abc.net.au/news/2026-12-11/alc-ceo-kupa-teao-sacked-after-less-than-year-in-role/107486634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Perth mother demands answers over 11-year-old's eight-week lunchtime isolation
+## Mother demands answers over 11-year-old's eight-week lunchtime isolation
 
 *2026-12-11｜Nadia Mitsopoulos and Alicia  Hanson*
 
 A Perth mother says her 11-year-old daughter was made to eat lunch alone in a corridor for eight weeks as punishment, and the school did not tell her family.
 
-> 原文出處：[Perth mother demands answers over 11-year-old's eight-week lunchtime isolation](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Mother demands answers over 11-year-old's eight-week lunchtime isolation](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +98,13 @@ Israel's new prime minister has brought together five parties from across the po
 
 
 ---
-## The most common indoor plant pests and how to treat them
+## How to spot tiny pests that 'suck the life' out of indoor plants
 
 *2026-12-11｜Amy Sheehan*
 
 Pests can suck the life out of indoor plants. Here’s how to spot, treat and prevent four of the most common ones.
 
-> 原文出處：[The most common indoor plant pests and how to treat them](https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[How to spot tiny pests that 'suck the life' out of indoor plants](https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ The defence has begun closing submissions as Alan Jones's trial draws to a close
 Two girls have a frightening run-in with a shark off Western Australia's coast, becoming stuck on a pontoon not far from shore as the animal circled below.
 
 > 原文出處：[Teenage girls rescued after shark circles pontoon for two hours](https://www.abc.net.au/news/2026-12-11/girls-stranded-on-pontoon-at-geraldton-beach-as-shark-circles/107487644)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Motives behind cyber attacks are more than just data
-
-*2026-12-11｜Ian Verrender*
-
-Make no mistake, these attacks are about more than just accessing people's data, and what's worse is companies have long been on notice.
-
-> 原文出處：[Motives behind cyber attacks are more than just data](https://www.abc.net.au/news/2026-12-11/no-longer-just-data-why-hackers-are-targeting-infrastructure/107488138)｜授權：版權屬澳洲廣播公司（ABC）及公眾

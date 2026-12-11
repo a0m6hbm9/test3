@@ -1,3 +1,65 @@
+## 应届毕业生投简历频碰壁 年轻求职者该如何突围？
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2Fistock-1287699401.jpg%3Fitok%3DwtTjcybx&q=75)
+
+大学毕业前就开始找工作，投出多份简历却很少收到回复，问题究竟出在哪里？应届毕业生求职又该如何调整策略，找到满意的工作？ 亚洲新闻台CNA同人力部合作推出的的专题节目《Hire Me Maybe？》记录了两名应届毕业生寻找工作的过程，探讨年轻人如何在求职过程中调整心态，发掘就业机会。 南洋理工大学社会学系毕业生Priscilla Lee原本和朋友憧憬，工作下班后能相约在中央商业区用晚餐。她从去年底还在念大学时就开始求职，但大半年过去直到今年8月毕业后，她仍在各大求职平台寻找工作机会，迟迟没有着落。 她说，投出去的简历很少得到回复。眼看身边一些朋友陆续找到工作，她开始思考是否应该改变求职方式，最终决定向技能及人力发展局（Skills and Workforce Development Agency，简称SWDA）的高级职业导师Tony Ong求助。 Priscilla表示，她并不清楚问题究竟出在哪里，也不晓得为何一直都收不到任何公司的回复。职业导师因此建议她从雇主的角度换位思考，企业到底想要聘请什么样的人才。 Tony Ong说：“随着越来越多求职者利用人工智能修改简历，他们使用的措辞可能越来越相似，反而无法突出求职者的个人特色。” 除了改善简历，Priscilla也向一家培训和咨询公司的创办人Ratna Juita请教，探索自己的职业发展方向。Ratna Juita鼓励她，不必因为对未来感到迷茫而过度焦虑，可以通过尝试不同工作，逐步了解自己的兴趣和优势。
+
+另一名应届毕业生是新加坡国立大学电脑科学系的Samuel Cheong。他通过人工智能学徒培训计划累积工作经验，有机会参与企业的人工智能项目，提出解决方案。 不过，由于所参与的培训计划即将结束，他也开始积极寻找全职工作，接受职业导师的指导。 人力资源顾问Maira Jamall指出，虽然Samuel的简历内容相当全面，但雇主更希望看到求职者过去取得的实际成果，以及能够为企业带来的价值。 她因此建议Samuel在选择工作时，除了考虑薪金，也关注职业发展前景，以及有关职位能否帮助他实现长远目标。 Samuel在听取意见后，改变原本广撒网的求职方式，针对不同职位调整简历，并更积极地参与招聘会和业界交流活动，争取直接同招聘主管接触的机会，僚机企业对人才的需求。 此外，他还利用技能及人力发展局推出的工具CareersFinder，根据自身所具备的技能和目标，配对合适的工作。 经过数月摸索，两名毕业生都逐渐改变了求职方式。Priscilla不再只是通过网上平台提交申请，而是更主动向雇主跟进申请进度，并向其他人了解不同的职业发展途径。她最终在大众传播领域找到了工作。 Samuel也成功获得人工智能领域的全职工作。他说：“现在回想起整个求职过程，我认为除了掌握专业技能，保持热忱和愿意学习的态度也非常重要。”
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
+> 原文出處：[应届毕业生投简历频碰壁 年轻求职者该如何突围？](https://www.8world.com/singapore/fresh-graduate-job-search-strategy-3367036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 平安夜和元旦前夕 地铁及56条巴士路线延长服务时间
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fbus.jpg%3Fitok%3Dn4QidVGD&q=75)
+
+本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间。（图：TODAY/Ooi Boon Keong）
+
+本地多条地铁线和56条巴士路线将在本月平安夜（24日）和元旦前夕（31日）延长服务时间，方便晚归的公众。
+
+新捷运今天（11日）发新闻稿表示，滨海市区线、东北线和盛港—榜鹅轻轨将在平安夜延长服务约一小时15分钟，元旦前夕则延长约两小时15分钟。
+
+SMRT运营的南北线、东西线、环线和汤申—东海岸线，也将在这两个节日前夕延长服务。
+
+平安夜，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（25日）凌晨1点04分和1点06分发车。
+
+东北线从港湾和榜鹅海岸站出发的末班车，则分别在凌晨1点17分和12点43分出发。
+
+盛港和榜鹅轻轨的末班车，分别在凌晨1点54分和1点56分发车。
+
+SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车；东西线从政府大厦站出发的末班车，则在凌晨1点22分发车。
+
+环线从滨海湾站出发的双向末班车，分别在凌晨1点01分和1点21分发车。汤东线从兀兰北站和碧湾站出发的末班车，则分别在凌晨12点48分和1点发车。
+
+元旦前夕，滨海市区线从武吉班让站和博览站出发的末班车，将分别在隔天（2027年1月1日）凌晨2点02分和2点04分发车。
+
+东北线从港湾站开往榜鹅海岸站的末班车，将在凌晨2点16分出发；反方向则在凌晨1点43分发车。盛港和榜鹅轻轨的末班车，分别在凌晨2点53分和2点56分发车。
+
+南北线从政府大厦站开往裕廊东站和滨海南码头站的末班车，将分别在凌晨2点15分和1点55分出发。东西线从政府大厦站双向出发的末班车，则均在凌晨2点15分发车。
+
+环线从滨海湾站出发的双向末班车，分别在凌晨2点08分和2点13分发车。汤东线从兀兰北站和双溪勿洛站出发的末班车，则分别在凌晨1点48分和1点56分发车。
+
+不过，武吉班让轻轨和樟宜机场支线的服务时间保持不变。
+
+巴士方面，配合地铁服务延长，56条巴士路线也将在平安夜和元旦前夕延长服务时间。
+
+另外，由于不少公司在这两个节日前夕提早结束办公，59条巴士路线的傍晚班次将提前运行，早上班次则保持不变。
+
+公众可查阅各公共交通业者公布的时间表，确认个别路线及车站的末班车时间。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
+> 原文出處：[平安夜和元旦前夕 地铁及56条巴士路线延长服务时间](https://www.8world.com/singapore/train-and-bus-service-changes-on-xmas-and-new-year-eve-3366956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场
 
 *2026-12-11*
@@ -27,6 +89,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 这个代码通常用于向空中交通管制人员通报一般紧急情况，可能涉及技术故障或机上医疗事故等。不过，发出7700代码不一定代表飞机面临即时危险。
 
 酷航没有透露这趟航班所发现的具体技术问题。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场](https://www.8world.com/singapore/scoot-flight-declares-emergency-3367006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -68,6 +132,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 法官也认为，妻子即使偿还声称欠亲友的债务，仍有超过300万元资产，只要审慎投资，就能获得可观的被动收入，足以帮助她适应离婚后的生活，因此不批准赡养费。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产](https://www.8world.com/singapore/man-seeks-bigger-divorce-share-after-wife-loses-1-4m-to-scammers-3366901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -80,6 +146,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 针对有网民早前在社交媒体平台发视频，指科尼岛有大片土地被铲平，植被也被清除，国家公园局受询时表示，正逐步在科尼岛公园展开栖息地改善工程，通过种植原生沿海树木和灌木、修复受风暴破坏的林地，提高岛上的生物多样性。现阶段工程预计明年6月完成。 国家公园局园林处高级署长谢承然今天（12日）答复《8视界新闻网》询问时表示，当局将种植约300棵原生沿海树木，以及超过6000株原生沿海灌木，并移除因风暴受损的木麻黄树。 公园局说，重新造林有助丰富岛上的生物多样性，并为金背啄木鸟、蝴蝶和长尾猕猴等本地野生动物提供更多样化的天然食物来源。 当局表示，栖息地改善工程主要在因风暴破坏而出现植被缺口的地方进行，尽量减少对岛上自然景观和访客的影响。 工程期间，当局也会移除耳叶相思树、大薯和银合欢等植物，因为这些植物会同原生植物争夺生长资源，构成威胁。 占地50公顷的科尼岛公园以环境可持续发展为建设原则，致力于改善和保护岛上多种自然栖息地，包括沿海森林、草地、红树林和木麻黄树林。 公园局过去采取多项措施改善岛上的生态环境，包括设置人工鸟巢箱，为蜂虎、翠鸟和啄木鸟等鸟类提供更多合适的筑巢地点，以及在不同栖息地展开补植工作。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[科尼岛公园展开栖息地改善工程 将种植逾6300棵树木和灌木](https://www.8world.com/singapore/nparks-habitat-enhancement-at-coney-island-park-3366891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -88,7 +156,7 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 *2026-12-11*
 
-榜鹅数码园区正式开幕，明年第一季起将推出机器人区域，超过30家本地和国际企业将在六个月内陆续试行超过50台机器人，协助进行保安巡逻、清洁和指路等工作。 总理兼财政部长黄循财今天（11日）为榜鹅数码园区主持开幕仪式。 由裕廊集团规划和开发的榜鹅数码园区占地50公顷，是我国首个集多种用途于一体的智慧和可持续发展园区。园区汇集企业、政府机构和高等学府，让各方能在真实环境中研发和测试新科技，并逐步扩大应用规模。 园区内的商业园目前入驻率已超过七成，约有8000名员工，预计到明年4月将增至超过1万人。园区全面发展后，预计将提供约2万8000个工作岗位，并容纳1万2000名学生。
+榜鹅数码园区正式开幕，明年第一季起将推出机器人区域，超过30家本地和国际企业将在六个月内陆续试行超过50台机器人，协助进行保安巡逻、清洁和指路等工作。 总理兼财政部长黄循财今天（11日）为榜鹅数码园区主持开幕仪式表示，我国劳动力有限，加上人口老龄化，不能再单靠增加人力来推动经济增长。他指出我国必须善用自身优势，将科技创新转化为实际应用，改善企业运作和人民生活。 他说：“机器人技术可以帮我们实现这个目标，承担重复性、耗费体力或危险的工作，帮助企业提高生产力，让工作更安全更轻松，也让员工从事技能要求更高、更有价值的工作。” 由裕廊集团规划和开发的榜鹅数码园区占地50公顷，是我国首个集多种用途于一体的智慧和可持续发展园区。园区汇集企业、政府机构和高等学府，让各方能在真实环境中研发和测试新科技，并逐步扩大应用规模。 园区内的商业园目前入驻率已超过七成，约有8000名员工，预计到明年4月将增至超过1万人。园区全面发展后，预计将提供约2万8000个工作岗位，并容纳1万2000名学生。
 
 为推动机器人在本地更广泛地应用，资讯通信媒体发展局、裕廊集团、全国机器人计划和新加坡理工大学将携手打造以人为本、人机共融的区域。 机器人区域占地约52公顷，涵盖整个榜鹅数码园区，包括裕廊集团商业园的八座商业大楼、新加坡理工大学榜鹅校园的十座建筑，以及邻近的六座组屋。 企业将能在办公楼、大学校园、购物和餐饮场所，以及住宅区等不同环境中测试机器人技术。 园区的智慧建筑基础设施，包括开放式数码平台，将让机器人能够安全、顺畅地同建筑系统进行互动。 资讯通信媒体发展局商务科技组助理局长王承慧说：“我们以榜鹅为起点，为机器人的未来在新加坡的广泛使用立下基础。机器人区域的不同之处，是希望让不同的机器人、建筑和基础设施能够相互连接，并建立统一的运作规范和机制。”
 
@@ -97,6 +165,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 榜鹅数码园区也将成为我国金融科技和网络安全发展的重要枢纽。 华侨银行在园区内的办事处和创新中心将有4000名员工，并同新加坡理工大学合作，探索人工智能、量子科技和建筑环境领域的创新应用。 新加坡网络安全局则将与资媒局和业界伙伴合作，加强机器人区域的网络安全，包括确保机器人自主运行以及与楼宇管理系统互动时的网络安全问题。
 
 榜鹅居民未来也有望在住家附近享有更多科技辅助的医疗服务。 新加坡保健服务集团和新加坡理工大学将在2028年下半年，于园区设立结合临床护理、诊断服务、教育、应用研究和业界创新的未来医疗中心 (Centre for Future Health)。 中心将提供社区诊断服务，并测试人工智能辅助诊断、机器人技术、远程病患监测和可穿戴科技等医疗方案。 经验证有效的创新方案，日后有望推广至新加坡保健服务集团旗下的医疗机构，以及更广泛的医疗体系。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[榜鹅数码园区正式开幕 明年首季起试行逾50台机器人](https://www.8world.com/singapore/punggol-digital-district-3366821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -160,6 +230,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 陈建通说：“看到多年来的规划和建设工作终于取得成果，汤申—东海岸线和滨海市区线延长线顺利竣工，让我国东部更多社区享有更便利的地铁服务，令人深感欣慰。我们期待在12月26日新地铁站启用时，迎接乘客到来。”
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://www.8world.com/singapore/lta-tel5-dtl3-extension-engineering-challenges-3366806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -196,6 +268,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 联合会将继续同陆路交通管理局及公共交通业者合作，探讨增设休闲和体育设施，进一步改善公共交通员工的工作环境与福利。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[全国交通工友联合会翻新53间食堂 惠及逾2万名员工](https://www.8world.com/singapore/ntwu-canteens-3366851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -229,6 +303,8 @@ A traffic accident occurred in the Boon Lay Way area. For unknown reasons, a whi
 警方答复《8视界新闻网》询问时表示，昨天（10日）傍晚6点30分左右接到通报，指文礼大道和裕廊西51街的交界处发生一起交通事故。
 
 民防部队也证实接到通报，但表示现场不需要救援人员提供协助。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[文礼大道发生交通意外 38岁轿车司机助查](https://www.8world.com/singapore/boon-lay-way-accident-3366801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -270,6 +346,8 @@ www.moe.gov.sg/contact
 
 Secondary 1 students
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[中学分配结果将在下星期五公布 学生可通过三个渠道查询](https://www.8world.com/singapore/sec-1-posting-results-3366841)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -277,6 +355,8 @@ Secondary 1 students
 ## 公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状
 
 *2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 公寓内其他类似碎石区的原貌，属于公寓共用空间，并以玻璃栏杆与屋主的私人空间隔开。（图：取自法庭文件）。
 
@@ -340,145 +420,9 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 
 ![陆交局接获通报后，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Ftraffic_light.jpg%3Fitok%3DuUaTsW4A&q=75)
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复](https://www.8world.com/singapore/geylang-traffic-light-lta-rectification-3366771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力
-
-*2026-10-05*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fmadam_rosita_mohamad_noor.jpg%3Fitok%3DNKdhX1cQ&q=75)
-
-罗西塔从心理卫生学院转入圣安德烈疗养院后，结交了新朋友，并重拾生活乐趣。（图：亚洲新闻台/Raydza Rahman）
-
-随着我国扩大社区护理服务，从2024年到今年10月，超过250名心理卫生学院的病患转入疗养院或其他护理机构接受照护。
-
-学院的长期住院病患人数也从约900人，减少到约650人。
-
-心理卫生学院答复新传媒亚洲新闻台CNA询问时表示，许多长期住院病患的精神状况已经稳定，也不再需要复杂的专科治疗。转入疗养院能让他们获得更适合的护理，也能腾出医院资源，照顾更有需要的病患。
-
-心理卫生学院康复护理部门主管陈忠强医生说：“我们的目标是让病患有康复的机会，尽可能过上有意义的生活。”
-
-先锋保健集团（Vanguard Healthcare）今年10月在后港设立结合精神科疗养院和住宿式康复中心的新设施 ，分别设有257张和48张床位。
-
-截至今年10月，这家疗养院已接收151名来自心理卫生学院的病患，其中约九成是长期住院病患。部分病患此前住院多年，最长达33年半。
-
-这些长期住院病患的年龄介于40多岁到90多岁，中位数年龄为67岁。
-
-除了先锋保健集团，心理卫生学院也将病患转介到其他疗养院，包括位于达曼裕廊的圣安德烈疗养院（St Andrew's Nursing Home），以及位于伊丽沙白通道的爱心康复中心（United Medicare Centre）等。
-
-不过，对于心理卫生学院的长期病患来说，适应新的生活环境并不是一件容易的事。
-
-62岁的罗西塔（Rosita Mohamad Noor）曾住院近五年，一开始转入圣安德烈疗养院时，除了要适应陌生的环境和生活作息，也因为思念儿女而不时流泪。
-
-如今，她喜欢烹饪、制作手工艺品，也结交了新朋友，并曾参加疗养院的活动，到河川生态园和滨海湾花园游玩。
-
-尽管已经适应疗养院的生活，罗西塔仍希望有一天能回到儿女身边。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Flily_seah.jpg%3Fitok%3DeDgrZkL8&q=75)
-
-69岁的Lily Seah如今在疗养院可自由走动。（图：亚洲新闻台/Raydza Rahman）
-
-同样住院约五年，并在2019年转入同一家疗养院的Lily Seah说，最让她惊喜的是，过去在医院只能在指定范围内活动，如今在疗养院却能更自由地走动。
-
-69岁的她说：“一开始我很紧张……但我慢慢学会适应。”
-
-圣安德烈疗养院设有咖啡店和迷你超市等公共活动空间，让住户尝试当收银员、准备食物和饮料等，重拾自信和自主生活能力。
-
-圣安德烈疗养院估计，至少约两到四成的住户可能已做好重返社区的准备，但缺乏所需的家庭支持。
-
-疗养院指出，照顾者身心疲惫、家庭关系紧张、住户年迈体弱，以及仍须接受精神医疗护理等因素，都可能阻碍住户回家。
-
-一些家属虽然愿意了解亲人的近况，却没有能力承担照护责任。因此，协助家属做好照顾亲人的准备，也是康复过程中重要的一环。
-
-先锋保健集团也指出，并非所有住户都能重返家庭生活。对于仍需要全天候护理的人来说，能够维持身体机能、更有信心表达自己的意愿，以及参与日常活动，同样是康复的重要成果。
-
-![先锋保健集团新设施启用 为精神病患提供不同护理选项](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fgrab_20261005_153141_1825.jpg%3Fitok%3D7R2EoU1K&q=75)
-
-> 原文出處：[近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力](https://www.8world.com/singapore/psychiatric-hospital-imh-nursing-home-mental-health-3366741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DvjCq4n4J&q=75)
-
-示意图：iStock/Alicja Nowakowska
-
-一名身家约8000万元的76岁单身富婆患上失智症，由于她终身未婚、没有子女，也没有订立持久授权书，结果81岁的姐姐和医生侄女因互不信任，为争夺照顾她及管理巨额财产的权力闹上法庭。
-
-根据家事司法法院昨天（10日）发布的判词，富婆有两名哥哥和一名姐姐，她和其中一名哥哥尤其亲近。
-
-争议双方分别是富婆的医生侄女，以及富婆81岁的姐姐和她的媳妇。医生侄女原本希望获委任为富婆的代理人，负责她的个人福利及财产事务。
-
-富婆的姐姐反对医生侄女担任代理人，质疑她的动机和可能存在的利益冲突，并同媳妇一起申请担任富婆的共同代理人。
-
-支持医生侄女的人包括富婆的两名哥哥、一名在家族住家服务数十年的看护，以及另一名相信曾负责园艺及家务工作的人士。富婆的两名哥哥早前已通过各自的持久授权书，委任医生侄女为受权人。
-
-医生侄女和富婆的姐姐并非首次闹上法庭。原来，富婆和其中一名哥哥原本是已故父母遗产的受托人，医生侄女和其丈夫后来获委任为共同受托人。
-
-富婆的姐姐也是父母遗产的受益人。她指医生侄女没有完整交代遗产账目，已另行采取法律行动，要求医生侄女和其丈夫交代有关账目。
-
-她也担心，如果由医生侄女推荐的信托公司管理妹妹的巨额财产，信托公司的决定可能受到医生侄女影响。 双方后来修改申请，医生侄女只要求负责富婆的个人福利，并推荐信托公司Padang Trust Singapore管理富婆的财产。富婆姐姐一方则推荐一名律师和一名会计师管理财产事务。
-
-法官最终委任医生侄女为富婆个人福利的代理人，至于富婆价值约8000万元的资产，则交由富婆姐姐一方推荐的律师和会计师管理，以避免潜在的利益冲突。
-
-判词揭露，富婆身家约8000万元，包括在澳大利亚的五处房地产，以及本地的银行存款和俱乐部会员籍等。她也有权从已故父母的遗产中继承相当可观的财产。
-
-富婆过去曾经营宠物店，仍有员工照看一家动物诊所和一些仓库。
-
-不过，富婆没有订立持久授权书，也没有立下遗嘱。
-
-2024年12月，富婆和一名哥哥擅自进入邻近的私人产业时，富婆不慎跌倒，随后被送往新加坡中央医院。
-
-医生评估后证实，富婆患有混合型失智症，包括阿尔茨海默症和血管性失智症，并出现同失智症有关的行为和心理症状。
-
-2025年1月，富婆和哥哥一起入住一家提供高端护理服务的疗养院，两人住在相邻房间。
-
-尽管疗养院提供全面的护理服务，富婆仍有两名女佣日夜陪伴和照顾她，相信是轮班工作。她的住宿费、护理费和两名女佣的薪金，每月约2万元。
-
-此外，富婆还有一名私人看护。这名男子早在2008年就在富婆经营的宠物店工作。宠物店在2020年停止营业后，富婆安排他照看一家动物诊所和一些仓库，后来他成为富婆的私人看护。
-
-男子每周五天、每天早上10点到下午3点到疗养院照顾富婆，每月获得约6000元报酬。
-
-换言之，富婆的护理安排，每月开支合计约2万6000元。富婆的医生侄女则每周探望她一次，负责同疗养院人员沟通，女佣和看护也向她汇报情况。
-
-一名在家族住家服务数十年的看护对富婆的姐姐提出多项指控，包括她到疗养院探望时引起骚动、只对弟妹的钱财感兴趣，以及强迫妹妹到银行查询资产等。
-
-富婆的姐姐否认大部分指控，并解释自己陪妹妹到银行，是为了整合银行户头，方便管理资产。
-
-她也强调，自己本身拥有相当可观的财富，没有理由觊觎妹妹的钱财。
-
-不过，法官指出，拥有财富并不代表一个人不会渴望获得更多财富，在某些情况下，甚至可能助长这种欲望。
-
-尽管如此，法官没有给予看护的指控太大分量，因为有关指控缺乏充分证据，看护也可能因为雇佣关系或不了解全部事实，而偏向某些家庭成员。
-
-法官认为，虽然医生侄女过去没有经常参与富婆的生活，但这并不意味着她不关心富婆，重要的是她在富婆入院后主动站出来照顾她。
-
-富婆的两名哥哥也支持医生侄女的申请，而她的医学背景有助于她了解富婆的病情和医疗需求。
-
-相比之下，富婆的姐姐已81岁，姐姐的媳妇过去同富婆的接触也相当有限。
-
-法官也质疑，富婆既然入住提供高端护理服务的疗养院，是否还有必要同时聘请两名女佣和私人看护。不过，考虑到富婆有足够的经济能力，法官将此事交由医生侄女获委任后重新评估。
-
-至于财产管理，医生侄女认为，她推荐的信托公司拥有17年提供信托服务的经验，更有能力管理富婆在本地和海外的巨额资产。
-
-判词也揭露，这家信托公司曾因违反新加坡金融管理局的反洗钱规定，在今年5月缴付30万元销案罚款。不过，法官认为有关违规行为的性质不足以令人质疑公司的诚信。
-
-法官指出，信托公司虽然拥有多年信托服务经验，但担任专业代理人的经验似乎有限。此外，两名个人专业代理人提出的资产管理计划和信托公司的计划相当，而信托公司的收费结构不够清楚。
-
-法官主要担心的是，医生侄女身兼多职，加上同富婆姐姐之间仍有遗产诉讼，如果再委任她推荐的信托公司管理富婆的财产，可能引发对信托公司独立性的质疑，甚至导致更多诉讼。
-
-法官最终委任富婆姐姐一方推荐的一名64岁女律师和一名63岁会计师为专业代理人，管理富婆的财产。两人处理澳大利亚房地产时，也须咨询当地律师。
-
-法官强调，代理人的职责是保障丧失心智能力者本人的利益，而非其家人的利益。他们不仅必须以富婆的最佳利益行事，也必须让人看得出他们确实如此行事。
-
-双方都已针对法庭裁决提出上诉，但没有针对讼费裁决提出上诉。
-
-> 原文出處：[76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://www.8world.com/singapore/relatives-fight-over-80m-assets-of-woman-with-dementia-3366746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -489,6 +433,8 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fistock-2201418920.jpg%3Fitok%3Ddz8DtKo8&q=75)
 
 人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[Anthropic经济学家：AI能力或在2028年底前远超人类](https://www.8world.com/world/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists-3367016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -511,6 +457,8 @@ IMF approves more than US$100 million in emergency aid for Nepal after floods
 The International Monetary Fund has approved US$100.5 million in emergency aid for Nepal to ease the economic and fiscal pressure following severe floods. On Aug 26, a collapsing alpine glacier on the Nepal-China border triggered flooding that killed more than 4,000 people and left hundreds missing, while hydropower facilities, transport links and farmland were badly hit. The IMF said the aid would help Nepal secure more concessional loans and grants, and that reconstruction and the blow to tourism are expected to weigh on the economy.
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -536,6 +484,8 @@ The US House of Representatives rejected a key procedural motion, blocking progr
 
 National Defense Authorization Act
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[美国众议院否决关键动议 国防授权法案闯关受阻](https://www.8world.com/world/us-house-fails-to-advance-ndaa-3366866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -550,6 +500,8 @@ National Defense Authorization Act
 
 美国一名议员透露，黑客组织ShinyHunters今年较早前入侵美国联邦调查局的系统，窃取超过10万人的资料，当中包括多个政府部门人员的敏感资料。 《路透社》报道，马里兰州的民主党籍众议员拉斯金（Jamie Raskin）在写给联邦调查局局长的信中写道，被窃取的资料包括白宫雇员、法官和国会工作人员的安全审查调查资料。他说，最终受影响的人数很可能超过10万。 拉斯金指出，在这起事件中，联邦调查局收集了美国一些最高级别政府官员的资料，却任由这些记录落入黑客手中。 针对拉斯金的信函，联邦调查局在社交媒体平台X发布声明回应，指当局一直主动向国会通报黑客入侵事件，当局没有隐瞒任何情况。 ShinyHunters今年9月声称入侵联邦调查局的系统，并窃取了数个太字节（TB）的数据，包括背景调查和求职者审查系统等。 此外，拉斯金也关注美国国家犯罪信息中心遭黑客入侵的事件。《纽约时报》早前报道，美国官员认为事件同中国有关，但中国否认有关指控。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[美议员称黑客入侵FBI系统 窃逾10万人资料](https://www.8world.com/world/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-3366831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -563,6 +515,8 @@ National Defense Authorization Act
 国际货币基金组织表示，美国和以色列对伊朗发动的战争已经重创伊朗经济。美国实施海上封锁也导致伊朗的海运石油出口全面停顿。 《法新社》报道，国际货币基金组织首席发言人科扎克（Julie Kozack）表示，伊朗的海运石油出口量已经从战前的每天大约180万桶，下降今年5月到8月期间的每天约大30万桶，如今已经完全归零。 科扎克也说，过去七个月，伊朗民众面对超过80%的极高通货膨胀率，而伊朗货币兑美元的汇率在过去一年下跌了六成。 美国和以色列今年2月对伊朗发动战争，导致中东地区陷入战火，伊朗面对的经济压力也日益加剧。 伊朗随后采取报复行动，攻击美国在区域内的盟友，并封锁了关键的能源运输通道霍尔木兹海峡。 目前，霍尔木兹海峡的控制权仍存在争议，美伊双方都声称正在实施封锁。 经济困境已开始严重影响伊朗民众的生活。伊朗国家电视台报道，为节约能源，全国大约一半地区的学校和大学将停课超过一个星期。 尽管伊朗资源丰富，但长期面临天然气供应短缺的问题，而天然气是当地的主要供暖能源。
 
 更多相关报道， 请浏览《美以空袭伊朗》专页 。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[IMF：美以开战重创伊朗经济 美封锁致海运石油出口停顿](https://www.8world.com/world/imf-says-war-taking-heavy-toll-on-iran-economy-3366796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -622,6 +576,8 @@ National Defense Authorization Act
 
 ![以色列国会信任投票在即 艾森科特联盟暂领先内坦亚胡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796880916-image.jpg%3Fitok%3D2t2tFgMS&q=75)
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[【新闻人物】从军40余年从政仅四年 以色列新总理艾森科特是何方人物？](https://www.8world.com/world/israels-new-pm-gadi-eisenkot-3366766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -646,6 +602,8 @@ South Korea's Parliament passed amendments extending the ban on retaking the uni
 
 college entrance examination
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[韩国通过法案 大学入学考生使用AI严重作弊禁考十年](https://www.8world.com/world/south-korea-passes-10-year-csat-ban-for-ai-assisted-exam-cheating-3366786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -654,7 +612,7 @@ college entrance examination
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DHLVLvH-g&q=75)
 
 以色列新任总理艾森科特同美国总统特朗普通电话，强调美以战略同盟和双边关系。
 
@@ -667,6 +625,8 @@ Israel's new Prime Minister Eisenkot speaks to Donald Trump, stresses importance
 Israel's new Prime Minister Eisenkot spoke by phone with US President Donald Trump and stressed the US-Israel strategic alliance and bilateral ties. Eisenkot thanked Donald Trump for his commitment to Israel's security and said the United States was a key partner in addressing regional security and diplomatic challenges. Axios reported that Donald Trump had invited Eisenkot to visit the White House, though no date has been set; US Secretary of State Marco Rubio also congratulated Lapid on becoming Israel's foreign minister.
 
 以色列新任总理艾森科特（Gadi Eisenkot）和美国总统特朗普通电话，强调以美战略同盟的重要性。根据白宫和以色列驻华盛顿大使馆的声明，特朗普祝贺艾森科特出任以色列总理。以色列使馆说，两位领导人讨论的课题包括：两国战略同盟和双边友好关系。艾森科特对特朗普在以色列安全问题上的承诺，表示感谢，并强调以色列视美国为应对区域安全和外交挑战的关键伙伴。两人也同意保持密切沟通。最先报道两人通话的美国新闻网站Axios说，特朗普邀请艾森科特访问白宫，但还未敲定日期。另外，美国国务卿卢比奥在X社交平台推文，祝贺拉皮德（Yair Lapid）在以色列新内阁中，担任外交部长。卢比奥重申，美国坚定不移地致力于保障以色列的安全，并期待同拉皮德展开合作，加强美以关系。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://www.8world.com/world/israels-eisenkot-trump-vow-closer-ties-in-first-call-3366756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -690,6 +650,8 @@ Microsoft issued an emergency security update ahead of schedule to fix a serious
 
 科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -709,6 +671,8 @@ Nvidia's Jensen Huang returns to Parliament hearing, apologises for misjudgement
 Nvidia chief executive Jensen Huang attended another closed-door hearing at the US Parliament on the 10th, apologising for misjudgement on national security. Huang admitted to an extramarital affair with businesswoman Huang Le, who has been accused of being a Chinese spy, and to improperly using personal devices during a visit to China, saying he would never do so again. Nvidia had earlier disclosed that authorities were investigating the flow of the company's chips into China; the company is also facing multiple lawsuits and potentially hefty fines.
 
 深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -732,6 +696,8 @@ US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federa
 
 美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -751,6 +717,8 @@ US to extend trade truce with China
 US President Donald Trump confirmed that the United States will extend its trade truce with China. The agreement expires on the 10th of next month; if it lapses, new US tariffs on Chinese goods could rise from the current cap of 20 per cent to 40 per cent. Donald Trump and Chinese President Xi Jinping are expected to meet on the sidelines of the G20 summit in Florida next week to discuss extending the agreement.
 
 美国将延长同中国的贸易休战协议。美国总统特朗普是在答复媒体询问时，证实这点。二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[美国将延长同中国贸易休战协议](https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -775,6 +743,8 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -803,6 +773,8 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -836,6 +808,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -850,6 +824,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -861,6 +837,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -898,6 +876,8 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -934,6 +914,8 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -958,6 +940,8 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -972,6 +956,8 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -983,6 +969,8 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1016,6 +1004,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
+
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1031,6 +1021,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
+
+![公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_110610.png%3Fitok%3Dycw8nTY-&q=75)
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1146,7 +1138,7 @@ Google前天（9日）公布2026年Year in Search搜索排行榜，其中“生�
 
 今年最夯的花市，卖的竟然不是真花！澳大利亚艺术家CJ Hendry打造的 沉浸式花市6月登陆滨海湾花园 ，展开东南亚首秀。色彩缤纷的毛绒花朵，加上以新加坡国花等本地植物为灵感的限定款，掀起另类“采花”打卡热潮。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 韩国天团 BTS 将于12月17日、19日、20日和22日嗨翻国家体育场，演出门票全数售罄，配合演唱会推出的全岛主题活动，更让 狮城掀起紫色旋风 。
 
@@ -1421,6 +1413,54 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 当自己在家看电视？惠利AAA颁奖礼台下坐姿太随意挨轰
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_hyeri.jpg%3Fitok%3Dhgfcc_ph&q=75)
+
+（综合讯）韩国女星 惠利 日前赴台湾高雄出席2026亚洲明星盛典（Asia Artist Awards，简称AAA），没想到却因台下坐姿太过随意引发争议。她昨天（10日）通过社媒直播亲自道歉，并解释当时肩颈不适，但也直言：“这些都是借口，是我的错。”
+
+惠利在颁奖礼上被拍到观看演出时，身体往椅背靠，单手托着头，一副相当放松的模样，遭部分韩国网民炮轰态度不够庄重。
+
+面对争议，惠利昨天在直播中主动提起此事，坦言事后重看相关画面，自己也忍不住反省：“当时为什么会那样坐？”她表示能理解外界为何观感不佳，并向因此感到不舒服的人道歉。
+
+惠利解释，自己近期拍摄的角色需要大量肢体动作，导致肩颈不适，加上颁奖礼长达约7小时，长时间维持端正坐姿，让她更加难受。
+
+她当时不想让自己看起来一副身体不适的模样，于是尝试以较自然的方式调整坐姿，没想到反而引发争议。
+
+不过，惠利并未因此为自己开脱，强调：“这些都是借口，是我的错。”她也澄清，自己绝无不尊重表演者或颁奖礼的意思。
+
+惠利最后恳请大家不要因此太讨厌她，并承诺今后会更加注意自己的言行，以更谨慎的态度出席活动。
+
+![小腹微凸再爆身材争议，惠利高EQ回应！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_hyeri_01.jpg%3Fitok%3D9uoUXJft&q=75)
+
+![带员工游马尔代夫，惠利躺泳圈赏夜空险被海流冲走！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2F20260427_ent_hyeri.jpg%3Fitok%3D_yJ_QnI6&q=75)
+
+![首谈和柳俊烈、惠利三角恋风波，韩韶禧分享心境转变](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2F20260117_ent_han_so-hee_01.jpg%3Fitok%3DspbawpSy&q=75)
+
+![荧幕前任大集合，朴宝剑“AAA”颁奖礼好忙！刚和IU拿“最佳情侣奖”，又和金裕贞、惠利放闪](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F07%2F20251207_ls_park-bo-gum-aaa.jpg%3Fitok%3DCDRVsuG_&q=75)
+
+![与柳俊烈分手2年，惠利爆出新恋情！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F01%2F20250701_ent_hyeri_01.jpg%3Fitok%3DT37t-5Rx&q=75)
+
+![惠利道歉了！认发言冲动造成伤害：以后会更慎重](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F18%2F20240318_ent_hyeri_01.jpg%3Fitok%3DW6vXWhMU&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[当自己在家看电视？惠利AAA颁奖礼台下坐姿太随意挨轰](https://www.8world.com/jk-zone/hyeri-criticised-for-overly-casual-posture-at-aaa-3367026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1751,54 +1791,6 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[冯德伦试镜“Spider-Man 2”惨碰壁！连小角色都没拿下，一度陷入事业低潮](https://www.8world.com/e-news/stephen-fung-talks-about-unsuccessful-audition-for-spiderman-2-3366791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_ji-chang-wook.jpg%3Fitok%3DUXNSy_4T&q=75)
-
-（综合讯）韩国男神 池昌旭 日前赴台湾出席2026亚洲明星盛典（Asia Artist Awards，简称AAA），担任第2天活动的主持人，却因意外破音笑翻全网，搞笑片段甚至连BTS成员柾国也转发！
-
-池昌旭前天（9日）开直播与粉丝互动时，首度谈及这段爆笑插曲，得知自己的糗态连柾国也看过，顿时笑到停不下来，只能无奈接受自己成为大家的欢乐泉源。
-
-6日在高雄国家体育场举行的AAA颁奖典礼上，池昌旭与张员瑛搭档主持，表现亮眼，没想到临近尾声，在说出“感谢一路相伴的大家”时，竟突然破音！
-
-措手不及的池昌旭赶紧连声道歉，还不忘撒娇试图救场，逗得金裕贞、张员瑛、尹敬浩等艺人忍不住笑出声，全场笑成一团。
-
-这段搞笑画面随后在各大社媒平台疯传，池昌旭甚至亲自到留言区“求饶”表示“拜托别让大家看到这支视频”、“身边的朋友一直传简讯来”，可爱反应让网民笑翻。
-
-池昌旭9日开直播时，有粉丝告知他，连BTS柾国也转发了他的破音视频，让他惊讶直呼：“柾国竟然看了还转发吗？”
-
-笑到停不下来的他随后也认命地说：“原来如此，事情演变成这样了啊！”
-
-面对自己的糗态在网上疯传，池昌旭倒也相当豁达，高EQ表示只要能为大家带来欢乐，自己就心满意足，还不忘俏皮承诺，今后也会继续努力成为带给大家幸福的演员。
-
-毫无偶像包袱又暖心的反应，让他再度圈粉！
-
-![池昌旭、金智媛“深夜挽手约会”？经纪公司傻眼回应](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_kim-jiwon-ji-chang-wook_01.jpg%3Fitok%3DvWDIlEtV&q=75)
-
-![神仙阵容！孙艺真、池昌旭、Nana陷禁忌赌局 “The Scandal”9月18日Netflix上线](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_the-scandal-1.jpg%3Fitok%3DNxwnu26h&q=75)
-
-![韩国旅游去哪里？跟着池昌旭的推荐幸福出游！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F09%2F20260309_ls_jichangwook_travel_korea.jpg%3Fitok%3D_s_z4-DA&q=75)
-
-![保镖形同虚设？韩星池昌旭两度遭疯狂女粉强吻！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F05%2F20251005_ent_ji-chang-wook_01.jpg%3Fitok%3D5hVWqCJP&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好](https://www.8world.com/jk-zone/ji-chang-wook-aaa-voice-crack-3366781)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

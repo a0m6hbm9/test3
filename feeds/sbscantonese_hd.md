@@ -1,3 +1,13 @@
+## After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
+
+*2026-12-11*
+
+From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童的心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+
+> 原文出處：[After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/204ixd3dz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
 
 *2026-12-11*
@@ -12,7 +22,7 @@
 
 *2026-12-11*
 
-最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS【大眾論壇】請來李偉才博士與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間是否能取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
+最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【淨零排放犧牲更平電費】環保代價應由誰支付？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cheaper-power-sacrificed-for-net-zero-who-should-foot-the-bill-for-the-green-transition/arp6pgpvf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 澳洲人退休前究竟需要儲蓄多少錢，才足以應付退休生活？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[退休要幾多錢？遲申領養老金隨時少收2.5萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-much-do-you-need-to-retire-research-warns-australians-not-to-miss-out-on-the-age-pension/q1qej8sad)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【入夏迎熱浪】首府城市何時最熱？如何預防中暑？
-
-*2026-11-30*
-
-澳洲入夏即迎極端熱浪，全澳八大首府城市本周何時最熱？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【入夏迎熱浪】首府城市何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

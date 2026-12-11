@@ -18,13 +18,13 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## Government investigating breach appearing to expose royals and ex-PMs' passports
+## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
 
 *2026-12-11*
 
 The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
 
-> 原文出處：[Government investigating breach appearing to expose royals and ex-PMs' passports](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,6 +88,26 @@ The competition regulator said garages charged more in areas where there were fe
 
 
 ---
+## GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance
+
+*2026-12-11*
+
+Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.
+
+> 原文出處：[GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance](https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chris Mason: Five big moments for PM before Christmas break
+
+*2026-12-11*
+
+The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+
+> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
 
 *2026-12-10*
@@ -98,13 +118,13 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 
 
 ---
-## More than £9bn lost to Covid fraud still to be recovered, MPs warn
+## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
 
 *2026-12-11*
 
-MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
+Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
 
-> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -115,16 +135,6 @@ MPs want a full investigation into claims of corruption and favouritism in procu
 The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
 
 > 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
-
-*2026-12-11*
-
-Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
-
-> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,16 +178,6 @@ Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-kno
 
 
 ---
-## Chris Mason: Five big moments for PM before Christmas break
-
-*2026-12-11*
-
-The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
-
-> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Justice: 'We made more music for GTA 6 than all our previous albums combined'
 
 *2026-12-11*
@@ -198,6 +198,26 @@ Chinese social media users want celebrities to speak up for Liang Jie Cai - or f
 
 
 ---
+## More than £9bn lost to Covid fraud still to be recovered, MPs warn
+
+*2026-12-11*
+
+MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
+
+> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## All-night trains and extra police as city prepares for Fury v Joshua superfight
+
+*2026-12-11*
+
+A crowd of more than 70,000 is expected for the heavyweight clash between the two Brits.
+
+> 原文出處：[All-night trains and extra police as city prepares for Fury v Joshua superfight](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
 
 *2026-12-10*
@@ -205,36 +225,6 @@ Chinese social media users want celebrities to speak up for Liang Jie Cai - or f
 There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
 
 > 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Buyer of Princess Diana's 'revenge dress' revealed
-
-*2026-12-10*
-
-The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
-
-> 原文出處：[Buyer of Princess Diana's 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-
-*2026-12-11*
-
-Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
-
-> 原文出處：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images
-
-*2026-12-10*
-
-Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.
-
-> 原文出處：[Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images](https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -255,6 +245,16 @@ Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his
 It comes as advances made by AI are triggering increased concerns about the technology.
 
 > 原文出處：[Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+
+*2026-12-11*
+
+Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
+
+> 原文出處：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,6 +288,16 @@ Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC
 
 
 ---
+## Why this year's World Darts Championship could be wide open
+
+*2026-12-11*
+
+Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
+
+> 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Will Celtic take Europa League chance after another late winner?
 
 *2026-12-10*
@@ -305,16 +315,6 @@ After another dramatic Europa League away win, Celtic give themselves a chance t
 A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
 
 > 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ex-UFC fighters charged with match-fixing
-
-*2026-12-10*
-
-Former UFC fighter and coach James Krause as well as competitors Darrick Minner and Jeff Molina are facing charges of fixing fights in an American federal court.
-
-> 原文出處：[Ex-UFC fighters charged with match-fixing](https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

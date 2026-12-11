@@ -1,3 +1,21 @@
+## Wuxia game Phantom Blade Zero wins best action title
+
+*2026-12-11*
+
+Wuxia game Phantom Blade Zero wins best action title
+
+2026-12-11 HKT 14:22
+
+![The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881154_1_20261211125810.jpg&q=75)
+
+The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters
+
+A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one of the industry's biggest stages. "Phantom Blade Zero", developed by Beijing-based S-Game, took home the best action game at The Game Awards 2026 in Los Angeles on Friday, becoming the nation's second AAA high production values title after "Black Myth: Wukong" to win the award. Beating a field of global contenders like Ace Combat 8, it ends the debate over whether Wukong's success was only a flash in the pan for the global push of China's AAA titles. Developed for over four years on a reported budget of 300 million to 400 million yuan, the game presents an original "kungfupunk" world where traditional Chinese kung fu meets a dark steampunk fantasy. Players control martial arts master "Soul" as he crosses blades with sorcery-altered swordsmen and monsters, wielding more than 30 weapons in action sequences co-developed with global martial arts icon Donnie Yen. The game sold over four million copies across all platforms within its first three days of release. It has also received a score of 88 from 60 global media outlets on the game review website Metacritic, the highest for a Chinese video game, and amassed over 250,000 reviews with 95 percent positive across all languages on Steam. Following "Black Myth: Wukong", "Phantom Blade Zero" also earned a TGA Game of the Year nomination, but ultimately lost to the industrial juggernaut "GTA VI". Still, a nomination in this highly-contested year placed it among the top releases in the global industry. In the first half of 2026, overseas revenue from Chinese homegrown video games stood at US$12.37 billion, up 30.22 percent year on year, according to a report released by Gamma Data, a Chinese research institute specialising in the gaming industry. Observers believe the latest achievement of S-Game marks another milestone for China's rapidly growing video game industry, highlighting the growing global reach of homegrown titles and the industry's ambitions to move up the value chain in game development. (Xinhua)
+
+> 原文出處：[Wuxia game Phantom Blade Zero wins best action title](https://news.rthk.hk/rthk/en/component/k2/1881154-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Reckoning looms for Netanyahu on 2023 attack failures
 
 *2026-12-11*
@@ -2053,25 +2071,3 @@ US President Donald Trump plans to use US$300 million from an out-of-court settl
 Edited by Cecil Wong
 
 > 原文出處：[Trump to use TikTok settlement money for giant arch](https://news.rthk.hk/rthk/en/component/k2/1880677-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Nigeria declared Ebola-free after no new cases
-
-*2026-12-08*
-
-Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days withou...
-
-Nigeria declared Ebola-free after no new cases
-
-2026-12-08 HKT 07:21
-
-![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880661_1_20261208024518.jpg&q=75)
-
-It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters
-
-Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days without a new case following the evacuation of its only infection in the current outbreak. The country reported a case in October involving a 42-year-old Swiss woman, who contracted the strain of Ebola linked to the ongoing outbreak in the Democratic Republic of the Congo while on a trip to Uganda. She was evacuated from Nigeria to Switzerland for treatment and has recovered. "Today is exactly 42 days since that case basically left our shores. We have contained it effectively and fortunately without a single case. We are declaring ourselves Ebola-free from today," Health Minister Muhammad Ali Pate said. The minister made the announcement in an address at the start of a global ministerial conference on antimicrobial resistance in the capital Abuja. World Health Organization (WHO) chief Tedros Adhanom Ghebreyesus, who is attending the conference, hailed Nigeria for its handling of the case. "This milestone is a testament to the swift response of the federal ministry of health, Nigerian CDC, frontline health workers and the vigilance of Nigerians everywhere," Tedros said. The WHO chief at the weekend warned that escalating violence in the eastern DRC was threatening to make the Ebola outbreak in the country "nearly impossible" to contain. The ongoing Ebola epidemic has killed over 6,000 people out of 12,254 cases in the DRC since it was declared in May, making it the worst outbreak of the disease on record in the country. Trials of a vaccine against the Bundibugyo strain started last week, raising hopes of a breakthrough in fighting the spiralling epidemic. The Ebola outbreak is the 17th in the DRC, a vast central African country whose mineral-rich east has been mired in conflict and instability for more than three decades. But no specific vaccine or treatment is approved for the Bundibugyo strain, which is behind the current outbreak. Uganda was declared Ebola-free in August after registering 20 cases, including two deaths. Kenya recorded nine cases. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Nigeria declared Ebola-free after no new cases](https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

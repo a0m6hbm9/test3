@@ -1,3 +1,43 @@
+## 重點貸款100萬實拿三成30萬,其他都被中間剝削走了
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+重點貸款100萬實拿三成30萬,其他都被中間剝削走了
+
+> 原文出處：[重點貸款100萬實拿三成30萬,其他都被中間剝削走了](https://cofacts.tw/article/2ik0sasb9jrvv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
+
+> 原文出處：[https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq](https://cofacts.tw/article/whtojhywrl39)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
+
+> 原文出處：[這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年](https://cofacts.tw/article/3m6dprzyotsxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手…
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手斷腳
+
+> 原文出處：[用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手…](https://cofacts.tw/article/1i4v89avzib4z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -5,16 +45,6 @@
 https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr](https://cofacts.tw/article/2e3qrwg4cgyws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -29,6 +59,16 @@ https://www.youtube.com/watch?v=7nX1ctgKGPA
 https://muse.ai/join
 
 > 原文出處：[快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。](https://cofacts.tw/article/34v13xpqymu68)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -2545,101 +2585,3 @@ https://www.storm.mg/lifestyle/11178903
 感謝您閱讀至此，以下為問卷網址： https://irpolicy.epa.ntnu.edu.tw/campaign/filler/1/2026mhfamilytogether
 
 > 原文出處：[您好，我們是臺師大社工所陳杏容老師研究團隊。](https://cofacts.tw/article/39t61sdrvfnrd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 如果使用iPhone手機，請參照影片步驟
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-如果使用iPhone手機，請參照影片步驟
-
-總是在 LINE 上收到莫名其妙的投資群組邀請、陌生好友騷擾，或假冒親友與銀行的釣魚簡訊嗎？這不是巧合，而是你安裝 LINE 之後，完全沒關掉系統預設的隱私與公開後門！
-
-這支影片不廢話，直接用 `iPhone` 實機操作帶你走完 8 個最關鍵的 LINE 隱私與防詐騙設定，徹底堵住個資外洩與帳號被盜的漏洞！建議立刻按讚收藏本片，並轉發到家庭群組幫用 iPhone 的長輩設定好！
-
-https://www.youtube.com/watch?v=YAHf9n_jXwQ
-
-> 原文出處：[如果使用iPhone手機，請參照影片步驟](https://cofacts.tw/article/3quw3g4npuijn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 🚑 為什麼懷疑中風，要打119，而不是自己去醫院？
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-🚑 為什麼懷疑中風，要打119，而不是自己去醫院？
-
-［轉Dr. 鄭］
-
-因為119不只是叫一台救護車，而是啟動中風緊急救命系統！
-
-很多人以為，發現家人中風，趕快自己開車送醫院就好。
-
-但你可能不知道，不是每一家醫院都能執行動脈機械取栓術！
-
-如果送錯醫院，還需要轉院，可能因此錯失寶貴的治療時間。
-
-______________________
-
-☝️打119有三個重要好處：
-
-✅ 正確分流：救護人員可依照急救醫療網規範，協助送往適當的醫院。
-
-✅ 提前通報：讓醫院提早準備中風評估、影像檢查及必要的治療團隊。
-
-✅ 途中照護：萬一病情突然惡化，救護人員可以立即評估並提供必要處置。
-
-______________________
-
-🧠 中風治療，時間就是腦細胞！
-
-靜脈注射血栓溶解治療通常要在4.5小時內進行；部分符合條件的患者，動脈機械取栓可延長至24小時內。
-
-但請記住：
-
-24小時是部分患者的最長治療時間窗，不是讓你慢慢等的時間！
-
-🎯越早打通阻塞的血管，越有機會保住尚未壞死的腦組織，降低失能風險。
-
-______________________
-
-❤️ 懷疑中風，立即打119！
-
-不要自己開車，不要等待症狀改善，也不要因為症狀暫時消失就忽略。
-
-🥊因為中風的搶救，不是從進急診才開始
-
-從你撥出119的那一刻，就已經開始了
-
-👊救護車不只是送你到醫院，而是讓救命的流程更早開始。
-
-我是 Dr. Leon 鄭筆方
-
-我在急診搶救中風病人，但我也是努力跟中風後遺症奮戰的醫師。
-
-#希望我的經歷能讓更多人少走一點冤枉路
-
-> 原文出處：[🚑 為什麼懷疑中風，要打119，而不是自己去醫院？](https://cofacts.tw/article/1mltnepncy6xt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 台大電機學霸住進台東鐵皮屋！最難的是，教授爸如何放下遺憾，走進溪谷看懂兒子的選擇 | 媽媽寶寶 | LINE TODAY
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-台大電機學霸住進台東鐵皮屋！最難的是，教授爸如何放下遺憾，走進溪谷看懂兒子的選擇 | 媽媽寶寶 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/LXo6XkM?utm_source=lineshare
-
-> 原文出處：[台大電機學霸住進台東鐵皮屋！最難的是，教授爸如何放下遺憾，走進溪谷看懂兒子的選擇 | 媽媽寶寶 | LINE TODAY](https://cofacts.tw/article/1e0gursdg9lx3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地…
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地方 要開路美其名是要舒緩交通 但是其實是背後有政商交易 如果今天是個廟 他們就不敢 這般做 因為廟是跟黑道掛勾 (像是顏清標和媽祖廟) 這件事情的曝光度不高 雖然我們不是新竹人 但是請大家為竹聖禱告 一旦路開下去 竹聖會被支解成五塊 未來也不會只是開一條路而已 也請大家讓你旁邊的基督徒或是教會(尤其是台灣基督長老教會)知道 謝謝
-
-> 原文出處：[請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地…](https://cofacts.tw/article/94xmkvghu3in)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
