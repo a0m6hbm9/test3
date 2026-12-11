@@ -8,16 +8,6 @@ Four people were killed in the apparent targeted attack in Kyiv, Ukraine corresp
 
 
 ---
-## Worst A&Es for corridor care revealed - is your local hospital one of them?
-
-*2026-12-11*
-
-Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
-
-> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
 *2026-12-11*
@@ -25,6 +15,16 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
 > 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Worst A&Es for corridor care revealed - is your local hospital one of them?
+
+*2026-12-11*
+
+Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
+
+> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,16 +48,6 @@ A Japanese macaque monkey that captured the hearts of millions after being aband
 
 
 ---
-## Catherine to host annual royal carol service at Westminster Abbey
-
-*2026-12-11*
-
-The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
-
-> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
 *2026-12-11*
@@ -65,6 +55,16 @@ The Princess of Wales will be joined by senior royals, stars and charity workers
 The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
 
 > 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Catherine to host annual royal carol service at Westminster Abbey
+
+*2026-12-11*
+
+The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
+
+> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -102,19 +102,19 @@ The authorities are doubling down on a military call-up - targeting school dropo
 
 *2026-12-11*
 
-The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.
+The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.
 
 > 原文出處：[God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie](https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Gadi Eisenkot is Israel's new PM – how could it change the country?
+## Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems
 
 *2026-12-11*
 
-The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.
 
-> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,13 +268,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## Coventry to file report over Man Utd delay
+## 207? 77? 42? Calculating how many points Man City could be deducted
 
 *2026-12-11*
 
-Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
+What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
 
-> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,23 +288,13 @@ Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable sto
 
 
 ---
-## 207? 77? 42? Calculating how many points Man City could be deducted
+## Coventry to file report over Man Utd delay
 
 *2026-12-11*
 
-What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
+Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
 
-> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## What Fury-AJ superfight tells us about future of boxing
-
-*2026-12-11*
-
-The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
-
-> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -315,3 +305,13 @@ The fight between Tyson Fury and Anthony Joshua is being billed as British boxin
 Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably "inspirational" brother Andy's to take should he ever decide he wants it.
 
 > 原文出處：[Jamie Murray seeks Davis Cup captaincy but defers to Andy](https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What Fury-AJ superfight tells us about future of boxing
+
+*2026-12-11*
+
+The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
+
+> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

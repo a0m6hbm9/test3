@@ -1,10 +1,30 @@
-## Germany: Vice-Chancellor Klingbeil to step down as SPD chief
+## EU's delayed budget showdown puts Ukraine support in 'limbo'
 
 *2026-12-11*
 
-Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice-chancellor and finance minister.
+EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.
 
-> 原文出處：[Germany: Vice-Chancellor Klingbeil to step down as SPD chief](https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[EU's delayed budget showdown puts Ukraine support in 'limbo'](https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## French PM survives no-confidence votes to pass 2027 budget by decree
+
+*2026-12-11*
+
+French PM Sebastien Lecornu has survived two no-confidence votes but faces further challenges over his 2027 budget.
+
+> 原文出處：[French PM survives no-confidence votes to pass 2027 budget by decree](https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany: Vice Chancellor Klingbeil to step down as SPD chief
+
+*2026-12-11*
+
+Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.
+
+> 原文出處：[Germany: Vice Chancellor Klingbeil to step down as SPD chief](https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +205,6 @@ A tiger that escaped from an Indian rescue center has continued to evade some 30
 Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
 
 > 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US lawmakers blast Nvidia as it outlines new chip controls
-
-*2026-12-11*
-
-US tech giant Nvidia says it plans to keep ownership of some AI systems it supplies abroad so it can track who uses them. US lawmakers still want to know how its advanced chips reached China in the first place.
-
-> 原文出處：[US lawmakers blast Nvidia as it outlines new chip controls](https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Millions of baby boomers are retiring while fewer and fewer workers are replacin
 EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.
 
 > 原文出處：[Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies](https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Lenacapavir: HIV's 'game changer' — but a cure remains elusive
-
-*2026-11-30*
-
-Two injections a year can now protect people from HIV. But the same drug can't reach the virus once it's hiding in the body. Here's what lenacapavir can and can't do.
-
-> 原文出處：[Lenacapavir: HIV's 'game changer' — but a cure remains elusive](https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
