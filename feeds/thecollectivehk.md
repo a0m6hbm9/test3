@@ -1,3 +1,79 @@
+## 宏福苑大火一年｜印傭照顧行動不便長者罹難　弟仍難接受：盼記得她為照顧對象犧牲自己
+
+*2026-12-12*
+
+十年前，Desy Widyana 從印尼的家鄉返回香港工作，弟弟 Putut 到機場為她送行。臨行前，Desy 着 Putut 為她買來印尼炒飯，那是她最喜歡的食物。Putut 沒想過，這一別竟成訣別。這些年來，父母常着 Desy 回家，她總說下個月就回。直至去年，她終決定於今年 1 月辭職回鄉，寄回大量家品、廚具。可惜她最終與所照顧的行動不便婆婆，在宏福苑大火罹難。
+
+多年沒有見面，Putut 笑說有時感覺姐姐仍然在生、仍在香港工作。失去唯一的姐姐，只餘下自己，Putut 坦言難以接受，只望港人記住，姐姐願意犧牲自己、與照顧對象留到最後。
+
+_姐姐遺體返鄉安葬後，Putut 每周會到她墳前一次。Desy 於 20 年前為幫補家計赴港工作，Putut 記得當時曾問姐姐：「你肯定要出國工作嗎？」（鄧凱欣提供相片）_
+
+![Image 1](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-1-1024x683.jpeg)
+
+念姐總記掛家人需要 至今 難接受離世
+
+40 歲的 Desy 來自印尼東爪哇，她以優異成績完成高中，但因家人生意失利，2005 年以 20 歲之齡來港工作，幫補家計。回想火災當天，弟弟 Putut 說還是難以置信。當時在港工作的鄰居告知他發生火災，他立即嘗試致電 Desy，但已無人接聽，至翌日收到領事館通知，確認 Desy 已離世，他一度受不住打擊而暈倒。
+
+過去 20 年，兩姊弟分隔兩地，只靠每周兩次、每次約兩小時的通話連繫，最後一次是大火前兩日。每次通話，Desy 甚少談及自己，總是問 Putut 過得怎樣、有什麼需要？每次，他都會回答：「我不需要任何東西。」如今，Putut 最想念就是那些講電話的時光。姐姐已逝的事實，他至今仍難面對。思念時，他會通宵坐在屋前抽煙，想起失去唯一的姐姐，心中猶如缺少了一塊。
+
+_思念的時候，Putut 會坐在屋前抽煙，沒數算過抽了多少，但有時可能抽完一整包。（鄧凱欣提供相片）_
+
+![Image 2](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-7-1024x683.jpeg)
+
+來港廿年樂助人 盼記得陪照顧對象到最後
+
+許多與姐姐的回憶，都停留在多年以前。Putut 記得，小時候送姐姐上學的路上，姐姐總會牽他的手；姐姐難得回鄉時，兩姊弟又會一起吃刨冰。他說 Desy 很關心家人，每天都會致電媽媽，即使遇上困難也不會告訴家人。
+
+Desy 離世後，Putut 一家收到許多外傭的電話。原來來港多年的姐姐，經常協助其他印傭處理合約問題，認識了很多朋友，「我從 TikTok 看到，許多人多謝 Desy 的幫忙」。Putut 盼人們記得，Desy 是一個願為照顧對象犧牲自己的人，也希望港人對外傭好一點。他相信姐姐當天有機會逃生自救，「但她很關心照顧的婆婆，想留下陪伴她。」
+
+_Putut 家中保留不少 Desy 的兒時照片。（鄧凱欣提供相片）_
+
+![Image 3](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-8-1024x683.jpeg)
+
+願原諒涉事者：重要的是姐姐已回家
+
+工權會幹事謝欣然今年 1 月 家訪 時，Putut 曾分享，希望原諒涉事者，教謝欣然驚訝。一年過去，政府公布調查報告，揭發物料造假、消防系統關閉、政府監管不力等問題。Putut 坦言，對調查報告的事情不清楚，「對我來說，重要的是 Desy 已經回家了。」
+
+謝欣然曾提過會為家屬翻譯報告內容，Putut 說，如果有翻譯，他願意閱讀，「我夠堅強，能接收報告的資料」；但他不會讓六旬的父母知道 —— 唯一的女兒 Desy 離世後，他們極其悲痛、難以承受，Putut 總是努力避免向他們提起事件。
+
+_女兒 Desy 離世後，雙親都極其悲痛，弟弟 Putut 說會避免向他們提起事件。（鄧凱欣提供相片）_
+
+![Image 4](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-4-1024x680.jpeg)
+
+如之前所言，Putut 說，與家人已原諒造成火災的人，並且選擇放下。「沒人真的想這場災難發生，沒人故意令大廈着火，這是一場已經發生了的災難，我們必須接受。」他想弄清火災的成因、亦望同樣事故不會重演，但不太關心誰要負責：「事情發生了就是發生了」—— 他以「ikhlas」的態度，面對政府近一年後的公開道歉。謝欣然說，那在爪哇文化中有釋懷、放下、節哀順變的意思。
+
+一直跟進外傭遺屬的謝欣然，估計 Putut 的態度與其宗教信仰有關，亦是他自我保護的方法。加上在印尼，官員做錯事時市民也無法追究，「所以佢哋都 tend to 過好自己嘅生活」。
+
+_Putut 手機仍保存一段姐姐 16 年前視像通話的片段，片長約 3 分鐘，他不時翻看。（鄧凱欣提供相片）_
+
+![Image 5](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-6-1024x683.jpeg)
+
+互為對方建屋 寄語外傭早日回鄉
+
+姐姐遺體返鄉安葬後，Putut 每周會到她墳前一次，獻花、祈禱、誦讀可蘭經，父親更是每天到訪。工權會今年 11 月再訪印尼，將 Desy 遺下來的電腦硬碟交還家人，內裡有不少她的相片、影片，Putut 珍而重之，「我很興奮地打開硬碟，又叫來朋友幫忙」。他亦不時翻看 16 年前，Desy 一段視像通話的片段。
+
+Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Putut 買下的房子。兩人原本約好，Desy 為弟弟建屋後，Putut 會再按 Desy 的設計為她建另一間屋，待 Desy 回鄉後與弟婦一起開小食店。房子仍在建造，但 Desy 已無法再回來。Desy 將 Putut 的小兒子認為乾兒子，Putut 打算將房子留給他。他現在的心願，是自己健康、事業有成，因他是家中唯一經濟支柱。他也希望跟其他外傭說：「如果你儲到錢，請回家，不要太遲。」
+
+_工權會幹事謝欣然今年 11 月再到訪印尼，將罹難外傭的遺物交給家人，Desy 弟弟 Putut 線上接受訪問。（鄧凱欣提供相片）_
+
+![Image 6](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-10-1024x681.jpeg)
+
+_被問到有什麼想跟 Desy 說，Putut 想了想後淺笑：「我肯定 Desy 現在是快樂的。」（鄧凱欣提供相片）_
+
+![Image 7](https://thecollectivehk.com/wp-content/uploads/2026/12/THY-261129-Desy-9-683x1024.jpeg)
+
+相關報道： 宏福苑大火一年｜外傭 Maryan 回鄉結婚夢碎 愛侶兌現承諾辦婚禮 向遺照許諾「永不會忘記」 宏福苑大火一年｜工傷菲傭面臨身心後遺 恐情緒失控「寧收埋」 工權會稱追討賠償或需十年八載 宏福苑大火一年｜影像記錄｜一個人的婚禮 宏福苑大火一年｜工權會訪菲傭遺屬 二姐緊抱紀念冊痛哭：只有公義能帶來平靜
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+
+> 原文出處：[宏福苑大火一年｜印傭照顧行動不便長者罹難　弟仍難接受：盼記得她為照顧對象犧牲自己](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%8d%b0%e5%82%ad%e7%85%a7%e9%a1%a7%e8%a1%8c%e5%8b%95%e4%b8%8d%e4%be%bf%e9%95%b7%e8%80%85%e7%bd%b9%e9%9b%a3/)｜授權：CC BY（見官方版權聲明）
+
+
+---
 ## 臺日「假裝」｜《集誌社》引《公開資料守則》索涉事樓宇名單　等了 48 日　機電署以「會令司法受損」為由拒提供
 
 *2026-12-11*
@@ -26,7 +102,7 @@
 
 機電署指要徵詢律政司
 
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F20261113-YIK_7949.jpeg&q=75)
+![Image 4](https://thecollectivehk.com/wp-content/uploads/2026/11/20261113-YIK_7949-1024x649.jpeg)
 
 但署方不肯提供涉事大廈名單，表示「其他資料的公開事宜，本署正徵詢律政司的法律意見」。署長潘國英同日見記者，也只公布涉 338 幢大廈、720部升降機的數據。
 
@@ -62,7 +138,7 @@
 
 記者已向機電署要求覆檢結果，並要求署方解釋，為何「披露會令司法受到傷害」？正待署方回覆。
 
-![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS08956.jpeg&q=75)
+![Image 10](https://thecollectivehk.com/wp-content/uploads/2026/11/DVS08956-1024x683.jpeg)
 
 集誌社檔案｜以「面對索償」拒披露瑪麗斜𨋢槽詳情 兩個月後調查報告卻公開
 
@@ -167,13 +243,3 @@ Enable JavaScript and cookies to continue
 Enable JavaScript and cookies to continue
 
 > 原文出處：[Just a moment...](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e9%a6%99%e6%b8%af%e4%ba%ba%e5%af%ab%e7%b5%a6%e7%81%bd%e6%b0%91%e7%9a%84%e5%ae%b6%e6%9b%b8/)｜授權：CC BY（見官方版權聲明）
-
-
----
-## Just a moment...
-
-*2026-12-09*
-
-Enable JavaScript and cookies to continue
-
-> 原文出處：[Just a moment...](https://thecollectivehk.com/%e8%86%b3%e5%bf%83%e8%be%a6%e9%a4%a8%ef%bd%9c%e6%8a%95%e6%88%bf%e7%bd%b2%e7%9f%b3%e7%a1%a4%e5%b0%be%e9%82%a8%e8%88%96%e4%bd%8d%e7%aa%81%e9%81%ad-dq-%e3%80%80%e8%86%b3%e5%bf%83%e8%be%a6%e9%a4%a8/)｜授權：CC BY（見官方版權聲明）

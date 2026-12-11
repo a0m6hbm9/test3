@@ -1,3 +1,13 @@
+## Germany: Vice-Chancellor Klingbeil to step down as SPD chief
+
+*2026-12-11*
+
+Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice-chancellor and finance minister.
+
+> 原文出處：[Germany: Vice-Chancellor Klingbeil to step down as SPD chief](https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## New AfD state premier shakes Berlin's political establishment
 
 *2026-12-11*
@@ -925,16 +935,6 @@ Despite the Trump administration's efforts to wind back solar and wind energy, a
 Amid debate on prostitution law reform, a poll shows most oppose the Nordic model banning the purchase of sex services. But a clear majority wants private fireworks forbidden.
 
 > 原文出處：[Germany news: Majority opposes ban on selling sex](https://www.dw.com/en/germany-news-majority-opposes-ban-on-selling-sex/live-80103584?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## France's Macron warns US President Trump not to interfere in election
-
-*2026-12-01*
-
-Emmanuel Macron has said the US president should not get involved in campaigning for April presidential elections. Trump has previously praised far-right candidate Marine Le Pen.
-
-> 原文出處：[France's Macron warns US President Trump not to interfere in election](https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

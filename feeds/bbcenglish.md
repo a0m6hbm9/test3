@@ -1,10 +1,10 @@
-## 'No siren, no warning': At scene of Kyiv car bomb attack
+## At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
 
 *2026-12-11*
 
-BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.
+Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
 
-> 原文出處：['No siren, no warning': At scene of Kyiv car bomb attack](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[At scene of Kyiv car bomb attack that killed Ukrainian military chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -48,23 +48,23 @@ A Japanese macaque monkey that captured the hearts of millions after being aband
 
 
 ---
-## Hundreds of head-injury claims thrown out of landmark rugby case
+## Catherine to host annual royal carol service at Westminster Abbey
 
 *2026-12-11*
 
-More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.
+The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
 
-> 原文出處：[Hundreds of head-injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## School spent £10k on mentors trained in Apprentice star's unproven technique
+## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
 *2026-12-11*
 
-Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
+The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
 
-> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,13 +78,13 @@ Where can you watch the fight, will the bars be open, and will there be trains?
 
 
 ---
-## Catherine to host annual royal carol service at Westminster Abbey
+## School spent £10k on mentors trained in Apprentice star's unproven technique
 
 *2026-12-11*
 
-The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
+Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
 
-> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +178,16 @@ The competition regulator said garages charged more in areas where there were fe
 
 
 ---
+## Hundreds of head-injury claims thrown out of landmark rugby case
+
+*2026-12-11*
+
+More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.
+
+> 原文出處：[Hundreds of head-injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## NHS contract with Palantir to cost three times original estimate
 
 *2026-12-11*
@@ -185,16 +195,6 @@ The competition regulator said garages charged more in areas where there were fe
 The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.
 
 > 原文出處：[NHS contract with Palantir to cost three times original estimate](https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Children allowed to keep gold jewellery worth €28,000 found in German woods
-
-*2026-12-11*
-
-The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
-
-> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
