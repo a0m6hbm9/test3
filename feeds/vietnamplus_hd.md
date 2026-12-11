@@ -1,3 +1,19 @@
+## 黎明兴总理：企业要真正成为创新发展的主力军
+
+*2026-12-11*
+
+2月11日下午，越南政府总理黎明兴出席以“突破行动 创造价值”为主题的2026年越南国家创新创业节（TECHFEST Vietnam 2026）开幕式。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[黎明兴总理：企业要真正成为创新发展的主力军](https://zh.vietnamplus.vn/article-post272477.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
 *2026-12-11*
@@ -30,19 +46,19 @@
 
 
 ---
-## 越南积极发挥海外侨胞资源优势 助力提升国家综合实力
+## 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
 
 *2026-12-11*
 
-第五届全球海外越南会议围绕科技创新、经济贸易、文化传承和社群建设等领域提出150多项意见、倡议和建议，进一步明确海外侨胞参与国家发展的方向。越南将加强政策完善和资源对接，推动侨胞智慧、技术、经验及市场资源转化为具体合作项目，助力提升国家综合实力。
+对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+国际合作在顺化遗产保护工作中发挥重要作用
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-> 原文出處：[越南积极发挥海外侨胞资源优势 助力提升国家综合实力](https://zh.vietnamplus.vn/article-post272464.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊](https://zh.vietnamplus.vn/article-post272487.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -59,22 +75,6 @@
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫](https://zh.vietnamplus.vn/article-post272484.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈
-
-*2026-12-11*
-
-越通社特派记者报道，当地时间12月10日下午，俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科主持仪式，欢迎越南国会主席陈青敏和越南高级代表团对俄罗斯进行正式访问。欢迎仪式后，双方举行了会谈。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈](https://zh.vietnamplus.vn/article-post272437.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -110,11 +110,11 @@
 
 
 ---
-## 黎明兴总理：企业要真正成为创新发展的主力军
+## 关于19部法律的越南国家主席令发布：大力推进权力下放 疏通发展资源堵点
 
 *2026-12-11*
 
-2月11日下午，越南政府总理黎明兴出席以“突破行动 创造价值”为主题的2026年越南国家创新创业节（TECHFEST Vietnam 2026）开幕式。
+越南国家主席办公厅12月11日下午在首都河内举行新闻发布会，正式公布越南国家主席关于颁布第十六届国会第二次会议通过的19部法律的命令。
 
 ![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
@@ -122,7 +122,7 @@
 
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
-> 原文出處：[黎明兴总理：企业要真正成为创新发展的主力军](https://zh.vietnamplus.vn/article-post272477.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[关于19部法律的越南国家主席令发布：大力推进权力下放 疏通发展资源堵点](https://zh.vietnamplus.vn/article-post272489.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -190,33 +190,17 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
-## 2026年国际艺术展——ART HANOI精彩开幕
-
-*2026-12-11*
-
-12月10日晚，2026年国际艺术展——ART HANOI（越韩艺术交流展）在河内大广场酒店（Grand Plaza）开幕，汇聚了来自越南、韩国及其他一些国家的画廊、艺术家和艺术作品。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[2026年国际艺术展——ART HANOI精彩开幕](https://zh.vietnamplus.vn/article-post272479.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -249,6 +233,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年国际艺术展——ART HANOI精彩开幕
+
+*2026-12-11*
+
+12月10日晚，2026年国际艺术展——ART HANOI（越韩艺术交流展）在河内大广场酒店（Grand Plaza）开幕，汇聚了来自越南、韩国及其他一些国家的画廊、艺术家和艺术作品。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[2026年国际艺术展——ART HANOI精彩开幕](https://zh.vietnamplus.vn/article-post272479.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -362,33 +362,17 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
-## 越南风味促进东盟文化交流
-
-*2026-12-11*
-
-12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南风味促进东盟文化交流](https://zh.vietnamplus.vn/article-post272471.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -444,11 +428,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[越南正式接任2027年APEC东道主](https://zh.vietnamplus.vn/article-post271426.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -756,6 +740,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
+## 越南风味促进东盟文化交流
+
+*2026-12-11*
+
+12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南风味促进东盟文化交流](https://zh.vietnamplus.vn/article-post272471.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 将越南三地美食与OCOP产品推向国际友人
 
 *2026-12-11*
@@ -769,22 +769,6 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[将越南三地美食与OCOP产品推向国际友人](https://zh.vietnamplus.vn/article-post272456.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 让越南语在多元文化背景下薪火相传
-
-*2026-12-10*
-
-在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[让越南语在多元文化背景下薪火相传](https://zh.vietnamplus.vn/article-post272409.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

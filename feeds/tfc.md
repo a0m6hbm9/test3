@@ -2178,7 +2178,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 近期網路流傳訊息，聲稱投票時要注意選票有無被工作人員劃記，否則可能變廢票。經查證，傳言挪用自美國期中選舉期間流傳的不實訊息，與台灣即將進行的九合一選舉無關。針對「選務人員作票」相關傳言，中選會強調，選務人員主要由公教人員、警察、跨政黨監察員組成，過程公開透明可受監督。
 
-![查核報告封面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=1)
+![查核報告封面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=75)
 
 網路近期流傳「輝達總部確定不來 松南基地開發變了」的圖卡，貼文附上的文章引用台北市議員許淑華質詢北市產發局的內容，指稱「松南基地」將轉作AI產業聚落。經查證，網傳連結文章出自內容農場，且引用今年4月22日舊新聞，當時已確認輝達總部落址北士科，松南營區變更用途並非受輝達近況影響。
 
@@ -2714,7 +2714,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 而「娜英」父親最後一次接受媒體訪問，則是在趙斗淳出獄前夕，為了搬家一事募款。他在2020年11月接受韓國Channel A 採訪時 ，除了提到擔心被趙斗淳報復、會有人身安全隱憂外，也希望「社會不要再持續關注此事」，就此淡出公共視野。
 
-![娜英父親在2020年接受最後一次訪問，就此不再公開透露女兒近況。（翻攝Channel A）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-3.jpg&q=1)
+![娜英父親在2020年接受最後一次訪問，就此不再公開透露女兒近況。（翻攝Channel A）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-3.jpg&q=75)
 
 查核中心協請駐韓獨立記者楊虔豪檢視近年韓媒報導，他綜合各家媒體報導後指出，關於「娜英」升學、職涯的公開資訊，目前只有2017年希望考取醫科大學，以及2019年想往心理諮商的目標努力兩項。換句話說， 目前沒有可信賴的正式來源提到她「讀哪個科系」、「正式成為醫師」的消息。
 
@@ -3112,7 +3112,7 @@ AI科技也提升了此類訊息的可信度，透過快速生成、大量堆疊
 
 然而， 多項證據顯示，上述的說法是虛假的 。
 
-![俄羅斯媒體報導宣稱中國拒絕烏克蘭延後償還高達308億美元的債務。（aif.ru）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154995_3.jpg&q=1)
+![俄羅斯媒體報導宣稱中國拒絕烏克蘭延後償還高達308億美元的債務。（aif.ru）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154995_3.jpg&q=75)
 
 首先，俄羅斯媒體所稱的「中國新聞媒體搜狐」（sohu.com），並非類似BBC或路透社、具有編輯把關機制的新聞媒體。搜狐是一家中國大型網路企業，旗下包括網路搜尋、影音平台、線上遊戲與新聞內容聚合服務等，其規模與服務性質更接近Google的多元網路服務。
 

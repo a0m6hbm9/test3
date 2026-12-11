@@ -238,7 +238,7 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aCVXvFcB--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
@@ -322,7 +322,7 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aCVXvFcB--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
@@ -526,8 +526,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
 > 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese-featured/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -616,7 +614,7 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gboJ3ZqQ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75)
+![cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75)
 
 ![Child with sand on his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
@@ -3118,7 +3116,7 @@ Hipkins难以掩盖自己的失望情绪，同时也将工党当前的局面归�
 
 Hipkins接下来将暂时"沉寂"，等待新政府组建完成。并且工党在这之后也会进行复盘，对这次大选和整个竞选期间的问题进行内部反思。
 
-![Labour leader Chris Hipkins.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fYSQm4xA--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEI395_Image_jfif?w=800&ssl=1&quality=75)
+![Labour leader Chris Hipkins.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75)
 
 RNZ / Samuel Rillstone
 
@@ -3272,7 +3270,7 @@ Dudgeon说，一些移民在申请签证时需要支付英语语言培训费用�
 
 “每位移民可以获得的英语课程学习专款金额，取决于他们申请签证时的英语水平，以及他们当时向新西兰移民局缴纳的金额。”Dudgeon说。
 
-![Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--27fn5x2y--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KQX43H_GillianDx2_jpg?w=800&ssl=1&quality=75)
+![Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--27fn5x2y--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KQX43H_GillianDx2_jpg&q=75)
 
 新西兰高等教育委员会副首席执行官Gillian Dudgeon。
 
@@ -3284,7 +3282,7 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者群体中，这一增长则更加明显。同期，华人学习者人数增加了20.9%，总体课时数则增长了8.4%。
 
-![Browns Bay Senior Citizens Association](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Qeo91l0r--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF00TV_20261118_0S8A9139_jpg?w=800&ssl=1&quality=75)
+![Browns Bay Senior Citizens Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Qeo91l0r--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF00TV_20261118_0S8A9139_jpg&q=75)
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
@@ -3348,7 +3346,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 坎特伯雷博物馆副馆长Sarah Murray在RNZ的早间新闻节目中表示，这是一个探索新西兰、中国和中美洲的玉石和碧玉传统有哪些共同之处，以及它们各自的独特之处的绝佳机会。
 
-![Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--63BQe4Lu--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFYEDQ_20180202_120340_jpg?w=800&ssl=1&quality=75)
+![Canterbury Museum Collections Assistant Emmy Boyce working on the binding for a toki.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--63BQe4Lu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEDQ_20180202_120340_jpg&q=75)
 
 坎特伯雷博物馆藏品助理Emma Boyce在工作中。
 
@@ -3466,7 +3464,7 @@ Gluckman在提到中间派的"空心化现象"时表示，传统的MMP制度无�
 
 奥克兰大学媒体与影视研究学教授Neal Curtis把注意力经济描述为一种信息总量过载、但人们能够保持专注的能力却"不断下降"的局面。
 
-![Auckland University arts professor Neal Curtis](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lQdFxGtX--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4L0UIC3_neal_jpg?w=800&ssl=1&quality=75)
+![Auckland University arts professor Neal Curtis](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lQdFxGtX--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4L0UIC3_neal_jpg&q=75)
 
 Curtis表示，之所以称之为注意力经济，是因为企业依靠吸引顾客的注意力来销售产品。
 
@@ -3506,7 +3504,7 @@ McLauchlan今年早些时候在【听众】杂志刊发的一篇文章中提到�
 
 他认为，政客们数十年来对短期政治胜利的过度关注，导致了民主政体和经济的失能。
 
-![Danyl McLauchlan.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--HoBgBH-O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp?w=800&ssl=1&quality=75)
+![Danyl McLauchlan.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--HoBgBH-O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp&q=75)
 
 时政专栏作家Danyl McLauchlan。
 
@@ -3520,7 +3518,7 @@ Gluckman在大选后接受RNZ采访时表示，这次结果印证了他此前的
 
 他认为，这类"大难题"不应该在"三年一届的政治周期中"用短期手段干预。"我们新西兰迫切地需要一些具备长远眼光的思考。"
 
-![Veronica Tawhai.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gf3MwHkt--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4JEUEYP_Veronica_Tawhai_webp?w=800&ssl=1&quality=75)
+![Veronica Tawhai.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gf3MwHkt--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JEUEYP_Veronica_Tawhai_webp&q=75)
 
 Supplied / Huia Publishers
 
@@ -3556,7 +3554,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
 
-![An empty primary school classroom.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--92A6iRp0--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NGCMQB_image_crop_75112?w=800&ssl=1&quality=75)
+![An empty primary school classroom.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--92A6iRp0--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NGCMQB_image_crop_75112&q=75)
 
 奥克兰一所特许学校（Charter School）近日发生一起涉嫌教师拍打学生的投诉事件。这一事件也引发相应讨论，在法律允许的范围内，教师究竟在何种情况下被允许与学生发生身体接触。
 
@@ -3608,7 +3606,7 @@ Hurst表示，在日常校园生活中，教师及其他学校的教职工人员
 
 这些规定适用于包括特许学校在内的学校，早教机构则受另一套独立监管制度的约束。
 
-![Sean Teddy, chief executive of Charter School Agency.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1uccT0h---/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4M3L2M9_SeanTedd_jpg?w=800&ssl=1&quality=75)
+![Sean Teddy, chief executive of Charter School Agency.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1uccT0h---%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M3L2M9_SeanTedd_jpg&q=75)
 
 特许学校管理局首席执行官Sean Teddy。
 
@@ -3630,7 +3628,7 @@ Teddy说："我们会定期监督特许学校办学机构是否遵守合同规�
 
 教育部的Hurst则表示，学校有责任处理涉及教职员工行为的投诉，并可在适当情况下将有关事件转交警方、新西兰儿童事务机构Oranga Tamariki，或教师委员会。
 
-![Patrick Walsh, chair of the Teaching Council](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Z3dIbeis--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEX7VI_Patrick_Walsh_photo_png?w=800&ssl=1&quality=75)
+![Patrick Walsh, chair of the Teaching Council](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Z3dIbeis--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEX7VI_Patrick_Walsh_photo_png&q=75)
 
 新西兰教师委员会主席Patrick Walsh。
 
@@ -3756,7 +3754,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
-![Auckland mayor Wayne Brown during his interview with CGTN in China.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jiBA1r3b--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEXAWL_Screenshot_2026_11_19_112813_png?w=800&ssl=1&quality=75)
+![Auckland mayor Wayne Brown during his interview with CGTN in China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jiBA1r3b--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEXAWL_Screenshot_2026_11_19_112813_png&q=75)
 
 奥克兰市长Wayne Brown接受中国官方电视媒体的长时专访的节目日前播出，他在节目中称，惠灵顿方面虽然与美国结盟，但奥克兰支持中国。
 
@@ -3784,7 +3782,7 @@ Brown在采访中几乎忘记了自己的公职身份。
 
 "我之前几任市长都当过政客。"他说， "（但）我不一样，我是从基层干起来的总理--呃不，最大城市的市长。"
 
-![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Klto-Mi4--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JOND4B_Image_160_jpg?w=800&ssl=1&quality=75)
+![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Klto-Mi4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_160_jpg&q=75)
 
 RNZ / Marika Khabazi
 
@@ -3838,9 +3836,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vuhVplnd--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_russell_palmer_profile_tight_2026_png&q=75)
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--SzASk6B9--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEZAQH_IMG_0984_JPG_16x10_jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--SzASk6B9--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEZAQH_IMG_0984_JPG_16x10_jpg&q=75)
 
 46名专家学者日前公开呼吁政界人士对混合成员比例选举制度（MMP）进行紧急改革，避免未来出现不符合民主原则的大选。
 
@@ -3858,7 +3856,7 @@ Geddis说，毛利党带来的4个超额席位，是竞选期间通过有意引�
 
 "民主制度真的不应该这样运作，也绝对不是MMP制度应有的运作方式。"
 
-![Andrew Geddis is a law professor at University of Otago.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Or8Reecl--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JWMKWX_Andrew_Geddis_website_photo_1300x760_png?w=800&ssl=1&quality=75)
+![Andrew Geddis is a law professor at University of Otago.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Or8Reecl--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JWMKWX_Andrew_Geddis_website_photo_1300x760_png&q=75)
 
 Rashbrooke警告称，今年大选这种情况在未来可能会变得常态化。
 
@@ -3874,7 +3872,7 @@ Geddis表示，有些人可能会认为，政客本身不应该亲自设计选�
 
 今年大选期间，亿万富翁Harry Mowbray就发起了一场明确表示要削弱MMP制度的活动。他说这个选举制度"糟糕透顶"，因为它确保了少数派在国会的政治权力。
 
-![Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--yiNgATA1--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFN04J_harry_mowbray_scaled_webp?w=800&ssl=1&quality=75)
+![Harry Mowbray was known as an organic dairy farmer, then as the patriarch of the billionaire Zuru family – and now finds himself a conservative political activist. Photo: Supplied](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--yiNgATA1--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFN04J_harry_mowbray_scaled_webp&q=75)
 
 不过，Mowbray本人更倾向于一种类似并立制（Supplementary Member System）的选举制度。但这种制度的民意代表性较低，并且地方选区对国会产生过大的影响。
 
@@ -3894,7 +3892,7 @@ Rashbrooke说，不应因为MMP制度存在缺陷就因噎废食。
 
 "这就有点像--比如说你有一栋非常坚固的房子，屋况整体很好，但你刚刚发现它存在一个很小的缺陷……有些地方需要补一补，有些地方需要修一修，但房子整体地基仍然是相当坚固的。"
 
-![Writer and researcher Max Rashbrooke](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--viz3vgaF--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JMVUT5_Max_Rashbrooke_4F0A0111_jpg?w=800&ssl=1&quality=75)
+![Writer and researcher Max Rashbrooke](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--viz3vgaF--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JMVUT5_Max_Rashbrooke_4F0A0111_jpg&q=75)
 
 RNZ / Cole Eastham-Farrelly
 
@@ -3928,7 +3926,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
-![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--CG-9E1E4--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JOND4B_Image_159_jpg?w=800&ssl=1&quality=75)
+![Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--CG-9E1E4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_159_jpg&q=75)
 
 奥克兰市长Wayne Brown日前称，新西兰的MMP选举制度已经行不通，是时候"考虑新出路了"。
 
@@ -4042,9 +4040,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TvM0daYW--/w_32/f_auto/q_auto:eco/4JL2MDH_gyles_beckford_profile_tight_2026_png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TvM0daYW--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JL2MDH_gyles_beckford_profile_tight_2026_png&q=75)
 
-![Composite of hand pumping fuel, money and cars.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vh8b_oGt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JR7QUQ_fuel_pump_price_jpg?w=800&ssl=1&quality=75)
+![Composite of hand pumping fuel, money and cars.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vh8b_oGt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JR7QUQ_fuel_pump_price_jpg&q=75)
 
 最新数据显示，尽管10月份食品价格有所下降，但上涨的油价冲抵了这部分价格回落，继续对新西兰居民生活成本构成压力。
 

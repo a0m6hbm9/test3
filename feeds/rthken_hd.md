@@ -1,10 +1,10 @@
-## Farm minister Amran chosen as Indonesia vice-president
+## Farm minister Amran chosen as Indonesia vice president
 
 *2026-12-11*
 
 Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Fri...
 
-Farm minister Amran chosen as Indonesia vice-president
+Farm minister Amran chosen as Indonesia vice president
 
 2026-12-11 HKT 21:23
 
@@ -16,7 +16,7 @@ Indonesia's parliament selected a businessman-turned-minister to serve as vice p
 
 Edited by Edmond Fong
 
-> 原文出處：[Farm minister Amran chosen as Indonesia vice-president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Farm minister Amran chosen as Indonesia vice president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---

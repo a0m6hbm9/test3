@@ -1,3 +1,33 @@
+## Nazis in video games: What they can teach us about history
+
+*2026-12-11*
+
+Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
+
+> 原文出處：[Nazis in video games: What they can teach us about history](https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## How strong is Hamas in Gaza after years of war?
+
+*2026-12-11*
+
+More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.
+
+> 原文出處：[How strong is Hamas in Gaza after years of war?](https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Myanmar genocide ruling exposes limits of international law
+
+*2026-12-11*
+
+The UN's highest court has found Myanmar responsible for genocide against the Rohingya, but enforcing its landmark judgment will require a degree of international cooperation that remains elusive.
+
+> 原文出處：[Myanmar genocide ruling exposes limits of international law](https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## What does China want to achieve at Trump's G20 summit?
 
 *2026-12-11*
@@ -165,36 +195,6 @@ Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after 
 Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
 
 > 原文出處：[Gadi Eisenkot: A former IDF general and Israel's new prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Why India and Bangladesh walked away from Ganges water sharing pact
-
-*2026-12-10*
-
-India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.
-
-> 原文出處：[Why India and Bangladesh walked away from Ganges water sharing pact](https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## UK bans visas for Eritrean nationals over refused migrant returns
-
-*2026-12-10*
-
-It marks the first time Britain has imposed a visitor visa ban on nationals of an entire country over a lack of cooperation on deportations.
-
-> 原文出處：[UK bans visas for Eritrean nationals over refused migrant returns](https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## El Niño has hit hard, and it's not over yet
-
-*2026-12-10*
-
-As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
-
-> 原文出處：[El Niño has hit hard, and it's not over yet](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-and-it-s-not-over-yet/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

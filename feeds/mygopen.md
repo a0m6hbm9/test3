@@ -42,6 +42,48 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+## 【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段
+
+*2026-12-11*
+
+網傳高市早苗就馬喰町駅命案痛批中國？影片實為她於 2024 年 9 月 19 日評論深圳日本人學校殺童案的演說，並非近期拍攝。
+
+原始謠傳版本： 或這個版本： 並在社群平台流傳： 查證解釋： 資料來源： 自民党 - YouTube - 轉角國際 - 延伸閱讀：
+
+（1）網傳影片拍攝於 2024 年 9 月 19 日，當時廣東深圳發生日本人學校殺童案，高市早苗有公開表達憤怒。（2）截至本次查核報告上架前，高市早苗並未對 2026 年 11 月 30 日發生的馬喰町駅命案發表評論。
+
+網傳「高市早苗痛批中國威脅」的影片及訊息，內容聲稱近期在日本馬喰町駅發生 19 歲女大生遭中國留學生推落月台的事故，日本首相高市早苗近期公開表達憤怒，並痛批中國政府威脅。經查證，網傳影片拍攝日期實為 2024 年 9 月 19 日，並非近期拍攝；當時的時空背景，是自民黨黨魁選舉期間舉辦的演說會，而 9 月 18 日中國深圳剛發生日本人學校殺童案，高市早苗是對當時案件發表看法。截至本次查核報告上架前，高市早苗並沒有公開評論馬喰町駅命案，網傳訊息不正確。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhZ-54m5-ULFX-w1O_NVvLb-5FrPOXHE3sBPOhodt4Anh3P-Lg-WSpGWB3BrhLPxOAO6B2emsNAzRshTFEAEgGxhVWXWFvf5UpUOObn2XlusMT5RQwQFJGTp7eAuyxPRN9aLs0Cq9Fm4vvYdg3B5CfKDjP_ZI35tRUHJyUsEVcOvngPxqrILtcxpir40DU%2Fs1600%2Fsocial-cover-1796997495420.png&q=75)
+
+網傳高市早苗譴責中國政府威脅的演說畫面？
+
+日本首相高市早苗痛批中國政府威脅：我想現在大家對中國政府時局非常憤怒、我也是一樣、真的夠了、中國留學生被捕之後，中國政府一直拒絕事實介紹和背景調查，一想到逝去無可替代的孩子，一想到那些家屬的心情、我就萬分痛苦、我希望還有哪些被中國政府扣押的日本人盡快被釋放、請國會盡快通過反間諜法。中國政府的專制統治與人權問題，不僅引發中國民眾的不滿，也令許多日本民眾深感憂慮與憤怒。從日本公民在中國遭拘押，到日本小學生在深圳遇襲身亡，這些事件引發了日本社會對公民安全及中日關係的廣泛關注。這次中共官2代留學生又殺害19歲日本女學生，把憤怒推倒了最高、中共政府和習近平一定必會向日本政府和大和民族人民謝罪。
+
+高市早苗表態：“對中國當局感到難以估量的憤怒！真的夠了！”
+
+![社群流傳的高市早苗演說貼文截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj22pKcUGKK0yGQjCiUSxQomIuX0luoMMG2DdYE_E4jh8HOcFPt8paqsbpyCKjeAZplgxpH5d-6bQ5vt6d8K_95dVQNjNDWmKX-oIwAIZFz4zAuvWz61p3X9uK5s_REI2n7Ha2G0qP-FVWhDAdP3Uqtmc_UZlV4ZnijYKT3wMHfW-54osYN_C5ijLn-drE%2Fs1600%2Fclipboard.jpeg&q=75)
+
+MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影片在 Facebook、X、Threads 等社群平台流傳，聲稱是自日本馬喰町駅發生 19 歲日本大學生遭中國留學生推下月台身亡後，首次在公開場合表達對中共的憤怒。 根據影片浮水印，可以確認作者是影音平台 TikTok 用戶「」，不過以「@ai_news7」進行搜索，發現 TikTok 上確實有同名用戶，但該用戶發布的影片皆為阿拉伯文，最新一部影片是 2025 年 9 月發布，並沒有找到網傳影片，推測可能已遭刪除或下架。 以「高市早苗、馬喰町駅」等關鍵字進行搜索，並沒有找到高市早苗有針對此事發布看法，檢視官方網站，也沒有找到相關聲明，可以得知網傳影片可能不是近期拍攝的畫面。 進一步檢視影片細節，第 1 秒有拍到高市早苗所站之處下方看板有「…は『誰』を求めるか?」的文字，以此進行搜索，發現這是日本於 2024 年舉行黨魁選舉時的口號，完整文字應為「時代は誰を求めるか？」。 以「高市早苗、時代は誰を求めるか？」進行搜索，，這是自民黨黨魁候選人於秋葉原舉辦的演說會，1：07：32 開始，即為網傳影片原始出處。 檢視 2024 年 9 月與中日有關的新聞，確認於 9 月 18 日發生一起 10 歲日本男童遭殺害的命案，而網傳影片即為高市早苗當時對於該事件的評論。 總結來說，網傳影片是 2024 年 9 月高市早苗評論深圳日本人學校殺童案的演說，截至本次查核報告上架前，高市早苗並未對馬喰町駅發生的命案發表看法，網傳訊息不正確。
+
+可以找到（ANN News）於 2024 年 9 月 19 日在官方 YouTube 頻道發布的影片
+
+![2024 年高市早苗原始演說影片截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixQiMPmw_8Io2Is81NPOcYIeDWHUouvS-ofv0UO-Mty4IFqqPN-1tckwO-ALgBM5S3tKS-NQV-vTYr2UQt4apUpbzAPUs-EOl9R6r0lqDTWP6ggrnTZgxCwZ5IyEHrcpA7S6dbbg8RpyBY_ze09s1jpr2rM4Kk0hLujVER5F_pYI9sKa03WsjkWPBxlXc%2Fs1600%2Fclipboard.jpeg&q=75)
+
+時代は誰を求めるか？ 自民党総裁選2024「THE MATCH」について
+
+【ライブ】自民党総裁選 立候補者9人 秋葉原で熱戦！【LIVE】ANN/テレ朝
+
+深圳日本人學校殺童案：中國918「國恥日」的仇恨現象？
+
+【查證】川普與高市早苗在G7晚宴爆口角？其他領導人勸架？還原外媒轉載脈絡
+
+【錯誤】網傳日本高市早苗首相年輕時演唱的影片？實為日本歌手城南海
+
+> 原文出處：[【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段](https://www.mygopen.com/2026/12/jp-match.html)｜授權：公益目的無償授權（非標準 CC 條款）
+
+
+---
 ## 【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響
 
 *2026-12-10*
@@ -4187,47 +4229,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「寶島地
 政院通過《性別平等工作法》、《就業保險法》部分條文修正草案 建構友善生養及職場環境 協助勞工兼顧家庭與職涯
 
 > 原文出處：[【易誤解】移工婚假14天、產假12週10/1起上路？勿混淆適用對象！產假延長未生效](https://www.mygopen.com/2026/10/marriage-leave.html)｜授權：公益目的無償授權（非標準 CC 條款）
-
-
----
-## 【錯誤】張忠謀告別信？講黃仁勳保護台灣和蔣萬安送鑰匙？非真實訊息！多段落拼湊文章
-
-*2026-10-01*
-
-原始謠傳版本： 並在社群平台和 LINE 流傳： 查證解釋： 延伸閱讀：
-
-網傳文章是由 3 段不同時期出現的文字組合而成，不是張忠謀的公開信。
-
-網傳「英雄謝幕 張忠謀的告別信」、「有人說：黃仁勳可能是用另一種方式在保護台灣。」、「蔣萬安送了一把打不開門的鑰匙」的主題文章。經查證，該訊息實為拼湊內容，集結了三個不同時間點出現的網路段落。其中「張忠謀告別信」相關文字，過去已被證實為假藉贈送自傳名義誘騙個人資料的詐騙手法，並非真實訊息。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgxox7o-JxYqQIQNTSsXpfo12eEuMFUIOrAQhEyMvRoDJ1aRrFpq5bBnj93YWogGSyBzcIJXhdw5krVCFf78yhxRbqvD6ZSO_6yMr7wHUtyjbBUm7PdFfY4ChxhaeZ4o8nNdt5F0GZ8OcunbEJPLKNvzWqiEhzOWwfpOceyyrtHQkE4HOA39Ls8yr6rduw%2Fs1600%2Fsocial-cover-1790835179617.png&q=75)
-
-張忠謀的告別信？講黃仁勳保護台灣和蔣萬安贈市鑰？
-
-英雄謝幕 張忠謀的告別信 我已經九十四歲了，這些年身體的訊號，越來越清楚地告訴我時間不多了，五年內我做了三次心臟手術，糖尿病讓我學會節制，也讓我明白人能留下的不是財富而是選擇。 ------～ ----- ～---- 我留給台灣的最後禮物我的自傳，不是關於成功的故事，而是關於「責任」與「選擇」的記錄，為這片土地再做一次貢獻，願每位仍在努力的“台灣人”，都能在這本書裡，看見屬於自己的信念。 ～近日影片中看到他坐著輪椅，滿臉歲月鑿出來的滄桑，此刻「金錢」顯得一如塵埃，與我輩凡人何別？～ 老話中肯「當下」才是自己真正擁有的！人生最大的公平，第一項就是每個人都會死，第二項就是沒有可以帶走，任何一切自己所擁有的東西，每個人都會經歷生老病死，唯一可以留存的就是自己的思想。 天地雖闊，但不留我身，宇宙雖大，我如微塵，我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。 我最近聽到一個很有意思的觀點。有人說：「黃仁勳可能是用另一種方式在保護台灣。」 一開始我覺得有點誇張。後來想想，好像也不完全沒道理。過去大家都說台積電是護國神山，因為全世界都需要台灣的晶片。 但現在進入 AI 時代後，台灣的重要性已經不只是晶片。從台積電、鴻海、廣達、緯創、緯穎到台達電，幾乎整條 AI 供應鏈都有台灣的身影。 而把這些企業串起來的人，正是黃仁勳。他沒有喊口號，也沒有談政治，沒跟各級政府首長碰面。但他讓全世界最熱門的產業，越來越離不開台灣。 所以我突然想到一件事，真正提升一個國家安全感的，不一定是武器。有時候是讓全世界都需要你。因為當你的存在跟全球經濟、科技和產業發展綁在一起時，你的價值自然會被看見。 當然黃仁勳首先是商人，我們不知道他是否真的把保護台灣當成使命。但有件事很現實，如果他不相信台灣的未來，就不會持續把研發資源、人才和投資放在這裡。嘴巴上的支持很容易，願意把數千億美元市值的未來押在台灣身上，才是最昂貴的表態。 有時候我甚至覺得，黃仁勳送給台灣最大的禮物，不是 AI，而是讓全世界再次看見台灣的重要性。 年輕時總以為，招商廣告要在大會議廳，招開記者說明會，生意要在酒店談，合約要在包廂簽，成功人士都要左手洋酒、右手雪茄。看見黃仁勳後才發現，真正的大老闆逛台灣庶民夜市吃小吃，坐在板凳喝台啤，談上億生意，用台啤決定世界的未來。 畢竟有實力的人，到哪裡都是會議室。沒實力的人，就算坐在總統套房打算盤，或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。 蔣萬安送了一把 「打不開門的鑰匙」、 一幅藏著玄機的書法，硬是讓黃仁勳當眾說出那句：「台灣，永遠是我的家」這短短幾分鐘的同框，外行人看的是熱鬧，內行人看的是蔣萬安那份藏都藏不住的高情商。 一個是臺北市長，一個是被全世界尊稱為「AI 教父」的黃仁勳。兩個人站在一起，你會發現，蔣萬安幾乎每一個動作，都是衝著黃仁勳這個人、量身設計的。 先說一個小細節，那天他特地用英文致詞。這不只是客套，而是一種「我願意走進你的世界、跟你站在同一個頻率上」的尊重。 兩人一見面就來了個大擁抱。但真正見真章的，是送禮。蔣萬安先遞上象徵城市最高禮遇的「臺北市市鑰」，意思是——歡迎輝達深耕臺北，也歡迎臺北成為輝達的另一個家。 黃仁勳接過手，幽默地回了一句：「那門在哪裡？」全場瞬間笑翻，換作一般人，大概就跟著乾笑帶過了。但蔣萬安想都沒想，立刻接住這顆球——他說，這可不是普通鑰匙，它是「Powered by accelerated computing」，由加速運算驅動，能開啟所有機會的大門。短短一句，把輝達最核心的 AI 精神，神不知鬼不覺地，縫進了這份禮物裡。黃仁勳秒接梗： 「那我以後，可以開啟任何一扇門了。」 你一句我一句，那節奏，漂亮得像一場排練過千百遍的對手戲。而真正的殺手鐧，是第二份禮物，一幅他親手寫的書法，上頭八個字： 「日月同輝，飛黃騰達。」「日月同輝」，是說輝達像日月一樣，照亮全世界。「飛黃騰達」，除了祝企業一飛沖天，那個「黃」，正好對上黃仁勳的姓；而「輝達」兩個字，也悄悄藏在最後。 名字、企業、祝福， 全揉進這短短八個字裡，而且，是一筆一畫，親手寫下的。一個站在世界科技頂端、什麼大場面沒見過的人，接過這份禮物時，眼神，是真的被打動了。 黃仁勳一個勁地稱讚：太美了，非常有意義，也非常令我感動。 接著，他說了那句讓無數台灣人聽了會鼻酸又驕傲的話「台灣，永遠是我的家。」蔣萬安幾乎是立刻接話：「歡迎回家，恭喜。」 短短四個字剛剛好。沒有多餘的客套，卻把那份「這裡，始終等你回來」的心意，穩穩接住。你會發現，蔣萬安真正厲害的是：讓一個世界級的人物，在眾人面前卸下身段，認認真真地說出那句：台灣是我的家。說到底，能讓人記住你的，從來不是你講了多少漂亮話，而是對方有沒有真切地感覺到— 你，是真的有把他放在心上。 換作是你，蔣萬安這次的應對，最打動你的是哪一個瞬間 ？
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj_nBLf76uncZiFai-sN2QvKD30Amn394Yx8XtdRnCTWbdIRbM7ODB18H9muE3zAzmRi9GFRddRKZhkx-DspAzwIwfMNKzsDm7gWQD5T1tOryNal5jkvtYJygQwHAEVeSJaSaosK5kEzGs2axomFubUwSoB9W_VXFt46NXfDL0BucuPlYW2QrZZ2chBfRY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-01%2520%25E4%25B8%258B%25E5%258D%25882.04.22.png&q=75)
-
-（一）檢視網傳文章，以關鍵字反搜後可知，內容大致可以分成 3 個段落，在不同時期出現在網路上，首先，第一段是「英雄謝幕 張忠謀的告別信......我們都是時間的旅人，祝福大家都能在神的愛中瀟灑過有意義一生。」這段 MyGoPen 在 2026 年 2 月就已經查證過，，只不過這次重新排列再加上一小段新的內容。（二）第二段是「我最近聽到一個很有意思的觀點......或到民間宮廟上香禱福發財假虔誠，也只是換個地方吹牛逼而已。」，像是 6 月 3 日就已經出現在 ，6 月 5 日再被轉傳到 。而其中最後兩段是挪用自 6 月 4 日的 Facebook 貼文。（三）第三段是「蔣萬安送了一把『打不開門的鑰匙』......蔣萬安這次的應對，最打動你的是哪一個瞬間 ？」描述台北市長蔣萬安 2026 年 5 月出席輝達（NVIDIA）台灣員工大會和黃仁勳的真實互動。根據「Cofacts 真的假的」的資料庫紀錄，這段的，開始流傳完全相同的版本；，Facebook 上出現 AI 生成的圖卡。（四），「Cofacts 真的假的」的資料庫紀錄顯示，出現了將前述一、二段結合在一起的文章；直到 9 月29 日，再度變形成一、二、三段通通混在一起的此次網傳版本。網傳文章為跨時期拼湊的虛構內容，集結了過去流傳的社群貼文與詐騙文案，並非張忠謀的告別信或公開信。其中關於「張忠謀自傳」的段落，更已被證實為假借贈書名義誘騙民眾個人資料的詐騙手法，請民眾切勿輕信或轉傳。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh6KszFzPlObyl-Nusn8zsnHspKVtu17wkWFdAqhy8JVjX0FPRrAu6qgZxCGlDIXgOSwZ68B0jGBJowo9u0SRfQlqyyn3wSxlxzia4UL_o1TTyn5XA8P9xh-9HzYjwwunjHe5lASJ0hKayrQl1c8Hc2K2_k1yyt9dz2QkLndqwgZK2oJ2ZcibcKRClJvzA&q=75)
-
-最早至少在 2025 年 11 月 18 日就已經開始流傳，是以贈書為名義誘騙民眾個資的冠名文案
-
-主要敘述黃仁勳和台灣，相同內容最早至少在 2026 的 6 月就出現在社群平台
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjCNB2clFHeUg8usEsxGDTaWhIDcjLJyinPTJywLAsTOkqOI2XTxnzus0eC05Wrv1IyXYhEIVJZitKi6IFngVC8djxgM45QlffmuMarFULG5ngkW9cdb7uD1iYRrkU-kexFhg-nDoEBTZa8Wf5Tn7CrC1eQpmVoNHfw3kdRa-GlbkoI17pUaL70u85TXsk&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEg-Z9WewL4SRvrXkpk2aIhuEpp9G95TQbABG16x5MXq38eqo6BhBmuWGsfkc6Kgf9-LCcc1LZd7Bbx1CYPAc2GH2dSdfJJbY0RkveCQA1SquExwGGI-g7IEYxIYqY67r41aUG_3TlYcHiilxV8gHi6sWFDvtAquZ3zAiwxzf_EUe1vI_PFG_i4GoHQI6d0&q=75)
-
-相似版本至少在 2026 年就出現在網路上
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEh3lxcMio3BFic7Yfw1CEUPR3lPpUTczvbaSSEfhLrbq7bw0j6Z5XELY_gPYcqhelu5YUuqcQDZHQs-u8r3aPSVQ730hFVvgKAMtc0wKtEyEOd5Oml9kte4yhlveOWtsWvfbDREqyNcB2BwUe5f45win3mgIamABkt8g_TC0nLk2SdPcbyEfIWkU3Dlc84&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgfqxRSKVJPzXo43mlxsVoagj-ByicexKuSho_YMq1CXQwKm0BG8iKwxUCx5PDDbEE_7t5IvXWf_oQ5kMRfWndE_Q2uRLYqF0myPlfEbAnkUkVE5ESBoDH4FDoRIsow53LC0M_EiALywi3yPovvMgTKS3PNZgp8wg0t2yUQdGnbvMcltmxaCLxppdZDbXc&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgZnaFDGljzifUAmfznDQ19S7-dyQ4xuX6ubAsPCJXuo_unSRpJ78A5I8ASJv3oc4suGOVN9tt8R8Eyrb6nQ7GbCg6bd1d5NMweSi-ByXehZ1zuDZ7G2xOKGcjB5P9yfccrAbkwjeeEd2RMZdEWGJdQnUpZOEW-7TS9QyyuvFJzWfC1OqVCFdsdiTxYxGs&q=75)
-
-【錯誤】網傳台積電英雄張忠謀的告別信？留給台灣的最後禮物？假借冠名的虛構文章
-
-> 原文出處：[【錯誤】張忠謀告別信？講黃仁勳保護台灣和蔣萬安送鑰匙？非真實訊息！多段落拼湊文章](https://www.mygopen.com/2026/10/morris-msg.html)｜授權：公益目的無償授權（非標準 CC 條款）

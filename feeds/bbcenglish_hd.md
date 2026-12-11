@@ -208,13 +208,13 @@ Most athletes never develop the condition, but a theory is that people capable o
 
 
 ---
-## UK economy stalls in October but overall growth robust
+## Oil price falls to lowest since August on US-Iran war peace hopes
 
 *2026-12-11*
 
-The economy failed to grow in October, which was weaker than analysts had expected.
+Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.
 
-> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

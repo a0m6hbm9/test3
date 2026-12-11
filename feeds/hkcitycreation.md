@@ -1614,7 +1614,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 編輯呂家俊領獎時多謝身在三藩市的作者徐子君，在美國發掘出一個很好的華人故事，並選擇相信香港出版：「其實她可以有很多選擇，很多地方都可以出版，但她相信我們香港出版。」他再次領獎時提到，很多人本來不是出版業出身，但就在某一個時代進入了這個行業，找到自己喜歡的事情，哽咽地勉勵說，在香港獨立出版並不孤單，身邊有很多並肩作戰的朋友。
 
-![《法庭線》去年出版《法庭新聞怎麼做？》奪得「獨立書店推薦大獎」季軍。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004327.jpg&q=1)
+![《法庭線》去年出版《法庭新聞怎麼做？》奪得「獨立書店推薦大獎」季軍。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004327.jpg&q=75)
 
 集中法庭新聞的媒體《法庭線》去年出版《法庭新聞怎麼做？》奪得「獨立書店推薦大獎」季軍。創辦人之一陳婉婷出席頒獎禮領獎，形容得獎是很大的鼓舞，幾年前有很多記者不知道採訪條路如何行下去，很多出版人和記者，就像文字的農夫，來到今天仍有一片田，努力耕作，多謝大家的支持，尤其現在做獨立媒體很需要讀者支持。
 
@@ -2042,7 +2042,7 @@ The Surreal Times／PEN SO ARTLAB
 
 ![22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F22.jpg&q=75)
 
-![23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F23.jpg&q=1)
+![23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F23.jpg&q=75)
 
 ![24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F24.jpg&q=70)
 
@@ -2244,7 +2244,7 @@ The Surreal Times／PEN SO ARTLAB
 
 入夜後廣福邨平台愈趨多人，義工和居民在平台互相慰問，場面溫暖。
 
-![Bc065c6c 26d6 4585 a714 9204f23f6274](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fbc065c6c-26d6-4585-a714-9204f23f6274.jpg&q=1)
+![Bc065c6c 26d6 4585 a714 9204f23f6274](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fbc065c6c-26d6-4585-a714-9204f23f6274.jpg&q=60)
 
 ![Fbce87cb 066a 4777 add4 dbe4b7802b02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Ffbce87cb-066a-4777-add4-dbe4b7802b02.jpg&q=75)
 
@@ -2454,7 +2454,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 由莊梅岩編劇、黃呈欣執導的舞台劇《我們最快樂》，原定今早11時公開售票，下月在西九文化區戲曲中心大劇院演出。但主辦團隊在公開售票前突然公布，稱今早9時11分收到西九文化局書面通知，獲告知演出被取消。
 
-![20251018 chong ig](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F20251018_CHONG_IG_.png&q=1)
+![20251018 chong ig](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F20251018_CHONG_IG_.png&q=75)
 
 團隊指出，通知信中並未提及演出中止的原因，主辦團隊將積極與有關當局繼續溝通，稍後會聯絡已購票觀眾，交代退票流程。團隊感謝已購票和準備今早購票的觀眾，雖然當刻演出未能如期上演，但會繼續進行排練，尋求其他形式演出的可能，「因為這是我們做得最快樂的事。」
 
@@ -3576,7 +3576,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 ![P1082405](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75)
 
-![P1082422](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=1)
+![P1082422](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=75)
 
 ![P1082393](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082393-1.jpg&q=75)
 
@@ -4148,7 +4148,7 @@ Hair: Lupus Chui @Orient4
 
 處方在官方網站表明：「如預留予電影檢查的時間少於法定期限，電影檢查程序將不大可能在申請人提出的影片擬上映日期前完成。」
 
-![電影、報刊及物品管理辦事處](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F%25E8%259E%25A2%25E5%25B9%2595%25E6%2593%25B7%25E5%258F%2596%25E7%2595%25AB%25E9%259D%25A2-2025-02-23-120746.png&q=1)
+![電影、報刊及物品管理辦事處](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F%25E8%259E%25A2%25E5%25B9%2595%25E6%2593%25B7%25E5%258F%2596%25E7%2595%25AB%25E9%259D%25A2-2025-02-23-120746.png&q=75)
 
 院線賺到錢, 市民睇到戲, 商場多人流! 拖多1分鐘都係香港人損失! 唯獨咩人會覺得此舉有咩問題!?
 

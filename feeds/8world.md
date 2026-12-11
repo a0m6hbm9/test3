@@ -28,10 +28,6 @@ Universal Music Group
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgrab_20261211_183731_732.jpg%3Fitok%3DILj4sriv&q=75)
-
-纪念成立十周年，新加坡江苏会发布“新苏共潮”经贸白皮书。
-
 越来越多中国江苏企业到我国投资，并以我国作为拓展国际市场的基地。我国与中国江苏省今年上半年的双边贸易额同比增长25%。能源、贸易及工业部高级政务部长刘燕玲鼓励两地企业发挥各自优势，携手拓展区域市场。
 
 新加坡江苏会今天（11日）举行成立十周年论坛，并发布《“新苏共潮”新加坡·江苏经贸合作与品牌发展白皮书》。白皮书由新加坡国立大学中文系高级研究员杨妍博士担任主编。
@@ -62,11 +58,11 @@ Universal Music Group
 ---
 ## 亚运奥运个人奖牌奖金上限提高 运动员最多可获九面奖牌奖金
 
-*2026-12-11*
+*2026-01-21*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgrab_20261211_204507_2420.jpg%3Fitok%3Dates1SJd&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_gan_ching_hwee_snoc.jpg%3Fitok%3D111gnHQl&q=75)
 
-我国泳将颜欣慧凭亚运会三面银牌获得30万元奖金。
+泳将颜欣慧凭亚运会三面银牌，获得30万元奖金。（图：全国奥理会/Eng Chin An)
 
 新加坡全国奥理会进一步调整大赛奖金计划，我国运动员今后在亚运会和奥运会上，最多可凭三面个人金牌、三面银牌和三面铜牌获得奖金。这意味着，运动员在亚运会和奥运会的个人项目中，最高可分别获得105万元和525万元奖金。
 
@@ -84,6 +80,14 @@ Universal Music Group
 
 根据大赛奖金计划的规定，运动员须将20%的奖金回馈给所属的全国体育总会，奖金也须缴税。
 
+![大赛奖金计划金额调整 我国泳将沈恩夷获最多奖金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F10%2Fjem_0063.jpg%3Fitok%3DuoFp1cq6&q=75)
+
+![全国奥理会招揽新合作伙伴支持运动员参赛 同时设立新奖项表扬教练](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fsnoc.jpg%3Fitok%3DXmJlGYc8&q=75)
+
+![全国奥理会已完成检讨运动员现金奖励认可计划](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F13%2F2026-01-13_15h48_07.png%3Fitok%3Dmi5vWuxS&q=75)
+
+![全国奥理会颁发25万奖金 奖励墨士廉在奥运会上为我国争得铜牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F23%2F1729694124-image.jpg%3Fitok%3DiChqmVSJ&q=75)
+
 > 原文出處：[亚运奥运个人奖牌奖金上限提高 运动员最多可获九面奖牌奖金](https://www.8world.com/singapore/snoc-major-games-awards-asian-olympic-games-medal-incentives-3367566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -91,6 +95,8 @@ Universal Music Group
 ## 网络安全事故大增 网安局设沙盒环境借助AI加强防御
 
 *2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
 
 示意图。（图：路透社/Dado Ruvic）
 
@@ -180,6 +186,8 @@ Communicable Diseases Agency
 
 公用局也呼吁公众，若目睹违规钓鱼活动，可拨打24小时热线1800 2255 782，或通过当局的 网上反馈表格举报 。
 
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
+
 > 原文出處：[网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法](https://www.8world.com/singapore/youths-caught-fishing-illegally-3367456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -193,6 +201,8 @@ Communicable Diseases Agency
 活动执行制作人郭展飞认为：“只要展览内容具有独特性，就有望受到本地市场欢迎。” 受访卡牌收藏业者也表示，这类活动有助他们开拓新商机，甚至已有其他活动主办方邀请他们参与海外活动。
 
 我国明年将迎来多项国际电竞和游戏赛事，包括1月的EVO新加坡站、3月的BLAST Premier公开赛，以及8月的宝可梦世界锦标赛。 除了竞技赛事，旅游局也看好综合性质的游戏嘉年华的发展潜力，并会继续同本地和国际活动主办方合作，探讨引进具有独特体验、能够吸引海外游客的活动。
+
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
 
 > 原文出處：[首届大型游戏盛会本地登场 旅游局看好电竞旅游潜力](https://www.8world.com/singapore/game-on-dreamers-launch-3367466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -236,6 +246,8 @@ Communicable Diseases Agency
 
 婚姻与生育政策检讨工作小组将在2027年初公布完整建议。
 
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
+
 > 原文出處：[育儿假新制后年生效 政府明年起承担全部育儿假费用](https://www.8world.com/singapore/enhanced-childcare-leave-implementation-3367451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -259,6 +271,8 @@ Communicable Diseases Agency
 “片头里有天井，这是自己很喜欢的一幕。阳光在每天不同的阶段，从天井投射进来店屋的角度和温度，就跟店屋的历史相似。片尾是很多观众都会忽略的地方。 但这并不代表设计就可以马马虎虎的带过。 这个片尾的呈现方式是想导入一个看展的视角，节奏比较缓慢，所以可以呈现有更多店屋外观的细节和风格。”
 
 《星期二特写：店屋话今昔》是新传媒推出的华语纪录专题系列，共六集，聚焦本地建于1840年到1960年代的受保留店屋。节目通过走访牛车水、惹兰勿刹、小印度、如切和甘榜格南保留区，探索新旧交替中的人文风貌、人与店屋之间的情感联结及新鲜故事。
+
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
 
 > 原文出處：[《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -316,6 +330,8 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 
 public utilities board
 
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
+
 > 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -362,7 +378,35 @@ public utilities board
 
 推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
 
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
+
 > 原文出處：[花上万元升级自动驾驶配套却无法使用 车商被令全额退款](https://www.8world.com/singapore/car-dealer-ordered-to-give-full-refund-after-customer-pays-over-s10000-3367111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 捡到17万新元当“神的礼物”花掉 日本癌末男吃牢饭
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fhandcuff_file_photo_istock_arrest.png%3Fitok%3DefKFv21e&q=75)
+
+日本仙台一名癌末男子在离开医院回家途中，意外捡到一个装有 2200 万日元（约 17 万新元）的袋子。他将这笔巨款视为 “ 神的礼物 “ ，用来旅游和治疗，被捕后被判监禁六个月。
+
+日本《朝日新闻》报道， 43 岁的末永拓也因于今年 3 月，取走保安公司运输中掉落的袋子后，被控遗失物侵占罪。
+
+男子也被指用了袋子里的 1800 万日元（约 14 万新元）到越南以及日本伊势旅行，并进行癌症治疗。他之后在今年 7 月，也就是超出医生预估的存活期后被逮捕。
+
+在案件初审中，辩护方称，男子事发时被告知生命仅剩两至三个月、处于自暴自弃状态，因此请求判处缓刑。
+
+但检方称这是 “ 极其自私的犯行 “ ，要求判处监禁一年。
+
+审理该案件的法官表示，即使男子事发时因诊断结果而自暴自弃，酌情也有限度。他指出，即使男子也无犯罪前科，也仍不适合判处缓刑。
+
+根据报道，由于 2200 万日元（约 17 万新元）的款项已由保安公司的保险填补，末永拓需向保险公司每月支付 3 万日元（约 241 新元），但预计还清需要 50 年以上。
+
+![20261211_punggol digital_district](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796971216-image.jpg%3Fitok%3DDcJaYIYl&q=75)
+
+> 原文出處：[捡到17万新元当“神的礼物”花掉 日本癌末男吃牢饭](https://www.8world.com/world/japan-man-pocket-money-found-on-street-3367591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -432,6 +476,8 @@ A separate motion filed by the Socialists also failed, receiving 172 votes, temp
 
 no-confidence motion
 
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
+
 > 原文出處：[法国总理挺过首轮不信任动议表决 暂缓下台危机](https://www.8world.com/world/french-pm-survives-no-confidence-motions-3367536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -489,6 +535,8 @@ no-confidence motion
 内坦亚胡在任时拒绝成立独立的国家调查委员会，并称这类调查会有政治偏见。他也拒绝为安全失误承担责任。
 
 若认定内坦亚胡负有个人责任，委员会可能建议禁止其在特定时期担任权力职位，虽然委员会的结论和证词不能直接作为刑事审判证据，但却能引发刑事调查。
+
+![网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dk7UwtGeA&q=75)
 
 > 原文出處：[【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？](https://www.8world.com/world/netanyahu-explainer-3367441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -800,18 +848,6 @@ Chinese chef subway murder
 
 
 ---
-## Anthropic经济学家：AI能力或在2028年底前远超人类
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fistock-2201418920.jpg%3Fitok%3Ddz8DtKo8&q=75)
-
-人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
-
-> 原文出處：[Anthropic经济学家：AI能力或在2028年底前远超人类](https://www.8world.com/world/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists-3367016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四
 
 *2026-12-11*
@@ -1071,6 +1107,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 韩国组合金元浩与徐承宰连续2年摘下年度最佳男子双打，中国组合刘圣书与谭宁连续3年拿下最佳女双，最佳混双是中国组合冯彦哲与黄东萍。
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
+
+![20261211_punggol digital_district](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796971216-image.jpg%3Fitok%3DDcJaYIYl&q=75)
 
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1896,7 +1934,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
@@ -1966,7 +2004,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -1992,7 +2030,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 

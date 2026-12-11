@@ -1740,7 +1740,7 @@ Climate change denier Justin Haskins is affiliated with the Heartland Institute,
 
 Annie Lab traced the video to Egypt’s official Facebook page and found the routine pre-match recitation consisted of common Quranic prayers seeking Allah’s protection and blessings.
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_2.png&q=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_2.png&q=75)
 
 On July 8, a post on X claimed that the Egypt’s national football team recited Quranic passages against “infidels” (a derogatory term historically used by both Christians and Muslims for someone who does not share their religion) in the dressing room shortly before the FIFA World Cup match against Argentina on July 7.
 
