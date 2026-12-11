@@ -1,3 +1,23 @@
+## 美國之音粵語廣播節目表
+
+*2017-03-30*
+
+![Image 1: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 2: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+![Image 3: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+突發新聞
+
+北京時間 星期日 星期一 星期二 星期三 星期四 星期五 星期六 粵語新聞 晚上9-10點 晚上 9:00 - 9:05 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 晚上 9:05 - 9:30 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 晚上 9:30 - 9:35 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 晚上 9:35 - 9:55 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 晚上 9:55 - 10:00 英語教學 英語教學 英語教學 英語教學 粵語新聞 晚上10-11點 晚上 10:00 - 10:05 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 晚上 10:05 - 10:30 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 晚上 10:30 - 10:35 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 國際新聞 晚上 10:35 - 10:50 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 時事經緯 晚上 10:50 - 10:57 英語教學 英語教學 英語教學 英語教學 晚上 10:57 - 11:00 社論 社論 社論 社論 社論
+
+> 原文出處：[美國之音粵語廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
+
+
+---
 ## G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 *2025-03-15*
@@ -52,16 +72,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "後退")[前進](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "前進")
 
 突發新聞
@@ -72,15 +82,25 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
 
 分享
 
-評論 (1)
+分享
 
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75)
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
+
+分享
+
+評論
+
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -126,7 +146,7 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 分享
 
-評論 (1)
+評論
 
 Follow us
 
@@ -294,6 +314,206 @@ This item is part of
 
 
 ---
+## 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+*2025-03-15*
+
+* 跳轉到內容 * 跳轉到導航 * 跳轉到檢索
+
+前進
+
+關閉 後退 前進
+
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
+
+![Image 3](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
+
+國語
+
+關注我們
+
+[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
+
+其他語言網站
+
+檢索
+
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
+
+[直播](https://www.voacantonese.com/live "直播")
+
+直播
+
+檢索
+
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+[](https://www.voacantonese.com/)
+
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
+[後退](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "後退")[前進](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "前進")
+
+突發新聞
+
+美國
+
+* 美國之音
+
+2025年3月15日
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
+評論
+
+![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75)
+
+美國國務院(資料圖片)
+
+華盛頓 — 消息人士向媒體透露，美國總統特朗普（Donald Trump）領導的政府正在考慮收緊美國的簽證政策，對全球幾十個國家實施分級簽證禁限制措施。
+
+路透社和紐約時報星期五（3月14日）報道說，美國外交和安全部門起草了一份簽證禁限制措施的國家列表，對三個類別的國家實施不同程度的簽證限制。不過這兩家媒體的報道對國家列表的內容和三個類別國家的區分存在分歧。
+
+路透社在星期六所做的更新報道中指出，一共有41個國家進入列表。第一組有10個國家，其中包括阿富汗、伊朗、敘利亞、古巴、北韓、索馬里、委內瑞拉、不丹、蘇丹和也門。這些國家的公民被全面暫停簽證，即被禁止入境。
+
+紐約時報在報道中指出，公民受到禁限制入境的國家可能多達43個，而第一組就有11個國家，在路透社列出的10個國家外，還有利比亞。
+
+紐約時報以顏色對國家列表進行分類。第一組被全面禁止入境的國家為紅色。第二組受限的國家為橙色。第三組被要求限期糾正的國家為黃色。
+
+路透社報道說，第二組國家一共10個，其中包括厄立特利亞、海地、老撾、緬甸和南蘇丹等國。這些國家的簽證將部分暫停，主要涉及旅游、學生和移民簽證，但有一些例外。商務旅行簽證就屬於例外。
+
+不過，紐約時報將俄羅斯、白俄羅斯、塞拉利昂等國也列入第二組，而且這些國家的公民申請美國簽證必須接受面談。
+
+路透社列出的第三組國家最多，一共有26個，其中包括白俄羅斯、巴基斯坦、土庫曼斯坦、安哥拉、貝寧、柬埔寨等國。如果這些國家的政府 “不在60天內努力解決不足之處”，它們國民的簽證也將面臨部分暫停。
+
+路透社援引一位不願具名的美國官員的話說，這份國家列表的內容還可能出現變化，因為列表尚未被政府批准，連國務卿馬爾科·盧比奧（Marco Rubio）都還沒有批准這一列表。
+
+最早對美國簽證禁限制措施進行報道的是紐約時報。路透社隨後也根據消息人士和看到的美國政府內部備忘錄對此進行了報道。
+
+特朗普在第一總統任期內也曾對七個穆斯林為主體的國家實施簽證禁令。當時這一禁令遭遇了一系列法律挑戰，但是美國聯邦最高法院在2018年最終裁定這一政策合憲合法。
+
+特朗普今年1月20日宣誓就職的當天就簽署一份行政命令，要求對尋求進入美國的所有外國人進行嚴格的安全審查，以偵測任何對國家安全構成的威脅。
+
+這份行政命令要求好幾名內閣成員在3月21日之前提交一份由於提供的“審核信息特別不足” 而必須禁止或限制這些國家公民來美旅行的國家列表。
+
+路透社指出，特朗普有關禁限制對某些國家核發簽證的措施是他自重返白宮首日起就致力於打擊非法移民努力的一部分。
+
+特朗普在2023年10月的一場演說中就曾坦言，他要限制加沙地帶、利比亞、索馬里、敘利亞、也門、以及 “任何威脅我們安全的其他地方” 的人進入美國。
+
+路透社曾聯絡美國國務院，尋求對此事的評論，但是沒有收到立即的回應。
+
+[](https://www.voacantonese.com/)
+
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
+評論
+
+Follow us
+
+* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
+
+Follow us
+
+打印
+
+This item is part of
+
+* 國際 * 美國 * 編輯推薦
+
+* #### 眾院共和黨人提案 推動禁中國公民獲學生簽證 * #### 恐懼、擔憂和想離開 - 特朗普遣返政策下的中國“走線客” * #### 美國清空關塔那摩灣剩餘移民 * #### 在特朗普总统压力下，哥斯达黎加与洪都拉斯继巴拿马之后成为被美驱逐出境者的中途停留站 * #### 特朗普政府迅速落實大規模驅逐非法移民 * #### 特朗普推“金卡”簽證：500萬美元換綠卡，中國富人會買單嗎？
+
+關閉
+
+關閉
+
+[​](https://www.voacantonese.com/p/8834.html "Continue reading")
+
+* 關注我們
+
+* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+
+* 視頻
+
+* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+
+* 聯絡我們
+
+* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+
+* 音頻
+
+* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+
+* 新聞報導
+
+* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+
+* 聚合新聞
+
+* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+
+* 關於我們
+
+* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+
+* 其他信息
+
+* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
+
+
+---
 ## 眾院共和黨人提案 推動禁中國公民獲學生簽證
 
 *2025-03-15*
@@ -394,16 +614,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[後退](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "後退")[前進](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "前進")
-
-突發新聞
-
-美國
-
-* 美國之音
-
-2025年3月15日
-
 [](https://www.voacantonese.com/)
 
 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
@@ -414,6 +624,16 @@ Link has been copied to clipboard
 
 分享
 
+[後退](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "後退")[前進](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "前進")
+
+突發新聞
+
+美國
+
+* 美國之音
+
+2025年3月15日
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
@@ -422,7 +642,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75)
+![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
 
 武安妮(Anny Vu)
 
@@ -590,6 +810,200 @@ LG
 
 
 ---
+## 克里姆林宮：有理由對停火協議感到樂觀
+
+*2025-03-15*
+
+* 跳轉到內容 * 跳轉到導航 * 跳轉到檢索
+
+前進
+
+關閉 後退 前進
+
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
+
+![Image 3](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
+
+國語
+
+關注我們
+
+[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
+
+其他語言網站
+
+檢索
+
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
+
+[直播](https://www.voacantonese.com/live "直播")
+
+直播
+
+檢索
+
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+[後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
+
+突發新聞
+
+國際
+
+* 美國之音
+
+2025年3月15日
+
+[](https://www.voacantonese.com/)
+
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
+評論
+
+![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75)
+
+烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
+
+克里姆林宮發言人德米特里·佩斯科夫(Dmitry Peskov)星期五(3月14日)說，有理由對有關烏克蘭與俄羅斯之間的停火協議建議感到 “謹慎樂觀”，在此之前，美國特使與俄羅斯總統弗拉基米爾·普京(Vladimir Putin)在莫斯科舉行了會談。
+
+佩斯科夫在電話記者會上提到了普京星期四發表的評論。普京當時對美國提議的停火協議表達了有條件的支持但是稱有些問題尚需答案。美國提議把俄羅斯對烏克蘭的戰爭暫停30天。
+
+佩斯科夫說，“雖然還有很多工作要做，” 普京對美國總統唐納德·特朗普(Donald Trump)的立場“表示了支持”。他說，普京星期四夜間與美國特使史蒂夫·威特科夫(Steve Witkoff)進行了會談，在會談期間，普京“向特朗普總統轉達了信息和更多的信號”。
+
+這位克里姆林宮發言人說，雙方同意普京和特朗普應當通話。他還補充說，一旦威特科夫把新信息轉達給了特朗普，雙方將商定通話時間。
+
+烏克蘭總統弗拉基米爾·澤連斯基(Volodymyr Zelenskyy)在星期四晚間對全國發表視頻講話時說，普京的言論 “非常具有操縱性”，他認為普京對美國計劃的有條件支持是試圖為拒絕接受而打基礎。
+
+澤連斯基說：“實際上，他目前正準備拒絕，因為普京當然害怕告訴特朗普總統他想繼續這場戰爭，他想殺戮烏克蘭人。” 他提到，烏克蘭已經接受了美國的提議，並準備組織監督與核查。
+
+澤連斯基說：“我們沒有設定使進程複雜化的條件；俄羅斯在這樣做。”
+
+白宮新聞秘書卡羅琳·萊維特(Karoline Leavitt)星期五表示，特朗普和普京之間尚未安排會談，但她表示情況隨時可能改變。
+
+萊維特提到了特朗普總統在真相社交(Truth Social)媒體賬戶上的評論。她說，特朗普正在向俄羅斯方面施壓，要他們 “做正確的事”。她稱星期四的莫斯科會談 “對美利堅合眾國和世界和平而言是富有成效的一天”。
+
+星期四，特朗普在白宮與北約秘書長馬克·呂特(Mark Rutte)會談之前表示，如果俄羅斯最終拒絕美國結束戰爭的努力，那將“非常令人失望”。
+
+與此同時，英國國防部星期五表示，俄羅斯把為對烏戰爭提供資金放在優先位置，這可能致使俄羅斯普通民眾的醫療資金不足，導致醫務人員和設備短缺。
+
+英國國防部在其國防情報報告中稱，2024年俄羅斯據報至少關閉了160家醫院，包括18家婦產醫院和至少10家兒童診所。報告稱，俄羅斯的小鎮和村莊受到的影響尤其嚴重。
+
+英國國防部說，俄羅斯在烏克蘭戰爭中遭受的50萬人傷亡幾乎可以肯定會繼續對俄羅斯軍事醫療系統所有層級的醫療照護造成壓力。
+
+[](https://www.voacantonese.com/)
+
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
+評論
+
+Follow us
+
+* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
+
+Follow us
+
+打印
+
+This item is part of
+
+* 國際 * 烏克蘭何去何從 * 編輯推薦
+
+* #### G7促俄國接受停火協議 否則面臨進一步制裁 * #### 特朗普稱美方與普京談得“非常好” 但莫斯科對停火“審慎樂觀” * #### 歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元 * #### 七國集團外長會議聚焦烏克蘭和平與全球安全 * #### 美國總統特使抵達莫斯科 俄高官放話對30天停火方案非常不滿 * #### 法國防長：約15國有意討論烏克蘭“安全架構”方案
+
+關閉
+
+關閉
+
+[​](https://www.voacantonese.com/p/8834.html "Continue reading")
+
+* 關注我們
+
+* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+
+* 視頻
+
+* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+
+* 聯絡我們
+
+* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+
+* 音頻
+
+* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+
+* 新聞報導
+
+* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+
+* 聚合新聞
+
+* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+
+* 關於我們
+
+* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+
+* 其他信息
+
+* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[克里姆林宮：有理由對停火協議感到樂觀](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
+
+
+---
 ## 擔憂研發核武器 美國能源部將南韓列為“敏感”國家
 
 *2025-03-15*
@@ -733,6 +1147,56 @@ LG
 This item is part of
 
 > 原文出處：[伊拉克：伊斯蘭國一重要領導人被打死](https://www.voacantonese.com/a/iraq-claims-key-is-leader-is-dead-20250314/8011612.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
+
+
+---
+## 第二艘疑似運載導彈原料的伊朗船隻離開中國
+
+*2025-03-15*
+
+華盛頓 —
+
+美國之音獨家分析顯示，第二艘被西方新聞報道點名、涉及從中國進口導彈推進劑原料的伊朗貨船，裝載著大量貨物正在駛向伊朗。船舶跟蹤網站的數據顯示，懸掛伊朗國旗的貨船 “Jairan” 於星期一(3月10日)離開中國，比一則新聞報道預計的出發時間晚了一個月。
+
+《金融時報》(Financial Times)、有線電視新聞網(CNN)和《華爾街日報》(Wall Street Journal)在今年1月和2月的報道中稱 “Jairan” 是德黑蘭用於從中國進口1000公噸高氯酸鈉的兩艘伊朗貨船之一。這三家媒體援引匿名西方情報消息人士的話稱，這批化學品可轉化為高氯酸銨，足夠生產260枚伊朗中程導彈的關鍵固體燃料推進劑成分。
+
+另一艘伊朗貨船 “Golbon” 已完成從中國東部到伊朗阿巴斯港的19天航程，於2月13日抵達。根據船舶跟蹤網站 “海洋交通” (MarineTraffic)的數據，這艘船中途在中國珠海高欄港停留兩天，向伊朗運送了不明貨物。
+
+美國財政部已對 “Golbon” 和 “Jairan” 實施制裁，稱它們由同樣被制裁的伊朗國有航運公司(Islamic Republic of Iran Shipping Lines)運營。而美國國務院曾將該公司稱為 “伊朗核擴散者和採購代理的首選航運公司”。
+
+在 “Golbon” 於1月底至2月初從中國駛向伊朗時，“Jairan” 的自動識別系統應答器--用於國際強制性船舶追蹤系統--顯示該船一直停靠在中國東部的六橫島。
+
+美國之音與總部位於迪拜的EOS風險集團情報分析師馬丁·凱利(Martin Kelly)共同審視了“Jairan”的自動識別系統數據，並發現該船在2月至3月初停靠六橫島期間，吃水深度未發生重大變化。這表明該船的水位深度與其去年底抵達中國時幾乎相同，意味著它未裝載任何重大貨物。
+
+“Jairan”一直停泊在六橫島，直到3月3日，隨後駛往珠海高欄港，並於3月8日靠港。3月10日，該船離開高欄港，在自動識別系統數據中報告目的地為伊朗阿巴斯港，預計3月26日抵達。凱利告訴美國之音，“Jairan”離開高欄港時吃水深度顯著增加，比之前深了超過兩米，表明該船在那裡裝載了大量貨物。
+
+截至當地時間星期五，“Jairan”正在印尼廖內群島水域，向西南方向航行，預計將穿越新加坡海峽。
+
+美國國務院在接受美國之音詢問時未對“Jairan”離開中國發表評論。伊朗駐聯合國代表團也未回應美國之音於星期二發出的置評請求。
+
+上個月，美國國務院曾對美國之音表示，它已獲悉《金融時報》和《華爾街日報》關於伊朗試圖利用“Golbon”和“Jairan”從中國進口高氯酸鈉的報道。
+
+美國國務院發言人表示，不對情報事務發表評論，但強調“美國將繼續阻止可能有助於伊朗導彈或其他武器項目的物項、設備和技術擴散，並通過制裁追究伊朗的責任。”
+
+中國外交部發言人毛寧在1月23日的例行記者會上對這些報道作出回應，強調中國遵守自身的出口管制法律法規及國際義務，並拒絕其他國家施加的所謂 “非法單邊制裁”。
+
+美國之音普通話語組的分析顯示，過去一個月，中國官方媒體未提及 “Jairan”，而中國社交媒體上也未見有關該伊朗船隻的討論。
+
+《金融時報》1月22日的報道曾援引 “兩個西方國家的安全官員” 的話稱，“Jairan”預計2月初離開中國，但實際出發時間推遲至3月10日。
+
+紐約政治風險咨詢公司歐亞集團(Eurasia Group)資深伊朗分析師格雷戈里·布魯(Gregory Brew)認為，伊朗可能先觀察 “Golbon” 能否順利完成航程，再決定是否派遣 “Jairan”。
+
+“運送與伊朗導彈工業相關的高敏感物資的船隻，因受美國制裁，存在被攔截的風險，伊朗方面可能意識到這一點，” 布魯表示。
+
+由美國共和黨參議員吉姆·里施(Jim Risch)和皮特·里基茨(Pete Ricketts)牽頭的八名共和黨參議員，在2月4日致函國務卿馬爾科·盧比奧(Marco Rubio)，就伊朗-中國化學品交易提出關切，並敦促其與美國盟友合作、攔截和阻止正在運輸的貨物，如果新聞報道屬實的話。
+
+目前，並無跡象表明“Golbon”在其最近的中國-伊朗航程中遭到攔截。
+
+針對美國之音詢問關於這封信件的回應，國務院一位新聞官員表示：“我們不對國會信函發表評論。” 里基茨辦公室也未回應美國之音關於盧比奧是否已回覆該信件的詢問。
+
+(VOA普通話語組對本文有所貢獻。)
+
+> 原文出處：[第二艘疑似運載導彈原料的伊朗船隻離開中國](https://www.voacantonese.com/a/second-iranian-vessel-suspected-of-shipping-missile-ingredient-leaves-china-20250314/8011615.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
 
 
 ---

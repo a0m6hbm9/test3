@@ -108,13 +108,13 @@ Pope Leo has called on ​Catholics to report suspicions of abuse by members of 
 
 
 ---
-## Ukraine: Kyiv car explosion kills several
+## Ukrainian general among those killed in car blast in Kyiv
 
 *2026-12-11*
 
 At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.
 
-> 原文出處：[Ukraine: Kyiv car explosion kills several](https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Ukrainian general among those killed in car blast in Kyiv](https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
