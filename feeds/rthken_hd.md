@@ -1,3 +1,39 @@
+## Reckoning looms for Netanyahu on 2023 attack failures
+
+*2026-12-11*
+
+Reckoning looms for Netanyahu on 2023 attack failures
+
+2026-12-11 HKT 14:10
+
+![Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881149_1_20261211123022.jpg&q=75)
+
+Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters
+
+Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023, Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid. Both he and ex-military chief Gadi Eisenkot, who ousted Netanyahu from office on Thursday, could be called to testify at the commission, which legal experts said can make recommendations about individuals' responsibility for the attack, the deadliest day in Israel's history. Netanyahu has rejected blame and resisted calls from survivors and families of victims for an independent inquiry when he was in office, trying instead to establish a government-backed inquiry, which opposition lawmakers said at the time was an attempt to cover up the truth. Eisenkot, a former general who was an opposition lawmaker when Hamas attacked more than three years ago, has committed, in an agreement with coalition partners, to creating the commission within 14 days of forming government. The agreement says that the commission will examine the actions and policies of political, security and civilian authorities in the decade preceding the attack and throughout the subsequent war in Gaza. A state commission has "quasi-judicial powers" including compelling individuals and government bodies to testify and produce documents, according to Dana Blander, a research fellow at the non-partisan Israel Democracy Institute in Jerusalem. "It has legal powers to investigate," she said. While the government sets the subject and scope of any state commission, the president of the Supreme Court is responsible for selecting its members, including its chair. Eisenkot's coalition agreement suggests the state commission will examine a period of at least 13 years: the 10 years preceding the Hamas attack and the period of the Gaza war. That decade prior to October 7 means that Eisenkot himself could also be called to give evidence given that he was Israel's military chief of staff from 2015 to 2019. Mordechai Kremnitzer, a former dean of law at the Hebrew University of Jerusalem, said if the state inquiry found Netanyahu bore personal responsibility, it was possible it could recommend he be prohibited from serving in a position of power for a certain period of time – such as 10 years. Although the commission's findings and testimony cannot themselves be used as evidence in a criminal trial, he said they could prompt a criminal investigation. Eisenkot's coalition agreement said that his government would implement the commission's conclusions in full. (Reuters)
+
+> 原文出處：[Reckoning looms for Netanyahu on 2023 attack failures](https://news.rthk.hk/rthk/en/component/k2/1881149-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Chip pilot lines 'can help make mass production jump'
+
+*2026-12-11*
+
+Chip pilot lines 'can help make mass production jump'
+
+2026-12-11 HKT 14:06
+
+![John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881163_1_20261211135158.jpg&q=75)
+
+John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department
+
+Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production. He said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark. Since its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions. Lee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production. "With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs," he said. Lee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development. He also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative. Competition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.
+
+> 原文出處：[Chip pilot lines 'can help make mass production jump'](https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 14 nabbed over substandard pillars at Tung Chung West
 
 *2026-12-11*
@@ -807,6 +843,26 @@ Hong Kong is in a very difficult position in terms of fending off AI-driven cybe
 Edited by Raymond Yeung
 
 > 原文出處：[Cyberattackers stronger than HK's defences: Sun Dong](https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Ocean Park to keep Water World open this winter
+
+*2026-12-10*
+
+Ocean Park to keep Water World open this winter
+
+2026-12-10 HKT 12:36
+
+![Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881000_1_20261210151036.jpg&q=75)
+
+Ocean Park revenue is said to have been hit by 28 days of rainfall in July, one of its traditional peak months. File photo: RTHK
+
+Ocean Park will keep Water World open this winter after heavy rain in the summer peak season dealt a blow to revenue in the 2025/26 financial year, chairman Paulo Pong said on Thursday. The news came a day after the theme park reported a widening annual deficit of HK$385 million. Pong said July, a crucial part of the peak season when many overseas and local visitors come, saw rain on about 28 days. "Now, that's really, I mean, a massive season for us, summer is," he said during an RTHK programme. "Loads of tourists from elsewhere, or even the locals, are out having fun over the summer holiday. "But unfortunately, whether it's an amber rainstorm, a red rainstorm, or a black rainstorm, for sure it affects our business." Pong cited rainy weather and the broader economic environment for a 7 percent drop in the park's overall income. Many Hong Kong residents, he added, also travelled north to spend weekends and longer holidays, which directly affected the park's business. Local admissions fell 7.7 percent year on year, though overseas arrivals from places such as the United Kingdom, Australia and New Zealand rose significantly, with Japanese visitor numbers also up strongly. Pong attributed the overseas growth to staff promotional efforts targeting the mainland and abroad. The HK$385 million deficit is largely an accounting, non-cash loss, he said, adding that the park in fact recorded an operating surplus of about HK$12.3 million once amortisation, depreciation and impairment are taken into account. Operating loss for Water World narrowed to HK$146 million, from about HK$180 million in 2023/24, helped by popular music events, night activities and sports events. Pong said the park has been looking at ways to cut operating costs for Water World, which opened only in 2021. He noted that the unusually warm recent weather favours the water park's operations. Local musicians and singers will perform at Water World on weekends, while non-water activities and a new carnival concept are in the pipeline for the coming months to lure visitors in winter, Pong said. Ocean Park is also planning new attractions for its 50th anniversary next year, including a third giant panda facility, while there will be collaboration with local intellectual property products such as McDull and Hong Kong Machines.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Ocean Park to keep Water World open this winter](https://news.rthk.hk/rthk/en/component/k2/1881000-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -2019,45 +2075,3 @@ Nigeria's health minister on Monday declared Africa's most populous country free
 Edited by Cecil Wong
 
 > 原文出處：[Nigeria declared Ebola-free after no new cases](https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'Duterte drugs killings turned on and off like water'
-
-*2026-12-08*
-
-'Duterte drugs killings turned on and off like water'
-
-2026-12-08 HKT 07:16
-
-![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880655_1_20261208003801.jpg&q=75)
-
-Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters
-
-The killings related to former Philippines president Rodrigo Duterte's war on drugs ebbed and flowed, suggesting they were centrally controlled, a political expert told his crimes against humanity trial on Monday. Duterte was able to escalate violence "like a tap" but the killings also declined around events like elections, controversies, or when public opinion turned sour, prosecution witness Sol Iglesias, from the University of the Philippines, told judges. "Turning violence on like water out of a tap, but then being able to turn it off, was something that I saw that was quite remarkable," said the expert. "The violence responded to scrutiny, to democratic scrutiny," she added, noting that lulls in the killings appeared to occur around elections. Iglesias is the third prosecution witness in the blockbuster trial of Duterte, the first Asian former leader to stand in the dock at the ICC. She compiled a report for the prosecution, concluding Duterte had targeted "a fragmented, disorganised urban poor that had little means to fight back." The expert said that she had established what she described as "a pattern of centralised control in the war on drugs under President Duterte." Duterte faces three counts of crimes against humanity over alleged murders committed as part of his brutal crackdown on drug users and pushers, first as mayor of southern Davao City, then as president. Prosecutors say hundreds were killed in Davao and thousands throughout the country when he was president, mostly from poorer communities. Duterte, who sat impassively throughout Monday's hearing, has pleaded not guilty to all three charges. His defence team does not dispute that killings occurred but says they do not reach the necessary threshold for "crimes against humanity" required to be tried at the ICC. They argue that any crimes should be tried in the Philippines. The trial kicked off last Monday with opening statements and included witness testimony from Nobel Peace Prize-winning journalist Maria Ressa. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：['Duterte drugs killings turned on and off like water'](https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Gunmen attack Bolivia clinic in bid to free crime boss
-
-*2026-12-08*
-
-Gunmen attack Bolivia clinic in bid to free crime boss
-
-2026-12-08 HKT 07:12
-
-![At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880662_1_20261208032058.jpg&q=75)
-
-At least seven masked gunmen with assault rifles and bulletproof vests tried to rescue Engri Junior de Almeida Maia, an alleged Brazilian gang leader. Photo: AFP
-
-Jamie Clarke reports
-
-Dozens of gunmen staged a brazen raid on a hospital in Bolivia on Monday aimed at freeing the leader of a powerful organised crime gang from neighbouring Brazil who faces extradition. Bolivian police repelled the attack by 32 members of what the government called a Brazilian "narco-terrorist commando" unit attempting to liberate a drug trafficker dubbed the "Pablo Escobar of Goias," a state in central-west Brazil. Dramatic CCTV footage from inside the Clinica de las Americas in the eastern city of Santa Cruz showed at least seven masked gunmen with assault rifles and bulletproof vests engaging in a shootout on the staircase of the building with security forces on a higher floor. They are seen pushing two unarmed men in civilian clothing to the floor and then forcing them to ascend the stairs ahead of them, apparently to use them as cover under fire. There were no reports of injuries in the early-morning assault, which was repelled by police officers guarding Engri Junior de Almeida Maia, according to National Police Commander General Adrian Alvarez. Interior Minister Marco Antonio Oviedo confirmed that the target of the raid was De Almeida, who is linked to the Primeiro Comando da Capital (PCC) or First Capital Command, one of Brazil's most powerful gangs. He is under police guard in the hospital, where he is recovering from a gunshot wound sustained in a clash with police in October in the eastern Bolivian town of Concepcion. Alvarez said several people had been arrested in connection with Monday's attack but did not give details. Oviedo said a nationwide hunt for the perpetrators was underway. The prosecutor's office of Goias state in Brazil accuses De Almeida of being one of the founders and "main leaders" of Amigos do Estado, a criminal faction from Goias with ties to the PCC. Goias authorities say the 38-year-old gang leader, who is nicknamed "Maluco" (crazy), has been on the run since escaping from a prison in Goias in February 2017. Brazilian media reported that he lived a life of luxury in Bolivia, in a mansion with an artificial beach, drawing comparisons with the lavish lifestyle of late Colombian drug baron Escobar. The PCC and its major Brazilian rival Comando Vermelho (Red Command, known as CV) both have pushed deep into Bolivia, the world's third-largest cocaine producer, in recent years. Santa Cruz, the country's economic capital, is the scene of recurring clashes between groups vying for control of drug trafficking routes, including between the PCC and CV. Oviedo described Monday's assault on the clinic as "unprecedented" in Bolivia's history. He said De Almeida, who was unharmed, is wanted by Brazilian authorities for "40 murders" and that Bolivian authorities are seeking to extradite him. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Gunmen attack Bolivia clinic in bid to free crime boss](https://news.rthk.hk/rthk/en/component/k2/1880662-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

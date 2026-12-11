@@ -38,6 +38,16 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
+## Scientists try to solve mystery of skeletons unearthed at Tower of London
+
+*2026-12-11*
+
+The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
+
+> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Professional footballers face 'double the risk' of motor neurone disease
 
 *2026-12-11*
@@ -68,16 +78,6 @@ With a two weeks to go until Christmas Day, Simon King explains what the chances
 
 
 ---
-## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
-
-*2026-12-10*
-
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
-
-> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Drivers charged up to 12p more per litre for petrol in 'blackspots'
 
 *2026-12-11*
@@ -85,6 +85,16 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 The competition regulator said garages charged more in areas where there were fewer retailers competing.
 
 > 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+
+*2026-12-10*
+
+Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+
+> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,16 +108,6 @@ MPs want a full investigation into claims of corruption and favouritism in procu
 
 
 ---
-## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-
-*2026-12-10*
-
-There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
-
-> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Could Fury-AJ superfight signal new era for boxing?
 
 *2026-12-11*
@@ -115,6 +115,16 @@ There was a traditional dash of sabre-rattling and little about Ukraine peace ta
 The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
 
 > 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
+
+*2026-12-11*
+
+Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
+
+> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,16 +158,6 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-## Chris Mason: Five big moments for PM before Christmas break
-
-*2026-12-11*
-
-The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
-
-> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'
 
 *2026-12-11*
@@ -165,6 +165,16 @@ The BBC row, Manchester City meetings and social care are among the unresolved i
 Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-know daytime TV presenters.
 
 > 原文出處：[The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'](https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chris Mason: Five big moments for PM before Christmas break
+
+*2026-12-11*
+
+The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+
+> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -185,6 +195,16 @@ The French electro duo say Dire Straits and Miami Vice helped to shape the game'
 Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
 
 > 原文出處：['We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef](https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
+
+*2026-12-10*
+
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
+
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,33 +248,13 @@ Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his
 
 
 ---
-## UK life expectancy at highest-ever level but north-south divide widens
+## Who is Time Person of The Year Dario Amodei?
 
-*2026-12-10*
+*2026-12-11*
 
-New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.
+It comes as advances made by AI are triggering increased concerns about the technology.
 
-> 原文出處：[UK life expectancy at highest-ever level but north-south divide widens](https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ukrainian strike on Russian city of Taganrog kills 14, authorities say
-
-*2026-12-10*
-
-Nine people were still missing following the attack on Wednesday, local authorities said.
-
-> 原文出處：[Ukrainian strike on Russian city of Taganrog kills 14, authorities say](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Police investigating drugging and sexual assault of 18 women in Scotland
-
-*2026-12-10*
-
-Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
-
-> 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -325,3 +325,13 @@ Former UFC fighter and coach James Krause as well as competitors Darrick Minner 
 BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.
 
 > 原文出處：[McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Sutton's predictions v The Twang frontman Phil Etheridge
+
+*2026-12-10*
+
+BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+
+> 原文出處：[Sutton's predictions v The Twang frontman Phil Etheridge](https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -166,8 +166,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
 
-![Credit card payment EFTPOS](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75)
-
 随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
 
 银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。
@@ -238,11 +236,7 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
@@ -392,8 +386,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75)
 
-![Papatoetoe.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
 在有关前任会长涉及的多项违规财务交易引发质疑后，警方正就一起涉及奥克兰南区一家商业协会的欺诈指控进行调查。
 
 RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoetoe Central Main Street Society（PCMSS）在近10年间存在多项财务违规行为，其中包括前任会长Albert Lim涉嫌自己批准向他本人支付的款项，以及涉及其亲属和关联商家的交易。
@@ -470,8 +462,6 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
-
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
@@ -539,8 +529,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 ![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -632,7 +620,7 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 ![cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75)
 
-![Child with sand on his face.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
+![Child with sand on his face.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75)
 
 ![Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75)
 
@@ -756,7 +744,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![ABC News](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&q=75)
 
-![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75)
+![Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75)
 
 Shen Yixin, the alleged lone-wolf spy for China charged with foreign interference, has spent years in Australia directing businesses and is also known as "Fernando", according to public records.
 

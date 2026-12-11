@@ -1,3 +1,63 @@
+## Bystanders disarm knife-wielding man on busy Melbourne street
+
+*2026-12-11*
+
+Police say witnesses reported a man acting erratically while armed with the knife on Moreland Road in Coburg this afternoon.
+
+> 原文出處：[Bystanders disarm knife-wielding man on busy Melbourne street](https://www.abc.net.au/news/2026-12-11/nicholson-st-moreland-rd-coburg-knife-man-disarmed-police/107490638)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## NT land council boss sacked after less than a year in role
+
+*2026-12-11｜Matt Garrick*
+
+The Anindilyakwa Land Council is refusing to say why it has sacked Kupa Teao from the chief executive role after just 10 months.
+
+> 原文出處：[NT land council boss sacked after less than a year in role](https://www.abc.net.au/news/2026-12-11/alc-ceo-kupa-teao-sacked-after-less-than-year-in-role/107486634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Perth mother demands answers over 11-year-old's eight-week lunchtime isolation
+
+*2026-12-11｜Nadia Mitsopoulos and Alicia  Hanson*
+
+A Perth mother says her 11-year-old daughter was made to eat lunch alone in a corridor for eight weeks as punishment, and the school did not tell her family.
+
+> 原文出處：[Perth mother demands answers over 11-year-old's eight-week lunchtime isolation](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Remote Qld rescue helicopter faces uncertain future despite funding boost
+
+*2026-12-11｜Bella Munro*
+
+A Queensland rescue service will keep flying for another year, but a long-term solution has still not been found.
+
+> 原文出處：[Remote Qld rescue helicopter faces uncertain future despite funding boost](https://www.abc.net.au/news/2026-12-11/lifeflight-rescue-helicopter-funding-uncertainty-south-west-qld/107485000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Police release vision of alleged machete chase through Westfield Carousel
+
+*2026-12-11｜Briana Shepherd*
+
+Dramatic vision of a swarm of teenage boys, some armed with machetes, chasing people through one of Perth's biggest shopping centres is released by police.
+
+> 原文出處：[Police release vision of alleged machete chase through Westfield Carousel](https://www.abc.net.au/news/2026-12-11/westfield-carousel-shopping-centre-teens-armed-gang-machetes/107489894)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## AFL to bring back Indigenous All-Star game
+
+*2026-12-11*
+
+The AFL will relaunch the Indigenous All-Star game in the 2028 pre-season to increase the profile of First Nations players.
+
+> 原文出處：[AFL to bring back Indigenous All-Star game](https://www.abc.net.au/news/2026-12-11/afl-indigenous-all-star-game-return-2028-season/107490822)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## No time to read the mid-year budget's 322 pages? Here's the short version
 
 *2026-12-11｜Holly Tregenza*
@@ -48,13 +108,13 @@ Family law practitioners have been advised to consider their safety as a registe
 
 
 ---
-## Ex-police officer charged with historic sex offences
+## Ex-police officer charged with historical sex offences
 
 *2026-12-11｜Madeleine Stuchbery*
 
-A former police officer who served in the 1990s has been charged with a dozen historic sex offences.
+A former police officer who served in the 1990s has been charged with a dozen historical sex offences.
 
-> 原文出處：[Ex-police officer charged with historic sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ex-police officer charged with historical sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,23 +148,23 @@ An escalating number of cybersecurity breaches has seen the data of millions of 
 
 
 ---
-## Police prosecutor jailed for making ex-wife feel like 'prisoner in her own life'
+## Ten years in jail for police officer who's then-wife 'feared for her life'
 
 *2026-12-11｜Chantelle Al-Khouri*
 
 The judge reads part of a victim impact statement where the woman says the abuse has fundamentally changed her sense of safety and the course of her life, as well as the lives of her children.
 
-> 原文出處：[Police prosecutor jailed for making ex-wife feel like 'prisoner in her own life'](https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ten years in jail for police officer who's then-wife 'feared for her life'](https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## SA government 'can’t be naïve' to possibility of Port Pirie smelter closing
+## SA government 'can't be naïve' to possibility of Port Pirie smelter closing
 
 *2026-12-11｜Thomas Kelsall, James Wakelin, and Jodie Hamilton*
 
 Premier Peter Malinauskas has foreshadowed that keeping the loss-making Port Pirie lead smelter alive is one of his government's biggest challenges in the new year.
 
-> 原文出處：[SA government 'can’t be naïve' to possibility of Port Pirie smelter closing](https://www.abc.net.au/news/2026-12-11/sa-premier-on-pirie-smelter-future-and-whyalla-job-losses/107488218)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[SA government 'can't be naïve' to possibility of Port Pirie smelter closing](https://www.abc.net.au/news/2026-12-11/sa-premier-on-pirie-smelter-future-and-whyalla-job-losses/107488218)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -118,13 +178,13 @@ Northern Territory senator Jacinta Nampijinpa Price has been ordered to pay land
 
 
 ---
-## Ryan Bayldon-Lumsden's arresting officer 'can't answer' question on intent
+## Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation
 
 *2026-12-11｜Nicholas McElroy*
 
-The detective who arrested Ryan Bayldon-Lumsden on suspicion of murder could not tell a Supreme Court trial what evidence he used to inform his belief that the then-councillor intended to kill his stepfather.
+The detective who arrested the then-Gold Coast councillor on suspicion of murder agrees that he failed in his professional duty by not pursuing evidence that could have favoured the accused.
 
-> 原文出處：[Ryan Bayldon-Lumsden's arresting officer 'can't answer' question on intent](https://www.abc.net.au/news/2026-12-11/ryan-bayldon-lumsden-murder-trial-detective-cross-examined/107489778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation](https://www.abc.net.au/news/2026-12-11/ryan-bayldon-lumsden-murder-trial-detective-cross-examined/107489778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -185,63 +245,3 @@ Two girls have a frightening run-in with a shark off Western Australia's coast, 
 Make no mistake, these attacks are about more than just accessing people's data, and what's worse is companies have long been on notice.
 
 > 原文出處：[Motives behind cyber attacks are more than just data](https://www.abc.net.au/news/2026-12-11/no-longer-just-data-why-hackers-are-targeting-infrastructure/107488138)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former SA MP dishonestly claimed $21k in travel allowances, court told
-
-*2026-12-11｜Kathryn Bermingham*
-
-A court has heard former MP Troy Bell claimed he had stayed in Adelaide for 12 nights in 2015, but on 11 of those nights, he had not left his Mount Gambier home.
-
-> 原文出處：[Former SA MP dishonestly claimed $21k in travel allowances, court told](https://www.abc.net.au/news/2026-12-11/troy-bell-dishonestly-claimed-parliamentary-allowance/107488254)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Indonesia's new VP likened to 'spare tyre' in Subianto government
-
-*2026-12-11｜Hellena Souisa*
-
-The two candidates have different relationships with President Prabowo Subianto, but experts say the government is unlikely to change direction no matter who is elected.
-
-> 原文出處：[Indonesia's new VP likened to 'spare tyre' in Subianto government](https://www.abc.net.au/news/2026-12-11/andi-amran-sulaiman-sugiono-indonesia-vice-president-vote/107478766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Catholic school counsellors devastated to be sacked days before Christmas
-
-*2026-12-11｜Mary-Louise Vince*
-
-Catholic school counsellors from Sydney's north and the Central Coast will lose their jobs under a plan to outsource their roles.
-
-> 原文出處：[Catholic school counsellors devastated to be sacked days before Christmas](https://www.abc.net.au/news/2026-12-11/sacked-counsellors-devastated-by-outsourcing-decision/107476046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Australian bowlers continue to battle against defiant Black Caps
-
-*2026-12-11｜Simon Smale, Chris De Silva, and Henry Hanson*
-
-Mitchell Starc removes Rachin Ravindra in his first over with the second new ball before lunch on day three in Perth. Follow live.
-
-> 原文出處：[Live: Australian bowlers continue to battle against defiant Black Caps](https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NDIS cuts condemned by peak disability group, social service council
-
-*2026-12-11｜Janelle Miles*
-
-A peak disability group has condemned cuts to the NDIS, saying it raises questions about the government’s ability to ensure the safety of people with disability.
-
-> 原文出處：[NDIS cuts condemned by peak disability group, social service council](https://www.abc.net.au/news/2026-12-11/cuts-to-ndis-condemned-by-advocates/107488992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fix for troubled Paradise Dam in doubt as federal government pulls funding
-
-*2026-12-11｜Nikki Sorbello, Tayla Larsen, and Grace Whiteside*
-
-The federal government has withdrawn $600m it previously committed to help fund a dam improvement project, as part of its mid-year budget update.
-
-> 原文出處：[Fix for troubled Paradise Dam in doubt as federal government pulls funding](https://www.abc.net.au/news/2026-12-11/federal-government-pulls-funding-to-fix-troubled-paradise-dam/107488108)｜授權：版權屬澳洲廣播公司（ABC）及公眾

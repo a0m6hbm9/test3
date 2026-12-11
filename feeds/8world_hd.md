@@ -1,3 +1,37 @@
+## 酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscoot.png%3Fitok%3DFUfxD1ES&q=75)
+
+酷航一趟从澳大利亚悉尼飞往新加坡的TR43航班，9日在飞行途中发现潜在技术问题，并在靠近樟宜机场时宣告紧急状态，最终在10日凌晨1点06分安全降落。
+
+酷航表示，机组人员按照操作程序评估后，确认飞机可以安全继续飞往新加坡。航班比原定时间提早抵达，所有乘客和机组人员均顺利下机。
+
+航班追踪网站Flightradar24的数据显示，飞机曾发出7700紧急代码，代表有情况需要紧急关注，但不一定面临即时危险。酷航没有透露具体技术问题。
+
+Scoot flight TR43 from Sydney to Singapore declared a general emergency after detecting a potential technical issue during its flight on December 9. The aircraft landed safely at Changi Airport at 1.06am on December 10.
+
+Scoot said the flight was assessed to be safe to continue to Singapore in accordance with operating procedures. The aircraft landed normally ahead of schedule, and all passengers and crew members disembarked uneventfully.
+
+According to Flightradar24, the aircraft transmitted emergency squawk code 7700, indicating a problem requiring immediate attention but not necessarily an immediate danger to the aircraft. Scoot did not disclose the nature of the potential technical issue.
+
+一趟从澳大利亚悉尼飞往新加坡的酷航航班，因在飞行途中发现潜在技术问题，在靠近樟宜机场时宣告紧急状态，最终安全降落，所有乘客和机组人员均顺利下机。
+
+酷航答复新传媒亚洲新闻台CNA询问时表示，TR43航班前天（9日）晚上从悉尼起飞后，发现潜在技术问题。根据操作程序进行评估后，确认飞机可以安全继续飞往新加坡。
+
+飞机昨天（10日）凌晨1点06分在樟宜机场正常降落，比原定时间提早抵达。所有乘客和机组人员都顺利下机。
+
+根据航班追踪网站Flightradar24的资料，飞机在悉尼时间前天（9日）晚上8点33分起飞，并在靠近新加坡时发出7700紧急代码。
+
+这个代码通常用于向空中交通管制人员通报一般紧急情况，可能涉及技术故障或机上医疗事故等。不过，发出7700代码不一定代表飞机面临即时危险。
+
+酷航没有透露这趟航班所发现的具体技术问题。
+
+> 原文出處：[酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场](https://www.8world.com/singapore/scoot-flight-declares-emergency-3367006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产
 
 *2026-12-11*
@@ -34,8 +68,6 @@
 
 法官也认为，妻子即使偿还声称欠亲友的债务，仍有超过300万元资产，只要审慎投资，就能获得可观的被动收入，足以帮助她适应离婚后的生活，因此不批准赡养费。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产](https://www.8world.com/singapore/man-seeks-bigger-divorce-share-after-wife-loses-1-4m-to-scammers-3366901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -48,8 +80,6 @@
 
 针对有网民早前在社交媒体平台发视频，指科尼岛有大片土地被铲平，植被也被清除，国家公园局受询时表示，正逐步在科尼岛公园展开栖息地改善工程，通过种植原生沿海树木和灌木、修复受风暴破坏的林地，提高岛上的生物多样性。现阶段工程预计明年6月完成。 国家公园局园林处高级署长谢承然今天（12日）答复《8视界新闻网》询问时表示，当局将种植约300棵原生沿海树木，以及超过6000株原生沿海灌木，并移除因风暴受损的木麻黄树。 公园局说，重新造林有助丰富岛上的生物多样性，并为金背啄木鸟、蝴蝶和长尾猕猴等本地野生动物提供更多样化的天然食物来源。 当局表示，栖息地改善工程主要在因风暴破坏而出现植被缺口的地方进行，尽量减少对岛上自然景观和访客的影响。 工程期间，当局也会移除耳叶相思树、大薯和银合欢等植物，因为这些植物会同原生植物争夺生长资源，构成威胁。 占地50公顷的科尼岛公园以环境可持续发展为建设原则，致力于改善和保护岛上多种自然栖息地，包括沿海森林、草地、红树林和木麻黄树林。 公园局过去采取多项措施改善岛上的生态环境，包括设置人工鸟巢箱，为蜂虎、翠鸟和啄木鸟等鸟类提供更多合适的筑巢地点，以及在不同栖息地展开补植工作。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[科尼岛公园展开栖息地改善工程 将种植逾6300棵树木和灌木](https://www.8world.com/singapore/nparks-habitat-enhancement-at-coney-island-park-3366891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -57,8 +87,6 @@
 ## 榜鹅数码园区正式开幕 明年首季起试行逾50台机器人
 
 *2026-12-11*
-
-总理兼财政部长黄循财今天（11日）为榜鹅数码园区主持开幕仪式。（图：亚洲新闻台CNA）
 
 榜鹅数码园区正式开幕，明年第一季起将推出机器人区域，超过30家本地和国际企业将在六个月内陆续试行超过50台机器人，协助进行保安巡逻、清洁和指路等工作。 总理兼财政部长黄循财今天（11日）为榜鹅数码园区主持开幕仪式。 由裕廊集团规划和开发的榜鹅数码园区占地50公顷，是我国首个集多种用途于一体的智慧和可持续发展园区。园区汇集企业、政府机构和高等学府，让各方能在真实环境中研发和测试新科技，并逐步扩大应用规模。 园区内的商业园目前入驻率已超过七成，约有8000名员工，预计到明年4月将增至超过1万人。园区全面发展后，预计将提供约2万8000个工作岗位，并容纳1万2000名学生。
 
@@ -70,8 +98,6 @@
 
 榜鹅居民未来也有望在住家附近享有更多科技辅助的医疗服务。 新加坡保健服务集团和新加坡理工大学将在2028年下半年，于园区设立结合临床护理、诊断服务、教育、应用研究和业界创新的未来医疗中心 (Centre for Future Health)。 中心将提供社区诊断服务，并测试人工智能辅助诊断、机器人技术、远程病患监测和可穿戴科技等医疗方案。 经验证有效的创新方案，日后有望推广至新加坡保健服务集团旗下的医疗机构，以及更广泛的医疗体系。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[榜鹅数码园区正式开幕 明年首季起试行逾50台机器人](https://www.8world.com/singapore/punggol-digital-district-3366821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -79,10 +105,6 @@
 ## 八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
-工程人员将双溪勿洛沟渠一分为二，让水从施工区两侧流过，在中间腾出空间建造地铁隧道，确保施工期间排水不受影响。（图：陆路交通管理局）
 
 为大型污水管道和沟渠改道、拆除军营建筑，陆路交通管理局在建造汤申—东海岸线第五阶段和滨海市区线第三阶段延长线时，克服了多项工程挑战，同时还得确保周边基础设施和必要服务在施工期间继续运作。
 
@@ -146,10 +168,6 @@
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fwhatsapp_image_2026-12-11_at_10.49.01.jpeg%3Fitok%3DmBkVpMkb&q=75)
-
-首间完成翻新的“友聚站”（Kaki Point）食堂。
-
 全国交通工友联合会计划在2030年前翻新旗下53间食堂，预计惠及超过2万2000名公共交通员工。除了改善员工的用餐和休息环境，联合会也将提供更多健康餐饮选择，以及24小时餐饮和日常用品供应服务。
 
 首间完成翻新的“友聚站”（Kaki Point）食堂，今天（11日）在珊顿道巴士终站正式启用。
@@ -177,8 +195,6 @@
 目前，服务已扩展至珊顿道巴士终站及员工住宿设施。联合会计划逐步将服务推广至所有公共交通终站，包括不具备条件设置完整食堂的地点。
 
 联合会将继续同陆路交通管理局及公共交通业者合作，探讨增设休闲和体育设施，进一步改善公共交通员工的工作环境与福利。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[全国交通工友联合会翻新53间食堂 惠及逾2万名员工](https://www.8world.com/singapore/ntwu-canteens-3366851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -213,8 +229,6 @@ A traffic accident occurred in the Boon Lay Way area. For unknown reasons, a whi
 警方答复《8视界新闻网》询问时表示，昨天（10日）傍晚6点30分左右接到通报，指文礼大道和裕廊西51街的交界处发生一起交通事故。
 
 民防部队也证实接到通报，但表示现场不需要救援人员提供协助。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[文礼大道发生交通意外 38岁轿车司机助查](https://www.8world.com/singapore/boon-lay-way-accident-3366801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -256,8 +270,6 @@ www.moe.gov.sg/contact
 
 Secondary 1 students
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[中学分配结果将在下星期五公布 学生可通过三个渠道查询](https://www.8world.com/singapore/sec-1-posting-results-3366841)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -287,8 +299,6 @@ Secondary 1 students
 至于安全顾虑，法官指出，两名业主没有提供充分证据，证明住宅单位本身存在必须进行有关改建才能排除的危险。他们可在符合法律规定的情况下，在私人单位范围内安装防护设施。
 
 法官认为，两名业主的违规行为并非微不足道，不能单凭恢复原状的经济负担，就允许他们继续独占共用产业。 法官最终下令两人在三个月内拆除顶棚、地板及卷帘，恢复碎石区、金属围栏、玻璃栏杆和受影响的外墙原貌。 法官也颁布禁制令，禁止两人进入有关碎石区、摆放物品，或在受影响的共用产业进行工程及安装设施。 两名业主还须支付8000元讼费及1410元7角1分的相关开支，合计9410元7角1分。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://www.8world.com/singapore/condo-owners-ordered-to-restore-common-areas-within-three-months-after-3366826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -329,8 +339,6 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 ![维修期间下着倾盆大雨，但维修工作并未搁置。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fworks_despite_rain.jpg%3Fitok%3DZ2HqQuTV&q=75)
 
 ![陆交局接获通报后，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Ftraffic_light.jpg%3Fitok%3DuUaTsW4A&q=75)
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复](https://www.8world.com/singapore/geylang-traffic-light-lta-rectification-3366771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -387,8 +395,6 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 先锋保健集团也指出，并非所有住户都能重返家庭生活。对于仍需要全天候护理的人来说，能够维持身体机能、更有信心表达自己的意愿，以及参与日常活动，同样是康复的重要成果。
 
 ![先锋保健集团新设施启用 为精神病患提供不同护理选项](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fgrab_20261005_153141_1825.jpg%3Fitok%3D7R2EoU1K&q=75)
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力](https://www.8world.com/singapore/psychiatric-hospital-imh-nursing-home-mental-health-3366741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -472,41 +478,19 @@ Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协�
 
 双方都已针对法庭裁决提出上诉，但没有针对讼费裁决提出上诉。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://www.8world.com/singapore/relatives-fight-over-80m-assets-of-woman-with-dementia-3366746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 维文芬兰会晤三国外长 强调保持合作重要性
+## Anthropic经济学家：AI能力或在2028年底前远超人类
 
-*2026-12-07*
+*2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion.jpeg%3Fitok%3DVDcjBLwp&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fistock-2201418920.jpg%3Fitok%3Ddz8DtKo8&q=75)
 
-维文医生同（左起）约旦副首相兼外交大臣萨法迪、芬兰外长瓦尔托宁和匈牙利外长欧尔班，在首届极夜对话会上展开广泛讨论。（图：Facebook/维文）
+人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
 
-我国外交部长维文医生在芬兰出席首届极夜对话会（Polar Night Discussions），同芬兰、约旦和匈牙利外长就多项国际课题交换意见，并强调各国保持紧密合作的重要性。
-
-维文医生在Facebook发文说，他在芬兰拉普兰地区出席由芬兰外交部长瓦尔托宁（Elina Valtonen）主持的对话会，并同瓦尔托宁、约旦副首相兼外交大臣萨法迪（Ayman Safadi）以及匈牙利外交部长欧尔班（Anita Orbán）展开广泛讨论。
-
-讨论课题包括各国所在区域的局势发展、多边主义、以规则为基础的国际秩序对小国的重要性，以及人工智能治理。
-
-![维文医生同三国外长就多项国际课题交换意见。（图：Facebook/维文）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion2.jpeg%3Fitok%3DnNh7iQhR&q=75)
-
-![维文医生同芬兰外交部长瓦尔托宁。（图：Facebook/维文）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion3.jpeg%3Fitok%3D0oTJHvCh&q=75)
-
-维文医生说：“我们来自世界不同地区，但有许多共同利益，也面对许多共同挑战。”
-
-他强调，在地缘政治局势日益动荡之际，四国继续保持紧密合作至关重要。
-
-《8视界新闻网》早前报道 ，外交部长维文医生结束在卡塔尔的工作访问后，从星期一（7日）到星期六（12日），到芬兰和挪威进行工作访问。
-
-![外交部长维文医生今起访问芬兰和挪威](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fscreenshot-2026-02-27-123000.png%3Fitok%3Dtua-4p_T&q=75)
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
-> 原文出處：[维文芬兰会晤三国外长 强调保持合作重要性](https://www.8world.com/singapore/vivian-met-fms-of-finland-jordan-hungary-3366701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[Anthropic经济学家：AI能力或在2028年底前远超人类](https://www.8world.com/world/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists-3367016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -527,8 +511,6 @@ IMF approves more than US$100 million in emergency aid for Nepal after floods
 The International Monetary Fund has approved US$100.5 million in emergency aid for Nepal to ease the economic and fiscal pressure following severe floods. On Aug 26, a collapsing alpine glacier on the Nepal-China border triggered flooding that killed more than 4,000 people and left hundreds missing, while hydropower facilities, transport links and farmland were badly hit. The IMF said the aid would help Nepal secure more concessional loans and grants, and that reconstruction and the blow to tourism are expected to weigh on the economy.
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -554,8 +536,6 @@ The US House of Representatives rejected a key procedural motion, blocking progr
 
 National Defense Authorization Act
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[美国众议院否决关键动议 国防授权法案闯关受阻](https://www.8world.com/world/us-house-fails-to-advance-ndaa-3366866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -570,8 +550,6 @@ National Defense Authorization Act
 
 美国一名议员透露，黑客组织ShinyHunters今年较早前入侵美国联邦调查局的系统，窃取超过10万人的资料，当中包括多个政府部门人员的敏感资料。 《路透社》报道，马里兰州的民主党籍众议员拉斯金（Jamie Raskin）在写给联邦调查局局长的信中写道，被窃取的资料包括白宫雇员、法官和国会工作人员的安全审查调查资料。他说，最终受影响的人数很可能超过10万。 拉斯金指出，在这起事件中，联邦调查局收集了美国一些最高级别政府官员的资料，却任由这些记录落入黑客手中。 针对拉斯金的信函，联邦调查局在社交媒体平台X发布声明回应，指当局一直主动向国会通报黑客入侵事件，当局没有隐瞒任何情况。 ShinyHunters今年9月声称入侵联邦调查局的系统，并窃取了数个太字节（TB）的数据，包括背景调查和求职者审查系统等。 此外，拉斯金也关注美国国家犯罪信息中心遭黑客入侵的事件。《纽约时报》早前报道，美国官员认为事件同中国有关，但中国否认有关指控。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[美议员称黑客入侵FBI系统 窃逾10万人资料](https://www.8world.com/world/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-3366831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -585,8 +563,6 @@ National Defense Authorization Act
 国际货币基金组织表示，美国和以色列对伊朗发动的战争已经重创伊朗经济。美国实施海上封锁也导致伊朗的海运石油出口全面停顿。 《法新社》报道，国际货币基金组织首席发言人科扎克（Julie Kozack）表示，伊朗的海运石油出口量已经从战前的每天大约180万桶，下降今年5月到8月期间的每天约大30万桶，如今已经完全归零。 科扎克也说，过去七个月，伊朗民众面对超过80%的极高通货膨胀率，而伊朗货币兑美元的汇率在过去一年下跌了六成。 美国和以色列今年2月对伊朗发动战争，导致中东地区陷入战火，伊朗面对的经济压力也日益加剧。 伊朗随后采取报复行动，攻击美国在区域内的盟友，并封锁了关键的能源运输通道霍尔木兹海峡。 目前，霍尔木兹海峡的控制权仍存在争议，美伊双方都声称正在实施封锁。 经济困境已开始严重影响伊朗民众的生活。伊朗国家电视台报道，为节约能源，全国大约一半地区的学校和大学将停课超过一个星期。 尽管伊朗资源丰富，但长期面临天然气供应短缺的问题，而天然气是当地的主要供暖能源。
 
 更多相关报道， 请浏览《美以空袭伊朗》专页 。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[IMF：美以开战重创伊朗经济 美封锁致海运石油出口停顿](https://www.8world.com/world/imf-says-war-taking-heavy-toll-on-iran-economy-3366796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -640,13 +616,11 @@ National Defense Authorization Act
 
 分析人士指出，美以关系恐难迎来“蜜月期“，外界期待的是实质性的政策转变，而非领导人或外交风格的更迭。
 
-![以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
+![以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DHLVLvH-g&q=75)
 
 ![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3D_odor0dc&q=75)
 
 ![以色列国会信任投票在即 艾森科特联盟暂领先内坦亚胡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796880916-image.jpg%3Fitok%3D2t2tFgMS&q=75)
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[【新闻人物】从军40余年从政仅四年 以色列新总理艾森科特是何方人物？](https://www.8world.com/world/israels-new-pm-gadi-eisenkot-3366766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -672,8 +646,6 @@ South Korea's Parliament passed amendments extending the ban on retaking the uni
 
 college entrance examination
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[韩国通过法案 大学入学考生使用AI严重作弊禁考十年](https://www.8world.com/world/south-korea-passes-10-year-csat-ban-for-ai-assisted-exam-cheating-3366786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -695,8 +667,6 @@ Israel's new Prime Minister Eisenkot speaks to Donald Trump, stresses importance
 Israel's new Prime Minister Eisenkot spoke by phone with US President Donald Trump and stressed the US-Israel strategic alliance and bilateral ties. Eisenkot thanked Donald Trump for his commitment to Israel's security and said the United States was a key partner in addressing regional security and diplomatic challenges. Axios reported that Donald Trump had invited Eisenkot to visit the White House, though no date has been set; US Secretary of State Marco Rubio also congratulated Lapid on becoming Israel's foreign minister.
 
 以色列新任总理艾森科特（Gadi Eisenkot）和美国总统特朗普通电话，强调以美战略同盟的重要性。根据白宫和以色列驻华盛顿大使馆的声明，特朗普祝贺艾森科特出任以色列总理。以色列使馆说，两位领导人讨论的课题包括：两国战略同盟和双边友好关系。艾森科特对特朗普在以色列安全问题上的承诺，表示感谢，并强调以色列视美国为应对区域安全和外交挑战的关键伙伴。两人也同意保持密切沟通。最先报道两人通话的美国新闻网站Axios说，特朗普邀请艾森科特访问白宫，但还未敲定日期。另外，美国国务卿卢比奥在X社交平台推文，祝贺拉皮德（Yair Lapid）在以色列新内阁中，担任外交部长。卢比奥重申，美国坚定不移地致力于保障以色列的安全，并期待同拉皮德展开合作，加强美以关系。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://www.8world.com/world/israels-eisenkot-trump-vow-closer-ties-in-first-call-3366756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -720,8 +690,6 @@ Microsoft issued an emergency security update ahead of schedule to fix a serious
 
 科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -741,8 +709,6 @@ Nvidia's Jensen Huang returns to Parliament hearing, apologises for misjudgement
 Nvidia chief executive Jensen Huang attended another closed-door hearing at the US Parliament on the 10th, apologising for misjudgement on national security. Huang admitted to an extramarital affair with businesswoman Huang Le, who has been accused of being a Chinese spy, and to improperly using personal devices during a visit to China, saying he would never do so again. Nvidia had earlier disclosed that authorities were investigating the flow of the company's chips into China; the company is also facing multiple lawsuits and potentially hefty fines.
 
 深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -766,8 +732,6 @@ US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federa
 
 美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -788,21 +752,7 @@ US President Donald Trump confirmed that the United States will extend its trade
 
 美国将延长同中国的贸易休战协议。美国总统特朗普是在答复媒体询问时，证实这点。二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[美国将延长同中国贸易休战协议](https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 以色列新政府通过国会信任投票 艾森科特任总理
-
-*2026-12-11*
-
-以色列新一届政府通过国会信任投票，前国防军总参谋长艾森科特（Gadi Eisenkot）出任总理。 国会是以58票支持、50票反对、11票弃权，通过对艾森科特组建的政府的信任投票。这意味着，以色列在位最久的前总理内坦亚胡（Benjamin Netanyahu）累计超过18年的执政生涯宣告结束。 66岁的艾森科特随即宣誓就任第15任总理。他早前在国会上表示，有别于前任政府，以色列政府即将开启新篇章，并将以行动让全世界盟友来评判他们。 内坦亚胡表示，无论身在何处，他和利库德集团（Likud party）将继续成为国会坚定的反对党。 较早前，一直支持内坦亚胡的美国总统特朗普表示，相信艾森科特会胜任。 巴勒斯坦总统阿巴斯（Mahmoud Abbas）说，巴勒斯坦权力机构准备同任何致力于落实卡萨和平计划的以色列政府合作。 以色列是在今年10月27日，举行自2023年10月7日、巴勒斯坦武装组织哈马斯突袭以色列，引发新一轮以巴冲突以来的首次议会选举。 艾森科特领导的正直党（Yashar）阵营和以内坦亚胡为首的阵营，都没有赢得足以单独组阁的多数议席。 以色列总统赫尔佐格（Isaac Herzog）决定让艾森科特筹组政府 。艾森科特最终同中间派、右翼和左翼政党组建少数派政府。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
-> 原文出處：[以色列新政府通过国会信任投票 艾森科特任总理](https://www.8world.com/world/gadi-eisenkot-new-israel-pm-3366671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -825,8 +775,6 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -855,8 +803,6 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -890,8 +836,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -906,8 +850,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -919,8 +861,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -958,8 +898,6 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -996,8 +934,6 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1022,8 +958,6 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1038,8 +972,6 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1051,8 +983,6 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
-
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1086,8 +1016,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1104,9 +1032,49 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-![八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_26_donut.jpg%3Fitok%3DDxJO3qvF&q=75)
-
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
+
+*2026-12-11*
+
+（综合讯）金曲歌后 A-Lin 受邀参与 五月天 《女也 Herstory 2 with Mayday》专辑，重新诠释点阅破亿金曲《后来的我们》，更携手创下台湾影史纪录的电影 《阳光女子合唱团》 导演林孝谦及原班人马陈意涵、孙淑媚、安心亚、何曼希等人拍摄MV，为电影打造全新结局，A-Lin更一度泪洒片场。
+
+MV延续 《阳光女子合唱团》 剧情，诞生另一个平行时空的圆满结局，陈意涵饰演的女主角“惠贞”出狱后，不仅和昔日室友团聚，并展开新生活，更参与了女儿“芸熙”长大后的毕业发表会，让不少当年被电影结局虐惨的影迷直呼“终于释怀了”、“哭到不行”。
+
+A-Lin笑说，林孝谦导演非常擅长“弄哭”她，从《有一种悲伤》、《幸福在歌唱》，到这次《后来的我们》都无一幸免。她原本说自己是“小刘雪华”，如今开玩笑改口自封是“大陈意涵”，幽默解释：“因为我比陈意涵高！” A-Lin也透露前阵子陈意涵才传讯息称赞她的歌好听，两人私下经常互相鼓励。
+
+拍摄其中一幕时，A-Lin与电影中饰演陈意涵女儿的罗晨恩深情对望，原本还担心自己会笑场，没想到对方真挚的眼神，让她仿佛穿越时空，看见刚出道时青涩的自己，内心瞬间涌上感动与心疼，“你接下来会很辛苦喔，但你会越来越好的”。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-alin.png%3Fitok%3DVtB2nC6O&q=75)
+
+A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句歌词“然后呢”开始，便让人思考在活在当下的同时，也对未来充满期许。相较于过往众多版本，她认为自己这次唱出了“更成熟的感觉”，仿佛看着年少追梦的自己一路走到现在，充满强烈的电影画面感。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending.png%3Fitok%3DzS2h4IhI&q=75)
+
+![【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_weng-qian-yu_01.jpg%3Fitok%3DtzWVu6oy&q=75)
+
+![台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F01%2F2026-04-01_18h37_15.png%3Fitok%3DV07399ox&q=75)
+
+![《阳光女子合唱团》逆袭飙破2700万新元票房！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F0260224_ent_movie_sunshine-womens-choir.png%3Fitok%3DwMcR6yWc&q=75)
+
+![20260114 ent sunshinewomenschoir 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩](https://www.8world.com/music/sunshine-womens-choir-has-a-new-ending-3366856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1124,13 +1092,13 @@ English Premier League
 
 而接到邀约时，许南盛直言“非常兴奋”。他笑忆80年代新谣时期，大家为了抢唱梁文福的歌甚至会“明争暗斗”，如今相隔40年再续前缘，这份透过音乐延续的友情格外珍贵。
 
-许南盛大赞梁文福向来擅长用最淳朴的文字直击人心，这次更将6个离岛的故事融为一股真实的海风与人情味。他特别钟爱歌词最后“心中无限辽阔，看对岸万家灯火”的意境，认为唯有暂时抽离快节奏的本岛生活、站上小岛回望，才能重新体会身边值得珍惜的温暖。
+许南盛大赞梁文福向来擅长用最淳朴的文字直击人心，这次更将8个离岛的故事融为一股真实的海风与人情味。他特别钟爱歌词最后“心中无限辽阔，看对岸万家灯火”的意境，认为唯有暂时抽离快节奏的本岛生活、站上小岛回望，才能重新体会身边值得珍惜的温暖。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_02.jpeg%3Fitok%3DeK93cInD&q=75)
 
 《海岛岁月》全系列共6集，制作团队不仅出动无人机航拍唯美捕捉各岛屿的自然景致，其中一集更邀请到阿姐范文芳与母亲共同参与，带领观众走入新加坡离岛昔日居民的生活故事，重温不同发展阶段的集体记忆。
 
-精简版及完整版主题曲MV将于12月14日在8频道、8视界及新传媒各大社交媒体平台首播，接下来也将推出更多相关短视频。
+精简版及完整版主题曲MV将于12月18日在8频道、8视界及新传媒各大社交媒体平台首播，接下来也将推出更多相关短视频。
 
 《星期二特写：海岛岁月》将于 2027年1月在8频道及 meWATCH 登场。
 
@@ -1227,60 +1195,6 @@ Google前天（9日）公布2026年Year in Search搜索排行榜，其中“生�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸](https://www.8world.com/life/google-2026-top-10-searches-for-local-city-buzz-3366716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
-
-*2026-12-11*
-
-（图：IG @gandavid_davidgan）
-
-（综合讯）本地明星发型师 David Gan （颜天发）日前宣布 将结束经营44年的发廊Passion Hair Salon ，接着这几天接连在IG晒出合作过的艺人合照与心得。昨天（10日），他更发长文感性细数与电视阿姐 郑惠玉 的40年友情，揭露阿姐鲜为人知的重情重义一面。颜天发透露自己在人生最困难的时候，阿姐甚至主动提出无条件借钱给他渡过难关！
-
-颜天发向阿姐感性告白：“你是天生的明星，但大家一般只看到你光鲜亮丽的一面，不知道你为人是如何的重情重义。”
-
-他分享，每当自己经历人生低潮，郑惠玉总会陪在他身边，即使本身也面对不少挑战和压力，却从未忘记为他加油打气。
-
-颜天发与 郑惠玉 的缘分始于1986年，当时两人的事业都才刚起步。
-
-这些年来，颜天发看着郑惠玉承受无数批评、经历被人看扁的日子，甚至饱受所谓“被包养”、“被照顾”等莫名其妙的流言困扰；郑惠玉也见证了他在事业上摸爬滚打，经历被人欺负、出卖的委屈。
-
-一路走来，两人彼此扶持，不轻易认输，更不让谣言打倒自己，用行动证明实力。
-
-“所以，我们不只是好朋友，更是一路并肩作战的战友。”
-
-见惯娱乐圈人情冷暖的颜天发坦言，这些年来遇过不少带着目的接近自己、刻意套交情的人，但郑惠玉的一份情义，让他至今难忘。
-
-他揭露：“在我最困难的时候，你主动地来问我，甚至愿意无条件地借钱给我。试问，这世上又有多少人能够做到这一点？”
-
-除了是交心好友，郑惠玉更是他事业上的贵人。颜天发透露，正是因为有机会与阿姐合作，才让他真正认识“什么是艺人，什么叫明星”，从此一脚踏进娱乐圈，事业也迈上另一个台阶。
-
-如今即将告别经营44年的发廊Passion Hair Salon，站在人生新转折点的颜天发不忘感恩一路走来有真心相待的朋友，给予他支持、鼓励和提携。
-
-他最后也不忘向阿姐送上暖心告白：“谢谢你一直以来的陪伴与支持，这份友情，我会好好珍惜。”
-
-![红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DG50VhxE2&q=75)
-
-![没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3DaUP6CKHw&q=75)
-
-![颜天发感慨社会生病，李荣达矛头转向谢韵仪](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F15%2F20250515_ent_davingan_addylee.jpg%3Fitok%3D9pKBoFc7&q=75)
-
-![李凯馨卷辱华风波！明星发型师颜天发力挺：以实力征服观众](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F10%2F20250510_ent_eleanor-lee-david-gan.jpg%3Fitok%3DV_0MpIGm&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关](https://www.8world.com/e-news/david-gan-recounts-40-years-friendship-with-zoe-tay-3366751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1510,6 +1424,82 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+想感受白色圣诞的浪漫，不必特地飞往欧洲！今年圣诞佳节期间，IKEA将北欧佳节风情带到新加坡，推出圣诞主题活动Christmas Vinterland，不仅首次举办圣诞市集，还带来飘雪体验、圣诞电影放映、亲子手作活动及瑞典节庆美食，让大小朋友吃喝玩乐，感受浓浓的佳节气氛。
+
+还没准备好圣诞礼物？不妨到淡滨尼的IKEA逛逛！
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
+
+IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮商家，包括多个本土品牌。市集会在12月11日至13日及18日至20日举行，从童装、生活用品、玩具、花艺到个性化小物，应有尽有，为亲友挑选圣诞礼物之余，也能犒赏自己。
+
+参与品牌包括Sea Apple、Clean Folks Club、The Toy Folks、The Weekend Florist等。逛累了，还可品尝Le Matin Patisserie的烘焙甜点、老曾记小吃，或来杯咖啡及精酿啤酒，一边享用美食，一边感受圣诞市集的热闹氛围。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
+
+热带岛国也能体验飘雪的乐趣！12月11日至13日，每天6pm至8.45pm，IKEA淡滨尼底层户外入口处将迎来梦幻飘雪，不妨约上亲友，在巨型圣诞树前留下充满节庆气息的美照。
+
+家有小朋友的家长，也可带着5岁至12岁的孩子参与圣诞贴纸探索活动，在12月11日至13日及18日至20日期间，收集8款限定版贴纸。
+
+喜欢看电影的朋友，则可在12月12日、13日、19日及20日1pm至3.30pm到淡滨尼IKEA欣赏圣诞电影，度过温馨惬意的午后时光。
+
+除了淡滨尼，IKEA Alexandra及裕廊分店也有精彩的圣诞活动。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
+
+小朋友可到圣诞老人的小屋合照，还有机会获得美味小零食。深受欢迎的鲨鱼BLÅHAJ也将换上圣诞装扮，在店内与大家见面。
+
+想发挥创意，不妨参加圣诞手作工作坊，亲手制作雪花球、糖果罐或雪花装饰，也可参与姜饼装饰派对，用糖霜、糖果及果冻打造独一无二的圣诞姜饼。
+
+相关活动将在全岛3家分店的指定日期及时段举行，手作工作坊名额有限。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
+
+欢庆圣诞，当然少不了美食！即日起至2027年1月3日，IKEA瑞典餐厅推出圣诞特备餐点，包括迷迭香全鸡腿套餐及去骨猪肘套餐，两款套餐均搭配马铃薯泥、奶油酱汁、蘑菇汤及迷你圣诞树桐蛋糕，IKEA Family会员价分别为$15.90及$21.90。
+
+此外，还有圣诞冷盘（$7.90）及迷你圣诞树桐蛋糕（$4.90），为佳节增添美味。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
+
+想把北欧圣诞风情带回家？IKEA今年推出的VINTERFINT及STRÅLA圣诞系列，主打温馨怀旧的传统北欧风，以及色彩缤纷、充满童趣的欢乐嘉年华风格。从可爱的圣诞老人和驯鹿造型摆件、热狗造型圣诞树挂饰，到星星吊灯、节庆餐桌用品及礼品包装，轻松为居家空间增添佳节气息。
+
+添购圣诞装饰之余，还有机会赢取飞往瑞典的双人机票！即日起至12月20日，IKEA Family会员凡在实体店或网上单笔消费满$150购买家居用品，即可参加幸运抽奖，有机会飞往瑞典首都斯德哥尔摩，亲身感受北欧风情。活动须符合相关条款。
+
+IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
+
+![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+
+![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+
+![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+![Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
 
 *2026-12-11*
@@ -1668,50 +1658,6 @@ IU原定推出第6张正规专辑，早前却 因耳疾症状恶化，调整演�
 
 
 ---
-## 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending2.png%3Fitok%3DOCqUWpSM&q=75)
-
-（综合讯）金曲歌后 A-Lin 受邀参与 五月天 《女也 Herstory 2 with Mayday》专辑，重新诠释点阅破亿金曲《后来的我们》，更携手创下台湾影史纪录的电影 《阳光女子合唱团》 导演林孝谦及原班人马陈意涵、孙淑媚、安心亚、何曼希等人拍摄MV，为电影打造全新结局，A-Lin更一度泪洒片场。
-
-MV延续 《阳光女子合唱团》 剧情，诞生另一个平行时空的圆满结局，陈意涵饰演的女主角“惠贞”出狱后，不仅和昔日室友团聚，并展开新生活，更参与了女儿“芸熙”长大后的毕业发表会，让不少当年被电影结局虐惨的影迷直呼“终于释怀了”、“哭到不行”。
-
-A-Lin笑说，林孝谦导演非常擅长“弄哭”她，从《有一种悲伤》、《幸福在歌唱》，到这次《后来的我们》都无一幸免。她原本说自己是“小刘雪华”，如今开玩笑改口自封是“大陈意涵”，幽默解释：“因为我比陈意涵高！” A-Lin也透露前阵子陈意涵才传讯息称赞她的歌好听，两人私下经常互相鼓励。
-
-拍摄其中一幕时，A-Lin与电影中饰演陈意涵女儿的罗晨恩深情对望，原本还担心自己会笑场，没想到对方真挚的眼神，让她仿佛穿越时空，看见刚出道时青涩的自己，内心瞬间涌上感动与心疼，“你接下来会很辛苦喔，但你会越来越好的”。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-alin.png%3Fitok%3DVtB2nC6O&q=75)
-
-A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句歌词“然后呢”开始，便让人思考在活在当下的同时，也对未来充满期许。相较于过往众多版本，她认为自己这次唱出了“更成熟的感觉”，仿佛看着年少追梦的自己一路走到现在，充满强烈的电影画面感。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending.png%3Fitok%3DzS2h4IhI&q=75)
-
-![【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_weng-qian-yu_01.jpg%3Fitok%3DtzWVu6oy&q=75)
-
-![台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F01%2F2026-04-01_18h37_15.png%3Fitok%3DV07399ox&q=75)
-
-![《阳光女子合唱团》逆袭飙破2700万新元票房！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F0260224_ent_movie_sunshine-womens-choir.png%3Fitok%3DwMcR6yWc&q=75)
-
-![20260114 ent sunshinewomenschoir 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩](https://www.8world.com/music/sunshine-womens-choir-has-a-new-ending-3366856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
 
 *2026-12-11*
@@ -1736,11 +1682,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
@@ -1906,7 +1852,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -1932,7 +1878,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -1958,7 +1904,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
@@ -2304,6 +2250,60 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 
 ---
+## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
+
+（综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
+
+据台媒报道，3人虽然多年未合体发片，都坦言彼此的感情从未散过，私下至今仍有3人聊天群组，随时分享生活大小事，平时也不忘互相调侃，兄弟情不知不觉已走过28年。
+
+这次推出的新单曲，由Alex田恩沛与长期合作的FREES创意团队共同制作，并邀来知名音乐人、潘嘉丽老公游政豪担任制作人及编曲。
+
+歌曲的创作灵感源自一个简单的念头：3人平时各自忙碌，但到了温馨的圣诞节，总会想打通电话问候熟悉的人：“今晚要不要见个面？”
+
+新歌融合华语抒情曲风与流行R&B元素，重现B.A.D的招牌和声。MV则以动画形式将3人化身为热爱唱歌的小男孩，透过雪夜里的一通电话、拆开礼物及3人再度并肩相聚的画面，呈现老友久别重逢的温暖情谊。
+
+如今3人皆已年过45岁，各自拥有不同的事业及生活重心。自林湘萍一家搬回新加坡，Alex便于新加坡越洋处理台湾事业与投资；Danny身为台湾彰化秀传医院创办人之子，目前专注于运动医学及运动经纪事业；Ben则继续活跃于演艺圈，忙于拍戏、宣传及通告。
+
+谈及多年后再次踏入录音室的心情，Danny幽默自嘲：“以前唱歌时有销售压力，现在唱歌时有血压问题！”更笑称虽然兄弟间的默契依旧，但“肺活量有待确认”。
+
+Ben则打趣表示，大家到了这个年纪“也只剩一张嘴了”，过去聚在一起聊理想、聊女生，如今话题都围绕着孩子、家庭及养生，不过3人聚在一起说的废话，依旧与20年前没什么两样。
+
+身为主要创作人的Alex则感性表示，3人如今都已成家、有了孩子，在这个年纪还能抽出时间，与好兄弟一起做自己真心热爱的音乐，让他十分珍惜，也仿佛找回了当年那个纯粹的小男孩。
+
+至于歌迷期盼的合体演出，3人坦言，十分怀念现场演出的氛围，只要有合适的舞台及机会，都期待能够实现，不过要从各自忙碌的生活中抽空练唱及排练，确实有一定难度。
+
+Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划，有好玩的事就做，但当然还是要先取得‘家庭主管’的批准！”
+
+老公暌违多年重出歌坛，林湘萍早前也在IG限时动态为老公宣传新歌，低调晒一波幸福。
+
+![《非比寻偿》揭原生家庭创伤！方展发、林湘萍却因父母影响，获彼此大赞是好老公、好太太](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_indebted-cast.jpg%3Fitok%3DEdLz0AEW&q=75)
+
+![不想错过儿子小六会考放榜，林湘萍曼谷拍戏将赶回、拖行李直奔学校！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_yvonne-lim.jpg%3Fitok%3DrAuetwHX&q=75)
+
+![儿子考完PSLE！林湘萍办派对庆祝，家长比孩子更兴奋](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ent_yvonnelim_psle.jpg%3Fitok%3D9spTI4Ec&q=75)
+
+![曾有疯狂粉丝跟踪到家！林湘萍、洪凌曝惊魂经历](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_yvonne_lim_hong_ling_01.jpg%3Fitok%3DdGY0HLv0&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传](https://www.8world.com/music/bad-reunite-christmas-single-yvonne-lim-promotes-husband-alex-tien-3364036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气
 
 *2026-12-11*
@@ -2420,11 +2420,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 材料：黑糯米/150g清水/1100ml斑斓叶（打结）/3片红枣/8颗龙眼干/30g椰糖/50g食盐/少许浓椰浆/100ml做法：1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
 
+《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
+
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
 
 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
-
-David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
@@ -2443,6 +2443,8 @@ David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡
 ![食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
 
 ![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
 
@@ -2643,64 +2645,6 @@ David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？](https://www.8world.com/travel/trending-islands-3361761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_01.jpg%3Fitok%3DRejv7p7h&q=75)
-
-继今年7月开设走度假风路线的 Coliwoo Resort Changi 后，本地共享居住空间业者Coliwoo将于2027年1月推出全新的Coliwoo Hotel Changi Expo，让你的酒店住宿玩出新花样！
-
-这家拥有368间客房的酒店，距离新加坡博览中心（Singapore EXPO）和 Expo地铁站仅5分钟步行路程，前往樟宜机场也只需约9分钟车程。除了地理位置便利，酒店内还能游泳、做瑜伽、唱K，甚至有专属Podcast录制空间！
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_03.jpg%3Fitok%3DjPcNgXvk&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_02.jpg%3Fitok%3DIPs_vF52&q=75)
-
-![（图：商家提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_04.jpg%3Fitok%3DGArYK3TA&q=75)
-
-楼高10层的Coliwoo Hotel Changi Expo设有7种房型，从适合独自出差人士入住的Deluxe Single Studio，到最多可容纳6名成人的Three-Bedroom Studio，一个人住自在，多人同行也有足够的空间。
-
-客房设计以新加坡的热带自然景观为灵感，墙面绘有热带植物、花卉和鸟类图案，搭配翠绿色家具、暖色木纹地板和柔和色调的窗帘，加上大片窗户引入自然光，为空间增添几分绿意与度假氛围。
-
-每间客房都配备附有浴缸的独立浴室、小厨房、洗烘一体机及办公空间，想泡个澡放松、自己下厨煮点宵夜，或是随时清洗衣物，都没问题。
-
-客房清洁服务也可根据住客的作息灵活安排。位于2楼的Panoramic Studio更采用轮椅友善设计，方便有行动需求的住客前往公共设施。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_05.jpeg%3Fitok%3DxvTvLrze&q=75)
-
-住酒店除了睡个好觉，你也可到户外顶楼泳池游泳，或到健身房、瑜伽室活动筋骨，还可使用桑拿及冷水浸泡设施。
-
-想和朋友聚聚、展现歌喉，酒店也设有卡拉OK娱乐室、共享休闲空间及多功能活动室。有创作灵感时，甚至还有Podcast录制室可以使用。
-
-酒店也计划推出一系列社群活动，包括健身养生活动、下班后的社交聚会及休闲娱乐节目，让住客有机会走出房间，认识新朋友。
-
-酒店内还将设有由第三方业者经营的餐饮及零售店，想外出觅食或购物，附近就是Changi City Point购物商场，吃喝购物、采购日常用品都十分方便。
-
-Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从一晚至12个月灵活安排，无论是短期出差、参加展会，还是有较长期的住宿需求，都多了一个好选择！
-
-地址：2 Changi Business Park Avenue 1 网站： https://coliwoo.com/
-
-![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_coliwoo-resort-changi-_2_0.jpg%3Fitok%3D9sZ8GxuM&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！](https://www.8world.com/travel/coliwoo-hotel-changi-expo-3362541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3312,11 +3256,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
+《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
+
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
 
 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
-
-David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
@@ -3349,6 +3293,8 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 不过，实验是在开发者自创的开源系统中进行，结果尚未经过独立验证，也不代表AI已经产生自我意识。这番神操作却让网友燃起了另类希望，纷纷笑称：“你已经是成熟的AI了，该赚钱养妈妈了！”还有人敲碗求问：“既然AI能养活自己，什么时候才能养主人？”
 
 artificial intelligence
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
 

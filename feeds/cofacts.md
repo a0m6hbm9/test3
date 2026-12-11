@@ -1,3 +1,109 @@
+## https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr](https://cofacts.tw/article/2e3qrwg4cgyws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
+
+代碼：DFBR4L
+
+https://muse.ai/join
+
+> 原文出處：[快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。](https://cofacts.tw/article/34v13xpqymu68)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## * 中華電信 4G
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+* 中華電信 4G
+
+下午1:35
+
+48% |
+
+移工居留滿5年+乙級證照就能申辦永居?...
+
+https://www.tiktok.com
+
+TikTok
+
+開啟應用程式
+
+全球影片社群
+
+首批移工明年可申請
+
+移工變移民炸鍋!
+
+新聞追追追
+
+移工:2056人
+
+取得申請
+
+台灣永久居留資格
+
+新聞
+
+追追追
+
+當事移工
+
+移民大門了嗎?
+
+新聞追追追
+
+□移工居留滿5年+乙級證照就能申辦永居?明年四
+
+月首批估逾2000人,對比韓國15年門檻差. ... 展開
+
+原声- 新聞追追追
+
+yy25291 和你分享了影片。
+
+223
+
+431
+
+64
+
+19
+
+38
+
+關注中
+
+粉絲
+
+按讚
+
+在 TikTok 上觀看
+
+> 原文出處：[* 中華電信 4G](https://cofacts.tw/article/RDmaY6IBEY7yIwhpp4ot)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://vt.tiktok.com/ZSGYDoLgr/
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2537,43 +2643,3 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/LXo6XkM?utm_source=lineshare
 請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地方 要開路美其名是要舒緩交通 但是其實是背後有政商交易 如果今天是個廟 他們就不敢 這般做 因為廟是跟黑道掛勾 (像是顏清標和媽祖廟) 這件事情的曝光度不高 雖然我們不是新竹人 但是請大家為竹聖禱告 一旦路開下去 竹聖會被支解成五塊 未來也不會只是開一條路而已 也請大家讓你旁邊的基督徒或是教會(尤其是台灣基督長老教會)知道 謝謝
 
 > 原文出處：[請大家為新竹市聖經學院禱告 新竹市長高宏安竟然想要強行徵收新竹聖經學院的地要去開路 這是台灣長老教會長久培訓神職人員的地方 它是台灣教會歷史悠久見證的一個重要地…](https://cofacts.tw/article/94xmkvghu3in)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA
-
-> 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=3lYvFfS8YddKqRaA](https://cofacts.tw/article/1o8lnxgfizxhs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/p/1ETF5T4w7n/?mibextid=wwXIfr](https://cofacts.tw/article/fyxquvqaywx8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
-
-> 原文出處：[https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv](https://cofacts.tw/article/3ebhgent01vnt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
-
-> 原文出處：[https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u](https://cofacts.tw/article/1eilwdblklp51)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
