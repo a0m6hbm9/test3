@@ -2,9 +2,7 @@
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_lta_cycling_path.png%3Fitok%3Dwsh7B14O&q=75)
-
-陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善失去的脚踏车道网络。（图：陆路交通管理局）
+陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善市区的脚踏车道网络。（图：陆路交通管理局）
 
 陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善市区的脚踏车道网络。
 
@@ -17,6 +15,8 @@
 《8视界新闻网》 早前报道 ，陆交局在2024年12月宣布展开招标，在红山、加冷、市中心和武吉知马一带增建总长60公里的脚踏车道，工程预计2029年前逐步完成。
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[中部地区将增建12公里脚踏车道 预计2030年完工](https://www.8world.com/singapore/lta-12km-new-cycling-paths-kallang-orchard-cbd-3367361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -49,6 +49,8 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 国家环境局（NEA） 较早前在下午2点46分发布大于预警，预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
 
 public utilities board
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -96,6 +98,8 @@ public utilities board
 
 推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[花上万元升级自动驾驶配套却无法使用 车商被令全额退款](https://www.8world.com/singapore/car-dealer-ordered-to-give-full-refund-after-customer-pays-over-s10000-3367111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -107,6 +111,8 @@ public utilities board
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fcourt.jpg%3Fitok%3DckajKPOl&q=75)
 
 一名56岁本地男子涉嫌向社会及家庭发展部职员行贿，试图促使自己的社区关怀计划援助申请获批，今天（11日）在国家法院被控。 新传媒亚洲新闻台CNA报道，被告Ashraf Azelde Mohammed共面对四项控状，包括一项贪污罪名和三项向公职人员提供虚假资料的罪名。 他在庭上表示有意认罪，案件定于12月29日再次开庭。 根据贪污调查局的资料，被告涉嫌在今年4月6日，向一名社会援助经理提供至少20元，试图促使对方协助批准他的社区关怀计划援助申请。不过，这名职员拒绝收钱，警方随后将案件转交贪污调查局调查。 被告也涉嫌在今年2月到4月间，向同一名社会援助经理提交一封信，谎称自己的收入为750元。他知道，这份资料可能促使对方处理他的援助申请，以供审批。 此外，被告涉嫌在今年9月4日向警方虚报，声称自己遗失了一个黑色袋子，里面装有新加坡护照和200元现金。他当时知道，警方会因此展开调查。 四天后，也就是9月8日，他涉嫌将这份虚假报案记录提交给移民与关卡局职员，试图让对方处理他的护照补发申请。 社区关怀计划是社会及家庭发展部提供的援助计划，为有需要的个人和家庭提供经济援助和社会支持，帮助他们应付日常生活开销。 根据现行法律，如果贪污罪名成立，被告可被判最长五年监禁、罚款最高10万元，或两者兼施。 至于提供虚假资料的罪名，一旦罪成，可被判最长两年监禁、罚款，或两者兼施。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[涉贿赂社服部职员助批援助申请 56岁男子被控](https://www.8world.com/singapore/man-who-allegedly-bribed-msf-employee-charged-3367051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -137,6 +143,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 移民与关卡局今天（11日）下午2点36分发布交通消息说，马来西亚的车龙回堵，导致大士关卡出境交通严重堵塞。
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -186,6 +194,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 我国铁人三项国家运动员 李康正（Russell Lee）最近在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[陆路交通管理局将加大执法力度 取缔重型车辆超载](https://www.8world.com/singapore/lta-overload-vehicle-enforcement-3367021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -230,6 +240,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 《水獭小分队》则是面向年轻观众的互动剧目，而《十二怒汉》将在明年由全新的12名演员阵容演出。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[义安公司未来三年捐100万元 支持华语剧团“九年”发展](https://www.8world.com/singapore/ngee-ann-kongsi-to-pledge-to-strengthen-singapore-mandarin-theatre-3367071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -243,6 +255,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 大学毕业前就开始找工作，投出多份简历却很少收到回复，问题究竟出在哪里？应届毕业生求职又该如何调整策略，找到满意的工作？ 亚洲新闻台CNA同人力部合作推出的的专题节目《Hire Me Maybe？》记录了两名应届毕业生寻找工作的过程，探讨年轻人如何在求职过程中调整心态，发掘就业机会。 南洋理工大学社会学系毕业生Priscilla Lee原本和朋友憧憬，工作下班后能相约在中央商业区用晚餐。她从去年底还在念大学时就开始求职，但大半年过去直到今年8月毕业后，她仍在各大求职平台寻找工作机会，迟迟没有着落。 她说，投出去的简历很少得到回复。眼看身边一些朋友陆续找到工作，她开始思考是否应该改变求职方式，最终决定向技能及人力发展局（Skills and Workforce Development Agency，简称SWDA）的高级职业导师Tony Ong求助。 Priscilla表示，她并不清楚问题究竟出在哪里，也不晓得为何一直都收不到任何公司的回复。职业导师因此建议她从雇主的角度换位思考，企业到底想要聘请什么样的人才。 Tony Ong说：“随着越来越多求职者利用人工智能修改简历，他们使用的措辞可能越来越相似，反而无法突出求职者的个人特色。” 除了改善简历，Priscilla也向一家培训和咨询公司的创办人Ratna Juita请教，探索自己的职业发展方向。Ratna Juita鼓励她，不必因为对未来感到迷茫而过度焦虑，可以通过尝试不同工作，逐步了解自己的兴趣和优势。
 
 另一名应届毕业生是新加坡国立大学电脑科学系的Samuel Cheong。他通过人工智能学徒培训计划累积工作经验，有机会参与企业的人工智能项目，提出解决方案。 不过，由于所参与的培训计划即将结束，他也开始积极寻找全职工作，接受职业导师的指导。 人力资源顾问Maira Jamall指出，虽然Samuel的简历内容相当全面，但雇主更希望看到求职者过去取得的实际成果，以及能够为企业带来的价值。 她因此建议Samuel在选择工作时，除了考虑薪金，也关注职业发展前景，以及有关职位能否帮助他实现长远目标。 Samuel在听取意见后，改变原本广撒网的求职方式，针对不同职位调整简历，并更积极地参与招聘会和业界交流活动，争取直接同招聘主管接触的机会，僚机企业对人才的需求。 此外，他还利用技能及人力发展局推出的工具CareersFinder，根据自身所具备的技能和目标，配对合适的工作。 经过数月摸索，两名毕业生都逐渐改变了求职方式。Priscilla不再只是通过网上平台提交申请，而是更主动向雇主跟进申请进度，并向其他人了解不同的职业发展途径。她最终在大众传播领域找到了工作。 Samuel也成功获得人工智能领域的全职工作。他说：“现在回想起整个求职过程，我认为除了掌握专业技能，保持热忱和愿意学习的态度也非常重要。”
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[应届毕业生投简历频碰壁 年轻求职者该如何突围？](https://www.8world.com/singapore/fresh-graduate-job-search-strategy-3367036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -288,6 +302,8 @@ SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车�
 
 公众可查阅各公共交通业者公布的时间表，确认个别路线及车站的末班车时间。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[平安夜和元旦前夕 地铁及56条巴士路线延长服务时间](https://www.8world.com/singapore/train-and-bus-service-changes-on-xmas-and-new-year-eve-3366956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -321,6 +337,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 这个代码通常用于向空中交通管制人员通报一般紧急情况，可能涉及技术故障或机上医疗事故等。不过，发出7700代码不一定代表飞机面临即时危险。
 
 酷航没有透露这趟航班所发现的具体技术问题。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场](https://www.8world.com/singapore/scoot-flight-declares-emergency-3367006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -362,6 +380,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 法官也认为，妻子即使偿还声称欠亲友的债务，仍有超过300万元资产，只要审慎投资，就能获得可观的被动收入，足以帮助她适应离婚后的生活，因此不批准赡养费。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产](https://www.8world.com/singapore/man-seeks-bigger-divorce-share-after-wife-loses-1-4m-to-scammers-3366901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -373,6 +393,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fconey-island-park-hero-beach.jpg%3Fitok%3DNqlsdojA&q=75)
 
 针对有网民早前在社交媒体平台发视频，指科尼岛有大片土地被铲平，植被也被清除，国家公园局受询时表示，正逐步在科尼岛公园展开栖息地改善工程，通过种植原生沿海树木和灌木、修复受风暴破坏的林地，提高岛上的生物多样性。现阶段工程预计明年6月完成。 国家公园局园林处高级署长谢承然今天（12日）答复《8视界新闻网》询问时表示，当局将种植约300棵原生沿海树木，以及超过6000株原生沿海灌木，并移除因风暴受损的木麻黄树。 公园局说，重新造林有助丰富岛上的生物多样性，并为金背啄木鸟、蝴蝶和长尾猕猴等本地野生动物提供更多样化的天然食物来源。 当局表示，栖息地改善工程主要在因风暴破坏而出现植被缺口的地方进行，尽量减少对岛上自然景观和访客的影响。 工程期间，当局也会移除耳叶相思树、大薯和银合欢等植物，因为这些植物会同原生植物争夺生长资源，构成威胁。 占地50公顷的科尼岛公园以环境可持续发展为建设原则，致力于改善和保护岛上多种自然栖息地，包括沿海森林、草地、红树林和木麻黄树林。 公园局过去采取多项措施改善岛上的生态环境，包括设置人工鸟巢箱，为蜂虎、翠鸟和啄木鸟等鸟类提供更多合适的筑巢地点，以及在不同栖息地展开补植工作。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[科尼岛公园展开栖息地改善工程 将种植逾6300棵树木和灌木](https://www.8world.com/singapore/nparks-habitat-enhancement-at-coney-island-park-3366891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -387,6 +409,12 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 网红日本猕猴 Punch。（图：路透社）
+
+曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
+
+Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐渐减弱，兽医虽展开急救，仍未能挽回它的生命。
+
+园方感谢民众一直以来给予Punch的温暖关怀，当局目前正调查它的确切死因。
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。
 
@@ -440,6 +468,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 日本内阁秘书长木原稔（Minoru Kihara）驳斥俄方的指控，表示有关部署旨在加强日本的威慑能力，降低日本遭受武装攻击的风险。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[日本在靠近俄罗斯的北海道部署远程导弹](https://www.8world.com/world/japan-deploys-long-range-missiles-near-russia-3367371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -477,6 +507,8 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 警方称，高塔姆拒捕并持刀袭击警员，造成三人受伤。一名警察督察警告无效后，出于自卫开枪击中他的左胸。
 
 高塔姆过后被送往医院后被证实死亡，受伤警员目前仍在接受治疗。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙](https://www.8world.com/world/8-year-old-raped-and-killed-3367331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -516,6 +548,8 @@ Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streetin
 
 他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -545,6 +579,8 @@ The protest is set to take place at a location that previously hosted large demo
 这次示威的地点，也曾举行大规模反对内坦亚胡的抗议活动。
 
 anti government protest
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -581,6 +617,8 @@ anti government protest
 ![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
 
 ![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[英伟达宣布推出新措施 防止先进AI晶片流入中国](https://www.8world.com/world/s-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling-3367091)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -638,6 +676,8 @@ Chinese chef subway murder
 
 ![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -676,6 +716,8 @@ Chinese chef subway murder
 
 本地死刑案件须经过司法程序，被判死刑者有权上诉及向总统申请赦免。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩](https://www.8world.com/world/trump-seeks-adult-prosecution-of-minors-for-violent-crimes-3367031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -687,6 +729,8 @@ Chinese chef subway murder
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fistock-2201418920.jpg%3Fitok%3Ddz8DtKo8&q=75)
 
 人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[Anthropic经济学家：AI能力或在2028年底前远超人类](https://www.8world.com/world/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists-3367016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -709,6 +753,8 @@ IMF approves more than US$100 million in emergency aid for Nepal after floods
 The International Monetary Fund has approved US$100.5 million in emergency aid for Nepal to ease the economic and fiscal pressure following severe floods. On Aug 26, a collapsing alpine glacier on the Nepal-China border triggered flooding that killed more than 4,000 people and left hundreds missing, while hydropower facilities, transport links and farmland were badly hit. The IMF said the aid would help Nepal secure more concessional loans and grants, and that reconstruction and the blow to tourism are expected to weigh on the economy.
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -734,6 +780,8 @@ The US House of Representatives rejected a key procedural motion, blocking progr
 
 National Defense Authorization Act
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[美国众议院否决关键动议 国防授权法案闯关受阻](https://www.8world.com/world/us-house-fails-to-advance-ndaa-3366866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -747,6 +795,8 @@ National Defense Authorization Act
 洛杉矶美国联邦调查局FBI标志。（图：法新社）
 
 美国一名议员透露，黑客组织ShinyHunters今年较早前入侵美国联邦调查局的系统，窃取超过10万人的资料，当中包括多个政府部门人员的敏感资料。 《路透社》报道，马里兰州的民主党籍众议员拉斯金（Jamie Raskin）在写给联邦调查局局长的信中写道，被窃取的资料包括白宫雇员、法官和国会工作人员的安全审查调查资料。他说，最终受影响的人数很可能超过10万。 拉斯金指出，在这起事件中，联邦调查局收集了美国一些最高级别政府官员的资料，却任由这些记录落入黑客手中。 针对拉斯金的信函，联邦调查局在社交媒体平台X发布声明回应，指当局一直主动向国会通报黑客入侵事件，当局没有隐瞒任何情况。 ShinyHunters今年9月声称入侵联邦调查局的系统，并窃取了数个太字节（TB）的数据，包括背景调查和求职者审查系统等。 此外，拉斯金也关注美国国家犯罪信息中心遭黑客入侵的事件。《纽约时报》早前报道，美国官员认为事件同中国有关，但中国否认有关指控。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[美议员称黑客入侵FBI系统 窃逾10万人资料](https://www.8world.com/world/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-3366831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -771,6 +821,8 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -800,13 +852,15 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜
 
-*2026-12-11*
+*2026-12-10*
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
@@ -832,6 +886,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -846,6 +902,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -857,6 +915,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -894,6 +954,8 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -930,6 +992,8 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -954,6 +1018,8 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -968,6 +1034,8 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -979,6 +1047,8 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1012,6 +1082,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1027,6 +1099,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1417,6 +1491,54 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
+
+（综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
+
+日本千叶县市川市动植物园今天（11日）通过官方社交媒体平台X证实，1岁的Punch于12.10pm在园内动物医院病逝，让一路关注它成长的粉丝悲痛不已。
+
+更令人鼻酸的是，园方工作人员特意将生前陪伴Punch的红毛猩猩玩偶轻轻放在它的遗体旁，让这位给予它安全感的“猩猩妈妈”，陪伴它走完最后一程。
+
+市川市长田中甲通过官方YouTube频道透露，Punch于9日出现精神不振、食欲下降等症状，经检查后确诊感染大肠纤毛虫病（Balantidiasis）。
+
+尽管兽医团队立即展开药物及静脉输液治疗，Punch的心脏功能仍突然减弱，最终抢救无效离世。目前确切死因仍有待厘清，园方也计划为它举行告别仪式。
+
+由于一出生就被母亲遗弃，Punch自幼与园方给它的猩猩布偶形影不离，可怜萌样风靡全球，就连美国白宫也在官方账号上分享， BLACKPINK Lisa也曾亲自到动物园探望 。
+
+就在本月6日，园方还分享了Punch主动为其他猴子梳理毛发的画面，让粉丝欣慰它逐渐融入猴群。没想到短短几天后，Punch便因病暂停与公众见面，相关帖文涌入超过2000则留言，网民纷纷为它加油打气。
+
+遗憾的是，大家最终没能等到它康复的好消息。
+
+再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
+
+![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
+
+![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+
+![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+
+![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1863,68 +1985,6 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
-
-街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
-
-近日，纽约发生了一起让人特别揪心的事——一名42岁的华裔男子，在街头和3个孩子（17岁、15岁、12岁）起了冲突，结果被活活围殴致死。
-
-很多人的第一反应都是想不通：一个正值壮年的大男人，怎么会栽在几个未成年手里？
-
-其实，我们很容易陷入一个老观念，觉得“大人打小孩”稳赢。但现实中的街头斗殴，从来不是体育馆里讲规矩的1对1比赛。剥开这起悲剧的外壳，你会发现，双方其实都掉进了致命的心理陷阱里。
-
-很多人看到“17岁、15岁、12岁”，脑子里浮现的还是小学生、初中生的模样。但实际上，现在的15、17岁少年，身高、爆发力早就跟成年人没两样；哪怕那个12岁的孩子力气小，但在混战中抱住你的腿、从背后推你一把，也足以让你失去重心。
-
-在街头，人一旦陷入混战，视线和注意力全被打乱，只要被人从侧面绊倒，或者后脑勺磕到马路牙子上，再壮的汉子也瞬间失去了反抗能力。很多成年人吃亏，就吃亏在太相信自己的身板，压根没意识到眼前是个“以多欺少”的死局。
-
-42岁的成年人，在社会上摸爬滚打多年，遇事时的第一反应往往是“讲规矩”。这在平时是修养，但在失控的街头，却成了束缚自己的枷锁：
-
-成年人心里都有一本账——“对方还是个孩子”、“把人打伤了，我得赔钱，甚至坐牢”。正是这种克制，让人总想着先讲道理、先劝一劝，结果一犹豫，最佳的撤离时间就溜走了。
-
-经历过风浪的大人，容易产生一种心理盲区，习惯性地用老经验去套新危险，没料到现在的冲突升级能快到超乎想象。
-
-遇到突发围攻时，人的大脑瞬间过载。除了本能的“打”或“跑”，人还会有一种很常见的反应叫“冻结”——说白了就是被眼前的阵仗惊呆了，手脚发僵、脑子转不动。就在这愣神的几秒钟里，局面就彻底失控了。
-
-青春期的孩子，大脑里负责管住冲动、衡量后果的“刹车系统”（前额叶皮层）本来就还没长全。一旦三人凑在一起，那种破坏力更是成倍放大：
-
-怒火和好胜心一上来，少年很容易陷入“隧道视野”——眼里除了眼前的输赢，什么坐牢、毁掉一辈子、让父母伤心，全被大脑自动屏蔽了。
-
-心理学里有个现象叫“去个体化”（Deindividuation）。如果只有一个人，这孩子可能吓得早跑了；但三个人站在一起，大家就会产生“法不责众”的错觉，觉得天塌下来有三个人顶着。愤怒和亢奋在哥几个之间互相传染，谁也不想当第一个怂的人。
-
-在同龄人面前，“退一步”往往会被看成“胆小鬼”。为了保住面子，他们只能硬着头皮往下狠手，谁也下不来台。
-
-这场悲剧最让人唏嘘的地方在于，双方的心理频道从头到尾都没对上：
-
-成年人释放出的“算了、不跟你们一般见识”的克制，在情绪上头的少年眼里，直接被翻译成了“他怕了、他好欺负”；而少年的虚张声势，在大人看来则是“没完没了的挑衅”。双方都在用最坏的恶意揣摩对方，把一场原本能散的口角，硬生生逼进了死胡同。
-
-更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
-
-![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
-
-![公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2703,6 +2763,68 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕](https://www.8world.com/food/hawkers-street-opens-its-largest-outlet-yet-at-kallang-wave-mall-3365856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
+
+街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
+
+近日，纽约发生了一起让人特别揪心的事——一名42岁的华裔男子，在街头和3个孩子（17岁、15岁、12岁）起了冲突，结果被活活围殴致死。
+
+很多人的第一反应都是想不通：一个正值壮年的大男人，怎么会栽在几个未成年手里？
+
+其实，我们很容易陷入一个老观念，觉得“大人打小孩”稳赢。但现实中的街头斗殴，从来不是体育馆里讲规矩的1对1比赛。剥开这起悲剧的外壳，你会发现，双方其实都掉进了致命的心理陷阱里。
+
+很多人看到“17岁、15岁、12岁”，脑子里浮现的还是小学生、初中生的模样。但实际上，现在的15、17岁少年，身高、爆发力早就跟成年人没两样；哪怕那个12岁的孩子力气小，但在混战中抱住你的腿、从背后推你一把，也足以让你失去重心。
+
+在街头，人一旦陷入混战，视线和注意力全被打乱，只要被人从侧面绊倒，或者后脑勺磕到马路牙子上，再壮的汉子也瞬间失去了反抗能力。很多成年人吃亏，就吃亏在太相信自己的身板，压根没意识到眼前是个“以多欺少”的死局。
+
+42岁的成年人，在社会上摸爬滚打多年，遇事时的第一反应往往是“讲规矩”。这在平时是修养，但在失控的街头，却成了束缚自己的枷锁：
+
+成年人心里都有一本账——“对方还是个孩子”、“把人打伤了，我得赔钱，甚至坐牢”。正是这种克制，让人总想着先讲道理、先劝一劝，结果一犹豫，最佳的撤离时间就溜走了。
+
+经历过风浪的大人，容易产生一种心理盲区，习惯性地用老经验去套新危险，没料到现在的冲突升级能快到超乎想象。
+
+遇到突发围攻时，人的大脑瞬间过载。除了本能的“打”或“跑”，人还会有一种很常见的反应叫“冻结”——说白了就是被眼前的阵仗惊呆了，手脚发僵、脑子转不动。就在这愣神的几秒钟里，局面就彻底失控了。
+
+青春期的孩子，大脑里负责管住冲动、衡量后果的“刹车系统”（前额叶皮层）本来就还没长全。一旦三人凑在一起，那种破坏力更是成倍放大：
+
+怒火和好胜心一上来，少年很容易陷入“隧道视野”——眼里除了眼前的输赢，什么坐牢、毁掉一辈子、让父母伤心，全被大脑自动屏蔽了。
+
+心理学里有个现象叫“去个体化”（Deindividuation）。如果只有一个人，这孩子可能吓得早跑了；但三个人站在一起，大家就会产生“法不责众”的错觉，觉得天塌下来有三个人顶着。愤怒和亢奋在哥几个之间互相传染，谁也不想当第一个怂的人。
+
+在同龄人面前，“退一步”往往会被看成“胆小鬼”。为了保住面子，他们只能硬着头皮往下狠手，谁也下不来台。
+
+这场悲剧最让人唏嘘的地方在于，双方的心理频道从头到尾都没对上：
+
+成年人释放出的“算了、不跟你们一般见识”的克制，在情绪上头的少年眼里，直接被翻译成了“他怕了、他好欺负”；而少年的虚张声势，在大人看来则是“没完没了的挑衅”。双方都在用最坏的恶意揣摩对方，把一场原本能散的口角，硬生生逼进了死胡同。
+
+更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
+
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+
+![公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

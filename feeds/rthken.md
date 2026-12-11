@@ -1,8 +1,8 @@
-## HK slips as US AI concerns fuel Asia selloff
+## HSI slips as US AI concerns fuel Asia selloff
 
 *2026-12-11*
 
-HK slips as US AI concerns fuel Asia selloff
+HSI slips as US AI concerns fuel Asia selloff
 
 2026-12-11 HKT 17:02
 
@@ -12,7 +12,7 @@ The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Fri
 
 Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion. The tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533. On the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan. The Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan. The CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent. "Markets are looking for signs that the fundamentals behind the AI trade remain intact," analysts at Founders Securities said in a note to clients. "Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving." Before that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added. Meanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment. The startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday. In Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group. The 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779. In Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)
 
-> 原文出處：[HK slips as US AI concerns fuel Asia selloff](https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[HSI slips as US AI concerns fuel Asia selloff](https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---

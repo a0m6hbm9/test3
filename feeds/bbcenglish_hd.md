@@ -8,13 +8,13 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
-## Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
+## Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
 
 *2026-12-11*
 
-The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
+The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
 
-> 原文出處：[Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,6 +248,16 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
+## 207, 77 or 42? Calculating how many points Man City could be deducted
+
+*2026-12-11*
+
+What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.
+
+> 原文出處：[207, 77 or 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Have Newcastle made a mistake letting Woltemade go?
 
 *2026-12-11*
@@ -265,16 +275,6 @@ As Newcastle struggle to convert chances into wins, Nick Woltemade is making an 
 Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
 
 > 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## San Siro day out turns into nightmare, but Sunderland 'still growing'
-
-*2026-12-10*
-
-Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.
-
-> 原文出處：[San Siro day out turns into nightmare, but Sunderland 'still growing'](https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

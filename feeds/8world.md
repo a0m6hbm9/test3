@@ -2,9 +2,7 @@
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_lta_cycling_path.png%3Fitok%3Dwsh7B14O&q=75)
-
-陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善失去的脚踏车道网络。（图：陆路交通管理局）
+陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善市区的脚踏车道网络。（图：陆路交通管理局）
 
 陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善市区的脚踏车道网络。
 
@@ -138,6 +136,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
 
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 > 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -185,6 +185,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 部长强调，所有道路使用者都有责任确保道路安全。
 
 我国铁人三项国家运动员 李康正（Russell Lee）最近在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[陆路交通管理局将加大执法力度 取缔重型车辆超载](https://www.8world.com/singapore/lta-overload-vehicle-enforcement-3367021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -387,6 +389,12 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 网红日本猕猴 Punch。（图：路透社）
+
+曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
+
+Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐渐减弱，兽医虽展开急救，仍未能挽回它的生命。
+
+园方感谢民众一直以来给予Punch的温暖关怀，当局目前正调查它的确切死因。
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。
 
@@ -806,7 +814,7 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 ---
 ## 羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜
 
-*2026-12-11*
+*2026-12-10*
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
@@ -1420,6 +1428,54 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
+
+（综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
+
+日本千叶县市川市动植物园今天（11日）通过官方社交媒体平台X证实，1岁的Punch于12.10pm在园内动物医院病逝，让一路关注它成长的粉丝悲痛不已。
+
+更令人鼻酸的是，园方工作人员特意将生前陪伴Punch的红毛猩猩玩偶轻轻放在它的遗体旁，让这位给予它安全感的“猩猩妈妈”，陪伴它走完最后一程。
+
+市川市长田中甲通过官方YouTube频道透露，Punch于9日出现精神不振、食欲下降等症状，经检查后确诊感染大肠纤毛虫病（Balantidiasis）。
+
+尽管兽医团队立即展开药物及静脉输液治疗，Punch的心脏功能仍突然减弱，最终抢救无效离世。目前确切死因仍有待厘清，园方也计划为它举行告别仪式。
+
+由于一出生就被母亲遗弃，Punch自幼与园方给它的猩猩布偶形影不离，可怜萌样风靡全球，就连美国白宫也在官方账号上分享， BLACKPINK Lisa也曾亲自到动物园探望 。
+
+就在本月6日，园方还分享了Punch主动为其他猴子梳理毛发的画面，让粉丝欣慰它逐渐融入猴群。没想到短短几天后，Punch便因病暂停与公众见面，相关帖文涌入超过2000则留言，网民纷纷为它加油打气。
+
+遗憾的是，大家最终没能等到它康复的好消息。
+
+再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
+
+![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
+
+![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+
+![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+
+![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 一年4部电影上映还接棒007！Robert Pattinson被调侃“比AI还会抢饭碗”幽默回应
 
 *2026-12-11*
@@ -1863,68 +1919,6 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
-
-街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
-
-近日，纽约发生了一起让人特别揪心的事——一名42岁的华裔男子，在街头和3个孩子（17岁、15岁、12岁）起了冲突，结果被活活围殴致死。
-
-很多人的第一反应都是想不通：一个正值壮年的大男人，怎么会栽在几个未成年手里？
-
-其实，我们很容易陷入一个老观念，觉得“大人打小孩”稳赢。但现实中的街头斗殴，从来不是体育馆里讲规矩的1对1比赛。剥开这起悲剧的外壳，你会发现，双方其实都掉进了致命的心理陷阱里。
-
-很多人看到“17岁、15岁、12岁”，脑子里浮现的还是小学生、初中生的模样。但实际上，现在的15、17岁少年，身高、爆发力早就跟成年人没两样；哪怕那个12岁的孩子力气小，但在混战中抱住你的腿、从背后推你一把，也足以让你失去重心。
-
-在街头，人一旦陷入混战，视线和注意力全被打乱，只要被人从侧面绊倒，或者后脑勺磕到马路牙子上，再壮的汉子也瞬间失去了反抗能力。很多成年人吃亏，就吃亏在太相信自己的身板，压根没意识到眼前是个“以多欺少”的死局。
-
-42岁的成年人，在社会上摸爬滚打多年，遇事时的第一反应往往是“讲规矩”。这在平时是修养，但在失控的街头，却成了束缚自己的枷锁：
-
-成年人心里都有一本账——“对方还是个孩子”、“把人打伤了，我得赔钱，甚至坐牢”。正是这种克制，让人总想着先讲道理、先劝一劝，结果一犹豫，最佳的撤离时间就溜走了。
-
-经历过风浪的大人，容易产生一种心理盲区，习惯性地用老经验去套新危险，没料到现在的冲突升级能快到超乎想象。
-
-遇到突发围攻时，人的大脑瞬间过载。除了本能的“打”或“跑”，人还会有一种很常见的反应叫“冻结”——说白了就是被眼前的阵仗惊呆了，手脚发僵、脑子转不动。就在这愣神的几秒钟里，局面就彻底失控了。
-
-青春期的孩子，大脑里负责管住冲动、衡量后果的“刹车系统”（前额叶皮层）本来就还没长全。一旦三人凑在一起，那种破坏力更是成倍放大：
-
-怒火和好胜心一上来，少年很容易陷入“隧道视野”——眼里除了眼前的输赢，什么坐牢、毁掉一辈子、让父母伤心，全被大脑自动屏蔽了。
-
-心理学里有个现象叫“去个体化”（Deindividuation）。如果只有一个人，这孩子可能吓得早跑了；但三个人站在一起，大家就会产生“法不责众”的错觉，觉得天塌下来有三个人顶着。愤怒和亢奋在哥几个之间互相传染，谁也不想当第一个怂的人。
-
-在同龄人面前，“退一步”往往会被看成“胆小鬼”。为了保住面子，他们只能硬着头皮往下狠手，谁也下不来台。
-
-这场悲剧最让人唏嘘的地方在于，双方的心理频道从头到尾都没对上：
-
-成年人释放出的“算了、不跟你们一般见识”的克制，在情绪上头的少年眼里，直接被翻译成了“他怕了、他好欺负”；而少年的虚张声势，在大人看来则是“没完没了的挑衅”。双方都在用最坏的恶意揣摩对方，把一场原本能散的口角，硬生生逼进了死胡同。
-
-更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
-
-![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
-
-![公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2703,6 +2697,68 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕](https://www.8world.com/food/hawkers-street-opens-its-largest-outlet-yet-at-kallang-wave-mall-3365856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
+
+街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
+
+近日，纽约发生了一起让人特别揪心的事——一名42岁的华裔男子，在街头和3个孩子（17岁、15岁、12岁）起了冲突，结果被活活围殴致死。
+
+很多人的第一反应都是想不通：一个正值壮年的大男人，怎么会栽在几个未成年手里？
+
+其实，我们很容易陷入一个老观念，觉得“大人打小孩”稳赢。但现实中的街头斗殴，从来不是体育馆里讲规矩的1对1比赛。剥开这起悲剧的外壳，你会发现，双方其实都掉进了致命的心理陷阱里。
+
+很多人看到“17岁、15岁、12岁”，脑子里浮现的还是小学生、初中生的模样。但实际上，现在的15、17岁少年，身高、爆发力早就跟成年人没两样；哪怕那个12岁的孩子力气小，但在混战中抱住你的腿、从背后推你一把，也足以让你失去重心。
+
+在街头，人一旦陷入混战，视线和注意力全被打乱，只要被人从侧面绊倒，或者后脑勺磕到马路牙子上，再壮的汉子也瞬间失去了反抗能力。很多成年人吃亏，就吃亏在太相信自己的身板，压根没意识到眼前是个“以多欺少”的死局。
+
+42岁的成年人，在社会上摸爬滚打多年，遇事时的第一反应往往是“讲规矩”。这在平时是修养，但在失控的街头，却成了束缚自己的枷锁：
+
+成年人心里都有一本账——“对方还是个孩子”、“把人打伤了，我得赔钱，甚至坐牢”。正是这种克制，让人总想着先讲道理、先劝一劝，结果一犹豫，最佳的撤离时间就溜走了。
+
+经历过风浪的大人，容易产生一种心理盲区，习惯性地用老经验去套新危险，没料到现在的冲突升级能快到超乎想象。
+
+遇到突发围攻时，人的大脑瞬间过载。除了本能的“打”或“跑”，人还会有一种很常见的反应叫“冻结”——说白了就是被眼前的阵仗惊呆了，手脚发僵、脑子转不动。就在这愣神的几秒钟里，局面就彻底失控了。
+
+青春期的孩子，大脑里负责管住冲动、衡量后果的“刹车系统”（前额叶皮层）本来就还没长全。一旦三人凑在一起，那种破坏力更是成倍放大：
+
+怒火和好胜心一上来，少年很容易陷入“隧道视野”——眼里除了眼前的输赢，什么坐牢、毁掉一辈子、让父母伤心，全被大脑自动屏蔽了。
+
+心理学里有个现象叫“去个体化”（Deindividuation）。如果只有一个人，这孩子可能吓得早跑了；但三个人站在一起，大家就会产生“法不责众”的错觉，觉得天塌下来有三个人顶着。愤怒和亢奋在哥几个之间互相传染，谁也不想当第一个怂的人。
+
+在同龄人面前，“退一步”往往会被看成“胆小鬼”。为了保住面子，他们只能硬着头皮往下狠手，谁也下不来台。
+
+这场悲剧最让人唏嘘的地方在于，双方的心理频道从头到尾都没对上：
+
+成年人释放出的“算了、不跟你们一般见识”的克制，在情绪上头的少年眼里，直接被翻译成了“他怕了、他好欺负”；而少年的虚张声势，在大人看来则是“没完没了的挑衅”。双方都在用最坏的恶意揣摩对方，把一场原本能散的口角，硬生生逼进了死胡同。
+
+更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
+
+![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+
+![公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

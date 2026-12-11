@@ -1,3 +1,13 @@
+## Significant surge in migration thorough Canary Islands: Frontex
+
+*2026-12-11*
+
+Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.
+
+> 原文出處：[Significant surge in migration thorough Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Punch the monkey, dies at Japan's Ichikawa zoo
 
 *2026-12-11*
@@ -985,13 +995,3 @@ We live in an era of overlapping crises, from wars and inflation to climate chan
 The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.
 
 > 原文出處：[Indian workers fill Germany's labor gaps but face hurdles and risks](https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title
-
-*2026-11-27*
-
-Marc Marquez took fans and his team by surprise when announcing this weekend's race in Valencia will be his last. The 33-year-old won a record eight MotoGP titles, including his rookie and retirement seasons.
-
-> 原文出處：[Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title](https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
