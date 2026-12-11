@@ -2,13 +2,15 @@
 
 *2026-12-11*
 
+12月10日下午，回国出席第五届全球海外越南人会议的海外越南人代表团参观了在河内市龙边坊嘉林机场举行的2026年越南国际防务展。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTRVsGgxDxhsmn0DuOQ-3K_WcyWmtFZtvS4hqfkOkoA77gTM05ulTV1tDcYplq3FjndNe8ki1So5pnPP8hZZFprs_jOG03j9BNzVMxU-j_bWcuLkMftXpTxrhl6fUD1IuGY0IakCsIEN2FGNq4p134dKQpNUTXwnc3_YHeYBVO3ek%2Fvnanet-potal-trien-lam-quoc-phong-quoc-te-viet-nam-2026-trung-bay-nhieu-loai-vu-khi-do-viet-nam-cai-tien-va-san-xuat.jpg.webp&q=75)
 
-2026年12月11日星期五 12:22
+2026年12月07日星期一 21:48
 
-2026年越南国际防务展：传递一个现代、热爱和平的越南形象
+美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
-12月10日下午，回国出席第五届全球海外越南人会议的海外越南人代表团参观了在河内市龙边坊嘉林机场举行的2026年越南国际防务展。
+美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
 
 > 原文出處：[2026年越南国际防务展：传递一个现代、热爱和平的越南形象](https://cn.nhandan.vn/article-post164163.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -36,13 +38,13 @@
 
 *2026-12-11*
 
+胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHKnTh4HjvhFUMOD-JjM2I37mmyGCW-no3eBEuPH5cxgSk_USM_WuKXWnY0PXRtaFweQ7eLTZ5qgOcH71XJjh1u%2F2aoboriwwq3bnjrucrjrfow78xa0zkpilztguisk.jpg.webp&q=75)
 
-2026年12月11日星期五 12:22
+2026年12月09日星期三 17:56
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
-
-胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
+据越南教育培训部消息，10月8日至9日在河内举行的数字时代教育合作国际会议框架内，越南教育管理部门、教育机构、组织和企业与国际伙伴签署并交换了24份合作谅解备忘录。
 
 > 原文出處：[500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸](https://cn.nhandan.vn/article-post164162.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -52,15 +54,11 @@
 
 *2026-12-11*
 
-得益于两国历代领导人和人民的精心培育，越美关系已成为超越分歧、促进和平与面向未来合作的典范，是两大洲国家跨越遥远地理距离实现紧密联结的生动写照。越美全面战略伙伴关系的蓬勃发展正为两国人民带来切实利益，并为世界和平与稳定作出积极贡献。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3kOawJyv6Y2Ui4rAFltDBq8J-EiPuD2kk4_qeYTS7rkw%2F1.jpg.webp&q=75)
 
-2026年11月30日星期一 12:35
+2026年12月11日星期五 12:05
 
-巩固越南与白俄罗斯传统友谊 拓展双边合作
-
-越南与白俄罗斯两国人民长期以来团结互信，在历史上相互给予宝贵支持，结下了深厚情谊，共同培育和巩固了两国传统友好关系。
+得益于两国历代领导人和人民的精心培育，越美关系已成为超越分歧、促进和平与面向未来合作的典范，是两大洲国家跨越遥远地理距离实现紧密联结的生动写照。越美全面战略伙伴关系的蓬勃发展正为两国人民带来切实利益，并为世界和平与稳定作出积极贡献。
 
 > 原文出處：[越美关系迈出长足步伐](https://cn.nhandan.vn/article-post164152.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -108,9 +106,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHNM5V0ahKRRzLle7uiseWD5OGsdYeYz0_wOHbP3d5kug%2Fonggiangsua.jpg.webp&q=75)
 
-2026年12月10日星期四 01:04
+2026年12月11日星期五 12:04
 
-应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
+
+12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见了新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
 > 原文出處：[潘文江大将会见出席2026年越南国际防务展的各国国防部长](https://cn.nhandan.vn/article-post164155.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -124,11 +124,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEnd2i0DtjCJOL_iKalxz2Fci1xFgLbvQDZ5KaNheMTog%2Fdai-su-nga.jpg.webp&q=75)
 
-2026年12月07日星期一 21:48
+2026年12月11日星期五 12:22
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+2026年越南国际防务展：传递一个现代、热爱和平的越南形象
 
-美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
+12月10日下午，回国出席第五届全球海外越南人会议的海外越南人代表团参观了在河内市龙边坊嘉林机场举行的2026年越南国际防务展。
 
 > 原文出處：[俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义](https://cn.nhandan.vn/article-post164153.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -202,11 +202,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFah43yHFXdb6OVvDrD-4amHkO3i02eaoDnB-9VyY4dbg%2Fdsc04023.jpg.webp&q=75)
 
-2026年12月10日星期四 01:04
+2026年12月11日星期五 12:04
 
-让海外越南人的智慧与经验为河内发展作出切实贡献
+越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
 
-越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
+12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见了新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
 > 原文出處：[越南国会主席陈青敏在俄罗斯莫斯科胡志明主席雕像前献花](https://cn.nhandan.vn/article-post164150.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -220,11 +220,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE12BpWqgPIrfWBHCsqY029J_qCQ0WvAxDacU64z4HPug%2Fvietnga.jpg.webp&q=75)
 
-2026年12月10日星期四 01:04
+2026年12月11日星期五 12:04
 
-让海外越南人的智慧与经验为河内发展作出切实贡献
+越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
 
-越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
+12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见了新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
 > 原文出處：[越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈](https://cn.nhandan.vn/article-post164149.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -348,9 +348,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iAbRjA0bxaw2cU4QJPSl_n8J-EiPuD2kk4_qeYTS7rkw%2F1112lam.jpg.webp&q=75)
 
-2026年12月04日星期五 22:57
+2026年12月10日星期四 18:58
 
-越南国会主席陈青敏签发了3项决议，分别为关于宝河—莱州高速公路宝河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
+
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式](https://cn.nhandan.vn/article-post164095.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -394,15 +396,13 @@
 
 *2026-12-11*
 
-在第五届全球海外越南人会议框架内，科学家、专家和企业代表在“海外越南人在发展数据经济和战略技术产业中发挥作用”专题讨论会上提出了多项建议，旨在动员海外越南人知识分子资源，提高技术自主掌控能力并发展数据经济，同时保障数字主权和网络安全。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTBSntwpDVtGsQbuYR6ewtYZz5e6qhp0KmUc-glq6oIFYPB287D3mNzquJZVVkJ2UNwYRhm5cUpBDVvURmyIZIGEGA9IpNMS9VJDKbM-w_0QElTC35z-7_MnThToOJZCZD%2Fvnanet-potal-cac-phien-hop-chuyen-de-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu.jpg.webp&q=75)
 
-2026年12月04日星期五 17:37
+2026年12月11日星期五 10:43
 
-2026年VinFuture奖：开发新技术 推动清洁能源转型
+海外越南人会议：推动科技创新 保障数据安全
 
-2026年VinFuture奖周期间，以“重塑人工智能时代经济”为主题的开放创新研讨会于12月3日在河内举行特别环节——“全球能源座谈会”，多位国际专家分享了有关清洁能源、计算技术、人工智能（AI）的研究成果，以及推动能源转型的机遇。
+在第五届全球海外越南人会议框架内，科学家、专家和企业代表在“海外越南人在发展数据经济和战略技术产业中发挥作用”专题讨论会上提出了多项建议，旨在动员海外越南人知识分子资源，提高技术自主掌控能力并发展数据经济，同时保障数字主权和网络安全。
 
 > 原文出處：[海外越南人会议：推动科技创新 保障数据安全](https://cn.nhandan.vn/article-post164157.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -544,11 +544,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月09日星期三 20:54
+2026年12月11日星期五 12:22
 
-越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德
+500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
-截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
+胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -562,11 +562,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月11日星期五 12:22
+2026年12月09日星期三 20:54
 
-500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德
 
-胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
+截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -598,11 +598,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月01日星期二 14:54
 
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+社论：推动越南与白俄罗斯关系务实且高效发展
 
-越南外交部发言人范秋姮12月10日下午在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+应越共中央总书记、国家主席苏林的邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -684,9 +684,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75)
 
-2026年11月09日星期一 18:09
+2026年12月09日星期三 10:33
 
-捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
+
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -732,11 +734,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5n6Nzr6h70DITHUsqwR6M0J3rGLRI7aqRkaeS-ynGIAg%2F261210-a08.png.webp&q=75)
 
-2026年11月29日星期日 10:53
+2026年12月10日星期四 23:58
 
-越中（谅山2026）国际贸易与旅游博览会开幕
-
-11月28日晚，越南谅山省人民委员会举行越中（谅山2026）国际贸易与旅游博览会开幕式。该活动每两年在越南谅山省与中国广西凭祥市之间轮流举办一次。
+2026年前10个月，美国继续成为越南农林水产品的第二大出口市场。今年最后几个月，美国农产品进口需求预计将大幅增长，为越南多个农产品出口行业实现出口量和出口额双增长创造机遇。
 
 > 原文出處：[越南—俄罗斯深入挖掘双边贸易潜力](https://cn.nhandan.vn/article-post164122.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -746,13 +746,15 @@
 
 *2026-12-10*
 
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToXErVih3S1Gkx9utBcphCjvNcQjkTAmR1L8-mJVz5n-Q%2Fimg-855.jpg.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月02日星期三 23:42
 
-发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
+第十二届全国对外新闻奖颁奖典礼：讲述创新、富有情怀、充满抱负的越南故事
 
-12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
+12月2日晚，越共中央对外新闻宣传工作指导委员会、中央宣教部与有关机构在河内联合举行第十二届全国对外新闻奖颁奖典礼。
 
 > 原文出處：[发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用](https://cn.nhandan.vn/article-post164141.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -820,9 +822,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月10日星期四 01:04
+2026年12月11日星期五 12:04
 
-应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
+
+12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见了新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -852,11 +856,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75)
 
-2026年12月11日星期五 00:00
+2026年11月24日星期二 22:23
 
-各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁
-
-本月10日，“世界桔乡•甜蜜融安”——2026境外媒体融安行活动在“中国金桔之乡”广西柳州市融安县正式启动。
+新加坡总理黄循财对澳大利亚进行正式访问，并在堪培拉出席第11届新澳双边年度领导人会议，标志着两国关系取得务实进展。
 
 > 原文出處：[印度尼西亚力争于2027年1月前完成与美国的关税协定](https://cn.nhandan.vn/article-post164120.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -870,11 +872,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年08月11日星期二 20:04
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
 
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -888,11 +890,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -906,9 +906,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1000,9 +1002,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5n6Nzr6h70DITHUsqwR6M0WvCRmM4ZenQTM3HkTMnMDw%2F261210-a10.png.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月04日星期五 22:24
 
-越南文化体育与旅游部国家旅游局近日在印度西部马哈拉施特拉邦首府孟买市举办“越南旅游推介会”。
+2026年初至9月底，河内内排国际机场中转游客量达41.2万人次。其中，相当多的旅客需要等待6个多小时才能继续行程。河内市正努力将中转候机时间转化为旅游和贸易发展机遇，推出首都探索之旅，增加收入，促进经济社会发展。
 
 > 原文出處：[越捷航空开通赴欧新航线 连接河内、阿拉木图和柏林](https://cn.nhandan.vn/article-post164121.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1032,11 +1034,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i2aeDZezS4PRAnUCqbDb50J_qCQ0WvAxDacU64z4HPug%2Fhcm-v-dem.jpg.webp&q=75)
 
-2026年12月04日星期五 21:13
+2026年12月10日星期四 23:56
 
-豪华游轮“The World”载国际游客抵达归仁
-
-载约200名国际游客的游轮“The World”12月4日上午停靠归仁港，为宣传嘉莱省遗产、文化和特色目的地增添了新机遇。此次接待活动也是地方推介旅游产品、对接旅行社企业、考察国际邮轮市场开发潜力的契机。
+越南文化体育与旅游部国家旅游局近日在印度西部马哈拉施特拉邦首府孟买市举办“越南旅游推介会”。
 
 > 原文出處：[胡志明市出台专项决议 激发夜间经济发展新活力](https://cn.nhandan.vn/article-post164108.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

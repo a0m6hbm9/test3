@@ -1,3 +1,35 @@
+## 本地下午多处降大雨 部分路段或出现突发性淹水
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fistock-691761614.jpg%3Fitok%3DdoARCBSN&q=75)
+
+本地下午多处降大雨，公用事业局发布预警指部分路段可能出现突发性淹水。（图：iStock）
+
+我国多处地区下午下起大雨，公用事业局呼吁公众在下午4点51分之前，避开卡尔道和卡尔圈的交界处。
+
+靠近武吉知马路的麦肯西路也有突发性淹水风险，当局促公众在下午5点21分之前避开该处。
+
+国家环境局早前预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
+
+Heavy afternoon rain across parts of Singapore, flash floods possible on some roads
+
+Heavy rain fell across several parts of Singapore in the afternoon, and PUB urged the public to avoid the junction of Cairnhill Road and Cairnhill Circle until 4.51pm. Mackenzie Road near Bukit Timah Road was also at risk of flash floods, and the authorities urged the public to avoid the area until 5.21pm. Earlier, the National Environment Agency had forecast heavy rain in northern, western and central Singapore between 3.20pm and 4.10pm.
+
+我国多处地区今天（11日）下午下起大雨，两处路段有突发性淹水风险，公用事业局呼吁民众暂时避开有关路段。
+
+公用事业局（PUB）下午3点51分在社交媒体平台X预警，指卡尔道（Gul Avenue）和卡尔圈（Gul Circle）的交界处有突发性淹水风险，呼吁公众在下午4点51分之前避开该处。
+
+当局随后在4点21分发布另一则预警，呼吁公众在下午5点21分之前，避开靠近武吉知马路的麦肯西路（Mackenzie Road）。
+
+国家环境局（NEA） 较早前在下午2点46分发布大于预警，预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
+
+public utilities board
+
+> 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 花上万元升级自动驾驶配套却无法使用 车商被令全额退款
 
 *2026-12-11*
@@ -90,8 +122,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
-
 交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
 
 樟宜机场第五搭客大厦的建筑工程逐步展开，越来越多重型车辆驶入丹那美拉海岸路，导致发生意外的风险增加。为确保安全，当局将加强执法力度，取缔违例行为。
@@ -118,7 +148,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 丹那美拉海岸路设有一条长达10公里的专用脚踏车道，深受脚踏车骑士欢迎。不过，使用这个路段的大型车辆日益增多，引发骑士对骑行安全的担忧。
 
-马炎庆表示，通勤咨询小组已经召开会议，探讨多项加强骑行安全的措施，包括设置实体隔离栏。
+马炎庆表示，活跃通勤咨询小组已经召开会议，探讨多项加强骑行安全的措施，包括设置实体隔离栏。
 
 另一项建议是在热门骑行路线沿途划设双黄锯齿线。这类标线代表车辆任何时候都不能在路旁停车，也能作为更明确的道路指示，阻止司机违例停车。
 
@@ -342,65 +372,109 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 
 
 ---
-## 八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？
+## 印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙
 
 *2026-12-11*
 
-为大型污水管道和沟渠改道、拆除军营建筑，陆路交通管理局在建造汤申—东海岸线第五阶段和滨海市区线第三阶段延长线时，克服了多项工程挑战，同时还得确保周边基础设施和必要服务在施工期间继续运作。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Findia.jpg%3Fitok%3DNeqV69_B&q=75)
 
-汤东线的勿洛南站、双溪勿洛站，以及滨海市区线的锡林站将于12月26日启用。届时，汤东线原定的五阶段通车计划将全面完成，乘客也可在双溪勿洛站转搭滨海市区线，前往锡林站、博览站和淡滨尼等地。
+印度一名8岁女童疑遭两名男子性侵后被杀死。（图：今日印度）
 
-陆交局日前在媒体简报会上介绍了三个新地铁站和东海岸综合车厂在建造过程中面对的工程挑战，以及工程人员如何因地制宜，采取不同的施工方式。
+印度泰米尔纳德邦（Tamil Nadu）发生骇人案件，一名8岁女童疑遭两名男子性侵后被杀死，遗体被埋在一所房屋后方。这起案件是在警方调查女童16岁姐姐怀孕一事时曝光。
 
-汤申线（土木工程6）署长陈建通说：“从在勿洛南进行更大规模的挖掘工程，到加固双溪勿洛较为松软的土层，以及在锡林附近的大型沟渠和关键公用设施周围施工，每个工地都需要采取不同的工程方案，同时确保周边基础设施和基本服务在整个施工期间能够继续运作。”
+印度媒体《今日印度》（India Today）报道，19岁嫌犯今天（11日）凌晨因拒捕并持刀袭警，遭警方开枪击毙。
 
-陆交局指出，其中最具挑战性的工程，是在运作中的深隧道阴沟系统（Deep Tunnel Sewerage System，简称DTSS）上方建造八条地铁隧道。这包括汤东线和滨海市区线各两条正线隧道，以及各两条通往车厂的连接隧道。
+报道称，两姐妹来自一个育有五名孩子的家庭，父亲已经去世，母亲则在国外工作。
 
-八条地铁隧道夹在两条沟渠和深隧道阴沟系统之间，地铁隧道底部距离地面约30米。用来支撑周围土层的地下挡土墙则深达约80米，距离深隧道阴沟系统仅六米。
+由于祖父母无力照顾所有孩子，16岁的长女被安排入住纳加帕蒂南县（Nagapattinam）一所儿童保护中心。
 
-由于深隧道阴沟系统周围的沙土松散，地下水容易渗透。随着工程人员挖走上方的泥土，原本压住污水隧道的土层重量也随之减少。来自下方的地下水压力可能导致开挖底部的土层向上突涌，造成污水隧道上浮，甚至破裂。
+据报道，少女通过社交平台Instagram认识来自卡拉库里奇县（Kallakurichi） 19岁男子高塔姆（Gautham），之后带着8岁的妹妹前往当地与他见面。
 
-为降低风险，工程人员采用深层土壤搅拌技术加固土层，并在靠近污水隧道的地方，采用低压注浆技术，尽量减少对周围土层的扰动。他们也通过减压井和抽水井抽取施工范围内的地下水，减轻向上的水压，同时利用回灌井将水注入施工范围外的土层，维持周围地下水位，降低地面下沉影响附近建筑物的风险。
+两姐妹在那里逗留数天后，少女独自返回儿童保护中心，将妹妹留在高塔姆身边。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fslide_16_tbm_breakthrough.png%3Fitok%3DdNYDbDZs&q=75)
+少女本月6日因腹痛被送院检查，医生发现她已经怀孕，随后报警。警方在调查她与高塔姆的关系时，发现曾同行的8岁妹妹已经失踪，于是展开搜寻。
 
-工程人员使用直径达三米的隧道钻凿机，为大型污水管道改道，以腾出空间建造地铁站、隧道和车厂。（图：陆路交通管理局）
+警方最终在钦纳塞勒姆（Chinnasalem）一所房屋后方的坑洞中发现女童遗体，并将遗体送往政府医院验尸。
 
-在主要地铁建造工程展开之前，陆交局也必须先为原有的大型污水管道改道。这些管道原本横跨双溪勿洛站、锡林站、地铁隧道和东海岸综合车厂的施工范围，直径介于60厘米和三米之间。
+初步调查显示，高塔姆曾把两姐妹带到朋友维杰（Vijay）的住所。高塔姆和维杰涉嫌性侵8岁女童，女童死亡后，两人被指在屋后挖坑埋尸，企图掩盖罪行。维杰的母亲乌玛德维也涉嫌协助隐瞒案件。
 
-工程人员重新规划污水管道的路线，绕过地铁施工范围，并使用直径达三米的隧道掘进机进行部分改道工程。两段新污水管道分别长约4.7公里和五公里，总长约9.7公里，部分管道也连接到深隧道阴沟系统。
+警方已经逮捕维杰和乌玛德维，并援引包括绑架未成年人、性侵、谋杀及协助谋杀在内的八项法律条文立案调查。
 
-为了加快施工进度，陆交局将改道工程分成两份合约，让工程同步展开。整个改道工程耗时约18个月，并在主要土木工程展开之前完成，期间污水输送服务不受影响。
+报道指出，高塔姆案发后潜逃。警方根据相关口供追查其下落，今天（11日）凌晨约5点，在蒂鲁瓦鲁尔（Tiruvarur）发现他从公共巴士下车后上前逮捕。
 
-建造锡林站和衔接双溪勿洛站的地铁隧道时，工程人员也必须为宽约45米的双溪勿洛沟渠（Sungei Bedok），以及宽约22.5米的双溪加答榜沟渠（Sungei Ketapang）改道。由于两条沟渠承担周边地区的排水功能，施工期间不能中断水流。
+警方称，高塔姆拒捕并持刀袭击警员，造成三人受伤。一名警察督察警告无效后，出于自卫开枪击中他的左胸。
 
-以双溪加答榜沟渠为例，工程人员先在原有沟渠上方搭建临时行车平台，疏导交通，并在腾出的空间建造部分地铁隧道。随后，他们在已建成的隧道上方建造临时沟渠，将水流引入临时沟渠，再拆除原有沟渠，以继续建造下方的地铁隧道。隧道建成后，再逐步恢复原有沟渠和道路。
+高塔姆过后被送往医院后被证实死亡，受伤警员目前仍在接受治疗。
 
-除了在地下公用设施和沟渠周围施工，工程人员也必须根据各个地铁站的地理环境和土层状况，采取不同的挖掘方式。
+> 原文出處：[印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙](https://www.8world.com/world/8-year-old-raped-and-killed-3367331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-由于勿洛南站周围有大片空地，工程人员得以采用较简单、成本也较低的明挖方式，直接从地面往下挖，并通过倾斜的边坡维持土层稳定。开挖范围宽约275米，挖出的泥土超过45万立方米，足以填满约180个游泳池。
 
-相比之下，双溪勿洛站大部分工程路线位于上世纪70年代填海形成的土地上，土层较为松软，增加了深层挖掘工程的难度。
+---
+## 哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查
 
-工程人员根据不同区域的土质，采取不同程度的土层加固措施。其中，靠近沟渠、土质最松软的地段，须加固厚达14米的土层。其他地段则采用分层加固或设置横向加固墙的方式，控制施工期间的地层位移。
+*2026-12-11*
 
-双溪勿洛转换站的部分施工范围原本由勿洛军营占用。为了在地下建造地铁站和隧道，工程人员必须拆除军营内的五栋建筑物，并移除位于隧道施工范围内的原有地基。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-07t120753z_1112958319_rc2q3oa70k6j_rtrmadp_3_britain-royals-meghan.jpg%3Fitok%3DEA2bU6yy&q=75)
 
-原有的五栋建筑物由一栋八层楼高的新建筑取代。相关工程必须经过仔细协调，以尽量减少对军营日常运作的影响。
+英国哈里王子夫妇、法国总统马克龙等国际知名人士的护照资料疑似因网络安全漏洞外泄，英国政府正紧急调查。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fsungei_bedok_sharper_2.png%3Fitok%3D6CZ_wcEb&q=75)
+一名网络安全研究员声称，通过六国移民系统的安全漏洞取得数百万人的个人资料，包括护照和签证申请资料，并公开部分经过遮盖处理的文件。
 
-双溪勿洛转换站采用上下层月台设计，汤东线月台（左图）设在上层，滨海市区线月台（右图）则设在下层，方便乘客转换地铁线。（图：陆路交通管理局）
+研究员表示，有关漏洞已修复，公开文件是为了证明资料外泄风险。不过，英国广播公司尚无法独立核实文件的真实性。
 
-除了克服施工挑战，陆交局也通过独特的月台设计，让乘客更方便地转换地铁线。
+Harry, Meghan and UK ex-PMs' passports appear to have been exposed in breach
 
-双溪勿洛站采用上下层月台设计，汤东线月台设在上层，滨海市区线月台则设在下层。同一条地铁线往两个方向行驶的列车，都在同一层月台的两侧停靠。乘客只需搭乘一段扶梯，上楼或下楼就能转换地铁线。
+Passport details reportedly belonging to Prince Harry, his wife Meghan and French President Emmanuel Macron may have been exposed through cybersecurity flaws. The UK government is urgently investigating the incident.
 
-据了解，双溪勿洛站这种让每层月台专供一条地铁线的双向列车使用，并将两条地铁线的月台上下叠置的转换站设计，在本地属首创。
+Security researcher Eaton Zveare said he accessed millions of passport and visa records through vulnerabilities in the immigration systems of six countries, including Nigeria, Ethiopia and Ghana. He published partially redacted documents, but the BBC could not independently verify their authenticity.
 
-陈建通说：“看到多年来的规划和建设工作终于取得成果，汤申—东海岸线和滨海市区线延长线顺利竣工，让我国东部更多社区享有更便利的地铁服务，令人深感欣慰。我们期待在12月26日新地铁站启用时，迎接乘客到来。”
+Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streeting described the incident as apparently involving an ethical hacker, while authorities continued to investigate.
 
-> 原文出處：[八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://www.8world.com/singapore/lta-tel5-dtl3-extension-engineering-challenges-3366806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+英国哈里王子夫妇、法国总统马克龙等国际知名人士的护照资料疑似因网络安全漏洞外泄，英国政府正紧急调查事件。
+
+英国广播公司BBC报道，网络安全研究员兹维尔（Eaton Zveare）说，他通过尼日利亚、埃塞俄比亚、加纳、赞比亚、斐济和斯里兰卡六国移民系统的安全漏洞，获取了数百万人的个人资料，包括护照和签证申请资料。
+
+他在网上公开部分内容经过遮盖的文件，包括疑似属于英国前首相布莱尔和约翰逊的护照资料。
+
+兹维尔说，有关安全漏洞已经修复。不过，英国广播公司无法独立核实这些文件的真实性。
+
+兹维尔受访时说，他公开这些文件，是为了证明有关安全漏洞确实可能导致个人资料外泄，而不只是理论上的风险。
+
+英国国防部长斯特里廷（Wes Streeting）接受英国广播公司访问时表示，当局仍在厘清事件的来龙去脉。
+
+他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
+
+> 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 内坦亚胡卸任数小时后 吁支持者上街抗议新政府
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t183700z_390151664_rc235patnqvw_rtrmadp_3_israel-politics.jpg%3Fitok%3De07ygg45&q=75)
+
+以色列前总理内坦亚胡卸任数小时后，呼吁支持者走上街头，抗议新总理艾森科特领导的政府。
+
+内坦亚胡在社媒发文，呼吁支持者踊跃参加明晚在特拉维夫举行的示威活动，声称要拯救国家。
+
+有关示威地点过去也曾举行大规模反对内坦亚胡的抗议活动。
+
+Netanyahu calls for protests against new Israeli government hours after leaving office
+
+Former Israeli Prime Minister Benjamin Netanyahu urged supporters to take to the streets just hours after leaving office, protesting against the new government led by Gadi Eisenkot.
+
+Netanyahu called on supporters through social media to join a demonstration in Tel Aviv on Dec 12, saying it was necessary to save the country.
+
+The protest is set to take place at a location that previously hosted large demonstrations against Netanyahu.
+
+《法新社》报道，内坦亚胡在社交媒体发文，呼吁支持者踊跃参加明晚（12日）在特拉维夫举行的示威活动，以拯救国家。
+
+这次示威的地点，也曾举行大规模反对内坦亚胡的抗议活动。
+
+anti government protest
+
+> 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -475,6 +549,10 @@ The girl faces charges of attempted assault, intimidation and fare evasion, whil
 13岁男孩案发时年仅12岁，目前面对谋杀和误杀罪的指控。17岁少年也面对相同指控，预计下个星期将在成人法院出庭面控。
 
 三名嫌犯目前仍被扣留。两名年龄较小的嫌犯今天（11日）将再次在家庭法院出庭。
+
+Chinese chef subway murder
+
+纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手
 
 > 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -659,74 +737,6 @@ National Defense Authorization Act
 ![以色列国会信任投票在即 艾森科特联盟暂领先内坦亚胡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796880916-image.jpg%3Fitok%3D2t2tFgMS&q=75)
 
 > 原文出處：[【新闻人物】从军40余年从政仅四年 以色列新总理艾森科特是何方人物？](https://www.8world.com/world/israels-new-pm-gadi-eisenkot-3366766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国通过法案 大学入学考生使用AI严重作弊禁考十年
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_103841.png%3Fitok%3DlzVxfsNP&q=75)
-
-韩国国会通过修法，将大学入学考试严重作弊者禁考期从1年延长至10年。
-
-新规涵盖利用AI设备等手段作弊，成绩将作废，并从隔年起10年内不得再应考。
-
-规定适用于11月19日或之后查获的作弊行为，背景是韩国对AI考试作弊的关注升温。
-
-South Korea passes bill to ban university entrance exam candidates who use AI for serious cheating for 10 years
-
-South Korea's Parliament passed amendments extending the ban on retaking the university entrance exam for serious cheaters from one year to 10 years. The new rules cover cheating through methods such as using AI devices. Results will be invalidated, and those caught will be barred from taking the exam again for 10 years from the following year. The rules apply to cheating discovered on or after Nov 19, against a backdrop of growing concern in South Korea over AI-enabled exam cheating.
-
-韩国国会通过法案，将大学入学考试严重作弊者的禁考期限，从一年延长到十年，包括利用人工智能作弊的考生。《韩国时报》报道，韩国国会在全体会议上，以222票赞成、零票反对，通过《高等教育法》修正案。根据修订后的法令，考生如果在每年举行的大学修学能力考试，或各大学自行举办的入学考试中，利用人工智能设备等手段严重作弊，考试成绩将作废，并从隔年起，十年内不得再参加考试。新规定适用于今年11月19日，也就是2027学年度大学修学能力考试举行当天或之后查获的作弊行为。这意味着，即使考生过去曾在大学修学能力考试中作弊，只要在这一天或之后被揭发，也将面对更严厉的处罚。韩国社会越来越关注考生利用人工智能在全国性考试中作弊的问题。今年在法学院入学考试中取得第一名的一名考生，被指考试作弊后，上个月被发现死亡，疑似自杀。
-
-college entrance examination
-
-> 原文出處：[韩国通过法案 大学入学考生使用AI严重作弊禁考十年](https://www.8world.com/world/south-korea-passes-10-year-csat-ban-for-ai-assisted-exam-cheating-3366786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
-
-以色列新任总理艾森科特同美国总统特朗普通电话，强调美以战略同盟和双边关系。
-
-艾森科特感谢特朗普对以色列安全的承诺，并称美国是应对区域安全和外交挑战的关键伙伴。
-
-Axios报道，特朗普邀请艾森科特访问白宫但日期未定；美国国务卿卢比奥也祝贺拉皮德出任以色列外长。
-
-Israel's new Prime Minister Eisenkot speaks to Donald Trump, stresses importance of US-Israel strategic alliance
-
-Israel's new Prime Minister Eisenkot spoke by phone with US President Donald Trump and stressed the US-Israel strategic alliance and bilateral ties. Eisenkot thanked Donald Trump for his commitment to Israel's security and said the United States was a key partner in addressing regional security and diplomatic challenges. Axios reported that Donald Trump had invited Eisenkot to visit the White House, though no date has been set; US Secretary of State Marco Rubio also congratulated Lapid on becoming Israel's foreign minister.
-
-以色列新任总理艾森科特（Gadi Eisenkot）和美国总统特朗普通电话，强调以美战略同盟的重要性。根据白宫和以色列驻华盛顿大使馆的声明，特朗普祝贺艾森科特出任以色列总理。以色列使馆说，两位领导人讨论的课题包括：两国战略同盟和双边友好关系。艾森科特对特朗普在以色列安全问题上的承诺，表示感谢，并强调以色列视美国为应对区域安全和外交挑战的关键伙伴。两人也同意保持密切沟通。最先报道两人通话的美国新闻网站Axios说，特朗普邀请艾森科特访问白宫，但还未敲定日期。另外，美国国务卿卢比奥在X社交平台推文，祝贺拉皮德（Yair Lapid）在以色列新内阁中，担任外交部长。卢比奥重申，美国坚定不移地致力于保障以色列的安全，并期待同拉皮德展开合作，加强美以关系。
-
-> 原文出處：[以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://www.8world.com/world/israels-eisenkot-trump-vow-closer-ties-in-first-call-3366756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 微软紧急发布安全更新 修补视窗伺服器软件严重漏洞
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fscreenshot_2026-11-13_124938.png%3Fitok%3D2oH5Tawt&q=75)
-
-微软提前发布紧急安全更新，修补视窗伺服器网站和网络应用软件的严重漏洞。
-
-微软称漏洞已公开，并被一些黑客利用发动攻击，促请用户尽快安装更新。
-
-美国网络安全与基础设施安全局数据显示，截至9日，今年已知遭利用漏洞达337个，年比增104个。
-
-Microsoft issues emergency security update to fix serious Windows Server software flaw
-
-Microsoft issued an emergency security update ahead of schedule to fix a serious flaw in Windows Server software used for websites and web applications. It said the vulnerability had been publicly disclosed and had been exploited by some hackers to launch attacks, and urged users to install the update as soon as possible. Data from the US Cybersecurity and Infrastructure Security Agency showed that, as of the 9th, 337 vulnerabilities known to have been exploited had been identified this year, up 104 from a year earlier.
-
-科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
-
-> 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1398,6 +1408,58 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## 具俊晔痛失大S暴瘦14kg！30年好友姜元来晒今昔对比照惹鼻酸
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_dj-koo.jpg%3Fitok%3D7RLqaWJr&q=75)
+
+（综合讯）韩国昔日人气组合 酷龙 成员 具俊晔 自痛失爱妻 大S（徐熙媛） 后，至今仍深居简出，选择留在台湾陪伴亡妻。队友 姜元来 今天（11日）在个人IG晒出与具俊晔及韩国知名主持人洪禄基相隔近30年的对比照。昔日意气风发的3人，如今重聚却相拥落泪，令人看了不禁鼻酸。
+
+姜元来在帖文中引用韩国资深歌手全仁权的经典歌曲《你不要担心》的歌词写道：“过去的就让它过去吧，这自有它的意义；为离开的人唱歌吧，告诉她我已无怨无悔地爱过。”他也附上“#30年”、“#朋友”的标签，字里行间流露出对多年好友的心疼与关怀。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_dj-koo2.jpg%3Fitok%3DK_NFCE5i&q=75)
+
+姜元来公开的两张照片，形成令人感慨的强烈对比。第一张是3人于1997年在泳池边拍摄的合照，当时洪禄基与具俊晔坐在躺椅上比出胜利手势，一身结实肌肉的具俊晔神采飞扬，尚未遭遇车祸的姜元来则站在一旁张开双臂，画面洋溢着青春活力。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_dj-koo3.jpg%3Fitok%3D6RG0Bglf&q=75)
+
+时隔近30年，3人于今年2月大S逝世一周年纪念雕像揭幕仪式上重聚，画面却令人心酸。
+
+因丧妻之痛暴瘦14kg的具俊晔，昔日健硕的身形已不复见，整个人明显消瘦了一大圈。当天戴着墨镜、紧抿双唇的他，在见到多年好友洪禄基及坐着轮椅的姜元来时，再也抑制不住悲伤情绪，当场低头掩面痛哭。两名好友也忍不住红了眼眶，3人相互陪伴的画面，让不少台湾及韩国粉丝看了跟着鼻酸。
+
+姜元来今年2月出席大S的追思活动后便曾透露，具俊晔在爱妻离世后体重骤降14kg，瘦到连26年前大S送给他的衣服都穿得下。
+
+他当时透露：“虽然我去年夏天曾短暂见过俊晔，但或许是因为他和禄基太久没见，两人一见面就相拥而泣，好一阵子都说不出话，只能默默擦眼泪。”
+
+具俊晔与大S于1998年相恋，后来遗憾分手，兜兜转转20多年后再续前缘，并于2022年2月登记结婚。岂料，就在两人迎来结婚3周年纪念日前夕，大S于去年2月与家人到日本旅游期间，因流感并发急性肺炎骤逝，为这段宛如偶像剧般的爱情故事留下无尽遗憾。
+
+![大S遗产风波未歇，具俊晔和S妈真实互动曝光](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F20260720_ent_s_mum_dj_koo_01.jpg%3Fitok%3Dm15trIF1&q=75)
+
+![不顾外界纷争！具俊晔仍守台湾探大S 小S曝他眼中终于有光](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F09%2F20260709_ent_dj-koo-2.jpg%3Fitok%3DbhWI8UJr&q=75)
+
+![S妈冒雨探望大S，曝具俊晔生病了](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F09%2F20260309_ent_barbiehsu_djkoo.jpg%3Fitok%3DeTgAnei3&q=75)
+
+![与大S结婚4周年，具俊晔独守墓前备蛋糕与酒](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F09%2F20260209_ent_dj-koo-barbie-hsu_01.png%3Fitok%3DxHbhLsb4&q=75)
+
+![大S雕像“原型”曝光，2个小细节藏着具俊晔满满爱意！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F03%2F20260203_ent_barbie-hsu_02.jpg%3Fitok%3Do_2ofwcM&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[具俊晔痛失大S暴瘦14kg！30年好友姜元来晒今昔对比照惹鼻酸](https://www.8world.com/e-news/clon-kang-won-rae-shares-photo-with-dj-koo-30-years-apart-3367271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！
 
 *2026-12-11*
@@ -1852,7 +1914,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -1978,7 +2040,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 

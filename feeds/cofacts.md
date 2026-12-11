@@ -1,3 +1,13 @@
+## https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr](https://cofacts.tw/article/jpes7c4uwydv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【MIAU 法國皇家美妝/私密保養專家】
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2575,13 +2585,3 @@ CapCut Ai
 https://www.storm.mg/lifestyle/11178903
 
 > 原文出處：[https://www.storm.mg/lifestyle/11178903](https://cofacts.tw/article/15bvnmyybq1sx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【AFTEE提醒】您即將到期的AFTEE帳單尚未付款，請速繳費以免加收滯納金： https://my.aftee.tw/s/7nGILUrs
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-【AFTEE提醒】您即將到期的AFTEE帳單尚未付款，請速繳費以免加收滯納金： https://my.aftee.tw/s/7nGILUrs
-
-> 原文出處：[【AFTEE提醒】您即將到期的AFTEE帳單尚未付款，請速繳費以免加收滯納金： https://my.aftee.tw/s/7nGILUrs](https://cofacts.tw/article/3du0nv8uvya2p)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

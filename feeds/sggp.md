@@ -18,9 +18,9 @@
 
 12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[胡志明市人委会主席黎国峰提出2027年实现突破的五项任务](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E6%8F%90%E5%87%BA2027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4%E7%9A%84%E4%BA%94%E9%A1%B9%E4%BB%BB%E5%8A%A1-post147464.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -380,9 +380,9 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 据越通社报道，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏和夫人于12月10日至13日率领越南高级代表团对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义](https://cn.sggp.org.vn/%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%BB%E8%B6%8A%E5%A4%A7%E4%BD%BF%E8%B6%8A%E4%BF%84%E8%AE%AE%E4%BC%9A%E5%90%88%E4%BD%9C%E5%AF%B9%E6%88%90%E5%8A%9F%E8%90%BD%E5%AE%9E%E9%AB%98%E5%B1%82%E5%8D%8F%E8%AE%AE%E5%85%B7%E6%9C%89%E9%87%8D%E8%A6%81%E6%84%8F%E4%B9%89-post147541.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -430,6 +430,20 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 
 ---
+## 非法携带逾3.5公斤金片经机场口岸入境遭起诉
+
+*2026-12-11*
+
+河内市人民检察院近日发布起诉书，以《刑法》第189条第3款规定的“非法运输货物、货币跨境罪”，起诉被告人阮文恋（1978年出生，居住于河靖省奇春乡）。
+
+![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
+
+AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
+
+> 原文出處：[非法携带逾3.5公斤金片经机场口岸入境遭起诉](https://cn.sggp.org.vn/%E9%9D%9E%E6%B3%95%E6%90%BA%E5%B8%A6%E9%80%BE35%E5%85%AC%E6%96%A4%E9%87%91%E7%89%87%E7%BB%8F%E6%9C%BA%E5%9C%BA%E5%8F%A3%E5%B2%B8%E5%85%A5%E5%A2%83%E9%81%AD%E8%B5%B7%E8%AF%89-post147570.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 对伪造8名海外亲属死亡证明以变卖770亿元房产的各被告作出判决
 
 *2026-12-11*
@@ -441,20 +455,6 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[对伪造8名海外亲属死亡证明以变卖770亿元房产的各被告作出判决](https://cn.sggp.org.vn/%E5%AF%B9%E4%BC%AA%E9%80%A08%E5%90%8D%E6%B5%B7%E5%A4%96%E4%BA%B2%E5%B1%9E%E6%AD%BB%E4%BA%A1%E8%AF%81%E6%98%8E%E4%BB%A5%E5%8F%98%E5%8D%96770%E4%BA%BF%E5%85%83%E6%88%BF%E4%BA%A7%E7%9A%84%E5%90%84%E8%A2%AB%E5%91%8A%E4%BD%9C%E5%87%BA%E5%88%A4%E5%86%B3-post147557.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 设立“绿色通道”为海外侨胞解决税务问题
-
-*2026-12-09*
-
-12月9日下午，越南政府通信与传媒局与财政部税务局配合举办了直播节目，为广大民众和海外侨胞在线直接解答有关纳税义务及暂缓出境的疑难问题。
-
-![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
-
-AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
-
-> 原文出處：[设立“绿色通道”为海外侨胞解决税务问题](https://cn.sggp.org.vn/%E8%AE%BE%E7%AB%8B%E7%BB%BF%E8%89%B2%E9%80%9A%E9%81%93%E4%B8%BA%E6%B5%B7%E5%A4%96%E4%BE%A8%E8%83%9E%E8%A7%A3%E5%86%B3%E7%A8%8E%E5%8A%A1%E9%97%AE%E9%A2%98-post147484.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -497,6 +497,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
 > 原文出處：[TWOSIX COFFEE 推出纸袋咖啡 便捷冲泡新选择](https://cn.sggp.org.vn/twosix-coffee-%E6%8E%A8%E5%87%BA%E7%BA%B8%E8%A2%8B%E5%92%96%E5%95%A1-%E4%BE%BF%E6%8D%B7%E5%86%B2%E6%B3%A1%E6%96%B0%E9%80%89%E6%8B%A9-post146939.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 美国加强二十国集团峰会安保
+
+*2026-12-11*
+
+当地时间12月10日，多国领导人和高级官员陆续抵达美国佛罗里达州，出席二十国集团（G20）领导人峰会。与此同时，美国有关部门展开大规模安保行动。
+
+![越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fduma-1-6618-3161.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈
+
+> 原文出處：[美国加强二十国集团峰会安保](https://cn.sggp.org.vn/%E7%BE%8E%E5%9B%BD%E5%8A%A0%E5%BC%BA%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E5%B3%B0%E4%BC%9A%E5%AE%89%E4%BF%9D-post147567.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -618,9 +632,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统](https://cn.sggp.org.vn/%E7%BA%AA%E5%BF%B5%E8%B6%8A%E5%8D%97%E8%8D%A3%E5%86%9B%E7%83%88%E5%A3%AB%E8%8A%82%E8%B5%93%E7%BB%AD%E6%B0%91%E6%97%8F%E9%A5%AE%E6%B0%B4%E6%80%9D%E6%BA%90%E6%8A%A5%E6%81%A9%E7%AD%94%E4%B9%89%E4%BC%98%E8%89%AF%E4%BC%A0%E7%BB%9F-post141258.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 

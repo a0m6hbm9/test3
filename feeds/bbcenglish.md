@@ -308,16 +308,6 @@ Lucy Bronze and Alexia Putellas are two of the best players from this generation
 
 
 ---
-## Will Celtic take Europa League chance after another late winner?
-
-*2026-12-10*
-
-After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?
-
-> 原文出處：[Will Celtic take Europa League chance after another late winner?](https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Sutton's predictions v The Twang frontman Phil Etheridge
 
 *2026-12-10*

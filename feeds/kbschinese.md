@@ -88,7 +88,7 @@
 
 
 ---
-## 韩国盖勒普：李在明支持率降至35% 执政党支持率同步触底
+## 韩国盖洛普：李在明支持率降至35% 执政党支持率同步触底
 
 *2026-12-11*
 
@@ -102,7 +102,7 @@
 
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
-> 原文出處：[韩国盖勒普：李在明支持率降至35% 执政党支持率同步触底](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91527)｜授權：版權屬韓國廣播公司（KBS）及公眾
+> 原文出處：[韩国盖洛普：李在明支持率降至35% 执政党支持率同步触底](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91527)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

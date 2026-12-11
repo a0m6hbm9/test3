@@ -1,3 +1,13 @@
+## Indonesia elects Andi Amran Sulaiman as new vice-president
+
+*2026-12-11*
+
+Parliament convened for a special session on Friday to elect a successor to former vice-president Gibran Rakabuming Raka, who resigned last month over his election credentials.
+
+> 原文出處：[Indonesia elects Andi Amran Sulaiman as new vice-president](https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## 'Astronomical' number of emu chicks sighted trailing an adult male in WA
 
 *2026-12-11｜Yousuf Shameel and Andrew Collins*
@@ -28,13 +38,13 @@ A coroner is examining the death of Jessie Billy, 63, who drowned after an SES f
 
 
 ---
-## Liberals claim Ivanhoe as final Victorian lower house results roll in
+## Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in
 
 *2026-12-11｜Casey Briggs and Alex Sinnott*
 
-Ivanhoe has been won by the Liberal Party for the first time since the mid-1990s, with small business owner Oscar Lopez defeating former Labor minister Anthony Carbines.
+Essendon and Ivanhoe have been won by the Liberal Party for the first time since the 1990s, adding to the Wilson government's sizeable majority.
 
-> 原文出處：[Liberals claim Ivanhoe as final Victorian lower house results roll in](https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in](https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ Premier Peter Malinauskas has foreshadowed that keeping the loss-making Port Pir
 Northern Territory senator Jacinta Nampijinpa Price has been ordered to pay land council boss Lesley Turner's costs after he successfully sued her in the Federal Court for defamation.
 
 > 原文出處：[Jacinta Nampijinpa Price ordered to pay $500k in defamation costs](https://www.abc.net.au/news/2026-12-11/jacinta-nampijinpa-price-to-pay-500k-in-defamation-costs/107489922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation
-
-*2026-12-11｜Nicholas McElroy*
-
-The detective who arrested the then-Gold Coast councillor on suspicion of murder agrees that he failed in his professional duty by not pursuing evidence that could have favoured the accused.
-
-> 原文出處：[Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation](https://www.abc.net.au/news/2026-12-11/ryan-bayldon-lumsden-murder-trial-detective-cross-examined/107489778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
