@@ -231,3 +231,10 @@ python3 code/clean_feeds.py [slug ...]  # 就地改寫已有 feeds（唔帶參�
   （同之前 Belta 一次性遷移用嘅值一致，唔會 flip-flop）。
 - CI 出口匿名打 Jina 撞過 401（2026-12-10 實測）；有 Jina API key 嗰陣 set
   環境變數 `JINA_API_KEY` 就會帶 Authorization header，冇 key 行為不變。
+
+## 圖片處理 log（2026-12-11 追加）
+
+- 每張圖嘅處理過程要 print 出嚟（stdout＋LOG_FILE）：開始試（🖼️ 原圖 URL＋文章標題）、
+  每次重試／降質（🔁 原圖 → CDN 候選 URL）、失敗（⚠️ 原圖＋CDN 候選 URL）、
+  成功（✅ 原圖 → 揀中嘅 CDN URL）、剔除（❌ 原圖 404）、保留原圖（⚠️ 所有候選失敗）。
+  省流／高清兩輪都印，靠「（省流）／（高清）」後綴分開。候選失敗探測（🔍）要帶 URL。

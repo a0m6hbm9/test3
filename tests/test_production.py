@@ -108,6 +108,12 @@ class MdUrlEncodeTests(unittest.TestCase):
 
 
 class PhotonFallbackTests(unittest.TestCase):
+    def setUp(self):
+        try:
+            import rss_imageopt
+            rss_imageopt._ERR_PROBED.clear()
+        except Exception:
+            pass
     def test_photon_direct_when_wsrv_all_fail(self):
         try:
             import rss_imageopt
@@ -144,6 +150,12 @@ class PhotonFallbackTests(unittest.TestCase):
 
 
 class DdgDirectTests(unittest.TestCase):
+    def setUp(self):
+        try:
+            import rss_imageopt
+            rss_imageopt._ERR_PROBED.clear()
+        except Exception:
+            pass
     def test_ddg_direct_when_wsrv_fails_and_origin_small(self):
         try:
             import rss_imageopt
@@ -176,6 +188,96 @@ class DdgDirectTests(unittest.TestCase):
         chosen = asyncio.run(go())
         self.assertIsNotNone(chosen)
         self.assertTrue(chosen.startswith(rss_imageopt.DDG_IMAGE_PREFIX))
+
+
+class ImageLoggingTests(unittest.TestCase):
+    def setUp(self):
+        try:
+            import rss_imageopt
+            rss_imageopt._ERR_PROBED.clear()
+        except Exception:
+            pass
+    def test_retry_and_ddg_success_logs_include_both_urls(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+        import contextlib
+        import io
+
+        class Resp:
+            def __init__(self, code, cl=0, text=""):
+                self.status_code = code
+                self.headers = {"content-length": str(cl)}
+                self.text = text
+
+            def raise_for_status(self):
+                pass
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                if "duckduckgo.com" in url:
+                    return Resp(200, 50000)
+                return Resp(403, 0)
+
+            async def get(self, url, **kw):
+                return Resp(403, 0, '{"status":"error","code":403,"message":"test"}')
+
+        async def go():
+            base = rss_imageopt.wsrv_base_url("https://e.com/orig.jpg")
+            return await rss_imageopt.optimize_image_quality(FakeClient(), base, width=800, original_url="https://e.com/orig.jpg")
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            chosen = asyncio.run(go())
+        out = buf.getvalue()
+        self.assertTrue(chosen.startswith(rss_imageopt.DDG_IMAGE_PREFIX))
+        self.assertIn("https://e.com/orig.jpg", out)
+        self.assertIn("圖片重試降質至 q=1", out)
+        self.assertIn("候選探測", out)
+        self.assertIn("DDG 直連成功", out)
+        self.assertIn("duckduckgo.com", out)
+
+
+@unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
+class TemplateImageLogTests(unittest.TestCase):
+    def test_start_and_success_logs(self):
+        import asyncio
+        import contextlib
+        import io
+
+        class Resp:
+            def __init__(self, code, cl=0):
+                self.status_code = code
+                self.headers = {"content-length": str(cl)}
+                self.text = ""
+
+            def raise_for_status(self):
+                pass
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                return Resp(200, 50000)
+
+            async def get(self, url, **kw):
+                return Resp(200, 50000)
+
+        async def go():
+            item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                    "content_html": '<p>正文</p><img src="https://e.com/a.jpg">', "summary": ""}
+            await generated.optimize_item_images(FakeClient(), item)
+            return item
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            item = asyncio.run(go())
+        out = buf.getvalue()
+        self.assertIn("嘗試處理圖片", out)
+        self.assertIn("https://e.com/a.jpg", out)
+        self.assertIn("圖片成功", out)
+        self.assertIn("wsrv.nl", out)
+        self.assertIn("wsrv.nl", item["content_html"])
 
 
 class AltTextTests(unittest.TestCase):

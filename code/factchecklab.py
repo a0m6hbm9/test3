@@ -887,6 +887,7 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
             if cached is not None:
                 chosen, dead = cached
             else:
+                log("🖼️", f"嘗試處理圖片（{'高清' if fixed_q else '省流'}）：{original}（文章：{item['title'][:40]}）")
                 chosen = await optimize_image_quality(
                     client,
                     wsrv_base_url(original, width),
@@ -896,6 +897,7 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
                     lock=stats_lock,
                     width=width,
                     fixed_q=fixed_q,
+                    original_url=original,
                 )
                 if chosen is None:
                     chosen = await optimize_image_quality(
@@ -907,6 +909,7 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
                         lock=stats_lock,
                         width=width,
                         fixed_q=fixed_q,
+                        original_url=original,
                     )
                     if chosen is None:
                         # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
@@ -928,13 +931,17 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
         with stats_lock:
             if dead:
                 img.decompose()
+                log("❌", f"圖片失敗已剔除（原圖404）：{original}（{'高清' if fixed_q else '省流'}）")
                 if record_stats:
                     COUNTERS["dead_dropped"] = COUNTERS.get("dead_dropped", 0) + 1
             elif chosen:
                 img["src"] = chosen
                 img["loading"] = "lazy"
+                log("✅", f"圖片成功：{original} → {chosen}（{'高清' if fixed_q else '省流'}）")
                 if record_stats:
                     COUNTERS["changed"] += 1
+            else:
+                log("⚠️", f"圖片所有候選失敗，保留原圖：{original}（{'高清' if fixed_q else '省流'}）")
             if not dead:
                 for attr in ("srcset", "sizes"):
                     if img.attrs and attr in img.attrs:

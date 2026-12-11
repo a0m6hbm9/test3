@@ -420,12 +420,12 @@ async def _probe_error_body(client, url, label):
     try:
         resp = await client.get(url, timeout=15, follow_redirects=True)
         body = (getattr(resp, "text", "") or "")[:300].replace("\n", " ")
-        _log("🔍", f"候選探測（{label}）GET HTTP {resp.status_code} body: {body}")
+        _log("🔍", f"候選探測（{label}）GET {url[:220]} HTTP {resp.status_code} body: {body}")
     except Exception as exc:
         _log("🔍", f"候選探測（{label}）GET 失敗 {type(exc).__name__}: {exc}")
 
 
-async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None, q_param="q"):
+async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None, q_param="q", original_url=""):
     # 單一候選 base 嘅 q 優化循環：成功回傳 (chosen_url, chosen_q, original_size, final_size)，
     # 候選層級失敗（網路錯誤／HTTP 拒絕）回傳 None 交由呼叫者改試下一個候選
     q = 75
@@ -454,10 +454,12 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 break
             except Exception as exc:
                 last_err = exc
+                if attempt < attempts:
+                    _log("🔁", f"圖片重試（{base_label(wsrv_base)}，第 {attempt}/{attempts} 次失敗 {type(exc).__name__}）：{original_url or wsrv_base} → {url_fixed}")
                 await asyncio.sleep(attempt)
         if response is None or 400 <= response.status_code < 600:
             await _probe_error_body(client, url_fixed, base_label(wsrv_base))
-            _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）─ {short_url(wsrv_base)}")
+            _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）：{original_url or '(未知)'} → {url_fixed}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
@@ -480,10 +482,12 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 break
             except Exception as exc:
                 last_err = exc
+                if attempt < attempts:
+                    _log("🔁", f"圖片重試（{base_label(wsrv_base)}，第 {attempt}/{attempts} 次失敗 {type(exc).__name__}）：{original_url or wsrv_base} → {url_with_q}")
                 await asyncio.sleep(attempt)
 
         if response is None:
-            _log("⚠️", f"圖片大小查詢失敗（{base_label(wsrv_base)}）─ {type(last_err).__name__}: {last_err} ─ {short_url(wsrv_base)}")
+            _log("⚠️", f"圖片大小查詢失敗（{base_label(wsrv_base)}）─ {type(last_err).__name__}: {last_err} ─ 原圖：{original_url or '(未知)'} CDN：{url_with_q}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
@@ -495,10 +499,11 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
         if 400 <= response.status_code < 600:
             if q > 1:
+                _log("🔁", f"圖片重試降質至 q=1（{base_label(wsrv_base)}，HTTP {response.status_code}）：{original_url or wsrv_base} → {modify_image_url(wsrv_base, 1, q_param)}")
                 q = 1
                 continue
             await _probe_error_body(client, url_with_q, base_label(wsrv_base))
-            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code}，{base_label(wsrv_base)}) ─ {short_url(wsrv_base)}")
+            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code}，{base_label(wsrv_base)}) ─ 原圖：{original_url or '(未知)'} CDN：{url_with_q}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
@@ -522,11 +527,11 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
         if q <= 1:
             if upstream and upstream <= MAX_IMAGE_BYTES:
-                _log("ℹ️", f"圖片代理無縮細，改用原圖 {upstream / 1024:.1f} KB ─ {url_with_q}")
+                _log("ℹ️", f"圖片代理無縮細，改用原圖 {upstream / 1024:.1f} KB ─ {original_url or '(未知)'} → {url_with_q}")
                 chosen_q = 1
                 final_size = upstream
             else:
-                _log("⚠️", f"圖片已降至最低品質仍為 {content_length / 1024:.1f} KB > 100 KB，使用 q=1 保底 ─ {url_with_q}")
+                _log("⚠️", f"圖片已降至最低品質仍為 {content_length / 1024:.1f} KB > 100 KB，使用 q=1 保底 ─ {original_url or '(未知)'} → {url_with_q}")
                 _append(failures, {
                         "url": wsrv_base,
                         "article": article or "(未知標題)",
@@ -539,13 +544,14 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
             break
 
         q = max(1, q - 5)
+        _log("🔁", f"圖片重試降質（{base_label(wsrv_base)}，q={q}，{content_length / 1024:.0f} KB > 100 KB）：{original_url or wsrv_base} → {modify_image_url(wsrv_base, q, q_param)}")
 
     return chosen_imgUrl, chosen_q, original_size, final_size
 
 
-async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None):
+async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None, original_url=""):
     # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
-    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ wsrv+DDG 組合 →
+    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ DDG 直連（≤100 KB 先揀）→
     # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）→
     # i3.wp.com（Photon）直連（繞過 weserv 前端，quality 參數行同一階梯）
     bases = candidate_wsrv_bases(wsrv_base, width)
@@ -577,6 +583,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             attempts=attempts,
             lock=lock,
             fixed_q=fixed_q,
+            original_url=original_url,
         )
         if result is not None:
             chosen_imgUrl, chosen_q, original_size, final_size = result
@@ -595,13 +602,15 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
                 if _resp.status_code < 400 and _cl and _cl <= MAX_IMAGE_BYTES:
                     chosen_imgUrl, chosen_q, final_size = _ddg_url, 75, _cl
                     original_size = _cl
-                    _log("ℹ️", f"圖片候選 DDG 直連成功（{_cl / 1024:.0f} KB）─ {_ddg_url[:80]}")
-            except Exception:
-                pass
+                    _log("ℹ️", f"圖片候選 DDG 直連成功（{_cl / 1024:.0f} KB）：{original_url or _ddg_url} → {_ddg_url}")
+                else:
+                    _log("🔁", f"圖片候選 DDG 直連未採用（HTTP {_resp.status_code}，{_cl} bytes）：{original_url or _ddg_url} → {_ddg_url}")
+            except Exception as _exc:
+                _log("🔁", f"圖片候選 DDG 直連失敗（{type(_exc).__name__}）：{original_url or _ddg_url} → {_ddg_url}")
 
     if chosen_imgUrl is None and photon_base:
         # 第四級：Photon 直連，繞過 weserv 前端（CI WARP 出口打 weserv 嘅 PoP 拉唔到某些來源主機時用）
-        _log("ℹ️", f"圖片候選 {len(bases)}/{len(bases)}（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）")
+        _log("ℹ️", f"圖片候選 {len(bases)}/{len(bases)}（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）：{original_url or photon_base} → {photon_base}")
         result = await _optimize_with_base(
             client,
             photon_base,
@@ -612,6 +621,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             lock=lock,
             fixed_q=fixed_q,
             q_param="quality",
+            original_url=original_url,
         )
         if result is not None:
             chosen_imgUrl, chosen_q, original_size, final_size = result
