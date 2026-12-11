@@ -268,6 +268,22 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
+## 金瓯机场预计于12月24日恢复运营
+
+*2026-12-12*
+
+金瓯机场扩建升级项目在一年多施工后已基本完工，预计将于2026年12月24日零时重新开放运营，及时迎接2027年元旦。
+
+![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+> 原文出處：[金瓯机场预计于12月24日恢复运营](https://zh.vietnamplus.vn/article-post272469.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 政府总理黎明兴参观2026年越南国际防务展
 
 *2026-12-11*
@@ -345,22 +361,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 10月20日，2026年香港玩具礼品展暨亚洲赠品及家居用品展一期（Mega Show Part 1）在中国香港特别行政区香港会议展览中心（HKCEC）开幕。展会将持续至10月23日，汇聚数千个国际展位，为越南企业推广产品、寻找合作伙伴和拓展出口市场创造机会。
 
 > 原文出處：[越南年货礼品市场提前升温](https://zh.vietnamplus.vn/article-post272480.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2027年邦美蜀咖啡节预计吸引游客130万人次
-
-*2026-12-11*
-
-为提升产品价值，得乐省明确将重点稳定种植面积、推进原料区标准化建设、加大深加工投资、确保原产地透明化以符合欧盟《零毁林法案》（EUDR）规定，同时加强高科技应用与产业链协同联动。
-
-![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
-
-越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-> 原文出處：[2027年邦美蜀咖啡节预计吸引游客130万人次](https://zh.vietnamplus.vn/article-post272478.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -534,11 +534,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 越南启动“国家电子商务日”暨越南电子商务周活动
+## 2027年邦美蜀咖啡节预计吸引游客130万人次
 
 *2026-12-11*
 
-12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
+为提升产品价值，得乐省明确将重点稳定种植面积、推进原料区标准化建设、加大深加工投资、确保原产地透明化以符合欧盟《零毁林法案》（EUDR）规定，同时加强高科技应用与产业链协同联动。
 
 ![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
 
@@ -546,7 +546,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
-> 原文出處：[越南启动“国家电子商务日”暨越南电子商务周活动](https://zh.vietnamplus.vn/article-post272472.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[2027年邦美蜀咖啡节预计吸引游客130万人次](https://zh.vietnamplus.vn/article-post272478.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

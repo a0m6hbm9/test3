@@ -134,7 +134,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 - 轉載條件 Reuse terms：文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 11:45 UTC
+- 最新文章時間 Latest article：2026-12-11 12:58 UTC
 - 訂閱 Subscribe：[XML](unnews.xml)｜[MD](unnews.md)｜[XML 高清 HD](unnews_hd.xml)｜[MD 高清 HD](unnews_hd.md)
 
 ## 香港獨立媒體網 inmediahk.net
@@ -142,7 +142,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 官方網站 Official site：https://www.inmediahk.net/
 - 授權條款 License：未見公開授權條款（預設版權保留）
 - 轉載條件 Reuse terms：香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。
-- 最新文章時間 Latest article：2026-12-11 08:21 UTC
+- 最新文章時間 Latest article：2026-12-11 15:55 UTC
 - 訂閱 Subscribe：[XML](inmediahk.xml)｜[MD](inmediahk.md)｜[XML 高清 HD](inmediahk_hd.xml)｜[MD 高清 HD](inmediahk_hd.md)
 
 ## 香港電台 RTHK 中文新聞
@@ -151,7 +151,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
 - 轉載條件 Reuse terms：香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-12 01:08 UTC
+- 最新文章時間 Latest article：2026-12-12 02:10 UTC
 - 訂閱 Subscribe：[XML](rthkch.xml)｜[MD](rthkch.md)｜[XML 高清 HD](rthkch_hd.xml)｜[MD 高清 HD](rthkch_hd.md)
 
 ## RTHK English News (Hong Kong public broadcaster)
@@ -286,7 +286,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬日本放送協會（NHK）及公眾
 - 轉載條件 Reuse terms：NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。
 - 公帑資助聲明 Public-funding statement：NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 23:29 UTC
+- 最新文章時間 Latest article：2026-12-12 03:29 UTC
 - 訂閱 Subscribe：[XML](nhkenglish.xml)｜[MD](nhkenglish.md)｜[XML 高清 HD](nhkenglish_hd.xml)｜[MD 高清 HD](nhkenglish_hd.md)
 
 ## Deutsche Welle English（德國之聲英文）
@@ -295,7 +295,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 16:56 UTC
+- 最新文章時間 Latest article：2026-12-11 18:36 UTC
 - 訂閱 Subscribe：[XML](dwenglish.xml)｜[MD](dwenglish.md)｜[XML 高清 HD](dwenglish_hd.xml)｜[MD 高清 HD](dwenglish_hd.md)
 
 ## BBC News English（英國廣播公司英文）
@@ -304,7 +304,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件 Reuse terms：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 17:44 UTC
+- 最新文章時間 Latest article：2026-12-11 18:46 UTC
 - 訂閱 Subscribe：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)｜[XML 高清 HD](bbcenglish_hd.xml)｜[MD 高清 HD](bbcenglish_hd.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 17:31 UTC
+- 最新文章時間 Latest article：2026-12-11 18:32 UTC
 - 訂閱 Subscribe：[XML](abcenglish.xml)｜[MD](abcenglish.md)｜[XML 高清 HD](abcenglish_hd.xml)｜[MD 高清 HD](abcenglish_hd.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -385,7 +385,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬越南通訊社（Vietnam News Agency）所有
 - 轉載條件 Reuse terms：VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 23:52 UTC
+- 最新文章時間 Latest article：2026-12-12 01:01 UTC
 - 訂閱 Subscribe：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)｜[XML 高清 HD](vietnamplus_hd.xml)｜[MD 高清 HD](vietnamplus_hd.md)
 
 ## 越南人民報網中文 Nhan Dan（越共中央機關報）
@@ -403,7 +403,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件 Reuse terms：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 23:00 UTC
+- 最新文章時間 Latest article：2026-12-12 01:34 UTC
 - 訂閱 Subscribe：[XML](sggp.xml)｜[MD](sggp.md)｜[XML 高清 HD](sggp_hd.xml)｜[MD 高清 HD](sggp_hd.md)
 
 ## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）

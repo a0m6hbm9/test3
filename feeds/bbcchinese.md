@@ -26,7 +26,7 @@
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
 
-![英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -141,6 +141,8 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 茲維爾在星期四（12月10日）發表的一篇網誌中表示，他發現六個不同國家，即尼日利亞、埃塞俄比亞、加納、贊比亞、斐濟和斯里蘭卡，「暴露了國家安全及邊境管制基礎設施」。
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
+
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -360,6 +362,8 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」
 
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
+
 美國科技公司Meta近日於香港、台灣推出名為「Muse」的人工智能代理（AI agent），迅速登上兩地的蘋果App Store免費應用程式排行榜首位。
 
 有別於只會「問答」的聊天機器人，人工智能代理能協助用戶「辦事」，自動處理格價、訂票、電郵等生活事務。但科技專家警告，免費的應用背後有代價，大量個人資料或會被科技公司利用。
@@ -377,8 +381,6 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
-
-![英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75)
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -1384,7 +1386,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 

@@ -1,3 +1,83 @@
+## Ominous global warnings as AI cracks security foundations of the internet
+
+*2026-12-11｜Cason Ho*
+
+It's been a bad week for Australians' online data and security agencies are warning we may be on the verge of a "potentially catastrophic" demise in internet protections brought about by AI models with untold security-busting power.
+
+> 原文出處：[Ominous global warnings as AI cracks security foundations of the internet](https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Santa's little helpers hit the road on motorbikes for kids in need
+
+*2026-12-11｜Grace Macpherson*
+
+Santa Claus led a parade of about 70 motorcyclists around Broken Hill on a toy run to collect presents for local kids in need.
+
+> 原文出處：[Santa's little helpers hit the road on motorbikes for kids in need](https://www.abc.net.au/news/2026-12-12/ulysses-toy-run-santas-little-helpers-hit-the-road/107438292)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Why everything looks different at the NGV
+
+*2026-12-11*
+
+The fourth outing for this free international show is a combination of memorable and moving.
+
+> 原文出處：[Why everything looks different at the NGV](https://www.abc.net.au/news/2026-12-12/ngv-triennial-exhibition-2026/107484408)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## ABC 50/50 quiz: American Pie, Pride and Prejudice and Barbie vs Titanic
+
+*2026-12-11｜Lincoln Archer*
+
+Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
+
+> 原文出處：[ABC 50/50 quiz: American Pie, Pride and Prejudice and Barbie vs Titanic](https://www.abc.net.au/news/2026-12-12/abc-5050-quiz/107475984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How to see Australia's best meteor shower of the year
+
+*2026-12-11｜Jacinta Bowler*
+
+You'll need to stay up late or get up early, but this year could be one of the best to catch the splendour of the Geminid meteor shower.
+
+> 原文出處：[How to see Australia's best meteor shower of the year](https://www.abc.net.au/news/science/2026-12-12/how-to-see-2026-geminid-meteor-shower/107429330)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Israel has a new leader, but stability is still a long way off
+
+*2026-12-11｜Laura Tingle*
+
+Israel's new Prime Minister, Gadi Eisenkot, has grand ambitions to restore trust in the government and improve the country's standing internationally. But the path ahead will not be a straightforward one.
+
+> 原文出處：[Israel has a new leader, but stability is still a long way off](https://www.abc.net.au/news/2026-12-12/eisenkot-restore-trust-new-leader-israel/107488674)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mid-year budget shows there are no easy inflation remedies
+
+*2026-12-11｜Jacob Greber*
+
+The mid-year budget update was a fizzer rather than an inflation destroyer. But it probably isn't making matters worse.
+
+> 原文出處：[Mid-year budget shows there are no easy inflation remedies](https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Why Hans Zimmer wasn't there to accept his Oscar for Dune
+
+*2026-12-11｜Velvet Winter*
+
+The film composition stalwart has a mind-bending number of awards and accolades to his name, but his passion is still for good music.
+
+> 原文出處：[Why Hans Zimmer wasn't there to accept his Oscar for Dune](https://www.abc.net.au/news/2026-12-12/hans-zimmer-interview-dune-part-three/107470884)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## 'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing
 
 *2026-12-11*
@@ -165,83 +245,3 @@ A Perth mother says her 11-year-old daughter was made to eat lunch alone in a co
 A Queensland rescue service will keep flying for another year, but a long-term solution has still not been found.
 
 > 原文出處：[Remote Qld rescue helicopter faces uncertain future despite funding boost](https://www.abc.net.au/news/2026-12-11/lifeflight-rescue-helicopter-funding-uncertainty-south-west-qld/107485000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police release vision of alleged machete chase through Westfield Carousel
-
-*2026-12-11｜Briana Shepherd*
-
-Dramatic vision of a swarm of teenage boys, some armed with machetes, chasing people through one of Perth's biggest shopping centres is released by police.
-
-> 原文出處：[Police release vision of alleged machete chase through Westfield Carousel](https://www.abc.net.au/news/2026-12-11/westfield-carousel-shopping-centre-teens-armed-gang-machetes/107489894)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## AFL to bring back Indigenous All-Star game
-
-*2026-12-11*
-
-The AFL will relaunch the Indigenous All-Star game in the 2028 pre-season to increase the profile of First Nations players.
-
-> 原文出處：[AFL to bring back Indigenous All-Star game](https://www.abc.net.au/news/2026-12-11/afl-indigenous-all-star-game-return-2028-season/107490822)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## No time to read the mid-year budget's 322 pages? Here's the short version
-
-*2026-12-11｜Holly Tregenza*
-
-There was no significant cost of living relief in the mid-year budget. So what was actually in it?
-
-> 原文出處：[No time to read the mid-year budget's 322 pages? Here's the short version](https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## PM to take up cyber attack surge fight with AI bosses
-
-*2026-12-11｜Ewa Staszewska*
-
-Anthony Albanese has defended his trip to Miami for the G20, which he will use to demand action from the bosses of major artificial intelligence firms.
-
-> 原文出處：[PM to take up cyber attack surge fight with AI bosses](https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What to expect from Israel's new government
-
-*2026-12-11｜Caitlin Kelly*
-
-Israel's new prime minister has brought together five parties from across the political spectrum to form a coalition government. Who are the key players and what do they stand for?
-
-> 原文出處：[What to expect from Israel's new government](https://www.abc.net.au/news/2026-12-11/who-is-in-gadi-eisenkot-new-israeli-government/107488512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How to spot tiny pests that 'suck the life' out of indoor plants
-
-*2026-12-11｜Amy Sheehan*
-
-Pests can suck the life out of indoor plants. Here’s how to spot, treat and prevent four of the most common ones.
-
-> 原文出處：[How to spot tiny pests that 'suck the life' out of indoor plants](https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Attorney-general's department apologises for family law cyber attack
-
-*2026-12-11｜Paige Cockburn*
-
-Family law practitioners have been advised to consider their safety as a register containing their personal information becomes the latest database to fall victim to a cyber attack.
-
-> 原文出處：[Attorney-general's department apologises for family law cyber attack](https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ex-police officer charged with historical sex offences
-
-*2026-12-11｜Madeleine Stuchbery*
-
-A former police officer who served in the 1990s has been charged with a dozen historical sex offences.
-
-> 原文出處：[Ex-police officer charged with historical sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾

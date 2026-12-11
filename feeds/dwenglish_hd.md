@@ -1,3 +1,33 @@
+## FIFA Women's World Cup draw: USA face Sweden rematch
+
+*2026-12-11*
+
+The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
+
+> 原文出處：[FIFA Women's World Cup draw: USA face Sweden rematch](https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## EU to raise minimum tobacco tax, extend levies to vapes
+
+*2026-12-11*
+
+The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes.
+
+> 原文出處：[EU to raise minimum tobacco tax, extend levies to vapes](https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Trump says Putin agreed to two short ceasefires with Ukraine
+
+*2026-12-11*
+
+Donald Trump said that Vladimir Putin had agreed to a pair of holiday ceasefires in Ukraine. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv.
+
+> 原文出處：[Trump says Putin agreed to two short ceasefires with Ukraine](https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## EU's delayed budget showdown puts Ukraine support in 'limbo'
 
 *2026-12-11*
@@ -165,36 +195,6 @@ The US government is close to another shutdown as lawmakers in Congress struggle
 Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.
 
 > 原文出處：[Significant surge in migration through Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-through-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Punch the monkey, dies at Japan's Ichikawa zoo
-
-*2026-12-11*
-
-Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutan went viral.
-
-> 原文出處：[Punch the monkey, dies at Japan's Ichikawa zoo](https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany news: CDU votes to expel Mohring over AfD government role
-
-*2026-12-11*
-
-Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government. Now the party board has voted to kick him out. DW has more.
-
-> 原文出處：[Germany news: CDU votes to expel Mohring over AfD government role](https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India searches for escaped tiger with drones, elephants and commandos
-
-*2026-12-11*
-
-A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.
-
-> 原文出處：[India searches for escaped tiger with drones, elephants and commandos](https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
