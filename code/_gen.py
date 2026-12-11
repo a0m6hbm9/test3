@@ -884,8 +884,9 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
                                 if resp.status_code == 404:
                                     dead = True
                                 break
-                            except Exception:
+                            except Exception as _exc:
                                 if attempt == 0:
+                                    log("🔁", f"原圖 HEAD 重試（{type(_exc).__name__}）：{original}（{'高清' if fixed_q else '省流'}）")
                                     await asyncio.sleep(2)
                 _IMG_CHOOSE_CACHE[cache_key] = (chosen, dead)
         with stats_lock:
@@ -979,11 +980,11 @@ def print_image_stats(records, failures):
         if not_default:
             log("ℹ️", f"非預設品質（非 q=75）圖片：共 {len(not_default)} 張")
             for i, r in enumerate(not_default[:20], 1):
-                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {r['url']}")
+                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {r.get('original') or '(未知)'} → {r['url']}")
     if failures:
         log("⚠️", f"圖片失敗：共 {len(failures)} 張")
         for i, f in enumerate(failures[:20], 1):
-            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f['url']}")
+            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f.get('original') or '(未知)'} → {f['url']}")
 
 
 def attribution_footer(link):

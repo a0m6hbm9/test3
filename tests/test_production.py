@@ -240,6 +240,49 @@ class ImageLoggingTests(unittest.TestCase):
         self.assertIn("duckduckgo.com", out)
 
 
+    def test_full_long_urls_in_probe_and_switch_logs(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+        import contextlib
+        import io
+
+        long_original = "https://e.com/" + "a" * 300 + ".jpg"
+
+        class Resp:
+            def __init__(self, code, cl=0, text=""):
+                self.status_code = code
+                self.headers = {"content-length": str(cl)}
+                self.text = text
+
+            def raise_for_status(self):
+                pass
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                if "duckduckgo.com" in url:
+                    return Resp(200, 50000)
+                return Resp(403, 0)
+
+            async def get(self, url, **kw):
+                return Resp(403, 0, '{"status":"error","code":403}')
+
+        async def go():
+            base = rss_imageopt.wsrv_base_url(long_original)
+            return await rss_imageopt.optimize_image_quality(FakeClient(), base, width=800, original_url=long_original)
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            chosen = asyncio.run(go())
+        out = buf.getvalue()
+        self.assertIsNotNone(chosen)
+        self.assertIn(long_original, out)
+        self.assertIn("a" * 300, out)  # 探測／切換 log 唔截斷（舊版 220 字截斷會截走尾段）
+        self.assertIn("改試下一個候選", out)
+
+
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
 class TemplateImageLogTests(unittest.TestCase):
     def test_start_and_success_logs(self):

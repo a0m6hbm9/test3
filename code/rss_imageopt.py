@@ -29,10 +29,6 @@ def _log(icon, message):
     print(f"{icon} {datetime.now().strftime('%m-%d %H:%M:%S')} │ {message}", flush=True)
 
 
-def short_url(url, length=60):
-    return url[-length:] if len(url) > length else url
-
-
 def is_wsrv_url(url):
     return WSRV_HOST in url
 
@@ -420,7 +416,7 @@ async def _probe_error_body(client, url, label):
     try:
         resp = await client.get(url, timeout=15, follow_redirects=True)
         body = (getattr(resp, "text", "") or "")[:300].replace("\n", " ")
-        _log("🔍", f"候選探測（{label}）GET {url[:220]} HTTP {resp.status_code} body: {body}")
+        _log("🔍", f"候選探測（{label}）GET {url} HTTP {resp.status_code} body: {body}")
     except Exception as exc:
         _log("🔍", f"候選探測（{label}）GET 失敗 {type(exc).__name__}: {exc}")
 
@@ -461,7 +457,8 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
             await _probe_error_body(client, url_fixed, base_label(wsrv_base))
             _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）：{original_url or '(未知)'} → {url_fixed}")
             _append(failures, {
-                    "url": wsrv_base,
+                    "url": url_fixed,
+                    "original": original_url,
                     "article": article or "(未知標題)",
                     "category": category or "",
                     "reason": f"固定質素 HEAD 失敗（{base_label(wsrv_base)}）",
@@ -489,7 +486,8 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
         if response is None:
             _log("⚠️", f"圖片大小查詢失敗（{base_label(wsrv_base)}）─ {type(last_err).__name__}: {last_err} ─ 原圖：{original_url or '(未知)'} CDN：{url_with_q}")
             _append(failures, {
-                    "url": wsrv_base,
+                    "url": url_with_q,
+                    "original": original_url,
                     "article": article or "(未知標題)",
                     "category": category or "",
                     "reason": f"HEAD 大小查詢重試多次後仍失敗（{base_label(wsrv_base)}）",
@@ -505,7 +503,8 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
             await _probe_error_body(client, url_with_q, base_label(wsrv_base))
             _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code}，{base_label(wsrv_base)}) ─ 原圖：{original_url or '(未知)'} CDN：{url_with_q}")
             _append(failures, {
-                    "url": wsrv_base,
+                    "url": url_with_q,
+                    "original": original_url,
                     "article": article or "(未知標題)",
                     "category": category or "",
                     "reason": f"HTTP {response.status_code}：伺服器拒絕回應（{base_label(wsrv_base)}）",
@@ -533,7 +532,8 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
             else:
                 _log("⚠️", f"圖片已降至最低品質仍為 {content_length / 1024:.1f} KB > 100 KB，使用 q=1 保底 ─ {original_url or '(未知)'} → {url_with_q}")
                 _append(failures, {
-                        "url": wsrv_base,
+                        "url": url_with_q,
+                        "original": original_url,
                         "article": article or "(未知標題)",
                         "category": category or "",
                         "reason": f"無法壓縮至 100 KB 以下（q=1 仍為 {content_length / 1024:.1f} KB，代理上游 {upstream / 1024:.1f} KB）",
@@ -589,7 +589,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             chosen_imgUrl, chosen_q, original_size, final_size = result
             break
         if not last:
-            _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）")
+            _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）：{original_url or base} → {bases[idx + 1]}")
 
     if chosen_imgUrl is None and fixed_q is None:
         # 第二級（weserv 政策封 DDG 域名，改直連）：DDG 圖片代理回原圖尺寸，淨係 ≤100 KB 先揀
@@ -632,6 +632,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
     if original_size:
         _append(records, {
             "url": chosen_imgUrl,
+            "original": original_url,
             "article": article or "(未知標題)",
             "category": category or "",
             "original_size": original_size,
