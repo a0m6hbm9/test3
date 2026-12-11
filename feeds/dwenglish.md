@@ -152,7 +152,7 @@ Usually an hourslong event, Russian President Vladimir Putin faces questions on 
 
 *2026-12-10*
 
-State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians. DW has more.
+State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 > 原文出處：[Germany news: Far-right state premier makes Berlin debut](https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

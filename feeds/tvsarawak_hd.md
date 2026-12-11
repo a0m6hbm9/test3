@@ -152,29 +152,23 @@ Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyel
 
 
 ---
-## RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS
+## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261210_075921.jpg-1.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-17.04.06-2.jpeg&q=75)
 
-SEBAUH, 10 Dis: Cadangan pembiayaan berjumlah RM1.17 bilion dikemukakan bagi membangunkan jaringan jalan raya menghubungkan kawasan Sebauh, Kakus, Tubau dan Jelalong dalam usaha meningkatkan akses perhubungan penduduk luar bandar.
+（古晋10日讯）砂盟峇都林当区候选人施志豪也质疑行动党候选人的过去表现，尤其是部分候选人曾担任国会议员或人民代议士，却未向选民清楚交代任期内取得了哪些实际成果。
 
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Kemena, Dato Sri Dr Stephen Rundi Utom berkata, cadangan menggunakan dana Lembaga Kemajuan Bintulu (BDA) bagi membiayai pembangunan jaringan jalan raya itu mendapat persetujuan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+他认为，竞选期间提出的承诺必须具备明确方向及实际内容，而不是只依靠口号争取选民支持。
 
-“Kita telah mencadangkan kepada Premier supaya menggunakan dana BDA bagi menyediakan kemudahan jalan raya ini,” katanya.
+施志豪强调，选民有权了解候选人过去做过什么、为选区争取了什么，以及未来准备如何推动地方发展。
 
-Beliau berkata demikian ketika ditemui pemberita pada Program Ramah Mesra Bersama Penduduk di Rumah Dato Raymond Plen, Sungai Gelam, di sini, malam tadi.
+他认为，候选人应该通过实际政绩及具体规划接受人民检验，而不是只在选举期间强调政治立场。
 
-Menurut Dr Rundi, BDA turut menyediakan peruntukan sebanyak RM160 juta bagi peringkat awal perancangan pembangunan berkenaan yang memerlukan penelitian dan perancangan rapi sebelum pelaksanaannya.
+因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
 
-“Untuk perancangan awal, RM160 juta disediakan oleh BDA. Sebab itulah saya membawa Datuk Amar Douglas Uggah Embas ke Ulu Binyo pagi tadi (semalam),” ujarnya.
-
-Beliau menjelaskan, lawatan bersama Timbalan Premier Sarawak itu merupakan kunjungan kali ketiga mereka ke kawasan berkenaan.
-
-Katanya, lawatan terbaharu itu memberi tumpuan kepada penerangan mengenai perancangan pembangunan jaringan jalan raya berkenaan bagi meningkatkan kemudahan perhubungan dan akses penduduk di kawasan terbabit.-TVS
-
-> 原文出處：[RM1.17 bilion dicadang bangunkan jalan Sebauh - TVS](https://www.tvsarawak.my/2026/12/10/rm1-17-bilion-dicadang-bangunkan-jalan-sebauh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -276,20 +270,36 @@ Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jaw
 
 
 ---
-## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
+## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-17.04.06-2.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T202644.105.jpg&q=75)
 
-（古晋10日讯）砂盟峇都林当区候选人施志豪也质疑行动党候选人的过去表现，尤其是部分候选人曾担任国会议员或人民代议士，却未向选民清楚交代任期内取得了哪些实际成果。
+KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
 
-他认为，竞选期间提出的承诺必须具备明确方向及实际内容，而不是只依靠口号争取选民支持。
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 4.49 petang.
 
-施志豪强调，选民有权了解候选人过去做过什么、为选区争取了什么，以及未来准备如何推动地方发展。
+Pasukan dari Balai Bomba dan Penyelamat (BBP) Padungan tiba di lokasi lima minit kemudian dengan bantuan BBP Batu Lintang.
 
-他认为，候选人应该通过实际政绩及具体规划接受人民检验，而不是只在选举期间强调政治立场。
+“Setibanya di lokasi, anggota mendapati asap tebal keluar dari tingkat 12 hotel berkenaan sebelum pemeriksaan mengesahkan kebakaran melibatkan sebuah bilik ubah suai berukuran 30 x 20 kaki persegi,” menurut kenyataan itu.
 
-因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
+Kebakaran memusnahkan sepenuhnya bilik berkenaan yang menyimpan gulungan karpet.
 
-> 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Pasukan bomba menjalankan operasi pemadaman menggunakan dua aliran hos sepanjang 100 kaki dengan dua nozel menerusi sistem wet riser bangunan.
+
+Sistem smoke spill turut berfungsi mengeluarkan asap yang terperangkap di dalam bangunan, selain anggota membuat bukaan pada tingkap bilik terbabit bagi membantu pengeluaran asap.
+
+Kebakaran berjaya dikawal pada jam 5.15 petang sebelum dipadamkan sepenuhnya.
+
+Dalam operasi sama, pasukan Tindakan Kecemasan (ERT) hotel bersama anggota bomba turut membantu memindahkan penghuni hotel ke kawasan selamat bagi memastikan keselamatan mereka.
+
+Operasi melibatkan seramai 16 anggota dengan kekuatan dua jentera Fire Rescue Tender (FRT), sebuah EMRS dan sebuah kenderaan pacuan empat roda Hilux.
+
+Polis Diraja Malaysia (PDRM) turut membantu dengan tujuh anggota.
+
+Operasi ditamatkan sepenuhnya pada jam 6.40 petang selepas keadaan disahkan selamat.
+
+Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
+
+> 原文出處：[Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS](https://www.tvsarawak.my/2026/12/10/kebakaran-bilik-ubah-suai-hotel-pullman-berjaya-dipadamkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -5352,41 +5352,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Spending cuts in mid-year budget update
+
+![Jim Chalmers frowns looking ahead, with an Australian flag behind him in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa85448afeba79a688d257572f30ac197&q=75)
+
+Has Audio Duration: 3 minutes 34 seconds .
+
+Will inflation go down with spending cuts?
+
+![.DO NOT PUB Rachel Pupazzoni image template](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3bef4df1889d167d2f93c9c89fd355f6&q=75)
+
+Has Audio Duration: 5 minutes 29 seconds .
+
+Bondi terror hero seeking permanancy in Australia
+
+![Simone Abel smiles as she looks at Abdullah Ashraf](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa681ed9ff9cbd94e815f5538c31166c2&q=75)
+
+Has Audio Duration: 3 minutes 25 seconds .
+
+Jensen Huang probe by US Congress
+
+![Jensen Huang raising his right hand as he stands and is sworn in to the US senate.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42e3d81706f1fac67957eb133f30c234&q=75)
+
+Has Audio Duration: 3 minutes 1 second .
+
+Microsoft vulnerability exploited in cyber attacks
+
+![A man looks at four television screens.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F648f036cf3f040a5b09304f3992995c0&q=75)
+
+Has Audio Duration: 3 minutes 42 seconds .
+
 Gatto's surprise Royal Commission appearance
 
 ![Melbourne underworld figure Mick Gatto wearing a t-shirt reading 'don't let the truth get in the way of a good story'.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff640721d8c6a1986145226f2e80705d5&q=75)
 
 Has Audio Duration: 3 minutes 18 seconds .
-
-Diana's 'revenge dress' breaks record
-
-![2026-12-09T144120Z_450917055_RC2LLNAIM5VI_RTRMADP_3_AUCTION-DIANA-DRESS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33fc94cd426bfb6a359a9e4a17ecfb79&q=75)
-
-Has Audio Duration: 4 minutes 9 seconds .
-
-Whyalla steelworks preferred bidder announced
-
-![Inside one of the facilities at the Whyalla steelworks.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fba50520a2bc18de4df9806ccc8baaa63&q=75)
-
-Has Audio Duration: 3 minutes 29 seconds .
-
-Australian school literacy and numeracy standards falling
-
-![A close up shot of a person in a black top holding a pen and writing on a white exam paper.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7b3563c86cb512ac5d5393d3a60ba5b&q=75)
-
-Has Audio Duration: 3 minutes 35 seconds .
-
-Eisenkot coalition set to govern in Israel
-
-![A close up of Gadi Eisenkot while he is on stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38afd27fe260ac107c588da6b7caea6d&q=75)
-
-Has Audio Duration: 4 minutes 38 seconds .
-
-Cyberattacks widen but government warns against panic
-
-![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
-
-Has Audio Duration: 4 minutes 28 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -1,6 +1,38 @@
+## 维文芬兰会晤三国外长 强调保持合作重要性
+
+*2026-12-07*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion.jpeg%3Fitok%3DVDcjBLwp&q=75)
+
+维文医生同（左起）约旦副首相兼外交大臣萨法迪、芬兰外长瓦尔托宁和匈牙利外长欧尔班，在首届极夜对话会上展开广泛讨论。（图：Facebook/维文）
+
+我国外交部长维文医生在芬兰出席首届极夜对话会（Polar Night Discussions），同芬兰、约旦和匈牙利外长就多项国际课题交换意见，并强调各国保持紧密合作的重要性。
+
+维文医生在Facebook发文说，他在芬兰拉普兰地区出席由芬兰外交部长瓦尔托宁（Elina Valtonen）主持的对话会，并同瓦尔托宁、约旦副首相兼外交大臣萨法迪（Ayman Safadi）以及匈牙利外交部长欧尔班（Anita Orbán）展开广泛讨论。
+
+讨论课题包括各国所在区域的局势发展、多边主义、以规则为基础的国际秩序对小国的重要性，以及人工智能治理。
+
+![维文医生同三国外长就多项国际课题交换意见。（图：Facebook/维文）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion2.jpeg%3Fitok%3DnNh7iQhR&q=75)
+
+![维文医生同芬兰外交部长瓦尔托宁。（图：Facebook/维文）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fvivian_polar_night_discussion3.jpeg%3Fitok%3D0oTJHvCh&q=75)
+
+维文医生说：“我们来自世界不同地区，但有许多共同利益，也面对许多共同挑战。”
+
+他强调，在地缘政治局势日益动荡之际，四国继续保持紧密合作至关重要。
+
+《8视界新闻网》早前报道 ，外交部长维文医生结束在卡塔尔的工作访问后，从星期一（7日）到星期六（12日），到芬兰和挪威进行工作访问。
+
+![外交部长维文医生今起访问芬兰和挪威](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fscreenshot-2026-02-27-123000.png%3Fitok%3Dtua-4p_T&q=75)
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
+> 原文出處：[维文芬兰会晤三国外长 强调保持合作重要性](https://www.8world.com/singapore/vivian-met-fms-of-finland-jordan-hungary-3366701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 佳节期间人手不足 ACRES本月野生动物救援或有延误
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_acres_wildlife_rescue_may_exp_disruption_in_dec.jpg%3Fitok%3DSjQjqnZU&q=75)
 
@@ -34,15 +66,15 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 协会目前也在招聘野生动物救援员，有意者可通过网站申请。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[佳节期间人手不足 ACRES本月野生动物救援或有延误](https://www.8world.com/singapore/acres-wildlife-rescue-december-delays-3366601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 冬海集团斥资逾12亿元在裕廊岛设AI数据中心
 
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
+*2026-12-11*
 
 冬海集团（Sea Limited)将在未来十年投资超过12亿元，在我国建设集团首个人工智能数据中心。（图：冬海集团）
 
@@ -68,15 +100,19 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 新设施也将采用液冷技术，有效处理高密度人工智能运算系统产生的热量，同时提高能源使用效率。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://www.8world.com/singapore/sea-to-invest-billions-in-ai-data-centre-3366621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 两家棕榈油公司先后披露 接获环境局进一步调查通知
 
-*2026-12-10*
+*2026-12-11*
 
 两家在本地挂牌的棕榈油生产商布米达马农业和金光农业先后披露，国家环境局向公司发出进一步调查通知，其中布米达马农业仍有部分文件和资料尚未提交。 布米达马农业（Bumitama Agri）今天（10日）发布公告向股东交代说，公司前天（8日）接获环境局的通知，指当局正在调查公司是否触犯了《跨境烟霾污染法令》下的三项罪行。 这些罪行分别是： 1）公司是否在境外从事导致林火的行为，或纵容他人从事这类行为，以致国内出现烟霾污染， 2）是否在无正当理由情况下，拒绝根据法令提供文件或信息，以及 3）妨碍授权官员履行法令下的职责。 布米达马农业透露，环境局在审查公司11月2日就早前通知所提交的回复后，指出公司仍有部分文件和资料尚未提交。环境局因此要求公司在12月18日之前提交这些文件和资料。 金光农业（Golden Agri-Resources）则在星期一（7日）发布公告说，旗下子公司Golden Agri International于本月5日接获环境局有关类似调查的进一步通知。 布米达马农业和金光农业旗下子公司是在今年10月接获环境局法定通知的十家本地企业中的两家。 《8视界新闻网》早前报道 ，国家环境局根据《跨境烟霾污染法令》第10条文，向有关企业发出法定通知，要求它们提供资料，以配合调查。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[两家棕榈油公司先后披露 接获环境局进一步调查通知](https://www.8world.com/singapore/nea-investigating-possible-haze-related-offences-3366591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -84,11 +120,13 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ---
 ## 餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2Fcapture_0_6.png%3Fitok%3DBweQhtjp&q=75)
 
 餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -96,7 +134,7 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ---
 ## 涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F05%2F26%2Fstate_courts.jpg%3Fitok%3DUNB1ijyp&q=75)
 
@@ -116,13 +154,15 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 陆交局表示，将继续保障所有道路使用者的安全。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 房地产经纪每周夜访露宿者 与团队五年助约30人安家
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_property_agent_helping_rough_sleepers_rebuild_their_lives_in_sg_1.png%3Fitok%3Dxsr1iYYn&q=75)
 
@@ -180,15 +220,19 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 尽管工作和家庭事务繁忙，她仍无意停止义工服务，将继续和义工伙伴在星期六晚上走访露宿者。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[房地产经纪每周夜访露宿者 与团队五年助约30人安家](https://www.8world.com/singapore/singapore-property-agent-helps-rough-sleepers-find-homes-3366471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息
 
-*2026-12-10*
+*2026-12-11*
 
 圣诞节脚步渐近，本地又添一个感受佳节气氛的好去处。世界圣诞市集今年首次移师福康宁公园，一棵近12米高的活圣诞树今晚（10日）正式亮灯。据主办方称，这是本地今年圣诞节在户外展出的最高活圣诞树。 亮灯仪式在晚上7点半举行，由42名乐手组成的圣伯特理中学校友乐团现场演奏圣诞乐曲，为市集拉开序幕。 有公众在网上看到这场圣诞活动后，约上朋友一起到场。 “我很喜欢圣诞节，今年可以和他们一起来很开心。” 这名公众看到活动信息后，认为与其让两名孩子在家里玩，不如带他们来看圣诞树。 他说，在这里不易看到这样的活动，觉得活动很温馨。 有公众三代同堂一起到场感染圣诞气氛，还带着自己的宠物狗同行。 这名公众说，他们一家人每年都会相约一起参与圣诞市集，并拍下合照。 也有公众表示，很高兴能在这里看到真的圣诞树，省下了出国的机票钱。 他也说，靠近圣诞树的时候，确实闻到圣诞树的味道。 今年的世界圣诞市集分为三个主题区，除了设有巨型胡桃夹子、发光驯鹿等巨型圣诞装饰让公众留影打卡，也有各国美食和节庆礼品摊位，并举办现场音乐表演，以及圣诞花环和香薰蜡烛制作等活动。小朋友也可在周末同圣诞老人见面。 主办方也在今晚启动一项获公益金支持的慈善筹款活动，希望为社区联系站加强版计划（ComLink+）下的低收入育儿家庭筹募10万元。 除了邀请低收入家庭出席今晚的开幕活动，主办方也将在市集举行期间的周末，邀请这些家庭到场感受佳节气氛。 为期25天的圣诞市集将持续到明年1月3日，公众可免费入场。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息](https://www.8world.com/singapore/fort-canning-christmas-market-3366461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -196,7 +240,7 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 ---
 ## 末期癌症男机上偷窃获法外开恩 监两个月向法官道谢
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F06%2Fistock-913275622.jpg%3Fitok%3DRbRvh7jm&q=75)
 
@@ -204,13 +248,15 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 控方指出，机上偷窃案如果经过审讯后定罪，量刑起点为九个月监禁。不过，被告患有影响颈部淋巴结的末期癌症，预期寿命只剩六个月至一年。 控方说，根据公认的法律原则，如果罪犯患有末期疾病，法庭可以在特殊情况下，基于人道主义的考量，网开一面，从宽量刑。 被告早前在求情时则表示，自己的颈部已经无法自由活动，进食也面对困难。他说已经意识到自己犯下的错，并希望可以尽快回国接受治疗。 法官最终同意控方的量刑建议，判处被告坐牢两个月。 被告闻判后，通过华语通译员向法官道谢说：“谢谢你救了我。” 被告自10月12日被捕后，因无法满足保释条件，一直被还押。法庭判处的刑期相当于他已被还押的时间。 另外，警方也在案发当天逮捕另一名54岁的中国籍男子Shu Zaijun。他在被告犯案前约半小时，偷走另一名乘客的两张转账卡，并在本月较早时认罪，被判坐牢六个月。 法庭并未披露两人是否联手犯案。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[末期癌症男机上偷窃获法外开恩 监两个月向法官道谢](https://www.8world.com/singapore/terminally-ill-man-jail-term-for-stealing-3366441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 让客工共享企业盈利 帝马合伙人推出盈利分享计划
 
-*2026-12-10*
+*2026-12-11*
 
 本地一家废料处理公司推出一项盈利分享计划，让包括客工在内的所有员工都能分享公司的盈利。
 
@@ -228,13 +274,15 @@ Centurion也为客工举办体育比赛、社交活动和技能培训工作坊�
 
 “事实上，要重新培养具备这些技能的员工，所需的成本远高于我们目前为客工所投入的成本。”
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[让客工共享企业盈利 帝马合伙人推出盈利分享计划](https://www.8world.com/singapore/timah-profit-sharing-3366366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_aye_accident.png%3Fitok%3D6ZpzmVRK&q=75)
 
@@ -258,13 +306,15 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 民防部队受询时表示，一人被送往新加坡中央医院。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 涉嫌非法引进客工并收取回扣 一名工程公司前董事被控
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F19%2F2025-06-19_17h17_00.png%3Fitok%3DofnVarNh&q=75)
 
@@ -298,43 +348,75 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 如果公众发现可疑的雇佣活动，或知道有个人或雇主违反《雇用外来人力法令》，应通过人力部的电子服务网站进行举报。所有信息都将严格保密。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[涉嫌非法引进客工并收取回扣 一名工程公司前董事被控](https://www.8world.com/singapore/former-company-director-charged-with-illegal-labour-importation-and-3366431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 圣淘沙海域发生溺水事件 发展局正检讨安全措施
+## 特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”
 
-*2026-12-10*
+*2026-12-11*
 
-据了解，两名死者分别是17岁的Deves s/o Velukuttan（图左）和19岁的Saravanaram Kumar（图右）。（图：Facebook/Durga Devi、Instagram/shivastraz.funeral.services）
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75)
 
-圣淘沙海域近日发生溺水事件，导致三名遇险青少年中两人身亡。圣淘沙发展局表示，正检讨现有的安全措施，以探讨是否有进一步加强安全措施的空间。
+美股昨天重挫约3%，特朗普归咎于联邦储备局加息。
 
-《8视界新闻网》早前报道，事件于前天（8日）下午3点左右发生在丹戎滨径120号附近的海域。 一名17岁少年遇险后当天被救起，但送院后宣告不治。另一名19岁少年则下落不明，遗体昨天被寻获，打捞上岸。
+特朗普称联储局政策导致股市跌逾1500点、市值蒸发2万3000亿美元，批评利率政策“疯狂”。
 
-圣淘沙发展局（Sentosa Development Corporation）在答复《8视界新闻网》询问时表示，对12月8日发生在丹戎海滩的不幸事件深感悲痛，并向受影响的家属致以深切慰问。
+特朗普还批评联储局主席沃什未抗衡理事会，并称减息可节省资金、刺激房地产和偿还债务。
 
-发展局一直在为有关当局提供支持，并全力协助当局展开调查。
+Donald Trump blames Fed rate hikes for US stock plunge, calls interest rate policy 'crazy'
 
-发言人说，发展局高度重视所有访客的安全和福祉。
+US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federal Reserve for raising interest rates. He said the Fed’s policies had caused the market to fall by more than 1,500 points and wiped out US$230 billion in market value, and criticised its interest rate policy as “crazy”. Donald Trump also criticised Fed chair Warsh for not standing up to the board, and said rate cuts could save money, stimulate the property market and help repay debt.
 
-现有的安全措施包括在海滩提供水上安全指引、在潟湖内设置清晰的水深标示、安排人员在海滩巡逻，以及采用国际认可的海滩安全旗帜系统（Beach Safety Flag system），实时向海滩访客传达当前的天气状况。
+美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
 
-两名死者的身份曝光，今天（10日）火化。网民纷纷留言悼念死者。
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
-据了解，两名死者分别是17岁的Deves s/o Velukuttan和19岁的Saravanaram Kumar。
+> 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-网上发布的讣告显示，两人都将于今天在万礼火化场火化。
 
-![三名青少年在圣淘沙海域遇险 两人不幸身亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fwhatsapp_image_2026-12-10_at_16.11.27.jpeg%3Fitok%3DMF5ap5Wj&q=75)
+---
+## 美国将延长同中国贸易休战协议
 
-> 原文出處：[圣淘沙海域发生溺水事件 发展局正检讨安全措施](https://www.8world.com/singapore/sdc-on-teenagers-drowned-incident-3366346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+*2026-12-11*
+
+中国国家主席习近平和美国总统特朗普。（图：法新社）
+
+美国总统特朗普证实，美国将延长同中国的贸易休战协议。
+
+协议下月10日到期；若失效，美国对华新增关税可能从20%上限升至40%。
+
+特朗普和中国国家主席习近平预计将在下周佛罗里达二十国集团峰会场边会晤，讨论延长协议。
+
+US to extend trade truce with China
+
+US President Donald Trump confirmed that the United States will extend its trade truce with China. The agreement expires on the 10th of next month; if it lapses, new US tariffs on Chinese goods could rise from the current cap of 20 per cent to 40 per cent. Donald Trump and Chinese President Xi Jinping are expected to meet on the sidelines of the G20 summit in Florida next week to discuss extending the agreement.
+
+美国将延长同中国的贸易休战协议。美国总统特朗普是在答复媒体询问时，证实这点。二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
+> 原文出處：[美国将延长同中国贸易休战协议](https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 以色列新政府通过国会信任投票 艾森科特任总理
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
+以色列新一届政府通过国会信任投票，前国防军总参谋长艾森科特（Gadi Eisenkot）出任总理。 国会是以58票支持、50票反对、11票弃权，通过对艾森科特组建的政府的信任投票。这意味着，以色列在位最久的前总理内坦亚胡（Benjamin Netanyahu）累计超过18年的执政生涯宣告结束。 66岁的艾森科特随即宣誓就任第15任总理。他早前在国会上表示，有别于前任政府，以色列政府即将开启新篇章，并将以行动让全世界盟友来评判他们。 内坦亚胡表示，无论身在何处，他和利库德集团（Likud party）将继续成为国会坚定的反对党。 较早前，一直支持内坦亚胡的美国总统特朗普表示，相信艾森科特会胜任。 巴勒斯坦总统阿巴斯（Mahmoud Abbas）说，巴勒斯坦权力机构准备同任何致力于落实卡萨和平计划的以色列政府合作。 以色列是在今年10月27日，举行自2023年10月7日、巴勒斯坦武装组织哈马斯突袭以色列，引发新一轮以巴冲突以来的首次议会选举。 艾森科特领导的正直党（Yashar）阵营和以内坦亚胡为首的阵营，都没有赢得足以单独组阁的多数议席。 以色列总统赫尔佐格（Isaac Herzog）决定让艾森科特筹组政府 。艾森科特最终同中间派、右翼和左翼政党组建少数派政府。
+
+> 原文出處：[以色列新政府通过国会信任投票 艾森科特任总理](https://www.8world.com/world/gadi-eisenkot-new-israel-pm-3366671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 沙特地标建筑遭胡塞武装袭击后 联军空袭也门多地
 
-*2026-12-10*
+*2026-12-11*
 
 据报道，在沙特阿拉伯的地标建筑王国中心大厦（Kingdom Tower）遭也门胡塞武装袭击受损，造成13人受伤后，沙特领导的联军对也门多个地区发动大规模空袭。《法新社》援引胡塞武装旗下媒体报道，联军的空袭目标包括首都萨那、重要港口城市荷台达，以及塔伊兹省和扎马尔省。胡塞武装控制的卫生部门发言人在社交平台X发文表示，萨那大学供兽医学学生使用的应用实验室被击中，导致实验室被毁，供电系统受损。他表示，初步报告显示有人伤亡，但具体人数仍在核实。沙特方面还未对有关报道作出回应。
 
@@ -362,13 +444,15 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 
 他表示，初步报告显示有人伤亡，但具体人数仍在核实。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[沙特地标建筑遭胡塞武装袭击后 联军空袭也门多地](https://www.8world.com/world/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack-3366631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 怕母亲发现与男友通话 印度少女竟吞下手机
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1012india.jpg%3Fitok%3DJGliFnZ8&q=75)
 
@@ -376,13 +460,15 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 
 印度北方邦（Uttar Pradesh）一名15岁少女偷偷与男友通电话时，母亲突然走进房间。少女担心手机被发现后遭没收，情急之下竟吞下整部按键式手机，随后因腹痛难忍送院接受手术。 印度新德里电视台（NDTV）报道，这起事件于星期天（6日）发生在北方邦戈勒克布尔（Gorakhpur）。 少女与同村一名男生交往，平时通过手机保持联系。事发当天早上，少女外出与男友见面。当地居民称，两人当天在一座寺庙举行婚礼。 少女的母亲得知消息后，四处寻找女儿，最终说服她回家。 当天傍晚，少女在房内偷偷与男友通电话时，母亲突然走进房间。少女担心手机被没收，情急之下竟将手机吞下。 少女随后出现腹痛症状，起初自行服药，但疼痛不但没有缓解，反而越来越剧烈。在母亲追问下，她才坦承自己吞下了手机。 家人担心少女的身体状况，于隔天（7日）早上将她送院检查。 医生通过X光检查，发现少女胃里有一部手机，随即于当天傍晚为她进行紧急手术，成功取出手机。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[怕母亲发现与男友通话 印度少女竟吞下手机](https://www.8world.com/world/india-teen-swallows-mobile-phone-3366626)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 早前遭索约1亿新元赎金 雀巢证实数据泄露
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F18%2Fweb_4.png%3Fitok%3DVh0RIYt7&q=75)
 
@@ -402,13 +488,15 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 
 两个组织也公开了部分文件样本，内容包括姓名、电邮地址及职位等，似乎与雀巢员工有关。不过，彭博社无法独立核实黑客组织的说法。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[早前遭索约1亿新元赎金 雀巢证实数据泄露](https://www.8world.com/world/nestle-hacked-3366616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 韩国国会通过弹劾最高法院院长曹喜大
 
-*2026-12-10*
+*2026-12-11*
 
 韩国国会表决通过弹劾最高法院院长曹喜大。反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。弹劾动议最终在国会以169的高票赞成获得通过。弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。这是韩国现代史上首次有最高法院院长遭弹劾。曹喜大即日起暂停职务。
 
@@ -432,13 +520,15 @@ South Korea's Parliament voted to impeach Supreme Court chief Cho Hee-dae, makin
 
 这是韩国现代史上首次有最高法院院长遭弹劾。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[韩国国会通过弹劾最高法院院长曹喜大](https://www.8world.com/world/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases-3366596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_222826.png%3Fitok%3Dyrkx07zI&q=75)
 
@@ -464,13 +554,15 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 普京也再次呼吁乌克兰总统泽连斯基前往莫斯科，就结束俄乌战争举行直接会谈。不过，泽连斯基在这之前已多次拒绝在莫斯科举行会谈。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fweb.png%3Fitok%3DcLVNev2V&q=75)
 
@@ -494,13 +586,15 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 检方已将两名分别为 17 岁和 13 岁的涉案少年的控状升级为二级谋杀罪，另一名 15 岁涉案少女面对的控状则降为轻罪，包括企图袭击、三级威胁及盗窃服务罪。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://www.8world.com/world/jacky-liangs-family-struggling-to-accept-his-death-3366416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_191121.png%3Fitok%3D9fde6gI2&q=75)
 
@@ -525,6 +619,8 @@ A survey showed that about 80 per cent of large enterprises believe AI is streng
 87%的受访者指出，敏感信息外泄是企业使用这类模型时最担心的问题。73%则对前沿人工智能模型供应商的可信度，表示关注。
 
 这项调查在今年8月进行，接受调查的是来自14个国家、年营收超过10亿美元企业的1050名网络安全主管。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御](https://www.8world.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-3366406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -568,13 +664,15 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 ![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F000_d7rn6zt.jpg%3Fitok%3Dni5itLMQ&q=75)
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[黄仁勋今天第三度接受美国国会议员质询](https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
 
@@ -608,119 +706,41 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 不过， 超速国际昨天（ 9 日）发表声明 ，强调邵树伟从未受雇于公司，公司也从未授权他代表公司行事。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://www.8world.com/world/chinese-executive-charged-by-us-sold-underwear-before-chips-3366311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 韩国指朝鲜连续两天发射多枚短程弹道导弹
+## 欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四
 
-*2026-12-10*
+*2026-12-11*
 
-韩国指朝鲜连续两天发射多枚短程弹道导弹。外电报道，韩国联合参谋本部表示，军方今天（10日）下午探测到朝鲜向东部海域发射多枚短程弹道导弹。日本海上保安厅也在网站表示，根据国防部的消息，朝鲜发射疑似弹道导弹的物体，相信已坠落，并提醒船只如果发现任何坠落物体，切勿靠近，并向当局通报相关信息。韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
 
-韩国称朝鲜连续两天发射多枚短程弹道导弹，10日下午再向东部海域发射。
+英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
-日本海上保安厅称疑似弹道导弹物体相信已坠落，提醒船只勿靠近坠落物。
+欧洲杯足球联赛第六轮，伯恩茅斯2比3爆冷不敌比尔森胜利，五连胜终结，排名从榜首跌至第四。
 
-韩国联参称朝鲜9日下午也从平壤一带发射数枚导弹；分析认为可能是“KN-23”改良版。
+尤文图斯客场5比1大胜贝尔谢巴工人，跃升积分榜榜首。
 
-South Korea says North Korea launched multiple short-range ballistic missiles over 2 straight days
+莱沃库森、本菲卡和体育米兰分别大胜；水晶宫和马赛则各自战平对手。
 
-South Korea said North Korea had launched multiple short-range ballistic missiles over two straight days, firing more into waters off its east coast again on the afternoon of the 10th. Japan's Coast Guard said objects believed to be ballistic missiles were thought to have already fallen, and warned vessels not to approach the debris. South Korea's Joint Chiefs of Staff said North Korea had also launched several missiles from the Pyongyang area on the afternoon of the 9th; analysts believe they may have been an upgraded version of the KN-23.
+Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning streak ends as they slip to fourth
 
-韩国指朝鲜连续两天发射多枚短程弹道导弹。
+In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
-外电报道，韩国联合参谋本部表示，军方今天（10日）下午探测到朝鲜向东部海域发射多枚短程弹道导弹。
+欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
-日本海上保安厅也在网站表示，根据国防部的消息，朝鲜发射疑似弹道导弹的物体，相信已坠落，并提醒船只如果发现任何坠落物体，切勿靠近，并向当局通报相关信息。
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
-韩国联参昨天（9日）也指朝鲜军方当天下午4点半从平壤一带，向东部海域发射数枚短程弹道导弹。分析认为，朝鲜发射的导弹很可能是“KN-23”改良版。不过，朝鲜官媒没有报道相关消息。
-
-> 原文出處：[韩国指朝鲜连续两天发射多枚短程弹道导弹](https://www.8world.com/world/north-korea-fires-multiple-ballistic-missiles-seoul-military-3366266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 印度航空需求强劲 14年来却有12家航空公司停运
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20900039-7887-4531-9965-a05fd7dfe12e.png%3Fitok%3Dqwpf7GbK&q=75)
-
-印度阿卡萨航空2022年首航。（图：美联社）
-
-尽管印度国内航空需求强劲，过去14年来却有12家印度航空公司停运。随着廉价航空公司香料航空（SpiceJet）陷入经营困境，专家指出，印度航空业长期面对的结构性问题，使航空公司难以生存。
-
-亚洲新闻台（CNA）报道，高昂的营运成本、乘客对票价敏感，以及新航空公司进入市场的门槛较高等因素，使印度航空公司即使面对强劲的乘客需求，也难以持续盈利。
-
-根据全球航空数据分析公司OAG提供的数据，印度国内航空座位供应量从2016年的约1亿2600万个，增加近六成至2026年的2亿100万个。
-
-然而，印度民航部数据显示，过去10多年来已有11家航空公司停运，连同2012年倒闭的翠鸟航空（Kingfisher Airlines），总数达到12家。其中包括2019年停运的捷特航空（Jet Airways）及2023年停运的Go First。
-
-香料航空星期天（12月6日）公布，上一财年净亏损183亿8000万卢比（约2亿新元），审计师也对公司的持续经营能力提出重大疑虑。
-
-公司原定暂时停飞至12月10日，但亚洲新闻台发现，部分原定12月20日的航班也已取消。
-
-香料航空将亏损归因于燃油成本上涨、印度卢比走弱、地缘政治局势造成的干扰，以及维护停飞飞机所需的开销。
-
-专家指出，燃油成本占印度航空公司营运成本约四至五成，飞机租赁及维修等费用也以美元计算。印度卢比过去两年兑美元贬值约8.5%，进一步加重航空公司的财务压力。
-
-2026年4月至12月，印度航空燃油价格平均比去年同期高出28%，但航空公司无法完全将成本转嫁给乘客。
-
-此外，燃油税负也相当沉重，部分邦的航空燃油税高达29%，另须缴付约11%的中央消费税。
-
-印度管理学院勒克瑙分校经济学教授桑杰·库马尔·辛格（Sanjay Kumar Singh）参与撰写的一项研究显示，截至2023年3月的财年，印度航空公司的客座率达83.4%，但营运开支仍超过收入。
-
-目前，印度航空市场高度集中。OAG数据显示，靛蓝航空（IndiGo）占国内定期航班座位供应量的65.8%，印度航空集团（Air India Group）则占25.3%。
-
-相比之下，中国三大航空公司合计只占国内航班座位供应量的四成。
-
-专家指出，大型航空公司拥有更广泛的航线网络和更多航班班次，也更容易取得热门机场的起降时段，中小型航空公司因此更难竞争。
-
-专家认为，2022年才开始营运的阿卡萨航空（Akasa Air），有望成为印度航空市场第三家主要航空公司。
-
-专家预计，印度航空市场未来将由三大航空公司主导，若其他航空公司无法获得足够资金，可能会有更多航空公司停运。
-
-> 原文出處：[印度航空需求强劲 14年来却有12家航空公司停运](https://www.8world.com/world/why-indian-airlines-have-long-struggled-to-survive-3366256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩部长提名人听证会上再道歉 称欣赏新加坡多元文化
-
-*2026-12-07*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1012korea.jpg%3Fitok%3DieSZMZ_5&q=75)
-
-韩俊镐星期四（10日）在首尔汝矣岛（Yeouido）国会出席提名听证会时发言。
-
-曾因发表贬低新加坡人言论而引发争议的韩国行政安全部长提名人韩俊镐，今天（10日）在国会听证会上再次为有关言论道歉，并强调自己欣赏新加坡的多元文化，也喜欢新加坡这个国家。 《韩国时报》报道，韩俊镐在听证会上解释，他2011年发表有关言论时，原意是想突出新加坡推行的全国环保运动“清洁与绿色新加坡“（Clean & Green Singapore）。 他当时在电视台内部访谈中，将新加坡的华族、马来族及印度族形容为“ 世界上最肮脏的种族 “，却指出新加坡的环境十分干净。
-
-韩俊镐说，重新审视当年的访谈内容后，他感到“深深的歉意和羞愧“。 韩俊镐也提到，他早前已致函我国驻韩国大使 道歉 ，并获得对方接受。
-
-他也特别向当年言论所涉及的三个族群道歉。
-
-韩俊镐也为2010年 利用部分育儿假到新加坡留学 一事道歉。
-
-他说，自己当时因第三个孩子而申请育儿假，但无论个人情况如何，没有将假期用于原定用途，他对此深感抱歉，并表示愿意退还期间领取的相关津贴。
-
-除了贬低新加坡人的言论及不当使用育儿假的争议，韩俊镐的学历及个人履历也受到质疑。 韩国最大在野党国民力量党多名议员指出，韩俊镐过去约60项说法与事实不符。 韩俊镐就部分履历与事实不符的情况道歉，并承认自己曾夸大跆拳道资历。 他说：“身为公职人员，我本应更准确、完整地向公众交代自己的学历和工作经历。” 不过，对于其他质疑，韩俊镐则作出反驳，强调自己确实曾参与部分受到议员质疑的工作。 他也为过去一篇访谈报道指他的智商高达163一事道歉。韩俊镐方面后来公布的正式记录显示，他的实际智商分数为154。
-
-国民力量党在听证会上进一步要求韩俊镐退出部长提名，并质疑他的可信度及诚信。 执政党共同民主党则为韩俊镐辩护，批评在野党的攻击带有政治动机，并强调听证会应着重评估韩俊镐是否适合出任行政安全部长。 据《韩国中央日报》报道，韩俊镐也承诺，若获委任为部长，将秉持务实的施政理念，着重了解民众在日常生活中面对的问题，并及时加以解决。
-
-![【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_170302.png%3Fitok%3DZsXPplGg&q=75)
-
-![曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DBxTnnjdA&q=75)
-
-![曾称新加坡人“最肮脏” 韩部长提名人惹议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3D_mkadCow&q=75)
-
-![曾因辱新言论惹议 韩部长提名人涉嫌不当领取育儿津贴](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F0912koreahan.jpg%3Fitok%3DarGOFIth&q=75)
-
-> 原文出處：[韩部长提名人听证会上再道歉 称欣赏新加坡多元文化](https://www.8world.com/world/south-korea-interior-minister-nominee-hearing-3366231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强
 
-*2026-12-10*
+*2026-12-11*
 
 世界羽毛球联合会年终总决赛消息：男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
@@ -742,13 +762,15 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜
 
-*2026-12-10*
+*2026-12-11*
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
@@ -774,13 +796,15 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 欧冠：西班牙皇家马德里队提前报到16强
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
@@ -788,17 +812,21 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 西甲： 巴列卡诺惨败毕尔巴鄂
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -806,7 +834,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ---
 ## 羽联年终总决赛：周天成逆转击败男单头号种子波波夫
 
-*2026-12-10*
+*2026-12-11*
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
@@ -835,6 +863,8 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 BWF World Tour Finals
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -872,6 +902,8 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -896,13 +928,15 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 意甲：菲奥伦蒂那击退卡利亚里
 
-*2026-12-10*
+*2026-12-11*
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
@@ -910,17 +944,21 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 西甲：塞维利亚轻取马拉加
 
-*2026-12-10*
+*2026-12-11*
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -954,13 +992,15 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 英超：纽卡斯尔败给桑德兰
 
-*2026-12-10*
+*2026-12-11*
 
 英格兰超级足球联赛消息：纽卡斯尔以0比1，败给桑德兰。埃弗顿以2比2，踢和富勒姆。托特纳姆以1比1，逼和阿申纳。
 
@@ -970,21 +1010,9 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
+![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 意甲：拉齐奥憾平亚特兰大
-
-*2026-12-10*
-
-意大利甲组足球联赛消息：拉齐奥遭亚特兰大以2比2逼和。热那亚也以2比2，踢和都灵。尤文图斯以4比0，轻取乌迪内。体育米兰以1比0，险胜帕尔马。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
-
-拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
-
-> 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1860,7 +1888,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -1886,7 +1914,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 

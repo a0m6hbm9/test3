@@ -1,3 +1,113 @@
+## Why privatising Melbourne's sewerage will likely need law reform
+
+*2026-12-10｜Kate Ashton*
+
+The Victorian government's plan to privatise Melbourne's sewerage assets in a 90-year lease would likely require law reforms to ensure absolute clarity for any commercial arrangement, experts say.
+
+> 原文出處：[Why privatising Melbourne's sewerage will likely need law reform](https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Thomas Markle pleads not guilty to possessing child sex abuse material
+
+*2026-12-10*
+
+The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.
+
+> 原文出處：[Thomas Markle pleads not guilty to possessing child sex abuse material](https://www.abc.net.au/news/2026-12-11/thomas-markle-pleads-not-guilty-to-child-sex-abuse-charges/107488110)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Small businesses urge Christmas shoppers to spend locally
+
+*2026-12-10｜Vanessa Jarrett*
+
+Regional business owner Angela Kettle has made a small business directory and written to more than 900 politicians asking for support.
+
+> 原文出處：[Small businesses urge Christmas shoppers to spend locally](https://www.abc.net.au/news/2026-12-11/campaign-to-shop-small-business-and-buy-local-this-christmas/107446756)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## F1 confirms start time for Melbourne's first-ever sprint race
+
+*2026-12-10｜Michael Doyle*
+
+Formula 1's first sprint race held in Melbourne will begin at midday, as the start times for every session of the 2027 season have been finalised.
+
+> 原文出處：[F1 confirms start time for Melbourne's first-ever sprint race](https://www.abc.net.au/news/2026-12-11/f1-races-dates-start-times-grand-prix-sprint-races/107487884)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Can anything topple Grand Theft Auto VI at the Game Awards?
+
+*2026-12-10｜Gianfranco Di Giovanni, Brianna Morris-Grant, and Velvet Winter*
+
+The biggest night in gaming is getting underway in the heart of downtown Los Angeles. Follow along in our live blog.
+
+> 原文出處：[Live: Can anything topple Grand Theft Auto VI at the Game Awards?](https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Winter defends breaking Labor's stadium stance so he 'can sleep at night'
+
+*2026-12-10｜Monty Jacka*
+
+Tasmanian MP Dean Winter denies he is positioning himself to return as Labor leader after resigning from the opposition front bench over the cost of the Hobart stadium.
+
+> 原文出處：[Winter defends breaking Labor's stadium stance so he 'can sleep at night'](https://www.abc.net.au/news/2026-12-11/dean-winter-shadow-treasurer-resignation-hobart-stadium/107487616)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Outback weather stations fill data gaps for remote residents
+
+*2026-12-10｜Isabella Kelly*
+
+Weather stations on remote properties are giving residents in remote South Australia access to real-time data.
+
+> 原文出處：[Outback weather stations fill data gaps for remote residents](https://www.abc.net.au/news/2026-12-11/outback-weather-stations-filling-data-gaps-for-remote-residents/107472948)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Federal Court rejects challenges to Woodside gas project
+
+*2026-12-10｜Kimberley Putland*
+
+Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.
+
+> 原文出處：[Breaking: Federal Court rejects challenges to Woodside gas project](https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Nadal denies saying Djokovic will not reach 25 grand slam titles
+
+*2026-12-10*
+
+A magazine article sparks controversy between two members of tennis' Big Four, with Rafael Nadal forced to deny telling a reporter Novak Djokovic would not reach 25 grand slam titles.
+
+> 原文出處：[Nadal denies saying Djokovic will not reach 25 grand slam titles](https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The 'missing link' that led to 400pc hikes in home insurance premiums
+
+*2026-12-10｜Grace Nakamura and Bella Munro*
+
+Suncorp has pledged to lower home insurance premiums by $1,500 in one western Queensland town in a partnership with the local council and state government.
+
+> 原文出處：[The 'missing link' that led to 400pc hikes in home insurance premiums](https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Drink-driving lawyer banned from practising after fatal hit-run
+
+*2026-12-10｜Jordanna Schriever*
+
+An Adelaide lawyer who drank more than a litre of red wine before running down a pedestrian and driving home has been struck off the roll of practitioners.
+
+> 原文出處：[Drink-driving lawyer banned from practising after fatal hit-run](https://www.abc.net.au/news/2026-12-11/sa-lawyer-lauren-willgoose-struck-off-practitioners-roll/107483182)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Alleged stair-pushing assault on police officers condemned
 
 *2026-12-10｜Ruby Littler and Natasha Clark*
@@ -8,13 +118,13 @@ A Fitzroy Crossing community leader says the alleged assault against two police 
 
 
 ---
-## Breaking: Don McLean, American Pie singer, dies aged 81
+## American Pie singer Don McLean dies aged 81
 
 *2026-12-10*
 
 Don McLean has died of a heart attack in a Palm Springs hospital, a representative has announced.
 
-> 原文出處：[Breaking: Don McLean, American Pie singer, dies aged 81](https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[American Pie singer Don McLean dies aged 81](https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -32,19 +142,19 @@ Olympic champion boxer Imane Khelif admits she considered quitting the sport aft
 
 *2026-12-10｜Danielle Pope and Jack Colantuono*
 
-Russell Miller had caught plenty of snakes in his time and thought he could safely dispatch the visitor to his chook pen. He was wrong.
+Russell Miller had caught plenty of snakes in his time and thought he could safely dispatch a visitor to his chook pen. He was wrong.
 
 > 原文出處：[Man survives two tiger snake bites while cleaning chook pen](https://www.abc.net.au/news/2026-12-11/snake-bite-safety-warning-increase-ambulance-victoria/107372062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Man shot in early morning attack at house in Drouin
+## Man shot in early morning targeted attack at house in Drouin
 
-*2026-12-10｜Jack Colantuono*
+*2026-12-10｜Jack Colantuono and Madeleine Stuchbery*
 
 Armed Crime Squad detectives are investigating after a man was injured in a shooting at Drouin.
 
-> 原文出處：[Man shot in early morning attack at house in Drouin](https://www.abc.net.au/news/2026-12-11/man-shot-at-drouin-in-victorias-east/107487572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Man shot in early morning targeted attack at house in Drouin](https://www.abc.net.au/news/2026-12-11/man-shot-at-drouin-in-victorias-east/107487572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,13 +188,13 @@ Police say they attempted to intercept the teenage boy before the e-bike acceler
 
 
 ---
-## Finniss River fishing access dispute could test Aboriginal land council powers
+## Land council threatens traditional owners with legal action over fishing deal
 
 *2026-12-10｜Jane Bardon*
 
 A bitter dispute develops over tourism access to Aboriginal waters on one of the NT's premier barramundi fishing rivers, after a traditional owners' body signed its own agreement with tour operators in a challenge to land council powers.
 
-> 原文出處：[Finniss River fishing access dispute could test Aboriginal land council powers](https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Land council threatens traditional owners with legal action over fishing deal](https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -118,13 +228,13 @@ Frances Tiafoe and Tommy Paul are taking their tennis rivalry to a different cou
 
 
 ---
-## Live: Bunnings latest business to report cyber attack
+## Live: Hackers attack Bunnings, data of 70,000 accounts breached
 
 *2026-12-10｜Brianna Morris-Grant and Elissa Fitzgerald*
 
 Bunnings is the latest organisation cybercriminals have targeted, as Woolworths services remain offline. Follow live.
 
-> 原文出處：[Live: Bunnings latest business to report cyber attack](https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Hackers attack Bunnings, data of 70,000 accounts breached](https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -135,113 +245,3 @@ Bunnings is the latest organisation cybercriminals have targeted, as Woolworths 
 The ASX is set to drop more than 1 per cent at the market open, following steep losses across Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
 > 原文出處：[Live: Sea of red across global share markets as Aussie dollar drops to 65 US cents](https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Kangaroo Island's new ferries are finally up and running
-
-*2026-12-10｜Caroline Horn and Narelle Graham*
-
-Farmers on Kangaroo Island, which has a sheep-to-person ratio that makes New Zealand's look "pathetic", are celebrating the long-awaited arrival of bigger, faster ferries to get their produce to the mainland.
-
-> 原文出處：[Kangaroo Island's new ferries are finally up and running](https://www.abc.net.au/news/2026-12-11/kangaroo-island-ferries-finally-operating/107478220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Unlikely friendship forged in aftermath of Bondi terror attack
-
-*2026-12-10｜Sean Tarek Goodwin*
-
-It seems unlikely a Pakistani Muslim international student and the legal director of Australia's peak Jewish body would have ever met had it not been for the Bondi terror attack.
-
-> 原文出處：[Unlikely friendship forged in aftermath of Bondi terror attack](https://www.abc.net.au/news/2026-12-11/nsw-unlikely-friendship-aftermath-bondi-terror-attack/107480840)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Malicious actor' targets Qld justice department in cyber attack
-
-*2026-12-10｜Claudia Williams*
-
-The state government said the attack happened after a “phishing scam and human error”, not a system breach.
-
-> 原文出處：['Malicious actor' targets Qld justice department in cyber attack](https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Rum distillery revives spirit of abandoned Mossman sugar mill
-
-*2026-12-10｜Sophie Johnson*
-
-For almost three years, the rollers at Mossman Mill have sat idle, but a plan to use part of the site as a distillery hopes to revive its 127-year cane industry legacy.
-
-> 原文出處：[Rum distillery revives spirit of abandoned Mossman sugar mill](https://www.abc.net.au/news/2026-12-11/mossman-mill-site-repurposed-distillery/107484098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Treasurer hands down mid-year budget update
-
-*2026-12-10｜Joshua Boscaini and Annabel Bowles*
-
-Treasurer Jim Chalmers has defended the timeline of spending cuts as he hands down the government's much-anticipated mid-year budget update. Follow live.
-
-> 原文出處：[Live: Treasurer hands down mid-year budget update](https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The Steve Smith demand that gave rookie Test spinner career hope
-
-*2026-12-10*
-
-Corey Rocchiccioli snares his maiden Test wicket, saying encouragement from Steve Smith seven years ago gave him the confidence to become an international.
-
-> 原文出處：[The Steve Smith demand that gave rookie Test spinner career hope](https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Two dead, four injured in car crash near Wagga
-
-*2026-12-10｜Melinda Hayter*
-
-Police say the two vehicles collided head-on just north of the city last night.
-
-> 原文出處：[Two dead, four injured in car crash near Wagga](https://www.abc.net.au/news/2026-12-11/two-dead-four-injured-in-head-on-collision-near-wagga-wagga/107487368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Israeli parliament backs new Eisenkot government, ending Netanyahu rule
-
-*2026-12-10｜Matthew Doran*
-
-Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.
-
-> 原文出處：[Israeli parliament backs new Eisenkot government, ending Netanyahu rule](https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Upper Murrumbidgee River in 'abysmal' state, independent review finds
-
-*2026-12-10｜Charlie Gore*
-
-An independent review has found the Upper Murrumbidgee River is in an "abysmal" state, warning the major waterway faces a "gradual death" without government intervention.
-
-> 原文出處：[Upper Murrumbidgee River in 'abysmal' state, independent review finds](https://www.abc.net.au/news/2026-12-11/act-upper-murrumbidge-river-health-abysmal-independent-review/107484268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woman critical after being hit by allegedly stolen motorcycle
-
-*2026-12-10*
-
-Police allege the motorcycle was stolen from a shopping centre shortly before a female pedestrian was hit at Broadmeadows.
-
-> 原文出處：[Woman critical after being hit by allegedly stolen motorcycle](https://www.abc.net.au/news/2026-12-11/vic-woman-hit-by-stolen-motorcycle-broadmeadows/107487366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Company drops appeal to work near Cape York Aboriginal cultural heritage sites
-
-*2026-12-10｜Rory Callinan, Jessica Black, and Christopher Testa*
-
-A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.
-
-> 原文出處：[Company drops appeal to work near Cape York Aboriginal cultural heritage sites](https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -38,13 +38,13 @@ New data says UK women will on average live for 83 years and men 79, although pe
 
 
 ---
-## Watch: What Russians wanted to know from Putin at his press conference
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
 
 *2026-12-10*
 
-The Russian president answered questions from the public at his annual televised press conference.
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
 
-> 原文出處：[Watch: What Russians wanted to know from Putin at his press conference](https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,6 +78,16 @@ US folk singer Don McLean, whose songs include the 1971 hit American Pie, has di
 
 
 ---
+## Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images
+
+*2026-12-10*
+
+Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.
+
+> 原文出處：[Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images](https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Ukrainian strike on Russian city of Taganrog kills 14, authorities say
 
 *2026-12-10*
@@ -98,16 +108,6 @@ Three men have been arrested and charged in connection with organised drug-facil
 
 
 ---
-## Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast
-
-*2026-12-10*
-
-El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.
-
-> 原文出處：[Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast](https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed
 
 *2026-12-10*
@@ -115,6 +115,16 @@ El Niño stacked on top of human-induced climate change is forecast to raise glo
 Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.
 
 > 原文出處：[Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast
+
+*2026-12-10*
+
+El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.
+
+> 原文出處：[Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast](https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -172,19 +182,9 @@ Giorgia Aloi details the skin reaction her mother got from a counterfeit foundat
 
 *2026-12-10*
 
-Artists fear the changes could weaken copyright laws , tunring the county into "a kind of pariah".
+Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
 
 > 原文出處：[AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## How much crime is there on the New York City subway?
-
-*2026-12-10*
-
-The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.
-
-> 原文出處：[How much crime is there on the New York City subway?](https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,6 +278,26 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
+## Could Fury-AJ superfight signal new era for boxing?
+
+*2026-12-10*
+
+The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
+
+> 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Will Celtic take Europa League chance after another late winner?
+
+*2026-12-10*
+
+After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?
+
+> 原文出處：[Will Celtic take Europa League chance after another late winner?](https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Fired-up Fury refuses to shake Joshua's hand at weigh-in
 
 *2026-12-10*
@@ -285,6 +305,16 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.
 
 > 原文出處：[Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ex-UFC fighters charged with match-fixing
+
+*2026-12-10*
+
+Former UFC fighter and coach James Krause as well as competitors Darrick Minner and Jeff Molina are facing charges of fixing fights in an American federal court.
+
+> 原文出處：[Ex-UFC fighters charged with match-fixing](https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,20 +328,10 @@ BBC Sport gives an inside look into the evidence McLaren will use in their appea
 
 
 ---
-## England told to stay vigilant after armed robbery near hotel
+## Sutton's predictions v The Twang frontman Phil Etheridge
 
 *2026-12-10*
 
-England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.
+BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
 
-> 原文出處：[England told to stay vigilant after armed robbery near hotel](https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Sherrock had £36 in 'normal' account and £501,000 in another
-
-*2026-12-10*
-
-Fallon Sherrock says she had £36 in her "normal account" and £501,000 in another after beating Luke Littler in a single-leg challenge.
-
-> 原文出處：[Sherrock had £36 in 'normal' account and £501,000 in another](https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Sutton's predictions v The Twang frontman Phil Etheridge](https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

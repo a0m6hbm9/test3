@@ -1,3 +1,33 @@
+## 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
+
+*2026-12-11*
+
+有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[澳洲接連有公司資料外洩 保安專家指可能與外判工作有關](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-potential-cyber-security-price-of-australias-offshoring-boom/dmnu9mjh9)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
+
+*2026-12-11*
+
+一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/couple-seek-to-ban-last-christmas/3v1x5ytes)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-12112026/z4wutd35r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS 晚間新聞 (2026 年 12 月 10 日)
 
 *2026-12-10*
@@ -965,33 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 2026 年 11 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞（2026 年 11 月 29 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261129/mj7lx2tss)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？
-
-*2026-11-29*
-
-澳洲失業率逼近 5%，打工仔份工否越來越難保？企業裁員、經營成本同現金流壓力，會否進一步影響就業市場？今集【創業搵食GUIDE】同你分析。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261129-career-kickstart-guide-nov-ep44/ook0yzkuk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？
-
-*2026-11-29*
-
-澳洲失業率逼近 5%，打工仔份工是否越來越難保？企業裁員、經營成本及現金流壓力，會否進一步影響就業市場？今集【創業搵食GUIDE】分析。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？](https://www.sbs.com.au/content-library/chinese/podcast-episode/20261129-career-kickstart-guide-nov-ep44/wtjt0nddk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【香濃鮮味交織】泰式紅咖哩遇上三文魚
-
-*2026-11-29*
-
-紅咖哩三文魚以泰式紅咖哩醬烹調，融合椰奶的香滑與香料的濃郁氣息，帶出微辣、香甜的層次。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【香濃鮮味交織】泰式紅咖哩遇上三文魚](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/thai-red-curry-salmon/k75m9duy4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
