@@ -142,56 +142,6 @@ Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran meta
 
 
 ---
-## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-2.png&q=75)
-
-PENGALAMAN dalam bidang kejuruteraan menjadi antara latar belakang yang membentuk perjalanan politik Datuk Dr Malcolm Mussen Lamoh, khususnya dalam membawa agenda pembangunan di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai.
-
-Sebelum menceburi bidang politik, Malcolm pernah berkhidmat sebagai jurutera di Jabatan Pertanian Sarawak (DOA), pengalaman yang mendahului penglibatannya sebagai wakil rakyat.
-
-Beliau mula dipilih sebagai Ahli Dewan Undangan Negeri (ADUN) Batang Ai menerusi Pilihan Raya Kecil pada 2009 sebelum mempertahankan kerusi itu dalam pilihan raya negeri pada 2011, 2016 dan 2021.
-
-Pada peringkat politik negeri, beliau merupakan Setiausaha Agung Parti Rakyat Sarawak (PRS), komponen Gabungan Parti Sarawak (GPS), dan pernah memegang jawatan Menteri Muda Pertanian Sarawak, Timbalan Menteri Pembangunan Usahawan, Industri dan Terminal sebelum dilantik sebagai Timbalan Menteri Perdagangan Antarabangsa, Industri dan Pelaburan Sarawak pada 2022.
-
-Pengalaman dalam bidang kejuruteraan dan pentadbiran kerajaan menjadi sebahagian daripada latar belakang beliau ketika membawa isu pembangunan, khususnya berkaitan keperluan infrastruktur di kawasan pedalaman Batang Ai.
-
-Sepanjang tempoh perkhidmatannya, pembangunan jalan raya, bekalan air bersih, kemudahan rumah panjang serta pendidikan antara bidang yang diberikan perhatian.
-
-Antara rekod pembangunan yang diketengahkan ialah pelaksanaan 442 projek Program Transformasi Luar Bandar (RTP) bernilai kira-kira RM50 juta bagi tempoh 2016 hingga 2026.
-
-Daripada jumlah itu, sebanyak 176 projek dilaksanakan antara 2016 hingga 2020, manakala 266 lagi direalisasikan dalam tempoh 2021 hingga 2026, merangkumi pembangunan infrastruktur jalan raya dan pembaikan rumah panjang.
-
-Dalam bidang pendidikan pula, kira-kira RM2.7 juta disalurkan kepada 777 penerima sejak 2018 bagi membantu pelajar dan keluarga mereka menampung keperluan pendidikan.
-
-Bagaimanapun, cabaran pembangunan di Batang Ai masih tertumpu kepada usaha memperluas jaringan perhubungan dan memastikan kemudahan asas dapat dinikmati penduduk di kawasan pedalaman.
-
-Antara projek utama yang sedang dilaksanakan ialah empat projek pembangunan jalan raya di kawasan DUN N.34 Batang Ai dengan nilai keseluruhan kira-kira RM670 juta, seperti diumumkan Timbalan Premier Sarawak Datuk Amar Douglas Uggah Embas.
-
-Daripada projek berkenaan, dua projek utama melibatkan pembinaan jalan ke Ulu Batang Ai bernilai lebih RM165 juta serta jalan di Ulu Lemanak dari Sebeliau ke Bilararap yang dianggarkan menelan kos RM215 juta.
-
-Projek jalan ke Ulu Batang Ai turut merangkumi pembinaan dua jambatan, manakala kedua-dua projek menggunakan kaedah pelaksanaan reka dan bina.
-
-Jalan ke Ulu Batang Ai dijangka siap pada 2028, sementara projek jalan Ulu Lemanak disasarkan selesai pada 2029.
-
-Selain itu, projek jalan bekas balak sepanjang kira-kira 285 kilometer turut menjadi antara agenda penting bagi meningkatkan hubungan perhubungan di kawasan tanah tinggi Batang Ai, termasuk usaha kerajaan negeri mengambil alih tanggungjawab projek berkenaan untuk tujuan naik taraf dan penyelenggaraan. Dalam aspek bekalan air, projek yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus.
-
-Baki kerja yang perlu diselesaikan melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan sistem pengagihan air bagi memastikan bekalan dapat disalurkan dengan lebih teratur.
-
-Perkembangan itu memperlihatkan usaha berterusan dalam memperluas kemudahan asas kepada penduduk, meskipun kerja penyambungan dan penyelenggaraan masih perlu diberi perhatian sebelum projek dapat disempurnakan sepenuhnya.
-
-Bagi Malcolm, pembangunan infrastruktur bukan sekadar melibatkan pembinaan jalan dan penyediaan kemudahan asas, sebaliknya turut membuka ruang kepada kegiatan ekonomi masyarakat setempat.
-
-Akses jalan raya yang lebih baik dijangka memudahkan penduduk membawa hasil pertanian, getah dan produk kampung ke pekan Lubok Antu, selain mengurangkan kebergantungan kepada laluan sungai atau jalan tidak berturap.
-
-Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluang kepada pembangunan pertanian komersial serta aktiviti ekonomi lain di kawasan Ulu Batang Ai.
-
-> 原文出處：[Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS](https://www.tvsarawak.my/2026/12/11/latar-kejuruteraan-iringi-perjalanan-politik-malcolm-mussen/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
 
 *2026-12-11*
@@ -248,30 +198,74 @@ Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak me
 
 
 ---
-## Alexander Donald sedia galas amanah pertahan kerusi Ngemah - TVS
+## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-11T120224.791.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-2.png&q=75)
 
-KANOWIT, 11 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Ngemah, Alexander Donald menyatakan kesediaannya menggalas tanggungjawab besar untuk mempertahankan kerusi berkenaan pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13.
+PENGALAMAN dalam bidang kejuruteraan menjadi antara latar belakang yang membentuk perjalanan politik Datuk Dr Malcolm Mussen Lamoh, khususnya dalam membawa agenda pembangunan di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai.
 
-Beliau berkata, kepercayaan yang diberikan Premier Sarawak merangkap Pengerusi GPS, Datuk Patinggi Tan Sri Abang Johari Tun Openg untuk mencalonkannya di Ngemah merupakan satu amanah besar.
+Sebelum menceburi bidang politik, Malcolm pernah berkhidmat sebagai jurutera di Jabatan Pertanian Sarawak (DOA), pengalaman yang mendahului penglibatannya sebagai wakil rakyat.
 
-“Saya telah pergi berjumpa dengan masyarakat di sini untuk menerangkan kepada mereka mengapa kita perlu bersama GPS.
+Beliau mula dipilih sebagai Ahli Dewan Undangan Negeri (ADUN) Batang Ai menerusi Pilihan Raya Kecil pada 2009 sebelum mempertahankan kerusi itu dalam pilihan raya negeri pada 2011, 2016 dan 2021.
 
-“Saya berharap penerangan saya kepada mereka dapat diterima dengan baik,” katanya pada sidang media di Bilik Gerakan GPS di Pekan Kanowit, di sini hari ini.
+Pada peringkat politik negeri, beliau merupakan Setiausaha Agung Parti Rakyat Sarawak (PRS), komponen Gabungan Parti Sarawak (GPS), dan pernah memegang jawatan Menteri Muda Pertanian Sarawak, Timbalan Menteri Pembangunan Usahawan, Industri dan Terminal sebelum dilantik sebagai Timbalan Menteri Perdagangan Antarabangsa, Industri dan Pelaburan Sarawak pada 2022.
 
-Mengulas cabaran sepanjang tempoh berkempen, Alexander mengakui berdepan cabaran di tiga kawasan, iaitu SPS Ngungun, SPS Jagau dan Damu.
+Pengalaman dalam bidang kejuruteraan dan pentadbiran kerajaan menjadi sebahagian daripada latar belakang beliau ketika membawa isu pembangunan, khususnya berkaitan keperluan infrastruktur di kawasan pedalaman Batang Ai.
 
-Bagaimanapun, beliau telah mengadakan pertemuan dengan masyarakat di kawasan berkenaan bagi memberikan penerangan mengenai kepentingan kesinambungan pembangunan di Ngemah.
+Sepanjang tempoh perkhidmatannya, pembangunan jalan raya, bekalan air bersih, kemudahan rumah panjang serta pendidikan antara bidang yang diberikan perhatian.
 
-“Setakat ini, nampaknya rakyat di sini masih memerlukan pembangunan, masih memerlukan bantuan daripada GPS.
+Antara rekod pembangunan yang diketengahkan ialah pelaksanaan 442 projek Program Transformasi Luar Bandar (RTP) bernilai kira-kira RM50 juta bagi tempoh 2016 hingga 2026.
 
-“Penerimaan terhadap GPS dan juga penerimaan kepada saya setakat ini sangat menggalakkan,” katanya.
+Daripada jumlah itu, sebanyak 176 projek dilaksanakan antara 2016 hingga 2020, manakala 266 lagi direalisasikan dalam tempoh 2021 hingga 2026, merangkumi pembangunan infrastruktur jalan raya dan pembaikan rumah panjang.
 
-Alexander turut berharap agar pengundi keluar beramai-ramai menunaikan tanggungjawab masing-masing pada hari pengundian esok.
+Dalam bidang pendidikan pula, kira-kira RM2.7 juta disalurkan kepada 777 penerima sejak 2018 bagi membantu pelajar dan keluarga mereka menampung keperluan pendidikan.
 
-Pada PRU DUN Sarawak Ke-13, Alexander berdepan pertandingan tiga penjuru menentang bekas penyandang kerusi berkenaan, Anyi Jana yang bertanding sebagai calon Bebas dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti. – TVS
+Bagaimanapun, cabaran pembangunan di Batang Ai masih tertumpu kepada usaha memperluas jaringan perhubungan dan memastikan kemudahan asas dapat dinikmati penduduk di kawasan pedalaman.
 
-> 原文出處：[Alexander Donald sedia galas amanah pertahan kerusi Ngemah - TVS](https://www.tvsarawak.my/2026/12/11/alexander-donald-sedia-galas-amanah-pertahan-kerusi-ngemah/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Antara projek utama yang sedang dilaksanakan ialah empat projek pembangunan jalan raya di kawasan DUN N.34 Batang Ai dengan nilai keseluruhan kira-kira RM670 juta, seperti diumumkan Timbalan Premier Sarawak Datuk Amar Douglas Uggah Embas.
+
+Daripada projek berkenaan, dua projek utama melibatkan pembinaan jalan ke Ulu Batang Ai bernilai lebih RM165 juta serta jalan di Ulu Lemanak dari Sebeliau ke Bilararap yang dianggarkan menelan kos RM215 juta.
+
+Projek jalan ke Ulu Batang Ai turut merangkumi pembinaan dua jambatan, manakala kedua-dua projek menggunakan kaedah pelaksanaan reka dan bina.
+
+Jalan ke Ulu Batang Ai dijangka siap pada 2028, sementara projek jalan Ulu Lemanak disasarkan selesai pada 2029.
+
+Selain itu, projek jalan bekas balak sepanjang kira-kira 285 kilometer turut menjadi antara agenda penting bagi meningkatkan hubungan perhubungan di kawasan tanah tinggi Batang Ai, termasuk usaha kerajaan negeri mengambil alih tanggungjawab projek berkenaan untuk tujuan naik taraf dan penyelenggaraan. Dalam aspek bekalan air, projek yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus.
+
+Baki kerja yang perlu diselesaikan melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan sistem pengagihan air bagi memastikan bekalan dapat disalurkan dengan lebih teratur.
+
+Perkembangan itu memperlihatkan usaha berterusan dalam memperluas kemudahan asas kepada penduduk, meskipun kerja penyambungan dan penyelenggaraan masih perlu diberi perhatian sebelum projek dapat disempurnakan sepenuhnya.
+
+Bagi Malcolm, pembangunan infrastruktur bukan sekadar melibatkan pembinaan jalan dan penyediaan kemudahan asas, sebaliknya turut membuka ruang kepada kegiatan ekonomi masyarakat setempat.
+
+Akses jalan raya yang lebih baik dijangka memudahkan penduduk membawa hasil pertanian, getah dan produk kampung ke pekan Lubok Antu, selain mengurangkan kebergantungan kepada laluan sungai atau jalan tidak berturap.
+
+Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluang kepada pembangunan pertanian komersial serta aktiviti ekonomi lain di kawasan Ulu Batang Ai.
+
+> 原文出處：[Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS](https://www.tvsarawak.my/2026/12/11/latar-kejuruteraan-iringi-perjalanan-politik-malcolm-mussen/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
+
+SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
+
+Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
+
+“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
+
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
+
+Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
+
+Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
+
+> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -1,3 +1,63 @@
+## Maresca tight-lipped ahead of return to Chelsea
+
+*2026-12-12*
+
+Maresca tight-lipped ahead of return to Chelsea
+
+2026-12-12 HKT 06:21
+
+![Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881239_1_20261212062203.jpg&q=75)
+
+Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters
+
+Manchester City boss Enzo Maresca said that he could not give details about his acrimonious Chelsea exit as he prepares to face his former team on Saturday. Maresca's departure from Stamford Bridge was announced on New Year's Day, just weeks after he had complained about his "worst 48 hours" at the club. Tensions had risen after City approached their former assistant coach about succeeding his old boss Pep Guardiola, who stepped down at the end of last season. Following Maresca's appointment in June, City acknowledged the situation had hurt Chelsea's season, while the Italian apologised for the disruption. Chelsea took the unusual step of issuing their own statement at the time, saying Maresca's departure had been a major factor in a "hugely disappointing" season. "In December 2025, our head coach unexpectedly and abruptly resigned from his position," the club said. "Obviously, we felt let down as we believed that his head and heart were focused on another club and another opportunity, despite having just arrived at Chelsea the year before." But Maresca told reporters on Friday that he had no regrets about joining City, who are awaiting the outcome of an appeal against a guilty verdict in their financial breaches case and could face a devastating points deduction. "I think anything we do in life, we need to be happy, or at least we need to try to be happy," Maresca said on Friday. "So in the moment that you are not happy for any reason -- it can be in both cases, in both situations for the manager, for the club -- I think it's correct to take a different decision... "It's like one of my best friends just got divorced. And if you are not happy at all, it's difficult. So you try to change, but at the end you are the same person. As a human being, you don't change. "You can be better or worse, but you don't change. I do believe that because, again, life is just one, you have to be happy." During his stint at Stamford Bridge, Maresca won the Club World Cup and Uefa Conference League. "I spent 18 months at Chelsea, very happy with the experience," he said. "We were the youngest squad in the history of the Premier League. We achieved important things. This is what is with me inside. "The rest, the way we finished, the way things ended with the club, I cannot speak." (AFP)
+
+Edited by Robert Kemp
+
+> 原文出處：[Maresca tight-lipped ahead of return to Chelsea](https://news.rthk.hk/rthk/en/component/k2/1881239-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## US markets end mixed, helped by fall in oil prices
+
+*2026-12-12*
+
+US markets end mixed, helped by fall in oil prices
+
+2026-12-12 HKT 06:18
+
+![Wall Street closed mixed, but regained some lost ground. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881237_1_20261212061843.jpg&q=75)
+
+Wall Street closed mixed, but regained some lost ground. File photo: Reuters
+
+The US stock market held firmer on Friday, following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence data centres. The S&P 500 rose 19.60 points, or 0.3 percent, to 7,066.17. The Dow Jones Industrial Average dropped 154.71, or 0.3 percent, to 48,993.88, and the Nasdaq composite climbed 253.62 to 23,587.96. On Wall Street, airlines led the way on hopes for lower fuel costs after the price for a barrel of Brent crude dropped 6 percent to US$84.77. Earlier in the day, it touched its lowest price in four months. Demand for oil may be falling , according to the International Energy Agency. And even with the war with Iran still ongoing, oil continues to flow worldwide. Nvidia climbed 1.4 percent following its 5.5 percent drop from Thursday. Another company that sells AI chips, Broadcom, rallied 8.7 percent and was the strongest single force lifting the S&P 500. Stocks were also lifted by lower yields in the bond market, which could make it more affordable to borrow money. (AP)
+
+Edited by Robert Kemp
+
+> 原文出處：[US markets end mixed, helped by fall in oil prices](https://news.rthk.hk/rthk/en/component/k2/1881237-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Iran to have fresh public holiday to save energy
+
+*2026-12-12*
+
+Iran to have fresh public holiday to save energy
+
+2026-12-12 HKT 06:12
+
+![Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881235_1_20261212061258.jpg&q=75)
+
+Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters
+
+Iran said that Saturday - the first day of the working week, will be a public holiday - extending a shutdown aimed at saving fuel as war worsens shortages amid a winter cold snap. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices, public institutions and schools for the day. "Today we approved the decision to declare Saturday a public holiday, as Wednesday already was, in order to curb fuel consumption and slow the spread of the flu," government spokesperson Fatemeh Mohajerani said on Friday on state TV. Iran has the world's second-largest natural gas reserves, but has long experienced shortages of the fuel, which runs almost all power plants and heating systems in the country. Similar measures to conserve energy in Iran have been rolled out in previous winters, shoring up ageing, inefficient power plants struggling from years of underinvestment caused by Western sanctions. But the energy shortfalls have worsened since war broke out in late February with US and Israeli strikes, which hit critical infrastructure including gas facilities. "We still need to save 20 percent of our energy to get through the winter," Mohajerani added, as the country faces a cold spell that has sent temperatures below 0C in many regions. Winters are harsh in Iran, particularly in the north and the mountainous west. Authorities had repeatedly called on the country's 85 million people in recent days to turn down the heat and wear warmer clothes to save fuel. Iranian President Masoud Pezeshkian had sought to set an example, turning out the lights in his office. When those energy-saving measures failed to produce sufficient results, the authorities put the country on holidays. Under the measure, schools and universities will be closed for at least 10 days nationwide, with classes given online. Gas consumption reached 601 million cubic metres on Thursday, an increase of 41 million cubic metres from the previous day, ISNA news agency said, citing the oil ministry. Schools and universities will be closed for at least 10 days across almost the entire country, with classes held online. (AFP)
+
+Edited by Robert Kemp
+
+> 原文出處：[Iran to have fresh public holiday to save energy](https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Wai Yuen Tong database hit by unauthorised access
 
 *2026-12-11*
@@ -1985,61 +2045,3 @@ Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybers
 Edited by Edmond Fong
 
 > 原文出處：[Tech chief gauges cybersecurity plugs for loopholes](https://news.rthk.hk/rthk/en/component/k2/1880741-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## At least 11 injured in Tseung Kwan O collision
-
-*2026-12-08*
-
-At least 11 injured in Tseung Kwan O collision
-
-2026-12-08 HKT 16:35
-
-![An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880740_1_20261208154749.jpg&q=75)
-
-An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.
-
-At least 11 people were injured in a collision between a KMB bus and light goods vehicle in Tseung Kwan O on Tuesday afternoon. Police received a report at around 2.30pm that the two vehicles had collided on Tseung Kwan O Tunnel Road while headed towards Po Lam. Both drivers and at least nine bus passengers were injured. Some of them were taken to hospital for treatment. A preliminary investigation indicated that the light goods vehicle had broken down before the bus struck it from behind, officers said. In a statement late on Tuesday, KMB said it suspended the bus driver involved, and will cooperate with the police probe. It said preliminary investigations show the light goods vehicle was not moving at the time, while the overhead lane control signal was indicating that the lane was open to normal traffic The firm added the bus driver had swerved to avoid the light goods vehicle. Online photos showed the force of the impact caused the double-decker bus to mount the road divider and end up with severe damage to its front. _____________________________
-
-Last updated: 2026-12-08 HKT 21:05
-
-Edited by Edmond Fong
-
-> 原文出處：[At least 11 injured in Tseung Kwan O collision](https://news.rthk.hk/rthk/en/component/k2/1880740-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Govt approves higher bus fares
-
-*2026-12-08*
-
-Govt approves higher bus fares
-
-2026-12-08 HKT 16:16
-
-![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880748_1_20261208161729.jpg&q=75)
-
-The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK
-
-The Chief Executive in Council on Tuesday approved higher bus fares but the increments were smaller than what the franchised operators had sought. Fares at Kowloon Motor Bus will go up by 7.3 percent. KMB had applied for an increase of 16 percent. The urban and New Territories network of Citybus will raise fares by 9 percent, compared with the proposed 17.7 percent. Fares at New Lantao Bus will rise by 8.5 percent, lower than 9.8 percent it had applied for. Meanwhile, the government rejected the fare-hike application by Long Win, which had sought an 8.1 percent increase. The new fares take effect on January 3. A government spokesman said the administration had taken a careful and rigorous approach in vetting the applications, weighing all relevant factors as well as the views of the Legislative Council's transport panel and the Transport Advisory Committee. It said it decided to substantially adjust the increases sought by the operators and to reject one application, so as to minimise the impact on people's livelihoods while taking into account the operators' financial sustainability, enabling them to keep providing reliable, safe and quality public transport. "In arriving at the actual fare increase rates of individual routes, the Government has looked into the service nature and existing fares of these routes and made appropriate adjustments, effecting relatively lower rates of increase on routes for daily commuters in order to minimise the impact of fare increases on the public," the spokesman said in a statement. The government said under the new fares, 99.9 percent of passenger trips will see increases of HK$2 or less, and more than 90 percent will see increases of HK$1 or less. For those enjoying the HK$2 concession scheme, more than half of the trips will be unaffected, with passengers continuing to pay HK$2 per trip. The operators have pledged to continue investing in their bus operations and to enhance fare concessions such as two-way sectional fares and interchange concessions, the spokesman added. He also said patronage has still not returned to pre-pandemic levels because of changed consumption and travel habits, and that operators are expected to keep facing a challenging operating environment. The spokesman noted that diesel prices surged due to the war in the Middle East and are expected to stay high, putting heavy financial pressure on operators, while they must make long-term investments, including transitioning to new energy bus fleets and installing related facilities, and offer reasonable pay to attract quality staff.
-
-Edited by Edmond Fong
-
-> 原文出處：[Govt approves higher bus fares](https://news.rthk.hk/rthk/en/component/k2/1880748-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Hong Kong hosts Olympic assembly for first time
-
-*2026-12-08*
-
-Hong Kong hosts Olympic assembly for first time
-
-2026-12-08 HKT 13:21
-
-Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders from more than 200 national Olympic committees to the city. The four-day gathering gives global sports leaders a platform to discuss the future of the Olympic movement. Speaking at the opening ceremony on Tuesday, Chief Secretary Eric Chan described hosting the assembly as a historic moment for Hong Kong, saying sport has a unique power to bring people together. He said Hong Kong has long shared the core Olympic values of excellence, friendship and respect and remains committed to promoting sports locally. "Over the past decades, Hong Kong has steadily transformed its sporting culture," he said. "We are dedicating our efforts and resources on five key policy objectives: promoting sports in the community, supporting elite sports development, enhancing sports professionalism, promoting Hong Kong as a centre for major international sports events, and developing sports as an industry." Chan added that Hong Kong has proven its ability to host major international sporting events, citing last year’s co-hosting of the National Games as well as flagship events such as the World Fencing Championships and the Rugby Sevens. Over the coming days, interactive discussions and panel sessions will address issues facing the global Olympic community, including athlete welfare and career transitions, good governance, youth engagement and the road to Los Angeles 2028. ANOC President Robin Mitchell said the event is extremely important for advancing the Olympic movement. "We welcome your views, ideas and perspectives, and our diversity is our greatest strength. By engaging in constructive discussions, we can ensure we emerge even stronger," he said. During the assembly, an election will be held to choose his successor. The two candidates for the 2026-2030 presidency are Mustapha Berraf of Algeria and Alejandro Blanco of Spain. For his part, Timothy Fok, president of the Sports Federation and Olympic Committee of Hong Kong, China, said the gathering of Olympic leaders under one roof is a powerful reminder of unity and friendship. He said the event is not only a proud milestone but also shows the SAR's commitment to advancing international sport.
-
-Edited by Edmond Fong
-
-> 原文出處：[Hong Kong hosts Olympic assembly for first time](https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

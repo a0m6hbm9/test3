@@ -1,3 +1,13 @@
+## Milwaukee mosque shooting leaves at least 1 dead
+
+*2026-12-11*
+
+An apparent shooting at an Islamic center in Milwaukee has reportedly left at least one person dead and another injured. The suspected shooter is dead, according to police.
+
+> 原文出處：[Milwaukee mosque shooting leaves at least 1 dead](https://www.dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
 
 *2026-12-11*
@@ -15,16 +25,6 @@ Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year 
 Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as climate change makes temperatures rise?
 
 > 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Milwaukee shooting: 'Multiple victims' at Islamic center
-
-*2026-12-11*
-
-An apparent shooting at an Islamic center in Milwaukee, Wisconsin, has reportedly left two people dead, including the suspected shooter.
-
-> 原文出處：[Milwaukee shooting: 'Multiple victims' at Islamic center](https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

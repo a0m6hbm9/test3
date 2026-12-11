@@ -1,3 +1,13 @@
+## Burnham releases list of 54 events showing dealings with Manchester City
+
+*2026-12-11*
+
+Burnham has insisted details of his dealings with the club will show he "acted in the right way".
+
+> 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 
 *2026-12-11*
@@ -48,16 +58,6 @@ The Eritrean government has accused the Home Secretary of misrepresenting its po
 
 
 ---
-## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
-
-*2026-12-11*
-
-After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
-
-> 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
 *2026-12-11*
@@ -65,6 +65,16 @@ After decades in politics, the mantra "we don't resign, we fight" still defines 
 The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
 
 > 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## MP Sultana quits Your Party she founded with Corbyn
+
+*2026-12-11*
+
+Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
+
+> 原文出處：[MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +108,13 @@ The song's lyrics sparked fevered speculation, but McLean did reveal their secre
 
 
 ---
-## At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
+## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
 *2026-12-11*
 
-Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
+After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
-> 原文出處：[At scene of Kyiv car bomb attack that killed Ukrainian military chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,6 +158,16 @@ The Princess of Wales was joined by senior royals, stars and charity workers for
 
 
 ---
+## Driving tests facing disruption from strike action next week
+
+*2026-12-11*
+
+The action could affect a range of driving tests although theory tests will go ahead as normal.
+
+> 原文出處：[Driving tests facing disruption from strike action next week](https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## No decision has been made on BBC funding yet, says Burnham
 
 *2026-12-11*
@@ -168,6 +188,16 @@ The Senate advances spending legislation already passed by the House, paving the
 
 
 ---
+## World's oldest person dies aged 117
+
+*2026-12-11*
+
+Ethel Caterham, of Lightwater in Surrey, has died aged 117.
+
+> 原文出處：[World's oldest person dies aged 117](https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
 
 *2026-12-11*
@@ -185,26 +215,6 @@ Rory McColl is given a suspended jail sentence after claiming he mistakenly pick
 The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.
 
 > 原文出處：[Napoleon sword sells for €3.16m but must remain permanently in France](https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Scientists try to solve mystery of skeletons unearthed at Tower of London
-
-*2026-12-11*
-
-The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
-
-> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Oil price falls to lowest since August on US-Iran war peace hopes
-
-*2026-12-11*
-
-Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.
-
-> 原文出處：[Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,6 +248,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+## Littler sweeps past Kist to start Worlds title defence
+
+*2026-12-11*
+
+Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.
+
+> 原文出處：[Littler sweeps past Kist to start Worlds title defence](https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## What time are the ringwalks? All you need to know about Fury v Joshua
 
 *2026-12-11*
@@ -248,20 +268,30 @@ All you need to know about the WBA 'super' heavyweight world-title fight between
 
 
 ---
-## England drawn with Colombia for 2027 Women's World Cup
+## Northampton seize victory at Stade in Champions Cup
+
+*2026-12-11*
+
+Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.
+
+> 原文出處：[Northampton seize victory at Stade in Champions Cup](https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Rosenior, a Paris derby and the Ligue 1 title race
+
+*2026-12-11*
+
+Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
+
+> 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final
 
 *2026-12-11*
 
 England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.
 
-> 原文出處：[England drawn with Colombia for 2027 Women's World Cup](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## When the world stopped for Cardiff's first Battle of Britain
-
-*2026-12-11*
-
-Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
-
-> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

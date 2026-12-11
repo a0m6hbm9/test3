@@ -1,3 +1,155 @@
+## https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
+
+> 原文出處：[https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU](https://cofacts.tw/article/3kxguwdu0jj9m)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 18:45
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+18:45
+
+Uber citi
+
+56100
+
+1 感覺是新的傳染性病毒 建議大家出門戴口罩,前....
+
+https://www.threads.com/share/BCSiMFWuUf
+
+登入
+
+開啟應用程式
+
+_blueba___ 16小時
+
+1感覺是新的傳染性病毒
+
+建議大家出門戴口罩,前幾天被莫名其妙的病毒擊落
+
+全身酸痛然後皮膚的感覺就像被燙傷,碰一下就痛!
+
+還會咳嗽咳到肺很痛外加上吐下瀉
+
+一下低燒一下高燒非常可怕!
+
+用盡最後的力氣打這篇文警告大家
+
+這病毒不是開玩笑的比Covid還痛苦 翻譯
+
+5.4萬 Q 525
+
+G 3,127
+
+4.0 萬
+
+已置頂
+
+_blueba___ 14小時.作者
+
+做了新冠快篩
+
+第一次快篩兩條(症狀慢慢出來的時候)
+
+第二次快篩一條(症狀徹底失控的時候)
+
+吃新冠的藥完全不會有用 越吃越痛苦
+
+真的完全不知道是什麼怪病毒
+
+有可能是變異新冠(也不是A流) 翻譯
+
+3,545
+
+9
+
+16
+
+204
+
+wash22222 11小時
+
+最近超多人在狂咳還都不戴口罩...有夠沒水準 翻譯
+
+4,781
+
+36 A 210
+
++
+
+бо
+
+> 原文出處：[18:45](https://cofacts.tw/article/qTktZ6IBEY7yIwhp6Y-D)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 18:43 Uber citi
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+18:43 Uber citi
+
+56100
+
+出門都開始戴口罩了 台灣首例!新冠PJ.2.1變異.....
+
+https://www.threads.com/share/BAYU6mA6jb
+
+登入
+
+開啟應用程式
+
+ssnina.ya 1小時
+
+出門都開始戴口罩了。
+
+台灣首例!新冠PJ.2.1變異株
+
+是30多歲男印尼入境確診
+
+我覺得很可怕
+
+因為有人稱他是新冠2.0
+
+比他還可怕兩倍 喉嚨痛兩倍
+
+祝大家與孩子們都平安健康康 翻譯
+
+4,831
+
+50 G 127
+
+white934252021分鐘
+
+4,732
+
+把關沒有 開放一堆廢物執政 翻譯
+
+13
+
+bigfoxmi1111 29分鐘
+
+居然還沒有結束 怎麼變得那麼可怕 希望台灣沒事! 翻譯
+
+13
+
+zoe..081012分鐘
+
+公司不讓戴口罩的
+
++
+
+бо
+
+> 原文出處：[18:43 Uber citi](https://cofacts.tw/article/qDktZ6IBEY7yIwhp6Y-C)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2415,25 +2567,3 @@ https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
 大家互相提醒，好好保護自己。
 
 > 原文出處：[各位好朋友](https://cofacts.tw/article/313w8oapurk2q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1CWynoftd1/
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CWynoftd1/
-
-> 原文出處：[https://www.facebook.com/share/r/1CWynoftd1/](https://cofacts.tw/article/12ymo7k3bey4i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/j790Z23?utm_source=lineshare
-
-> 原文出處：[你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY](https://cofacts.tw/article/3w1pjgcxvba3f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

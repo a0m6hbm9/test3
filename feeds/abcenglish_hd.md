@@ -1,8 +1,58 @@
+## WA shire considers raising speed limits after road safety trial backlash
+
+*2026-12-11｜Kirsty Lichtenstein and Stan Shaw*
+
+The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.
+
+> 原文出處：[WA shire considers raising speed limits after road safety trial backlash](https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Heavyweight icons face off in long-awaited boxing showdown
+
+*2026-12-11｜Jon Healy*
+
+Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.
+
+> 原文出處：[Live: Heavyweight icons face off in long-awaited boxing showdown](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ex-nun says she left cult-like monastery with no bank account or support
+
+*2026-12-11｜Danielle Kutchel*
+
+Former nun Mary Hughes says there needs to be more financial and psychological support for those who leave cults to help them integrate back into the world.
+
+> 原文出處：[Ex-nun says she left cult-like monastery with no bank account or support](https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Two rafters rescued from Mersey River in Tasmania's north
+
+*2026-12-11*
+
+The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.
+
+> 原文出處：[Two rafters rescued from Mersey River in Tasmania's north](https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Seven years after Black Summer, a main street emerges from the ashes
+
+*2026-12-11｜Isla Evans and Mikayla McGuirk-Scolaro*
+
+The events of December 2019 left the town of Cobargo a smouldering shell, but a community rebuilding effort has given rise to a "new era" for the historic village.
+
+> 原文出處：[Seven years after Black Summer, a main street emerges from the ashes](https://www.abc.net.au/news/2026-12-12/cobargo-town-black-summer-bushfires-rebuild/107408328)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Two dead, including suspected attacker, after shooting at US Islamic centre
 
 *2026-12-11*
 
-Police describe the scene as active and say a third person has also been injured.
+Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
 
 > 原文出處：[Two dead, including suspected attacker, after shooting at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -138,13 +188,13 @@ The Cheaper Home Batteries Program has been tightened to save $3 billion, with l
 
 
 ---
-## Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy
+## Jess Wilson's Suburban Rail Loop call may be the start of her legacy
 
 *2026-12-11｜Richard Willingham*
 
 Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.
 
-> 原文出處：[Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy](https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Jess Wilson's Suburban Rail Loop call may be the start of her legacy](https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ It's been a bad week for Australians' online data, and security agencies are war
 Santa Claus led a parade of about 70 motorcyclists around Broken Hill on a toy run to collect presents for local kids in need.
 
 > 原文出處：[Santa's little helpers hit the road on motorbikes for kids in need](https://www.abc.net.au/news/2026-12-12/ulysses-toy-run-santas-little-helpers-hit-the-road/107438292)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Why everything looks different at the NGV
-
-*2026-12-11*
-
-The fourth outing for this free international show is a combination of memorable and moving.
-
-> 原文出處：[Why everything looks different at the NGV](https://www.abc.net.au/news/2026-12-12/ngv-triennial-exhibition-2026/107484408)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## ABC 50/50 quiz: American Pie, Pride and Prejudice and Barbie vs Titanic
-
-*2026-12-11｜Lincoln Archer*
-
-Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
-
-> 原文出處：[ABC 50/50 quiz: American Pie, Pride and Prejudice and Barbie vs Titanic](https://www.abc.net.au/news/2026-12-12/abc-5050-quiz/107475984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How to see Australia's best meteor shower of the year
-
-*2026-12-11｜Jacinta Bowler*
-
-You'll need to stay up late or get up early, but this year could be one of the best to catch the splendour of the Geminid meteor shower.
-
-> 原文出處：[How to see Australia's best meteor shower of the year](https://www.abc.net.au/news/science/2026-12-12/how-to-see-2026-geminid-meteor-shower/107429330)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Why Hans Zimmer wasn't there to accept his Oscar for Dune
-
-*2026-12-11｜Velvet Winter*
-
-The film composition stalwart has a mind-bending number of awards and accolades to his name, but his passion is still for good music.
-
-> 原文出處：[Why Hans Zimmer wasn't there to accept his Oscar for Dune](https://www.abc.net.au/news/2026-12-12/hans-zimmer-interview-dune-part-three/107470884)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mid-year budget shows how much our society has changed
-
-*2026-12-11｜Jacob Greber*
-
-The mid-year budget update was a fizzer rather than an inflation destroyer. But it probably isn't making matters worse.
-
-> 原文出處：[Mid-year budget shows how much our society has changed](https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -182,6 +182,26 @@
 
 
 ---
+## 上週127行人違規被檢控
+
+*2026-12-12｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F820dc0b8098945855e2388ef32f7da50.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F757ea10b557725887d0558419ddf05d6.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F155fe5c3783f9974a5cbbdff308de902.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd78336899d995c9769db6056e5bc0fc4.jpeg&q=75)
+
+(澳門電台消息) 治安警上週一至週日 (11月30日至12月6日) 在各區共檢控 127宗行人違規。
+
+治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏 歐婉姍)
+
+> 原文出處：[上週127行人違規被檢控](https://www.tdm.com.mo/zh-hant/news/1271886)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ## 澳門國際音樂文化嘉年華週六續舉行
 
 *2026-12-12｜澳廣視 TDM（澳門廣播電視）*
@@ -370,7 +390,7 @@
 
 *2026-12-11｜澳廣視 TDM（澳門廣播電視）*
 
-“樂動濠江”，澳門國際音樂文化嘉年華一連兩天在戶外表演區舉行，首晚音樂會氣氛不錯。有觀眾表示，現場設多個指示牌，有工作人員協助指引觀眾離場，亦可乘搭免費交通工具，認為安排不錯。
+“樂動濠江”澳門國際音樂文化嘉年華一連兩天在戶外表演區舉行。有觀眾表示首晚音樂會氣氛良好，離場的交通安排亦不錯。主辦單位強調活動門票嚴禁轉售、倒賣或用作任何推廣或商業用途，如發現有違反的情況，該門票將被取消，持票人亦將被拒絕入場。
 
 一連兩天“樂動濠江”澳門國際音樂文化嘉年華以“海上絲綢之路的文化相遇”為主題，首日下午舉行的“樂動大道沉浸式文化體驗”，設市集和音樂表演等，吸引不少市民和旅客到場。
 
@@ -1799,27 +1819,3 @@ NBA常規賽，達拉斯獨行俠主場 34分大勝波特蘭拓荒者，贏 129:
 劇場由文化體育局主辦、開心麻花承辦，期望為本澳演員及技術人員提供演出崗位與專業訓練平台，培育涵蓋沉浸式表演、即興互動及古建空間技術營運的複合型演藝人才，助力澳門建設“以中華文化為主流、多元文化共存的交流合作基地”。 (黃翠婷 雷翠雲)
 
 > 原文出處：[崗頂劇院沉浸式戲劇下週六起上演 門票今起發售](https://www.tdm.com.mo/zh-hant/news/1271511)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 國家金牌運動員展開訪澳活動
-
-*2026-12-11｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffa8e403fc4990e59cb23eff64b756fbc.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe330e1ce6827b434472ab133c77b7602.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46afb7994fce9ace1cb397664c923521.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa4464ddcc554b926529c720a3ac5f4bb.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F142b18966fc69aafad72fedeffad7344.jpg&q=75)
-
-(澳門電台消息) 到訪澳門的國家金牌運動員分別展開活動，其中一批成員今日 (11日) 上午近 10時，到訪氹仔的培道中學，與約 100名師生交流。運動員包括體操隊的劉洋、田昊及已退役的特邀短跑名將蘇炳添，澳區省級政協委員聯誼會會長馬志成等人出席。
-
-有學生在提問時關注金牌運動員如何克服傷病困擾以及訓練情況。劉洋回答稱，運動員不斷訓練和比賽，難免受傷病困擾，他指自己亦有不少傷患，需克服困難，努力鍛鍊。蘇炳添在會上分享過往做運動員的經歷及訓練情況，勉勵學生向目標努力進發。他並在活動結束後，與學生打籃球。
-
-有受訪學生表示，今次近距離與金牌運動員接觸是非常難得的機會，感受到他們的拼搏以及刻苦鍛鍊精神。 (黃偉昌 雷翠雲)
-
-> 原文出處：[國家金牌運動員展開訪澳活動](https://www.tdm.com.mo/zh-hant/news/1271505)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
