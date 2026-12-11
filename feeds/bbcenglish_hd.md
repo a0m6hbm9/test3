@@ -78,13 +78,13 @@ Where can you watch the fight, will the bars be open, and will there be trains?
 
 
 ---
-## Scientists try to solve mystery of skeletons unearthed at Tower of London
+## Catherine to host annual royal carol service at Westminster Abbey
 
 *2026-12-11*
 
-The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
+The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert.
 
-> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Catherine to host annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,13 +118,13 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## What Fury-AJ superfight tells us about future of boxing
+## Scientists try to solve mystery of skeletons unearthed at Tower of London
 
 *2026-12-11*
 
-The politics and money that surround the fight could be just as intriguing as the drama that unfolds inside the ring, says BBC sports editor Dan Roan.
+The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
 
-> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +188,13 @@ The original estimate was £163m over five years until 2029, but the NHS now exp
 
 
 ---
-## Professional footballers face double the risk of motor neurone disease, long-term study finds
+## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
 *2026-12-11*
 
-Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
+The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
 
-> 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,16 +278,6 @@ What kind of punishment could Man City face if their appeal against breaches of 
 
 
 ---
-## Man Utd 'on a race to believe' - Pochettino
-
-*2026-12-11*
-
-Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.
-
-> 原文出處：[Man Utd 'on a race to believe' - Pochettino](https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## When the world stopped for Cardiff's first Battle of Britain
 
 *2026-12-11*
@@ -298,10 +288,30 @@ Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable sto
 
 
 ---
-## Cummins takes stunning catch but New Zealand lead Australia
+## Coventry to file report over Man Utd delay
 
 *2026-12-11*
 
-Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.
+Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
 
-> 原文出處：[Cummins takes stunning catch but New Zealand lead Australia](https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What Fury-AJ superfight tells us about future of boxing
+
+*2026-12-11*
+
+The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
+
+> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## FIA orders Russia to close offices in occupied Ukraine
+
+*2026-12-11*
+
+Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.
+
+> 原文出處：[FIA orders Russia to close offices in occupied Ukraine](https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
