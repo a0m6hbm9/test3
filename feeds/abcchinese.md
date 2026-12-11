@@ -612,7 +612,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=70)
+![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75)
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -5352,41 +5352,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Tasmania's shadow treasurer quits over stadium
+
+![Dean Winter speaks to reporters in front of a building.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd2a68a98202d0f73792db7ff0a45937&q=75)
+
+Has Audio Duration: 3 minutes 39 seconds .
+
+Albanese to meet with global AI giants
+
+![Prime Minister Anthony Albanese speaking with blue background and flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee4988120b38fda19aee74f3e9b6ed57&q=75)
+
+Has Audio Duration: 3 minutes 1 second .
+
+Eisenkot becomes Israeli PM, ousting Netanyahu
+
+![Gadi stands in a suit in an office ahead of an Israeli flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F977b605458a93c79a157bf10c2acad14&q=75)
+
+Has Audio Duration: 5 minutes .
+
+NDIS participants slam the freezing of system
+
+![Andrew Bretherton dressed in pants and dark jumper and jacket sits in a wheelchair.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6dadb51c249fc796604249cd1caecb93&q=75)
+
+Has Audio Duration: 3 minutes 32 seconds .
+
+Treasurer outlines savings to ease inflation pressure
+
+![Treasurer Jim Chalmers and Finance Minister Katy Gallagher hand down mid-year budget.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f91047b9ef3da3c02e1385436945f29&q=75)
+
+Has Audio Duration: 4 minutes 34 seconds .
+
 Spending cuts in mid-year budget update
 
 ![Jim Chalmers frowns looking ahead, with an Australian flag behind him in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa85448afeba79a688d257572f30ac197&q=75)
 
 Has Audio Duration: 3 minutes 34 seconds .
-
-Will inflation go down with spending cuts?
-
-![.DO NOT PUB Rachel Pupazzoni image template](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3bef4df1889d167d2f93c9c89fd355f6&q=75)
-
-Has Audio Duration: 5 minutes 29 seconds .
-
-Bondi terror hero seeking permanancy in Australia
-
-![Simone Abel smiles as she looks at Abdullah Ashraf](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa681ed9ff9cbd94e815f5538c31166c2&q=75)
-
-Has Audio Duration: 3 minutes 25 seconds .
-
-Jensen Huang probe by US Congress
-
-![Jensen Huang raising his right hand as he stands and is sworn in to the US senate.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42e3d81706f1fac67957eb133f30c234&q=75)
-
-Has Audio Duration: 3 minutes 1 second .
-
-Microsoft vulnerability exploited in cyber attacks
-
-![A man looks at four television screens.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F648f036cf3f040a5b09304f3992995c0&q=75)
-
-Has Audio Duration: 3 minutes 42 seconds .
-
-Gatto's surprise Royal Commission appearance
-
-![Melbourne underworld figure Mick Gatto wearing a t-shirt reading 'don't let the truth get in the way of a good story'.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff640721d8c6a1986145226f2e80705d5&q=75)
-
-Has Audio Duration: 3 minutes 18 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

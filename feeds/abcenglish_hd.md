@@ -1,3 +1,43 @@
+## Charges against Alan Jones should be dismissed, defence tells trial
+
+*2026-12-11｜Isobel Roe*
+
+The defence has begun closing submissions as Alan Jones's trial draws to a close after more than four months.
+
+> 原文出處：[Charges against Alan Jones should be dismissed, defence tells trial](https://www.abc.net.au/news/2026-12-11/nsw-defence-starts-closing-submissions-alan-jones-trial/107489374)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Teens recount terrifying two-hour encounter with shark off WA beach
+
+*2026-12-11｜Pip Waller and Chloe Henville*
+
+Two teenage girls have a frightening run-in with a shark off Western Australia's coast, becoming stuck on a pontoon as the animal circled below.
+
+> 原文出處：[Teens recount terrifying two-hour encounter with shark off WA beach](https://www.abc.net.au/news/2026-12-11/girls-stranded-on-pontoon-at-geraldton-beach-as-shark-circles/107487644)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Motives behind cyber attacks are more than just data
+
+*2026-12-11｜Ian Verrender*
+
+Make no mistake, these attacks are about more than just accessing people's data, and what's worse is companies have long been on notice.
+
+> 原文出處：[Motives behind cyber attacks are more than just data](https://www.abc.net.au/news/2026-12-11/no-longer-just-data-why-hackers-are-targeting-infrastructure/107488138)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former SA MP dishonestly claimed $21k in travel allowances, court told
+
+*2026-12-11｜Kathryn Bermingham*
+
+A court has heard former MP Troy Bell claimed he had stayed in Adelaide for 12 nights in 2015, but on 11 of those nights, he had not left his Mount Gambier home.
+
+> 原文出處：[Former SA MP dishonestly claimed $21k in travel allowances, court told](https://www.abc.net.au/news/2026-12-11/troy-bell-dishonestly-claimed-parliamentary-allowance/107488254)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Political protégé and businessman face off to become Indonesia's VP
 
 *2026-12-11｜Hellena Souisa*
@@ -112,7 +152,7 @@ The man, who cannot be named and was convicted of murdering Jack Beasley in Surf
 
 *2026-12-11*
 
-The US House of Representatives has narrowly backed a resolution aiming to stop the Iran war unless hostilities are authorised by Congress.
+The US House of Representatives narrowly backs a resolution aiming to stop the Iran war unless hostilities are authorised by Congress.
 
 > 原文出處：[US House backs resolution seeking to end Iran war](https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -168,13 +208,13 @@ Formula 1's first sprint race held in Melbourne will begin at midday, as the sta
 
 
 ---
-## Live: Lady Gaga to star in Witcher IV as trailer premieres at Game Awards 2026
+## Live: Maker of Australian game calls for Xbox boycott onstage at 2026 Game Awards
 
 *2026-12-10｜Gianfranco Di Giovanni, Brianna Morris-Grant, and Velvet Winter*
 
 The biggest night in gaming is getting underway in the heart of downtown Los Angeles. Follow along in our live blog.
 
-> 原文出處：[Live: Lady Gaga to star in Witcher IV as trailer premieres at Game Awards 2026](https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Maker of Australian game calls for Xbox boycott onstage at 2026 Game Awards](https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Weather stations on remote properties are giving residents in remote South Austr
 Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.
 
 > 原文出處：[Federal Court rejects challenges to Woodside gas project](https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nadal denies saying Djokovic will not reach 25 grand slam titles
-
-*2026-12-10*
-
-A magazine article sparks controversy between two members of tennis' Big Four, with Rafael Nadal forced to deny telling a reporter Novak Djokovic would not reach 25 grand slam titles.
-
-> 原文出處：[Nadal denies saying Djokovic will not reach 25 grand slam titles](https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The 'missing link' that led to 400pc hikes in home insurance premiums
-
-*2026-12-10｜Grace Nakamura and Bella Munro*
-
-Suncorp has pledged to lower home insurance premiums by $1,500 in one western Queensland town in a partnership with the local council and state government.
-
-> 原文出處：[The 'missing link' that led to 400pc hikes in home insurance premiums](https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Drink-driving lawyer banned from practising after fatal hit-run
-
-*2026-12-10｜Jordanna Schriever*
-
-An Adelaide lawyer who drank more than a litre of red wine before running down a pedestrian and driving home has been struck off the roll of practitioners.
-
-> 原文出處：[Drink-driving lawyer banned from practising after fatal hit-run](https://www.abc.net.au/news/2026-12-11/sa-lawyer-lauren-willgoose-struck-off-practitioners-roll/107483182)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alleged stair-pushing assault on police officers condemned
-
-*2026-12-10｜Ruby Littler and Natasha Clark*
-
-A Fitzroy Crossing community leader says the alleged assault against two police officers does not reflect the values of the community.
-
-> 原文出處：[Alleged stair-pushing assault on police officers condemned](https://www.abc.net.au/news/2026-12-11/police-assault-fitzroy-crossing-condemned/107485888)｜授權：版權屬澳洲廣播公司（ABC）及公眾

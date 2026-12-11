@@ -1,3 +1,21 @@
+## Two injured in Mei Foo gas explosion
+
+*2026-12-11*
+
+Two injured in Mei Foo gas explosion
+
+2026-12-11 HKT 10:54
+
+![Two injured in Mei Foo gas explosion](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881137_1_20261211105402.jpg&q=75)
+
+Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents. The blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated. A female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital. About 50 residents were evacuated during the incident.
+
+Edited by Cecil Wong
+
+> 原文出處：[Two injured in Mei Foo gas explosion](https://news.rthk.hk/rthk/en/component/k2/1881137-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Uzbekistan's Sindarov wins World Chess Championship
 
 *2026-12-11*
@@ -2081,23 +2099,3 @@ Iran's army and the Revolutionary Guards said on Monday in separate statements t
 Edited by Robert Kemp
 
 > 原文出處：[Iran says four tankers on fire after hitting mines](https://news.rthk.hk/rthk/en/component/k2/1880663-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'The Odyssey' leads Golden Globe nominations with nine
-
-*2026-12-07*
-
-Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy &qu...
-
-'The Odyssey' leads Golden Globe nominations with nine
-
-2026-12-07 HKT 22:49
-
-![Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880646_1_20261207224915.jpg&q=75)
-
-Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP
-
-Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy "The Invite" and the ambitious Spanish production "La Bola Negra" will head into the gala with seven nods, organisers announced on Monday. The nominations, which are determined by a body of more than 300 international entertainment journalists, fall a month before the January 10 ceremony in Los Angeles, the first major show of the glitzy awards season. The Globes honour both film and television and are seen as a potential bellwether for the Oscars, whose nominations are set to be announced January 21. Nolan's adaptation of Homer's Greek epic notched a spate of nominations including for its cast, with Matt Damon, Anne Hathaway, Samantha Morton, and John Leguizamo all securing chances at a prize. Nolan meanwhile is up for best director. The ambitious Spanish production "La Bola Negra" ("The Black Ball") has been heavily promoted, generated significant buzz and posted a strong showing, earning seven nominations. The film from Javier Calvo and Javier Ambrossi – the duo known as "Los Javis," who will compete for best director – spans the period from the lead-up to the Spanish Civil War to the present day, exploring the connections between three gay men across time. "La Bola Negra" will be in play for best drama as well as best screenplay, while artist Guitarricadelafuente earned an acting nod, as well as a nomination for the film's song "La Nieve." It is also in the running for the best non-English language film. And "The Invite" – which centres on two married couples at a dinner party that spirals out of control – will also enter next month's gala with seven nominations, including for best comedy, best screenplay and best director, which Olivia Wilde will compete for. Wilde also earned an acting nomination for her performance in the film, as did co-stars Penelope Cruz, Seth Rogen and Edward Norton. (AFP)
-
-> 原文出處：['The Odyssey' leads Golden Globe nominations with nine](https://news.rthk.hk/rthk/en/component/k2/1880646-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

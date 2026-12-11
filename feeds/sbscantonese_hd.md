@@ -1,3 +1,13 @@
+## 政府大削NDIS 及基建工程 冀四年慳132億
+
+*2026-12-11*
+
+聯邦政府公布《年中經濟與財政展望》(MYEFO)，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[政府大削NDIS 及基建工程 冀四年慳132億](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
 
 *2026-12-11*
@@ -22,7 +32,7 @@
 
 *2026-12-11*
 
-兩大投資基金Shield Master Fund 與 First Guardian 近年先後清盤倒閉，觸發逾千宗索償，所餘波持續發酵，導致整個個人財務資詢業要共同承擔過億賠償，澳洲投資者日後是否要為此「埋單」？ #sbsaudiopodcast #sbscantonese #cantonese
+兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/industry-to-foot-the-170m-bill-after-major-fund-collapses-will-financial-advice-cost-more/ene5bc732)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 2026 年 11 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-30112026/y5tm7yccr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【一年獲批8.92億元】澳洲人提早動用退休公積金 只為這事？
-
-*2026-11-30*
-
-看牙醫，要動用退休公積金？澳洲上個財政年度有 8.92 億元獲批提早提取，用於牙科治療，是七年前的 13 倍。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【一年獲批8.92億元】澳洲人提早動用退休公積金 只為這事？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ato-approved-892m-in-early-superannuation-access-for-dental-treatment-in-2025-26-13-times-the-amount-approved-seven-years-earlier/lb3m2pevj)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

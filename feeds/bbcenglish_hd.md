@@ -18,13 +18,13 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+## Government investigating breach appearing to expose royals and ex-PMs' passports
 
-*2026-12-10*
+*2026-12-11*
 
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
 
-> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Government investigating breach appearing to expose royals and ex-PMs' passports](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -55,6 +55,16 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
 
 > 原文出處：[Watch: BBC inside court as Thomas Markle pleads not guilty](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+
+*2026-12-10*
+
+Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+
+> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,16 +115,6 @@ There was a traditional dash of sabre-rattling and little about Ukraine peace ta
 US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
 
 > 原文出處：[Don McLean, singer of American Pie, dies at 81](https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Buyer of Princess Diana's 'revenge dress' revealed
-
-*2026-12-10*
-
-The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
-
-> 原文出處：[Buyer of Princess Diana's 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,26 @@ Chinese social media users want celebrities to speak up for Liang Jie Cai - or f
 
 
 ---
+## Buyer of Princess Diana's 'revenge dress' revealed
+
+*2026-12-10*
+
+The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
+
+> 原文出處：[Buyer of Princess Diana's 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+
+*2026-12-11*
+
+Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
+
+> 原文出處：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
 
 *2026-12-10*
@@ -235,26 +255,6 @@ Danish comedian Rasmus Wallbridge was told he was the subject of a documentary b
 Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.
 
 > 原文出處：[Police investigating drugging and sexual assault of 18 women in Scotland](https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Flu cases in hospital hit record high as NHS warns of tough winter
-
-*2026-12-10*
-
-The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
-
-> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eritrean nationals blocked from visiting UK after row over migrant returns
-
-*2026-12-10*
-
-This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to "take back criminals and failed asylum seekers".
-
-> 原文出處：[Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

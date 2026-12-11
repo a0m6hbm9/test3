@@ -180,6 +180,36 @@ Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
 
 
 ---
+## Kemajuan projek air Batang Ai cecah 99 peratus - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T213724.782.jpg&q=75)
+
+LUBOK ANTU, 10 Dis: Projek bekalan air di kawasan Batang Ai yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus, dengan beberapa kerja akhir masih perlu diselesaikan sebelum penyempurnaan.
+
+Calon Gabungan Parti Sarawak (GPS) bagi DUN Batang Ai, Datuk Dr Malcolm Mussen Lamoh berkata, baki kerja melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan pengagihan air.
+
+“Saat ini mungkin 99 peratus, cuma ia perlu disambungkan kepada setiap kediaman dari segi pemasangan meter dan pelarasan tekanan pengagihan air. Sebab paip ini kebanyakkan disambung kepada paip yang sedia ada itu banyak kerja-kerja penyelanggaraan yang perlu dibuat supaya penghantaran air ini berkekalan.
+
+“Jadi saya rasa kebanyakkan isu ini memang diwar-warkan oleh pembangkang yang tidak tahu kenapa ianya lewat dilaksana,”katanya ketika ditemmui pada Program Santai Belia Batang Ai, hari ini.
+
+Malcolm menjelaskan kerja pelarasan sistem pengagihan air penting memandangkan sebahagian paip baharu disambungkan kepada rangkaian paip sedia ada, sekali gus memerlukan beberapa penyesuaian bagi memastikan tekanan air berada pada tahap sesuai.
+
+Katanya, langkah berkenaan penting supaya sistem bekalan air yang dibangunkan dapat berfungsi dengan baik dan memberikan manfaat berterusan kepada penduduk.
+
+Dalam perkembangan berkaitan, beliau turut memaklumkan dua projek pembinaan jalan raya sedang dilaksanakan di kawasan Batang Ai, iaitu jalan ke Ulu Batang Ai yang melibatkan kos melebihi RM165 juta dan jalan di Ulu Lemanak dari Sebeliau ke Bilararap dengan anggaran kos RM215 juta.
+
+Menurutnya, projek jalan Ulu Batang Ai turut merangkumi pembinaan dua jambatan bagi meningkatkan hubungan perhubungan penduduk, manakala kedua-dua projek dilaksanakan menggunakan kaedah design and build.
+
+Projek jalan Ulu Batang Ai dijangka siap pada 2028, manakala projek jalan Ulu Lemanak disasarkan selesai pada 2029.
+
+Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat meningkatkan kemudahan asas serta memudahkan kehidupan penduduk, khususnya komuniti rumah panjang dan kawasan pedalaman Batang Ai. – TVS
+
+> 原文出處：[Kemajuan projek air Batang Ai cecah 99 peratus - TVS](https://www.tvsarawak.my/2026/12/10/kemajuan-projek-air-batang-ai-cecah-99-peratus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
 
 *2026-12-10*
@@ -226,56 +256,40 @@ Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan
 
 
 ---
-## Kemajuan projek air Batang Ai cecah 99 peratus - TVS
+## Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T213724.782.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T194641.409.jpg&q=75)
 
-LUBOK ANTU, 10 Dis: Projek bekalan air di kawasan Batang Ai yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus, dengan beberapa kerja akhir masih perlu diselesaikan sebelum penyempurnaan.
+IPOH, 10 Dis: Pasukan Sofbol Lelaki Bawah 16 Tahun Sarawak mencipta sejarah apabila meraih pingat perak pada Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun Kali Ke-21 2026 di Ipoh, sekali gus mencatat pencapaian terbaik pasukan itu dalam pertandingan peringkat kebangsaan.
 
-Calon Gabungan Parti Sarawak (GPS) bagi DUN Batang Ai, Datuk Dr Malcolm Mussen Lamoh berkata, baki kerja melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan pengagihan air.
+Bersaing dengan 12 pasukan negeri, Sarawak buat pertama kali berjaya mara ke perlawanan akhir kejohanan berkenaan selepas mempamerkan prestasi cemerlang sepanjang saingan.
 
-“Saat ini mungkin 99 peratus, cuma ia perlu disambungkan kepada setiap kediaman dari segi pemasangan meter dan pelarasan tekanan pengagihan air. Sebab paip ini kebanyakkan disambung kepada paip yang sedia ada itu banyak kerja-kerja penyelanggaraan yang perlu dibuat supaya penghantaran air ini berkekalan.
+Ketua Jurulatih merangkap Pengurus Pasukan, Aaron Abel yang juga Presiden Persatuan Sofbol Sarawak (SSA), menyifatkan pencapaian itu sebagai detik bersejarah buat sukan sofbol Sarawak.
 
-“Jadi saya rasa kebanyakkan isu ini memang diwar-warkan oleh pembangkang yang tidak tahu kenapa ianya lewat dilaksana,”katanya ketika ditemmui pada Program Santai Belia Batang Ai, hari ini.
+“Ini benar-benar detik bersejarah buat sofbol Sarawak. Pemain telah menunjukkan karakter, disiplin dan keazaman yang tinggi sepanjang pertandingan. Memenangi semua perlawanan dalam Kumpulan A dan Kumpulan X sebelum layak ke perlawanan akhir merupakan sesuatu yang boleh kita banggakan.
 
-Malcolm menjelaskan kerja pelarasan sistem pengagihan air penting memandangkan sebahagian paip baharu disambungkan kepada rangkaian paip sedia ada, sekali gus memerlukan beberapa penyesuaian bagi memastikan tekanan air berada pada tahap sesuai.
+“Walaupun kita terlepas peluang meraih pingat emas dengan perbezaan yang tipis, pemain telah membuktikan bahawa Sarawak mempunyai potensi untuk bersaing dengan pasukan terbaik di negara ini. Pencapaian ini seharusnya memberikan keyakinan dan motivasi kepada pemain muda kita untuk menyasarkan kejayaan lebih tinggi,” katanya.
 
-Katanya, langkah berkenaan penting supaya sistem bekalan air yang dibangunkan dapat berfungsi dengan baik dan memberikan manfaat berterusan kepada penduduk.
+Sarawak memulakan kempen dalam Kumpulan A dengan menewaskan Selangor ASAS 3-1, Perak 4-3 dan Pulau Pinang 10-1, sekali gus muncul juara kumpulan selepas mencatat tiga kemenangan berturut-turut.
 
-Dalam perkembangan berkaitan, beliau turut memaklumkan dua projek pembinaan jalan raya sedang dilaksanakan di kawasan Batang Ai, iaitu jalan ke Ulu Batang Ai yang melibatkan kos melebihi RM165 juta dan jalan di Ulu Lemanak dari Sebeliau ke Bilararap dengan anggaran kos RM215 juta.
+Dalam pusingan penentuan Kumpulan X, Sarawak meneruskan rentak cemerlang apabila menewaskan Pahang 10-3 sebelum mengatasi Terengganu 5-4 untuk mengesahkan tempat ke final menentang Negeri Sembilan, juara Kumpulan Y.
 
-Menurutnya, projek jalan Ulu Batang Ai turut merangkumi pembinaan dua jambatan bagi meningkatkan hubungan perhubungan penduduk, manakala kedua-dua projek dilaksanakan menggunakan kaedah design and build.
+Pada perlawanan akhir, Sarawak ketinggalan 0-4 sebelum bangkit menyamakan kedudukan 4-4 pada inning keenam, sekali gus memaksa perlawanan diteruskan ke pusingan tie-break selepas kedua-dua pasukan terikat sepanjang aksi selama dua jam 27 minit.
 
-Projek jalan Ulu Batang Ai dijangka siap pada 2028, manakala projek jalan Ulu Lemanak disasarkan selesai pada 2029.
+Bagaimanapun, Sarawak yang mendahului 5-4 pada bahagian atas inning kelapan gagal mempertahankan kelebihan itu apabila Negeri Sembilan mencatat dua larian dengan dua out pada bahagian bawah inning sama untuk meraih kemenangan tipis 6-5.
 
-Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat meningkatkan kemudahan asas serta memudahkan kehidupan penduduk, khususnya komuniti rumah panjang dan kawasan pedalaman Batang Ai. – TVS
+Aaron berkata kejayaan itu bukan hasil usaha pemain semata-mata, sebaliknya memerlukan kerjasama erat antara persatuan sukan, agensi kerajaan, sekolah, guru dan jurulatih sukarelawan.
 
-> 原文出處：[Kemajuan projek air Batang Ai cecah 99 peratus - TVS](https://www.tvsarawak.my/2026/12/10/kemajuan-projek-air-batang-ai-cecah-99-peratus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+“Kerja keras dan kerjasama antara jabatan serta organisasi amat penting. Dengan kerjasama kukuh antara Persatuan Sofbol Sarawak, Majlis Sukan Negeri Sarawak, guru-guru, jabatan pendidikan dan jurulatih sukarelawan, kita mampu mencapai kejayaan yang lebih besar.
 
+“Apa yang kita capai hari ini membuktikan bahawa apabila semua pihak berganding bahu ke arah matlamat yang sama, kita mampu membawa kemajuan bermakna dalam pembangunan sukan di Sarawak. Saya berharap semangat kerjasama ini dapat diteruskan sebagai persediaan menghadapi MSSM 2027, Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun 2027 dan persiapan jangka panjang ke arah SUKMA 2028,” katanya.
 
----
-## Dewan Negara: Kerajaan giat kaji pencen sosial semua warga emas susulan populasi cecah 4.2 juta - TVS
+Selain pencapaian berpasukan, dua pemain Sarawak turut menerima anugerah individu apabila Abang Qays Qarin Abang Daizurif dinobatkan sebagai Pembaling Terbaik Lelaki Bawah 16 Tahun, manakala Muhammad Aiman Mohammad Rizal menerima anugerah Pemukul Terbaik Lelaki Bawah 16 Tahun.
 
-*2026-12-10*
+Pasukan itu dibimbing Aaron bersama Coach Florante Acuna, Jurulatih Sofbol Elit Majlis Sukan Negeri Sarawak, dan Cikgu Awang Syazwan, Ketua Jurulatih SMK Agama Miri.
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2Fhands-of-senior-man-2025-03-08-09-10-33-utc-scaled-e1791534800462.jpg&q=75)
+Kejayaan itu turut mendapat sokongan Jabatan Pendidikan Negeri Sarawak dan Pejabat Pendidikan Daerah Miri yang membantu urusan pelepasan pelajar, selain bantuan kewangan Sarawak Sports Corporation bagi tiket penerbangan serta sumbangan ibu bapa dan komuniti. – TVS
 
-KUALA LUMPUR, 10 Dis: Kerajaan menerusi kini giat mengkaji kebolehlaksanaan pemberian pencen sosial kepada semua warga emas berumur 60 tahun ke atas sebagai persediaan menghadapi peningkatan populasi golongan itu yang mencecah 4.2 juta orang atau 12.3 peratus pada 2026.
-
-Timbalan Menteri Pembangunan Wanita, Keluarga dan Masyarakat, Lim Hui Ying berkata, inisiatif kajian menerusi Kementerian Kewangan itu merupakan antara agenda utama di bawah Pelan Tindakan Warga Emas Negara (PTWEN) 2026-2030 yang telah dilancarkan pada Oktober 2025.
-
-“Kajian ini penting bagi menilai kemampuan fiskal, mekanisme pembiayaan serta kemapanan pelaksanaannya dalam jangka panjang.
-
-“Perkembangan (peningkatan populasi) ini menuntut pendekatan perlindungan sosial yang lebih menyeluruh khususnya dalam menangani risiko kemiskinan hari tua, ketidakcukupan pendapatan persaraan, peningkatan keperluan penjagaan serta kebergantungan kepada ahli keluarga,” katanya di Dewan Negara, hari ini.
-
-Beliau menjawab soalan Senator Che Alias Hamid mengenai tahap kesiapsiagaan sistem perlindungan sosial kerajaan menghadapi peningkatan populasi warga emas.
-
-Menurut Hui Ying, buat masa ini Jabatan Kebajikan Masyarakat (JKM) menyediakan bantuan warga emas sebanyak RM600 sebulan kepada individu yang layak bagi menampung keperluan asas kehidupan.
-
-Komitmen itu jelas beliau turut diperkukuh menerusi Belanjawan 2027 yang memperuntukkan RM1.3 bilion bagi skim bantuan tersebut dan dijangka memanfaatkan hampir 200,000 penerima.
-
-“Selain itu, sebanyak 218 Pusat Aktiviti Warga Emas (PAWE) beroperasi di seluruh negara setakat Oktober 2026 dengan keahlian melebihi 50,000 orang sebagai pusat sokongan komuniti dan pembelajaran sepanjang hayat,” katanya.-TVS.
-
-> 原文出處：[Dewan Negara: Kerajaan giat kaji pencen sosial semua warga emas susulan populasi cecah 4.2 juta - TVS](https://www.tvsarawak.my/2026/12/10/dewan-negara-kerajaan-giat-kaji-pencen-sosial-semua-warga-emas-susulan-populasi-cecah-4-2-juta/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS](https://www.tvsarawak.my/2026/12/10/sofbol-b-16-sarawak-cipta-sejarah-raih-perak-kebangsaan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

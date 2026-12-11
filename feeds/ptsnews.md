@@ -60,7 +60,7 @@
 
 日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304556%2Fconversions%2FxDeR5ccJWZt34MwbiJlgNUbh7n1TSVhIyYIBEcfk-cover_lg.webp&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304566%2F3QdVuF8aQfGElreNeFpRxRxo8jtV033DWjg1YdBR.jpg&q=75)
 
 日本廣島市一間牙科診所週三發生槍擊案，1名85歲韓國籍男性病患，疑似因為對治療方案不滿意，開槍射殺診所院長後自盡，2人都宣告不治。警方目前正在釐清槍枝來源，以及詳細作案過程。
 

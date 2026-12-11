@@ -1,8 +1,46 @@
+## 芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2FUntitled%2520Design%2520%2894%29.png%3Fitok%3DjCRuSkoz&q=75)
+
+芽笼路一处行人交通灯因方向偏移，陆交局昨天（10日）接获通报后，速速派员到场维修，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）
+
+芽笼路一处行人交通灯方向偏移，让行人难以清楚看见灯号。一名社区义工巡逻员发现问题后向陆路交通管理局通报。据他分享，从通报到维修人员完成修复，整个过程仅用了63分钟。
+
+根据社区义工巡逻员Zhivko Girginov在Facebook专页“Volunteer Community Patrol”发布的帖文，他昨天（10日）巡逻期间，发现763号芽笼路前方的行人过道出现安全隐患。
+
+他说，第二号灯柱上的行人交通灯方向偏向一侧，导致在马路对面等候过马路的行人难以清楚看见红绿灯号。
+
+他指出，事发地点附近设有指向学校的路牌，过道也是通往附近学校的指定路线。他观察期间，发现有儿童独自或在成人陪同下经过该处，因此担心交通灯方向偏移可能影响儿童判断安全过马路的时机。
+
+![事发地点附近设有指向学校的路牌，过道也是通往附近学校的指定路线。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchildren_near_traffic_light.jpg%3Fitok%3Dba7jqzWQ&q=75)
+
+![事发地点附近设有指向学校的路牌。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fschool_sign.jpg%3Fitok%3Dq90gKRyh&q=75)
+
+他随后在下午4点47分直接致电陆交局热线通报有关情况，并留在现场提醒儿童注意安全。
+
+他说，维修人员在下午5点38分抵达现场，并在下午5点50分完成调整，让行人重新能够清楚看见交通灯号。
+
+从通报到维修人员抵达现场，共耗时51分钟。现场维修则耗时12分钟，整个过程约63分钟。
+
+Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协助工作人员，包括移开脚踏车和垃圾桶、协助搬动梯子，以及为行人撑伞。
+
+他感谢陆交局迅速跟进，也赞扬维修人员在雨中完成工作，并认为这次事件体现了公众和有关当局合作解决社区问题的重要性。
+
+![巡逻员Zhivko Girginov在现场协助工作人员，包括移开阻碍施工的脚踏车和垃圾桶、协助搬动梯子，以及为行人撑伞。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgeylang_traffic_light_0.jpg%3Fitok%3D47v5Ljxz&q=75)
+
+![维修期间下着倾盆大雨，但维修工作并未搁置。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fworks_despite_rain.jpg%3Fitok%3DZ2HqQuTV&q=75)
+
+![陆交局接获通报后，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Ftraffic_light.jpg%3Fitok%3DuUaTsW4A&q=75)
+
+> 原文出處：[芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复](https://www.8world.com/singapore/geylang-traffic-light-lta-rectification-3366771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力
 
 *2026-10-05*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fmadam_rosita_mohamad_noor.jpg%3Fitok%3DNKdhX1cQ&q=75)
 
 罗西塔从心理卫生学院转入圣安德烈疗养院后，结交了新朋友，并重拾生活乐趣。（图：亚洲新闻台/Raydza Rahman）
 
@@ -49,8 +87,6 @@
 先锋保健集团也指出，并非所有住户都能重返家庭生活。对于仍需要全天候护理的人来说，能够维持身体机能、更有信心表达自己的意愿，以及参与日常活动，同样是康复的重要成果。
 
 ![先锋保健集团新设施启用 为精神病患提供不同护理选项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fgrab_20261005_153141_1825.jpg%3Fitok%3D7R2EoU1K&q=75)
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[近三年逾250名精神病患转入社区护理 逐步重拾自主生活能力](https://www.8world.com/singapore/psychiatric-hospital-imh-nursing-home-mental-health-3366741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -132,8 +168,6 @@
 
 双方都已针对法庭裁决提出上诉，但没有针对讼费裁决提出上诉。
 
-![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
-
 > 原文出處：[76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://www.8world.com/singapore/relatives-fight-over-80m-assets-of-woman-with-dementia-3366746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -204,8 +238,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 协会目前也在招聘野生动物救援员，有意者可通过网站申请。
 
-![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
-
 > 原文出處：[佳节期间人手不足 ACRES本月野生动物救援或有延误](https://www.8world.com/singapore/acres-wildlife-rescue-december-delays-3366601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -240,8 +272,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 新设施也将采用液冷技术，有效处理高密度人工智能运算系统产生的热量，同时提高能源使用效率。
 
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
 > 原文出處：[冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://www.8world.com/singapore/sea-to-invest-billions-in-ai-data-centre-3366621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -254,8 +284,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 两家在本地挂牌的棕榈油生产商布米达马农业和金光农业先后披露，国家环境局向公司发出进一步调查通知，其中布米达马农业仍有部分文件和资料尚未提交。 布米达马农业（Bumitama Agri）今天（10日）发布公告向股东交代说，公司前天（8日）接获环境局的通知，指当局正在调查公司是否触犯了《跨境烟霾污染法令》下的三项罪行。 这些罪行分别是： 1）公司是否在境外从事导致林火的行为，或纵容他人从事这类行为，以致国内出现烟霾污染， 2）是否在无正当理由情况下，拒绝根据法令提供文件或信息，以及 3）妨碍授权官员履行法令下的职责。 布米达马农业透露，环境局在审查公司11月2日就早前通知所提交的回复后，指出公司仍有部分文件和资料尚未提交。环境局因此要求公司在12月18日之前提交这些文件和资料。 金光农业（Golden Agri-Resources）则在星期一（7日）发布公告说，旗下子公司Golden Agri International于本月5日接获环境局有关类似调查的进一步通知。 布米达马农业和金光农业旗下子公司是在今年10月接获环境局法定通知的十家本地企业中的两家。 《8视界新闻网》早前报道 ，国家环境局根据《跨境烟霾污染法令》第10条文，向有关企业发出法定通知，要求它们提供资料，以配合调查。
 
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
 > 原文出處：[两家棕榈油公司先后披露 接获环境局进一步调查通知](https://www.8world.com/singapore/nea-investigating-possible-haze-related-offences-3366591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -267,8 +295,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2Fcapture_0_6.png%3Fitok%3DBweQhtjp&q=75)
 
 餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -295,10 +321,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。
 
 陆交局表示，将继续保障所有道路使用者的安全。
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
-![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
 
 > 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -364,8 +386,6 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 尽管工作和家庭事务繁忙，她仍无意停止义工服务，将继续和义工伙伴在星期六晚上走访露宿者。
 
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
 > 原文出處：[房地产经纪每周夜访露宿者 与团队五年助约30人安家](https://www.8world.com/singapore/singapore-property-agent-helps-rough-sleepers-find-homes-3366471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -375,8 +395,6 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 *2026-12-11*
 
 圣诞节脚步渐近，本地又添一个感受佳节气氛的好去处。世界圣诞市集今年首次移师福康宁公园，一棵近12米高的活圣诞树今晚（10日）正式亮灯。据主办方称，这是本地今年圣诞节在户外展出的最高活圣诞树。 亮灯仪式在晚上7点半举行，由42名乐手组成的圣伯特理中学校友乐团现场演奏圣诞乐曲，为市集拉开序幕。 有公众在网上看到这场圣诞活动后，约上朋友一起到场。 “我很喜欢圣诞节，今年可以和他们一起来很开心。” 这名公众看到活动信息后，认为与其让两名孩子在家里玩，不如带他们来看圣诞树。 他说，在这里不易看到这样的活动，觉得活动很温馨。 有公众三代同堂一起到场感染圣诞气氛，还带着自己的宠物狗同行。 这名公众说，他们一家人每年都会相约一起参与圣诞市集，并拍下合照。 也有公众表示，很高兴能在这里看到真的圣诞树，省下了出国的机票钱。 他也说，靠近圣诞树的时候，确实闻到圣诞树的味道。 今年的世界圣诞市集分为三个主题区，除了设有巨型胡桃夹子、发光驯鹿等巨型圣诞装饰让公众留影打卡，也有各国美食和节庆礼品摊位，并举办现场音乐表演，以及圣诞花环和香薰蜡烛制作等活动。小朋友也可在周末同圣诞老人见面。 主办方也在今晚启动一项获公益金支持的慈善筹款活动，希望为社区联系站加强版计划（ComLink+）下的低收入育儿家庭筹募10万元。 除了邀请低收入家庭出席今晚的开幕活动，主办方也将在市集举行期间的周末，邀请这些家庭到场感受佳节气氛。 为期25天的圣诞市集将持续到明年1月3日，公众可免费入场。
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息](https://www.8world.com/singapore/fort-canning-christmas-market-3366461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -392,33 +410,103 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 控方指出，机上偷窃案如果经过审讯后定罪，量刑起点为九个月监禁。不过，被告患有影响颈部淋巴结的末期癌症，预期寿命只剩六个月至一年。 控方说，根据公认的法律原则，如果罪犯患有末期疾病，法庭可以在特殊情况下，基于人道主义的考量，网开一面，从宽量刑。 被告早前在求情时则表示，自己的颈部已经无法自由活动，进食也面对困难。他说已经意识到自己犯下的错，并希望可以尽快回国接受治疗。 法官最终同意控方的量刑建议，判处被告坐牢两个月。 被告闻判后，通过华语通译员向法官道谢说：“谢谢你救了我。” 被告自10月12日被捕后，因无法满足保释条件，一直被还押。法庭判处的刑期相当于他已被还押的时间。 另外，警方也在案发当天逮捕另一名54岁的中国籍男子Shu Zaijun。他在被告犯案前约半小时，偷走另一名乘客的两张转账卡，并在本月较早时认罪，被判坐牢六个月。 法庭并未披露两人是否联手犯案。
 
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
 > 原文出處：[末期癌症男机上偷窃获法外开恩 监两个月向法官道谢](https://www.8world.com/singapore/terminally-ill-man-jail-term-for-stealing-3366441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 让客工共享企业盈利 帝马合伙人推出盈利分享计划
+## IMF：美以开战重创伊朗经济 美封锁致海运石油出口停顿
 
 *2026-12-11*
 
-本地一家废料处理公司推出一项盈利分享计划，让包括客工在内的所有员工都能分享公司的盈利。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F02%2Fistock-1556529127.jpg%3Fitok%3DISGO_ehN&q=75)
 
-母公司帝马合伙人（Timah Partners）发文告说，旗下废料处理公司TWS每年将拨出固定比例的盈利，供所有员工分享。员工可在原有的薪水和津贴之外，获得额外收入。
+国际货币基金组织表示，美国和以色列对伊朗发动的战争已经重创伊朗经济。美国实施海上封锁也导致伊朗的海运石油出口全面停顿。 《法新社》报道，国际货币基金组织首席发言人科扎克（Julie Kozack）表示，伊朗的海运石油出口量已经从战前的每天大约180万桶，下降今年5月到8月期间的每天约大30万桶，如今已经完全归零。 科扎克也说，过去七个月，伊朗民众面对超过80%的极高通货膨胀率，而伊朗货币兑美元的汇率在过去一年下跌了六成。 美国和以色列今年2月对伊朗发动战争，导致中东地区陷入战火，伊朗面对的经济压力也日益加剧。 伊朗随后采取报复行动，攻击美国在区域内的盟友，并封锁了关键的能源运输通道霍尔木兹海峡。 目前，霍尔木兹海峡的控制权仍存在争议，美伊双方都声称正在实施封锁。 经济困境已开始严重影响伊朗民众的生活。伊朗国家电视台报道，为节约能源，全国大约一半地区的学校和大学将停课超过一个星期。 尽管伊朗资源丰富，但长期面临天然气供应短缺的问题，而天然气是当地的主要供暖能源。
 
-帝马合伙人也将同本地客工宿舍业者Centurion合作，进一步改善客工福利，包括客工的住宿条件。
+更多相关报道， 请浏览《美以空袭伊朗》专页 。
 
-Centurion也为客工举办体育比赛、社交活动和技能培训工作坊。
+> 原文出處：[IMF：美以开战重创伊朗经济 美封锁致海运石油出口停顿](https://www.8world.com/world/imf-says-war-taking-heavy-toll-on-iran-economy-3366796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-在废料处理公司工作多年的孟加拉籍技术员Kawsar Sheikh对新安排表示欢迎。
 
-“我在新加坡工作了十多年，这是老板第一次和我分享公司的盈利，我真的非常开心。有了这笔钱，我可以补贴家用，让孩子上学，也让父母获得更好的医疗照顾。”
+---
+## 【新闻人物】从军40余年从政仅四年 以色列新总理艾森科特是何方人物？
 
-帝马合伙人创始人蔡秉轩表示，客工熟悉工作场所、客户和设备，也积累了丰富的专业技术知识，这些都是公司不愿失去的。
+*2026-12-11*
 
-“事实上，要重新培养具备这些技能的员工，所需的成本远高于我们目前为客工所投入的成本。”
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75)
 
-> 原文出處：[让客工共享企业盈利 帝马合伙人推出盈利分享计划](https://www.8world.com/singapore/timah-profit-sharing-3366366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
+
+以色列政坛迎来新篇章，长期主导以色列政治的内坦亚胡时代告一段落，接替他的， 是现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot） 。
+
+这名出身平凡、性格内敛、鲜少在媒体前曝光的军人出身政治领袖，究竟是怎样的人？面对战事未歇、国内分裂和国际孤立等多重挑战，他将带领以色列走向何方？
+
+综合路透社和美国有线电视新闻网（CNN）报道，这名从军40年的退役将领从政仅四年，性格低调的他与高调且备受争议的内坦亚胡形成鲜明对比。
+
+艾森科特的父母是摩洛哥移民，他在九名子女中排行第二。他也是以色列首位米兹拉希犹太人出身的总理。
+
+艾森科特1978年入伍，从基层士兵一路晋升，并在内坦亚胡任内获委任为国防军总参谋长，2015年至2019年担任这一职务。
+
+以色列巴伊兰大学战略研究中心主任沙米尔（Eitan Shamir）形容，艾森科特平易近人，没有太多城府，比起政治人物，他更像一名普通人，容易引起民众共鸣。
+
+育有五名子女的艾森科特于2022年踏入政坛，加入前国防军总参谋长甘茨（Benny Gantz）领导的政治阵营。
+
+2023年10月7日哈马斯袭击以色列后，两人加入内坦亚胡成立的紧急战时内阁。
+
+这场战争也给艾森科特一家带来沉重打击，他25岁的儿子加尔（Gal）和两名侄辈先后阵亡。他曾在儿子坟前立誓，不让儿子和其他战友的牺牲白费，这也成为他日后的政治使命。
+
+由于不满内坦亚胡政府的战争战略及人质问题处理方式，艾森科特于2024年6月退出战时内阁，翌年9月创立中间派政党正直党（Yashar Party）。
+
+该党在今年10月的选举中排名第二，并成功联合多个政党组建执政联盟。
+
+以色列在经历三年的多线战争，面对社会严重分裂，国际处境日益孤立。艾森科特承诺成立国家调查委员会，调查2023年10月7日袭击事件中的情报和安全失误。
+
+他也计划撤销前政府部分限制司法权力的措施，并提议制定成文宪法，以保障民主制度。
+
+不过，执政联盟内部立场各异，极端正统派犹太人的兵役豁免问题尤其棘手，因此如何协调各方利益、维持执政联盟稳定，将是艾森科特上任后的一大考验。
+
+艾森科特在国家安全问题上属于鹰派，整体上支持以色列在卡萨、黎巴嫩和伊朗采取的军事行动，但他强调，军事成果必须转化为外交成果，无休止的战争不应成为目标。
+
+他认同阻止伊朗取得核武器的重要性，却不赞同将伊朗政权更迭列为战争目标。
+
+在卡萨问题上，他承诺在18个月内结束哈马斯的统治，并继续推动落实美国总统特朗普提出的停火计划。
+
+尽管艾森科特反对建立独立的巴勒斯坦国，但他也反对正式吞并约旦河西岸，并严厉谴责激进犹太定居者的暴力行为，将之定性为“犹太恐怖主义“，誓言打击肇事者。
+
+尽管特朗普在以色列选举期间公开支持内坦亚胡，但他已主动致电艾森科特，并邀请他访问白宫，表示两人在伊朗问题上立场一致。
+
+预计艾森科特将继续与特朗普密切合作 ，积极回应美国在卡萨和黎巴嫩问题上的外交倡议，为推动以色列与沙特阿拉伯关系正常化创造更多空间。
+
+分析人士指出，美以关系恐难迎来“蜜月期“，外界期待的是实质性的政策转变，而非领导人或外交风格的更迭。
+
+![以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DHLVLvH-g&q=75)
+
+![以色列国会信任投票在即 艾森科特联盟暂领先内坦亚胡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796880916-image.jpg%3Fitok%3D2t2tFgMS&q=75)
+
+> 原文出處：[【新闻人物】从军40余年从政仅四年 以色列新总理艾森科特是何方人物？](https://www.8world.com/world/israels-new-pm-gadi-eisenkot-3366766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 韩国通过法案 大学入学考生使用AI严重作弊禁考十年
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_103841.png%3Fitok%3DlzVxfsNP&q=75)
+
+韩国国会通过修法，将大学入学考试严重作弊者禁考期从1年延长至10年。
+
+新规涵盖利用AI设备等手段作弊，成绩将作废，并从隔年起10年内不得再应考。
+
+规定适用于11月19日或之后查获的作弊行为，背景是韩国对AI考试作弊的关注升温。
+
+South Korea passes bill to ban university entrance exam candidates who use AI for serious cheating for 10 years
+
+South Korea's Parliament passed amendments extending the ban on retaking the university entrance exam for serious cheaters from one year to 10 years. The new rules cover cheating through methods such as using AI devices. Results will be invalidated, and those caught will be barred from taking the exam again for 10 years from the following year. The rules apply to cheating discovered on or after Nov 19, against a backdrop of growing concern in South Korea over AI-enabled exam cheating.
+
+韩国国会通过法案，将大学入学考试严重作弊者的禁考期限，从一年延长到十年，包括利用人工智能作弊的考生。《韩国时报》报道，韩国国会在全体会议上，以222票赞成、零票反对，通过《高等教育法》修正案。根据修订后的法令，考生如果在每年举行的大学修学能力考试，或各大学自行举办的入学考试中，利用人工智能设备等手段严重作弊，考试成绩将作废，并从隔年起，十年内不得再参加考试。新规定适用于今年11月19日，也就是2027学年度大学修学能力考试举行当天或之后查获的作弊行为。这意味着，即使考生过去曾在大学修学能力考试中作弊，只要在这一天或之后被揭发，也将面对更严厉的处罚。韩国社会越来越关注考生利用人工智能在全国性考试中作弊的问题。今年在法学院入学考试中取得第一名的一名考生，被指考试作弊后，上个月被发现死亡，疑似自杀。
+
+college entrance examination
+
+> 原文出處：[韩国通过法案 大学入学考生使用AI严重作弊禁考十年](https://www.8world.com/world/south-korea-passes-10-year-csat-ban-for-ai-assisted-exam-cheating-3366786)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -439,8 +527,6 @@ Israel's new Prime Minister Eisenkot speaks to Donald Trump, stresses importance
 Israel's new Prime Minister Eisenkot spoke by phone with US President Donald Trump and stressed the US-Israel strategic alliance and bilateral ties. Eisenkot thanked Donald Trump for his commitment to Israel's security and said the United States was a key partner in addressing regional security and diplomatic challenges. Axios reported that Donald Trump had invited Eisenkot to visit the White House, though no date has been set; US Secretary of State Marco Rubio also congratulated Lapid on becoming Israel's foreign minister.
 
 以色列新任总理艾森科特（Gadi Eisenkot）和美国总统特朗普通电话，强调以美战略同盟的重要性。根据白宫和以色列驻华盛顿大使馆的声明，特朗普祝贺艾森科特出任以色列总理。以色列使馆说，两位领导人讨论的课题包括：两国战略同盟和双边友好关系。艾森科特对特朗普在以色列安全问题上的承诺，表示感谢，并强调以色列视美国为应对区域安全和外交挑战的关键伙伴。两人也同意保持密切沟通。最先报道两人通话的美国新闻网站Axios说，特朗普邀请艾森科特访问白宫，但还未敲定日期。另外，美国国务卿卢比奥在X社交平台推文，祝贺拉皮德（Yair Lapid）在以色列新内阁中，担任外交部长。卢比奥重申，美国坚定不移地致力于保障以色列的安全，并期待同拉皮德展开合作，加强美以关系。
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[以色列新总理艾森科特同特朗普通话 强调以美战略同盟重要性](https://www.8world.com/world/israels-eisenkot-trump-vow-closer-ties-in-first-call-3366756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -463,8 +549,6 @@ Microsoft issues emergency security update to fix serious Windows Server softwar
 Microsoft issued an emergency security update ahead of schedule to fix a serious flaw in Windows Server software used for websites and web applications. It said the vulnerability had been publicly disclosed and had been exploited by some hackers to launch attacks, and urged users to install the update as soon as possible. Data from the US Cybersecurity and Infrastructure Security Agency showed that, as of the 9th, 337 vulnerabilities known to have been exploited had been identified this year, up 104 from a year earlier.
 
 科技巨头微软公司提前发布紧急安全更新，以修补旗下视窗伺服器运行网站和网络应用程序软件中一个严重漏洞。《路透社》引述微软方面的消息说，有关漏洞已被公开，并被一些黑客利用发动攻击。公司促请用户尽快安装，尤其是优先处理那些对互联网开放，以及处理敏感或关键业务应用程序的伺服器。报道指出，根据美国网络安全与基础设施安全局（US Cybersecurity and Infrastructure Security Agency, CISA）的数据，截至前天（9日），今年共有337个已知遭到利用的漏洞清单，年比激增104个。
-
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
 
 > 原文出處：[微软紧急发布安全更新 修补视窗伺服器软件严重漏洞](https://www.8world.com/world/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-3366736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -490,8 +574,6 @@ Nvidia chief executive Jensen Huang attended another closed-door hearing at the 
 
 深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
 
-![76岁富婆失智拥8000万元资产 姐姐与医生侄女争代理权闹上法庭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fistock-1446700886.jpg%3Fitok%3DbRjhpCyQ&q=75)
-
 > 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -513,8 +595,6 @@ Donald Trump blames Fed rate hikes for US stock plunge, calls interest rate poli
 US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federal Reserve for raising interest rates. He said the Fed’s policies had caused the market to fall by more than 1,500 points and wiped out US$230 billion in market value, and criticised its interest rate policy as “crazy”. Donald Trump also criticised Fed chair Warsh for not standing up to the board, and said rate cuts could save money, stimulate the property market and help repay debt.
 
 美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
-
-![冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fphoto_sea_granted_approval_to_develop_40mw_ai_data_center_in_singapore_-_3mb.jpg%3Fitok%3DUXMY-7JC&q=75)
 
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -623,98 +703,6 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 两个组织也公开了部分文件样本，内容包括姓名、电邮地址及职位等，似乎与雀巢员工有关。不过，彭博社无法独立核实黑客组织的说法。
 
 > 原文出處：[早前遭索约1亿新元赎金 雀巢证实数据泄露](https://www.8world.com/world/nestle-hacked-3366616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国国会通过弹劾最高法院院长曹喜大
-
-*2026-12-11*
-
-韩国国会表决通过弹劾最高法院院长曹喜大。反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。弹劾动议最终在国会以169的高票赞成获得通过。弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。这是韩国现代史上首次有最高法院院长遭弹劾。曹喜大即日起暂停职务。
-
-韩国国会通过弹劾最高法院院长曹喜大，成为韩国现代史上首名遭弹劾的最高法院院长。
-
-弹劾动议以169票赞成通过；在野国民力量党议员表决前抗议，导致表决推迟约1小时。
-
-弹劾指最高法院未在前总统尹锡悦宣布戒严期间捍卫司法权；曹喜大即日起暂停职务。
-
-South Korea's Parliament votes to impeach Supreme Court chief Cho Hee-dae
-
-South Korea's Parliament voted to impeach Supreme Court chief Cho Hee-dae, making him the first head of the Supreme Court to be impeached in South Korea's modern history. The impeachment motion was passed with 169 votes in favour. Opposition People Power Party lawmakers protested before the vote, delaying it by about an hour. The impeachment accuses the Supreme Court of failing to defend judicial power during former president Yoon Suk Yeol's declaration of martial law. Cho was suspended from duty with immediate effect.
-
-韩国国会表决通过弹劾最高法院院长曹喜大。
-
-反对弹劾案的在野国民力量党议员在表决前群起抗议，导致表决推迟大约一小时。
-
-弹劾动议最终在国会以169的高票赞成获得通过。
-
-弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。
-
-这是韩国现代史上首次有最高法院院长遭弹劾。
-
-> 原文出處：[韩国国会通过弹劾最高法院院长曹喜大](https://www.8world.com/world/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases-3366596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_222826.png%3Fitok%3Dyrkx07zI&q=75)
-
-普京在莫斯科举行年度记者会。（图：法新社）
-
-普京拒绝为结束俄乌战争设时间表，并誓言夺取乌克兰整个顿涅茨克州。
-
-他表示将加强加里宁格勒和被俄方占领的克里米亚半岛军事防御。
-
-普京强调俄罗斯核武实力，并再次呼吁泽连斯基到莫斯科直接会谈。
-
-Putin sets no timeline for ending war, vows to seize all of Ukraine's Donetsk region
-
-Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to seize the whole of Ukraine's Donetsk region. He said military defences would be strengthened in Kaliningrad and the Crimean peninsula occupied by Russian forces. Putin stressed Russia's nuclear capabilities and again called on Volodymyr Zelenskyy to hold direct talks in Moscow.
-
-俄罗斯总统普京（Vladimir Putin）拒绝为结束俄乌战争设定时间表，并誓言将夺取乌克兰整个顿涅茨克州。
-
-普京在莫斯科举行年度记者会时，除了表示将夺取顿涅茨克州，也表示，会加强俄罗斯飞地加里宁格勒和被俄方占领的克里米亚半岛的军事防御。
-
-加里宁格勒位于波兰与立陶宛两个北大西洋公约组织成员国之间，和俄罗斯本土并不相连，具有重要战略意义。
-
-普京也强调俄罗斯的核武实力，并向乌克兰和欧洲国家发出强硬警告。他声称，俄罗斯拥有的战术核武器数量，是北约所有成员国相关核武力量总和的数倍，并具备从多个方向摧毁潜在侵略者的能力。
-
-普京也再次呼吁乌克兰总统泽连斯基前往莫斯科，就结束俄乌战争举行直接会谈。不过，泽连斯基在这之前已多次拒绝在莫斯科举行会谈。
-
-> 原文出處：[不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fweb.png%3Fitok%3DcLVNev2V&q=75)
-
-华裔厨师梁杰财的表亲吴继明。（图：美联社）
-
-在纽约遇袭身亡的华裔厨师梁杰财，其表亲坦言，两人原本梦想在美国合开一家餐馆，如今梦想破灭，家人至今仍处于震惊中，难以接受他遭人殴打致死的事实。
-
-美联社报道，在纽约地铁遇袭身亡的华裔厨师梁杰财的表亲吴继明（ Jimmy Wu Jiming ）昨天（ 9 日）受访时表示，梁杰财的美国梦是有朝一日能同他合开一家餐馆。
-
-吴继明说，两人最初在布鲁克林（ Brooklyn ）售卖粤式点心肠粉，深受顾客喜爱。
-
-由于每天能制作的肠粉数量有限，收入也不高，梁杰财原本计划回中国学习烹制更多菜肴。他也希望再工作几个月，存够钱购买一辆做生意用的车。
-
-吴继明说： “ 我相信他。但现在，梦全没了。 ”
-
-吴继明也认为，表亲遇袭的唯一原因是他是亚裔。
-
-不过，布鲁克林地区检察官星期一（ 7 日）表示，当局尚未发现袭击涉及仇恨动机的证据，调查仍在进行中。
-
-梁杰财于上月 25 日在纽约布鲁克林一个地铁站内遭三名未成年人围殴，头部严重受伤，经抢救后于本月 4 日不治身亡。
-
-检方已将两名分别为 17 岁和 13 岁的涉案少年的控状升级为二级谋杀罪，另一名 15 岁涉案少女面对的控状则降为轻罪，包括企图袭击、三级威胁及盗窃服务罪。
-
-> 原文出處：[华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://www.8world.com/world/jacky-liangs-family-struggling-to-accept-his-death-3366416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1398,6 +1386,144 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_01.jpeg%3Fitok%3D3ByyfgVK&q=75)
+
+新谣黄金搭档再度合体！梁文福与许南盛继《夜的眩晕》、《只是经过》、《门》等经典之作后，相隔40年再度携手合作，为新传媒即将播出的纪录片系列《星期二特写：海岛岁月》打造主题曲《海岛·岁月》。
+
+谈及创作契机，梁文福透露，此前因《星期二特写》的新谣特辑与制作团队结缘，随后受邀为新系列谱曲。他仅用不到一周便完成作品，并特意在歌名《海岛·岁月》中加入间隔号，寓意岛屿与大海、小我与大我之间既互相守护又保持距离的关照。
+
+梁文福表示，高楼林立的本岛节奏太快，而周边外岛却保留着自己的步伐与时代记忆。当得知团队有意邀请老搭档许南盛演唱时，他更是一面想着对方的声线、一面完成创作，希望借这首“急不来”的歌，唱出历经岁月历练后依然留存的人文情怀。
+
+而接到邀约时，许南盛直言“非常兴奋”。他笑忆80年代新谣时期，大家为了抢唱梁文福的歌甚至会“明争暗斗”，如今相隔40年再续前缘，这份透过音乐延续的友情格外珍贵。
+
+许南盛大赞梁文福向来擅长用最淳朴的文字直击人心，这次更将6个离岛的故事融为一股真实的海风与人情味。他特别钟爱歌词最后“心中无限辽阔，看对岸万家灯火”的意境，认为唯有暂时抽离快节奏的本岛生活、站上小岛回望，才能重新体会身边值得珍惜的温暖。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_02.jpeg%3Fitok%3DeK93cInD&q=75)
+
+《海岛岁月》全系列共6集，制作团队不仅出动无人机航拍唯美捕捉各岛屿的自然景致，其中一集更邀请到阿姐范文芳与母亲共同参与，带领观众走入新加坡离岛昔日居民的生活故事，重温不同发展阶段的集体记忆。
+
+精简版及完整版主题曲MV将于12月14日在8频道、8视界及新传媒各大社交媒体平台首播，接下来也将推出更多相关短视频。
+
+《星期二特写：海岛岁月》将于 2027年1月在8频道及 meWATCH登场。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲](https://www.8world.com/movies-shows/tr-tides-of-our-islands-theme-song-3366816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 冯德伦试镜“Spider-Man 2”惨碰壁！连小角色都没拿下，一度陷入事业低潮
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_stephun-fung.jpg%3Fitok%3DiR-8WbiD&q=75)
+
+（综合讯）香港导演兼演员 冯德伦 日前接受香港网络节目访问时，罕见分享事业低潮，透露当年曾争取演出好莱坞电影“Spider-Man 2”的机会，没想到最终连一个小角色也没拿下，让他大受打击，甚至一度陷入自我怀疑。
+
+冯德伦表示，自己与近期主演的电影《第四幕》角色一样，都曾经历过演艺事业的低谷。
+
+他忆述，当年人在美国时，得知“Spider-Man 2”正在招募演员，便通过担任该片动作指导的香港资深武术指导林迪安牵线，争取到试镜机会，岂料最终连一个小角色也没争取到。
+
+这次碰壁对事业向来顺遂的冯德伦而言，犹如当头棒喝，不仅让他承受巨大心理压力，更开始质疑自己的能力。
+
+他坦言：“我记得那时候晚上睡觉，心跳会很快，醒来时觉得自己很没用，有点惊恐。”
+
+除了畅谈事业低潮，冯德伦也聊起爱妻 舒淇 近年来跨界当导演的亮眼成绩。
+
+舒淇凭首部自编自导的电影《女孩》赢得各界好评，更在多个颁奖礼上获奖，并拿下第63届金马奖最佳新导演奖。
+
+谈起老婆的成绩，冯德伦难掩骄傲，大赞舒淇很懂得如何引导演员，也愿意花大量时间与演员沟通。
+
+同样身为导演的他，更谦虚直言自己未必能拍出《女孩》这类情感细腻的文艺作品，言语间尽显对老婆才华的欣赏与肯定。
+
+![舒淇夺金马“最佳新导演”，冯德伦坐电视机前一脸无奈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ent_shuqi_stephenfung.jpg%3Fitok%3DkSNd3hI3&q=75)
+
+![冯德伦庆生，舒淇同框放闪！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_shu-qi-stephen-fung_01.png%3Fitok%3DF6OJdwJ_&q=75)
+
+![夺金像奖“新晋导演”，舒淇与冯德伦同框庆功放闪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F20%2F20260420_ent_e-news_shu-qi-celebrates-after-winning-awards_01.png%3Fitok%3D9pHxlJA9&q=75)
+
+![舒淇50岁生日晒透视装美照！老公冯德伦又来放闪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F17%2F20260417_ent_shu-qi.jpg%3Fitok%3D0JKr279W&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[冯德伦试镜“Spider-Man 2”惨碰壁！连小角色都没拿下，一度陷入事业低潮](https://www.8world.com/e-news/stephen-fung-talks-about-unsuccessful-audition-for-spiderman-2-3366791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_ji-chang-wook.jpg%3Fitok%3DUXNSy_4T&q=75)
+
+（综合讯）韩国男神 池昌旭 日前赴台湾出席2026亚洲明星盛典（Asia Artist Awards，简称AAA），担任第2天活动的主持人，却因意外破音笑翻全网，搞笑片段甚至连BTS成员柾国也转发！
+
+池昌旭前天（9日）开直播与粉丝互动时，首度谈及这段爆笑插曲，得知自己的糗态连柾国也看过，顿时笑到停不下来，只能无奈接受自己成为大家的欢乐泉源。
+
+6日在高雄国家体育场举行的AAA颁奖典礼上，池昌旭与张员瑛搭档主持，表现亮眼，没想到临近尾声，在说出“感谢一路相伴的大家”时，竟突然破音！
+
+措手不及的池昌旭赶紧连声道歉，还不忘撒娇试图救场，逗得金裕贞、张员瑛、尹敬浩等艺人忍不住笑出声，全场笑成一团。
+
+这段搞笑画面随后在各大社媒平台疯传，池昌旭甚至亲自到留言区“求饶”表示“拜托别让大家看到这支视频”、“身边的朋友一直传简讯来”，可爱反应让网民笑翻。
+
+池昌旭9日开直播时，有粉丝告知他，连BTS柾国也转发了他的破音视频，让他惊讶直呼：“柾国竟然看了还转发吗？”
+
+笑到停不下来的他随后也认命地说：“原来如此，事情演变成这样了啊！”
+
+面对自己的糗态在网上疯传，池昌旭倒也相当豁达，高EQ表示只要能为大家带来欢乐，自己就心满意足，还不忘俏皮承诺，今后也会继续努力成为带给大家幸福的演员。
+
+毫无偶像包袱又暖心的反应，让他再度圈粉！
+
+![池昌旭、金智媛“深夜挽手约会”？经纪公司傻眼回应](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_kim-jiwon-ji-chang-wook_01.jpg%3Fitok%3DvWDIlEtV&q=75)
+
+![神仙阵容！孙艺真、池昌旭、Nana陷禁忌赌局 “The Scandal”9月18日Netflix上线](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_the-scandal-1.jpg%3Fitok%3DNxwnu26h&q=75)
+
+![韩国旅游去哪里？跟着池昌旭的推荐幸福出游！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F09%2F20260309_ls_jichangwook_travel_korea.jpg%3Fitok%3D_s_z4-DA&q=75)
+
+![保镖形同虚设？韩星池昌旭两度遭疯狂女粉强吻！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F05%2F20251005_ent_ji-chang-wook_01.jpg%3Fitok%3D5hVWqCJP&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好](https://www.8world.com/jk-zone/ji-chang-wook-aaa-voice-crack-3366781)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 节目表（12月14日至12月20日）
 
 *2026-12-11*
@@ -1600,46 +1726,6 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 
 ---
-## 新传媒发起“Local Heroes”活动，全城征集“英雄”故事
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
-
-生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
-
-为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。
-
-这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：
-
-多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。
-
-关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。
-
-坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。
-
-新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。
-
-无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。
-
-新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新传媒发起“Local Heroes”活动，全城征集“英雄”故事](https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
 
 *2026-12-11*
@@ -1832,33 +1918,29 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 
 ---
-## 遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢
+## 新传媒发起“Local Heroes”活动，全城征集“英雄”故事
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_samuel-hui_01.jpg%3Fitok%3Dz7rht7Gj&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
 
-（综合讯）78岁香港“歌神”许冠杰昨天（9日）突然在FB发布一则亲笔写下的“寻吉他启事”，透露自己不慎遗失一支陪伴他长达60年的心爱吉他。由于急需在明年4月的红馆演唱会上使用，他恳请拾获者归还，并承诺以演唱会门票答谢，引来大批歌迷帮忙转发。
+生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
 
-许冠杰上载一张年轻时的黑白旧照，照片中的他正在弹奏琵琶，身旁的沙发上则摆放着一支木吉他。
+为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。
 
-他在启事中亲笔写道：“我最近不慎遗失一支陪伴了我60年的心爱吉他，因急于4月红馆演出之用，恳请拾获的好心人归还，必当重谢演出门票！许冠杰启。”
+这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：
 
-这支吉他陪伴许冠杰走过大半辈子的音乐岁月，对他而言意义非凡，如今不慎遗失，字里行间流露出焦急与不舍。
+多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。
 
-另一方面，这则寻物启事也意外透露，许冠杰将于2027年4月在香港红馆举行演唱会，让不少歌迷惊喜不已。
+关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。
 
-寻物文曝光后，大批歌迷纷纷留言打气，并帮忙转发，希望能够集众人之力，协助歌神寻回这位相伴60年的音乐“老拍档”，让他如愿带着心爱吉他登上红馆舞台。
+坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。
 
-![合创《浪子心声》等经典金曲，许冠杰亲笔信悼念黎彼得 ：我的音乐路上感恩有您！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_ent_sam-hui.jpg%3Fitok%3D6hta6oae&q=75)
+新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。
 
-![许冠杰首本名曲、黎彼得醒世词作《浪子心声》，灵感源自庙街……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F06%2F20260806_wanderer-lyrics-by-peter-lai-for-sam-hui.png%3Fitok%3DUwHDpEPg&q=75)
+无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。
 
-![狮城开唱恰逢张国荣冥诞，许冠杰深情献唱追悼故友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F13%2F20250913_ent_samhui_08_4.jpeg%3Fitok%3D1u_eayP0&q=75)
-
-![许冠杰9月12日狮城开唱，引领歌迷重温粤语经典好歌！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F09%2F20250709_ent_samhui.jpg%3Fitok%3DgH6IoMFl&q=75)
-
-![许冠杰庆祝76岁生日 儿孙满堂画面超温馨！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F09%2F20240909_ent_sam-hui_01.jpg%3Fitok%3DiXBI6OLw&q=75)
+新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。
 
 ---
 
@@ -1872,189 +1954,7 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢](https://www.8world.com/e-news/sam-hui-guitar-lost-and-found-3366291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DdxotW04p&q=75)
-
-（综合讯）台湾女星曾之乔2020年与辰亦儒结婚，婚后迎来儿子出生，一家三口的幸福生活备受关注。今天（10日），她出席舞台剧《当时光起舞》记者会，被问到为何至今未举办婚礼，她坦言目前没有补办的打算，更直言：“婚礼更是一个女生特别容易被惹火的场合。”此外，她也谈及3年前经历子宫外孕的往事，感念老公当时的贴心照顾。
-
-曾之乔透露，自己听过太多筹备婚礼期间发生的趣事，不少脱口秀甚至以此作为题材，因此目前没有举办婚礼的冲动。
-
-这次她在舞台剧中披上婚纱，但现实生活中，她与辰亦儒至今连婚纱照都没有拍过。
-
-对此，她笑言：“两个人都没特别想拍，因为都在工作场合上拍很多次了。”
-
-曾之乔婚后积极备孕，近日在节目《曾宝仪的人生藏宝图》中，首度公开3年前曾经历子宫外孕的艰难往事，让不少粉丝相当心疼。
-
-她透露，当时身体非常不舒服，甚至连上下床都需要有人搀扶。为了全心照顾她，辰亦儒毅然推掉不少工作行程，全程陪伴在她身边。
-
-更让曾之乔感动的是，老公在推掉工作时，并未向外界透露她子宫外孕的经历，默默守护她的隐私，她感性表示：“他非常照顾我。”
-
-回顾这段备孕经历，曾之乔坦言，那次子宫外孕让她学会放慢生活步伐，好好休息，也让她重新审视自己对生活及健康的态度。
-
-她认为，现代人往往连好好休息都会产生罪恶感，非得等到身体出现状况，才有理由让自己停下来。
-
-经历这段低潮后，如今已升格人母的她，也更加懂得珍惜自己的身体，并提醒大家：“爱自己不要变成口号。”
-
-![林依晨迎44岁生日！隋棠、曾之乔献祝福，“昔日荧幕旧爱”惊喜留言掀热议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_ariel-lin2.jpg%3Fitok%3DalC1n5fW&q=75)
-
-![曾之乔升格人母1年，曝儿子送“超赞大礼”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F20260511_ent_joanne-tseng_01.jpg%3Fitok%3DJtuU0sKn&q=60)
-
-![Sweety惊喜合体又掀一波回忆杀，刘品言挺孕肚同框曾之乔！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F19%2F20250719_ent_esther-liu-joanne-tseng-sweety_02.jpg%3Fitok%3DAx6-e2Ht&q=75)
-
-![刘品言双喜临门 昔日同团成员曾之乔送祝福](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F10%2F20250610_sweety.jpg%3Fitok%3DnmQY98TU&q=75)
-
-![曾之乔晒产后身材，亲吐当妈心声：我依然爱自己](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F09%2F20250509_ent_joanne-tseng_01.jpg%3Fitok%3DF46TFQ_B&q=75)
-
-![晒儿子小手萌照，辰亦儒、曾之乔升格父母了！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F02%2F20250202_ent_joanne-tseng-baby.jpg%3Fitok%3Dv4YMIdiH&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？](https://www.8world.com/e-news/joanne-tseng-calvin-cheng-3366261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席
-
-*2026-12-11*
-
-2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。韩剧“Teach You A Lesson”(《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧《逐玉》紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。田曦薇也表现亮眼，另一部古装剧《嫁金钗》也拿下剧集榜第5名，一人独占两席！井柏然、孙千主演的话题都市爱情剧《早春晴朗》也成功打入榜单，位居第8。从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？第1名：“Teach You a Lesson”（《铁拳教育》）
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=70)
-
-2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？
-
-Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。
-
-韩剧 “Teach You A Lesson” (《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧 《逐玉》 紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。
-
-田曦薇 也表现亮眼，另一部古装剧 《嫁金钗》 也拿下剧集榜第5名，一人独占两席！
-
-井柏然、孙千主演的话题都市爱情剧 《早春晴朗》 也成功打入榜单，位居第8。
-
-从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。
-
-一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_teach-you-a-lesson.jpeg%3Fitok%3DuKvaZZEE&q=75)
-
-校园霸凌、学生欺师、家长蛮横， 看“教权保护局”如何出招整顿校园 ！
-
-由金武烈、李星民、秦基周及表志勋主演的Netflix韩剧，改编自韩国人气网络漫画，由《少年法庭》导演洪忠灿执导。
-
-故事讲述面对日益失控的校园环境，韩国政府成立“教权保护局”，由特种部队出身的监察官等人出马，以非常规手段对付校园乱象。拳拳到肉的动作场面让观众看得大呼过瘾，剧集也透过一个个校园案例，引发大众对教育制度的反思。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade2.jpg%3Fitok%3Dc2rzmI4y&q=75)
-
-杀猪女与落难侯爷的爱情故事 ，今年让多少剧迷嗑CP嗑得停不下来？
-
-田曦薇饰演的屠户女“樊长玉”（田曦薇 饰），在风雪中救下身负重伤、隐姓埋名的侯爷“谢征”（张凌赫 饰）。一个为了保住家业，一个为了隐藏身份，两人各怀目的结为假夫妻，却在朝夕相处中渐生情愫。
-
-随着战事爆发，两人被迫分离，“樊长玉”更提着杀猪刀走上战场，从市井烟火到家国大义，谱出一段乱世爱情。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_agent-kim-reactivated.jpeg%3Fitok%3DESaJHkIE&q=75)
-
-苏志燮 婚后魅力不减，新剧登上热搜榜第3名！他在 剧中化身战斗力爆表的“最强老爸” ，为救女儿重出江湖。
-
-改编自韩国网络漫画，剧中男主角表面上是个平凡的上班族兼单亲爸爸，实际上却有着不为人知的特工过去。女儿突然失踪，迫使他重拾昔日身手，展开惊险的救援行动。
-
-硬汉动作戏搭配动人父女情，既热血又温情。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_perfect-crown.jpg%3Fitok%3DRb-bwS39&q=75)
-
-IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话！
-
-故事以实行君主立宪制的架空韩国为背景，讲述拥有雄厚财力却受平民身份限制的财阀千金，遇上拥有尊贵身份却处处受制于王室的王子。
-
-各有所求的两人决定契约结婚，却在相处过程中假戏真做。高颜值CP、浪漫爱情加上王室权力斗争，都是剧集的吸睛看点。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_where-the-mask-ends.jpg%3Fitok%3DwcnUWuA6&q=75)
-
-继《逐玉》之后， 田曦薇 再凭古装剧圈粉，这回搭档闫桉，更挑战一人分饰真假千金。
-
-承安伯府千金“魏娆”自幼遭调包，以贫女“阿丑”的身份长大。为了筹钱给养母治病，她答应替嫁，成为国公府世子“陆濯”（闫桉 饰）的冲喜新娘。
-
-没想到“陆濯”婚后奇迹苏醒，“阿丑”不仅要面对丈夫的猜忌，还得应付假千金的处处算计。真假千金、替嫁、先婚后爱等热门元素一次集齐，剧情跌宕起伏。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_stranger-things-finale.jpeg%3Fitok%3DGleSAQpP&q=75)
-
-在韩剧与中国剧的夹击下，Netflix招牌科幻剧“Stranger Things”成为今年唯一打入榜单的美剧。
-
-故事以美国小镇霍金斯为背景，围绕一群少年与拥有超能力的女孩，讲述他们如何对抗来自异世界的神秘力量。
-
-集科幻、惊悚、悬疑及青春成长元素于一身的“Stranger Things”，自2016年开播以来陪伴剧迷多年，最终季也为这场奇幻冒险画下句点。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_can-this-love-be-translated.jpg%3Fitok%3DRkW4Pn7b&q=75)
-
-由韩国知名编剧组合“洪氏姐妹”操刀， 金宣虎 饰演精通多国语言的口译员“朱浩镇”，高允贞则化身人气女明星“车武熙”。
-
-两人因工作结缘，携手到世界各地拍摄节目，却在沟通与情感上频频出现误会。当语言专家遇上难以捉摸的爱情，又该如何准确传达自己的心意？
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_the-early-spring.jpg%3Fitok%3DT4xljbqn&q=75)
-
-毒舌上司遇上职场菜鸟 ， 井柏然 、孙千谈起一场又甜又虐的办公室恋情。
-
-初到北京打拼的职场新人“尚之桃”（孙千 饰），遇上才华横溢却个性犀利的广告创意总监“栾念”（井柏然 饰）。两人从职场交锋到相互欣赏，展开一段长达6年的地下恋情，却因误会与现实压力走向分离。
-
-多年后再度重逢，昔日高傲的男上司开启追爱之路。剧集不只谈情说爱，也细腻刻画女性在职场上的成长与蜕变。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_against-the-current.jpg%3Fitok%3DOe3bqjTa&q=75)
-
-谭松韵 从名门千金沦为丫鬟，携手 刘学义 上演古装逆袭记。
-
-改编自小说《兰香缘》，故事讲述“沈嘉兰”（谭松韵 饰）因家族蒙冤而失去一切，死里逃生后化名许兰香，进入昔日未婚夫“林锦岐”（刘学义 饰）的府中当丫鬟。
-
-面对深宅大院中的重重算计，她凭借智慧与韧性走出困境，努力将命运掌握在自己手中。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_phantom-lawyer.jpeg%3Fitok%3Dn_vvARjr&q=75)
-
-柳演锡 、李絮联手带来一部融合灵异、悬疑、喜剧与律政元素的韩剧。柳演锡饰演的律师“申以朗”意外获得看见鬼魂的能力，甚至会被鬼魂附身，从此接下一桩桩来自亡者的特殊委托，为含冤而死的鬼魂讨回公道。
-
-别出心裁的灵异律政设定，既有令人捧腹的搞笑桥段，也有赚人热泪的温情故事。
-
-![2025年新加坡“10大热搜剧集”，中、韩、新剧谁称霸？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F09%2F20251209_ent_google_tvshow_topsearch.jpg%3Fitok%3DArsT5g2y&q=75)
-
-![金武烈主演“Teach You A Lesson”要拍第2季？Netflix火速出面回应](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ent_teach-you-a-lesson_01.jpg%3Fitok%3DAxq1DMTb&q=75)
-
-![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
-
-![《2026年最受欢迎中国剧》前5名出炉！《逐玉》夺冠，《早春晴朗》排第几？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2F20260913_ent_pursuit_of_jade_the_early_spring_01.jpg%3Fitok%3DzA7DksK-&q=75)
-
-![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
-
-![《早春晴朗》将推续篇《盛夏晴朗》，网友敲碗原班人马回归](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_the_early_spring_01.jpg%3Fitok%3DyhLwFqcV&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://www.8world.com/movies-shows/2026-google-trending-tv-series-3365881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新传媒发起“Local Heroes”活动，全城征集“英雄”故事](https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
