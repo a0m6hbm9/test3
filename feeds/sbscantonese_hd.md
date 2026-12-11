@@ -1,3 +1,13 @@
+## SBS廣東話新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-11122026/595n03blx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
 
 *2026-12-11*
@@ -118,13 +128,13 @@
 
 
 ---
-## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？
+## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
 
 *2026-12-10*
 
-美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。美國會否相隔短短數年，再次迎來 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
+美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-10122026/0qp7ifpju)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-10122026/0qp7ifpju)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 廣東人經常稱呼父親為「老竇」，但這個親切的稱呼究竟從何而來？原來其中一個流傳甚廣的說法，與《三字經》記載的一位歷史人物有關。亦有研究者認為，「老豆」可能與「老頭」的語音演變有關。本集《文化360》，陳玉清將帶大家講解「老竇」的起源說法，認識這個日常稱呼背後的歷史與文化。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【文化360】《老竇》](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-why-do-cantonese-people-call-their-fathers-lou-dau/5ru6hwgi9)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞（2026 年 11 月 29 日）
-
-*2026-11-29*
-
-2026 年 11 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞（2026 年 11 月 29 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261129/mj7lx2tss)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

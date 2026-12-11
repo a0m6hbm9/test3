@@ -3008,9 +3008,15 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Wednesday Finance with David Chau
+AI Experts warn industry is just one hack away from disaster
 
 Business, Economics and Finance
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f02e9aea5fdafa08c255ef3e30a72e3&q=75)
+
+Has Video Duration: 9 minutes 45 seconds .
+
+Wednesday Finance with David Chau
 
 ![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
 
@@ -3037,12 +3043,6 @@ Has Video Duration: 3 minutes 37 seconds .
 Tuesday Finance with David Chau
 
 Has Video Duration: 1 minute 37 seconds .
-
-Emergency services at the Hawkesbury Heights crash scene
-
-![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
-
-Has Video Duration: 23 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3620,9 +3620,15 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Wednesday Finance with David Chau
+AI Experts warn industry is just one hack away from disaster
 
 Business, Economics and Finance
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f02e9aea5fdafa08c255ef3e30a72e3&q=75)
+
+Has Video Duration: 9 minutes 45 seconds .
+
+Wednesday Finance with David Chau
 
 ![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
 
@@ -3649,12 +3655,6 @@ Has Video Duration: 3 minutes 37 seconds .
 Tuesday Finance with David Chau
 
 Has Video Duration: 1 minute 37 seconds .
-
-Emergency services at the Hawkesbury Heights crash scene
-
-![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
-
-Has Video Duration: 23 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

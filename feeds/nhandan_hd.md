@@ -358,6 +358,24 @@
 
 
 ---
+## 社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
+
+*2026-12-08*
+
+应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRo7t4pbIXVFXkt6Na2Kgg0CWYL5YYPz_bRbm-7PaGa0Q%2Ftranthanhman.jpg.webp&q=75)
+
+2026年12月10日星期四 23:57
+
+全国抗战80周年：与胡志明思想紧密相连的核心价值
+
+1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
+
+> 原文出處：[社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展](https://cn.nhandan.vn/article-post163952.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
 
 *2026-12-10*
@@ -387,24 +405,6 @@
 值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
 > 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式](https://cn.nhandan.vn/article-post164095.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
-
-*2026-12-08*
-
-应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRo7t4pbIXVFXkt6Na2Kgg0CWYL5YYPz_bRbm-7PaGa0Q%2Ftranthanhman.jpg.webp&q=75)
-
-2026年12月10日星期四 23:57
-
-全国抗战80周年：与胡志明思想紧密相连的核心价值
-
-1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
-
-> 原文出處：[社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展](https://cn.nhandan.vn/article-post163952.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -562,9 +562,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月09日星期三 12:00
+2026年12月10日星期四 23:56
 
-税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
+发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
+
+12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -578,11 +580,9 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月09日星期三 12:00
 
-发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
-
-12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
+税务局已在eTax Mobile应用程序及税务部门门户网站上公开直接主管税务人员信息，同时保持24小时全天候热线畅通。民众及海外侨胞在收到暂缓出境通知时，可精准联系对接人员，核查应缴税款或申请核对相关数据。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -614,11 +614,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月10日星期四 23:57
+2026年11月30日星期一 12:35
 
-全国抗战80周年：与胡志明思想紧密相连的核心价值
+巩固越南与白俄罗斯传统友谊 拓展双边合作
 
-1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。
+越南与白俄罗斯两国人民长期以来团结互信，在历史上相互给予宝贵支持，结下了深厚情谊，共同培育和巩固了两国传统友好关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -632,11 +632,9 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月10日星期四 23:56
+2026年12月03日星期四 10:11
 
-发挥海外越南人在保护和推广文化本色以及融入国际社会中的作用
-
-12月9日下午，主题为“海外越南人发挥越南文化、国家和人民形象大使作用，助力巩固民族大团结、提升国家软实力和国际声誉”的专题会议在河内国家会议中心举行。会议提出了多项举措，旨在凝聚海外越南人的力量，共同塑造越南“软实力”。
+12月2日晚，2026年第八届河内国际电影节（HANIFF VIII）在河内闭幕。越南文化、体育与旅游部部长林氏芳青以及国内外电影界代表、艺术家、导演和电影制作人出席闭幕式。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -714,11 +712,15 @@
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -732,9 +734,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -748,11 +752,9 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75)
 
-2026年05月30日星期六 15:41
+2026年11月17日星期二 22:30
 
-香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
-
-当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -784,9 +786,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfDveJ1WXilTg1IRkM-Y4dA2Q7cf1TpF5x_iHMlEvLy3g%2F1080.jpg.avif&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -850,15 +854,13 @@
 
 *2026-12-09*
 
-国际足联12月8日公布最新一期会员协会女足代表队年终世界排名。越南 女足队以1585.06分排在世界第19位、亚洲第6位和东南亚首位。
-
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5cllFs6clOfFLfsPy2KSSkW4JZkjC4pCtz8h6MGW6SEw%2Fbong-da-nu.png.webp&q=75)
 
-2026年10月02日星期五 20:50
+2026年12月09日星期三 10:19
 
-越南队4比2击败巴基斯坦队 名列B组第二位
+国际足联女足年终排名出炉 越南女足队名列东南亚首位
 
-2026年国际足联东盟杯足球赛甲级B组第五场比赛10月2日在印度尼西亚首都雅加达格罗拉蓬卡诺体育场（Gelora Bung Karno）进行。越南队迎战巴基斯坦队。
+国际足联12月8日公布最新一期会员协会女足代表队年终世界排名。越南 女足队以1585.06分排在世界第19位、亚洲第6位和东南亚首位。
 
 > 原文出處：[国际足联女足年终排名出炉 越南女足队名列东南亚首位](https://cn.nhandan.vn/article-post164013.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

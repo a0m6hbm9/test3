@@ -72,16 +72,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "後退")[前進](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "前進")
 
 突發新聞
@@ -92,15 +82,25 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
 
 分享
 
-評論 (1)
+分享
 
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75)
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
+
+分享
+
+評論
+
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -146,7 +146,7 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 分享
 
-評論 (1)
+評論
 
 Follow us
 
@@ -368,16 +368,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "後退")[前進](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "前進")
 
 突發新聞
@@ -388,6 +378,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
@@ -396,7 +396,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75)
+![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75)
 
 美國國務院(資料圖片)
 
@@ -614,16 +614,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "後退")[前進](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "前進")
 
 突發新聞
@@ -634,6 +624,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
@@ -642,7 +642,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
+![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75)
 
 武安妮(Anny Vu)
 
@@ -864,16 +864,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-克里姆林宮：有理由對停火協議感到樂觀
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
 
 突發新聞
@@ -884,6 +874,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
@@ -892,7 +892,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75)
+![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75)
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1607,8 +1607,6 @@ source switch
 source switch
 
 This is a modal window.
-
-The media could not be loaded, either because the server or network failed or because the format is not supported.
 
 Beginning of dialog window. Escape will cancel and close the window.
 

@@ -1,83 +1,3 @@
-## 越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科
-
-*2026-12-10*
-
-12月10日，越共中央总书记、国家主席苏林在河内会见了自12月9日至10日对越南进行正式访问并共同主持越南—俄罗斯经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科](https://zh.vietnamplus.vn/article-post272429.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
-
-*2026-12-10*
-
-苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://zh.vietnamplus.vn/article-post272428.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏及夫人开始对俄罗斯进行正式访问
-
-*2026-12-10*
-
-越通社特派记者报道，当地时间12月10日下午，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团抵达莫斯科伏努科沃机场，应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金邀请，开始对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越南国会主席陈青敏及夫人开始对俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272425.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈
-
-*2026-12-11*
-
-越通社特派记者报道，当地时间12月10日下午，俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科主持仪式，欢迎越南国会主席陈青敏和越南高级代表团对俄罗斯进行正式访问。欢迎仪式后，双方举行了会谈。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈](https://zh.vietnamplus.vn/article-post272437.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义
-
-*2026-12-10*
-
-应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏和夫人于12月10日至13日率领越南高级代表团对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义](https://zh.vietnamplus.vn/article-post272434.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南国会主席陈青敏在俄罗斯莫斯科胡志明主席雕像前献花
 
 *2026-12-10*
@@ -110,13 +30,105 @@
 
 
 ---
+## 越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科
+
+*2026-12-10*
+
+12月10日，越共中央总书记、国家主席苏林在河内会见了自12月9日至10日对越南进行正式访问并共同主持越南—俄罗斯经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科](https://zh.vietnamplus.vn/article-post272429.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南2026年国际防务展首次公开展示多款新型武器装备
+
+*2026-12-11*
+
+越南2026年国际防务展展出多款新型武器、技术装备，如越南军队电信集团（Viettel）改进升级的S-125-VT防空导弹系统、该集团生产的“长山”导弹系统、“古螺”导弹系统、越南生产的军用训练巡逻机、越南生产的反无人机自行防空系统样机、越南生产的6x6轮式14座装甲车等。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[越南2026年国际防务展首次公开展示多款新型武器装备](https://zh.vietnamplus.vn/article-post272415.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕
+
+*2026-12-10*
+
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
+
+![APEC 2027：越南提出三大重点优先事项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_05-isom-apec.jpg.avif&q=75)
+
+APEC 2027：越南提出三大重点优先事项
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+> 原文出處：[主题为“和平、友谊、合作共发展”的2026年越南国际防务展隆重开幕](https://zh.vietnamplus.vn/article-post272398.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年越南国际防务展开幕式在河内开幕
+
+*2026-12-10*
+
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[2026年越南国际防务展开幕式在河内开幕](https://zh.vietnamplus.vn/article-post272389.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远
+
+*2026-12-11*
+
+应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏偕夫人率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远](https://zh.vietnamplus.vn/article-post272414.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈
+
+*2026-12-11*
+
+越通社特派记者报道，当地时间12月10日下午，俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科主持仪式，欢迎越南国会主席陈青敏和越南高级代表团对俄罗斯进行正式访问。欢迎仪式后，双方举行了会谈。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈](https://zh.vietnamplus.vn/article-post272437.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
 
 *2026-12-11*
 
 本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
 
-![富国岛：从“玉岛”到国际盛会举办地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75)
+![富国岛：从“玉岛”到国际盛会举办地](https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75)
 
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
@@ -130,13 +142,29 @@
 
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
-![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzSwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
+![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzSwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq/vnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif?w=800&ssl=1&quality=75)
 
 外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
 
 针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
 
 > 原文出處：[越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://zh.vietnamplus.vn/article-post272436.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义
+
+*2026-12-10*
+
+应俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏和夫人于12月10日至13日率领越南高级代表团对俄罗斯进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[俄罗斯驻越大使：越俄议会合作对成功落实高层协议具有重要意义](https://zh.vietnamplus.vn/article-post272434.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -188,29 +216,13 @@
 
 
 ---
-## 2026年前11个月7类商品出口额超过150亿美元
-
-*2026-12-10*
-
-2026年前11个月，越南有7类商品出口额超过150亿美元，合计占出口总额的72.03%。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[2026年前11个月7类商品出口额超过150亿美元](https://zh.vietnamplus.vn/article-post272209.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
 
 *2026-12-10*
 
 12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
 
-![APEC 2027：越南提出三大重点优先事项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_05-isom-apec.jpg.avif&q=75)
+![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=800&ssl=1&quality=75)
 
 APEC 2027：越南提出三大重点优先事项
 
@@ -226,7 +238,7 @@ APEC 2027：越南提出三大重点优先事项
 
 本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-![一周要闻：极端高温来袭 全国用电量连续刷新纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75)
+![一周要闻：极端高温来袭 全国用电量连续刷新纪录](https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ/vnanet-nang-nong-3.jpg.avif?w=800&ssl=1&quality=75)
 
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
@@ -258,7 +270,7 @@ APEC 2027：越南提出三大重点优先事项
 
 越南欢迎并高度评价法国国会通过允许批准《越南与欧盟投资保护协定》的法律草案。
 
-![APEC 2027：越南提出三大重点优先事项](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_05-isom-apec.jpg.avif&q=75)
+![APEC 2027：越南提出三大重点优先事项](https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif?w=800&ssl=1&quality=75)
 
 APEC 2027：越南提出三大重点优先事项
 
@@ -306,7 +318,7 @@ APEC 2027：越南提出三大重点优先事项
 
 当地时间1月7日晚，越南文化体育与旅游部国家旅游局在印度西部马哈拉施特拉邦首府孟买市举办“越南旅游推介会”。
 
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+![曼谷—岘港直达航线开通仪式。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o/vnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif?w=800&ssl=1&quality=75)
 
 泰国国家航空公司正式开通曼谷—岘港直达航线
 
@@ -386,7 +398,7 @@ APEC 2027：越南提出三大重点优先事项
 
 2026年11月17日上午，在赴中国出席第三十三届亚太经合组织（APEC）领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林在深圳市与中共中央总书记、国家主席习近平举行会谈。
 
-![越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif&q=75)
+![越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动](https://i3.wp.com/mediazh.vietnamplus.vn/images/7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB/vnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif?w=800&ssl=1&quality=75)
 
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
@@ -494,7 +506,7 @@ APEC 2027：越南提出三大重点优先事项
 
 胡志明市将2027年确定为“实现突破性、可持续性增长，发挥制度优势，加快创新和数字化转型”之年。全市力争地区生产总值（GRDP）增长10.4%以上，人均GRDP达10561美元。
 
-![璞跃、胡志明市创新创业中心与胡志明市经济大学联合公布了关于在胡志明市筹建亚洲首个应用人工智能卓越中心（AI COE）。图自财政时报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AmCWJURbFqDTuog_zDKl4rktl3yCY62jfNVWdhwoEp7S%2Fimg.jpg.avif&q=75)
+![璞跃、胡志明市创新创业中心与胡志明市经济大学联合公布了关于在胡志明市筹建亚洲首个应用人工智能卓越中心（AI COE）。图自财政时报](https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8AmCWJURbFqDTuog_zDKl4rktl3yCY62jfNVWdhwoEp7S/img.jpg.avif?w=800&ssl=1&quality=75)
 
 在美国举行的“璞跃硅谷十一月峰会”框架内，璞跃（Plug and Play）、胡志明市创新创业中心（SIHUB）与胡志明市经济大学（UEH）联合公布了关于在胡志明市筹建亚洲首个应用人工智能卓越中心（AI COE）的最新进展。在此次峰会上，胡志明市经济大学也正式加入璞跃的全球大学合作伙伴网络。
 
@@ -508,7 +520,7 @@ APEC 2027：越南提出三大重点优先事项
 
 12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
 
-![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es%2Fanh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif&q=75)
+![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://i3.wp.com/mediazh.vietnamplus.vn/images/HpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es/anh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif?w=800&ssl=1&quality=75)
 
 12月11日，越南军队电信工业集团（Viettel）宣布，其刚荣获三项权威国际奖项，包括2025年世界通信奖（World Communication Awards - WCA 2025）的 “人与文化” 和 “增长市场的最佳运营商” 奖项，以及2025年全球电信奖（Global Telecoms Awards - Glotel 2025）的 “最佳数字化转型项目” 奖项。
 
@@ -522,7 +534,7 @@ APEC 2027：越南提出三大重点优先事项
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
-![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw%2Fvnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif&q=75)
+![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif?w=800&ssl=1&quality=75)
 
 12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
 
@@ -578,20 +590,6 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 2026年越南国际防务展开幕式在河内开幕
-
-*2026-12-10*
-
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[2026年越南国际防务展开幕式在河内开幕](https://zh.vietnamplus.vn/article-post272389.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 岘港：美山世界文化遗产古塔群焕发新生
 
 *2026-12-10*
@@ -612,25 +610,11 @@ APEC 2027：越南提出三大重点优先事项
 
 2026年12月9日上午，越共中央总书记、国家主席苏林在河内主持仪式，欢迎塔吉克斯坦共和国总统埃莫马利·拉赫蒙对越南进行正式访问。
 
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75)
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[越共中央总书记、国家主席苏林举行仪式 欢迎塔吉克斯坦总统对越南进行正式访问](https://zh.vietnamplus.vn/article-post272314.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 归仁：国际旅游版图上的“新星”
-
-*2026-12-09*
-
-拥有诗意海滩和丰富的自然潜力，归仁正迅速崛起成为国内外旅游版图上的“新星”。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[归仁：国际旅游版图上的“新星”](https://zh.vietnamplus.vn/article-post272251.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -688,7 +672,7 @@ APEC 2027：越南提出三大重点优先事项
 
 越南旅游推介暨越韩企业对接活动12月7日在韩国首都首尔举行。该活动是在韩国首尔和釜山举办的两场旅游推介与商贸对接系列活动的第一站。
 
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+![曼谷—岘港直达航线开通仪式。图自越通社](https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o/vnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif?w=800&ssl=1&quality=75)
 
 泰国国家航空公司正式开通曼谷—岘港直达航线
 

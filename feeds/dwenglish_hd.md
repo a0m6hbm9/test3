@@ -1,3 +1,13 @@
+## 'American Pie' singer-songwriter Don McLean dies at 81
+
+*2026-12-11*
+
+A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit "American Pie," has died at the age of 81.
+
+> 原文出處：['American Pie' singer-songwriter Don McLean dies at 81](https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu
 
 *2026-12-10*
@@ -185,16 +195,6 @@ Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinsta
 Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
 
 > 原文出處：[How Russia's war against Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## What role did ChatGPT play in Canadian school shooting?
-
-*2026-12-10*
-
-A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.
-
-> 原文出處：[What role did ChatGPT play in Canadian school shooting?](https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

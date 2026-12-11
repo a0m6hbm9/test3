@@ -124,34 +124,6 @@
 
 
 ---
-## Abang Johari mahu Sibu jadi ‘Ang Mo Kio’ Sarawak - TVS
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-4-2.png&q=75)
-
-SIBU, 10 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mahu melihat Sibu melalui transformasi pembangunan bandar yang lebih terancang, dengan menjadikan Ang Mo Kio di Singapura sebagai antara model rujukan.
-
-Beliau berkata, kerajaan Sarawak telah melantik perunding antarabangsa, Ramboll, untuk meneliti perancangan pembangunan Sibu, termasuk aspek pengurusan air dan sistem saliran bagi menangani cabaran kawasan bandar yang berisiko mengalami masalah banjir.
-
-Menurutnya, pengalaman pembangunan Ang Mo Kio yang dahulunya merupakan kawasan berpaya menunjukkan bagaimana perancangan serta pengurusan air yang berkesan mampu mengubah sesuatu kawasan menjadi persekitaran bandar yang lebih tersusun.
-
-“Ang Mo Kio dahulunya merupakan kawasan berpaya, sama seperti Sibu. Namun, menerusi perancangan dan pengurusan air yang baik, kawasan itu berjaya dibangunkan.
-
-“Ramboll yang bertanggungjawab membantu kerajaan Singapura menguruskan air melalui pendekatan baharu,” katanya ketika berucap pada majlis ‘A Night With YAB Premier’ Together For A Prosperous Future, di sini malam tadi.
-
-Beliau menjelaskan antara pendekatan yang digunakan ialah konsep kolam takungan kering yang boleh berfungsi sebagai kawasan rekreasi ketika cuaca kering sebelum digunakan untuk menampung air ketika musim hujan.
-
-Justeru, Abang Johari mahu melihat pendekatan seumpama itu diterapkan dalam perancangan pembangunan Sibu, termasuk kemungkinan mewujudkan tasik dan terusan bagi mencantikkan landskap bandar serta menjadi tarikan pelancongan baharu dengan mengambil contoh di Amsterdam, Belanda.
-
-“Saya mahu melihat Sibu menjadi Ang Mo Kio baharu di Sarawak. Jika boleh, kita wujudkan tasik dan terusan supaya Sibu dapat dibangunkan seperti Amsterdam serta menjadi tarikan kepada pelancong. Mi kampua pun jadi laku,” katanya.
-
-Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyeluruh serta kerjasama semua pihak bagi memastikan pembangunan yang dilaksanakan dapat memenuhi keperluan penduduk dan meningkatkan kualiti persekitaran bandar. – TVS
-
-> 原文出處：[Abang Johari mahu Sibu jadi ‘Ang Mo Kio’ Sarawak - TVS](https://www.tvsarawak.my/2026/12/10/abang-johari-mahu-sibu-jadi-ang-mo-kio-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
 
 *2026-12-10*
@@ -169,6 +141,42 @@ Jelasnya, usaha mentransformasikan Sibu memerlukan perancangan induk yang menyel
 因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
 
 > 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
+
+*2026-12-10*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-10T202644.105.jpg?w=1200&ssl=1&quality=75)
+
+KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 4.49 petang.
+
+Pasukan dari Balai Bomba dan Penyelamat (BBP) Padungan tiba di lokasi lima minit kemudian dengan bantuan BBP Batu Lintang.
+
+“Setibanya di lokasi, anggota mendapati asap tebal keluar dari tingkat 12 hotel berkenaan sebelum pemeriksaan mengesahkan kebakaran melibatkan sebuah bilik ubah suai berukuran 30 x 20 kaki persegi,” menurut kenyataan itu.
+
+Kebakaran memusnahkan sepenuhnya bilik berkenaan yang menyimpan gulungan karpet.
+
+Pasukan bomba menjalankan operasi pemadaman menggunakan dua aliran hos sepanjang 100 kaki dengan dua nozel menerusi sistem wet riser bangunan.
+
+Sistem smoke spill turut berfungsi mengeluarkan asap yang terperangkap di dalam bangunan, selain anggota membuat bukaan pada tingkap bilik terbabit bagi membantu pengeluaran asap.
+
+Kebakaran berjaya dikawal pada jam 5.15 petang sebelum dipadamkan sepenuhnya.
+
+Dalam operasi sama, pasukan Tindakan Kecemasan (ERT) hotel bersama anggota bomba turut membantu memindahkan penghuni hotel ke kawasan selamat bagi memastikan keselamatan mereka.
+
+Operasi melibatkan seramai 16 anggota dengan kekuatan dua jentera Fire Rescue Tender (FRT), sebuah EMRS dan sebuah kenderaan pacuan empat roda Hilux.
+
+Polis Diraja Malaysia (PDRM) turut membantu dengan tujuh anggota.
+
+Operasi ditamatkan sepenuhnya pada jam 6.40 petang selepas keadaan disahkan selamat.
+
+Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
+
+> 原文出處：[Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS](https://www.tvsarawak.my/2026/12/10/kebakaran-bilik-ubah-suai-hotel-pullman-berjaya-dipadamkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -270,36 +278,26 @@ Bagi Leonard, langkah ke arena politik bukan sekadar peralihan daripada satu jaw
 
 
 ---
-## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
+## Dewan Negara: Kerajaan giat kaji pencen sosial semua warga emas susulan populasi cecah 4.2 juta - TVS
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T202644.105.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/hands-of-senior-man-2025-03-08-09-10-33-utc-scaled-e1791534800462.jpg?w=1200&ssl=1&quality=75)
 
-KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
+KUALA LUMPUR, 10 Dis: Kerajaan menerusi kini giat mengkaji kebolehlaksanaan pemberian pencen sosial kepada semua warga emas berumur 60 tahun ke atas sebagai persediaan menghadapi peningkatan populasi golongan itu yang mencecah 4.2 juta orang atau 12.3 peratus pada 2026.
 
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 4.49 petang.
+Timbalan Menteri Pembangunan Wanita, Keluarga dan Masyarakat, Lim Hui Ying berkata, inisiatif kajian menerusi Kementerian Kewangan itu merupakan antara agenda utama di bawah Pelan Tindakan Warga Emas Negara (PTWEN) 2026-2030 yang telah dilancarkan pada Oktober 2025.
 
-Pasukan dari Balai Bomba dan Penyelamat (BBP) Padungan tiba di lokasi lima minit kemudian dengan bantuan BBP Batu Lintang.
+“Kajian ini penting bagi menilai kemampuan fiskal, mekanisme pembiayaan serta kemapanan pelaksanaannya dalam jangka panjang.
 
-“Setibanya di lokasi, anggota mendapati asap tebal keluar dari tingkat 12 hotel berkenaan sebelum pemeriksaan mengesahkan kebakaran melibatkan sebuah bilik ubah suai berukuran 30 x 20 kaki persegi,” menurut kenyataan itu.
+“Perkembangan (peningkatan populasi) ini menuntut pendekatan perlindungan sosial yang lebih menyeluruh khususnya dalam menangani risiko kemiskinan hari tua, ketidakcukupan pendapatan persaraan, peningkatan keperluan penjagaan serta kebergantungan kepada ahli keluarga,” katanya di Dewan Negara, hari ini.
 
-Kebakaran memusnahkan sepenuhnya bilik berkenaan yang menyimpan gulungan karpet.
+Beliau menjawab soalan Senator Che Alias Hamid mengenai tahap kesiapsiagaan sistem perlindungan sosial kerajaan menghadapi peningkatan populasi warga emas.
 
-Pasukan bomba menjalankan operasi pemadaman menggunakan dua aliran hos sepanjang 100 kaki dengan dua nozel menerusi sistem wet riser bangunan.
+Menurut Hui Ying, buat masa ini Jabatan Kebajikan Masyarakat (JKM) menyediakan bantuan warga emas sebanyak RM600 sebulan kepada individu yang layak bagi menampung keperluan asas kehidupan.
 
-Sistem smoke spill turut berfungsi mengeluarkan asap yang terperangkap di dalam bangunan, selain anggota membuat bukaan pada tingkap bilik terbabit bagi membantu pengeluaran asap.
+Komitmen itu jelas beliau turut diperkukuh menerusi Belanjawan 2027 yang memperuntukkan RM1.3 bilion bagi skim bantuan tersebut dan dijangka memanfaatkan hampir 200,000 penerima.
 
-Kebakaran berjaya dikawal pada jam 5.15 petang sebelum dipadamkan sepenuhnya.
+“Selain itu, sebanyak 218 Pusat Aktiviti Warga Emas (PAWE) beroperasi di seluruh negara setakat Oktober 2026 dengan keahlian melebihi 50,000 orang sebagai pusat sokongan komuniti dan pembelajaran sepanjang hayat,” katanya.-TVS.
 
-Dalam operasi sama, pasukan Tindakan Kecemasan (ERT) hotel bersama anggota bomba turut membantu memindahkan penghuni hotel ke kawasan selamat bagi memastikan keselamatan mereka.
-
-Operasi melibatkan seramai 16 anggota dengan kekuatan dua jentera Fire Rescue Tender (FRT), sebuah EMRS dan sebuah kenderaan pacuan empat roda Hilux.
-
-Polis Diraja Malaysia (PDRM) turut membantu dengan tujuh anggota.
-
-Operasi ditamatkan sepenuhnya pada jam 6.40 petang selepas keadaan disahkan selamat.
-
-Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
-
-> 原文出處：[Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS](https://www.tvsarawak.my/2026/12/10/kebakaran-bilik-ubah-suai-hotel-pullman-berjaya-dipadamkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Dewan Negara: Kerajaan giat kaji pencen sosial semua warga emas susulan populasi cecah 4.2 juta - TVS](https://www.tvsarawak.my/2026/12/10/dewan-negara-kerajaan-giat-kaji-pencen-sosial-semua-warga-emas-susulan-populasi-cecah-4-2-juta/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

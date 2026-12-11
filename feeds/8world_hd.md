@@ -24,8 +24,6 @@
 
 ![外交部长维文医生今起访问芬兰和挪威](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fscreenshot-2026-02-27-123000.png%3Fitok%3Dtua-4p_T&q=75)
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[维文芬兰会晤三国外长 强调保持合作重要性](https://www.8world.com/singapore/vivian-met-fms-of-finland-jordan-hungary-3366701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -66,8 +64,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 协会目前也在招聘野生动物救援员，有意者可通过网站申请。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[佳节期间人手不足 ACRES本月野生动物救援或有延误](https://www.8world.com/singapore/acres-wildlife-rescue-december-delays-3366601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -100,8 +96,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 
 新设施也将采用液冷技术，有效处理高密度人工智能运算系统产生的热量，同时提高能源使用效率。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[冬海集团斥资逾12亿元在裕廊岛设AI数据中心](https://www.8world.com/singapore/sea-to-invest-billions-in-ai-data-centre-3366621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -111,8 +105,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 *2026-12-11*
 
 两家在本地挂牌的棕榈油生产商布米达马农业和金光农业先后披露，国家环境局向公司发出进一步调查通知，其中布米达马农业仍有部分文件和资料尚未提交。 布米达马农业（Bumitama Agri）今天（10日）发布公告向股东交代说，公司前天（8日）接获环境局的通知，指当局正在调查公司是否触犯了《跨境烟霾污染法令》下的三项罪行。 这些罪行分别是： 1）公司是否在境外从事导致林火的行为，或纵容他人从事这类行为，以致国内出现烟霾污染， 2）是否在无正当理由情况下，拒绝根据法令提供文件或信息，以及 3）妨碍授权官员履行法令下的职责。 布米达马农业透露，环境局在审查公司11月2日就早前通知所提交的回复后，指出公司仍有部分文件和资料尚未提交。环境局因此要求公司在12月18日之前提交这些文件和资料。 金光农业（Golden Agri-Resources）则在星期一（7日）发布公告说，旗下子公司Golden Agri International于本月5日接获环境局有关类似调查的进一步通知。 布米达马农业和金光农业旗下子公司是在今年10月接获环境局法定通知的十家本地企业中的两家。 《8视界新闻网》早前报道 ，国家环境局根据《跨境烟霾污染法令》第10条文，向有关企业发出法定通知，要求它们提供资料，以配合调查。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[两家棕榈油公司先后披露 接获环境局进一步调查通知](https://www.8world.com/singapore/nea-investigating-possible-haze-related-offences-3366591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -125,8 +117,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2Fcapture_0_6.png%3Fitok%3DBweQhtjp&q=75)
 
 餐饮营运平台Atlas Kitchen遭入侵，导致74家餐饮业者的34万名顾客个人资料及订单详情外泄。 《8视界新闻网》早前报道 ，Atlas Kitchen的系统是在11月27日至28日遭骇客入侵。 Atlas Kitchen今天（10日）答复亚洲新闻台CNA询问表示，有未经授权的人士取得平台的访问凭证，并在上个月27日和28日获取食客的订单记录。 外泄的资料包括食客的姓名、电邮地址、手机号码、付款方式以及订餐日期、餐点、消费金额和订单备注等，但不包括银行卡号码、银行账户资料或密码。 公司表示，受影响的订单记录包括过去以及未来的新订单。不过公司至今都没有接获任何食客因为这起事件而蒙受金钱损失的通报，也未发现外泄资料被公开或兜售。 公司也说，有数百家餐饮业者使用公司的平台，不过并非所有使用公司平台的餐饮业者都受到影响。受影响的都是在新加坡营运的商家。 一些受影响的商家包括Khao, Jett Barbecue, Epikebabs以及Dame Museum Cafe. Atlas Kitchen是在11月27日发现平台出现可疑活动，随即阻断相关的访问权限，同时在隔天撤销所有的访问令牌(Access Token)。 直到12月1日深夜，公司接获商家通报，指有食客收到含有真实订单资料的诈骗信息，公司才确认个资外泄。 公司在隔天凌晨，向约1700名食客发出诈骗警告，并联络受影响的商家。同时也通报个人资料保护委员会（PDPC）。 公司也在本月4日向委员会提交详细报告，并在昨天（9日）代表提出要求的商家通知受影响的食客。 目前，公司已经委任独立网络安全公司展开调查，同时加强平台的访问管控。 公司也提醒食客，即使收到的信息含有真实的订单详情，也应保持警惕，尤其是当对方要求付款或缴付订金时，应直接向商家核实。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[餐饮管理平台Atlas Kitchen遭入侵 约34万食客个资外泄](https://www.8world.com/singapore/atlas-kitchen-data-breach-3366476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -153,8 +143,6 @@ The group handled more than 16,000 calls and rescued more than 3,800 animals las
 使用没有保险保障的机动车辆，则可被判罚款最高1000元、监禁最长三个月，或两者兼施。
 
 陆交局表示，将继续保障所有道路使用者的安全。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[涉嫌11次驾驶已注销车辆上路 36岁男子面对33项控状](https://www.8world.com/singapore/man-charged-using-deregistered-vehicle-11-times-3366511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -220,8 +208,6 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 
 尽管工作和家庭事务繁忙，她仍无意停止义工服务，将继续和义工伙伴在星期六晚上走访露宿者。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[房地产经纪每周夜访露宿者 与团队五年助约30人安家](https://www.8world.com/singapore/singapore-property-agent-helps-rough-sleepers-find-homes-3366471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -231,8 +217,6 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 *2026-12-11*
 
 圣诞节脚步渐近，本地又添一个感受佳节气氛的好去处。世界圣诞市集今年首次移师福康宁公园，一棵近12米高的活圣诞树今晚（10日）正式亮灯。据主办方称，这是本地今年圣诞节在户外展出的最高活圣诞树。 亮灯仪式在晚上7点半举行，由42名乐手组成的圣伯特理中学校友乐团现场演奏圣诞乐曲，为市集拉开序幕。 有公众在网上看到这场圣诞活动后，约上朋友一起到场。 “我很喜欢圣诞节，今年可以和他们一起来很开心。” 这名公众看到活动信息后，认为与其让两名孩子在家里玩，不如带他们来看圣诞树。 他说，在这里不易看到这样的活动，觉得活动很温馨。 有公众三代同堂一起到场感染圣诞气氛，还带着自己的宠物狗同行。 这名公众说，他们一家人每年都会相约一起参与圣诞市集，并拍下合照。 也有公众表示，很高兴能在这里看到真的圣诞树，省下了出国的机票钱。 他也说，靠近圣诞树的时候，确实闻到圣诞树的味道。 今年的世界圣诞市集分为三个主题区，除了设有巨型胡桃夹子、发光驯鹿等巨型圣诞装饰让公众留影打卡，也有各国美食和节庆礼品摊位，并举办现场音乐表演，以及圣诞花环和香薰蜡烛制作等活动。小朋友也可在周末同圣诞老人见面。 主办方也在今晚启动一项获公益金支持的慈善筹款活动，希望为社区联系站加强版计划（ComLink+）下的低收入育儿家庭筹募10万元。 除了邀请低收入家庭出席今晚的开幕活动，主办方也将在市集举行期间的周末，邀请这些家庭到场感受佳节气氛。 为期25天的圣诞市集将持续到明年1月3日，公众可免费入场。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[近12米高活圣诞树亮灯 福康宁公园洋溢佳节气息](https://www.8world.com/singapore/fort-canning-christmas-market-3366461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -247,8 +231,6 @@ CNA随行采访当晚，探访活动持续到星期天凌晨。Agnes准备回家
 一名中国籍男子早前在飞往新加坡的航班上，偷走另一名乘客的信用卡，抵达樟宜机场后被捕。鉴于男子身患末期癌症，预期寿命只剩下六个月至一年，控方促请法庭基于人道主义考量从宽量刑，男子最终被判坐牢两个月。 根据亚洲新闻网CNA报道，59岁的中国籍被告Dong Bangjun今天（10日）承认一项偷窃罪名。案情显示，被告在今年10月12日搭乘越捷航空(VietJet Airlines) VJ813航班，从越南胡志明市飞往新加坡。 在早上9点左右，被告离开座位，并打开座位上方的行李舱，翻找其他乘客的行李，企图寻找值钱物品。最终他从一名法国籍乘客的黑色背包中，取走一张法国储蓄银行信用卡。他计划用这张信用卡来支付在新加坡的个人开销。 客机随后在当天早上10点30分左右抵达樟宜机场第四搭客大厦。机场人员搜查被告的随身物品时，发现有关信用卡。被告起初还声称他是在胡志明市机场发现这张信用卡，不过最终还是承认信用卡是偷来的。他随后被逮捕。
 
 控方指出，机上偷窃案如果经过审讯后定罪，量刑起点为九个月监禁。不过，被告患有影响颈部淋巴结的末期癌症，预期寿命只剩六个月至一年。 控方说，根据公认的法律原则，如果罪犯患有末期疾病，法庭可以在特殊情况下，基于人道主义的考量，网开一面，从宽量刑。 被告早前在求情时则表示，自己的颈部已经无法自由活动，进食也面对困难。他说已经意识到自己犯下的错，并希望可以尽快回国接受治疗。 法官最终同意控方的量刑建议，判处被告坐牢两个月。 被告闻判后，通过华语通译员向法官道谢说：“谢谢你救了我。” 被告自10月12日被捕后，因无法满足保释条件，一直被还押。法庭判处的刑期相当于他已被还押的时间。 另外，警方也在案发当天逮捕另一名54岁的中国籍男子Shu Zaijun。他在被告犯案前约半小时，偷走另一名乘客的两张转账卡，并在本月较早时认罪，被判坐牢六个月。 法庭并未披露两人是否联手犯案。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[末期癌症男机上偷窃获法外开恩 监两个月向法官道谢](https://www.8world.com/singapore/terminally-ill-man-jail-term-for-stealing-3366441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -273,8 +255,6 @@ Centurion也为客工举办体育比赛、社交活动和技能培训工作坊�
 帝马合伙人创始人蔡秉轩表示，客工熟悉工作场所、客户和设备，也积累了丰富的专业技术知识，这些都是公司不愿失去的。
 
 “事实上，要重新培养具备这些技能的员工，所需的成本远高于我们目前为客工所投入的成本。”
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[让客工共享企业盈利 帝马合伙人推出盈利分享计划](https://www.8world.com/singapore/timah-profit-sharing-3366366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -305,8 +285,6 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 一名38岁女摩托车骑士在意识清醒的情况下送院。这名骑士也正协助警方调查。案件仍在调查中。
 
 民防部队受询时表示，一人被送往新加坡中央医院。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[亚逸拉惹快速公路汽车摩托车相撞 38岁女骑士送院](https://www.8world.com/singapore/aye-car-motorcycle-accident-female-rider-hospital-3366426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -348,9 +326,31 @@ Police said a 38-year-old female motorcyclist was taken to hospital conscious, a
 
 如果公众发现可疑的雇佣活动，或知道有个人或雇主违反《雇用外来人力法令》，应通过人力部的电子服务网站进行举报。所有信息都将严格保密。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[涉嫌非法引进客工并收取回扣 一名工程公司前董事被控](https://www.8world.com/singapore/former-company-director-charged-with-illegal-labour-importation-and-3366431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 黄仁勋再赴国会听证 为国家安全问题判断失误道歉
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t220157z_1842109335_rc295pa8ztds_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D6naKwPtM&q=75)
+
+黄仁勋再次回到国会，出席闭门听证会。（图：路透社）
+
+英伟达首席执行官黄仁勋10日再次到美国国会出席闭门听证会，为国家安全判断失误道歉。
+
+黄仁勋承认与被指是中国间谍的女商人黄乐发生婚外情，并在访华期间不当使用个人设备，称绝不再犯。
+
+英伟达此前披露，当局正调查公司晶片流入中国事件；公司也面临多起官司和潜在巨额罚款。
+
+Nvidia's Jensen Huang returns to Parliament hearing, apologises for misjudgement on national security
+
+Nvidia chief executive Jensen Huang attended another closed-door hearing at the US Parliament on the 10th, apologising for misjudgement on national security. Huang admitted to an extramarital affair with businesswoman Huang Le, who has been accused of being a Chinese spy, and to improperly using personal devices during a visit to China, saying he would never do so again. Nvidia had earlier disclosed that authorities were investigating the flow of the company's chips into China; the company is also facing multiple lawsuits and potentially hefty fines.
+
+深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
+
+> 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -371,8 +371,6 @@ Donald Trump blames Fed rate hikes for US stock plunge, calls interest rate poli
 US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federal Reserve for raising interest rates. He said the Fed’s policies had caused the market to fall by more than 1,500 points and wiped out US$230 billion in market value, and criticised its interest rate policy as “crazy”. Donald Trump also criticised Fed chair Warsh for not standing up to the board, and said rate cuts could save money, stimulate the property market and help repay debt.
 
 美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -396,8 +394,6 @@ US President Donald Trump confirmed that the United States will extend its trade
 
 美国将延长同中国的贸易休战协议。美国总统特朗普是在答复媒体询问时，证实这点。二十国集团峰会定下个星期一（14日）到星期二（15日），在佛罗里达州举行。预料，到时特朗普和中国国家主席习近平将在场边，举行两人今年来的第四次会晤，预计将讨论延长下个月10日到期的贸易休战协议。有关协议把美国对华新增关税上限设在20%。如果协议失效，新增税率可能上升到40%。此外，双方也同意探讨互相削减各自价值约300亿美元的非战略性商品关税。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[美国将延长同中国贸易休战协议](https://www.8world.com/world/trump-says-us-will-extend-trade-truce-with-china-3366676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -405,8 +401,6 @@ US President Donald Trump confirmed that the United States will extend its trade
 ## 以色列新政府通过国会信任投票 艾森科特任总理
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 以色列新一届政府通过国会信任投票，前国防军总参谋长艾森科特（Gadi Eisenkot）出任总理。 国会是以58票支持、50票反对、11票弃权，通过对艾森科特组建的政府的信任投票。这意味着，以色列在位最久的前总理内坦亚胡（Benjamin Netanyahu）累计超过18年的执政生涯宣告结束。 66岁的艾森科特随即宣誓就任第15任总理。他早前在国会上表示，有别于前任政府，以色列政府即将开启新篇章，并将以行动让全世界盟友来评判他们。 内坦亚胡表示，无论身在何处，他和利库德集团（Likud party）将继续成为国会坚定的反对党。 较早前，一直支持内坦亚胡的美国总统特朗普表示，相信艾森科特会胜任。 巴勒斯坦总统阿巴斯（Mahmoud Abbas）说，巴勒斯坦权力机构准备同任何致力于落实卡萨和平计划的以色列政府合作。 以色列是在今年10月27日，举行自2023年10月7日、巴勒斯坦武装组织哈马斯突袭以色列，引发新一轮以巴冲突以来的首次议会选举。 艾森科特领导的正直党（Yashar）阵营和以内坦亚胡为首的阵营，都没有赢得足以单独组阁的多数议席。 以色列总统赫尔佐格（Isaac Herzog）决定让艾森科特筹组政府 。艾森科特最终同中间派、右翼和左翼政党组建少数派政府。
 
@@ -444,8 +438,6 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 
 他表示，初步报告显示有人伤亡，但具体人数仍在核实。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[沙特地标建筑遭胡塞武装袭击后 联军空袭也门多地](https://www.8world.com/world/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack-3366631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -459,8 +451,6 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 医生检查发现，少女的胃里竟然有一部手机。（图：NDTV）
 
 印度北方邦（Uttar Pradesh）一名15岁少女偷偷与男友通电话时，母亲突然走进房间。少女担心手机被发现后遭没收，情急之下竟吞下整部按键式手机，随后因腹痛难忍送院接受手术。 印度新德里电视台（NDTV）报道，这起事件于星期天（6日）发生在北方邦戈勒克布尔（Gorakhpur）。 少女与同村一名男生交往，平时通过手机保持联系。事发当天早上，少女外出与男友见面。当地居民称，两人当天在一座寺庙举行婚礼。 少女的母亲得知消息后，四处寻找女儿，最终说服她回家。 当天傍晚，少女在房内偷偷与男友通电话时，母亲突然走进房间。少女担心手机被没收，情急之下竟将手机吞下。 少女随后出现腹痛症状，起初自行服药，但疼痛不但没有缓解，反而越来越剧烈。在母亲追问下，她才坦承自己吞下了手机。 家人担心少女的身体状况，于隔天（7日）早上将她送院检查。 医生通过X光检查，发现少女胃里有一部手机，随即于当天傍晚为她进行紧急手术，成功取出手机。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[怕母亲发现与男友通话 印度少女竟吞下手机](https://www.8world.com/world/india-teen-swallows-mobile-phone-3366626)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -487,8 +477,6 @@ The Saudi-led coalition reportedly launched large-scale air strikes across multi
 两个组织均声称曾访问雀巢的内部用户名录，其中包含员工及客户的资料。
 
 两个组织也公开了部分文件样本，内容包括姓名、电邮地址及职位等，似乎与雀巢员工有关。不过，彭博社无法独立核实黑客组织的说法。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[早前遭索约1亿新元赎金 雀巢证实数据泄露](https://www.8world.com/world/nestle-hacked-3366616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -519,8 +507,6 @@ South Korea's Parliament voted to impeach Supreme Court chief Cho Hee-dae, makin
 弹劾内容包括最高法院没有在前总统尹锡悦宣布戒严期间采取行动捍卫司法权。
 
 这是韩国现代史上首次有最高法院院长遭弹劾。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[韩国国会通过弹劾最高法院院长曹喜大](https://www.8world.com/world/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases-3366596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -554,8 +540,6 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 
 普京也再次呼吁乌克兰总统泽连斯基前往莫斯科，就结束俄乌战争举行直接会谈。不过，泽连斯基在这之前已多次拒绝在莫斯科举行会谈。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://www.8world.com/world/putin-holds-his-annual-end-of-year-press-conference-in-moscow-3366546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -585,8 +569,6 @@ Putin refused to set a timeline for ending the Russia-Ukraine war and vowed to s
 梁杰财于上月 25 日在纽约布鲁克林一个地铁站内遭三名未成年人围殴，头部严重受伤，经抢救后于本月 4 日不治身亡。
 
 检方已将两名分别为 17 岁和 13 岁的涉案少年的控状升级为二级谋杀罪，另一名 15 岁涉案少女面对的控状则降为轻罪，包括企图袭击、三级威胁及盗窃服务罪。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://www.8world.com/world/jacky-liangs-family-struggling-to-accept-his-death-3366416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -620,15 +602,13 @@ A survey showed that about 80 per cent of large enterprises believe AI is streng
 
 这项调查在今年8月进行，接受调查的是来自14个国家、年营收超过10亿美元企业的1050名网络安全主管。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[调查：八成大型企业认为AI助长黑客攻击 仅一成用先进AI强化网络防御](https://www.8world.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-3366406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 黄仁勋今天第三度接受美国国会议员质询
 
-*2026-12-10*
+*2026-12-11*
 
 英伟达首席执行官黄仁勋10日将第三度接受美国国会议员质询。
 
@@ -650,6 +630,10 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 委员会主要关注国家安全事务，黄仁勋预计将继续面对有关敏感技术外流和国家安全风险的质询。
 
+黄仁勋再赴国会听证 为国家安全问题判断失误道歉
+
+![黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t220157z_1842109335_rc295pa8ztds_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D6naKwPtM&q=75)
+
 黄仁勋再赴国会作证 美国聚焦先进晶片流入中国
 
 ![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
@@ -658,57 +642,9 @@ Nvidia CEO Jensen Huang will face questioning from US Parliament lawmakers for t
 
 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
 
-![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
-
-黄仁勋为何只领1美元年薪？专家：旨在安抚市场
-
-![黄仁勋为何只领1美元年薪？专家：旨在安抚市场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F000_d7rn6zt.jpg%3Fitok%3Dni5itLMQ&q=75)
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
+![被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3D3mvAJl8W&q=75)
 
 > 原文出處：[黄仁勋今天第三度接受美国国会议员质询](https://www.8world.com/world/embattled-nvidia-ceo-jensen-huang-faces-new-congress-grilling-3366321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 被指联手新加坡超速国际走私晶片 中国商人曾卖内衣
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Funtitled_design.jpg%3Fitok%3DTLk8Fi3y&q=75)
-
-中国公民邵书伟（左）涉嫌协调将英伟达晶片非法运往中国。（图：美国司法部）
-
-早前被美国指控与总部设在新加坡的超速国际（ Megaspeed ）联手，将搭载英伟达晶片的伺服器转运到中国的中国商人邵树伟，在带领家族企业进军人工智能领域之前，曾涉足内衣生意，也曾两度当选地方人大代表。
-
-彭博社引述知情人士和企业登记记录报道，邵树伟是江苏利通电子股份有限公司（ Lettall Electronics ）的董事长，持有公司略超过三分之一的股份，价值约 12 亿美元（约 15 亿新元）。
-
-据中国企业信息查询平台天眼查的资料，邵树伟出生于 1974 年，职业生涯始于一家电池公司，之后陆续涉足海南一家投资公司、江苏一家劳务外包公司，以及山东一家内衣店。
-
-数据显示，邵树伟曾与中国 20 多家公司有关联，其中超过一半已倒闭。
-
-根据公司披露的资料，邵树伟在出任由家族控制的利通电子董事长后，曾两度当选江苏省宜兴市人大代表。
-
-利通电子今天（ 10 日）在与投资者举行的电话会议上表示，公司所有业务一直遵守适用法律，管理团队也正常运作。
-
-公司也表示，邵树伟不排除采取法律行动维护自身权益。
-
-在邵树伟于 2023 年开始进军人工智能市场之前，利通电子已从事显示组件制造业务超过 20 年。
-
-公司在 2025 年年报中表示，已与英伟达建立战略合作伙伴关系，在中国和东南亚提供相当于数千块英伟达高端图形处理器（ GPU ）的算力。
-
-新传媒亚洲新闻台 CNA 早前的调查发现 ，邵树伟曾担任利通电子旗下新加坡子公司利通控股的董事，直到去年 11 月卸任。
-
-彭博社报道，有关晶片涉嫌被违规转运至中国的新披露细节，使英伟达在防止受出口管制产品非法流入中国方面面临更大压力。
-
-英伟达在本案中并未被指控有任何不当行为，也未回应有关公司与利通电子关系的询问。
-
-美国司法部前天（ 8 日）公布的起诉书指控，邵树伟代表超速国际，为采购搭载英伟达晶片的伺服器提供融资，并协调将这些伺服器转运至中国。
-
-不过， 超速国际昨天（ 9 日）发表声明 ，强调邵树伟从未受雇于公司，公司也从未授权他代表公司行事。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
-> 原文出處：[被指联手新加坡超速国际走私晶片 中国商人曾卖内衣](https://www.8world.com/world/chinese-executive-charged-by-us-sold-underwear-before-chips-3366311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -731,8 +667,6 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -761,8 +695,6 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -796,23 +728,19 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 欧冠：西班牙皇家马德里队提前报到16强
 
-*2026-12-11*
+*2026-12-10*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -826,15 +754,13 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 羽联年终总决赛：周天成逆转击败男单头号种子波波夫
 
-*2026-12-11*
+*2026-12-10*
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
@@ -863,8 +789,6 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 BWF World Tour Finals
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -902,8 +826,6 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -928,8 +850,6 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -944,8 +864,6 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -957,8 +875,6 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
-
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -992,8 +908,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1010,125 +924,73 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-![以色列新政府通过国会信任投票 艾森科特任总理](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2Fscreenshot_2026-11-08_063603.png%3Fitok%3Dhz5RCN0h&q=75)
-
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
+## 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
-*2026-12-10*
+*2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
-Google昨天（9日）公布2026年新加坡年度热搜榜单，“年度话题人物”排行榜中，凭中国古装剧《逐玉》人气飙升的男星张凌赫，虽然只排在第5名，却是前10名中唯一上榜的演员！
+今年刷社交媒体时，你是不是也被亲友登上迪士尼游轮的打卡照洗版？除了出海与最爱的迪士尼人物度假，你是否也加入抢购演唱会门票、打卡梦幻花市的行列？
 
-榜单冠军由英伟达（NVIDIA）执行长黄仁勋（Jensen Huang）夺下。除了AI热潮，他今年也因婚外情相关报道成为舆论焦点。与他一同卷入风波的黄乐也上榜排在第4。
+Google前天（9日）公布2026年Year in Search搜索排行榜，其中“生活热搜榜”（Local City Buzz）揭晓今年搜索热度最高的生活话题。
 
-中国电视剧在新加坡的关注度明显上升 ，今年与韩剧一同成为本地观众热衷的娱乐内容。其中，《逐玉》登上年度热门电视剧榜第2名，也带动男主角张凌赫的搜索热度，让他成功跻身年度话题人物前5名。
+迪士尼游轮力压一众国际巨星登顶，美国流行天王Bruno Mars的新加坡演唱会及CJ Hendry花市分别位居第2和第3。
 
-今年两大国际体育盛事——2026年 世界杯 （FIFA World Cup 2026）和2026年冬季奥运会（2026 Winter Olympics）备受瞩目，不仅包办Google年度整体热搜榜、国际活动及体育话题榜的前2名，也带动体育明星的搜索热度。
+纵观十大榜单，本地演唱会独占4席，音乐剧也抢下2席，凸显新加坡作为亚洲娱乐重镇的魅力。从追星、追寻童年回忆的游轮到打卡网红热点，今年的榜单“体验感”十足，反映国人对精彩生活体验的热情！
 
-Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及Harry Kane，6位体育明星不仅打入“话题人物”前10名，同时跻身“年度运动员”热搜榜。
+迪士尼的童话魔力果然势不可挡！亚洲首艘迪士尼游轮 Disney Adventure （迪士尼探险号）于3月10日从新加坡启航。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang_02.jpg%3Fitok%3D7qDeQ6YV&q=75)
+这艘可容纳约6700名乘客的海上乐园，设有7大主题区域，从海上过山车、主题餐厅到精彩舞台表演，让大小朋友沉浸在迪士尼的奇幻世界里。
 
-英伟达执行长黄仁勋登上榜首！除了AI热潮，他今年也因涉及婚外情的报道成为舆论焦点。有关报道涉及他与中国女商人黄乐的关系，以及随之而来的美国国家安全争议，但相关指控仍有待证实。他也登上“年度整体热搜榜”第8名，以及“国际新闻”热搜榜第3。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bruno-mars.jpeg%3Fitok%3DPMcnAW3x&q=75)
 
-挪威足球巨星Erling Haaland排名第2，同时称霸“年度运动员”热搜榜！效力英超曼城的他，凭借球场表现及2026年 世界杯 相关话题持续吸引球迷关注。
+人还没来，热度已经爆表！美国流行天王 Bruno Mars 今年8月宣布，将于2027年4月在 新加坡国家体育场举行4场“The Romantic Tour”巡回演唱会 ，并与音乐搭档Anderson .Paak以组合Silk Sonic的形式同台演出。明年才开唱，今年已冲上热搜亚军！
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_erling-haaland-jude-bellingham_01.jpg%3Fitok%3DDOuQHY5x&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_cj-henry-flower-market-singapore.jpg%3Fitok%3DB_HJAiR5&q=75)
 
-英格兰足球明星Jude Bellingham排名第3，同时在“年度运动员”热搜榜位居第2。效力皇家马德里的他，球会及国家队的表现备受关注，名字也登上“年度体育话题”热搜榜第8名。
+（图：CJ Hendry Flower Market）
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-alice-huang_02.jpg%3Fitok%3DK5A0qdcd&q=75)
+今年最夯的花市，卖的竟然不是真花！澳大利亚艺术家CJ Hendry打造的 沉浸式花市6月登陆滨海湾花园 ，展开东南亚首秀。色彩缤纷的毛绒花朵，加上以新加坡国花等本地植物为灵感的限定款，掀起另类“采花”打卡热潮。
 
-黄乐排名第4，同时登上“年度国际新闻”热搜榜第8名。她因与黄仁勋有关的婚外情报道受到关注，相关报道也涉及美国国家安全调查争议。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_zhang-linghe_01.jpg%3Fitok%3DZAGO9ysH&q=75)
+韩国天团 BTS 将于12月17日、19日、20日和22日嗨翻国家体育场，演出门票全数售罄，配合演唱会推出的全岛主题活动，更让 狮城掀起紫色旋风 。
 
-中国人气男星张凌赫虽然仅排第5，却是前10名中唯一上榜的演员！他凭古装剧《逐玉》掀起追剧热潮，该剧也登上“年度热门电视剧榜”第2名，让他成为今年备受新加坡观众关注的中国演员。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_theweeknd.jpg%3Fitok%3DHTwpww5d&q=75)
 
-阿根廷足球巨星Lionel Messi（梅西）排名第6，同时在“年度运动员”热搜榜位居第3。他在 世界杯 后宣布退役，引发全世界球迷的高关注度。
+加拿大流行巨星 The Weeknd 时隔8年在10月重返新加坡，以充满未来感的舞台设计，为歌迷献上视听盛宴。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_lionel_messi-eileen-gu_01.jpg%3Fitok%3DbBOY0BHx&q=75)
+加拿大R&B歌手Daniel Caesar以新加坡作为今年巡演首站，并因门票需求踊跃，于5月连唱两场。
 
-滑雪明星谷爱凌排名第7，同时在“年度运动员”热搜榜拿下第4名。2026年冬季奥运会是“年度整体热搜”第2名，她的赛事表现也成为体育迷关注的焦点。她今年10月曾来新出席由新加坡管理大学（SMU）与Karim Family Foundation联合举办的“KFF Inspiring Women Leadership Series”活动。
+政府请客看演出、买SingLit（新加坡文学作品），你花了吗？去年推出的$100 新加坡文化通行证 （SG Culture Pass），鼓励国人发掘本地艺术与文化之美。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_lim-tean_01.jpg%3Fitok%3D9jDrQMY9&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_les-miserables-singapore-march-2026.jpg%3Fitok%3DgLj68bM6&q=75)
 
-新加坡律师兼反对党人士林鼎排名第8。他今年因弃保潜逃、随后从马来西亚被遣返回新加坡的事件引起关注，同时登上“年度本地新闻”热搜榜第7名。
+（图：“Les Misérables”音乐剧）
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_kylian-mbappe-harry-kane_01.jpg%3Fitok%3DUBC7fcdw&q=75)
+经典音乐剧 40周年大型音乐会版本“Les Misérables The Arena Spectacular” 于今年3月至5月在滨海湾金沙剧院上演，本地音乐剧演员王蔼卿（Nathania Ong）也参与其中，演出“Eponine”。
 
-法国足球巨星Kylian Mbappé同时在“年度运动员”热搜榜位居第5。效力皇家马德里的他，凭借球场表现及2026年 世界杯 相关话题持续吸引关注。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_beauty-and-the-beast.jpeg%3Fitok%3DZ7dZ--1d&q=75)
 
-英格兰国家队队长Harry Kane在“年度运动员”热搜榜拿下第6名，目前效力于拜仁慕尼黑。
+（图：“Beauty and the Beast”音乐剧）
+
+演出热潮 从去年12月延续至今年，新加坡更是这次制作巡演的亚洲唯一一站。迪士尼两大娱乐体验双双上榜，足见童年情怀的魅力。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2F20250815_ls_yo-chi1.jpg%3Fitok%3DEswO2aeG&q=75)
+
+一杯froyo也能与国际巨星争热度！澳大利亚人气冰冻酸奶品牌 Yo-Chi 去年进军狮城，凭自助式甜品体验掀起排队热潮。今年，Yo-Chi加速拓展本地市场，5月进驻The Star Vista，11月更在i12 Katong开设第4家门店，成为唯一跻身10大的餐饮品牌。
 
 ![2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=75)
 
----
+![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-zhang-linghe_01.jpg%3Fitok%3DjXGkgm2H&q=75)
 
----
+![Duffy and Friends首次亮相迪士尼游轮！3大Disney Adventure限定体验来掌握](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F06%2F20260306_ls_disney_adventure_hero_img.jpeg%3Fitok%3D5DthTH9Y&q=75)
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://www.8world.com/e-news/2026-google-trending-personalities-3365961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
-
-*2026-12-10*
-
-（综合讯）42岁中国籍厨师梁杰财（Jacky Liang Jie Cai） 日前在美国纽约地铁遭3名青少年袭击身亡 ，留下妻子及年仅11岁的儿子，引发各界关注。多名演艺圈名人纷纷发声及捐款，包括林俊杰、陶喆、 周杰伦 、 杨紫琼、刘亦菲及王嘉尔等 。即将在纽约开唱的王力宏更宣布，将把该场演唱会的收益捐给死者家属及当地公益机构。
-
-本地歌手林俊杰昨天（9日）在社交平台以中英文发文悼念梁杰财，直言：“一条生命就这样被暴力夺走，我很难过，也很愤怒。”
-
-他提到，“到家了，跟我说一声”是大家经常用来叮咛在乎之人的话，但得知梁杰财在下班回家的路上遇袭离世后，这句再平常不过的话，如今听起来格外沉重。
-
-“想到他的儿子，也想到所有爱他的人，我很心痛。”
-
-林俊杰强调，无论年龄、族裔或身份，每个人都应该能够平安回家，也必须为自己的行为负责。他希望案件得到公正处理，让参与施暴的人为自己造成的伤害承担相应后果。
-
-他也呼吁大家多一点同理心，善待彼此，在看到有人需要帮助时，愿意出声及伸出援手，他说：“平安回家，本不该是一种幸运，而是每一个人最基本的权利。”
-
-同样身为人夫及7岁儿子的父亲，金曲歌王陶喆昨天也发文悼念梁杰财，表示尤其正值年末家人团聚、共同期盼新年到来的时刻，更令他感到痛心。
-
-在美国长大的陶喆坦言，自己过去也曾亲身经历种族歧视，但他认为，这起悲剧值得反思的不仅是仇视亚裔或种族歧视问题，更关乎人与人之间如何对待彼此，以及是否懂得尊重每一个生命的尊严与价值。
-
-想到梁杰财的妻子及儿子从此失去至亲，陶喆难过表示：“这个家庭已经破碎，他们的人生将永远改变。”
-
-他也呼吁大众在追寻真相的同时，借此教导下一代尊重生命、接纳差异，并以宽容、善意及同理心对待他人：“这些价值观我们不仅要传授，更要以身作则。”
-
-即将于纽约当地时间12月12日晚间（新加坡时间13日早上），在布鲁克林巴克莱中心举行演唱会的王力宏，也于昨天凌晨发表长文，宣布将把该场演唱会的收益捐给梁杰财的家人，以及当地致力于青少年成长辅导及暴力预防的公益机构。
-
-王力宏表示，梁杰财是一名勤劳的华人移民，也是尽责的丈夫、儿子及父亲，每天辛勤工作，只为了让家人过上更好的生活。
-
-他说：“身为父亲，我为他年仅11岁的儿子感到心碎；身为人子，我难以想象他母亲所承受的悲痛。”
-
-王力宏强调，正义必须得到伸张，犯下罪行的人也必须承担应有的责任，但在悲痛及愤怒之余，也希望大家思考如何避免类似悲剧再次发生。“我相信，我们可以坚持追求正义，而不失去对人性的信心。”
-
-他也向歌迷喊话：“愿我们在布鲁克林相聚，让爱、关怀与希望凝聚在一起。”
-
-此外，奥斯卡影后杨紫琼、奥斯卡得主关继威、好莱坞男星刘思慕、前篮球明星林书豪，以及刘亦菲、吴彦祖、王嘉尔、欧阳娜娜、欧阳靖、张艺兴等名人，也陆续透过发文或捐款表达关怀。
-
-周杰伦则先后转发好友林书豪的帖文及捐款链接，呼吁大众支持死者家属，并喊话：“请别再伤害这些在异乡努力生活的人。”
-
-据报道，王嘉尔捐出10万美元 （约12万9000新元） ，刘亦菲捐出6万美元（约7万7500新元），杨紫琼也捐出2万5000美元 （约3万2000新元） 。截至相关报道发出时，为梁杰财家属筹集的善款 至今已超过800万美元（约1034万新元） 。
-
-这起悲剧不仅引发外界对暴力犯罪及亚裔群体安全的关注，也让众多艺人透过实际行动及公开发声，呼吁社会多一份同理心与善意，希望类似悲剧不再发生。
-
-![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
-
-![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75)
+![迪士尼最大游轮Disney Adventure驾到！滨海湾水礼、烟花震撼迎接](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_disney-adventure-arrives-in-singapore.jpg%3Fitok%3D1UDwu2r8&q=75)
 
 ---
 
@@ -1142,51 +1004,33 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益](https://www.8world.com/e-news/jay-chou-jj-lin-mourn-chinese-chef-jacky-liang-3365871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸](https://www.8world.com/life/google-2026-top-10-searches-for-local-city-buzz-3366716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
+## “American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
-*2026-12-10*
+*2026-12-11*
 
-（综合讯）台湾女星萧淑慎与小15岁的老公梁轩安结婚近9年，婚姻多次亮红灯。今天（10日），萧淑慎突然在FB发文，表明自己早有离婚念头，更指控丈夫恐吓律师不准接案，阻挠离婚程序。对此，梁轩安也不甘示弱，怒呛老婆让他颜面尽失，更放话：“你要离婚可以，就净身出户，我一毛钱都不会给！”夫妻俩公开撕破脸，婚变风波持续扩大。
+（综合讯）曾以经典歌曲“American Pie”和“Vincent”风靡全球的美国创作歌手Don McLean逝世，享寿81岁。
 
-萧淑慎今天接连在社交平台发文，写道：“我要离婚很久了，但有人一直不愿意，在那边耍无赖。”
+据外媒报道，Don McLean的经纪人Kirt Webster昨天（10日）证实噩耗，透露他因心脏疾病并发症引发心脏病，在美国加州离世。 Kirt Webster发声明悼念：“Don不仅是一名词曲创作人，更是一位音乐天才。他独特的音乐风格和创作方式无人能及。我们会深深怀念他。”
 
-她更指控丈夫为了阻挠相关法律程序，甚至“恐吓律师不准接案”，并向网友求助，希望大家帮忙截图存证。
+Don McLean纵横乐坛超过半世纪，留下“Vincent”、“And I Love You So”、“Castles In The Air”等经典作品。其中最为人津津乐道的，莫过于1971年推出、全长近9分钟的“American Pie”。
 
-由于相关帖文接连遭删除，萧淑慎再度发文表明离婚决心：“我知道我一定要离婚，我管不了那么多了，对大家感到非常的抱歉。”
+歌曲部分灵感源自他童年时期的经历。1959年，年少的Don McLean在送报时，得知歌手Buddy Holly、Ritchie Valens及JP “The Big Bopper” Richardson因飞机失事罹难。
 
-令人摸不着头脑的是，萧淑慎的FB粉丝专页随后竟出现“梁轩安我爱你”、“干脆直接关了我这个粉专算了”等发文。
+歌曲中的“the day the music died”（音乐逝去的那一天），后来也成为人们形容这场悲剧的经典用语。歌曲同时折射美国1960年代的社会动荡，歌词背后的隐喻至今仍为乐迷津津乐道。
 
-不久后，粉丝专页又出现疑似由萧淑慎发布的文字：“我就说会被删吧！一个只会自欺欺人的无赖。”
+另一首经典歌曲“Vincent”则以荷兰画家Vincent van Gogh为创作灵感，细腻描绘画家的内心世界，感动无数听众。
 
-她更呛声：“你要不要关掉比较快啊？这样删除不累吗？现在要比手速就是了啦！”
+Don McLean于1945年10月2日出生于美国纽约州，自小热爱音乐，1970年推出首张专辑，隔年凭“American Pie”奠定乐坛地位。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_kitty-hsiao_02.jpeg%3Fitok%3DycORjocc&q=75)
+感情生活方面，Don McLean曾于1969年与首任妻Carol Sauvion结婚，两人于1972年离婚。1987年，他再婚迎娶Patrisha Shnier McLean，两人育有一对子女，婚姻维持29年后于2016年结束。
 
-外界怀疑夫妻俩都拥有粉丝专页的编辑权限，不过，梁轩安接受台湾媒体《壹苹》访问时坚决否认操控萧淑慎的粉丝专页，强调自己根本没有权限，并透露萧淑慎目前人在嘉义。
+他生前与32岁的Paris Dylan交往逾10年，女友也在IG分享两人的甜蜜合照，并写下长文对于另一半的离世表达不舍。她坦言自己悲痛欲绝，甚至不知道该如何形容内心的伤痛：“我的依靠、我的避风港 、我的挚友、我的挚爱以及我生命中的一切，我的世界彻底崩塌了。”
 
-面对老婆公开控诉，梁轩安相当愤怒，认为萧淑慎将家务事公诸于世，严重影响他的个人形象及生意。
-
-他声称，自己早已签署离婚协议书并交给萧淑慎，却遭对方撕毁。他也曾要求萧淑慎明确提出离婚条件及金额，但对方始终没有说明。
-
-梁轩安更直接放话：“你要离婚可以，就净身出户，我一毛钱都不会给。”
-
-针对萧淑慎指控他恐吓律师不准接案，梁轩安则回应：“她身边的人脉都是我的，她认识的律师都是我投资的，她玩不过我。她可以去找我不认识的。”
-
-梁轩安坦言，自己最无法接受的是，在萧淑慎罹癌期间，他始终不离不弃，自认能做的都已经做了，没想到最后却换来老婆以公开发文的方式提出离婚。
-
-他还透露，萧淑慎在公开发文前，已在家族群组向公公、婆婆预告接下来将发生的事情，婆婆也体谅回应：“我们这边不会说你怎样的。”
-
-梁轩安认为，家人一直对萧淑慎抱持善意，如今却遭到这样的对待，让他相当不满，“她不珍惜她的羽毛，10年我受够了”。
-
-虽然梁轩安一度表示，因为爱萧淑慎，如果对方想要自由，自己愿意放手，让彼此各自过生活，但随后又情绪激动地放话：“看她要钱还是要命，要钱讲个数字，要命我奉陪到底！”
-
-梁轩安稍早也在自己的FB粉丝专页宣布：“林北单身了，因为我要跟她离婚，开放报名。”
-
-如今夫妻俩双双公开表达离婚意愿，并就离婚协议、财产分配及社交平台管理权限各执一词。不过，两人目前尚未证实已正式办理离婚手续。
+Don McLean今年才宣布将于2027年5月在英国及爱尔兰举行告别巡演，原定在伦敦Royal Albert Hall画下句点，岂料如今成了无法兑现的约定。
 
 ---
 
@@ -1200,257 +1044,17 @@ Erling Haaland、Jude Bellingham、Lionel Messi、谷爱凌、Kylian Mbappé及H
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”](https://www.8world.com/e-news/kitty-hsiao-publicly-calls-for-divorce-and-her-husband-fires-back-3366211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 日本“生甜甜圈”I'm donut?登陆狮城！推出两款本地限定口味
-
-*2026-12-10*
-
-在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。融入班兰与咖椰 打造本地限定口味
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105662.jpg%3Fitok%3DH43EFw0-&q=75)
-
-在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。
-
-I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105661.jpg%3Fitok%3DkXM-cGYx&q=75)
-
-两款新加坡限定甜甜圈均以班兰为主角，每款售价$5.2。咖椰椰子奶油甜甜圈（Kaya & Coconut Cream）将香气浓郁的班兰咖椰酱与轻盈的椰子鲜奶油结合；班兰奶油焦糖巧克力甜甜圈（Pandan Cream & Caramel Chocolate）则以巧克力甜甜圈包裹班兰奶油及焦糖巧克力内馅，外层撒上可可粉和糖粉。
-
-其他招牌口味包括原味（$2.6）、巧克力（$2.8）及抹茶（$3.2），另有焦糖杏仁巧克力甜甜圈和草莓法式甜甜圈（各$4.2）。
-
-除了甜食，门店也供应明太子炒蛋（$4.9）和香辣烟熏猪肉香肠（$5.2）等咸口味甜甜圈。原先仅在马来西亚推出的焦糖炸香蕉甜甜圈（$5.4），也将登上本地菜单。
-
-饮品方面，顾客可选择无糖冰抹茶（$6.5）、抹茶拿铁（$7.5），以及焦糖、黑巧克力、草莓和芒果风味饮品（各$8）。
-
-新加坡首家门店以太空为设计主题，灵感源自平子良太对新加坡这座充满未来感的国际都市的印象。店内采用开放式厨房设计，让顾客近距离观赏从面团准备、油炸到装饰的制作过程。门店中央也设有象征宇宙漩涡的艺术装置，寓意品牌登陆狮城，并迈向更广阔的国际市场。
-
-店内也出售品牌周边商品，包括新加坡独家限定款。
-
-地址： ION Orchard #B2-19 营业时间： 每日10am-10pm
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[日本“生甜甜圈”I'm donut?登陆狮城！推出两款本地限定口味](https://www.8world.com/food/im-donut-opens-in-singapore-at-ion-orchard-3365216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-1.jpeg%3Fitok%3DAgBAa3kJ&q=75)
-
-说到新加坡的北京烤鸭，同乐雅苑（TungLok Peking Duck）绝对是许多老饕心中的口袋名单。创立14年来，这家餐厅已卖出超过100万只烤鸭，如今更把版图拓展到Tanglin Mall，在全新地点继续飘香。配合新店开张，餐厅也推出多道新菜与双人下午茶，从咸点到甜点都诚意满满，vibes这次也亲自上门试吃，只能说这顿吃得太满足了。
-
-同乐雅苑对完美北京烤鸭的追求，从开幕至今从未停歇。为了找到符合标准的鸭子，餐厅一路寻到爱尔兰著名的Silver Hill农场，成为新加坡第一家以传统北京手法烹调爱尔兰Silver Hill鸭的餐馆。 招牌北京烤鸭（$108） 至今仍是镇店之宝：整只鸭先以红枣水和香料浸润，再以约220°C烤足50分钟，皮脆得发亮、肉嫩又多汁，还带着淡淡的烤香。
-
-上桌时由师傅在桌边现片，从酥脆鸭皮、嫩滑鸭胸到浓郁鸭腿，每一口都各有千秋。搭配麦皮饼皮和传统配料之余，还有跳跳糖、蓝莓酱和百香果酱这些创意沾酱，传统与新奇并存，吃起来一点也不无聊。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-2.jpeg%3Fitok%3D5mKgYkXp&q=75)
-
-这次新菜单的前菜走清爽路线，很适合在烤鸭上桌前先开胃。 陈皮桂花青苹果（$12.80） 把爽脆青苹果挖成小球，配上桂花和陈皮的清香，入口微甜带柑橘香，非常清新。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-3.jpeg%3Fitok%3DS9Twb8s_&q=75)
-
-莴笋凉拌双脆（$12.80） 则把爽脆莴笋、鱼皮和海蜇拌在一起，口感层次丰富，咸香开胃。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-4.jpeg%3Fitok%3DUmv8AcII&q=75)
-
-造型吸睛的 菠萝花海蜇头（$12.80） 以凤梨造型登场，咬下去爽脆带鲜。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-5.jpeg%3Fitok%3D4PTM_E9M&q=75)
-
-冰镇小番茄（$16.80） 放在冰盘上上桌，小番茄吸满洛神花的酸甜，冰冰凉凉，果香中带点洛神花香，是道很讨喜的凉菜。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-6.jpeg%3Fitok%3DQs2LFASv&q=75)
-
-汤品方面， 鱼骨浓汤炖黄耳竹笙（$28） 以鱼骨慢火炖煮，加入云南野生金耳和竹笙，汤头浓郁却不油腻，入口丝滑温润，喝完整个人都暖起来。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-7.jpeg%3Fitok%3DrUhF6Pbz&q=75)
-
-爱吃牛肉的别错过 冰菜山胡桃松露和牛（$58.80） ，和牛粒以黑松露酱快炒，肉嫩脂香，配上香脆碧根果和清爽冰菜，浓淡之间平衡得刚刚好。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-8.jpeg%3Fitok%3DiljGmTAX&q=75)
-
-主菜中的 气压锅干焗甘榜鸡（$28.80） 用压力锅把甘榜鸡焖得软嫩多汁，五指毛桃的药膳香气慢慢渗进肉里，吃起来温补又入味。
-
-如果不需要吃正餐，同乐北京烤鸭的下午茶也很值得一试。双人下午茶每组附一壶普洱茶、茉莉花茶或铁观音，分A、B两款。 Set A（$48.80，原价$72） 有香辣脆豆腐、皮蛋腐乳、焗鸡叉烧酥、XO酱煎萝卜糕、水晶虾饺和芒果沙律虾球，最后以两碗花开富贵芒果西米露收尾； Set B（$46，原价$66） 则走经典路线，有黑椒脆皮素糯米糍、蜜汁叉烧包、南瓜豉汁蒸排骨、虾籽蒸烧卖和奶油蛋黄脆虾球，甜点同样是芒果西米露。想喝咖啡或蜂蜜柠檬，加热饮$3.20、冷饮$4.20就能加点。
-
-同乐雅苑Tanglin Mall店每天营业，共有110个座位和4间私人包厢，建议提前订位。无论是家庭聚餐还是朋友小聚，来这里吃一顿皮脆肉嫩的烤鸭，再配几道新菜，这个年尾的聚会就这么定了。
-
-地址：Tanglin Mall, #03-128/131, 163 Tanglin Road, Singapore 247933 时间：11.30am - 3pm（午餐）、3pm - 5pm、6pm - 10pm（晚餐） 电话：6736 0006 电邮：tlpekingducktm@tunglok.com
-
-![同乐中秋月饼登场，焙茶栗子陈皮、Kunafa开心果巧克力口味添新意！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F20260831_ent_tunglokmooncake.jpg%3Fitok%3DzcdeiVbP&q=75)
-
-![同乐集团旗下QIN餐厅新主厨上任！Chef Marvas精选新马食材，以法式技法重释东亚风味](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F18%2F20251118_ls_qin-restaurant-and-bar-cover.jpg%3Fitok%3DwS749Bej&q=75)
-
-![前同乐厨房经理继炸肉面后，再开档卖山打根古早味牛屎挞!](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F03%2F20251003_ls_sandakan_ufo-tarts_01.jpg%3Fitok%3D9REJdsUr&q=75)
-
-![本地唯一旋转餐馆！同乐贵宾楼新厨上任，以国际视野打造当代中餐](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F15%2F20250715_ls_tong-le-private-dining-cover_0.jpg%3Fitok%3DwXF6TH-R&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？
-
-*2026-12-10*
-
-阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_01.jpeg%3Fitok%3DOnZsEEH_&q=75)
-
-阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。
-
-我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。
-
-如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_04.jpeg%3Fitok%3DQDpvcLnT&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_03.jpeg%3Fitok%3D4ijL6MoK&q=75)
-
-说起港式烧鹅，大家第一时间想到的必定是香港镛记、甘牌烧鹅，又或是广州的一些老字号烧腊店。烧鹅之所以令人念念不忘，除了师傅的腌制、风干与明炉火候，鹅的品种更是灵魂。
-
-传统港式烧鹅偏爱大小适中、皮下脂肪均匀的广东马冈鹅或清远乌鬃鹅。经过风干、上脆皮水与高温炙烤，鹅皮变得薄脆酥香，皮下脂肪则慢慢融化渗入肌理，形成丰腴浓郁的鹅油香。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_05.jpeg%3Fitok%3D0pTOIGYw&q=75)
-
-而这次获准出口新加坡的，却是海南鹅。两地水土与养殖环境截然不同，海南鹅能复刻广东鹅的风味吗？
-
-海南当地的鹅肉料理以白切、卤水为主，讲究皮爽肉滑、滋味清甜。以海南白莲鹅为例，它的脂肪含量通常低于广东烧鹅专用品种，肉质风味也相对清爽。这对烧鹅来说是个关键变量：鹅皮固然要脆，但真正勾魂的，是鹅皮、鹅油到鹅肉层层释放的丰腴香气。如果鹅本身脂肪不足，即便师傅手艺再高超，也很难完全复制传统广东烧鹅的浓郁口感。
-
-当然，海南养殖场也可能引入广东鹅种或杂交培育，最终品质仍取决于饲料、养殖与屠宰工艺。现在断定海南鹅做不出好烧鹅为时尚早，但指望它百分之百复刻香港老字号，或许并不实际……
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_02.jpeg%3Fitok%3DH79Irwst&q=75)
-
-相比香港和广州部分烧腊店坚持使用新鲜鹅，这次海南鹅主要以冰鲜及冷冻形式抵新。冷链储存与解冻过程极易造成水分流失，直接影响肉质与烤制效果——尤其是决定成败的鹅皮。外皮能否达到理想的酥脆度，极度依赖表皮张力、脂肪厚度与风干状态。
-
-这意味着，海南鹅抵新后，本地师傅无法直接照搬香港的烤制参数，而必须从腌料比例、风干时长到炉温火候全面重新调试。这也正是本地甘牌烧味团队坚持“必须等鹅肉抵新、经过多轮试味并确认达到香港本店标准后，才决定是否正式推出”的原因。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_07.jpeg%3Fitok%3DeQdi8wvj&q=75)
-
-新加坡甘牌烧味营运总监Victor Ng。（图：Victor Ng提供）
-
-甘牌烧味自2016年开业以来，因一直无法进口符合标准的鹅肉，只能以烧鸭暂代招牌烧鹅。随着海南鹅解禁，品牌表示有望在2027年农历新年前后，于星耀樟宜旗舰店率先重推烧鹅。
-
-不过，营运总监Victor Ng也坦言，香港本店使用的是广州鹅，两地气候与养殖条件不同，海南鹅未必能完全达标。他甚至提到，过去新加坡虽允许进口美国、匈牙利等地的鹅，但甘牌烧味始终未曾采用，就是因为品质过不了香港本店那一关。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_06.jpeg%3Fitok%3DHFaFLeg3&q=75)
-
-对以烧鹅立身的品牌而言，招牌菜重出江湖关乎声誉，宁可继续等待，也绝不仓促妥协。我欣赏这种克制——毕竟食客期待的是名副其实的甘牌烧鹅，而不是徒有其名的替代品。
-
-说到底，食客真正在意的从来不是产地标签，而是入口那一刻的诚意：鹅皮要脆而不硬，鹅肉要嫩而不柴，脂肪要香而不腻，还带着肉本身的鲜甜。只要师傅能把海南鹅调教出这样的水准，即便风味与香港本店略有差异，新加坡食客依然会买单；反之，若趁着解禁匆忙端出皮软肉柴的半成品，只会消耗大家的期待。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_08.jpeg%3Fitok%3DZSsxlDFc&q=75)
-
-新加坡甘牌烧味经营者蔡和平。（摄影：高明）
-
-说来也巧，我的生日就在明年1月。甘牌烧味老板蔡和平得知后，笑说届时海南鹅试烧时，可以安排我一起参与品尝，当作一份特别的生日礼物。
-
-不过他也幽默地补了一句：“不要抱太大期待，因为那还只是测试。”
-
-我当然盼着能吃到一口令人惊艳的海南烧鹅，但我也明白，试味归试味，不能因为满怀期待就提前替它打满分。毕竟我们等了22年，等的不是一纸进口批文，而是一口真正值得回味的港式烧鹅。
-
-到时候，且让我们再来细细评论：夹入口中的，究竟是那魂牵梦萦的香港味，还是一道带着海岛风情的新派烧鹅？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？](https://www.8world.com/food/will-goose-from-hainan-still-taste-the-same-3365846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新传媒发起“Local Heroes”活动，全城征集“英雄”故事
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
-
-生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
-
-为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。
-
-这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：
-
-多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。
-
-关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。
-
-坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。
-
-新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。
-
-无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。
-
-新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新传媒发起“Local Heroes”活动，全城征集“英雄”故事](https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[“American Pie”美国传奇歌手Don McLean逝世 享寿81岁](https://www.8world.com/e-news/don-mclean-of-american-pie-dies-3366731)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
 
-*2026-12-10*
+*2026-12-11*
 
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-cover.jpg%3Fitok%3D3ZV-uA3V&q=75)
 
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！
 
@@ -1550,9 +1154,449 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 
 ---
+## 日本“生甜甜圈”I'm donut?登陆狮城！推出两款本地限定口味
+
+*2026-12-11*
+
+在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。融入班兰与咖椰 打造本地限定口味
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105662.jpg%3Fitok%3DH43EFw0-&q=75)
+
+在日本掀起排队热潮的人气甜甜圈品牌I'm donut?正式进军新加坡，首家门店将于明天（11日）正式在ION Orchard开业。除了招牌的入口即化“生甜甜圈”（Nama Donut），品牌也特别融入本地饮食元素，推出两款新加坡限定口味。
+
+I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不同烹饪技巧的过程中，尝试将布里欧修（Brioche）面团油炸，研发出口感有别于传统甜甜圈的“生甜甜圈”。品牌于2022年在东京中目黑开设首店，如今已走出日本，在纽约、台北及首尔等城市均有店面。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1000105661.jpg%3Fitok%3DkXM-cGYx&q=75)
+
+两款新加坡限定甜甜圈均以班兰为主角，每款售价$5.2。咖椰椰子奶油甜甜圈（Kaya & Coconut Cream）将香气浓郁的班兰咖椰酱与轻盈的椰子鲜奶油结合；班兰奶油焦糖巧克力甜甜圈（Pandan Cream & Caramel Chocolate）则以巧克力甜甜圈包裹班兰奶油及焦糖巧克力内馅，外层撒上可可粉和糖粉。
+
+其他招牌口味包括原味（$2.6）、巧克力（$2.8）及抹茶（$3.2），另有焦糖杏仁巧克力甜甜圈和草莓法式甜甜圈（各$4.2）。
+
+除了甜食，门店也供应明太子炒蛋（$4.9）和香辣烟熏猪肉香肠（$5.2）等咸口味甜甜圈。原先仅在马来西亚推出的焦糖炸香蕉甜甜圈（$5.4），也将登上本地菜单。
+
+饮品方面，顾客可选择无糖冰抹茶（$6.5）、抹茶拿铁（$7.5），以及焦糖、黑巧克力、草莓和芒果风味饮品（各$8）。
+
+新加坡首家门店以太空为设计主题，灵感源自平子良太对新加坡这座充满未来感的国际都市的印象。店内采用开放式厨房设计，让顾客近距离观赏从面团准备、油炸到装饰的制作过程。门店中央也设有象征宇宙漩涡的艺术装置，寓意品牌登陆狮城，并迈向更广阔的国际市场。
+
+店内也出售品牌周边商品，包括新加坡独家限定款。
+
+地址： ION Orchard #B2-19 营业时间： 每日10am-10pm
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[日本“生甜甜圈”I'm donut?登陆狮城！推出两款本地限定口味](https://www.8world.com/food/im-donut-opens-in-singapore-at-ion-orchard-3365216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-1.jpeg%3Fitok%3DAgBAa3kJ&q=75)
+
+说到新加坡的北京烤鸭，同乐雅苑（TungLok Peking Duck）绝对是许多老饕心中的口袋名单。创立14年来，这家餐厅已卖出超过100万只烤鸭，如今更把版图拓展到Tanglin Mall，在全新地点继续飘香。配合新店开张，餐厅也推出多道新菜与双人下午茶，从咸点到甜点都诚意满满，vibes这次也亲自上门试吃，只能说这顿吃得太满足了。
+
+同乐雅苑对完美北京烤鸭的追求，从开幕至今从未停歇。为了找到符合标准的鸭子，餐厅一路寻到爱尔兰著名的Silver Hill农场，成为新加坡第一家以传统北京手法烹调爱尔兰Silver Hill鸭的餐馆。 招牌北京烤鸭（$108） 至今仍是镇店之宝：整只鸭先以红枣水和香料浸润，再以约220°C烤足50分钟，皮脆得发亮、肉嫩又多汁，还带着淡淡的烤香。
+
+上桌时由师傅在桌边现片，从酥脆鸭皮、嫩滑鸭胸到浓郁鸭腿，每一口都各有千秋。搭配麦皮饼皮和传统配料之余，还有跳跳糖、蓝莓酱和百香果酱这些创意沾酱，传统与新奇并存，吃起来一点也不无聊。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-2.jpeg%3Fitok%3D5mKgYkXp&q=75)
+
+这次新菜单的前菜走清爽路线，很适合在烤鸭上桌前先开胃。 陈皮桂花青苹果（$12.80） 把爽脆青苹果挖成小球，配上桂花和陈皮的清香，入口微甜带柑橘香，非常清新。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-3.jpeg%3Fitok%3DS9Twb8s_&q=75)
+
+莴笋凉拌双脆（$12.80） 则把爽脆莴笋、鱼皮和海蜇拌在一起，口感层次丰富，咸香开胃。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-4.jpeg%3Fitok%3DUmv8AcII&q=75)
+
+造型吸睛的 菠萝花海蜇头（$12.80） 以凤梨造型登场，咬下去爽脆带鲜。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-5.jpeg%3Fitok%3D4PTM_E9M&q=75)
+
+冰镇小番茄（$16.80） 放在冰盘上上桌，小番茄吸满洛神花的酸甜，冰冰凉凉，果香中带点洛神花香，是道很讨喜的凉菜。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-6.jpeg%3Fitok%3DQs2LFASv&q=75)
+
+汤品方面， 鱼骨浓汤炖黄耳竹笙（$28） 以鱼骨慢火炖煮，加入云南野生金耳和竹笙，汤头浓郁却不油腻，入口丝滑温润，喝完整个人都暖起来。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-7.jpeg%3Fitok%3DrUhF6Pbz&q=75)
+
+爱吃牛肉的别错过 冰菜山胡桃松露和牛（$58.80） ，和牛粒以黑松露酱快炒，肉嫩脂香，配上香脆碧根果和清爽冰菜，浓淡之间平衡得刚刚好。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_tunglok-8.jpeg%3Fitok%3DiljGmTAX&q=75)
+
+主菜中的 气压锅干焗甘榜鸡（$28.80） 用压力锅把甘榜鸡焖得软嫩多汁，五指毛桃的药膳香气慢慢渗进肉里，吃起来温补又入味。
+
+如果不需要吃正餐，同乐北京烤鸭的下午茶也很值得一试。双人下午茶每组附一壶普洱茶、茉莉花茶或铁观音，分A、B两款。 Set A（$48.80，原价$72） 有香辣脆豆腐、皮蛋腐乳、焗鸡叉烧酥、XO酱煎萝卜糕、水晶虾饺和芒果沙律虾球，最后以两碗花开富贵芒果西米露收尾； Set B（$46，原价$66） 则走经典路线，有黑椒脆皮素糯米糍、蜜汁叉烧包、南瓜豉汁蒸排骨、虾籽蒸烧卖和奶油蛋黄脆虾球，甜点同样是芒果西米露。想喝咖啡或蜂蜜柠檬，加热饮$3.20、冷饮$4.20就能加点。
+
+同乐雅苑Tanglin Mall店每天营业，共有110个座位和4间私人包厢，建议提前订位。无论是家庭聚餐还是朋友小聚，来这里吃一顿皮脆肉嫩的烤鸭，再配几道新菜，这个年尾的聚会就这么定了。
+
+地址：Tanglin Mall, #03-128/131, 163 Tanglin Road, Singapore 247933 时间：11.30am - 3pm（午餐）、3pm - 5pm、6pm - 10pm（晚餐） 电话：6736 0006 电邮：tlpekingducktm@tunglok.com
+
+![同乐中秋月饼登场，焙茶栗子陈皮、Kunafa开心果巧克力口味添新意！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F20260831_ent_tunglokmooncake.jpg%3Fitok%3DzcdeiVbP&q=75)
+
+![同乐集团旗下QIN餐厅新主厨上任！Chef Marvas精选新马食材，以法式技法重释东亚风味](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F18%2F20251118_ls_qin-restaurant-and-bar-cover.jpg%3Fitok%3DwS749Bej&q=75)
+
+![前同乐厨房经理继炸肉面后，再开档卖山打根古早味牛屎挞!](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F03%2F20251003_ls_sandakan_ufo-tarts_01.jpg%3Fitok%3D9REJdsUr&q=75)
+
+![本地唯一旋转餐馆！同乐贵宾楼新厨上任，以国际视野打造当代中餐](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F15%2F20250715_ls_tong-le-private-dining-cover_0.jpg%3Fitok%3DwXF6TH-R&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？
+
+*2026-12-11*
+
+阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_01.jpeg%3Fitok%3DOnZsEEH_&q=75)
+
+阔别新加坡22年，烧鹅终于有机会重回我们的餐桌了。
+
+我们怀念的，不只是一只烧鹅，而是那层咬下去会发出清脆声响的金黄鹅皮、皮下融化的鹅油香、鲜嫩多汁的鹅肉，再蘸上一点酸甜梅子酱——皮脆、肉嫩、脂香浓郁，这才是我心目中港式烧鹅该有的样子。
+
+如今，新加坡食品局终于批准从中国海南进口鹅肉，首批冰鲜及冷冻鹅肉预计将在12月或2027年1月抵新。对粤式烧腊爱好者来说，这无疑是个好消息。但我也忍不住想问：海南鹅来了，它能还原我们期待已久的味道吗？
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_04.jpeg%3Fitok%3DQDpvcLnT&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_03.jpeg%3Fitok%3D4ijL6MoK&q=75)
+
+说起港式烧鹅，大家第一时间想到的必定是香港镛记、甘牌烧鹅，又或是广州的一些老字号烧腊店。烧鹅之所以令人念念不忘，除了师傅的腌制、风干与明炉火候，鹅的品种更是灵魂。
+
+传统港式烧鹅偏爱大小适中、皮下脂肪均匀的广东马冈鹅或清远乌鬃鹅。经过风干、上脆皮水与高温炙烤，鹅皮变得薄脆酥香，皮下脂肪则慢慢融化渗入肌理，形成丰腴浓郁的鹅油香。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_05.jpeg%3Fitok%3D0pTOIGYw&q=75)
+
+而这次获准出口新加坡的，却是海南鹅。两地水土与养殖环境截然不同，海南鹅能复刻广东鹅的风味吗？
+
+海南当地的鹅肉料理以白切、卤水为主，讲究皮爽肉滑、滋味清甜。以海南白莲鹅为例，它的脂肪含量通常低于广东烧鹅专用品种，肉质风味也相对清爽。这对烧鹅来说是个关键变量：鹅皮固然要脆，但真正勾魂的，是鹅皮、鹅油到鹅肉层层释放的丰腴香气。如果鹅本身脂肪不足，即便师傅手艺再高超，也很难完全复制传统广东烧鹅的浓郁口感。
+
+当然，海南养殖场也可能引入广东鹅种或杂交培育，最终品质仍取决于饲料、养殖与屠宰工艺。现在断定海南鹅做不出好烧鹅为时尚早，但指望它百分之百复刻香港老字号，或许并不实际……
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_02.jpeg%3Fitok%3DH79Irwst&q=75)
+
+相比香港和广州部分烧腊店坚持使用新鲜鹅，这次海南鹅主要以冰鲜及冷冻形式抵新。冷链储存与解冻过程极易造成水分流失，直接影响肉质与烤制效果——尤其是决定成败的鹅皮。外皮能否达到理想的酥脆度，极度依赖表皮张力、脂肪厚度与风干状态。
+
+这意味着，海南鹅抵新后，本地师傅无法直接照搬香港的烤制参数，而必须从腌料比例、风干时长到炉温火候全面重新调试。这也正是本地甘牌烧味团队坚持“必须等鹅肉抵新、经过多轮试味并确认达到香港本店标准后，才决定是否正式推出”的原因。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_07.jpeg%3Fitok%3DeQdi8wvj&q=75)
+
+新加坡甘牌烧味营运总监Victor Ng。（图：Victor Ng提供）
+
+甘牌烧味自2016年开业以来，因一直无法进口符合标准的鹅肉，只能以烧鸭暂代招牌烧鹅。随着海南鹅解禁，品牌表示有望在2027年农历新年前后，于星耀樟宜旗舰店率先重推烧鹅。
+
+不过，营运总监Victor Ng也坦言，香港本店使用的是广州鹅，两地气候与养殖条件不同，海南鹅未必能完全达标。他甚至提到，过去新加坡虽允许进口美国、匈牙利等地的鹅，但甘牌烧味始终未曾采用，就是因为品质过不了香港本店那一关。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_06.jpeg%3Fitok%3DHFaFLeg3&q=75)
+
+对以烧鹅立身的品牌而言，招牌菜重出江湖关乎声誉，宁可继续等待，也绝不仓促妥协。我欣赏这种克制——毕竟食客期待的是名副其实的甘牌烧鹅，而不是徒有其名的替代品。
+
+说到底，食客真正在意的从来不是产地标签，而是入口那一刻的诚意：鹅皮要脆而不硬，鹅肉要嫩而不柴，脂肪要香而不腻，还带着肉本身的鲜甜。只要师傅能把海南鹅调教出这样的水准，即便风味与香港本店略有差异，新加坡食客依然会买单；反之，若趁着解禁匆忙端出皮软肉柴的半成品，只会消耗大家的期待。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_food_will-goose-from-hainan-still-taste-the-same_08.jpeg%3Fitok%3DZSsxlDFc&q=75)
+
+新加坡甘牌烧味经营者蔡和平。（摄影：高明）
+
+说来也巧，我的生日就在明年1月。甘牌烧味老板蔡和平得知后，笑说届时海南鹅试烧时，可以安排我一起参与品尝，当作一份特别的生日礼物。
+
+不过他也幽默地补了一句：“不要抱太大期待，因为那还只是测试。”
+
+我当然盼着能吃到一口令人惊艳的海南烧鹅，但我也明白，试味归试味，不能因为满怀期待就提前替它打满分。毕竟我们等了22年，等的不是一纸进口批文，而是一口真正值得回味的港式烧鹅。
+
+到时候，且让我们再来细细评论：夹入口中的，究竟是那魂牵梦萦的香港味，还是一道带着海岛风情的新派烧鹅？
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[海南鹅来了！港式烧鹅的味道，还会是我们记忆中的那一口吗？](https://www.8world.com/food/will-goose-from-hainan-still-taste-the-same-3365846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 节目表（12月14日至12月20日）
+
+*2026-12-11*
+
+Quiztopia日剧“Quiztopia”由山田孝之、石田莉子及仓科加奈主演。剧集改编自杉元伶一原作、加藤伸吉作画的同名漫画。故事以平行时空的日本为舞台，打造一个只要答对问答题，就能实现任何愿望的疯狂世界，从金钱、名声到荒唐禁忌的要求都能获得满足，却也暗藏残酷代价。剧集以平行时空的日本为背景，描绘一个由全民问答节目主宰的特殊社会。在这个世界里，参赛者只要一路过关斩将，无论是获得巨额财富、改变人生，甚至提出超乎常理的要求，都有机会透过节目实现。看似是人人梦寐以求的许愿天堂，背后却隐藏著令人不寒而栗的社会规则。当个人欲望与国家权力交织，这场看似公平的竞赛，也逐渐显露出扭曲的一面。12月17日，星期四，Netflix上线。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261211_ent_tvhighlights_01.jpg%3Fitok%3DtPzcrSu7&q=75)
+
+日剧“Quiztopia”由山田孝之、石田莉子及仓科加奈主演。剧集改编自杉元伶一原作、加藤伸吉作画的同名漫画。故事以平行时空的日本为舞台，打造一个只要答对问答题，就能实现任何愿望的疯狂世界，从金钱、名声到荒唐禁忌的要求都能获得满足，却也暗藏残酷代价。
+
+剧集以平行时空的日本为背景，描绘一个由全民问答节目主宰的特殊社会。在这个世界里，参赛者只要一路过关斩将，无论是获得巨额财富、改变人生，甚至提出超乎常理的要求，都有机会透过节目实现。
+
+看似是人人梦寐以求的许愿天堂，背后却隐藏著令人不寒而栗的社会规则。当个人欲望与国家权力交织，这场看似公平的竞赛，也逐渐显露出扭曲的一面。
+
+12月17日，星期四，Netflix上线。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261211_ent_tvhighlights_03.jpg%3Fitok%3DStK5h-Uc&q=75)
+
+由大导演Steven Spielberg执导的科幻大片“Disclosure Day”集结Emily Blunt、Josh O'Connor、Colin Firth、Eve Hewson及Colman Domingo主演。
+
+剧情讲述一名电视台的气象主播（Emily Blunt饰）在一次例行气象直播中，突遭神秘外星力量异常笼罩，画面与现场状况被全球同步目击，瞬间引发世界级恐慌与舆论震荡。
+
+这起事件成为人类首次无法否认的“未知接触证据”，也让各国政府与媒体陷入资讯失控与封锁拉锯之中。另一方面，一名调查员（Josh O'Connor饰）在追查事件真相的过程中，逐步发现更多被隐藏的线索，并坚定决心要将外星生命存在的事实公诸于世。
+
+随着真相逐层揭开，他也被卷入一场关于资讯、权力与人类恐惧的全球性风暴之中。
+
+12月18日，星期五，HBO Max上线。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261211_ent_tvhighlights_02.png%3Fitok%3DqrFuf5tg&q=75)
+
+“Tulsa King”衍生剧“Frisco King”由Samuel L. Jackson 、Asa Germann、Kai Caster及Lilah Pate等主演。
+
+剧情讲述经验丰富的黑帮老大李华盛顿，来到位于德州的佛里斯柯，发现美国郊区光鲜亮丽的表面下，掩藏著骗子横行的游乐场。
+
+Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门徒、一位忠诚的司机、一群日益壮大的古怪同伙，将小规模的生意发展成大事业。
+
+然而，每一次新的“交易”都伴随著更高的赌注，随着Lee的影响力不断扩大，风险也随之而来，迫使他时刻警惕，不断改良骗局的算计。
+
+12月19日，星期六，Prime Video上线。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[节目表（12月14日至12月20日）](https://www.8world.com/movies-shows/tv-highlights-3363046)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_roger-yang.png%3Fitok%3DMYafCDqF&q=75)
+
+（综合讯）唱红励志歌曲《我相信》的台湾歌手杨培安2022年结束婚姻，昨天（10日）出席媒体见面会首度松口证实梅开二度！他甜蜜透露现任妻子小他16岁，是他进行医美疗程时的咨询师。回忆低潮时期获得对方细心照料，55岁的杨培安感性自嘲：“我觉得我很幸运啊，被她从垃圾桶里面捡出来！”
+
+杨培安与前妻相识20多年，然而婚姻维持不到10年，双方经历多年分居最终签字离婚。谈及过往情变原因，他把责任往自己身上揽，坦言：“对她来讲应该更难受，是我自己，我的错比较多。”如今事过境迁，他也真诚向旧爱喊话：“我是真的放下了，如果她没有放下，我只能跟她说抱歉。每个人都要为自己的人生负责，我也希望她过得好。”
+
+离婚后他爱上医美咨询师，两人经过一段时间相处与同居磨合，认定彼此决定携手步入家庭。面对年纪相差16岁的嫩妻，杨培安笑赞对方比自己更有勇气，竟愿意点头嫁给一个曾经结过婚的男人，也多亏爱妻始终不离不弃陪伴在侧、给予无微不至的照顾，才让他学会真正正视自己的身心健康。至于夫妻未来的生子计划，双方则有共识一切“顺其自然”。
+
+杨培安明年2月21日将携手老战友，站上Billboard Live TAIPEI举行“廿廿不忘”20周年演唱会。他感性表示，虽然这群音乐伙伴都已经上了年纪，但大伙儿心态依旧跟当年一样热血。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”](https://www.8world.com/e-news/roger-yang-has-remarried-3366726)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-main.jpg%3Fitok%3DhjQ9BO6B&q=75)
+
+（图：Salamangka Resort）
+
+普吉岛、峇厘岛去过N次，连甲米也玩腻了？下一趟海岛假，不如换个新地图！从新加坡搭船就能抵达的私人小岛，到自带魔法传说的神秘岛，东南亚还有不少值得挖掘的宝藏。部分已经冲上国际旅游榜单，有些则刚开始崭露头角。谁最有潜力成为下一个度假顶流？
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-nirup.jpg%3Fitok%3DuLFWF7Lf&q=75)
+
+想逃离新加坡，又懒得去机场排队？峇淡岛附近的尼鲁普岛简直是懒人福音！从HarbourFront搭渡轮，约45分钟就能登岛。The Westin Nirup Island Resort & Spa于去年开幕，想享受私人岛屿度假待遇不必大费周章。睡到自然醒、泡泳池、看海发呆，谁说度假一定要有行程？
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-rote.jpg%3Fitok%3DGQispIpO&q=75)
+
+（图：Indonesia Travel Agency）
+
+冲浪也要排队等浪？想避开峇厘岛的人潮，不妨转战印度尼西亚南端的罗地岛！岛上的Nemberala和Bo’a海滩都是冲浪胜地，至今仍保留着原始的海岛风情。
+
+随着奢华度假村NIHI Rote进驻，这座低调小岛今年也登上英国“Financial Times”和权威旅游媒体Condé Nast Traveler的版面，渐渐打响国际知名度。不过，从新加坡出发得先到西帝汶的古邦，再转搭飞机或渡轮。既然千里迢迢来到这里，不妨多住几天，慢慢玩个够。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-phuquoc.jpg%3Fitok%3D4AKuHvRG&q=75)
+
+富国岛早已不是什么冷门秘境，正悄悄成为新加坡旅客的度假新宠。有多红？Skyscanner数据显示，本地飞往富国岛的航班搜索量同比暴增184%，成为2026年新加坡旅客第2大人气上升旅游目的地，连航空公司也抢着开航线。飞行时间约1小时40分钟，周末快闪也不是问题。
+
+这座越南海岛根本是度假界的全能选手，搭跨海缆车看无敌海景，到水上乐园玩个痛快，晚上再逛夜市吃美食。想升级贵妇假期，还有漂亮度假村任你选。趁游客大军还没全面攻陷富国岛，快去探路吧。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kochang.jpg%3Fitok%3Da7BOUNeW&q=75)
+
+（图：Thailand Holiday Group）
+
+泰国热门海岛去腻了？不妨换个口味，探索位于泰国东部，靠近柬埔寨边境的象岛。这里有热带雨林、瀑布和珊瑚礁，想躺沙滩放空可以，想钻进森林探险也没问题。
+
+象岛的人气也在升温，在Agoda的New Horizons榜单中一口气上升5位，成为去年泰国国际旅客住宿预订排名升幅最大的目的地。不过这座宝藏海岛有点考验诚意，从曼谷出发得先搭车到达叻府，再转渡轮登岛。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kohmak.jpg%3Fitok%3DpTgrWMQZ&q=75)
+
+（图：Thailand Starts Here）
+
+只想去海岛放空，不想“人从众”？泰国达叻府靠近象岛的玛岛，简直是I人的快乐老家！这里没有喧闹的夜店，骑着脚踏车穿过椰林，累了就找片沙滩休息。别看这座小岛与世无争，人家可是低碳旅游模范生，曾在2023年德国柏林ITB旅游展的Green Destinations Story Awards获奖。度假的同时还能环保，躺平也躺得理直气壮。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-perhentian-islands.jpg%3Fitok%3DHHBK2PaD&q=75)
+
+（图：Enchanting Travels）
+
+想看玻璃海，不一定要花大钱飞马尔代夫。马来西亚登嘉楼州外海的停泊岛，主要由大大小小停泊岛组成，海水清澈见底，浮潜还有机会跟海龟打招呼。这里的人气也不容小觑！Agoda的2026年New Horizons榜单显示，停泊岛是去年马来西亚国际旅客住宿预订排名中升幅最快的目的地。从新加坡可飞往哥打峇鲁，再转车搭船登岛。不过别急着订机票，不过别急着订机票，每年11月至隔年2月是季候风季节，多数度假村暂停营业，建议安排在3月至10月出游。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-siquijorisland.jpg%3Fitok%3DU6vff1Fp&q=75)
+
+谁说海岛只有阳光沙滩？菲律宾的锡基霍尔岛自带神秘魔法色彩！这座靠近宿务和薄荷岛的小岛，除了梦幻白沙滩，还有瀑布和洞穴，更流传着古老的巫术与民间疗愈传说，神秘感拉满。它的人气也不容小觑，获Agoda评为2025年菲律宾最受国际旅客关注的新兴目的地。光是去年，就有27.3万名游客在岛上过夜，比前一年多了约13%。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kophangan.jpg%3Fitok%3DxMCWNjys&q=75)
+
+白天瑜伽养生，晚上蹦迪到天亮，这是什么神仙海岛？位于苏梅岛附近的帕岸岛，凭着火辣辣的Full Moon Party满月派对红遍全球，尤其深受欧美旅客欢迎。但别以为这里只能狂欢，岛上还有隐秘海湾和悠闲度假村，想躺平也没人打扰。最近更首次杀入Agoda的亚洲百大旅游目的地榜单，欧美旅客早就玩疯了，新加坡旅客也该去凑凑热闹啦！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？](https://www.8world.com/travel/trending-islands-3361761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261215_ls_year-end-parties.jpg%3Fitok%3DRdORXmle&q=75)
+
+好不容易熬到年底，以为终于可以轻松收工，结果公司行事历突然塞满年底派对、Secret Santa和Team Bonding。E人兴奋得像要开个人演唱会，I人已经默默研究逃生路线。面对这波职场社交攻势，打工人如何平安过关？
+
+最怕老板一句：大家一定要来哦！嘴上说自愿参加，实际上谁敢不去？
+
+求生攻略：主打快闪式精准社交！社交电量不是公司免费福利，没必要全程硬撑。给自己设个小目标，比如认识一位其他部门的同事。完成社交任务后，找个适当时机优雅撤退。既刷了存在感，也守住私人时间。
+
+抽中老板怕送得太寒酸，抽到讨厌的同事，又忍不住想送点奇葩玩意儿趁机报仇。
+
+求生攻略：预算只有S$20，别硬撑高级感。万年安全牌包括咖啡礼券、巧克力礼盒和高颜值保温杯。实在不熟，送礼券最省脑，至少不会沦为抽屉里的废物。记住，Secret Santa是交换礼物，不是复仇者联盟，别为了报仇给自己埋雷。
+
+被安排跟老板同桌吃饭，最怕空气突然安静。更怕老板转头关心：最近工作怎么样？表面微笑点头，脑袋却只想到：可以加薪吗？
+
+求生攻略：尬聊救星就是把话题抛回给对方！多数人都喜欢分享自己的兴趣，问问老板最近追什么剧，假期打算去哪玩，或有没有私藏的美食好店。聊到对方感兴趣的话题，再顺势追问几句，让老板负责聊天，你负责点头微笑。
+
+现场免费酒水无限续杯，整个人瞬间放飞。昨晚借着酒劲跟老板称兄道弟，隔天醒来发现自己成了公司群聊的八卦主角。
+
+求生攻略：酒量不好就少喝，别把公司派对当成私人狂欢。喝醉爆料、乱开玩笑，甚至未经同意上传同事丑照，都可能让你职场社死。别让同事掌握你未来10年的黑历史，玩得开心也要留几分清醒。
+
+说好只是简单聚餐，吃完却有人提议续摊唱K。老板兴致勃勃，你只想回家躺平。偏偏大家都没有要走的意思，自己先闪又怕不给面子。
+
+求生攻略：最好在第一摊结束，大家准备续摊时顺势撤退，别等唱K唱到一半才落跑。有人挽留，就笑着说隔天一早有安排，今晚先不跟了。记得跟老板或主办人打声招呼，不必逐桌道别，更不用编出一场家庭紧急事故。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？](https://www.8world.com/life/year-end-parties-survival-guide-3358581)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新传媒发起“Local Heroes”活动，全城征集“英雄”故事
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
+
+生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
+
+为了让这份善意与勇气被更多人看见，新传媒即日起发起全新“Local Heroes”活动，邀请公众分享身边的真实故事。
+
+这次的活动旨在发掘不求回报、以实际行动为社区带来积极改变的普通人。征集内容主要围绕以下3大主题：
+
+多元与共融（Diversity and Inclusion）： 跨越种族、年龄与背景限制，主动搭建沟通桥梁，促进不同群体理解与团结的推动者。
+
+关怀与团结（Care and Togetherness）： 在他人需要时及时伸出援手，用无私付出温暖社区的守护者。
+
+坚韧与毅力（Resilience and Perseverance）： 直面人生逆境毫不退缩，以自身经历鼓舞他人的榜样。
+
+新传媒将从投稿中筛选部分动人经历制作成短篇视频，并于2027年3月起陆续在属下社交媒体平台及 meWATCH 上线。此外，本次活动也响应社会及家庭发展部（Ministry of Social and Family Development，MSF）的“Better Starts with Us”倡议，鼓励大众从自身做起，以点滴行动共建更有温度的社会。
+
+无论是多年照料邻里的热心居民，还是默默奉献的社区义工，别让他们的故事被埋没。即日起至12月31日，欢迎踊跃提名你心中的平凡英雄，让正能量持续传播。欢迎点击 此 投稿及阅读故事。
+
+新传媒属下电台LOVE 972、Class 95、Gold 905、Warna 942及Oli 968的听众，也可通过各电台热线或WhatsApp分享故事。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[新传媒发起“Local Heroes”活动，全城征集“英雄”故事](https://www.8world.com/movies-shows/mediacorp-local-heroes-3366561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 遗失相伴60年的吉他！许冠杰亲笔写“寻吉他启事”，承诺这样答谢
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_samuel-hui_01.jpg%3Fitok%3Dz7rht7Gj&q=75)
 
@@ -1594,253 +1638,9 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 
 ---
-## 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DdxotW04p&q=75)
-
-（综合讯）台湾女星曾之乔2020年与辰亦儒结婚，婚后迎来儿子出生，一家三口的幸福生活备受关注。今天（10日），她出席舞台剧《当时光起舞》记者会，被问到为何至今未举办婚礼，她坦言目前没有补办的打算，更直言：“婚礼更是一个女生特别容易被惹火的场合。”此外，她也谈及3年前经历子宫外孕的往事，感念老公当时的贴心照顾。
-
-曾之乔透露，自己听过太多筹备婚礼期间发生的趣事，不少脱口秀甚至以此作为题材，因此目前没有举办婚礼的冲动。
-
-这次她在舞台剧中披上婚纱，但现实生活中，她与辰亦儒至今连婚纱照都没有拍过。
-
-对此，她笑言：“两个人都没特别想拍，因为都在工作场合上拍很多次了。”
-
-曾之乔婚后积极备孕，近日在节目《曾宝仪的人生藏宝图》中，首度公开3年前曾经历子宫外孕的艰难往事，让不少粉丝相当心疼。
-
-她透露，当时身体非常不舒服，甚至连上下床都需要有人搀扶。为了全心照顾她，辰亦儒毅然推掉不少工作行程，全程陪伴在她身边。
-
-更让曾之乔感动的是，老公在推掉工作时，并未向外界透露她子宫外孕的经历，默默守护她的隐私，她感性表示：“他非常照顾我。”
-
-回顾这段备孕经历，曾之乔坦言，那次子宫外孕让她学会放慢生活步伐，好好休息，也让她重新审视自己对生活及健康的态度。
-
-她认为，现代人往往连好好休息都会产生罪恶感，非得等到身体出现状况，才有理由让自己停下来。
-
-经历这段低潮后，如今已升格人母的她，也更加懂得珍惜自己的身体，并提醒大家：“爱自己不要变成口号。”
-
-![林依晨迎44岁生日！隋棠、曾之乔献祝福，“昔日荧幕旧爱”惊喜留言掀热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_ariel-lin2.jpg%3Fitok%3DalC1n5fW&q=75)
-
-![曾之乔升格人母1年，曝儿子送“超赞大礼”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F20260511_ent_joanne-tseng_01.jpg%3Fitok%3DJtuU0sKn&q=75)
-
-![Sweety惊喜合体又掀一波回忆杀，刘品言挺孕肚同框曾之乔！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F19%2F20250719_ent_esther-liu-joanne-tseng-sweety_02.jpg%3Fitok%3DAx6-e2Ht&q=75)
-
-![刘品言双喜临门 昔日同团成员曾之乔送祝福](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F10%2F20250610_sweety.jpg%3Fitok%3DnmQY98TU&q=75)
-
-![曾之乔晒产后身材，亲吐当妈心声：我依然爱自己](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F09%2F20250509_ent_joanne-tseng_01.jpg%3Fitok%3DF46TFQ_B&q=75)
-
-![晒儿子小手萌照，辰亦儒、曾之乔升格父母了！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F02%2F20250202_ent_joanne-tseng-baby.jpg%3Fitok%3Dv4YMIdiH&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？](https://www.8world.com/e-news/joanne-tseng-calvin-cheng-3366261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “Signal 2”苦等10年开播却招负评！赵震雄仍占大量戏份，观众直呼难入戏
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_signal-2-cho-jin-woong_01.jpg%3Fitok%3DDmAmDaIc&q=75)
-
-（综合讯）韩国经典悬疑剧“Signal”时隔10年终于推出续作，原本是韩国tvN电视台备受瞩目的年度大剧，没想到开播后却招来不少负评，首播收视率更未能突破5%。主演之一赵震雄早前因少年时期涉及犯罪的过往引发争议，并宣布退出演艺圈，如今他在“Signal 2”中仍占有大量戏份，让部分观众直言影响观剧感受。
-
-“Signal”于2016年播出，凭借不同时代的刑警透过无线电联系、联手破解悬案的创新设定，掀起追剧热潮，在韩国的最高收视率突破14%，成为不少韩剧迷心中的经典之作。
-
-时隔10年，金憓秀、李帝勋及赵震雄原班人马回归续作，让剧迷期待不已。
-
-然而，赵震雄2025年底因少年时期涉及犯罪的过往引发争议，随后宣布退出演艺圈，让早已完成拍摄的“Signal 2”陷入播出困境。
-
-该剧原定于2026年上半年推出，却因这场风波一度无限期延后，直到12月7日才正式与观众见面。
-
-“Signal 2”首播前两集，赵震雄依然是推动剧情发展的核心人物，与金憓秀、李帝勋及安宰弘等演员有大量对手戏。据韩媒报道，该剧首播收视率未能突破5%。
-
-由于赵震雄在剧中饰演正直、有良知的警察，部分观众认为角色形象与现实中的争议形成强烈反差，影响观剧感受。
-
-据报道，制作团队曾尝试利用人工智能（AI）技术替换他的脸部画面，希望在保留剧情的情况下解决演员争议。但由于技术效果未达预期，制作团队最终放弃AI换脸方案。
-
-随后，tvN也曾表示已尽可能在宣传海报及预告片中排除赵震雄的身影，并对正片进行相当程度的剪辑。
-
-不过，正式播出后，赵震雄仍占有大量戏份，让部分观众质疑电视台的处理方式。
-
-也有网友替剧组缓颊，指出赵震雄饰演的角色本来就是灵魂人物之一，若将他的戏份全部删除，恐怕难以维持故事的完整性。
-
-苦等10年的续作终于开播，却因主演的戏外风波引发两极评价，接下来的口碑及收视表现备受关注。
-
-![12月韩剧：“Signal 2”解冻回归！宋慧乔、孔刘梦幻同框](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261201_ent_dec-kdrama-main.jpg%3Fitok%3DMM9R22tZ&q=75)
-
-![AI换脸失败，“Signal 2”12月7日开播，赵震雄戏份全保留](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F29%2F20260329_ent_signal-2_01.jpg%3Fitok%3DyAvAwfJA&q=75)
-
-![“Signal 2”要来了！赵震雄犯罪争议戏份不删减](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F19%2F20251219_ent_cho-jin-woong-signal-2_01.jpg%3Fitok%3DhPXEPaSS&q=75)
-
-![韩剧片单未见名列其中，赵震雄“Signal 2”真的成废片？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F13%2F20260213_ent_signal_2_01.jpg%3Fitok%3Dt61NF7AX&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“Signal 2”苦等10年开播却招负评！赵震雄仍占大量戏份，观众直呼难入戏](https://www.8world.com/jk-zone/signal-2-cho-jin-woong-3366186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_by2-jacky-liang_01.jpg%3Fitok%3DIFTiHcrR&q=75)
-
-（综合讯）42岁华裔厨师梁杰财（Jacky Liang Jie Cai）日前在纽约地铁遭3名青少年围殴致死，引发各界关注。 继周杰伦、林俊杰等多名艺人发声悼念后 ，本地双胞胎女子组合BY2也发文表达哀思。姐妹俩心疼梁杰财年幼的儿子，更罕见提起自己15岁时父亲因病离世的往事，坦言深知失去父亲的痛苦。
-
-BY2在发文中透露，姐妹俩这几天一直在思考该说些什么，看过事发视频及涉案少年出庭的画面后，心情至今仍难以平复。
-
-她们表示，梁杰财既是一名丈夫，也是一名父亲，每天辛勤工作，只希望家人能够过上更好的生活。没想到，那天如往常一样下班回家，却再也没能与家人团聚。
-
-一想到那天晚上，家中还有人在等待他回来，姐妹俩便格外心痛。
-
-BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病离世，因此特别能够体会失去父亲的悲伤。
-
-“我们知道，失去父亲的难过，会留在往后很多个平常的日子里。想到Jacky的孩子还那么小，还有那么多成长的时刻想和爸爸分享，心里真的太痛了。”
-
-姐妹俩也呼吁大众，面对暴力及歧视时，不要让受害者独自承受伤害，在确保自身安全的情况下，可以协助求助、报警，或给予受害者陪伴与支持。
-
-她们希望案件能够获得公正审理，也盼大众记住梁杰财的名字，即使新闻热度逐渐退去，仍有人持续关心他的家人，给予他们必要的帮助。
-
-最后，BY2沉痛写下：“那晚你本该平安到家。愿你安息。”
-
-![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
-
-![华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛](https://www.8world.com/e-news/by2-mourns-chinese-chef-jacky-liang-3366146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 锺丽淇9月惊传入住ICU！闺密梁靖琪亲曝康复近况
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_margaret-chung-toby-leung_01.jpg%3Fitok%3DbDay3l6w&q=75)
-
-（综合讯） 前香港TVB艺人 锺丽淇淡出幕前多年，今年 9月却惊传紧急入住加护病房 （ICU），令外界十分担忧。好友梁靖琪昨天（9日）出席活动时，首度亲口证实锺丽淇已出院约1个月，目前正在家中休养，精神及身体状况不错，让关心她的粉丝暂时放下心中大石。
-
-锺丽淇早前出席闺密周家蔚的43岁生日聚会，与“七魔女”成员难得合体，却因身形明显消瘦，引起网友对她健康状况的关注。
-
-今年9月，锺丽淇惊传紧急入院，一度入住ICU，周家蔚、姚乐怡、汤盈盈及 梁靖琪等好姐妹也轮流到医院探望她 。
-
-据港媒报道，梁靖琪昨天出席TVB节目《夫妻肺片2》录影时，被问及锺丽淇的最新健康状况，她终于捎来好消息：“其实她出院了，出院已经有一段时间，都整整1个月了，现在在家休养中。”
-
-梁靖琪认为，能够回到熟悉且舒适的环境静养，对好友康复也有帮助。
-
-至于锺丽淇目前的身体及精神状况，梁靖琪连声表示：“她没问题，她没问题！她有出去的，我们都会陪她，没问题的。”
-
-由于锺丽淇近期鲜少更新社交平台，不少网友担心她的康复进度。
-
-对此，梁靖琪贴心解释，好友早前已经向外界交代过情况，现阶段最需要的是充分休息及私人空间。
-
-她表示：“让她慢慢自己康复，并且最重要的是她休息，她现在在照顾自己的家庭和自己的健康。”
-
-梁靖琪也希望外界给予锺丽淇更多时间，让她安心调养身体，逐步恢复正常生活。
-
-![锺丽淇住院已3周，姚乐怡被问好姐妹近况比OK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_margaret-chung.jpg%3Fitok%3D9Vc7k5Av&q=75)
-
-![锺丽淇仍留医ICU，汤盈盈曝好姐妹最新病况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F22%2F20260922_ent_angelatong_margaretchung.jpg%3Fitok%3DWK3Vg9nq&q=75)
-
-![“七魔女”再有3姐妹现身医院探望，皆避谈锺丽淇病情](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_margaretchung_tobyleung.jpg%3Fitok%3D4HjEmNl_&q=75)
-
-![传患渐冻症病重入住ICU，锺丽淇盼外界给予隐私](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_margaretchung.jpg%3Fitok%3DirEGRPEh&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[锺丽淇9月惊传入住ICU！闺密梁靖琪亲曝康复近况](https://www.8world.com/e-news/margaret-chung-toby-leung-3366136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 海外巡演首站！马思唯2027年2月来新开唱
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_masiwei_01.jpg%3Fitok%3Dq1EYPqjo&q=75)
-
-（图：Live Nation Singapore提供）
-
-中国嘻哈歌手马思唯将在2027年2月13日（星期六）将带着“乐透人生”巡回演唱会重返新加坡，在新传媒剧院（The Theatre at Mediacorp）开唱！新加坡是这次巡演的海外首站，门票将在12月14日12pm公开发售。
-
-继2023年首次来新开唱后，马思唯时隔4年再度登上本地舞台与歌迷见面。当年演唱会门票一开售便迅速售罄，展现他在新加坡的高人气。这次他将带来全新音乐作品及升级版舞台制作，再次掀起嘻哈热潮。
-
-作为中国知名说唱组合Higher Brothers的核心成员，马思唯凭独特的音乐风格在华语嘻哈圈闯出名堂，代表作包括《花花公子》、《黑马王子》、“Promise”、“P.Y.T”及“House Music”等，音乐作品在网易云音乐平台累计播放量已突破60亿次。
-
-2024年，马思唯为庆祝个人说唱生涯10周年，展开“黑马季节”全球巡演，足迹遍及上海、成都、纽约、伦敦、巴黎、香港及台北等29座城市，累计吸引超过25万人次到场。
-
-2025年，他接连推出《乐透人生》及《乐透人生GT：即刻入戏》两张专辑，以“乐透”为概念，传达每个人都能透过选择与努力，成为自己人生主角的理念。
-
-这次巡演将重新编排经典歌曲及新作品，并结合更具视觉冲击力的舞台设计与灯光效果，为歌迷带来全新的视听体验。
-
-演唱会票价介于$148至$308（未含手续费），VIP持票者除了可享有前排座位，还能参与演出前的Soundcheck活动、与马思唯一对一合照、获得亲笔签名照，以及享有优先入场福利。
-
-日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[海外巡演首站！马思唯2027年2月来新开唱](https://www.8world.com/music/masiwei-the-lottery-tour-kicks-off-its-overseas-run-in-singapore-3366041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
@@ -1890,7 +1690,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 
 ![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
 
 ---
 
@@ -1910,7 +1710,7 @@ BY2也罕见提起自己的家庭往事，透露父亲在她们15岁那年因病
 ---
 ## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -1936,11 +1736,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
@@ -1964,11 +1764,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 ---
 ## BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DDYv13pI_&q=75)
 
 （图：Mandai Wildlife Group提供）
 
@@ -2030,9 +1830,63 @@ BTS主题体验也延伸至Exploria以外的公共空间。公众可前往新加
 
 
 ---
+## 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DdxotW04p&q=75)
+
+（综合讯）台湾女星曾之乔2020年与辰亦儒结婚，婚后迎来儿子出生，一家三口的幸福生活备受关注。今天（10日），她出席舞台剧《当时光起舞》记者会，被问到为何至今未举办婚礼，她坦言目前没有补办的打算，更直言：“婚礼更是一个女生特别容易被惹火的场合。”此外，她也谈及3年前经历子宫外孕的往事，感念老公当时的贴心照顾。
+
+曾之乔透露，自己听过太多筹备婚礼期间发生的趣事，不少脱口秀甚至以此作为题材，因此目前没有举办婚礼的冲动。
+
+这次她在舞台剧中披上婚纱，但现实生活中，她与辰亦儒至今连婚纱照都没有拍过。
+
+对此，她笑言：“两个人都没特别想拍，因为都在工作场合上拍很多次了。”
+
+曾之乔婚后积极备孕，近日在节目《曾宝仪的人生藏宝图》中，首度公开3年前曾经历子宫外孕的艰难往事，让不少粉丝相当心疼。
+
+她透露，当时身体非常不舒服，甚至连上下床都需要有人搀扶。为了全心照顾她，辰亦儒毅然推掉不少工作行程，全程陪伴在她身边。
+
+更让曾之乔感动的是，老公在推掉工作时，并未向外界透露她子宫外孕的经历，默默守护她的隐私，她感性表示：“他非常照顾我。”
+
+回顾这段备孕经历，曾之乔坦言，那次子宫外孕让她学会放慢生活步伐，好好休息，也让她重新审视自己对生活及健康的态度。
+
+她认为，现代人往往连好好休息都会产生罪恶感，非得等到身体出现状况，才有理由让自己停下来。
+
+经历这段低潮后，如今已升格人母的她，也更加懂得珍惜自己的身体，并提醒大家：“爱自己不要变成口号。”
+
+![林依晨迎44岁生日！隋棠、曾之乔献祝福，“昔日荧幕旧爱”惊喜留言掀热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_ariel-lin2.jpg%3Fitok%3DalC1n5fW&q=75)
+
+![曾之乔升格人母1年，曝儿子送“超赞大礼”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F20260511_ent_joanne-tseng_01.jpg%3Fitok%3DJtuU0sKn&q=75)
+
+![Sweety惊喜合体又掀一波回忆杀，刘品言挺孕肚同框曾之乔！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F19%2F20250719_ent_esther-liu-joanne-tseng-sweety_02.jpg%3Fitok%3DAx6-e2Ht&q=75)
+
+![刘品言双喜临门 昔日同团成员曾之乔送祝福](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F10%2F20250610_sweety.jpg%3Fitok%3DnmQY98TU&q=75)
+
+![曾之乔晒产后身材，亲吐当妈心声：我依然爱自己](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F09%2F20250509_ent_joanne-tseng_01.jpg%3Fitok%3DF46TFQ_B&q=75)
+
+![晒儿子小手萌照，辰亦儒、曾之乔升格父母了！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F02%2F20250202_ent_joanne-tseng-baby.jpg%3Fitok%3Dv4YMIdiH&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？](https://www.8world.com/e-news/joanne-tseng-calvin-cheng-3366261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席
 
-*2026-12-10*
+*2026-12-11*
 
 2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。韩剧“Teach You A Lesson”(《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧《逐玉》紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。田曦薇也表现亮眼，另一部古装剧《嫁金钗》也拿下剧集榜第5名，一人独占两席！井柏然、孙千主演的话题都市爱情剧《早春晴朗》也成功打入榜单，位居第8。从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？第1名：“Teach You a Lesson”（《铁拳教育》）
 
@@ -2158,65 +2012,31 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 
 ---
-## “Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头
+## 海外巡演首站！马思唯2027年2月来新开唱
 
-*2026-12-10*
+*2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3Dj_FdvvLH&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_masiwei_01.jpg%3Fitok%3Dq1EYPqjo&q=75)
 
-改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，在日前举行的全球记者会上，主演Timothée Chalamet、Zendaya、Jason Momoa、Anya Taylor-Joy及导演Denis Villeneuve齐齐亮相，分享角色转变与拍摄点滴。
+（图：Live Nation Singapore提供）
 
-Timothée Chalamet饰演的“Paul Atreides”从为生存而战的年轻人，成为拥有巨大权力的帝王，却逐渐失去人性与自我。
+中国嘻哈歌手马思唯将在2027年2月13日（星期六）将带着“乐透人生”巡回演唱会重返新加坡，在新传媒剧院（The Theatre at Mediacorp）开唱！新加坡是这次巡演的海外首站，门票将在12月14日12pm公开发售。
 
-他认为，很难说“Paul”是否得到了自己想要的一切，因为他更像是被推向命中注定的道路。“他的人性和自我意识几乎完全被侵蚀，只剩下血肉之躯，还能让人想起前两部电影中的Paul。”
+继2023年首次来新开唱后，马思唯时隔4年再度登上本地舞台与歌迷见面。当年演唱会门票一开售便迅速售罄，展现他在新加坡的高人气。这次他将带来全新音乐作品及升级版舞台制作，再次掀起嘻哈热潮。
 
-他最享受最终章的挑战，就是重新找回角色的人性。“这对商业大片的第3集来说很不寻常。通常主角只是前两部的延伸，但这次是一次大胆的尝试，也忠于原著。”
+作为中国知名说唱组合Higher Brothers的核心成员，马思唯凭独特的音乐风格在华语嘻哈圈闯出名堂，代表作包括《花花公子》、《黑马王子》、“Promise”、“P.Y.T”及“House Music”等，音乐作品在网易云音乐平台累计播放量已突破60亿次。
 
-与角色相伴近10年，他回忆拍摄首部曲时，自己和“Paul”一样不知所措；到了第2部，自己也正处于寻找自我的阶段，Zendaya更在幕后给予支持。
+2024年，马思唯为庆祝个人说唱生涯10周年，展开“黑马季节”全球巡演，足迹遍及上海、成都、纽约、伦敦、巴黎、香港及台北等29座城市，累计吸引超过25万人次到场。
 
-最令他感触的是最终章接近结尾的一场戏，那是导演历经3部电影一直在铺陈的画面。
+2025年，他接连推出《乐透人生》及《乐透人生GT：即刻入戏》两张专辑，以“乐透”为概念，传达每个人都能透过选择与努力，成为自己人生主角的理念。
 
-“当时我意识到，自己已经和这个角色、这些朋友相处了将近10年，而这一切真的要结束了。”
+这次巡演将重新编排经典歌曲及新作品，并结合更具视觉冲击力的舞台设计与灯光效果，为歌迷带来全新的视听体验。
 
-导演Denis Villeneuve也感性表示：“我们都在向这个角色道别。”
+演唱会票价介于$148至$308（未含手续费），VIP持票者除了可享有前排座位，还能参与演出前的Soundcheck活动、与马思唯一对一合照、获得亲笔签名照，以及享有优先入场福利。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_02.jpg%3Fitok%3DnnwYLNwN&q=75)
-
-Zendaya在最终章有一场宛如舞蹈的沙地步伐表演。她透露，拍摄“Euphoria”期间，突然收到导演短信，询问她会不会跳踢踏舞。
-
-“我当时想，什么？为什么你需要知道这个？我就告诉他，我不会跳踢踏舞，但我会跳舞。”
-
-为了完成这场戏，她与编舞老师合作设计动作。导演希望舞步既有世代相传的传统感，又像角色即兴发挥，同时配合巨大沙虫的反应。
-
-“你几乎得成为自己的节拍器，配合一条巨大的沙虫。你还得有一点害怕，却又必须保持冷静。”
-
-不过，真正踏上沙漠后，动作变得困难。“到了沙地上，我的脚没办法移动得那么快。穿着戏服在沙漠里跳，完全是另一种体验。”
-
-导演也表示，看着她在烈日下移动双脚都觉得痛，而她还得在太阳下表演3、4个小时。
-
-随着系列结束，Zendaya除了舍不得片场建立的友情，也会想念那套经常让她抱怨的蒸馏服（stillsuit）。“我常常说那套戏服的坏话，但内心深处，我其实会想念它。”
-
-她珍惜与演员们一起成长的经历，即使曾抱怨戏服，仍愿意随时再穿上，因为承载了太多回忆。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_dune3_03.jpg%3Fitok%3DstqEMHGz&q=75)
-
-Jason Momoa的17岁儿子Nakoa-Wolf Momoa也在“Dune: Part Three”献出电影处女作，饰演Timothée Chalamet和Zendaya的龙凤胎儿子 “Leto”，在片中也会和父亲同场演出。
-
-Jason Momoa透露，儿子此前从未演过戏，也没有接受过导演指导，因此自己相当紧张。他给儿子的建议是：“导演说什么，你就照着做。你什么都不懂，只要听Denis的就好。”
-
-在演艺圈打拼近30年的他，看到儿子17岁就能参与如此大型制作，感慨表示：“他17岁时就已经比我35岁时更厉害了。”
-
-Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女，最初看到Nakoa-Wolf的试镜影片时，并不知道他是Jason Momoa的儿子。
-
-导演欣赏Nakoa-Wolf身上的野性气质，认为非常符合角色需要。直到得知他的身份，才开玩笑说：“我真的能应付两个Momoa吗？”
-
-“Dune: Part Three”12月16日本地上映。
-
-![【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75)
-
-![新片上映：Dune: Part Two](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F29%2F20240229_ent_dune2_02.jpg%3Fitok%3DglkcfaiQ&q=75)
+日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
 
 ---
 
@@ -2230,13 +2050,13 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头](https://www.8world.com/movies-shows/dune-part-three-3359031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[海外巡演首站！马思唯2027年2月来新开唱](https://www.8world.com/music/masiwei-the-lottery-tour-kicks-off-its-overseas-run-in-singapore-3366041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun.jpg%3Fitok%3DTJVUwIHX&q=75)
 
@@ -2294,7 +2114,7 @@ Denis Villeneuve透露，剧组为龙凤胎的角色试镜数十名年轻男女�
 ---
 ## B.A.D解散21年惊喜合体推出圣诞单曲，林湘萍为老公宣传
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
 
@@ -2348,7 +2168,7 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 ---
 ## 放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气
 
-*2026-12-10*
+*2026-12-11*
 
 如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
 
@@ -2458,15 +2278,15 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 ---
 ## 食谱：红枣龙眼黑糯米粥
 
-*2026-12-10*
+*2026-12-11*
 
 材料：黑糯米/150g清水/1100ml斑斓叶（打结）/3片红枣/8颗龙眼干/30g椰糖/50g食盐/少许浓椰浆/100ml做法：1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
 
-2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
+新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
-华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
+“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
-萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
+韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
@@ -2506,9 +2326,75 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 
 ---
+## 街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_hawkers-street-kallang-wave-mall-2.jpeg%3Fitok%3DeTHTO51m&q=75)
+
+想吃米其林必比登认可的小贩美食，不必再东奔西跑！ 街边小贩（Hawkers’ Street） 于Kallang Wave Mall的全新分店，将于明天（11日）正式开幕！这里一口气集结16个本地美食品牌，其中10个曾获米其林必比登认可，让你一次尝遍多道人气小贩美食。
+
+这也是街边小贩至今规模最大的分店，占地设有464个座位，包括348个室内座位及116个户外座位。新店位于加冷体育与娱乐区，毗邻体育场地铁站（Stadium MRT），无论是看演唱会、体育赛事，还是到附近运动后想填饱肚子，都多了一个用餐好去处。
+
+这次最令人期待的亮点之一，就是街边小贩首次与5个美食品牌合作，其中4个更获得米其林必比登指南认可。
+
+来自纽顿熟食中心的联合海鲜烧烤（Alliance Seafood），是 米其林必比登推介（Bib Gourmand） 得主，以新鲜海鲜煮炒闻名。招牌菜包括麦片奶油虾、叁峇魔鬼鱼及辣椒螃蟹，喜欢本地煮炒的话，不妨把它列入口袋名单。
+
+同样获得米其林必比登推介的 松记潮州鱼糜（Song Kee Teochew Fish Porridge） ，则以传统潮州鱼粥打响名堂。品牌历史可追溯至1950年代，汤底以鱼骨和江鱼仔熬煮数小时，再加入新鲜马鲛鱼片，撒上自家炸制的红葱头和姜丝，呈现熟悉的潮州风味。
+
+喜欢传统糕点的食客，则可以留意辉记嘟嘟糕（Hui Kee Kueh Du Du）。这个同样获得米其林必比登推介的品牌，主打现蒸嘟嘟糕（Tutu Kueh），松软米糕包裹着椰丝或花生馅料，蒸制时还会垫上香蕉叶，增添淡淡香气。
+
+另一家米其林必比登推介品牌勿洛水粿（Bedok Chwee Kueh），也把招牌水粿带到Kallang Wave Mall。软嫩细滑的米糕，配上经过慢火烹煮的香浓菜脯和自制辣椒酱，是不少新加坡人熟悉的早餐滋味。
+
+至于第5个合作品牌，则是由 炒饭王（King of Fried Rice） 推出的清真料理品牌Raja Wok。这次品牌重返街边小贩阵容，为你带来充满镬气的炒饭等料理。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_hawkers-street-kallang-wave-mall-1.jpeg%3Fitok%3DIF-b4OCX&q=75)
+
+除了新加入的品牌，街边小贩也集合了多家深受欢迎的本地老字号。
+
+其中包括由前Les Amis副主厨Xavier Neo创办、获米其林指南入选（Michelin Selected）的福建人福建面（Hokkien Man Hokkien Mee）。招牌福建炒虾面以浓郁虾头高汤为特色，口感偏湿润，带有鲜明的海鲜鲜味。
+
+同样获米其林指南入选的545黄埔虾面（545 Whampoa Prawn Noodle），则以虾壳和猪骨熬制汤底，搭配鲜虾、猪肉片、豆芽和炸葱头，喜欢重口味的食客也可以选择拌入叁峇辣椒的干捞版本。 其他米其林必比登推介品牌还包括主打炭火烧肉云吞面的肥肥烧腊·云吞面（Fei Roasted Noodle）、以手工鱼圆闻名的立兴潮州鱼圆面（Li Xin Teochew Fishball Noodl）e，以及充满镬气的镬气河粉–（Wok Hei Hor Fun）。
+
+想吃更多本地经典美食，也可以找到美芝律剪刀剪咖喱饭（Beach Road Scissors-Cut Curry Rice）的剪刀剪咖喱饭、小彭酿豆腐（Pang’s Hakka Yong Tau Foo）的客家酿豆腐，以及小坡咖啡店（Hill Street Coffee Shop）的咖椰吐司、半熟蛋和传统咖啡。
+
+新店也汇集4个halal认证品牌，包括Raja Wok、Monster Western、Cinta Hainanese Chicken Rice和Springleaf Prata Place，让不同饮食需求的食客都能找到适合自己的选择。
+
+配合新店开幕，街边小贩将在12月11日至16日，与可口可乐合作推出幸运转盘活动。只要在Kallang Wave Mall分店单张收据消费满$10，就有机会参加转盘游戏，赢取可口可乐周边商品，而且每转必中，送完为止。
+
+新店还特别设有以运动为主题的Huddle Zone聚会空间及拍照墙。到场的团体若在拍照墙被活动人员选中，全组成员便有机会赢取街边小贩回访餐券，同行人数越多，中奖机会也越高。
+
+此外，在加冷区工作的员工凭符合资格的企业员工证，以及新加坡体育理事会（SportsSG）运动员，可在新店所有摊位享有10%折扣优惠，详情可向Kallang Wave Mall查询。
+
+街边小贩自2021年在ION Orchard开设首家分店以来，持续扩展版图。Kallang Wave Mall将成为品牌在新加坡的第11家分店，也是规模最大、汇集最多米其林认可品牌的一家。
+
+地址：1 Stadium Place, Kallang Wave Mall, #02-16, Singapore 397628 时间：8.30am至9.30pm 网站： https://hawkersstreet.com.sg/
+
+![引进5家米其林必比登推介小贩美食，全岛最大“街边小贩”进驻金文泰广场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F30%2F20251030_ls_food_hawkersstreet.jpg%3Fitok%3DEOLD9SkC&q=75)
+
+![6家米其林必比登推介小贩美食，齐聚Tang Plaza！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2F20250818_ls_food_hawkersstreet_tangplaza.jpg%3Fitok%3DwHqO1b2c&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕](https://www.8world.com/food/hawkers-street-opens-its-largest-outlet-yet-at-kallang-wave-mall-3365856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 别人请你到他家吃饭，先想好这5件事
 
-*2026-12-10*
+*2026-12-11*
 
 家是私人领地，能被请进门，通常意味着一份信任。但随着阅历增长你会发现，家庭饭局的初衷各不相同——有人真心想拉近距离，有人纯粹爱下厨找人分享，也有人在职场或生意场上，想借着家宴的松弛感聊些餐厅里不便开口的话题。所以，面对邀约，不必过度揣测动机，也别因为一句客气话就硬着头皮答应。真正决定要不要去的，是这顿饭吃得是否自在，以及你是否接得住这份人情。赴约前，建议先理清5个细节。
 
@@ -2572,7 +2458,7 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 ---
 ## 公共场合避免招惹是非，3道防线助你躲过无妄之灾
 
-*2026-12-10*
+*2026-12-11*
 
 公共场合人流复杂，很多冲突往往源于一个眼神、一句无心之言或轻微的肢体碰撞。出门在外，人身安全远比一时输赢重要。真正的自我保护不是软弱退让，而是懂得识别风险、管理情绪，不让无谓的摩擦演变成危险。
 
@@ -2620,73 +2506,9 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 
 ---
-## 三岁定八十？孩子有暴力倾向的5个高危信号！
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_01.jpg%3Fitok%3DZfcSWjTK&q=75)
-
-“三岁定八十”虽非绝对，但幼儿期确实是塑造情绪管理与行为规范的关键窗口。孩子出现打人、推搡、咬人等行为，多数源于语言表达受限和情绪调节能力尚未成熟，而非天生“暴力”。
-
-判断孩子是否需要重点干预，关键不在于“有没有动过手”，而在于行为的频率、强度、目的性以及事后的情绪反应。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_02.jpg%3Fitok%3Db5qVjTH5&q=75)
-
-普通的闹脾气是一过性的情绪宣泄，若孩子持续出现以下表现，家长必须提高警觉：
-
-同理心缺失：弄疼同伴或看到小动物受伤时，毫无愧疚或安抚之意，甚至表现出冷漠、嘲笑或兴奋。
-
-蓄意欺凌弱小：经多次制止后，仍反复虐待小动物、欺负年幼弱小的孩子，或刻意破坏他人珍视的物品。
-
-报复心理强烈：冲突平息后，仍伺机报复（如趁人不备推倒对方、偷藏或破坏其心爱的玩具），已形成以伤害解决冲突的模式。
-
-低挫折容忍度：只要需求未满足、游戏输了或被拒绝，第一反应便是打砸、咬踢，且在成人引导下极难平复。
-
-追求霸权控制：专挑体弱或内向的孩子下手，习惯通过威吓、推搡强迫他人服从，以此获取玩具或游戏主导权。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_warning-signs-of-aggression-in-young-children_03.jpg%3Fitok%3Dj-WCIP1I&q=75)
-
-教育绝不能“以暴制暴”。父母若用打骂回应攻击，只会向孩子传递“谁拳头硬谁有理”的错误信号。正确的做法是温和而坚定地立规矩：
-
-立即制止：蹲下平视孩子，用坚定简短的语气制止（“你可以生气，但绝对不能打人”），先确保被伤害者安全，再将孩子带离现场冷静，切忌在情绪失控时讲大道理。若孩子通过打人抢到玩具，必须立即归还，绝不让他享受暴力带来的好处，随后引导其用语言重新表达需求。
-
-正视后果：别只逼孩子说“对不起”，要指明行为后果（“你看，他的手被抓红了，现在很痛”）。引导孩子做力所能及的弥补，如递纸巾、归还玩具或协助修复损坏物品。目的是让他明白“伤害需要弥补”，而非羞辱他。
-
-以身作则：避免在孩子面前与人大声争吵、摔门打骂，也不要在孩子磕碰后去“打桌子、踢地板”（这会暗示遇事可用攻击发泄）。限制接触充斥打斗、欺凌或将暴力英雄化的动画片、短视频及游戏。
-
-若家长持续以温和坚定的方式引导后，孩子的攻击行为仍频繁发生甚至升级（造成明显伤害、严重影响幼儿园社交），或同时伴随语言发育迟缓、注意力极度不集中等现象，应及时前往儿童心理科或发育行为儿科评估。
-
-专业医生会排查是否存在注意缺陷多动障碍（ADHD）、对立违抗障碍（ODD）等神经发育或情绪障碍。切记，出现攻击行为不代表一定患病，家长切勿自行对号入座。
-
-三岁不是决定一生的终点，却是学会尊重他人、管理情绪、承担责任的起点。父母在每一次玩具争抢和情绪失控中的耐心引导，都在决定孩子未来面对冲突时，是选择挥舞拳头，还是运用理性。
-
-![孩子老是喜欢顶嘴！别叫他“闭嘴”，4个应对方法更有效](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F06%2F05%2F20240605_ls_lifetips_kid-talk-back_01.jpg%3Fitok%3DzCmi4TbW&q=75)
-
-![“你不觉得他是天才吗？” 狄莺的问题比孙安佐更严重？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2F20260521_ls_lifetips_is-di-ying-problems-more-serious-than-edward-sun_01.png%3Fitok%3DlPN9fOig&q=75)
-
-![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[三岁定八十？孩子有暴力倾向的5个高危信号！](https://www.8world.com/life/warning-signs-of-aggression-in-young-children-3365146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
@@ -2742,115 +2564,9 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
-## 曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-main.jpg%3Fitok%3D_oqxL8uH&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-把飞机头等舱的设计概念搬进酒店，还让机器人当员工！进驻新加坡多年的英国酒店品牌YOTEL，主打智能科技、时尚设计和亲民价格。品牌早前在曼谷开设泰国首家酒店YOTEL Bangkok Sukhumvit，vibes受邀开箱实测。会变形的床、会跑腿的机器人，这些科技设计究竟只是噱头，还是能为住宿体验加分？
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel1.jpg%3Fitok%3DOxYH_sgD&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-一进房间，我就迫不及待地研究起传说中的SmartBed智能床。按键调节靠背角度的感觉，跟操作飞机商务舱座椅颇为相似。白天把床变成沙发，靠着追剧或滑手机，晚上再切换至睡床模式。第一晚我选择躺平睡觉，第二晚则尝试稍微调高靠背，感觉腰部更舒服一些。床垫的软硬度见仁见智，胜在能自行调节角度，找到适合自己的睡姿。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel2.jpg%3Fitok%3DjjxwHOeX&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-酒店共有250间客房，入门房型Premium Queen及Premium Twin的面积约16至17平方米。空间虽不大，无线充电座、智能电视、雨淋式花洒等却一样没少，智能床兼任沙发也能腾出更多活动空间。
-
-如果你是拖着两个超大行李箱来曼谷扫货的购物达人，不妨考虑面积更大的First Class King房型，免得每晚上演行李箱版俄罗斯方块。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel3.jpg%3Fitok%3DXSxtBmzf&q=75)
-
-入住期间，当然少不了召唤酒店的两名机器人员工。想多拿瓶水或毛巾？小家伙会自己搭电梯，抵达房门口后还会打电话通知你开门取物。最搞笑的是，它完成配送任务后不但会礼貌道谢，临走前还不忘请你给个好评。机器人也不容易啊！
-
-别看它萌萌的，办事效率还挺高，下单后约10分钟就出现在我房门口。对于I人来说，不必与酒店员工面对面交流，就能享受送货上门服务，又是一个加分项。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel4.jpg%3Fitok%3De5ZEXCiG&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-科技体验从Check-in开始，自助入住最快不到一分钟就能搞定。科技小白也不用慌，24小时都有真人员工可以求助。此外，这也是亚洲首家纳入Select by Hilton体系的YOTEL酒店。
-
-我挺喜欢YOTEL的整体美学，未来感十足的设计搭配标志性的紫色灯光，年轻有型，却没有科技实验室的冰冷感。
-
-想边玩边工作，可以到结合餐饮与共享办公的Komyuniti休闲空间。酒店还有户外泳池、池畔酒吧、健身房及高空餐厅酒吧Fatty's。想当数字游民还是躺平族？两种模式任你切换。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud5.jpg%3Fitok%3DkmFrcHJk&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud1.jpg%3Fitok%3Dgqvsn2gi&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud3.jpg%3Fitok%3DJMJ7kQHo&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud2.jpg%3Fitok%3DaWAfUB8s&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud4.jpg%3Fitok%3D_ngj2Wp_&q=75)
-
-与酒店相连的曼谷新晋创意地标Cloud 11，除了集合特色餐饮的theCOMMONS，还有一家7-Eleven创意概念店值得打卡。INFINITUU冰柜利用镜面营造无限延伸的视觉效果，D.I.YRAL体验区可以DIY创意泡面，EZY Food Bar甚至还卖起了日式关东煮。酒店对面的True Digital Park也有超市、药妆店及餐饮选择，吃饭逛街都很方便。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-thonglor.jpg%3Fitok%3DSnyV0RnP&q=75)
-
-随着Cloud 11及周边大型项目陆续发展，South Sukhumvit逐渐成为曼谷的新兴创意生活圈。这里离Siam及CentralWorld等热门商圈稍远，但沿空中步道走约5分钟就是BTS Punnawithi站。前往Thong Lo、Ekkamai及Asok等潮流街区相当方便，就连文青聚集的Ari也无需换线。
-
-这次我在Thong Lo的Supanniga Eating Room品尝了泰国家传料理，饭后到对街的隐藏式鸡尾酒吧Rabbit Hole续摊。一款名为Fear的鸡尾酒竟配上一条烤虫，喝个酒也要面对“虫虫危机”，你敢挑战吗？
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel5.jpg%3Fitok%3DI1XdRPj_&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel6.jpg%3Fitok%3DVpEwVzdi&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel7.jpg%3Fitok%3D9KNpqlzn&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel8.jpg%3Fitok%3DuDuRDFQK&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel9.jpg%3Fitok%3DnjiGvQLM&q=75)
-
-这次入住，我留意到不少住客都是泰国人。想想也不难理解，楼下有吃有喝，游泳、小酌都不用出远门，连跑腿都有机器人代劳。难怪曼谷人也爱来这里Staycation。
-
-讲究住宿美学又注重CP值的小资旅客应该会喜欢YOTEL。曼谷刷过N次了？下次不妨换个地方住，谁说来曼谷一定要逛到腿软才够本？
-
-地址：888/2 Sukhumvit Road, Bangkok 10260, Thailand 交通：从BTS Punnawithi站经空中步道步行约5分钟，或从Udom Suk站步行约10分钟 参考房价：每晚1800泰铢（约S$70）起 网址： www.yotel.com
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel14.jpg%3Fitok%3DUl2ktLCB&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel13.jpg%3Fitok%3DzLunmHi5&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel15.jpg%3Fitok%3DtGDKjlYc&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel16.jpg%3Fitok%3DkWBaES60&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel10.jpg%3Fitok%3DLeGNBJPm&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel11.jpg%3Fitok%3DHu-HJ8h-&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel12.jpg%3Fitok%3DlVZLLWwA&q=75)
-
-![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
@@ -2914,7 +2630,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 ---
 ## 骆思卫、刘佳慧专访 听光影背后的新生代音符
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
@@ -3068,7 +2784,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ---
 ## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -3148,7 +2864,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ---
 ## 升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -3222,7 +2938,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ---
 ## HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_hooga-1.jpg%3Fitok%3DGrZ1PuYA&q=75)
 
@@ -3256,7 +2972,7 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 ---
 ## Meta Muse横空出世！6大AI神仙打架，谁最懂你？
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-main.png%3Fitok%3DMDzJhOcY&q=75)
 
@@ -3340,7 +3056,7 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 ---
 ## 这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望
 
-*2026-12-10*
+*2026-12-11*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_pantone-1.jpg%3Fitok%3DM30DClja&q=75)
 
@@ -3374,7 +3090,7 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 ---
 ## 凭实力提前退休！日本两只山羊靠吃超额完成KPI
 
-*2026-12-10*
+*2026-12-11*
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
 
@@ -3414,7 +3130,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 ---
 ## 连AI都不想上班了？机器人便利店员工竟然跑路！
 
-*2026-12-10*
+*2026-12-11*
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
 
@@ -3452,15 +3168,15 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 ---
 ## 主人假死，AI竟自己打工赚钱续命？
 
-*2026-12-10*
+*2026-12-11*
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
+新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
-华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
+“American Pie”美国传奇歌手Don McLean逝世 享寿81岁
 
-萧淑慎公开喊话要离婚！小15岁老公反击怒呛“净身出户”
+韩式炸鸡Thunder Chicken“雷”势登场！狮城首店落户四美，6款口味酥脆过瘾
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

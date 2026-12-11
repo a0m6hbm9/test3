@@ -1,10 +1,50 @@
-## Why privatising Melbourne's sewerage will likely need law reform
+## Krueger a 'nightmare opponent' for darts number 2 at world titles
+
+*2026-12-11*
+
+Bricklayer by day, darts player by night — American Fred "Nightmare" Krueger is hoping to give world number two Gian van Geen more than a scare when they meet at the world titles.
+
+> 原文出處：[Krueger a 'nightmare opponent' for darts number 2 at world titles](https://www.abc.net.au/news/2026-12-11/fred-krueger-nightmare-opponent-darts-number-two-world-titles/107488340)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Parole denied for Gold Coast teenager's murderer
+
+*2026-12-11｜Heloise Vyas and Gemma Sapwell*
+
+The man, who cannot be named and was convicted of murdering Jack Beasley in Surfers Paradise in 2019, was found to pose an "unacceptable risk to community safety".
+
+> 原文出處：[Parole denied for Gold Coast teenager's murderer](https://www.abc.net.au/news/2026-12-11/parole-for-jack-beasley-murderer-suspended/107488148)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## US House backs resolution seeking to end Iran war
+
+*2026-12-11*
+
+The US House of Representatives has narrowly backed a resolution aiming to stop the Iran war unless hostilities are authorised by Congress.
+
+> 原文出處：[US House backs resolution seeking to end Iran war](https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Thousands paddle out to honour Bondi terror attack victims
+
+*2026-12-11*
+
+Other paddle outs are being held across the country, including in the Gold Coast, Byron Bay and Torres Strait.
+
+> 原文出處：[Thousands paddle out to honour Bondi terror attack victims](https://www.abc.net.au/news/2026-12-11/nsw-bondi-terror-attack-paddle-out-bondi/107488384)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What Victoria's constitution says about privatising Melbourne's sewerage
 
 *2026-12-10｜Kate Ashton*
 
 The Victorian government's plan to privatise Melbourne's sewerage assets in a 90-year lease would likely require law reforms to ensure absolute clarity for any commercial arrangement, experts say.
 
-> 原文出處：[Why privatising Melbourne's sewerage will likely need law reform](https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[What Victoria's constitution says about privatising Melbourne's sewerage](https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -38,13 +78,13 @@ Formula 1's first sprint race held in Melbourne will begin at midday, as the sta
 
 
 ---
-## Live: Can anything topple Grand Theft Auto VI at the Game Awards?
+## Live: Game Awards 2026 begins with The Weeknd performing GTA VI medley
 
 *2026-12-10｜Gianfranco Di Giovanni, Brianna Morris-Grant, and Velvet Winter*
 
 The biggest night in gaming is getting underway in the heart of downtown Los Angeles. Follow along in our live blog.
 
-> 原文出處：[Live: Can anything topple Grand Theft Auto VI at the Game Awards?](https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Game Awards 2026 begins with The Weeknd performing GTA VI medley](https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +108,13 @@ Weather stations on remote properties are giving residents in remote South Austr
 
 
 ---
-## Breaking: Federal Court rejects challenges to Woodside gas project
+## Federal Court rejects challenges to Woodside gas project
 
 *2026-12-10｜Kimberley Putland*
 
 Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.
 
-> 原文出處：[Breaking: Federal Court rejects challenges to Woodside gas project](https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Federal Court rejects challenges to Woodside gas project](https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -122,7 +162,7 @@ A Fitzroy Crossing community leader says the alleged assault against two police 
 
 *2026-12-10*
 
-Don McLean has died of a heart attack in a Palm Springs hospital, a representative has announced.
+Don McLean has died of a cardiac arrest in a Palm Springs hospital, a representative has announced.
 
 > 原文出處：[American Pie singer Don McLean dies aged 81](https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -205,43 +245,3 @@ A bitter dispute develops over tourism access to Aboriginal waters on one of the
 Stubbies, pineapples, cows, gargantuan reptiles, items of clothing. In Queensland, anything can be made huge and plopped on the edge of a highway.
 
 > 原文出處：[Gigantic beer bottle among big, weird things celebrated at exhibition](https://www.abc.net.au/news/2026-12-11/queensland-big-things-state-library-house-of-bottles/107479372)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## K'Gari holiday visitors warned about 'aggressive' dingo behaviour
-
-*2026-12-10｜Johanna Marie*
-
-Dingoes on K'Gari are learning "pack rules" and testing dominance during the coming months. Traditional owners are urging visitors to carry a stick as a deterrent.
-
-> 原文出處：[K'Gari holiday visitors warned about 'aggressive' dingo behaviour](https://www.abc.net.au/news/2026-12-11/kgari-dingo-safety-summer-holidays-warning/107480708)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Tiafoe, Paul to swap racquets for paddles for pickleball event
-
-*2026-12-10*
-
-Frances Tiafoe and Tommy Paul are taking their tennis rivalry to a different court next year, with both players leading teams in the televised Pickleball Slam event.
-
-> 原文出處：[Tiafoe, Paul to swap racquets for paddles for pickleball event](https://www.abc.net.au/news/2026-12-11/frances-tiafoe-to-swap-racquet-for-paddle-for-pickleball-event/107487454)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Hackers attack Bunnings, data of 70,000 accounts breached
-
-*2026-12-10｜Brianna Morris-Grant and Elissa Fitzgerald*
-
-Bunnings is the latest organisation cybercriminals have targeted, as Woolworths services remain offline. Follow live.
-
-> 原文出處：[Live: Hackers attack Bunnings, data of 70,000 accounts breached](https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Sea of red across global share markets as Aussie dollar drops to 65 US cents
-
-*2026-12-10｜Adelaide Miller*
-
-The ASX is set to drop more than 1 per cent at the market open, following steep losses across Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-
-> 原文出處：[Live: Sea of red across global share markets as Aussie dollar drops to 65 US cents](https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372)｜授權：版權屬澳洲廣播公司（ABC）及公眾
