@@ -22,7 +22,7 @@ from urllib.parse import urljoin, urlsplit
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 
-from feed_clean import (atomic_write_text, clean_article_html, clean_text_line,
+from feed_clean import (absolutize_url, atomic_write_text, clean_article_html, clean_text_line,
                         clean_title, dedup_items, dedupe_by_link, filter_substance,
                         img_identity, md_url_encode, og_text, parse_date,
                         unescape_feed_xml, unescape_text_deep)
@@ -39,6 +39,7 @@ class Ctx:
     site_name: str
     source_url: str
     license: str
+    feed_url: str = ""
     license_note: str = ""
     public_fund_note: str = ""
     title_suffixes: tuple = ()
@@ -935,3 +936,391 @@ def run(ctx, fetch_items_fn):
             ctx.log("🧯", "   " + su)
     ctx.log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
     return 0
+
+
+# ---- mode fetch_items（第三階段由 template 抽出，參數化經 ctx + 明確參數傳入） ----
+
+COFACTS_URL = "https://api.cofacts.tw/graphql"
+
+
+async def fetch_feed(ctx, client):
+    resp = await _fetch(ctx, client, ctx.feed_url)
+    resp.raise_for_status()
+    items = parse_feed(ctx, resp.content)
+    ctx.log("📡", f"feed 內有 {len(items)} 篇文章")
+    items = [it for it in items if it["link"]]
+    return items
+
+
+async def fetch_wpjson(ctx, client):
+    resp = await _fetch(ctx, client, ctx.feed_url)
+    resp.raise_for_status()
+    data = resp.json()
+    posts = data if isinstance(data, list) else (data.get("posts") or [])
+    items = []
+    seen = set()
+    for node in posts:
+        if not isinstance(node, dict):
+            continue
+        link = (node.get("link") or "").strip()
+        if not link or link in seen:
+            continue
+        seen.add(link)
+        published = parse_date(node.get("date_gmt") or node.get("date") or "")
+        items.append(make_item(ctx, "", link, published))
+    ctx.log("📡", f"WP JSON API 共取得 {len(items)} 篇文章連結")
+    return items[:ctx.max_items]
+
+
+async def fetch_cofacts(ctx, client, graphql_query):
+    resp = await _fetch(ctx, client,
+        COFACTS_URL,
+        method="POST",
+        json={"query": graphql_query},
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    edges = (data.get("data", {}).get("ListArticles", {}) or {}).get("edges", []) or []
+    ctx.log("📡", f"GraphQL 回傳 {len(edges)} 篇紀錄")
+    items = []
+    for edge in edges:
+        node = (edge or {}).get("node", {}) or {} if isinstance(edge, dict) else {}
+        article_id = node.get("id", "")
+        text = (node.get("text") or "").strip()
+        if not article_id or not text:
+            continue
+        link = "https://cofacts.tw/article/" + article_id
+        first_line = text.splitlines()[0].strip()
+        title = first_line[:80] + ("…" if len(first_line) > 80 else "")
+        paragraphs = "\n".join(
+            "<p>" + html_mod.escape(line.strip()) + "</p>"
+            for line in text.splitlines()
+            if line.strip()
+        )
+        published = parse_date(node.get("createdAt") or "")
+        items.append(make_item(ctx, title, link, published, "Cofacts 真的假的（社群查核資料）", paragraphs, first_line[:200]))
+    return items
+
+
+def _parse_tdm_date(raw):
+    try:
+        return datetime.strptime((raw or "").strip(), "%m/%d/%Y %H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return parse_date(raw)
+
+
+async def fetch_tdm(ctx, client, tdm_api, tdm_base_params, tdm_page_size):
+    items = []
+    seen_links = set()
+    page = 1
+    while page <= 8 and len(items) < ctx.max_items:
+        params = dict(tdm_base_params)
+        params["Page"] = str(page)
+        params["PageSize"] = str(tdm_page_size)
+        resp = await _fetch(ctx, client, tdm_api, params=params)
+        resp.raise_for_status()
+        payload = resp.json()
+        news_list = (payload.get("data") or {}).get("newsList") or []
+        got = 0
+        for group in news_list:
+            for node in (group.get("data") or []):
+                node_id = node.get("id")
+                title = (node.get("title") or "").strip()
+                body = (node.get("content") or "").strip()
+                if not node_id or not title or not body:
+                    continue
+                link = "https://www.tdm.com.mo/zh-hant/news/" + str(node_id)
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                imgs = []
+                seen_src = set()
+                for im in (node.get("images") or []):
+                    src = (im.get("file") or "").strip()
+                    if src.startswith("http") and src not in seen_src:
+                        seen_src.add(src)
+                        imgs.append(src)
+                cover = (node.get("cover") or "").strip()
+                if cover.startswith("http") and cover not in seen_src:
+                    imgs.insert(0, cover)
+                img_html = "".join(
+                    '<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>' for src in imgs
+                )
+                body_html = (img_html + "<p>" + body + "</p>") if img_html else "<p>" + body + "</p>"
+                body_html = body_html.replace(chr(13) + chr(10), chr(10))
+                items.append(make_item(ctx, 
+                    title,
+                    link,
+                    _parse_tdm_date(node.get("date")),
+                    "澳廣視 TDM（澳門廣播電視）",
+                    body_html,
+                    "",
+                ))
+                got += 1
+        if got == 0:
+            break
+        page += 1
+    ctx.log("📡", f"TDM API 共取得 {len(items)} 篇文章（{page - 1} 頁）")
+    return items[:ctx.max_items]
+
+
+def _extract_sitemap_entries(text):
+    pairs = []
+    for match in re.finditer(r"<loc>\s*([^<]+?)\s*</loc>\s*(?:<lastmod>\s*([^<]+?)\s*</lastmod>)?", text):
+        pairs.append((match.group(1).strip(), (match.group(2) or "").strip()))
+    return pairs
+
+
+def _is_post_url(url, link_pattern, exclude_keywords):
+    if link_pattern and not re.search(link_pattern, url):
+        return False
+    return not any(keyword in url for keyword in exclude_keywords)
+
+
+async def _load_sitemap(ctx, client, url):
+    resp = await _fetch(ctx, client, url)
+    resp.raise_for_status()
+    return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
+
+
+async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_pattern, exclude_keywords, max_sitemap_files, sort_posts, reverse_sitemap):
+    max_sitemap_files = int(os.environ.get("max_sitemap_files", str(max_sitemap_files)))
+    posts = {}
+    files_used = 0
+    for seed in sitemap_urls:
+        if files_used >= max_sitemap_files or len(posts) >= ctx.max_items:
+            break
+        try:
+            entries = await _load_sitemap(ctx, client, seed)
+        except Exception as exc:
+            ctx.log("⚠️", f"sitemap 抓取失敗 {seed}（{type(exc).__name__}: {exc}）")
+            continue
+        files_used += 1
+        children = []
+        if sitemap_child_pattern:
+            children = [loc for loc, _ in entries if re.search(sitemap_child_pattern, loc)]
+        if reverse_sitemap:
+            children = list(reversed(children))
+        if children:
+            ctx.log("📡", f"sitemap index 內有 {len(children)} 個子 sitemap")
+            for child in children:
+                if files_used >= max_sitemap_files or len(posts) >= ctx.max_items:
+                    break
+                try:
+                    child_entries = await _load_sitemap(ctx, client, child)
+                except Exception as exc:
+                    ctx.log("⚠️", f"子 sitemap 抓取失敗 {child}（{type(exc).__name__}: {exc}）")
+                    continue
+                files_used += 1
+                if reverse_sitemap:
+                    child_entries = list(reversed(child_entries))
+                for loc, lastmod in child_entries:
+                    if _is_post_url(loc, link_pattern, exclude_keywords):
+                        posts[loc] = lastmod
+        else:
+            for loc, lastmod in entries:
+                if _is_post_url(loc, link_pattern, exclude_keywords):
+                    posts[loc] = lastmod
+    def _date_key(pair):
+        url, lastmod = pair
+        m = re.search(r"(2\d{3})[-/](\d{1,2})[-/](\d{1,2})", url)
+        if m:
+            return m.group(1) + f"{int(m.group(2)):02d}" + f"{int(m.group(3)):02d}"
+        m = re.search(r"(?<!\d)(2\d{3})(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])(?!\d)", url)
+        if m:
+            return m.group(1) + m.group(2) + m.group(3)
+        m = re.search(r"(?<!\d)(2\d{3})[-/](\d{1,2})(?!\d)", url)
+        if m:
+            return m.group(1) + f"{int(m.group(2)):02d}" + "00"
+        return re.sub(r"\D", "", lastmod)[:8]
+
+    if sort_posts:
+        ranked = sorted(posts.items(), key=_date_key, reverse=True)
+    else:
+        ranked = list(posts.items())
+    links = [url for url, _ in ranked]
+    ctx.log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
+    fallback_pub = {}
+    if not links and ctx.feed_url:
+        ctx.log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{ctx.feed_url}")
+        try:
+            resp = await _fetch(ctx, client, ctx.feed_url)
+            resp.raise_for_status()
+            for match in re.finditer(r"<item\b[^>]*>(.*?)</item>", resp.content.decode("utf-8", "replace"), re.S | re.I):
+                block = match.group(1)
+                m = re.search(r"<link>\s*([^<]+?)\s*</link>", block, re.I)
+                if not m:
+                    m = re.search(r"<guid[^>]*>\s*([^<]+?)\s*</guid>", block, re.I)
+                if not m:
+                    continue
+                url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
+                if _is_post_url(url, link_pattern, exclude_keywords) and url not in links:
+                    links.append(url)
+                    pm = re.search(r"<pubDate>\s*([^<]+?)\s*</pubDate>", block, re.I)
+                    fallback_pub[url] = pm.group(1).strip() if pm else ""
+            ctx.log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
+        except Exception as exc:
+            ctx.log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
+    by_url = dict(ranked)
+    by_url.update(fallback_pub)
+    return [make_item(ctx, "", url, parse_date(by_url.get(url, ""))) for url in links[:ctx.max_items]]
+
+
+def _collect_list_links(soup, page_url, link_pattern, exclude_keywords):
+    anchors = soup.select("article a[href], main a[href]")
+    if len(anchors) < 3:
+        anchors = soup.find_all("a", href=True)
+    links = []
+    for anchor in anchors:
+        href = absolutize_url(anchor["href"].strip(), page_url).split("#")[0]
+        if not href.startswith("http"):
+            continue
+        if not re.search(link_pattern, href):
+            continue
+        if any(keyword in href for keyword in exclude_keywords):
+            continue
+        if href not in links:
+            links.append(href)
+    return links
+
+
+async def fetch_hybrid(ctx, client, list_urls, link_pattern, exclude_keywords):
+    items = []
+    seen = set()
+    try:
+        resp = await _fetch(ctx, client, ctx.feed_url)
+        resp.raise_for_status()
+        feed_items = [it for it in parse_feed(ctx, resp.content) if it["link"]]
+        for it in feed_items:
+            if it["link"] not in seen:
+                seen.add(it["link"])
+                items.append(it)
+        ctx.log("📡", f"feed 內有 {len(feed_items)} 篇文章")
+    except Exception as exc:
+        ctx.log("⚠️", f"feed 抓取失敗（{type(exc).__name__}: {exc}），改用列表頁連結")
+    for page_url in list_urls:
+        try:
+            resp = await _fetch(ctx, client, page_url)
+            resp.raise_for_status()
+        except Exception as exc:
+            ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            continue
+        links = _collect_list_links(BeautifulSoup(resp.content, "lxml"), page_url, link_pattern, exclude_keywords)
+        fresh = [link for link in links if link not in seen]
+        for link in fresh:
+            seen.add(link)
+            items.append(make_item(ctx, "", link, None))
+        ctx.log("📄", f"{page_url} → {len(links)} 條連結（新 {len(fresh)}）")
+    return items[:ctx.max_items]
+
+
+async def fetch_watchout(ctx, client, news_url):
+    resp = await _fetch(ctx, client, news_url)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.content, "lxml")
+    links = []
+    seen = set()
+    for anchor in soup.find_all("a", href=True):
+        match = re.match(r"^/news/(\d+)$", anchor["href"])
+        if match and match.group(1) not in seen:
+            seen.add(match.group(1))
+            links.append("https://watchout.tw/news/" + match.group(1))
+    ctx.log("📡", f"列表頁搵到 {len(links)} 篇文章連結")
+    links = links[:ctx.max_items]
+    semaphore = asyncio.Semaphore(4)
+
+    async def detail(url):
+        async with semaphore:
+            try:
+                resp = await _fetch(ctx, client, url)
+                resp.raise_for_status()
+            except Exception as exc:
+                ctx.log("⚠️", f"抓取文章失敗 {url}（{type(exc).__name__}: {exc}）")
+                return None
+            soup = BeautifulSoup(resp.content, "lxml")
+            title = og_text(soup, "og:title") or url
+            description = og_text(soup, "og:description")
+            node = soup.find("article") or soup.find("main") or soup.body
+            paras = []
+            seen_srcs = set()
+            if node:
+                for el in node.find_all(["p", "img"]):
+                    if getattr(el, "name", "") == "img":
+                        src = _img_src(el)
+                        if not src or src.startswith("data:") or src in seen_srcs:
+                            continue
+                        if src.startswith("http"):
+                            seen_srcs.add(src)
+                            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
+                            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+                            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
+                        continue
+                    text = unescape_text_deep(el.get_text(" ", strip=True))
+                    if len(text) >= 20:
+                        paras.append("<p>" + html_mod.escape(text) + "</p>")
+            body = "\n".join(paras)
+            if "<img" not in body:
+                vt_html = video_thumbnail_html(ctx, soup, url)
+                if vt_html:
+                    body = vt_html + body
+                else:
+                    og_image = og_text(soup, "og:image")
+                    if og_image:
+                        body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+            published = extract_published(ctx, soup, url)
+            return make_item(ctx, title, url, published, "沃草 Watchout", body, description)
+
+    results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
+    return [item for item in results if isinstance(item, dict)]
+
+
+async def _jina_links(ctx, client, page_url):
+    # 列表頁後備：來源封機房出口（Belta 503 實例）嗰陣，經 Jina Reader 拎 markdown 再抽連結；
+    # 淨係全部直連失敗嗰陣先行，JINA_FALLBACK=0 可停用
+    if os.environ.get("JINA_FALLBACK", "1") == "0":
+        return []
+    try:
+        resp = await _fetch(ctx, client, "https://r.jina.ai/" + page_url, retries=1, headers=jina_headers())
+        resp.raise_for_status()
+        text = resp.text or ""
+    except Exception as exc:
+        ctx.log("⚠️", f"Jina 後備亦失敗 {page_url}（{type(exc).__name__}: {exc}）")
+        return []
+    hrefs = [m.group(1) for m in re.finditer(r"\]\((https?://[^)\s]+)\)", text)]
+    hrefs += [m.group(0).rstrip(".,;:!?") for m in re.finditer(r"https?://[^\s()<>\x22']+", text)]
+    return hrefs
+
+
+async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
+    items = []
+    seen = set()
+    for page_url in list_urls:
+        hrefs = None
+        try:
+            resp = await _fetch(ctx, client, page_url)
+            resp.raise_for_status()
+            hrefs = [anchor["href"].strip() for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
+        except Exception as exc:
+            ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            hrefs = await _jina_links(ctx, client, page_url)
+            if hrefs:
+                ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
+        if not hrefs:
+            continue
+        links = []
+        for raw_href in hrefs:
+            href = absolutize_url(raw_href, page_url).split("#")[0]
+            if not href.startswith("http"):
+                continue
+            if not re.search(link_pattern, href):
+                continue
+            if any(keyword in href for keyword in exclude_keywords):
+                continue
+            if href not in seen:
+                seen.add(href)
+                links.append(href)
+        items.extend(make_item(ctx, "", link, None) for link in links)
+        ctx.log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
+    return items[:ctx.max_items]
+
+

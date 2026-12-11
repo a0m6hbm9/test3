@@ -78,7 +78,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -175,6 +178,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='watchout', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -212,63 +216,7 @@ NEWS_URL = "https://watchout.tw/news"
 
 
 async def fetch_items(client):
-    resp = await fetch_with_retry(client, NEWS_URL)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.content, "lxml")
-    links = []
-    seen = set()
-    for anchor in soup.find_all("a", href=True):
-        match = re.match(r"^/news/(\d+)$", anchor["href"])
-        if match and match.group(1) not in seen:
-            seen.add(match.group(1))
-            links.append("https://watchout.tw/news/" + match.group(1))
-    log("📡", f"列表頁搵到 {len(links)} 篇文章連結")
-    links = links[:MAX_ITEMS]
-    semaphore = asyncio.Semaphore(4)
-
-    async def detail(url):
-        async with semaphore:
-            try:
-                resp = await fetch_with_retry(client, url)
-                resp.raise_for_status()
-            except Exception as exc:
-                log("⚠️", f"抓取文章失敗 {url}（{type(exc).__name__}: {exc}）")
-                return None
-            soup = BeautifulSoup(resp.content, "lxml")
-            title = _og_text(soup, "og:title") or url
-            description = _og_text(soup, "og:description")
-            node = soup.find("article") or soup.find("main") or soup.body
-            paras = []
-            seen_srcs = set()
-            if node:
-                for el in node.find_all(["p", "img"]):
-                    if getattr(el, "name", "") == "img":
-                        src = _img_src(el)
-                        if not src or src.startswith("data:") or src in seen_srcs:
-                            continue
-                        if src.startswith("http"):
-                            seen_srcs.add(src)
-                            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
-                            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
-                            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
-                        continue
-                    text = unescape_text_deep(el.get_text(" ", strip=True))
-                    if len(text) >= 20:
-                        paras.append("<p>" + html_mod.escape(text) + "</p>")
-            body = "\n".join(paras)
-            if "<img" not in body:
-                vt_html = _video_thumbnail_html(soup, url)
-                if vt_html:
-                    body = vt_html + body
-                else:
-                    og_image = _og_text(soup, "og:image")
-                    if og_image:
-                        body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
-            published = _extract_published(soup, url)
-            return _item(title, url, published, "沃草 Watchout", body, description)
-
-    results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
-    return [item for item in results if isinstance(item, dict)]
+    return await _fetch_watchout_impl(CTX, client, NEWS_URL)
 
 
 

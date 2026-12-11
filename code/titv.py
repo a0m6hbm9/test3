@@ -78,7 +78,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -175,6 +178,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='titv', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -209,23 +213,7 @@ def atomic_write(path, text):
 
 
 async def fetch_items(client):
-    resp = await fetch_with_retry(client, FEED_URL)
-    resp.raise_for_status()
-    data = resp.json()
-    posts = data if isinstance(data, list) else (data.get("posts") or [])
-    items = []
-    seen = set()
-    for node in posts:
-        if not isinstance(node, dict):
-            continue
-        link = (node.get("link") or "").strip()
-        if not link or link in seen:
-            continue
-        seen.add(link)
-        published = _parse_date(node.get("date_gmt") or node.get("date") or "")
-        items.append(_item("", link, published))
-    log("📡", f"WP JSON API 共取得 {len(items)} 篇文章連結")
-    return items[:MAX_ITEMS]
+    return await _fetch_wpjson_impl(CTX, client)
 
 
 

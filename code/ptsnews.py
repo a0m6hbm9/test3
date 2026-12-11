@@ -79,7 +79,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -176,6 +179,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='ptsnews', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -218,105 +222,8 @@ SORT_POSTS = True
 REVERSE_SITEMAP = False
 
 
-def _extract_sitemap_entries(text):
-    pairs = []
-    for match in re.finditer(r"<loc>\s*([^<]+?)\s*</loc>\s*(?:<lastmod>\s*([^<]+?)\s*</lastmod>)?", text):
-        pairs.append((match.group(1).strip(), (match.group(2) or "").strip()))
-    return pairs
-
-
-def _is_post_url(url):
-    if LINK_PATTERN and not re.search(LINK_PATTERN, url):
-        return False
-    return not any(keyword in url for keyword in EXCLUDE_KEYWORDS)
-
-
-async def _load_sitemap(client, url):
-    resp = await fetch_with_retry(client, url)
-    resp.raise_for_status()
-    return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
-
-
 async def fetch_items(client):
-    posts = {}
-    files_used = 0
-    for seed in SITEMAP_URLS:
-        if files_used >= MAX_SITEMAP_FILES or len(posts) >= MAX_ITEMS:
-            break
-        try:
-            entries = await _load_sitemap(client, seed)
-        except Exception as exc:
-            log("⚠️", f"sitemap 抓取失敗 {seed}（{type(exc).__name__}: {exc}）")
-            continue
-        files_used += 1
-        children = []
-        if SITEMAP_CHILD_PATTERN:
-            children = [loc for loc, _ in entries if re.search(SITEMAP_CHILD_PATTERN, loc)]
-        if REVERSE_SITEMAP:
-            children = list(reversed(children))
-        if children:
-            log("📡", f"sitemap index 內有 {len(children)} 個子 sitemap")
-            for child in children:
-                if files_used >= MAX_SITEMAP_FILES or len(posts) >= MAX_ITEMS:
-                    break
-                try:
-                    child_entries = await _load_sitemap(client, child)
-                except Exception as exc:
-                    log("⚠️", f"子 sitemap 抓取失敗 {child}（{type(exc).__name__}: {exc}）")
-                    continue
-                files_used += 1
-                if REVERSE_SITEMAP:
-                    child_entries = list(reversed(child_entries))
-                for loc, lastmod in child_entries:
-                    if _is_post_url(loc):
-                        posts[loc] = lastmod
-        else:
-            for loc, lastmod in entries:
-                if _is_post_url(loc):
-                    posts[loc] = lastmod
-    def _date_key(pair):
-        url, lastmod = pair
-        m = re.search(r"(2\d{3})[-/](\d{1,2})[-/](\d{1,2})", url)
-        if m:
-            return m.group(1) + f"{int(m.group(2)):02d}" + f"{int(m.group(3)):02d}"
-        m = re.search(r"(?<!\d)(2\d{3})(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])(?!\d)", url)
-        if m:
-            return m.group(1) + m.group(2) + m.group(3)
-        m = re.search(r"(?<!\d)(2\d{3})[-/](\d{1,2})(?!\d)", url)
-        if m:
-            return m.group(1) + f"{int(m.group(2)):02d}" + "00"
-        return re.sub(r"\D", "", lastmod)[:8]
-
-    if SORT_POSTS:
-        ranked = sorted(posts.items(), key=_date_key, reverse=True)
-    else:
-        ranked = list(posts.items())
-    links = [url for url, _ in ranked]
-    log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
-    fallback_pub = {}
-    if not links and FEED_URL:
-        log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{FEED_URL}")
-        try:
-            resp = await fetch_with_retry(client, FEED_URL)
-            resp.raise_for_status()
-            for match in re.finditer(r"<item\b[^>]*>(.*?)</item>", resp.content.decode("utf-8", "replace"), re.S | re.I):
-                block = match.group(1)
-                m = re.search(r"<link>\s*([^<]+?)\s*</link>", block, re.I)
-                if not m:
-                    m = re.search(r"<guid[^>]*>\s*([^<]+?)\s*</guid>", block, re.I)
-                if not m:
-                    continue
-                url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
-                if _is_post_url(url) and url not in links:
-                    links.append(url)
-                    pm = re.search(r"<pubDate>\s*([^<]+?)\s*</pubDate>", block, re.I)
-                    fallback_pub[url] = pm.group(1).strip() if pm else ""
-            log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
-        except Exception as exc:
-            log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
-    by_url = dict(ranked)
-    by_url.update(fallback_pub)
-    return [_item("", url, _parse_date(by_url.get(url, ""))) for url in links[:MAX_ITEMS]]
+    return await _fetch_sitemap_impl(CTX, client, SITEMAP_URLS, SITEMAP_CHILD_PATTERN, LINK_PATTERN, EXCLUDE_KEYWORDS, MAX_SITEMAP_FILES, SORT_POSTS, REVERSE_SITEMAP)
 
 
 

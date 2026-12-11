@@ -78,7 +78,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -175,6 +178,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='twreporter', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -213,55 +217,8 @@ HYBRID_LINK_PATTERN = 'twreporter\\.org/a/[A-Za-z0-9\\-]+'
 EXCLUDE_KEYWORDS = ['rss2', 'contact-footer', 'hiring', 'photography', 'donate', 'newsletter', 'topics']
 
 
-_absolutize = absolutize_url
-
-
-def _collect_list_links(soup, page_url):
-    anchors = soup.select("article a[href], main a[href]")
-    if len(anchors) < 3:
-        anchors = soup.find_all("a", href=True)
-    links = []
-    for anchor in anchors:
-        href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
-        if not href.startswith("http"):
-            continue
-        if not re.search(HYBRID_LINK_PATTERN, href):
-            continue
-        if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
-            continue
-        if href not in links:
-            links.append(href)
-    return links
-
-
 async def fetch_items(client):
-    items = []
-    seen = set()
-    try:
-        resp = await fetch_with_retry(client, FEED_URL)
-        resp.raise_for_status()
-        feed_items = [it for it in parse_feed(resp.content) if it["link"]]
-        for it in feed_items:
-            if it["link"] not in seen:
-                seen.add(it["link"])
-                items.append(it)
-        log("📡", f"feed 內有 {len(feed_items)} 篇文章")
-    except Exception as exc:
-        log("⚠️", f"feed 抓取失敗（{type(exc).__name__}: {exc}），改用列表頁連結")
-    for page_url in HYBRID_LIST_URLS:
-        try:
-            resp = await fetch_with_retry(client, page_url)
-            resp.raise_for_status()
-        except Exception as exc:
-            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
-            continue
-        links = _collect_list_links(BeautifulSoup(resp.content, "lxml"), page_url)
-        fresh = [link for link in links if link not in seen]
-        for link in fresh:
-            seen.add(link)
-            items.append(_item("", link, None))
-        log("📄", f"{page_url} → {len(links)} 條連結（新 {len(fresh)}）")
-    return items[:MAX_ITEMS]
+    return await _fetch_hybrid_impl(CTX, client, HYBRID_LIST_URLS, HYBRID_LINK_PATTERN, EXCLUDE_KEYWORDS)
 
 
 

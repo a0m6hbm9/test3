@@ -284,6 +284,145 @@ class ImageLoggingTests(unittest.TestCase):
 
 
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
+class ModeFetchTests(unittest.TestCase):
+    # 九個 mode 嘅 fetch_items 已搬去 _engine 參數化函數，生成腳本淨係 delegate；
+    # 呢度逐個 mode 用假客戶端驗證 delegate -> engine 路徑通順
+
+    class _Resp:
+        def __init__(self, text="", data=None):
+            self.status_code = 200
+            self.text = text
+            self.content = text.encode() if isinstance(text, str) else text
+            self._data = data
+            self.extensions = {}
+            self.headers = {}
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self._data
+
+    def test_feed_mode(self):
+        import asyncio
+        import inmediahk
+
+        rss = ('<?xml version="1.0"?><rss version="2.0"><channel>'
+               '<item><title>標題一</title><link>https://e.com/a1</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item></channel></rss>')
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return self._R(rss)
+
+            _R = self._Resp
+
+        items = asyncio.run(inmediahk.fetch_items(FakeC()))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["link"], "https://e.com/a1")
+        self.assertIsNotNone(items[0]["published"])
+
+    def test_wpjson_mode(self):
+        import asyncio
+        import titv
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                r = ModeFetchTests._Resp(data=["junk", {"link": "https://e.com/p1", "date_gmt": "2026-12-09T01:02:03"}])
+                return r
+
+        items = asyncio.run(titv.fetch_items(FakeC()))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["link"], "https://e.com/p1")
+
+    def test_cofacts_mode(self):
+        import asyncio
+        import cofacts
+
+        payload = {"data": {"ListArticles": {"edges": [
+            None,
+            {"node": {"id": "abc", "text": "標題第一行\n內文第二行", "createdAt": "2026-12-09T01:02:03Z"}},
+        ]}}}
+
+        class FakeC:
+            async def post(self, url, headers=None, **kw):
+                return ModeFetchTests._Resp(data=payload)
+
+            async def get(self, url, headers=None, **kw):
+                return ModeFetchTests._Resp(data=payload)
+
+        items = asyncio.run(cofacts.fetch_items(FakeC()))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["title"], "標題第一行")
+
+    def test_sitemap_rss_fallback_mode(self):
+        import asyncio
+        import thecollectivehk
+
+        rss = ('<?xml version="1.0"?><rss version="2.0"><channel><item>'
+               '<title>A1</title><link>https://example.com/post/1</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item></channel></rss>')
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if "sitemap" in url:
+                    raise RuntimeError("boom")
+                return ModeFetchTests._Resp(rss)
+
+        old_retries, old_backoff = thecollectivehk.CTX.max_retries, thecollectivehk.CTX.retry_backoff
+        old_pattern, old_exclude = thecollectivehk.LINK_PATTERN, thecollectivehk.EXCLUDE_KEYWORDS
+        thecollectivehk.CTX.max_retries, thecollectivehk.CTX.retry_backoff = 1, 0.01
+        thecollectivehk.LINK_PATTERN = r"example\.com/post/"
+        thecollectivehk.EXCLUDE_KEYWORDS = []
+        try:
+            items = asyncio.run(thecollectivehk.fetch_items(FakeC()))
+        finally:
+            thecollectivehk.CTX.max_retries, thecollectivehk.CTX.retry_backoff = old_retries, old_backoff
+            thecollectivehk.LINK_PATTERN, thecollectivehk.EXCLUDE_KEYWORDS = old_pattern, old_exclude
+        self.assertEqual(len(items), 1)
+        self.assertIsNotNone(items[0]["published"])
+
+    def test_hybrid_mode(self):
+        import asyncio
+        import thewitness
+
+        rss = ('<?xml version="1.0"?><rss version="2.0"><channel><item>'
+               '<title>F1</title><link>https://thewitnesshk.com/feed-one/</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item></channel></rss>')
+        html = ('<html><body><article><a href="https://thewitnesshk.com/list-one/">L1</a>'
+                '</article></body></html>')
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if "thewitnesshk.com" in url and url.rstrip("/").endswith("thewitnesshk.com"):
+                    return ModeFetchTests._Resp(html)
+                return ModeFetchTests._Resp(rss)
+
+        items = asyncio.run(thewitness.fetch_items(FakeC()))
+        links = [i["link"] for i in items]
+        self.assertIn("https://thewitnesshk.com/feed-one/", links)
+
+    def test_tdm_mode(self):
+        import asyncio
+        import tdm
+
+        payload = {"data": {"newsList": [{"data": [{
+            "id": 123, "title": "標題", "content": "內文內容夠長一段。",
+            "date": "12/09/2026 10:00:00",
+            "images": [{"file": "https://e.com/a.jpg"}], "cover": "",
+        }]}]}}
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return ModeFetchTests._Resp(data=payload)
+
+        items = asyncio.run(tdm.fetch_items(FakeC()))
+        self.assertEqual(len(items), 1)
+        self.assertTrue(items[0]["link"].endswith("/123"))
+        self.assertIsNotNone(items[0]["published"])
+
+
+@unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
 class TemplateImageLogTests(unittest.TestCase):
     def test_start_and_success_logs(self):
         import asyncio
@@ -473,8 +612,8 @@ class GeneratedTemplateTests(unittest.TestCase):
         import asyncio
         import belta
 
-        old_retries, old_backoff = belta.MAX_RETRIES, belta.RETRY_BACKOFF
-        belta.MAX_RETRIES, belta.RETRY_BACKOFF = 1, 0.01
+        old_retries, old_backoff = belta.CTX.max_retries, belta.CTX.retry_backoff
+        belta.CTX.max_retries, belta.CTX.retry_backoff = 1, 0.01
         belta.CTX.direct_fail_counts.clear()
         md_list = ("[第一篇](https://chn.belta.by/society/view/-49911-2026/)\n"
                    "![img](https://chn.belta.by/images/banner.jpg)\n"
@@ -509,7 +648,7 @@ class GeneratedTemplateTests(unittest.TestCase):
         try:
             items, item = asyncio.run(go())
         finally:
-            belta.MAX_RETRIES, belta.RETRY_BACKOFF = old_retries, old_backoff
+            belta.CTX.max_retries, belta.CTX.retry_backoff = old_retries, old_backoff
             belta.CTX.direct_fail_counts.clear()
         self.assertEqual([i["link"] for i in items],
                          ["https://chn.belta.by/society/view/-49911-2026/",

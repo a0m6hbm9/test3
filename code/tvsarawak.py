@@ -78,7 +78,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -175,6 +178,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='tvsarawak', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -213,57 +217,8 @@ LIST_LINK_PATTERN = 'tvsarawak\\.my/2\\d{3}/\\d{2}/\\d{2}/'
 EXCLUDE_KEYWORDS = ['page/']
 
 
-_absolutize = absolutize_url
-
-
-async def _jina_links(client, page_url):
-    # 列表頁後備：來源封機房出口（Belta 503 實例）嗰陣，經 Jina Reader 拎 markdown 再抽連結；
-    # 淨係全部直連失敗嗰陣先行，JINA_FALLBACK=0 可停用
-    if os.environ.get("JINA_FALLBACK", "1") == "0":
-        return []
-    try:
-        resp = await fetch_with_retry(client, "https://r.jina.ai/" + page_url, retries=1, headers=_jina_headers())
-        resp.raise_for_status()
-        text = resp.text or ""
-    except Exception as exc:
-        log("⚠️", f"Jina 後備亦失敗 {page_url}（{type(exc).__name__}: {exc}）")
-        return []
-    hrefs = [m.group(1) for m in re.finditer(r"\]\((https?://[^)\s]+)\)", text)]
-    hrefs += [m.group(0).rstrip(".,;:!?") for m in re.finditer(r"https?://[^\s()<>\x22']+", text)]
-    return hrefs
-
-
 async def fetch_items(client):
-    items = []
-    seen = set()
-    for page_url in LIST_URLS:
-        hrefs = None
-        try:
-            resp = await fetch_with_retry(client, page_url)
-            resp.raise_for_status()
-            hrefs = [anchor["href"].strip() for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
-        except Exception as exc:
-            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
-            hrefs = await _jina_links(client, page_url)
-            if hrefs:
-                log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
-        if not hrefs:
-            continue
-        links = []
-        for raw_href in hrefs:
-            href = _absolutize(raw_href, page_url).split("#")[0]
-            if not href.startswith("http"):
-                continue
-            if not re.search(LIST_LINK_PATTERN, href):
-                continue
-            if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
-                continue
-            if href not in seen:
-                seen.add(href)
-                links.append(href)
-        items.extend(_item("", link, None) for link in links)
-        log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
-    return items[:MAX_ITEMS]
+    return await _fetch_list_impl(CTX, client, LIST_URLS, LIST_LINK_PATTERN, EXCLUDE_KEYWORDS)
 
 
 

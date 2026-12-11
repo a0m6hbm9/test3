@@ -78,7 +78,10 @@ from _engine import (build_feed as _build_feed_impl, build_markdown as _build_ma
                     run as _run_impl, state_load_seen as _state_load_impl,
                     state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
                     video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
-                    _img_src)
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
 from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
@@ -175,6 +178,7 @@ _PENDING = {"n": 0}
 CTX = EngineCtx(
     slug='cofacts', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
     license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
     title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
@@ -208,7 +212,6 @@ def atomic_write(path, text):
 
 
 
-GRAPHQL_URL = "https://api.cofacts.tw/graphql"
 GRAPHQL_QUERY = (
     "query { ListArticles(orderBy: [{ createdAt: DESC }], first: 100) "
     "{ edges { node { id text createdAt } } } }"
@@ -216,34 +219,7 @@ GRAPHQL_QUERY = (
 
 
 async def fetch_items(client):
-    resp = await fetch_with_retry(
-        client,
-        GRAPHQL_URL,
-        method="POST",
-        json={"query": GRAPHQL_QUERY},
-    )
-    resp.raise_for_status()
-    data = resp.json()
-    edges = (data.get("data", {}).get("ListArticles", {}) or {}).get("edges", []) or []
-    log("📡", f"GraphQL 回傳 {len(edges)} 篇紀錄")
-    items = []
-    for edge in edges:
-        node = (edge or {}).get("node", {}) or {} if isinstance(edge, dict) else {}
-        article_id = node.get("id", "")
-        text = (node.get("text") or "").strip()
-        if not article_id or not text:
-            continue
-        link = "https://cofacts.tw/article/" + article_id
-        first_line = text.splitlines()[0].strip()
-        title = first_line[:80] + ("…" if len(first_line) > 80 else "")
-        paragraphs = "\n".join(
-            "<p>" + html_mod.escape(line.strip()) + "</p>"
-            for line in text.splitlines()
-            if line.strip()
-        )
-        published = _parse_date(node.get("createdAt") or "")
-        items.append(_item(title, link, published, "Cofacts 真的假的（社群查核資料）", paragraphs, first_line[:200]))
-    return items
+    return await _fetch_cofacts_impl(CTX, client, GRAPHQL_QUERY)
 
 
 

@@ -253,7 +253,10 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   state 讀寫／文章頁抓取鏈全部抽去 `code/_engine.py`，per-script 常數同狀態
   由 template 組裝成 `Ctx` 傳入（集合欄位同 template 全域係同一批物件）。
   Template 而家淨係：常數、CTX 組裝、status 計數膠水、薄包裝（同名函數
-  轉呼叫 `_engine`）、同每個源嘅 `fetch_items` mode 區塊（嗰啲同源設定
-  綁死，唔屬於共用邏輯）。改共用邏輯：改 `_engine.py`／`feed_clean.py`／
-  `rss_imageopt.py`／`_httpclient.py`，唔使 regen 61 個腳本（運行時 import）；
-  改 template 薄包裝／mode 區塊先要行 `_gen.py` regen。
+  轉呼叫 `_engine`）。九個 mode 嘅 `fetch_items` 實作亦已全數抽去 `_engine.py`
+  做參數化函數（`fetch_feed`／`fetch_wpjson`／`fetch_cofacts`／`fetch_tdm`／
+  `fetch_sitemap`／`fetch_hybrid`／`fetch_watchout`／`fetch_list`，feedpage 共用
+  feed 嗰個），生成腳本嘅 mode 區塊淨係常數＋一行 delegate。改共用邏輯：
+  改 `_engine.py`／`feed_clean.py`／`rss_imageopt.py`／`_httpclient.py`，
+  唔使 regen 61 個腳本（運行時 import）；改 template 薄包裝／delegate 先要
+  行 `_gen.py` regen。
