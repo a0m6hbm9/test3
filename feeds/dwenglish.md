@@ -8,13 +8,13 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 
 
 ---
-## India news: Modi in Canada as New Delhi, Ottawa seek closer ties
+## India news: Sikh protests mark Modi's visit to Canada
 
 *2026-12-11*
 
 Indian Prime Minister Narendra Modi is set to discuss a proposed free trade agreement with Canadian counterpart Mark Carney, as the two countries seek to repair strained relations. DW has more.
 
-> 原文出處：[India news: Modi in Canada as New Delhi, Ottawa seek closer ties](https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[India news: Sikh protests mark Modi's visit to Canada](https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

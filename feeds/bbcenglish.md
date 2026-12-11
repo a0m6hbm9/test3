@@ -298,16 +298,6 @@ Luke Littler and Luke Humphries have been dominant forces in recent years, but t
 
 
 ---
-## Will Celtic take Europa League chance after another late winner?
-
-*2026-12-10*
-
-After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?
-
-> 原文出處：[Will Celtic take Europa League chance after another late winner?](https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 'Today might be the last day' - the bond between Bronze & Putellas
 
 *2026-12-11*
@@ -315,6 +305,16 @@ After another dramatic Europa League away win, Celtic give themselves a chance t
 Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.
 
 > 原文出處：['Today might be the last day' - the bond between Bronze & Putellas](https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Will Celtic take Europa League chance after another late winner?
+
+*2026-12-10*
+
+After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?
+
+> 原文出處：[Will Celtic take Europa League chance after another late winner?](https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

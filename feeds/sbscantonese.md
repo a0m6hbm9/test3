@@ -1,8 +1,18 @@
+## SBS晚間新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS晚間新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261211-sbscantonese-nightly-news/d59679pj3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
 
 *2026-12-11*
 
-From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童的心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
 
 > 原文出處：[After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/204ixd3dz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS 晚間新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261130-sbs-cantonese-nightly-news/xz6oqzxpb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 退休要幾多錢？遲申領養老金隨時少收2.5萬元
-
-*2026-11-30*
-
-澳洲人退休前究竟需要儲蓄多少錢，才足以應付退休生活？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[退休要幾多錢？遲申領養老金隨時少收2.5萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-much-do-you-need-to-retire-research-warns-australians-not-to-miss-out-on-the-age-pension/q1qej8sad)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

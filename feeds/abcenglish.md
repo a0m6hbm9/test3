@@ -1,3 +1,23 @@
+## Liberals claim Ivanhoe as final Victorian lower house results roll in
+
+*2026-12-11｜Casey Briggs and Alex Sinnott*
+
+Ivanhoe has been won by the Liberal Party for the first time since the mid-1990s, with small business owner Oscar Lopez defeating former Labor minister Anthony Carbines.
+
+> 原文出處：[Liberals claim Ivanhoe as final Victorian lower house results roll in](https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Adelaide beach fights prompt additional police powers
+
+*2026-12-11｜Shannon Pearce*
+
+SA Police will be able to use metal detectors, search for drugs without cause and remove people from a popular Adelaide beach after several public brawls in recent months.
+
+> 原文出處：[Adelaide beach fights prompt additional police powers](https://www.abc.net.au/news/2026-12-11/henley-beach-declared-public-precinct-after-fights/107489976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Aussie sports legends immortalised in portraits
 
 *2026-12-11｜Lily Nothling*
@@ -225,23 +245,3 @@ An NT government backbencher has spoken out against her own party's ban on Women
 Millions of Australians trade personal data for cheaper shopping and perks but after the Woolworths hack, consumer advocates want tougher privacy laws and a right to have data erased.
 
 > 原文出處：[Shoppers rethink loyalty cards as consumer advocates push for law reform](https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former athlete's complaint against Jones 'quite improbable', trial told
-
-*2026-12-11｜Isobel Roe and Ethan Rix*
-
-The defence has begun closing submissions as Alan Jones's trial draws to a close after more than four months.
-
-> 原文出處：[Former athlete's complaint against Jones 'quite improbable', trial told](https://www.abc.net.au/news/2026-12-11/nsw-defence-starts-closing-submissions-alan-jones-trial/107489374)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Teenage girls rescued after shark circles pontoon for two hours
-
-*2026-12-11｜Pip Waller and Chloe Henville*
-
-Two girls have a frightening run-in with a shark off Western Australia's coast, becoming stuck on a pontoon not far from shore as the animal circled below.
-
-> 原文出處：[Teenage girls rescued after shark circles pontoon for two hours](https://www.abc.net.au/news/2026-12-11/girls-stranded-on-pontoon-at-geraldton-beach-as-shark-circles/107487644)｜授權：版權屬澳洲廣播公司（ABC）及公眾

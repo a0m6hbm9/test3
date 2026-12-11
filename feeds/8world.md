@@ -1,3 +1,47 @@
+## 义安公司未来三年捐100万元 支持华语剧团“九年”发展
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2FImage%25202.jpg%3Fitok%3DKRBlsU46&q=75)
+
+义安公司承诺捐赠100万元给华语剧团九年。（图：义安公司）
+
+本地慈善机构义安公司承诺在未来三年，捐赠100万元给本地华语剧团九年，支持剧团扩大演出、吸引更多观众，并培养新一代华语剧场人才。
+
+义安公司今天（11日）同九年签署合作备忘录，正式展开为期三年的合作。
+
+这项合作主要支持剧团在两大领域的发展，包括艺术创作和观众交流，以及人才培养和剧团建设。
+
+有了稳定的资金支持，九年将能更长远地规划演出，争取在更大的剧场演出，并延长演出档期。剧团也计划为成年观众创作更多原创剧目，同时推出更多适合年轻观众的作品。
+
+此外，剧团将通过对话会和讨论会等活动，加强艺术工作者和观众之间的交流，吸引更多不同背景的观众，包括年轻国人。
+
+在人才培养方面，九年将进一步加强现有的长期演员培训计划“酿九场”（Nine Years Brewery），通过系统化培训，帮助演员打好表演和华语表达的基础。
+
+这笔捐款也将帮助剧团加强内部组织能力，为长远发展打好基础。
+
+九年艺术总监谢燊杰说：“义安公司和九年的伙伴关系最重要的一点是，它是一个长期的计划，所以这三年的时间让我们有足够的资源和时间去做长期的规划，怎样安排我们节目，而且使到我们有能力进行更多的拓展，让我们的作品能够触及到更多的观众。”
+
+义安公司总理兼慈善献捐小组委员会主任谢楚明表示，希望通过这笔捐款，帮助华语剧场保存并重新演绎本地文化传承故事，为新加坡的文化发展作出贡献。
+
+黄循财总理今年在 国庆群众大会 上也曾强调，营造有利于人们持续使用华语的环境十分重要，并肯定本地媒体、文化团体和艺术工作者在创作有吸引力的华语内容方面所作出的贡献。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimage_3.jpg%3Fitok%3Do1-dcKmh&q=75)
+
+《美好未来》将在明年3月上演。（图：义安公司）
+
+原名九年剧场的九年也更新了品牌视觉形象，并简化剧团名称，但艺术发展方向保持不变。
+
+剧团明年将推出三部作品，包括3月上演的《美好未来》、9月的《水獭小分队》，以及10月的《十二怒汉》。
+
+其中，《美好未来》是一部以近未来新加坡为背景的原创华语剧，讲述一个家庭迎来人形机器人家佣后的故事，目前已开始售票。
+
+《水獭小分队》则是面向年轻观众的互动剧目，而《十二怒汉》将在明年由全新的12名演员阵容演出。
+
+> 原文出處：[义安公司未来三年捐100万元 支持华语剧团“九年”发展](https://www.8world.com/singapore/ngee-ann-kongsi-to-pledge-to-strengthen-singapore-mandarin-theatre-3367071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 应届毕业生投简历频碰壁 年轻求职者该如何突围？
 
 *2026-12-11*
@@ -362,43 +406,43 @@ Secondary 1 students
 
 
 ---
-## 芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复
+## 纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2FUntitled%2520Design%2520%2894%29.png%3Fitok%3DjCRuSkoz&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t063122z_1515133118_rc2b5paou4yh_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3D5t1SurR5&q=75)
 
-芽笼路一处行人交通灯因方向偏移，陆交局昨天（10日）接获通报后，速速派员到场维修，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）
+纽约地铁站月台摆放悼念物品，纪念遭殴打致死的华裔厨师。（图：路透社）
 
-芽笼路一处行人交通灯方向偏移，让行人难以清楚看见灯号。一名社区义工巡逻员发现问题后向陆路交通管理局通报。据他分享，从通报到维修人员完成修复，整个过程仅用了63分钟。
+美国纽约华裔厨师梁杰财在地铁站遭殴打致死案举行听证会，控辩双方就谁先挑起冲突各执一词。
 
-根据社区义工巡逻员Zhivko Girginov在Facebook专页“Volunteer Community Patrol”发布的帖文，他昨天（10日）巡逻期间，发现763号芽笼路前方的行人过道出现安全隐患。
+控方指15岁涉案少女恐吓梁杰财并掀掉他的帽子，少女的律师则反驳称，是梁杰财先动手打人。
 
-他说，第二号灯柱上的行人交通灯方向偏向一侧，导致在马路对面等候过马路的行人难以清楚看见红绿灯号。
+少女目前面对企图袭击、恐吓和逃票的指控，另外两名13岁和17岁少年则面对谋杀及误杀罪指控。三名嫌犯目前仍被扣留。
 
-他指出，事发地点附近设有指向学校的路牌，过道也是通往附近学校的指定路线。他观察期间，发现有儿童独自或在成人陪同下经过该处，因此担心交通灯方向偏移可能影响儿童判断安全过马路的时机。
+Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing
 
-![事发地点附近设有指向学校的路牌，过道也是通往附近学校的指定路线。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchildren_near_traffic_light.jpg%3Fitok%3Dba7jqzWQ&q=75)
+A hearing was held over the death of Chinese chef Liang Jie Cai, who was beaten to death at a New York subway station. Prosecutors and defence lawyers gave conflicting accounts of who started the confrontation.
 
-![事发地点附近设有指向学校的路牌。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fschool_sign.jpg%3Fitok%3Dq90gKRyh&q=75)
+Prosecutors said a 15-year-old girl threatened Liang and knocked off his cap on a train. Her lawyer claimed Liang struck her first, causing her to fall onto a seat.
 
-他随后在下午4点47分直接致电陆交局热线通报有关情况，并留在现场提醒儿童注意安全。
+The girl faces charges of attempted assault, intimidation and fare evasion, while two other suspects, aged 13 and 17, face murder and manslaughter charges. All three remain in custody.
 
-他说，维修人员在下午5点38分抵达现场，并在下午5点50分完成调整，让行人重新能够清楚看见交通灯号。
+美国纽约一名华裔厨师在地铁站遭殴打致死的案件举行听证会，控辩双方就谁先挑起冲突各执一词，其中一名嫌犯的代表律师指死者梁杰财先动手打人。
 
-从通报到维修人员抵达现场，共耗时51分钟。现场维修则耗时12分钟，整个过程约63分钟。
+美国广播公司（ABC）报道，三名涉案青少年中，一名13岁男孩和一名15岁少女在当地时间昨天（10日）在纽约布鲁克林家庭法院出庭。
 
-Zhivko Girginov表示，维修期间虽然下着大雨，他仍留在现场协助工作人员，包括移开脚踏车和垃圾桶、协助搬动梯子，以及为行人撑伞。
+控方在庭上援引事发时拍摄的视频，指15岁少女在列车上恐吓梁杰财，并掀掉他的帽子，挑起冲突。
 
-他感谢陆交局迅速跟进，也赞扬维修人员在雨中完成工作，并认为这次事件体现了公众和有关当局合作解决社区问题的重要性。
+不过，少女的代表律师反驳说，是梁杰财先动手打了少女，导致她跌坐在座位上。律师也说，视频将证明少女并没有动手。
 
-![巡逻员Zhivko Girginov在现场协助工作人员，包括移开阻碍施工的脚踏车和垃圾桶、协助搬动梯子，以及为行人撑伞。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgeylang_traffic_light_0.jpg%3Fitok%3D47v5Ljxz&q=75)
+少女原本面对集体袭击罪的指控，控方后来改控她企图袭击、恐吓和逃票。
 
-![维修期间下着倾盆大雨，但维修工作并未搁置。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fworks_despite_rain.jpg%3Fitok%3DZ2HqQuTV&q=75)
+13岁男孩案发时年仅12岁，目前面对谋杀和误杀罪的指控。17岁少年也面对相同指控，预计下个星期将在成人法院出庭面控。
 
-![陆交局接获通报后，在约63分钟内完成修复。（图：Facebook/Volunteer Community Patrol）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Ftraffic_light.jpg%3Fitok%3DuUaTsW4A&q=75)
+三名嫌犯目前仍被扣留。两名年龄较小的嫌犯今天（11日）将再次在家庭法院出庭。
 
-> 原文出處：[芽笼路行人交通灯歪斜引安全隐忧 义工通报后陆交局63分钟修复](https://www.8world.com/singapore/geylang-traffic-light-lta-rectification-3366771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -612,7 +656,7 @@ college entrance examination
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DHLVLvH-g&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
 
 以色列新任总理艾森科特同美国总统特朗普通电话，强调美以战略同盟和双边关系。
 
@@ -669,28 +713,6 @@ Nvidia chief executive Jensen Huang attended another closed-door hearing at the 
 深陷婚外情和疑似中国间谍风波的晶片巨头英伟达首席执行官黄仁勋再次回到国会，出席闭门听证会。他在会上为自己在国家安全问题上欠缺判断力道歉。黄仁勋在当地时间昨天（10日）接受众议院情报委员会（House Intelligence Committee）近三小时的闭门质询。黄仁勋在听证会上说，他同被指是中国间谍的女商人黄乐发生婚外情，以及他在访问中国期间不当使用个人设备，都是错误的，并保证绝不再犯。这是黄仁勋第三次接受美国国会质询。在这之前，英伟达发布的季度业绩报告说，当局正对公司晶片流入中国的事件展开调查，公司也面对多起官司，可能被处以巨额罚款和严厉惩罚。
 
 > 原文出處：[黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://www.8world.com/world/jensen-huang-expresses-regret-in-testimony-before-house-intelligence-3366721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75)
-
-美股昨天重挫约3%，特朗普归咎于联邦储备局加息。
-
-特朗普称联储局政策导致股市跌逾1500点、市值蒸发2万3000亿美元，批评利率政策“疯狂”。
-
-特朗普还批评联储局主席沃什未抗衡理事会，并称减息可节省资金、刺激房地产和偿还债务。
-
-Donald Trump blames Fed rate hikes for US stock plunge, calls interest rate policy 'crazy'
-
-US stocks plunged about 3 per cent yesterday, and Donald Trump blamed the Federal Reserve for raising interest rates. He said the Fed’s policies had caused the market to fall by more than 1,500 points and wiped out US$230 billion in market value, and criticised its interest rate policy as “crazy”. Donald Trump also criticised Fed chair Warsh for not standing up to the board, and said rate cuts could save money, stimulate the property market and help repay debt.
-
-美国总统特朗普把华尔街股市猛跌归咎于联邦储备局加息。美股昨天重挫约3%后，特朗普在自家社交平台发文，指联储局令股市下挫超过1500点，市值蒸发2万3000亿美元。他形容，联储局的利率政策“简直疯狂”。特朗普指由他亲自任命的联储局主席沃什（Keven Warsh）没有勇气同联储局理事会抗衡，也不想和理事会正面冲突。特朗普说，如果联储局减息，每下调一个基点，就能节省6600亿美元，有助激活房地产市场，让国家赚取可观收入，并立即用这笔资金偿还债务。
-
-> 原文出處：[特朗普归咎美联储加息致美股暴跌 批利率政策“疯狂”](https://www.8world.com/world/trump-blames-fed-calls-interest-rate-policy-insane-3366696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

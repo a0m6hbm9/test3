@@ -1,3 +1,21 @@
+## 12月11日主要外汇牌价和韩国综合股价指数
+
+*2026-12-11*
+
+韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1351.24, 1元人民币兑韩币的汇率是1比208.75；顾客现钞卖出价，1美元兑韩币的汇率是1比1304.76，1元人民币兑韩币的汇率是1比188.87。12月11日韩国综合股价指数（KOSPI）5064.32点收 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[12月11日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91532)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 韩国大法院代理院长千大烨：心情沉痛 将就审判等运作事宜展开讨论
 
 *2026-12-11*
@@ -157,24 +175,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国国会举行国家情报院院长候选人康锦实和文化体育观光部长官候选人姜由桢人事听证会](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91522)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 北韩连续两天发射导弹 官媒未作报道
-
-*2026-12-11*
-
-韩国国际广播电台报道：北韩连续两天向东海发射多枚短程弹道导弹，但北韩官方媒体至今未对此作出报道。 截至11日上午，北韩对外宣传媒体朝中社、面向国内居民的劳动党中央机关报《劳动新闻》，以及朝鲜中央广播电台等均未报道9日和10日发射导弹的消息。 前一天，北韩劳动党中央委员会部 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[北韩连续两天发射导弹 官媒未作报道](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91521)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

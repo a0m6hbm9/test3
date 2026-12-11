@@ -5356,9 +5356,21 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Will spending cuts boost Labor's fortunes?
+
+![A wide, white building with an Australian flag held above it.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38428d0cf1bcaf29ca5d22d646ce7d19&q=75)
+
+Has Audio Duration: 3 minutes 3 seconds .
+
+Govt announces spending cuts
+
+![Treasurer Jim Chalmers and Finance Minister Katy Gallagher hand down mid-year budget.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f91047b9ef3da3c02e1385436945f29&q=75)
+
+Has Audio Duration: 3 minutes 32 seconds .
+
 Cyber attack crisis continues
 
-![Prime Minister Anthony Albanese speaking with blue background and flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee4988120b38fda19aee74f3e9b6ed57&q=75)
+![Blue and black computer code superimposed on silhouetted map of Australia](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32907d90457b317f4b30e7d78d297183&q=75)
 
 Has Audio Duration: 4 minutes 40 seconds .
 
@@ -5376,19 +5388,9 @@ Has Audio Duration: 3 minutes 39 seconds .
 
 Albanese to meet with global AI giants
 
+![Prime Minister Anthony Albanese speaking with blue background and flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee4988120b38fda19aee74f3e9b6ed57&q=75)
+
 Has Audio Duration: 3 minutes 1 second .
-
-Eisenkot becomes Israeli PM, ousting Netanyahu
-
-![Gadi stands in a suit in an office ahead of an Israeli flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F977b605458a93c79a157bf10c2acad14&q=75)
-
-Has Audio Duration: 5 minutes .
-
-NDIS participants slam the freezing of system
-
-![Andrew Bretherton dressed in pants and dark jumper and jacket sits in a wheelchair.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6dadb51c249fc796604249cd1caecb93&q=75)
-
-Has Audio Duration: 3 minutes 32 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

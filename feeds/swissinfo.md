@@ -1,23 +1,3 @@
-## 尼坦雅胡下台　伊朗最高安全官员表乐见
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525023.jpg%3Fver%3D889f085a&q=75)
-
-（法新社德黑兰11日电） 伊朗国家媒体报导，伊朗最高国家安全委员会秘书长雷札伊（Mohsen Rezaei）今天表示乐见以色列总理尼坦雅胡（Benjamin Netanyahu）下台，并称他是「加萨屠夫」。
-
-国家媒体引述雷札伊声明报导：「败于伊朗之手代表他的梦想与犹太复国主义实体的扩张梦就此终结，也代表追究他们罪行的开端。」
-
-以色列前参谋总长艾森科特（Gadi Eisenkot）今天取代尼坦雅胡出任总理。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[尼坦雅胡下台　伊朗最高安全官员表乐见](https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e4%b8%8b%e5%8f%b0%e3%80%80%e4%bc%8a%e6%9c%97%e6%9c%80%e9%ab%98%e5%ae%89%e5%85%a8%e5%ae%98%e5%91%98%e8%a1%a8%e4%b9%90%e8%a7%81/92525036)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 各国祝贺艾森科特出任以色列总理 盼开启和平新局
 
 *2026-12-11*
