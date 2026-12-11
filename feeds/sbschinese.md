@@ -8,7 +8,7 @@ News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績
 
 Published 10 December 2026 3:07 pm
 
-Updated 23 hrs ago, 4:20 pm
+Updated 1 day ago, 4:20 pm
 
 分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
 
@@ -441,52 +441,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 三個月內兩度轉軚 墨爾本市議會促更改國慶日期
-
-*2026-12-09*
-
-墨爾本市議會表決通過，要求更改澳洲日 (Australia Day) 日期。維州政府批評此事不屬於地方政府的職權範圍。
-
-![The Invasion Day rally in Redfern on January 26, 2018.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9f8352fb-56cb-46c5-93fb-03ab431b6899_1541711210.jpeg&q=75)
-
-Published 9 December 2026 5:26 pm
-
-Updated 2 days ago, 8:01 pm
-
-墨爾本市議會曾於 2022 年 9 月通過，以官方立場推動「更改國慶日期」倡議。政府換屆後，今年 9 月表決決定停止上述立場，重新承認 1 月 26 日澳洲日為國慶日。
-
-市議會周二 (12 月 8 日) 開會，再次就是否支持更改國慶日進行表決。贊成和反對票數相同的情況下，市長里斯 (Nick Reece) 投下決定性一票，通過議案。
-
-里斯表示，自上次表決後，花了很多時間和本地原住民團體會面和交流。「他們向我講述這場辯論給他們帶來的困惑、傷害和失望。這些談話一直讓我難以忘懷。」
-
-「和解對我個人和墨爾本市至關重要。這一點從未改變。我支持將澳洲國慶日改期，選擇一個能讓我們所有人團結在一起的日子。」
-
-本次通過議案是市政府不足三個月內，第二次改變立場，引發新上任的維州政府猛烈批評。
-
-地方政府事務廳長馬仲佳 (Matthew Guy) 表示，國慶日的日期不屬於地方政府職權範圍，墨爾本市議會不應動用納稅人金錢推動更改日期。
-
-「我們呼籲墨爾本市政府立即撤銷這項決定。維州居民希望他們的市議會能夠專注做好基本工作。收集垃圾、維護道路和提供基本服務，同時保持市政費在可負擔範圍。」
-
-又批評此舉加劇社會撕裂。「市中心的小企業經營已很艱難，他們希望市議會專注於吸引更多人來到這座城市，而不是鼓勵更多對抗和分裂。」
-
-反對黨領袖桑德爾 (Ellen Sandell) 歡迎市議會動議，批評州政府將重點放在「文化戰爭」上。「我們應該擁有一個能夠團結大家、慶祝我們熱愛這個國家的一切，讓每個人能感受到自己是其中一份子的全國性節日。」
-
-「自由黨政府可以參與這場建設性的全國對話中，相反上任第一周選擇將重點放在文化戰爭上：在新聞發布會撤下原住民和托勒斯海峽島民的旗幟，並推動撕毀全澳首份與原住民簽訂的條約。」
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[三個月內兩度轉軚 墨爾本市議會促更改國慶日期](https://www.sbs.com.au/language/chinese/zh-hant/article/melbourne-council-again-campaign-to-change-australia-day/ormeb4en2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

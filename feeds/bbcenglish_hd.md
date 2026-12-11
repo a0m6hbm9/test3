@@ -48,23 +48,13 @@ Most athletes never develop the condition, but a theory is that people capable o
 
 
 ---
-## Watch: BBC inside court as Thomas Markle pleads not guilty
-
-*2026-12-11*
-
-The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
-
-> 原文出處：[Watch: BBC inside court as Thomas Markle pleads not guilty](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+## Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81
 
 *2026-12-10*
 
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
 
-> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -75,6 +65,16 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.
 
 > 原文出處：[Is a white Christmas forecast for the UK this year?](https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+
+*2026-12-10*
+
+Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+
+> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,13 +108,13 @@ There was a traditional dash of sabre-rattling and little about Ukraine peace ta
 
 
 ---
-## Don McLean, singer of American Pie, dies at 81
+## Could Fury-AJ superfight signal new era for boxing?
 
 *2026-12-11*
 
-US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
+The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
 
-> 原文出處：[Don McLean, singer of American Pie, dies at 81](https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,6 +208,16 @@ Huang's remarks to US lawmakers come just days after he admitted that the firm's
 
 
 ---
+## Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images
+
+*2026-12-10*
+
+Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.
+
+> 原文出處：[Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images](https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
 
 *2026-12-10*
@@ -238,16 +248,6 @@ Nine people were still missing following the attack on Wednesday, local authorit
 
 
 ---
-## Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed
-
-*2026-12-10*
-
-Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.
-
-> 原文出處：[Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Police investigating drugging and sexual assault of 18 women in Scotland
 
 *2026-12-10*
@@ -275,16 +275,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 
 > 原文出處：[Deadly Drinks: Who Killed Greta & Arno?](https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Could Fury-AJ superfight signal new era for boxing?
-
-*2026-12-11*
-
-The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
-
-> 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

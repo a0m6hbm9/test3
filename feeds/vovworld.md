@@ -4,7 +4,7 @@
 
 [VOVWORLD] - 当地时间12月10日下午在俄罗斯首都莫斯科，俄罗斯国家杜马（议会下院）主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）主持仪式，欢迎越南国会主席陈青敏及越南高级代表团对俄进行正式访问。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_3_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_11.12_fms_3_anh_1.jpg&q=75)
 
 沃洛金在会谈中欢迎陈青敏及越南高级代表团正式访问俄罗斯；高度评价此访在越共中央总书记、国家主席苏林国事访问俄罗斯之后进行的特殊意义；认为，这有助于创建坚实法律框架，以进一步落实两国高层承诺、协议，其中包括关于新阶段进一步加强越俄全面战略伙伴关系的联合声明。沃洛金强调，俄罗斯国家杜马将竭尽全力巩固、完善服务落实高层协议的法律框架，为加强两国全面战略伙伴关系作出贡献。
 
@@ -84,7 +84,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日下午在外交部例行记者会上，越南外交部发言人范秋姮通报，应美国总统特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_am_tin_td.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_am_tin_td.jpg&q=75)
 
 范秋姮强调，苏林总书记、国家主席出席本次二十国集团峰会是越南落实新发展阶段对外路线的极为重要的步骤。此行将扩大发展空间，提高国家战略自主能力并吸引国际资源服务新发展阶段。
 
@@ -108,7 +108,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-10*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_am_20.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_am_20.jpg&q=75)
 
 越南欢迎法国议会通过关于EVIPA的法案
 
@@ -136,7 +136,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-10*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_am_21.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_am_21.jpg&q=75)
 
 外交部就海外越南人担心因欠税被暂禁出境作出提示
 
@@ -162,7 +162,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 一系列与日常生活紧密相关的创新模式，例如：数字咖啡馆、数字公民站、市场4.0、移动社区数字技术团队以及儿童数字大使和数字女性陪伴项目正在胡志明市大力推广。数字化转型正在蓬勃推进，帮助每位市民成为积极主动的数字公民。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_7-13.12_vncds_anh_1_0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_7-13.12_vncds_anh_1_0.jpg&q=75)
 
 在胡志明市劳动联合会，武氏雪鸾说，她以前花费大量时间收集新闻和进行规划。参加“数字前线——数字普及教育”培训课程，并使用Gemini和笔记本（NotebookLM）等人工智能（AI）平台后，她的工作效率显著提高。
 
@@ -192,7 +192,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75)
 
 苏林在开幕式上致辞表示，和平、稳定与发展日益成为每个国家的迫切需求。这要求国际社会巩固战略信任、加强对话与合作；依据规则、准则、机制和国际法及《联合国宪章》共同协商、解决共同问题。
 
@@ -220,7 +220,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-09*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_amc_17.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_amc_17.jpg&q=75)
 
 越南凝聚共识，促进落实APEC 2027年合作优先事项
 
@@ -242,7 +242,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - “决心与自豪”。这是演员和战士们12月8日上午在河内嘉林机场举行的2026年第三届越南国际防务展开幕式第二次彩排中所展现出的精神。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_20_anh_2_0.jpg&q=75)
 
 每个人都决心为观众和国际友人带来一场精彩绝伦的艺术盛宴，并对能为展会的成功举办贡献力量而感到自豪。
 
@@ -272,8 +272,6 @@ Latest Tab Most Popular Tab
 
 2026年概要：美伊冲突深刻改变中东格局
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
 2026年国防外交：增强互信，提升国家地位
@@ -284,9 +282,11 @@ Latest Tab Most Popular Tab
 
 在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+2026年会安国际灯笼节开幕——文化遗产的色彩
 
 > 原文出處：[2026/12/10](https://vovworld.vn/zh-CN/yizhouyinpin/20261210-2487012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -308,8 +308,6 @@ Latest Tab Most Popular Tab
 
 2026年概要：美伊冲突深刻改变中东格局
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
 2026年国防外交：增强互信，提升国家地位
@@ -320,9 +318,11 @@ Latest Tab Most Popular Tab
 
 在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+2026年会安国际灯笼节开幕——文化遗产的色彩
 
 > 原文出處：[2026/12/09](https://vovworld.vn/zh-CN/yizhouyinpin/20261209-2486709.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -344,8 +344,6 @@ Latest Tab Most Popular Tab
 
 2026年概要：美伊冲突深刻改变中东格局
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
 2026年国防外交：增强互信，提升国家地位
@@ -356,9 +354,11 @@ Latest Tab Most Popular Tab
 
 在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+2026年会安国际灯笼节开幕——文化遗产的色彩
 
 > 原文出處：[2026/12/08](https://vovworld.vn/zh-CN/yizhouyinpin/20261208-2486422.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -370,7 +370,7 @@ Latest Tab Most Popular Tab
 
 [VOVWORLD] - 12月10日晚，以色列议会表决通过新政府任命后，多国领导人祝贺加迪·艾森科特（Gadi Eisenkot）成为以色列总理。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12_fms_9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12_fms_9.jpg&q=75)
 
 法国总统马克龙在社交平台X上发文祝贺，表示希望法以关系开启新篇章，服务于各方的和平与安全。挪威首相斯特勒强调，挪威愿与以色列新政府合作，致力于和平、安全与多边合作。
 
@@ -394,7 +394,7 @@ Latest Tab Most Popular Tab
 
 *2026-12-11*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12_fms_8.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12_fms_8.jpg&q=75)
 
 星期五, 10:50, 11/12/2026
 
@@ -416,7 +416,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-11*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_7_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_11.12_fms_7_anh_1.jpg&q=75)
 
 星期五, 10:49, 11/12/2026
 
@@ -442,7 +442,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越南主张在国际法基础上，尊重各国独立、主权和正当利益，以和平方式解决分歧、争端。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_5.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_11.12_fms_5.jpg&q=75)
 
 面对日益复杂的海上安全挑战，加强各国海上执法力量协调是重要要求。这是越南人民军总参谋长、国防部副部长阮新疆大将与来越出席2026年第三届“越南海警与朋友们”交流活动的十国代表团团长12月10日下午在河内举行会晤时所强调的内容。
 
@@ -466,7 +466,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日下午在河内，越南政府副总理、国防部长潘文江大将会见来越出席2026年越南国际防务展的各国国防部长。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12_fms_4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12_fms_4.jpg&q=75)
 
 会见中，潘文江强调，世界多国国防代表团，以及数百家国防工业集团、企业共同参加本次展览，生动证明了各国国防部、军队对越南特别是越南人民军的友谊、信任和支持。
 
@@ -488,7 +488,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林12月10日在河内会见于12月9日至10日对越南进行正式访问并共同主持越俄经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科（Dmitry Chernyshenko）。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_1_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_11.12_fms_1_anh_1.jpg&q=75)
 
 苏林在会见中表示，越南始终珍视越俄传统友好和全面战略伙伴关系；强调俄罗斯是越南在多个领域的支柱伙伴。苏林建议双方继续提高传统领域合作效果，尤其是能源、石油；实施具有战略、长期意义的合作项目；提升经济贸易和投资合作水平；在科学技术、教育培训、基础设施发展和交通连接合作中创造突破；加强旅游、文化交流和民间交流合作。
 
@@ -510,7 +510,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林12月10日下午在河内会见正对越南进行正式访问并出席2026年越南国际防务展的阿尔及利亚国防部长级代表、国家人民军总参谋长赛义德·谢赫里亚（Said Chanegriha）大将。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_11.12_fms_2.jpg&q=75)
 
 会见中，苏林强调，两国于2025年11月正式将双边关系提升为战略伙伴关系是一个重要里程碑，为两个国家关系发展开启新阶段。他建议双方继续有效落实已达成的协议；研究深化能源、贸易、农业、旅游、民间交流等重要领域合作的措施。关于国防领域，苏林高度评价两国国防部在访问框架内签署国防合作谅解备忘录，建议双方加强交流，创造合作新动力。
 
@@ -600,8 +600,6 @@ Latest Tab Most Popular Tab
 
 2026年概要：美伊冲突深刻改变中东格局
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
 2026年国防外交：增强互信，提升国家地位
@@ -612,93 +610,13 @@ Latest Tab Most Popular Tab
 
 在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+2026年会安国际灯笼节开幕——文化遗产的色彩
 
 > 原文出處：[2026/12/03](https://vovworld.vn/zh-CN/yizhouyinpin/20261203-2485189.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-*2026-12-01*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_8.jpg&q=75)
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-星期二, 11:49, 01/12/2026
-
-[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
-
-11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
-
-杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 携手九龙——动员社区力量终结艾滋病
-
-*2026-12-01*
-
-[VOVWORLD] - 响应以“动员社区力量——携手终结艾滋病流行”为主题的全国艾滋病防治行动月和世界艾滋病日（12月1日），卫生部疾病预防局和国际组织于11月30日与芹苴市合作，举办名为“2026，活出精彩人生”的系列活动。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-01.12-fms_4.jpg&q=75)
-
-活动以“活出精彩人生——携手九龙，与社区共同终结艾滋病”为主题，汇聚了社区组织、卫生单位、俱乐部、团队以及众多致力于终结艾滋病的杰出人士。活动以题为“加强关于K=K、艾滋病毒/艾滋病检测、预防、治疗以及减少与艾滋病毒相关歧视的沟通”的研讨会拉开帷幕。
-
-芹苴市疾病控制中心副主任阮文添博士在开幕致辞中表示：“本次研讨会极具实用性和重要性。它为芹苴市及其他省份提供了一个交流经验、探讨难点和障碍、促进医患沟通、加强服务联系以及提升社区网络作用的平台。本着开放、合作和负责任的精神，芹苴市疾病预防控制中心将认真吸收疾病预防局的所有指导意见和研讨会的各项倡议，并将其落实到地方层面。”
-
-此外，该项目还举办了名为“觉醒”的实验性展览、“问题解决室的亮点”活动、面向约200名学生的性安全宣传活动以及名为“活出精彩人生2026”的艺术对话晚会。
-
-据越南卫生部疾病预防局称，经过35年的艾滋病防治，越南在实现“95-95-95”目标方面取得了显著成效。具体而言，94.9%的艾滋病毒感染者知晓自身感染状况；在知晓自身感染状况的感染者中，80.5%正在接受抗逆转录病毒（ARV）治疗；在接受ARV治疗的感染者中，95.6%的病毒载量已达到抑制阈值以下。
-
-> 原文出處：[携手九龙——动员社区力量终结艾滋病](https://vovworld.vn/zh-CN/jinrijiaodian/xieshoujiulong-dongyuanshequliliangzhongjieaizibing-2484443.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 2026/12/01
-
-*2026-12-01*
-
-星期二, 22:48, 01/12/2026
-
-Latest Tab Most Popular Tab
-
-越南奉行和平、友好、合作、发展的对外路线
-
-越南重视与俄罗斯的传统友好和全面战略伙伴关系
-
-越俄全面战略伙伴关系将继续发展、走向深入
-
-2026年概要：美伊冲突深刻改变中东格局
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-2026年国防外交：增强互信，提升国家地位
-
-越南和新加坡一致推动VSIP在全部34个省市建设
-
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
-在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-> 原文出處：[2026/12/01](https://vovworld.vn/zh-CN/yizhouyinpin/20261201-2484669.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -706,7 +624,7 @@ Latest Tab Most Popular Tab
 
 *2026-12-01*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/01.12-ams_16.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
 
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
@@ -762,13 +680,49 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 2026/12/01
+
+*2026-12-01*
+
+星期二, 22:48, 01/12/2026
+
+Latest Tab Most Popular Tab
+
+越南奉行和平、友好、合作、发展的对外路线
+
+越南重视与俄罗斯的传统友好和全面战略伙伴关系
+
+越俄全面战略伙伴关系将继续发展、走向深入
+
+2026年概要：美伊冲突深刻改变中东格局
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+2026年国防外交：增强互信，提升国家地位
+
+越南和新加坡一致推动VSIP在全部34个省市建设
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+2026年会安国际灯笼节开幕——文化遗产的色彩
+
+> 原文出處：[2026/12/01](https://vovworld.vn/zh-CN/yizhouyinpin/20261201-2484669.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南和新加坡一致推动VSIP在全部34个省市建设
 
 *2026-12-03*
 
 [VOVWORLD] - 越南政府总理黎明兴和新加坡总理黄循财12月3日下午在胡志明市共同主持两国总理第三次年度会议，并出席越新工业园区联营责任有限公司成立30周年纪念典礼。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-3.12-am_toi-23-viet_nam-anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-3.12-am_toi-23-viet_nam-anh_1.jpg&q=75)
 
 会议上，黎明兴建议双方继续增强传统增长动力，同时推进数字经济、绿色经济、能源转型、基础设施互联互通等新领域合作，以及朝着智慧、可持续方向发展新一代越新工业园区。黎明兴表示，两国将加强在各多边论坛上的密切协调，尤其是在2027年越南担任亚太经合组织主席国和新加坡担任东盟轮值主席的背景下。
 
@@ -788,31 +742,13 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 特朗普反对以色列对伊朗发动新的袭击
-
-*2026-12-01*
-
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/01.12-fms_10.jpg?w=800&ssl=1&quality=75)
-
-星期二, 11:40, 01/12/2026
-
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
-
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 越南提出促进《禁止核武器条约》执行的三个优先事项
 
 *2026-12-02*
 
 [VOVWORLD] - 当地时间11月30日在纽约联合国总部，由南非主持的《禁止核武器条约》（TPNW）缔约国第一次审议大会正式开幕。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/2.12-am_sang-7-viet_nam.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F2.12-am_sang-7-viet_nam.jpeg&q=75)
 
 越南常驻联合国代表团团长杜雄越大使在一般性讨论会上发言指出，鉴于核风险日益增加以及军控机制面临诸多挑战，越南重申，本次大会应重申《禁止核武器条约》在全球裁军和不扩散体系中的关键作用，并重点关注三项优先行动。
 
@@ -832,7 +768,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-02*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/7-viet-nam.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F7-viet-nam.jpg&q=75)
 
 在全球人类发展进程放缓背景下，越南巩固高水平人类发展国家地位
 
@@ -852,13 +788,49 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 2026/12/04
+
+*2026-12-04*
+
+星期五, 20:23, 04/12/2026
+
+Latest Tab Most Popular Tab
+
+越南奉行和平、友好、合作、发展的对外路线
+
+越南重视与俄罗斯的传统友好和全面战略伙伴关系
+
+越俄全面战略伙伴关系将继续发展、走向深入
+
+2026年概要：美伊冲突深刻改变中东格局
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+2026年国防外交：增强互信，提升国家地位
+
+越南和新加坡一致推动VSIP在全部34个省市建设
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+2026年会安国际灯笼节开幕——文化遗产的色彩
+
+> 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 广宁省重塑工业空间，提升产业水平
 
 *2026-12-01*
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/qn1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75)
 
 2026年8月底，位于广安沿海经济区的白藤二期工业园区基础设施投资商业项目正式开工建设。该项目占地420多公顷，总投资达4.8万亿越盾（约合1.85亿美元）。
 
@@ -916,42 +888,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 2026/12/04
-
-*2026-12-04*
-
-星期五, 20:23, 04/12/2026
-
-Latest Tab Most Popular Tab
-
-越南奉行和平、友好、合作、发展的对外路线
-
-越南重视与俄罗斯的传统友好和全面战略伙伴关系
-
-越俄全面战略伙伴关系将继续发展、走向深入
-
-2026年概要：美伊冲突深刻改变中东格局
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-2026年国防外交：增强互信，提升国家地位
-
-越南和新加坡一致推动VSIP在全部34个省市建设
-
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
-在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
-
-> 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/12/05
 
 *2026-12-05*
@@ -968,8 +904,6 @@ Latest Tab Most Popular Tab
 
 2026年概要：美伊冲突深刻改变中东格局
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
 2026年国防外交：增强互信，提升国家地位
@@ -980,9 +914,11 @@ Latest Tab Most Popular Tab
 
 在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+2026年会安国际灯笼节开幕——文化遗产的色彩
 
 > 原文出處：[2026/12/05](https://vovworld.vn/zh-CN/yizhouyinpin/20261205-2485647.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -1016,27 +952,11 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-*2026-12-05*
-
-[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
-
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/05.12_tsct_am_anh1.jpg?w=800&ssl=1&quality=75)
-
-这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
-
-从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
-
-> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
 
 *2026-12-02*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-2.12-am_toi-19-thuc_day.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-2.12-am_toi-19-thuc_day.jpg&q=75)
 
 推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
 
@@ -1052,11 +972,27 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+*2026-12-05*
+
+[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_tsct_am_anh1.jpg&q=75)
+
+这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
+
+从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
+
+> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 苏林将赴美出席G20峰会
 
 *2026-12-07*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/07.12_amc_15.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_15.jpg&q=75)
 
 星期一, 19:26, 07/12/2026
 
@@ -1068,13 +1004,103 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 2026/12/07
+
+*2026-12-07*
+
+星期一, 21:18, 07/12/2026
+
+Latest Tab Most Popular Tab
+
+越南奉行和平、友好、合作、发展的对外路线
+
+越南重视与俄罗斯的传统友好和全面战略伙伴关系
+
+越俄全面战略伙伴关系将继续发展、走向深入
+
+2026年概要：美伊冲突深刻改变中东格局
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+2026年国防外交：增强互信，提升国家地位
+
+越南和新加坡一致推动VSIP在全部34个省市建设
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+
+2026年会安国际灯笼节开幕——文化遗产的色彩
+
+> 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 2026年会安国际灯笼节开幕——文化遗产的色彩
+
+*2026-12-04*
+
+[VOVWORLD] - 12月3日晚，2026年会安国际灯笼节——文化遗产的色彩开幕式在岘港市会安古镇怀河广场举行。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_fms_4.jpg&q=75)
+
+驻岘港市的外交使团代表以及来自中国、日本、韩国、泰国、印度尼西亚、菲律宾、老挝和新加坡8个国家的12个代表团的近百名代表、艺人、艺术家和创作者参加活动。
+
+会安灯笼早已超越了传统手工艺品的范畴，成为独具特色的文化符号，承载着会安古城的记忆、灵魂和身份认同。灯笼的光芒不仅美化了城市空间，更点亮了人们对文化遗产的自豪感，连接着过去与现在，拉近了越南文化与国际友人的距离。
+
+会安国际灯笼节为期四天。活动的亮点是30多个各具特色的艺术灯笼展区，这些灯笼在设计、材质、规格和艺术理念上都别具特色。此外，灯笼节还包括“明登达行”游行、“灯笼制作历史展览”、“文化遗产色彩”艺术项目、“会安灯笼印象”摄影比赛以及“摄影与灯笼”实地考察等活动。
+
+[VOVWORLD] - 会安位居《漫游》（Travel + Leisure）杂志于4月1日公布的“隐藏瑰宝城市”（Hidden gem cities）榜单之首。该榜单收录的是那些具有隐世之美、体验丰富且引人入胜的目的地；评选标准基于消费成本、体验密度及天气条件等因素。
+
+[VOVWORLD] - 岘港市2日正式公布以“岘港与世界共迎新年”为主题的2027迎新庆祝活动方案，同时推出2026年末至2027年初旅游促销计划。
+
+[VOVWORLD] - 越南岘港国际金融中心11月28日上午在岘港市举行会员证书颁发仪式，并发布了中心的各项金融产品。
+
+> 原文出處：[2026年会安国际灯笼节开幕——文化遗产的色彩](https://vovworld.vn/zh-CN/xinwen/2026nianhuianguojidenglongjiekaimu-wenhuayichandesecai-2485260.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
+*2026-12-03*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F3.12-fm_sang-7-fed.jpg&q=75)
+
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
+Thứ năm, 14:50, 03/12/2026
+
+[VOVWORLD] - 按个人消费支出（PCE）价格指数衡量的通胀率预计将从2026年的3.5%降至2027年的2.6%，但至少到2028年底仍将高于美联储设定的2%通胀目标。
+
+图片来源: REUTERS/Ken Cedeno
+
+在通胀率仍处于高位、美国经济保持增长势头的背景下，预计美国联邦储备委员会（美联储）将在12月及2027年初继续加息。
+
+2日公布的一项调查结果显示，接受调查的93名经济学家一致预测，美联储将在9日加息25个基点，将联邦基金利率上调至4%—4.25%。近60%的受访专家预计，美联储将在2027年第一季度继续加息。
+
+目前，美国通胀率接近美联储2%的政策目标水平的两倍，核心通胀率则升至近3年来的最高水平。
+
+经济学家预计，美国经济2026年和2027年的增速将分别达到2.4%和2.3%。预计失业率将维持在平均4.2%的水平，并持续至2028年底。
+
+按个人消费支出（PCE）价格指数衡量的通胀率预计将从2026年的3.5%降至2027年的2.6%，但至少到2028年底仍将高于美联储设定的2%通胀目标。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力](https://vovworld.vn/zh-CN/xinwen/meilianchumianlinchixujiaxiyiezhitongzhangdeyalimeilianchumianlinchixujiaxiyiezhitongzhangdeyali-2484940.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南国际防务展：夯实地位，促进和平
 
 *2026-12-10*
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75)
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
@@ -1112,7 +1138,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75)
 
 政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
 
@@ -1146,7 +1172,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_am_anh_1_0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75)
 
 2026年，世界多地出现创纪录的高温；尼泊尔遭受严重的自然灾害；数十年来最强的超级厄尔尼诺现象将再次出现；而《联合国气候变化框架公约》第31届缔约方大会（COP31）也以令人失望的失败告终。
 
@@ -1178,7 +1204,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_07.12_tsct_anh1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_07.12_tsct_anh1.jpg&q=75)
 
 巴比什总理的访问不仅旨在加强政治关系，还着眼于通过具体计划和项目扩大经济合作。
 

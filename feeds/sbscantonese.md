@@ -1,3 +1,23 @@
+## 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
+
+*2026-12-11*
+
+政府在上月底宣布，在澳洲境內申請特定簽證，包括485畢業生簽證，須額外繳付境內申請費。有移民仲介指，485簽證不能境外申請，實變相加價。有準備申請簽證港人，一家三口申請費預料將近1.5萬元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/graduate-visa-fees-for-hong-kong-families-rises/1c0xwsii4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【淨零排放犧牲更平電費】環保代價應由誰支付？
+
+*2026-12-11*
+
+最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS【大眾論壇】請來李偉才博士與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間是否能取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【淨零排放犧牲更平電費】環保代價應由誰支付？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cheaper-power-sacrificed-for-net-zero-who-should-foot-the-bill-for-the-green-transition/arp6pgpvf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 政府大削NDIS及基建工程 冀四年慳132億元
 
 *2026-12-11*
@@ -975,23 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 澳洲入夏即迎極端熱浪，全澳八大首府城市本周何時最熱？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【入夏迎熱浪】首府城市何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 新州長承諾「維州重新出發」 上任即推政策改革
-
-*2026-11-30*
-
-維州自由黨領袖以「維州重新出發」為競選口號，取得壓倒性勝利後，表示會「立即投入工作」，落實競選承諾，計劃聖誕節前推翻前政府多項重要政策。 #sbsaudiopodcast #cantonese #sbscantonese
-
-> 原文出處：[新州長承諾「維州重新出發」 上任即推政策改革](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/wilson-fresh-start-for-victoria/votx1ffwl)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 30 日)
-
-*2026-11-30*
-
-2026 年 11 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-30112026/y5tm7yccr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

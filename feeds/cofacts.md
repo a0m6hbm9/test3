@@ -1,3 +1,207 @@
+## https://vt.tiktok.com/ZSGYDoLgr/
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSGYDoLgr/
+
+> 原文出處：[https://vt.tiktok.com/ZSGYDoLgr/](https://cofacts.tw/article/ctbd01nn7hoq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
+
+> 原文出處：[https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY](https://cofacts.tw/article/80jctc3glw2g)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
+
+> 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc](https://cofacts.tw/article/f15fj5pv1m9k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 这里是离中国最远的国家，说出来你可能不信。
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+这里是离中国最远的国家，说出来你可能不信。
+
+直线距离将近两万公里，坐飞机要飞30多个小时。
+
+我们这边是夏天，他们那边是冬天，我们穿棉袄的时候，他们那边还穿著比基尼，在沙滩暖暖的晒太阳。
+
+我们和他们的时差有11个小时。
+
+这里对足球的疯狂，简直走火入魔，这里还是一名球王的故乡。
+
+在这里足球不是运动，是信仰，也是著名舞蹈探戈的发源地。
+
+更离谱的是，这里请客不是问你吃不吃，是直接上来一整扇牛肋骨，撒点盐，炭火一烤，油脂滴在火上，滋滋响。
+
+吃完一块，人家又切一块堆在你的盘子里，你说饱了，人家觉得你客气，非得吃到扶墙才算完。
+
+这里的牛比人多，潘帕斯草原上的牛吃着天然草，喝着冰川水，肉质自带奶香味儿。
+
+这里就是阿根廷，堪称世界尽头的一个国家。
+
+关注我，带你了解更多国家。
+
+> 原文出處：[这里是离中国最远的国家，说出来你可能不信。](https://cofacts.tw/article/9jl5Y6IBEY7yIwhpC4nG)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 健康
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+健康
+
+0 15
+
+健康養生小妙招·追蹤
+
+19小時 ·
+
+臺雙北敬老卡將迎來新變化!2027年起陸續換發
+
+第二代敬老卡,未來點數不只可以搭車,還能用於
+
+日常購物!
+
+敬老卡新政策規劃重點:
+
+① 2027年(民國116年)起,陸續換發第二代敬老
+
+卡。
+
+②2027年下半年,預計開放每月300點用於超
+
+商、農會、藥局等指定通路。
+
+③ 2029年(民國118年),預計實施點數累積制
+
+度。
+
+④換卡前,原有敬老卡的使用權益不受影響。
+
+! 特別提醒:這並非全台統一政策!
+
+各縣市敬老卡的補助點數、使用範圍及換卡規定皆
+
+有所不同,實際辦理時間與所需文件,請以戶籍所
+
+在地政府公告為準。
+
+家中有長輩的朋友,記得多留意相關福利資訊,
+
+別急著換卡,以免白跑一趟!
+
+茶业雙北敬老卡|
+
+換卡新知
+
+敬老卡
+
+長輩別急著換卡!
+
+2027年(民國116年)起
+
+2027年下半年
+
+預計每月
+
+預計分批換發
+
+二代卡
+
+300點
+
+可購物
+
+> 原文出處：[健康](https://cofacts.tw/article/zTllY6IBEY7yIwhpTYnD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## ♡ 雙北敬老卡
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+♡ 雙北敬老卡|
+
+(換卡新知
+
+長輩別急著換卡!
+
+2027年(民國116年)起
+
+預計分批換發
+
+敬老卡
+
+2027年下半年
+
+預計每月
+
+300點
+
+可購物
+
+指定超商、農會等通路
+
+二代卡
+
+舊卡權益不受影響
+
+點數累積制度
+
+敬老卡
+
+< 不必急著
+
+換卡
+
+健康養生小妙招
+
+實施時間
+
+依各市公告
+
+僅適用臺北市、新北市
+
+換卡方式與詳細規定,以各市政府正式公告為準。
+
+> 原文出處：[♡ 雙北敬老卡](https://cofacts.tw/article/zjllY6IBEY7yIwhpTYnG)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
+
+> 原文出處：[https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD](https://cofacts.tw/article/2bdeo2j3tkk77)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
+
+> 原文出處：[https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc](https://cofacts.tw/article/2o8d4kyygzrol)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2373,219 +2577,3 @@ https://www.youtube.com/shorts/KQq9yzGTF0I?si=2p2D7nlZnQ5iuFgv
 https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u
 
 > 原文出處：[https://youtube.com/shorts/C25OWgt2l5M?si=7OuIqyeNer-6MY5u](https://cofacts.tw/article/1eilwdblklp51)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov
-
-> 原文出處：[https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov](https://cofacts.tw/article/1snqosp5pgin2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## Tingyu Chen
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-Tingyu Chen
-
-2026年底全數交機
-
-F-16 訂66架 2026年底才來5台
-
-MK48 重型魚雷 訂24枚 2026年底遞延2027年後
-
-AGM-154C 遠距遙攻精準彈藥 也是遞延
-
-岸置魚叉反艦飛彈 也遞延2028年後
-
-未完成交付的對台軍售案總值約 301.6億美元（約新台幣9,600億元）
-
-無人機 我記得新聞充電線也是大陸貨的
-
-你可以上網查
-
-> 原文出處：[Tingyu Chen](https://cofacts.tw/article/2jzs9qc3s6q8l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我們為 好友孫女No.107 Ashley 投下一票！一起來幫寶貝加油吧 ！
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-我們為 好友孫女No.107 Ashley 投下一票！一起來幫寶貝加油吧 ！
-
-https://sanriokids.sanrio.com.tw/?entry=107#vote
-
-> 原文出處：[我們為 好友孫女No.107 Ashley 投下一票！一起來幫寶貝加油吧 ！](https://cofacts.tw/article/1xc2zo2ixwvz2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【免費追劇，最後是你的存款買單】
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-【免費追劇，最後是你的存款買單】
-
-一覺醒來，戶頭少了幾十萬。簡訊沒響，驗證碼沒收到，手機整晚放在床頭。
-
-這不是鬼故事，是刑事局 11 月 26 日公布的案件。從 9 月到 11 月 21 日，165 接到一百多件報案，受害的客戶分布在 18 家銀行、1 家券商、3 家電子支付，總共被轉走超過 1,742 萬元。
-
-原因查出來了：他們都裝過假的追劇 App。
-
-錢是怎麼不見的
-
-警方說明的過程是這樣：
-
-有人在網站、連結或群組裡看到「免費看短劇」，下載了一個安裝檔。這些假 App 冒用的是熱門短劇平台的名字。
-
-裝好之後，跳出一個假的「商店更新」畫面，要你設定 VPN。
-
-接著它一直跳通知，要你打開「無障礙」權限。這個程式在桌面上沒有圖示，你根本找不到它。
-
-你一按允許，大約一分鐘之內，它就拿到十二類權限：簡訊、檔案、相機、麥克風、裝置管理員，全部到手。
-
-之後它看得到你的螢幕，記得住你按的每一個鍵，讀得到你存在記事本裡的密碼。等到半夜你睡著，對方遠端登入網銀轉帳，再把銀行傳來的驗證碼簡訊刪掉。
-
-所以你什麼都沒收到。
-
-最重要的一個觀念
-
-很多人以為，密碼欄顯示的是黑點，別人就看不到。
-
-錯。「無障礙」這個功能，本來是給視障者用的，它的工作就是讀出螢幕上的每一個字、每一個按鈕。你把它交給惡意程式，等於請一個小偷坐在你旁邊看你輸入密碼。
-
-一個追劇 App，為什麼需要讀你的簡訊？為什麼需要 VPN？為什麼需要無障礙？
-
-它不需要。需要的是它背後的人。
-
-現在就拿起手機，做四件事
-
-第一，只從官方商店裝 App。別人傳來的安裝檔、網頁跳出的下載，一律不裝。這次的受害者，全部是從非官方管道下載的。
-
-第二，追劇、遊戲、任何娛樂 App，只要它要求無障礙、VPN、讀取簡訊、蓋在其他畫面上顯示，直接拒絕，然後移除。
-
-第三，進設定檢查三個清單：無障礙功能、裝置管理員、全部應用程式。看到不認識的，關掉並移除。
-
-第四，網銀改用指紋或臉部驗證。帳號密碼不要記在手機記事本裡。
-
-如果手機已經在自己動
-
-立刻開飛航模式，切斷網路。
-
-用另一支電話打給銀行，停用網銀。
-
-打 165 報案。
-
-手機保持原狀，不要刪 App，不要重置。那支手機是證據，刪了警察就查不到了。
-
-最後說一件不好聽的事
-
-錢被轉走之後，銀行賠不賠？金管會的回答是：依個案認定。
-
-翻成白話：不保證。你自己按了允許，這筆帳很可能算在你頭上。
-
-一切都是等價交換。你省下的是一個月幾百塊的訂閱費，對方收的是你的整個戶頭。
-
-把這篇傳給家裡愛用手機追劇的長輩。他們是最容易按下「允許」的人。
-
-> 原文出處：[【免費追劇，最後是你的存款買單】](https://cofacts.tw/article/1bjvpldit5v2s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 國防部
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-國防部
-
-> 原文出處：[國防部](https://cofacts.tw/article/1q9ni6p5grpxl)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/GmWZxINNtSY?si=aMNAcFy9Eew0EVXo
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/GmWZxINNtSY?si=aMNAcFy9Eew0EVXo
-
-> 原文出處：[https://youtube.com/shorts/GmWZxINNtSY?si=aMNAcFy9Eew0EVXo](https://cofacts.tw/article/3h42ugagbqeuu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 21:50
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-21:50
-
-④
-
-Q
-
-沈伯洋
-
-空間,
-
-A
-
-順起來
-
-陪伴,
-
-不孤單
-
-T
-
-時間,
-
-省下來
-
-機會,
-
-給出來
-
-韌性,
-
-有安全
-
-E
-
-R
-
-關於伯洋
-
-伯洋之友
-
-伯洋政策
-
-HEART
-
-政策島
-
-小額捐款
-
-闢謠專區
-
-=
-
-台北順起來!、
-
-21:31
-
-> 原文出處：[21:50](https://cofacts.tw/article/DzkTW6IBEY7yIwhpDnto)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 手機掉電太快？研究證實「1招神設定」　螢幕耗電量差5倍 | 三立新聞網 | LINE TODAY
-
-*2026-12-09｜Cofacts 真的假的（社群查核資料）*
-
-手機掉電太快？研究證實「1招神設定」 螢幕耗電量差5倍 | 三立新聞網 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/kE1975J?utm_source=lineshare
-
-> 原文出處：[手機掉電太快？研究證實「1招神設定」　螢幕耗電量差5倍 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/nqxbuvrcpr20)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

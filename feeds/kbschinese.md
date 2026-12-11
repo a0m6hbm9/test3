@@ -1,3 +1,21 @@
+## 青瓦台就大法院院长弹劾案获国会通过表示：尊重宪法机构依法行使固有权限
+
+*2026-12-11*
+
+韩国国际广播电台报道：韩国总统府青瓦台10日就国会通过对大法院院长曹喜大的弹劾动议案表示，尊重宪法机构依法行使固有权限及履行宪法程序。青瓦台发言人金盛完（音）当天以“关于国会表决通过大法院院长弹劾动议案的立场”为题发布新闻公告，作出上述表态。他表示，相信宪法裁判所（宪法法 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[青瓦台就大法院院长弹劾案获国会通过表示：尊重宪法机构依法行使固有权限](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91524)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 史上持续时间最长的冬雨或即将结束 雨雪过后气温骤降
 
 *2026-12-11*
@@ -70,7 +88,7 @@
 
 
 ---
-## 曹喜大：弹劾理由不成立 深感遗憾
+## 大法院长曹喜大：弹劾理由不成立 深感遗憾
 
 *2026-12-11*
 
@@ -84,7 +102,7 @@
 
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
-> 原文出處：[曹喜大：弹劾理由不成立 深感遗憾](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91519)｜授權：版權屬韓國廣播公司（KBS）及公眾
+> 原文出處：[大法院长曹喜大：弹劾理由不成立 深感遗憾](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91519)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---
@@ -157,24 +175,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[12月10日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91514)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米
-
-*2026-12-10*
-
-韩国国际广播电台报道：韩国连续六天出现降雪和降雨天气。发布大雪预警的江原道山区等地，三天来积雪最厚达80厘米左右。韩国气象部门分析称，这是冷空气伴随东北风掠过相对温暖的东海海面，形成的雪云持续涌入所致。在首尔等太白山脉以西地区，降雨持续不断，首尔连续六天出现降雨，创下12月以来最 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91513)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

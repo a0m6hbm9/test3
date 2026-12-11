@@ -224,7 +224,7 @@
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![台灣立法委員吳沛憶站在台北街頭（21/10/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9E9A%2Fproduction%2F_133620604_wu-pei-yi_bbc_01.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -284,7 +284,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-![台灣立法委員吳沛憶站在台北街頭（21/10/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9E9A%2Fproduction%2F_133620604_wu-pei-yi_bbc_01.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -720,7 +720,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 「法國過去曾歸還過人類遺骸，但這次尤其重要，因為涉及的是法國海外領地。」
 
-![台灣立法委員吳沛憶站在台北街頭（21/10/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9E9A%2Fproduction%2F_133620604_wu-pei-yi_bbc_01.jpg.webp&q=75)
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 邦塞爾指出，法國當局必須在今年7月通過特別立法，才能允許將遺骸歸還法屬圭亞那，因為原有法律框架只涵蓋外國政府提出的歸還要求。
 
@@ -1175,8 +1175,6 @@ BSB則指出，已成立一個專家小組，就「加強大律師專業標準�
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
-
-![台灣立法委員吳沛憶站在台北街頭（21/10/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9E9A%2Fproduction%2F_133620604_wu-pei-yi_bbc_01.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 

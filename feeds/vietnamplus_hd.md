@@ -28,6 +28,52 @@
 
 
 ---
+## 越南数字基础设施加快向现代化、一体化发展
+
+*2026-12-11*
+
+面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[越南数字基础设施加快向现代化、一体化发展](https://zh.vietnamplus.vn/article-post272447.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## Viettel启用两座AI专用数据中心，进一步完善数字基础设施
+
+*2026-12-09*
+
+12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
+
+![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es%2Fanh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif&q=75)
+
+12月11日，越南军队电信工业集团（Viettel）宣布，其刚荣获三项权威国际奖项，包括2025年世界通信奖（World Communication Awards - WCA 2025）的 “人与文化” 和 “增长市场的最佳运营商” 奖项，以及2025年全球电信奖（Global Telecoms Awards - Glotel 2025）的 “最佳数字化转型项目” 奖项。
+
+> 原文出處：[Viettel启用两座AI专用数据中心，进一步完善数字基础设施](https://zh.vietnamplus.vn/article-post272293.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南迈向数字基础设施自主化
+
+*2026-12-03*
+
+由越南企业发起并主导的首条国际海缆正式开工建设，是越南迈向全面掌握信息技术基础设施、推动高技术产业发展进程中的重要里程碑。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[越南迈向数字基础设施自主化](https://zh.vietnamplus.vn/article-post271920.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 2026年越南国际防务展：传递一个现代、热爱和平的越南形象
 
 *2026-12-11*
@@ -44,22 +90,6 @@
 
 
 ---
-## 埃及媒体关注2026年越南国际防务展
-
-*2026-12-11*
-
-近日，多家以英语和阿拉伯语出版的埃及媒体报道了2026年越南国际防务展，重点关注埃及代表团的参展情况、两国官员之间的会晤以及双方在国防工业领域的合作前景。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[埃及媒体关注2026年越南国际防务展](https://zh.vietnamplus.vn/article-post272446.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题
 
 *2026-12-11*
@@ -73,22 +103,6 @@
 针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
 
 > 原文出處：[开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题](https://zh.vietnamplus.vn/article-post272451.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南数字基础设施加快向现代化、一体化发展
-
-*2026-12-11*
-
-面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南数字基础设施加快向现代化、一体化发展](https://zh.vietnamplus.vn/article-post272447.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -282,6 +296,22 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 埃及媒体关注2026年越南国际防务展
+
+*2026-12-11*
+
+近日，多家以英语和阿拉伯语出版的埃及媒体报道了2026年越南国际防务展，重点关注埃及代表团的参展情况、两国官员之间的会晤以及双方在国防工业领域的合作前景。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[埃及媒体关注2026年越南国际防务展](https://zh.vietnamplus.vn/article-post272446.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
 
 *2026-12-11*
@@ -452,29 +482,17 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## Viettel启用两座AI专用数据中心，进一步完善数字基础设施
-
-*2026-12-09*
-
-12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
-
-![Lumitel 在布隆迪保持第一的位置，网络基础设施覆盖95%的人口，移动互联网市场份额超过80%。图自Viettel](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkGc9mZ0ExTEhoy4V72KnxvMlfNN3U4QHOhv6UR1VZLixpS54NBZ1oDxlAQpU_NXA_DAVUYl8vx86nQ7q4xZn6m-dqqG5wWU6Tfc-MScq2SpyjUHJDe4xYC_iAImk2w9jAgpaj1IIUOh0N4IEb0jbUP1IwbnmJ_wdcDxzZWuGrrkMgl_4C1oOT0JVdVgpHgz0tOXdolvwNpvvzaXKRLs5_Es%2Fanh-1-lumitel-giu-vi-tri-so-mot-tai-burundi-voi-ha-tang-phu-den-95-dan-so-va-thi-phan-internet-di-dong-vuot-80-20251211094414.jpg.avif&q=75)
-
-12月11日，越南军队电信工业集团（Viettel）宣布，其刚荣获三项权威国际奖项，包括2025年世界通信奖（World Communication Awards - WCA 2025）的 “人与文化” 和 “增长市场的最佳运营商” 奖项，以及2025年全球电信奖（Global Telecoms Awards - Glotel 2025）的 “最佳数字化转型项目” 奖项。
-
-> 原文出處：[Viettel启用两座AI专用数据中心，进一步完善数字基础设施](https://zh.vietnamplus.vn/article-post272293.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
 *2026-12-10*
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
-![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw%2Fvnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif&q=75)
+![岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj7UPDD4rnQgG7Wny6BB-r43_QFNyihDN-lTn63hY5Vek%2Fvnanet-8532014.jpg.avif&q=75)
 
-12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
+中部西原地区锚定2027年增长目标 聚力攻坚促提升
+
+在中部西原地区八个省市中，2026年庆和省地区生产总值（GRDP）增长约11.30%、岘港市增长11.29%、顺化市增长10.02%。其次是广治省增长9.52%、林同省增长9.39%、嘉莱省增长9.30%、广义省增长9.18%、得乐省增长8.61%。
 
 > 原文出處：[越南为海外侨胞知识分子掌握核心技术创造便利条件](https://zh.vietnamplus.vn/article-post272392.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

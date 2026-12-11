@@ -1,3 +1,23 @@
+## India news: Modi in Canada as New Delhi, Ottawa seek closer ties
+
+*2026-12-11*
+
+Indian Prime Minister Narendra Modi is set to discuss a proposed free trade agreement with Canadian counterpart Mark Carney, as the two countries seek to repair strained relations. DW has more.
+
+> 原文出處：[India news: Modi in Canada as New Delhi, Ottawa seek closer ties](https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## US lawmakers blast Nvidia as it outlines new chip controls
+
+*2026-12-11*
+
+US tech giant Nvidia says it plans to keep ownership of some AI systems it supplies abroad so it can track who uses them. US lawmakers still want to know how its advanced chips reached China in the first place.
+
+> 原文出處：[US lawmakers blast Nvidia as it outlines new chip controls](https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ursula von der Leyen rules out third term as EU chief
 
 *2026-12-11*
@@ -175,26 +195,6 @@ Usually an hourslong event, Russian President Vladimir Putin faces questions on 
 State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 > 原文出處：[Germany news: Far-right state premier makes Berlin debut](https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: Modi kicks off 4-nation tour with trip to Czech Republic
-
-*2026-12-10*
-
-Indian Prime Minister Modi will visit leaders of the Czech Republic, Canada, the US and Belgium during his tour to deepen India's strategic and economic partnerships. Follow DW for more.
-
-> 原文出處：[India news: Modi kicks off 4-nation tour with trip to Czech Republic](https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nvidia chief Jensen Huang's salary slashed to $1
-
-*2026-12-10*
-
-Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.
-
-> 原文出處：[Nvidia chief Jensen Huang's salary slashed to $1](https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

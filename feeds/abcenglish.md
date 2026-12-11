@@ -1,3 +1,93 @@
+## No time to read the mid-year budget's 322 pages? Here's the short version
+
+*2026-12-11｜Holly Tregenza*
+
+There was no significant cost of living relief in the mid-year budget. So what was actually in it?
+
+> 原文出處：[No time to read the mid-year budget's 322 pages? Here's the short version](https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## PM to take up cyber attack surge fight with AI bosses
+
+*2026-12-11｜Ewa Staszewska*
+
+Anthony Albanese has defended his trip to Miami for the G20, which he will use to demand action from the bosses of major artificial intelligence firms.
+
+> 原文出處：[PM to take up cyber attack surge fight with AI bosses](https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What to expect from Israel's new government
+
+*2026-12-11｜Caitlin Kelly*
+
+Israel's new prime minister has brought together five parties from across the political spectrum to form a coalition government. Who are the key players and what do they stand for?
+
+> 原文出處：[What to expect from Israel's new government](https://www.abc.net.au/news/2026-12-11/who-is-in-gadi-eisenkot-new-israeli-government/107488512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The most common indoor plant pests and how to treat them
+
+*2026-12-11｜Amy Sheehan*
+
+Pests can suck the life out of indoor plants. Here’s how to spot, treat and prevent four of the most common ones.
+
+> 原文出處：[The most common indoor plant pests and how to treat them](https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Attorney-general's department apologises for family law cyber attack
+
+*2026-12-11｜Paige Cockburn*
+
+Family law practitioners have been advised to consider their safety as a register containing their personal information becomes the latest database to fall victim to a cyber attack.
+
+> 原文出處：[Attorney-general's department apologises for family law cyber attack](https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ex-police officer charged with historic sex offences
+
+*2026-12-11｜Madeleine Stuchbery*
+
+A former police officer who served in the 1990s has been charged with a dozen historic sex offences.
+
+> 原文出處：[Ex-police officer charged with historic sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer
+
+*2026-12-11｜Olivia Jenkins*
+
+A pregnant teenager has avoided jail over her role in the fatal bashing of a Sunshine grocer in August.
+
+> 原文出處：[Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer](https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Paine keen for sandpaper forum after public slings get no closer to truth
+
+*2026-12-11*
+
+Former Test captain Tim Paine says he plans to speak to Cricket Australia's forum on ball tampering after a series of public claims by past and present players.
+
+> 原文出處：[Paine keen for sandpaper forum after public slings get no closer to truth](https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What to know about the hacks on Australian businesses
+
+*2026-12-11｜Nelli Saarinen*
+
+An escalating number of cybersecurity breaches has seen the data of millions of Australians compromised in the past few weeks.
+
+> 原文出處：[What to know about the hacks on Australian businesses](https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Police prosecutor jailed for making ex-wife feel like 'prisoner in her own life'
 
 *2026-12-11｜Chantelle Al-Khouri*
@@ -18,13 +108,13 @@ Premier Peter Malinauskas has foreshadowed that keeping the loss-making Port Pir
 
 
 ---
-## Breaking: Jacinta Nampijinpa Price ordered to pay $500k in defamation costs
+## Jacinta Nampijinpa Price ordered to pay $500k in defamation costs
 
 *2026-12-11｜Olivana Lathouris*
 
 Northern Territory senator Jacinta Nampijinpa Price has been ordered to pay land council boss Lesley Turner's costs after he successfully sued her in the Federal Court for defamation.
 
-> 原文出處：[Breaking: Jacinta Nampijinpa Price ordered to pay $500k in defamation costs](https://www.abc.net.au/news/2026-12-11/jacinta-nampijinpa-price-to-pay-500k-in-defamation-costs/107489922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Jacinta Nampijinpa Price ordered to pay $500k in defamation costs](https://www.abc.net.au/news/2026-12-11/jacinta-nampijinpa-price-to-pay-500k-in-defamation-costs/107489922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -58,19 +148,19 @@ An NT government backbencher has spoken out against her own party's ban on Women
 
 
 ---
-## Discounts or data? The hidden cost of joining a rewards club
+## Shoppers rethink loyalty cards as consumer advocates push for law reform
 
 *2026-12-11｜Michael Atkin*
 
 Millions of Australians trade personal data for cheaper shopping and perks but after the Woolworths hack, consumer advocates want tougher privacy laws and a right to have data erased.
 
-> 原文出處：[Discounts or data? The hidden cost of joining a rewards club](https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Shoppers rethink loyalty cards as consumer advocates push for law reform](https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
 ## Former athlete's complaint against Jones 'quite improbable', trial told
 
-*2026-12-11｜Isobel Roe*
+*2026-12-11｜Isobel Roe and Ethan Rix*
 
 The defence has begun closing submissions as Alan Jones's trial draws to a close after more than four months.
 
@@ -128,13 +218,13 @@ Catholic school counsellors from Sydney's north and the Central Coast will lose 
 
 
 ---
-## Live: Starc strikes instantly with second new ball to remove NZ danger man
+## Live: Australian bowlers continue to battle against defiant Black Caps
 
 *2026-12-11｜Simon Smale, Chris De Silva, and Henry Hanson*
 
 Mitchell Starc removes Rachin Ravindra in his first over with the second new ball before lunch on day three in Perth. Follow live.
 
-> 原文出處：[Live: Starc strikes instantly with second new ball to remove NZ danger man](https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Australian bowlers continue to battle against defiant Black Caps](https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -155,93 +245,3 @@ A peak disability group has condemned cuts to the NDIS, saying it raises questio
 The federal government has withdrawn $600m it previously committed to help fund a dam improvement project, as part of its mid-year budget update.
 
 > 原文出處：[Fix for troubled Paradise Dam in doubt as federal government pulls funding](https://www.abc.net.au/news/2026-12-11/federal-government-pulls-funding-to-fix-troubled-paradise-dam/107488108)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Department euthanases castaway cows on tropical island
-
-*2026-12-11｜Sharnie Kim*
-
-Two cows that spent months stranded on a tropical island after being swept from the mainland by a flood have been euthanased.
-
-> 原文出處：[Department euthanases castaway cows on tropical island](https://www.abc.net.au/news/2026-12-11/qld-environment-department-euthanases-cattle-snapper-island/107486810)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Liam Martin signs with Canberra for 2028 NRL season
-
-*2026-12-11*
-
-Canberra has pulled off a rare big-name signing with four-time premiership-winning Penrith backrower Liam Martin heading to the capital for the 2028 NRL season.
-
-> 原文出處：[Liam Martin signs with Canberra for 2028 NRL season](https://www.abc.net.au/news/2026-12-11/liam-martin-canberra-raiders-penrith-panthers-2028/107489168)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Thunderclap of tax downgrades heralds economic storm ahead
-
-*2026-12-11｜Jessica Irvine*
-
-The federal government has stopped short of dramatic spending cuts in its mid-year budget update as economic forecasts suggest challenging times ahead.
-
-> 原文出處：[Thunderclap of tax downgrades heralds economic storm ahead](https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Political end for Netanyahu, Israel's architect of 'permanent conflict'
-
-*2026-12-11｜Laura Tingle*
-
-Even as a vote in the Israeli Knesset forces Benjamin Netanyahu out of the prime ministership, few in Israel seem to believe he is truly finished.
-
-> 原文出處：[Political end for Netanyahu, Israel's architect of 'permanent conflict'](https://www.abc.net.au/news/2026-12-11/israel-longest-prime-minister-benjamin-netanyahu-out-of-power/107350086)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Krueger a 'nightmare opponent' for darts number 2 at world titles
-
-*2026-12-11*
-
-Bricklayer by day, darts player by night — American Fred "Nightmare" Krueger is hoping to give world number two Gian van Geen more than a scare when they meet at the world titles.
-
-> 原文出處：[Krueger a 'nightmare opponent' for darts number 2 at world titles](https://www.abc.net.au/news/2026-12-11/fred-krueger-nightmare-opponent-darts-number-two-world-titles/107488340)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Parole denied for Gold Coast teenager's murderer
-
-*2026-12-11｜Heloise Vyas and Gemma Sapwell*
-
-The man, who cannot be named and was convicted of murdering Jack Beasley in Surfers Paradise in 2019, was found to pose an "unacceptable risk to community safety".
-
-> 原文出處：[Parole denied for Gold Coast teenager's murderer](https://www.abc.net.au/news/2026-12-11/parole-for-jack-beasley-murderer-suspended/107488148)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## US House backs resolution seeking to end Iran war
-
-*2026-12-11*
-
-The US House of Representatives narrowly backs a resolution aiming to stop the Iran war unless hostilities are authorised by Congress.
-
-> 原文出處：[US House backs resolution seeking to end Iran war](https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Thousands paddle out to honour Bondi terror attack victims
-
-*2026-12-11*
-
-Other paddle outs are being held across the country, including in the Gold Coast, Byron Bay and Torres Strait.
-
-> 原文出處：[Thousands paddle out to honour Bondi terror attack victims](https://www.abc.net.au/news/2026-12-11/nsw-bondi-terror-attack-paddle-out-bondi/107488384)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What Victoria's constitution says about privatising Melbourne's sewerage
-
-*2026-12-10｜Kate Ashton*
-
-The Victorian government's plan to privatise Melbourne's sewerage assets in a 90-year lease would likely require law reforms to ensure absolute clarity for any commercial arrangement, experts say.
-
-> 原文出處：[What Victoria's constitution says about privatising Melbourne's sewerage](https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024)｜授權：版權屬澳洲廣播公司（ABC）及公眾
