@@ -12,7 +12,7 @@ Parliament convened for a special session on Friday to elect a successor to form
 
 *2026-12-11｜Yousuf Shameel and Andrew Collins*
 
-Emu are common in Western Australia's north, but the rare sight of dozens of chicks trailing one adult male has residents and wildlife carers in awe.
+Emus are common in Western Australia's north, but the rare sight of dozens of chicks trailing one adult male has residents and wildlife carers in awe.
 
 > 原文出處：['Astronomical' number of emu chicks sighted trailing an adult male in WA](https://www.abc.net.au/news/2026-12-11/dozens-of-emu-chicks-seen-following-the-one-dad/107488640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -38,13 +38,13 @@ Most athletes never develop the condition, but a theory is that people capable o
 
 
 ---
-## UK economy stalls in October but overall growth robust
+## Drivers charged up to 12p more per litre for petrol in 'blackspots'
 
 *2026-12-11*
 
-The economy failed to grow in October, which was weaker than analysts had expected.
+The competition regulator said garages charged more in areas where there were fewer retailers competing.
 
-> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,6 +58,16 @@ US folk singer Don McLean, whose songs include the 1971 hit American Pie, has di
 
 
 ---
+## UK economy stalls in October but overall growth robust
+
+*2026-12-11*
+
+The economy failed to grow in October, which was weaker than analysts had expected.
+
+> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Scientists try to solve mystery of skeletons unearthed at Tower of London
 
 *2026-12-11*
@@ -65,16 +75,6 @@ US folk singer Don McLean, whose songs include the 1971 hit American Pie, has di
 The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
 
 > 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Drivers charged up to 12p more per litre for petrol in 'blackspots'
-
-*2026-12-11*
-
-The competition regulator said garages charged more in areas where there were fewer retailers competing.
-
-> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,13 +88,13 @@ Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big 
 
 
 ---
-## Chris Mason: Five big moments for PM before Christmas break
+## Watch: The woman erasing tattoos of her ex's name from her body
 
 *2026-12-11*
 
-The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.
 
-> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: The woman erasing tattoos of her ex's name from her body](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,16 +108,6 @@ With a two weeks to go until Christmas Day, Simon King explains what the chances
 
 
 ---
-## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
-
-*2026-12-11*
-
-Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
-
-> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## What Fury-AJ superfight tells us about future of boxing
 
 *2026-12-11*
@@ -128,6 +118,16 @@ The fight between Tyson Fury and Anthony Joshua is being billed as British boxin
 
 
 ---
+## Chris Mason: Five big moments for PM before Christmas break
+
+*2026-12-11*
+
+The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+
+> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
 
 *2026-12-10*
@@ -135,6 +135,16 @@ The fight between Tyson Fury and Anthony Joshua is being billed as British boxin
 There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
 
 > 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
+
+*2026-12-11*
+
+Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
+
+> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,26 +178,6 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-## The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'
-
-*2026-12-11*
-
-Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-know daytime TV presenters.
-
-> 原文出處：[The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'](https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
-
-*2026-12-10*
-
-Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
-
-> 原文出處：['We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef](https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
 
 *2026-12-10*
@@ -208,23 +198,13 @@ MPs want a full investigation into claims of corruption and favouritism in procu
 
 
 ---
-## All-night trains and extra police as city prepares for Fury v Joshua superfight
+## Fury v Joshua superfight sees all-night trains and extra police as city prepares
 
 *2026-12-11*
 
-A crowd of more than 70,000 is expected for the heavyweight clash between the two Brits.
+Where can you watch the fight, will the bars be open, and will there be trains?
 
-> 原文出處：[All-night trains and extra police as city prepares for Fury v Joshua superfight](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
-
-*2026-12-10*
-
-Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.
-
-> 原文出處：[Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,13 +218,13 @@ The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duch
 
 
 ---
-## Who is Time Person of The Year Dario Amodei?
+## Spoken-word ode to M62 becomes first performance artwork to win Turner Prize
 
-*2026-12-11*
+*2026-12-10*
 
-It comes as advances made by AI are triggering increased concerns about the technology.
+Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.
 
-> 原文出處：[Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Spoken-word ode to M62 becomes first performance artwork to win Turner Prize](https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

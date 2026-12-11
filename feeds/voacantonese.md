@@ -614,16 +614,6 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
-
-分享
-
 [後退](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "後退")[前進](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "前進")
 
 突發新聞
@@ -634,6 +624,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
@@ -642,7 +642,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
+![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75)
 
 武安妮(Anny Vu)
 

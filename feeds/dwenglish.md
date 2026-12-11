@@ -1,3 +1,23 @@
+## Punch the monkey, dies at Japan's Ichikawa zoo
+
+*2026-12-11*
+
+Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed animal went viral.
+
+> 原文出處：[Punch the monkey, dies at Japan's Ichikawa zoo](https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany news: CDU votes to expel Mohring over AfD government role
+
+*2026-12-11*
+
+Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government. Now the party board has voted to kick him out. DW has more.
+
+> 原文出處：[Germany news: CDU votes to expel Mohring over AfD government role](https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## India searches for escaped tiger with drones, elephants and commandos
 
 *2026-12-11*
@@ -175,16 +195,6 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
 
 > 原文出處：[How China's WTO membership changed global trade forever](https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## EU agrees deal to speed up military movements across the bloc
-
-*2026-12-10*
-
-The European Union has reached a provisional agreement to simplify cross-border military transport. The deal comes amid uncertainty over future US military support for Europe and Ukraine.
-
-> 原文出處：[EU agrees deal to speed up military movements across the bloc](https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -895,16 +905,6 @@ Emmanuel Macron has said the US president should not get involved in campaigning
 Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.
 
 > 原文出處：[Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Fact check: Far-right rally videos falsely linked to Spanish election
-
-*2026-11-30*
-
-Social media posts shared videos allegedly showing far-right supporters celebrating Spain's election results with Nazi salutes. But those videos were recorded before the vote and are now being circulated out of context.
-
-> 原文出處：[Fact check: Far-right rally videos falsely linked to Spanish election](https://www.dw.com/en/fact-check-far-right-rally-videos-falsely-linked-to-spanish-election/a-80098821?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
