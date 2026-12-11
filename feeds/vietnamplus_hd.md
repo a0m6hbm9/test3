@@ -300,6 +300,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
+## 韩国国防工业企业寻求拓展对越合作
+
+*2026-12-12*
+
+韩国国防工业企业正借助2026年越南国际防务展积极拓展越南市场，通过推介产品与技术、物色国防工业领域合作伙伴，在越南推进军队现代化建设并着力提升国内国防生产能力的背景下，为两国进一步拓展合作创造了机遇。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[韩国国防工业企业寻求拓展对越合作](https://zh.vietnamplus.vn/article-post272463.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南与克罗地亚促进经贸和投资合作
 
 *2026-12-11*
@@ -345,22 +361,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[2026年国际艺术展——ART HANOI精彩开幕](https://zh.vietnamplus.vn/article-post272479.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南年货礼品市场提前升温
-
-*2026-12-11*
-
-尽管距离2027丁未年春节还有近两个月时间，但在各大零售商、生产企业及地方特产加工单位的积极参与下，越南年货礼品市场已提前热闹起来。在胡志明市全面促进消费计划的推动下，企业的主动布局正为提升购买力和拓宽越南商品销路创造空间。
-
-![优势出口商品，吸引了大量国际进口商和采购商的关注。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AsgkpdnMwPpXYYSNmvmN60MK395Px3Ah_mbb7vKpuPLoRE4rKx0RjoRfTIZzZ_RSRmWTIjL1FIAnr5Sae16CBIlJ6iEBCrTxJKwrakirHuNIGp6h4IUEpwbbBqhIvzD9tuwdVtbAfL33vB1uKIIB_H6mjzQBy7JQ1BfhsrgzCq3R%2Fvnanet_vna-potal-san-pham-thu-cong-my-nghe-viet-nam-gay-an-tuong-tai-mega-show-hong-kong-2026-9101369.jpg.avif&q=75)
-
-越南手工艺品在2026香港 MEGA SHOW 展上令人瞩目
-
-10月20日，2026年香港玩具礼品展暨亚洲赠品及家居用品展一期（Mega Show Part 1）在中国香港特别行政区香港会议展览中心（HKCEC）开幕。展会将持续至10月23日，汇聚数千个国际展位，为越南企业推广产品、寻找合作伙伴和拓展出口市场创造机会。
-
-> 原文出處：[越南年货礼品市场提前升温](https://zh.vietnamplus.vn/article-post272480.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -531,6 +531,22 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 在美国举行的“璞跃硅谷十一月峰会”框架内，璞跃（Plug and Play）、胡志明市创新创业中心（SIHUB）与胡志明市经济大学（UEH）联合公布了关于在胡志明市筹建亚洲首个应用人工智能卓越中心（AI COE）的最新进展。在此次峰会上，胡志明市经济大学也正式加入璞跃的全球大学合作伙伴网络。
 
 > 原文出處：[胡志明市力争2027年地区生产总值增长10.4%以上](https://zh.vietnamplus.vn/article-post272315.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南年货礼品市场提前升温
+
+*2026-12-11*
+
+尽管距离2027丁未年春节还有近两个月时间，但在各大零售商、生产企业及地方特产加工单位的积极参与下，越南年货礼品市场已提前热闹起来。在胡志明市全面促进消费计划的推动下，企业的主动布局正为提升购买力和拓宽越南商品销路创造空间。
+
+![优势出口商品，吸引了大量国际进口商和采购商的关注。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AsgkpdnMwPpXYYSNmvmN60MK395Px3Ah_mbb7vKpuPLoRE4rKx0RjoRfTIZzZ_RSRmWTIjL1FIAnr5Sae16CBIlJ6iEBCrTxJKwrakirHuNIGp6h4IUEpwbbBqhIvzD9tuwdVtbAfL33vB1uKIIB_H6mjzQBy7JQ1BfhsrgzCq3R%2Fvnanet_vna-potal-san-pham-thu-cong-my-nghe-viet-nam-gay-an-tuong-tai-mega-show-hong-kong-2026-9101369.jpg.avif&q=75)
+
+越南手工艺品在2026香港 MEGA SHOW 展上令人瞩目
+
+10月20日，2026年香港玩具礼品展暨亚洲赠品及家居用品展一期（Mega Show Part 1）在中国香港特别行政区香港会议展览中心（HKCEC）开幕。展会将持续至10月23日，汇聚数千个国际展位，为越南企业推广产品、寻找合作伙伴和拓展出口市场创造机会。
+
+> 原文出處：[越南年货礼品市场提前升温](https://zh.vietnamplus.vn/article-post272480.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

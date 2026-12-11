@@ -736,6 +736,8 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 煤氣燈效應不只在政治圈中廣為使用，從南非、美國到巴西可見其蹤，也很可能妨礙重要的公共政策制定。政治人物透過扭曲輿論和不參與政策辯論等手段，一般大眾並沒辦法真正讓他們負責。人身攻擊、誤導資訊、錯誤資訊、操縱數據、誇大成就及自我吹捧都會 破壞 民眾為質疑掌權者決策所做的努力。正因如此， 重要的公共政策 經常不是被忽視，就是在國會中沒有經過嚴謹立法就倉促通過。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2009%2F07%2Fgrande-contraste.jpg&q=75)
+
 > 原文出處：[政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)｜授權：CC BY 3.0
 
 

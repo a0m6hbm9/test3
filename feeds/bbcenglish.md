@@ -1,10 +1,10 @@
-## Burnham releases list of 54 events showing dealings with Manchester City
+## Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'
 
 *2026-12-11*
 
-Burnham has insisted details of his dealings with the club will show he "acted in the right way".
+At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
 
-> 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,6 +38,16 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 
 
 ---
+## Eritrea threatens UK with 'reciprocal measures' over visa ban
+
+*2026-12-11*
+
+The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
+
+> 原文出處：[Eritrea threatens UK with 'reciprocal measures' over visa ban](https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
 *2026-12-11*
@@ -45,26 +55,6 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
 > 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Punch, the internet-famous monkey, dies aged one at Japanese zoo
-
-*2026-12-11*
-
-A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.
-
-> 原文出處：[Punch, the internet-famous monkey, dies aged one at Japanese zoo](https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Children allowed to keep gold jewellery worth €28,000 found in German woods
-
-*2026-12-11*
-
-The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
-
-> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,6 +68,16 @@ Where can you watch the fight, will the bars be open, and will there be trains?
 
 
 ---
+## Children allowed to keep gold jewellery worth €28,000 found in German woods
+
+*2026-12-11*
+
+The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
+
+> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## No decision has been made on BBC funding yet, says Burnham
 
 *2026-12-11*
@@ -88,6 +88,16 @@ The prime minister tells the BBC he wants to find a solution that maximises publ
 
 
 ---
+## Punch, the internet-famous monkey, dies aged one at Japanese zoo
+
+*2026-12-11*
+
+A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.
+
+> 原文出處：[Punch, the internet-famous monkey, dies aged one at Japanese zoo](https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Catherine hosts annual royal carol service at Westminster Abbey
 
 *2026-12-11*
@@ -95,16 +105,6 @@ The prime minister tells the BBC he wants to find a solution that maximises publ
 The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert.
 
 > 原文出處：[Catherine hosts annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
-
-*2026-12-11*
-
-Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.
-
-> 原文出處：[Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas](https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,6 +158,26 @@ The Geminids are set to peak soon, so what are your chances of catching a glimps
 
 
 ---
+## Senate moves closer to averting US government shutdown
+
+*2026-12-11*
+
+The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.
+
+> 原文出處：[Senate moves closer to averting US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
+
+*2026-12-11*
+
+Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.
+
+> 原文出處：[Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas](https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Napoleon sword sells for €3.16m but must remain permanently in France
 
 *2026-12-11*
@@ -178,16 +198,6 @@ The Information Commissioner's Office (ICO) confirmed Labour has made a formal r
 
 
 ---
-## School spent £10k on mentors trained in Apprentice star's unproven technique
-
-*2026-12-11*
-
-Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
-
-> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Drivers charged up to 12p more per litre for petrol in 'blackspots'
 
 *2026-12-11*
@@ -205,16 +215,6 @@ The competition regulator said garages charged more in areas where there were fe
 The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.
 
 > 原文出處：[NHS contract with Palantir to cost three times original estimate](https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hundreds of head-injury claims thrown out of landmark rugby case
-
-*2026-12-11*
-
-More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.
-
-> 原文出處：[Hundreds of head-injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,23 +268,23 @@ England are drawn with Denmark, Colombia and Morocco in their group for the 2027
 
 
 ---
-## When the world stopped for Cardiff's first Battle of Britain
+## What time are the ringwalks? All you need to know about Fury v Joshua
 
 *2026-12-11*
 
-Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
+All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.
 
-> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What time are the ringwalks? All you need to know about Fury v Joshua](https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Coventry to file report over Man Utd delay
+## Burnham releases list of 54 events showing dealings with Manchester City
 
 *2026-12-11*
 
-Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
+Burnham has insisted details of his dealings with the club will show he "acted in the right way".
 
-> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,20 +298,20 @@ Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday 
 
 
 ---
-## What time are the ringwalks? All you need to know about Fury v Joshua
+## Coventry to file report over Man Utd delay
 
 *2026-12-11*
 
-All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.
+Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
 
-> 原文出處：[What time are the ringwalks? All you need to know about Fury v Joshua](https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Duckett relishing 'fresh start' post Bazball
+## Fury v Joshua - heavyweight title fight predictions
 
-*2026-12-11*
+*2026-12-10*
 
-England opener Ben Duckett is relishing a "fresh start" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.
+Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
 
-> 原文出處：[Duckett relishing 'fresh start' post Bazball](https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

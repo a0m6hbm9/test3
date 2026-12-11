@@ -1,3 +1,13 @@
+## https://m.mobile01.com/topicdetail.php?f=507&t=7233493
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://m.mobile01.com/topicdetail.php?f=507&t=7233493
+
+> 原文出處：[https://m.mobile01.com/topicdetail.php?f=507&t=7233493](https://cofacts.tw/article/tw6eryqr58d5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 又逮到機會賺錢囉……
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2427,19 +2437,3 @@ https://www.facebook.com/share/r/1CWynoftd1/
 https://liff.line.me/1454987169-1WAXAP3K/v3/article/j790Z23?utm_source=lineshare
 
 > 原文出處：[你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 | 健康2.0 | LINE TODAY](https://cofacts.tw/article/3w1pjgcxvba3f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 口罩請戴好❗️酒精準備好❗️
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-口罩請戴好❗️酒精準備好❗️
-
-不要怪衛福部沒有宣傳❗️
-
-因為宣傳費被立法委員刪光光了
-
-外國護理師都在報導有更強的COVID變異株已經開始擴散了（現在進行式了）‼️‼️‼️￼
-
-> 原文出處：[口罩請戴好❗️酒精準備好❗️](https://cofacts.tw/article/1gqhiogu6liia)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

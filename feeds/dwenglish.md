@@ -38,13 +38,13 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 
 
 ---
-## French PM survives no-confidence votes to pass 2027 budget by decree
+## France: PM survives no-confidence votes to pass 2027 budget by decree
 
 *2026-12-11*
 
-French PM Sebastien Lecornu has survived two no-confidence votes but faces further challenges over his 2027 budget.
+French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.
 
-> 原文出處：[French PM survives no-confidence votes to pass 2027 budget by decree](https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[France: PM survives no-confidence votes to pass 2027 budget by decree](https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -82,7 +82,7 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 
 *2026-12-11*
 
-Indian men tend to migrate to Gulf countries, while women tend to choose the West, data analyzed by DW shows. What explains the difference?
+Indian men tend to migrate to Gulf countries, while women often choose the West, data analyzed by DW shows. What explains the difference?
 
 > 原文出處：[How Indian migration patterns are shaped by gender](https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -202,7 +202,7 @@ Irregular border crossing attempts along the Atlantic migration route to Spain's
 
 *2026-12-11*
 
-Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
+Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the red planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
 
 > 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
