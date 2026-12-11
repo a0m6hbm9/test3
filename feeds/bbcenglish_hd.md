@@ -98,13 +98,13 @@ The authorities are doubling down on a military call-up - targeting school dropo
 
 
 ---
-## God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie
+## God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie
 
 *2026-12-11*
 
 The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.
 
-> 原文出處：[God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie](https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie](https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,13 +268,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## 207? 77? 42? Calculating how many points Man City could be deducted
+## Coventry to file report over Man Utd delay
 
 *2026-12-11*
 
-What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
+Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
 
-> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,13 +288,13 @@ Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable sto
 
 
 ---
-## Coventry to file report over Man Utd delay
+## 207? 77? 42? Calculating how many points Man City could be deducted
 
 *2026-12-11*
 
-Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
+What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
 
-> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,10 +308,10 @@ The fight between Tyson Fury and Anthony Joshua is being billed as British boxin
 
 
 ---
-## FIA orders Russia to close offices in occupied Ukraine
+## Jamie Murray seeks Davis Cup captaincy but defers to Andy
 
 *2026-12-11*
 
-Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.
+Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably "inspirational" brother Andy's to take should he ever decide he wants it.
 
-> 原文出處：[FIA orders Russia to close offices in occupied Ukraine](https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Jamie Murray seeks Davis Cup captaincy but defers to Andy](https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

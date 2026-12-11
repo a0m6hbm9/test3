@@ -316,22 +316,6 @@ Single Featured Post
 
 汪文斌大使向2108户流离失所家庭提供援助物资
 
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i1.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i5.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i6.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg)
-
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
@@ -419,22 +403,6 @@ Single Featured Post
 *2026-03-09*
 
 Single Featured Post
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_24.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_25.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_26.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_27.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_28.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_29.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_30.jpg)
-
-![](https://cloud.vdootech.com/cn/2026/March/9/M_31.jpg)
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
@@ -565,8 +533,6 @@ Single Featured Post
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75)
-
-![](https://cloud.vdootech.com/cn/February/18/v11.jpg)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75)
 

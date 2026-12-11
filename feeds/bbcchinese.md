@@ -1062,7 +1062,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2169,6 +2169,8 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 以下是關於利率及其重要性，你需要了解的資訊。
 
 利率決定個人與企業借貸的成本，例如信用卡、房屋貸款或企業貸款的利息，同時也影響人們存款所能獲得的回報。
+
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 美聯儲透過設定聯邦基金利率（federal funds rate）的目標區間，影響美國整體利率水準。聯邦基金利率是商業銀行之間進行隔夜借貸時使用的利率。
 
