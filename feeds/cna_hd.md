@@ -316,6 +316,80 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+## 美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際
+
+*2026-12-12*
+
+（中央社華盛頓11日綜合外電報導）美國警方今天接獲通報，指威斯康辛州密爾瓦基市（Milwaukee）一處伊斯蘭中心發生槍擊事件，隨即派員前往處理。當地電視台WISN引述消息人士指出，有2人遭槍擊，目擊者表示，攻擊者已經死亡。
+
+密爾瓦基伊斯蘭協會（Islamic Society of Milwaukee）執行主任艾塔（Othman Atta）告訴WISN，他接獲中心內人士通知，1名身穿迷彩服的男子試圖闖入中心，但遭保全人員開槍擊中。
+
+美國廣播公司新聞網（ABC News）引述聽取簡報官員所提供的初步資訊報導，密爾瓦基市一處伊斯蘭中心發生槍擊案，造成1人死亡、1人受傷。
+
+ABC News報導，攻擊者據信已經死亡。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際](https://www.cna.com.tw/news/aopl/202612120008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技
+
+*2026-12-12*
+
+（中央社舊金山11日綜合外電報導）人工智慧（AI）模型自主作業能力持續提升，可能衝擊數位系統加密安全的疑慮也日益升高。ChatGPT開發商OpenAI今天推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能，並強調提升效率之餘，也將安全性列為優先考量。
+
+綜合法新社和路透社報導，OpenAI推出旗艦AI模型新版本，旨在追趕競爭對手Anthropic，但外界對這項技術恐破解保護電腦系統加密機制的憂慮也加深。
+
+這款GPT-6.3 Astra新模型問世之際，業界內外要求放緩先進AI研究的呼聲愈來愈高，擔心相關研究可能導致所謂的「遞迴式自我改進」（recursive self-improvement，RSI），也就是AI模型能在沒有人類監督下，自行創造出新的版本。
+
+OpenAI執行長阿特曼（Sam Altman）今天在媒體簡報會上說：「我不會以任何方式，將這款模型視為具備遞迴式自我改進能力的模型。」
+
+OpenAI表示，GPT-Astra 6.3新增「持續模式」（persistent mode），能針對單一問題持續運作超過一天。此外，新模型也能直接處理音訊與影片，不必依賴逐字稿或靜態畫面。
+
+OpenAI目前面臨愈來愈大的壓力，上週一份報告指出，由於GPT-6.2模型上市初期表現不如預期，OpenAI未能達成季度目標。
+
+由於外界憂慮AI可能揭露支撐數位經濟的加密技術漏洞，導致AI產業受到更嚴格的檢視。本月稍早，OpenAI與其他美國科技公司共同呼籲各機構「盡快」採用更強大的加密技術。
+
+OpenAI高層今天在一場記者簡報會上表示，AI模型數學能力提升，加密安全風險隨之增加。
+
+OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細節。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技](https://www.cna.com.tw/news/ait/202612120007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動
 
 *2026-12-12*
@@ -505,70 +579,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[英國經濟成長停滯　歐股承壓收黑 | 證券](https://www.cna.com.tw/news/afe/202612120002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券
-
-*2026-12-11*
-
-輝達股價跌破黃仁勳復職前價位 市場疑慮加深
-
-（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。
-
-法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。
-
-在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯：）1151211
-
-防堵晶片流入中國 輝達改營運模式變身全球AI守門人
-
-Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券](https://www.cna.com.tw/news/afe/202612110292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 川習4會前　中美舉行國防部工作會晤 | 兩岸
-
-*2026-12-11*
-
-（中央社台北11日電）在今年第4次美中元首「川習會」即將登場前，中國官方今天公布，第20次中美國防部工作會晤10日至11日在北京舉行，會中對於落實兩國元首重要共識等交換意見。
-
-中國國防部官方微信公眾號公布，中共中央軍委國際軍事合作辦公室領導與美國國防部助理國防部長幫辦共同主持此次會晤。
-
-中國國防部表示，雙方就落實中美兩國元首重要共識、保持中美兩軍關係穩定發展、下階段兩軍交往及共同關心的問題深入交換意見。（編輯：/廖文綺）1151211
-
-中國駐美大使謝鋒預告 川習四會G20期間有望登場
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[川習4會前　中美舉行國防部工作會晤 | 兩岸](https://www.cna.com.tw/news/acn/202612110291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1188,48 +1198,6 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 
 
 ---
-## OECD：AI職場應用已提升生產力　窮國採用率低恐落後 | 國際
-
-*2026-12-11*
-
-![經濟合作暨發展組織（OECD）最新發布的調查報告指出，低收入開發中國家及新興國家的AI採用率明顯偏低，恐有落後之虞。示意圖。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20240511%2F1280x717_wmkn_936252401059_0.jpg&q=75)
-
-（中央社倫敦11日綜合外電報導）OECD今天發布調查報告指出，人工智慧（AI）目前在職場的採用程度雖然不高，但已開始提升生產力。低收入開發中國家及新興國家的AI採用率明顯偏低，恐有落後之虞。
-
-路透社報導，經濟合作暨發展組織（OECD）調查資料來自62個國家的7萬1652名受訪者，蒐集時間為2026年2月底至7月初。
-
-OECD提及，多數會員國有60%至75%的成年人正使用生成式AI（generative AI），但工作上的使用情況仍有限。
-
-受訪的就業者中，僅20%使用AI處理核心工作，只有6%稱自己每天在工作中使用AI。
-
-然而，根據截至目前的AI採用情況，OECD國家年度生產力成長率可能提高0.2至0.6個百分點。
-
-年輕人、高教育程度者，以及任職於較容易受到AI影響產業的人，使用率較高。
-
-OECD表示：「低收入國家的AI採用率及認知程度特別低，顯示全球AI落差恐日益擴大。」
-
-該組織發現，富裕經濟體對AI的擔憂較為普遍，而持負面看法者大多是不使用AI的人。（編譯： 陳正健 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[OECD：AI職場應用已提升生產力　窮國採用率低恐落後 | 國際](https://www.cna.com.tw/news/aopl/202612110276.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 台港交流 策進會：2027年力促經貿、觀光交流互訪 | 兩岸
 
 *2026-12-11*
@@ -1269,6 +1237,36 @@ OECD表示：「低收入國家的AI採用率及認知程度特別低，顯示�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台港交流 策進會：2027年力促經貿、觀光交流互訪 | 兩岸](https://www.cna.com.tw/news/acn/202612110273.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 川習4會前　中美舉行國防部工作會晤 | 兩岸
+
+*2026-12-11*
+
+（中央社台北11日電）在今年第4次美中元首「川習會」即將登場前，中國官方今天公布，第20次中美國防部工作會晤10日至11日在北京舉行，會中對於落實兩國元首重要共識等交換意見。
+
+中國國防部官方微信公眾號公布，中共中央軍委國際軍事合作辦公室領導與美國國防部助理國防部長幫辦共同主持此次會晤。
+
+中國國防部表示，雙方就落實中美兩國元首重要共識、保持中美兩軍關係穩定發展、下階段兩軍交往及共同關心的問題深入交換意見。（編輯：/廖文綺）1151211
+
+中國駐美大使謝鋒預告 川習四會G20期間有望登場
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川習4會前　中美舉行國防部工作會晤 | 兩岸](https://www.cna.com.tw/news/acn/202612110291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1984,6 +1982,40 @@ Garmin今天舉行Play harder記者會展示互動體驗，林孟垣會後受訪
 
 
 ---
+## 輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券
+
+*2026-12-11*
+
+輝達股價跌破黃仁勳復職前價位 市場疑慮加深
+
+（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。
+
+法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。
+
+在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯：）1151211
+
+防堵晶片流入中國 輝達改營運模式變身全球AI守門人
+
+Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券](https://www.cna.com.tw/news/afe/202612110292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 東協財經／允強落實全球布局　擬設立越南子公司 | 證券
 
 *2026-12-11*
@@ -2575,38 +2607,6 @@ Meta台灣暨香港總經理潘先國表示，Muse是Meta將個人化超級智�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[Muse是什麼？Meta個人AI代理　可串接在地服務、連結IG整理資訊 | 科技](https://www.cna.com.tw/news/ait/202612100045.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## Google發表新圖像模型　可一鍵去背精準修圖 | 科技
-
-*2026-12-09*
-
-（中央社記者 吳家豪 台北9日電）Google今天宣布在人工智慧（AI）助理Gemini推出升級版圖片創作介面，並同步發表至今最強大的圖像模型Nano Banana 3，使用者能從內建的靈感圖庫挑選範本、透過@標籤一鍵套用一致的自訂風格，還能運用自動物件辨識與一鍵去背工具精準修圖。
-
-Google在官方部落格發文說明，Nano Banana 3能讓創作與編輯的每一個步驟都變得更直覺。例如想要生成圖片時，可以直接從全新的靈感圖庫挑選範本或風格；也能在每次下完指令後獲得更多選擇，單次最多可同時生成4張圖片。
-
-如果想讓一系列作品維持一致的視覺風格，不必再重複輸入一長串指令。只要上傳幾張參考圖，或是在Gemini裡儲存慣用的配色與字體，就能建立專屬的自訂風格。之後只要在指令中輸入「@風格名稱」或「@我的品牌」，Gemini就能把這套視覺風格套用到任何想生成或編輯的圖片上，無論是邀請函、社群貼文、傳單或簡報投影片都沒問題。
-
-Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3輸出成品都會內嵌肉眼看不見的SynthID數位浮水印，並附上C2PA內容憑證，方便驗證圖片的製作來源。（編輯：林淑媛）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[Google發表新圖像模型　可一鍵去背精準修圖 | 科技](https://www.cna.com.tw/news/ait/202612090274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

@@ -1,20 +1,20 @@
-## Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'
+## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+
+*2026-12-11*
+
+Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+
+> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
 
 *2026-12-11*
 
 At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
 
-> 原文出處：[Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
-
-*2026-12-11*
-
-Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
-
-> 原文出處：[At scene of Kyiv car bomb attack that killed Ukrainian military chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,16 +58,6 @@ After decades in politics, the mantra "we don't resign, we fight" still defines 
 
 
 ---
-## Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive
-
-*2026-12-11*
-
-Where can you watch the fight, will the bars be open, and will there be trains?
-
-> 原文出處：[Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
 *2026-12-11*
@@ -78,33 +68,23 @@ The children found the jewellery hidden inside a glass jar wrapped in two plasti
 
 
 ---
-## No decision has been made on BBC funding yet, says Burnham
+## Ryanair reports data breach, affecting half a million passengers
 
 *2026-12-11*
 
-The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.
+UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
 
-> 原文出處：[No decision has been made on BBC funding yet, says Burnham](https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Punch, the internet-famous monkey, dies aged one at Japanese zoo
+## Blind BBC News correspondent has surgery to remove both eyes
 
 *2026-12-11*
 
-A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.
+Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
 
-> 原文出處：[Punch, the internet-famous monkey, dies aged one at Japanese zoo](https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Catherine hosts annual royal carol service at Westminster Abbey
-
-*2026-12-11*
-
-The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert.
-
-> 原文出處：[Catherine hosts annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -115,6 +95,16 @@ The Princess of Wales was joined by senior royals, stars and charity workers for
 The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.
 
 > 原文出處：[God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie](https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
+
+*2026-12-11*
+
+Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
+
+> 原文出處：[At scene of Kyiv car bomb attack that killed Ukrainian military chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +128,6 @@ The authorities are doubling down on a military call-up - targeting school dropo
 
 
 ---
-## Scientists try to solve mystery of skeletons unearthed at Tower of London
-
-*2026-12-11*
-
-The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
-
-> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Will there be clear skies for the peak of the Geminid meteor shower?
 
 *2026-12-11*
@@ -155,6 +135,26 @@ The remains span 600 years, from when the Tower was built in the 11th Century to
 The Geminids are set to peak soon, so what are your chances of catching a glimpse?
 
 > 原文出處：[Will there be clear skies for the peak of the Geminid meteor shower?](https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Catherine hosts annual royal carol service at Westminster Abbey
+
+*2026-12-11*
+
+The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert.
+
+> 原文出處：[Catherine hosts annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## No decision has been made on BBC funding yet, says Burnham
+
+*2026-12-11*
+
+The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.
+
+> 原文出處：[No decision has been made on BBC funding yet, says Burnham](https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,33 +188,13 @@ The sword is said to have been carried by Napoleon Bonaparte at the Battle of Ma
 
 
 ---
-## Labour Party systems offline over weekend after data hack
+## Scientists try to solve mystery of skeletons unearthed at Tower of London
 
 *2026-12-11*
 
-The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach.
+The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
 
-> 原文出處：[Labour Party systems offline over weekend after data hack](https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Drivers charged up to 12p more per litre for petrol in 'blackspots'
-
-*2026-12-11*
-
-The competition regulator said garages charged more in areas where there were fewer retailers competing.
-
-> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## NHS contract with Palantir to cost three times original estimate
-
-*2026-12-11*
-
-The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.
-
-> 原文出處：[NHS contract with Palantir to cost three times original estimate](https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,16 +238,6 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## England drawn with Colombia for 2027 Women's World Cup
-
-*2026-12-11*
-
-England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.
-
-> 原文出處：[England drawn with Colombia for 2027 Women's World Cup](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## What time are the ringwalks? All you need to know about Fury v Joshua
 
 *2026-12-11*
@@ -278,40 +248,20 @@ All you need to know about the WBA 'super' heavyweight world-title fight between
 
 
 ---
-## Burnham releases list of 54 events showing dealings with Manchester City
+## England drawn with Colombia for 2027 Women's World Cup
 
 *2026-12-11*
 
-Burnham has insisted details of his dealings with the club will show he "acted in the right way".
+England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.
 
-> 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[England drawn with Colombia for 2027 Women's World Cup](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Rosenior, a Paris derby and the Ligue 1 title race
+## When the world stopped for Cardiff's first Battle of Britain
 
 *2026-12-11*
 
-Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
+Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
 
-> 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Coventry to file report over Man Utd delay
-
-*2026-12-11*
-
-Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.
-
-> 原文出處：[Coventry to file report over Man Utd delay](https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fury v Joshua - heavyweight title fight predictions
-
-*2026-12-10*
-
-Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
-
-> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

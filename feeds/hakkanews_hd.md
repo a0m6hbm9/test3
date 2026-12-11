@@ -558,6 +558,8 @@
 
 ![陳明珠、徐仁修、王榮文談母語傳承 力挺「交陪學母語」](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-0-3.webp&q=75)
 
+![【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75)
+
 ![「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75)
 
 ![台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75)
@@ -579,8 +581,6 @@
 ![北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75)
 
 ![【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75)
-
-![搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75)
 
 > 原文出處：[產學聯手！客傳會攜手屏科大、台師大簽MOU　六堆錄音室成學生實作基地](https://hakkanews.tw/2026/12/11/317376/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -1676,6 +1676,8 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 ![高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75)
 
+![【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75)
+
 ![「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75)
 
 ![產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75)
@@ -1719,8 +1721,6 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 ![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75)
 
 ![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
-
-![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 > 原文出處：[補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看](https://hakkanews.tw/2026/12/10/317138/)｜授權：版權屬客家公共傳播基金會及公眾
 

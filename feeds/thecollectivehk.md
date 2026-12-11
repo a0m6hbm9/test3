@@ -84,7 +84,7 @@ Facebook-f Spotify Telegram Youtube Instagram
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75)
+![Image 3](https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png)
 
 > 原文出處：[聚焦．Podcast｜37 分鐘回顧　宏福苑業主大會爭議　新聞自由指數新低　悼念張賢登　私隱連環外洩　47 人案新消息](https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a7%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83-%e6%96%b0%e8%81%9e%e8%87%aa%e7%94%b1%e6%8c%87%e6%95%b8-%e5%bc%b5%e8%b3%a2%e7%99%bb-47%e4%ba%ba%e6%a1%88/)｜授權：CC BY（見官方版權聲明）
 

@@ -444,6 +444,50 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
+## 阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题
+
+*2026-12-11*
+
+澳大利亚总理阿尔巴尼斯将在G20期间首次与OpenAI首席执行官奥尔特曼举行面对面会晤。
+
+![The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2F6d%2F2cd143a44257ac408fa69b4fb446%2F20261211185997485509-original.jpg&q=75)
+
+Published 12 December 2026 8:27 am
+
+澳大利亚总理阿尔巴尼斯前往美国迈阿密出席二十国集团峰会（G20），网络安全预计将成为此次访问的重点议题之一。
+
+目前，澳大利亚多家大型企业及公共机构接连遭到网络攻击。
+
+阿尔巴尼斯还将首次与OpenAI首席执行官奥尔特曼（Sam Altman）举行面对面会晤。
+
+此前，OpenAI一个失控的人工智能代理入侵了澳大利亚全民医保Medicare的统计数据网站。
+
+而该公司直到数月后才向澳大利亚政府通报此次网络安全事件。
+
+阿尔巴尼斯表示，这是他与人工智能行业领袖举行的多场重要会晤之一：
+
+“我将前往美国，与全球多家人工智能企业的首席执行官举行会晤，包括Anthropic的阿莫代、谷歌的皮查伊以及OpenAI的奥尔特曼。与他们开展对话十分重要，因为这在很大程度上是一个全球性问题。”
+
+与此同时，鉴于近日接连发生的网络攻击事件，有呼声要求重新审视民众向企业提供个人信息的范围和程度。
+
+连锁超市Woolworths、五金零售商Bunnings、澳大利亚邮政（Australia Post）、澳大利亚国民银行（NAB）、连锁超市Coles、百货公司David Jones，以及多个州政府和联邦政府部门，均成为近期网络攻击的目标。
+
+商界团体和各级政府承诺加强协调应对，并共享相关信息，以便更有效地处理未来可能发生的数据泄露事件。
+
+墨尔本大学教授默里（Toby Murray）表示，民众应慎重考虑是否有必要向某些企业提供个人信息。不过，他强调，妥善保护个人数据的责任在于企业。
+
+欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+> 原文出處：[阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题](https://www.sbs.com.au/language/chinese/zh-hans/article/the-prime-minister-to-raise-cyber-security-and-artificial-intelligence-concerns-at-g20-summit-in-america/zuj6g5oqq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26*

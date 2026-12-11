@@ -1,3 +1,33 @@
+## Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
+
+*2026-12-11*
+
+Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.
+
+> 原文出處：[Ukraine: Zelenskyy backs holiday ceasefires announced by Trump](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## US winter traditions are on thin ice
+
+*2026-12-11*
+
+Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as climate change makes temperatures rise?
+
+> 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Milwaukee shooting: 'Multiple victims' at Islamic center
+
+*2026-12-11*
+
+An apparent shooting at an Islamic center in Milwaukee, Wisconsin, has reportedly left two people dead, including the suspected shooter.
+
+> 原文出處：[Milwaukee shooting: 'Multiple victims' at Islamic center](https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## FIFA Women's World Cup draw: USA face Sweden rematch
 
 *2026-12-11*
@@ -15,16 +45,6 @@ The United States have a chance for revenge against Sweden while holders Spain w
 The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes.
 
 > 原文出處：[EU to raise minimum tobacco tax, extend levies to vapes](https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Trump says Putin agreed to two short ceasefires with Ukraine
-
-*2026-12-11*
-
-Donald Trump said that Vladimir Putin had agreed to a pair of holiday ceasefires in Ukraine. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv.
-
-> 原文出處：[Trump says Putin agreed to two short ceasefires with Ukraine](https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -175,26 +195,6 @@ The Trump administration is raising minimum wage thresholds for H-1B and other e
 A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.
 
 > 原文出處：[Immigration systems breach exposes high-profile travel documents](https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## What is a US government shutdown?
-
-*2026-12-11*
-
-The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?
-
-> 原文出處：[What is a US government shutdown?](https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Significant surge in migration through Canary Islands: Frontex
-
-*2026-12-11*
-
-Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.
-
-> 原文出處：[Significant surge in migration through Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-through-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

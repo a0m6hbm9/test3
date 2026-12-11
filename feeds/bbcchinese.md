@@ -1236,8 +1236,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 1944年11月，她被轉送至德國的貝爾根－貝爾森（Bergen-Belsen），其後再被送往位於現今捷克共和國境內的特雷津施塔特（Theresienstadt）集中營。她當時患有斑疹傷寒，並於1945年5月獲蘇聯軍隊解放。
 
-![台灣立法委員吳沛憶站在台北街頭（21/10/2024）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9E9A%2Fproduction%2F_133620604_wu-pei-yi_bbc_01.jpg.webp&q=75)
-
 科林卡回家時體重僅26公斤，並與母親及四名姊妹重聚。
 
 她於1951年與前戰俘阿爾貝·科林卡（Albert Kolinka） 結婚，兩人其後育有一子。
