@@ -366,7 +366,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 
 ---
-## 艾森科特成為以色列新總理，將如何改變這個國家？
+## 艾森科特成為以色列新總理 將如何改變這個國家？
 
 *2026-12-11*
 
@@ -492,7 +492,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
-> 原文出處：[艾森科特成為以色列新總理，將如何改變這個國家？](https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[艾森科特成為以色列新總理 將如何改變這個國家？](https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -4,9 +4,9 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%B6%8A%E5%8D%97%E4%B8%8E%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E7%BB%A7%E7%BB%AD%E6%9C%89%E6%95%88%E8%90%BD%E5%AE%9E%E5%B7%B2%E8%BE%BE%E6%88%90%E7%9A%84%E5%8D%8F%E8%AE%AE-post147540.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -32,9 +32,9 @@
 
 据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%8D%B7%E5%85%8B%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%85%A8%E6%96%87-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -46,9 +46,9 @@
 
 12月7日下午，越南政府总理黎明兴在河内会见正对越南进行正式访问的新加坡国会议长谢健平。
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[越南政府总理黎明兴会见新加坡国会议长谢健平](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%BC%9A%E8%A7%81%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9B%BD%E4%BC%9A%E8%AE%AE%E9%95%BF%E8%B0%A2%E5%81%A5%E5%B9%B3-post147385.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -60,11 +60,25 @@
 
 12月7日，2025—2030年任期第一届胡志明市党部执委会召开第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+
+> 原文出處：[胡志明市市委书记陈留光：从2027年伊始便全面提速](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E7%95%99%E5%85%89%E4%BB%8E2027%E5%B9%B4%E4%BC%8A%E5%A7%8B%E4%BE%BF%E5%85%A8%E9%9D%A2%E6%8F%90%E9%80%9F-post147362.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## “500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+
+*2026-12-11*
+
+“500个昼夜行动”第二阶段力争搜寻、归集约7000具烈士遗骸，对约1.8万份烈士遗骸样本进行DNA鉴定；同时，完善革命有功人员国家数据库，建立并同步完善烈士亲属基因库，为加快烈士身份确认工作奠定基础。
+
 ![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
 
 越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
 
-> 原文出處：[胡志明市市委书记陈留光：从2027年伊始便全面提速](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E7%95%99%E5%85%89%E4%BB%8E2027%E5%B9%B4%E4%BC%8A%E5%A7%8B%E4%BE%BF%E5%85%A8%E9%9D%A2%E6%8F%90%E9%80%9F-post147362.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定](https://cn.sggp.org.vn/500%E4%B8%AA%E6%98%BC%E5%A4%9C%E8%A1%8C%E5%8A%A8%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%8A%9B%E4%BA%89%E6%90%9C%E5%AF%BB%E5%BD%92%E9%9B%867000%E5%85%B7%E7%83%88%E5%A3%AB%E9%81%97%E9%AA%B8%E5%AE%8C%E6%88%9018%E4%B8%87%E4%BB%BD%E9%81%97%E9%AA%B8dna%E9%89%B4%E5%AE%9A-post147568.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -74,9 +88,9 @@
 
 12月11日上午，党中央委员、胡志明市市委常务副书记阮文得与胡志明市发展研究委员会所属体制与政策小组举行工作会议，以听取小组当前正在推进的若干重点任务汇报。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[胡志明市市委常务副书记阮文得与体制、政策小组举行工作会议](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E5%B8%B8%E5%8A%A1%E5%89%AF%E4%B9%A6%E8%AE%B0%E9%98%AE%E6%96%87%E5%BE%97%E4%B8%8E%E4%BD%93%E5%88%B6%E6%94%BF%E7%AD%96%E5%B0%8F%E7%BB%84%E4%B8%BE%E8%A1%8C%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE-post147556.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -88,9 +102,9 @@
 
 12月11日上午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰主持与第一区域31个坊召开关于2026年社经发展情况以及2027年重点任务、措施的工作会议。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[胡志明市人委会主席黎国峰要求理清分级分权工作中的堵点难点](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E8%A6%81%E6%B1%82%E7%90%86%E6%B8%85%E5%88%86%E7%BA%A7%E5%88%86%E6%9D%83%E5%B7%A5%E4%BD%9C%E4%B8%AD%E7%9A%84%E5%A0%B5%E7%82%B9%E9%9A%BE%E7%82%B9-post147549.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -116,9 +130,9 @@
 
 据越通社报道，12月10日下午，党中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[党中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%A7%94%E5%91%98%E9%98%AE%E7%BB%B4%E7%8E%89%E4%BC%9A%E8%A7%81%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9B%BD%E9%98%B2%E9%83%A8%E6%94%BF%E5%8A%A1%E9%83%A8%E9%95%BF%E6%9C%B1%E5%80%8D%E5%BA%86-post147551.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -133,6 +147,20 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩](https://cn.sggp.org.vn/%E9%BE%99%E5%8D%8E%E5%AF%BA%E5%B8%B8%E5%85%89%E5%AF%BA%E5%89%8D%E5%BE%80%E8%A5%BF%E5%AE%81%E7%9C%81%E4%B8%BA%E7%8E%AF%E7%90%83%E6%A1%A5%E7%BE%8E%E9%80%9A%E6%A1%A5%E8%90%BD%E6%88%90%E5%89%AA%E5%BD%A9-post147498.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 守添新都市区3790间安置房成功拍卖成交
+
+*2026-12-11*
+
+据来自公安部的在线拍卖系统（daugiatructuyen.gov.vn）公布的信息，从12月11日上午9时30分至10时，胡志明市资产拍卖服务中心成功拍卖了位于胡志明市安庆坊的守添新都市区的3790间安置房，成交总金额近18万3140亿元。
+
+![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[守添新都市区3790间安置房成功拍卖成交](https://cn.sggp.org.vn/%E5%AE%88%E6%B7%BB%E6%96%B0%E9%83%BD%E5%B8%82%E5%8C%BA3790%E9%97%B4%E5%AE%89%E7%BD%AE%E6%88%BF%E6%88%90%E5%8A%9F%E6%8B%8D%E5%8D%96%E6%88%90%E4%BA%A4-post147563.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -226,25 +254,11 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 T-1坦克充分展现了越南工程师和产业工人的自主研发、设计与制造能力，为建设自主、自强、现代化的国防工业体系作出积极贡献，满足新形势下牢固捍卫祖国的要求。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[T-1坦克：越南掌握装甲战车核心技术迈出新步伐](https://cn.sggp.org.vn/t-1%E5%9D%A6%E5%85%8B%E8%B6%8A%E5%8D%97%E6%8E%8C%E6%8F%A1%E8%A3%85%E7%94%B2%E6%88%98%E8%BD%A6%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E8%BF%88%E5%87%BA%E6%96%B0%E6%AD%A5%E4%BC%90-post147555.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 12月11日上午SJC金价每两下跌120万元 金戒指价格反超金条
-
-*2026-12-11*
-
-12月11日上午，SJC金条买卖双向挂牌价每两均下调120万元，跌至每两1亿3130万元至1亿3530万元；而金戒指价格维持稳定，目前较金条每两高出100万元。
-
-![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[12月11日上午SJC金价每两下跌120万元 金戒指价格反超金条](https://cn.sggp.org.vn/12%E6%9C%8811%E6%97%A5%E4%B8%8A%E5%8D%88sjc%E9%87%91%E4%BB%B7%E6%AF%8F%E4%B8%A4%E4%B8%8B%E8%B7%8C120%E4%B8%87%E5%85%83-%E9%87%91%E6%88%92%E6%8C%87%E4%BB%B7%E6%A0%BC%E5%8F%8D%E8%B6%85%E9%87%91%E6%9D%A1-post147553.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -296,9 +310,9 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 12月10日上午，2026年越南国际国防展在河内嘉林机场开幕，主题为“和平—友谊—合作共发展”。党中央总书记、国家主席苏林出席开幕式并致辞。
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[党中央总书记、国家主席苏林出席2026年越南国际国防展开幕式](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%AD2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E5%9B%BD%E9%98%B2%E5%B1%95%E5%BC%80%E5%B9%95%E5%BC%8F-post147501.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -318,15 +332,29 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 
 ---
+## 12月11日上午SJC金价每两下跌120万元 金戒指价格反超金条
+
+*2026-12-11*
+
+12月11日上午，SJC金条买卖双向挂牌价每两均下调120万元，跌至每两1亿3130万元至1亿3530万元；而金戒指价格维持稳定，目前较金条每两高出100万元。
+
+![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[12月11日上午SJC金价每两下跌120万元 金戒指价格反超金条](https://cn.sggp.org.vn/12%E6%9C%8811%E6%97%A5%E4%B8%8A%E5%8D%88sjc%E9%87%91%E4%BB%B7%E6%AF%8F%E4%B8%A4%E4%B8%8B%E8%B7%8C120%E4%B8%87%E5%85%83-%E9%87%91%E6%88%92%E6%8C%87%E4%BB%B7%E6%A0%BC%E5%8F%8D%E8%B6%85%E9%87%91%E6%9D%A1-post147553.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南2026年国际防务展首次公开展示多款新型武器装备
 
 *2026-12-11*
 
 越南2026年国际防务展首次公开展示多款新型武器装备
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[越南2026年国际防务展首次公开展示多款新型武器装备](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%972026%E5%B9%B4%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E5%B1%95%E7%A4%BA%E5%A4%9A%E6%AC%BE%E6%96%B0%E5%9E%8B%E6%AD%A6%E5%99%A8%E8%A3%85%E5%A4%87-post147550.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -374,29 +402,15 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 
 ---
-## 越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
-
-*2026-12-11*
-
-据越通社报道，应美国总统唐纳德·特朗普邀请，党中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并开展双边活动。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
-
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-> 原文出處：[越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%BC%80%E5%B1%95%E5%8F%8C%E8%BE%B9%E6%B4%BB%E5%8A%A8%E5%8A%A9%E5%8A%9B%E6%8F%90%E5%8D%87%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8E%A8%E5%8A%A8%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C-post147505.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 埃及媒体关注2026年越南国际防务展
 
 *2026-12-11*
 
 据越通社报道近日，多家以英语和阿拉伯语出版的埃及媒体报道了2026年越南国际防务展，重点关注埃及代表团的参展情况、两国官员之间的会晤以及双方在国防工业领域的合作前景。
 
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2Fnpn-3-4362-5251.jpg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-外交部例行记者会：党中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[埃及媒体关注2026年越南国际防务展](https://cn.sggp.org.vn/%E5%9F%83%E5%8F%8A%E5%AA%92%E4%BD%93%E5%85%B3%E6%B3%A82026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95-post147554.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -492,9 +506,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月9日，堤岸坊举行多功能少儿文化宫动工仪式。党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，坊领导及各所学校，有关代表应邀出席。
 
-![越南外交部副部长阮明姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_10%2Fimg-8574-6395-8865.jpeg&q=75)
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
 
-越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[堤岸坊建设多功能少儿文化宫 为越华少儿提供多元学习与发展空间](https://cn.sggp.org.vn/%E5%A0%A4%E5%B2%B8%E5%9D%8A%E5%BB%BA%E8%AE%BE%E5%A4%9A%E5%8A%9F%E8%83%BD%E5%B0%91%E5%84%BF%E6%96%87%E5%8C%96%E5%AE%AB-%E4%B8%BA%E8%B6%8A%E5%8D%8E%E5%B0%91%E5%84%BF%E6%8F%90%E4%BE%9B%E5%A4%9A%E5%85%83%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-post147440.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 

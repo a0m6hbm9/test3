@@ -1,3 +1,23 @@
+## 'Astronomical' number of emu chicks sighted trailing an adult male in WA
+
+*2026-12-11｜Yousuf Shameel and Andrew Collins*
+
+Emu are common in Western Australia's north, but the rare sight of dozens of chicks trailing one adult male has residents and wildlife carers in awe.
+
+> 原文出處：['Astronomical' number of emu chicks sighted trailing an adult male in WA](https://www.abc.net.au/news/2026-12-11/dozens-of-emu-chicks-seen-following-the-one-dad/107488640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former CFMEU boss warned he may have perjured himself at royal commission
+
+*2026-12-11｜Antonia O'Flaherty and Costa Haritos*
+
+The Big Build royal commission issued the warning during questioning about whether former CFMEU vice-president Joe Myles received kickbacks and fabricated safety concerns to pressure construction companies.
+
+> 原文出處：[Former CFMEU boss warned he may have perjured himself at royal commission](https://www.abc.net.au/news/2026-12-11/big-build-former-cfmeu-perjury-warning/107491268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Residents given unsuitable lifejackets in fatal flood evacuation, inquest told
 
 *2026-12-11｜Christopher Testa*
@@ -188,13 +208,13 @@ An escalating number of cybersecurity breaches has seen the data of millions of 
 
 
 ---
-## Ten years in jail for police officer who's then-wife 'feared for her life'
+## Ten years in jail for police officer whose then-wife 'feared for her life'
 
 *2026-12-11｜Chantelle Al-Khouri*
 
 The judge reads part of a victim impact statement where the woman says the abuse has fundamentally changed her sense of safety and the course of her life, as well as the lives of her children.
 
-> 原文出處：[Ten years in jail for police officer who's then-wife 'feared for her life'](https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ten years in jail for police officer whose then-wife 'feared for her life'](https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Northern Territory senator Jacinta Nampijinpa Price has been ordered to pay land
 The detective who arrested the then-Gold Coast councillor on suspicion of murder agrees that he failed in his professional duty by not pursuing evidence that could have favoured the accused.
 
 > 原文出處：[Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation](https://www.abc.net.au/news/2026-12-11/ryan-bayldon-lumsden-murder-trial-detective-cross-examined/107489778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## By making the mid-year budget a big deal, Jim Chalmers set himself up to fail
-
-*2026-12-11｜Tom Crowley*
-
-The government drew focus to the mid-year budget to prove it was taking the economy seriously. But even though expectations were high, their "savings" show that progress will be slow.
-
-> 原文出處：[By making the mid-year budget a big deal, Jim Chalmers set himself up to fail](https://www.abc.net.au/news/2026-12-11/mid-year-budget-set-up-to-fail/107488318)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Government backbencher breaks ranks over NT Women's Studies ban
-
-*2026-12-11｜Tilda Colling*
-
-An NT government backbencher has spoken out against her own party's ban on Women's Studies classes in high schools, asking the education minister to "reconsider" her decision.
-
-> 原文出處：[Government backbencher breaks ranks over NT Women's Studies ban](https://www.abc.net.au/news/2026-12-11/nt-government-backbencher-breaks-ranks-on-women-s-studies-ban/107488472)｜授權：版權屬澳洲廣播公司（ABC）及公眾

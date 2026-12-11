@@ -2,9 +2,9 @@
 
 *2026-12-09*
 
-沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
+沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳大利亚经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
 
-![一名穿西装戴眼镜的中年男子。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc3d483b557f5d808553356f2ac28f93e&q=75)
+![A man with glasses, black hair, a dark blue jacket and tie, and a light blue shirt.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc3d483b557f5d808553356f2ac28f93e&q=75)
 
 沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 ( LinkedIn: Yixin Shen )
 
@@ -84,7 +84,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 中国引领人形机器人产业发展，但新的出口贸易限制揭示出两个超级大国之间日益加剧的紧张关系。
 
-![从时装秀到体育赛事，人形机器人已经出现在各种场合。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa028ccea96d8dfd92be178a2c0abd061&q=75)
+![A humanoid robot walks in front of a human in a fashion show](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa028ccea96d8dfd92be178a2c0abd061&q=75)
 
 从时装秀到体育赛事，人形机器人已经出现在各种场合。 ( Reuters: Kim Hong-Ji )
 
@@ -3008,41 +3008,43 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Thursday Finance with David Chau
+Recession risks grow as RBA says rate hikes in 2027 are possible
 
 Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
-Has Video Duration: 1 minute 41 seconds .
-
-Leading economists on the year ahead
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b75234b07caa51c8600e8805175cefc&q=75)
-
-Has Video Duration: 3 minutes 48 seconds .
-
-AI Experts warn industry is just one hack away from disaster
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f02e9aea5fdafa08c255ef3e30a72e3&q=75)
-
-Has Video Duration: 9 minutes 45 seconds .
-
-Wednesday Finance with David Chau
-
-Has Video Duration: 1 minute 40 seconds .
-
-Three consecutive interest rate hikes forecast for US economy by Bank of America
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675af5804a00fb0db33b1a2b4e31d9da&q=75)
-
-Has Video Duration: 6 minutes .
-
-Recession risks grow as RBA says rate hikes in 2027 are possible
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d1b58aa0ff661787809b43b212116c&q=75)
 
 Has Video Duration: 7 minutes 15 seconds .
+
+Another oil shock could see RBA hike interest rates again, says Westpac's Luci Ellis
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff658e19b57828e361c87bc9c9bb42fc2&q=75)
+
+Has Video Duration: 3 minutes 37 seconds .
+
+Tuesday Finance with David Chau
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 37 seconds .
+
+Emergency services at the Hawkesbury Heights crash scene
+
+![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
+
+Has Video Duration: 23 seconds .
+
+Federal government will put pressure on states to rein in spending, says leading economist
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ea6be84ada9abb08f3f044bc8ddeaac&q=75)
+
+Has Video Duration: 5 minutes 38 seconds .
+
+Inside the scheme that took investors' superannuation
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffdea13da354adee5e076ada578e1f06a&q=75)
+
+Has Video Duration: 4 minutes 30 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3620,41 +3622,43 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Thursday Finance with David Chau
+Recession risks grow as RBA says rate hikes in 2027 are possible
 
 Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
-Has Video Duration: 1 minute 41 seconds .
-
-Leading economists on the year ahead
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b75234b07caa51c8600e8805175cefc&q=75)
-
-Has Video Duration: 3 minutes 48 seconds .
-
-AI Experts warn industry is just one hack away from disaster
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3f02e9aea5fdafa08c255ef3e30a72e3&q=75)
-
-Has Video Duration: 9 minutes 45 seconds .
-
-Wednesday Finance with David Chau
-
-Has Video Duration: 1 minute 40 seconds .
-
-Three consecutive interest rate hikes forecast for US economy by Bank of America
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675af5804a00fb0db33b1a2b4e31d9da&q=75)
-
-Has Video Duration: 6 minutes .
-
-Recession risks grow as RBA says rate hikes in 2027 are possible
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d1b58aa0ff661787809b43b212116c&q=75)
 
 Has Video Duration: 7 minutes 15 seconds .
+
+Another oil shock could see RBA hike interest rates again, says Westpac's Luci Ellis
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff658e19b57828e361c87bc9c9bb42fc2&q=75)
+
+Has Video Duration: 3 minutes 37 seconds .
+
+Tuesday Finance with David Chau
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 37 seconds .
+
+Emergency services at the Hawkesbury Heights crash scene
+
+![A helicopter with an emergency services person being winched down to help someone in the mountains.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee3aef9bbfd33d0b35743a7ac315bdd8&q=75)
+
+Has Video Duration: 23 seconds .
+
+Federal government will put pressure on states to rein in spending, says leading economist
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8ea6be84ada9abb08f3f044bc8ddeaac&q=75)
+
+Has Video Duration: 5 minutes 38 seconds .
+
+Inside the scheme that took investors' superannuation
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffdea13da354adee5e076ada578e1f06a&q=75)
+
+Has Video Duration: 4 minutes 30 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5352,41 +5356,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-Don McLean's music remembered
+Gatto's surprise Royal Commission appearance
 
-![Don Mclean singing](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd66c18a3e92b5639f9a36094bef31cff&q=75)
+![Melbourne underworld figure Mick Gatto wearing a t-shirt reading 'don't let the truth get in the way of a good story'.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff640721d8c6a1986145226f2e80705d5&q=75)
 
-Has Audio Duration: 4 minutes 10 seconds .
+Has Audio Duration: 3 minutes 18 seconds .
 
-NT stoush over fishing rights
+Diana's 'revenge dress' breaks record
 
-![fish](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1b44f95a609310eb9d7ab9bd7036918c&q=75)
+![2026-12-09T144120Z_450917055_RC2LLNAIM5VI_RTRMADP_3_AUCTION-DIANA-DRESS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33fc94cd426bfb6a359a9e4a17ecfb79&q=75)
+
+Has Audio Duration: 4 minutes 9 seconds .
+
+Whyalla steelworks preferred bidder announced
+
+![Inside one of the facilities at the Whyalla steelworks.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fba50520a2bc18de4df9806ccc8baaa63&q=75)
 
 Has Audio Duration: 3 minutes 29 seconds .
 
-Eisenkot sworn in as Israel PM
+Australian school literacy and numeracy standards falling
 
-![Gadi stands in a suit in an office ahead of an Israeli flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F977b605458a93c79a157bf10c2acad14&q=75)
+![A close up shot of a person in a black top holding a pen and writing on a white exam paper.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7b3563c86cb512ac5d5393d3a60ba5b&q=75)
 
-Has Audio Duration: 4 minutes 52 seconds .
+Has Audio Duration: 3 minutes 35 seconds .
 
-Will spending cuts boost Labor's fortunes?
+Eisenkot coalition set to govern in Israel
 
-![Angus Taylor, coalition party room](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7edb7ee4781fa6cca6f767fd3bdde9ea&q=75)
+![A close up of Gadi Eisenkot while he is on stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38afd27fe260ac107c588da6b7caea6d&q=75)
 
-Has Audio Duration: 3 minutes 3 seconds .
+Has Audio Duration: 4 minutes 38 seconds .
 
-Govt announces spending cuts
+Cyberattacks widen but government warns against panic
 
-![A wide, white building with an Australian flag held above it.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38428d0cf1bcaf29ca5d22d646ce7d19&q=75)
+![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
 
-Has Audio Duration: 3 minutes 32 seconds .
-
-Cyber attack crisis continues
-
-![Blue and black computer code superimposed on silhouetted map of Australia](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32907d90457b317f4b30e7d78d297183&q=75)
-
-Has Audio Duration: 4 minutes 40 seconds .
+Has Audio Duration: 4 minutes 28 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -1,3 +1,13 @@
+## Worst A&Es for corridor care revealed - is your local hospital one of them?
+
+*2026-12-11*
+
+Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
+
+> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
 
 *2026-12-11*
@@ -18,26 +28,6 @@ The former military chief has led the most diverse coalition in Israel's history
 
 
 ---
-## UK economy stalls in October but overall growth robust
-
-*2026-12-11*
-
-The economy failed to grow in October, which was weaker than analysts had expected.
-
-> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Worst A&Es for corridor care revealed - is your local hospital one of them?
-
-*2026-12-11*
-
-Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
-
-> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Professional footballers face double the risk of motor neurone disease, long-term study finds
 
 *2026-12-11*
@@ -45,6 +35,16 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
 
 > 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## UK economy stalls in October but overall growth robust
+
+*2026-12-11*
+
+The economy failed to grow in October, which was weaker than analysts had expected.
+
+> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,13 +118,23 @@ Father Luke Dobson is at odds with his congregation over his participation in �
 
 
 ---
-## Could Fury-AJ superfight signal new era for boxing?
+## What Fury-AJ superfight tells us about future of boxing
 
 *2026-12-11*
 
 The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
 
-> 原文出處：[Could Fury-AJ superfight signal new era for boxing?](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
+
+*2026-12-10*
+
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
+
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,16 +178,6 @@ Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-kno
 
 
 ---
-## Justice: 'We made more music for GTA 6 than all our previous albums combined'
-
-*2026-12-11*
-
-The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape.
-
-> 原文出處：[Justice: 'We made more music for GTA 6 than all our previous albums combined'](https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
 
 *2026-12-10*
@@ -195,16 +195,6 @@ Chinese social media users want celebrities to speak up for Liang Jie Cai - or f
 Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
 
 > 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-
-*2026-12-10*
-
-There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
-
-> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,6 +238,16 @@ The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duch
 
 
 ---
+## Who is Time Person of The Year Dario Amodei?
+
+*2026-12-11*
+
+It comes as advances made by AI are triggering increased concerns about the technology.
+
+> 原文出處：[Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Download now
 
 *2025-04-30*
@@ -268,13 +268,13 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## San Siro day out turns into nightmare, but Sunderland 'still growing'
+## Have Newcastle made a mistake letting Woltemade go?
 
-*2026-12-10*
+*2026-12-11*
 
-Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.
+As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.
 
-> 原文出處：[San Siro day out turns into nightmare, but Sunderland 'still growing'](https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Have Newcastle made a mistake letting Woltemade go?](https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -285,6 +285,16 @@ Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC
 Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
 
 > 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## San Siro day out turns into nightmare, but Sunderland 'still growing'
+
+*2026-12-10*
+
+Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.
+
+> 原文出處：[San Siro day out turns into nightmare, but Sunderland 'still growing'](https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -305,16 +315,6 @@ Lucy Bronze and Alexia Putellas are two of the best players from this generation
 After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?
 
 > 原文出處：[Will Celtic take Europa League chance after another late winner?](https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## McLaren to use new footage in £7.7m appeal
-
-*2026-12-10*
-
-BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.
-
-> 原文出處：[McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

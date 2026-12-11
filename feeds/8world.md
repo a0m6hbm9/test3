@@ -1,3 +1,141 @@
+## 花上万元升级自动驾驶配套却无法使用 车商被令全额退款
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F09%2Fdriving.png%3Fitok%3Demj_aJnU&q=75)
+
+本地一名车主花费1万1500元，将汽车的基本辅助驾驶配套升级为自动驾驶配套（Full Self-Driving，简称FSD），但是苦等近五年仍迟迟无法使用这项功能。
+
+车主后来才得知汽车配备的电脑硬件，根本无法支持无须人为监督的自动驾驶系统，于是入禀小额索偿庭要求车商退款。
+
+车商拒绝退款，辩称合约没有注明交付期限，车主提出索偿为时过早，还援引汽车买卖合约的条款，指车主最多只能获退150元订购费。
+
+不过，小额索偿庭推事不接受车商的抗辩，裁定车商严重违反合约，须全额退还1万1500元，并另行支付115元相关开支。
+
+根据小额索偿庭的判词，这名车主2021年2月9日与车商签订汽车买卖合约，汽车的预估售价为11万2845元，不包括 拥车证 ，售价已包含基本辅助驾驶功能。
+
+同年8月16日，车主根据车商当时在官方网站介绍的功能，决定额外支付1万1500元购买升级配套。车商开出的发票注明，将基本辅助驾驶功能升级为自动驾驶。
+
+然而，车主购买配套近五年后，就连须人为监督的自动驾驶系统也未获交付。
+
+今年4月22日有媒体报道，车商公开表示，配备第三代电脑硬件（Hardware 3）的汽车，将无法使用公司即将推出的无须人为监督的自动驾驶系统。
+
+车主意识到自己的汽车无法实现自动驾驶后，要求车商退款，但在5月7日遭到拒绝。他随后在5月25日发电邮要求全额退款，指车商已不可能履行合约，并于6月8日向小额索偿庭提出索偿。
+
+车商代表在庭上承认有关报道准确，车主的汽车也确实配备第三代电脑硬件，但起初辩称车主当年购买的是须人为监督的自动驾驶配套，与无须人为监督的版本属于不同产品。
+
+不过，当庭上指出车商2021年的网站明确提及有关功能未来可在无须人为监督的情况下使用时，车商代表改变立场，承认车主购买的配套涵盖两个版本。
+
+推事指出，车主购买配套时，确实须承担系统可靠性及监管审批方面的风险，但车商当时的网站并没有注明，汽车可能因电脑硬件的限制而无法实现无人驾驶。
+
+车商辩称，升级合约没有注明交付期限，因此车主提出索偿为时过早，但车商也无法提供具体交付日期。
+
+车商承认，即使监管机构批准无人驾驶系统，车主的汽车也因电脑硬件的限制而无法使用有关功能。
+
+车商还援引汽车买卖合约的条款，指车主唯一可获得的补偿是退还150元订购费。
+
+虽然车商曾透露，公司计划为配备旧硬件的汽车提供折价换购安排，以及让顾客升级汽车电脑及摄像头，但没有证据显示车主可以免费获得这些服务。
+
+推事认为，要车主额外付费进行另一笔交易，并不等于履行原本已付费购买的合约。
+
+推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
+
+> 原文出處：[花上万元升级自动驾驶配套却无法使用 车商被令全额退款](https://www.8world.com/singapore/car-dealer-ordered-to-give-full-refund-after-customer-pays-over-s10000-3367111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 涉贿赂社服部职员助批援助申请 56岁男子被控
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fcourt.jpg%3Fitok%3DckajKPOl&q=75)
+
+一名56岁本地男子涉嫌向社会及家庭发展部职员行贿，试图促使自己的社区关怀计划援助申请获批，今天（11日）在国家法院被控。 新传媒亚洲新闻台CNA报道，被告Ashraf Azelde Mohammed共面对四项控状，包括一项贪污罪名和三项向公职人员提供虚假资料的罪名。 他在庭上表示有意认罪，案件定于12月29日再次开庭。 根据贪污调查局的资料，被告涉嫌在今年4月6日，向一名社会援助经理提供至少20元，试图促使对方协助批准他的社区关怀计划援助申请。不过，这名职员拒绝收钱，警方随后将案件转交贪污调查局调查。 被告也涉嫌在今年2月到4月间，向同一名社会援助经理提交一封信，谎称自己的收入为750元。他知道，这份资料可能促使对方处理他的援助申请，以供审批。 此外，被告涉嫌在今年9月4日向警方虚报，声称自己遗失了一个黑色袋子，里面装有新加坡护照和200元现金。他当时知道，警方会因此展开调查。 四天后，也就是9月8日，他涉嫌将这份虚假报案记录提交给移民与关卡局职员，试图让对方处理他的护照补发申请。 社区关怀计划是社会及家庭发展部提供的援助计划，为有需要的个人和家庭提供经济援助和社会支持，帮助他们应付日常生活开销。 根据现行法律，如果贪污罪名成立，被告可被判最长五年监禁、罚款最高10万元，或两者兼施。 至于提供虚假资料的罪名，一旦罪成，可被判最长两年监禁、罚款，或两者兼施。
+
+> 原文出處：[涉贿赂社服部职员助批援助申请 56岁男子被控](https://www.8world.com/singapore/man-who-allegedly-bribed-msf-employee-charged-3367051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 大士关卡出境交通严重拥堵 通关料需三小时或更久
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F09%2F2635425.jpg%3Fitok%3D3eij5C_i&q=75)
+
+大士关卡11日下午出境交通严重拥堵，车龙已延伸至第二通道大桥。
+
+移民与关卡局说，马来西亚车龙回堵导致堵塞；驾车人士预计须等三小时或更久。
+
+当局提醒驾车人士留意移民与关卡局Facebook页面，掌握最新交通情况。
+
+Severe congestion at Tuas Checkpoint departure lanes, clearance may take 3 hours or more
+
+Very heavy departure traffic at Tuas Checkpoint due to tailback from Malaysia.
+
+ICA said in an update at 2.36pm that the tailback had reached the Second Link Bridge.
+
+Motorists can expect to queue for three hours or longer.Motorists are advised to follow ICA’s Facebook page for the latest traffic updates.
+
+大士关卡出境交通严重拥堵，车龙已延伸至第二通道大桥，驾车人士预计须排队等候三小时或更久。
+
+移民与关卡局今天（11日）下午2点36分发布交通消息说，马来西亚的车龙回堵，导致大士关卡出境交通严重堵塞。
+
+当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
+
+> 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 陆路交通管理局将加大执法力度 取缔重型车辆超载
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
+交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
+
+樟宜机场第五搭客大厦的建筑工程逐步展开，越来越多重型车辆驶入丹那美拉海岸路，导致发生意外的风险增加。为确保安全，当局将加强执法力度，取缔违例行为。
+
+陆路交通管理局上个月在樟宜一带展开执法行动，共发现约230起车辆超载事件，以及1000多起违例停车事故。当局指出，展开执法行动后，有关路段的违例停车情况减少了约六成。
+
+陆路交通管理局今天早上（11日）邀请记者观察在东海岸公园停车场展开的执法行动。交通部政务部长马炎庆也到场视察。
+
+执法人员先观察附近路段，并留意可能超载的大型车辆，随后拦截这些车辆，将它们引导到东海岸公园停车场，接受重量检查。
+
+检查区内设有六个称重垫，分别测量车辆不同位置的重量。执法人员随后通过无线称重系统计算车辆总重量。一旦发现车辆超载物品，当局将向司机开出罚单。
+
+据记者观察，在接受检查的首五辆大型车辆中，就有两辆罗厘因超载而被开罚单。
+
+以自卸罗厘来说，这种罗厘通常是三轴六轮的车辆，最高载重量为28公吨。罚款金额根据超载程度而定：超载500至999公斤，罚款50元；超载1000至1999公斤，罚款100元；超载2000至2999公斤，罚款200元等。
+
+当局目前每周展开约两次执法行动，接下来将可能增加至每天两次。
+
+交通部政务部长马炎庆表示，加强取缔超载重型车辆，是为了防止货物掉落或散落在路面，危及脚踏车骑士及其他道路使用者。
+
+![检查区内设有六个称重垫，分别测量车辆不同位置的重量。（图：CNA/Ili Mansor）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8332.jpg%3Fitok%3DmTkovLNk&q=75)
+
+![执法人员将车辆引导到东海岸公园停车场，接受重量检查。（图：CNA/Ili Mansor）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8327.png%3Fitok%3DhvqBJLpn&q=75)
+
+丹那美拉海岸路设有一条长达10公里的专用脚踏车道，深受脚踏车骑士欢迎。不过，使用这个路段的大型车辆日益增多，引发骑士对骑行安全的担忧。
+
+马炎庆表示，通勤咨询小组已经召开会议，探讨多项加强骑行安全的措施，包括设置实体隔离栏。
+
+另一项建议是在热门骑行路线沿途划设双黄锯齿线。这类标线代表车辆任何时候都不能在路旁停车，也能作为更明确的道路指示，阻止司机违例停车。
+
+不过，也有脚踏车骑士提出顾虑，认为隔离栏可能缩小骑行空间，影响他们超越前方较慢的骑士。至于双黄锯齿线，有脚踏车骑士认为，增加黄色漆面，也可能影响骑行安全。
+
+马炎庆说，当局会认真考虑这些实际问题，以进一步提升公路安全。
+
+另外当局计划在明年第一季，将实里达航空园现有脚踏车道的长度增加一倍，让脚踏车骑士有更多选择。
+
+部长强调，所有道路使用者都有责任确保道路安全。
+
+我国铁人三项国家运动员 李康正（Russell Lee）最近在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
+
+> 原文出處：[陆路交通管理局将加大执法力度 取缔重型车辆超载](https://www.8world.com/singapore/lta-overload-vehicle-enforcement-3367021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 义安公司未来三年捐100万元 支持华语剧团“九年”发展
 
 *2026-12-11*
@@ -263,146 +401,6 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 陈建通说：“看到多年来的规划和建设工作终于取得成果，汤申—东海岸线和滨海市区线延长线顺利竣工，让我国东部更多社区享有更便利的地铁服务，令人深感欣慰。我们期待在12月26日新地铁站启用时，迎接乘客到来。”
 
 > 原文出處：[八条隧道夹在沟渠和阴沟之间 汤东线与滨海市区线新站如何建成？](https://www.8world.com/singapore/lta-tel5-dtl3-extension-engineering-challenges-3366806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 全国交通工友联合会翻新53间食堂 惠及逾2万名员工
-
-*2026-12-11*
-
-全国交通工友联合会计划在2030年前翻新旗下53间食堂，预计惠及超过2万2000名公共交通员工。除了改善员工的用餐和休息环境，联合会也将提供更多健康餐饮选择，以及24小时餐饮和日常用品供应服务。
-
-首间完成翻新的“友聚站”（Kaki Point）食堂，今天（11日）在珊顿道巴士终站正式启用。
-
-联合会表示，翻新后的食堂将采用更明亮的照明，并更新家具、菜单展示板和室内装潢，为员工打造更舒适的用餐和休息空间。
-
-联合会也同保健促进局合作，在“友聚站”推广健康餐饮。食堂将采用更清晰的菜单标示，方便员工辨识和选择较健康的餐点。有关健康餐饮要求将从明年起，逐步纳入联合会与食堂经营者签订的合约。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fwhatsapp_image_2026-12-11_at_10.49.01_2.jpeg%3Fitok%3Depxms3Z0&q=75)
-
-联合会计划在明年7月前，完成文礼、勿洛、大巴窑和金文泰巴士转换站的食堂翻新工程，并在2028年7月前，完成首批共12间食堂的翻新工程。
-
-全国交通工友联合会执行秘书杨涴淩表示，我国在持续投资改善公共交通系统的同时，也必须照顾维持交通网络运作的员工。
-
-她指出，食堂不仅是员工用餐的地方，也是他们休息、恢复精神和与同事交流的空间。
-
-联合会希望为员工提供价格实惠的热食、健康餐饮选择和日常必需品，同时让他们更容易获得各项福利服务。
-
-联合会也计划邀请合作伙伴到食堂举办健康讲座、健康检查及其他福利活动，让轮班员工在工作地点就能获得相关服务。
-
-为了让轮班员工在食堂打样后也能购买到食物和日常用品，联合会正逐步扩大“友聚24小时”（Kaki 24hr）服务。
-
-这项服务今年10月26日率先在东海岸巴士车厂推出，全天候供应价格实惠的热食、小吃、饮料和日常必需品。
-
-目前，服务已扩展至珊顿道巴士终站及员工住宿设施。联合会计划逐步将服务推广至所有公共交通终站，包括不具备条件设置完整食堂的地点。
-
-联合会将继续同陆路交通管理局及公共交通业者合作，探讨增设休闲和体育设施，进一步改善公共交通员工的工作环境与福利。
-
-> 原文出處：[全国交通工友联合会翻新53间食堂 惠及逾2万名员工](https://www.8world.com/singapore/ntwu-canteens-3366851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 文礼大道发生交通意外 38岁轿车司机助查
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Funtitled_design.jpg%3Fitok%3DjhA9Z_ZV&q=75)
-
-文礼大道和裕廊西51街的交界处发生一起交通事故，涉及两辆轿车。（图：Facebook/SGRV Front Man）
-
-文礼大道一带发生一起交通事故。一辆白色轿车不知何故，冲上道路中间的分界堤，还撞破护栏。对向车道的一辆红色轿车也疑似受到波及。
-
-警方答复《8视界新闻网》询问时表示，事故涉及两辆轿车，所幸没有造成人员受伤。民防部队也证实接到通报，但表示现场不需要救援人员提供协助。
-
-一名38岁男性轿车司机正在协助警方调查。目前，警方调查仍在进行中。
-
-Accident on Boon Lay Way, 38-year-old car driver assisting with investigations
-
-A traffic accident occurred in the Boon Lay Way area. For unknown reasons, a white car mounted the central road divider and also damaged the guardrail. A red car in the opposite lane was also believed to have been affected. In response to queries from 8World News, police said the accident involved two cars and, fortunately, no one was injured. SCDF also confirmed it was alerted, but said rescue assistance was not needed at the scene. A 38-year-old male car driver is assisting with police investigations. Investigations are ongoing.
-
-文礼大道一带发生一起交通事故。一辆白色轿车冲破道路中间的分界堤，还影响到对向车道的车流，所幸没有人在事故中受伤。一名38岁男性轿车司机正在协助警方调查。目前，警方调查仍在进行中。
-
-网民分享在SG Road Vigilante的Facebook页面的照片显示，一辆白色轿车不知何故，冲上道路中间的分界堤，还撞破护栏。
-
-从现场照片也可以看到，白色轿车前方的对向车道上，停着另一辆红色轿车，疑似受到波及。
-
-多名警员在现场维持秩序。还有一辆拖车在旁等候。
-
-警方答复《8视界新闻网》询问时表示，昨天（10日）傍晚6点30分左右接到通报，指文礼大道和裕廊西51街的交界处发生一起交通事故。
-
-民防部队也证实接到通报，但表示现场不需要救援人员提供协助。
-
-> 原文出處：[文礼大道发生交通意外 38岁轿车司机助查](https://www.8world.com/singapore/boon-lay-way-accident-3366801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 中学分配结果将在下星期五公布 学生可通过三个渠道查询
-
-*2026-12-11*
-
-中学分配结果将在下星期五（18日）公布。教育部发文告说，家长可从18日早上9点起，通过手机短信服务、中一选校网页，或是到孩子原本就读的小学，查询结果。当局表示，学生收到中学分配结果后，无需前往中学报到。学生可查阅个别中学的网站，了解报到安排，以及购买课本、校服等详情。使用“家长联通”（Parents Gateway）应用程序的中一新生家长，也会在下星期五下午收到获分配中学发布的指示。如果学生因合理原因，无法在明年1月新学年开学第一天报到，应在获知分配结果后直接联系获分配的中学，确认接受学额，以便校方为他们保留学额。家长或学生有任何疑问，可通过www.moe.gov.sg/contact寻求帮助。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F06%2Fyouth.jpg%3Fitok%3Dtt9icr0g&q=75)
-
-中学分配结果将在下星期五（18日）公布。（图：资料照片）
-
-中学分配结果将在下星期五（18日）早上9点公布。家长可通过手机短信、中一选校网页，或到孩子原本就读的小学查询。网上查询须使用家长的Singpass，短信通知则须事先提供本地手机号码。
-
-学生收到分配结果后，无需立即前往中学报到，可查阅学校网站了解报到安排，以及购买课本、校服等详情。使用“家长联通”的家长也会在当天下午收到学校指示。
-
-如果学生因合理原因无法在明年1月新学年开学第一天报到，应在获知分配结果后直接联系获分配的中学，确认接受学额，以便校方保留学额。
-
-The Secondary 1 (S1) Posting results will be released on Friday, 18 December 2026, at 9am.
-
-Students do not need to report to their posted secondary schools upon receiving their S1 Posting results.
-
-If students are unable to report to their posted secondary school on the first day of school in January 2027, they should inform their posted secondary school directly to confirm that they are taking up the place offered.
-
-中学分配结果将在下星期五（18日）公布。
-
-教育部发文告说，家长可从18日早上9点起，通过手机短信服务、中一选校网页，或是到孩子原本就读的小学，查询结果。
-
-当局表示，学生收到中学分配结果后，无需前往中学报到。学生可查阅个别中学的网站，了解报到安排，以及购买课本、校服等详情。
-
-使用“家长联通”（Parents Gateway）应用程序的中一新生家长，也会在下星期五下午收到获分配中学发布的指示。
-
-如果学生因合理原因，无法在明年1月新学年开学第一天报到，应在获知分配结果后直接联系获分配的中学，确认接受学额，以便校方为他们保留学额。
-
-www.moe.gov.sg/contact
-
-Secondary 1 students
-
-> 原文出處：[中学分配结果将在下星期五公布 学生可通过三个渠道查询](https://www.8world.com/singapore/sec-1-posting-results-3366841)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状
-
-*2026-12-11*
-
-公寓内其他类似碎石区的原貌，属于公寓共用空间，并以玻璃栏杆与屋主的私人空间隔开。（图：取自法庭文件）。
-
-樟宜一带绿意庭（Parc Komo）公寓两个底层单位的业主，因不堪高处掉落的垃圾、烟蒂、鸟粪等问题困扰，擅自将住家外属于公寓共用产业的两处碎石区改造成私人生活空间。两人声称工程获发展商和前管理代理批准，但法官指出，即使获得批准，也不能取代法定审批程序，最终下令两人三个月内拆除设施、恢复原状。
-
-根据国家法院发布的判词，两名业主Choy Kwok Kai和Lee Yee Ling拆除了住家和碎石区之间的玻璃栏杆，在碎石区铺设地板、加装顶棚和卷帘。
-
-两人原本在2023年12月申请装修，但获批的范围并不包括碎石区和相关设施。工程在2024年5月或之前完成，负责有关共用产业的管理机构随后入禀法院。
-
-两名业主辩称，发展商的销售模型原本显示碎石区设有遮棚，但公寓竣工后却没有。他们因此面对高处垃圾、烟蒂、鸟粪和蝙蝠粪便掉落，以及雨水渗入、隐私和安全等问题。
-
-两人声称有关工程获得发展商及前管理代理批准，而且公寓管理方仍能进入碎石区维修，因此没有独占共用空间。
-
-不过，法官指出，拆除玻璃栏杆后，两名业主可直接从住家进入碎石区，加上地板、顶棚和卷帘，有关区域实际上已成为他们私人生活空间的延伸。
-
-法官也指出，卷帘无法从外面拉起，限制了他人进入。即使管理方仍可进入有关区域，也不代表业主没有独占共用产业，因为装修工程已改变碎石区原本的外观和用途。
-
-根据《建筑（分层地契管理）法令》，若业主要取得超过三年的共用产业专用权，公寓管理机构须通过90%决议，制定相关附例。 法官强调，涉案公寓并没有通过有关决议。即使发展商或前管理代理曾批准工程，也无权绕过法定程序。因此，法官认为无须进一步判断有关批准是否确实存在。
-
-至于安全顾虑，法官指出，两名业主没有提供充分证据，证明住宅单位本身存在必须进行有关改建才能排除的危险。他们可在符合法律规定的情况下，在私人单位范围内安装防护设施。
-
-法官认为，两名业主的违规行为并非微不足道，不能单凭恢复原状的经济负担，就允许他们继续独占共用产业。 法官最终下令两人在三个月内拆除顶棚、地板及卷帘，恢复碎石区、金属围栏、玻璃栏杆和受影响的外墙原貌。 法官也颁布禁制令，禁止两人进入有关碎石区、摆放物品，或在受影响的共用产业进行工程及安装设施。 两名业主还须支付8000元讼费及1410元7角1分的相关开支，合计9410元7角1分。
-
-> 原文出處：[公寓业主擅改共用空间扩建住家 法院令三个月内恢复原状](https://www.8world.com/singapore/condo-owners-ordered-to-restore-common-areas-within-three-months-after-3366826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -692,7 +690,7 @@ college entrance examination
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DRx77KXPd&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t212005z_917883431_rc285pa4a3iv_rtrmadp_3_israel-politics.jpg%3Fitok%3DHLVLvH-g&q=75)
 
 以色列新任总理艾森科特同美国总统特朗普通电话，强调美以战略同盟和双边关系。
 
@@ -1397,6 +1395,66 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-yang-mi-kwong-lingling.jpg%3Fitok%3DAW_mTHkA&q=75)
+
+时尚女郎的魅力，就是要从头延伸至脚尖！由中国女星 杨幂 担任全球品牌代言人、泰港女星 邝玲玲 担任品牌代言人的时尚鞋履品牌STACCATO，正式在Bugis Junction开设新加坡首家独立专卖店，让本地时尚迷多了一个搜罗时髦鞋履的好去处。
+
+创立于1998年的STACCATO，从音乐、律动及现代都市生活中汲取灵感，秉持“Live To The Beat”的品牌理念，鼓励女性跟随自己的节奏，以时尚表达个性。
+
+无论是时尚表现力十足的 杨幂 ，还是兼具甜美与率性魅力的邝玲玲，两位风格鲜明的女星，都诠释了品牌所推崇的自信女性形象。时尚不必只有一种标准，鞋履亦然。
+
+![（图：STACCATO）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction.jpg%3Fitok%3DNht95N5W&q=75)
+
+![（图：STACCATO）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction2.jpg%3Fitok%3DQlhOTKpW&q=75)
+
+![（图：STACCATO）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction3.jpg%3Fitok%3D6i4sorFe&q=75)
+
+![（图：STACCATO）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction4.jpg%3Fitok%3DpAeSq3UR&q=75)
+
+坐落于Bugis Junction的全新专卖店，延续品牌摩登简约的美学风格，以利落的建筑线条、低调的中性色调及富有现代感的金属元素，打造充满都会气息的购物空间。
+
+从经得起潮流考验的经典百搭鞋款，到一登场就能成为造型焦点的个性设计，无论是上班通勤、周末约会，还是年末派对，都能找到与不同穿搭风格合拍的鞋履。
+
+谁说Vera Wang的浪漫，一定要等到披上婚纱的那一天才能拥有？
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage2.jpg%3Fitok%3DoHaCfGvQ&q=75)
+
+此次随新店开幕登场的STACCATO x VERA WANG联名系列，将品牌的摩登都会风与Vera Wang标志性的浪漫美学巧妙融合，让鞋履成为展现女性魅力的时尚主角。
+
+系列以经典黑白为主色调，结合修长的尖头轮廓、吸睛的大尺寸缎面蝴蝶结、闪耀水钻及精致皮革细节，甜而不腻，优雅之中又带点俏皮个性。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage.jpg%3Fitok%3DJjeGlbCt&q=75)
+
+白色尖头细跟鞋缀上立体大蝴蝶结，仿佛将婚纱的梦幻与浪漫浓缩于脚尖；点缀水钻的款式则自带闪光灯效果，每一步都散发迷人光芒。另有黑白双色的低跟蝴蝶结鞋款，为偏爱低调精致风格的女性提供更多穿搭选择。
+
+别小看蝴蝶结的时尚潜力！搭配小黑裙，是优雅迷人的派对女郎；换上牛仔裤，则能以休闲与浪漫的反差感，轻松演绎时下流行的混搭美学。即使是一身简约的西装造型，也能靠脚尖的一抹浪漫打破严肃感。
+
+趁着年末聚会季，不妨为鞋柜添上一点浪漫元素。毕竟，生活不必天天盛装登场，却可以每一步都走得漂亮！
+
+STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Singapore 18802
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！](https://www.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3151,40 +3209,6 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Meta Muse横空出世！6大AI神仙打架，谁最懂你？](https://www.8world.com/tech/battle-of-the-ai-tools-3358146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_pantone-1.jpg%3Fitok%3DM30DClja&q=75)
-
-全球色彩权威Pantone正式揭晓2027年度代表色：“PANTONE 14-4812 Aqua Splash”。这抹充满水漾气息的蓝绿色调，串联科技、自然与情绪健康，回应人们在快节奏的数位时代中，对于平静、清晰思绪与重新出发的渴望。
-
-为什么会选它？在瞬息万变的时代，如何灵活应对生活中的各种挑战，成了当代人共同面对的课题。Aqua Splash揉合蓝与绿，透过深浅交错的色彩呈现如水般的流动感，象征弹性、适应力与改变，鼓励人们以更开放的心态迎接未知。它把蓝色的沉静与安心，和绿色的疗愈与和谐揉在一起，仿佛置身清澈辽阔的海洋，除了带来清新舒畅的视觉感受，也提醒我们适时放下生活中的纷扰，享受当下，为想像力与创造力保留更多空间。
-
-除了关注当代人的情绪需求，Aqua Splash也承载着环境永续的意义，唤起人们对海洋回收与水域生态保护的重视。蓝与绿的交融，象征自然资源与生态保育之间的平衡，更提醒着我们，无论身处世界的哪个角落，都与这片自然环境紧密相连。
-
-一抹蓝绿，既是给自己喘口气的理由，也是重新思考人与自然关系的一次提醒。
-
-![Pantone公布2026年度代表色，“云舞白”如云朵般轻盈通透](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F05%2F20251205_ent_coloroftheyear.jpg%3Fitok%3D-7mDRqaq&q=75)
-
-![Pantone 2024年度代表色出炉 温柔疗愈的Peach Fuzz如何穿出气质？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F11%2F20231211_ls_peach-fuzz-cover.gif%3Fitok%3DKY8idYrL&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望](https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
