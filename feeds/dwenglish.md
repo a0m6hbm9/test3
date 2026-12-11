@@ -1,3 +1,13 @@
+## New AfD state premier shakes Berlin's political establishment
+
+*2026-12-11*
+
+The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
+
+> 原文出處：[New AfD state premier shakes Berlin's political establishment](https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Sindarov wins World Chess Championship
 
 *2026-12-11*
@@ -72,7 +82,7 @@ Pope Leo has called on ​Catholics to report suspicions of abuse by members of 
 
 *2026-12-11*
 
-Local authorities said at least four people were killed in a car explosion in Kyiv. More deaths were reported in Russian strikes elsewhere in the country.
+At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.
 
 > 原文出處：[Ukraine: Kyiv car explosion kills several](https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +195,6 @@ US tech giant Nvidia says it plans to keep ownership of some AI systems it suppl
 Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
 
 > 原文出處：[Ursula von der Leyen rules out third term as EU chief](https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## 'American Pie' singer-songwriter Don McLean dies at 81
-
-*2026-12-11*
-
-A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit "American Pie," has died at the age of 81.
-
-> 原文出處：['American Pie' singer-songwriter Don McLean dies at 81](https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -122,80 +122,6 @@
 
 
 ---
-## Tokyo Diaries: My First Taste of Japanese Culture and Hospitality - TVS
-
-*2026-12-10*
-
-TOKYO, 10 Dec: On my very first night in Tokyo, a restaurant hostess placed a small bowl of dark liquid in front of me. Assuming it was broth, I picked it up and drank the whole thing straight down.
-
-About a minute later, she returned with a plate of crispy tempura, looked at my empty bowl, and froze. I had just drunk the dipping sauce. Instead of laughing, she gave me the gentlest, most polite smile and asked, “Oh, did you like it?”
-
-That moment summed up my entire first 24 hours in Japan, a blur of minor culture shocks, zero sleep and pure luck.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-08.59.34.jpeg&q=75)
-
-By all logic, I should have been back home in Sarawak right now, chasing election updates.
-
-Instead, at 1.00 PM the day before, I stood at Kuching International Airport with converted yen in my wallet, thermal wear packed tight and a pile of winter coats borrowed from friends who refused to let a Sarawakian freeze in December.
-
-Getting picked for the JENESYS programme still felt slightly unreal, though honestly, Japan itself did not scare me nearly as much as the flight did.
-
-You know you have officially crossed into adulthood when your dream aeroplane spot is an aisle seat right at the very back of the cabin, especially when you have plantar fasciitis and a nurse friend who practically bullied you into wearing compression socks.
-
-Naturally, the airline gave me a window seat for the 6-hour flight from Kuala Lumpur to Narita.
-
-Between a crying baby and cabin announcements interrupting every hour, my plan to sleep died on impact.
-
-Watching the sunrise spill across the clouds outside my window made up for it, even if I landed running purely on fumes.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261208_045659.jpg.jpeg&q=75)
-
-The second we cleared arrival, a JENESYS official was waiting with the kind of punctuality that triggers every Malaysian’s deepest fear, accidentally being the reason the whole group runs late.
-
-Before my brain had even caught up with the time zone, we were on a bus heading straight into Tokyo for orientation and a lecture by the Ministry of Foreign Affairs at the Grand Hyatt hotel.
-
-Hearing our coordinator, Saito Mayumi call me Lo-san made everything feel real, and it amazed me when I watched our coordinators casually switch between Thai and Indonesian to make participants from Thailand, Timor-Leste and Indonesia feel at home.
-
-My eyelids felt like bricks, yet duty called, so I forced myself awake and filed 2 stories from that room, 1 on Japan’s ageing population and care worker strategy, and another on a Japanese official welcoming the US$1 billion AI infrastructure push in Sarawak by SoftBank Group, Grab and PETROS.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0570.jpg.jpeg&q=75)
-
-Between those policy notes, the smaller human moments kept catching me off guard.
-
-Lunch introduced me to a traditional Japanese set that officially converted me to miso soup supremacy, and by 4.00 PM, I glanced out the window, only to see pitch-black darkness outside.
-
-Nobody in Kuching prepared my brain to think it is supper time when the workday is barely over.
-
-Checking into Day Nice Hotel Tokyo, just a 4-minute walk from Kiba Station, brought warm smiles and genuine hospitality, along with my first encounter with a Japanese toilet.
-
-Standing there, staring at heated seats, built-in bidets and noise-masking sounds felt like pure luxury after a red-eye flight.
-
-Even walking outside after my tempura sauce mishap turned into a quiet lesson.
-
-I kept wondering how Tokyo’s pavements stayed so spotless with barely a rubbish bin in sight, until Saito-san explained that children are taught from young to carry their trash home for disposal, saving local councils money and resources for public services that actually matter.
-
-Sleep would have been the sensible choice by nightfall, which is obviously why Ercy from Sabah (Berita Harian), Aisyah from Pahang (Sinar Harian), Atiq from Kelantan (Bernama) and I headed straight to Shibuya Crossing because TikTok convinced us we had to walk across it at least once.
-
-Standing in the freezing wind watching thousands of people cut across the intersection from every direction felt surreal, though I would bet at least 25 percent of that crowd were tourists just like us, walking back and forth with zero destination just to film it.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261208_194918.jpg.jpeg&q=75)
-
-Somewhere between the cold wind and the neon lights, I silently thanked my friends again for their coats, and my company for sending me here.
-
-By the time we dragged ourselves back after surviving Tokyo’s underground train maze, my phone showed 18,100 steps, and my plantar fasciitis had somehow miraculously vanished.
-
-Right now, my entire Japanese vocabulary comes down to 4 survival words: konnichiwa (hello), arigatou gozaimasu (thank you very much), itadakimasu (I humbly receive), and sumimasen (sorry or excuse me) .
-
-Judging by how many people I squeezed past today, I must have said sumimasen at least 200 times.
-
-Before finally calling it a night and surrendering to sleep, I made one last essential stop at 7-Eleven to grab their famous egg sandwich for a midnight snack, figuring that after drinking dipping sauce earlier, I deserved at least one meal I could not possibly get wrong. – TVS
-
-EDITORS NOTE: This article was written based on the writer’s experience and does not directly reflect the views of TVS.
-
-> 原文出處：[Tokyo Diaries: My First Taste of Japanese Culture and Hospitality - TVS](https://www.tvsarawak.my/2026/12/10/tokyo-diaries-my-first-experience-with-japanese-culture-and-hospitality/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
 
 *2026-12-11*
@@ -325,3 +251,39 @@ Abang Johari berkata, kerajaan negeri menganggarkan kos keseluruhan beberapa pro
 Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak melaksanakan projek pembangunan menggunakan sumber kewangan negeri tanpa mengenakan tol kepada pengguna. -TVS
 
 > 原文出處：[Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS](https://www.tvsarawak.my/2026/12/11/abang-johari-dedah-rahsia-sarawak-bina-22-jambatan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 选委会：砂选举筹备完成85% - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-5-2.png&q=75)
+
+（古晋11日讯）选举委员会（SPR）预计，第13届砂选举投票日的筹备工作已完成85%，并有信心在今日全面完成所有准备工作。
+
+选委会副主席阿兹米沙隆表示，哥打三马拉汉民众会堂的筹备工作已全面完成，其他地区包括内陆地区的准备工作也已接近尾声。
+
+他说，选委会早已展开各项筹备工作，截至目前尚未接获任何有关问题的报告，并有信心顺利迎接明日的投票日。
+
+阿兹米沙隆今日在哥打三马拉汉民众会堂出席第13届砂选举投票设备检查工作后，接受媒体访问时如是指出。
+
+针对可能出现的恶劣天气，包括暴雨及水灾，阿兹米沙隆表示，选委会与相关政府机构保持密切联系，以便在突发情况下及时协调应对措施。
+
+实时更新投票率 内陆地区配置Starlink
+
+谈及光学字符识别选民出席记录系统（OCR-VA），阿兹米沙隆指出，选委会将继续采用该系统，以更有效地掌握选民投票数据。
+
+尽管该系统仍处于初步应用阶段，可能出现一些小问题，但整体成效正面。
+
+他说，目前公众及媒体可通过选委会官方网站实时查询投票率，有别于过去每小时更新一次的方式。
+
+此外，由于该系统需要互联网连接，选委会也在网络覆盖有限的内陆地区配置星链（Starlink）卫星网络设施，确保系统顺利运作。
+
+阿兹米沙隆指出，选委会将沿用以往的做法，利用直升机从极偏远地区运送投票箱，部分地区则须通过陆路运输，所需时间可能较长。
+
+他强调，所有选票将在各别投票渠道进行计票，并须按照法律规定，在完成投票箱汇集程序后，方可公布正式选举成绩。
+
+若因交通运输问题导致投票箱延迟运出，相关选区的正式选举成绩可能延迟至隔日公布。
+
+> 原文出處：[选委会：砂选举筹备完成85% - TVS](https://www.tvsarawak.my/2026/12/11/%e9%80%89%e5%a7%94%e4%bc%9a%ef%bc%9a%e7%a0%82%e9%80%89%e4%b8%be%e7%ad%b9%e5%a4%87%e5%ae%8c%e6%88%9085/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
