@@ -5,9 +5,10 @@
 函數直接重用自 rthk.py（RTHK 新聞 RSS 轉載器）入面已實測驗證嘅邏輯：
   - wsrv_base_url()      ：將原始圖片 URL 包成 wsrv.nl CDN base URL（無 q 參數）
   - modify_image_url()   ：喺 wsrv URL query 入面設定 q 值（照抄 rthk.py）
-  - candidate_wsrv_bases()：三級候選鏈 — wsrv 直連 →
-                             wsrv + external-content.duckduckgo.com/iu/?u= 組合 →
-                             wsrv + i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
+  - candidate_wsrv_bases()：wsrv 候選鏈 — wsrv 直連 → wsrv + i3.wp.com 組合
+                             （wp.com 只收無參數圖片，query 自動剝走）；
+                             DDG 直連（≤100 KB 先揀）同 Photon 直連喺
+                             optimize_image_quality 尾段（weserv 政策封 DDG 域名，唔可以經 weserv）
   - optimize_image_quality()：q=75 起步、每輪 -5 直至 q=1，
                              用 HEAD Content-Length / x-upstream-response-length
                              確保最終圖片 ≤ MAX_IMAGE_BYTES（100 KB），
@@ -19,6 +20,8 @@ import asyncio
 import re
 import urllib.parse
 from datetime import datetime
+
+from feed_clean import repair_malformed_url  # 共用一份，唔好再喺呢度複製
 
 MAX_IMAGE_BYTES = 100 * 1024  # 目標：所有圖片細過 100 KB（同 rthk.py 一致）
 
@@ -297,34 +300,6 @@ def wsrv_base_url_raw(original_url, width=800):
 
 
 _WP_PROXY_RE = re.compile(r"^https?://i\d\.wp\.com/([^/?#]+)(/[^?#]*)")
-
-
-_DOUBLE_SCHEME_RE = re.compile(r"^https?://[^/\s\"']+?(https?://\S+)$")
-_PORT_443_RE = re.compile(r"^http://([^/\s\"']+):443(/.*)$")
-_PORT_80_RE = re.compile(r"^https://([^/\s\"']+):80(/.*)$")
-
-
-def repair_malformed_url(url):
-    """修復來源 HTML 嘅畸形絕對 URL（雙 scheme 黐連、scheme/port 對調）。
-
-    同 feed_clean.repair_malformed_url 一套規則，兩邊保持同步。
-    """
-    u = (url or "").strip()
-    for _ in range(2):
-        m = _DOUBLE_SCHEME_RE.match(u)
-        if m:
-            u = m.group(1)
-            continue
-        m = _PORT_443_RE.match(u)
-        if m:
-            u = "https://" + m.group(1) + m.group(2)
-            continue
-        m = _PORT_80_RE.match(u)
-        if m:
-            u = "http://" + m.group(1) + m.group(2)
-            continue
-        break
-    return u
 
 
 def normalize_original_url(url):

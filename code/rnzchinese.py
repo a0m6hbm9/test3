@@ -68,15 +68,9 @@ from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 from urllib.parse import urljoin, urlsplit
 
-try:
-    import hishel
-    from hishel.httpx import AsyncCacheClient, AsyncCacheTransport
-    HESHEL_AVAILABLE = True
-except Exception:
-    HESHEL_AVAILABLE = False
-
 from rss_imageopt import normalize_original_url, optimize_image_quality, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
-from feed_clean import atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, md_url_encode, unescape_feed_xml, unescape_text_deep
+from feed_clean import absolutize_url, atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, img_identity, md_url_encode, og_text as _og_text, parse_date as _parse_date, unescape_feed_xml, unescape_text_deep
+from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
 from _concurrency import detect_cpu_cores, worker_count
 
 SOURCE = 'RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）'
@@ -139,119 +133,24 @@ def _handle_sigterm(signum, frame):
     raise KeyboardInterrupt
 
 
-class _AlwaysRevalidateTransport(httpx.AsyncBaseTransport):
-    def __init__(self, next_transport):
-        self.next_transport = next_transport
-
-    async def handle_async_request(self, request):
-        response = await self.next_transport.handle_async_request(request)
-        cache_control = response.headers.get("Cache-Control", "")
-        if "no-store" not in cache_control:
-            response.headers["Cache-Control"] = "max-age=0, must-revalidate"
-        return response
+def _note_stale(request):
+    with stats_lock:
+        COUNTERS["stale_served"] += 1
+        STALE_URLS.append(str(request.url))
 
 
-_STALE_FALLBACK_STATUS = (403, 429, 500, 502, 503, 504)
-
-
-class _StaleOnFailTransport(httpx.AsyncBaseTransport):
-    """Serve the newest cached entry when the origin is down, refused, or erroring."""
-
-    def __init__(self, next_transport, storage):
-        self.next_transport = next_transport
-        self.storage = storage
-
-    async def _serve_stale(self, request):
-        try:
-            key = hashlib.sha256(("RFC " + str(request.url)).encode()).hexdigest()
-            entries = [e for e in await self.storage.get_entries(key) if e.request.method == request.method]
-            if not entries:
-                return None
-            entry = max(entries, key=lambda e: str(e.response.headers.get("date", "")))
-            chunks = []
-            async for chunk in entry.response.stream:
-                chunks.append(chunk)
-            body = b"".join(chunks)
-            headers = [(k.encode(), v.encode()) for k in entry.response.headers for v in entry.response.headers.get_list(k) or []]
-            resp = httpx.Response(status_code=entry.response.status_code, headers=headers, content=body)
-            resp.extensions["served_stale"] = True
-            return resp
-        except Exception:
-            return None
-
-    def _note_stale(self, request):
-        with stats_lock:
-            COUNTERS["stale_served"] += 1
-            STALE_URLS.append(str(request.url))
-
-    async def handle_async_request(self, request):
-        try:
-            response = await self.next_transport.handle_async_request(request)
-        except httpx.HTTPError:
-            stale = await self._serve_stale(request)
-            if stale is not None:
-                self._note_stale(request)
-                return stale
-            raise
-        if response.status_code in _STALE_FALLBACK_STATUS:
-            stale = await self._serve_stale(request)
-            if stale is not None:
-                await response.aclose()
-                self._note_stale(request)
-                return stale
-        return response
-
-
-_CACHE_WARNED = {"done": False}
-
-
-def _warn_cache_off(message):
-    # 每個 process 只出聲一次，唔會俾每條 worker thread 洗版
-    if not _CACHE_WARNED["done"]:
-        _CACHE_WARNED["done"] = True
-        log("⚠️", message)
-
-
-def _rotate_cache_if_oversized(db_path):
-    """hishel 過期條目唔自動清，DB 會無限大；超過上限就成個輪換重建（內容靠 revalidate 保鮮，刪快取唔影響正確性）。"""
-    try:
-        limit = int(os.environ.get("HTTP_CACHE_MAX_BYTES", str(128 * 1024 * 1024)))
-    except ValueError:
-        limit = 128 * 1024 * 1024
-    try:
-        if limit > 0 and os.path.exists(db_path) and os.path.getsize(db_path) > limit:
-            for suffix in ("", "-wal", "-shm"):
-                try:
-                    os.remove(db_path + suffix)
-                except OSError:
-                    pass
-            log("🧹", f"httpcache 超過 {limit // (1024 * 1024)} MB 已輪換重建：{os.path.basename(db_path)}")
-    except Exception:
-        pass
+def _cache_status(revalidated, from_cache):
+    with stats_lock:
+        if revalidated:
+            COUNTERS["http_revalidated"] += 1
+        elif from_cache:
+            COUNTERS["http_from_cache"] += 1
 
 
 def _build_client(db_suffix=""):
     # hishel（RFC 9111）只存 GET／HEAD；POST（如 Cofacts GraphQL）唔入快取，靠 fetch_with_retry，係刻意設計
-    if not HESHEL_AVAILABLE:
-        _warn_cache_off("hishel 未安裝，今輪無 HTTP 快取（裝返 requirements.txt 即恢復）")
-        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
-    try:
-        _rotate_cache_if_oversized(HTTP_CACHE_DB + db_suffix + ".sqlite3")
-        storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
-        cache_transport = AsyncCacheTransport(
-            next_transport=_AlwaysRevalidateTransport(
-                httpx.AsyncHTTPTransport(
-                    http2=HTTP2,
-                    limits=httpx.Limits(max_connections=100, max_keepalive_connections=50),
-                )
-            ),
-            storage=storage,
-            rfc=hishel.CacheOptions(allow_stale=True, shared=False),
-        )
-        return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
-    except Exception as exc:
-        _warn_cache_off(f"hishel 初始化失敗，今輪無 HTTP 快取：{type(exc).__name__}: {exc}")
-        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
+    # 客戶端工廠本體喺共用模組 _httpclient.py（強制 revalidate＋stale-on-error＋cache 輪換）
+    return _make_client_impl(HTTP_CACHE_DB, db_suffix, TIMEOUT, HTTP2, log, on_stale=_note_stale)
 
 
 stats_lock = threading.Lock()
@@ -263,128 +162,13 @@ COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 
 _PENDING = {"n": 0}
 
 
-def _parse_date(raw):
-    if not raw:
-        return None
-    raw = raw.strip()
-    if raw.isdigit():
-        # 純數字緊湊日期（RTHK livetime 202612092219 之類）要優先行 strptime，
-        # parsedate_to_datetime 會將佢誤讀成另一時間；按位數揀格式，
-        # 因為 strptime 會寬鬆將 12 位字串錯拆做 %H%M%S
-        fmt = {14: "%Y%m%d%H%M%S", 12: "%Y%m%d%H%M", 8: "%Y%m%d"}.get(len(raw))
-        if fmt:
-            try:
-                return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
-            except ValueError:
-                pass
-    try:
-        dt = parsedate_to_datetime(raw)
-        if dt:
-            # 無時區嘅解析結果補 UTC，否則 build_feed 會當冇日期丟棄
-            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
-    except Exception:
-        pass
-    try:
-        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
-    except Exception:
-        pass
-    # JST+0900 類「時區縮寫+offset」格式（NHK JSON-LD）：標準 parser 都唔認縮寫，
-    # 剝走縮寫、offset 補冒號再試；唔修會跌落正文日期線 fallback 撞中內文歷史日期（1996 年事件）
-    norm = re.sub(r"\s*([A-Z]{2,5})([+-]\d{2}:?\d{2}(?::\d{2})?)\s*$", r"\2", raw)
-    norm = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", norm)
-    if norm != raw:
-        try:
-            dt = datetime.fromisoformat(norm.replace("Z", "+00:00"))
-            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
-        except Exception:
-            pass
-    # 淨縮寫冇 offset：只認無歧義嘅亞洲時區縮寫（CST 有歧義唔好亂估）
-    m_abbr = re.match(r"^(\d{4}-\d{1,2}-\d{1,2})[T ](\d{1,2}:\d{2}(?::\d{2})?)\s+([A-Z]{2,5})$", raw)
-    _TZ_ABBR = {"JST": "+09:00", "KST": "+09:00", "UTC": "+00:00", "GMT": "+00:00"}
-    if m_abbr and m_abbr.group(3) in _TZ_ABBR:
-        try:
-            dt = datetime.fromisoformat(m_abbr.group(1) + "T" + m_abbr.group(2) + _TZ_ABBR[m_abbr.group(3)])
-            return dt
-        except Exception:
-            pass
-    raw = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", raw)
-    raw = re.sub(r"(年|月)\s+(\d)", r"\1\2", raw)
-    m_cn = re.search(r"((?:19|20)\d\d)年([一二三四五六七八九十]{1,3})月(\d{1,2})日", raw)
-    if m_cn:
-        cn_months = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
-        if m_cn.group(2) in cn_months:
-            t_m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", raw[m_cn.end():])
-            hh, mm, ss = (int(t_m.group(1)), int(t_m.group(2)), int(t_m.group(3) or 0)) if t_m else (0, 0, 0)
-            try:
-                return datetime(int(m_cn.group(1)), cn_months[m_cn.group(2)], int(m_cn.group(3)), hh, mm, ss, tzinfo=timezone.utc)
-            except ValueError:
-                pass
-    for fmt in (
-        "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
-        "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%d/%m/%Y",
-        "%Y/%m/%d %H:%M:%S", "%Y/%m/%d %H:%M", "%Y/%m/%d",
-        "%d %b %Y %H:%M:%S %z", "%d %b %Y %H:%M", "%d %b %Y",
-        "%B %d, %Y %H:%M", "%B %d, %Y",
-        "%d/%m/%Y %I:%M:%S %p", "%d/%m/%Y %I:%M %p",
-        "%Y-%m-%d %I:%M:%S %p", "%Y-%m-%d %I:%M %p",
-        "%Y%m%d%H%M%S", "%Y%m%d%H%M", "%Y%m%d",
-    ):
-        try:
-            return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
-        except ValueError:
-            continue
-    return None
-
-
 async def fetch_with_retry(client, url, method="GET", retries=None, **kwargs):
-    last_err = None
-    total_attempts = retries if retries is not None else MAX_RETRIES
-    _extra_headers = kwargs.pop("headers", None)
-    for attempt in range(1, total_attempts + 1):
-        headers = {
-            "User-Agent": USER_AGENTS[(attempt - 1) % len(USER_AGENTS)],
-            "Accept-Language": "zh-Hant,zh-HK;q=0.9,zh-TW;q=0.8,en;q=0.7",
-        }
-        if _extra_headers:
-            headers.update(_extra_headers)
-        try:
-            if method == "GET":
-                resp = await client.get(url, headers=headers, **kwargs)
-            else:
-                resp = await client.post(url, headers=headers, **kwargs)
-            if resp.status_code in (403, 429, 500, 502, 503, 504, 520, 521, 522, 523, 525):
-                raise httpx.HTTPStatusError(f"HTTP {resp.status_code}", request=resp.request, response=resp)
-            try:
-                status = resp.extensions.get("caching")
-                if status:
-                    if isinstance(status, dict):
-                        revalidated = bool(status.get("revalidated"))
-                        from_cache = bool(status.get("from_cache"))
-                    else:
-                        revalidated = bool(getattr(status, "revalidated", False))
-                        from_cache = bool(getattr(status, "from_cache", False))
-                    if revalidated:
-                        with stats_lock:
-                            COUNTERS["http_revalidated"] += 1
-                    elif from_cache:
-                        with stats_lock:
-                            COUNTERS["http_from_cache"] += 1
-            except Exception:
-                pass
-            return resp
-        except Exception as exc:
-            last_err = exc
-            wait = RETRY_BACKOFF * attempt
-            log("🔁", f"第 {attempt}/{total_attempts} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
-            await asyncio.sleep(wait)
-    raise last_err
-
-
-def _jina_headers():
-    # Jina Reader 匿名由部分機房出口會撞 401；有 key 嗰陣帶 Authorization（環境變數 JINA_API_KEY）
-    key = os.environ.get("JINA_API_KEY", "")
-    return {"Authorization": "Bearer " + key} if key else None
+    return await _fetch_impl(
+        client, url, method=method, retries=retries,
+        max_retries=MAX_RETRIES, user_agents=USER_AGENTS,
+        retry_backoff=RETRY_BACKOFF, log_fn=log,
+        on_cache_status=_cache_status, **kwargs,
+    )
 
 
 _CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
@@ -560,13 +344,6 @@ def _extract_content_html(soup):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
     return "\n".join(paras)
-
-
-def _og_text(soup, prop):
-    tag = soup.find("meta", attrs={"property": prop})
-    if tag is None:
-        tag = soup.find("meta", attrs={"name": prop})
-    return (tag.get("content") or "").strip() if tag else ""
 
 
 def _extract_published(soup, url):
@@ -840,11 +617,6 @@ async def process_item(client, item):
         item["content_html"] = sd_content
 
 
-def _image_identity(src):
-    parts = urlsplit(strip_image_transforms(src))
-    return (parts.netloc.lower().removeprefix("www."), parts.path)
-
-
 def _merge_hd_fallback(hd_html, sd_html):
     # 高清版個別圖失敗（仲係原圖 URL）就用返省流版張圖；兩邊圖順序一致（同一批原圖、同一去重）
     if not hd_html or not sd_html:
@@ -881,7 +653,7 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
         async with semaphore:
             original = normalize_original_url(src)
             # 跨文章快取同一原圖嘅揀圖結果（banner/logo 逐篇重試三級候選太慢，Belta 曾因此逾時）
-            cache_key = (_image_identity(src), width, fixed_q)
+            cache_key = (img_identity(src), width, fixed_q)
             cached = _IMG_CHOOSE_CACHE.get(cache_key)
             if cached is not None:
                 chosen, dead = cached
@@ -955,7 +727,7 @@ async def optimize_item_images(client, item, width=800, fixed_q=None, record_sta
             src = "https:" + src
         if src.startswith("data:") or not src.startswith("http"):
             continue
-        identity = _image_identity(src)
+        identity = img_identity(src)
         if identity in seen_image_ids:
             img.decompose()
             continue
@@ -1174,10 +946,7 @@ LIST_LINK_PATTERN = 'rnz\\.co\\.nz/news/(chinese|chinese-featured)/\\d+'
 EXCLUDE_KEYWORDS = []
 
 
-def _absolutize(href, page_url):
-    if href.startswith("//"):
-        return "https:" + href
-    return urljoin(page_url, href)
+_absolutize = absolutize_url
 
 
 async def _jina_links(client, page_url):

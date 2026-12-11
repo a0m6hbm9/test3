@@ -323,6 +323,73 @@ class TemplateImageLogTests(unittest.TestCase):
         self.assertIn("wsrv.nl", item["content_html"])
 
 
+class HttpClientTests(unittest.TestCase):
+    def test_fetch_with_retry_merges_headers_and_retries(self):
+        try:
+            import _httpclient
+        except Exception:
+            self.skipTest("_httpclient deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, code):
+                self.status_code = code
+                self.extensions = {}
+                self.request = None
+                self.headers = {}
+
+        class FakeC:
+            def __init__(self):
+                self.calls = []
+
+            async def get(self, url, headers=None, **kw):
+                self.calls.append(headers)
+                return Resp(503 if len(self.calls) < 3 else 200)
+
+        async def go():
+            fake = FakeC()
+            seen_status = []
+            resp = await _httpclient.fetch_with_retry(
+                fake, "https://e.com/x", retries=3, max_retries=3,
+                user_agents=("UA1", "UA2"), retry_backoff=0.01,
+                log_fn=lambda i, m: None,
+                on_cache_status=lambda r, c: seen_status.append((r, c)),
+                headers={"X-Test": "yes"},
+            )
+            return fake, resp
+
+        fake, resp = asyncio.run(go())
+        self.assertEqual(resp.status_code, 200)
+        self.assertEqual(len(fake.calls), 3)
+        self.assertEqual(fake.calls[0]["X-Test"], "yes")
+        self.assertEqual(fake.calls[0]["User-Agent"], "UA1")
+        self.assertEqual(fake.calls[1]["User-Agent"], "UA2")
+
+    def test_jina_headers_env(self):
+        try:
+            import _httpclient
+        except Exception:
+            self.skipTest("_httpclient deps not installed")
+        import os
+        from unittest import mock
+
+        with mock.patch.dict(os.environ, {"JINA_API_KEY": "sekret"}):
+            self.assertEqual(_httpclient.jina_headers(), {"Authorization": "Bearer sekret"})
+        with mock.patch.dict(os.environ, {}, clear=True):
+            self.assertIsNone(_httpclient.jina_headers())
+
+    def test_build_client_fallback_without_hishel(self):
+        try:
+            import _httpclient
+        except Exception:
+            self.skipTest("_httpclient deps not installed")
+        from unittest import mock
+
+        with mock.patch.object(_httpclient, "HESHEL_AVAILABLE", False):
+            client = _httpclient.build_client("/tmp/nonexistent-cache", "", 30, False, lambda i, m: None)
+            self.assertIsNotNone(client)
+
+
 class AltTextTests(unittest.TestCase):
     def test_clean_article_html_never_invents_alt(self):
         out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')
@@ -350,15 +417,17 @@ class GeneratedTemplateTests(unittest.TestCase):
         self.assertIsNone(generated._parse_date("唔係日期"))
 
     def test_rotate_cache_if_oversized(self):
+        import _httpclient
+
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "x.httpcache.sqlite3")
             with open(p, "wb") as fh:
                 fh.write(b"x" * 100)
             with mock.patch.dict(os.environ, {"HTTP_CACHE_MAX_BYTES": "1000000"}):
-                generated._rotate_cache_if_oversized(p)
+                _httpclient.rotate_cache_if_oversized(p, lambda i, m: None)
             self.assertTrue(os.path.exists(p))  # 未超限唔刪
             with mock.patch.dict(os.environ, {"HTTP_CACHE_MAX_BYTES": "16"}):
-                generated._rotate_cache_if_oversized(p)
+                _httpclient.rotate_cache_if_oversized(p, lambda i, m: None)
             self.assertFalse(os.path.exists(p))  # 超限輪換
 
     def test_parse_date_tz_abbrev_formats(self):

@@ -10,7 +10,9 @@
 import html as html_mod
 import os
 import re
-from urllib.parse import parse_qs, quote, unquote, urlparse
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse
 
 _ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
 _TAG_RE = re.compile(r"<[^>]+>")
@@ -733,3 +735,92 @@ def md_url_encode(url):
     已有嘅 %XX 唔會雙重編碼（% 喺 safe 入面）。HTML（XML）唔使行呢個，quoted attr 本身安全。
     """
     return quote(url, safe=":/?#[]@!$&'*,;=%-._~")
+
+# ---- 日期解析／小工具（原 template 內置，2026-12-11 抽出共用） ----
+
+
+def og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def absolutize_url(href, page_url):
+    if href.startswith("//"):
+        return "https:" + href
+    return urljoin(page_url, href)
+
+
+def parse_date(raw):
+    if not raw:
+        return None
+    raw = raw.strip()
+    if raw.isdigit():
+        # 純數字緊湊日期（RTHK livetime 202612092219 之類）要優先行 strptime，
+        # parsedate_to_datetime 會將佢誤讀成另一時間；按位數揀格式，
+        # 因為 strptime 會寬鬆將 12 位字串錯拆做 %H%M%S
+        fmt = {14: "%Y%m%d%H%M%S", 12: "%Y%m%d%H%M", 8: "%Y%m%d"}.get(len(raw))
+        if fmt:
+            try:
+                return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
+            except ValueError:
+                pass
+    try:
+        dt = parsedate_to_datetime(raw)
+        if dt:
+            # 無時區嘅解析結果補 UTC，否則 build_feed 會當冇日期丟棄
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
+    except Exception:
+        pass
+    # JST+0900 類「時區縮寫+offset」格式（NHK JSON-LD）：標準 parser 都唔認縮寫，
+    # 剝走縮寫、offset 補冒號再試；唔修會跌落正文日期線 fallback 撞中內文歷史日期（1996 年事件）
+    norm = re.sub(r"\s*([A-Z]{2,5})([+-]\d{2}:?\d{2}(?::\d{2})?)\s*$", r"\2", raw)
+    norm = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", norm)
+    if norm != raw:
+        try:
+            dt = datetime.fromisoformat(norm.replace("Z", "+00:00"))
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
+        except Exception:
+            pass
+    # 淨縮寫冇 offset：只認無歧義嘅亞洲時區縮寫（CST 有歧義唔好亂估）
+    m_abbr = re.match(r"^(\d{4}-\d{1,2}-\d{1,2})[T ](\d{1,2}:\d{2}(?::\d{2})?)\s+([A-Z]{2,5})$", raw)
+    _TZ_ABBR = {"JST": "+09:00", "KST": "+09:00", "UTC": "+00:00", "GMT": "+00:00"}
+    if m_abbr and m_abbr.group(3) in _TZ_ABBR:
+        try:
+            dt = datetime.fromisoformat(m_abbr.group(1) + "T" + m_abbr.group(2) + _TZ_ABBR[m_abbr.group(3)])
+            return dt
+        except Exception:
+            pass
+    raw = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", raw)
+    raw = re.sub(r"(年|月)\s+(\d)", r"\1\2", raw)
+    m_cn = re.search(r"((?:19|20)\d\d)年([一二三四五六七八九十]{1,3})月(\d{1,2})日", raw)
+    if m_cn:
+        cn_months = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
+        if m_cn.group(2) in cn_months:
+            t_m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", raw[m_cn.end():])
+            hh, mm, ss = (int(t_m.group(1)), int(t_m.group(2)), int(t_m.group(3) or 0)) if t_m else (0, 0, 0)
+            try:
+                return datetime(int(m_cn.group(1)), cn_months[m_cn.group(2)], int(m_cn.group(3)), hh, mm, ss, tzinfo=timezone.utc)
+            except ValueError:
+                pass
+    for fmt in (
+        "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
+        "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%d/%m/%Y",
+        "%Y/%m/%d %H:%M:%S", "%Y/%m/%d %H:%M", "%Y/%m/%d",
+        "%d %b %Y %H:%M:%S %z", "%d %b %Y %H:%M", "%d %b %Y",
+        "%B %d, %Y %H:%M", "%B %d, %Y",
+        "%d/%m/%Y %I:%M:%S %p", "%d/%m/%Y %I:%M %p",
+        "%Y-%m-%d %I:%M:%S %p", "%Y-%m-%d %I:%M %p",
+        "%Y%m%d%H%M%S", "%Y%m%d%H%M", "%Y%m%d",
+    ):
+        try:
+            return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None

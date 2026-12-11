@@ -239,3 +239,17 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   每次重試／降質（🔁 原圖 → CDN 候選 URL）、失敗（⚠️ 原圖＋CDN 候選 URL）、
   成功（✅ 原圖 → 揀中嘅 CDN URL）、剔除（❌ 原圖 404）、保留原圖（⚠️ 所有候選失敗）。
   省流／高清兩輪都印，靠「（省流）／（高清）」後綴分開。候選失敗探測（🔍）要帶 URL。
+
+## 共用模組抽取（2026-12-11 第一階段）
+
+- 已抽去獨立模組、所有生成腳本運行時 import：`_httpclient`（hishel 工廠＋
+  stale-on-error＋cache 輪換＋`fetch_with_retry`＋`jina_headers`）、
+  `feed_clean.parse_date`（別名 `_parse_date`）、`feed_clean.og_text`、
+  `feed_clean.absolutize_url`、`feed_clean.img_identity`（template 舊
+  `_image_identity` 已刪，統一用呢個）；`rss_imageopt` 嘅 `repair_malformed_url`
+  重複複製已刪，改 import `feed_clean` 嗰份（得一份，唔使兩邊同步）。
+- template 仲保留 per-script 膠水：`main`／`process_item`／
+  `optimize_item_images`（含 `process_img`）／`build_feed`／`build_markdown`／
+  state DB 讀寫——呢啲黐實每個腳本嘅全域常數（SOURCE／LICENSE／STATE_DB／
+  COUNTERS…），要抽走要先將設定參數化成 cfg 物件，先至唔會整爛 61 個源；
+  第二階段做之前唔好宣稱「全部函數已抽出」。
