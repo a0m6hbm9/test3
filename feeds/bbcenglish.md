@@ -8,6 +8,26 @@ Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explai
 
 
 ---
+## Car bomb kills three senior Ukrainian military figures in centre of Kyiv
+
+*2026-12-11*
+
+Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a "terrorist act".
+
+> 原文出處：[Car bomb kills three senior Ukrainian military figures in centre of Kyiv](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'No siren, no warning': At scene of Kyiv car bomb attack
+
+*2026-12-11*
+
+BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.
+
+> 原文出處：['No siren, no warning': At scene of Kyiv car bomb attack](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Worst A&Es for corridor care revealed - is your local hospital one of them?
 
 *2026-12-11*
@@ -18,43 +38,53 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
-## Car bomb rocks central Kyiv, killing four in apparent targeted attack
+## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
 *2026-12-11*
 
-Officials say the explosion in central Kyiv is being classed as a "terrorist act" and the circumstances are under investigation.
+After decades in politics, the mantra "we don't resign, we fight", still defines his zeitgeist, writes BBC's chief international correspondent.
 
-> 原文出處：[Car bomb rocks central Kyiv, killing four in apparent targeted attack](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
+## Hundreds of head-injury claims thrown out of landmark rugby case
 
 *2026-12-11*
 
-The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
+More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.
 
-> 原文出處：[Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hundreds of head-injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Gadi Eisenkot is Israel's new PM – how could it change the country?
+## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
 
 *2026-12-11*
 
-The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.
 
-> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas](https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Professional footballers face double the risk of motor neurone disease, long-term study finds
+## Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive
 
 *2026-12-11*
 
-Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
+Where can you watch the fight, will the bars be open, and will there be trains?
 
-> 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## School spent £10k on mentors trained in Apprentice star's unproven technique
+
+*2026-12-11*
+
+Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
+
+> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,53 +98,23 @@ The remains span 600 years, from when the Tower was built in the 11th Century to
 
 
 ---
-## Fury v Joshua superfight sees all-night trains and extra police as city prepares
-
-*2026-12-11*
-
-Where can you watch the fight, will the bars be open, and will there be trains?
-
-> 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Drivers charged up to 12p more per litre for petrol in 'blackspots'
-
-*2026-12-11*
-
-The competition regulator said garages charged more in areas where there were fewer retailers competing.
-
-> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The woman erasing tattoos of her ex's name after saying he coerced her into them
-
-*2026-12-11*
-
-Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.
-
-> 原文出處：[The woman erasing tattoos of her ex's name after saying he coerced her into them](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Internet-famous monkey Punch dies aged one
+## Punch, the internet-famous monkey, dies aged one at Japanese zoo
 
 *2026-12-11*
 
 The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.
 
-> 原文出處：[Internet-famous monkey Punch dies aged one](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Punch, the internet-famous monkey, dies aged one at Japanese zoo](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Believing the beauty blaggers cost me thousands of pounds
+## Gadi Eisenkot is Israel's new PM – how could it change the country?
 
 *2026-12-11*
 
-A BBC investigation reveals the bosses linked to serious claims of financial loss and mis-selling.
+The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
 
-> 原文出處：[Believing the beauty blaggers cost me thousands of pounds](https://www.bbc.co.uk/news/articles/c3x29nv59w07o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,6 +138,16 @@ The BBC row, Manchester City meetings and social care are among the unresolved i
 
 
 ---
+## Eritreans flee to the mountains as military call-up intensifies
+
+*2026-12-11*
+
+The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.
+
+> 原文出處：[Eritreans flee to the mountains as military call-up intensifies](https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I was in excruciating pain for years but doctors asked if it was all in my head
 
 *2026-12-11*
@@ -145,16 +155,6 @@ The BBC row, Manchester City meetings and social care are among the unresolved i
 Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.
 
 > 原文出處：[I was in excruciating pain for years but doctors asked if it was all in my head](https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
-
-*2026-12-11*
-
-Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
-
-> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,13 +178,33 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-## School spent £10k on mentors trained in Apprentice star's unproven technique
+## Drivers charged up to 12p more per litre for petrol in 'blackspots'
 
 *2026-12-11*
 
-Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
+The competition regulator said garages charged more in areas where there were fewer retailers competing.
 
-> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## NHS contract with Palantir to cost three times original estimate
+
+*2026-12-11*
+
+The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.
+
+> 原文出處：[NHS contract with Palantir to cost three times original estimate](https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Professional footballers face double the risk of motor neurone disease, long-term study finds
+
+*2026-12-11*
+
+Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
+
+> 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +218,16 @@ The economy failed to grow in October, which was weaker than analysts had expect
 
 
 ---
+## The woman erasing tattoos of her ex's name after saying he coerced her into them
+
+*2026-12-11*
+
+Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.
+
+> 原文出處：[The woman erasing tattoos of her ex's name after saying he coerced her into them](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance
 
 *2026-12-11*
@@ -208,26 +238,6 @@ Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big 
 
 
 ---
-## Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81
-
-*2026-12-10*
-
-US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
-
-> 原文出處：[Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Is a white Christmas forecast for the UK this year?
-
-*2026-12-11*
-
-With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.
-
-> 原文出處：[Is a white Christmas forecast for the UK this year?](https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Eamonn Holmes death like losing a member of my family, says Hunniford
 
 *2026-12-11*
@@ -235,16 +245,6 @@ With a two weeks to go until Christmas Day, Simon King explains what the chances
 The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.
 
 > 原文出處：[Eamonn Holmes death like losing a member of my family, says Hunniford](https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More than £9bn lost to Covid fraud still to be recovered, MPs warn
-
-*2026-12-11*
-
-MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
-
-> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,26 +288,6 @@ What kind of punishment could Man City face if their appeal against breaches of 
 
 
 ---
-## When the world stopped for Cardiff's first Battle of Britain
-
-*2026-12-11*
-
-Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
-
-> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hundreds of head injury claims thrown out of landmark rugby case
-
-*2026-12-11*
-
-More than 500 claims against rugby's authorities for compensation for head injuries have been thrown out of landmark case.
-
-> 原文出處：[Hundreds of head injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Cummins takes stunning catch but New Zealand lead Australia
 
 *2026-12-11*
@@ -318,13 +298,13 @@ Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Aust
 
 
 ---
-## Have Newcastle made a mistake letting Woltemade go?
+## When the world stopped for Cardiff's first Battle of Britain
 
 *2026-12-11*
 
-As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.
+Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
 
-> 原文出處：[Have Newcastle made a mistake letting Woltemade go?](https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

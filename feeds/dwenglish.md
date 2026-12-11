@@ -1,3 +1,33 @@
+## What does China want to achieve at Trump's G20 summit?
+
+*2026-12-11*
+
+At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.
+
+> 原文出處：[What does China want to achieve at Trump's G20 summit?](https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Pope urges church leaders to cooperate with authorities in abuse cases
+
+*2026-12-11*
+
+Pope Leo has called on ​Catholics to report suspicions of abuse by members of the clergy. He has also promised that those who make reports will not face retaliation.
+
+> 原文出處：[Pope urges church leaders to cooperate with authorities in abuse cases](https://www.dw.com/en/pope-urges-church-leaders-to-cooperate-with-authorities-in-abuse-cases/a-80200188?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ukraine: Kyiv car explosion kills several
+
+*2026-12-11*
+
+Local authorities said at least four people were killed in a car explosion in Kyiv. More deaths were reported in Russian strikes elsewhere in the country.
+
+> 原文出處：[Ukraine: Kyiv car explosion kills several](https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases
 
 *2026-12-11*
@@ -38,13 +68,13 @@ The US government is close to another shutdown as lawmakers in Congress struggle
 
 
 ---
-## Significant surge in migration thorough Canary Islands: Frontex
+## Significant surge in migration through Canary Islands: Frontex
 
 *2026-12-11*
 
 Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.
 
-> 原文出處：[Significant surge in migration thorough Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Significant surge in migration through Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-through-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -178,33 +208,13 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 
 
 ---
-## Far-right AfD moves to cancel regional broadcaster contract
-
-*2026-12-10*
-
-The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding.
-
-> 原文出處：[Far-right AfD moves to cancel regional broadcaster contract](https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Can India's rare earth industry challenge China's dominance?
-
-*2026-12-10*
-
-India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
-
-> 原文出處：[Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Guggenheim Abu Dhabi set to open after two decades in the making
+## Guggenheim Abu Dhabi opens after two decades in the making
 
 *2026-12-10*
 
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
-> 原文出處：[Guggenheim Abu Dhabi set to open after two decades in the making](https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Guggenheim Abu Dhabi opens after two decades in the making](https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ EU sanctions have cut Polish manufacturers off from Russian amber, forcing produ
 Two injections a year can now protect people from HIV. But the same drug can't reach the virus once it's hiding in the body. Here's what lenacapavir can and can't do.
 
 > 原文出處：[Lenacapavir: HIV's 'game changer' — but a cure remains elusive](https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## How East Germany turbocharged Vietnam's coffee industry
-
-*2026-11-29*
-
-When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.
-
-> 原文出處：[How East Germany turbocharged Vietnam's coffee industry](https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

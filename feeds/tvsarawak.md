@@ -198,82 +198,6 @@ Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat mening
 
 
 ---
-## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T202644.105.jpg&q=75)
-
-KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 4.49 petang.
-
-Pasukan dari Balai Bomba dan Penyelamat (BBP) Padungan tiba di lokasi lima minit kemudian dengan bantuan BBP Batu Lintang.
-
-“Setibanya di lokasi, anggota mendapati asap tebal keluar dari tingkat 12 hotel berkenaan sebelum pemeriksaan mengesahkan kebakaran melibatkan sebuah bilik ubah suai berukuran 30 x 20 kaki persegi,” menurut kenyataan itu.
-
-Kebakaran memusnahkan sepenuhnya bilik berkenaan yang menyimpan gulungan karpet.
-
-Pasukan bomba menjalankan operasi pemadaman menggunakan dua aliran hos sepanjang 100 kaki dengan dua nozel menerusi sistem wet riser bangunan.
-
-Sistem smoke spill turut berfungsi mengeluarkan asap yang terperangkap di dalam bangunan, selain anggota membuat bukaan pada tingkap bilik terbabit bagi membantu pengeluaran asap.
-
-Kebakaran berjaya dikawal pada jam 5.15 petang sebelum dipadamkan sepenuhnya.
-
-Dalam operasi sama, pasukan Tindakan Kecemasan (ERT) hotel bersama anggota bomba turut membantu memindahkan penghuni hotel ke kawasan selamat bagi memastikan keselamatan mereka.
-
-Operasi melibatkan seramai 16 anggota dengan kekuatan dua jentera Fire Rescue Tender (FRT), sebuah EMRS dan sebuah kenderaan pacuan empat roda Hilux.
-
-Polis Diraja Malaysia (PDRM) turut membantu dengan tujuh anggota.
-
-Operasi ditamatkan sepenuhnya pada jam 6.40 petang selepas keadaan disahkan selamat.
-
-Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
-
-> 原文出處：[Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS](https://www.tvsarawak.my/2026/12/10/kebakaran-bilik-ubah-suai-hotel-pullman-berjaya-dipadamkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T194641.409.jpg&q=75)
-
-IPOH, 10 Dis: Pasukan Sofbol Lelaki Bawah 16 Tahun Sarawak mencipta sejarah apabila meraih pingat perak pada Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun Kali Ke-21 2026 di Ipoh, sekali gus mencatat pencapaian terbaik pasukan itu dalam pertandingan peringkat kebangsaan.
-
-Bersaing dengan 12 pasukan negeri, Sarawak buat pertama kali berjaya mara ke perlawanan akhir kejohanan berkenaan selepas mempamerkan prestasi cemerlang sepanjang saingan.
-
-Ketua Jurulatih merangkap Pengurus Pasukan, Aaron Abel yang juga Presiden Persatuan Sofbol Sarawak (SSA), menyifatkan pencapaian itu sebagai detik bersejarah buat sukan sofbol Sarawak.
-
-“Ini benar-benar detik bersejarah buat sofbol Sarawak. Pemain telah menunjukkan karakter, disiplin dan keazaman yang tinggi sepanjang pertandingan. Memenangi semua perlawanan dalam Kumpulan A dan Kumpulan X sebelum layak ke perlawanan akhir merupakan sesuatu yang boleh kita banggakan.
-
-“Walaupun kita terlepas peluang meraih pingat emas dengan perbezaan yang tipis, pemain telah membuktikan bahawa Sarawak mempunyai potensi untuk bersaing dengan pasukan terbaik di negara ini. Pencapaian ini seharusnya memberikan keyakinan dan motivasi kepada pemain muda kita untuk menyasarkan kejayaan lebih tinggi,” katanya.
-
-Sarawak memulakan kempen dalam Kumpulan A dengan menewaskan Selangor ASAS 3-1, Perak 4-3 dan Pulau Pinang 10-1, sekali gus muncul juara kumpulan selepas mencatat tiga kemenangan berturut-turut.
-
-Dalam pusingan penentuan Kumpulan X, Sarawak meneruskan rentak cemerlang apabila menewaskan Pahang 10-3 sebelum mengatasi Terengganu 5-4 untuk mengesahkan tempat ke final menentang Negeri Sembilan, juara Kumpulan Y.
-
-Pada perlawanan akhir, Sarawak ketinggalan 0-4 sebelum bangkit menyamakan kedudukan 4-4 pada inning keenam, sekali gus memaksa perlawanan diteruskan ke pusingan tie-break selepas kedua-dua pasukan terikat sepanjang aksi selama dua jam 27 minit.
-
-Bagaimanapun, Sarawak yang mendahului 5-4 pada bahagian atas inning kelapan gagal mempertahankan kelebihan itu apabila Negeri Sembilan mencatat dua larian dengan dua out pada bahagian bawah inning sama untuk meraih kemenangan tipis 6-5.
-
-Aaron berkata kejayaan itu bukan hasil usaha pemain semata-mata, sebaliknya memerlukan kerjasama erat antara persatuan sukan, agensi kerajaan, sekolah, guru dan jurulatih sukarelawan.
-
-“Kerja keras dan kerjasama antara jabatan serta organisasi amat penting. Dengan kerjasama kukuh antara Persatuan Sofbol Sarawak, Majlis Sukan Negeri Sarawak, guru-guru, jabatan pendidikan dan jurulatih sukarelawan, kita mampu mencapai kejayaan yang lebih besar.
-
-“Apa yang kita capai hari ini membuktikan bahawa apabila semua pihak berganding bahu ke arah matlamat yang sama, kita mampu membawa kemajuan bermakna dalam pembangunan sukan di Sarawak. Saya berharap semangat kerjasama ini dapat diteruskan sebagai persediaan menghadapi MSSM 2027, Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun 2027 dan persiapan jangka panjang ke arah SUKMA 2028,” katanya.
-
-Selain pencapaian berpasukan, dua pemain Sarawak turut menerima anugerah individu apabila Abang Qays Qarin Abang Daizurif dinobatkan sebagai Pembaling Terbaik Lelaki Bawah 16 Tahun, manakala Muhammad Aiman Mohammad Rizal menerima anugerah Pemukul Terbaik Lelaki Bawah 16 Tahun.
-
-Pasukan itu dibimbing Aaron bersama Coach Florante Acuna, Jurulatih Sofbol Elit Majlis Sukan Negeri Sarawak, dan Cikgu Awang Syazwan, Ketua Jurulatih SMK Agama Miri.
-
-Kejayaan itu turut mendapat sokongan Jabatan Pendidikan Negeri Sarawak dan Pejabat Pendidikan Daerah Miri yang membantu urusan pelepasan pelajar, selain bantuan kewangan Sarawak Sports Corporation bagi tiket penerbangan serta sumbangan ibu bapa dan komuniti. – TVS
-
-> 原文出處：[Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS](https://www.tvsarawak.my/2026/12/10/sofbol-b-16-sarawak-cipta-sejarah-raih-perak-kebangsaan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Nicholas Kudi pemimpin pelapis berpotensi - TVS
 
 *2026-12-10*
@@ -299,3 +223,67 @@ Pada PRU DUN Sarawak ke-13, Nicholas berdepan saingan dua penjuru dengan calon P
 Untuk rekod, Nicholas memenangi kerusi DUN Baleh pada PRU DUN Sarawak ke-12 dengan memperoleh 3,541 undi dan majoriti 1,909 undi. TVS
 
 > 原文出處：[Nicholas Kudi pemimpin pelapis berpotensi - TVS](https://www.tvsarawak.my/2026/12/10/nicholas-kudi-pemimpin-pelapis-berpotensi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## GIATMARA Limbang bakal perkenal kursus baharu bidang minyak dan gas - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX1-ZAHID-GIATMARA-LIMBANG-20261210-YAZID.png&q=75)
+
+LIMBANG, 10 Dis: GIATMARA Limbang bakal memperkenalkan kursus baharu dalam bidang minyak dan gas (oil and gas) bagi memperluas peluang latihan kemahiran serta kebolehpasaran tenaga kerja tempatan, khususnya di kawasan Limbang dan Lawas.
+
+Timbalan Perdana Menteri, Datuk Seri Dr Ahmad Zahid Hamidi berkata, perkara itu akan dipertimbangkan susulan permintaan masyarakat setempat yang menunjukkan minat untuk mengikuti latihan dalam bidang berkenaan.
+
+“Walaupun di Bintulu, GIATMARA mempunyai seramai 684 pelajar yang tertumpu dalam bidang oil and gas, dan 100 peratus merupakan anak Sarawak, tetapi demi kepentingan masyarakat Limbang dan Lawas, insya-Allah kita akan adakan juga kursus oil and gas di sini,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Perasmian Kampus Baharu GIATMARA Limbang, di sini, hari ini.
+
+Menurut beliau, GIATMARA Limbang ketika ini menawarkan dua kursus iaitu penyaman udara dan kimpalan, namun penambahan bidang baharu itu akan diteliti berdasarkan keperluan serta kesediaan kemudahan latihan.
+
+Beliau turut meminta pihak pengurusan GIATMARA mempercepatkan usaha menyediakan kemudahan yang diperlukan bagi membolehkan kursus berkenaan dilaksanakan.
+
+Ahmad Zahid berkata, peluasan bidang latihan itu selari dengan usaha kerajaan memperkukuh Pendidikan dan Latihan Teknikal dan Vokasional (TVET) bagi memenuhi keperluan industri serta meningkatkan peluang pekerjaan dalam kalangan belia.
+
+Katanya, kadar kebolehpasaran graduan institusi TVET di bawah MARA kini mencecah 99.7 peratus, sekali gus membuktikan latihan kemahiran mampu membuka laluan kepada pekerjaan berpendapatan tinggi.
+
+Beliau berkata, kerjasama strategik antara institusi TVET dan pihak industri turut membolehkan graduan memperoleh gaji permulaan premium sekitar RM3,000 sebulan, melebihi kadar gaji minimum yang ditetapkan kerajaan.
+
+Dalam pada itu, beliau menyifatkan TVET kini bukan lagi pilihan kedua, sebaliknya semakin menjadi pilihan utama lepasan Sijil Pelajaran Malaysia (SPM) yang ingin membina kerjaya dalam bidang teknikal dan profesional.
+
+Beliau berharap peluasan kursus kemahiran di GIATMARA Sarawak dapat terus diperkasakan melalui kerjasama erat kerajaan Persekutuan dan kerajaan negeri, bagi memastikan keperluan tenaga kerja industri dapat dipenuhi. – TVS
+
+> 原文出處：[GIATMARA Limbang bakal perkenal kursus baharu bidang minyak dan gas - TVS](https://www.tvsarawak.my/2026/12/10/giatmara-limbang-bakal-perkenal-kursus-baharu-bidang-minyak-dan-gas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Penilaian manifesto penting tentukan hala tuju Batang Ai - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-21.06.34.jpeg&q=75)
+
+LUBOK ANTU, 10 Dis: Pengundi di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai diseru menilai perancangan pembangunan, manifesto serta hala tuju masa depan kawasan itu sebelum membuat keputusan pada hari pengundian.
+
+Calon Gabungan Parti Sarawak (GPS) bagi DUN N.34 Batang Ai, Datuk Dr Malcolm Mussen Lamoh berkata, pengundi perlu membuat penilaian berdasarkan perancangan pembangunan yang dibentangkan, termasuk kesesuaiannya dengan aspirasi Strategi Pembangunan Pasca COVID-19 Sarawak 2030 (PCDS 2030).
+
+“Saya percaya penduduk Batang Ai sedar akan tanggungjawab mereka sebagai pengundi dan bijak membuat pilihan berdasarkan strategi pembangunan, hala tuju PCDS 2030, perancangan serta manifesto yang dibentangkan. Mereka perlu menilai setiap tawaran sebelum menentukan pilihan masing-masing.
+
+“Selain itu, saya juga berharap golongan belia terus memberikan sokongan. Menerusi program santai seperti ini, mereka berpeluang berinteraksi secara lebih dekat dengan saya, sekali gus menyampaikan pandangan dan harapan mereka terhadap pembangunan Batang Ai,” katanya.
+
+Beliau berkata demikian ketika ditemui pada Program Santai Belia Batang Ai, hari ini. Katanya, program seperti ini diharap dapat menjadi platform berterusan untuk memperkukuh hubungan, memperluas jaringan belia serta menggalakkan penyertaan aktif generasi muda dalam pembangunan masyarakat Batang Ai.
+
+Dalam konteks pembangunan Batang Ai katanya, golongan belia memainkan peranan penting sebagai penggerak masyarakat, khususnya dalam bidang pendidikan, sukan, keusahawanan, ekonomi, teknologi, kebudayaan dan aktiviti kesukarelawanan.
+
+Dalam pada itu, Malcolm berkata pendekatan kempen kali ini turut diperkemas menerusi pembahagian pasukan mengikut kawasan Pusat Daerah Mengundi (PDM) bagi memastikan penyampaian maklumat kepada penduduk rumah panjang lebih tersusun.
+
+“Setiap pasukan kempen diberi tumpuan kepada kawasan PDM masing-masing yang melibatkan sekitar tujuh hingga 10 buah rumah panjang.
+
+“Pendekatan ini dapat mengelakkan pertindihan kawasan kempen, sekali gus menjadikan gerak kerja lebih efisien dan efektif,” katanya.
+
+Beliau berkata pendekatan berkenaan membolehkan pasukan kempen mendekati penduduk dalam kawasan masing-masing tanpa perlu bergerak terlalu jauh, selain memudahkan penyampaian maklumat berkaitan parti dan manifesto kepada pengundi.
+
+Malcolm turut berharap pengundi, khususnya golongan belia di Batang Ai, dapat memainkan peranan dalam proses demokrasi dengan menilai tawaran pembangunan serta hala tuju yang dibentangkan oleh setiap calon. – TVS
+
+> 原文出處：[Penilaian manifesto penting tentukan hala tuju Batang Ai - TVS](https://www.tvsarawak.my/2026/12/10/penilaian-manifesto-penting-tentukan-hala-tuju-batang-ai/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -40,8 +40,6 @@
 
 瑞士央行此次决定维持利率不变并不令人意外。此前，接受瑞士AWP财经通讯社调查的绝大多数经济学家都预计央行会作出这一决定。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
-
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 ![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
@@ -75,8 +73,6 @@ HUGme旨在帮助遏制网络虚假信息以及社交媒体上色情内容的传
 这款聊天机器人会根据用户的年龄提供相应的信息，支持法语、英语、德语和意大利语。年轻人可以随时向它提问，并立即获得可靠、保密的答复，解答他们最常见的疑问。
 
 HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健康问题等多个主题。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 ![符合JTI标准](https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75)
 
@@ -772,6 +768,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 缅甸长期以来毒品交易猖獗，但分析人士指出，该国2021年爆发内战造成法治不彰，助长从毒品到网路诈骗等有利可图的黑市活动。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 联合国毒品和犯罪问题办公室（UNODC）公布最新的缅甸鸦片年度调查报告显示，缅甸2026年罂粟种植面积估达5万8100公顷，较前一年增加9%，延续「自2021年开始的整体上升趋势」。
 
 UNODC东南亚及太平洋地区代表项志（Delphine Schantz）表示：「缅甸的鸦片罂粟种植面积已攀升至20多年来最高水准。」
@@ -872,6 +870,8 @@ AI当道 马克宏：相关应用开启战争新时代
 
 北韩昨天向东岸外海发射多枚短程弹道飞弹，违反联合国安理会（UN General Assembly）禁止平壤发展弹道飞弹及核武计画的决议。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 平壤因核武与弹道飞弹计画长期遭受联合国制裁，但仍将拥核地位与核武政策写入宪法，并宣称其核武库是永久且不可逆转。
 
 南韩国防部发布声明说，美韩代表于7、8日举行第7轮「核磋商小组」（Nuclear Consultative Group）会议，与会者包括负责国家安全、外交、情报及军事事务的官员。随着北韩持续提升核武与飞弹能力，南韩与美国重申将加强核吓阻承诺。
@@ -931,6 +931,8 @@ AI当道 马克宏：相关应用开启战争新时代
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天达成协议，敲定数位欧元法制架构，以推动数位欧元。欧盟认为，此举有助降低对美国支付系统的依赖。
 
 欧盟成员国与欧洲议会（European Parliament）历经数小时谈判后，就数位欧元法制架构达成协议。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 欧盟认为，数位欧元有助降低对Visa、万事达卡（Mastercard），以及苹果支付（Apple Pay）、Google Pay等美国支付系统的依赖。
 
@@ -1149,6 +1151,8 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 （法新社雪梨10日综合外电报导）法新社报导，澳洲政府文件显示，中国今年7月向南太平洋发射长程飞弹时，澳洲怀疑中方在测试大规模毁灭性武器的投送系统。
 
 中国今年7月6日在几乎未事先预警的情况下，向太平洋发射一枚未搭载实弹弹头的洲际弹道飞弹，是中国40多年来第2度在国际水域上空试射这类武器；这枚可搭载核弹头、装有模拟弹头的飞弹由一艘中国潜舰发射，时间就在澳洲与斐济签署具里程碑意义的安全条约约90分钟后。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 一份解密文件显示，协议宣布后不久，中国外交官便通知澳洲外交部，即将进行一场训练演习；不到两小时后，飞弹落入吐瓦鲁与诺鲁附近的国际水域。
 
@@ -1369,6 +1373,8 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 （法新社纽约9日电） 已故英国黛安娜王妃（Princess Diana）在时任王储查尔斯公开承认外遇当晚所穿的知名「复仇洋装」，今天在纽约拍卖会上以破纪录的720万美元（约新台币2亿3400万元）高价成交。
 
 这件大胆的露肩礼服是黛安娜1994年在伦敦出席一场晚宴时所穿，当天她的丈夫、现任英国国王查尔斯三世（King Charles III）在电视专访中坦承对婚姻不忠。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 苏富比（Sotheby’s）拍卖行表示，这笔包含580万美元落槌价与相关手续费在内的最终成交价，远高于原先预估的15万至30万美元，并创下全球任何时尚服饰的拍卖最高价纪录。
 

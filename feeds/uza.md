@@ -94,6 +94,18 @@
 
 
 ---
+## 美国调查局局长抵达莫斯科
+
+*2026-12-11*
+
+美国中央情报局局长卡什·帕特尔秘密访问了俄罗斯。联邦调查局局长在莫斯科停留了一天多。据媒体报道，他还与俄罗斯联邦安全局负责人举行了会晤。Euronews此前报道称，帕特尔否认了有关他可能访问俄罗斯的消息。
+
+![美国对俄罗斯国防部门的代表实施制裁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F03%2F15%2F09%2F37%2FEpDjKiHWOyLH5ouy0BVXW86pvUmm6j5s_low.JPG&q=75)
+
+> 原文出處：[美国调查局局长抵达莫斯科](https://uza.uz/cn/posts/post_957454)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
 ## 卡丁车世界杯将首次在塔什干举行
 
 *2026-12-11*
@@ -219,20 +231,6 @@
 ![数字操纵陷阱：如何防范虚假新闻？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F09%2F3de3f92f73bd9b01ec921e2a0d68e613_low.png&q=75)
 
 > 原文出處：[英国和法国的“大计划”被曝光了吗？](https://uza.uz/cn/posts/post_956184)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 国际象棋：阿弗鲁扎·哈姆达莫娃在世界锦标赛上以胜利开局
-
-*2026-12-10*
-
-在埃及首都开罗举行的7、9、11、13、15和17岁以下青少年及女子国际象棋快棋和超快棋FIDE世界锦标赛首日比赛已经结束。
-
-![国际象棋：阿夫鲁扎·哈姆达莫娃 (Afruza Hamdamova) 曾两度获得世界冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F09%2F13%2F08%2Fis4wZHhAUrpiBVGSGAgwFSY87z1yJIWP_low.jpg&q=75)
-
-国际象棋：阿夫鲁扎·哈姆达莫娃 (Afruza Hamdamova) 曾两度获得世界冠军
-
-> 原文出處：[国际象棋：阿弗鲁扎·哈姆达莫娃在世界锦标赛上以胜利开局](https://uza.uz/cn/posts/post_955917)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
@@ -416,13 +414,17 @@
 
 
 ---
-## 乌兹别克斯坦和世界足球中的重要事件
+## 乌兹别克斯坦共和国人口统计指标（数据）
 
-*2026-11-19*
+*2026-01-28*
 
-![足球界新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75)
+根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-> 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+![乌兹别克斯坦国内生产总值达到1072.7万亿苏姆](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75)
+
+乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
+
+> 原文出處：[乌兹别克斯坦共和国人口统计指标（数据）](https://uza.uz/cn/posts/_812312)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---

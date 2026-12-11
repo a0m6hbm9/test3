@@ -1,3 +1,43 @@
+## Farm minister Amran chosen as Indonesia vice-president
+
+*2026-12-11*
+
+Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Fri...
+
+Farm minister Amran chosen as Indonesia vice-president
+
+2026-12-11 HKT 21:23
+
+![Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881196_1_20261211173737.jpg&q=75)
+
+Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters
+
+Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting public support for the government and investigations into an alleged treason plot. Lawmakers chose Agriculture Minister Andi Amran Sulaiman between two candidates nominated by the president himself, whose term since 2024 has been marked by societal grumbling and widespread protests over the economy, graft and deadly wildfires. The former vice president, Gibran Rakabuming Raka, was forced to resign last month following a scandal over his high school diploma. Lower house speaker Ahmad Muzani announced to the chamber that "Andi Amran Sulaiman has been appointed by consensus as vice president of Indonesia for the remainder of the 2026-2029 term." Amran promised in a speech to the legislature "to be of service to others, to do my work to the best of my ability and to live up to every responsibility entrusted to me". The 58-year-old, who is not a member of any political party, pipped longtime Prabowo loyalist Sugiono, a former foreign minister who was moved in October to the human development and culture portfolio. Gibran, the former vice president, is the son of former president Joko Widodo, popularly known as Jokowi – a former political rival whose support was seen as crucial to Prabowo's 2024 election victory. The vice president's departure came days after the arrest of Prabowo's chief of staff Listyo Sigit Prabowo – a former national police chief seen as close to Jokowi – on treason and illegal wiretapping charges, adding to the president's mounting woes. Prabowo claimed Listyo "wanted to kill me". Gibran's resignation sparked speculation of a possible rift between Prabowo and Jokowi, the two strongmen of Indonesian politics. Arya Fernandes of the Centre for Strategic and International Studies think tank said Amran's appointment could help bring some stability. "The vice president is crucial to prevent a power vacuum and assist the president in running the government," he said. Amran was an agribusiness entrepreneur before serving as agriculture minister under Jokowi between 2014 and 2019. He returned to the post following a corruption scandal involving his successor, and kept his job when Prabowo came to power in 2024. With a doctorate in agricultural science and several patents to his name, Amran headed the Tiran Group mining, energy and trading conglomerate before becoming the "wealthiest minister" in cabinet, according to a government resume of his career. "With his professional background and service as agriculture minister, he can help Prabowo achieve the food self-sufficiency programme and manage national strategic programmes," Arya said. "He can take policy initiatives without relying heavily on Prabowo's decisions." (AFP)
+
+Edited by Edmond Fong
+
+> 原文出處：[Farm minister Amran chosen as Indonesia vice-president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Evening News on TV32 - Dec 11
+
+*2026-12-11*
+
+Top stories for Friday, Dec 11, 2026 &l...
+
+Evening News on TV32 - Dec 11
+
+2026-12-11 HKT 20:34
+
+- 14 people are arrested in connection with construction defects at Tung Chung West MTR station. - China confirms President Xi Jinping's attendance at the G20 summit in Miami next week. - Gadi Eisenkot has been sworn in as Israel's new prime minister.
+
+Top stories for Friday, Dec 11, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 11](https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Punch, a Japan zoo crowd favourite, dies
 
 *2026-12-11*
@@ -2003,41 +2043,3 @@ Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the Internati
 Edited by Edmond Fong
 
 > 原文出處：[IOMed hailed for rapid progress in first year](https://news.rthk.hk/rthk/en/component/k2/1880713-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Growing IOMed membership 'shows interest in mediation'
-
-*2026-12-08*
-
-Growing IOMed membership 'shows interest in mediation'
-
-2026-12-08 HKT 12:14
-
-The membership of the International Organization for Mediation (IOMed) has grown to 51 signatory and acceding states as well as 21 contracting states, its secretary-general Teresa Cheng said on Tuesday . She made the remarks at the inaugural IOMed Forum, which gathered more than 750 participants including representatives of the organisation's member states, government officials, business leaders, mediators, legal professionals and scholars from around the world. "This growth in the international family from 37 signatory states and with eight contracting states on the day of our inauguration in October 2025 illustrates the interest in the work of the IOMed, the reliance and trust on mediation, and of course instils confidence in our work," Cheng said. Cases that have been referred to IOMed for resolution or been resolved, she added, have reached double-digit numbers so far. These included a maritime charter dispute between parties from China and Singapore and a construction dispute involving a major infrastructure project in Malaysia. Both cases were concluded after a one-day mediation session, Cheng said. She said that the organisation, which aims to enhance the development of a global mediation ecosystem, also focused on raising awareness of mediation and offering training this year. Six training activities were conducted for state-to-state and international investment mediation at its headquarters in Wan Chai. Cheng added that the body had carried out extensive outreach over the past year to build connections and partnerships with governments, international organisations, businesses, academics and practitioners, to promoting cooperation and strengthening its international presence. She said key efforts in the promotion of mediation in 2027 would include regional visits, the completion of an initial curriculum for formalised and systematic training by IOMed, as well as the establishment of an online platform for mediation. She also vowed to reinforce the organisation’s internal governance, improve its digitalisation capabilities and strengthen its human resources.
-
-Edited by Edmond Fong
-
-> 原文出處：[Growing IOMed membership 'shows interest in mediation'](https://news.rthk.hk/rthk/en/component/k2/1880707-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## China Nov exports up 30.2pc, imports surge 41.8pc
-
-*2026-12-08*
-
-China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic...
-
-China Nov exports up 30.2pc, imports surge 41.8pc
-
-2026-12-08 HKT 12:04
-
-![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_20261208113551.jpg&q=75)
-
-The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters
-
-China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth. Exports rose 30.2 percent in November from a year earlier, customs data showed on Tuesday, roughly in line with a poll forecast for a 30.5 percent increase, though slowing from October's 35.2 percent surge. Imports rose 41.8 percent on year, surpassing the forecast for 40 percent growth and a 41.6 percent expansion the previous month. Strong exports, fuelled by the global AI boom, have helped boost the world's second-largest economy. For the first 11 months of the year, total imports and exports grew 20.8 percent year on year to 49.8 trillion yuan, accelerating from 20 percent in the first 10 months, according to the General Administration of Customs. Imports surged 24.6 percent whereas exports rose 18.1 percent during the January-November period. China's full-year trade surplus for 2026 is on track to surpass last year's record of US$1.19 trillion. The gap was US$117.54 billion in November, widening from US$105.28 billion the previous month. Supported by strong exports, China's economy is on track to meet the government's 4.5 to 5 percent growth target this year, despite weak consumption and a property downturn. Analysts expect exports to remain resilient in the near term, but say this year's pace of growth is unlikely to be sustained over the longer run. They cited challenges such as AI-linked industries outperforming more traditional sectors grappling with weak demand and squeezed profits, as well as friction with trading partners and uncertainty over the AI investment cycle posing risks to export growth. A US-China trade truce that has kept tariffs within agreed limits and maintained flows of Chinese critical minerals is due to expire on January 10. Its extension is expected to feature in talks between President Xi Jinping and US President Donald Trump at an anticipated summit in Miami this month. Investors are also watching China's annual Central Economic Work Conference, typically held in December, for clues on policy priorities and growth support measures for 2027. (Reuters/Xinhua)
-
-Edited by Edmond Fong
-
-> 原文出處：[China Nov exports up 30.2pc, imports surge 41.8pc](https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
