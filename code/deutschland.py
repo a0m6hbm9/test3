@@ -207,7 +207,6 @@ def atomic_write(path, text):
     atomic_write_text(path, text)
 
 
-STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
 
 
 SITEMAP_URLS = ['https://www.deutschland.de/sitemap.xml?page=1', 'https://www.deutschland.de/sitemap.xml?page=2', 'https://www.deutschland.de/sitemap.xml?page=3']

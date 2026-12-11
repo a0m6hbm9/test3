@@ -390,6 +390,21 @@ class HttpClientTests(unittest.TestCase):
             self.assertIsNotNone(client)
 
 
+class EngineStateTests(unittest.TestCase):
+    def test_state_roundtrip(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as d:
+            ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="",
+                              license="", state_db=os.path.join(d, "s.sqlite3"))
+            _engine.state_mark_processed(ctx, [("https://e.com/1", "標題")])
+            self.assertEqual(_engine.state_load_seen(ctx), {"https://e.com/1"})
+
+
 class AltTextTests(unittest.TestCase):
     def test_clean_article_html_never_invents_alt(self):
         out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')

@@ -599,7 +599,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
                             try:
                                 resp = await client.head(
                                     original, timeout=15, follow_redirects=True,
-                                    headers={"User-Agent": USER_AGENTS[attempt % len(USER_AGENTS)]},
+                                    headers={"User-Agent": ctx.user_agents[attempt % len(ctx.user_agents)]},
                                 )
                                 if resp.status_code == 404:
                                     dead = True
@@ -804,6 +804,9 @@ def build_markdown(ctx, items, hd=False):
         lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + ctx.license)
         lines.append("")
     return "\n".join(lines)
+
+
+STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
 
 
 def state_load_seen(ctx):

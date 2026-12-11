@@ -206,7 +206,6 @@ def atomic_write(path, text):
     atomic_write_text(path, text)
 
 
-STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
 
 
 LIST_URLS = ['https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=issues', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=northkorea', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=business', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=culture', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=lifestyle', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=history', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=people', 'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=travel']

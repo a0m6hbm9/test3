@@ -206,7 +206,6 @@ def atomic_write(path, text):
     atomic_write_text(path, text)
 
 
-STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
 
 
 LIST_URLS = ['https://www.8world.com/singapore', 'https://www.8world.com/world', 'https://www.8world.com/malaysia', 'https://www.8world.com/asia', 'https://www.8world.com/china', 'https://www.8world.com/business', 'https://www.8world.com/sports', 'https://www.8world.com/lifestyle', 'https://www.8world.com/entertainment']

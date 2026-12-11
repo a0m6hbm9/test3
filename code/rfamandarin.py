@@ -206,7 +206,6 @@ def atomic_write(path, text):
     atomic_write_text(path, text)
 
 
-STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
 
 
 LIST_URLS = ['https://www.rfa.org/mandarin/', 'https://www.rfa.org/mandarin/yataibaodao', 'https://www.rfa.org/mandarin/xinwenkuaixun', 'https://www.rfa.org/mandarin/zhengzhi', 'https://www.rfa.org/mandarin/guoji', 'https://www.rfa.org/mandarin/shehui', 'https://www.rfa.org/mandarin/wenhua', 'https://www.rfa.org/mandarin/shangye/jingji', 'https://www.rfa.org/mandarin/shishi-hecha', 'https://www.rfa.org/mandarin/guandian/pinglun']
