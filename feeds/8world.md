@@ -1,3 +1,43 @@
+## M痘病例上周激增14起 全年累计病例增至76起
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3DYtJp3qv6&q=20)
+
+本地M痘病例上周突然激增14起，比去年同期出现的一起病例明显增多。
+
+全年累计病例因此增至76起，与去年同期累计21起相比，增加超过两倍。
+
+根据世卫网站，M痘主要通过人与人之间的长时间亲密接触传播，常见症状包括皮疹或粘膜病变。
+
+Mpox cases jump by 14 last week, bringing yearly total to 76
+
+Local mpox cases suddenly surged by 14 last week, significantly higher than the single case recorded in the same period last year.
+
+This brought the cumulative total for the year to 76, more than double the 21 cases recorded over the same period last year.
+
+According to the WHO website, mpox is mainly spread through prolonged close contact between people, and common symptoms include a rash or mucosal lesions.
+
+本地M痘病例上周突然激增14起，全年累计病例因此增至76起，与去年同期累计21起相比，增加超过两倍。
+
+传染病管理局昨天（10日）发布的每周传染病数据显示，本地在11月29日至12月5日之间，新增了14起M痘病例，比去年同期出现的一起病例明显增多。
+
+传染病管理局并没透露，这些病患的详情，包括它们感染是哪类分支病例，以及是在哪里染病。《8视界新闻网》已向当局发出询问以了解更多详情。
+
+根据世界卫生组织的网站，M痘主要通过人与人之间的长时间亲密接触传播，而这包括肢体接触、嘴对嘴，或嘴对肌肤的接触。
+
+世卫也说，拥有多个性伴侣的人感染M痘的风险更高。
+
+M痘的常见症状包括皮疹或粘膜病变，并可能伴有发烧、头痛、肌肉酸痛、背痛、乏力和淋巴结肿大。
+
+Communicable Diseases Agency
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
+> 原文出處：[M痘病例上周激增14起 全年累计病例增至76起](https://www.8world.com/singapore/mpox-case-increase-3367531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 网红意外拍下鱼尾狮公园违规钓鱼画面 公用局：将加强巡逻执法
 
 *2026-12-11*
@@ -108,6 +148,8 @@ Formerly known as the Promax Awards, the GEMA Awards Global recognises outstandi
 
 Shophouses Through The Ages
 
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
 > 原文出處：[《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -131,6 +173,8 @@ Shophouses Through The Ages
 《8视界新闻网》 早前报道 ，陆交局在2024年12月宣布展开招标，在红山、加冷、市中心和武吉知马一带增建总长60公里的脚踏车道，工程预计2029年前逐步完成。
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
 
 > 原文出處：[中部地区将增建12公里脚踏车道 预计2030年完工](https://www.8world.com/singapore/lta-12km-new-cycling-paths-kallang-orchard-cbd-3367361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -163,6 +207,12 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 国家环境局（NEA） 较早前在下午2点46分发布大于预警，预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
 
 public utilities board
+
+![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
 
 > 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -252,6 +302,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
 
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
 > 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -259,8 +311,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 ## 陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
 
@@ -350,17 +400,39 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 
 ---
-## 应届毕业生投简历频碰壁 年轻求职者该如何突围？
+## 法国总理挺过首轮不信任动议表决 暂缓下台危机
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2Fistock-1287699401.jpg%3Fitok%3DwtTjcybx&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t085405z_1950055085_rc2r3pa71wad_rtrmadp_3_france-budget.jpg%3Fitok%3DKcXqCJdG&q=75)
 
-大学毕业前就开始找工作，投出多份简历却很少收到回复，问题究竟出在哪里？应届毕业生求职又该如何调整策略，找到满意的工作？ 亚洲新闻台CNA同人力部合作推出的的专题节目《Hire Me Maybe？》记录了两名应届毕业生寻找工作的过程，探讨年轻人如何在求职过程中调整心态，发掘就业机会。 南洋理工大学社会学系毕业生Priscilla Lee原本和朋友憧憬，工作下班后能相约在中央商业区用晚餐。她从去年底还在念大学时就开始求职，但大半年过去直到今年8月毕业后，她仍在各大求职平台寻找工作机会，迟迟没有着落。 她说，投出去的简历很少得到回复。眼看身边一些朋友陆续找到工作，她开始思考是否应该改变求职方式，最终决定向技能及人力发展局（Skills and Workforce Development Agency，简称SWDA）的高级职业导师Tony Ong求助。 Priscilla表示，她并不清楚问题究竟出在哪里，也不晓得为何一直都收不到任何公司的回复。职业导师因此建议她从雇主的角度换位思考，企业到底想要聘请什么样的人才。 Tony Ong说：“随着越来越多求职者利用人工智能修改简历，他们使用的措辞可能越来越相似，反而无法突出求职者的个人特色。” 除了改善简历，Priscilla也向一家培训和咨询公司的创办人Ratna Juita请教，探索自己的职业发展方向。Ratna Juita鼓励她，不必因为对未来感到迷茫而过度焦虑，可以通过尝试不同工作，逐步了解自己的兴趣和优势。
+法国总理勒科尔尼挺过国会首轮不信任动议表决，暂时化解下台危机。
 
-另一名应届毕业生是新加坡国立大学电脑科学系的Samuel Cheong。他通过人工智能学徒培训计划累积工作经验，有机会参与企业的人工智能项目，提出解决方案。 不过，由于所参与的培训计划即将结束，他也开始积极寻找全职工作，接受职业导师的指导。 人力资源顾问Maira Jamall指出，虽然Samuel的简历内容相当全面，但雇主更希望看到求职者过去取得的实际成果，以及能够为企业带来的价值。 她因此建议Samuel在选择工作时，除了考虑薪金，也关注职业发展前景，以及有关职位能否帮助他实现长远目标。 Samuel在听取意见后，改变原本广撒网的求职方式，针对不同职位调整简历，并更积极地参与招聘会和业界交流活动，争取直接同招聘主管接触的机会，僚机企业对人才的需求。 此外，他还利用技能及人力发展局推出的工具CareersFinder，根据自身所具备的技能和目标，配对合适的工作。 经过数月摸索，两名毕业生都逐渐改变了求职方式。Priscilla不再只是通过网上平台提交申请，而是更主动向雇主跟进申请进度，并向其他人了解不同的职业发展途径。她最终在大众传播领域找到了工作。 Samuel也成功获得人工智能领域的全职工作。他说：“现在回想起整个求职过程，我认为除了掌握专业技能，保持热忱和愿意学习的态度也非常重要。”
+反对派不满勒科尔尼动用宪法权力，未经国会表决就通过部分预算案。极左派提出的不信任动议仅获125票支持，远低于推翻政府所需的288票。
 
-> 原文出處：[应届毕业生投简历频碰壁 年轻求职者该如何突围？](https://www.8world.com/singapore/fresh-graduate-job-search-strategy-3367036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+社会党议员也提出另一项不信任动议，但外界普遍认为，同样难以获得足够支持。
+
+French PM survives no-confidence motions
+
+French Prime Minister Sébastien Lecornu survived two no-confidence votes after invoking constitutional powers to push through part of the 2027 social security budget without a parliamentary vote.
+
+The first motion, tabled by the far left, secured only 125 votes, far short of the 288 needed to topple the government.
+
+A separate motion filed by the Socialists also failed, receiving 172 votes, temporarily easing the threat to Lecornu's government.
+
+法国总理勒科尔尼（Sébastien Lecornu）挺过国会首轮不信任动议表决，暂时化解下台危机。
+
+这项动议是反对派不满他动用宪法权力，未经国会表决就通过部分预算案而提出的。
+
+《法新社》报道，这项由极左派提出的不信任动议有125名议员支持，远低于推翻政府所需的288票，因此动议没有获得通过。
+
+除了极左派，社会党议员也针对勒科尔尼的做法提出另一项不信任动议。不过，外界普遍认为，这项动议同样无法获得足够支持。
+
+no-confidence motion
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
+> 原文出處：[法国总理挺过首轮不信任动议表决 暂缓下台危机](https://www.8world.com/world/french-pm-survives-no-confidence-motions-3367536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -428,8 +500,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
-
 网红日本猕猴 Punch。（图：路透社）
 
 曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
@@ -466,7 +536,7 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
 
-![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -568,6 +638,10 @@ Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streetin
 
 他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
 
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+
 > 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -597,6 +671,8 @@ The protest is set to take place at a location that previously hosted large demo
 这次示威的地点，也曾举行大规模反对内坦亚胡的抗议活动。
 
 anti government protest
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -690,6 +766,10 @@ Chinese chef subway murder
 
 ![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
 
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+
 > 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -762,31 +842,11 @@ The International Monetary Fund has approved US$100.5 million in emergency aid f
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
 
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国众议院否决关键动议 国防授权法案闯关受阻
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fistock-2214555278.jpg%3Fitok%3D1WGXUsno&q=75)
-
-美国众议院否决关键程序性动议，使1万1500亿美元年度《国防授权法案》闯关受阻。
-
-14名共和党议员倒戈；民主党反对庞大开支及未限制对伊朗进攻性军事行动资金。
-
-若年底前无法通过，国会连续65年通过该法案的纪录将中断，多项国防政策须留待新一届国会处理。
-
-US House rejects key motion, stalling National Defense Authorisation Bill
-
-The US House of Representatives rejected a key procedural motion, blocking progress on the annual US$1.15 trillion National Defense Authorisation Bill. Fourteen Republican lawmakers broke ranks, while Democrats opposed the massive spending and the absence of limits on funding for offensive military action against Iran. If the Bill cannot be passed by year-end, Parliament's 65-year record of passing it without interruption will be broken, and a number of defence policies will have to be left to the next Parliament to handle.
-
-美国众议院否决一项关键程序性动议，使总值1万1500亿美元的年度《国防授权法案》在国会闯关受阻。美国国会连续65年通过这项法案的纪录可能因此中断。《法新社》报道，众议院以224票反对、197票赞成，否决允许国会就法案展开辩论的程序性动议。14名共和党议员倒戈，同民主党议员一道投下反对票。民主党议员不满法案涉及的庞大开支，也反对法案没有限制用于对伊朗展开进攻性军事行动的资金。这份4000多页的法案涵盖提高军人薪资、推出新武器研发项目，以及进一步收紧对中国出口先进晶片的管制措施。参众两院的共和党议员连日来就不同版本的法案展开磋商。不过，参众两院必须就同一版本的法案达成一致，才能提交给总统特朗普签署。如果法案无法在今年底前获通过，将打破美国国会自1961年以来每年通过《国防授权法案》的纪录，多项重大国防政策也将留待明年1月由民主党掌控的新一届国会处理。
-
-National Defense Authorization Act
-
-> 原文出處：[美国众议院否决关键动议 国防授权法案闯关受阻](https://www.8world.com/world/us-house-fails-to-advance-ndaa-3366866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -809,6 +869,8 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -837,6 +899,8 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -870,6 +934,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -884,6 +950,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -895,6 +963,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -932,6 +1002,10 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -967,6 +1041,10 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
 UEFA Champions League
+
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1006,6 +1084,8 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
+陆路交通管理局将加大执法力度 取缔重型车辆超载
+
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1017,6 +1097,8 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1050,6 +1132,10 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
+M痘病例上周激增14起 全年累计病例增至76起
+
+![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1065,6 +1151,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
+
+陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 

@@ -1,3 +1,13 @@
+## DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases
+
+*2026-12-11*
+
+The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.
+
+> 原文出處：[DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## India news: New H-1B visa salary requirements could hit Indian workers
 
 *2026-12-11*
@@ -985,13 +995,3 @@ Two injections a year can now protect people from HIV. But the same drug can't r
 When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.
 
 > 原文出處：[How East Germany turbocharged Vietnam's coffee industry](https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Wars, climate crisis, energy insecurity fuel support for disruptive politics
-
-*2026-11-29*
-
-We live in an era of overlapping crises, from wars and inflation to climate change and energy shortages. Researchers say the resulting sense of powerlessness is driving support for more radical political change.
-
-> 原文出處：[Wars, climate crisis, energy insecurity fuel support for disruptive politics](https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

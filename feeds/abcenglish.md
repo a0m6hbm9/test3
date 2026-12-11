@@ -38,13 +38,13 @@ Mitchell Starc fires shots before play even starts, and Pat Cummins takes a worl
 
 
 ---
-## Indonesia elects Andi Amran Sulaiman as new vice-president
+## Indonesia elects new vice-president in a sign of reconfiguring power
 
 *2026-12-11*
 
-Parliament convened for a special session on Friday to elect a successor to former vice-president Gibran Rakabuming Raka, who resigned last month over his election credentials.
+Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies.
 
-> 原文出處：[Indonesia elects Andi Amran Sulaiman as new vice-president](https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Indonesia elects new vice-president in a sign of reconfiguring power](https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

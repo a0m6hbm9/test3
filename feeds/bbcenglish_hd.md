@@ -18,6 +18,16 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 
 
 ---
+## Car bomb rocks central Kyiv, killing four in apparent targeted attack
+
+*2026-12-11*
+
+Officials say the explosion in central Kyiv is being classed as a "terrorist act" and the circumstances are under investigation.
+
+> 原文出處：[Car bomb rocks central Kyiv, killing four in apparent targeted attack](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
 
 *2026-12-11*
@@ -48,36 +58,6 @@ Most athletes never develop the condition, but a theory is that people capable o
 
 
 ---
-## Drivers charged up to 12p more per litre for petrol in 'blackspots'
-
-*2026-12-11*
-
-The competition regulator said garages charged more in areas where there were fewer retailers competing.
-
-> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81
-
-*2026-12-10*
-
-US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
-
-> 原文出處：[Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## UK economy stalls in October but overall growth robust
-
-*2026-12-11*
-
-The economy failed to grow in October, which was weaker than analysts had expected.
-
-> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Scientists try to solve mystery of skeletons unearthed at Tower of London
 
 *2026-12-11*
@@ -85,6 +65,26 @@ The economy failed to grow in October, which was weaker than analysts had expect
 The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
 
 > 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fury v Joshua superfight sees all-night trains and extra police as city prepares
+
+*2026-12-11*
+
+Where can you watch the fight, will the bars be open, and will there be trains?
+
+> 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Drivers charged up to 12p more per litre for petrol in 'blackspots'
+
+*2026-12-11*
+
+The competition regulator said garages charged more in areas where there were fewer retailers competing.
+
+> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,13 +158,13 @@ Father Luke Dobson is at odds with his congregation over his participation in �
 
 
 ---
-## Should you always go to work socials?
+## From Christmas parties to leaving dos: Should you always go to work socials?
 
 *2026-12-11*
 
 Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.
 
-> 原文出處：[Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[From Christmas parties to leaving dos: Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,16 @@ Longridge High School in Preston paid "facilitators" linked to the Belief Coding
 
 
 ---
+## UK economy stalls in October but overall growth robust
+
+*2026-12-11*
+
+The economy failed to grow in October, which was weaker than analysts had expected.
+
+> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance
 
 *2026-12-11*
@@ -195,6 +205,16 @@ Longridge High School in Preston paid "facilitators" linked to the Belief Coding
 Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.
 
 > 原文出處：[GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance](https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81
+
+*2026-12-10*
+
+US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
+
+> 原文出處：[Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -218,16 +238,6 @@ The 67-year-old, who died on Thursday, was recovering from a stroke he had suffe
 
 
 ---
-## Fury v Joshua superfight sees all-night trains and extra police as city prepares
-
-*2026-12-11*
-
-Where can you watch the fight, will the bars be open, and will there be trains?
-
-> 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## More than £9bn lost to Covid fraud still to be recovered, MPs warn
 
 *2026-12-11*
@@ -235,16 +245,6 @@ Where can you watch the fight, will the bars be open, and will there be trains?
 MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
 
 > 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: Thomas Markle pleads not guilty at LA court
-
-*2026-12-11*
-
-The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images
-
-> 原文出處：[Watch: Thomas Markle pleads not guilty at LA court](https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -282,7 +282,7 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 *2026-12-11*
 
-What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.
+What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
 
 > 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -325,3 +325,13 @@ As Newcastle struggle to convert chances into wins, Nick Woltemade is making an 
 Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
 
 > 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## There is fire in my belly to get better - Kildunne
+
+*2026-12-11*
+
+Bristol full-back Ellie Kildunne says being dropped to England's bench has spurred her on to seek further improvement in her game.
+
+> 原文出處：[There is fire in my belly to get better - Kildunne](https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

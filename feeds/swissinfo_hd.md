@@ -1,10 +1,40 @@
+## 应美国引渡要求　厄瓜多逮捕涉训练中国空军前飞官
+
+*2026-12-11*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92526345.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿10日电） 美国司法部今天表示，前厄瓜多空军飞官库恩卡（Augusto Borys Reyes Cuenca）因未经授权，向中国军方飞行员提供战斗训练，已经遭到逮捕。
+
+法新社报导，库恩卡现年49岁，具有美国及厄瓜多双重国籍。美国司法部发表声明指出，基于美国提出的引渡要求，库恩卡已在厄瓜多遭到逮捕。
+
+库恩卡被控违反美国「武器出口管制法」（Arms Export Control Act，AECA），向中国提供国防相关服务。
+
+美国人不得在未取得国务院许可的情况下，向外国军方提供国防服务。
+
+根据美国司法部，库恩卡曾于1998年至2015年间在厄瓜多空军服役，退役时官拜少校。
+
+美国司法部表示，库恩卡2022年至2026年间向中国空军飞行员提供战斗训练，并招募其他西方飞行员前往中国。
+
+其中一名飞行员布朗（Gerald Brown）曾在美国空军服役24年，今年稍早遭到逮捕，同样被控违反「武器出口管制法」。
+
+美国司法部指出，库恩卡曾训练中国飞行员操作战斗机及运用作战战术。
+
+他若因为违反「武器出口管制法」被定罪，最高可被判处20年徒刑。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[应美国引渡要求　厄瓜多逮捕涉训练中国空军前飞官](https://www.swissinfo.ch/chi/%e5%ba%94%e7%be%8e%e5%9b%bd%e5%bc%95%e6%b8%a1%e8%a6%81%e6%b1%82%e3%80%80%e5%8e%84%e7%93%9c%e5%a4%9a%e9%80%ae%e6%8d%95%e6%b6%89%e8%ae%ad%e7%bb%83%e4%b8%ad%e5%9b%bd%e7%a9%ba%e5%86%9b%e5%89%8d%e9%a3%9e%e5%ae%98/92526358)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 英国10月经济意外零成长　人工智慧热潮助力恐消退
 
 *2026-12-11*
 
 英国10月经济意外零成长 人工智慧热潮助力恐消退
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525742.jpg%3Fver%3Da43d4a20&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525742.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伦敦11日电） 英国今天公布的官方数据显示，英国10月经济意外零成长，表现不如分析师预期的0.1%成长率，也不如9月的0.2%增幅。
 
@@ -26,7 +56,7 @@
 
 瑞士国家银行再次将 基准利率 维持在0%不变，并表示必要时将干预 外汇 市场。尽管中期通胀压力仅略有上升，但央行已注意到通胀势头开始扩大，因此小幅上调了未来三年的 通胀 预期。央行同时预计，瑞士今年经济增长1.7%，2027年增长1.5%。
 
-![瑞士央行维持零利率不变](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg%3Fver%3Dbc8e5776&q=75)
+![瑞士央行维持零利率不变](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg?w=1200&ssl=1&quality=75)
 
 12月10日，瑞士央行在季度货币政策评估中宣布，仍准备在“必要时”干预外汇市场。自9月上次货币政策会议以来，中期通胀压力仅略有上升。
 
@@ -58,7 +88,7 @@
 
 日内瓦大学医院推出 性健康 聊天机器人HUGme，面向年轻人提供快速、可靠且保密的咨询服务。该平台支持四种语言，并根据用户年龄提供有科学依据的信息，旨在应对网络性健康虚假信息、青少年 接触色情内容、性传播感染及 性暴力 等问题。
 
-![日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg%3Fver%3D3d0c906d&q=75)
+![日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg?w=1200&ssl=1&quality=75)
 
 该平台名为HUGme，以聊天机器人的形式提供服务，旨在快速解答用户的疑问，并提供有科学依据的信息。
 
@@ -88,7 +118,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525522.jpg%3Fver%3D95eef856&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525522.jpg?w=1200&ssl=1&quality=75)
 
 （法新社北京11日电） 中国外交部今天宣布，应美国总统川普（Donald Trump）邀请，中国国家主席习近平将赴美国迈阿密出席20国集团（G20）峰会。
 
@@ -108,7 +138,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525337.jpg%3Fver%3D007089dd&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525337.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
 
@@ -142,7 +172,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525351.jpg%3Fver%3D0513114f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525351.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷10日电） 以色列前参谋总长艾森科特（Gadi Eisenkot）今天推翻备受争议的总理尼坦雅胡（Benjamin Netanyahu），接任以色列总理，并矢言致力弥合国内分歧，同时修复因加萨战争及约旦河西岸屯垦者暴力事件而受损的国际形象。
 
@@ -178,7 +208,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525365.jpg%3Fver%3D6e132411&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525365.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
 
@@ -1475,51 +1505,3 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[法国明年总统大选决选投票日惹议　马克宏下令进行协商](https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e6%98%8e%e5%b9%b4%e6%80%bb%e7%bb%9f%e5%a4%a7%e9%80%89%e5%86%b3%e9%80%89%e6%8a%95%e7%a5%a8%e6%97%a5%e6%83%b9%e8%ae%ae%e3%80%80%e9%a9%ac%e5%85%8b%e5%ae%8f%e4%b8%8b%e4%bb%a4%e8%bf%9b%e8%a1%8c%e5%8d%8f%e5%95%86/92514331)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 南韩：北韩朝日本海发射多枚短程弹道飞弹
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512855.jpg%3Fver%3D896b45ad&q=75)
-
-（法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
-
-合同参谋本部指出，当地时间下午4时30分左右侦测到北韩从平壤一带发射飞弹，但未提供进一步细节。这些飞弹据报飞行逾800公里后落海。
-
-合同参谋本部在通报中指出：「南韩军方已经对可能发动进一步试射加强监视，并且维持全面戒备状态，同时与美国和日本共享相关情报。」
-
-一名军方官员表示：「北韩似乎试射了射程延长型的KN-23型飞弹。」
-
-美国总统川普多次表达希望与金正恩重新接触的意愿。这次最新试射则发生于金正恩上周对中国进行国是访问后。
-
-川普先前曾暗示，可能趁上个月在中国深圳举行亚太经济合作会议（APEC）高峰会之际与北韩领导人会面，但是平壤没有未回应这项对话提议。
-
-这次最新飞弹发射距离北韩11月4日从咸镜南道宣德一带试射多枚飞弹约一个月。
-
-平壤后来表示，当时试射新型防空飞弹系统，并以长程战略巡弋飞弹进行打击演练。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[南韩：北韩朝日本海发射多枚短程弹道飞弹](https://www.swissinfo.ch/chi/%e5%8d%97%e9%9f%a9%ef%bc%9a%e5%8c%97%e9%9f%a9%e6%9c%9d%e6%97%a5%e6%9c%ac%e6%b5%b7%e5%8f%91%e5%b0%84%e5%a4%9a%e6%9e%9a%e7%9f%ad%e7%a8%8b%e5%bc%b9%e9%81%93%e9%a3%9e%e5%bc%b9/92512868)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 北韩朝日本海发射不明飞行物　疑为弹道飞弹
-
-*2026-12-09*
-
-北韩朝日本海发射不明飞行物 疑为弹道飞弹
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512490.jpg%3Fver%3D80f499cc&q=75)
-
-（法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
-
-南韩合同参谋本部指出，这枚抛射体「朝东海（即日本海）方向发射」。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[北韩朝日本海发射不明飞行物　疑为弹道飞弹](https://www.swissinfo.ch/chi/%e5%8c%97%e9%9f%a9%e6%9c%9d%e6%97%a5%e6%9c%ac%e6%b5%b7%e5%8f%91%e5%b0%84%e4%b8%8d%e6%98%8e%e9%a3%9e%e8%a1%8c%e7%89%a9%e3%80%80%e7%96%91%e4%b8%ba%e5%bc%b9%e9%81%93%e9%a3%9e%e5%bc%b9/92512503)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

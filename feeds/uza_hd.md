@@ -82,6 +82,20 @@
 
 
 ---
+## 卡丁车世界杯将首次在塔什干举行
+
+*2026-12-11*
+
+在中国上海举行的国际汽车联合会（FIA）年度大会会议上，确认了2027年将举行的赛事日程。
+
+![塔什干将举办2025年国际马术联合会三项赛世界挑战赛](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F17%2F12%2F09%2Fphfip4L3oJjUhikdAvX7pEIKx6bjidCV_low.jpg&q=75)
+
+塔什干将举办2025年国际马术联合会三项赛世界挑战赛
+
+> 原文出處：[卡丁车世界杯将首次在塔什干举行](https://uza.uz/cn/posts/post_957325)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
 ## 欧洲持续增加军事开支
 
 *2026-12-11*
@@ -219,20 +233,6 @@
 ![默兹：美国没有理由对古巴进行军事干预](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F14%2F06%2Fyx8dxgoDABNQpqMp3NC3SKI1YsalKMEt_low.jpg&q=75)
 
 > 原文出處：[古巴警告了美国和加拿大](https://uza.uz/cn/posts/post_955871)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 美国国家航空航天局想证明太阳系中存在其他生命
-
-*2026-12-10*
-
-美国国家航空航天局官员贾里德·艾萨克曼表示，他不排除太阳系中除地球外还存在其他生命的可能性，并指出美国正在积极寻找此类迹象。
-
-![美国宇航局确认下一次前往国际空间站的飞行任务](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F12%2F19%2F03%2FRDifMFweiLD1zhMWKQN7db6DS0O2dbLP_low.jpg&q=75)
-
-美国宇航局确认下一次前往国际空间站的飞行任务
-
-> 原文出處：[美国国家航空航天局想证明太阳系中存在其他生命](https://uza.uz/cn/posts/post_955867)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
