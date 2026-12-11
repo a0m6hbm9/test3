@@ -2614,7 +2614,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 使用關鍵詞「Batı Şehir Park Sitesi」（巴蒂謝希爾公園 拆除）在Google搜尋，可見土耳其卡赫拉曼馬拉什市電視台「Aksu Haber」發佈於2023年10月的影片，顯示另一角度拍攝的相同拆除事件。 [11]
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F9.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F9.png&q=1)
 
 《法新社》（AFP）發佈事實查核報告，同樣指網傳片段實際顯示2023年土耳其一建築物的拆除現場。 [12]
 
@@ -2986,7 +2986,7 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=1)
 
 圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。
 
@@ -3094,7 +3094,7 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3---chenzifan56.png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=1)
 
 圖3-4：Threads用戶「chenzifan56」及Facebook用戶「王師」帖文截圖。
 
@@ -3112,7 +3112,7 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-8-------1.png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-9-------2.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-9-------2.png&q=1)
 
 圖8-9：X用戶「real1RmConserve」圖片及Threads用戶「jr.lliou」圖片局部，由Factcheck Lab剪裁。
 
@@ -3666,7 +3666,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1-1.png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-1.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-1.png&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3-1.png&q=75)
 
@@ -4392,7 +4392,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 3月27日Threads用戶「erin0720」發文宣稱卡斯提洛於2022年在政府的安置中心「被三名男子集體性侵」，並指三人為「外籍未成年移民」，因為未成年而「沒被判刑、沒被遣返」。帖文獲得3,230個讚好、238個留言及485次分享。 [5]
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Heavy-Weather-Fashion.png&q=20)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Heavy-Weather-Fashion.png&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-ppoq888.png&q=75)
 
@@ -5514,7 +5514,7 @@ Facebook用戶「Ng Hok Fai」、「Kok Keong Chong」和「全景」於2026年2
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1-1.png&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-1.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-1.png&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4-1.png&q=75)
 

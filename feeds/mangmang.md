@@ -2826,7 +2826,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=70)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25)
 
@@ -3632,7 +3632,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210T-1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbf28fee-d3d1-47b8-867e-062bc219fb6c_3150x3937.jpeg&q=20)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VmfZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5032009f-f21d-4256-92e5-10cc1ac67c8d_3150x3937.jpeg&q=25)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VmfZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5032009f-f21d-4256-92e5-10cc1ac67c8d_3150x3937.jpeg&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nyoL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8c8d9674-8653-47c9-8142-53ff0742a12e_3150x3937.jpeg&q=35)
 
@@ -3682,7 +3682,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21tmfL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fefe7df50-7e88-49fb-9327-1bac00dba2e3_1080x1350.jpeg&q=50)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yETS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=40)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yETS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=1)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215kPk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6b575d63-737f-470e-93e9-caf452fdac3a_1080x1350.jpeg&q=55)
 
@@ -5694,7 +5694,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 那时已经六十多岁的李昱函在人权律师的圈子里是一位备受尊敬的“老大姐”。照片里的她梳着松散的卷发，目光坚定地注视着前方，不羁而坚韧。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TMoA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc5f23d86-e0f4-4f9f-8a55-ae002627a029_1280x904.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TMoA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc5f23d86-e0f4-4f9f-8a55-ae002627a029_1280x904.jpeg&q=1)
 
 长春并不是她的目的地。几天以后，她重新启程，在到达位于该省西北部边境的白城后，把交通工具换成出租车，以避开庞大的数字监控系统。一旦她在网络上购买火车票，国保 1 将获知她的行程，并对她展开拦截和骚扰。
 
@@ -7420,7 +7420,11 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 *2023-03-01*
 
-![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QjyI%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5ef28610-13bd-4406-b00a-b5406821e766_4961x3543.jpeg&q=75)
+距2022年11月《莽莽》团队正式成立，至今已有两个月。在这短暂的历史瞬间里，我们经历了海外各地华人反对极权的抗争运动之兴起，也见证了国内白纸运动的“昙花一现”。如今抗争运动的潮水似乎渐渐退去，许多声音、图像、记忆与思想随着时间流逝，在审查中被抹去。但这并不意味着一切已经恢复平静，一切，也不可能再回到历史发生前的平静。在这人群散去的大地之下，还有滚烫的岩浆在暗自涌动。
+
+![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QjyI%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5ef28610-13bd-4406-b00a-b5406821e766_4961x3543.jpeg&q=75)
 
 距2022年11月《莽莽》团队正式成立，至今已有两个月。
 
@@ -7447,10 +7451,6 @@ Trigger Warning：文内提及精神疾病相关名词。
 “记录时代下的细枝末节”是我们创刊的初衷，也是本期内容设计的底色。正如罗新在《有所不为的反叛者》中写道：历史会影响我们的未来，但真正决定我们未来的，是我们的现实，是我们当前的立场、意志和选择，以及我们的行动。因此我们希望透过记录，与历史对话，与各地的人们一同沟通、一同展望。这一过程是动态的、开放的，眼前这本薄薄小书，也正邀请你的阅读和注解。终有一天，我们的期望也会有意义。
 
 如果我们不愿生活在谎言之中，那么打破这一状况的唯一方法就是“生活在真实中”。为了真实，我们或许会受到制度的打压，但我们将收获生为人的尊严与责任感。让我们一起来印证这许许多多的“真实”吧。去听他/她/TA人的心声，去看身边的社区和街道，去关注远方的人群，去感受公共生活并尊重自己这种感受，去记住那些被权力试图掩盖的事情，去夺回那被钳制的想象力和表达力。我们一起，便不会有恐惧再能把我们分开。“自由，你的旗帜虽破，但仍在雷雨中飘扬。”■
-
-By MANG MANG Editorial · Launched 3 years ago
-
-「高墙内外 野蛮生长」 莽莽是一家华语青年媒体，以青年视角书写多元的公共实践。我们在流动的世界里创造土壤，用文字抵抗冷漠，记录改变世界的火花。 ##欢迎订阅Newsletter(建议使用国外邮箱)##
 
 > 原文出處：[《莽莽》Vol.1 - 留白留自由 编辑手记](https://read.mangmang.run/p/2a0)｜授權：CC BY-NC-ND 2.0
 
@@ -7916,6 +7916,10 @@ MtF，跨性别女性（Male to Female）。
 
 *2024-04-07*
 
+今期《莽莽》与文宣平台“公民日报CitizensDaily”展开了一次对谈，互相给对方提出五个问题并进行作答。“公民日报”是媒体吗？又有怎样的运营策略？《莽莽》编辑平时都喜欢做些什么？理想的样子是怎样的？在流散时代之下，独立的资讯平台又该如何撬动审查的高墙？
+
+![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
+
 从李文亮去世后的“赛博移民”到联结四方的抗争平台，文宣平台“公民日报CitizensDaily”（又称文宣中国VOCN，以下简称“VOCN”）在白纸运动期间起到了极为关键的作用。和《莽莽》相似，公民日报的成员们也将记录当代、对抗遗忘作为组织愿景，在审查以外的空间竭尽发声。
 
 今期《莽莽》与公民日报展开了一次对谈，互相给对方提出五个问题并进行作答。“公民日报”是媒体吗？又有怎样的运营策略？《莽莽》编辑平时都喜欢做些什么？理想的样子是怎样的？在流散时代之下，独立的资讯平台又该如何撬动审查的高墙？
@@ -7944,7 +7948,7 @@ VOCN：引用巴勒斯坦裔知识分子萨义德的一句话：“对权势说�
 
 VOCN：各位编辑平时喜欢干什么？有什么爱好？
 
-avocado：~~怨声载道。~~丧的确是日常的底色，每日纠结、发牢骚、发疯，搁哪哪不舒服，不知是我太无能还是就对这个社会过敏。因为不舒服，所以会服用精神止痛药（刷短视频！奶头乐流量贡献有我一份！），所以会被迫思考自己为什么这么不舒服，所以不得不做出行动和保持发声。我想，把个人的怨言摆到台面上来讲就是让社会问题显现的过程。
+avocado： 怨声载道。 丧的确是日常的底色，每日纠结、发牢骚、发疯，搁哪哪不舒服，不知是我太无能还是就对这个社会过敏。因为不舒服，所以会服用精神止痛药（刷短视频！奶头乐流量贡献有我一份！），所以会被迫思考自己为什么这么不舒服，所以不得不做出行动和保持发声。我想，把个人的怨言摆到台面上来讲就是让社会问题显现的过程。
 
 川：去逛超市算是平时的一项生活爱好，喜欢看超市里各种食物。喜欢去有水的地方散步或者坐下聊天，特别喜欢沿着小溪小河一直走，蹲下观察澄清的河水，还有去山里徒步。
 
@@ -7982,11 +7986,7 @@ avocado：喜欢，在任何时候能让人笑出来永远是一件有力量的�
 
 三明治：我很喜欢一部日本电影是《笑之大学》，讲述二战时期一位日本喜剧作家和审查人员斗智斗勇，审查人员不断要求修改作品以契合审查要求，却逐渐被喜剧背后的幽默点子所打动，独自一人在冰冷无趣的办公室内放声大笑。搞笑和幽默是最好的解构力量，一切的高屋建瓴在发自内心的幽默面前都会崩塌。在我们熟悉的环境之下，幽默的素材往往来自于荒诞和矛盾，而在无穷的悲剧信息流之下，能够偶尔看到一则直击要害的幽默讽刺，许多时候真叫人拍手称快。█
 
-![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213SfH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd3d71064-14ef-48d5-8f85-916eb2497486_1200x400.jpeg&q=75)
-
-By MANG MANG Editorial · Launched 3 years ago
-
-「高墙内外 野蛮生长」 莽莽是一家华语青年媒体，以青年视角书写多元的公共实践。我们在流动的世界里创造土壤，用文字抵抗冷漠，记录改变世界的火花。 ##欢迎订阅Newsletter(建议使用国外邮箱)##
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213SfH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd3d71064-14ef-48d5-8f85-916eb2497486_1200x400.jpeg&q=75)
 
 > 原文出處：[莽莽 × VOCN：五问五答](https://read.mangmang.run/p/vocn)｜授權：CC BY-NC-ND 2.0
 
@@ -8386,9 +8386,11 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 *2024-11-13*
 
-本文字数约13400，阅读约需30分钟。
+2024年7月，独立运营30年的吉美坚赞民族职业学校宣布停办。这被誉为大藏区最好的藏语学府、私立福利学校就此画上句点。本文作者曾在这所学校担任网络技术员，经手许多数字档案，见证了拉加学校在这片土地上的创立、挣扎发展和最终被迫的落幕。如今已在海外的作者，听闻学校关停，但曾经的师友和藏人伙伴因审查机制无法传达悲痛的心情。作者动笔写下了这篇细致的回忆记述。
 
-作者 / 段荆棘
+![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
+
+本文字数约13400，阅读约需30分钟。
 
 2024年7月14日，青海省果洛州，拉加寺高僧、知名教育家吉美坚赞在朋友圈用藏汉双语发布公告宣布：由他创办的独立运营30年的吉美坚赞民族职业学校即将停办。该校长期免费对五省藏区农牧民招生，被誉为是大藏区最好的藏语学府之一。青藏高原上这所传奇一般的私立福利学校就此画下句点。公告强调停办并不是因为具体个人或任何机构的意志，而是依据是国家制定的职业学校标准和青海省委的相关文件精神。
 
@@ -8396,17 +8398,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 拉加镇是青海省果洛州在黄河边上的一个小镇，在这里拉加人只说“学校”就知道说的是那所学校，好像在拉加只有这一所学校似的。在拉加镇和学校之间，意为大鹏展翅的“阿尼群贡”山下，是天下黄河第一寺拉加寺。下文中我会用“拉加学校”来代指吉美坚赞民族职业学校。
 
-![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213IJJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49fb3fd1-4a90-4743-bdc1-aa19b50a4d47_1600x1066.jpeg&q=75)
-
-远处神山下的宗喀巴大佛和正在排练校庆的人们 / 作者供图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213IJJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49fb3fd1-4a90-4743-bdc1-aa19b50a4d47_1600x1066.jpeg&q=75)
 
 我在2018-2019年，在这所学校短暂地担任网络技术员，由于工作期间的耳濡目染，加上经手过许多数字档案，我见证了拉加学校在这片土地上的创立、挣扎发展和最终被迫的落幕，见证了这所学校的兴衰和悲欢。
 
 这所学校被称作是藏人的哈佛大学，它的被迫关停对整个藏地的意义重大。如今，身在海外的我听闻学校被迫关停的消息，看到朋友圈里的藏人伙伴们以泪洗面，却因为微信的审查机制，连用母语发表哀痛的机会都没有。我强烈地感到远方的学校和遥远的哭声牵动我心，都与我息息相关。身在海外的我决定把这一切都写下来。
 
-![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CHeJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
-
-雪后，我在拉加的黄河边 / 作者供图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CHeJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
 
 吉美坚赞（下称校长）是果洛当地一名僧人，他于1994年创立拉加学校，这是青海省第一所民办福利学校，也是当时藏地首屈一指的教育改革。
 
@@ -8424,9 +8422,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 我看到在一部讲述学校历史的纪录片里，储存了早期学校建筑木材的来源方式。学生分成三组：第一组从黄河上游伐木；第二组把原木冲进黄河，让其一路漂到拉加；第三组从学校边的黄河浅滩上的捞起木材，建成了学校早期的多个建筑。
 
-![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yI3D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
-
-学生正在打捞黄河中的木材用于建造学校校舍 / 纪录片《远行之路》
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yI3D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
 
 校长吉美坚赞是个教育家，也是一个企业家，最初学校得以维持独立办学，就是依靠他创办的“雪域珍宝”奶制品公司（下称奶酪厂）。奶酪厂最开始的技术是从两个欧洲人那里学过来的，做的乳制品也是出口外销的，乳制品可以帮助牧民获得收入，所得的盈利都给学校作开支，让学校免费给学生提供教育和食宿，给教职工发工资。那时我大学毕业后，才开始接触社会组织的运营，我惊叹于长年待在高原的校长，是在哪里学到并建立了这套非常前卫的“社会企业”的理念，用这样先进的模式来促进牧区的可持续发展呢？
 
@@ -8440,17 +8436,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 拉加学校是一所男校。在海拔近4000米的牧区，黄河上游的岸边草地上，除了有自由奔跑的兔子、土拨鼠、闲散的牧牛牧羊，还有学生成群成列的散开而坐，背诵每日学习的重点知识，每天傍晚清晨，朗朗的读书声在校园里传响，可谓是学校一景。另外，学生们不分僧俗，每天都有一对一或者一对多的辩论，他们手拿念珠，常常争得面红耳赤、口沫飞溅，我虽然听不懂，但也能感到他们年轻的活力和执着。
 
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219u6C%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
-
-草原上读书的学生们 / 藏地生态影像青年培训中心
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219u6C%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
 
 校长为学校命名为雪域知明院（意为雪域智慧宝洲）。学校的课余时间，除了每日的在室外的群体朗诵和辩经，还有每周固定时间举行的丰富多彩的活动，如藏汉英三语辩论会、演讲比赛、脑筋急转弯、诗歌朗诵会、绕口令、相声小品、历史问答、科技、法律常识问答比赛，甚至还有作文竞赛，藏语新语术语翻译比赛等等。几乎所有的活动都是由学生自己组织，由高年级学长传承给学弟经验。
 
 学校注重多语言教学，我还记得运动会校庆的时候台上的主持报幕有五种语言之多：安多藏语、拉萨藏语、康巴藏语、汉语和英语。藏地各个方言音之间可能会差距很大，一个安多人遇见拉萨人可能完全无法交流，甚至需要用普通话来沟通。而在过去，凡读过书的喇嘛则可以通过书面语交流，因为藏文的书写系统是被统一化的。在拉加学校，学生们不需要剃度出家，就可掌握这套书写系统和藏人知识分子通用的书面语。
 
-![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21V_Na%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F20de6cc2-d718-43a3-bdf9-48cebdf353d5_1096x731.jpeg&q=75)
-
-五个报幕员 五种语言 / 作者供图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21V_Na%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F20de6cc2-d718-43a3-bdf9-48cebdf353d5_1096x731.jpeg&q=75)
 
 在传统的藏区，女性接受教育的机会很有限，校长为了改变这种情况，从1997年就开始向当地教育部门申请建立一所女子学校，校长说：“女童的教育是母亲的教育，母亲的教育是人类的教育。”最终他通过各种渠道筹措资金，2005年在拉加神山下成立了草原女子学校，这是藏区第一所女子学校，学生也是来自各地牧民的孩子。校长认为，发展女校可以让女孩们自己独立办各样的活动，参与的机会不被男生抢走。
 
@@ -8458,17 +8450,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 和男校一样，女校的学生也有丰富的活动，包括学生之间基于每日校本课程的一对一辩论练习。“逻辑辩论不但有利于锻炼人的逻辑思维能力和表达能力，而且对青少年开发智力，强化记忆加深思考”，因此在逐渐的摸索中，校长将寺院传统因明逻辑辩论方式巧妙地结合到现代教学当中，用传统的辩经形式辩论现代化的知识。
 
-![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mTUS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc3f67db9-bb5d-4862-9d90-eecd924f4fde_400x300.jpeg&q=75)
-
-女校的学生在辩经 / 中国青年报
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mTUS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc3f67db9-bb5d-4862-9d90-eecd924f4fde_400x300.jpeg&q=75)
 
 学校的校本课程也是由学校老师跟据藏地自身的情况进行改编的，比如他们的英语课本就是一本用英文描绘高原牧区山川自然的“高原英语读本”，一个英语老师告诉我：“内地的教材不适用于我们，教会学生用外语表达我们的文化才是我们教育的目的。”这个学校的老师很多都是精通多种语言、学科背景多元的精英知识分子。在哲学课上，他们从藏族哲人班智达大师讲到黑格尔和尼采。在天文课上，他们谈论观星，并用藏历演算新年和雪顿节。在英语课上，在印度出生的老师用流利的英语为学生们朗诵英文诗歌，教授日常用英语进行会话。在计算机课上，老师教学生如何安装藏文输入法，把因为缺少语言包乱码的文件转成藏文。学生练习制作幻灯片和杂志排版，好像随时准备把所学技能用于实践。
 
 在我看来，学校的教育理念是一种全人教育（Holistic Education），试图把学生培养成熟练掌握母语的民族通才知识分子。每个高三毕业生都有一两个毕业作品在手，有乡志、家谱、寺院史的书，还有画作、诗集、论文、MV、纪录片、剧情短片这些作品，形成了一大批活跃的独立出版物和独立影像。有时候我觉得学生的文化生活丰富得如同大学，区别是学生做这些毕业作品的目的并不是要满足毕业条件，而是单纯对文化的探索和渴求。
 
-![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21huIW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9d4a62f-c1f8-4510-b793-8cd6e0e69117_949x633.png&q=75)
-
-在阿尼群贡神山下的女校 / 新浪图片
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21huIW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9d4a62f-c1f8-4510-b793-8cd6e0e69117_949x633.png&q=75)
 
 要说学校有什么我不能接受的教学方法，也许是严格的惩罚制度。我的前任老师告诉我有空一定要去体会一下学校的周会，不过要有心理准备，因为作为跨文化者我们可能会被吓到——大会上老师会拉出过去一周犯错的学生，当众扇学生巴掌。我还能想起来的严重犯错都是有关诚信的，如作弊和私藏手机。
 
@@ -8482,9 +8470,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 学校的教育改革是出于传统僧院教育世俗化现代化的努力，那么显然这种惩罚方式，是还尚未被他们考虑到需要被革新的部分。
 
-![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h3BH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9a8c416-3c39-4c65-8ccc-8573e26e3093_1096x821.jpeg&q=75)
-
-黄河边，全校大会 / 作者供图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h3BH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9a8c416-3c39-4c65-8ccc-8573e26e3093_1096x821.jpeg&q=75)
 
 我曾经问过在学校任教多年的汉人语文老师，这个学校和她以前任教的内地学校有什么不一样。她回答，学生对知识的渴望很高，和师生的关系更好。她用了“尊师重道”这个词，这让我觉得很遥远，好像是多年前在书上看到的词，而很少见到它在真实世界里是什么样子的。
 
@@ -8512,9 +8498,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 例如当我在学校时，学校的教室正前方就张贴着五星红旗，和从毛泽东到习近平的中国中央政府历届领导人的画像。没有人会真正谈论这些领导人，但这样的画像可以保护学校。学校里有大量的事都可以遵循这样的行事逻辑：没有必要的反对就不反对，可以做到的配合就尽量配合。
 
-![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMXw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faa283c16-91bc-4376-b1c8-33750ac2997f_810x609.png&q=75)
-
-世界地球日的教室 / 作者供图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMXw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faa283c16-91bc-4376-b1c8-33750ac2997f_810x609.png&q=75)
 
 与我接触的多是汉语较好的老师。有的老师并不排斥说自己是中国人，他们甚至认为自己可以同时是中国人、藏族人甚至是共产党员和佛教徒。我有时和老师们谈到藏语教育的危机，他们居然振振有词的说：“我们是五十六个民族的一员，我们就是中国人，我们说的藏话也是中国话。中国既然是一个多民族的国家，为什么不能让我们使用母语？”
 
@@ -8526,9 +8510,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 学校的食堂接受政府的伙食补助资金，在关校前的一段日子里，学校开始接受教育局的政府补贴和资助。没有办法，只要能让学校的课程保持独立，把藏文和民族文化传承下去，这些都是可以接受的让步。我的藏人朋友们这一切的妥协和奉献，都是在为延缓了学校被关停而努力，为青藏高原又培养了几届学生。
 
-![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CgRy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1d618ec6-466f-42dc-8adf-34096044a3f3_1267x950.png&q=75)
-
-地震期间的藏地生态影像展 / 藏地生态影像青年培训中心
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CgRy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1d618ec6-466f-42dc-8adf-34096044a3f3_1267x950.png&q=75)
 
 关校的压力一直存在，“政府不希望再有私立的学校教藏语和民族文化了，学校都要变公立的”，当我还在拉加学校时，就经常听到学校老师这样和我说。在藏区，早在2018年前，藏区的各地政府就开始打压民族教育，陆续关停教藏语的私立学校，迫使学生到政府开办的学校就学。2021年夏天开始，青海当地政府关闭了一波私立学校，并正式逮捕了至少一名老师和两名学生，来镇压当地藏人对抹除民族文化的教育政策的反对声音。 2
 
@@ -8536,9 +8518,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 三十年以来的办学中，拉加学校一直坚持用藏语教学，用独立的校本课程传承民族文化。在过去，即便是藏区的公立学校也是用藏文教其它科目的。而在如今的藏区公立学校里，政府推行统一的由中文授课的课纲，用汉语教一切内容，把藏语文单独列出来当第二语言来教，和英语一样。
 
-![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Xqpc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff026e0da-ce58-4aee-a561-099923a4ef32_2048x1536.jpeg&q=75)
-
-拉加学校2023年秋季学期课程表 / 莽莽制图
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Xqpc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff026e0da-ce58-4aee-a561-099923a4ef32_2048x1536.jpeg&q=75)
 
 有关拉加学校要被关掉的传言已经流传了多年，这也不仅仅是传言。事实上，女校早在多年前就被迫交给了政府管理，我听说，男校和女校如果不交出一所给政府，那么政府就会把两所都关掉。无奈，校长只好把草原女子学校交给了教育局管理，变成了民办公助校。如此妥协让男校又维持了几年，直到最近关校。
 
@@ -8548,9 +8528,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 也有的藏人选择在现有的教育体制里反抗，2024年阿坝县麦尔玛的 一位资深公立学校老师顿云 被吊销教师资格证并解雇，原因是他鼓励学生学习藏文化和使用藏语，校方称，这位藏文教师的教育方式不符合国家教育政策。这所学校是一所公立的寄宿制学校，2018年后，政府把该校各科目的授课语言从藏语统一改成汉语。
 
-![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-IXZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png&q=75)
-
-阿坝县麦尔玛的教师顿云和学生们 / 西藏之声
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-IXZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png&q=75)
 
 在学校，几乎所有的老师和学生的母语都不是汉语，大家不断强调自己在坚持传承传统的民族文化。这听起来是一个有些虚无缥缈的概念，我时常问自己，也问别人，究竟什么是传统的民族文化呢？有的人认为是佛教、藏文学、藏语、民俗还有历史。在我看来，拉加学校所强调的民族文化，除去民族特色的历史文化知识本身，更多是强调作为一个藏人传统知识分子应有的样子：灵活变通的逻辑思维，藏民族的主体性带来的文化自信和通达的世界观。
 
@@ -8574,17 +8552,13 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 关校的消息最后传到的，是在学校教了四年汉语文的L老师。她直到看到学生们用僧袍和哈达掩面哭泣、走出校门的那一刻她才知道，学校真的要关掉了。她是个修行人，在学校教了四年书，不问世事，甚至不在学校的教师群里，因为她读不懂藏文。
 
-![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
-
-关校前所有老师的合影 / 网络
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
 
 拉加学校的最后一课，没有人在黑板上写下“法兰西万岁”。毕业生们在毕业典礼上听到了学校要停办的消息，他们身着绿色的绶带，听着台上老师对他们未来人生的鼓励，他们低下头，抹着眼泪。高一高二的学生也不会在拉加学校有毕业典礼了，毕业生走后，他们也被聚集在一起，听着老师说：学校要关了，你们今天也毕业了。
 
 往常的毕业典礼，学生会手捧哈达从学校走出来，把哈达系在学校大门上，表达对母校的祝福。 这一次，学生们哭着用哈达和僧袍抹眼泪，泪水止不住地落下，没有什么语言可以表达他们心里的话。他们把哈达系在学校大门上，表达对母校的最崇高的敬意与不舍。视频里，我看到有一位僧人老师站在当年我看他们开周会惩罚学生的台上，台下的学生身上披着着绿色绶带，纷纷向他磕头跪拜，痛哭流涕。在微信上，学生们落泪的视频下的留言只有汉语的惋惜、祈求、悲叹和长长的哭泣表情符号，没有一条藏语评论，任何藏语的评论都发表不出来。如今，他们已经没有了用母语表达悲痛的权利。
 
-![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213dS2%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd4a2fc15-8130-4031-a59f-7e56e6aea7dd_1024x704.jpeg&q=75)
-
-落泪的学生们 / 网络
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213dS2%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd4a2fc15-8130-4031-a59f-7e56e6aea7dd_1024x704.jpeg&q=75)
 
 县上的公务员开始向身边的人维稳，警告他们不要转发学校关停的消息和学生哭泣的视频，除了微信的零星视频外，小红书微博等社交媒体开始不显示拉加学校的相关消息。转发公众号文章的僧人被带到派出所，被质问：为什么要转发，对政策有什么不满？甚至逼迫僧人签署保证书、按红手印，保证不再发表违背国家政策的言论。
 
@@ -8594,29 +8568,25 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 一位老师在公众号上发布了一篇以藏文书写的帖子，不久后就被删除：
 
-_​​我给大家做这个笼统的回应_
+你们好，从昨晚开始，四面八方的电话和短信不断。接太多电话，你就会忍不住的大哭。我问大学里发生了什么等等。很多人都说昨天晚上学院的老师都夜不能寐。
 
-_你们好，从昨晚开始，四面八方的电话和短信不断。接太多电话，你就会忍不住的大哭。我问大学里发生了什么等等。很多人都说昨天晚上学院的老师都夜不能寐。_
+事实是，我们在果洛开办的吉美坚赞民族职业学校，根据青海省委的文件，以后就停办了。
 
-_事实是，我们在果洛开办的吉美坚赞民族职业学校，根据青海省委的文件，以后就停办了。_
+7月12日，吉美坚赞校长向全体老师讲述了情况，所有师生都感到惊讶。随处可见学生们落泪的场景。他说：我们一直在关注国家的整体走向，这是按照政策的方向来的。未来我们将继续沿着同样的道路走下去。 学生还应该继续努力学习，同时不要忘记自己的人生目标。他还就如何抓住人生中每一个机会给出了很多建议。
 
-_7月12日，吉美坚赞校长向全体老师讲述了情况，所有师生都感到惊讶。随处可见学生们落泪的场景。他说：我们一直在关注国家的整体走向，这是按照政策的方向来的。未来我们将继续沿着同样的道路走下去。 学生还应该继续努力学习，同时不要忘记自己的人生目标。他还就如何抓住人生中每一个机会给出了很多建议。_
+今天我们要和所有的同学说再见了。整张脸都布满了泪水。目睹学生落泪是种难以忍受的痛苦。一切都是因果轮回，因此无法逆转。除了牢记宇宙法则，我无话可说。
 
-_今天我们要和所有的同学说再见了。整张脸都布满了泪水。目睹学生落泪是种难以忍受的痛苦。一切都是因果轮回，因此无法逆转。除了牢记宇宙法则，我无话可说。_
-
-_简而言之，情况就是这样。请不要再询问我们此事。这些天我真的不想再说什么。详情将于稍后公布。_
+简而言之，情况就是这样。请不要再询问我们此事。这些天我真的不想再说什么。详情将于稍后公布。
 
 很多人去找校长，他们一见面就哭，什么话也说不出来。很多人和校长打电话，电话一接通就哭，也不说话，在电话的那一头默默地流泪，校长也不挂掉电话，让他们哭完。他感叹说，你们哭有什么用呢？作为一个修行人，他的释然让我们惊诧，他在朋友圈发布：
 
-_无常的东西永远不会是永恒的。事物瞬息万变，这是无常的必然规律。我们相信重生，通过一系列生命进行教育是最重要的。为什么不祈祷来世的教育呢？如果死亡无法复活，哭泣有什么用呢？因此，最好祈祷来世拥有完美的身体。请不要悲伤，而要对自己的未来负责。_
+无常的东西永远不会是永恒的。事物瞬息万变，这是无常的必然规律。我们相信重生，通过一系列生命进行教育是最重要的。为什么不祈祷来世的教育呢？如果死亡无法复活，哭泣有什么用呢？因此，最好祈祷来世拥有完美的身体。请不要悲伤，而要对自己的未来负责。
 
 愤怒、诉说和抗议似乎是有用的时候才可能发生的。如今的拉加人，似乎是没有一点动力表达痛苦了，被剥夺了用母语诉说愤怒的藏人，只剩下悲痛的泪水。乌云遮住了月亮，如今的不幸是看不到边的黑夜。即使是死亡的痛苦，也可能不如今天发生的事情那么痛苦。有评论称，这个学校被视为是藏民族的骄傲和闪亮的灯塔，是社会的一颗伟大的明星。没有它，我们就不会意识到我们民族的语言文化正在消逝。
 
 就在2024年6月18日，拉加学校关校的一个月前，习近平到访位于青海省西宁市的果洛西宁民族中学视察，强调铸牢“中华民族共同体”意识教育。这是一所全日制的寄宿制公立学校，由上海市援建，学生都是来自果洛州的牧民子女。学校所在位置西宁市是青海的省会城市，距离果洛州有9个小时的车程。学生远离家乡与父母，接受汉语授课的标准课纲教育。我有朋友的孩子在该校就读，这个学校大多数学生都是藏族，但初中和高中都没有一节藏语课。
 
-![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21qCu4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F08e99871-3cb1-4295-928c-0a8c8a931848_625x431.png&q=75)
-
-约瑟夫·洛克在1926年拍的拉加寺和阿尼群贡神山
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21qCu4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F08e99871-3cb1-4295-928c-0a8c8a931848_625x431.png&q=75)
 
 离开藏地，出国后，我才有机会翻看这片土地的历史。
 
@@ -8625,8 +8595,6 @@ _无常的东西永远不会是永恒的。事物瞬息万变，这是无常的�
 1985年，王力雄独自漂流黄河，经过拉加湾上岸，见到了大雄展翅的“阿尼群贡”神山和山脚下的拉加寺，那时还没有拉加的学校，寺里有许多毁于1958年解放军的炮轰和文革动荡后留下的寺院废墟。过去的拉加寺是黄河流域最大的格鲁派寺院，僧人众多。
 
 2009年3月，拉加寺27岁的僧人扎西桑波的住房内被发现涉藏问题的部分传单及资料。他随后被带到拉加派出所，因不堪忍受军警的盘问毒打，他从派出所逃离，跳入寺院前黄河自尽。拉加人没有在黄河里找到扎西桑波的尸体，愤怒的藏人围攻当地派出所，官方派出武警镇压，八名僧俗藏人被判刑。 8 3月10日是藏人抗暴日，3月藏区诸地抗议频发，到处军警严管的时候，也是冰雪消融的日子，那时的黄河水，刺骨的冰冷吧？◼︎
-
-_你可以阅读更多：_
 
 《不明白播客》EP-112 藏区教育（上）：藏语教学最后一座灯塔的熄灭
 
@@ -8638,29 +8606,19 @@ BBC中文：西藏：中国被指透过寄宿学校制度压缩藏语教育
 
 Advocacy about Shut down China's colonial boarding school system in Tibet
 
-2
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fadx%21%2Cw_56%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F24f6687e-3150-4d35-9530-04e430941a09_750x750.png&q=75)
 
 https://freetibet.org/latest/teacher-is-arrested-after-her-school-was-forcibly-closed/
 
 https://www.rfa.org/english/news/tibet/students-08272021182339.html
 
-3
-
 https://www.rfa.org/mandarin/yataibaodao/shaoshuminzu/dz-02112015143751.html
-
-4
 
 https://www.ohchr.org/en/press-releases/2023/02/china-un-experts-alarmed-separation-1-million-tibetan-children-families-and
 
-5
-
 https://www.voachinese.com/a/tibetan-girl-died-while-in-chinese-police-custody-20240125/7456757.html
 
-6
-
 作者注：是一种传统习俗，即焚烧谷物、松柏枝等产生烟雾祭祀鬼神的活动。
-
-8
 
 http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 
@@ -9336,7 +9294,9 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 
 *2024-05-31*
 
-作者 / 苜蓿
+自2022年底到2024年初，一条涌动的暗流逐渐形成。乌鲁木齐发生火灾，因防疫中的权力当道而导致令人心痛的死难；上海民众涌上乌鲁木齐中路聚集悼念，而后陷入被抓捕和镇压；回溯和重述这一切的《乌鲁木齐中路》纪录片诞生，然导演很快受制于司法、身陷囹圄。在过去的一小段时间里，全球的行动社群开启了一场联合放映，让纪录片投上大大小小的荧幕，让一场场围绕历史记忆、暴政之痛、族群间共鸣的讨论蔓延开来。
+
+![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
 2022年11月26日晚间，上海的乌鲁木齐中路上聚集着越来越多的民众，身着黑衣、摆满了鲜花和蜡烛——既有寄托对前几日乌鲁木齐火灾中遇难者的哀思，更有对当局长期以来以防疫为名实行封控政策、陷民生于崩溃边缘的愤怒和不满。这些蜡烛大多是家用的香薰蜡烛，来者也多是在社交媒体重重审查的缝隙中看见乌鲁木齐火灾后出于义愤临时起意前往的。乌鲁木齐市和乌鲁木齐中路这两者之间形成了完美的隐喻：抗争的星火从被殖民的边陲径直燃烧到帝国的经济心脏，愤怒的烈焰要烧毁由警察国家和虚假宣传编织成的盛世梦呓。中共当局随即对抗议的民众展开了残酷的镇压，这之后即伴随着对记忆本身的扭曲。在当晚，中共当局出动大批警力对民众实行无差别殴打、强迫失踪、大规模抓捕的同时，将乌鲁木齐中路的路牌拆毁。这一幕发生在2022年的上海，也藉着银幕出现在2024年的至少三个大洲、九个国家、二十五座城市的放映会上。
 
@@ -9346,9 +9306,7 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 
 中共当局拆除了乌鲁木齐中路的路牌、封禁了《乌鲁木齐中路》纪录片，但阻止不了乌鲁木齐中路成为白纸运动的抗争符号；中共当局用跨国镇压、网络审查、边境控制的方法让越来越多的国内异议人士无法出国、海外华人华侨不能归乡，但边境线无法阻碍墙内外抗争声音的彼此共情和心灵相通。这就是上文提及的系列放映会发生的背景：陈品霖被捕后，他制作的纪录片在海外产生了更大的反响。在位于纽约的关注中国社会议题的华人离散社群“热风”等团体的倡导下，几十个在各国各地散枝开叶的抗争社群不约而同在2024年4月至5月举办了《乌鲁木齐中路》的放映讨论活动。无论是政治活动人士，还是关心政治问题的青年学者和专业人士，抑或是并非政治活动积极参与者但存有同情心和同理心的人们，大家聚集一堂，彼此诉说、彼此倾听，与哀伤的同哀伤，与愤怒的同愤怒，重建被拆毁的路牌所代表的记忆、也重建被党国叙事所遮蔽和扭曲的自我身份认同。
 
-![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211Qgd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F78fa6c23-9d63-4bbe-9e97-5c5e41bc0b44_1110x642.jpeg&q=75)
-
-波士顿放映活动现场 / IG@coalition.src
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211Qgd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F78fa6c23-9d63-4bbe-9e97-5c5e41bc0b44_1110x642.jpeg&q=75)
 
 地处美国南加州的都会城市洛杉矶近年来聚集了许多背景各异的活动人士，即使是在政治活动之外，洛杉矶及周边地区的华人社区也以很快的速度蓬勃发展。在2024年的4月，在白纸运动中成长起来的华语社群活动团体“同议”先后组织了在洛杉矶市、尔湾市、UCLA市组织了三场《乌鲁木齐中路》的放映和讨论会。“同议”脱胎于白纸运动期间中国留学生和其他海外华语社群的行动网络，在2023年6月起开始举办活动。根据该社群的组织者Daisy介绍，同议的自我定位是实践政治反对的华语离散社群。“同议”的名称来自于对自我主体性的实践和探索。“提到政治反对，大家想到的更多可能是‘异议’，所谓的‘异议人士’。但我们不希望把自己继续在所谓的‘反共’叙事，而是要在我们反对什么的基础上寻求共识，探索我们希望共同追求什么、实现什么。我们不满足于‘异议’，所以取名‘同议’，指的是‘一同议论、互为同议’。”
 
@@ -9403,10 +9361,6 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 上述介绍的四场放映活动，只是目前有公开信息的27场放映的冰山一角。除此之外，据各种渠道了解，还有许多未在社交媒体上公开信息、只对特定社群内部开放的地下放映。许多令人欣喜的亮点也频现：越来越多的新社群涌现出，甚至不少是为了举办这一次放映活动而专门成立的新组织，也蔓延到了传统意义上鲜有华人抗争运动的地区，例如科罗拉多——在纽约、洛杉矶、三藩市以外的华人社区规模不那么大的地区，即使是这样只有数人的小社群，也足以在一整座城市点亮海外中国离散社群抗争运动的火炬；活动的组织方也非常多元，很多是关注女权酷儿议题、亚裔美国人议题等有别于传统“民运”话语的许多社群共同参与：例如在温哥华地区的放映活动就由当地的华人女权酷儿社群Unicome组织，例如在纽约州伊萨卡和马萨诸塞州波士顿的放映活动都邀请了关注大中华圈议题的亚裔美国人社群共同协作。
 
 白纸运动虽然潮水退去，但炽热的星火并未熄灭，而是散枝开叶、落地生根，在离散中寻求联结，在日常中延续抗争。当中国当局对铁链女事件、贵州大巴车事件、四通桥抗议事件的相关公共讨论施以严厉封杀，这些记忆就伴随着民愤在审查的缝隙中流动，最终汇入持续运动的洪流；当中国政府掩耳盗铃式地拆毁乌鲁木齐中路的路牌、抓捕当时的参与者、将跨国镇压的恐惧散播到海外离散社群，这只能让离散中的满天星有更强的动力重新聚成一团火。从此，凡是带着乌中路抗争记忆发光发热的社群在哪里，ta的足下便都是乌鲁木齐中路。无论是在大洋的此岸或是彼岸，无论是处在运动的高潮或是低谷，烛光不灭，处处乌中。◼︎
-
-By MANG MANG Editorial · Launched 3 years ago
-
-「高墙内外 野蛮生长」 莽莽是一家华语青年媒体，以青年视角书写多元的公共实践。我们在流动的世界里创造土壤，用文字抵抗冷漠，记录改变世界的火花。 ##欢迎订阅Newsletter(建议使用国外邮箱)##
 
 > 原文出處：[当我们脚下都变成乌鲁木齐中路——全球联合放映实录](https://read.mangmang.run/p/d97)｜授權：CC BY-NC-ND 2.0
 
@@ -9762,7 +9716,7 @@ L一直在欧洲，我看到她拍了许多片子，拿了奖。直到22年她�
 
 *2023-10-15*
 
-![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PzmN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F62ecc71f-da5f-47be-9f33-a5216314ad03_500x450.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PzmN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F62ecc71f-da5f-47be-9f33-a5216314ad03_500x450.png&q=75)
 
 《莽莽》是一本诞生于2022年中国抗争浪潮的独立杂志，由一群身在海外的年轻伙伴创立，持续吸收关注中国议题的创作者。
 
@@ -9776,7 +9730,7 @@ L一直在欧洲，我看到她拍了许多片子，拿了奖。直到22年她�
 
 网站主页： www.mangmang.run
 
-投稿/联络/合作：[info@mangmang.run](mailto:info@mangmang.run)
+投稿/联络/合作： info@mangmang.run
 
 阅读平台/Newsletter： read.mangmang.run
 

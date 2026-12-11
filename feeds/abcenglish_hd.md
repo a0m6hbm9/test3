@@ -1,3 +1,13 @@
+## Prince Harry's and Meghan's passports leaked in data breach
+
+*2026-12-11*
+
+The UK has said it is urgently investigating a potential breach of British nationals' data including Prince Harry's passport.
+
+> 原文出處：[Prince Harry's and Meghan's passports leaked in data breach](https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## New Zealand edges ahead in Perth with the energy and intent Australia lacks
 
 *2026-12-11｜Russell Jackson*
@@ -235,13 +245,3 @@ A former police officer who served in the 1990s has been charged with a dozen hi
 A pregnant teenager has avoided jail over her role in the fatal bashing of a Sunshine grocer in August.
 
 > 原文出處：[Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer](https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Paine keen for sandpaper forum after public slings get no closer to truth
-
-*2026-12-11*
-
-Former Test captain Tim Paine says he plans to speak to Cricket Australia's forum on ball tampering after a series of public claims by past and present players.
-
-> 原文出處：[Paine keen for sandpaper forum after public slings get no closer to truth](https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148)｜授權：版權屬澳洲廣播公司（ABC）及公眾
