@@ -144,6 +144,52 @@
 
 
 ---
+## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
+
+*2026-12-10*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T223443.146.jpg&q=75)
+
+LUBOK ANTU, 10 Dis: Penambahbaikan kemudahan sukan, peluasan peluang pendidikan dan penyediaan lebih banyak peluang pekerjaan menjadi antara harapan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai menjelang hari pengundian pada Sabtu, 12 Disember ini.
+
+Golongan muda di kawasan itu berharap pembangunan yang dilaksanakan bukan sahaja memberi tumpuan kepada infrastruktur asas, malah turut menyediakan ruang untuk mereka mengembangkan bakat, melanjutkan pendidikan dan membina kerjaya tanpa perlu berhijrah ke kawasan lain.
+
+Wakil belia lelaki Batang Ai, Ervin Levenson Liah berkata, beliau bersedia menunaikan tanggungjawab sebagai pengundi dan berharap lebih ramai golongan muda keluar mengundi pada hari berkenaan.
+
+“Sebagai belia di DUN Batang Ai, khususnya saya, memang sudah bersedia untuk mengundi. Mengundi merupakan tanggungjawab belia selepas mencapai umur 18 tahun,” katanya ketika ditemui TVS pada Program Santai Belia Batang Ai, hari ini.
+
+Mengulas mengenai kemudahan sukan, beliau berkata penyediaan padang bola sepak khusus yang dilengkapi kemudahan latihan perlu diberi perhatian bagi menyokong pembangunan sukan dalam kalangan belia.
+
+Katanya, pasukan bola sepak yang diusahakan SABERKAS Batang Ai pernah menyertai Liga Sri Aman, selain menghantar pasukan bawah 14 tahun ke Liga DaTOs.
+
+Dedahnya lagi dua pemain daripada pasukan berkenaan kini berpeluang mewakili Malaysia dalam kejohanan bola sepak.
+
+Bagaimanapun, ujar anak muda itu kekurangan kemudahan latihan masih menjadi cabaran apabila pasukan berkenaan terpaksa menggunakan padang Sekolah Menengah Kebangsaan (SMK) Lubok Antu berikutan keadaan padang di Kompleks Sukan Lubok Antu yang kurang memuaskan.
+
+“Harapan kami adalah supaya dapat menyediakan sebuah padang bola sepak khas yang lengkap dengan kemudahan latihan untuk belia di sini berlatih,” katanya.
+
+Sementara itu, wakil belia wanita Batang Ai, Shalicia Sidi berkata, pembangunan pendidikan dan peluang pekerjaan turut perlu diberi perhatian bagi memastikan golongan muda di Lubok Antu mempunyai lebih banyak pilihan untuk membina masa depan.
+
+Menurutnya, peluang melanjutkan pendidikan perlu diperluas memandangkan kawasan berkenaan masih belum mempunyai kolej atau institusi pendidikan tinggi.
+
+“Kita lihat sendiri di Lubok Antu, kita belum mempunyai kolej atau institusi pendidikan tinggi. Setakat ini, hanya terdapat sekolah menengah dan sekolah kebangsaan,” katanya.
+
+Beliau turut berkongsi pengalaman menerima bantuan pendidikan menerusi Tabung Pendidikan Anak Batang Ai pada 2024 yang disifatkannya sebagai sokongan penting kepada golongan muda.
+
+“Sebagai belia, kami berharap calon yang dipilih dapat membawa perubahan dalam bidang pendidikan, khususnya untuk masyarakat di Lubok Antu,” katanya.
+
+Selain pendidikan, Shalicia berharap lebih banyak peluang pekerjaan dapat diwujudkan di kawasan itu supaya anak muda tempatan tidak perlu mencari pekerjaan di luar.
+
+“Macam saya sendiri, kini terpaksa mencari kerja di tempat lain, sedangkan saya mahu berbakti di Lubok Antu sendiri,” katanya.
+
+Dalam pada itu, beliau menyifatkan Program Santai Belia Batang Ai sebagai platform untuk mengeratkan hubungan, bertukar pandangan dan membina jaringan dalam kalangan anak muda dari beberapa rumah panjang.
+
+Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan ekonomi, malah berpotensi menjadi pemimpin masa depan serta menyumbang kepada aktiviti kemasyarakatan. –TVS
+
+> 原文出處：[Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS](https://www.tvsarawak.my/2026/12/10/belia-lubok-antu-mahu-lebih-banyak-peluang-bina-masa-depan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
 
 *2026-12-10*
@@ -207,52 +253,6 @@ Projek jalan Ulu Batang Ai dijangka siap pada 2028, manakala projek jalan Ulu Le
 Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat meningkatkan kemudahan asas serta memudahkan kehidupan penduduk, khususnya komuniti rumah panjang dan kawasan pedalaman Batang Ai. – TVS
 
 > 原文出處：[Kemajuan projek air Batang Ai cecah 99 peratus - TVS](https://www.tvsarawak.my/2026/12/10/kemajuan-projek-air-batang-ai-cecah-99-peratus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
-
-*2026-12-10*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T223443.146.jpg&q=75)
-
-LUBOK ANTU, 10 Dis: Penambahbaikan kemudahan sukan, peluasan peluang pendidikan dan penyediaan lebih banyak peluang pekerjaan menjadi antara harapan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai menjelang hari pengundian pada Sabtu, 12 Disember ini.
-
-Golongan muda di kawasan itu berharap pembangunan yang dilaksanakan bukan sahaja memberi tumpuan kepada infrastruktur asas, malah turut menyediakan ruang untuk mereka mengembangkan bakat, melanjutkan pendidikan dan membina kerjaya tanpa perlu berhijrah ke kawasan lain.
-
-Wakil belia lelaki Batang Ai, Ervin Levenson Liah berkata, beliau bersedia menunaikan tanggungjawab sebagai pengundi dan berharap lebih ramai golongan muda keluar mengundi pada hari berkenaan.
-
-“Sebagai belia di DUN Batang Ai, khususnya saya, memang sudah bersedia untuk mengundi. Mengundi merupakan tanggungjawab belia selepas mencapai umur 18 tahun,” katanya ketika ditemui TVS pada Program Santai Belia Batang Ai, hari ini.
-
-Mengulas mengenai kemudahan sukan, beliau berkata penyediaan padang bola sepak khusus yang dilengkapi kemudahan latihan perlu diberi perhatian bagi menyokong pembangunan sukan dalam kalangan belia.
-
-Katanya, pasukan bola sepak yang diusahakan SABERKAS Batang Ai pernah menyertai Liga Sri Aman, selain menghantar pasukan bawah 14 tahun ke Liga DaTOs.
-
-Dedahnya lagi dua pemain daripada pasukan berkenaan kini berpeluang mewakili Malaysia dalam kejohanan bola sepak.
-
-Bagaimanapun, ujar anak muda itu kekurangan kemudahan latihan masih menjadi cabaran apabila pasukan berkenaan terpaksa menggunakan padang Sekolah Menengah Kebangsaan (SMK) Lubok Antu berikutan keadaan padang di Kompleks Sukan Lubok Antu yang kurang memuaskan.
-
-“Harapan kami adalah supaya dapat menyediakan sebuah padang bola sepak khas yang lengkap dengan kemudahan latihan untuk belia di sini berlatih,” katanya.
-
-Sementara itu, wakil belia wanita Batang Ai, Shalicia Sidi berkata, pembangunan pendidikan dan peluang pekerjaan turut perlu diberi perhatian bagi memastikan golongan muda di Lubok Antu mempunyai lebih banyak pilihan untuk membina masa depan.
-
-Menurutnya, peluang melanjutkan pendidikan perlu diperluas memandangkan kawasan berkenaan masih belum mempunyai kolej atau institusi pendidikan tinggi.
-
-“Kita lihat sendiri di Lubok Antu, kita belum mempunyai kolej atau institusi pendidikan tinggi. Setakat ini, hanya terdapat sekolah menengah dan sekolah kebangsaan,” katanya.
-
-Beliau turut berkongsi pengalaman menerima bantuan pendidikan menerusi Tabung Pendidikan Anak Batang Ai pada 2024 yang disifatkannya sebagai sokongan penting kepada golongan muda.
-
-“Sebagai belia, kami berharap calon yang dipilih dapat membawa perubahan dalam bidang pendidikan, khususnya untuk masyarakat di Lubok Antu,” katanya.
-
-Selain pendidikan, Shalicia berharap lebih banyak peluang pekerjaan dapat diwujudkan di kawasan itu supaya anak muda tempatan tidak perlu mencari pekerjaan di luar.
-
-“Macam saya sendiri, kini terpaksa mencari kerja di tempat lain, sedangkan saya mahu berbakti di Lubok Antu sendiri,” katanya.
-
-Dalam pada itu, beliau menyifatkan Program Santai Belia Batang Ai sebagai platform untuk mengeratkan hubungan, bertukar pandangan dan membina jaringan dalam kalangan anak muda dari beberapa rumah panjang.
-
-Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan ekonomi, malah berpotensi menjadi pemimpin masa depan serta menyumbang kepada aktiviti kemasyarakatan. –TVS
-
-> 原文出處：[Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS](https://www.tvsarawak.my/2026/12/10/belia-lubok-antu-mahu-lebih-banyak-peluang-bina-masa-depan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

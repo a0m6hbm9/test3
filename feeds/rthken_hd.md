@@ -1,3 +1,57 @@
+## 'AI to vastly outstrip most capable humans by 2028'
+
+*2026-12-11*
+
+'AI to vastly outstrip most capable humans by 2028'
+
+2026-12-11 HKT 11:33
+
+![The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881141_1_20261211111324.jpg&q=75)
+
+The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters
+
+Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology "vastly" more capable than humans by the end of 2028, according to economists at Anthropic. "Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks," the authors of the study, published on Thursday, said. Five Anthropic economists and a Stanford researcher collaborated on the report. They project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics. The tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity. AI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said. The two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers. Anthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons. "All our numbers are uncertain...Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities," the report said. Anthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards. California lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)
+
+> 原文出處：['AI to vastly outstrip most capable humans by 2028'](https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Password-protected files 'may no longer be safe'
+
+*2026-12-11*
+
+Password-protected files 'may no longer be safe'
+
+2026-12-11 HKT 11:22
+
+![Quantum computing, a new generation of computers, could one day break the encryption that protects everyday messages and stored data. File photo: AFP](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881140_1_20261211112238.jpg&q=75)
+
+Quantum computing, a new generation of computers, could one day break the encryption that protects everyday messages and stored data. File photo: AFP
+
+A cybersecurity professor said on Friday that people should immediately stop assuming a password-protected file is completely safe, and rethink data privacy. Hong Kong University of Science and Technology Associate Provost Hui Kai-lung was speaking on RTHK as he warned about quantum computing, a new generation of computers that are much more powerful. He said these machines could one day break the encryption that protects everyday messages and stored data. The warning comes after the Hong Kong Monetary Authority said it would announce a dedicated expert group to deal with the issue within days. Hui said many companies and organisations have built up decades of sensitive data, scattered across different systems. That makes it very hard to work out exactly what they hold, and where, he added. He said they should take the issue seriously and start moving, step by step, to post-quantum encryption – a newer kind of protection designed to stand up to quantum computers. For the public, he said people are relatively passive, because they generally use the login and storage systems that institutions provide. What they need to know is whether those institutions protect the data well enough, he added. Hui said that with industry practice and the Monetary Authority’s regulation of banks, people probably do not need to worry too much. But he said everyone should start changing their mindset about data privacy now. “Many people have a habit of using Excel files to store customer data, or other confidential content, and then they put a password on the file,” he said. “That approach may have been acceptable in the past. But with quantum computing, and even as current methods of breaking codes improve, that approach may no longer be safe.”
+
+> 原文出處：[Password-protected files 'may no longer be safe'](https://news.rthk.hk/rthk/en/component/k2/1881140-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Tech fears see HK and regional market losses scale up
+
+*2026-12-11*
+
+Tech fears see HK and regional market losses scale up
+
+2026-12-11 HKT 11:01
+
+![The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881133_1_20261211104715.jpg&q=75)
+
+The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
+
+Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and driving investors to the safety of bonds and the US dollar. In Hong Kong, the benchmark Hang Seng Index opened for trading down 380 points, or 1.7 percent, at 22,044. The China Enterprises Index was 113 points, or 1.51 percent, lower at 7,427 while the tech index fell 82 points, or 2.34 percent, to 3,466. Across the border, the Shanghai Composite Index opened down 36 points, or 0.99 percent, at 3,616. The Shenzhen Component Index fell 223 points, or 2.07 percent, to 10,571 while the ChiNext Index plunged 65 points, or 2.78 percent, to 2,274. In Tokyo, the Nikkei fell 997 points, or 1.67 percent, to open at 58,816 before its losses piled up to 1972 points at one stage before noon. In Seoul, the Kospi plunged 211 points, or 3.95 percent, at 5,139 and was 231 points down at one stage before lunch. The losses in Asia tracked US stocks, where the Nasdaq fell over three percent and the S&P 500 fell 2.9 percent. In Asian hours, Nasdaq futures were 0.6 percent lower while European stock futures fell one percent. "It does feel like there is a real fear in the market today that we could see further downside as the day progresses," said Nick Twidale, chief market analyst at ATFX in Sydney. The selloff erupted after Nvidia-backed Nscale said it was pausing work at its West Virginia data centre while it sought financing, worsening investor fears about the durability and profitability of the AI trade. Those concerns have dented sentiment, stoking bouts of steep selloffs in stock markets as investors fret about the massive debt-fuelled spending on AI infrastructure and when it will pay off. "The AI financing debate is moving beyond the cost of capital and towards the availability of capital itself," said Chris Weston, head of research at Pepperstone. "Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre. What starts as a financing problem for a neoscaler can quickly become a revenue growth problem for its suppliers." Investors are also weighing the Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The rate hike wagers and safe-haven flows lifted the dollar against major currencies. (Agencies)
+
+> 原文出處：[Tech fears see HK and regional market losses scale up](https://news.rthk.hk/rthk/en/component/k2/1881133-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Two injured in Mei Foo gas explosion
 
 *2026-12-11*
@@ -2033,69 +2087,3 @@ A 13-year-old boy was charged with murder on Monday for allegedly beating to dea
 Edited by Cecil Wong
 
 > 原文出處：[Teens charged over murder of Chinese chef in NY subway](https://news.rthk.hk/rthk/en/component/k2/1880674-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'No green light for Iran-US nuclear talks'
-
-*2026-12-08*
-
-Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei ha...
-
-'No green light for Iran-US nuclear talks'
-
-2026-12-08 HKT 06:46
-
-![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880672_1_20261208064634.jpg&q=75)
-
-Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP
-
-Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not given the permission for nuclear negotiations with the United States. "Up until now, he has not given any permission regarding nuclear negotiations. The other side principally wants it and insists on nuclear negotiations, but we do not have such an order," Eslami said during remarks aired on state TV. Eslami said Iran's negotiating team operates on the basis of decisions made by a committee within the country's Supreme National Security Council, with issues to be raised with the other side reviewed and submitted to the supreme leader in advance. He said the supreme leader has the final say on such matters and his decisions determine the negotiating team's position. The head of Iran's Atomic Energy Organisation also downplayed US President Donald Trump's threats of attacking the Pickaxe Mountain in central Iran, a suspected nuclear site which Tehran denies is such a facility. "Look at the Pickaxe Mountain that they are highlighting so much now. They are constantly stirring it up. So, go and hit that mountain. It is a mountain. They can go and hit it until they die," he told a group of university students in Tehran. In late October, Trump said he still had to "take care" of one or two targets in Iran including the so-called Pickaxe Mountain. "You probably could look at Pickaxe Mountain, and you have to take care of that. We can do that all very quickly," the US president said. The United States and Israel launched the Middle East war on February 28, killing Iran's supreme leader and many other high-ranking military and political officials. The war plunged the region into chaos, with Tehran's retaliatory strikes targeting Washington's Gulf allies, while it argues that it only targets US military bases and facilities in those countries. Tehran has since insisted that Washington meet conditions including the release of frozen assets abroad, sanctions removal and an end to the US naval blockade of Iranian ports in exchange for reopening the strategic Strait of Hormuz, which in normal circumstances carries about one-fifth of global oil supplies. (Xinhua/AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：['No green light for Iran-US nuclear talks'](https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Wall Street drops as AI growth worries mount
-
-*2026-12-08*
-
-Wall Street's main indexes closed down on Monday and hit their lowest levels since late November, weighed down by A...
-
-Wall Street drops as AI growth worries mount
-
-2026-12-08 HKT 06:34
-
-![Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880665_1_20261208061229.jpg&q=75)
-
-Tesla and Nvidia shares tumbled as the Nasdaq closed down 1.5 percent. File photo: Reuters
-
-Wall Street's main indexes closed down on Monday and hit their lowest levels since late November, weighed down by AI-related stocks and Tesla while investors also prepared for the US Federal Reserve's policy update this week. Tesla shares sank 10.4 percent, after the EV maker and SpaceX failed to agree on terms including valuation for a potential business combination. SpaceX shares finished down 2.9 percent. Nvidia shares lost 5.7 percent after tumbling nearly 5 percent on Friday, when the AI bellwether delayed its 10-Q filing and admitted that senior management had left the chipmaker without effective internal controls. Nvidia CEO Jensen Huang was expected to appear before the US House Intelligence Committee on December 10 for a classified hearing following scrutiny by US lawmakers last week. Concerns about Nvidia have fed into worries about the broader AI trade, contributing to a sector-wide selloff last month. On Monday, the worries weighed on the broader chip sector, with the PHLX semiconductor index underperforming throughout the session and finishing down by close to 4 percent. "Today we're getting certainly a double whammy," said Mona Mahajan, head of investment strategy and asset allocation at Edward Jones, pointing to the selloff in Tesla as well as Nvidia, which has provided financing to many companies in the AI space. "Nvidia is also considered the bank of AI." Among the S&P 500's 11 major industry sectors, communication services was the sole gainer on Monday. The sector includes AI hyperscalers such as Meta Platforms, which rallied just under 4 percent after launching its Muse AI agent in Europe, and Google's parent Alphabet, which rose 0.9 percent. Mike Reynolds, vice president of investment strategy at Glenmede, also cited AI worries as a key driver for Monday's risk-off mood. "It's continued scepticism around the portions of the market that are adjacent to artificial intelligence," said Reynolds. "It points to a little bit of caution around this section of the market where a lot of money has been borrowed to deploy (AI). There are increasing risks that the payoff on those projects may not be sufficient enough to cover the cost of capital. That's not our view, but there's a growing perception that that may be increasingly likely." Meanwhile, US stocks also opened for their first 23-hour session in a new era of round-the-clock trading, heaping pressure on global rivals. The Dow Jones Industrial Average fell 340.18 points, or 0.7 percent, to 50,420.61, the S&P 500 lost 74.53 points, or 1 percent, to 7,222.54 and the Nasdaq Composite lost 360.74 points, or 1.5 percent, to 23,826.04. The CBOE Volatility Index, also known as Wall Street's fear gauge, hit its highest level since November 27 and finished up 1.59 points at 23.96. The Fed's interest rate decision will be a big focus on Wednesday. The central bank is largely expected to deliver a 25-basis-point hike, per LSEG data, while comments from Fed Chair Kevin Warsh will be scrutinised for any clues on the central bank's economic outlook. Recent data showed stubbornly high inflation and resilience in the labour market, sharpening the focus on the consumer price inflation report due on Thursday, among the year's final major economic releases. Quarterly results from Broadcom and Adobe are on the docket this week. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Wall Street drops as AI growth worries mount](https://news.rthk.hk/rthk/en/component/k2/1880665-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Iran says four tankers on fire after hitting mines
-
-*2026-12-08*
-
-Iran's army and the Revolutionary Guards said on Monday in separate statements that four oil tankers hit mines and...
-
-Iran says four tankers on fire after hitting mines
-
-2026-12-08 HKT 06:20
-
-![In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880663_1_20261208043828.jpg&q=75)
-
-In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters
-
-Iran's army and the Revolutionary Guards said on Monday in separate statements that four oil tankers hit mines and caught fire in the strategic Strait of Hormuz. Since the start of the Middle East war in late February, Tehran has sought to restrict traffic through the waterway, insisting vessels use only routes approved by the Islamic republic. It has regularly targeted ships that transit the strait without its authorisation. The United States has in response imposed a naval blockade on Iranian ports and helped tankers transit the strait, which under normal circumstances carries about one-fifth of global oil supplies. "Over the past hour, three oil tankers in the waters of the Strait of Hormuz have suffered explosions and intense fires following collisions with naval mines," the Islamic Revolutionary Guard Corps, the ideological arm of Iran's military, said in a statement carried by state TV. "One of these tankers struck a naval mine in the eastern section of the Strait of Hormuz, while the other two encountered mines west of Ghanem Island, resulting in explosions and fires," the statement added. Iran's army meanwhile said in a statement carried by state TV that "a violating tanker that was travelling in a restricted area east of the Strait of Hormuz, ignoring previous warnings and with its communications and positioning systems disconnected, caught fire after hitting a naval mine." In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the strait, often claiming they struck mines. The US military recently said it had cleared all mines from the main routes through the waterway. US Central Command, which oversees US military operations in the region, said in October that it had helped Gulf countries export 1.5 billion barrels of oil via Hormuz since the summer. (AFP)
-
-Edited by Robert Kemp
-
-> 原文出處：[Iran says four tankers on fire after hitting mines](https://news.rthk.hk/rthk/en/component/k2/1880663-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

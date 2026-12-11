@@ -1,10 +1,10 @@
-## Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+## Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
 
 *2026-12-11*
 
-The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
 
-> 原文出處：[Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -28,16 +28,6 @@ The security researcher at the centre of the breach has shared redacted document
 
 
 ---
-## Professional footballers face 'double the risk' of motor neurone disease
-
-*2026-12-11*
-
-Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
-
-> 原文出處：[Professional footballers face 'double the risk' of motor neurone disease](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Worst A&Es for corridor care revealed - is your local hospital one of them?
 
 *2026-12-11*
@@ -45,6 +35,16 @@ Most athletes never develop the condition, but a theory is that people capable o
 Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
 
 > 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Professional footballers face 'double the risk' of motor neurone disease
+
+*2026-12-11*
+
+Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
+
+> 原文出處：[Professional footballers face 'double the risk' of motor neurone disease](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -172,7 +172,7 @@ Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-kno
 
 *2026-12-11*
 
-The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.
+The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape.
 
 > 原文出處：[Justice: 'We made more music for GTA 6 than all our previous albums combined'](https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 

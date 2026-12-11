@@ -1,3 +1,39 @@
+## 各国祝贺艾森科特出任以色列总理 盼开启和平新局
+
+*2026-12-11*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92524759.jpg?w=1200&ssl=1&quality=75)
+
+（法新社耶路撒冷10日电） 以色列新任总理艾森科特今天将以色列在位最久的总理尼坦雅胡（Benjamin Netanyahu）拉下马，承诺弥合国内分歧，并为2023年10月7日哈玛斯发动的攻击「画下句点」。
+
+美国国务卿卢比欧（Marco Rubio）在社群平台X发文表示：「美国对以色列的安全有着坚定不移的承诺。」 他向将出任艾森科特（Gadi Eisenkot）政府外交部长的拉皮德（Yair Lapid）表达祝贺，并表示期待「就共同优先事项加强美以合作」。
+
+美国驻以色列大使馆稍早也向艾森科特致贺，并鼓励推进加萨停火计画。
+
+巴勒斯坦自治政府表示，希望艾森科特能成为以色列与巴勒斯坦实现和平的「真正伙伴」，并以两国方案为基础推动和平。
+
+巴勒斯坦自治政府副主席谢赫（Hussein al-Sheikh）在社群平台X发文表示：「我们期待以色列能出现一位真正的伙伴，让我们能以两国方案为基础，共同缔造『勇者的和平』。」
+
+伊斯兰主义组织哈玛斯（Hamas）表示，在右翼总理尼坦雅胡下台后，巴勒斯坦人民仍将持续「抵抗」。 哈玛斯在声明中指出：「我们巴勒斯坦人民将持续抵抗，坚定捍卫自身完整的民族权利。」
+
+欧盟理事会主席柯斯塔（Antonio Costa）祝贺艾森科特出任以色列总理，表示期待与这位前将领讨论区域安全议题。
+
+欧洲联盟执行委员会主席范德赖恩（Ursula von der Leyen）也向艾森科特道贺，并表示他的当选是「重启欧洲与以色列关系」的契机。 ● 英国
+
+英国首相柏南（Andy Burnham）今天祝贺艾森科特就任以色列新任总理，并表示，希望在经历加萨战争引发的紧张局势后，双方关系能迈入「新阶段」。
+
+法国总统马克宏（Emmanuel Macron）向艾森科特表达「诚挚祝贺」，并表示希望法国与以色列双边关系能「开启新篇章」。 ● 德国
+
+德国总理梅尔茨（Friedrich Merz）表示，期待与艾森科特合作，重启两国盟友关系。 ● 印度 印度总理莫迪（Narendra Modi）向艾森科特表达祝贺，并强调两国之间的「深厚友谊」。 ● 澳洲 澳洲总理艾班尼斯（Anthony Albanese）祝贺艾森科特就任，并在社群平台X表示：「我期待与他及其新政府合作。」 ● 纽西兰
+
+纽西兰外交部长皮特斯（Winston Peters）向艾森科特道贺，并表示希望这位即将上任的领袖能推动中东和平。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[各国祝贺艾森科特出任以色列总理 盼开启和平新局](https://www.swissinfo.ch/chi/%e5%90%84%e5%9b%bd%e7%a5%9d%e8%b4%ba%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e5%87%ba%e4%bb%bb%e4%bb%a5%e8%89%b2%e5%88%97%e6%80%bb%e7%90%86-%e7%9b%bc%e5%bc%80%e5%90%af%e5%92%8c%e5%b9%b3%e6%96%b0%e5%b1%80/92524772)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 以色列新总理艾森科特与川普通话　承诺加强合作
 
 *2026-12-11*
@@ -120,7 +156,7 @@
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524207.jpg%3Fver%3D6e08f05f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92524207.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷10日电） 以色列国会今天表决通过前将领艾森科特（Gadi Eisenkot）领导的政府，他将接替长期执政的尼坦雅胡（Benjamin Netanyahu），出任以色列下一任总理。
 
@@ -140,7 +176,7 @@
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524094.jpg%3Fver%3D8529e90b&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92524094.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿10日电） 国际货币基金（IMF）今天表示，美国与以色列对伊朗发动的战争，已对伊朗经济造成「沉重打击」。在美国海军封锁下，伊朗目前已无石油经海运出口。
 
@@ -174,7 +210,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92523678.jpg%3Fver%3D6c42d964&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92523678.jpg?w=1200&ssl=1&quality=75)
 
 （法新社基辅10日电） 乌克兰总统泽伦斯基今天引述乌国情报指出，俄罗斯计划在加里宁格勒部署超过4万名兵力。这块夹在北约成员国之间与波罗的海沿岸的飞地，周边局势正日益紧张。
 
@@ -208,7 +244,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 美中贸易休兵明年1月到期 川普：这项协议会延长
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92522584.jpg%3Fver%3D35b644f0&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92522584.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿10日电） 美国总统川普（Donald Trump）今天表示，美中贸易休兵将会延长。川普目前正准备几天后在迈阿密举行的在20国集团（G20）峰会期间，与中国国家主席习近平会面。
 
@@ -228,7 +264,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 金与正批美韩两国 称北韩拥核地位不可侵犯
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92521342.jpg%3Fver%3Ddc3fc5be&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521342.jpg?w=1200&ssl=1&quality=75)
 
 （法新社平壤10日综合外电报导）北韩领导人金正恩的胞妹金与正今天指出，北韩永远不会放弃核武，此事不可逆转且永远不会改变。
 
@@ -254,7 +290,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 普丁开年终记者会 称俄罗斯核子武器足以「摧毁」敌人
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92521357.jpg%3Fver%3Dedce969f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521357.jpg?w=1200&ssl=1&quality=75)
 
 （法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天表示，俄罗斯的核子武器优于北约（NATO），足以「摧毁」敌人。
 
@@ -276,7 +312,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 普丁：加强军事部署加里宁格勒 防范飞地遭并吞
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92521045.jpg%3Fver%3D77b78773&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521045.jpg?w=1200&ssl=1&quality=75)
 
 （法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天指出，将加强俄国飞地加里宁格勒（Kaliningrad）的军事部署，此举是为因应克里姆林宫所谓的安全威胁。
 
@@ -296,7 +332,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92521031.jpg%3Fver%3Ded6c8776&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521031.jpg?w=1200&ssl=1&quality=75)
 
 （法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天在首都莫斯科召开年终记者会，期间他拒绝提出结束俄乌战争的时间表。
 
@@ -318,7 +354,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 美媒：美国失业救济系统遭网攻 至少7州被迫关闭网站
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92521059.jpg%3Fver%3De017f23f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92521059.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国媒体今天报导，美国至少17州的失业救济系统遭到大规模网路攻击，其中约7个州被迫关闭相关网站。
 
@@ -342,7 +378,7 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92520443.jpg%3Fver%3Da42a130f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520443.jpg?w=1200&ssl=1&quality=75)
 
 （法新社仰光10日电） 联合国（UN）今天表示，饱受战乱所苦的缅甸，2026年罂粟种植面积较前一年增加9%，创下20年以来最大种植规模。
 
@@ -368,7 +404,7 @@ UNODC也说，贫困与流离失所迫使缅甸平民种植罂粟，主要集中
 
 AI当道 马克宏：相关应用开启战争新时代
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92520208.jpg%3Fver%3De228c551&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520208.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎10日电） 法国总统马克宏（Emmanuel Macron）今天表示，人工智慧（AI）的应用预示着战争新时代来临，这会改变冲突进行方式。
 
@@ -388,7 +424,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92520178.jpg%3Fver%3D832e3529&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92520178.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雅加达10日电） 监测机构今天表示，印尼今年前11个月野火烧毁的面积逾350万公顷，并引发区域霾害危机。
 
@@ -414,7 +450,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 韩国会通过大法院院长弹劾案 创宪政史首例
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92519794.jpg%3Fver%3D24d1ef68&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519794.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔10日电） 韩国国会今天表决通过弹劾大法院院长曹喜大，启动宪法法院审理程序，创韩国宪政史上首例。此举正值外界对前总统尹锡悦2024年宣布戒严所引发的相关案件争论不休之际。
 
@@ -436,7 +472,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92519525.jpg%3Fver%3D83a61bca&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519525.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔10日电） 南韩军方表示，北韩今天连续第二天发射多枚短程弹道飞弹。华府与首尔官员数小时前刚针对平壤无核化问题发表声明，重申双方致力于实现北韩无核化的承诺。 南韩合同参谋本部（Joint Chiefs of Staff）发表声明说，南韩军方侦测到「平壤一带朝东海（即日本海）发射多枚短程弹道飞弹」，其中至少1枚飞弹飞行超过900公里。 日本海上保安厅也说，侦测到1枚「从北韩」发射的弹道飞弹。
 
@@ -460,7 +496,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92519133.jpg%3Fver%3D238d6338&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92519133.jpg?w=1200&ssl=1&quality=75)
 
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天提议对小型包裹课徵新税，以加强防堵危险或仿冒商品流入。就在数月前，欧盟才刚对低价包裹徵收3欧元的费用。
 
@@ -494,7 +530,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92518489.jpg%3Fver%3D9bd15937&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92518489.jpg?w=1200&ssl=1&quality=75)
 
 （法新社布鲁塞尔10日电） 欧洲联盟（EU）今天达成协议，敲定数位欧元法制架构，以推动数位欧元。欧盟认为，此举有助降低对美国支付系统的依赖。
 
@@ -526,7 +562,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92518074.jpg%3Fver%3Debb35ce2&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92518074.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔10日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。若北韩今天所射物体为弹道飞弹，则为北韩连续两天发射弹道飞弹。
 
@@ -550,7 +586,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 12月9日，瑞士联邦议会正式选举伊格纳西奥·卡西斯担任2027年瑞士联邦主席。该职务由瑞士联邦委员会(联邦政府)的七名成员每年轮流担任。
 
-![伊格纳西奥·卡西斯当选瑞士联邦主席。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3a13290a81284f15171c15e9a08d11d0fc7006fe-92512018.jpg%3Fver%3Daf0d6173&q=75)
+![伊格纳西奥·卡西斯当选瑞士联邦主席。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3a13290a81284f15171c15e9a08d11d0fc7006fe-92512018.jpg?w=1200&ssl=1&quality=75)
 
 这位来自意大利语区提契诺州的联邦委员以155票(201张有效选票)当选。和一年前盖伊·帕尔莫兰(Guy Parmelin)以203票当选的“成绩”相比，今年卡西斯的得票数并不突出。去年，卡西斯以144票当选联邦副主席。
 
@@ -558,7 +594,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 12月9日，瑞士议会还举行了新联邦委员的选举。提契诺州联邦院议员马尔科·基耶萨(Marco Chiesa)的当选意味着，瑞士联邦委员会历史上首次有两名来自提契诺州的联邦委员同时任职。
 
-![2025年12月10日，瑞士联邦议会选举经济部长盖伊·帕尔莫兰(Guy Parmelin)为2026年瑞士联邦主席，外交部长伊格纳西奥·卡西斯(Ignazio Cassis)为副主席。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F12%2F690605605_highres.jpg%3Fver%3D7b9c2dde&q=75)
+![2025年12月10日，瑞士联邦议会选举经济部长盖伊·帕尔莫兰(Guy Parmelin)为2026年瑞士联邦主席，外交部长伊格纳西奥·卡西斯(Ignazio Cassis)为副主席。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/12/690605605_highres.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年12月08日 瑞士联邦主席一年一换，由7名政府成员“轮流坐庄”。 联邦主席和其他部长相比并无更大权力，政府决定均出自集体共识。这一机制是对瑞士“低调稳妥”淋漓尽致的体现。
 
@@ -582,7 +618,7 @@ AI当道 马克宏：相关应用开启战争新时代
 
 在洛桑国际管理发展学院今年的 企业 未来准备度 指标排名中，诺华、罗氏、雀巢、历峰集团及昂跑等多家 瑞士企业 均表现出色。企业的研发战略、创新能力及人才储备，正成为衡量未来 竞争力 的重要因素。
 
-![诺华与罗氏在企业未来竞争力排名中名列前茅。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F365a222a4ad08a27302b06a28f43cf40d20a56a7-92504062.jpg%3Fver%3D41a1e497&q=75)
+![诺华与罗氏在企业未来竞争力排名中名列前茅。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/365a222a4ad08a27302b06a28f43cf40d20a56a7-92504062.jpg?w=1200&ssl=1&quality=75)
 
 雀巢(Nestlé)和历峰集团(Richemont)在各自行业的表现同样出色，而斯沃琪集团(Swatch Group)的前景则不那么乐观。
 
@@ -600,7 +636,7 @@ IMD认为，瑞士两大制药巨头的优异排名得益于其明确的战略�
 
 IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游、消费品和制药四个行业的128家企业。该指数根据七项权重相同的指标评估企业的未来竞争力：财务表现、投资者预期、研发与创新投入、人才、可持续发展、企业治理及业务多元化程度等。
 
-![全球100家最有价值品牌中，有3家来自瑞士](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F10%2Fe37f949ae39c380efac822091cb55b521d155134-92291352.jpg%3Fver%3D09dcac26&q=75)
+![全球100家最有价值品牌中，有3家来自瑞士](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/10/e37f949ae39c380efac822091cb55b521d155134-92291352.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年11月02日 根据国际品牌咨询机构Interbrand公布的最新排名，苏黎世保险(Zurich Insurance)、雀巢咖啡(Nescafé)和雀巢(Nestlé)成为仅有的三个上榜瑞士品牌。
 
@@ -622,7 +658,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92517286.jpg%3Fver%3D1cbe2bfa&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92517286.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）未获邀出席即将举行的G20峰会，对美国总统川普表达不满，美国国务卿卢比欧（Marco Rubio）今天批评他的言论「忘恩负义」。
 
@@ -648,7 +684,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92517193.jpg%3Fver%3D33a2f165&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92517193.jpg?w=1200&ssl=1&quality=75)
 
 （法新社东京10日电） 俄罗斯的法院今天裁定继续羁押日本「北海道新闻」记者今井裕纪到明年3月13日。
 
@@ -674,7 +710,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92517017.jpg%3Fver%3D05c0d360&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92517017.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔10日电） 北韩朝海上发射多枚弹道飞弹隔天，美国与南韩今天表示，北韩非核化仍是双方「共同目标」。
 
@@ -700,7 +736,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516986.jpg%3Fver%3D6d8eabc0&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516986.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雪梨10日综合外电报导）法新社报导，澳洲政府文件显示，中国今年7月向南太平洋发射长程飞弹时，澳洲怀疑中方在测试大规模毁灭性武器的投送系统。
 
@@ -726,7 +762,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 哥伦比亚边境发生无人机攻击事件 酿3死12伤
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516957.jpg%3Fver%3Dddf50cda&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516957.jpg?w=1200&ssl=1&quality=75)
 
 （法新社波哥大9日电） 哥伦比亚一处靠近委内瑞拉边境、局势动荡的地区，今天发生涉及爆炸无人机的攻击事件，造成3人死亡、12人受伤，其中1名死者未成年。
 
@@ -746,7 +782,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516971.jpg%3Fver%3Df56c2065&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516971.jpg?w=1200&ssl=1&quality=75)
 
 （法新社哥伦比亚巴斯托10日电） 哥伦比亚总统艾思普雷雅今天表示，他在视察暴力冲突频传的西南部时，座机直升机遭无人机攻击，所幸攻击未遂，但无人机坠落造成1死、1重伤。总统随后下令派遣军队前往当地加强维安。
 
@@ -780,7 +816,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516884.jpg%3Fver%3Dae968765&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516884.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国联邦众议院今天通过政府拨款法案，为避免政府停摆跨出重要一步，但参议院因共和党内部分歧与民主党要求限制对伊朗军事行动，协商陷入僵局，能否及时完成拨款仍存变数。
 
@@ -822,7 +858,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516818.jpg%3Fver%3D94756bdf&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516818.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国联邦众议院今天通过法案，禁止国会议员、总统及最高法院大法官买进个别公司股票，此举旨在推动延宕已久的改革，避免政治人物涉及利益冲突。
 
@@ -852,7 +888,7 @@ IMD在编制《未来准备度指标》时，共分析了来自时尚、旅游�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516773.jpg%3Fver%3D545ae2e4&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516773.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国媒体今天报导，联邦调查局（FBI）局长巴特尔（Kash Patel）近日未经事先宣布，突然前往莫斯科访问。这是自2013年以来，首度有FBI局长从事这类访问。
 
@@ -888,7 +924,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516690.jpg%3Fver%3Dbc7b4b40&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516690.jpg?w=1200&ssl=1&quality=75)
 
 （法新社纽约9日电） 美国联邦众议院今天通过法案，禁止进口中国汽车。这是美国国会在辉达丑闻爆发后，最新一波针对中国的强硬行动。
 
@@ -908,7 +944,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516371.jpg%3Fver%3D4e481540&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516371.jpg?w=1200&ssl=1&quality=75)
 
 （法新社纽约9日电） 已故英国黛安娜王妃（Princess Diana）在时任王储查尔斯公开承认外遇当晚所穿的知名「复仇洋装」，今天在纽约拍卖会上以破纪录的720万美元（约新台币2亿3400万元）高价成交。
 
@@ -940,7 +976,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 联准会升息1码 华许：美国通膨过高但经济强劲
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516292.jpg%3Fver%3D9df3939a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516292.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国联邦准备理事会（Fed）今天升息1码，主席华许（Kevin Warsh）在记者会上表示，美国通膨「过高」，但美国经济「强劲且具持久性」。
 
@@ -966,7 +1002,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516234.jpg%3Fver%3Dfd63904c&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516234.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 美国国务卿卢比欧（Marco Rubio）今天表示，他愿意前往国会，就辉达（Nvidia）及美国对中国出售先进晶片一事作证。
 
@@ -992,7 +1028,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 辉达晶片流入中国 美国务卿：出口管制须落实
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92516015.jpg%3Fver%3Dc5356abb&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92516015.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿9日电） 在辉达执行长黄仁勋被爆出与一名涉嫌为中国担任间谍的人士有染后，美国国务卿卢比欧（Marco Rubio）今天表示，美国对先进晶片的出口管制必须「确实执行并遵守」。
 
@@ -1018,7 +1054,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92514526.jpg%3Fver%3Df4e018bf&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514526.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伊斯兰马巴德9日电） 阿富汗昨天发动跨境攻击，声称此举是对巴基斯坦致命打击进行报复。伊斯兰马巴德驳斥此一说法，表示拦截一架无人机，幸未造成人员受伤。
 
@@ -1046,7 +1082,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 以色列极端正统派政党加入艾森科特执政联盟
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92514512.jpg%3Fver%3Dd7d208d3&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514512.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷9日电） 以色列一个极端正统派政党今天宣布，已经与有意角逐总理的艾森科特达成联合政府协议。在他寻求国会批准其政府的前一天，这项协议为他提供至关重要的额外票源。
 
@@ -1064,7 +1100,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92514540.jpg%3Fver%3D2cb29b6b&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514540.jpg?w=1200&ssl=1&quality=75)
 
 （法新社亚松森9日电） 巴拉圭当局今天清晨表示，首都亚松森及周边地区夜间遭猛烈风暴侵袭，造成8人死亡，强风吹毁建筑物，并且将树木连根拔起。
 
@@ -1084,7 +1120,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92514318.jpg%3Fver%3D299a2701&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92514318.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎9日电） 法国总统马克宏（Emmanuel Macron）今天下令，就明年总统大选日期可能变更进行协商。原先选定的第2轮投票日为5月2日，为5月1日劳动节假日的后一天，引发右派疑虑。
 
@@ -1110,7 +1146,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512855.jpg%3Fver%3D896b45ad&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512855.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天朝东海（即日本海）发射多枚短程弹道飞弹，距离北韩领导人金正恩结束对中国首次国是访问还不到一周。
 
@@ -1140,7 +1176,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 北韩朝日本海发射不明飞行物 疑为弹道飞弹
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92512490.jpg%3Fver%3D80f499cc&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92512490.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔9日电） 南韩军方表示，北韩今天发射至少一枚不明抛射体。这个拥核国家的领导人金正恩几天前刚结束首次正式对中国进行国是访问。
 
@@ -1160,7 +1196,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 瑞士企业 对 人工智能 投资 趋于谨慎。调查显示，只有四成企业计划增加 AI投资 ，相比之下，七成企业计划增加 网络安全 投入。瑞士企业更关注人工智能能否真正创造价值，以及自身是否具备应用条件。
 
-![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg%3Fver%3Dacae3753&q=75)
+![许多瑞士企业认为自己在人工智能领域的投资已经过多。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/5b278599851b3326fe0cc471008e67d284476bde-92477869.jpg?w=1200&ssl=1&quality=75)
 
 根据万宝盛华集团(Manpower Group)旗下技术服务专业公司Experis发布的国际研究报告《安全扩展人工智能》(Scaling AI Securely)，四成的瑞士IT管理人员认为，其所在企业在人工智能领域的投资已经过多。
 
@@ -1170,7 +1206,7 @@ FBI发言人在一份声明中表示：「巴特尔局长刚结束一系列与�
 
 瑞士的调查结果与全球其他地区存在显著差异。只有43%的瑞士企业计划增加人工智能投资，而全球这一比例为66%。
 
-![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fhacker.jpg%3Fver%3D755a6c27&q=75)
+![一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/hacker.jpg?w=1200&ssl=1&quality=75)
 
 此内容发布于 2026年12月04日 自主发动的攻击已波及瑞士的政府部门和企业，而且数量每天都在增加。
 
@@ -1212,7 +1248,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 以色列国会明天开会表决艾森科特筹组政府案
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510951.jpg%3Fver%3D6b99c41e&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510951.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷9日电） 经过数日密集的联合政府协商，以色列国会议长决定，国会将于明天开会表决是否批准由前将领艾森科特（Gadi Eisenkot）筹组政府，来取代现任总理尼坦雅胡（Benjamin Netanyahu）。
 
@@ -1232,7 +1268,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 日本牙科诊所传枪响2人身亡 死者疑含院长
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510609.jpg%3Fver%3Dff1f7c1a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510609.jpg?w=1200&ssl=1&quality=75)
 
 （法新社东京9日电） 日本警方表示，广岛市安佐南区一间牙科诊所今天上午传出枪击案，建筑物内有两人身亡，其中一名死者疑似是诊所院长。
 
@@ -1254,7 +1290,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510623.jpg%3Fver%3D070596e7&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510623.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雪梨9日电） 澳洲检察总长罗兰德（Michelle Rowland）今天表示，雪梨一名40岁会计师涉嫌替中国情报机构搜集香港民主运动人士与政府官员的详细资料，被控犯下「极为严重的潜在罪行」。
 
@@ -1296,7 +1332,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510158.jpg%3Fver%3D61d74344&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510158.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿8日电） 美国白宫通讯主任张振熙（Steven Cheung）今天表示，他将卸下职务。他向来以在社群媒体上用激烈言词抨击总统川普批评者而闻名。
 
@@ -1324,7 +1360,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510144.jpg%3Fver%3Df1ce17e2&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510144.jpg?w=1200&ssl=1&quality=75)
 
 （法新社布鲁塞尔9日电） 欧洲联盟（EU）今天将公布一系列新措施，以便在可能爆发贸易战时加强自我防卫，但此举也可能危及欧盟与中国脆弱的贸易休兵局面。
 
@@ -1368,7 +1404,7 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 
 *2026-12-09*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510099.jpg%3Fver%3D8104ab96&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92510099.jpg?w=1200&ssl=1&quality=75)
 
 （法新社利雅德9日电） 叶门叛军青年运动（Houthis）才刚扬言攻击沙乌地阿拉伯首都利雅德（Riyadh）一座地标建筑，今天就动手击中这座知名高塔。
 
@@ -1385,141 +1421,3 @@ Experis发布的《安全扩展人工智能》报告显示，全球企业正加�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[利雅德王国塔遭袭　玻璃震碎13人受伤](https://www.swissinfo.ch/chi/%e5%88%a9%e9%9b%85%e5%be%b7%e7%8e%8b%e5%9b%bd%e5%a1%94%e9%81%ad%e8%a2%ad%e3%80%80%e7%8e%bb%e7%92%83%e9%9c%87%e7%a2%8e13%e4%ba%ba%e5%8f%97%e4%bc%a4/92510112)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 美政府专机3天2度赴俄 外界揣测美高层密访
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510056.jpg%3Fver%3Db2ab0cbf&q=75)
-
-（法新社莫斯科8日电） 俄罗斯多家新闻社报导，美国政府一架专机今天在3天内第2度飞往俄罗斯，引发外界揣测美方高层可能走访俄罗斯。
-
-国营媒体引述未具名航空消息人士说法报导，这架隶属美国司法部的波音（Boeing）757客机，从拉脱维亚飞抵莫斯科伏努科沃（Vnukovo）机场，停留90分钟后，再飞往圣彼得堡（Saint Petersburg）。
-
-俄罗斯新闻社（RIA Novosti）报导，这架飞机随后起飞，并于周二稍晚降落英国伦敦卢顿（Luton）机场。
-
-航班追踪网站ASD-B Exchange的资料，证实了这条飞行路线。
-
-6日，同一架飞机曾在莫斯科短暂停留1小时，之后返回拉脱维亚首都里加（Riga）。
-
-目前并无关于这架飞机的官方资讯，美方也未公布任何美国官员访俄行程。
-
-克里姆林宫发言人培斯科夫（Dmitry Peskov）面对媒体询问时，均不予置评。
-
-根据航班追踪网站资料，今年8月曾有一架美国空军货机从拉脱维亚飞抵莫斯科，克里姆林宫事后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾赴俄进行「情报机构」会谈。
-
-美国总统川普当时称雷克里夫的访问属于「半例行性」行程。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[美政府专机3天2度赴俄 外界揣测美高层密访](https://www.swissinfo.ch/chi/%e7%be%8e%e6%94%bf%e5%ba%9c%e4%b8%93%e6%9c%ba3%e5%a4%a92%e5%ba%a6%e8%b5%b4%e4%bf%84-%e5%a4%96%e7%95%8c%e6%8f%a3%e6%b5%8b%e7%be%8e%e9%ab%98%e5%b1%82%e5%af%86%e8%ae%bf/92510069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国移民厨师纽约地铁遭杀害 引发愤怒与反抗声浪
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510070.jpg%3Fver%3D817aab9a&q=75)
-
-（法新社纽约8日电） 纽约市一名市议员今天誓言，在中国籍厨师梁杰财遭杀害后，居住在纽约的亚裔将不再任人欺凌。随着这起致命殴打事件引发的怒火持续升高，社区不满情绪也日益加深。
-
-梁杰财在地铁月台遭人攻击，数天后于4日伤重身亡，引发民众愤怒及抗议活动。目前已有两名青少年遭控谋杀罪。
-
-代表梁杰财生前居住地、南布鲁克林选区的市议员庄文怡（Susan Zhuang）告诉法新社：「很多时候，人们认为亚裔通常是被攻击的目标。但我们不会保持沉默，也不会再任人欺凌。我们会抗争到底，直到这类犯罪行为停止。」
-
-她说：「如果犯下这种骇人听闻的罪行，却没有受到惩罚…那就不是正义。」
-
-一张记录这起激烈攻击事件的照片显示，两名谋杀案嫌犯中年纪较小的一人跳起，似乎准备朝倒卧在地的梁杰财踩下去。
-
-美籍华裔自由式滑雪选手谷爱凌形容，梁杰财遭杀害是「令人发指的事件」。
-
-她在Instagram发文写道：「他和我们社区中的许多人一样，默默透过工作努力打拚，为自己所爱的人建立生活。」这则贴文获得超过8万9000人按赞。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[中国移民厨师纽约地铁遭杀害 引发愤怒与反抗声浪](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%a7%bb%e6%b0%91%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e5%9c%b0%e9%93%81%e9%81%ad%e6%9d%80%e5%ae%b3-%e5%bc%95%e5%8f%91%e6%84%a4%e6%80%92%e4%b8%8e%e5%8f%8d%e6%8a%97%e5%a3%b0%e6%b5%aa/92510083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 裴洛西告别国会近40年生涯　吁推动改革改善劳工家庭生活
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92510021.jpg%3Fver%3D87bc6c0a&q=75)
-
-（法新社华盛顿8日电） 美国联邦众议院史上唯一女性议长裴洛西今天在国会发表告别演说，结束近40年的国会生涯。她呼吁国会议员推动具变革性的改革，改善劳工家庭生活，让一般美国民众不仅能维持生计，更能取得成功。
-
-现年86岁、民主党籍的裴洛西（Nancy Pelosi）在众议院议场发表最后一次演说时说：「我们有责任满足劳工家庭的需求，我们不只是要帮助他们维持生活，更希望协助他们取得成功。」
-
-她表示，要实现这个目标，政府的行动必须带来根本性的改变，呼吁国会议员运用手中的权力，改变国家的运作方式，让一般美国民众受惠。
-
-裴洛西说：「这就是我向本院发出的强烈呼吁。」演说期间，民主党议员多次报以欢呼与掌声，现场只有少数共和党议员出席。
-
-裴洛西告别国会之际，民主党在期中选举大胜，将于明年1月重新取得众议院控制权。接替她担任民主党领袖的杰福瑞斯（Hakeem Jeffries），预料将成为美国史上首位非裔众议院议长。
-
-裴洛西1987年首次当选，代表加州旧金山选区进入国会。2007年，她创造历史，成为美国首位女性众议院议长，前后两度出任议长，任期合计8年。
-
-她在演说中回忆，自己刚当选时，众议院内只有12名民主党女性议员。「因此，从我任职第一天起，增加女性议员人数就是我的使命」。
-
-她指出，今年11月，美国选民选出创纪录的120名民主党女性众议员。「但你们知道吗？我们仍然希望有更多女性加入」。
-
-裴洛西以精于掌握国会议员投票动向闻名，领导众议院民主党团长达20年。她曾协助前总统欧巴马「平价医疗法」（Affordable Care Act）在国会闯关成功，也协助前总统拜登推动重大基础建设立法。
-
-拜登在社群平台X发文赞扬她的政治手腕，表示「历史将记住南西．裴洛西是美国历来最杰出的众议院议长之一」。
-
-另一方面，裴洛西也是总统川普最强硬的政治对手之一。她曾在担任议长期间主持对川普的两次弹劾程序，并曾在2020年川普发表国情咨文演说后，当众撕毁演说稿副本。
-
-裴洛西去年宣布不再竞选连任，任期将于明年1月届满。
-
-就在裴洛西告别国会前几天，另一名民主党资深领袖、纽约州联邦参议员舒默（Chuck Schumer）也宣布将于2028年任期结束时退休，凸显民主党正面临世代交替。（编译：徐睿承）
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[裴洛西告别国会近40年生涯　吁推动改革改善劳工家庭生活](https://www.swissinfo.ch/chi/%e8%a3%b4%e6%b4%9b%e8%a5%bf%e5%91%8a%e5%88%ab%e5%9b%bd%e4%bc%9a%e8%bf%9140%e5%b9%b4%e7%94%9f%e6%b6%af%e3%80%80%e5%90%81%e6%8e%a8%e5%8a%a8%e6%94%b9%e9%9d%a9%e6%94%b9%e5%96%84%e5%8a%b3%e5%b7%a5%e5%ae%b6%e5%ba%ad%e7%94%9f%e6%b4%bb/92510034)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门
-
-*2026-12-09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509886.jpg%3Fver%3De9a3b98e&q=75)
-
-（法新社华盛顿8日电） 美国国会议员今天加紧协商，试图避免政府在耶诞节期间关门；与此同时，总统川普发出非比寻常的威胁，扬言若国会无法达成协议，他将从海外撤回美军并切断对乌克兰的援助。
-
-共和党内部对如何维持政府运作所需的经费意见分歧，民主党则要求将限制对伊朗发动攻势的军事行动，纳入任何协议之中。
-
-若美国联邦政府经费在11日午夜跨入12日之际到期，政府将陷入停摆，恐导致数十万名联邦雇员被迫放无薪假或无薪工作，并中断公共服务及延误假期交通运输。
-
-川普昨天进一步加大施压力道，在自家社群平台「真实社群」（Truth Social）警告：「如果民主党人强行让政府停摆，我们将被迫把军队撤出亚洲、欧洲（包括乌克兰与北约）、非洲以及世界其他地区。」
-
-他也威胁将停止对乌克兰进一步援助，不过自他重返白宫以来，基辅就未再获得美国出资的新一批武器援助，目前仰赖美国提供的情报，以及北约盟国购买的美制武器。 「华尔街日报」（The Wall Street Journal）报导，美国战争部长赫格塞斯（Pete Hegseth）已拟定一项命令，若联邦政府停摆，将停止五角大厦对乌克兰的支援，包括情报分享，并开始从欧洲撤军。 川普多次扬言要缩减美国在欧洲及亚洲的驻军规模，要求北大西洋公约组织（NATO）及亚洲盟友增加国防支出，并分担更多美军驻扎当地的费用。
-
-不过，大规模撤军可能需要数年时间。即使联邦政府因预算问题停摆，美军仍会持续执行勤务，且国会已设下限制，规定美军在欧洲的驻军人数不得低于7万6000人。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普扬言撤海外美军并断援乌 美国会加紧协商防政府关门](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%89%ac%e8%a8%80%e6%92%a4%e6%b5%b7%e5%a4%96%e7%be%8e%e5%86%9b%e5%b9%b6%e6%96%ad%e6%8f%b4%e4%b9%8c-%e7%be%8e%e5%9b%bd%e4%bc%9a%e5%8a%a0%e7%b4%a7%e5%8d%8f%e5%95%86%e9%98%b2%e6%94%bf%e5%ba%9c%e5%85%b3%e9%97%a8/92509899)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 法新社：利雅德地标大楼王国塔遭飞行物击中
-
-*2026-12-09*
-
-法新社：利雅德地标大楼王国塔遭飞行物击中
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509827.jpg%3Fver%3D44f2e0cc&q=75)
-
-（法新社利雅德9日电） 法新社记者目击，沙乌地阿拉伯首都利雅德（Riyadh）地标摩天大楼王国塔（Kingdom Tower）今天凌晨遭一枚飞行物击中。叶门叛军青年运动（Houthi）先前曾警告将攻击这栋建筑。
-
-一枚高速飞行物击中大楼低楼层，现场冒出一道烟柱，直窜天际。大楼外墙的灯光装置看来并未受损。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[法新社：利雅德地标大楼王国塔遭飞行物击中](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%e7%a4%be%ef%bc%9a%e5%88%a9%e9%9b%85%e5%be%b7%e5%9c%b0%e6%a0%87%e5%a4%a7%e6%a5%bc%e7%8e%8b%e5%9b%bd%e5%a1%94%e9%81%ad%e9%a3%9e%e8%a1%8c%e7%89%a9%e5%87%bb%e4%b8%ad/92509840)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

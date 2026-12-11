@@ -1,10 +1,10 @@
-## 政府大削NDIS 及基建工程 冀四年慳132億
+## 政府大削NDIS及基建工程 冀四年慳132億元
 
 *2026-12-11*
 
 聯邦政府公布《年中經濟與財政展望》(MYEFO)，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[政府大削NDIS 及基建工程 冀四年慳132億](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[政府大削NDIS及基建工程 冀四年慳132億元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

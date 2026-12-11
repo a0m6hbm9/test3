@@ -1,3 +1,13 @@
+## Ursula von der Leyen rules out third term as EU chief
+
+*2026-12-11*
+
+Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
+
+> 原文出處：[Ursula von der Leyen rules out third term as EU chief](https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## 'American Pie' singer-songwriter Don McLean dies at 81
 
 *2026-12-11*
@@ -905,16 +915,6 @@ From painting theft to overt nudity with Marina Abramović, the late performance
 Kabayel won his World Heavyweight Championship bout, following in the footsteps of German boxing legend Max Schmeling. Outside the ring, the 'Boy from Bochum' fights for recognition of Kurdish immigrants in Germany.
 
 > 原文出處：[Germany's new heavyweight boxing champion wants recognition at home](https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## France: Appeals court upholds Sarkozy's 5-year conspiracy jail term
-
-*2026-11-30*
-
-Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.
-
-> 原文出處：[France: Appeals court upholds Sarkozy's 5-year conspiracy jail term](https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
