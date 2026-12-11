@@ -2,13 +2,13 @@
 
 *2017-03-30*
 
-![Image 1: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 1: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 2: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 2: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-![Image 3: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 3: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 4: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 突發新聞
 
@@ -28,7 +28,7 @@
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html)
 
@@ -56,9 +56,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -68,19 +68,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
-
-[](https://www.voacantonese.com/)
-
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [後退](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "後退")[前進](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "前進")
 
@@ -92,15 +82,25 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
 
 分享
 
-評論 (1)
+分享
 
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
+
+分享
+
+評論
+
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -146,7 +146,7 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 分享
 
-評論 (1)
+評論
 
 Follow us
 
@@ -324,7 +324,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html)
 
@@ -352,9 +352,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -364,19 +364,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
-
-[](https://www.voacantonese.com/)
-
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
-
-分享
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [後退](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "後退")[前進](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "前進")
 
@@ -388,6 +378,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
@@ -396,7 +396,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 美國國務院(資料圖片)](https://i3.wp.com/gdb.voanews.com/597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75)
 
 美國國務院(資料圖片)
 
@@ -514,52 +514,6 @@ LG
 
 
 ---
-## 眾院共和黨人提案 推動禁中國公民獲學生簽證
-
-*2025-03-15*
-
-華盛頓 —
-
-多位美國國會眾議院共和黨人聯合提出立法，目的在於全面停止向中國公民簽發赴美學生簽證。提案議員稱，他們擔憂中國政府可能利用留學生竊取美國的知識產權並威脅國家安全。
-
-來自西維吉尼亞州的共和黨聯邦眾議員萊利·摩爾(Riley Moore)星期五(3月14日)提出《通過維護學術界知識產權保障阻止中共窺探法》(Stop Chinese Communist Prying by Vindicating Intellectual Safeguards in Academia Act)，法案英文縮寫譯為《阻止中共簽證法》(STOP CCP VISAs Act)。
-
-僅有兩頁內容的法案旨為禁止向中華人民共和國國籍的外國人發放出於研究或學習目的的學生簽證提供其他非移民身份，這些簽證包括F、J或M類。
-
-“每年我們允許近30萬名中國公民持學生簽證進入美國。我們實際上是在邀請中共竊取我們的軍事機密、知識產權，威脅國家安全，” 摩爾眾議員在聲明中說。
-
-根據國際教育機構(Institute of International Education)的年度報告，2023至2024學年有約27.7萬名中國學生在美國大學求學，佔國際學生總數的四分之一。然而，在美國的中國留學生數量近年來處於下降趨勢。去年，印度取代中國成為了美國國際學生最大來源國。
-
-摩爾在過去數週來一直對他認為的中國政府可能利用美國留學簽證進行其它活動發出頻繁警告。上個月，他投書《新聞週刊》(Newsweek)，首次公開呼籲關注應對中國共產黨可能濫用美國學生簽證項目的問題。
-
-他在聲明中說，“就在去年，聯邦調查局(FBI)對此間五名持學生簽證的中國留學生提出指控，原因是他們被抓到拍攝美國與台灣聯合實彈軍演的照片。這種情況不能繼續下去。”
-
-美國聯邦當局去年10月指控五名中國公民對其夜訪密歇根州一個偏遠的軍事基地一事撒謊並試圖掩蓋他們的行蹤，當時有數千名軍人聚集在該軍事基地參加夏季演習。這五人當時是密歇根大學的學生。
-
-根據聯邦法院提起的刑事訴訟內容，事件發生在2023年夏天，他們被指控誤導調查人員有關這次他們行動的信息，並串謀清除手機上的照片。
-
-聯邦調查局表示，這五名男子都於2024年春天從密歇根大學畢業。他們參加了該大學與中國上海交通大學的聯合項目。文件並未透露這五人目前的下落。
-
-摩爾議員稱，國會必須採取行動，應對“中國濫用我們的學生簽證項目”的問題。
-
-“是時候關掉閥門，立即禁止向中國公民發放所有學生簽證，” 摩爾說。
-
-這項法案目前獲得了其他五位共和黨人的聯署支持，包括德克薩斯州聯邦眾議員布蘭登·吉爾(Brandon Gill)、賓夕法尼亞州聯邦眾議員斯科特·佩里(Scott Perry)、德克薩斯州聯邦眾議員特洛伊·內爾斯(Troy Nehls)、田納西州聯邦眾議員安迪·奧格爾斯(Andy Ogles)和北卡羅來納州聯邦眾議員艾迪森·麥克道爾(Addison McDowell)。
-
-“中國共產黨與我們的美國價值觀根本對立，然而我們卻向中國國籍人士發放了數十萬份學生簽證，其中許多人實際上是國家支持的間諜，” 吉爾眾議員在聲明中說。
-
-“中共試圖破壞我們的國家安全的同時，我們讓30萬中國公民進入美國學術機構，這種做法完全不合理，構成威脅，” 佩里眾議員說。
-
-這項法案在推出後立刻引發亞裔組織的反彈。亞裔團體權利組織亞裔美國人促進正義(Asian Americans Advancing Justice)在法案推出後發表聲明稱，“我們強烈反對這種將所有中國學生都描繪成威脅的做法，並告誡大家不要以地域而非事實為依據進行種族定性。”
-
-這項由共和黨眾議員推動的法案在推出後前景不明。任何法案都必須由參眾兩院通過文字一致的版本，才能送交總統簽署成法。
-
-This item is part of
-
-> 原文出處：[眾院共和黨人提案 推動禁中國公民獲學生簽證](https://www.voacantonese.com/a/us-gop-lawmakers-bill-to-ban-china-access-to-student-visas-20250314/8011601.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
-
-
----
 ## 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
 *2025-03-15*
@@ -570,7 +524,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html)
 
@@ -598,9 +552,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -610,9 +564,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -642,7 +596,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 武安妮(Anny Vu)](https://i3.wp.com/gdb.voanews.com/ba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
 
 武安妮(Anny Vu)
 
@@ -820,7 +774,7 @@ LG
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html)
 
@@ -848,9 +802,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -860,19 +814,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
-
-[](https://www.voacantonese.com/)
-
-克里姆林宮：有理由對停火協議感到樂觀
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
 
@@ -884,6 +828,16 @@ Link has been copied to clipboard
 
 2025年3月15日
 
+[](https://www.voacantonese.com/)
+
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
+
+分享
+
 分享
 
 * Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
@@ -892,7 +846,7 @@ Link has been copied to clipboard
 
 評論
 
-![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75)
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1210,7 +1164,7 @@ This item is part of
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html)
 
@@ -1238,9 +1192,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -1250,9 +1204,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -1280,7 +1234,7 @@ Link has been copied to clipboard
 
 分享
 
-![Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）](https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+![Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg&q=75)
 
 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
 
@@ -1288,7 +1242,7 @@ Link has been copied to clipboard
 
 Audio 2
 
-![Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg?w=1200&ssl=1&quality=75)
+![Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg&q=75)
 
 Video Player is loading.
 
@@ -1450,50 +1404,6 @@ LG
 
 
 ---
-## 聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員
-
-*2025-01-13*
-
-說起石悅這個名字，在中國沒幾個人知道，但“當年明月”，則如雷貫耳。這兩個名字其實是同一個人。許多人很難把作為公務員的石悅和作為暢銷書作家的“當年明月”聯繫在一起，因為以“當年明月”的名氣和財富，他本可以過得比大多數中國人都好得多的自由自在生活，用不著棲身官場，在體制內唯唯諾諾的生存。尤其在他出事後，許多認識和不認識他的人，對他選擇做官很是不解。
-
-在過去一周，中國社群媒體盛傳“當年明月”被關進上海宛平南路600號。宛平南路600號也就是上海市精神健康中心所在地。進這個地方的人無疑都有精神問題，需要諮詢或治療。關於“當年明月”的發病，輿論有兩種說法，一是他得了嚴重精神疾病，來此治療；二是他“猥褻女上司”，被“精神病”，實際是要在此避避風頭。後一種說法暗示他有“保護傘”。不過，也有一些人對此說持懷疑態度，有人考據他的“女上司”已經60歲，而石悅大約40多歲；此外，既然是“猥褻女上司”，在中國目前的官場政治下，免職是肯定的。但上海當局至今未把他免職，對這兩種傳言，也不置可否。
-
-根據《知情者透露當年明月“發瘋”細節》一文披露，其精神狀態確實出了問題，長期失眠，精神萎靡，晝夜顛倒，出現幻聽，幻視，但尚未到大眾意義上的精神病地步，在宛平南路600號治療了一段時間，前陣子已經出院了。至於如何演變成“猥褻女上司”的，該文說，由於精神狀況出問題，領導安排他帶薪休假，但他在這個過程中覺得自己遭受了不公正待遇，幾次在部門討說法，跟同事和領導者發生言語衝突，甚至有肢體衝突，最後被傳成“精神分裂”和“猥褻女領導”。該文揭露的情況較為詳析，看似真實。
-
-“當年明月”的從政路
-
-“當年明月”現官至上海市政研室副主任，屬市管幹部，副廳級。雖然在上海魔都，這個層級的官員一抓一大把，然考慮其名氣，尤其和上海市長龔正的特殊關係，發生在他身上的傳聞，官方是要慎重對待的。龔正可稱為“當年明月”的貴人，沒有龔，他也許還窩在順德那個小地方，他讓石悅的命運發生了改變。在其還是海關順德辦事處的一名小職員時，因他寫的通俗歷史作品《明朝那些事兒》曝得大名，龔正讀到該書後，了解海關係統還有這樣一位奇才，於是把他借調到海關總署下屬雜誌《金鑰匙》做編輯。其時龔雖是海關總署領導之一，但可能也不方便為他辦理進京戶口－彼時“當年明月”自身的硬體尚夠不上北京戶籍這個門檻，從而以藉調的身份在海關總署待了七年。
-
-後來他又遇見另一位“貴人”－環保部一位酷愛歷史的副部長，該部長愛惜“當年明月”的才學，把他從海關總署安排在部直屬的宣教中心綜合室做副主任，並在當年又要他去環保部定點幫扶縣河北省隆化掛職副縣長。再往後，出任某中字文化公司的副總經理。 2018年，龔從杭州上調山東做省長，成為地方大員，沒忘這位當年的才子，要他來山東，出任省政府辦公廳綜合處處長。 2020年龔調任上海，他又跟著過來，任市外宣辦和新聞辦副主任，並於2021年轉任政研室副主任，直到此番精神病發。這大概是“當年明月”的從政履歷。
-
-“當年明月”到底是真瘋，還是 “猥褻女上司”，目前真假難辯，但他在精神復健中心渡過一段時間，大概是可以確認的。鑑於他不是一般的官員，其疑似精神病的故事折射出中國官場的現狀，從中可以見到，這個官僚體制和官場文化是如何將一個有才華的官員吞噬的。
-
-中國官場的依附關係
-
-首先，在官場出人頭地，是要有靠山和裙帶關係的。中國是個裙帶社會。這種裙帶性在官場就體現為依附性，從古至今沒有本質變化。中共雖號稱幹部來自五湖四海，但官員的等級制根深蒂固。如果只做一般公務員，也許可以不去投靠某個靠山，攀附某位權貴，讓自己保持一定的人格獨立；可如果想往上升，出人頭地，就非得要尋靠山，或等某位伯樂來發現不可，這是由中國官場的政治文化，更是由自身的政治利益所決定的。沒有靠山，純粹因自己政績，幹得出色，得到百姓愛戴，而被上面乃至最高層賞識，這種情況有沒有呢？也不能說完全沒有，但翻遍中國歷史，鳳毛麟角。現實官場政治規則，要做高官特別是大官，朝中必定有人。
-
-如前所述，“當年明月”遇到了兩個欣賞並願幫他的“貴人”，特別是龔正，直接把他從地方的小職員，調到署裡，雖然仍是個小職員，但層次、眼界和機會是在基層沒法比的。對一個有志往官場發展的人來說，這一步實在太寶貴了。事實上，他此後基本上順風順水，40出頭就在上海做到副廳，如果沒有背景和關照，很難。坦白講，「當年明月」在歷史寫作上有才情，可不等於在公文寫作上也是一把好手，在秘書的職位上做得比其同僚要強，此中關鍵還是遇到了龔正這個“貴人” 。
-
-或效法王陽明而從政
-
-其次， “當年明月”為甚麼要在體制鑽營？他原本是可以不走這條路的，畢竟他20多歲就實現了絕大多數平民子女可望而不可及的財務自由。據報導，自 2007年起，他連續7屆榮登中國作家富豪榜，累計版稅收入超4100 萬，至去年底，還有近6000萬款項未結算。故而，他完全不必為一份穩定的收入而去考公，即便在基層做一個小公務員，也不必擠破頭往上升，安於現狀日子也會過得比多數國人要好。因為往上升的結果無非是權大一點，收入高一點，有更多的撈錢機會。但他竟走了做官這條路。所以，這就涉及文人從政的問題。在中國，文人為什麼喜歡從政？
-
-依前述文章的說法，“當年明月”進體制，緣於他家庭環境的影響，其父是公務員，父母希望他有一份穩定收入；另外也是他認為，在順德海關工作是個閑職，任務不重，不影響業餘時間的創作。然而，這可能是表面原因，在“當年明月”的內心深處，不排除他也想效法其筆下人物王陽明，懷有匡扶社稷，拯救黎民的想法。王陽明是明代大儒，其心學對後世影響深遠，又富有政治和軍事才能，幾次挽大明於危機，可謂文人從政典範。“當年明月”在書裡對王的評價非常高。王主張身體力行，積極進取，反對坐而論道，很難講這不會影響到他的人生和政治哲學。中國文人受儒家影響，入世情節很重，總以為可以做番事，成就大業，甚至可為“帝王師”。作為對歷史頗有研究的“當年明月”，從他對王陽明的描述和評價看，也難擺脫自古以來中國文化這股兼濟天下的習氣，很多文人就是在此種心理支配下從政的。
-
-黨國體制是部絞肉機
-
-文人從政，有濟世的情懷和抱負，當然可貴，然而，歷朝歷代的現實往往是碰一鼻子灰，什麼也改變不了，原因就在於，高看自己的能力，以為可以玩轉官場。可官場現實，比理想殘酷和黑暗得多，特別是當下中國官場，可謂集歷朝歷代的劣跡和中共黨文化弊端之大成，一般人很難適應。故而提出了一個體制對官員的壓迫問題，人們看到，在中國，許多官員都患有嚴重的憂鬱症。
-
-在中國為官，時間久了，基本上會喪失正常人的情感和道德。因為這是一個以剝奪人性，以人的尊嚴受損為代價，對上級搖尾乞憐、唯唯諾諾，對下級和百姓唯我獨尊、趾高氣揚的體制，官員不敢說真話，沒有自己的獨立見解，也不鼓勵官員說真話，表達自己的見解。在這種官場體制和文化裡，官員很難避免不會被異化，我變成非我，一個官員，若想稍稍保持一份良知，一點尊嚴，馬上就會面臨官場乃至家庭的壓力。所以多數官員不得不做妥協，直至完全喪失對真和善的感知，不想心靈完全被扭曲的，就會帶來人格的分裂和精神的痛苦，此乃官場多抑鬱症患者的原因。
-
-據說，“當年明月”似乎是個很難融入“建制”的人，他還想保留某種文人的底線和獨立的人格與見識，可這樣一來，勢必會使他和體制衝突。據前述知情者透露，作為龔正實際上的秘書，他為其寫過調查報告，但因報告的思路和龔有不同，兩人為此鬧過多次不愉快，漸漸龔就不太喜歡他，在政研室副主任的職位徹底成了一個閑職，加之他再也寫不出像《明朝那些事兒》那樣的文采飛揚的歷史作品，以及家庭也出現了某種變故，於是精神不可避免地受到嚴重傷害，以致連基本的一日三餐正常進食都成了問題。
-
-“當年明月”在《明朝那些事兒》的結尾寫道：“成功只有一個－按自己的方式，去度過一生”，這話常常被人用來形容作者自己。確實，這位一代才俊用他自己的方式，被其服務的體制吞噬，他悲劇性地演繹了，黨國官僚體制是一部絞肉機，要想不被它絞殺，若不和它同流合污，那麽便要從一開始就不被它誘惑而逃離它。
-
-> 原文出處：[聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員](https://www.voacantonese.com/a/a-famous-writer-is-suspected-mentally-ill-see-how-ccp-party-state-bureaucracy-swallows-up-officials-20250113/7934777.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
-
-
----
 ## 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
 *2021-12-27*
@@ -1504,7 +1414,7 @@ LG
 
 關閉 後退 前進
 
-![Image 2: please wait](https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75)
+![Image 2: please wait](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
 
 ![Image 3](https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html)
 
@@ -1532,9 +1442,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 4: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325)
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
 
-![Image 5: site logo](https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325)
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
 
@@ -1544,9 +1454,9 @@ Link has been copied to clipboard
 
 檢索
 
-![Image 6: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75)
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
-![Image 7: site logo](https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75)
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
 [](https://www.voacantonese.com/)
 
@@ -1574,7 +1484,7 @@ Link has been copied to clipboard
 
 分享
 
-![Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。](https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg?w=1200&ssl=1&quality=75)
+![Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg&q=75)
 
 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。
 
@@ -1582,7 +1492,7 @@ Link has been copied to clipboard
 
 Audio 2
 
-![Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女](https://i3.wp.com/gdb.voanews.com/d603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg?w=1200&ssl=1&quality=75)
+![Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg&q=75)
 
 Video Player is loading.
 

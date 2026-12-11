@@ -4,11 +4,11 @@
 
 [](https://chn.belta.by/society/view/-49941-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -40,11 +40,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -164,7 +164,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49941-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796896566_49941_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796896566_49941_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。关于国家与企业界在执行联合国残疾人权利公约方面伙伴关系的圆桌会议正在明斯克举行。
 
@@ -194,27 +194,27 @@
 
 [ ](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")[白俄罗斯拟开发波列西耶犹太遗产综合旅游线路](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796892379_49938_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796892379_49938_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")[回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796891439_49937_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796891439_49937_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")[古城氛围、波列舒克雕像：到访平斯克的几大理由](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796890607_49936_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796890607_49936_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")[共同文化遗产：平斯克犹太遗产的价值何在](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889860_49935_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889860_49935_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889238_49934_medium.png?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889238_49934_medium.png&q=75)
 
 [ ](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796883476_49929_medium.jpg&q=75)
 
 ")[波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
@@ -224,7 +224,7 @@
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
@@ -314,7 +314,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -326,7 +326,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49941-2026/#top)
 
@@ -340,11 +340,11 @@
 
 [](https://chn.belta.by/economics/view/-49940-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -376,11 +376,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -500,7 +500,7 @@
 
 [](https://chn.belta.by/printv/economics/view/-49940-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796895515_49940_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796895515_49940_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。俄罗斯机械制造集团"运输机械控股"旗下的"地铁车辆制造厂"向白俄罗斯发送了2026年最后一批"明斯克-2024"型地铁车厢。
 
@@ -530,33 +530,33 @@
 
 [ ](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")["BKM控股"向阿尔泰边疆区提议供应新有轨电车](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796893004_49939_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796893004_49939_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")[经济部副部长：白俄罗斯人非食品类商品支出增加](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883542_49930_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883542_49930_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")[2026年白俄罗斯产汽车销量增长近两倍](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796882812_49928_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796882812_49928_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883989_49931_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
@@ -646,7 +646,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -658,7 +658,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49940-2026/#top)
 
@@ -672,11 +672,11 @@
 
 [](https://chn.belta.by/economics/view/bkm-49939-2026/)
 
-![Image 10: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 10: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 12: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 12: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -708,11 +708,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 13: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 13: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 14: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 14: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -832,33 +832,33 @@
 
 [](https://chn.belta.by/printv/economics/view/bkm-49939-2026/)
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796893004_49939_big.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796893004_49939_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。"BKM控股"向阿尔泰边疆区提议供应新有轨电车，包括更经济的解决方案。"BKM控股"总经理米哈伊尔·瑟马诺维奇在阿尔泰边疆区代表团访问企业期间向白通社记者作出上述表示。
 
 米哈伊尔·瑟马诺维奇表示："我们与阿尔泰边疆区自2022年起合作。期间有两次供货：一次在2023年，第二次今年春天完成。阿尔泰边疆区共运营22辆我们生产的现代低地板有轨电车。今天我们将主要讨论进一步发展有轨电车交通以及下一阶段电车供应。他们的有轨电车车队相当老旧，目前新车中只有我们的车辆。考虑到他们已有运营经验，了解如何操作、工作和维护这些电车，他们当然有兴趣与我们继续合作。"
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0072_1.JPG?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0072_1.JPG&q=75)
 
 据他所说，"BKM控股"可以向该俄罗斯地区提供一系列新方案，包括更经济的方案。这位总经理指出："我们成功对旧有轨电车进行大修恢复。只保留经过维修的转向架。我们提供全新的、可直接运营的车体，安装在大修恢复后的转向架上。这样得到一个混合体，但能节省相当不少。与购买新车辆相比，可节省高达40%。"
 
 这一问题已在米哈伊尔·瑟马诺维奇访问阿尔泰边疆区巴尔瑙尔市期间讨论过。他表示："我会见了市长，也与他讨论了这个问题。我介绍我们有这样的技术方案和产品。他们很感兴趣。现在有机会向他们现场展示。我们正在执行与下卡姆斯克和纳别列日内耶切尔内的合同，制造这种全套车体，安装在大修恢复后的转向架上。我们能够现场演示，展示车间里的生产过程以及产品外观。新西伯利亚约有80辆这样的车辆运营，该经验已应用十多年。我们想向阿尔泰边疆区代表团介绍这一方案，让他们对这种技术方案形成印象。"
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0213_1.JPG?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0213_1.JPG&q=75)
 
-![Image 18](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0100_1.JPG?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0100_1.JPG&q=75)
 
 此外，还向俄罗斯客人介绍了"BKM控股"的基础产品，即无轨电车。他们有机会了解生产情况和无轨电车制造的所有环节。这位总经理指出："我们现在的流水线上有为下诺夫哥罗德制造的自行驶无轨电车。"
 
 俄罗斯联邦阿尔泰边疆区代表团由州政府副主席亚历山大·卢基扬诺夫率领，近日正在白俄罗斯进行工作访问。计划参观一系列大型工业企业，还将举行白俄罗斯与俄罗斯联邦阿尔泰边疆区合作协调双边委员会会议。
 
-![Image 19](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1019_1.JPG?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1019_1.JPG&q=75)
 
-![Image 20](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1611_1.JPG?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1611_1.JPG&q=75)
 
-![Image 21](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1082_1.JPG?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1082_1.JPG&q=75)
 
-![Image 22](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1517_1.JPG?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1517_1.JPG&q=75)
 
 订阅我们：
 
@@ -880,33 +880,33 @@
 
 [ ](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")[经济部副部长：白俄罗斯人非食品类商品支出增加](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883542_49930_medium.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883542_49930_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")[2026年白俄罗斯产汽车销量增长近两倍](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-![Image 25](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796882812_49928_medium.jpg?w=800&ssl=1&quality=75)
+![Image 25](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796882812_49928_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-![Image 26](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_medium.jpg?w=800&ssl=1&quality=75)
+![Image 26](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883989_49931_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 27](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 27](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 28](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 28](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 29](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 29](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 30](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 30](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
@@ -996,7 +996,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 31: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 31: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -1008,7 +1008,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 32: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 32: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/bkm-49939-2026/#top)
 
@@ -1020,43 +1020,43 @@
 
 *2026-12-10*
 
-![Image 1](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796892379_49938_big.jpg?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796892379_49938_big.jpg&q=75)
 
 白通社平斯克12月10日电 白通社报道。白俄罗斯打算开发波列西耶犹太遗产地综合主题游览线路。国家旅游局局长基里尔·马沙尔斯基在"平斯克的旅游密码：天主教和犹太遗产作为吸引力"外地研讨会期间作出上述表示。
 
 基里尔·马沙尔斯基指出，为旅游业代表举办外地研讨会已成为良好传统。12月的会址是平斯克。
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR4036_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4036_rezultat.jpg&q=75)
 
 基里尔·马沙尔斯基表示："丰富的精神、历史、文化遗产理所当然地确立了这座城市作为波列西耶耶路撒冷的地位。对白俄罗斯现代旅游业而言，这不仅是过去的一页，更是我们可以扩大和增值的强大资源，用于发展宗教旅游和朝圣旅游。这项工作还具有特殊的人文和个人维度价值。许多世界科学、政治、文化、商业杰出人物的命运与平斯克和波列西耶密不可分，从以色列首任总统哈伊姆·魏茨曼到世界著名学者和慈善家。"
 
 该局还重点发展传记旅游，即人们前往祖先故土或世界级人物成长之地。此类旅行引起各国旅行者的特别兴趣和真诚共鸣。
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1778_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1778_rezultat.jpg&q=75)
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR2610_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2610_rezultat.jpg&q=75)
 
 基里尔·马沙尔斯基介绍："我们已经看到，这一潜力正转化为实实在在、可衡量的成果。双向旅游交流呈现稳定积极态势。1至9月对以色列旅游服务出口同比增长47%。直航已开通。航班满员，起初航班较少，但6至7月发现需求后增加了航班。"
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR7594_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7594_rezultat.jpg&q=75)
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR9404_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR9404_rezultat.jpg&q=75)
 
-![Image 7](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR9744_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR9744_rezultat.jpg&q=75)
 
 国家旅游局致力于使旅游客流增长保持系统性。基里尔·马沙尔斯基表示："对我们来说，设计新的主题线路很重要。这里指的是开发波列西耶犹太遗产地综合旅游线路，重点突出标志性地点、建筑遗迹和纪念建筑群。重要的是让这些线路适应不同受众的需求，从朝圣者到家庭旅行者和研究者。联合信息推广也是重要部分。我们准备为外国旅游业代表、专业媒体和旅行博主组织考察旅游。"他指出，必须提高旅游地点和设施的知名度。在这方面，该局指望旅游业工作者、专家互动、与历史学家、地方志学家、宗教团体代表合作，以确保游览线路的历史真实性，提高导游和讲解员的培训质量。
 
-![Image 8](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR6099_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR6099_rezultat.jpg&q=75)
 
-![Image 9](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR6256_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR6256_rezultat.jpg&q=75)
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR6476_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR6476_rezultat.jpg&q=75)
 
-![Image 11](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR7575_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7575_rezultat.jpg&q=75)
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR7589_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7589_rezultat.jpg&q=75)
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR7592_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR7592_rezultat.jpg&q=75)
 
 基里尔·马沙尔斯基指出："事件旅游、支持举办主题节庆、展览、教育论坛、纪念聚会的倡议，可以为该地区增添鲜明的信息由头，全年不分季节吸引客人。保护白俄罗斯犹太遗产设施并在此基础上发掘国家旅游潜力是我们的共同利益。我相信，国家机构、地方当局、旅游企业、学者和犹太侨民的协同作用将使这项工作提升到全新水平。国家旅游局愿意对话，准备最积极地协调实际工作。"
 
@@ -1064,13 +1064,13 @@
 
 旅游组织和经济委员会负责人及代表、旅游信息中心专家、导游、翻译导游、旅游学科教师和记者参加了研讨会。
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0369_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0369_rezultat.jpg&q=75)
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0358_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0358_rezultat.jpg&q=75)
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0281_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0281_rezultat.jpg&q=75)
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0071_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0071_rezultat.jpg&q=75)
 
 订阅我们：
 
@@ -1084,11 +1084,11 @@
 
 [](https://chn.belta.by/society/view/-49937-2026/)
 
-![Image 9: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 9: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 11: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 11: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -1118,13 +1118,13 @@
 
 [白罗斯共和国选举](https://chn.belta.by/vibory_v_belarusi/ "白罗斯共和国选举")
 
-[ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
+[ ](https://chn.belta.by/ "Flag") Friday, 11 December 2026
 
-![Image 12: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 12: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 13: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 13: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -1170,69 +1170,71 @@
 
 [新闻](https://chn.belta.by/all_news "新闻")
 
-[11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
+[11:23 卢卡申科：白俄罗斯与非洲国家合作“诚实而公开” 总统](https://chn.belta.by/president/view/-49965-2026/ " 卢卡申科：白俄罗斯与非洲国家合作“诚实而公开” ")
 
-[11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
+[11:21 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限 总统](https://chn.belta.by/president/view/-49964-2026/ " 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限 ")
 
-[11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
+[11:20 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备 总统](https://chn.belta.by/president/view/-49963-2026/ " 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备 ")
 
-[10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
+[11:07 远弧工作：卢卡申科结束大型出访后召开对外经济活动会议 总统](https://chn.belta.by/president/view/-49962-2026/ " 远弧工作：卢卡申科结束大型出访后召开对外经济活动会议 ")
 
-[10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
+[10:24 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 社会/体育](https://chn.belta.by/society/view/-49961-2026/ " 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 ")
 
-[09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
+[10:14 欧亚经济联盟各国总理采取措施打击不诚信市场参与者 科技/经济](https://chn.belta.by/economics/view/-49959-2026/ " 欧亚经济联盟各国总理采取措施打击不诚信市场参与者 ")
 
-[09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
+[10:03 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 社会/体育](https://chn.belta.by/society/view/-49958-2026/ " 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 ")
 
-[09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+[09:23 图尔钦：白俄罗斯致力于深化欧亚一体化方针 科技/经济](https://chn.belta.by/economics/view/-49957-2026/ "图尔钦：白俄罗斯致力于深化欧亚一体化方针")
+
+[09:00 图尔钦：欧亚经济联盟消除壁垒问题依然紧迫 科技/经济](https://chn.belta.by/economics/view/-49956-2026/ " 图尔钦：欧亚经济联盟消除壁垒问题依然紧迫 ")
+
+10.12.26
+
+[10.12.26 22:00 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 科技/经济](https://chn.belta.by/economics/view/11-49952-2026/ " 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 ")
+
+[10.12.26 21:26 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 社会/体育](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
+
+[10.12.26 20:35 特朗普为何重视防止大规模战争？专家解读美国总统动机 社会/体育](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
+
+[10.12.26 19:55 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 社会/体育](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
+
+[10.12.26 19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
 
 ")
 
-[09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
+[10.12.26 18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治](https://chn.belta.by/politics/view/-49950-2026/ " 白俄罗斯与俄罗斯就乌克兰问题举行磋商 ")
 
-09.12.26
+[10.12.26 17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治](https://chn.belta.by/politics/view/-49949-2026/ " 白俄罗斯与柬埔寨举行两部间政治磋商 计划 ")
 
-[09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+[10.12.26 17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
-[09.12.26 21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+[10.12.26 16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-[09.12.26 21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+[10.12.26 16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-[09.12.26 20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+[10.12.26 15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
 
-[09.12.26 20:35 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 社会/体育](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+[10.12.26 15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-[09.12.26 20:00 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 政治](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
+[10.12.26 14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
-[09.12.26 19:41 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 政治](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
+[10.12.26 13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
-[09.12.26 19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+[10.12.26 12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
 
-[09.12.26 18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+[10.12.26 12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
 
-[09.12.26 18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+[10.12.26 12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-[09.12.26 17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
+[10.12.26 11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-[09.12.26 17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
+[10.12.26 11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
 
-[09.12.26 16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
+[10.12.26 11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
 
-[09.12.26 16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
-
-[09.12.26 15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
-
-[09.12.26 15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
-
-[09.12.26 14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
-
-[09.12.26 14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
-
-[09.12.26 13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
-
-[09.12.26 13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
-
-[09.12.26 12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+[10.12.26 10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
@@ -1244,7 +1246,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49937-2026/)
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796891439_49937_big.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796891439_49937_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。2024年4月24日至25日在明斯克举行的第七届全白俄罗斯人民大会首次会议代表批准了国家安全构想和军事学说。值全白俄罗斯人民大会成立30周年之际，白通社提议回顾白俄罗斯政治体系最重要机关之一的历史。30年、30个事实、30篇报道，本社准备了一系列关于该大会的材料，将介绍这一最高人民权力机关的建立过程及其在白俄罗斯当代生活中的作用。
 
@@ -1258,19 +1260,19 @@
 
 这两份基础性文件于2024年2月获得安全委员会批准，并根据宪法提交全白俄罗斯人民大会批准。安全委员会国务秘书亚历山大·沃洛福维奇和国防部长维克托·赫列宁就法案草案作了报告。国家安全委员会主席伊万·捷尔特尔就国家安全领域现有威胁作了报告。代表们一致支持更新后的文件。
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/S_SH7592_result.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FS_SH7592_result.jpg&q=75)
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/250166-70_result.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F250166-70_result.jpg&q=75)
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/250179-69_result.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F250179-69_result.jpg&q=75)
 
-![Image 18](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/S_SH8423_result.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FS_SH8423_result.jpg&q=75)
 
 全白俄罗斯人民大会是白俄罗斯最高人民权力代表机关，确定社会和国家发展的战略方向，保障宪法制度的不可动摇、代际传承和公民和谐。自2024年起，具有宪法地位的全白俄罗斯人民大会会议每年举行。第七届全白俄罗斯人民大会第三次会议将于2026年12月17日至18日在明斯克举行。
 
-![Image 19](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/250162-31_result.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F250162-31_result.jpg&q=75)
 
-![Image 20](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/250161-01_result.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F250161-01_result.jpg&q=75)
 
 订阅我们：
 
@@ -1290,59 +1292,67 @@
 
 [](https://x.com/beltanews) 专栏新闻 社会/体育
 
-[ ](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")[古城氛围、波列舒克雕像：到访平斯克的几大理由](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
+[ ](https://chn.belta.by/society/view/-49961-2026/ " 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 ")[莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感](https://chn.belta.by/society/view/-49961-2026/ " 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 ")
 
-![Image 22](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796890607_49936_medium.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796973899_49961_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")[共同文化遗产：平斯克犹太遗产的价值何在](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
+[ ](https://chn.belta.by/society/view/-49958-2026/ " 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 ")[图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议](https://chn.belta.by/society/view/-49958-2026/ " 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 ")
 
-![Image 23](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889860_49935_medium.jpg?w=800&ssl=1&quality=75)
+![Image 23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796972665_49958_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
+[ ](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")[西韦茨会见俄科院院士，介绍立法新举措与数字化规划](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889238_49934_medium.png?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796930845_49953_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+[ ](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")[特朗普为何重视防止大规模战争？专家解读美国总统动机](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
 
-![Image 25](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_medium.jpg?w=800&ssl=1&quality=75)
+![Image 25](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796931416_49954_medium.png&q=75)
 
-")[波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+[ ](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")[白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
 
-")
+![Image 26](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796934490_49955_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+[ ](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-![Image 26](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
-
-[ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
-
-![Image 27](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 27](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796913454_49948_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
+[ ](https://chn.belta.by/president/view/-49962-2026/ " 远弧工作：卢卡申科结束大型出访后召开对外经济活动会议 ")[远弧工作：卢卡申科结束大型出访后召开对外经济活动会议](https://chn.belta.by/president/view/-49962-2026/ " 远弧工作：卢卡申科结束大型出访后召开对外经济活动会议 ")
 
-![Image 28](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 28](https://chn.belta.by/images/storage/news/with_archive/2026/000019_1796976937_49962_small.jpg)
+
+[卢卡申科：白俄罗斯与非洲国家合作“诚实而公开”](https://chn.belta.by/president/view/-49965-2026/ " 卢卡申科：白俄罗斯与非洲国家合作“诚实而公开” ")
 
 [回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-[沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
+[图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议](https://chn.belta.by/society/view/-49958-2026/ " 图尔钦将参加在莫斯科举行的独联体政府首脑理事会会议 ")
 
 热门新闻
 
 * 1 * 2 * 3
 
-[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
+[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
+[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+
+[卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备](https://chn.belta.by/president/view/-49963-2026/ " 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备 ")
+
+[卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限](https://chn.belta.by/president/view/-49964-2026/ " 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限 ")
+
+[欧亚经济联盟各国总理采取措施打击不诚信市场参与者](https://chn.belta.by/economics/view/-49959-2026/ " 欧亚经济联盟各国总理采取措施打击不诚信市场参与者 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
+
+[莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感](https://chn.belta.by/society/view/-49961-2026/ " 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 ")
+
+[图尔钦：白俄罗斯致力于深化欧亚一体化方针](https://chn.belta.by/economics/view/-49957-2026/ "图尔钦：白俄罗斯致力于深化欧亚一体化方针")
 
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
@@ -1352,27 +1362,27 @@
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
 
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
 [“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
 [俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
-[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+[卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备](https://chn.belta.by/president/view/-49963-2026/ " 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备 ")
 
-[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+[卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限](https://chn.belta.by/president/view/-49964-2026/ " 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限 ")
 
-[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+[欧亚经济联盟各国总理采取措施打击不诚信市场参与者](https://chn.belta.by/economics/view/-49959-2026/ " 欧亚经济联盟各国总理采取措施打击不诚信市场参与者 ")
 
-[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
-[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+[莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感](https://chn.belta.by/society/view/-49961-2026/ " 莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+[图尔钦：白俄罗斯致力于深化欧亚一体化方针](https://chn.belta.by/economics/view/-49957-2026/ "图尔钦：白俄罗斯致力于深化欧亚一体化方针")
 
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
@@ -1382,27 +1392,15 @@
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
 
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
 [“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
 [俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
-
-[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
-
-[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
-
-[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
-
-[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
-
-[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -1412,7 +1410,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 29: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 29: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -1424,7 +1422,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 30: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 30: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49937-2026/#top)
 
@@ -1440,29 +1438,29 @@
 
 基里尔·尤尔琴科指出，旅行者一年四季都将该市纳入路线。夏季接待的客人尤其多。这位市执行委员会意识形态工作和青年事务局局长分享说："波列西耶首府的冬季美景同样引人注目。12月11日将举行新年枞树亮灯仪式。庆祝活动将在列宁广场举行。"
 
-![Image 1](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR0071_result.jpg?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR0071_result.jpg&q=75)
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR0831_result.jpg?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR0831_result.jpg&q=75)
 
 城市已装扮一新，咖啡馆、餐厅和酒店入口处出现了新年装饰，橱窗也布置得节日气氛十足。
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR0138_result.jpg?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR0138_result.jpg&q=75)
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR9598_result.jpg?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR9598_result.jpg&q=75)
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR7594_result.jpg?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR7594_result.jpg&q=75)
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR9381_result.jpg?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR9381_result.jpg&q=75)
 
 基里尔·尤尔琴科列举了到访平斯克的几大理由：丰富的宗教、文化历史遗产，产业集群，以及军事爱国主义旅游。
 
 到访该市的另一个理由，是观看白俄罗斯最古老剧院之一波列西耶话剧院的演出。热门参观点还包括河运站、平斯克"步行街"和滨河路。必做之事是在极具风情的平斯克人雕像旁拍照留念。
 
-![Image 7](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR9404_result.jpg?w=800&ssl=1&quality=75)
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR9404_result.jpg&q=75)
 
 谈到旅游业发展计划时，基里尔·尤尔琴科介绍，该市已开始修缮最古老的建筑之一，即列宁广场上的前耶稣会学院。带有修复元素的大修将持续近四年，涉及整栋建筑的所有楼层。位于此处的白俄罗斯波列西耶博物馆继续开放。
 
-![Image 8](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR6207_result.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6207_result.jpg&q=75)
 
 基里尔·尤尔琴科表示："平斯克的历史建筑保存程度在格罗德诺之后位居第二。我们有东西可以展示。旅行团在城里停留的时间并不够。邀请大家更频繁地来我们这里，欣赏如画风景。"
 
@@ -1472,9 +1470,9 @@
 
 1至9月平斯克旅游服务出口增长速度为127.9%，全年任务为120.7%。贡献最大的是普里皮亚季河游船观光。2026年共运行27个航次，船只载客率达99%。共和国首艘也是目前唯一一艘三层游轮"白罗斯"号沿普里皮亚季河、皮纳河、第聂伯-布格运河和穆哈韦茨河进行八日游。为客人安排了丰富的观光文化节目，包括参观白俄罗斯波列西耶博物馆、城市历史街区、平斯克"波列西耶之泉"艺术品工厂和"波列西耶"股份公司。纪念品销售也已建立。
 
-![Image 9](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR6337_result.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR6337_result.jpg&q=75)
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/YRZR5367_result.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR5367_result.jpg&q=75)
 
 用于接待游客的有五家酒店和五个其他住宿设施，可容纳400多人。接待团队的有"格兰德平斯克"酒店、"大学"酒店和"平斯克小院"客栈。
 
@@ -1494,11 +1492,11 @@
 
 [](https://chn.belta.by/society/view/-49935-2026/)
 
-![Image 11: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 11: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 13: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 13: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -1530,11 +1528,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 14: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 14: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 15: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 15: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -1654,43 +1652,43 @@
 
 [](https://chn.belta.by/printv/society/view/-49935-2026/)
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889860_49935_big.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889860_49935_big.jpg&q=75)
 
 白通社平斯克12月10日电 白通社报道。"平斯克的旅游密码：天主教和犹太遗产作为吸引力"外地研讨会的参与者体验了"波列西耶耶路撒冷"的犹太人生活。
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR0945_result.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0945_result.jpg&q=75)
 
 宗教和民族事务副专员谢尔盖·格拉西梅尼亚指出，白俄罗斯生活着156个民族的代表，每个民族都为国家的共同文化遗产作出了贡献。犹太文化在这一多样性中占有特殊地位。犹太教是白俄罗斯传统宗教之一，几个世纪以来帮助保存习俗、语言和精神上与过去的联系。
 
 谢尔盖·格拉西梅尼亚表示："犹太文化和犹太教是精心保存的数百年传统成为民族文化一部分的鲜明例证。"
 
-![Image 18](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR4875_result.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4875_result.jpg&q=75)
 
 根据2019年人口普查，白俄罗斯有超过1.36万名犹太人。在宗教结构中，有三个犹太宗教联合会，反映犹太人历史上属于不同派别：正统犹太教、哈西德派（起源于白俄罗斯境内，是犹太教派别的典型特征）和进步犹太教。属于这三个联合会的宗教团体共有38个。
 
 据向研讨会参与者介绍，伟大卫国战争前，根据不同数据，平斯克60%至70%的人口是犹太人。1942年，2.6万至2.9万人被杀害。
 
-![Image 19](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR2747_result.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2747_result.jpg&q=75)
 
 如今，来自许多国家的犹太侨民代表经常来到平斯克。不仅是信徒，还有那些希望看看祖先故土的人。正如平斯克犹太社区代表所指出的，白俄罗斯因其历史遗产而对信徒非常有吸引力。如果善加利用，国家能够吸引大量游客。
 
 在平斯克，研讨会参与者参观了富裕犹太人居住的古老郊区卡罗林、犹太教堂、位于教育机构内的"犹太记忆之路"博物馆。
 
-![Image 20](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR3017_result.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR3017_result.jpg&q=75)
 
 关于平斯克犹太人的最早记载见于1506年，300年后平斯克成为著名的犹太生活中心，其出身者，即精神领袖、国务活动家、学者和军人，在不同大陆为它赢得了声誉。
 
-![Image 21](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR2370_result.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2370_result.jpg&q=75)
 
 "平斯克的旅游密码：天主教和犹太遗产作为吸引力"研讨会为期两天。第一天关注天主教遗产，第二天关注犹太遗产。
 
-![Image 22](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR2610_result.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR2610_result.jpg&q=75)
 
 旅游组织和经济委员会负责人及代表、旅游信息中心专家、导游、翻译导游、旅游学科教师和记者参加了活动。
 
-![Image 23](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR1778_result.jpg?w=800&ssl=1&quality=75)
+![Image 23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR1778_result.jpg&q=75)
 
-![Image 24](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/YRZR4882_result.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR4882_result.jpg&q=75)
 
 订阅我们：
 
@@ -1712,11 +1710,11 @@
 
 [ ](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-![Image 26](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889238_49934_medium.png?w=800&ssl=1&quality=75)
+![Image 26](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889238_49934_medium.png&q=75)
 
 [ ](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-![Image 27](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_medium.jpg?w=800&ssl=1&quality=75)
+![Image 27](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796883476_49929_medium.jpg&q=75)
 
 ")[波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
@@ -1724,25 +1722,25 @@
 
 [ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
 
-![Image 28](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
+![Image 28](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796843852_49926_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-![Image 29](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 29](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 30](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 30](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 31](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 31](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 32](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 32](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -1832,7 +1830,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 33: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 33: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -1844,7 +1842,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 34: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 34: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49935-2026/#top)
 
@@ -1858,11 +1856,11 @@
 
 [](https://chn.belta.by/society/view/2027-49934-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -1894,11 +1892,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -2018,7 +2016,7 @@
 
 [](https://chn.belta.by/printv/society/view/2027-49934-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889238_49934_big.png?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889238_49934_big.png&q=75)
 
 白通社明斯克12月10日电 白通社援引国家法律互联网门户网站消息报道。2026年12月3日第641号政府决议批准了2027年统计工作计划。
 
@@ -2052,7 +2050,7 @@
 
 [ ](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796883476_49929_medium.jpg&q=75)
 
 ")[波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
@@ -2060,29 +2058,29 @@
 
 [ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796843852_49926_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -2172,7 +2170,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -2184,7 +2182,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/2027-49934-2026/#top)
 
@@ -2198,11 +2196,11 @@
 
 [](https://chn.belta.by/economics/view/-49930-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -2234,11 +2232,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -2358,7 +2356,7 @@
 
 [](https://chn.belta.by/printv/economics/view/-49930-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883542_49930_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883542_49930_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。白俄罗斯人非食品类商品支出增加。经济部副部长阿列克谢·祖博维奇在"白俄罗斯1"电视台节目中作出上述表示。
 
@@ -2392,33 +2390,33 @@
 
 [ ](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")[2026年白俄罗斯产汽车销量增长近两倍](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796882812_49928_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796882812_49928_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883989_49931_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -2508,7 +2506,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -2520,7 +2518,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49930-2026/#top)
 
@@ -2534,11 +2532,11 @@
 
 [](https://chn.belta.by/economics/view/2026-49928-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -2570,11 +2568,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -2694,7 +2692,7 @@
 
 [](https://chn.belta.by/printv/economics/view/2026-49928-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796882812_49928_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796882812_49928_big.jpg&q=75)
 
 白通社明斯克12月10日电 白通社报道。今年白俄罗斯产汽车销量增长近两倍。经济部副部长阿列克谢·祖博维奇在"白俄罗斯1"电视台节目中作出上述表示。
 
@@ -2726,33 +2724,33 @@
 
 [ ](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883989_49931_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802329_49890_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802329_49890_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -2842,7 +2840,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -2854,7 +2852,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/2026-49928-2026/#top)
 
@@ -2868,11 +2866,11 @@
 
 [](https://chn.belta.by/president/view/-49932-2026/)
 
-![Image 7: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 7: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 9: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -2904,11 +2902,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 10: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 10: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 11: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 11: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -2953,6 +2951,28 @@
 [](https://chn.belta.by/ "回主页")
 
 [新闻](https://chn.belta.by/all_news "新闻")
+
+[19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治](https://chn.belta.by/politics/view/-49950-2026/ " 白俄罗斯与俄罗斯就乌克兰问题举行磋商 ")
+
+[17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治](https://chn.belta.by/politics/view/-49949-2026/ " 白俄罗斯与柬埔寨举行两部间政治磋商 计划 ")
+
+[17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
+
+[16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
+
+[15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
+
+[15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
+[14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
 [13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
@@ -3000,24 +3020,6 @@
 
 [09.12.26 19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-[09.12.26 18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
-
-[09.12.26 18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
-
-[09.12.26 17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
-
-[09.12.26 17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
-
-[09.12.26 16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
-
-[09.12.26 16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
-
-[09.12.26 15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
-
-[09.12.26 15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
-
-[09.12.26 14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
-
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
@@ -3028,25 +3030,25 @@
 
 [](https://chn.belta.by/printv/president/view/-49932-2026/)
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_big.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_big.jpg&q=75)
 
 白通社阿布扎比12月10日电 白通社报道。白俄罗斯总统亚历山大·卢卡申科会见阿拉伯联合酋长国（阿联酋）外贸部长萨尼·本·艾哈迈德·阿勒泽尤迪。
 
 白俄罗斯领导人表示："我想再次感谢你们，并请转达我对你们人民和平与善良的最美好祝愿，祝愿谢赫穆罕默德总统、我的好朋友身体健康。我们确实在不久前就地区局势、世界发展及现有趋势交换了意见。我想向你们保证，我们将永远是你们可靠的朋友。我们与谢赫穆罕默德商定，他将在近期访问白俄罗斯，我们将在平静氛围中讨论我们共同关系的细节，讨论在白俄罗斯的前景项目和正在实施的项目。我认为阿联酋不担心与白俄罗斯合作，因为他们明白这是一个可靠的伙伴。"
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/0987_result.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F0987_result.jpg&q=75)
 
 阿联酋外贸部长萨尼·本·艾哈迈德·阿勒泽尤迪则表示，阿联酋总统对12月8日在阿布扎比与白俄罗斯总统的会晤非常满意。
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ST1_0819_result.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FST1_0819_result.jpg&q=75)
 
 亚历山大·卢卡申科回应说："我们期待他访问白俄罗斯。"
 
 这位外贸部长强调，阿联酋方面对白俄罗斯总统的访问非常高兴。萨尼·本·艾哈迈德·阿勒泽尤迪表示："正如我们领导人所说，在那段艰难时期，您证明了自己确实是阿联酋的朋友。因此，我们领导人明确指示，要尽一切努力改善我们的双边关系。我想向您保证，我们的伙伴关系和共同项目只会不断扩大。"
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_6753-kopija_result.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_6753-kopija_result.jpg&q=75)
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ST1_0248_result.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_0248_result.jpg&q=75)
 
 订阅我们：
 
@@ -3066,63 +3068,85 @@
 
 [](https://x.com/beltanews) 专栏新闻 总统
 
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
+
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_medium.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
 [ ](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")[卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796796267_49896_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796796267_49896_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")[卢卡申科祝贺共和国临床医学中心建院95周年](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796795932_49895_medium.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796795932_49895_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_medium.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
-![Image 21](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796729151_49876_medium.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796729151_49876_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")[卢卡申科会见格鲁吉亚总理](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")
 
-![Image 22](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796723499_49870_medium.jpg?w=800&ssl=1&quality=75)
-
-[ ](https://chn.belta.by/president/view/-49866-2026/ " 卢卡申科呼吁终止非法制裁、不把水变成政治的人质 ")[卢卡申科呼吁终止非法制裁、不把水变成政治的人质](https://chn.belta.by/president/view/-49866-2026/ " 卢卡申科呼吁终止非法制裁、不把水变成政治的人质 ")
-
-![Image 23](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796724426_49866_medium.jpg?w=800&ssl=1&quality=75)
+![Image 23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796723499_49870_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_small.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
 [回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
-[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
-
 热门新闻
 
 * 1 * 2 * 3
 
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -3140,19 +3164,19 @@
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -3169,12 +3193,6 @@
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -3184,7 +3202,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 25: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 25: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -3196,7 +3214,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 26: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 26: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/president/view/-49932-2026/#top)
 
@@ -3210,11 +3228,11 @@
 
 [](https://chn.belta.by/society/view/-49929-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -3246,11 +3264,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -3370,7 +3388,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49929-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796883476_49929_big.jpg&q=75)
 
 白通社明斯克 12 月 10日电 白通社报道。波兰政治家、“阵线” 党主席克日什托夫・托尔文斯基在纪念联合国《防止及惩治灭绝种族罪公约》通过 78 周年的第四届国际学术实践会议期间接受记者采访时指出，波兰民众不理解波兰当局对白俄罗斯的敌对态度，这种态度随着时间推移已成为令人反感的因素。
 
@@ -3406,33 +3424,33 @@
 
 [ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796843852_49926_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796833985_49919_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -3522,7 +3540,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -3534,7 +3552,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49929-2026/#top)
 
@@ -3548,11 +3566,11 @@
 
 [](https://chn.belta.by/society/view/-49926-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -3584,11 +3602,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -3704,7 +3722,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49926-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796843852_49926_big.jpg&q=60)
 
 白通社戈梅利12月9日电 白通社记者报道，军事分析家、军事学院总参谋部系副主任安德烈·博戈杰利在戈梅利纪念全白俄罗斯人民大会30周年的对话平台“我的大会。全白俄罗斯人民大会30年：昨天、今天、明天”上强调，全白俄罗斯人民大会像停在备用轨道上的装甲列车，这个机构能在任何危急情况下承担全部责任。
 
@@ -3736,33 +3754,33 @@
 
 [ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796833985_49919_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796825298_49918_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -3852,7 +3870,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -3864,7 +3882,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49926-2026/#top)
 
@@ -3878,11 +3896,11 @@
 
 [](https://chn.belta.by/society/view/-49925-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -3914,11 +3932,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -4034,7 +4052,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49925-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_big.jpg&q=75)
 
 白通社戈梅利12月9日电 白通社记者报道，宪法法院法官叶莲娜·谢马什科在戈梅利纪念全白俄罗斯人民大会30周年的对话平台“我的大会。全白俄罗斯人民大会30年：昨天、今天、明天”上表示，全白俄罗斯人民大会是民主的扩音器。
 
@@ -4068,33 +4086,33 @@
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796833985_49919_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796825298_49918_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796829979_49915_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796829979_49915_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -4184,7 +4202,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -4196,7 +4214,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49925-2026/#top)
 
@@ -4210,11 +4228,11 @@
 
 [](https://chn.belta.by/society/view/-49924-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -4244,13 +4262,13 @@
 
 [白罗斯共和国选举](https://chn.belta.by/vibory_v_belarusi/ "白罗斯共和国选举")
 
-[ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
+[ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -4296,65 +4314,69 @@
 
 [新闻](https://chn.belta.by/all_news "新闻")
 
-[21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+[17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
-[20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+[16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-[20:35 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 社会/体育](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+[16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-[20:00 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 政治](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
+[15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
 
-[19:41 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 政治](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
+[15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-[19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+[14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
-[18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+[13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
-[18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+[12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
 
-[17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
+[12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
 
-[17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
+[12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-[16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
+[11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-[16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
+[11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
 
-[15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+[11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
 
-[15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
+[10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-[14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
+[10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-[14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
+[09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-[13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
+[09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-[13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
+[09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-[12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+")
 
-[12:13 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 社会/体育](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+[09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-[11:25 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 社会/体育](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
+09.12.26
 
-[11:08 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 政治](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+[09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
 
-[11:03 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 政治](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+[09.12.26 21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-[10:49 戈拉谈纪念种族灭绝受害者工作的主要成果 社会/体育](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
+[09.12.26 21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-[10:48 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 科技/经济](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+[09.12.26 20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-[10:36 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 社会/体育](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
+[09.12.26 20:35 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 社会/体育](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-[10:18 欧亚宪章首轮谈判在明斯克启动 政治](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
+[09.12.26 20:00 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 政治](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
 
-[09:45 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 社会/体育](https://chn.belta.by/society/view/-49897-2026/ " 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 ")
+[09.12.26 19:41 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 政治](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
 
-[09:18 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 总统](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")
+[09.12.26 19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-[09:00 卢卡申科祝贺共和国临床医学中心建院95周年 总统](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")
+[09.12.26 18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+
+[09.12.26 18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[09.12.26 17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
@@ -4366,7 +4388,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49924-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_big.jpg&q=75)
 
 白通社戈梅利12月9日电 白通社记者报道，历史学副博士、白俄罗斯国立交通大学副教授加林娜·恰扬科娃在纪念全白俄罗斯人民大会30周年的对话平台“我的大会。全白俄罗斯人民大会30年：昨天、今天、明天”上表示，在深刻危机之际召开第一届全白俄罗斯人民大会是对国家的命运攸关决定。
 
@@ -4396,63 +4418,69 @@
 
 [](https://x.com/beltanews) 专栏新闻 社会/体育
 
-[ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+[ ](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796913454_49948_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+[ ](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")[私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796906118_49946_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+[ ](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796905197_49944_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+[ ](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796903670_49943_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+[ ](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")[明斯克结合企业界讨论残疾人权利公约执行情况](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796829979_49915_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796896566_49941_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")[专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
+[ ](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")[白俄罗斯拟开发波列西耶犹太遗产综合旅游线路](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824945_49917_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796892379_49938_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
+[ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
+
+[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
+
+[回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
-
-[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
 热门新闻
 
 * 1 * 2 * 3
 
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -4470,19 +4498,19 @@
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -4499,12 +4527,6 @@
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -4514,7 +4536,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -4526,7 +4548,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49924-2026/#top)
 
@@ -4540,11 +4562,11 @@
 
 [](https://chn.belta.by/society/view/-49923-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -4576,11 +4598,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -4698,7 +4720,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49923-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从白俄罗斯手球联合会获悉，欧洲主要手球联合会支持白俄罗斯重返国际舞台。
 
@@ -4728,33 +4750,33 @@
 
 [ ](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796833985_49919_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796825298_49918_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796829979_49915_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796829979_49915_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")[专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824945_49917_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824945_49917_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")[精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -4844,7 +4866,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -4856,7 +4878,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49923-2026/#top)
 
@@ -4870,11 +4892,11 @@
 
 [](https://chn.belta.by/society/view/95-49922-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -4904,13 +4926,13 @@
 
 [白罗斯共和国选举](https://chn.belta.by/vibory_v_belarusi/ "白罗斯共和国选举")
 
-[ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
+[ ](https://chn.belta.by/ "Flag") Friday, 11 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -4956,65 +4978,75 @@
 
 [新闻](https://chn.belta.by/all_news "新闻")
 
-[22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+10.12.26
 
-[21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+[10.12.26 22:00 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 科技/经济](https://chn.belta.by/economics/view/11-49952-2026/ " 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 ")
 
-[21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+[10.12.26 21:26 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 社会/体育](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
 
-[20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+[10.12.26 20:35 特朗普为何重视防止大规模战争？专家解读美国总统动机 社会/体育](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
 
-[20:35 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 社会/体育](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+[10.12.26 19:55 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 社会/体育](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
 
-[20:00 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 政治](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
+[10.12.26 19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
 
-[19:41 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 政治](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
 
-[19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+")
 
-[18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+[10.12.26 18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治](https://chn.belta.by/politics/view/-49950-2026/ " 白俄罗斯与俄罗斯就乌克兰问题举行磋商 ")
 
-[18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+[10.12.26 17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治](https://chn.belta.by/politics/view/-49949-2026/ " 白俄罗斯与柬埔寨举行两部间政治磋商 计划 ")
 
-[17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
+[10.12.26 17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
-[17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
+[10.12.26 16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-[16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
+[10.12.26 16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-[16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
+[10.12.26 15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
 
-[15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+[10.12.26 15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-[15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
+[10.12.26 14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
-[14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
+[10.12.26 13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
-[14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
+[10.12.26 12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
 
-[13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
+[10.12.26 12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
 
-[13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
+[10.12.26 12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-[12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+[10.12.26 11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-[12:13 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 社会/体育](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+[10.12.26 11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
 
-[11:25 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 社会/体育](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
+[10.12.26 11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
 
-[11:08 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 政治](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+[10.12.26 10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-[11:03 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 政治](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+[10.12.26 10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-[10:49 戈拉谈纪念种族灭绝受害者工作的主要成果 社会/体育](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
+[10.12.26 09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-[10:48 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 科技/经济](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+[10.12.26 09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-[10:36 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 社会/体育](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
+[10.12.26 09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-[10:18 欧亚宪章首轮谈判在明斯克启动 政治](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
+")
 
-[09:45 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 社会/体育](https://chn.belta.by/society/view/-49897-2026/ " 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 ")
+[10.12.26 09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
+
+09.12.26
+
+[09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+
+[09.12.26 21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+
+[09.12.26 21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+
+[09.12.26 20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
@@ -5026,7 +5058,7 @@
 
 [](https://chn.belta.by/printv/society/view/95-49922-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796837358_49922_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796837358_49922_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，白俄罗斯总统事务管理局共和国临床医学中心集体庆祝中心成立95周年。周年庆祝活动在白俄罗斯国家模范大剧院举行。
 
@@ -5064,63 +5096,77 @@
 
 [](https://x.com/beltanews) 专栏新闻 社会/体育
 
-[ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+[ ](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")[西韦茨会见俄科院院士，介绍立法新举措与数字化规划](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796930845_49953_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+[ ](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")[特朗普为何重视防止大规模战争？专家解读美国总统动机](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796931416_49954_medium.png&q=75)
 
-[ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+[ ](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")[白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796934490_49955_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
+[ ](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796913454_49948_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")[白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
+[ ](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")[私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796906118_49946_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
+[ ](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796905197_49944_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_small.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
+
+[回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
-
-[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
 热门新闻
 
 * 1 * 2 * 3
 
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -5138,19 +5184,19 @@
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -5167,12 +5213,6 @@
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -5182,7 +5222,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -5194,7 +5234,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/95-49922-2026/#top)
 
@@ -5208,11 +5248,11 @@
 
 [](https://chn.belta.by/politics/view/-49921-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -5244,11 +5284,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -5366,7 +5406,7 @@
 
 [](https://chn.belta.by/printv/politics/view/-49921-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796834463_49921_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796834463_49921_big.jpg&q=75)
 
 白通社莫斯科12月9日电 白通社记者报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃在记者会上回答关于联盟国家对北约在北极活动立场的问题时表示，明斯克和莫斯科对北约沿联盟国家边界加剧紧张路线的共同评估，完全适用于北极地区局势。
 
@@ -5396,33 +5436,33 @@
 
 [ ](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")[副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796833838_49920_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796833838_49920_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")[明斯克讨论独联体国家法院适用国际法规范问题](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796811061_49908_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796803752_49903_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796801999_49901_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796802411_49898_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")[雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796754161_49894_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -5512,7 +5552,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -5524,7 +5564,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/politics/view/-49921-2026/#top)
 
@@ -5538,11 +5578,11 @@
 
 [](https://chn.belta.by/politics/view/-49920-2026/)
 
-![Image 10: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 10: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 12: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 12: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -5574,11 +5614,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 13: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 13: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 14: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 14: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -5696,33 +5736,33 @@
 
 [](https://chn.belta.by/printv/politics/view/-49920-2026/)
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796833838_49920_big.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796833838_49920_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，白俄罗斯外交部副部长伊戈尔·谢克列塔在纪念联合国儿童基金会成立80周年的活动上向记者表示，今天白俄罗斯各部门和国际伙伴像一个机制一样运转，是一支取得良好成果的团队。
 
 伊戈尔·谢克列塔说：“我国和联合国儿童基金会有着长期合作。关系建立得相当建设性。白俄罗斯作为联合国创始国之一，立即加入了这一特别基金的工作。该基金最初作为临时机构设立，旨在帮助第二次世界大战结束后失去父母、陷入困难生活境遇的儿童。后来该组织转变为完整机构，现在是联合国最老的机构之一。”
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_0620_result.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_0620_result.jpg&q=75)
 
 据他介绍，目前联合国儿童基金会与白俄罗斯政府的国家合作计划正在实施，与社会经济发展规划密切相关，主要侧重国家需求。
 
 伊戈尔·谢克列塔强调：“代表处于1997年开设。自那时起，我的前任和现任同事工作非常富有成效。与现任团队我们也建立了良好关系。这是一个统一的国家机制、一支好团队和相当好的成果。”
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_0161_result.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_0161_result.jpg&q=75)
 
 他补充说，他们的工作中总有困难，制裁政策也对其产生影响。
 
-![Image 18](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_1597_result.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_1597_result.jpg&q=75)
 
-![Image 19](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_0629_result.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_0629_result.jpg&q=75)
 
 联合国儿童基金会驻白俄罗斯代表鲁斯塔姆·海达罗夫指出，在白俄罗斯工作期间他确信，工作中的许多事情取决于人际关系。他总结说：“毕竟在正式会晤、协议、联合项目和形式背后，是愿意相互倾听、支持新想法、即使在困难时也找到解决方案的人。我非常珍视我们在白俄罗斯遇到的这种开放和合作意愿。我们的伙伴群体非常广泛，这并非偶然。因为涉及儿童福祉时，不可能局限于一个领域。正因如此我们与许多部和组织合作。”
 
-![Image 20](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_1272_result.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_1272_result.jpg&q=75)
 
-![Image 21](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_1715_result.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_1715_result.jpg&q=75)
 
-![Image 22](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_2027_result.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_2027_result.jpg&q=75)
 
 订阅我们：
 
@@ -5744,33 +5784,33 @@
 
 [ ](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")[明斯克讨论独联体国家法院适用国际法规范问题](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796811061_49908_medium.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
-![Image 25](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796803752_49903_medium.jpg?w=800&ssl=1&quality=75)
+![Image 25](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
-![Image 26](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796801999_49901_medium.jpg?w=800&ssl=1&quality=75)
+![Image 26](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
 
-![Image 27](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796802411_49898_medium.jpg?w=800&ssl=1&quality=75)
+![Image 27](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")[雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")
 
-![Image 28](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796754161_49894_medium.jpg?w=800&ssl=1&quality=75)
+![Image 28](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49886-2026/ " 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 ")[名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心](https://chn.belta.by/politics/view/-49886-2026/ " 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 ")
 
-![Image 29](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796740903_49886_medium.jpg?w=800&ssl=1&quality=75)
+![Image 29](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 30](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 30](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -5860,7 +5900,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 31: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 31: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -5872,7 +5912,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 32: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 32: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/politics/view/-49920-2026/#top)
 
@@ -5886,11 +5926,11 @@
 
 [](https://chn.belta.by/society/view/-49919-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -5922,11 +5962,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -6044,7 +6084,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49919-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796833985_49919_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796833985_49919_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，两名白俄罗斯女网球选手在沙姆沙伊赫国际网球联合会35级别赛事中旗开得胜。
 
@@ -6072,33 +6112,33 @@
 
 [ ](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")[沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796825298_49918_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796829979_49915_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796829979_49915_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")[专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824945_49917_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824945_49917_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")[精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -6188,7 +6228,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -6200,7 +6240,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49919-2026/#top)
 
@@ -6214,11 +6254,11 @@
 
 [](https://chn.belta.by/society/view/-49918-2026/)
 
-![Image 5: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 5: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 7: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -6250,11 +6290,11 @@
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 8: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 9: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -6372,7 +6412,7 @@
 
 [](https://chn.belta.by/printv/society/view/-49918-2026/)
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796825298_49918_big.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796825298_49918_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，国家司法鉴定委员会主席阿列克谢·沃尔科夫在纪念联合国《防止及惩治灭绝种族罪公约》通过78周年第四届国际科学实践会议上表示，种族灭绝刑事案件调查中发现的物证胜过任何言语，白俄罗斯土地上曾发生蓄意消灭人的行为。
 
@@ -6380,13 +6420,13 @@
 
 国家司法鉴定委员会主席强调，即使在那场可怕事件过去80年后，每年仍会发现新的大规模墓葬地点。仅今年就在卡济米罗夫森林发现约150人的遗骸，其中几乎一半是女性。
 
-![Image 11](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1903_result-1.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_result-1.jpg&q=75)
 
 阿列克谢·沃尔科夫说：“对法西斯分子来说，这不是自发的暴力，而是冷酷、有计划的消灭人的行为。德国子弹、弹壳、后脑有枪击痕迹的遗骸，这些都是不会说谎的证据。”
 
 据他所说，法西斯恐怖的规模巨大。白俄罗斯土地至今不知道确切的遇难人数。总检察院与侦查委员会和国家司法鉴定委员会继续查明大量此前未知的事实。司法鉴定专家进行了数百次鉴定，研究了从大规模墓葬地点提取的100多万件物品。
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET2230_result-1-2-3.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result-1-2-3.jpg&q=75)
 
 国家司法鉴定委员会主席提请注意，1948年通过联合国公约是世界对法西斯暴力和恣意妄为的回应，并指出该文件诞生于战争灰烬和痛苦之中。他强调，白俄罗斯作为遭受巨大损失的国家，主张严格遵守其规定。
 
@@ -6414,33 +6454,33 @@
 
 [ ](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796829979_49915_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796829979_49915_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")[专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824945_49917_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824945_49917_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")[精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -6530,7 +6570,7 @@
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 21: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 21: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -6542,7 +6582,7 @@
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 22: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 22: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49918-2026/#top)
 
@@ -6558,7 +6598,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 我们来到奥什米亚内奶酪厂。该企业隶属于利达乳品罐头联合企业，我们文章的主角奶酪正是在这里诞生和成熟。
 
-![Image 1](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2559_rezultat.png?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2559_rezultat.png&q=75)
 
 奥什米亚内奶酪厂已有近80年历史，1948年起步时是市中心一家设备简陋的小企业，生产黄油、牛奶和酸奶油。不久这里开始生产奶酪：每块重14公斤，几乎所有工序都靠手工。
 
@@ -6566,31 +6606,31 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 多年来技术已发生翻天覆地的变化。现在运奶车一辆接一辆来到企业。原料先送往专门储库。进入生产前，专家要取样。收奶实验室是企业的第一道屏障和过滤器。
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2565_rezultat.png?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2565_rezultat.png&q=75)
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2566_rezultat.png?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2566_rezultat.png&q=75)
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Snimok-ekrana-2568_rezultat.png?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FSnimok-ekrana-2568_rezultat.png&q=75)
 
 奥什米亚内奶酪厂生产实验室主任维多利亚·沃伊什纳罗维奇强调：“并非所有牛奶都适合做奶酪。它必须适合制酪：脂肪和蛋白质比例正确、酸度理想、微生物指标无可挑剔。兽药和抗生素也受到特别监控，因为安全不仅是遵守规程，更是对每位买家健康和我国品牌声誉的个人责任。”
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2574_rezultat.png?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2574_rezultat.png&q=75)
 
 每批进厂牛奶都经过严格入厂检验。其准确性决定成品的安全、口味和质量。必要检测约需20分钟。
 
 维多利亚·沃伊什纳罗维奇指出：“生产实验室经过认证。时间不等人，我们也与技术同步，购置新设备、掌握新检测方法。更新的主要目标是速度和精度，因为我们接收牛奶越快、越准、越可靠，它就能越快进入加工，保持新鲜和益处。”
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2570_rezultat.png?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2570_rezultat.png&q=75)
 
-![Image 7](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2571_rezultat.png?w=800&ssl=1&quality=75)
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2571_rezultat.png&q=75)
 
-![Image 8](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2572_rezultat.png?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2572_rezultat.png&q=75)
 
 经过仔细实验室检验后，原料送往接收设备工段。
 
 总工艺师谢尔盖·科瓦列夫斯基解释流程说：“在巴氏杀菌装置上，它经过分离达到一定脂肪质量分数。然后进行热化和离心除菌，之后混合物送去成熟。成熟后，混合物在更温和温度下巴氏杀菌，再送往奶酪制作机。”
 
-![Image 9](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2626_rezultat.png?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2626_rezultat.png&q=75)
 
 奶酪如何盐渍？
 
@@ -6598,17 +6638,17 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 谢尔盖·科瓦列夫斯基继续介绍工艺说：“加入发酵剂和凝乳酶后形成奶酪凝块。我们处理它，排出一部分乳清。按工艺过程，我们的奶酪采用片层成型法生产。然后凝乳粒送入槽中，在乳清层下压榨，压榨结束时分成奶酪块。”
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2682_rezultat.png?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2682_rezultat.png&q=75)
 
 压榨后，每块奶酪打标：标注生产日期和批次号。奶酪在盐渍池中放置两到三天。这里盐度为18%至20%。
 
 总工艺师解释说：“但这不只是盐。我们还要控制盐水中的酸碱度和钙含量。因此盐水是更复杂的奶酪盐渍系统。”
 
-![Image 11](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2650_rezultat.png?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2650_rezultat.png&q=75)
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Snimok-ekrana-2674_rezultat.png?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FSnimok-ekrana-2674_rezultat.png&q=75)
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2668_rezultat.png?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2668_rezultat.png&q=75)
 
 奶酪成熟多久？
 
@@ -6616,19 +6656,19 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 谢尔盖·科瓦列夫斯基指出：“成熟过程中我们给它涂八层涂层。整个成熟过程中奶酪发生一定生物和物理化学变化，因此获得真正的味道。”
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2684_rezultat.png?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2684_rezultat.png&q=75)
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2707_rezultat.png?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2707_rezultat.png&q=75)
 
 但这还不是全部。奶酪还要在生产实验室接受最终考试：先检查物理化学、放射学和微生物指标，然后品鉴。
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2746_rezultat.png?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2746_rezultat.png&q=75)
 
 生产实验室副主任叶莲娜·舒克洛维奇说：“这对我们不是干巴巴的数字，而是确信该品种完美纯净、安全，并且正是按大师设想成熟。我们的资深专家评估香气和谐度、深度、余味、纹理正确性、质地。只有走过从精确到真诚赞叹的全程，奶酪才送往买家，以其完美口味带来愉悦。”
 
 奥什米亚内奶酪厂生产约80种奶酪。2018年11月企业生产了第一批“格拉纳帕达诺”。随后几个月里寻求发酵剂的最佳组合，以获得丰富浓郁的味道。现在每月约有7吨“格拉纳帕达诺”下线。
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/Snimok-ekrana-2720_rezultat.png?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FSnimok-ekrana-2720_rezultat.png&q=75)
 
 订阅我们：
 
@@ -6642,11 +6682,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49917-2026/)
 
-![Image 4: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 4: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 6: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -6678,11 +6718,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 7: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 8: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -6800,13 +6840,13 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49917-2026/)
 
-![Image 9](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824945_49917_big.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824945_49917_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，在白俄罗斯国家科学院白俄罗斯文化、语言和文学研究中心“在马克西姆之星的光芒下：纪念诗人诞辰135周年”科学圆桌会议上，研究者介绍了马克西姆·博格达诺维奇的创新之处。
 
 以扬卡·库帕拉命名的文学研究所20和21世纪白俄罗斯文学部主任亚历山大·巴拉诺夫斯基指出：“马克西姆·博格达诺维奇引入了不同的词汇和主题。他的抒情主人公是知识分子，具有哲学性。他还倾向于所谓的科学诗歌。许多诗歌作者并不了解理论。博格达诺维奇的目标是把固定形式引入白俄罗斯文学。这是纯粹的数学，写作公式，直到行数。”
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-09_14-13-12.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Fphoto_2026-12-09_14-13-12.jpg&q=75)
 
 以扬卡·库帕拉命名的文学研究所20和21世纪白俄罗斯文学部高级研究员塔季扬娜·瓦比谢维奇认为，马克西姆·博格达诺维奇超越时代，果断打破刻板印象，把白俄罗斯文学提升到新发展水平。这位专家说：“他以年轻人的锐气与不同时代的世界文学高峰较量，当然也与同时代作者较量。在想象中的创作竞赛中，这位全能诗人在浪漫主义和现实主义、印象主义和象征主义、阿克梅主义和科学诗歌的领域同样自如。他提出风格和流派出人意料的组合与变体，成功运用白俄罗斯诗歌语言所具有的可塑性。”
 
@@ -6832,33 +6872,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")[精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -6948,7 +6988,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 19: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 19: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -6960,7 +7000,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 20: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 20: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49917-2026/#top)
 
@@ -6974,11 +7014,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49916-2026/)
 
-![Image 4: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 4: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 6: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -7010,11 +7050,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 7: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 8: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -7132,13 +7172,13 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49916-2026/)
 
-![Image 9](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_big.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，在白俄罗斯经典作家马克西姆·博格达诺维奇诞辰135周年之际，国家白俄罗斯文学史博物馆“马克西姆·博格达诺维奇文学博物馆”分馆馆长米哈伊尔·巴拉诺夫斯基向白通社记者介绍了博格达诺维奇如何改变对白俄罗斯语的看法并影响其发展。
 
 米哈伊尔·巴拉诺夫斯基说：“对20世纪初的白俄罗斯文学家来说，马克西姆·博格达诺维奇度过了相当不寻常的一生，这不可能不反映在他的创作中。城市出身、古典教育和持续自学帮助博格达诺维奇把欧洲传统和真正意义上的书卷气带入我们的诗歌：借鉴世界诗歌前辈的经验打磨白俄罗斯诗歌语言，从而向读者和年轻作家展示母语的资源和可塑性，展示用母语表达最细腻情感并以最多样形式做到这一点的可能性。”
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0-_result.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0-_result.jpg&q=75)
 
 据他介绍，马克西姆·博格达诺维奇身处民族文化主要中心之外，得以全面看待我国诗歌成就、尽可能客观评价它们、认识白俄罗斯文学在欧洲语境中的地位，并采取相应步骤“以校外考试方式”走过世界经验，尝试带来某种独特的、自己的东西。
 
@@ -7164,33 +7204,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -7280,7 +7320,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 19: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 19: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -7292,7 +7332,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 20: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 20: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49916-2026/#top)
 
@@ -7306,11 +7346,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/economics/view/-49914-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -7342,11 +7382,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -7464,7 +7504,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/economics/view/-49914-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从明斯克拖拉机厂新闻处获悉，明斯克拖拉机厂继续扩大与俄罗斯各地区的合作，今天别尔哥罗德州代表团访问了该企业。
 
@@ -7494,33 +7534,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802329_49890_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802329_49890_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")[专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796744515_49887_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796733859_49879_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -7610,7 +7650,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -7622,7 +7662,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49914-2026/#top)
 
@@ -7636,11 +7676,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49913-2026/)
 
-![Image 10: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 10: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 12: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 12: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -7672,11 +7712,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 13: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 13: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 14: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 14: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -7794,7 +7834,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49913-2026/)
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_big.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，中立之友小组成员国议会领导人举行第三次在线会议。白俄罗斯方面由共和国院主席娜塔莉亚·科恰诺娃参加。
 
@@ -7802,25 +7842,25 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 娜塔莉亚·科恰诺娃指出：“地缘政治格局在形成更公正多极世界秩序的客观进程影响下正发生重大变化，并面临严峻挑战。世界陷入接连不断的危机，国际法被强权法则取代。近年事件清楚地证明了这一点。冲突波及越来越多国家，破坏整个地区和世界的可持续发展。冲突变得更加危险，涉及大型核大国。在以往安全领域关键国际条约的制衡缺失、地区冲突和大国竞争加剧的背景下，国家间信任水平明显下降，外交渠道往往受限运行，众多国际机构面临共识和政治意愿不足。”
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0199_result.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0199_result.jpg&q=75)
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0280_result.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0280_result.jpg&q=75)
 
-![Image 18](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK1262_result.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK1262_result.jpg&q=75)
 
 这位议长指出，白俄罗斯议员认为自己的关键任务是促进维护地球和平与安宁，因为这是国家成功可持续发展的关键因素。共和国院主席强调：“在全球相互依存条件下，任何紧张升级都可能破坏社会经济发展成就，摧毁几代人此前多年的全部成果。为此我们应最大限度发挥议会外交在维护国际和平与安全方面的作用，推动旨在加强国际关系中睦邻、平等和相互尊重对话原则的建设性倡议。在这方面，白俄罗斯、土库曼斯坦和中立之友小组其他成员的方针非常相似。”
 
-![Image 19](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0324_result.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0324_result.jpg&q=75)
 
-![Image 20](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK1119_result.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK1119_result.jpg&q=75)
 
 娜塔莉亚·科恰诺娃还指出，白俄罗斯与友好国家共同努力制定欧亚安全架构，作为维护国际和平和保障国家可持续发展的保证之一。为此正在制定《21世纪欧亚多样性与多极化宪章》，其首轮谈判今天在明斯克举行。这位议长总结说：“宪章建立在简单而深刻的真理之上，即多样性是我们世界的关键特征。我们承认文明、宗教、文化、传统、政治和经济发展模式的多样性。这份文件以一系列国家提出的许多相近和相似的理念和倡议为基础。”
 
 土库曼斯坦议会主席邓尼亚戈泽尔·古尔马诺娃也指出，议会外交在加强互信方面潜力巨大。她强调：“各国和各国人民之间的共识、议会在国家、地区和国际层面的协调行动，在维护国际法准则、提高其重要性以及按照现代要求完善立法方面发挥重要作用。”
 
-![Image 21](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK1082_result.jpg?w=800&ssl=1&quality=70)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK1082_result.jpg&q=75)
 
-![Image 22](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0618_result.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0618_result.jpg&q=75)
 
 中立之友小组致力于在联合国主持下就实际应用中立原则预防冲突、消除其原因和后果、解决人道问题开展广泛多边对话。土库曼斯坦倡议成立该小组，以促进国际层面的定期对话。目前已有30个国家加入中立之友小组，包括白俄罗斯。
 
@@ -7844,33 +7884,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 25](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 25](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 26](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 26](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 27](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 27](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 28](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 28](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
 
-![Image 29](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796809224_49906_medium.jpg?w=800&ssl=1&quality=75)
+![Image 29](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 30](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 30](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -7960,7 +8000,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 31: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 31: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -7972,7 +8012,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 32: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 32: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49913-2026/#top)
 
@@ -7986,11 +8026,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49912-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -8022,11 +8062,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -8144,7 +8184,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49912-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从国家奥委会新闻处获悉，白俄罗斯国家奥委会主席维克托·卢卡申科在香港第28届国家奥林匹克委员会协会大会期间举行了一系列谈判。
 
@@ -8174,33 +8214,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796809224_49906_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -8290,7 +8330,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -8302,7 +8342,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49912-2026/#top)
 
@@ -8316,11 +8356,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49911-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -8352,11 +8392,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -8474,7 +8514,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49911-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从政府新闻处获悉，白俄罗斯副总理亚历山大·捷列霍夫主持召开部长会议紧急情况委员会会议。
 
@@ -8506,33 +8546,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")[精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796824711_49916_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796824711_49916_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820472_49913_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820472_49913_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796820064_49912_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796820064_49912_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -8622,7 +8662,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -8634,7 +8674,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49911-2026/#top)
 
@@ -8648,11 +8688,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49910-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -8682,13 +8722,13 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [白罗斯共和国选举](https://chn.belta.by/vibory_v_belarusi/ "白罗斯共和国选举")
 
-[ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
+[ ](https://chn.belta.by/ "Flag") Friday, 11 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -8734,67 +8774,75 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [新闻](https://chn.belta.by/all_news "新闻")
 
-[14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
+10.12.26
 
-[14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
+[10.12.26 22:00 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 科技/经济](https://chn.belta.by/economics/view/11-49952-2026/ " 白俄罗斯通用商品交易所介绍 11 月出口供货价格变化 ")
 
-[13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
+[10.12.26 21:26 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 社会/体育](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
 
-[13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
+[10.12.26 20:35 特朗普为何重视防止大规模战争？专家解读美国总统动机 社会/体育](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
 
-[12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+[10.12.26 19:55 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 社会/体育](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
 
-[12:13 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 社会/体育](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+[10.12.26 19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
 
-[11:25 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 社会/体育](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
 
-[11:08 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 政治](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
+")
 
-[11:03 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 政治](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
+[10.12.26 18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治](https://chn.belta.by/politics/view/-49950-2026/ " 白俄罗斯与俄罗斯就乌克兰问题举行磋商 ")
 
-[10:49 戈拉谈纪念种族灭绝受害者工作的主要成果 社会/体育](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
+[10.12.26 17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治](https://chn.belta.by/politics/view/-49949-2026/ " 白俄罗斯与柬埔寨举行两部间政治磋商 计划 ")
 
-[10:48 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 科技/经济](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+[10.12.26 17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
-[10:36 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 社会/体育](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
+[10.12.26 16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-[10:18 欧亚宪章首轮谈判在明斯克启动 政治](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
+[10.12.26 16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-[09:45 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 社会/体育](https://chn.belta.by/society/view/-49897-2026/ " 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 ")
+[10.12.26 15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
 
-[09:18 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 总统](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")
+[10.12.26 15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-[09:00 卢卡申科祝贺共和国临床医学中心建院95周年 总统](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")
+[10.12.26 14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
 
-08.12.26
+[10.12.26 13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
 
-[08.12.26 22:00 从贸易走向联合高技术生产：白中合作走过怎样的历程 科技/经济](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
+[10.12.26 12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
 
-[08.12.26 21:36 米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范 社会/体育](https://chn.belta.by/society/view/-49892-2026/ " 米亚斯尼科维奇：全白俄罗斯人民大会是民主原则的典范 ")
+[10.12.26 12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
 
-[08.12.26 21:11 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 政治](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")
+[10.12.26 12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
 
-[08.12.26 21:00 白俄工商会期待白中互派商务代表团数量进一步增长 科技/经济](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
+[10.12.26 11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
-[08.12.26 20:30 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 科技/经济](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
+[10.12.26 11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
 
-[08.12.26 20:00 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 社会/体育](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+[10.12.26 11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
 
-[08.12.26 19:39 白俄罗斯与蒙古商定制定医疗卫生合作协议 社会/体育](https://chn.belta.by/society/view/-49888-2026/ " 白俄罗斯与蒙古商定制定医疗卫生合作协议 ")
+[10.12.26 10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-[08.12.26 19:02 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 科技/经济](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")
+[10.12.26 10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-[08.12.26 18:41 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 政治](https://chn.belta.by/politics/view/-49886-2026/ " 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 ")
+[10.12.26 09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-[08.12.26 18:01 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 社会/体育](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+[10.12.26 09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-[08.12.26 17:41 心理学家解释为何无限刷屏助长恐惧？ 社会/体育](https://chn.belta.by/society/view/-49884-2026/ " 心理学家解释为何无限刷屏助长恐惧？ ")
+[10.12.26 09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-[08.12.26 17:11 家长应何时首次带孩子看正畸医生？ 社会/体育](https://chn.belta.by/society/view/-49883-2026/ " 家长应何时首次带孩子看正畸医生？ ")
+")
 
-[08.12.26 16:45 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发 社会/体育](https://chn.belta.by/society/view/-49882-2026/ " 布列斯特州举办旅游从业者研讨会：聚焦宗教遗产资源开发 ")
+[10.12.26 09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-[08.12.26 16:08 伊帕托夫：代际传承是维系认同、保障国家稳定的机制 社会/体育](https://chn.belta.by/society/view/-49881-2026/ " 伊帕托夫：代际传承是维系认同、保障国家稳定的机制 ")
+09.12.26
+
+[09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
+
+[09.12.26 21:29 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 社会/体育](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
+
+[09.12.26 21:10 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 社会/体育](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
+
+[09.12.26 20:36 欧洲主要手球联合会支持白俄罗斯回归 社会/体育](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
@@ -8806,7 +8854,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49910-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_big.jpg&q=75)
 
 白通社莫斯科12月9日电 白通社记者报道，白通社从议会大会新闻处获悉，白俄罗斯和俄罗斯联盟议会大会保存和保护历史记忆委员会会议将于12月14日以视频会议形式在明斯克和莫斯科举行。
 
@@ -8834,59 +8882,81 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://x.com/beltanews) 专栏新闻 社会/体育
 
-[ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
+[ ](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")[西韦茨会见俄科院院士，介绍立法新举措与数字化规划](https://chn.belta.by/society/view/-49953-2026/ " 西韦茨会见俄科院院士，介绍立法新举措与数字化规划 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796930845_49953_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
+[ ](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")[特朗普为何重视防止大规模战争？专家解读美国总统动机](https://chn.belta.by/society/view/-49954-2026/ " 特朗普为何重视防止大规模战争？专家解读美国总统动机 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796931416_49954_medium.png&q=75)
 
-[ ](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+[ ](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")[白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果](https://chn.belta.by/society/view/-49955-2026/ " 白俄罗斯国家军工委员会在独联体国家间航天委员会会议上展示成果 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796809224_49906_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796934490_49955_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+[ ](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796807391_49905_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796913454_49948_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")[什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
+[ ](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")[私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796804755_49904_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796906118_49946_medium.jpg&q=75)
 
-[ ](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")[戈拉谈纪念种族灭绝受害者工作的主要成果](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
+[ ](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796803197_49900_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796905197_49944_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_small.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
+
+[回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
-
-[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
 热门新闻
 
 * 1 * 2 * 3
 
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
 
-[水作为国际资源：联合国为何在阿布扎比召集世界领导人](https://chn.belta.by/politics/view/-49826-2026/ " 水作为国际资源：联合国为何在阿布扎比召集世界领导人 ")
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-[新发展阶段：白俄罗斯海关立法如何演变](https://chn.belta.by/society/view/-49831-2026/ " 新发展阶段：白俄罗斯海关立法如何演变 ")
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
 
-[沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席](https://chn.belta.by/politics/view/-49833-2026/ " 沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席 ")
+[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
-[卢卡申科会见格鲁吉亚总理](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")
+[档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
+
+[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
+[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
+[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+
+[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
 [俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
@@ -8900,23 +8970,23 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
+[“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
 
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
-[水作为国际资源：联合国为何在阿布扎比召集世界领导人](https://chn.belta.by/politics/view/-49826-2026/ " 水作为国际资源：联合国为何在阿布扎比召集世界领导人 ")
-
-[新发展阶段：白俄罗斯海关立法如何演变](https://chn.belta.by/society/view/-49831-2026/ " 新发展阶段：白俄罗斯海关立法如何演变 ")
-
-[沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席](https://chn.belta.by/politics/view/-49833-2026/ " 沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席 ")
-
-[卢卡申科会见格鲁吉亚总理](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
+[专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
+
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
+[国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
+
+[“中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
 
 [俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
@@ -8929,20 +8999,6 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
-[水作为国际资源：联合国为何在阿布扎比召集世界领导人](https://chn.belta.by/politics/view/-49826-2026/ " 水作为国际资源：联合国为何在阿布扎比召集世界领导人 ")
-
-[新发展阶段：白俄罗斯海关立法如何演变](https://chn.belta.by/society/view/-49831-2026/ " 新发展阶段：白俄罗斯海关立法如何演变 ")
-
-[沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席](https://chn.belta.by/politics/view/-49833-2026/ " 沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席 ")
-
-[卢卡申科会见格鲁吉亚总理](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -8952,7 +9008,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -8964,7 +9020,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49910-2026/#top)
 
@@ -8982,17 +9038,17 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 安全委员会国务秘书指出："伟大卫国战争不仅是对国家和军队的考验，首先是对每一个被这场最血腥战争波及的人的考验。建立在种族仇恨和整个民族低劣观念之上的纳粹意识形态，导致了规模空前的罪行，这些罪行没有诉讼时效。战争暴露了此类仇视人类理论的极端危险性，这些理论否认人人生而平等，为基于民族、种族、宗教的暴力辩护。结果，数百万平民死于法西斯之手，被消灭、驱逐、遭受酷刑、侮辱和奴役劳动。"
 
-![Image 1](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET2230_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_rezultat.jpg&q=75)
 
 据亚历山大·沃洛福维奇说，战争的恐怖凸显了维护和平的极端重要性，并责成胜利一代的后人尽一切努力防止可怕悲剧重演。他指出："遗憾的是，法西斯主义和新纳粹主义再次成为现实，个别欧洲政客竭力歪曲那场战争的真相，为迎合自己的地缘政治野心而改写历史。甚至到了完全荒谬的地步：提及官方文件、公布关于苏联各族人民种族灭绝及其在粉碎法西斯政权中决定性作用的客观数据，竟被追究刑事责任。为解放欧洲摆脱褐色瘟疫而牺牲的士兵纪念碑和坟墓被拆除和亵渎。"
 
 亚历山大·沃洛福维奇表示："历史表明，种族灭绝不会突然发生。它之前是仇恨的传播、法律虚无主义、政治宣传、社会不平等、煽动恐惧以及按民族、宗教或其他特征塑造臆造的敌人形象。同时，越来越多记录到利用人工智能技术达到这些目的的事实。因此，防止种族灭绝必须从捍卫历史真相、加强国家制度、防止歧视和制止暴力呼吁开始。对法西斯受害者的记忆不是对过去的正式致敬，而是对我们和子孙后代的道德指引。"
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1005_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1005_rezultat.jpg&q=75)
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1508_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET0786_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
 
 历史记忆将有助于捍卫国家战略利益。这位国务秘书强调："我们必须保存那场悲剧的真相，以真实名字称呼罪犯，不允许从我们共同的基因记忆中抹去数百万人的苦难。"他指出，与此同时，重要的是向年轻人传递的不仅是对战争的知识，还有对伟大胜利以何等代价换来的理解。
 
@@ -9000,17 +9056,17 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 他相信，举办此类汇聚不同国家、活动领域和科学界代表参加的国际活动，有助于在保存历史记忆、谴责种族灭绝和防止民族主义意识形态在当代社会复活等问题上凝聚力量。
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1251_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1349_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1349_rezultat.jpg&q=75)
 
-![Image 7](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1718_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1718_rezultat.jpg&q=75)
 
-![Image 8](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1920_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1920_rezultat.jpg&q=75)
 
-![Image 9](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1814_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1903_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_rezultat.jpg&q=75)
 
 订阅我们：
 
@@ -9024,11 +9080,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/politics/view/-49903-2026/)
 
-![Image 6: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 6: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 8: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -9060,11 +9116,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 9: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 10: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 10: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -9182,7 +9238,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/politics/view/-49903-2026/)
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796803752_49903_big.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社记者报道，白俄罗斯外交部副部长伊戈尔·谢克列塔在明斯克首轮谈判开始时表示，《21世纪欧亚多样性与多极化宪章》谈判将遵循“全部同意前不算达成任何协议”的原则。
 
@@ -9190,13 +9246,13 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 他指出，这些是基本原则，赫尔辛基进程和欧安组织工作中也使用了这些原则。
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_8475_1_result-1.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_8475_1_result-1.jpg&q=75)
 
 伊戈尔·谢克列塔说：“我们预计大约四至五轮谈判，每轮最多三天，目标是在2027年10月前根据准备情况最终完善文本。当然，前提是我们取得成功。”
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_5390_result.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5390_result.jpg&q=75)
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/PIV_5693_result.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_5693_result.jpg&q=75)
 
 明斯克会晤后的后续轮次将在欧亚有关国家首都举行。每轮结束后，主席方将向所有参与者分发文本更新版。两轮之间也可向主席方提交建议，相关问题将在谈判中讨论。
 
@@ -9220,33 +9276,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")[明斯克讨论独联体国家法院适用国际法规范问题](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796811061_49908_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")[俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
 
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796801999_49901_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796802411_49898_medium.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")[雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796754161_49894_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49886-2026/ " 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 ")[名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心](https://chn.belta.by/politics/view/-49886-2026/ " 名誉领事：白俄罗斯可把阿曼视为向亚非国家转出口的中心 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796740903_49886_medium.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796740903_49886_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49877-2026/ " 白俄罗斯与巴拿马讨论双边和多边形式发展关系前景 ")[白俄罗斯与巴拿马讨论双边和多边形式发展关系前景](https://chn.belta.by/politics/view/-49877-2026/ " 白俄罗斯与巴拿马讨论双边和多边形式发展关系前景 ")
 
-![Image 21](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796729969_49877_medium.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796729969_49877_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 22](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -9336,7 +9392,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 23: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 23: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -9348,7 +9404,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 24: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 24: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/politics/view/-49903-2026/#top)
 
@@ -9368,7 +9424,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 外部因素使局面更加复杂。大量资源被投向北约保持军事战略均势，而 80 年代中期世界石油价格的下跌减少了外汇收入。与此同时，用于消除切尔诺贝利核电站事故后果、处置自然灾害后果以及解决其他大规模任务的支出不断增加。
 
-![Image 1](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/MGUK4505_result.jpg?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FMGUK4505_result.jpg&q=75)
 
 1985 年，以米哈伊尔・戈尔巴乔夫为首的国家新领导层宣布了改革与公开性的方针。其设想是更新经济和政治体制，提高企业自主性，扩大社会讨论并改革国家治理。然而，这些改造充满矛盾，经济问题在日常生活中日益明显。商品短缺、供应中断、排队抢购、预算和财政失衡加剧，使不满情绪不断上升。1990 年经济形势持续恶化，而到 1991 年，危机变得尤为尖锐。
 
@@ -9388,7 +9444,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 1991 年 12 月 8 日，俄罗斯领导人鲍里斯・叶利钦、乌克兰领导人列昂尼德・克拉夫丘克和白罗斯领导人斯坦尼斯拉夫・舒什克维奇在别洛韦日森林的维斯科利官邸签署了关于建立独立国家联合体的协议。文件确认，苏联作为国际法主体和地缘政治现实停止存在。同时，各方宣布打算在平等、尊重主权、领土完整和互不干涉内政的基础上发展合作。
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/000022_5D3F58DB9350E8FC4325892800078AC4_887111.jpg?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2F000022_5D3F58DB9350E8FC4325892800078AC4_887111.jpg&q=75)
 
 协议还专门规定，必须在经济、政治、人文及其他领域共同开展工作，并履行前苏联的国际义务。独联体协调机构的所在地被确定为明斯克。
 
@@ -9406,7 +9462,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 1993 年 1 月通过了独联体章程，确立了该组织的基本原则和活动方向。此后数年，形成了旨在协调各国在各领域合作的机构体系。独联体的统一常设执行、行政和协调机构被确定为独联体执行委员会，总部设在明斯克，并在莫斯科设有执委会办事处。
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/000020_14AC08CFFAACC745432587A4004E2F83_62737.jpg?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2F000020_14AC08CFFAACC745432587A4004E2F83_62737.jpg&q=75)
 
 独联体框架内的协作通过其章程机构进行。根据独联体章程，独联体的最高机构是国家元首理事会，负责讨论和解决与参加国共同利益相关的原则性问题，并在不损害独联体其他成员利益的前提下，审议参加国关心的任何问题。
 
@@ -9414,7 +9470,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 独联体各机构的主席职务根据独联体国家元首理事会 1999 年 4 月 2 日的决定，由每个参加国以本国代表身份按轮换原则轮流担任，任期不超过一年。据此，2026 年独联体轮值主席国为土库曼斯坦，自 2027 年 1 月 1 日起，主席职务将转由乌兹别克斯坦担任。
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/MGUK0926_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FMGUK0926_rezultat.jpg&q=75)
 
 共同工作的方向包括经济、贸易、交通、能源、安全、打击犯罪、移民、教育、文化及人文交往。国家元首理事会和政府首脑理事会的决定以普遍协商一致方式作出。任何国家均可声明其对某一问题不感兴趣，这不应被视为作出决定的障碍。
 
@@ -9438,7 +9494,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 苏联解体后的另一项共同任务，是在历史、运输和基础设施联系依然紧密的空间内保障安全。新兴独立国家需要建立本国的边界保护体系、执法机关协作机制和打击跨国犯罪的机制。
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/MGUK0992_result.jpg?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FMGUK0992_result.jpg&q=75)
 
 在独联体框架下，反恐、打击非法贩毒、有组织犯罪及其他威胁方面的合作不断发展。信息交换机制、执法部门行动协调机制和边防部门的协作机制相继建立。
 
@@ -9452,7 +9508,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 白罗斯总统亚历山大・卢卡申科 10 月 9 日在土库曼斯坦独联体峰会上指出："回首往事，会想起我们的独联体是在何等复杂的条件下建立的。苏联解体后，外部势力毫不掩饰地企图操纵这些年轻国家。遗憾的是，这类政策至今仍在继续。我们的组织遭到百般抹黑，被称为 ' 地缘政治幻影 ' 和' 神话 '。有人预言它顶多还能活一两个月，甚至想都不愿想我们这些共和国实现一体化的可能。对手们在战略上失算了。现实实际上更为复杂。"
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-11-01-Images/00000000/MGUK1427-kopija-4_rezultat-1.jpg?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FMGUK1427-kopija-4_rezultat-1.jpg&q=75)
 
 今天，已不能把独联体仅仅视为苏联解体的产物。35 年间，它形成了自身的条约与制度基础，积累了协作经验，并成为后苏联空间国际关系体系的一部分。
 
@@ -9472,11 +9528,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/economics/view/-49865-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -9508,11 +9564,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -9632,7 +9688,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/economics/view/-49865-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796721153_49865_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796721153_49865_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社从政府新闻处获悉。总理亚历山大·图尔钦签署了2026年12月4日第643号部长会议决议，规定了为农工综合体需要采购菜籽粕和葵花籽粕、植物保护剂的特别（新）组合机制（交易所交易和单一来源采购）。
 
@@ -9662,33 +9718,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")[经济部副部长：白俄罗斯人非食品类商品支出增加](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883542_49930_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883542_49930_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")[2026年白俄罗斯产汽车销量增长近两倍](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796882812_49928_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796882812_49928_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")[圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796883989_49931_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796883989_49931_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -9778,7 +9834,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -9790,7 +9846,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49865-2026/#top)
 
@@ -9804,11 +9860,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/economics/view/-49879-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -9840,11 +9896,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -9962,7 +10018,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/economics/view/-49879-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796733859_49879_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社报道，国家银行董事会第一副主席亚历山大·叶戈罗夫在白俄罗斯电视台“第一信息”频道节目中表示，对国家而言重要的不仅是大型工厂，还有中小企业。
 
@@ -9996,33 +10052,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802329_49890_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802329_49890_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")[专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796744515_49887_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -10112,7 +10168,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -10124,7 +10180,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49879-2026/#top)
 
@@ -10138,11 +10194,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49885-2026/)
 
-![Image 5: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 5: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 7: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -10174,11 +10230,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 8: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 9: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -10298,17 +10354,17 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49885-2026/)
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796740740_49885_big.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796740740_49885_big.jpg&q=75)
 
 白通社明斯克12月8日电 白通社从国家奥委会新闻处获悉，白俄罗斯代表团参加在香港举行的第28届国家奥林匹克委员会协会大会。
 
 这一国际论坛汇聚了来自206个国家奥委会以及国际奥委会和体育联合会的1000多名代表。白俄罗斯代表团由国家奥委会主席维克托·卢卡申科率领。
 
-![Image 11](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-08_11-19-03_rezultat03.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Fphoto_2026-12-08_11-19-03_rezultat03.jpg&q=75)
 
 国际奥委会主席柯丝蒂·考文垂强调：“今天世界是分裂的，体育是少数仍然让来自地球各个角落的人们聚集在一起、相互尊重地竞争的地方之一。我们的使命是保护这一空间。一些政治决定使运动员无法参加比赛。我们必须就公平和一致的体育规则达成一致，即使各国政府处于冲突之中。这并不意味着我们同意这些政府的行动。”
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/photo_2026-12-08_10-30-51_rezultat51.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2Fphoto_2026-12-08_10-30-51_rezultat51.jpg&q=75)
 
 大会的核心事件是选举2030年前国家奥委会协会领导层。该组织新任主席为阿尔及利亚的非洲国家奥委会协会主席穆斯塔法·贝拉夫。香港论坛将持续至12月10日。
 
@@ -10332,11 +10388,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")[白俄罗斯批准2027年统计工作计划](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796889238_49934_medium.png?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796889238_49934_medium.png&q=75)
 
 [ ](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796883476_49929_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796883476_49929_medium.jpg&q=75)
 
 ")[波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
 
@@ -10344,25 +10400,25 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")[专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796843852_49926_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796843852_49926_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")[宪法法院法官：全白俄罗斯人民大会是民主的扩音器](https://chn.belta.by/society/view/-49925-2026/ " 宪法法院法官：全白俄罗斯人民大会是民主的扩音器 ")
 
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839947_49925_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839947_49925_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")[代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定](https://chn.belta.by/society/view/-49924-2026/ " 代表谈第一届全白俄罗斯人民大会召开：这是对国家的命运攸关决定 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796839829_49924_medium.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796839829_49924_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")[欧洲主要手球联合会支持白俄罗斯回归](https://chn.belta.by/society/view/-49923-2026/ " 欧洲主要手球联合会支持白俄罗斯回归 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796836438_49923_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796836438_49923_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -10452,7 +10508,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 21: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 21: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -10464,7 +10520,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 22: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 22: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49885-2026/#top)
 
@@ -10478,11 +10534,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/president/view/-49864-2026/)
 
-![Image 4: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 4: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 6: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -10514,11 +10570,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 7: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 8: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 8: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -10564,6 +10620,56 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [新闻](https://chn.belta.by/all_news "新闻")
 
+[19:00 从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点 总统](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[18:09 白俄罗斯与俄罗斯就乌克兰问题举行磋商 政治](https://chn.belta.by/politics/view/-49950-2026/ " 白俄罗斯与俄罗斯就乌克兰问题举行磋商 ")
+
+[17:56 白俄罗斯与柬埔寨举行两部间政治磋商 计划 政治](https://chn.belta.by/politics/view/-49949-2026/ " 白俄罗斯与柬埔寨举行两部间政治磋商 计划 ")
+
+[17:31 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 政治](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
+
+[16:32 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 社会/体育](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[16:10 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 社会/体育](https://chn.belta.by/society/view/-49946-2026/ " 私人信件与稀有小提琴：卫国战争历史博物馆可看到莫斯科会战参与者的哪些遗物 ")
+
+[15:53 白俄罗斯大使向巴拿马总统递交国书 政治](https://chn.belta.by/politics/view/-49945-2026/ " 白俄罗斯大使向巴拿马总统递交国书 ")
+
+[15:17 白俄罗斯跻身全球大学前教育三强 社会/体育](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
+
+[14:53 图尔钦赴俄罗斯工作访问 社会/体育](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
+
+[13:17 明斯克结合企业界讨论残疾人权利公约执行情况 社会/体育](https://chn.belta.by/society/view/-49941-2026/ " 明斯克结合企业界讨论残疾人权利公约执行情况 ")
+
+[12:58 "运输机械控股"向白俄罗斯发送今年最后一批地铁车厢 科技/经济](https://chn.belta.by/economics/view/-49940-2026/ " \"运输机械控股\"向白俄罗斯发送今年最后一批地铁车厢 ")
+
+[12:39 "BKM控股"向阿尔泰边疆区提议供应新有轨电车 科技/经济](https://chn.belta.by/economics/view/bkm-49939-2026/ " \"BKM控股\"向阿尔泰边疆区提议供应新有轨电车 ")
+
+[12:15 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 社会/体育](https://chn.belta.by/society/view/-49938-2026/ " 白俄罗斯拟开发波列西耶犹太遗产综合旅游线路 ")
+
+[11:51 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 社会/体育](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
+
+[11:36 古城氛围、波列舒克雕像：到访平斯克的几大理由 社会/体育](https://chn.belta.by/society/view/-49936-2026/ " 古城氛围、波列舒克雕像：到访平斯克的几大理由 ")
+
+[11:12 共同文化遗产：平斯克犹太遗产的价值何在 社会/体育](https://chn.belta.by/society/view/-49935-2026/ " 共同文化遗产：平斯克犹太遗产的价值何在 ")
+
+[10:53 白俄罗斯批准2027年统计工作计划 社会/体育](https://chn.belta.by/society/view/2027-49934-2026/ " 白俄罗斯批准2027年统计工作计划 ")
+
+[10:13 经济部副部长：白俄罗斯人非食品类商品支出增加 科技/经济](https://chn.belta.by/economics/view/-49930-2026/ " 经济部副部长：白俄罗斯人非食品类商品支出增加 ")
+
+[09:48 2026年白俄罗斯产汽车销量增长近两倍 科技/经济](https://chn.belta.by/economics/view/2026-49928-2026/ " 2026年白俄罗斯产汽车销量增长近两倍 ")
+
+[09:30 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 总统](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
+
+[09:15 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感 社会/体育](https://chn.belta.by/society/view/-49929-2026/ " 波兰政治家：波兰民众不理解当局对白俄罗斯的敌对态度，这种态度已逐渐令人反感
+
+")
+
+[09:00 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 科技/经济](https://chn.belta.by/economics/view/2027-49931-2026/ " 圣彼得堡白俄罗斯机械中心一期工程计划 2027 年底前完工 ")
+
 09.12.26
 
 [09.12.26 22:17 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 社会/体育](https://chn.belta.by/society/view/-49926-2026/ " 专家：在任何危急情况下全白俄罗斯人民大会都能承担全部责任 ")
@@ -10582,50 +10688,6 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [09.12.26 19:22 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 社会/体育](https://chn.belta.by/society/view/-49919-2026/ " 白俄罗斯女网球选手晋级埃及国际网球联合会赛事十六强 ")
 
-[09.12.26 18:33 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 社会/体育](https://chn.belta.by/society/view/-49918-2026/ " 沃尔科夫：种族灭绝案证据表明，白俄土地曾遭蓄意灭绝 ")
-
-[09.12.26 18:00 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 社会/体育](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
-
-[09.12.26 17:34 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 社会/体育](https://chn.belta.by/society/view/-49917-2026/ " 专家谈博格达诺维奇为何被称为现代白俄罗斯文学奠基人之一 ")
-
-[09.12.26 17:00 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 社会/体育](https://chn.belta.by/society/view/-49916-2026/ " 精微措辞与欧洲视野：马克西姆·波格丹诺维奇如何改变白俄罗斯语的命运 ")
-
-[09.12.26 16:31 明斯克拖拉机厂与别尔哥罗德州签署合作协议 科技/经济](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
-
-[09.12.26 16:00 “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 社会/体育](https://chn.belta.by/society/view/-49913-2026/ " “中立之友小组”议会领导人会议强调议会外交对维护和平的重要意义 ")
-
-[09.12.26 15:32 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 社会/体育](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
-
-[09.12.26 15:03 部长会议紧急情况委员会会议讨论火灾预防措施 社会/体育](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
-
-[09.12.26 14:29 联盟国家议员将审议搜索运动国家支持措施 社会/体育](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
-
-[09.12.26 14:05 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 社会/体育](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
-
-[09.12.26 13:27 明斯克讨论独联体国家法院适用国际法规范问题 政治](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
-
-[09.12.26 13:02 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 社会/体育](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
-
-[09.12.26 12:42 "真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护 社会/体育](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
-
-[09.12.26 12:13 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 社会/体育](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
-
-[09.12.26 11:25 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 社会/体育](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
-
-[09.12.26 11:08 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 政治](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
-
-[09.12.26 11:03 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 政治](https://chn.belta.by/politics/view/-49901-2026/ " 俄罗斯外交官：欧亚宪章可营造信任氛围并促进冲突解决 ")
-
-[09.12.26 10:49 戈拉谈纪念种族灭绝受害者工作的主要成果 社会/体育](https://chn.belta.by/society/view/-49900-2026/ " 戈拉谈纪念种族灭绝受害者工作的主要成果 ")
-
-[09.12.26 10:48 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 科技/经济](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
-
-[09.12.26 10:36 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 社会/体育](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[09.12.26 10:18 欧亚宪章首轮谈判在明斯克启动 政治](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
-
-[09.12.26 09:45 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 社会/体育](https://chn.belta.by/society/view/-49897-2026/ " 波列西耶明珠：平斯克精神遗产对地区旅游发挥什么作用 ")
-
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
 
 [全部新闻](https://chn.belta.by/all_news "全部新闻")
@@ -10636,7 +10698,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/president/view/-49864-2026/)
 
-![Image 9](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796724686_49864_big.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796724686_49864_big.jpg&q=75)
 
 白通社阿布扎比 12 月 8 日电 白通社报道。白方愿推动加强全球水资源合作并分享科学潜力。白罗斯总统亚历山大・卢卡申科在阿布扎比联合国水资源大会上如此表示。
 
@@ -10644,7 +10706,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 国家元首指出，白罗斯水资源储量充足，在水领域具备良好的专业能力。100% 的人口享有符合安全要求组织起来的供水服务，超过 99% 的居民获得了优质饮用水。
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ST1_0692_rezultat0692-1-2.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FST1_0692_rezultat0692-1-2.jpg&q=75)
 
 罗斯领导人强调："在积极发展经济的同时，我们连续四分之一个世纪持续降低人均用水量 ，从每人每天 214 升降至 137 升。我们这一指标优于德国、法国或北欧国家。但这并非自我满足的理由。"
 
@@ -10668,63 +10730,85 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://x.com/beltanews) 专栏新闻 总统
 
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
+
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_medium.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
+
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_medium.jpg&q=75)
+
 [ ](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")[卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作](https://chn.belta.by/president/view/-49896-2026/ " 卢卡申科：白俄罗斯期待与坦桑尼亚在优先领域开展密切合作 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796796267_49896_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796796267_49896_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")[卢卡申科祝贺共和国临床医学中心建院95周年](https://chn.belta.by/president/view/95-49895-2026/ " 卢卡申科祝贺共和国临床医学中心建院95周年 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796795932_49895_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796795932_49895_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_medium.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796729151_49876_medium.jpg?w=800&ssl=1&quality=75)
-
-[ ](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")[卢卡申科会见格鲁吉亚总理](https://chn.belta.by/president/view/-49870-2026/ " 卢卡申科会见格鲁吉亚总理 ")
-
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796723499_49870_medium.jpg?w=800&ssl=1&quality=75)
-
-[ ](https://chn.belta.by/president/view/-49866-2026/ " 卢卡申科呼吁终止非法制裁、不把水变成政治的人质 ")[卢卡申科呼吁终止非法制裁、不把水变成政治的人质](https://chn.belta.by/president/view/-49866-2026/ " 卢卡申科呼吁终止非法制裁、不把水变成政治的人质 ")
-
-![Image 17](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796724426_49866_medium.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796729151_49876_medium.jpg&q=75)
 
 所有新闻
 
-[ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
+[ ](https://chn.belta.by/president/view/-49951-2026/ "
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796917476_49951_small.jpg&q=75)
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")[从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点](https://chn.belta.by/president/view/-49951-2026/ "
+
+从数十亿级项目到全球性挑战：卢卡申科大型东方之行要点
+
+")
+
+[图尔钦赴俄罗斯工作访问](https://chn.belta.by/society/view/-49943-2026/ " 图尔钦赴俄罗斯工作访问 ")
+
+[回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件](https://chn.belta.by/society/view/-49937-2026/ " 回应现代威胁：第七届全白俄罗斯人民大会首次会议代表批准了哪两份最重要文件 ")
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
-
-[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
-
-[双边合作与国际议程：卢卡申科与阿联酋总统会晤详情](https://chn.belta.by/president/view/-49876-2026/ " 双边合作与国际议程：卢卡申科与阿联酋总统会晤详情 ")
 
 热门新闻
 
 * 1 * 2 * 3
 
+[白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程](https://chn.belta.by/society/view/-49889-2026/ " 白通社出版新书：以全白俄罗斯人民大会为镜，记录白俄罗斯三十年发展历程 ")
+
+[国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话](https://chn.belta.by/economics/view/-49902-2026/ " 国家银行：白俄罗斯愿与国际货币基金组织积极开展互利对话 ")
+
+[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
+
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -10742,19 +10826,19 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
 
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
-
 [“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪](https://chn.belta.by/society/view/-49915-2026/ " “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪 ")
+
+[普京：卢卡申科为调解乌克兰危机进程作出重大贡献](https://chn.belta.by/politics/view/-49947-2026/ " 普京：卢卡申科为调解乌克兰危机进程作出重大贡献 ")
 
 [卢卡申科：白罗斯愿推动加强全球水资源合作](https://chn.belta.by/president/view/-49864-2026/ " 卢卡申科：白罗斯愿推动加强全球水资源合作 ")
 
 [专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年](https://chn.belta.by/society/view/95-49922-2026/ " 专业人士与志同道合者的集体：总统事务管理局共和国临床医学中心庆祝95周年 ")
 
 ["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
+
+[从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具](https://chn.belta.by/society/view/-49948-2026/ " 从电影到社会项目：科恰诺娃谈有助于弘扬家庭价值观的工具 ")
+
+[白俄罗斯跻身全球大学前教育三强](https://chn.belta.by/society/view/-49944-2026/ " 白俄罗斯跻身全球大学前教育三强 ")
 
 [国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场](https://chn.belta.by/society/view/-49912-2026/ " 国家奥委会主席感谢国际奥委会主席对白俄罗斯人的公正立场 ")
 
@@ -10771,12 +10855,6 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 [欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
 [档案：别洛韦日协议签署与独联体成立 35 周年](https://chn.belta.by/society/view/35-49856-2026/ " 档案：别洛韦日协议签署与独联体成立 35 周年 ")
-
-[白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制](https://chn.belta.by/economics/view/-49865-2026/ " 白俄罗斯已规定为农工综合体需要采购部分商品的灵活机制 ")
-
-[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
-
-[白俄罗斯代表团参加在香港举行的国家奥委会协会大会](https://chn.belta.by/society/view/-49885-2026/ " 白俄罗斯代表团参加在香港举行的国家奥委会协会大会 ")
 
 [了解更多](https://chn.belta.by/cookie "了解更多")
 
@@ -10786,7 +10864,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 19: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 19: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -10798,7 +10876,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 20: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 20: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/president/view/-49864-2026/#top)
 
@@ -10812,11 +10890,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49906-2026/)
 
-![Image 7: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 7: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 9: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -10848,11 +10926,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 10: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 10: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 11: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 11: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -10970,13 +11048,13 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49906-2026/)
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796809224_49906_big.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。当前存在为纳粹主义辩护、美化其帮凶、出现新的极端民族主义运动的企图，这些运动的目的之一包括重新审视历史事件。历史越来越频繁地被人试图服从于一时之利，但已经确立的真相不能取决于政治局势。这是白俄罗斯总统办公厅主任德米特里·克鲁托伊致第四届国际科学与实践会议与会者的致辞中所述。该会议恰逢《联合国防止及惩治灭绝种族罪公约》通过。总统办公厅副主任奥莉加·丘普里斯宣读了致辞。
 
 此次国际会议致力于当代人类最重要的任务之一，即防止种族灭绝、保存历史真相和对受害者的记忆。总统办公厅主任的致辞中说："1948年12月9日，《联合国防止及惩治灭绝种族罪公约》缔结。次日，《世界人权宣言》通过。这两个日期在历史上的相邻蕴含深意。经历了第二次世界大战恐怖的世界宣布了两项相互关联的原则：人的生命的绝对价值，以及不容许以民族、族群、种族或宗教归属为由消灭人。"
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET0786_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET0786_rezultat.jpg&q=75)
 
 致辞中说："对白俄罗斯而言，这些原则具有神圣意义。哈廷、奥拉、利托韦茨等数千座被焚毁的村庄、特罗斯捷涅茨死亡营、数百万被摧残的命运，这些都是纳粹主义反人类罪行的悲惨见证。每一个战争统计数字背后都隐藏着一个具体人的生命，每一份档案文件背后都是一个被试图从地球上抹去的命运。正因如此，在白俄罗斯保存历史记忆和真相不仅仅是对过去的致敬，而是社会对当代和后代的责任问题。"
 
@@ -10984,11 +11062,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 德米特里·克鲁托伊的致辞中说："今天，争取历史真相的斗争具有新的意义。我们正目睹为纳粹主义辩护、美化其帮凶、出现新的极端民族主义运动的企图，这些运动的目的之一包括重新审视已经发生的事件。历史越来越频繁地被人试图服从于一时之利，但已经确立的真相不能取决于政治局势，危害人类和平与安全的罪行不能有辩护理由。不能忘记：种族灭绝在仇恨和消灭人不再引起社会谴责的地方成为可能。因此，防止种族灭绝罪行不仅需要有效的国际法机制，还需要持续开展社会意识工作，首先是青年工作。科学界在这方面发挥着特殊作用。正是客观研究、历史文件和已确认的事实应当成为反对篡改第二次世界大战结果、遗忘受害者和英雄记忆的可靠手段。"
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1251_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_rezultat.jpg&q=75)
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1508_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_rezultat.jpg&q=75)
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1814_rezultat.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1814_rezultat.jpg&q=75)
 
 在总检察院主持下举行的此次会议清楚地表明，记忆没有时效，历史真相没有国界，人类无权重蹈过去的错误。白俄罗斯总统办公厅主任表示确信，与会者内容丰富的科学实践对话将有助于加强国家间合作与相互理解、和平与善良，将促进对《联合国公约》所确立的"种族灭绝"一词形成明确一致的理解。
 
@@ -11012,33 +11090,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 21](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")[赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定](https://chn.belta.by/society/view/-49905-2026/ " 赫列宁：加强军事化和盲目制裁政策正像回旋镖一样反噬欧洲内部稳定 ")
 
-![Image 22](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796807391_49905_medium.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796807391_49905_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")[什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
 
-![Image 23](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796804755_49904_medium.jpg?w=800&ssl=1&quality=75)
+![Image 23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796804755_49904_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -11128,7 +11206,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 25: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 25: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -11140,7 +11218,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 26: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 26: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49906-2026/#top)
 
@@ -11154,11 +11232,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/politics/view/-49901-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -11190,11 +11268,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -11314,7 +11392,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/politics/view/-49901-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796801999_49901_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796801999_49901_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。《二十一世纪欧亚多样性与多极化宪章》的关键原则之一，可能是通过消除冲突根源来解决冲突。俄罗斯外交部特命大使亚历山大·特罗菲莫夫向记者作出上述表示。他是白俄罗斯发起的欧亚宪章制定首轮谈判参与者之一。
 
@@ -11350,33 +11428,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")[俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势](https://chn.belta.by/politics/view/-49921-2026/ " 俄外交部：明斯克和莫斯科对北约加剧紧张路线的评估同样适用于北极局势 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796834463_49921_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796834463_49921_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")[副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作](https://chn.belta.by/politics/view/-49920-2026/ " 副外长：白俄罗斯各部门与国际伙伴像一个团队一样工作 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796833838_49920_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796833838_49920_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")[明斯克讨论独联体国家法院适用国际法规范问题](https://chn.belta.by/politics/view/-49908-2026/ " 明斯克讨论独联体国家法院适用国际法规范问题 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796811061_49908_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796811061_49908_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")[欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则](https://chn.belta.by/politics/view/-49903-2026/ " 欧亚宪章谈判遵循“全部同意前不算达成任何协议”原则 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796803752_49903_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796803752_49903_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")[欧亚宪章首轮谈判在明斯克启动](https://chn.belta.by/politics/view/-49898-2026/ " 欧亚宪章首轮谈判在明斯克启动 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796802411_49898_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796802411_49898_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")[雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤](https://chn.belta.by/politics/view/-49894-2026/ " 雷任科夫在阿布扎比联合国会议期间与外国同行举行系列会晤 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1796754161_49894_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796754161_49894_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")[卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯](https://chn.belta.by/president/view/-49932-2026/ " 卢卡申科确认发展与阿联酋关系的方针，并期待该国总统访问白俄罗斯 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796884276_49932_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796884276_49932_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -11466,7 +11544,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -11478,7 +11556,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/politics/view/-49901-2026/#top)
 
@@ -11494,21 +11572,21 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 该出版物献给标志性事件，即全白俄罗斯人民大会30周年。三十年来，这一独特制度走过成为现代白俄罗斯命运之镜的历程：从20世纪90年代困难时期的反危机人民司令部，到确定国家发展战略方向的最高代表制人民权力机构。
 
-![Image 1](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6213_result-1.jpg?w=800&ssl=1&quality=75)
+![Image 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6213_result-1.jpg&q=75)
 
-![Image 2](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6251_result.jpg?w=800&ssl=1&quality=75)
+![Image 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6251_result.jpg&q=75)
 
-![Image 3](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6308_result.jpg?w=800&ssl=1&quality=75)
+![Image 3](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6308_result.jpg&q=75)
 
-![Image 4](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6330_result.jpg?w=800&ssl=1&quality=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6330_result.jpg&q=75)
 
 三十年前，在庞大苏联国家崩溃、生产和物流联系断裂、经济崩溃、犯罪和匪患猖獗、社会对明天缺乏信心的背景下，第一次全国大会确定了国家未来数十年的发展方向：社会导向市场经济和强有力的总统，即国家主权和独立的保障。
 
 白俄罗斯与全白俄罗斯人民大会一起走过从20世纪90年代废墟到繁荣国家的道路。30年间，按美元计算的平均工资增长10倍，实际货币收入增长近11倍。每三个居民拥有一辆汽车，30年前是每十人一辆。
 
-![Image 5](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6370_result.jpg?w=800&ssl=1&quality=75)
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6370_result.jpg&q=75)
 
-![Image 6](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6391_result.jpg?w=800&ssl=1&quality=75)
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6391_result.jpg&q=75)
 
 最初几届大会的优先事项是国家粮食安全，得益于人民勤劳和总统对农业的坚定支持，农业牢固站稳脚跟。农业机械按本国农工综合体利益生产。开始建设奶牛商品综合体、禽类加工厂、舒适度接近城市生活条件的农业城镇。这反映在产量上。例如，1990年牛奶总产量为560万吨，2025年为930万吨。当时人均牛奶5.3吨，今天43吨。粮食当时6吨，今天42吨。人均肉类产量当时1.4吨，现在8.4吨。工资也增长了：20世纪90年代初折合可能只有10美元，今天农村平均工资超过800美元。而收割期间驾驶谷物联合收割机和高功率拖拉机的农机手工资达到1.5万卢布甚至更高。
 
@@ -11516,21 +11594,21 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 白俄罗斯总统、全白俄罗斯人民大会主席亚历山大·卢卡申科强调：“主权白俄罗斯的成就不少，其中全白俄罗斯人民大会代表功不可没。代表是人民的声音，是人民的集体智慧。你们不只是全体会议。你们是民族良知。你们没有犯错的权利。你们只有忠于和忠诚于自己的国家和我们人民的权利。正是你们批准、然后各自在岗位上落实五年社会经济发展规划，用热情和能量激励劳动集体。也许并非所有设想都付诸实现。但主要成果是，我们建成了精神强大的国家，其人民面向未来，致力于和平与创造。”
 
-![Image 7](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6413_result.jpg?w=800&ssl=1&quality=75)
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6413_result.jpg&q=75)
 
 《全白俄罗斯人民大会30年。全白俄罗斯人民大会是我们的可靠基础》一书是一部纪实叙述，讲述全民大会在其现代形态下可以成为多么强大的建设力量。书中包含七届大会中每一届的基本信息、总统关键引语、决定和成果、代表和嘉宾评论。书中使用了白通社图片编年史中的珍贵档案镜头。
 
 该出版物将赠送给第七届全白俄罗斯人民大会代表和应邀参加例会的人士。所有愿意者可在“白俄罗斯图书”连锁店购买此书。
 
-![Image 8](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6439_result.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6439_result.jpg&q=75)
 
-![Image 9](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6455_result.jpg?w=800&ssl=1&quality=75)
+![Image 9](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6455_result.jpg&q=75)
 
-![Image 10](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6473_result.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6473_result.jpg&q=75)
 
-![Image 11](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6505_result.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6505_result.jpg&q=75)
 
-![Image 12](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/AKS_6104_result.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_6104_result.jpg&q=75)
 
 订阅我们：
 
@@ -11544,11 +11622,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/economics/view/-49902-2026/)
 
-![Image 3: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 3: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 5: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 5: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -11580,11 +11658,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Thursday, 10 December 2026
 
-![Image 6: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 6: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 7: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 7: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -11702,7 +11780,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/economics/view/-49902-2026/)
 
-![Image 8](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802570_49902_big.jpg?w=800&ssl=1&quality=75)
+![Image 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802570_49902_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社从国家银行新闻处获悉，国家银行董事会主席罗曼·戈洛夫琴科在与国际货币基金组织执行董事克谢尼娅·尤达耶娃在线会晤时表示，白俄罗斯愿与国际货币基金组织积极开展互利对话。
 
@@ -11730,33 +11808,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")[明斯克拖拉机厂与别尔哥罗德州签署合作协议](https://chn.belta.by/economics/view/-49914-2026/ " 明斯克拖拉机厂与别尔哥罗德州签署合作协议 ")
 
-![Image 10](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796821647_49914_medium.jpg?w=800&ssl=1&quality=75)
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796821647_49914_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")[从贸易走向联合高技术生产：白中合作走过怎样的历程](https://chn.belta.by/economics/view/-49893-2026/ " 从贸易走向联合高技术生产：白中合作走过怎样的历程 ")
 
-![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796753324_49893_medium.jpg?w=800&ssl=1&quality=75)
+![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796753324_49893_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")[白俄工商会期待白中互派商务代表团数量进一步增长](https://chn.belta.by/economics/view/-49891-2026/ " 白俄工商会期待白中互派商务代表团数量进一步增长 ")
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796751236_49891_medium.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796751236_49891_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")[中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元](https://chn.belta.by/economics/view/100-49890-2026/ " 中国大使：白俄罗斯与中国贸易额今年有望突破100亿美元 ")
 
-![Image 13](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796802329_49890_medium.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796802329_49890_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")[专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势](https://chn.belta.by/economics/view/-49887-2026/ " 专家：阿曼与卡塔尔市场对白俄企业具区位与潜力双重优势 ")
 
-![Image 14](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796744515_49887_medium.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796744515_49887_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")[国家银行谈白俄罗斯中小企业十年成就及其对国家的作用](https://chn.belta.by/economics/view/-49879-2026/ " 国家银行谈白俄罗斯中小企业十年成就及其对国家的作用 ")
 
-![Image 15](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1796733859_49879_medium.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796733859_49879_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 16](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -11846,7 +11924,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 17: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 17: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -11858,7 +11936,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 18: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 18: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/economics/view/-49902-2026/#top)
 
@@ -11872,11 +11950,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/society/view/-49905-2026/)
 
-![Image 7: Яндекс.Метрика](https://i3.wp.com/informer.yandex.ru/informer/15029098/1_1_FFFFFFFF_EFEFEFFF_0_pageviews?w=800&ssl=1&quality=75)
+![Image 7: Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 [ ](https://chn.belta.by/rss "Rss")
 
-![Image 9: Rss](https://i3.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75)
+![Image 9: Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 [专题](https://chn.belta.by/ "专题")
 
@@ -11908,11 +11986,11 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "Flag") Wednesday, 9 December 2026
 
-![Image 10: Flag](https://i3.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75)
+![Image 10: Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 11: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75)
+![Image 11: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
 [Рус](https://belta.by/ "Рус")
 
@@ -12030,25 +12108,25 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [](https://chn.belta.by/printv/society/view/-49905-2026/)
 
-![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796807391_49905_big.jpg?w=800&ssl=1&quality=75)
+![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796807391_49905_big.jpg&q=75)
 
 白通社明斯克12月9日电 白通社报道。一些欧洲首都的侵略性复仇野心再次抬头，部分欧盟政客中盛行的基于殖民主义和专制原则的例外论再次将世界推向危险边缘。此类趋势的复活是欧洲新一轮大灾难开始的先兆，对地区安全与稳定构成严重挑战。白俄罗斯国防部长维克托·赫列宁在纪念联合国《防止及惩治灭绝种族罪公约》通过的第四届国际科学实践会议上作出上述表示。
 
 白俄罗斯国防部长表示："这份文件是人类对第二次世界大战恐怖、首先是对纳粹罪行的直接回应。纽伦堡审判是给人类最大悲剧画上句号的中心事件，它恰好于80年前结束。根据战后世界秩序缔造者的设想，审判不仅应惩罚战犯，还应根除种族优越论意识形态本身，永远埋葬纳粹主义和法西斯主义。"
 
-![Image 13](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET2230_result.jpg?w=800&ssl=1&quality=75)
+![Image 13](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET2230_result.jpg&q=75)
 
 维克托·赫列宁还指出："各国人民的法庭判决在法律上确认，危害和平罪、战争罪和反人类罪没有诉讼时效，不能以任何政治目的为其辩护。然而几十年后，我们不安地看到，欧洲并未汲取悲惨的历史教训。民族优越和世界霸权思想、漠视国家主权和压制整个民族权利的观念，遗憾的是并未销声匿迹。我们看到，一些欧洲首都的侵略性复仇野心再次抬头，部分欧盟政客中盛行的基于殖民主义和专制原则的例外论再次将世界推向危险边缘。"
 
-![Image 14](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1251_result-1.jpg?w=800&ssl=1&quality=75)
+![Image 14](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1251_result-1.jpg&q=75)
 
-![Image 15](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1603_result-1.jpg?w=800&ssl=1&quality=75)
+![Image 15](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1603_result-1.jpg&q=75)
 
 据白俄罗斯国防部长说，欧盟统治集团试图以实力地位解决问题、与以白俄罗斯和俄罗斯为假想敌的对抗路线、加强军事化和盲目制裁政策，正像回旋镖一样反噬其自身内部稳定。他表示："日益加剧的经济和社会问题、物价和费率肆无忌惮地上涨、生活水平和安全水平下降，在欧洲国家引发数万人抗议。然而欧洲国家精英选择性解释人权，严厉压制任何对现行政策的不满，迫害政治反对者、限制言论自由，从而越来越明显地蜕变为独裁。"
 
-![Image 16](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1508_result.jpg?w=800&ssl=1&quality=75)
+![Image 16](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1508_result.jpg&q=75)
 
-![Image 17](https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1903_result.jpg?w=800&ssl=1&quality=75)
+![Image 17](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1903_result.jpg&q=75)
 
 维克托·赫列宁表示："此类趋势的复活无异于欧洲新一轮大灾难开始的先兆，对地区安全与稳定构成严重挑战。正因如此，今天以下问题比以往任何时候都更加现实：人类能否汲取纽伦堡的教训，当代西方政客是否看到，他们无视平等和不可分割安全原则以及各国人民平等对话，正将世界推向全球冲突，给人类带来致命后果？"
 
@@ -12078,33 +12156,33 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")[部长会议紧急情况委员会会议讨论火灾预防措施](https://chn.belta.by/society/view/-49911-2026/ " 部长会议紧急情况委员会会议讨论火灾预防措施 ")
 
-![Image 19](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796817806_49911_medium.jpg?w=800&ssl=1&quality=75)
+![Image 19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796817806_49911_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")[联盟国家议员将审议搜索运动国家支持措施](https://chn.belta.by/society/view/-49910-2026/ " 联盟国家议员将审议搜索运动国家支持措施 ")
 
-![Image 20](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796815133_49910_medium.jpg?w=800&ssl=1&quality=75)
+![Image 20](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796815133_49910_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")[纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图](https://chn.belta.by/society/view/-49909-2026/ " 纳雷什金：俄罗斯和白俄罗斯一贯反对为纳粹主义翻案的企图 ")
 
-![Image 21](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796814931_49909_medium.jpg?w=800&ssl=1&quality=75)
+![Image 21](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796814931_49909_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")[卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一](https://chn.belta.by/society/view/-49907-2026/ " 卡拉尼克：白俄罗斯国家科学院致力于保存战争真相，这是历史记忆的基础之一 ")
 
-![Image 22](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796810366_49907_medium.jpg?w=800&ssl=1&quality=75)
+![Image 22](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796810366_49907_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")["真相不取决于政治局势"：克鲁托伊谈不容许为纳粹主义辩护](https://chn.belta.by/society/view/-49906-2026/ " \"真相不取决于政治局势\"：克鲁托伊谈不容许为纳粹主义辩护 ")
 
-![Image 23](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796809224_49906_medium.jpg?w=800&ssl=1&quality=75)
+![Image 23](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796809224_49906_medium.jpg&q=75)
 
 [ ](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")[什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献](https://chn.belta.by/society/view/-49904-2026/ " 什韦德：对种族灭绝时期罪行的法律评估将为保存历史真相作出特殊贡献 ")
 
-![Image 24](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796804755_49904_medium.jpg?w=800&ssl=1&quality=75)
+![Image 24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796804755_49904_medium.jpg&q=75)
 
 所有新闻
 
 [ ](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")[获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施](https://chn.belta.by/president/view/-49878-2026/ " 获得水资源不是交易的对象：卢卡申科在联合国大会上提出帮助数十亿人的措施 ")
 
-![Image 25](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1796731688_49878_small.jpg?w=800&ssl=1&quality=75)
+![Image 25](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796731688_49878_small.jpg&q=75)
 
 [沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始](https://chn.belta.by/society/view/-49899-2026/ " 沃洛福维奇：防止种族灭绝必须从捍卫历史真相开始 ")
 
@@ -12194,7 +12272,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/ "BelTA")
 
-![Image 26: BelTA](https://i3.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=800&ssl=1&quality=75)
+![Image 26: BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 [白罗斯共和国](https://chn.belta.by/republic-ch/ "白罗斯共和国")
 
@@ -12206,7 +12284,7 @@ _白俄罗斯总统亚历山大·卢卡申科6月赴格罗德诺州工作视察�
 
 [ ](https://chn.belta.by/rss "RSS")
 
-![Image 27: RSS](https://i3.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75)
+![Image 27: RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
 [](https://chn.belta.by/society/view/-49905-2026/#top)
 

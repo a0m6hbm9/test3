@@ -1,3 +1,223 @@
+## DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases
+
+*2026-12-11*
+
+The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.
+
+> 原文出處：[DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India news: New H-1B visa salary requirements could hit Indian workers
+
+*2026-12-11*
+
+The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.
+
+> 原文出處：[India news: New H-1B visa salary requirements could hit Indian workers](https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Immigration systems breach exposes high-profile travel documents
+
+*2026-12-11*
+
+A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.
+
+> 原文出處：[Immigration systems breach exposes high-profile travel documents](https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What is a US government shutdown?
+
+*2026-12-11*
+
+The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?
+
+> 原文出處：[What is a US government shutdown?](https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Significant surge in migration thorough Canary Islands: Frontex
+
+*2026-12-11*
+
+Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.
+
+> 原文出處：[Significant surge in migration thorough Canary Islands: Frontex](https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Punch the monkey, dies at Japan's Ichikawa zoo
+
+*2026-12-11*
+
+Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutang went viral.
+
+> 原文出處：[Punch the monkey, dies at Japan's Ichikawa zoo](https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany news: CDU votes to expel Mohring over AfD government role
+
+*2026-12-11*
+
+Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government. Now the party board has voted to kick him out. DW has more.
+
+> 原文出處：[Germany news: CDU votes to expel Mohring over AfD government role](https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India searches for escaped tiger with drones, elephants and commandos
+
+*2026-12-11*
+
+A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.
+
+> 原文出處：[India searches for escaped tiger with drones, elephants and commandos](https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Can humans have babies on Mars? Why science isn't ready yet
+
+*2026-12-11*
+
+Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
+
+> 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## US lawmakers blast Nvidia as it outlines new chip controls
+
+*2026-12-11*
+
+US tech giant Nvidia says it plans to keep ownership of some AI systems it supplies abroad so it can track who uses them. US lawmakers still want to know how its advanced chips reached China in the first place.
+
+> 原文出處：[US lawmakers blast Nvidia as it outlines new chip controls](https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ursula von der Leyen rules out third term as EU chief
+
+*2026-12-11*
+
+Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
+
+> 原文出處：[Ursula von der Leyen rules out third term as EU chief](https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## 'American Pie' singer-songwriter Don McLean dies at 81
+
+*2026-12-11*
+
+A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit "American Pie," has died at the age of 81.
+
+> 原文出處：['American Pie' singer-songwriter Don McLean dies at 81](https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu
+
+*2026-12-10*
+
+Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.
+
+> 原文出處：[Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu](https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Gadi Eisenkot: A former IDF general and Israel's new prime minister
+
+*2026-12-10*
+
+Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
+
+> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's new prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Why India and Bangladesh walked away from Ganges water sharing pact
+
+*2026-12-10*
+
+India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.
+
+> 原文出處：[Why India and Bangladesh walked away from Ganges water sharing pact](https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## UK bans visas for Eritrean nationals over refused migrant returns
+
+*2026-12-10*
+
+It marks the first time Britain has imposed a visitor visa ban on nationals of an entire country over a lack of cooperation on deportations.
+
+> 原文出處：[UK bans visas for Eritrean nationals over refused migrant returns](https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## El Niño has hit hard, and it's not over yet
+
+*2026-12-10*
+
+As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
+
+> 原文出處：[El Niño has hit hard, and it's not over yet](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-and-it-s-not-over-yet/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Jewish voices sound alarm as far-right AfD takes power in German state
+
+*2026-12-10*
+
+Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
+
+> 原文出處：[Jewish voices sound alarm as far-right AfD takes power in German state](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Far-right AfD moves to cancel regional broadcaster contract
+
+*2026-12-10*
+
+The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding.
+
+> 原文出處：[Far-right AfD moves to cancel regional broadcaster contract](https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Can India's rare earth industry challenge China's dominance?
+
+*2026-12-10*
+
+India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
+
+> 原文出處：[Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Guggenheim Abu Dhabi set to open after two decades in the making
+
+*2026-12-10*
+
+Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
+
+> 原文出處：[Guggenheim Abu Dhabi set to open after two decades in the making](https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Women's football: Study finds 1 in 5 players unpaid for country
+
+*2026-12-10*
+
+As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
+
+> 原文出處：[Women's football: Study finds 1 in 5 players unpaid for country](https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## How China's WTO membership changed global trade forever
 
 *2026-12-10*
@@ -5,16 +225,6 @@
 The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
 
 > 原文出處：[How China's WTO membership changed global trade forever](https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## EU agrees deal to speed up military movements across the bloc
-
-*2026-12-10*
-
-The European Union has reached a provisional agreement to simplify cross-border military transport. The deal comes amid uncertainty over future US military support for Europe and Ukraine.
-
-> 原文出處：[EU agrees deal to speed up military movements across the bloc](https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -28,113 +238,23 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 
 
 ---
-## Russia's Putin responds to questions in annual press conference
-
-*2026-12-10*
-
-Usually an hourslong event, Russian President Vladimir Putin faces questions on a range of domestic and international issues. The annual press conference comes as the invasion of Ukraine drags on toward its fifth year.
-
-> 原文出處：[Russia's Putin responds to questions in annual press conference](https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Germany news: Far-right state premier makes Berlin debut
 
 *2026-12-10*
 
-State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians. DW has more.
+State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 > 原文出處：[Germany news: Far-right state premier makes Berlin debut](https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
-## India news: Modi kicks off 4-nation tour with trip to Czech Republic
-
-*2026-12-10*
-
-Indian Prime Minister Modi will visit leaders of the Czech Republic, Canada, the US and Belgium during his tour to deepen India's strategic and economic partnerships. Follow DW for more.
-
-> 原文出處：[India news: Modi kicks off 4-nation tour with trip to Czech Republic](https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nvidia chief Jensen Huang's salary slashed to $1
-
-*2026-12-10*
-
-Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.
-
-> 原文出處：[Nvidia chief Jensen Huang's salary slashed to $1](https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## How Russia's war in Ukraine is changing life in Kaliningrad
+## How Russia's war against Ukraine is changing life in Kaliningrad
 
 *2026-12-10*
 
 Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
 
-> 原文出處：[How Russia's war in Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## What part did ChatGPT play in Canadian mass shooting?
-
-*2026-12-10*
-
-A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.
-
-> 原文出處：[What part did ChatGPT play in Canadian mass shooting?](https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Colombia president says he was targeted by drone strike
-
-*2026-12-10*
-
-Colombian President Abelardo De La Espriella called the incident in Pasto a "terrorist attack," with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.
-
-> 原文出處：[Colombia president says he was targeted by drone strike](https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US
-
-*2026-12-10*
-
-Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.
-
-> 原文出處：[Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US](https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Trump lashes out at Fed after US interest rate hike
-
-*2026-12-10*
-
-Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.
-
-> 原文出處：[Trump lashes out at Fed after US interest rate hike](https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Israel: Eisenkot strikes deal with ultra-Orthodox party
-
-*2026-12-09*
-
-Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.
-
-> 原文出處：[Israel: Eisenkot strikes deal with ultra-Orthodox party](https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Former ICC judge Pillay to collect Nobel Peace Prize in Oslo
-
-*2026-12-09*
-
-South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.
-
-> 原文出處：[Former ICC judge Pillay to collect Nobel Peace Prize in Oslo](https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[How Russia's war against Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -148,16 +268,6 @@ Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind 
 
 
 ---
-## EU announces economic protection measures
-
-*2026-12-09*
-
-Although not mentioned by name, China appears to be the target of a package of European Union economic protection proposals. The EU insists that it is "not seeking revenge" on anybody and is merely looking to diversify.
-
-> 原文出處：[EU announces economic protection measures](https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## AfD in Saxony-Anhalt: How far-right is the new government?
 
 *2026-12-09*
@@ -168,16 +278,6 @@ The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new 
 
 
 ---
-## Nigeria: Can technology deliver credible 2027 elections?
-
-*2026-12-09*
-
-As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?
-
-> 原文出處：[Nigeria: Can technology deliver credible 2027 elections?](https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Turkish Cypriot election result boosts federal camp ahead of UN talks
 
 *2026-12-09*
@@ -185,16 +285,6 @@ As Nigeria prepares for general elections, new digital tools promise greater tra
 What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
 
 > 原文出處：[Turkish Cypriot election result boosts federal camp ahead of UN talks](https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US winter traditions are on thin ice
-
-*2026-12-09*
-
-Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as temperatures rise?
-
-> 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -848,16 +938,6 @@ Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive 
 
 
 ---
-## Fact check: Far-right rally videos falsely linked to Spanish election
-
-*2026-11-30*
-
-Social media posts shared videos allegedly showing far-right supporters celebrating Spain's election results with Nazi salutes. But those videos were recorded before the vote and are now being circulated out of context.
-
-> 原文出處：[Fact check: Far-right rally videos falsely linked to Spanish election](https://www.dw.com/en/fact-check-far-right-rally-videos-falsely-linked-to-spanish-election/a-80098821?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## Ulay: From art heist to performance art
 
 *2026-11-30*
@@ -875,16 +955,6 @@ From painting theft to overt nudity with Marina Abramović, the late performance
 Kabayel won his World Heavyweight Championship bout, following in the footsteps of German boxing legend Max Schmeling. Outside the ring, the 'Boy from Bochum' fights for recognition of Kurdish immigrants in Germany.
 
 > 原文出處：[Germany's new heavyweight boxing champion wants recognition at home](https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## France: Appeals court upholds Sarkozy's 5-year conspiracy jail term
-
-*2026-11-30*
-
-Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.
-
-> 原文出處：[France: Appeals court upholds Sarkozy's 5-year conspiracy jail term](https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -918,16 +988,6 @@ Two injections a year can now protect people from HIV. But the same drug can't r
 
 
 ---
-## Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?
-
-*2026-11-29*
-
-The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.
-
-> 原文出處：[Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?](https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## How East Germany turbocharged Vietnam's coffee industry
 
 *2026-11-29*
@@ -935,63 +995,3 @@ The arrest of media owner Dragan J. Vucicevic raises questions about whether Ser
 When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.
 
 > 原文出處：[How East Germany turbocharged Vietnam's coffee industry](https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Wars, climate crisis, energy insecurity fuel support for disruptive politics
-
-*2026-11-29*
-
-We live in an era of overlapping crises, from wars and inflation to climate change and energy shortages. Researchers say the resulting sense of powerlessness is driving support for more radical political change.
-
-> 原文出處：[Wars, climate crisis, energy insecurity fuel support for disruptive politics](https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## AI-generated lawsuits flood German courts
-
-*2026-11-28*
-
-German courts are being overwhelmed by AI-generated lawsuits, many riddled with errors and running to huge lengths. Some state justice ministers want to introduce a fee to stem the flow, but that brings its own problems.
-
-> 原文出處：[AI-generated lawsuits flood German courts](https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine's expertise comes in handy for international drone alliances
-
-*2026-11-28*
-
-Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
-
-> 原文出處：[Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Indian workers fill Germany's labor gaps but face hurdles and risks
-
-*2026-11-28*
-
-The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.
-
-> 原文出處：[Indian workers fill Germany's labor gaps but face hurdles and risks](https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title
-
-*2026-11-27*
-
-Marc Marquez took fans and his team by surprise when announcing this weekend's race in Valencia will be his last. The 33-year-old won a record eight MotoGP titles, including his rookie and retirement seasons.
-
-> 原文出處：[Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title](https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## France seeks German man in Channel migrant boat probe
-
-*2026-11-27*
-
-A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he is extradited to France.
-
-> 原文出處：[France seeks German man in Channel migrant boat probe](https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

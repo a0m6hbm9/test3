@@ -1,3 +1,185 @@
+## “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+
+*2026-12-11*
+
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+
+国际邮轮“威士特丹号”（Westerdam）于周五载着近2,000名外国游客抵达柬埔寨，并安全停靠西哈努克自治港。这是该邮轮在本年度旱季期间第二次到访柬埔寨。
+
+据驻扎在港口的移民警察官员介绍，这艘悬挂荷兰国旗的邮轮于当天上午6时30分从泰国抵达，预计于当晚9时启程前往越南。
+
+该邮轮全长285.22米，宽32.20米，吃水深度为8米。船上共有1,953名乘客，其中女性1,073人，来自43个国家；此外，还有800名船员，其中女性159人，来自42个国家。
+
+在乘客中，美国游客人数最多，共662人，其中女性365人；其次为澳大利亚游客，共545人，其中女性361人。
+
+邮轮停靠期间，共有24名乘客（其中女性9人，来自两个国家）下船前往暹粒省旅游；另有两名来自一个国家、此前身处暹粒省的乘客登船，继续他们的旅程。
+
+旱季期间，大型国际邮轮多次抵达西哈努克自治港，反映出越来越多国际游客选择通过海路前往柬埔寨旅游。
+
+西哈努克省拥有美丽的海滩、迷人的岛屿，以及不断发展的商业、工业、投资和旅游产业，正持续发展成为柬埔寨重要的经济与旅游目的地。
+
+“威士特丹号”在柬埔寨现代历史上也具有特殊意义。
+
+2020年2月，在新冠肺炎疫情期间，尽管此前已有多个国家因担忧病毒传播而拒绝该邮轮入境，但时任首相洪森亲王领导的柬埔寨王国政府最终允许该邮轮停靠西哈努克港。
+
+这一人道主义决定使滞留船上的数千名不同国籍乘客得以安全下船，并安排返回各自国家的行程。柬埔寨此举赢得了国际社会的广泛认可，该国也因此受到赞誉，被称为“国虽小，心胸宽广”。
+
+“威士特丹号”上一次到访西哈努克港是在2026年12月1日，当时该邮轮载着1,877名游客抵达柬埔寨，进行为期一天的访问。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港](https://cn.akp.gov.kh/post/detail/376)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 柬埔寨呼吁加强对平民的保护并尊重国际法
+
+*2026-12-11*
+
+柬埔寨呼吁在武装冲突中进一步加强对平民及人道主义工作人员的保护，并敦促各方遵守国际人道主义法，通过和平方式解决争端。
+
+这一呼吁由柬埔寨常驻联合国副代表杨占索菲娅大使（Yaung Chansophea）于12月9日在联合国大会第81届会议上提出。当时会议讨论的议题是加强联合国紧急人道主义援助协调工作。
+
+他强调，必须采取切实行动，确保各方遵守国际人道主义法、国际人权法和国际难民法，并指出，保护平民不应仅仅停留在抽象原则层面，而应落实为具体行动。
+
+在谈及柬埔寨所关注的人道主义问题时，杨占索菲娅大使表示，由于持续发生的非法军事占领，约有20,000名柬埔寨平民至今仍无法返回家园。他重申，国际边界绝不能通过武力手段加以改变。
+
+柬埔寨高级国务大臣兼柬埔寨人权委员会（CHRC）主席高雷（Keo Remy）阁下也表达了相同立场，再次强调维护国际法的重要性。
+
+12月7日，他在约旦举行的“战时人道主义高级别会议”（High-Level Conference on Humanity in War）上发表讲话时强调，国际人道主义法对所有冲突各方均具有约束力，无论其军事实力或政治地位如何，都必须严格遵守，绝不能将其视为可选择遵循的规则。
+
+他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[柬埔寨呼吁加强对平民的保护并尊重国际法](https://cn.akp.gov.kh/post/detail/375)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 德崇国际机场入选“世界最美机场”榜单
+
+*2026-12-11*
+
+柬埔寨驻法国大使吕大卫阁下在其Facebook个人主页上宣布，柬埔寨德崇国际机场（Techo International Airport）荣获凡尔赛奖（Prix Versailles）认可，入选“世界最美机场”榜单。
+
+这位外交官表示，全球颁奖典礼于2026年12月10日在法国巴黎联合国教科文组织（UNESCO）总部举行。
+
+大使指出，这一建筑成就为柬埔寨在国际舞台上取得的另外两项重大成就再添光彩，即成功主办第20届法语国家及地区国际组织峰会，以及将传统高棉婚礼列入联合国教科文组织《人类非物质文化遗产代表作名录》。
+
+他说：“这三项重大成就充分体现了一个拥抱世界、为自身文化遗产感到自豪，并坚定面向未来的柬埔寨。”
+
+根据凡尔赛奖（Prix Versailles）的介绍，德崇国际机场虽然象征着柬埔寨的革新与发展，但其整体设计同时彰显出持久性与稳定性。机场位于金边以南20公里处，其名称源自约500年前国王授予英雄的称号，象征着高棉人民不可战胜的精神。
+
+机场主体建筑由一座大型屋顶覆盖，设计重点在于缩短乘客从下车区域前往登机区域的步行距离，同时确保空间布局简洁明了，方便旅客辨识方向。模块化屋顶采用起伏波浪式造型，并在建筑中央逐渐升高，呼应柬埔寨壮丽的宫殿与寺庙建筑风格。
+
+机场内部天花板设计灵感源自传统竹编工艺，外观仿佛由竹子和藤条编织而成。这一设计不仅体现了柬埔寨传统工艺特色，也减少了对机械通风系统的依赖，并降低了白天人工照明的需求。绿色植物贯穿整个航站楼的旅客动线，其中，作为柬埔寨国家象征的本土兰花树（Rumduol）点缀于高耸宽敞的中央空间内。由福斯特建筑事务所（Foster + Partners）打造的这一项目，巧妙地将尖端建筑技术与数百年历史的传统文化遗产相结合，在营造明亮、通透空间氛围的同时，取得了卓越的生态设计成果。
+
+此前，在2026年Skytrax世界机场大奖（Skytrax World Airport Awards 2026）评选中，德崇国际机场也荣获全球最佳新建机场航站楼第五名。
+
+德崇国际机场占地面积超过2,600公顷，横跨干丹省干丹斯登县（Kandal Stung）Prek Sleng乡，以及茶胶省巴提县（Bati）部分地区，并于2025年9月9日正式投入运营。
+
+该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[德崇国际机场入选“世界最美机场”榜单](https://cn.akp.gov.kh/post/detail/374)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 柬埔寨2026年前11个月国际贸易额突破695亿美元
+
+*2026-12-10*
+
+柬埔寨2026年前11个月国际贸易额突破695亿美元
+
+2026年前11个月，柬埔寨国际贸易总额约达695.4亿美元，较去年同期增长20.3%。这一增长反映出柬埔寨出口和进口持续扩大，同时王国在维持现有市场的基础上，不断拓展与新贸易伙伴的经贸关系。
+
+根据柬埔寨海关与税务总局（GDCE）于12月10日发布的报告，柬埔寨出口总额达329.4亿美元，同比增长20.6%；进口总额达365.9亿美元，同比增长20%。
+
+中国继续保持柬埔寨最大贸易伙伴地位，双边贸易额达215.7亿美元，较2025年同期增长21.9%。其中，柬埔寨对华出口额为19.1亿美元，自中国进口额为196.6亿美元。
+
+美国位居第二，双边贸易额达151.5亿美元，同比增长27.9%。柬埔寨对美国出口额达145.4亿美元，进口额约为6.0591亿美元，使美国成为柬埔寨在各贸易伙伴中最大的出口目的地市场。
+
+越南位居柬埔寨第三大贸易伙伴，双边贸易总额达78.6亿美元，同比增长10.2%。其中，对越南出口额为37.7亿美元，进口额为40.9亿美元。
+
+其他主要贸易伙伴包括：日本，双边贸易额为26.9亿美元；泰国为25.2亿美元；新加坡为21.3亿美元；韩国为13.9亿美元；马来西亚为13.9亿美元。
+
+此外，柬埔寨与多个其他市场的贸易也实现显著增长。与印度的贸易额增长46.3%，达到5.2133亿美元；与印度尼西亚的贸易额增长25.5%，达到12.4亿美元。
+
+与比利时的贸易额增长19.4%，达到5.4035亿美元；与法国的贸易额增长17.2%，达到6.1251亿美元。
+
+柬埔寨商务部国务秘书兼发言人潘索维切（H.E. Penn Sovicheat）表示，柬埔寨继续巩固其主要出口市场，包括美国、中国以及《区域全面经济伙伴关系协定》（RCEP）成员国，同时加强区域贸易关系并积极开拓新市场。
+
+他说：“出口增长反映出柬埔寨经济持续展现韧性，尽管其增长速度不如以往时期那么迅速。”
+
+柬埔寨主要出口产品包括汽车轮胎、汽车零部件及配件、电器、家具、服装、鞋类、旅行用品以及农产品。
+
+根据柬埔寨商务部的数据，2025年柬埔寨国际贸易总额达到652.5亿美元，较2024年增长18%。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[柬埔寨2026年前11个月国际贸易额突破695亿美元](https://cn.akp.gov.kh/post/detail/373)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
+
+*2026-12-10*
+
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
+
+随着柬埔寨汽车产业持续发展，俄罗斯汽车制造商GAZ集团正在探讨在柬埔寨设立汽车组装厂或汽车零部件制造厂的可能性。
+
+上述消息于12月9日在金边举行的一场会议上公布。出席会议的包括柬埔寨经济与财政部国务秘书韩萨博士（H.E. Dr. Hean Sahib），以及由柬俄商业联盟代表团。该代表团由柬俄商业联盟协会（CRAAC）主席丁盛兴（Taing Saingheng）先生率领。
+
+会议期间，韩萨博士对代表团的到访表示欢迎，并赞扬柬俄商业联盟积极推动俄罗斯投资者赴柬投资，为恢复和加强两国双边贸易关系作出了贡献。
+
+他指出，GAZ集团有意探索汽车组装及汽车零部件生产领域的投资机会，这与柬埔寨汽车产业日益增长的发展势头相契合。目前，柬埔寨共有13个正在运营的汽车组装项目。
+
+丁盛兴先生则介绍了GAZ集团进军柬埔寨汽车市场的筹备工作，包括对设立汽车组装厂或汽车零部件制造厂进行可行性研究的最新进展。
+
+韩萨博士表示，汽车产业是柬埔寨皇家政府高度重视的优先发展领域之一，政府为投资者提供了广泛的投资优惠政策。
+
+他还指出，皇家政府已完成对《2015—2025年柬埔寨工业发展政策》的评估，并正在制定2026—2035年新的工业发展政策。根据即将出台的新政策，针对汽车组装项目的投资优惠措施将进一步完善，以使相关政策更加有力、明确并具有竞争力。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
+
+*2026-12-10*
+
+汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
+
+柬埔寨首相洪玛奈亲王表示，柬埔寨不断发展的汽车和电子产业正在经济转型过程中发挥日益重要的作用，将有助于确保柬埔寨于2029年顺利、可持续地脱离最不发达国家（LDC）行列，同时支持实现国家2050年长期发展愿景。
+
+洪玛奈亲王于周四在磅清扬省磅特拉拉县TH Automotive Manufacturing Co., Ltd.汽车制造与组装厂的雪佛兰（Chevrolet）生产线正式启用仪式上发表讲话时表示，目前柬埔寨共有15家汽车组装厂，其中10家已投入运营，2家尚未开始运营，另有3家正在建设中。
+
+他指出：“这些工厂的总投资额接近2.48亿美元，其中约28%来自国内投资者，72%来自外国投资者。”
+
+他补充说，汽车组装产业还为柬埔寨创造了超过2,741个就业岗位，充分体现了该产业在促进就业和推动国家工业发展方面日益增长的贡献。
+
+洪玛奈亲王将汽车和电子产业取得的进展归功于皇家政府为实现经济基础多元化和工业结构转型所作出的努力。
+
+他指出，柬埔寨正逐步从劳动密集型制造业转向以技能、科学和先进技术为驱动力的产业，从而建立更加多元化、更具竞争力的工业基础。
+
+首相强调，近年来柬埔寨在工业发展方面取得的成就，已成为确保国家于2029年顺利、安全脱离最不发达国家行列的重要保障和推动力量。
+
+他补充说，加强这些新兴产业将提升柬埔寨的经济韧性和竞争力，同时为实现国家2050年长期发展愿景作出贡献。
+
+他表示，汽车组装和电子制造业的扩张，也充分展现了柬埔寨在为下一阶段经济发展作准备的过程中，积极吸引投资、创造就业机会，并推动工业生产向更高附加值领域转型的努力。
+
+TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽车组装企业，在该工厂投资近2,000万美元。工厂占地11公顷，位于磅清扬省磅特拉拉县Saeb乡Khnay Korkoh村的5号国道沿线。
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
 ## 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
 
 *2026-12-10*
@@ -21,18 +203,6 @@
 投资资本额的增长表明，柬埔寨持续吸引大型投资项目，尤其是在农业和农工业领域。与此同时，工业领域仍然是推动投资活动和创造就业机会的主要动力。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
 
 > 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -66,18 +236,6 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
 > 原文出處：[洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作](https://cn.akp.gov.kh/post/detail/369)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
@@ -108,18 +266,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
 > 原文出處：[柬中“金龙-2026”联合军事演习圆满结束](https://cn.akp.gov.kh/post/detail/368)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
@@ -134,239 +280,7 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
 > 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-*2026-12-08*
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-柬埔寨王国首相洪玛奈亲王表示，日本企业美蓓亚（Minebea）持续扩大在柬埔寨的投资，体现了投资者对柬埔寨稳健投资环境的信心。这一投资环境建立在和平、政治稳定、安全以及有利于企业发展的营商环境基础之上。 周二，洪玛奈亲王在金边皇家集团特别经济区出席美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时表示，该公司持续增加投资，是国际投资者对柬埔寨长期商业发展潜力充满信心的重要体现。 他指出，一家大型国际企业不断扩大投资，向全球投资者传递了一个重要信号，即柬埔寨具备足够安全的环境、必要的发展条件以及适当的激励措施，能够支持企业不断发展壮大。 他说：“当一家大型企业扩大投资时，这向世界各地的投资者传递了一个重要信息，即柬埔寨拥有足够的安全保障、必要的条件以及适当的激励措施，能够让企业持续发展。” 洪玛奈亲王强调，如果一个国家缺乏稳定与安全，或者没有充分关注投资者的需求，就不可能吸引长期投资。他希望美蓓亚继续扩大在柬埔寨的业务，并重申王国政府将继续为该公司提供支持。 首相表示，美蓓亚在柬埔寨取得15年成功，主要归功于柬埔寨实现并坚定致力于维护的和平、政治稳定以及宏观经济稳定。 他还强调了柬埔寨工业生产能力不断增强的情况，并透露，截至2026年10月，柬埔寨共有3,452家正常运营的工厂，雇用员工近140万人。这些数据反映出柬埔寨工业领域持续扩大，以及该国作为区域制造业和投资中心的发展潜力不断提升。 他进一步指出，柬埔寨生产的高科技产品出口迅速增长，其中包括微型滚珠轴承、直流电机、风扇电机、LED背光模组、传感器、印刷电路板组件（PCBAs）以及医疗设备零部件等。这些产品出口至25个以上的国家和地区，包括日本、中国、美国、欧盟成员国、澳大利亚以及拉丁美洲国家。 美蓓亚于1951年在日本成立，并于2010年11月开始在柬埔寨投资，最初仅在金边设立一家工厂。随后，该公司进一步扩大业务，在菩萨省设立第二家工厂，并于2025年正式投入运营。 目前，美蓓亚在柬埔寨的业务共雇用约8,578名员工，成为在柬埔寨雇用员工人数最多的日本企业。 此外，该公司还通过其于2015年启动的智慧城市项目，为城市发展作出贡献。该项目已在金边和暹粒安装约12,000盏节能LED公共路灯。该照明系统还整合了无线网络和传感器技术。
-
-中文编译：英淑萍 (IM SOPHEAP)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心](https://cn.akp.gov.kh/post/detail/366)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
-
-*2026-12-04*
-
-各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
-
-柬新社，金边2026年12月4日 多个友好伙伴国家驻柬埔寨使馆对柬埔寨传统高棉婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺，并高度肯定这一延续数百年的传统习俗所具有的文化价值。 法国驻柬埔寨大使馆于2026年12月3日发表祝贺，祝贺柬埔寨传统高棉婚礼于2026年12月2日获得一致通过，成功列入该名录，并赞扬柬埔寨为保护和推广本国文化遗产所作出的努力。 法国长期以来与柬埔寨携手合作，共同推动文化遗产的保护与推广。法方高度赞赏柬埔寨为获得这一国际认可所展现出的坚定承诺和不懈努力。 同样，德国驻金边大使馆也向柬埔寨表示热烈祝贺，祝贺“高棉传统婚礼”成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，并称这是保护和弘扬柬埔寨传统文化的重要成就。 与此同时，中国驻柬埔寨大使王文天阁下也就柬埔寨传统高棉婚礼在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议期间成功列入名录，向柬埔寨致以最热烈的祝贺。 各国外交使团发来的贺信和祝贺信息，充分体现了国际社会对柬埔寨保护传统文化习俗、并在国际舞台上推广丰富文化遗产所作努力的高度认可。 此次列入联合国教科文组织名录，是保护高棉传统婚礼习俗的重要里程碑，也有助于提升国际社会对柬埔寨文化认同和文化遗产的认识。
-
-中文编译：英淑萍 (IM SOPHEAP)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录](https://cn.akp.gov.kh/post/detail/365)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
-
-*2026-12-04*
-
-中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援
-
-柬新社，金边2026年12月4日 AKP金边，2026年12月4日——班迭棉吉省诗梳风市（Serey Sophorn）共有420户受洪灾影响的家庭获得了由中华人民共和国通过东盟与中日韩大米紧急储备机制（APTERR）捐赠的紧急粮食援助，以减轻灾民的生活困难，满足其当前迫切的粮食需求。 此次粮食援助于今天上午在班迭棉吉省省长乌姆·列特雷阁下（H.E. Oum Reatrey）的主持下发放，旨在为受灾家庭提供基本粮食供应，帮助他们应对洪灾带来的影响。 活动期间，乌姆·列特雷阁下对中华人民共和国人民和政府慷慨提供援助，并在柬埔寨面临威胁民众生计和粮食安全的自然灾害等困难时期持续给予支持与声援，表示衷心感谢。 他强调，此次援助不仅为紧急情况下有需要的民众提供了基本粮食保障，也充分体现了两国及两国人民之间长期以来的友好关系、团结精神和密切合作。双方始终在各种情况下相互支持。 省长进一步指出，中国提供的紧急援助意义重大，有助于减轻受灾家庭的经济负担，特别是在洪灾期间及灾后，帮助他们满足日常食品需求。 他还表示，通过东盟与中日韩大米紧急储备机制提供援助，充分彰显了东盟与中日韩区域合作的重要性。该机制有助于调动和利用紧急粮食储备，应对自然灾害、支持受灾成员国，并加强整个地区的粮食安全。 乌姆·列特雷阁下重申，省政府将继续致力于保障受洪灾影响居民的福祉，并与相关部门、机构、地方政府及有关力量密切合作，持续监测灾情，确保民众的紧急需求得到及时解决。 中国向诗梳风市受洪灾影响家庭提供粮食援助，体现了国际及区域合作在灾害应对和人道主义援助方面的团结精神，同时也帮助受灾社区克服困难，逐步恢复正常生活和生计。
-
-中文编译：英淑萍 (IM SOPHEAP)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援](https://cn.akp.gov.kh/post/detail/364)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-*2026-12-03*
-
-柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-柬埔寨王国政府再次强烈抗议泰国武装部队于2026年11月29日在柏威夏省乔姆克桑县安塞斯村（An Ses）举行奠基仪式，启动纪念雕像建设工程，并指出此举侵犯了柬埔寨的主权和领土完整。
-
-柬埔寨外交与国际合作部于12月2日发布新闻稿指出，该地点位于自2025年12月停火以来一直被泰国武装部队非法占领的区域。
-
-该部表示，此次奠基仪式以及泰国政府官员和民众在场的行为，违反了柬埔寨的主权和领土完整。这些主权和领土范围是根据1904年《法暹条约》及1907年相关条约所设立的印度支那与暹罗边界划界委员会绘制的1:200,000比例尺地图所确定和划定的。
-
-上述活动还违反了2000年6月14日柬埔寨与泰国签署的《关于陆地边界测量与勘界的谅解备忘录》第五条，以及2025年12月27日第三次边界总委员会（GBC）特别会议联合声明第一项的规定。
-
-柬埔寨王国政府重申，不接受泰国单方面主张的任何边界线或领土主张，并强调，此类活动不得损害柬埔寨在国际边界问题上的合法权利及立场。
-
-柬埔寨政府呼吁泰国立即停止所有非法活动，避免采取进一步单方面行动，并致力于缓和紧张局势、增进相互信任，以及维护边境地区的和平与睦邻友好关系。
-
-柬埔寨重申，将继续坚持通过和平方式解决与泰国及其他邻国之间的一切边界争端，严格遵循国际法及现有双边协议，同时坚定维护边界不得以武力改变的原则。
-
-中文编译: 英淑萍（Im Sopheap）
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式](https://cn.akp.gov.kh/post/detail/363)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-*2026-12-03*
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-柬埔寨王国政府首相洪玛奈亲王阁下于周四呼吁新落成的特佐和平博物馆发挥重要作用，保护柬埔寨内战历史，并为全人类弘扬和平文化。
-
-他在博物馆开幕仪式上表示，该博物馆预计将成为保护柬埔寨战乱历史及弘扬和平文化的重要中心。博物馆将通过历史照片、文献资料及实物证据，记录柬埔寨从内战、高棉红色高棉种族灭绝政权统治时期，到最终实现持久和平的艰难历程。
-
-洪玛奈亲王表示，希望该博物馆能够成为一个重要场所，让子孙后代、研究人员及国际访客了解柬埔寨人民在追求和平过程中所经历的苦难、牺牲与奋斗。
-
-他同时强调，必须认识到和平并非唾手可得的礼物，而是一项需要全体人民共同努力，才能实现、保护和维护的成果。
-
-迄今为止，柬埔寨全国排雷行动已清理超过3,700平方公里的受污染土地，并销毁超过450万枚地雷及战争遗留爆炸物（ERW）。
-
-仅柬埔寨排雷行动中心（CMAC）就已清理2,233平方公里的雷区及受污染地区，并发现和销毁约320万枚地雷及未爆炸弹药，占全国累计清理总量的约71%。
-
-尽管取得上述成果，战争遗留爆炸物仍持续对当地社区构成威胁。2025年，地雷及未爆炸弹药事故共造成39人伤亡；2026年前九个月则记录了32名受害者。
-
-洪玛奈亲王还指出，2025年柬泰边境冲突给柬埔寨境内带来了新的、大量的战争遗留爆炸物污染问题，进一步加重了排雷工作的负担。
-
-据柬埔寨排雷行动中心（CMAC）总干事亨·拉达纳阁下介绍，该中心已完成对柏威夏省、奥多棉吉省、班迭棉吉省、马德望省、菩萨省及戈公省349个受影响村庄中335个村庄的调查工作。
-
-调查共确认5,411处受污染地点，受影响总面积超过386,000公顷，污染物包括集束弹药、航空炸弹及未爆炸弹药（UXO），影响84,889户家庭。
-
-中文编译: 英淑萍（Im Sopheap）
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[特佐和平博物馆将保护柬埔寨历史并弘扬和平文化](https://cn.akp.gov.kh/post/detail/362)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁保护和传承文化遗产
-
-*2026-12-03*
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁保护和传承文化遗产
-
-柬埔寨王国政府首相洪玛奈亲王阁下表示，传统高棉婚礼被列入联合国教科文组织《人类非物质文化遗产代表作名录》，是令全国人民深感自豪的历史性时刻，也是保护柬埔寨文化身份认同的一项重大成就。他同时呼吁持续努力保护这一拥有数百年历史的传统，并将其传承给子孙后代。
-
-周三，在联合国教科文组织保护非物质文化遗产政府间委员会于中国厦门举行会议并一致通过该项决定后，首相向柬埔寨人民发表致辞，向全体柬埔寨人民表示祝贺，特别感谢那些世世代代保护和传承这一珍贵文化遗产的家庭及社区。
-
-洪玛奈亲王指出，高棉婚礼传统深深植根于高棉民族的历史与文明之中。数百年来，婚姻在建立稳固、和谐的家庭，以及促进社会团结与稳定方面发挥着重要作用，包括在辉煌的吴哥王朝时期亦是如此。
-
-他强调，高棉婚礼不仅是代代相传的珍贵传统，也是连接高棉人民与其历史、文化根源及祖先遗产的重要纽带。无论身处国内还是海外，柬埔寨人民始终致力于保护和弘扬这一文化遗产，并将其传承给后代。
-
-根据柬埔寨文化与艺术部的介绍，高棉婚礼是祖先留给后代的珍贵遗产，也是国家文化身份认同的重要体现。其内容丰富多样，涵盖各种仪式、传统音乐与歌曲、祭祀供品、饮食、服饰、习俗及珠宝首饰等。
-
-这一传统中一个独具特色的元素是高棉纱笼披肩（Khmer Sbai），它被用于名为“Preah Thong Toang Sbai”的仪式。该仪式与有关高棉土地及其祖先起源的传奇故事密切相关。这些传统充分体现了高棉婚礼悠久的历史与文化意义。
-
-首相对诺罗敦·西哈莫尼国王陛下及诺罗敦·莫尼列·西哈努克太后陛下长期以来支持王国政府保护柬埔寨物质与非物质文化遗产的努力，表达了深切感谢。
-
-他还高度赞扬文化与艺术部及其与相关机构、联合国教科文组织、国内外专家、地方社区、私营部门、各组织、协会以及全国各级主管部门的密切合作，成功推动高棉婚礼列入联合国教科文组织名录。
-
-洪玛奈亲王重申，王国政府坚定致力于保护和弘扬国家文化遗产，将其视为国家身份认同的根本支柱，同时也是对全球文化遗产丰富性与多样性的重要贡献。
-
-他还感谢国内外柬埔寨人民继续遵循和保护传统婚礼习俗，并呼吁广播电台、电视台及所有媒体机构广泛宣传这一具有历史意义的成就。
-
-高棉婚礼是柬埔寨第八项被列入联合国教科文组织非物质文化遗产名录的文化项目。
-
-皇家舞剧（Preah Reach Troap Dance）——2003年。
-
-大型皮影戏（Lkhon Sbek Thom）——2005年。
-
-拔河传统（Tean Prot）——2015年。
-
-长颈双弦琴（Chapei Dang Veng）——2016年。
-
-斯外安代寺传统假面戏剧（Lkhon Khol Wat Svay Andet）——2018年。
-
-高棉传统武术（Kun Lbokator）——2022年。
-
-高棉克罗玛围巾（Krama Khmer）——2024年。
-
-中文编译: 英淑萍（Im Sopheap）
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
-
-> 原文出處：[洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁保护和传承文化遗产](https://cn.akp.gov.kh/post/detail/361)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
 ---
@@ -384,23 +298,11 @@
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75)
 
 > 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -416,27 +318,11 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -448,43 +334,27 @@ Single Featured Post
 
 Single Featured Post
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75)
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -498,47 +368,31 @@ Single Featured Post
 
 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75)
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -552,27 +406,11 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -584,43 +422,27 @@ Single Featured Post
 
 Single Featured Post
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75)
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
 图片：Hun Yuthkun & Kok Ky
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -632,41 +454,25 @@ Single Featured Post
 
 Single Featured Post
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_10.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_11.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_12.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_14.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_15.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75)
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -680,43 +486,27 @@ Single Featured Post
 
 柬新社华盛顿，2026年2月20日 --
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_5.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_6.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/20/f_8_7.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75)
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -730,44 +520,28 @@ Single Featured Post
 
 外交部向外国使节通报打击网络犯罪行动情况
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v9.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75)
 
-![](https://i3.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75)
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/TZejStdMqJYh74VYbvwtYkypoAMVD0u7mI3fkvql.jpg?w=1200&ssl=1&quality=75)
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/R1tu0INA4VnpKZtHrCQyp35Ib5HEOEjhptTO773r.jpg?w=1200&ssl=1&quality=75)
-
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/10/RmM6jh3f1CNDpd5l3nL73HAjxntAxA1kdJptmQMq.jpg?w=1200&ssl=1&quality=75)
-
-柬中“金龙-2026”联合军事演习圆满结束
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/f07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg?w=1200&ssl=1&quality=75)
-
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
-
-![](https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/08/ewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg?w=1200&ssl=1&quality=75)
-
-首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
-
-![](https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75)
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
 > 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有

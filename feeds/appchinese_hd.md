@@ -1,8 +1,106 @@
+## 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
+*2026-12-11*
+
+巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
+
+会谈期间，双方签署了三份谅解备忘录(MoU)，旨在加强与巴基斯坦技术生态系统的合作。
+
+第一份谅解备忘录由巴基斯坦软件出口委员会(PSEB)首席执行官费萨尔·杰迪(Faisal Jeddy)与华为巴基斯坦人工智能与云业务首席执行官艾哈迈德·比拉尔·马苏德(Ahmed Bilal Masud)签署。
+
+第二份谅解备忘录由Ignite与华为签署，Ignite首席执行官比拉尔·阿巴西(Bilal Abbasi)代表Ignite出席。
+
+此外，巴基斯坦计算机应急响应小组(PKCERT)与华为也签署了一份谅解备忘录，旨在通过知识共享、合作和能力建设，加强巴基斯坦的网络安全生态系统。
+
+信息技术部长与华为代表团探讨人工智能、网络安全和数字基础设施领域的合作
+
+巴基斯坦计算机应急响应小组（PKCERT）总干事海德尔·阿巴斯博士提议探讨在巴基斯坦建立华为网络安全学院，以促进专业人才培训，提升网络安全技能，并增强国家网络韧性。
+
+会晤期间，信息技术部长赞赏华为对巴基斯坦信息通信技术（ICT）领域的贡献，特别是其全球服务中心、维修设施和学生培训项目。
+
+她强调了建立可信赖的技术伙伴关系、促进本地投资以及提升巴基斯坦数字能力的重要性。
+
+会议重点讨论了巴基斯坦国家人工智能赋能计划、自主人工智能基础设施以及发展国内人工智能计算能力的机遇。
+
+双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
+
+> 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
+## 总理向商界保证全力支持解决贸易壁垒
+
+*2026-12-11*
+
+巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
+
+在会见即将参加12月17日在新加坡举行的巴基斯坦-新加坡商业论坛的巴基斯坦商业代表团时，总理表示，此次访问为加强巴基斯坦和新加坡之间的经贸联系、促进双边贸易提供了绝佳机会。
+
+来自食品和农业、工程、纺织、服务、信息技术、物流、能源和化工等行业的20多家巴基斯坦公司将参加此次论坛。
+
+巴基斯坦商业代表团还将与新加坡公司举行企业对企业（B2B）会谈。
+
+50多家新加坡领先企业也将参加巴基斯坦-新加坡商业论坛。
+
+总理表示，相信两国商界直接交流将促进合资企​​业和长期商业伙伴关系的建立。“营造有利于商业和投资的环境是政府的首要任务。”
+
+总理指示有关部门立即解决来访商务代表团提出的有关航运、认证和其他贸易问题。
+
+北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
+
+金砖国家论坛在厦门举行，聚焦合作与共同发展
+
+巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
+
+总统在国际人权日重申巴基斯坦对人权的承诺
+
+中国芯片设备行业蓄势待发，即将迎来强劲增长
+
+Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
+
+阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-133501.png&q=75)
+
+巴基斯坦与波兰同意加强能源和矿产领域的合作
+
+> 原文出處：[总理向商界保证全力支持解决贸易壁垒](https://chinese.app.com.pk/2026/12/11/35711/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
+## 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
+
+*2026-12-11*
+
+巴通社北京, : 中国国家铁路集团有限公司（China Railway）表示，中国将于12月28日起实施新的全国铁路列车运行图，届时，京沪高速铁路所有高铁列车将统一使用按照时速350公里标准运行的“复兴号”动车组。
+
+根据新运行图，京沪高铁全线平均旅行速度将提高3.6%，全线旅客座席能力将增加13%。
+
+京沪高铁北京南站至上海虹桥站之间将首次开行4趟直达列车，两地之间最短旅行时间将缩短至4小时8分钟。
+
+此次运行图调整不同于2017年9月的提速。当时，京沪高铁部分列车的最高运营时速从300公里提高至350公里。此次调整的重点是将时速350公里的运营标准扩大至全线所有列车。
+
+京沪高铁计划开行628趟G字头列车，其中包括141趟停站较少、运行时间更短的快速列车，较现行运行图增加52趟。
+
+此外，中国铁路运营部门还将优化全国主要铁路通道的高铁列车开行方案，扩大客流需求旺盛线路的运输能力，并增加2000多个中途停靠站。环球时报（Global Times）报道称。
+
+根据2026年修订的列车车次编号规定，G字头列车将代表最高运营时速350公里的复兴号动车组，T字头列车将代表最高运营时速300公里的动车组，而K字头列车将代表最高运营时速为200至250公里的动车组。
+
+新运行图还将新增80趟连接全国主要经济区域的高铁动卧列车，覆盖京津冀、长三角、粤港澳大湾区以及成渝地区，较现行运行图增加26趟。
+
+此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-133501.png&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
+
+> 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
 ## 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -18,22 +116,6 @@
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -41,8 +123,6 @@
 ## 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -54,22 +134,6 @@
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -77,8 +141,6 @@
 ## 总统在国际人权日重申巴基斯坦对人权的承诺
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -94,22 +156,6 @@
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -117,8 +163,6 @@
 ## 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡，12月10日电据野村证券评估，中国半导体设备行业正进入一个重要的增长周期。预计国内领先制造商2026年的新订单增长率将超过50%，且2027年的大部分产能已被预订。人工智能、存储芯片和先进半导体制造领域的投资不断增长，推动了市场需求。
 
@@ -148,22 +192,6 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -171,8 +199,6 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 ## Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
 *2026-12-09*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月9日电 巴基斯坦-中国研究所主席、参议员穆沙希德·侯赛因·赛义德周三呼吁加强巴中在工程、科学、技术和创新领域的合作，并表示两国可以共同为发展、繁荣和地区稳定做出贡献。
 
@@ -192,148 +218,4 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他回忆说，巴基斯坦曾经是中国寻求技术和制度指导的国家之一，尤其是在基础设施建设、工程技术和可行性研究方面。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键](https://chinese.app.com.pk/2026/12/09/35691/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
-
-*2026-12-09*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-在纪念国际反腐败日举行的题为“公共支出透明度与问责制”的研讨会上，Ahsan Iqbal 表示，每一位巴基斯坦公民都应积极参与发现资金流失问题，并举报发展资金滥用行为，确保公共资源用于预定用途。
-
-他说：“任何巴基斯坦公民，如果发现PSDP任何项目存在资金挪用行为，都可以在充分信任和保密的情况下向我们举报。我们将对此予以关注，并与研究机构共同开展工作。”
-
-部长表示，计划部已指示相关官员审查反腐败机构收到的投诉，以发现现有监督体系中的漏洞，并解决管理机制存在的薄弱环节。
-
-他强调，当前最大的挑战是加强机构建设，确保机构工作的连续性，并改善机构监督机制，从而消除腐败。
-
-他指出，巴基斯坦的发展预算在2018年和2026年均约为1万亿卢比，但由于通货膨胀，其实际价值已大幅下降，按照2018年的价格计算，目前的购买力仅相当于约3000亿卢比。因此，必须对公共支出的每一卢比进行监督。
-
-对于发展项目中长期存在的腐败问题，他估计，在1000亿卢比的发展预算中，至少可能有1000亿卢比通过不同层级的佣金和回扣流失。
-
-他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
-> 原文出處：[阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为](https://chinese.app.com.pk/2026/12/09/35687/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 巴基斯坦与波兰同意加强能源和矿产领域的合作
-
-*2026-12-09*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-巴通社伊斯兰堡12月9日电 巴基斯坦联邦石油部长阿里·佩尔韦兹·马利克（Ali Pervaiz Malik）会见了波兰共和国外交部国务秘书兼副外长瓦迪斯瓦夫·特奥菲尔·巴托谢夫斯基（Wladyslaw Teofil Bartoszewski），双方就加强能源和矿产领域的双边合作进行了讨论。
-
-会谈期间，双方表示将致力于扩大能源合作。联邦部长高度评价波兰企业 Orlen 在巴基斯坦的积极参与，并表示巴方希望在现有合作基础上进一步拓展合作，探索更多合作机会。
-
-波兰副外长表示，波兰对巴基斯坦关键矿产领域具有浓厚兴趣。对此，阿里·佩尔韦兹·马利克强调，巴基斯坦采矿业拥有巨大潜力，并提议推动巴基斯坦企业与波兰企业建立联系，在矿产勘探、投资及合作方面探索互利机会。
-
-联邦部长还向波兰代表团通报了 Reko Diq 悲剧事件以及巴基斯坦政府为加强安全保障所采取的措施。他介绍了巴基斯坦政府制定的能源安全框架，该框架包括战略储存设施、保税储存设施以及提高国内能源供应能力的相关措施。
-
-此外，联邦部长还向波兰代表团介绍了巴基斯坦炼油厂升级政策。波方对此表现出浓厚兴趣，并表示愿意探索炼油领域的潜在合作机会。
-
-波兰副外长提议邀请联邦部长阿里·佩尔韦兹·马利克访问波兰，以进一步加强双边交流，推动双方在共同关心的领域深化合作。
-
-会谈期间，波兰驻巴基斯坦大使马切伊·皮萨尔斯基（Maciej Pisarski）、巴基斯坦驻波兰大使穆罕默德·萨米（Muhammad Sami）、石油司秘书哈米德·雅各布·谢赫（Hamed Yaqoob Sheikh）及双方高级官员出席会议。
-
-双方同意保持密切沟通，探索深化巴基斯坦与波兰合作的新机遇，重点涉及能源、关键矿产和炼油厂发展等领域。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
-> 原文出處：[巴基斯坦与波兰同意加强能源和矿产领域的合作](https://chinese.app.com.pk/2026/12/09/35683/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 总统扎尔达里祝贺坦桑尼亚独立日
-
-*2026-12-09*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=1200&ssl=1&quality=75)
-
-巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
-
-总统表示，巴基斯坦与坦桑尼亚长期保持友好关系，双方关系建立在共同价值观、相互信任以及对和平、进步与繁荣的共同追求之上。
-
-他表示相信，未来两国之间现有的友谊和互利合作关系将在各个领域进一步深化和拓展。
-
-巴基斯坦与波兰同意加强能源和矿产领域的合作
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
-
-金砖国家论坛在厦门举行，聚焦合作与共同发展
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
-
-巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
-
-总统在国际人权日重申巴基斯坦对人权的承诺
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
-中国芯片设备行业蓄势待发，即将迎来强劲增长
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
-Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75)
-
-阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1.jpeg?w=1200&ssl=1&quality=75)
-
-> 原文出處：[总统扎尔达里祝贺坦桑尼亚独立日](https://chinese.app.com.pk/2026/12/09/35680/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有

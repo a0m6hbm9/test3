@@ -1,3 +1,123 @@
+## SBS晚間新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS晚間新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261211-sbscantonese-nightly-news/d59679pj3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
+
+*2026-12-11*
+
+From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+
+> 原文出處：[After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/204ixd3dz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
+
+*2026-12-11*
+
+政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/graduate-visa-fees-for-hong-kong-families-rises/1c0xwsii4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【淨零排放犧牲更平電費】環保代價應由誰支付？
+
+*2026-12-11*
+
+最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【淨零排放犧牲更平電費】環保代價應由誰支付？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cheaper-power-sacrificed-for-net-zero-who-should-foot-the-bill-for-the-green-transition/arp6pgpvf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 政府大削NDIS及基建工程 冀四年慳132億元
+
+*2026-12-11*
+
+聯邦政府公布《年中經濟與財政展望》(MYEFO)，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[政府大削NDIS及基建工程 冀四年慳132億元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
+
+*2026-12-11*
+
+被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖（Vanuatu），對獨遊女生李越芙（Mavis）卻暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## Koorie Krismas以原住民文化特色迎接聖誕
+
+*2026-12-11*
+
+除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[Koorie Krismas以原住民文化特色迎接聖誕](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/koorie-krismas-2026-melbourne-with-koorie-heritage-trust-ceo-tom-mosby/uymmn3szo)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
+
+*2026-12-11*
+
+兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/industry-to-foot-the-170m-bill-after-major-fund-collapses-will-financial-advice-cost-more/ene5bc732)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS廣東話新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-11122026/595n03blx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
+
+*2026-12-11*
+
+有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[澳洲接連有公司資料外洩 保安專家指可能與外判工作有關](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-potential-cyber-security-price-of-australias-offshoring-boom/dmnu9mjh9)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
+
+*2026-12-11*
+
+一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/couple-seek-to-ban-last-christmas/3v1x5ytes)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 11 日)
+
+*2026-12-11*
+
+2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 11 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-12112026/z4wutd35r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS 晚間新聞 (2026 年 12 月 10 日)
 
 *2026-12-10*
@@ -88,13 +208,13 @@
 
 
 ---
-## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？
+## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
 
 *2026-12-10*
 
-美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。美國會否相隔短短數年，再次迎來 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
+美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重返5厘？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-10122026/0qp7ifpju)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-10122026/0qp7ifpju)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -875,123 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS 晚間新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261130-sbs-cantonese-nightly-news/xz6oqzxpb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 退休要幾多錢？遲申領養老金隨時少收2.5萬元
-
-*2026-11-30*
-
-澳洲人退休前究竟需要儲蓄多少錢，才足以應付退休生活？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[退休要幾多錢？遲申領養老金隨時少收2.5萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-much-do-you-need-to-retire-research-warns-australians-not-to-miss-out-on-the-age-pension/q1qej8sad)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【入夏迎熱浪】首府城市何時最熱？如何預防中暑？
-
-*2026-11-30*
-
-澳洲入夏即迎極端熱浪，全澳八大首府城市本周何時最熱？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【入夏迎熱浪】首府城市何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 新州長承諾「維州重新出發」 上任即推政策改革
-
-*2026-11-30*
-
-維州自由黨領袖以「維州重新出發」為競選口號，取得壓倒性勝利後，表示會「立即投入工作」，落實競選承諾，計劃聖誕節前推翻前政府多項重要政策。 #sbsaudiopodcast #cantonese #sbscantonese
-
-> 原文出處：[新州長承諾「維州重新出發」 上任即推政策改革](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/wilson-fresh-start-for-victoria/votx1ffwl)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 30 日)
-
-*2026-11-30*
-
-2026 年 11 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-30112026/y5tm7yccr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【一年獲批8.92億元】澳洲人提早動用退休公積金 只為這事？
-
-*2026-11-30*
-
-看牙醫，要動用退休公積金？澳洲上個財政年度有 8.92 億元獲批提早提取，用於牙科治療，是七年前的 13 倍。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【一年獲批8.92億元】澳洲人提早動用退休公積金 只為這事？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ato-approved-892m-in-early-superannuation-access-for-dental-treatment-in-2025-26-13-times-the-amount-approved-seven-years-earlier/lb3m2pevj)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【潮玩科技】AI拍戲以假亂真？從荷里活大片到微短劇的銀幕大洗牌
-
-*2026-11-30*
-
-近年人工智能 (AI) 強勢進軍影視娛樂界，從荷里活大型製作到手機流行微短劇，背後離不開 AI。究竟現代影像生成技術已發展到哪個地步？又會如何改寫未來的娛樂模式與製作格局？點擊收聽，了解科技如何重新定義我們眼前的影像世界。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【潮玩科技】AI拍戲以假亂真？從荷里活大片到微短劇的銀幕大洗牌](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-ai-tvshow-30112026/l3nl7yk3f)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 30 日)
-
-*2026-11-30*
-
-2026 年 11 月 30 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-30112026/mtksoxclr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【文化360】《老竇》
-
-*2026-11-29*
-
-廣東人經常稱呼父親為「老竇」，但這個親切的稱呼究竟從何而來？原來其中一個流傳甚廣的說法，與《三字經》記載的一位歷史人物有關。亦有研究者認為，「老豆」可能與「老頭」的語音演變有關。本集《文化360》，陳玉清將帶大家講解「老竇」的起源說法，認識這個日常稱呼背後的歷史與文化。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【文化360】《老竇》](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-why-do-cantonese-people-call-their-fathers-lou-dau/5ru6hwgi9)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞（2026 年 11 月 29 日）
-
-*2026-11-29*
-
-2026 年 11 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞（2026 年 11 月 29 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261129/mj7lx2tss)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？
-
-*2026-11-29*
-
-澳洲失業率逼近 5%，打工仔份工否越來越難保？企業裁員、經營成本同現金流壓力，會否進一步影響就業市場？今集【創業搵食GUIDE】同你分析。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261129-career-kickstart-guide-nov-ep44/ook0yzkuk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？
-
-*2026-11-29*
-
-澳洲失業率逼近 5%，打工仔份工是否越來越難保？企業裁員、經營成本及現金流壓力，會否進一步影響就業市場？今集【創業搵食GUIDE】分析。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【創業搵食GUIDE】失業率逼近5% 企業經營壓力恐加劇裁員？](https://www.sbs.com.au/content-library/chinese/podcast-episode/20261129-career-kickstart-guide-nov-ep44/wtjt0nddk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【香濃鮮味交織】泰式紅咖哩遇上三文魚
-
-*2026-11-29*
-
-紅咖哩三文魚以泰式紅咖哩醬烹調，融合椰奶的香滑與香料的濃郁氣息，帶出微辣、香甜的層次。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【香濃鮮味交織】泰式紅咖哩遇上三文魚](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/thai-red-curry-salmon/k75m9duy4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

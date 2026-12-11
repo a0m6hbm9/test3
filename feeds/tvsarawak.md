@@ -1,271 +1,301 @@
-## 砂未持股日企氢气项目 仍续推本地氢气生产 - TVS
+## ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+
+（三马拉汉11日讯）正在建设的智轨列车（ART）公共交通系统，将充分考量残障人士及乐龄人士的出行需求，通过完善无障碍设施及加强安全措施，打造更具包容性、安全及便利的公共交通服务。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，智轨列车将配备自动伸缩坡道（Automatic Ramp）等无障碍设施，方便残障人士，尤其是轮椅使用者顺利上下车。
+
+他说，当局也将安排保安人员，以维持乘车秩序及保障乘客安全，确保公共交通服务顺畅运作。
+
+“针对残障人士需求，我们将设置无障碍坡道。这些坡道会自动伸出，方便残障人士乘车，整个过程均采用自动化技术。”
+
+阿邦佐哈里今日巡视智轨列车项目，并参与从三马拉汉冷布斯至Summer Mall购物广场的试运行后，如是表示。
+
+他指出，设置相关设施对于打造具包容性的公共交通系统至关重要，确保各阶层民众都能享有公共交通服务，同时兼顾有特殊辅助需求乘客的出行便利。
+
+他也强调，乘客安全是智轨列车公共交通服务的重要考量，必须确保民众享有舒适、安全及便捷的乘车体验。
+
+> 原文出處：[ART打造无障碍设施 兼顾乐龄残障人需求 - TVS](https://www.tvsarawak.my/2026/12/11/art%e6%89%93%e9%80%a0%e6%97%a0%e9%9a%9c%e7%a2%8d%e8%ae%be%e6%96%bd-%e5%85%bc%e9%a1%be%e4%b9%90%e9%be%84%e6%ae%8b%e9%9a%9c%e4%ba%ba%e9%9c%80%e6%b1%82/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 智轨列车料明年3或4月启用 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170329.006.jpg&q=75)
+
+（三马拉汉11日讯）智轨列车（ART）预计在完成指定路线的多阶段测试后，于明年3月或4月正式投入营运，开放予民众乘搭。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，智轨列车将于明年1月初进一步扩大测试范围至Ibraco一带，并在完成各阶段测试后，正式为民众提供公共交通服务。
+
+他说，智轨列车路线也将分阶段延伸，从Ibraco通往联邦大厦，随后延伸至朋岭，最终衔接柏特拉再也。
+
+“完成此次试运行后，明年1月初将继续在Ibraco一带展开测试。在完成后续测试工作后，预计明年3月或4月便可投入营运，开放予民众乘搭。”
+
+阿邦佐哈里今日巡视智轨列车项目，并参与从三马拉汉冷布斯至Summer Mall购物广场的试运行后，如是表示。
+
+阿邦佐哈里指出，有关路线建设是整体公共交通发展规划的一部分，旨在连接冷布斯、Northbank、古晋市区及柏特拉再也。
+
+他说，砂城市捷运公司（Sarawak Metro）也规划了额外路线，以确保公共交通网络能分阶段扩大，进一步提升各地区之间的交通连接。
+
+他希望，随着智轨列车正式投入营运，能吸引更多民众转而使用公共交通工具，从而缓解城市地区的交通拥堵问题。
+
+便利大专院校学生出行 提升公共交通便利性
+
+除了当地居民，智轨列车预计也将惠及高等教育院校的学生，包括砂大（UNIMAS）及玛拉工艺大学（UiTM）学生。
+
+阿邦佐哈里表示，建立更完善且有序的公共交通系统，对于改善民众出行条件至关重要，尤其是为居住在距离校园较远地区的本地及国际学生，提供更加便利交通选择。
+
+> 原文出處：[智轨列车料明年3或4月启用 - TVS](https://www.tvsarawak.my/2026/12/11/%e6%99%ba%e8%bd%a8%e5%88%97%e8%bd%a6%e6%96%99%e6%98%8e%e5%b9%b43%e6%88%964%e6%9c%88%e5%90%af%e7%94%a8/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-18.04.41.jpeg&q=75)
+
+（诗巫11日讯）第13届砂拉越选举明日举行，柏拉旺选区选举官黄圣为表示，该选区已完成各项投票及计票准备工作，共涉及107个票箱，包括105个普通投票票箱、1个提前投票票箱及1个邮寄选票票箱。
+
+黄圣为今日在柏拉旺选区计票中心巡视及检查准备工作时，接受TVS记者访问时指出，目前各投票站的选举官（KTM）已陆续完成相关准备，包括检查票箱及清点选票，并将所需的选举物资妥善收纳及封存，确保明日投票工作顺利展开。他说，各投票站工作人员将于明早6时30分抵达各自的投票站，在完成最后准备后，于上午7时30分正式开放投票，投票时间至下午5时30分结束。
+
+他指出，投票结束后，各投票站将在原地进行计票工作，随后将选举成绩送往柏拉旺选区计票中心，交由选举官接收及处理。
+
+黄圣为也表示，各政党委派的代理人将驻守各自获安排的投票站，从早上7时30分至下午5时30分监督投票过程。
+
+他补充，各投票站工作人员今日也将陆续前往所属投票站，完成桌椅摆设及场地布置等最后准备，确保明日选举工作如期进行。
+
+> 原文出處：[砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS](https://www.tvsarawak.my/2026/12/11/%e7%a0%82%e9%80%89%e4%b8%be%e6%98%8e%e6%8a%95%e7%a5%a8-%e6%9f%8f%e6%8b%89%e6%97%ba105%e6%99%ae%e9%80%9a%e7%a5%a8%e7%ae%b1%e5%85%a8%e9%9d%a2%e5%b0%b1%e7%bb%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
+
+（三马拉汉11日讯）位于三马拉汉冷布斯的制氢厂，每日氢气产能可达5吨，除了足以满足智轨列车（ART）营运需求，剩余氢气也可供应其他采用氢燃料电池技术的交通工具，进一步拓展氢能在交通领域的应用。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，有关制氢厂的生产能力足以支撑智轨列车系统营运，同时也为其他氢能交通工具的发展创造更多机会。
+
+他说，制氢厂在满足智轨列车营运需求后，剩余氢气仍可供其他采用燃料电池技术的车辆使用。
+
+“冷布斯制氢厂每日可生产5吨氢气。虽然氢气使用量以公斤计算，但目前产能不仅足以满足智轨列车的营运需求，剩余氢气也可供应其他采用燃料电池技术的车辆。”
+
+阿邦佐哈里今日巡视智轨列车项目，并参与从冷布斯至三马拉汉Summer Mall购物广场的试运行后，如是表示。
+
+他指出，有关制氢厂由本地企业与砂经济发展机构（SEDC）合作推动，有助于提升砂自主生产氢气的能力。
+
+他表示，该制氢设施是落实以氢能为动力的智轨列车公共交通系统的重要组成部分，为砂发展氢能公共交通及扩大氢能应用奠定基础。
+
+> 原文出處：[冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS](https://www.tvsarawak.my/2026/12/11/%e5%86%b7%e5%b8%83%e6%96%af%e5%88%b6%e6%b0%a2%e5%8e%82%e6%97%a5%e4%ba%a75%e5%90%a8%e6%b0%a2%e6%b0%94-%e6%bb%a1%e8%b6%b3%e6%99%ba%e8%bd%a8%e4%b8%8e%e6%b0%a2%e8%83%bd%e8%bd%a6%e8%be%86%e9%9c%80%e6%b1%82/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂职总促雇主灵活安排 便利员工履行投票责任 - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T201524.909.jpg&q=75)
+
+（古晋11日讯）马来西亚职工总会砂分会呼吁全砂雇主给予充分配合，灵活安排雇员工作时间，让符合投票资格的员工能在明日（12日）投票日当天顺利履行选民责任。
+
+该会砂分会主席再迪纳沙指出，投票权是民主制度的重要组成部分，理应获得各方尊重，因此，雇主应在不影响员工收入情况下，给予员工合理时间外出投票。
+
+再迪今日透过文告，对愿意为员工提供便利，允许员工请假或暂时离开工作岗位投票的雇主表示感谢。
+
+“我们鼓励雇主提前规划工作时间表，并采取弹性排班或轮流放行等方式，让员工有充足时间投票，同时确保工作场所正常运作。”
+
+同时，他也呼吁员工主动与雇主沟通，提前告知外出投票需求及预计所需时间，以便双方妥善协调工作安排。
+
+再迪强调，每一名符合投票资格的员工都应享有平等投票机会，因为选举结果将影响砂未来发展方向。
+
+他相信，只要劳资双方秉持相互理解、保持良好沟通及紧密合作，便能在兼顾企业正常营运的同时，保障员工投票权益，让员工顺利履行民主责任。
+
+> 原文出處：[砂职总促雇主灵活安排 便利员工履行投票责任 - TVS](https://www.tvsarawak.my/2026/12/11/%e7%a0%82%e8%81%8c%e6%80%bb%e4%bf%83%e9%9b%87%e4%b8%bb%e7%81%b5%e6%b4%bb%e5%ae%89%e6%8e%92-%e4%be%bf%e5%88%a9%e5%91%98%e5%b7%a5%e5%b1%a5%e8%a1%8c%e6%8a%95%e7%a5%a8%e8%b4%a3%e4%bb%bb/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.25.51.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T223443.146.jpg&q=75)
 
-（巴干10日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里解释，砂并非涉及日本住友商事（Sumitomo Corporation）及ENEOS Corporation氢气生产项目的股权伙伴。
+LUBOK ANTU, 10 Dis: Penambahbaikan kemudahan sukan, peluasan peluang pendidikan dan penyediaan lebih banyak peluang pekerjaan menjadi antara harapan golongan belia di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai menjelang hari pengundian pada Sabtu, 12 Disember ini.
 
-他说，砂在有关项目中扮演的是协助推动角色，包括负责提供充足电力，以配合项目的运作。
+Golongan muda di kawasan itu berharap pembangunan yang dilaksanakan bukan sahaja memberi tumpuan kepada infrastruktur asas, malah turut menyediakan ruang untuk mereka mengembangkan bakat, melanjutkan pendidikan dan membina kerjaya tanpa perlu berhijrah ke kawasan lain.
 
-他于周四，主持巴干/ 乌鲁哥打道路通车仪式时，回应这项近日闹得沸沸扬扬的课题。
+Wakil belia lelaki Batang Ai, Ervin Levenson Liah berkata, beliau bersedia menunaikan tanggungjawab sebagai pengundi dan berharap lebih ramai golongan muda keluar mengundi pada hari berkenaan.
 
-不过，阿邦佐哈里强调，砂仍将继续推动小规模氢气生产，以满足本地的需求。
+“Sebagai belia di DUN Batang Ai, khususnya saya, memang sudah bersedia untuk mengundi. Mengundi merupakan tanggungjawab belia selepas mencapai umur 18 tahun,” katanya ketika ditemui TVS pada Program Santai Belia Batang Ai, hari ini.
 
-“因为，我们并非股权合作伙伴，我们只是向他们出售电力。所以，这就是我们的角色，不过，砂仍将继续生产氢气。”
+Mengulas mengenai kemudahan sukan, beliau berkata penyediaan padang bola sepak khusus yang dilengkapi kemudahan latihan perlu diberi perhatian bagi menyokong pembangunan sukan dalam kalangan belia.
 
-然而，他透露，自行生产的氢气产量不多，规模也不大，主要供本地使用，所以没问题。
+Katanya, pasukan bola sepak yang diusahakan SABERKAS Batang Ai pernah menyertai Liga Sri Aman, selain menghantar pasukan bawah 14 tahun ke Liga DaTOs.
 
-> 原文出處：[砂未持股日企氢气项目 仍续推本地氢气生产 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%a0%82%e6%9c%aa%e6%8c%81%e8%82%a1%e6%97%a5%e4%bc%81%e6%b0%a2%e6%b0%94%e9%a1%b9%e7%9b%ae-%e4%bb%8d%e7%bb%ad%e6%8e%a8%e6%9c%ac%e5%9c%b0%e6%b0%a2%e6%b0%94%e7%94%9f%e4%ba%a7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Dedahnya lagi dua pemain daripada pasukan berkenaan kini berpeluang mewakili Malaysia dalam kejohanan bola sepak.
+
+Bagaimanapun, ujar anak muda itu kekurangan kemudahan latihan masih menjadi cabaran apabila pasukan berkenaan terpaksa menggunakan padang Sekolah Menengah Kebangsaan (SMK) Lubok Antu berikutan keadaan padang di Kompleks Sukan Lubok Antu yang kurang memuaskan.
+
+“Harapan kami adalah supaya dapat menyediakan sebuah padang bola sepak khas yang lengkap dengan kemudahan latihan untuk belia di sini berlatih,” katanya.
+
+Sementara itu, wakil belia wanita Batang Ai, Shalicia Sidi berkata, pembangunan pendidikan dan peluang pekerjaan turut perlu diberi perhatian bagi memastikan golongan muda di Lubok Antu mempunyai lebih banyak pilihan untuk membina masa depan.
+
+Menurutnya, peluang melanjutkan pendidikan perlu diperluas memandangkan kawasan berkenaan masih belum mempunyai kolej atau institusi pendidikan tinggi.
+
+“Kita lihat sendiri di Lubok Antu, kita belum mempunyai kolej atau institusi pendidikan tinggi. Setakat ini, hanya terdapat sekolah menengah dan sekolah kebangsaan,” katanya.
+
+Beliau turut berkongsi pengalaman menerima bantuan pendidikan menerusi Tabung Pendidikan Anak Batang Ai pada 2024 yang disifatkannya sebagai sokongan penting kepada golongan muda.
+
+“Sebagai belia, kami berharap calon yang dipilih dapat membawa perubahan dalam bidang pendidikan, khususnya untuk masyarakat di Lubok Antu,” katanya.
+
+Selain pendidikan, Shalicia berharap lebih banyak peluang pekerjaan dapat diwujudkan di kawasan itu supaya anak muda tempatan tidak perlu mencari pekerjaan di luar.
+
+“Macam saya sendiri, kini terpaksa mencari kerja di tempat lain, sedangkan saya mahu berbakti di Lubok Antu sendiri,” katanya.
+
+Dalam pada itu, beliau menyifatkan Program Santai Belia Batang Ai sebagai platform untuk mengeratkan hubungan, bertukar pandangan dan membina jaringan dalam kalangan anak muda dari beberapa rumah panjang.
+
+Katanya, golongan belia bukan sahaja berperanan dalam pembangunan pendidikan dan ekonomi, malah berpotensi menjadi pemimpin masa depan serta menyumbang kepada aktiviti kemasyarakatan. –TVS
+
+> 原文出處：[Belia Lubok Antu mahu lebih banyak peluang bina masa depan - TVS](https://www.tvsarawak.my/2026/12/10/belia-lubok-antu-mahu-lebih-banyak-peluang-bina-masa-depan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 巴干至乌鲁哥打道路启用 加强砂内陆地区交通联系 - TVS
+## Kemajuan projek air Batang Ai cecah 99 peratus - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-5.59.56-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T213724.782.jpg&q=75)
 
-（巴干10日讯）全长35.6公里的巴干至乌鲁哥打道路（Jalan Pakan/Ulu Kota）正式启用，进一步加强木中、泗里街及诗巫省内陆地区的交通联系，同时为沿线地区开拓新的经济发展机遇。
+LUBOK ANTU, 10 Dis: Projek bekalan air di kawasan Batang Ai yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus, dengan beberapa kerja akhir masih perlu diselesaikan sebelum penyempurnaan.
 
-砂副总理兼砂基本建设及港口发展部长拿督阿玛道格拉斯指出，这项分3个阶段落实的道路工程，是连接上述3个省份内陆地区的重要基础设施项目。
+Calon Gabungan Parti Sarawak (GPS) bagi DUN Batang Ai, Datuk Dr Malcolm Mussen Lamoh berkata, baki kerja melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan pengagihan air.
 
-“根据公共工程局（JKR）提供的资料，有关道路网络可缩短50公里的行车距离。这正是砂总理的发展理念，即通过完善基础设施，拉近砂各地区之间的距离。”
+“Saat ini mungkin 99 peratus, cuma ia perlu disambungkan kepada setiap kediaman dari segi pemasangan meter dan pelarasan tekanan pengagihan air. Sebab paip ini kebanyakkan disambung kepada paip yang sedia ada itu banyak kerja-kerja penyelanggaraan yang perlu dibuat supaya penghantaran air ini berkekalan.
 
-他今日在巴干至乌鲁哥打道路启用仪式上致词时，如是表示。
+“Jadi saya rasa kebanyakkan isu ini memang diwar-warkan oleh pembangkang yang tidak tahu kenapa ianya lewat dilaksana,”katanya ketika ditemmui pada Program Santai Belia Batang Ai, hari ini.
 
-道格拉斯指出，随着道路正式启用，沿线尚未开发的土地也将迎来新的发展机遇。
+Malcolm menjelaskan kerja pelarasan sistem pengagihan air penting memandangkan sebahagian paip baharu disambungkan kepada rangkaian paip sedia ada, sekali gus memerlukan beberapa penyesuaian bagi memastikan tekanan air berada pada tahap sesuai.
 
-“我预计这条道路未来将成为一条繁忙的交通路线。沿线仍有许多尚未开发的土地，具有巨大的发展潜力。”
+Katanya, langkah berkenaan penting supaya sistem bekalan air yang dibangunkan dapat berfungsi dengan baik dan memberikan manfaat berterusan kepada penduduk.
 
-另一方面，他表示，砂政府持续通过沿海公路及第二主干大道工程，进一步完善砂道路及桥梁网络。
+Dalam perkembangan berkaitan, beliau turut memaklumkan dua projek pembinaan jalan raya sedang dilaksanakan di kawasan Batang Ai, iaitu jalan ke Ulu Batang Ai yang melibatkan kos melebihi RM165 juta dan jalan di Ulu Lemanak dari Sebeliau ke Bilararap dengan anggaran kos RM215 juta.
 
-他说，目前共有22座桥梁正在建设中，以加强各地区之间的交通联系，并逐步减少对渡轮服务的依赖。
+Menurutnya, projek jalan Ulu Batang Ai turut merangkumi pembinaan dua jambatan bagi meningkatkan hubungan perhubungan penduduk, manakala kedua-dua projek dilaksanakan menggunakan kaedah design and build.
 
-他以全长4.8公里的峇当鲁巴大桥为例，指该大桥竣工后，原本乘搭渡轮需耗时约1小时的路程，将缩短至仅需5分钟。
+Projek jalan Ulu Batang Ai dijangka siap pada 2028, manakala projek jalan Ulu Lemanak disasarkan selesai pada 2029.
 
-> 原文出處：[巴干至乌鲁哥打道路启用 加强砂内陆地区交通联系 - TVS](https://www.tvsarawak.my/2026/12/10/%e5%b7%b4%e5%b9%b2%e8%87%b3%e4%b9%8c%e9%b2%81%e5%93%a5%e6%89%93%e9%81%93%e8%b7%af%e5%90%af%e7%94%a8-%e5%8a%a0%e5%bc%ba%e7%a0%82%e5%86%85%e9%99%86%e5%9c%b0%e5%8c%ba%e4%ba%a4%e9%80%9a%e8%81%94%e7%b3%bb/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Beliau berharap pelaksanaan pelbagai projek infrastruktur berkenaan dapat meningkatkan kemudahan asas serta memudahkan kehidupan penduduk, khususnya komuniti rumah panjang dan kawasan pedalaman Batang Ai. – TVS
+
+> 原文出處：[Kemajuan projek air Batang Ai cecah 99 peratus - TVS](https://www.tvsarawak.my/2026/12/10/kemajuan-projek-air-batang-ai-cecah-99-peratus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 法迪拉强调每票重要 冀砂盟获强大委托 - TVS
+## Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS
 
 *2026-12-10*
 
-（古晋10日讯）副首相拿督阿玛法迪拉尤索夫希望选民不要把一切视为理所当然，也不要在砂选举中掉以轻心，大家一定要出来投票，确保砂盟获得足够的选票支持。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T202644.105.jpg&q=75)
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-3.43.49-PM.jpeg?w=800&ssl=1&quality=75)
+KUCHING, 10 Dis: Kebakaran melibatkan sebuah bilik ubah suai di tingkat 12 Hotel Pullman di sini berjaya dipadamkan pasukan bomba petang tadi tanpa melibatkan sebarang kecederaan.
 
-（古晋10日讯）副首相拿督阿玛法迪拉尤索夫提醒，尽管砂总理拿督巴丁宜丹斯里阿邦佐哈里获得人民正面支持，选民仍不应掉以轻心。
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 4.49 petang.
 
-因此，他呼吁选民于来临12月12日踊跃投票，以确保砂盟获得强而有力的民意支持。
+Pasukan dari Balai Bomba dan Penyelamat (BBP) Padungan tiba di lokasi lima minit kemudian dengan bantuan BBP Batu Lintang.
 
-“我希望选民不要把一切视为理所当然，也不要在砂选举中掉以轻心，大家一定要出来投票，确保砂盟获得足够的选票支持。”
+“Setibanya di lokasi, anggota mendapati asap tebal keluar dari tingkat 12 hotel berkenaan sebelum pemeriksaan mengesahkan kebakaran melibatkan sebuah bilik ubah suai berukuran 30 x 20 kaki persegi,” menurut kenyataan itu.
 
-他解释，砂盟争取更多议席，旨在彰显砂拉越人民对砂总理的坚定支持，并赋予砂总理更强大的民意授权，继续推动砂发展，让砂在各个领域持续进步与繁荣。
+Kebakaran memusnahkan sepenuhnya bilik berkenaan yang menyimpan gulungan karpet.
 
-法迪拉今日陪同砂盟峇都林当区候选人施志豪走访峇都林当美食中心一带拜票后，接受媒体访问时，如此表示。
+Pasukan bomba menjalankan operasi pemadaman menggunakan dua aliran hos sepanjang 100 kaki dengan dua nozel menerusi sistem wet riser bangunan.
 
-他说，砂盟如果能在本届砂选举中赢得超过上一届的76个议席，将获得更强大的民意授权，继续推动砂拉越发展，包括加强基础建设、促进经济发展及巩固砂财政实力，同时在联邦层面争取并捍卫1963年大马建国契约所赋予砂拉越的权益。
+Sistem smoke spill turut berfungsi mengeluarkan asap yang terperangkap di dalam bangunan, selain anggota membuat bukaan pada tingkap bilik terbabit bagi membantu pengeluaran asap.
 
-他补充，砂盟领袖已分工走访各个选区，确保没有任何地区被忽略，并向人民传达砂盟始终致力于服务人民，而不只是在选举期间才走入基层。
+Kebakaran berjaya dikawal pada jam 5.15 petang sebelum dipadamkan sepenuhnya.
 
-“每个选区都有各自的挑战，但对砂盟而言，重点不在于挑战，而是向人民传达砂盟一直以来都在为民服务，并非只有在选举期间才走入基层。有些人只在选举期间才出现，但我们不是，我们是持续为人民服务，这正是砂盟希望传达给人民的信息。”
+Dalam operasi sama, pasukan Tindakan Kecemasan (ERT) hotel bersama anggota bomba turut membantu memindahkan penghuni hotel ke kawasan selamat bagi memastikan keselamatan mereka.
 
-针对反对党指砂立法议会需要反对党声音的说法，法迪拉表示，建设性的反对党确实有其作用，但必须证明自己有能力真正为民争取权益。
+Operasi melibatkan seramai 16 anggota dengan kekuatan dua jentera Fire Rescue Tender (FRT), sebuah EMRS dan sebuah kenderaan pacuan empat roda Hilux.
 
-他说，行动党曾在希盟执政的22个月期间成为联邦政府的一员，但当时许多承诺未能兑现，部分政策也未能落实。
+Polis Diraja Malaysia (PDRM) turut membantu dengan tujuh anggota.
 
-> 原文出處：[法迪拉强调每票重要 冀砂盟获强大委托 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%b3%95%e8%bf%aa%e6%8b%89%e5%bc%ba%e8%b0%83%e6%af%8f%e7%a5%a8%e9%87%8d%e8%a6%81-%e5%86%80%e7%a0%82%e7%9b%9f%e8%8e%b7%e5%bc%ba%e5%a4%a7%e5%a7%94%e6%89%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Operasi ditamatkan sepenuhnya pada jam 6.40 petang selepas keadaan disahkan selamat.
+
+Punca kebakaran dan jumlah kerugian masih dalam siasatan. -TVS
+
+> 原文出處：[Kebakaran bilik ubah suai Hotel Pullman berjaya dipadamkan - TVS](https://www.tvsarawak.my/2026/12/10/kebakaran-bilik-ubah-suai-hotel-pullman-berjaya-dipadamkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 罗克强：砂勿受西马政治牵制 应以发展民生为先 - TVS
+## Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-16.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-10T194641.409.jpg&q=75)
 
-（古晋10日讯）砂盟峇都吉当区候选人拿督罗克强指出，砂不应受到西马政治局势牵制，而应该以自身发展及人民利益为优先。
+IPOH, 10 Dis: Pasukan Sofbol Lelaki Bawah 16 Tahun Sarawak mencipta sejarah apabila meraih pingat perak pada Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun Kali Ke-21 2026 di Ipoh, sekali gus mencatat pencapaian terbaik pasukan itu dalam pertandingan peringkat kebangsaan.
 
-他认为，砂目前正处于重要的发展阶段，必须保持团结与稳定，并呼吁选民根据候选人的服务记录及实际表现作出判断，支持砂继续向前发展。
+Bersaing dengan 12 pasukan negeri, Sarawak buat pertama kali berjaya mara ke perlawanan akhir kejohanan berkenaan selepas mempamerkan prestasi cemerlang sepanjang saingan.
 
-他指出，过去约10年来，他在峇都吉当推动多项地方发展工程，并通过砂盟政府争取超过5000万令吉拨款，用于道路、排水及足球场等社区设施。
+Ketua Jurulatih merangkap Pengurus Pasukan, Aaron Abel yang juga Presiden Persatuan Sofbol Sarawak (SSA), menyifatkan pencapaian itu sebagai detik bersejarah buat sukan sofbol Sarawak.
 
-罗克强是今日在砂人联党召开的候选人联合新闻发布会上，这么表示。
+“Ini benar-benar detik bersejarah buat sofbol Sarawak. Pemain telah menunjukkan karakter, disiplin dan keazaman yang tinggi sepanjang pertandingan. Memenangi semua perlawanan dalam Kumpulan A dan Kumpulan X sebelum layak ke perlawanan akhir merupakan sesuatu yang boleh kita banggakan.
 
-同时，罗克强也质疑行动党过去获得的选区拨款是否真正转化为长期发展成果，并批评对方所谓的“制衡与监督”，实际上只是不断投诉及反对政府计划。
+“Walaupun kita terlepas peluang meraih pingat emas dengan perbezaan yang tipis, pemain telah membuktikan bahawa Sarawak mempunyai potensi untuk bersaing dengan pasukan terbaik di negara ini. Pencapaian ini seharusnya memberikan keyakinan dan motivasi kepada pemain muda kita untuk menyasarkan kejayaan lebih tinggi,” katanya.
 
-他认为，反对党除了监督政府，也应该提出建设性建议，而不是一味批评发展项目。
+Sarawak memulakan kempen dalam Kumpulan A dengan menewaskan Selangor ASAS 3-1, Perak 4-3 dan Pulau Pinang 10-1, sekali gus muncul juara kumpulan selepas mencatat tiga kemenangan berturut-turut.
 
-在砂资源及财政权益方面，罗克强提及砂每年石油及天然气收入、砂财政储备及主权财富基金，并强调砂必须继续争取应有的资源权益。
+Dalam pusingan penentuan Kumpulan X, Sarawak meneruskan rentak cemerlang apabila menewaskan Pahang 10-3 sebelum mengatasi Terengganu 5-4 untuk mengesahkan tempat ke final menentang Negeri Sembilan, juara Kumpulan Y.
 
-> 原文出處：[罗克强：砂勿受西马政治牵制 应以发展民生为先 - TVS](https://www.tvsarawak.my/2026/12/10/%e7%bd%97%e5%85%8b%e5%bc%ba%ef%bc%9a%e7%a0%82%e5%8b%bf%e5%8f%97%e8%a5%bf%e9%a9%ac%e6%94%bf%e6%b2%bb%e7%89%b5%e5%88%b6-%e5%ba%94%e4%bb%a5%e5%8f%91%e5%b1%95%e6%b0%91%e7%94%9f%e4%b8%ba%e5%85%88/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Pada perlawanan akhir, Sarawak ketinggalan 0-4 sebelum bangkit menyamakan kedudukan 4-4 pada inning keenam, sekali gus memaksa perlawanan diteruskan ke pusingan tie-break selepas kedua-dua pasukan terikat sepanjang aksi selama dua jam 27 minit.
+
+Bagaimanapun, Sarawak yang mendahului 5-4 pada bahagian atas inning kelapan gagal mempertahankan kelebihan itu apabila Negeri Sembilan mencatat dua larian dengan dua out pada bahagian bawah inning sama untuk meraih kemenangan tipis 6-5.
+
+Aaron berkata kejayaan itu bukan hasil usaha pemain semata-mata, sebaliknya memerlukan kerjasama erat antara persatuan sukan, agensi kerajaan, sekolah, guru dan jurulatih sukarelawan.
+
+“Kerja keras dan kerjasama antara jabatan serta organisasi amat penting. Dengan kerjasama kukuh antara Persatuan Sofbol Sarawak, Majlis Sukan Negeri Sarawak, guru-guru, jabatan pendidikan dan jurulatih sukarelawan, kita mampu mencapai kejayaan yang lebih besar.
+
+“Apa yang kita capai hari ini membuktikan bahawa apabila semua pihak berganding bahu ke arah matlamat yang sama, kita mampu membawa kemajuan bermakna dalam pembangunan sukan di Sarawak. Saya berharap semangat kerjasama ini dapat diteruskan sebagai persediaan menghadapi MSSM 2027, Kejohanan Sofbol Terbuka Kebangsaan Bawah 16 Tahun 2027 dan persiapan jangka panjang ke arah SUKMA 2028,” katanya.
+
+Selain pencapaian berpasukan, dua pemain Sarawak turut menerima anugerah individu apabila Abang Qays Qarin Abang Daizurif dinobatkan sebagai Pembaling Terbaik Lelaki Bawah 16 Tahun, manakala Muhammad Aiman Mohammad Rizal menerima anugerah Pemukul Terbaik Lelaki Bawah 16 Tahun.
+
+Pasukan itu dibimbing Aaron bersama Coach Florante Acuna, Jurulatih Sofbol Elit Majlis Sukan Negeri Sarawak, dan Cikgu Awang Syazwan, Ketua Jurulatih SMK Agama Miri.
+
+Kejayaan itu turut mendapat sokongan Jabatan Pendidikan Negeri Sarawak dan Pejabat Pendidikan Daerah Miri yang membantu urusan pelepasan pelajar, selain bantuan kewangan Sarawak Sports Corporation bagi tiket penerbangan serta sumbangan ibu bapa dan komuniti. – TVS
+
+> 原文出處：[Sofbol B-16 Sarawak cipta sejarah raih perak kebangsaan - TVS](https://www.tvsarawak.my/2026/12/10/sofbol-b-16-sarawak-cipta-sejarah-raih-perak-kebangsaan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## 施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS
+## Nicholas Kudi pemimpin pelapis berpotensi - TVS
 
 *2026-12-10*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.04.06-2.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-10-at-21.08.42.jpeg&q=75)
 
-（古晋10日讯）砂盟峇都林当区候选人施志豪也质疑行动党候选人的过去表现，尤其是部分候选人曾担任国会议员或人民代议士，却未向选民清楚交代任期内取得了哪些实际成果。
+KAPIT, 10 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai disifatkan sebagai pemimpin pelapis berpotensi memikul tanggungjawab lebih besar berdasarkan prestasi perkhidmatannya sepanjang sepenggal lalu.
 
-他认为，竞选期间提出的承诺必须具备明确方向及实际内容，而不是只依靠口号争取选民支持。
+Setiausaha Agung GPS, Datuk Seri Alexander Nanta Linggi berkata, kepercayaan Pengerusi GPS merangkap Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg untuk menamakan Nicholas sekali lagi sebagai calon bagi DUN Baleh mencerminkan keyakinan terhadap kepimpinannya.
 
-施志豪强调，选民有权了解候选人过去做过什么、为选区争取了什么，以及未来准备如何推动地方发展。
+“Abang Johari sudah memberi kepercayaan kepada Nicholas menjadi calon sekali lagi di kawasan ini. Jadi, tidak ada alasan mengapa kita sebagai pengundi tidak memilih beliau untuk menjadi wakil rakyat pada 12 Disember 2026 ini,” katanya ketika menyertai kempen Nicholas Kudi di Rumah Tani Kudi, Skim Tunoh, Bukit Mabong hari ini.
 
-他认为，候选人应该通过实际政绩及具体规划接受人民检验，而不是只在选举期间强调政治立场。
+Alexander yang juga Menteri Kerja Raya berkata, kepercayaan yang diberikan kepada pemimpin muda merupakan amanah besar yang perlu dilaksanakan dengan penuh dedikasi dan tanggungjawab.
 
-因此，他呼吁选民在作出选择时，仔细比较候选人的服务记录及未来愿景，尤其应关注对方是否真正具备推动地方发展的计划。
+“Sebagai contoh, sekiranya wakil kita ini (Nicholas) berpeluang dilantik menjadi Timbalan Menteri di dalam kabinet, maka tanggungjawab yang dipikul menjadi lebih berat dan besar daripada sebelum ini.
 
-> 原文出處：[施志豪促行动党交代政绩 勿一味反对砂盟发展 - TVS](https://www.tvsarawak.my/2026/12/10/%e6%96%bd%e5%bf%97%e8%b1%aa%e4%bf%83%e8%a1%8c%e5%8a%a8%e5%85%9a%e4%ba%a4%e4%bb%a3%e6%94%bf%e7%bb%a9-%e5%8b%bf%e4%b8%80%e5%91%b3%e5%8f%8d%e5%af%b9%e7%a0%82%e7%9b%9f%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+“Sebab itu kita di dalam GPS memberi penekanan kepada pembaharuan kepimpinan dengan memberi peluang kepada calon muda menjadi pemimpin sekali gus mengekalkan kestabilan pentadbiran serta kesinambungan pembangunan negeri,” jelasnya.
 
+Beliau yang juga merupakan Ahli Parlimen Kapit berkata, barisan pemimpin muda berupaya mengangkat suara dan menyelami aspirasi generasi muda yang perlu diberi perhatian oleh pihak kerajaan.
 
----
-## Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS
+Pada PRU DUN Sarawak ke-13, Nicholas berdepan saingan dua penjuru dengan calon Parti Bansa Dayak Sarawak (PBDS), Leighton Manjah.
 
-*2026-12-09*
+Untuk rekod, Nicholas memenangi kerusi DUN Baleh pada PRU DUN Sarawak ke-12 dengan memperoleh 3,541 undi dan majoriti 1,909 undi. TVS
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T194840.878.jpg?w=800&ssl=1&quality=75)
-
-KAPIT, 9 Dis: Kerajaan Sarawak akan mempertimbangkan cadangan mengenai pembinaan jambatan di kawasan Kapit termasuk jambatan bernilai RM300 juta bagi menambah akses perhubungan darat di kawasan berkenaan.
-
-Premier Sarawak Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelaksanaan projek itu memerlukan masa dan pihaknya sedang meneliti usaha mendapatkan peruntukan yang diperlukan.
-
-“Jambatan itu telah dimasukkan dalam program pembangunan kerajaan Sarawak. Ia akan mengambil masa untuk direalisasikan. Jumlah kosnya melebihi RM300 juta. Saya sedang meneliti usaha mendapatkan dana bagi melaksanakan projek ini.
-
-“Cadangan projek ini juga pernah disampaikan oleh pemimpin terdahulu di kawasan ini (Pelagus),” katanya ketika berucap dalam Majlis Pemimpin Bersama Rakyat Bagi Kawasan Dewan Undangan Negeri (DUN) Pelagus di Rumah Rantai, Nanga Semunte di sini, hari ini.
-
-Menurut Pengerusi Gabungan Parti Sarawak (GPS) itu, tindakan selanjutnya bagi projek memerlukan mandat baharu yang diperoleh kerajaan selepas Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13, memandangkan beliau tidak dapat membuat keputusan sepanjang memimpin kerajaan sementara.
-
-Dalam perkembangan berasingan, Abang Johari berkata Kerajaan Sarawak bersama Menteri Kerja Raya, Datuk Seri Alexander Nanta Linggi, sedang meneliti cadangan pembinaan sebuah lagi jambatan merentasi Sungai Rajang berhampiran bandar Kapit.
-
-Menurutnya, jambatan yang dicadangkan itu akan menghubungkan rangkaian jalan raya di kedua-dua tebing sungai, sekali gus meningkatkan akses dan kesalinghubungan bagi memudahkan urusan harian masyarakat setempat di kawasan tersebut.
-
-Dalam pada itu, beliau turut menyebut satu lagi cadangan pembinaan jambatan dari Kanowit ke kawasan di seberang sungai, yang pernah dibincangkan ketika lawatan terdahulunya ke Ngemah.
-
-Abang Johari berkata, projek-projek infrastruktur yang dicadangkan itu boleh dilaksanakan sekiranya peruntukan yang diperlukan diperoleh dan kerajaan diberikan mandat baharu oleh rakyat. – TVS
-
-> 原文出處：[Kerajaan Sarawak pertimbang bina jambatan bernilai RM300 juta di Kapit - TVS](https://www.tvsarawak.my/2026/12/09/kerajaan-sarawak-pertimbang-bina-jambatan-bernilai-rm300-juta-di-kapit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T224059.435.jpg?w=800&ssl=1&quality=75)
-
-SRI AMAN, 9 Dis: Usaha menangani penyalahgunaan dadah, jenayah siber dan judi dalam talian dalam kalangan belia di Sarawak akan terus diperkukuh menerusi peluasan program kesedaran dan pencegahan di peringkat bahagian, daerah serta komuniti.
-
-Timbalan Menteri Pembangunan Wanita, Kanak-Kanak dan Kesejahteraan Komuniti Sarawak, Datuk Dr Mohammad Razi Sitam berkata, pendekatan memberi pendedahan secara langsung kepada golongan muda penting bagi meningkatkan pemahaman mereka mengenai risiko dan kesan gejala berkenaan.
-
-“Kita telah mengadakan satu program khusus untuk belia di Saribas yang memberi fokus kepada isu penyalahgunaan dadah dan jenayah siber, termasuk judi dalam talian,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Program Kenduri Rakyat bersama masyarakat di sini, malam ini.
-
-Razi berkata, program berkenaan mendapat penyertaan lebih 300 peserta, termasuk lebih 150 belia berusia 18 tahun ke bawah.
-
-Katanya, kementerian turut memperluas usaha pencegahan menerusi pelaksanaan inisiatif One-Stop Centre for Addiction (OSCMED) di peringkat bahagian dan daerah.
-
-Menerusi inisiatif itu, peranan setiap daerah dalam menyelaras program pencegahan penyalahgunaan dadah dan judi dalam talian akan diperkukuh.
-
-Menurutnya, usaha berkenaan akan dilaksanakan meliputi kawasan bandar dan luar bandar bagi memastikan lebih ramai belia mendapat manfaat daripada program kesedaran dan intervensi sosial yang disediakan.
-
-“Kita menjemput individu yang mempunyai pengalaman berkaitan penyalahgunaan dadah serta pihak berkuasa yang mempunyai pengetahuan mengenai jenayah siber untuk berkongsi maklumat dengan golongan belia,” katanya.
-
-> 原文出處：[Usaha tangani penyalahgunaan dadah, judi dalam talian diperkukuh - TVS](https://www.tvsarawak.my/2026/12/09/usaha-tangani-penyalahgunaan-dadah-judi-dalam-talian-diperkukuh/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T215153.680.jpg?w=800&ssl=1&quality=75)
-
-（古晋 9 日讯） “ 我已有一把钥匙，可开启浮罗岸发展大门，只要我获得人民委托！ ”
-
-砂盟浮罗岸区候选人黄笃荣指出，他已为浮罗岸准备好推动发展方向与计划，只要获得选民支持及委托，将积极推动地方建设，为选区争取更多发展机会。
-
-黄笃荣今日在砂人联党总部召开记者会时，针对砂行动党浮罗岸区候选人江峰年有关发展蓝图的言论，作出上述回应。
-
-他强调，政党即使身为反对党，也不应以制衡政府为由，忽略提出发展建议及规划责任。
-
-黄笃荣指出，江峰年早前发表文告，认为提出发展蓝图或计划并非行动党职责，而是砂政府责任，但他认为，这种说法并不完全正确。
-
-“联邦政府固然有责任推动砂发展，但若联邦政府认为发展砂完全是砂政府自身责任，为何还需要向砂政府借贷 10 亿令吉，以建设砂癌症中心？”
-
-他指出，既然联邦政府需要向砂借款来推动有关建设，这也说明砂在发展过程中拥有自身资源与贡献，而联邦政府同样有责任履行发展承诺。
-
-黄笃荣也提到，砂行动党是联邦政府一员，并拥有 40 个国会议席，在联邦政府中具有一定影响力，因此不应仅强调监督与制衡政府，也应积极提出政策建议和发展方案。
-
-他认为，如果砂行动党始终将自身角色局限于提出指控、监督及制衡政府，却没有具体发展规划，那么选民也有必要检视其对地方发展的实际贡献。
-
-此外，黄笃荣提醒砂人民，对将外来政治议程带入砂的政党保持警惕，尤其是那些将其他地区利益置于砂利益之前的政治力量。
-
-“砂政治方向应由砂人民根据自身需求、价值观及未来愿景来决定，而不应受到外来议程左右。”
-
-他强调，这项提醒是希望所有砂人民提高警觉，确保砂利益始终获得优先考量。
-
-黄笃荣希望，有关发展承诺不会随着 12 月 12 日投票日结束而停止，相关政党和候选人都应持续兑现对人民的承诺。
-
-他再次强调，自己已准备好推动浮罗岸发展计划与方向，手中也已有一把开启浮罗岸发展大门的 “ 钥匙 ” ，接下来就等待人民给予委托，让他有机会为选区发展付诸行动。
-
-> 原文出處：[黄笃荣手握发展“钥匙” 盼民授权开启浮罗岸新局 - TVS](https://www.tvsarawak.my/2026/12/09/%e9%bb%84%e7%ac%83%e8%8d%a3%e6%89%8b%e6%8f%a1%e5%8f%91%e5%b1%95%e9%92%a5%e5%8c%99-%e7%9b%bc%e6%b0%91%e6%8e%88%e6%9d%83%e5%bc%80%e5%90%af%e6%b5%ae%e7%bd%97%e5%b2%b8%e6%96%b0%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-20.35.04.jpeg?w=800&ssl=1&quality=75)
-
-SONG, 9 Dis: Seorang wanita warga emas berusia 84 tahun yang dilaporkan hilang berhampiran Kem Pembalakan Hariwood, Song, ditemukan selamat pada hari kedua operasi mencari dan menyelamat (SAR), hari ini.
-
-Miah Anak Beti ditemukan pasukan SAR pada kira-kira 11.27 pagi di kawasan berhampiran Sungai Tenggangai, Jalan Kem Pembalakan Hariwood.
-
-Ketua Polis Daerah Song, DSP Benedict Faris Jimoy berkata, mangsa ditemukan dalam keadaan lemah ketika sedang menuju ke jalan raya dari arah hulu sungai.
-
-“Mangsa kemudiannya dibawa ke Klinik Kesihatan Song untuk menjalani pemeriksaan dan menerima rawatan lanjut,” katanya dalam kenyataan, hari ini.
-
-Benedict memaklumkan, operasi SAR hari kedua melibatkan 25 anggota terdiri daripada lima anggota Polis Diraja Malaysia (PDRM), empat anggota Jabatan Bomba dan Penyelamat Malaysia (JBPM), lima anggota Angkatan Pertahanan Awam Malaysia (APM) serta 11 ahli keluarga dan penduduk rumah panjang.
-
-Menurut beliau, pencarian meliputi kawasan lereng bukit, laluan jalan balak dan kawasan rumah panjang berhampiran dengan radius kira-kira 17 kilometer.
-
-Susulan penemuan mangsa, operasi SAR ditamatkan pada 12 tengah hari atas arahan Ketua Polis Daerah Song. – TVS
-
-> 原文出處：[Wanita warga emas hilang ketika ke rumah cucu di Song ditemukan selamat - TVS](https://www.tvsarawak.my/2026/12/09/wanita-warga-emas-hilang-ketika-ke-rumah-cucu-di-song-ditemukan-selamat-2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS
-
-*2026-12-09*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-2026-12-09T195013.450.jpg?w=800&ssl=1&quality=75)
-
-KANOWIT, 9 Dis: Tiga projek pembinaan dan naik taraf jalan raya bernilai RM46 juta dengan keseluruhan jajaran sepanjang 6.5 kilometer (km) disenaraikan di bawah Agensi Pembangunan Wilayah Rajang Tengah (MiRRDA) bagi kawasan Dewan Undangan Negeri (DUN) Machan.
-
-Timbalan Premier Sarawak, Datuk Amar Douglas Uggah Embas, berkata projek berkenaan antara usaha kerajaan Gabungan Parti Sarawak (GPS) untuk meningkatkan taraf hidup masyarakat, khususnya di luar bandar.
-
-“Di sini kita nampak banyak pembangunan dan bukti-bukti kemajuan yang telah dibawa oleh GPS. Rakyat memang berterima kasih kepada GPS dan mereka juga mempunyai harapan yang tinggi supaya masa depan mereka terjamin,” katanya.
-
-Beliau berkata demikian ketika ditemui TVS selepas menghadiri program kempen calon GPS bagi kerusi DUN Machan di Rumah Joseph James, Rantau Kemiding di sini, hari ini.
-
-Uggah berkata tiga projek itu merangkumi pembinaan jalan baharu sepanjang 3.3 km dari Nanga Machan ke Nanga Semedang dengan kos RM24 juta serta cadangan menaik taraf jalan sepanjang 1.2 km dari Jalan Kanowit-Ngungun ke Sekolah Kebangsaan (SK) Poi dan Nanga Sepanas bernilai RM7 juta.
-
-Turut disenaraikan ialah pembinaan jalan baharu sepanjang dua kilometer dari Stapang, Batu Luking, ke Rumah Jalai Saing di Ulu Mam dengan kos RM15 juta.
-
-Hadir sama Ahli Parlimen Kanowit, Dato Sri Aaron Ago Dagang, Ahli Parlimen Betong, Dato Dr Richard Rapu, dan calon GPS bagi kerusi DUN Machan, Allan Siden Gramong.
-
-Allan berdepan calon Parti Bansa Dayak Sarawak (PBDS), Satia Brain, dalam pertandingan satu lawan satu bagi kerusi itu pada Pilihan Raya Umum (PRU) DUN Sarawak.
-
-Uggah yang juga Menteri Infrastruktur dan Pembangunan Pelabuhan Sarawak berkata usaha pembangunan kerajaan negeri turut merangkumi bidang pendidikan, sosial dan ekonomi.
-
-“Kita bukan hanya berjanji, tetapi janji kita telah ditunjukkan dengan bukti yang nyata di seluruh negeri ini,” katanya. – TVS
-
-> 原文出處：[Tiga projek jalan raya RM46 juta dalam senarai MiRRDA di Machan - TVS](https://www.tvsarawak.my/2026/12/09/tiga-projek-jalan-raya-rm46-juta-dalam-senarai-mirrda-di-machan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Nicholas Kudi pemimpin pelapis berpotensi - TVS](https://www.tvsarawak.my/2026/12/10/nicholas-kudi-pemimpin-pelapis-berpotensi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

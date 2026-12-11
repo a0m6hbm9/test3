@@ -1,260 +1,250 @@
-## Eritrean nationals blocked from visiting UK
+## Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems
+
+*2026-12-11*
+
+Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.
+
+> 原文出處：[Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems](https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Worst A&Es for corridor care revealed - is your local hospital one of them?
+
+*2026-12-11*
+
+Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
+
+> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Car bomb rocks central Kyiv, killing four in apparent targeted attack
+
+*2026-12-11*
+
+Officials say the explosion in central Kyiv is being classed as a "terrorist act" and the circumstances are under investigation.
+
+> 原文出處：[Car bomb rocks central Kyiv, killing four in apparent targeted attack](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
+
+*2026-12-11*
+
+The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
+
+> 原文出處：[Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Gadi Eisenkot is Israel's new PM – how could it change the country?
+
+*2026-12-11*
+
+The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+
+> 原文出處：[Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Professional footballers face double the risk of motor neurone disease, long-term study finds
+
+*2026-12-11*
+
+Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.
+
+> 原文出處：[Professional footballers face double the risk of motor neurone disease, long-term study finds](https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Scientists try to solve mystery of skeletons unearthed at Tower of London
+
+*2026-12-11*
+
+The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.
+
+> 原文出處：[Scientists try to solve mystery of skeletons unearthed at Tower of London](https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fury v Joshua superfight sees all-night trains and extra police as city prepares
+
+*2026-12-11*
+
+Where can you watch the fight, will the bars be open, and will there be trains?
+
+> 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Drivers charged up to 12p more per litre for petrol in 'blackspots'
+
+*2026-12-11*
+
+The competition regulator said garages charged more in areas where there were fewer retailers competing.
+
+> 原文出處：[Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The woman erasing tattoos of her ex's name after saying he coerced her into them
+
+*2026-12-11*
+
+Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.
+
+> 原文出處：[The woman erasing tattoos of her ex's name after saying he coerced her into them](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Internet-famous monkey Punch dies aged one
+
+*2026-12-11*
+
+The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.
+
+> 原文出處：[Internet-famous monkey Punch dies aged one](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What Fury-AJ superfight tells us about future of boxing
+
+*2026-12-11*
+
+The politics and money that surround the fight could be just as intriguing as the drama that unfolds inside the ring, says BBC sports editor Dan Roan.
+
+> 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chris Mason: Five big moments for PM before Christmas break
+
+*2026-12-11*
+
+The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.
+
+> 原文出處：[Chris Mason: Five big moments for PM before Christmas break](https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I was in excruciating pain for years but doctors asked if it was all in my head
+
+*2026-12-11*
+
+Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.
+
+> 原文出處：[I was in excruciating pain for years but doctors asked if it was all in my head](https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
 
 *2026-12-10*
 
-This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to 'take back criminals and failed asylum seekers'.
+There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
 
-> 原文出處：[Eritrean nationals blocked from visiting UK](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM
+## 'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event
+
+*2026-12-11*
+
+Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.
+
+> 原文出處：['We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event](https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## From Christmas parties to leaving dos: Should you always go to work socials?
+
+*2026-12-11*
+
+Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.
+
+> 原文出處：[From Christmas parties to leaving dos: Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?
 
 *2026-12-10*
 
-Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.
+How much attention did you pay to what happened in the world over the past seven days?
 
-> 原文出處：[Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM](https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?](https://www.bbc.co.uk/news/articles/c6174ywj1dxyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Flu cases in hospital hit record high as NHS warns of tough winter
+## School spent £10k on mentors trained in Apprentice star's unproven technique
+
+*2026-12-11*
+
+Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
+
+> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## UK economy stalls in October but overall growth robust
+
+*2026-12-11*
+
+The economy failed to grow in October, which was weaker than analysts had expected.
+
+> 原文出處：[UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance
+
+*2026-12-11*
+
+Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.
+
+> 原文出處：[GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance](https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81
 
 *2026-12-10*
 
-The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
+US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.
 
-> 原文出處：[Flu cases in hospital hit record high as NHS warns of tough winter](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Apprentice star made 'millions' selling unproven treatment for illness and disease
-
-*2026-12-10*
-
-Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".
-
-> 原文出處：[Apprentice star made 'millions' selling unproven treatment for illness and disease](https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Every pregnant woman in England to have named midwifery team in maternity overhaul
+## Is a white Christmas forecast for the UK this year?
 
-*2026-12-10*
+*2026-12-11*
 
-The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.
+With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.
 
-> 原文出處：[Every pregnant woman in England to have named midwifery team in maternity overhaul](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Inside the BBC funding crisis: Could it still clinch the deal it wants?
-
-*2026-12-09*
-
-The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
-
-> 原文出處：[Inside the BBC funding crisis: Could it still clinch the deal it wants?](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is a white Christmas forecast for the UK this year?](https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed
+## Eamonn Holmes death like losing a member of my family, says Hunniford
 
-*2026-12-10*
+*2026-12-11*
 
-Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.
+The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.
 
-> 原文出處：[Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Next year 'virtually certain' to be world's hottest on record, says Met Office
-
-*2026-12-10*
-
-The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
-
-> 原文出處：[Next year 'virtually certain' to be world's hottest on record, says Met Office](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Eamonn Holmes death like losing a member of my family, says Hunniford](https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## GCHQ reveals code-cracking challenge in this year's Christmas card
+## More than £9bn lost to Covid fraud still to be recovered, MPs warn
 
-*2026-12-10*
+*2026-12-11*
 
-Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.
+MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
 
-> 原文出處：[GCHQ reveals code-cracking challenge in this year's Christmas card](https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## FBI Director Kash Patel made unannounced Russia visit, US confirms
-
-*2026-12-10*
-
-Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.
-
-> 原文出處：[FBI Director Kash Patel made unannounced Russia visit, US confirms](https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
-
-*2026-12-10*
-
-Huang's conduct has led to several investigations into Nvidia's operations.
-
-> 原文出處：[Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Elephants join search for Indian tiger on the loose for six days
-
-*2026-12-10*
-
-Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.
-
-> 原文出處：[Elephants join search for Indian tiger on the loose for six days](https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Chinese graduates are paying to secure office jobs - only to find they may have been scammed
-
-*2026-12-09*
-
-Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.
-
-> 原文出處：[Chinese graduates are paying to secure office jobs - only to find they may have been scammed](https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Why this super El Niño is raising new questions about our changing climate
-
-*2026-12-10*
-
-A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
-
-> 原文出處：[Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## What can Germany's far-right AfD do with its new power in east?
-
-*2026-12-10*
-
-The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.
-
-> 原文出處：[What can Germany's far-right AfD do with its new power in east?](https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'I want to be Self, not Littler' - meet darts' new teenage prodigy
-
-*2026-12-10*
-
-Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.
-
-> 原文出處：['I want to be Self, not Littler' - meet darts' new teenage prodigy](https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: A close up look at the four Turner Prize contenders
-
-*2026-12-10*
-
-The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.
-
-> 原文出處：[Watch: A close up look at the four Turner Prize contenders](https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Is it safe for teens to lift weights? What the evidence says
-
-*2026-12-10*
-
-A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
-
-> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'The foundation felt like burning': How to avoid buying fake cosmetics online
-
-*2026-12-10*
-
-Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
-
-> 原文出處：['The foundation felt like burning': How to avoid buying fake cosmetics online](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Auschwitz survivor Ginette Kolinka dies aged 101
-
-*2026-12-10*
-
-She devoted the later part of her life to educating younger generations about the Holocaust.
-
-> 原文出處：[Auschwitz survivor Ginette Kolinka dies aged 101](https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Bodies fed to crocodiles by Ecuadorean drug gang, say officials
-
-*2026-12-10*
-
-Ecuador's government launched a long-running security operation against gangs after murder rates soared.
-
-> 原文出處：[Bodies fed to crocodiles by Ecuadorean drug gang, say officials](https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## ChatGPT spots man is having stroke in chat about tech support
-
-*2026-12-10*
-
-ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.
-
-> 原文出處：[ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ofcom not 'shying away from fight' with tech firms on under-16s social media ban
-
-*2026-12-10*
-
-The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.
-
-> 原文出處：[Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Data of 1.7 million passengers stolen in Singapore Changi airport hack
-
-*2026-12-10*
-
-The airport is now warning passengers to be on alert for scam calls or emails.
-
-> 原文出處：[Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mayor apologised for response to New York subway attack, community leaders say
-
-*2026-12-10*
-
-The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.
-
-> 原文出處：[Mayor apologised for response to New York subway attack, community leaders say](https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Labour Party investigating potential hack of members' details
-
-*2026-12-10*
-
-A party spokesperson said they had "taken steps" to contain the incident and reported it to authorities.
-
-> 原文出處：[Labour Party investigating potential hack of members' details](https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,80 +258,80 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-## Deadly Drinks: Who Killed Greta & Arno?
+## Watch the 20-year-old festive classic on BBC iPlayer now
 
-*2026-12-05*
+*2026-11-23*
 
-How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
+Kate Winslet stars. Sometimes the heart needs a holiday to find where it truly belongs
 
-> 原文出處：[Deadly Drinks: Who Killed Greta & Arno?](https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Comedy road trip chaos brings together an unlikely duo
-
-*2026-12-05*
-
-Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for the hols
-
-> 原文出處：[Comedy road trip chaos brings together an unlikely duo](https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch the 20-year-old festive classic on BBC iPlayer now](https://www.bbc.co.uk/iplayer/episode/m002mdy1?at_mid=im8zSWI2AV&at_campaign=The_Holiday&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mdy1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Holiday&at_bbc_team=BBC&at_creation=Film)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Boos turn to cheers for Cummins before NZ dig in
+## Poppy Jay explores the appeal of being a tradwife
 
-*2026-12-10*
+*2026-11-16*
 
-Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.
+Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
 
-> 原文出處：[Boos turn to cheers for Cummins before NZ dig in](https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fury v Joshua - heavyweight title fight predictions
-
-*2026-12-10*
-
-Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.
-
-> 原文出處：[Fury v Joshua - heavyweight title fight predictions](https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Former BBC rugby union correspondent Robertson dies
+## 207? 77? 42? Calculating how many points Man City could be deducted
 
-*2026-12-10*
+*2026-12-11*
 
-Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.
+What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?
 
-> 原文出處：[Former BBC rugby union correspondent Robertson dies](https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'
-
-*2026-12-10*
-
-Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.
-
-> 原文出處：[Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'](https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Taylor honoured with Lifetime Achievement award
+## When the world stopped for Cardiff's first Battle of Britain
 
-*2026-12-10*
+*2026-12-11*
 
-Former boxer Katie Taylor will be honoured with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.
+Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
 
-> 原文出處：[Taylor honoured with Lifetime Achievement award](https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Bristol City sack Skubala after Derby defeat
+## Cummins takes stunning catch but New Zealand lead Australia
 
-*2026-12-10*
+*2026-12-11*
 
-Bristol City sack manager Michael Skubala after a run of just one win in 12 games.
+Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.
 
-> 原文出處：[Bristol City sack Skubala after Derby defeat](https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Cummins takes stunning catch but New Zealand lead Australia](https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Have Newcastle made a mistake letting Woltemade go?
+
+*2026-12-11*
+
+As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.
+
+> 原文出處：[Have Newcastle made a mistake letting Woltemade go?](https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why this year's World Darts Championship could be wide open
+
+*2026-12-11*
+
+Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
+
+> 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## There is fire in my belly to get better - Kildunne
+
+*2026-12-11*
+
+Bristol full-back Ellie Kildunne says being dropped to England's bench has spurred her on to seek further improvement in her game.
+
+> 原文出處：[There is fire in my belly to get better - Kildunne](https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
