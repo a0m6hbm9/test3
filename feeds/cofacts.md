@@ -1,3 +1,33 @@
+## https://www.facebook.com/share/v/1Cx6nQyhmN/
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Cx6nQyhmN/
+
+> 原文出處：[https://www.facebook.com/share/v/1Cx6nQyhmN/](https://cofacts.tw/article/1xyp7p9lmyzkv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
+
+> 原文出處：[https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA](https://cofacts.tw/article/3upjjigyuw632)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
+
+> 原文出處：[https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p](https://cofacts.tw/article/31uq94lfpd9l8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2243,149 +2273,3 @@ https://muse.ai/join
 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
 
 > 原文出處：[台灣終於等到了。Muse 上架了，不用再繞道。](https://cofacts.tw/article/1weyylvjv4wct)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 川普 太👍了！
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-川普 太👍了！
-
-唐納 · 川普正式下令，對華裔廚師梁傑財案中三名涉案青少年的父母展開驅逐出境程序，要求相關家庭在48小時內離境——牙買加、海地及奈及利亞。
-
-「我要說得非常清楚，梁𠎀財遭遇的事絕對不可接受，我們不能容許嚴重犯罪不受追究。
-
-在這起情況下，我已指示我的政府，就這起駭人案件中三名涉案青少年的父母的移民身分，展開相關程序
-
-。擬採取的行動將涉及將他們分別遣返牙買加、海地及奈及利亞，並要求相關家庭在48小時內對通知作出回應。
-
-美國有法律，而這些法律必須具有實效。
-
-父母有責任，重大事件也值得嚴肅對待。
-
-我們將執行移民法，但所有程序都必須符合法律，並保障受影響人士的權利。
-
-48小時，相關家庭必須作出回應，美國不會對這起案件視而不見。」
-
-> 原文出處：[川普 太👍了！](https://cofacts.tw/article/2ncgfo3iha25c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## CapCut Ai
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-CapCut Ai
-
-A 重要警惕!防詐騙提醒
-
-所有未接電話切勿回撥!
-
-請注意!未接到的電話都不要回撥
-
-若真要找你的人,他一定會再打來!
-
-▲響一聲就掛斷!高風險境外來電 A
-
-+93(阿富汗)
-
-+371 (拉脫維亞)
-
-1+381(塞爾維亞)
-
-+563(特服號碼)
-
-+370(立陶宛)
-
-+255(坦尚尼亞)
-
-特別注意:0918開頭不明號碼千萬不要接!
-
-回撥或接聽的致命風險 臺
-
-回撥即損失高額費用
-
-恐損失美金$15-30元
-
-甚至巨額費用!
-
-3秒內竊取個資
-
-複製手機聯絡人、
-
-電話號碼清單
-
-盜取帳戶與信用卡
-
-儲存的銀行帳戶與
-
-卡片資料恐被竊取
-
-千萬不要回撥,也不要掉以輕心!
-
-A 請轉傳分享,提醒身邊親友A
-
-x
-
-> 原文出處：[CapCut Ai](https://cofacts.tw/article/XznVXaIBEY7yIwhp938F)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## CapCut Ai
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-CapCut Ai
-
-☆ 防詐騙安全宣導
-
-注意!未接來電
-
-千萬不要回撥!
-
-真要找你的人,一定會再打來!
-
-9:41
-
-一響即掛斷
-
-X 絕不回撥
-
-A 慎防以下異常高風險來電號碼
-
-0 +93 阿富汗
-
-+371 拉脫維亞
-
-+381 塞爾維亞
-
-+370立陶宛
-
-+255 坦尚尼亞
-
-+563/0918等異常號碼
-
-一響就掛斷 ▲ 回撥恐造成巨額通話費與個資外洩!
-
-回撥三大潛在危險:
-
-高額國際
-
-通訊錄與個資
-
-($) 通話費損失
-
-恐遭盜取
-
-銀行與信用卡
-
-■ 資訊外洩風險
-
-提醒身邊親友,千萬別上當!
-
-轉發分享·守護安全
-
-遇可疑來電請撥打165反詐騙諮詢專線
-
-> 原文出處：[CapCut Ai](https://cofacts.tw/article/YDnVXaIBEY7yIwhp938F)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

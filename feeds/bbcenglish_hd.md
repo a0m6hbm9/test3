@@ -108,6 +108,16 @@ The macaque went viral online after being spotted hugging a stuffed toy given to
 
 
 ---
+## Believing the beauty blaggers cost me thousands of pounds
+
+*2026-12-11*
+
+A BBC investigation reveals the bosses linked to serious claims of financial loss and mis-selling.
+
+> 原文出處：[Believing the beauty blaggers cost me thousands of pounds](https://www.bbc.co.uk/news/articles/c3x29nv59w07o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## What Fury-AJ superfight tells us about future of boxing
 
 *2026-12-11*
@@ -135,16 +145,6 @@ The BBC row, Manchester City meetings and social care are among the unresolved i
 Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.
 
 > 原文出處：[I was in excruciating pain for years but doctors asked if it was all in my head](https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-
-*2026-12-10*
-
-There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.
-
-> 原文出處：[Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses](https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,6 +298,16 @@ Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable sto
 
 
 ---
+## Hundreds of head injury claims thrown out of landmark rugby case
+
+*2026-12-11*
+
+More than 500 claims against rugby's authorities for compensation for head injuries have been thrown out of landmark case.
+
+> 原文出處：[Hundreds of head injury claims thrown out of landmark rugby case](https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Cummins takes stunning catch but New Zealand lead Australia
 
 *2026-12-11*
@@ -315,16 +325,6 @@ Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Aust
 As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.
 
 > 原文出處：[Have Newcastle made a mistake letting Woltemade go?](https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Why this year's World Darts Championship could be wide open
-
-*2026-12-11*
-
-Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
-
-> 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

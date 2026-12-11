@@ -48,6 +48,8 @@
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
+技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
@@ -59,10 +61,6 @@
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-133501.png&q=75)
-
-巴基斯坦与波兰同意加强能源和矿产领域的合作
 
 > 原文出處：[总理向商界保证全力支持解决贸易壁垒](https://chinese.app.com.pk/2026/12/11/35711/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -89,10 +87,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 新运行图还将新增80趟连接全国主要经济区域的高铁动卧列车，覆盖京津冀、长三角、粤港澳大湾区以及成渝地区，较现行运行图增加26趟。
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-133501.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75)
 
 > 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 

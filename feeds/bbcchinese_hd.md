@@ -298,8 +298,6 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
-
 慶祝活動甚至在投票結果出爐前，便已在特拉維夫展開。這是一個以色列部分民眾夢寐以求、另一部分民眾則深感憂慮的時刻。
 
 加迪·艾森科特（Gadi Eisenkot）僅以八票之差，將本雅明·內塔尼亞胡（Benjamin Netanyahu）趕下台。艾森科特在競選期間曾形容內塔尼亞胡是「反領袖」（anti-leader）。
@@ -315,6 +313,8 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 曾任以色列國防軍發言人、四年前艾森科特短暫出任議員期間曾與其共事的納達夫·肖沙尼（Nadav Shoshani）表示：「艾森科特外表看起來溫和，但事實證明他是個政治殺手。」
 
 他說：「他是一名務實主義者。當有需要時，他不害怕使用武力，但他認為軍事行動必須具有戰略層面和明確目標。」
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 支持內塔尼亞胡盟友之一的珍妮·賴希（Jenny Reich）則表示：「我認為（艾森科特）是一位軟弱的領導人。我也不確定他的政府能否維持超過兩、三個月，因為它並不擁有多數席位。」
 

@@ -298,8 +298,6 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
-
 慶祝活動甚至在投票結果出爐前，便已在特拉維夫展開。這是一個以色列部分民眾夢寐以求、另一部分民眾則深感憂慮的時刻。
 
 加迪·艾森科特（Gadi Eisenkot）僅以八票之差，將本雅明·內塔尼亞胡（Benjamin Netanyahu）趕下台。艾森科特在競選期間曾形容內塔尼亞胡是「反領袖」（anti-leader）。
@@ -315,6 +313,8 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 曾任以色列國防軍發言人、四年前艾森科特短暫出任議員期間曾與其共事的納達夫·肖沙尼（Nadav Shoshani）表示：「艾森科特外表看起來溫和，但事實證明他是個政治殺手。」
 
 他說：「他是一名務實主義者。當有需要時，他不害怕使用武力，但他認為軍事行動必須具有戰略層面和明確目標。」
+
+![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 支持內塔尼亞胡盟友之一的珍妮·賴希（Jenny Reich）則表示：「我認為（艾森科特）是一位軟弱的領導人。我也不確定他的政府能否維持超過兩、三個月，因為它並不擁有多數席位。」
 
@@ -950,6 +950,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。
 
+![一張蓋有1909年郵戳的明信片，上面寫著：「1889年由梅特爾先生（Mr Maitre）帶往巴黎的奧納族印第安人（Ona Indians，南美洲南端火地群島的原住民族）。」明信片上的棕褐色照片顯示，一名蓄鬍、身穿淺色外套、頭戴圓頂禮帽的男子手持拐杖，站在九名身穿獸皮、留著長髮的原住民男女及兒童旁邊。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14da%2Flive%2F9bf50b40-f24c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+
 一個多世紀以來，原住民族、非洲人、亞洲人及其他遭殖民地區的居民，被當作活體展品，展示給歐洲和北美的付費觀眾觀看。這些「人類動物園」展覽經常包裝成教育或娛樂活動，實際上助長了種族主義、帝國主義及白人優越論的正當性。
 
 二戰後首個大型活動，是1958年的布魯塞爾世界博覽會（Brussels World's Fair），主辦方將其定位為展示人類進步的盛會。當時為此興建的未來主義地標「原子球塔」（Atomium），至今仍是比利時首都的主要景點之一。
@@ -965,8 +967,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 尼古拉·邦塞爾教授（Prof Nicolas Bancel）向BBC表示：「這是歷史性的一刻。」
 
 「法國過去曾歸還過人類遺骸，但這次尤其重要，因為涉及的是法國海外領地。」
-
-![A woman in a large crowd of demonstrators holds up a photo of Jie Cai (Jacky) Liang with the words "in loving memory", alongside an electric candle.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21c1%2Flive%2Fceea5c40-f25a-11f1-96a0-edd3735fea89.jpg.webp&q=75)
 
 邦塞爾指出，法國當局必須在今年7月通過特別立法，才能允許將遺骸歸還法屬圭亞那，因為原有法律框架只涵蓋外國政府提出的歸還要求。
 

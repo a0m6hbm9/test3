@@ -2,8 +2,6 @@
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3DYtJp3qv6&q=20)
-
 本地M痘病例上周突然激增14起，比去年同期出现的一起病例明显增多。
 
 全年累计病例因此增至76起，与去年同期累计21起相比，增加超过两倍。
@@ -31,8 +29,6 @@ According to the WHO website, mpox is mainly spread through prolonged close cont
 M痘的常见症状包括皮疹或粘膜病变，并可能伴有发烧、头痛、肌肉酸痛、背痛、乏力和淋巴结肿大。
 
 Communicable Diseases Agency
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[M痘病例上周激增14起 全年累计病例增至76起](https://www.8world.com/singapore/mpox-case-increase-3367531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -68,10 +64,6 @@ Communicable Diseases Agency
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgrab_20261211_172207_1414.jpg%3Fitok%3DBeYD-Nvr&q=75)
-
-我国首次举办的大型游戏盛会Game On, Dreamers! 今天登场。
-
 首届大型游戏盛会Game On, Dreamers!今天（11日）登场，集电子竞技、角色扮演、音乐娱乐和亲子游戏等活动于一体。新加坡旅游局看好电竞和游戏活动的发展潜力，认为这类活动有助吸引年轻的海外游客，带动我国休闲旅游业增长。 为期三天的游戏盛会在滨海湾金沙会展中心举行，设有Dream World、Dream Battle和Dream Play三个主题区，为不同年龄层的游戏爱好者提供多元化的娱乐体验。 新加坡旅游局（STB）表示，我国地理位置优越，拥有完善的航空网络、世界级的活动设施，以及蓬勃发展的游戏产业，这些都是吸引国际电竞赛事落户新加坡的优势。 电竞赛尤其能吸引年轻、熟悉数码科技的游客，并让世界各地的游戏爱好者齐聚新加坡，带动休闲旅游业增长。 尽管电竞赛事在规模和形式上有别于F1方程式赛车活动，但旅游局仍看好这个领域的发展潜力，并希望通过举办更多元化的活动，带动旅游消费，进一步提升我国作为生活时尚和娱乐旅游目的地的吸引力。
 
 活动执行制作人郭展飞认为：“只要展览内容具有独特性，就有望受到本地市场欢迎。” 受访卡牌收藏业者也表示，这类活动有助他们开拓新商机，甚至已有其他活动主办方邀请他们参与海外活动。
@@ -85,8 +77,6 @@ Communicable Diseases Agency
 ## 育儿假新制后年生效 政府明年起承担全部育儿假费用
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchild-related-leave.png%3Fitok%3Dx7jBSjRx&q=75)
 
@@ -148,8 +138,6 @@ Formerly known as the Promax Awards, the GEMA Awards Global recognises outstandi
 
 Shophouses Through The Ages
 
-陆路交通管理局将加大执法力度 取缔重型车辆超载
-
 > 原文出處：[《星期二特写：店屋话今昔》片头片尾拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -173,8 +161,6 @@ Shophouses Through The Ages
 《8视界新闻网》 早前报道 ，陆交局在2024年12月宣布展开招标，在红山、加冷、市中心和武吉知马一带增建总长60公里的脚踏车道，工程预计2029年前逐步完成。
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
 
 > 原文出處：[中部地区将增建12公里脚踏车道 预计2030年完工](https://www.8world.com/singapore/lta-12km-new-cycling-paths-kallang-orchard-cbd-3367361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -208,11 +194,7 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 
 public utilities board
 
-![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
-
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -302,8 +284,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
 
-陆路交通管理局将加大执法力度 取缔重型车辆超载
-
 > 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -311,8 +291,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 ## 陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 *2026-12-11*
-
-交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
 
 樟宜机场第五搭客大厦的建筑工程逐步展开，越来越多重型车辆驶入丹那美拉海岸路，导致发生意外的风险增加。为确保安全，当局将加强执法力度，取缔违例行为。
 
@@ -360,10 +338,6 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2FImage%25202.jpg%3Fitok%3DKRBlsU46&q=75)
-
-义安公司承诺捐赠100万元给华语剧团九年。（图：义安公司）
-
 本地慈善机构义安公司承诺在未来三年，捐赠100万元给本地华语剧团九年，支持剧团扩大演出、吸引更多观众，并培养新一代华语剧场人才。
 
 义安公司今天（11日）同九年签署合作备忘录，正式展开为期三年的合作。
@@ -395,6 +369,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 其中，《美好未来》是一部以近未来新加坡为背景的原创华语剧，讲述一个家庭迎来人形机器人家佣后的故事，目前已开始售票。
 
 《水獭小分队》则是面向年轻观众的互动剧目，而《十二怒汉》将在明年由全新的12名演员阵容演出。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 > 原文出處：[义安公司未来三年捐100万元 支持华语剧团“九年”发展](https://www.8world.com/singapore/ngee-ann-kongsi-to-pledge-to-strengthen-singapore-mandarin-theatre-3367071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -429,8 +405,6 @@ A separate motion filed by the Socialists also failed, receiving 172 votes, temp
 除了极左派，社会党议员也针对勒科尔尼的做法提出另一项不信任动议。不过，外界普遍认为，这项动议同样无法获得足够支持。
 
 no-confidence motion
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[法国总理挺过首轮不信任动议表决 暂缓下台危机](https://www.8world.com/world/french-pm-survives-no-confidence-motions-3367536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -500,6 +474,8 @@ no-confidence motion
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
 网红日本猕猴 Punch。（图：路透社）
 
 曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
@@ -535,8 +511,6 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼
 
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -638,10 +612,6 @@ Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streetin
 
 他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
 
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
-
 > 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -671,8 +641,6 @@ The protest is set to take place at a location that previously hosted large demo
 这次示威的地点，也曾举行大规模反对内坦亚胡的抗议活动。
 
 anti government protest
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -766,10 +734,6 @@ Chinese chef subway murder
 
 ![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
 
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
-
 > 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -842,10 +806,6 @@ The International Monetary Fund has approved US$100.5 million in emergency aid f
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
 
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
-
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -869,8 +829,6 @@ Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning strea
 In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -899,8 +857,6 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -934,8 +890,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-陆路交通管理局将加大执法力度 取缔重型车辆超载
-
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -950,8 +904,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-陆路交通管理局将加大执法力度 取缔重型车辆超载
-
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -963,8 +915,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1002,10 +952,6 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
-
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1041,10 +987,6 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
 UEFA Champions League
-
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1084,8 +1026,6 @@ M痘病例上周激增14起 全年累计病例增至76起
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-陆路交通管理局将加大执法力度 取缔重型车辆超载
-
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1097,8 +1037,6 @@ M痘病例上周激增14起 全年累计病例增至76起
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1132,10 +1070,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-M痘病例上周激增14起 全年累计病例增至76起
-
-![M痘病例上周激增14起 全年累计病例增至76起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2F23pnqqjsybjlxnskxuc2qgsklm.png%3Fitok%3Dam1NO0ip&q=20)
-
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1151,8 +1085,6 @@ M痘病例上周激增14起 全年累计病例增至76起
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
-
-陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
