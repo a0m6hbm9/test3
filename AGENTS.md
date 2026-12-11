@@ -248,8 +248,12 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   `feed_clean.absolutize_url`、`feed_clean.img_identity`（template 舊
   `_image_identity` 已刪，統一用呢個）；`rss_imageopt` 嘅 `repair_malformed_url`
   重複複製已刪，改 import `feed_clean` 嗰份（得一份，唔使兩邊同步）。
-- template 仲保留 per-script 膠水：`main`／`process_item`／
+- 第二階段已完成（2026-12-12）：`main`／`process_item`／
   `optimize_item_images`（含 `process_img`）／`build_feed`／`build_markdown`／
-  state DB 讀寫——呢啲黐實每個腳本嘅全域常數（SOURCE／LICENSE／STATE_DB／
-  COUNTERS…），要抽走要先將設定參數化成 cfg 物件，先至唔會整爛 61 個源；
-  第二階段做之前唔好宣稱「全部函數已抽出」。
+  state 讀寫／文章頁抓取鏈全部抽去 `code/_engine.py`，per-script 常數同狀態
+  由 template 組裝成 `Ctx` 傳入（集合欄位同 template 全域係同一批物件）。
+  Template 而家淨係：常數、CTX 組裝、status 計數膠水、薄包裝（同名函數
+  轉呼叫 `_engine`）、同每個源嘅 `fetch_items` mode 區塊（嗰啲同源設定
+  綁死，唔屬於共用邏輯）。改共用邏輯：改 `_engine.py`／`feed_clean.py`／
+  `rss_imageopt.py`／`_httpclient.py`，唔使 regen 61 個腳本（運行時 import）；
+  改 template 薄包裝／mode 區塊先要行 `_gen.py` regen。

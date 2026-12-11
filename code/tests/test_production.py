@@ -460,7 +460,7 @@ class GeneratedTemplateTests(unittest.TestCase):
 
         old_retries, old_backoff = belta.MAX_RETRIES, belta.RETRY_BACKOFF
         belta.MAX_RETRIES, belta.RETRY_BACKOFF = 1, 0.01
-        belta._DIRECT_FAIL_COUNTS.clear()
+        belta.CTX.direct_fail_counts.clear()
         md_list = ("[第一篇](https://chn.belta.by/society/view/-49911-2026/)\n"
                    "![img](https://chn.belta.by/images/banner.jpg)\n"
                    "bare https://chn.belta.by/politics/view/-49910-2026/ end\n")
@@ -495,7 +495,7 @@ class GeneratedTemplateTests(unittest.TestCase):
             items, item = asyncio.run(go())
         finally:
             belta.MAX_RETRIES, belta.RETRY_BACKOFF = old_retries, old_backoff
-            belta._DIRECT_FAIL_COUNTS.clear()
+            belta.CTX.direct_fail_counts.clear()
         self.assertEqual([i["link"] for i in items],
                          ["https://chn.belta.by/society/view/-49911-2026/",
                           "https://chn.belta.by/politics/view/-49910-2026/"])
@@ -514,17 +514,19 @@ class GeneratedTemplateTests(unittest.TestCase):
                 calls["jina"] += 1
                 raise AssertionError("Jina should not be called")
 
-        async def fake_direct(client, url):
+        import _engine
+
+        async def fake_direct(ctx, client, url):
             return belta._item("直連標題", url, None, "", "<p>直連正文</p>", "")
 
-        old = belta._fetch_article_page_direct
-        belta._fetch_article_page_direct = fake_direct
-        belta._DIRECT_FAIL_COUNTS.clear()
+        old = _engine._fetch_article_page_direct
+        _engine._fetch_article_page_direct = fake_direct
+        belta.CTX.direct_fail_counts.clear()
         try:
             item = asyncio.run(belta.fetch_article_page(FakeC(), "https://chn.belta.by/society/view/-1-2026/"))
         finally:
-            belta._fetch_article_page_direct = old
-            belta._DIRECT_FAIL_COUNTS.clear()
+            _engine._fetch_article_page_direct = old
+            belta.CTX.direct_fail_counts.clear()
         self.assertEqual(item["title"], "直連標題")
         self.assertEqual(calls["jina"], 0)
 
