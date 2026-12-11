@@ -1,3 +1,23 @@
+## Immigration systems breach exposes high-profile travel documents
+
+*2026-12-11*
+
+A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.
+
+> 原文出處：[Immigration systems breach exposes high-profile travel documents](https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What is a US government shutdown?
+
+*2026-12-11*
+
+The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?
+
+> 原文出處：[What is a US government shutdown?](https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Significant surge in migration thorough Canary Islands: Frontex
 
 *2026-12-11*
@@ -12,7 +32,7 @@ Irregular border crossing attempts along the Atlantic migration route to Spain's
 
 *2026-12-11*
 
-Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed animal went viral.
+Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutang went viral.
 
 > 原文出處：[Punch the monkey, dies at Japan's Ichikawa zoo](https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -48,13 +68,13 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 
 
 ---
-## India news: Sikh protests mark Modi's visit to Canada
+## India news: New H-1B visa salary requirements could hit Indian workers
 
 *2026-12-11*
 
-Indian Prime Minister Narendra Modi is set to discuss a proposed free trade agreement with Canadian counterpart Mark Carney, as the two countries seek to repair strained relations. DW has more.
+The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.
 
-> 原文出處：[India news: Sikh protests mark Modi's visit to Canada](https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[India news: New H-1B visa salary requirements could hit Indian workers](https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +205,6 @@ Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally 
 As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
 
 > 原文出處：[Women's football: Study finds 1 in 5 players unpaid for country](https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Russia sentences investigative journalist to nearly six years prison
-
-*2026-12-10*
-
-​​​​​​​Oleg Roldugin's sentencing came a month after Novaya Gazeta, one of Russia's most prominent independent newspapers, shut its newsroom under pressure from the Kremlin.
-
-> 原文出處：[Russia sentences investigative journalist to nearly six years prison](https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ When East Germany could no longer afford to import coffee, it introduced a subst
 We live in an era of overlapping crises, from wars and inflation to climate change and energy shortages. Researchers say the resulting sense of powerlessness is driving support for more radical political change.
 
 > 原文出處：[Wars, climate crisis, energy insecurity fuel support for disruptive politics](https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Indian workers fill Germany's labor gaps but face hurdles and risks
-
-*2026-11-28*
-
-The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.
-
-> 原文出處：[Indian workers fill Germany's labor gaps but face hurdles and risks](https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

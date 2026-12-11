@@ -1,3 +1,71 @@
+## 24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+對許多台灣人而言，家是休息與放鬆的地方，但對多數來台工作的家庭看護工而言，雇主的家卻是沒有下班時間的職場。她們承擔全天候的照護責任，照顧癱瘓、失智，甚至仰賴呼吸器維生的重症長者，工作時間與生活空間幾乎完全重疊，卻往往缺乏明確的休假保障。
+
+這樣的處境對身在偏鄉的看護工來說、更加艱難。同為看護工的Marry，記錄了幾位在台中靠海的偏鄉、大安區的同鄉，他們的工作日常。其中一名看護工揚蒂（Yanti）獨自照顧一名全身癱瘓、需要定期抽痰的長者，沉重的醫療照護責任讓她經常無法充分休息。除了身體勞累，偏遠地區資訊取得不易、社交支持有限，也讓她承受更大的心理壓力。
+
+還有，語言隔閡對她們而言，更是難以跨越的障礙。即使來台前學習過中文，到了台灣偏鄉，長者往往使用台語溝通，讓看護工難以理解照護需求，也無法順利與雇主交流。當工作壓力、溝通困難與思鄉情緒交織，有人甚至萌生放棄工作、返回家鄉的念頭，但為了改善家庭經濟，仍只能咬牙堅持。
+
+面對移工日益沉重的心理負擔，Marry還訪問了台北印尼經濟貿易代表處（KDEI Taipei）如何處理有心理困擾的移工個案，也點出了部分移工因無法承受雇主的不合理對待，在求助無門時選擇自行離開雇主、陷入失聯或逾期居留的困境。
+
+如何讓家庭看護工獲得合理休息、有效溝通與心理支持，已是台灣面對高齡照護需求時，不容忽視的移工人權課題。因為，當家成為工作場所，當照顧別人成為沒有終點的責任，誰來照顧這些遠離家鄉的照顧者？
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304665%2Fphoto.jpg&q=75)
+
+Di Balik Pintu 24 Jam
+
+Bagi sebagian Masyarakat Taiwan rumah adalah tempat untuk beristirahat, namun bagi ratusan migran asal Indonesia, rumah majikan adalah ruang kerja tanpa batas tempat dimana mana waktu bergulir tanpa mengenal kata selesai bekerja 24 jam penuh tanpa kepastian hak libur memikul tanggung jawab berat merawat nyawa manusia namun dengan upah yang lebih kecil dengan puluh pabrik yang hanya bekerja di delapan jam sehari.
+
+Ini bukan cerita tentang lelahnya fisik, ini tentang isolasi berlapis, kendala bahasa, dan runtuhnya kesehatan mental yang bersembunyi rapat.Di dalam kamar berukuran 3X4 meter ini Yanti memikul tanggung jawab medis yang teramat berat. Ia merawat lansia dengan komplikasi kritis bergantung pada ventilator, dan membutuhkan sedot Dahak secara berkala.
+
+Mengapa lokasi pedesaan seperti Daan ini perlu disorot, karena wilayah pelosok informasi sangat terbatas membuat beban psikologis dua kali lipat lebih berat. Saya di sini menjaga pasien yang mempunyai penyakit komplikasi dan lumpuh total, kadang kurang istirahat. Untuk mencari rezeki terus untuk keluarga juga di rumah satu - satunya cara ya mental kita harus kuat fisik kita harus kuat.
+
+Lokasi pelosok seperti di Daan Taichung tersimpan realitas sunyi para perawat lansia.
+
+disini isolasi bukan sekedar jarak geografis melainkan rutinitas tanpa jeda kesehatan mental dan kestabilan emosi di sektor domestik ini berhadapan langsung dengan para pasien berkebutuhan khusus seperti lumpuh dan demensia krisis mental diperparah oleh pembatas bahasa.
+
+Di daerah pelosok bahasa mandarin yang dipelajari di indonesia seringkali tidak berlaku, lansia setempat umumnya berkomunikasi dengan bahasa daerah ( hokkien Taiwan ) .
+
+Di sini saya hanya tinggal dengan pasien yang menjaga nenek yang lumpuh total dan demensia kendalanya yang pasien bahasa Hokkien dan saya bahasa Mandarinnya kurangnya komunikasi dengan pasien dan majikan…pingin nyerah pingin, pingin pulang tapi tujuan awal ke Taiwan itu adalah membantu perekonomian keluarga.
+
+Merespons pergeseran pola peraduan dan tingginya beban psikologis sektor domestik informal otoritas perwakilan di Taiwan terus mengupayakan ruang perlindungan.
+
+KDEI Taipei sangat menghimbau kepada Teman-teman untuk menjaga kesehatan mental , kesehatan mental itu sangat penting teman-teman yang merasa mentalnya terganggu silahkan bisa mengadu ke 1955,kemudian nanti jika tidak di respon hubungi hotline KDEI Taipei jangan merasa sendiri di Taiwan .Silahkan Laporkan kepada kami jika ada oknum-oknum agensi yang memperlakukan teman-teman tidak manusiawi .
+
+Beban psikologis yang sangat berat di lingkungan kerja , tak jarang mendorong sebagian migran dengan mengambil mengambil langkah extrim dengan meninggalkan pemberi kerja status tanpa dokumen atau overstay pada akirnya menjadi realitas pahit untuk melepaskan diri dari tekanan .
+
+Mendapatkan bos yang tidak bagus tidak baik, kerja tidak ada istirahat kita putus asa sudah bicara dengan agen , yaaaa cuma bilang sabar - sabar ..untuk para PMI seburuk apapun keadaanmu di rumah majikan jangan pernah berfikir untuk kabur karena kabur hanya memperburuk keadaan dan tindakan tersebut jurstru akan menghilangkan status legal kalian.
+
+> 原文出處：[24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839663)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+離鄉背井的在台印尼漁工，除了必須承受高強度的海上作業，居住環境同樣是一大考驗。由於陸地上缺乏專屬的住宿空間，部分漁工的日常便直接緊繫在船艙裡。這種「以船為家」的生活型態，是多數遠洋漁業的常態。根據同為來台打拚的移工Amini的觀察，對許多漁工而言，這不僅是妥協，也是一種務實的抉擇——相較於在岸上額外租屋，留宿船上能省下可觀開銷，也能在隨時出海的節奏中迅速上工。透過壓縮自己的生活空間，他們得以將有限的血汗錢留給遠方，一肩扛起印尼家人的生活重擔。
+
+台灣是印尼移工重要的海外工作目的地，其中遠洋漁業更有大量印尼籍船員投入。然而，對許多印尼漁工而言，來台工作除了面對勞動條件與收入問題，還有一個經常被忽略的處境：當漁船沒有出海時，他們究竟住在哪裡？
+
+由於缺乏固定的陸上宿舍，不少印尼漁工只能長期以漁船作為生活空間。船艙不僅是工作場所，也必須兼作設備存放、睡眠與休息的地方。部分船員表示，從招募階段就已經知道來台工作必須住在船上，對他們而言，這似乎已成為工作的一部分。加上住在船上不必負擔房租，還能節省開銷、方便隨時出海，因此有人認為這樣的生活並無不妥。
+
+然而，海員援助組織「海星聖母」（Stella Maris）指出，漁工接受船上生活，未必代表他們真正擁有選擇。當工作場所同時成為居住空間，魚腥味、有限的生活環境，以及工作與休息難以區隔等問題，都可能影響身心健康。尤其遇到颱風或海象惡劣時，長期停留在船上的漁工，更可能面臨安全風險。
+
+根據台灣農業部漁業署統計，截至2025年底，台灣共有15,926名印尼籍船員，約占外籍船員總數的67.5%。面對龐大的漁工人口，印尼駐台北經濟貿易辦事處（KDEI）表示，早在2015、2016年便曾呼籲雇主提供船外住宿空間，但當時部分船員認為住在船上較自由，也不必支付住宿費用，因此未能進一步推動。
+
+如今，印尼駐台代表處正與台灣相關單位持續討論船員宿舍問題。當省下房租成為漁工選擇住在船上的理由，這究竟是個人意願，還是現實條件下不得不接受的安排？如何在尊重船員選擇的同時，提供安全、舒適且有尊嚴的居住環境，已成為台灣漁業勞動權益不容忽視的課題。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304653%2Fphoto.jpg&q=75)
+
+Kehidupan ABK Indonesia di Taiwan tidak hanya dihadapkan pada tuntutan pekerjaan, tetapi juga persoalan tempat tinggal. Sebagian ABK menjalani keseharian di atas kapal karena tidak memiliki tempat tinggal khusus di darat. Kondisi ini sudah diketahui sejak proses perekrutan dan dianggap sebagai hal yang biasa. Meski demikian, sebagian ABK tidak mempermasalahkannya karena tinggal di kapal dinilai lebih hemat dibandingkan harus menyewa tempat tinggal. Selain itu, mereka juga lebih mudah bersiap dan segera bekerja ketika harus melaut. Dengan demikian, penghasilan yang diperoleh dapat lebih banyak digunakan untuk memenuhi kebutuhan pribadi dan keluarga di Indonesia.
+
+> 原文出處：[以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839662)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN
 
 *2026-12-11*
@@ -15,6 +83,138 @@
 民進黨立委邱議瑩質詢時表示，中國文聯及中國作協均是由習近平親自主持，明道、吳克群等人以正式代表身分出席，是把自己變成統戰樣本；而吳克群面對可能觸法情況，甚至說出「罰再多都願意」，認為現行《兩岸人民關係條例》罰款太輕，加上嚴重涉及國安議題，應該修法將罰則加入撤銷台灣國籍。
 
 > 原文出處：[明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839661)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+Dân số Đài Loan đã 35 tháng liên tiếp ghi nhận mức độ tăng trưởng âm. Theo thống kê của Bộ Nội chính, tháng 11 năm nay Đài Loan chỉ có trên 7.900 trẻ sơ sinh chào đời, trong đó Cơ Long có tỷ suất sinh thấp nhất, đứng kế tiếp là Gia Nghĩa và Đài Nam. Theo học giả nhận định, mặc dù các chính sách hỗ trợ phần nào giúp giảm bớt gánh nặng nuôi con cho các gia đình, nhưng quan niệm sinh con của thế hệ trẻ hiện đã thay đổi, vì vậy chính phủ cần đưa ra các giải pháp toàn diện hơn.
+
+==Ông Tạ // Người dân thành phố Cơ Long== Do vấn đề kinh tế nên mọi người không thể sinh con. Đúng vậy, nuôi không nổi.
+
+Một ông bố hai con tại Cơ Long chia sẻ, áp lực kinh tế và chăm sóc con nhỏ hiện rất lớn, khiến nhiều bạn bè xung quanh anh đều quyết định không sinh con để tránh gánh nặng. Theo số liệu thống kê của Bộ Nội chính, số trẻ sơ sinh trong tháng 11 chỉ ghi nhận 7.923 trẻ, giảm 112 trẻ so với tháng 10 và giảm 23 trẻ so với cùng kỳ năm ngoái; tỷ suất sinh thô toàn Đài Loan đạt 4,15 phần nghìn, trong đó Đài Đông, Bành Hồ và Vân Lâm dẫn đầu, còn Cơ Long, Gia Nghĩa và Đài Nam ở mức thấp nhất.
+
+==Giám đốc Lã Khánh Vĩ // Phòng Dân chính Thành phố Cơ Long== Xét cho cùng thì toàn Đài Loan đều đang sụt giảm tỷ lệ sinh nên thực ra mức độ tác động nhờ chính sách chính phủ có lẽ cũng chỉ có hạn, nhưng chúng tôi vẫn hy vọng rằng đóng góp thêm được bao nhiêu thì cố gắng bấy nhiêu.
+
+Thống kê mới nhất cho thấy tổng dân số Đài Loan hiện ở mức 23.197.511 người, giảm 6.489 người so với tháng trước và giảm 108.574 người so với cùng kỳ năm ngoái, đánh dấu 35 tháng liên tiếp tăng trưởng âm. Học giả nhận định, dù chính quyền trung ương lẫn địa phương đã tung ra nhiều chính sách khuyến sinh, nhưng quan niệm sống của giới trẻ đã thay đổi, hiện nay việc sinh con nối dõi không còn là lựa chọn bắt buộc hay ưu tiên hàng đầu như trước.
+
+==Phó Giáo sư Quách Trinh Lan // Khoa Xã hội học, Đại học Quốc lập Đài Loan== Nhóm đối tượng chịu tác động bởi những chính sách này hẳn phải là những người vốn đã có ý định sinh con. chính sách sẽ giúp giảm nhẹ gánh nặng cho họ.
+
+Giới học giả nhận định các chính sách khuyến sinh hiện nay sẽ phát huy hiệu quả với những người vốn đã có ý định sinh con. Tuy nhiên, không phải ai cũng có nhu cầu sinh con, vì vậy để nâng cao tỷ lệ sinh, bài toán đặt ra là cần những hướng tiếp cận đa chiều hơn.
+
+> 原文出處：[7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839660)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+Do ảnh hưởng bởi gió mùa Đông Bắc, thời tiết tại Bắc bộ và Đông bộ vào 11/12 trở nên lạnh và ẩm, theo Sở Khí tượng Trung ương cho biết, hệ thống mây vùng Hoa Nam tiếp tục dịch chuyển theo hướng Đông, vì vậy khu vực Bắc bộ và Đông Bắc bộ có khả năng xảy ra mưa lớn cục bộ, đồng thời đã ban hành dự báo mưa lớn đối với thành phố Cơ Long và khu vực bờ biển phía Bắc.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304644%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ dịch chuyển ra xa Đài Loan, khiến mưa giảm nhẹ ở khu vực từ Đào Viên trở xuống phía nam. Trong khi đó, mưa tại Đài Bắc và miền Đông có thể tăng, đến Chủ nhật ngày 13/12 mới giảm bớt, thời tiết cũng sẽ ấm dần lên. Từ đêm Chủ nhật đến rạng sáng thứ Hai , một đợt gió mùa Đông Bắc mới sẽ tràn về, khiến miền Bắc và miền Đông chuyển lạnh và ẩm. Đến thứ Tư tuần tới, đợt không khí lạnh bắt đầu suy yếu, nhiệt độ nhích lên và mưa giảm, tuy nhiên đến thứ Năm, độ ẩm sẽ tăng trở lại. Nhắc nhở người dân nên theo dõi diễn biến thời tiết và chuẩn bị áo ấm phù hợp.
+
+> 原文出處：[Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839659)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+Tại Cao Hùng vào tháng 2 năm nay xảy ra vụ việc một bé trai chưa đến 3 tháng tuổi tử vong do ngủ nằm sấp, nhưng kết quả kiểm tra mẫu tóc của bé lại phát hiện có phản ứng với ma túy. Qua điều tra phát hiện, cha mẹ cháu bé đã nhiều lần hút thuốc lá điện tử có chứa ma túy trước mặt các con nhỏ, vì vậy đã khởi tố hai người theo tội danh vô ý gây chết người, đồng thời giao cho Cục Xã hội sắp xếp việc chăm sóc thay thế đối với hai người con khác.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304643%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Chiếc nôi nhỏ vẫn đặt trong phòng trọ, hộp sữa còn nguyên trên bàn trang điểm, song bé trai chưa đầy 3 tháng tuổi đã vĩnh viễn ra đi. Tháng 2 năm nay, bé tử vong sau khi được đưa đi cấp cứu vì ngủ nằm sấp dẫn đến ngạt thở. Quá trình điều tra, phát hiện cha mẹ bé có tiền án ma túy, nên đã lấy mẫu tóc của nạn nhân đi xét nghiệm kết quả dương tính với ma túy. Mở rộng điều tra, cơ quan chức năng xác định cặp vợ chồng có 3 con nhỏ này đã nhiều lần hút thuốc lá điện tử chứa tinh dầu pha trộn với ma túy etomidate và ketamine ngay trước mặt các con, trong khoảng thời gian từ tháng 12 năm ngoái đến tháng 2 năm nay.
+
+==Kiểm sát trưởng Ngụy Hào Dũng // Sở Kiểm sát Địa phương Cao Hùng== Cặp vợ chồng họ Hứa và họ Lý nhiều lần ở chung một phòng với trẻ nhỏ và hút ở cự ly gần thuốc lá điện tử chứa tinh dầu có pha trộn ketamine và etomidate dẫn đến cả 3 đứa trẻ đều có phản ứng dương tính với ma túy.
+
+Bác sĩ cảnh báo, cả etomidate và ketamine đều là hoạt chất ức chế thần kinh trung ương. Với trẻ dưới 3 tuổi, việc hít phải khói ma túy có thể gây suy hô hấp, làm tổn hại đến sự phát triển của mô não và để lại những di chứng lâu dài.
+
+==Bác sĩ Nhan Tông Hải // Khoa Thận, Bệnh viện Chang Gung Linkou== Thực ra điều đáng lo ngại nhất vẫn là nó sẽ lập tức gây ra những ảnh hưởng tức thời ví dụ như đầu óc lơ mơ, suy hô hấp điều này rất có khả năng xảy ra.
+
+Hai người con còn lại của cặp vợ chồng này hiện đã được Cục Xã hội bố trí nơi chăm sóc thay thế. Phía cảnh sát cho biết sẽ kích hoạt cơ chế bảo vệ trẻ em và thanh thiếu niên để rà soát toàn bộ các trường hợp vi phạm ma túy có con nhỏ dưới 12 tuổi, kịp thời can thiệp và chỉ dỡ bỏ giám sát sau khi đối tượng chấp hành xong bản án. Chính quyền thành phố cũng nhấn mạnh sẽ thẩm định thận trọng trước khi xem xét cho các em quay về nhà, và việc chăm sóc thay thế hiện không ấn định thời hạn.
+
+> 原文出處：[Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839658)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+Từ chỗ có thể trò chuyện và trả lời câu hỏi, AI tạo sinh nay đã có thể thực hiện những nhiệm vụ được người dùng giao phó. Ngày 10/12, Meta - Công ty mẹ của Facebook, chính thức cho ra mắt trợ lý AI Muse tại Đài Loan. Trợ lý ảo này có thể cung cấp thông tin và thực hiện các tác vụ theo yêu cầu. Khi AI tham gia sâu hơn vào sinh hoạt hằng ngày, những lo ngại về bảo mật thông tin và quyền riêng tư cũng gia tăng.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304642%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Chỉ cần nhập lệnh, AI có thể hỗ trợ người dùng so sánh giá trên nhiều nền tảng, lên kế hoạch du lịch, thậm chí AI vẫn có thể tiếp tục thực hiện nhiệm vụ ngay cả khi người dùng đã tắt ứng dụng. Lần này, Meta hợp tác với 11 đối tác tại Đài Loan, sự hợp tác này có thể làm thay đổi thói quen tiêu dùng của người dân. Tuy nhiên, việc cấp cho AI quyền truy cập email và tài khoản mạng xã hội có thể làm tăng nguy cơ rò rỉ dữ liệu cá nhân. Nếu AI mua nhầm hàng hoặc đặt nhầm vé máy bay, ai sẽ là người chịu trách nhiệm? Meta nhấn mạnh rằng, các thao tác nhạy cảm phải được người dùng đồng ý. Các chuyên gia cũng khuyến cáo người dùng chỉ cấp quyền cần thiết cho AI và tự xác nhận các giao dịch quan trọng như thanh toán.
+
+> 原文出處：[Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839657)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+Vụ án 3 thiếu hiên hành hung dã man dẫn đến cái chết thương tâm của đầu bếp người Mỹ gốc Hoa tại New York đã gây rúng động dư luận toàn thế giới. Nhưng trong phiên tòa vào ngày 10/12, việc Thẩm Phán cho phép bị cáo dưới 13 tuổi không cần hầu hòa và bác yêu cầu giam giữ tại cơ sở khép kín, đã làm châm ngòi cuộc biểu tình của hàng trăm người. Tổng thống Mỹ Donald Trump cũng kêu gọi sửa đổi luật để nghiêm trị người chưa thành niên phạm tội nghiêm trọng.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304641%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Ngày 8/12, Hạ viện Mỹ đã dành một phút mặc niệm cho đầu bếp gốc Hoa Lương Kiệt Tài, nạn nhân bị hành hung tử vong trên tàu điện ngầm New York. Trước đó, vào đêm trước Lễ Tạ ơn, trên đường tan ca về nhà, nạn nhân 42 tuổi đã bị 3 thiếu niên gốc Phi vô cớ gây sự, tấn công và đạp mạnh vào đầu trên tàu điện ngầm, dẫn đến chấn thương quá nặng và không qua khỏi.
+
+Ba nghi phạm đều là trẻ vị thành niên; riêng nghi phạm nhỏ tuổi nhất mới 13 tuổi, bị truy tố theo các tội danh giết người cấp độ hai và ngộ sát cấp độ một. Tuy nhiên, thẩm phán đã chấp thuận cho bị cáo vắng mặt tại tòa, đồng thời bác kiến nghị giam giữ tại cơ sở khép kín từ phía công tố để giữ nguyên hình thức quản thúc mở như ban đầu. Phán quyết đã châm ngòi cho sự phẫn nộ của đám đông người biểu tình bên ngoài tòa án.
+
+==Người biểu tình== Đối với tôi, việc cậu ta (bị cáo 13 tuổi) bị kết tội mới được coi là công lý. Bất kể cậu ta bao nhiêu tuổi , tôi cho rằng những kẻ đã sát hại Lương Kiệt Tài đều phải bị kết tội. Chúng tôi cần công lý.
+
+Vào ngày 10/12, Tổng thống Mỹ Donald Trump cho biết ông đã có cuộc điện đàm với Chủ tịch Trung Quốc Tập Cận Bình về vụ án này, hai bên sẽ phối hợp thu xếp để gia đình nạn nhân tại Trung Quốc sớm sang Mỹ. Đề cập đến tình tiết vụ án qua dữ liệu camera giám sát, ông Trump bày tỏ thái độ phẫn nộ, gọi bị cáo 13 tuổi là kẻ bệnh hoạn và nhấn mạnh cần phải bị trừng phạt nghiêm khắc.
+
+==Tổng thống Mỹ Donald Trump== Tôi không quan tâm cậu ta 12 tuổi hay 100 tuổi. Cậu ta là một đứa trẻ bệnh hoạn, vô cùng bệnh hoạn, và cậu ta cũng sẽ không bao giờ thay đổi đâu.
+
+Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn mạnh sự bất hợp lý khi một bị cáo 13 tuổi phạm tội giết người lại chỉ chịu mức án cao nhất là 18 tháng tại cơ sở giáo dưỡng, đồng thời gọi quy định này là một nỗi sỉ nhục. Ông tuyên bố sẽ ký sắc lệnh hành pháp buộc những kẻ vị thành niên gây án bạo lực nghiêm trọng phải hầu tòa như người trưởng thành và có thể nhận án chung thân, nhằm chấm dứt tình trạng lấy mác chưa thành niên làm "lá chắn" để trốn tránh hình phạt.
+
+> 原文出處：[Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839656)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+กระทรวงมหาดไทยไต้หวันเผยสถิติทารกแรกเกิดเดือนพฤศจิกายนปีนี้ 7,923 คน จีหลงอัตราการเกิดต่ำสุด รองลงมาคือเจียอี้และไถหนาน ขณะที่ประชากรลดลงต่อเนื่องเป็นเดือนที่ 35 นักวิชาการชี้ว่าแม้มาตรการสนับสนุนการเลี้ยงดูบุตรช่วยแบ่งเบาภาระได้บางส่วน แต่ค่านิยมการมีบุตรของคนรุ่นใหม่เปลี่ยนไป รัฐจึงต้องเร่งหามาตรการรองรับอย่างรอบด้าน
+
+==คุณเซี่ย // ประชาชนเมืองจีหลง== ด้วยปัจจัยทางเศรษฐกิจ หลายคนไม่สามารถมีลูกได้ ใช่ เลี้ยงไม่ไหว
+
+คุณพ่อลูกสองรายหนึ่งในจีหลงเผยว่า การเลี้ยงลูกต้องเผชิญกับแรงกดดันไม่น้อย ขณะที่เพื่อนบางคนก็ตัดสินใจไม่มีลูก เพราะกังวลว่าจะรับภาระไม่ไหว ข้อมูลจากกระทรวงมหาดไทยเผยว่า เดือน พ.ย. มีเด็กเกิดใหม่เพียง 7,923 คน ลดลงจากเดือนต.ค. 112 คน และลดลงจากช่วงเดียวกันของปีก่อน 23 คน อัตราการเกิดทั่วไต้หวันอยู่ที่ 4.15 ต่อประชากร 1,000 คน โดยไถตง เผิงหู และหยุนหลินมีอัตราการเกิดสูงสุด ขณะที่จีหลง เจียอี้ และไถหนานมีอัตราการเกิดต่ำสุด
+
+==ลวี่ ชิ่งเหว่ย // ผอ.กิจการพลเรือนจีหลง== จากปัญหาอัตราการเกิดลดลงทั่วไต้หวัน ด้วยเหตุนี้ นโยบายของภาครัฐ อาจมีขีดจำกัดในการเข้าไปแก้ไขปัญหา อย่างไรก็ตาม เรายังคงหวังว่า จะพยายามทำทุกอย่างเท่าที่สามารถทำได้
+
+จากข้อมูลสถิติล่าสุดพบว่า ไต้หวันมีประชากร 23,197,511 คน ลดลงจากเดือนก่อน 6,489 คน และจากช่วงเดียวกันของปีก่อน 108,574 คน ถือเป็นการลดลงติดต่อกัน 35 เดือน นักวิชาการชี้ว่า แม้รัฐบาลกลางและท้องถิ่นจะออกนโยบายกระตุ้นการเกิดหลายด้าน แต่ด้วยค่านิยมของคนรุ่นใหม่ที่เปลี่ยนไป การมีลูกจึงไม่ใช่เรื่องจำเป็นหรือเป้าหมายอันดับแรกของชีวิตอีกต่อไป
+
+==กัวเจินหลาน // รศ.ภาควิชาสังคมวิทยา ม.แห่งชาติไต้หวัน== นโยบายเหล่านี้จะส่งผลกับกลุ่ม คนที่มีความตั้งใจจะมีบุตร เป็นการแบ่งเบาภาระให้พวกเขา
+
+นักวิชาการมองว่า นโยบายเหล่านี้จะได้ผลกับกลุ่มคนที่มีความตั้งใจจะมีลูกอยู่แล้ว อย่างไรก็ตาม ไม่ใช่ทุกคนที่ต้องการมีลูก ดังนั้น การหาแนวทางเพิ่มอัตราการเกิด อาจจำเป็นต้องพิจารณาปัจจัยในหลายมิติมากขึ้น
+
+> 原文出處：[ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839655)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ลมมรสุมตะวันออกเฉียง ทำภาคเหนือ-ตะวันออกชื้นเย็น ｜ 公視新聞 PNN
+
+*2026-12-11*
+
+อิทธิพลจากลมมรสุมตะวันออกเฉียงเหนือ ทำให้วันนี้พื้นที่ภาคเหนือและภาคตะวันออกมีอากาศชื้นเย็น กรมอุตุนิยมวิทยาไต้หวันระบุว่า กลุ่มเมฆฝนจากทางตอนใต้ของจีนยังเคลื่อนตัวไปทางตะวันออกต่อเนื่อง ประชาชนในพื้นที่ภาคเหนือและภาคตะวันออกเฉียงเหนือต้องเฝ้าระวังฝนตกหนักเป็นบางจุด ทั้งนี้ กรมอุตุฯ ได้ออกประกาศเตือนฝนตกหนักในเมืองจีหลงและชายฝั่งทางตอนเหนือแล้ว
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304639%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+กรมอุตุนิยมวิทยาไต้หวันระบุว่า ในช่วงสุดสัปดาห์นี้ กลุ่มเมฆฝนทางตอนใต้ของจีนเคลื่อนห่างออกไป พื้นที่ตั้งแต่เถาหยวนลงไปทางตอนใต้ ปริมาณฝนจะค่อยๆ ลดลง อย่างไรก็ตาม กรุงไทเปและภาคตะวันออกยังมีโอกาสเกิดฝนตกสูง จนถึงวันอาทิตย์ที่ 13 ธันวาคม ฝนจะเริ่มเบาบางลงและอากาศจะอุ่นขึ้น คืนวันอาทิตย์ถึงวันจันทร์หน้า จะมีแนวปะทะอากาศอีกระลอกเคลื่อนผ่าน ส่งผลให้ภาคเหนือและภาคตะวันออกกลับมาชื้นและเย็นลง ตั้งแต่วันพุธหน้าเป็นต้นไป ลมมรสุมตะวันออกเฉียงเหนือจะอ่อนกำลังลง อุณหภูมิจะสูงขึ้นและฝนจะลดลง แต่พฤหัสบดีหน้าอากาศจะเริ่มกลับมาชื้นอีกครั้ง
+
+> 原文出處：[ลมมรสุมตะวันออกเฉียง ทำภาคเหนือ-ตะวันออกชื้นเย็น ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839654)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
 
 ---
@@ -2317,315 +2517,3 @@ AI技術遭到不肖業者利用，不僅盜用果農肖像、聲音，還假借
 海委會表示，相關單位提出申請海委會就會審查，並和漁會和現有航運業者取得共識，如申請者取得許可，該單位就有3個月時間可以在海上測試，但中國地區及含中資身分的廠商、在台的中資廠商，以及經濟部投審會公告之中資業者，不具申請資格。
 
 > 原文出處：[因應無人載具產業發展 海委會申請3處外海測試場域 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839410)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 輝達季報揭黃仁勳年薪降為1美元 出口台灣晶片可能遭鉅額罰款 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-輝達於美國時間9日向美國證交會壓線提交季報，內容揭露執行長黃仁勳在因婚外情與國安風波下台又回鍋後，其年薪已從150萬美元（約台幣4952萬元）被降為1美元（約台幣33元）。此外，輝達也正在調查向台灣某客戶交付的晶片，可能因涉及違反美國出口管制而面臨鉅額罰鍰。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304457%2Fconversions%2Fs25xGBSm7bQXAG6eqM5LaLcjeyX2S96TfUl2jSQB-cover_lg.webp&q=75)
-
-輝達於9日壓線向美國證券交易委員會（SEC）提交季報，在此之前，輝達宣稱內控存在「重大缺失」，正在檢視可能的違規出口行為，以及重新審視相關的揭露資訊，因此提出申請延後繳交季報。
-
-根據季報內容揭露，輝達執行長黃仁勳在與疑似中國間諜的女性，及多名下屬發生婚外情而一度辭職又回鍋後，已 同意將原先150萬美元（約台幣4952萬元）的年薪降為1美元（約台幣33元），且不會領取2027年3月的新股權獎勵、2028年前也不會領取任何獎金 。
-
-與此同時，黃仁勳離職期間暫代執行長的財務長克雷斯（Colette Kress）、法務長泰特（Timothy Teter）等高階主管，則獲得每人1500萬美元（約台幣4億9518萬元）的高額留任獎金。
-
-除此之外，季報中也揭露輝達正在調查向台灣某客戶交付的晶片，可能涉及違反美國出口管制。若調查結果確認違法，輝達將主動通報美國政府，但仍可能面臨鉅額罰款，「由於還在初期調查階段，且事件仍然存在不確定性，我們無法估計可能的損失。」
-
-而在宣布黃仁勳回任執行長後，輝達也宣布 設立法令遵循長、資安長與全球情報與國安副總裁等新職位 ，但包括任命時間在內，相關改善措施上路時間至今仍然未定，《衛報》報導指出，上述3個新增職位，未來都將直接向黃仁勳匯報。
-
-> 原文出處：[輝達季報揭黃仁勳年薪降為1美元 出口台灣晶片可能遭鉅額罰款 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839402)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 假車禍詐團疑勾結慈濟骨科醫 聯手詐領近4千萬理賠金 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-花蓮地檢署今（10）日公布偵破假車禍詐保案，詐團涉嫌事先投保多家醫療險，再挑選偏僻路段製造假車禍，並勾結花蓮慈濟醫院彭姓骨科醫師，開立不必要的醫療處置，藉此詐領理賠金，不法所得近4000萬元。檢警7日兵分25路發動搜索，並拘提22人到案，訊後詐團賴姓主嫌等2人遭羈押禁見、彭姓醫師則以100萬元交保。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304456%2Fconversions%2F0mnB6tVmwuLxyLDyrg5W96Flvm9QSFAWKJvpG3p6-cover_lg.webp&q=75)
-
-花蓮地檢署與警政署刑事警察局今（10）日聯手宣布， 破獲假車禍詐保集團案件 ，該集團勾結花蓮慈濟醫院彭姓骨科醫師，開立不必要或虛偽的醫療處置，藉此向多家保險業者詐領理賠金，初估自2023年起不法所得合計近4000萬元。
-
-檢方指出，專案小組經長期蒐證後，7日同步對25處所發動搜索，並拘提賴姓主嫌等22人到案，當場查扣現金1991萬餘元，以及金飾項鍊10條、病歷資料與手機20支等相關證物。
-
-檢方訊後認定，詐團賴姓主嫌等3人，涉犯《刑法》3人以上共同詐欺取財等罪嫌疑重大，且有湮滅證據、勾串共犯及證人之虞，因此向法院聲請羈押禁見；最終法院裁定賴姓與涂姓2名嫌犯羈押禁見，另一遭聲押的賴姓嫌犯則裁定10萬元交保；配合詐保的彭姓醫師諭知以100萬元交保，另有5名被告各以10萬元交保，其餘被告則獲請回。
-
-根據檢警調查，熟悉保險理賠流程的賴姓主嫌，涉嫌與同夥事先投保多家醫療險、壽險與旅平險等，再挑選偏僻、沒有監視器的路段，預先安排車輛製造假車禍。集團成員甚至透過互告傷害製造訴訟假象，藉此提高保險公司和解金額，同時取信理賠審核。
-
-檢方也查出，在假車禍事故發生後，涉案成員均前往花蓮慈濟醫院向彭姓骨科醫師就診，彭姓醫師在明知當事人僅受輕微傷勢或無明顯傷勢情況下，仍配合進行不必要或虛偽的醫療處置，例如安排韌帶修補手術並住院治療，甚至偽造手術紀錄，涉及偽造文書及詐領健保給付等不法情事。
-
-花蓮慈濟醫院聲明表示，會尊重司法程序，充分配合司法機關調查，但也強調案件仍在調查階段，當事醫師尚未遭起訴，在司法判決確定之前會尊重無罪推定原則，避免未審先判。此外也已啟動調度機制，安排資深主治醫師接手病人照護與後續治療。
-
-> 原文出處：[假車禍詐團疑勾結慈濟骨科醫 聯手詐領近4千萬理賠金 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839401)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 藝文場館提供手語導覽 聾人以母語介紹台灣文學 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-資訊平權觀念逐漸受到重視，越來越多藝文場館開始提供手語導覽服務。不過過去多半由聽人導覽搭配手語翻譯，為了讓導覽更貼近聾人的語言和文化，身為聽障示範場館的台灣文學館，從2023年起開辦聾導覽培訓課程，到現在已經辦了三次，培養了共40人次，讓聾人透過自己的母語、介紹台灣文學。
-
-「大家都會謙讓，所以你要找聾人在哪裡，把他們都抓到前面來。」聾導覽培訓講師吳家瑜提醒帶聾導覽需要注意的細節。
-
-擁有豐富導覽經驗的聾人吳家瑜，透過自身經驗，教導學員如何掌握聾人觀眾的視線，以及帶領導覽時需要注意的細節，台下學員專注聆聽。
-
-台灣文學館是文化部指定的聽障示範場館，早在2015年就推出聾導覽服務。為了培養更多在地聾人導覽人才，從2023年開始舉辦聾導覽培訓課程，至今已舉辦三次。
-
-台灣文學館長陳瑩芳就說「台灣手語其實也是一個視覺性的語言，而且是聾人的母語，如果能讓聾人用自己的一個主體性來跟聾人團體去介紹台灣文學的話，其實是更直接而且是有效的溝通。」
-
-「聽人比較重視年份、人物是誰，想在導覽中獲得很多知識，這是他們喜歡的，但聾導覽，聾人他們喜歡聽故事，以前發生過什麼事，以及跟我現在生活有什麼關聯？對這個會比較好奇。」吳家瑜認為，聾導覽的特色不只是使用手語，更重要的是透過聾人的視角，將文學知識與生活經驗連結，讓導覽內容更貼近聾人觀眾。
-
-聾人學員湯杏芬分享心得「最重要的是自己的知識量要夠，要把生活經驗跟導覽內容融合。」
-
-這次培訓不只招收聾人學員，也邀請手語翻譯員共同參與。由於未來導覽對象除了聾人，也包括聽人，因此雙方必須事先熟悉導覽內容，培養合作默契。手語翻譯員也會事先與聾導覽確認內容、共同討論，希望讓不同語言的觀眾，都能完整接收到導覽資訊。
-
-「導覽就是我覺得有一些可能是事實或者是館方希望能夠傳遞的主題跟內容是絕對不能出錯，那如果我的夥伴如果不小心出錯，我會幫他稍微修正一下。」聽人學員吳嘉珍也提供自己的做法。
-
-台灣文學館表示，目前聾導覽人力仍然不足，希望培養更多在地聾人導覽員。未來通過考核的學員，將有機會用自己的母語介紹台灣文學，讓聾人也能成為文化的傳遞者，進一步拉近聾人與藝文的距離。
-
-> 原文出處：[藝文場館提供手語導覽 聾人以母語介紹台灣文學 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839400)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 藝文場館推全人共融 國美館深耕10餘年 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-近年來，藝文平權受到重視，不少場館推出手語導覽、拍攝導覽影片，劇團演出開始思考與聾人合作的可能、提供情境字幕，然而什麼樣的方式，是聽障者真的需要的？他們與藝文的距離有多遠？今天起一連五天，公視手語新聞新推出專題報導，和您一起來探討。首先來看到，成為人人都能親近的全人友善共融場館，是近年來藝術與文化場館都非常關心的議題。國立臺灣美術館，從硬體設備到軟體配套，持續實踐並調整修正。而這十多年來，他們有什麼樣的行動與反思？帶您一起來看看。
-
-真正歡迎所有人的藝文場館，應該是什麼樣子呢？ 為了實踐全人文化近用、打造所有人都能親近的場館，國美館透過教育推廣活動向上教育：[[畫面提供:國立臺灣美術館]]讓藝術家知道聾人、聽障者、以及各種需求觀眾的存在；透過教育訓練向下扎根：讓志工和展品們一起接住所有帶著不同需求前來的觀眾。
-
-「我希望每一天都有準備好的人，可以迎接我們（不同需求）的散客，因為再怎麼常態性辦理的共融共學的專案活動，它都是定時限額的。我固定在禮拜四、我固定小班制，雖然我延長它、我常態化它、我讓它的KPI可以比較高。到底那是誰的常態？我以為國美館做到常態，因為我讓它常態（每週四）發生。可是不是，真正的常態不只是這樣。」國美館教育推廣組副研究員吳麗娟與國美館共同走過十多年的共融之路，提出深刻省思。
-
-定期或固定頻率提供聽障、視障、心智障礙相關導覽活動，館方自認為已是「常態舉辦」，然而為了確保活動品質，服務的量能受到限制，有特殊需求的人只有在館方舉辦特定導覽活動的時間能夠親近場館，是場館決定身心障礙者什麼時間能夠親近場館，所謂的常態，也只是「館方的常態」。
-
-「所以共學共融的另外一個層次是，我們的服務對象跟美術館的其他的散客，他同樣在一個學習的空間裡面，學習平權這件事、學習文化近用這件事。」吳麗娟從一路以來辦理共學共融活動的經驗出發，提出藝文場館作為公共空間，不只是要讓所有人都進得來，每個觀眾也都是共構這個場域的一部分。
-
-身心障礙者的常態，應該是能夠自己決定何時要親近場館，且任何時候都能取得資源。
-
-而藝文場館裡，真正恆常存在的，是展品和志工。
-
-為了做到真正的常態，國美館試著強化硬體，如製作觸摸輔具、設計口述影像與手語導覽影片；同時根據導覽經驗規劃長期志工培訓。希望讓帶著任何需求的人、在任何時刻，都能在場館中暢行無阻，自由平等地去沉浸、感受藝文氛圍。
-
-> 原文出處：[藝文場館推全人共融 國美館深耕10餘年 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839399)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 你看電影、我聽電影 視障者的追劇路【獨立特派員】 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-「你告訴視障者有一道金光有何意義？反正他永遠看不到金光。」然而，有一群人的眼光穿越眼前的限制，將自己化作那道金光，成為視障者的眼睛。這道光就是「口述影像」，將影像資訊轉換成文字，讓視障者擁有追劇的娛樂。明眼人「看」電影，視障者「聽」電影，大家一起同坐在電影院裡享受影視聽作品，沒有任何差別。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304424%2Fphoto.jpg&q=75)
-
-口述影像是把畫面轉換成文字的一種文體，在影視作品沒有對話的自然停頓處，口述視覺資訊，包括場景、服裝、肢體語言等，協助視障者理解劇情。若在電影院看電影，視障者需要戴上連接接收器的耳機。
-
-參與製作口述影像的撰稿員王立柔特別強調，視障者戴上耳機與接收器，就可以跟明眼朋友一起享受視聽娛樂，互不干擾。明眼人也可以戴耳機，用另一種方式欣賞影視聽作品，「口述影像不是小眾服務，所有人都可以使用」。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304425%2Fphoto.jpg&q=75)
-
-雖然口述影像服務能讓視障者擁有追劇娛樂，但卻有「時差」。因為台灣直到2022年出品的電影《罪後真相》，才在首輪院線片搭配口述影像服務。
-
-由於電影首輪放映期間口述影像場次較少、廣告資訊倉促，因此推動文化平權的自由人協會，在放映執照即將到期的10月，花錢包場讓視障朋友欣賞，政府補助約一成。
-
-今年高雄電影節也有放映口述影像電影，包括2025年上映的電影《我家的事》，以及國家影視聽中心特別修復製作1995年出品的電影《熱帶魚》。但這些都是作品上映幾年後才製作口述影像版本。
-
-「都沒辦法及時性跟大家同樂在當下流行的東西，」視障者小辜帶著導盲犬走進高雄電影節的電影院，很滿意《熱帶魚》的口述影像服務。然而，搭配口述影像的影視作品相當稀有，因此多年來對追劇一事「看得比較淡」。
-
-因為視網膜病變而失去視力的魏先生表示，通常是「聽」影視作品，想了解細節或有不懂的地方會詢問太太，但卻干擾太太觀影。有了口述影像服務，戴上耳機就可欣賞電影，不必打擾他人。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304426%2Fphoto.jpg&q=75)
-
-口述影像不是純文字敘述。從事口述影像工作長達24年的趙又慈，是台灣最資深的口述影像訊息設計師，他解釋，「口述影像要跟作品的影、音元素完全融合在一起，配合故事節奏、張力及美學，」否則會形成干擾，讓人聽不下去，或者不了解該創作者的創作特色。
-
-目前市面上的口述影像製作流程，若是簡易版，就是由撰稿人看完電影後，寫口述稿子，再由配音員配音，最後將配音剪入電影製作完成播映。有時甚至一個人就包辦所有的流程。
-
-另一種製作流程，會多一個有視障者加入審聽的步驟。
-
-全球身心障礙運動的核心價值是Nothing about us without us，沒有我們就不要替我們做決定，所以口述影像服務納入視障者參與審聽的環節。
-
-趙又慈特別開放一場審聽，讓記者一窺專業乾坤。這場審聽的電影是1972年上映的《回來安平港》，女主角由知名歌仔戲演員楊麗花一人分飾兩角，由國家影視聽中心委託製作口述影像版。
-
-審聽過程中，會有一位撰稿員、編審、資深編審或稱設計師，以及先天視障與後天視障各一名審聽員。
-
-從事口述影像撰稿員約兩年的王立柔解釋，自己的任務是將影像畫面寫成文字，在審聽中一邊念稿一邊放電影，任何人有問題隨時暫停討論及修稿，這個過程「讓我很直接了解視障者的需求是什麼，」王立柔說。
-
-編審跟資深編審的重要任務是再次確認口述內容是否符合影像真實，「需要不同觀點跟不同的人看同一部作品，」趙又慈說。
-
-資深編審同時也可稱為設計師、或是訊息設計師，其任務不只是確認口述內容，更重要的是校正整體訊息，包括文字是否通順易懂、是否符合電影美學、插入口述的節奏、訊息取捨會否影響視障者理解劇情等。
-
-另一組由視障者組成的審聽員。2024年才全盲的審聽員聶莉欣表示，審聽過程中，會著重是否聽得懂、是否文句通順、是否有想知道卻沒聽到的內容，「是一個掃盲的過程」。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304427%2Fphoto.jpg&q=75)
-
-「大家都覺得我能看就能說，其實不能」，趙又慈培訓過許多撰稿員，所有人一開始碰到的困難是「第一，到底要說什麼，第二，詞窮」。
-
-一張圖片勝過千言萬語，但是影視聽作品的對話空檔秒數有限，無法包山包海什麼都講，該口述哪些資訊高度仰賴撰稿員對該作品的理解程度，包括劇情、導演特色、題材專業等。例如趙又慈表示，自己無法寫運動題材的口述稿，因為了解有限。
-
-「其實在過往我們從來沒有受過一種訓練是，如何把看到的畫面用清楚的、而且是人家一聽就懂的，又有邏輯的語言說出來，」王立柔在寫稿過程中，深刻經歷「完全違反明眼人生活經驗」的詞窮之苦。
-
-趙又慈舉例，當你想跟朋友分享自己逛了一座相當美麗的花園，多數人會直接亮出手機的照片，「因為你會發現語言不太容易描述」。尤其遇到動作片，搏鬥等拳腳功夫的畫面更難敘述。
-
-當撰稿員克服詞窮及訊息選擇後，就會碰到「如何不帶自己感覺的口述內容」。趙又慈舉例，當我們說他的男朋友很帥、很讓人心動，「帥」、「心動」是一種自我判斷後的感覺，有人可能不覺得帥，所以「視障者常說你不要把你的感覺當成我的感覺告訴我」。比較恰當的口述內容是「他的男朋友長得濃眉大眼、鼻梁高挺」等描述長相的客觀事實。
-
-趙又慈強調，口述影像「是一種訊息補充的服務，不是創作」。因此，口述影像會避免小說式描述，畢竟「我們不太確定他講的是不是真的，」自由人協會理事長楊聖弘表示，口述內容符合影像真實相當重要的。
-
-楊聖弘是先天盲，與趙又慈一起耕耘口述影像服務多年。他認為，好的口述影像是「透過客觀描述，豐富視障者的視覺資料庫，讓他自行判斷這個情境該怎麼詮釋」。
-
-當視障者透過口述影像服務不斷累積視覺資料庫後，就能孰悉明眼人世界的視覺語言，甚至可能產生新的工作機會。趙又慈觀察，許多視障者想拍影片宣傳自己的訴求，但是他們不太懂明眼人說的視覺詞彙，例如特寫、蒙太奇等，「需要賦能他，讓視障者有基本的視覺素養」。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304428%2Fphoto.jpg&q=75)
-
-最後一個困擾是，如何不說破劇情，拿捏得恰到好處。電影導演潘客印的作品《我家的事》2025年放映結束後，又製作口述影像版，重新在今年高雄電影節跟觀眾見面。
-
-潘客印在大學時期，看到學校有間研究室的門口寫著「口述影像」四字，因而產生好奇，但直到畢業後開始從事影像工作才了解這項服務。後來籌備《我家的事》時，看到文化部有口述影像補助，「身為創作者，希望我們說的故事能被更多人感受到、理解到，所以那時候就決定製作口述影像版本」。
-
-製作後，潘客印發現，口述影像版會比一般電影版的感受來得更直接明確，「有些角色的潛台詞、內心戲，甚至天空的顏色，這些本來帶有創作者強烈主觀觀點的影像，或多或少都透過文字精準地口述出來，但同時我會有意識地把要給觀眾自行詮釋的空間讓出來」。
-
-就因為製作過程如此複雜，審聽當天，四小時才審完電影一小時的內容，相當耗時耗力。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304429%2Fphoto.jpg&q=75)
-
-「你告訴視障者有一道金光有何意義？反正他永遠看不到金光。」趙又慈分享，部分人士認為反正都看不見，講這麼多意義不大。這種想法導致政策制定、資源分配、科學研究、人才培養上有諸多障礙。
-
-趙又慈在口述影像領域的啟蒙老師是已故的淡江大學大眾傳播學系榮譽教授趙雅麗，1997年開始投入口述影像研究，是台灣該領域的先驅學者。「台灣其實是全球最早做系統性口述影像研究的國家，而且做的是基礎研究，」趙又慈說。
-
-人類社會約有七至八成由視覺訊息組成，但翻開視障者教科書，常會看到「圖省略」三個字，顯示明眼人根本不認為視障者需要視覺素養。因此，趙雅麗教授的口述研究常常「像學術乞丐一樣去要錢，」趙又慈回顧過往說。
-
-聶莉欣失明前很喜歡動畫，自己也會電繪畫圖，「有一些視覺訊息是我自己很希望失明後也不忘記的」，例如美學、分鏡等。看不見不等於沒需要，「視障者跟明眼人一樣，對我們身處的世界充滿好奇，也想要向視覺的世界靠近，」趙又慈說。
-
-台灣有5.4萬名視障者，占總體人口只有0.23%，以市場供需法則來看
-
-視障者永遠是少數，但少數需求就該被忽視嗎？進一步攤開統計數據(圖6)，只有13%屬於先天視力障礙，其餘都是後天造成，包括疾病、意外及職業傷害等，這代表每個人都有可能成為視障者。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304430%2Fphoto.jpg&q=75)
-
-許多國家的法律已要求影視聽作品要製作口述影像版，提供視障者無障礙的生活(圖6)。以美國來說，在黃金時段跟其它時段，每三個月必須累積87.5小時的口述影像節目。英國則規範電視台至少必須有10%的節目提供口述影像。歐盟也規定在歐盟境內製作、發行或串流播放的影視聽作品必須有口述影像服務，由歐盟成員國自行訂立時數或比例，違法最高可罰一百萬歐元。
-
-今年立法院一月，修改《身心障礙者權益保障法》第52條，新增政府如果有補助影視聽著作，必須明訂製作口述影像的比例，並定期檢討，但是目前只通過委員會初審。
-
-視障者魏先生表示，對法案樂觀其成，但他更在的是「如何鼓勵廠商做出品質好的口述內容，對我們有需要使用到的人來說才是重要的」。民間團體提出的修法版本也希望納入製作品質的檢核標準，但立院初審沒有採納。
-
-目前政府補助視視聽作品製作口述影像的金額，從20萬元到150萬元不等。楊聖弘表示，根據他多年與文化部的互動接觸，有些長官重視身心障礙者的文化權益，「但我都跟他們說，你們如果離開位置，不知道相關政策是否會執行下去」。沒有法源支撐，就只能靠人治，下一餐不知在哪裡，就不會有人才願意長期投入，品質也難顧及。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304431%2Fphoto.jpg&q=75)
-
-除了口述影像，電影院的無障礙設計也需要考量身心障礙者。像是導盲犬只能被「塞」在座椅下方，空間相當受限。電影院的階梯設計也不利視障者，沒有導盲犬或明眼人引導很容易跌倒。
-
-口述影像提供的不只是視覺資訊，也是豐富視障者的娛樂生活，更開啟認識世界的另一扇窗。即便口述影像領域在台灣的發展仍在未知中前行，但還是有一群人默默堅持。「未來如果有一天我看不見了，我也希望別人用同樣的標準服務我，」趙又慈說。
-
-> 原文出處：[你看電影、我聽電影 視障者的追劇路【獨立特派員】 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839398)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 無視川普降息呼籲 美國聯準會再升息1碼 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-美國聯準會9日召開今（2026）年最後一次日利率決策會議，不顧總統川普（Donald Trump）連日來公開呼籲降息，聯準會主席華許（Kevin Warsh）帶領決策官員，一致投票通過升息1碼，將基準利率調升到4.00%到4.25%區間，這也是聯準會短短3個月內第2度升息。此外，聯準會最新利率點陣圖明顯轉鷹，暗示2027年底前可能還會再升息2碼。
-
-聯準會發布的最新決策聲明指出，聯邦公開市場委員會12名成員一致同意升息1碼，也就是0.25個百分點，將聯邦基金利率目標區間上調至4.00%到4.25%。這是繼9月中旬之後，聯準會3個月內第2度升息，展現壓制通膨重回2%目標的決心。
-
-美國聯準會主席華許指出，「經濟活動正強勁擴張，惟受地緣政治局勢發展等因素影響，不確定性依然偏高。儘管如此，國內消費展現韌性，生產力成長強勁，資本投資也維持穩健，就業成長與勞動力擴增幅度相當，失業率亦無顯著變動，然而通膨水準依然偏高。」
-
-值得注意的是，這項升息決定完全無視美國總統川普近期不斷施壓要求降息的喊話；川普日前出席公開活動時也對可能升息表達不滿。
-
-記者提問，「總統先生，如果聯準會升息，您會如何回應？」川普回應，「我會很不高興。」
-
-聯準會一如預期升息，而且最新公布的利率點陣圖，也明顯轉趨鷹派，暗示到2027年底前，可能還有2碼的升息空間；不過由於華爾街早已提前消化這項預期，美股3大指數9日收盤幾乎持平，分析師認為未來變數仍多，不必過度解讀利率點陣圖。
-
-投顧公司執行長滕格勒認為，「我認為利率點陣圖並非可靠的參考指標，對於未來升息路徑的預測，市場的反應顯得相當冷淡，畢竟從現在到那個時候還會經歷多次變數。」
-
-聯準會主席華許強調，目前通膨水準確實過高，必須採取行動，但並未惡化；在通膨壓力與白宮政治施壓的雙重夾擊下，聯準會明年的貨幣政策走向，將持續牽動全球金融市場神經。
-
-> 原文出處：[無視川普降息呼籲 美國聯準會再升息1碼 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839397)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 超級聖嬰現象放大對流系統 強烈風暴襲擊巴拉圭釀11死 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-受超級聖嬰現象影響，台灣在南美洲的唯一友邦巴拉圭，遭遇該國近40年來最致命的強烈對流風暴，當地時間8日深夜，時速破百公里的強陣風重創首都亞松森，已造成至少11人死亡、首都圈80%地區大停電。巴拉圭總統緊急取消出訪梵蒂岡，宣布全國7個行政區進入為期30天的緊急狀態。
-
-巴拉圭首都亞松森，9日在經過一夜的強風吹襲後滿目瘡痍，房屋倒塌，路樹也連根拔起，壓垮電線桿跟路邊車輛，居民回想起強風來襲時，當下只有1分鐘能逃命。
-
-巴拉圭民眾諾瑪說道，「我們只花了1分鐘就逃出來，否則我們根本就出不來了。」
-
-巴拉圭店家瑪莉亞說：「這些年來，我們從沒經歷過這麼強烈的自然現象，我們需要幫助，真的很需要幫助。」
-
-史上最強聖嬰現象發威，巴拉圭氣象局指出，這場強烈對流風暴，是巴拉圭1988年後，破壞力最強的風災，時速高達140公里的強風，從當地時間8日晚間10時左右，開始吹襲首都亞松森等地，短短半小時就造成嚴重災情。
-
-大亞松森地區80%面積斷電，多達80萬人沒水可用，11月才上任的總統緊急取消原定訪問梵蒂岡的行程，並宣布亞松森及中央省等7個行政區進入為期30天的緊急狀態。
-
-巴拉圭總統阿里亞納（Pedro Alliana）說道，「我們對罹難者深表哀悼，並對數以千計巴拉圭家庭遭受的嚴重災損，致上深切慰問。」
-
-南美洲每年的11跟12月原本就會出現季節性雷陣雨，但今（2026）年的超級聖嬰現象就像一台放大器，把原本普通的對流系統升級成時速破百公里的風暴。
-
-巴拉圭氣象局災後坦承，該國缺乏先進的氣象雷達與觀測工具，導致事前無法精準預測這波對流系統會產生如此毀滅性的強風。
-
-巴拉圭軍警跟全體消防人員已全面投入善後工作，評估大約還需要48小時才能恢復90%的供電。氣象局也警告，受聖嬰現象影響，到本週結束前，可能還會有強度相當，甚至更劇烈對流跟豪雨襲擊。
-
-> 原文出處：[超級聖嬰現象放大對流系統 強烈風暴襲擊巴拉圭釀11死 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839392)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 氣候異常日本糧食自給率創新低 山形縣培育耐熱新稻種 ｜ 公視新聞 PNN
-
-*2026-12-10*
-
-日本農林水產省最新統計，日本的糧食自給率在去（2025）年跌到37%，創下史上新低紀錄，其中一大原因也跟氣候異常脫不了關係。在東北山形縣的改良場，就研發出可以耐高溫，而且收穫量大的新稻米品種。還有不少業者獨自開發新技術，將稻米進行加工再製，希望藉此擴大稻米的需求，穩定產量。
-
-研究人員拿著稻穗，把花粉撒在另一株稻子上，試著進行品種改良，近年來在全球暖化下，除了味道品質，「耐熱」也成為新品種追求的條件。
-
-公視國際記者施勗皓報導，「在全球暖化、氣候變遷的影響之下，山形縣這一處實驗場研究人員不斷透過研發，改良出新的稻米品種，讓這些稻米能夠更耐熱，或是更適應環境的變遷。」
-
-以這處改良場所在的山形縣鶴岡市為例，近40年來平均溫度升高了1.72℃，2023年受到極端高溫影響，山形縣一等米的比例，就從前一年9成5跌到只剩4成多。
-
-山形縣水田農業研究所長中場理惠子指出，「近年來山形縣很常有極度高溫的天氣，出現稻米品質低落問題，因此我們正努力打造讓稻穗耐高溫的品種。Yukimanten是味道良好、收穫量也高，而且耐高溫的品種，現在是山形縣的新品種。」
-
-氣候變遷加上農業人口高齡化、進口產品增加、國產米價暴漲，都使得日本糧食自給率逐年下滑，在2025年度跌到37%，創下史上新低，成為潛在的國安危機，日本政府目標在2030年度提升到45%。
-
-為了擴大稻米的市場需求，有米糠油業者發展出各種附加產品，甚至把生產中的剩餘物質，再製成肥料回歸稻田。
-
-三和油脂營業部宮下純平提及，「從稻田中生長出的米，榨成油之後產生的米糠再回歸到田裡，把大自然的東西再還給大自然。」
-
-另外還有學者研發獨家技術，不加任何一滴水，就能瞬間讓生米轉變為好消化的「糊化米粉」，進行各種應用。
-
-Alphatech董事福井勝表示，「從糧食安全保障的觀點來看，日本政府非常努力要擴大稻米的需求，我們也配合這個方向，創造更多米粉的利用機會。」
-
-在全球局勢多變的情況下，提高糧食自給率成為安全保障的一環，面對波動的市場機制，如何穩定並提升稻米的供給需求是一大關鍵。
-
-> 原文出處：[氣候異常日本糧食自給率創新低 山形縣培育耐熱新稻種 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839382)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 巴布亞假訊息引發暴動釀64死 當局出動軍機撤離萬人 ｜ 公視新聞 PNN
-
-*2026-12-09*
-
-印尼東部偏遠的巴布亞，上週發生十多年來最嚴重的暴動。導火線是蘇拉威西島舉行巴布亞宣布獨立65週年紀念活動時，社群媒體傳出有18人在衝突中罹難，這起謠言在巴布亞引發眾怒，多處城市遭到縱火與攻擊，總計釀成64人死亡。當局緊急出動軍機，撤離上萬居民，而警方已經逮捕疑似散布假訊息的8名涉案人員。
-
-走出機艙忍不住拭淚，在巴布亞住了13年的歐斯尼亞提，帶著家人逃離動亂，8日終於平安飛抵巴東老家，想起暴動情景，她仍心有餘悸。
-
-撤離民眾歐斯尼亞提表示，「當時氣氛極其緊張，到處都是煙霧，從雜貨店到我們周遭，感覺就像下雨了，但那不是雨，而是火，當時的情景簡直難以想像。」
-
-事件起因是，12月1日巴布亞宣布獨立65週年當日，蘇拉威西島甘達里有大學生舉行紀念活動，過程中與警方和其他民眾爆發衝突；後來一處大學生宿舍被投擲汽油彈，造成1死多傷。但警方指出，隨後社群媒體傳出有18名巴布亞人因此喪命的不實訊息，引發各地民眾群情激憤上街示威，其中在巴布亞有暴徒縱火焚燒商店、民宅及車輛，連救護車也不放過，還有無辜民眾遭到攻擊。
-
-中巴布亞省警察局長隆蒂尼指出，「我們呼籲全體民眾不要以暴力、縱火、破壞或襲擊同胞等行為，來表達悲傷和失望。我們絕不能讓一場悲劇，引發更多悲劇。」
-
-連續幾日的暴動在巴布亞釀成60多人死亡，其中中部高地瓦梅納鎮死傷最嚴重，至少有38人喪命。但是，不滿大學生遇害的抗議民眾持續走上街頭，要求解放巴布亞，並追究警方責任。
-
-東爪哇抗議民眾溫達說明，「我們今日的訴求是，為受害者伸張正義。此外甘達里市警局必須承擔責任，涉事警員必須被撤職。」
-
-巴布亞位於新幾內亞島西部，又稱為西巴布亞，當地原住民早在1961年12月1日宣布脫離荷蘭統治而獨立，但遭到印尼政府反對並出兵接管，隨後曾一度由聯合國短暫託管，最終在1969年經過公投，正式納入印尼版圖。此後巴布亞爭取獨立的衝突不斷，上週爆發十多年來最嚴重的暴動後，印尼軍方派出軍機，協助1萬1000人撤離到印尼其他城市。印尼警方目前已經逮捕8人，認為他們涉嫌「散布假訊息」，人權團體則呼籲獨立調查。
-
-> 原文出處：[巴布亞假訊息引發暴動釀64死 當局出動軍機撤離萬人 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839371)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

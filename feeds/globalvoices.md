@@ -3158,7 +3158,7 @@ Humberto Cuc 補充說，雖然大家已經不再將長老們視為山丘與河�
 
 Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動手的人不但不讓她回家，還說要在 5 月 18 日開會、打算將她逐出這個地方。這名精神導師已向公部門提出投訴。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.prensacomunitaria.org%2Fwp-content%2Fuploads%2F2022%2F05%2Fphoto_2022-05-17_16-25-39.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.prensacomunitaria.org%2Fwp-content%2Fuploads%2F2022%2F05%2Fphoto_2022-05-17_16-25-39.jpg&q=1)
 
 原民律師事務所 的律師 Juan Castro 評論道，政府對於情節重大的類似案件，多數都是輕輕放過；他還說，所謂的「巫術犯罪」這種事情並不存在。
 
@@ -4908,7 +4908,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 *2021-05-03*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=1)
 
 以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
 

@@ -44,7 +44,7 @@
 
 * [音频站](https://news.un.org/zh/audio-hub "音频站") * [订阅](https://news.un.org/zh/content/un-newsletter-subscribe "订阅")
 
-[Video 3](blob:https://news.un.org/a50b548f-85af-4c37-bcfe-453c0335b1b1)
+[Video 3](blob:https://news.un.org/9ba1231f-ff4f-4401-b1f7-22a493b8b71a)
 
 Play
 
@@ -86,7 +86,7 @@ Play video
 
 纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！
 
-[Video 4](blob:https://news.un.org/82cbc20e-96ef-4232-ade7-fc3405f0e89e)
+[Video 4](blob:https://news.un.org/855e9f74-02d4-445e-bddf-70acb8e1b657)
 
 Play
 
@@ -160,7 +160,7 @@ Copy debug info
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -174,7 +174,7 @@ Copy debug info
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -188,9 +188,9 @@ Copy debug info
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143341 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143341 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 搜索
 
@@ -200,13 +200,13 @@ Copy debug info
 
 © 国际移民组织/布拉克·切尔奇 国际移民组织总干事艾米·波普（左）向哈西娜·哈尔比赫颁发首届国际移民组织十字路口奖，以表彰她为打击人口贩运做出的杰出贡献。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143341&title=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&url=https://news.un.org/zh/story/2026/12/1143341 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143341 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&body=https://news.un.org/zh/story/2026/12/1143341 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143341&title=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&url=https://news.un.org/zh/story/2026/12/1143341 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143341 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&body=https://news.un.org/zh/story/2026/12/1143341 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143341)
 
 2026年12月10日 移民与难民
 
-印度打击人口贩运先驱哈西娜·卡尔比赫荣获 国际移民组织 首届“十字路口”奖。三十多年来，她通过推动政府、执法部门和民间社会合作，帮助南亚和东南亚地区约7.4万名人口贩运和剥削幸存者重建生活。
+印度打击人口贩运先驱哈西娜·卡尔比赫荣获[国际移民组织](https://www.iom.int/ "(opens in a new window)")首届“十字路口”奖。三十多年来，她通过推动政府、执法部门和民间社会合作，帮助南亚和东南亚地区约7.4万名人口贩运和剥削幸存者重建生活。
 
 卡尔比赫是“驱动力非政府组织网络”的创始人。她从全球179份提名中脱颖而出，获奖原因是她在预防人口贩运、保护幸存者和帮助弱势群体建立安全生计方面所作的努力。
 
@@ -234,7 +234,7 @@ Copy debug info
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
+下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
 
 * 国际移民组织
 
@@ -242,33 +242,35 @@ Copy debug info
 
 移民与难民
 
-国际移民组织 总干事艾米·波普（Amy Pope）周一警告，随着人工智能和社交媒体加速传播有关移民的虚假信息，公众的焦虑与不安正在演变为猜疑，移民也越来越容易成为攻击和排斥的对象。这不仅加剧了社会分歧，也使各国政府更难赢得公众信任、开展移民治理合作。
+[国际移民组织](https://www.iom.int/ "(opens in a new window)")总干事艾米·波普（Amy Pope）周一警告，随着人工智能和社交媒体加速传播有关移民的虚假信息，公众的焦虑与不安正在演变为猜疑，移民也越来越容易成为攻击和排斥的对象。这不仅加剧了社会分歧，也使各国政府更难赢得公众信任、开展移民治理合作。
 
 2026年10月7日
 
 移民与难民
 
-联合国最新数据显示，去年沿混合移民路线抵达欧洲的3万1100名儿童中，超过2万人在没有父母或监护人陪伴的情况下抵达。 国际移民组织 总干事波普敦促欧洲国家与沿线国家加强合作，以保护独自出行的儿童，并打击那些将儿童作为猎物的偷渡和犯罪网络。
+联合国最新数据显示，去年沿混合移民路线抵达欧洲的3万1100名儿童中，超过2万人在没有父母或监护人陪伴的情况下抵达。[国际移民组织](https://www.iom.int/ "(opens in a new window)")总干事波普敦促欧洲国家与沿线国家加强合作，以保护独自出行的儿童，并打击那些将儿童作为猎物的偷渡和犯罪网络。
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143341&title=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&url=https://news.un.org/zh/story/2026/12/1143341 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143341 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&body=https://news.un.org/zh/story/2026/12/1143341 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143341&title=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&url=https://news.un.org/zh/story/2026/12/1143341 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143341 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&body=https://news.un.org/zh/story/2026/12/1143341 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143341)
+
+Back to top
 
 > 原文出處：[印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖](https://news.un.org/zh/story/2026/12/1143341)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -808,7 +810,7 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -822,7 +824,7 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -836,9 +838,9 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143336 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143336 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 搜索
 
@@ -848,15 +850,15 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 ©UNODC 缅甸南掸邦的鸦片罂粟田，一些罂粟球茎已被划伤。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143336&title=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&url=https://news.un.org/zh/story/2026/12/1143336 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143336 "Share this via 打印")[电子邮件](mailto:?subject=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&body=https://news.un.org/zh/story/2026/12/1143336 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143336&title=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&url=https://news.un.org/zh/story/2026/12/1143336 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143336 "Share this via 打印")[电子邮件](mailto:?subject=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&body=https://news.un.org/zh/story/2026/12/1143336 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143336)
 
 2026年12月10日 法律与预防犯罪
 
-[联合国毒品和犯罪问题办公室](https://www.unodc.org/ "(opens in a new window)")最新发布的鸦片调查报告指出，尽管武装冲突影响了农民的生产活动，缅甸罂粟种植面积仍达到21年来的最高水平，而鸦片产量基本保持稳定。
+联合国毒品和犯罪问题办公室 最新发布的鸦片调查报告指出，尽管武装冲突影响了农民的生产活动，缅甸罂粟种植面积仍达到21年来的最高水平，而鸦片产量基本保持稳定。
 
-这份题为[《2026年缅甸鸦片调查：种植、产量及影响》](https://www.unodc.org/unodc/en/press/releases/2026/December/myanmar-opium-poppy-cultivation-reaches-new-high-as-production-holds-steady.html "(opens in a new window)")的报告分析了缅甸军方接管政权以来第五个种植季的数据。
+这份题为 《2026年缅甸鸦片调查：种植、产量及影响》 的报告分析了缅甸军方接管政权以来第五个种植季的数据。
 
 报告显示，与2025年相比，缅甸罂粟种植面积增加9%，从约5.31万公顷增至5.81万公顷，延续了自2021年以来的上升趋势，达到2003年以来的最高水平。
 
@@ -894,7 +896,7 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
+下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 缅甸 * 毒品与犯罪 * 联合国毒品与犯罪问题办公室
 
@@ -902,35 +904,33 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 法律与预防犯罪
 
-[联合国毒品和犯罪问题办公室](https://www.unodc.org/ "(opens in a new window)")在其最新发布的[《2025年缅甸鸦片调查：种植、生产与影响》](https://www.unodc.org/roseap/uploads/documents/Publications/2025/Myanmar_Opium_survey_2025_web.pdf "(opens in a new window)")报告中指出，缅甸罂粟种植面积已达到过去十年来的最高峰，对该国而言正处于关键节点。
+联合国毒品和犯罪问题办公室 在其最新发布的 《2025年缅甸鸦片调查：种植、生产与影响》 报告中指出，缅甸罂粟种植面积已达到过去十年来的最高峰，对该国而言正处于关键节点。
 
 2024年12月12日
 
 法律与预防犯罪
 
-[联合国毒品和犯罪问题办公室](https://www.unodc.org/ "(opens in a new window)")周四发布的最新报告显示，缅甸的鸦片种植面积在连续三年增长后仍然居高不下，目前仍是鸦片和海洛因的主要来源国。
+联合国毒品和犯罪问题办公室 周四发布的最新报告显示，缅甸的鸦片种植面积在连续三年增长后仍然居高不下，目前仍是鸦片和海洛因的主要来源国。
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143336&title=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&url=https://news.un.org/zh/story/2026/12/1143336 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143336 "Share this via 打印")[电子邮件](mailto:?subject=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&body=https://news.un.org/zh/story/2026/12/1143336 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143336&title=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&url=https://news.un.org/zh/story/2026/12/1143336 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143336 "Share this via 打印")[电子邮件](mailto:?subject=%E7%BC%85%E7%94%B8%E7%BD%82%E7%B2%9F%E7%A7%8D%E6%A4%8D%E9%9D%A2%E7%A7%AF%E5%88%9B21%E5%B9%B4%E6%9D%A5%E6%96%B0%E9%AB%98&body=https://news.un.org/zh/story/2026/12/1143336 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143336)
-
-Back to top
 
 > 原文出處：[缅甸罂粟种植面积创21年来新高](https://news.un.org/zh/story/2026/12/1143336)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -1024,7 +1024,7 @@ Back to top
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -1038,7 +1038,7 @@ Back to top
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -1052,9 +1052,9 @@ Back to top
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143334 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143334 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 搜索
 
@@ -1064,13 +1064,13 @@ Back to top
 
 世界卫生组织/Atul Loke/Panos Pictures 印度：深入恰蒂斯加尔偏远地区，为疟疾高危人群提供援助
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143334&title=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&url=https://news.un.org/zh/story/2026/12/1143334 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143334 "Share this via 打印")[电子邮件](mailto:?subject=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&body=https://news.un.org/zh/story/2026/12/1143334 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143334&title=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&url=https://news.un.org/zh/story/2026/12/1143334 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143334 "Share this via 打印")[电子邮件](mailto:?subject=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&body=https://news.un.org/zh/story/2026/12/1143334 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143334)
 
 2026年12月9日 健康及卫生
 
-[世界卫生组织](https://www.who.int/zh "(opens in a new window)")周三发布的[《2026年世界疟疾报告》](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows "(opens in a new window)")指出，尽管全球疟疾防治工作已挽救大量生命，但冲突、极端天气、生物威胁以及持续存在的资金缺口正威胁着已有成果，全球疟疾防治进展放缓。
+世界卫生组织 周三发布的 《2026年世界疟疾报告》 指出，尽管全球疟疾防治工作已挽救大量生命，但冲突、极端天气、生物威胁以及持续存在的资金缺口正威胁着已有成果，全球疟疾防治进展放缓。
 
 自2000年以来，疟疾防控工作已帮助避免约25亿例病例和1500万人死亡。2025年，全球估计发生2.87亿例疟疾病例，造成63.4万人死亡。其中，5岁以下儿童死亡人数估计达46.4万人，占疟疾死亡总人数的73%。
 
@@ -1096,7 +1096,7 @@ Back to top
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
+下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 疟疾 * 世界卫生组织
 
@@ -1104,35 +1104,33 @@ Back to top
 
 健康及卫生
 
-[世界卫生组织](https://www.who.int/zh "(opens in a new window)")周五表示，最新证据表明，疟疾疫苗接种正在显著降低非洲儿童死亡率，且随着接种覆盖面扩大，其积极影响有望进一步扩大。
+世界卫生组织 周五表示，最新证据表明，疟疾疫苗接种正在显著降低非洲儿童死亡率，且随着接种覆盖面扩大，其积极影响有望进一步扩大。
 
 2026年4月24日
 
 健康及卫生
 
-[世界卫生组织](https://www.who.int/zh "(opens in a new window)")周五宣布在抗击疟疾方面取得了重要进展：首种专门为体重在2至5公斤之间的新生儿及幼龄婴儿开发的疟疾治疗药物，已获得世卫组织的资格预审认证。
+世界卫生组织 周五宣布在抗击疟疾方面取得了重要进展：首种专门为体重在2至5公斤之间的新生儿及幼龄婴儿开发的疟疾治疗药物，已获得世卫组织的资格预审认证。
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143334&title=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&url=https://news.un.org/zh/story/2026/12/1143334 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143334 "Share this via 打印")[电子邮件](mailto:?subject=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&body=https://news.un.org/zh/story/2026/12/1143334 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143334&title=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&url=https://news.un.org/zh/story/2026/12/1143334 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143334 "Share this via 打印")[电子邮件](mailto:?subject=%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%85%A8%E7%90%83%E7%96%9F%E7%96%BE%E9%98%B2%E6%B2%BB%E8%BF%9B%E5%B1%95%E6%94%BE%E7%BC%93%EF%BC%8C%E7%96%BE%E7%97%85%E6%BC%94%E5%8F%98%E5%B8%A6%E6%9D%A5%E6%96%B0%E6%8C%91%E6%88%98&body=https://news.un.org/zh/story/2026/12/1143334 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143334)
-
-Back to top
 
 > 原文出處：[世卫组织报告：全球疟疾防治进展放缓，疾病演变带来新挑战](https://news.un.org/zh/story/2026/12/1143334)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -1268,7 +1266,7 @@ Back to top
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -1282,7 +1280,7 @@ Back to top
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -1296,9 +1294,9 @@ Back to top
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143331 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143331 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 搜索
 
@@ -1308,7 +1306,7 @@ Back to top
 
 联合国图片/Loey Felipe 安全理事会关于刚果民主共和国局势会议的广角镜头。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143331&title=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&url=https://news.un.org/zh/story/2026/12/1143331 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143331 "Share this via 打印")[电子邮件](mailto:?subject=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&body=https://news.un.org/zh/story/2026/12/1143331 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143331&title=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&url=https://news.un.org/zh/story/2026/12/1143331 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143331 "Share this via 打印")[电子邮件](mailto:?subject=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&body=https://news.un.org/zh/story/2026/12/1143331 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143331)
 
@@ -1348,7 +1346,7 @@ Back to top
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
+下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 刚果民主共和国 * 安理会
 
@@ -1366,25 +1364,23 @@ Back to top
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143331&title=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&url=https://news.un.org/zh/story/2026/12/1143331 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143331 "Share this via 打印")[电子邮件](mailto:?subject=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&body=https://news.un.org/zh/story/2026/12/1143331 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143331&title=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&url=https://news.un.org/zh/story/2026/12/1143331 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143331 "Share this via 打印")[电子邮件](mailto:?subject=%E5%AE%89%E7%90%86%E4%BC%9A%E5%AE%A1%E8%AE%AE%E5%88%9A%E6%9E%9C%EF%BC%88%E9%87%91%EF%BC%89%E5%B1%80%E5%8A%BF%EF%BC%9A%E4%B8%9C%E9%83%A8%E5%86%B2%E7%AA%81%E6%8C%81%E7%BB%AD%EF%BC%8C%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%BA%94%E5%AF%B9%E5%8F%97%E9%98%BB&body=https://news.un.org/zh/story/2026/12/1143331 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143331)
-
-Back to top
 
 > 原文出處：[安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受阻](https://news.un.org/zh/story/2026/12/1143331)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -1610,7 +1606,7 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -1624,7 +1620,7 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -1638,9 +1634,9 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143328 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143328 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 搜索
 
@@ -1650,13 +1646,13 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 联合国难民署/Emily Garthwaite 一个人在图书馆过道里，靠着阳光照射的窗户浏览书籍。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143328&title=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&url=https://news.un.org/zh/story/2026/12/1143328 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143328 "Share this via 打印")[电子邮件](mailto:?subject=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&body=https://news.un.org/zh/story/2026/12/1143328 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143328&title=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&url=https://news.un.org/zh/story/2026/12/1143328 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143328 "Share this via 打印")[电子邮件](mailto:?subject=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&body=https://news.un.org/zh/story/2026/12/1143328 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143328)
 
 2026年12月8日 移民与难民
 
-联合国[难民署](https://www.unhcr.org/cn/ "(opens in a new window)")与全球高校、政府、企业、学生及难民领袖组成的联盟周二在日内瓦启动“志在更高”（Aiming Higher）计划，旨在扩大难民接受高等教育的机会，消除学习障碍，促进经济融入和自力更生。
+联合国 难民署 与全球高校、政府、企业、学生及难民领袖组成的联盟周二在日内瓦启动“志在更高”（Aiming Higher）计划，旨在扩大难民接受高等教育的机会，消除学习障碍，促进经济融入和自力更生。
 
 该计划在联合国难民事务高级专员萨利赫主持的“保护对话”会议期间发布。数据显示，全球仅有十分之一的年轻难民能够接受高等教育，在发展中国家，这一比例仅为五十分之一。
 
@@ -1674,7 +1670,7 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
+下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 难民与移民 * 难民署
 
@@ -1682,35 +1678,33 @@ Water.org首席执行官加里·怀特讲述了菲律宾一位名叫雷扎的妇
 
 移民与难民
 
-联合国难民事务高级专员[萨利赫](https://www.unhcr.org/about-unhcr/overview/high-commissioner "(opens in a new window)")周一在日内瓦表示，国际社会必须加大力度解决长期流离失所问题，帮助难民实现自力更生，并通过国际合作推动持久解决方案。他呼吁各国加强庇护体系，扩大难民就业和教育机会，将保护承诺转化为实际行动。
+联合国难民事务高级专员 萨利赫 周一在日内瓦表示，国际社会必须加大力度解决长期流离失所问题，帮助难民实现自力更生，并通过国际合作推动持久解决方案。他呼吁各国加强庇护体系，扩大难民就业和教育机会，将保护承诺转化为实际行动。
 
 2026年12月1日
 
 移民与难民
 
-在日内瓦举行的联合国[难民署](https://www.unhcr.org/cn/ "(opens in a new window)")年度认捐大会上，捐助方和合作伙伴承诺提供创纪录的15.87亿美元，支持该机构2027年的工作。这笔资金占难民署明年71亿美元项目资金需求的22%，创下年度认捐大会上获得的资金需求比例最高纪录。
+在日内瓦举行的联合国 难民署 年度认捐大会上，捐助方和合作伙伴承诺提供创纪录的15.87亿美元，支持该机构2027年的工作。这笔资金占难民署明年71亿美元项目资金需求的22%，创下年度认捐大会上获得的资金需求比例最高纪录。
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143328&title=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&url=https://news.un.org/zh/story/2026/12/1143328 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143328 "Share this via 打印")[电子邮件](mailto:?subject=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&body=https://news.un.org/zh/story/2026/12/1143328 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143328&title=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&url=https://news.un.org/zh/story/2026/12/1143328 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143328 "Share this via 打印")[电子邮件](mailto:?subject=%E9%9A%BE%E6%B0%91%E7%BD%B2%E5%90%AF%E5%8A%A8%E2%80%9C%E5%BF%97%E5%9C%A8%E6%9B%B4%E9%AB%98%E2%80%9D%E8%AE%A1%E5%88%92%20%E6%89%BF%E8%AF%BA%E5%88%B02035%E5%B9%B4%E6%8F%90%E4%BE%9B%E9%80%BE14%E4%B8%87%E4%B8%AA%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E5%90%8D%E9%A2%9D&body=https://news.un.org/zh/story/2026/12/1143328 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143328)
-
-Back to top
 
 > 原文出處：[难民署启动“志在更高”计划 承诺到2035年提供逾14万个高等教育名额](https://news.un.org/zh/story/2026/12/1143328)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -2212,7 +2206,7 @@ Back to top
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -2226,7 +2220,7 @@ Back to top
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -2240,9 +2234,9 @@ Back to top
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143321 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143321 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
 
 搜索
 
@@ -2252,13 +2246,13 @@ Back to top
 
 联合国新闻 黄昏时分，欧洲某城镇的广场上，圣诞集市里灯火通明的摊位和一棵装饰华丽的大圣诞树映入眼帘，人们在周围漫步。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143321&title=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3% "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&url=https://news.un.org/zh/story/2026/12/1143321 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143321 "Share this via 打印")[电子邮件](mailto:?subject=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&body=https://news.un.org/zh/story/2026/12/1143321 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143321&title=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3% "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&url=https://news.un.org/zh/story/2026/12/1143321 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143321 "Share this via 打印")[电子邮件](mailto:?subject=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&body=https://news.un.org/zh/story/2026/12/1143321 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143321)
 
 2026年12月7日 经济发展
 
-[世界旅游组织](https://www.untourism.int/ "(opens in a new window)")周一发布的最新[《世界旅游晴雨表》](https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026 "(opens in a new window)")显示，尽管经济和地缘政治挑战持续存在，2026年前九个月全球国际游客抵达量仍达到约12亿人次，比2025年同期增加约1200万人次，增长1.3%。
+世界旅游组织 周一发布的最新 《世界旅游晴雨表》 显示，尽管经济和地缘政治挑战持续存在，2026年前九个月全球国际游客抵达量仍达到约12亿人次，比2025年同期增加约1200万人次，增长1.3%。
 
 报告指出，国际旅游业年初增长势头较强，第一季度增长2.4%；第二季度受中东局势影响基本持平，下降0.1%；第三季度随着北半球夏季旅游旺季到来，增长回升至1.8%。
 
@@ -2284,7 +2278,7 @@ Back to top
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
+下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 旅游 * 世界旅游组织
 
@@ -2292,35 +2286,33 @@ Back to top
 
 经济发展
 
-2026年1月至6月，全球国际游客人数估计为6.9亿人次，比2025年同期增加约300万人次，增长0.4%。[世界旅游组织](https://www.untourism.int/zh-hans "(opens in a new window)")最新发布的《世界旅游晴雨表》显示，尽管第一季度国际游客人数增长2%，但4月下降3%，第二季度又下降1%，中东冲突和旅行成本上升抑制了增长势头。
+2026年1月至6月，全球国际游客人数估计为6.9亿人次，比2025年同期增加约300万人次，增长0.4%。 世界旅游组织 最新发布的《世界旅游晴雨表》显示，尽管第一季度国际游客人数增长2%，但4月下降3%，第二季度又下降1%，中东冲突和旅行成本上升抑制了增长势头。
 
 2026年1月20日
 
 经济发展
 
-联合国[世界旅游组织](https://www.untourism.int/zh-hans/news "(opens in a new window)")周一发布的最新一期《世界旅游晴雨表》显示，2025年国际游客到访量（过夜游客）同比增长4%，全球多数旅游目的地表现强劲。报告估计，2025年全球国际游客到访量达15.2亿人次，较2024年增加近6000万人次。
+联合国 世界旅游组织 周一发布的最新一期《世界旅游晴雨表》显示，2025年国际游客到访量（过夜游客）同比增长4%，全球多数旅游目的地表现强劲。报告估计，2025年全球国际游客到访量达15.2亿人次，较2024年增加近6000万人次。
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143321&title=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3% "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&url=https://news.un.org/zh/story/2026/12/1143321 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143321 "Share this via 打印")[电子邮件](mailto:?subject=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&body=https://news.un.org/zh/story/2026/12/1143321 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143321&title=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3% "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&url=https://news.un.org/zh/story/2026/12/1143321 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143321 "Share this via 打印")[电子邮件](mailto:?subject=2026%E5%B9%B4%E5%89%8D%E4%B9%9D%E4%B8%AA%E6%9C%88%E5%85%A8%E7%90%83%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E6%8A%B5%E8%BE%BE%E9%87%8F%E5%A2%9E%E9%95%BF1.3%&body=https://news.un.org/zh/story/2026/12/1143321 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143321)
-
-Back to top
 
 > 原文出處：[2026年前九个月全球国际游客抵达量增长1.3%](https://news.un.org/zh/story/2026/12/1143321)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -2334,7 +2326,7 @@ Back to top
 
 [欢迎来到联合国，您的世界！](https://www.un.org/zh "United Nations") ## Language
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 [](https://news.un.org/zh/ "United Nations")
 
@@ -2348,7 +2340,7 @@ Back to top
 
 高级搜索
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 [联合国新闻](https://news.un.org/zh/ "联合国新闻")
 
@@ -2362,9 +2354,9 @@ Back to top
 
 * [秘书长](https://www.un.org/sg/zh "秘书长") * [秘书长发言人](https://www.un.org/sg/en/spokesperson "秘书长发言人") * [所有发言](https://www.un.org/sg/en/latest/sg/statement "所有发言") * [精选发言稿](https://www.un.org/sg/en/archive/sg/speeches "精选发言稿") * [媒体座谈会](https://www.un.org/sg/en/content/sg/press-encounters "媒体座谈会") * [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行")
 
-* [新闻媒体](https://news.un.org/zh/story/2026/12/1143319 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆")
+* [新闻媒体](https://news.un.org/zh/story/2026/12/1143319 "新闻媒体") * [联合国图片](https://dam.media.un.org/ "联合国图片") * [网络电视](https://webtv.un.org/zh "网络电视") * [会议报道](https://press.un.org/en "会议报道") * [媒体办证和联络](https://www.un.org/zh/media/accreditation/ "媒体办证和联络") * [音像图书馆](http://www.unmultimedia.org/avlibrary/ "音像图书馆 (opens in a new window)")
 
-* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * Global
+* العربية * 中文 * English * Français * Русский * Español * Português * Kiswahili * 其它 * Hindi हिंदी * Urdu اردو * [Global](https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&pageName=ReportSectionc9ce2e382b54b076179e "(opens in a new window)")
 
 搜索
 
@@ -2374,7 +2366,7 @@ Back to top
 
 联合国驻约旦办事处/Mohammad Abu Gosh 古特雷斯秘书长约旦举行的在“战争中的人道”会议上发表演讲。
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143319&title=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&url=https://news.un.org/zh/story/2026/12/1143319 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143319 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&body=https://news.un.org/zh/story/2026/12/1143319 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143319&title=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&url=https://news.un.org/zh/story/2026/12/1143319 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143319 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&body=https://news.un.org/zh/story/2026/12/1143319 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143319)
 
@@ -2408,7 +2400,7 @@ Back to top
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
-下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
+下载适用于您的[ iOS ](https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8 "(opens in a new window)")或[ Android ](https://play.google.com/store/apps/details?id=org.un.mobile.news&hl=en "(opens in a new window)")设备的联合国新闻应用程序
 
 * 古特雷斯 * 约旦
 
@@ -2426,23 +2418,25 @@ Back to top
 
 * [广播业者须知](https://news.un.org/zh/content/information-broadcasters "广播业者须知") * [联合国系统新闻链接](https://news.un.org/zh/content/un-system-links "联合国系统新闻链接") * [媒体通知](https://www.un.org/en/media/accreditation/alert.shtml "媒体通知") * [联合国期刊](https://journal.un.org/zh/ "联合国期刊") * [会议记录](https://www.un.org/press/en/content/meetings-coverage/ "会议记录") * [视听图书馆](https://media.un.org/avlibrary/en "视听图书馆")
 
-* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特")
+* [公务旅行](https://www.un.org/sg/en/content/travels "公务旅行") * [媒体招待会](https://www.un.org/sg/en/content/sg/press-encounters "媒体招待会") * [所有发言](https://www.un.org/sg/en/content/sg/secretary-generals-speeches "所有发言") * [联合国秘书长推特](https://twitter.com/antonioguterres?lang=en "联合国秘书长推特 (opens in a new window)")
 
 * [最新声明](https://www.un.org/sg/en/spokesperson "最新声明") * [简报要闻](https://www.un.org/sg/en/content/ossg/noon-briefing-highlight "简报要闻") * [简报记录](https://www.un.org/press/en/content/noon-briefings "简报记录") * [给记者的说明](https://www.un.org/sg/en/content/sg/notes-correspondents "给记者的说明")
 
-* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
+* [联合国新闻应用程序](https://news.un.org/zh/content/un-news-app "联合国新闻应用程序") * [微博](https://weibo.com/275800001 "微博 (opens in a new window)") * [新闻导航](https://news.un.org/zh/content/navigate-news "新闻导航") * [联系信息](https://news.un.org/zh/contact "联系信息")
 
 * [网址索引](https://www.un.org/zh/site-index "网址索引") * [版权](https://www.un.org/zh/about-us/copyright "版权") * [常见问题解答](https://www.un.org/zh/about-us/frequently-asked-questions "常见问题解答") * [欺诈警告](https://www.un.org/zh/about-us/fraud-alert "欺诈警告") * [隐私通知](https://www.un.org/zh/about-us/privacy-notice "隐私通知") * [使用条款](https://www.un.org/zh/about-us/terms-of-use "使用条款")
 
 * * *
 
-* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo") * [](https://soundcloud.com/unradiochinese "Soundcloud") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
+* [](https://www.weibo.com/275800001?refer_flag=1001030101_&is_hot=1 "Weibo (opens in a new window)") * [](https://soundcloud.com/unradiochinese "Soundcloud (opens in a new window)") * [](https://podcasts.apple.com/us/podcast/%E8%81%94%E5%90%88%E5%9B%BD%E6%96%B0%E9%97%BB/id306300959?mt=2&app=podcast "Podcast (opens in a new window)") * [](https://www.un.org/zh/get-involved/social-media "UN Social Media")
 
 * [捐款](https://www.un.org/zh/about-us/how-to-donate-to-the-un-system "捐款")
 
-[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143319&title=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1 "Share this via Weibo")[Twitter](https://twitter.com/intent/tweet?text=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&url=https://news.un.org/zh/story/2026/12/1143319 "Share this via Twitter")[打印](https://news.un.org/zh/story/2026/12/1143319 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&body=https://news.un.org/zh/story/2026/12/1143319 "Share this via 电子邮件")
+[Weibo](https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143319&title=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1 "Share this via Weibo (opens in a new window)")[Twitter](https://twitter.com/intent/tweet?text=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&url=https://news.un.org/zh/story/2026/12/1143319 "Share this via Twitter (opens in a new window)")[打印](https://news.un.org/zh/story/2026/12/1143319 "Share this via 打印")[电子邮件](mailto:?subject=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%8D%8D%E5%8D%AB%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%20%E5%8F%8D%E5%AF%B9%E4%BB%A5%E5%BC%BA%E5%87%8C%E5%BC%B1&body=https://news.un.org/zh/story/2026/12/1143319 "Share this via 电子邮件")
 
 [](https://news.un.org/zh/story/2026/12/1143319)
+
+Back to top
 
 > 原文出處：[古特雷斯：必须捍卫国际人道法 反对以强凌弱](https://news.un.org/zh/story/2026/12/1143319)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
@@ -3647,106 +3641,6 @@ Copy debug info
 Copy debug info
 
 > 原文出處：[【纪录片】云南模式](https://news.un.org/zh/story/2026/11/1143122)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
-
-
----
-## 【专题报道 | 前方视野】从竹屋到石场废料砖：五个改变生活的住房项目荣获联合国嘉奖
-
-*2026-10-14*
-
-今年荣获[联合国人居署荣誉奖](https://unhabitat.org/news/05-oct-2026/five-housing-initiatives-recognized-with-the-2026-un-habitat-scroll-of-honour "(opens in a new window)")的项目虽然来自不同国家、面临不同的挑战，但都围绕着同一个主题展开：人人享有适足住房。
-
-[人居署](https://unhabitat.org/ "(opens in a new window)")执行主任罗斯巴赫表示：“今年的获奖者证明，全球住房危机并非无法解决。无论是扩大经济适用房供给、将废弃物转化为建筑材料，还是为流离失所者和土著居民社区创造安全居所，他们都将人的需要和住房权置于城市发展的核心位置。”
-
-©UNICEF/ Fahad Ahmed 在巴基斯坦人口最多的省份旁遮普，要实现居者有其所是一个重大挑战。
-
-巴基斯坦人口最多的省份旁遮普省，拥有约1.3亿人口，全省约有2000万个家庭，其中大约500万个家庭没有自己的住房，只能长期租住他人的房屋。
-
-项目负责人表示，过去几十年间，政府主导的大规模建房项目，往往一个项目只能建设数千套住房，难以满足庞大需求。真正的突破出现在2024年，当地政府决定改变思路，从“替人建房”转向“帮助人们自己建房”。
-
-许多低收入居民拥有一小块土地，却始终无力承担建房成本。为此，旁遮普推出了一个名为“自己的屋顶，自己的家”（Apni Chhat Apna Ghar）的计划，通过无息贷款支持家庭自主建房。
-
-根据该计划，符合条件的家庭可获得约150万巴基斯坦卢比（约5400美元）的无息贷款，并在九年内分期偿还。项目实施不到两年，已有超过20万个家庭获得贷款支持，总额超过10亿美元。
-
-这一模式还展现出了良好的可持续性。贷款完全免除利息，资金回收情况非常理想。受益家庭表现出了高度的责任感和履约意愿，贷款偿还率达到99.9%。
-
-这一实践证明，在土地资源已经具备的情况下，适度的金融支持往往能够释放普通家庭自身的建设潜力，以更低成本、更大规模地改善住房条件。
-
-联合国儿童基金会/Minzayar Oo 缅甸萨加因地区发生毁灭性地震后，工人们正在为当地儿童建造临时学习庇护所。
-
-如果说旁遮普的创新来自金融机制，那么缅甸“现在的住房” (Housing NOW)项目则源于危机环境中的创造力。
-
-项目团队在分享经验时表示：“我们只是一个小小的团队，却始终努力为缅甸正在经历的现实困境贡献自己的一份力量。”
-
-多年来，缅甸许多社区持续受到冲突、流离失所、贫困和自然灾害影响。传统建筑材料运输困难，标准化住房方案往往难以落地。面对这种现实，“现在的住房”项目提出了一个简单却深刻的理念：“不同的情况，需要不同的解决方案。”
-
-项目团队首先开发了预制竹框架住房。缅甸拥有丰富的竹资源，但长期以来利用率却很低。项目利用小直径竹材，构建一种经济实惠的工程结构体系来建造住房。
-
-项目的建筑师从计算设计入手，引入拓扑优化技术。通过分析结构受力情况，确定哪些部位真正需要材料，再将这些关键受力节点转化为竹束结构，从而形成完整的建筑框架。
-
-在此基础上，项目开发出了一套模块化系统，能够根据不同家庭的需求和不同户型的尺寸灵活调整。
-
-这些框架可以在工坊内快速预制，运输到现场后再迅速组装成住宅。
-
-项目代表说：“令人振奋的是，每套住房的造价仅为 1300美元。换句话说，只需要一部苹果手机的价格，人们就能够拥有一套属于自己的住房。从材料运抵现场开始，到完成安装和建造，整个过程通常只需五天到一周时间”。
-
-缅甸部分冲突地区无法进入，面对这种情况，团队选择传播知识而非放弃援助。他们编制了竹屋图解建造指南，通过人道主义网络向各地分发，让社区能够自主建设更加安全和耐用的住房。
-
-如今，“现在的住房”项目推广的竹屋不仅用于住宅，还被推广到学校、诊所、幼儿园、孤儿院和社区中心的建设。
-
-在发言的最后，团队代表留下了一句感人至深的话。
-
-他说：“如果我们真心希望每个人都能拥有适当、安全且有尊严的住房，那么这种住房不能是未来某一天才会到来的住房。它不能是‘以后’的住房，它必须是‘现在’的住房。”
-
-联合国项目事务厅 巴西各地土著社区新建的学校，为远离城市中心的青少年开辟了受教育和获得发展机会的途径。
-
-巴西获奖项目的故事，始于一封来自该国东南部瓜拉尼人的姆比亚土著居民社区的来信。
-
-信中，这个瓜拉尼社区请求马里卡市政府帮助他们寻找一处更适合传统生活方式的新家园，一个拥有水源、土地和发展空间的地方。
-
-项目代表表示，“瓜拉尼社区的居民居住在极其简陋且并不适宜生活的住所中。医疗服务只能在树下进行，饮用水依赖水罐车供应，既无法开展农业种植，也难以进行捕鱼等传统生产活动”。
-
-经过共同选址、共同规划和共同建设，这个巴西首个由市政府建立的土著居民村落最终落成。13个家庭于2025年迁入新社区。
-
-项目的核心并不仅仅是建造住房，而是在尊重文化传统的基础上建设完整社区。
-
-如今，这个村落拥有葡萄牙语和拉瓜尼双语学校、文化中心、社区厨房、医疗站、清洁供水系统和太阳能设施。医疗站还专门设置传统医药空间，用于保存药草和开展传统疗法。
-
-项目代表表示：“所有工作的起点都应该是倾听。我们的目标不仅仅是建造一栋供人居住的房屋，更是创造一个让人们能够认同自身价值、建立归属感，并真正称之为‘家’的地方。”
-
-世界银行图片/Dana Smillie 突尼斯街景。
-
-在突尼斯，工程师兼企业家阿卜杜勒马利克·加内姆（Abdelmalek Ghannem）则从建筑材料本身寻找解决方案。
-
-2009年，他创立了一家工业砌块公司（SOIB），将采石场和矿山遗留下来的废料与当地土壤混合，制造新型建筑砌块。
-
-这些砌块采用互锁结构设计，大幅减少传统建筑所需的水泥和砂浆。加内姆表示，建筑行业必须重新思考对高碳材料的依赖。
-
-他在马斯喀特的分享会上说：“生产一吨水泥大约会排放780公斤二氧化碳。我们必须停止消耗下一代的资源，跳出固有思维模式，寻找新的解决方案。”
-
-这种互锁砌块不仅降低碳排放，还具有良好的隔热、隔音和抗震性能。墙体能够作为承重结构，并减少建筑运行阶段的能源消耗。
-
-加内姆特别强调其核心理念：“零废弃、零烧结和价值最大化。”
-
-截至目前，这项技术已经在突尼斯完成100多个建筑项目，并培训了大批建筑师、工程师和施工人员，同时正在尝试走向更广泛的地区。
-
-© Adob​​e Stock/Moofushi 夏季的伦敦。
-
-伦敦市长萨迪克·汗（Sadiq Khan）因推动经济适用住房和包容性城市发展而获奖，尽管他未能出席现场活动。
-
-近年来，伦敦面临住房供需失衡问题。通过“为伦敦市民建设市政住房”计划，市政府支持地方议会兴建更多住房，并推出“关键工作者生活租金”制度，使护士、教师等公共服务人员能够按照收入水平获得更可负担的住房。
-
-与此同时，伦敦还提高大型开发项目中的保障性住房比例，并通过居民投票机制，让社区居民参与大型住房重建决策。
-
-这些政策体现了住房供给、社会公平与可持续城市发展的协同推进，为全球大城市应对住房压力提供了有益经验。
-
-从巴基斯坦的无息贷款，到缅甸的竹结构住房，从巴西原住民社区的新家园，到突尼斯的低碳建筑材料，再到伦敦的住房政策创新，这五个获奖项目展现出解决住房问题的经验说明：住房不仅是一栋建筑，更是安全、尊严、文化认同与未来发展的基础。
-
-正如今年世界人居日主题所强调的那样，建设“人人享有适足住房”的未来，需要技术创新、制度创新，也需要真正倾听社区的声音。
-
-本节目音频不得用于人工智能训练和应用。
-
-> 原文出處：[【专题报道 | 前方视野】从竹屋到石场废料砖：五个改变生活的住房项目荣获联合国嘉奖](https://news.un.org/zh/story/2026/10/1143003)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 
 
 ---

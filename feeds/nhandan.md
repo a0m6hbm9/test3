@@ -334,6 +334,22 @@
 
 
 ---
+## 菲律宾国防部长对越南进行正式访问
+
+*2026-12-09*
+
+12月9日，越共中央政治局委员、政府副总理、国防部长潘文江大将在国防部总部主持仪式，欢迎菲律宾国防部长吉尔伯托·C·特奥多罗二世正式访越。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTqwcS64NWEF4L9xDerAVTRSdM9XAPFeVYyh6HsdiCdzA%2Fquocphong.jpg.webp&q=75)
+
+2026年12月10日星期四 01:04
+
+应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+
+> 原文出處：[菲律宾国防部长对越南进行正式访问](https://cn.nhandan.vn/article-post164056.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
 
 *2026-12-10*
@@ -345,24 +361,6 @@
 越共中央总书记、国家主席苏林会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚【组图】
 
 > 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】](https://cn.nhandan.vn/article-post164105.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
-
-*2026-12-10*
-
-值此全国抗战80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iAbRjA0bxaw2cU4QJPSl_n8J-EiPuD2kk4_qeYTS7rkw%2F1112lam.jpg.webp&q=75)
-
-2026年12月10日星期四 18:58
-
-越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
-
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
-
-> 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式](https://cn.nhandan.vn/article-post164095.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -522,11 +520,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g%2F1-7581.jpg.webp&q=75)
 
-2026年12月10日星期四 18:58
+2026年12月05日星期六 18:35
 
-越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
+越南政府总理黎明兴：进一步集中力量 做好党建工作
 
-值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
+越共中央政治局委员、政府党委书记、政府总理黎明兴12月5日上午主持召开2026年度政府党委常务委员会以及各级党组织和党员述职评议会。
 
 > 原文出處：[越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表](https://cn.nhandan.vn/article-post163996.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -558,11 +556,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月09日星期三 20:59
+2026年12月11日星期五 16:39
 
-2026年度欧莱雅-联合国教科文组织国家杰出女科学家奖评选结果揭晓
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
-越南三位女性科学家荣获欧莱雅-联合国教科文组织“为投身于科学的女性”计划2026年度国家杰出女科学家奖。
+“500个昼夜行动”第二阶段力争搜寻、归集约7000具烈士遗骸，对约1.8万份烈士遗骸样本进行DNA鉴定；同时，完善革命有功人员国家数据库，建立并同步完善烈士亲属基因库，为加快烈士身份确认工作奠定基础。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -628,11 +626,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -664,11 +662,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年05月30日星期六 15:41
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -800,9 +798,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月10日星期四 01:04
+2026年12月11日星期五 12:04
 
-应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆
+
+12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见了新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -812,13 +812,15 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -902,11 +904,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

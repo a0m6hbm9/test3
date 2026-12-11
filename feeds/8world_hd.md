@@ -1,6 +1,102 @@
+## 首届大型游戏盛会本地登场 旅游局看好电竞旅游潜力
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgrab_20261211_172207_1414.jpg%3Fitok%3DBeYD-Nvr&q=75)
+
+我国首次举办的大型游戏盛会Game On, Dreamers! 今天登场。
+
+首届大型游戏盛会Game On, Dreamers!今天（11日）登场，集电子竞技、角色扮演、音乐娱乐和亲子游戏等活动于一体。新加坡旅游局看好电竞和游戏活动的发展潜力，认为这类活动有助吸引年轻的海外游客，带动我国休闲旅游业增长。 为期三天的游戏盛会在滨海湾金沙会展中心举行，设有Dream World、Dream Battle和Dream Play三个主题区，为不同年龄层的游戏爱好者提供多元化的娱乐体验。 新加坡旅游局（STB）表示，我国地理位置优越，拥有完善的航空网络、世界级的活动设施，以及蓬勃发展的游戏产业，这些都是吸引国际电竞赛事落户新加坡的优势。 电竞赛尤其能吸引年轻、熟悉数码科技的游客，并让世界各地的游戏爱好者齐聚新加坡，带动休闲旅游业增长。 尽管电竞赛事在规模和形式上有别于F1方程式赛车活动，但旅游局仍看好这个领域的发展潜力，并希望通过举办更多元化的活动，带动旅游消费，进一步提升我国作为生活时尚和娱乐旅游目的地的吸引力。
+
+活动执行制作人郭展飞认为：“只要展览内容具有独特性，就有望受到本地市场欢迎。” 受访卡牌收藏业者也表示，这类活动有助他们开拓新商机，甚至已有其他活动主办方邀请他们参与海外活动。
+
+我国明年将迎来多项国际电竞和游戏赛事，包括1月的EVO新加坡站、3月的BLAST Premier公开赛，以及8月的宝可梦世界锦标赛。 除了竞技赛事，旅游局也看好综合性质的游戏嘉年华的发展潜力，并会继续同本地和国际活动主办方合作，探讨引进具有独特体验、能够吸引海外游客的活动。
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
+> 原文出處：[首届大型游戏盛会本地登场 旅游局看好电竞旅游潜力](https://www.8world.com/singapore/game-on-dreamers-launch-3367466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 育儿假新制后年生效 政府明年起承担全部育儿假费用
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DKm3KI8rx&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchild-related-leave.png%3Fitok%3Dx7jBSjRx&q=75)
+
+加强版育儿假措施将在2028年1月1日全面落实。符合条件的每名在职父母，每年将享有8至12天的育儿假（Childcare Leave）。公共服务部门将在明年7月1日提前落实新措施。为减轻雇主负担，政府承担的育儿相关假期费上限，将从2028年1月1日起，提高20%到每四周1万2000元。
+
+总理公署国家人口及人才署与社会及家庭发展部表示，新措施定在2028年生效，是考虑到政府需要时间完成必要的立法和系统调整，也让雇主有足够时间做好准备。不过，私人企业或公司可自愿在2028年前，提前落实新制度。
+
+总理公署部长英兰妮今天傍晚(11日)在白沙镇广场出席圣诞节庆祝活动时公布这项消息。英兰妮说，由于接下来会有更多员工有资格享有更多假期，雇主需要安排替补人手，在员工休育儿假时接手他们的工作。而不同雇主能够完成这些准备工作的速度也各不相同。因此后年落实相关措施，能给予雇主所需的时间。
+
+黄循财总理在今年8月的 国庆群众大会 上公布加强版育儿假。在新制度下，育有一名12岁及以下新加坡公民子女的在职家长，会有八天的育儿假。如果有两名孩子可享有十天，育有三名或更多孩子的家庭则会有12天。这意味着，一个双薪家庭每年最多可享有24天的育儿假。
+
+目前，每名在职家长年龄最小的孩子若不超过6岁，每年可享有六天育儿假；年龄最小的孩子若介于7至12岁，每年可享有两天延长育儿假。
+
+考虑到一些雇主可能已做好准备，提前在2028年之前落实加强版育儿假措施，当局将从2027年1月1日起，支付雇主所提供的全部育儿假费用。金额顶限则维持在每四周1万元或每天500元。
+
+当局表示，无论雇主是维持现有的法定育儿假天数，还是提前落实新制度，都能提早一年获得政府更大力度的支持。当局透露，一些雇主已表明，准备明年提前实施加强版育儿假措施。
+
+目前，家中最年幼子女的年龄如果在6岁及以下，在职家长享有的六天育儿假中，前三天的费用由雇主支付，后三天由政府承担。至于最年幼子女的年龄如果介于7至12岁，在职家长所享有的两天延长育儿假，费用全部由政府承担。
+
+除了育儿假，雇主目前也须承担员工生育或领养第一及第二名子女的部分费用，包括16周产假中的前八周，以及12周领养假中的前四周。
+
+从后年起，政府将承担所有育婴相关假期的费用，包括全部的育儿假、产假、陪产假、领养假和父母共用产假。同时，金额顶限也将从每四周1万元提高到1万2000元，相当于每天600元。
+
+当局表示，随着政府承担相关费用，雇主可以更专注于为在职父母提供支持，并营造有利于员工兼顾工作与生活的职场环境。
+
+另外，政府也将从后年起简化育儿假安排，让家长更容易掌握自己可享有的育儿假天数，也让雇主能更有效地管理员工的育儿假。
+
+育儿假的适用期将统一，从孩子出生当天起计算，直到孩子年满12岁。孩子12岁的那年，适用期限定在12月31日。育儿假也将统一按日历年计算，家长和雇主无须再另行协商和追踪12个月周期。
+
+婚姻与生育政策检讨工作小组将在2027年初公布完整建议。
+
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
+> 原文出處：[育儿假新制后年生效 政府明年起承担全部育儿假费用](https://www.8world.com/singapore/enhanced-childcare-leave-implementation-3367451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fshophouse_endframe.png%3Fitok%3Daz964NtI&q=75)
+
+新传媒时事节目《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖（GEMA Awards Global）银奖。
+
+全球娱乐营销学院奖前身为Promax奖，旨在表彰全球电视、流媒体和娱乐行业在宣传片、片头设计及营销推广方面的杰出作品。
+
+《星期二特写：店屋话今昔》是新传媒推出的华语纪录专题系列，共六集，聚焦本地建于1840年到1960年代的受保留店屋。节目通过走访牛车水、惹兰勿刹、小印度、如切和甘榜格南保留区，探索新旧交替中的人文风貌、人与店屋之间的情感联结及新鲜故事。
+
+Opening title for Mediacorp's "Tuesday Report: Shophouses Through the Ages" wins silver at GEMA Awards Global
+
+The opening title for Mediacorp current affairs programme "Tuesday Report: Shophouses Through the Ages" won a silver award at the GEMA Awards Global.
+
+Formerly known as the Promax Awards, the GEMA Awards Global recognises outstanding work in promos, opening title design and marketing across the global television, streaming and entertainment industries.
+
+"Tuesday Report: Shophouses Through the Ages"" is a six-part Chinese-language documentary series launched by Mediacorp, focusing on conserved local shophouses built between the 1840s and the 1960s. Through visits to conservation areas in Chinatown, Jalan Besar, Little India, Joo Chiat and Kampong Glam, the programme explores the human landscape amid old and new, the emotional bonds between people and shophouses, and fresh stories.
+
+获奖名单今天（11日）出炉，由新传媒和威旺制作室WOWstudio Production参与制作的《星期二特写：店屋话今昔》片头赢得银奖肯定。
+
+Shophouses Through The Ages
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
+> 原文出處：[《星期二特写：店屋话今昔》片头拿下全球娱乐营销学院奖银奖](https://www.8world.com/singapore/tuesday-report-shophouses-through-the-ages-gema-awards-3367446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 中部地区将增建12公里脚踏车道 预计2030年完工
 
 *2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_lta_cycling_path.png%3Fitok%3Dwsh7B14O&q=75)
 
 陆路交通管理局已展开招标，将在加冷、乌节和中央商业区增建总长12公里的脚踏车道，预计2030年完工，进一步完善市区的脚踏车道网络。（图：陆路交通管理局）
 
@@ -16,7 +112,9 @@
 
 当局的目标是在2030年前，将全岛脚踏车道网络扩大到1300公里。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[中部地区将增建12公里脚踏车道 预计2030年完工](https://www.8world.com/singapore/lta-12km-new-cycling-paths-kallang-orchard-cbd-3367361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -50,7 +148,9 @@ Heavy rain fell across several parts of Singapore in the afternoon, and PUB urge
 
 public utilities board
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -98,7 +198,9 @@ public utilities board
 
 推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[花上万元升级自动驾驶配套却无法使用 车商被令全额退款](https://www.8world.com/singapore/car-dealer-ordered-to-give-full-refund-after-customer-pays-over-s10000-3367111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -112,7 +214,7 @@ public utilities board
 
 一名56岁本地男子涉嫌向社会及家庭发展部职员行贿，试图促使自己的社区关怀计划援助申请获批，今天（11日）在国家法院被控。 新传媒亚洲新闻台CNA报道，被告Ashraf Azelde Mohammed共面对四项控状，包括一项贪污罪名和三项向公职人员提供虚假资料的罪名。 他在庭上表示有意认罪，案件定于12月29日再次开庭。 根据贪污调查局的资料，被告涉嫌在今年4月6日，向一名社会援助经理提供至少20元，试图促使对方协助批准他的社区关怀计划援助申请。不过，这名职员拒绝收钱，警方随后将案件转交贪污调查局调查。 被告也涉嫌在今年2月到4月间，向同一名社会援助经理提交一封信，谎称自己的收入为750元。他知道，这份资料可能促使对方处理他的援助申请，以供审批。 此外，被告涉嫌在今年9月4日向警方虚报，声称自己遗失了一个黑色袋子，里面装有新加坡护照和200元现金。他当时知道，警方会因此展开调查。 四天后，也就是9月8日，他涉嫌将这份虚假报案记录提交给移民与关卡局职员，试图让对方处理他的护照补发申请。 社区关怀计划是社会及家庭发展部提供的援助计划，为有需要的个人和家庭提供经济援助和社会支持，帮助他们应付日常生活开销。 根据现行法律，如果贪污罪名成立，被告可被判最长五年监禁、罚款最高10万元，或两者兼施。 至于提供虚假资料的罪名，一旦罪成，可被判最长两年监禁、罚款，或两者兼施。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[涉贿赂社服部职员助批援助申请 56岁男子被控](https://www.8world.com/singapore/man-who-allegedly-bribed-msf-employee-charged-3367051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -144,7 +246,9 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 当局提醒驾车人士留意移民与关卡局的Facebook页面，掌握最新交通情况。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[大士关卡出境交通严重拥堵 通关料需三小时或更久](https://www.8world.com/singapore/tuas-checkpoint-heavy-traffic-3367131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -153,6 +257,8 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 ## 陆路交通管理局将加大执法力度 取缔重型车辆超载
 
 *2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 交通部政务部长马炎庆也到场视察执法行动。（图：CNA/Ili Mansor）
 
@@ -194,7 +300,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 我国铁人三项国家运动员 李康正（Russell Lee）最近在丹那美拉海岸路与一辆自卸罗厘相撞后，不幸身亡。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
 
 > 原文出處：[陆路交通管理局将加大执法力度 取缔重型车辆超载](https://www.8world.com/singapore/lta-overload-vehicle-enforcement-3367021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -240,7 +346,9 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 《水獭小分队》则是面向年轻观众的互动剧目，而《十二怒汉》将在明年由全新的12名演员阵容演出。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[义安公司未来三年捐100万元 支持华语剧团“九年”发展](https://www.8world.com/singapore/ngee-ann-kongsi-to-pledge-to-strengthen-singapore-mandarin-theatre-3367071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -256,7 +364,7 @@ Motorists can expect to queue for three hours or longer.Motorists are advised to
 
 另一名应届毕业生是新加坡国立大学电脑科学系的Samuel Cheong。他通过人工智能学徒培训计划累积工作经验，有机会参与企业的人工智能项目，提出解决方案。 不过，由于所参与的培训计划即将结束，他也开始积极寻找全职工作，接受职业导师的指导。 人力资源顾问Maira Jamall指出，虽然Samuel的简历内容相当全面，但雇主更希望看到求职者过去取得的实际成果，以及能够为企业带来的价值。 她因此建议Samuel在选择工作时，除了考虑薪金，也关注职业发展前景，以及有关职位能否帮助他实现长远目标。 Samuel在听取意见后，改变原本广撒网的求职方式，针对不同职位调整简历，并更积极地参与招聘会和业界交流活动，争取直接同招聘主管接触的机会，僚机企业对人才的需求。 此外，他还利用技能及人力发展局推出的工具CareersFinder，根据自身所具备的技能和目标，配对合适的工作。 经过数月摸索，两名毕业生都逐渐改变了求职方式。Priscilla不再只是通过网上平台提交申请，而是更主动向雇主跟进申请进度，并向其他人了解不同的职业发展途径。她最终在大众传播领域找到了工作。 Samuel也成功获得人工智能领域的全职工作。他说：“现在回想起整个求职过程，我认为除了掌握专业技能，保持热忱和愿意学习的态度也非常重要。”
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[应届毕业生投简历频碰壁 年轻求职者该如何突围？](https://www.8world.com/singapore/fresh-graduate-job-search-strategy-3367036)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -302,101 +410,71 @@ SMRT方面，南北线从乌节站出发的末班车将在凌晨1点15分发车�
 
 公众可查阅各公共交通业者公布的时间表，确认个别路线及车站的末班车时间。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[平安夜和元旦前夕 地铁及56条巴士路线延长服务时间](https://www.8world.com/singapore/train-and-bus-service-changes-on-xmas-and-new-year-eve-3366956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场
+## 【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscoot.png%3Fitok%3DFUfxD1ES&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2Fscreenshot_2026-11-29_065712.png%3Fitok%3Df7qv9Hlb&q=75)
 
-酷航一趟从澳大利亚悉尼飞往新加坡的TR43航班，9日在飞行途中发现潜在技术问题，并在靠近樟宜机场时宣告紧急状态，最终在10日凌晨1点06分安全降落。
+以色列前总理内坦亚胡。（图：路透社/Ronen Zvulun）
 
-酷航表示，机组人员按照操作程序评估后，确认飞机可以安全继续飞往新加坡。航班比原定时间提早抵达，所有乘客和机组人员均顺利下机。
+以色列前总理内坦亚胡（ Benjamin Netanyahu ）在前国防军总参谋长艾森科特（ Gadi Eisenkot ）领导的联盟赢得国会信任投票后下台。
 
-航班追踪网站Flightradar24的数据显示，飞机曾发出7700紧急代码，代表有情况需要紧急关注，但不一定面临即时危险。酷航没有透露具体技术问题。
+路透社报道，现年 77 岁的内坦亚胡是以色列在位最久的总理，他已掌权超过 18 年。
 
-Scoot flight TR43 from Sydney to Singapore declared a general emergency after detecting a potential technical issue during its flight on December 9. The aircraft landed safely at Changi Airport at 1.06am on December 10.
+下台后的内坦亚胡誓言继续政治斗争，但他不仅面对贪腐案审讯和国际刑事法院的逮捕令，还可能因新政府调查哈马斯袭击事件而面对问责。
 
-Scoot said the flight was assessed to be safe to continue to Singapore in accordance with operating procedures. The aircraft landed normally ahead of schedule, and all passengers and crew members disembarked uneventfully.
+内坦亚胡周二（ 8 日）曾表态，自己将不会放弃。
 
-According to Flightradar24, the aircraft transmitted emergency squawk code 7700, indicating a problem requiring immediate attention but not necessarily an immediate danger to the aircraft. Scoot did not disclose the nature of the potential technical issue.
+他说： “ 我会战斗到底，无论如何，我会留下。不要让任何人骗你。我不会在一两个月后回家。 “ 他也承诺将 “ 不懈地反对 “ 。
 
-一趟从澳大利亚悉尼飞往新加坡的酷航航班，因在飞行途中发现潜在技术问题，在靠近樟宜机场时宣告紧急状态，最终安全降落，所有乘客和机组人员均顺利下机。
+英国《新阿拉伯人报》（ The New Arab ）报道，在失去总理职位后，作为反对党领袖的内坦亚胡仍可保留相当大的政治影响力。
 
-酷航答复新传媒亚洲新闻台CNA询问时表示，TR43航班前天（9日）晚上从悉尼起飞后，发现潜在技术问题。根据操作程序进行评估后，确认飞机可以安全继续飞往新加坡。
+路透社也指出，因为内坦亚胡正准备面对已拖延许久的贪腐调查结果，目前很难看到他能明显重返权力核心的路。
 
-飞机昨天（10日）凌晨1点06分在樟宜机场正常降落，比原定时间提早抵达。所有乘客和机组人员都顺利下机。
+不过，这并非内坦亚胡首次被 “ 赶下台 “ 。据报道，他曾于 2021 年在两年内经历四次无结果选举后，被对手赶下台，但他在仅 18 个月后就重夺政权。
 
-根据航班追踪网站Flightradar24的资料，飞机在悉尼时间前天（9日）晚上8点33分起飞，并在靠近新加坡时发出7700紧急代码。
+在本届选举中，没有任何阵营赢得明显多数议席，因此不排除他仍有再次上演 “ 政治逃脱术 “ 的可能性。
 
-这个代码通常用于向空中交通管制人员通报一般紧急情况，可能涉及技术故障或机上医疗事故等。不过，发出7700代码不一定代表飞机面临即时危险。
+《新阿拉伯人报》还指出，内坦亚胡可能押注艾森科特脆弱的少数政府垮台。若联盟未能通过预算案、触发国会解散和提前选举，他仍可能获得再次重返权力核心的机会。
 
-酷航没有透露这趟航班所发现的具体技术问题。
+报道也指出，内坦亚胡是首位在任期间受审的以色列总理。他于 2019 年被控在三项案件中欺诈和失信，以及一起贿赂案。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+相关案件于 2020 年开审，但他否认犯下过错，并称审判具有政治动机。
 
-> 原文出處：[酷航悉尼飞新加坡航班宣告紧急状态 安全降落樟宜机场](https://www.8world.com/singapore/scoot-flight-declares-emergency-3367006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+2025 年 11 月，内坦亚胡在不认罪的情况下，向总统赫尔佐格（ Isaac Herzog ）请求赦免，并获美国总统特朗普支持，但特赦尚未获批。
 
+虽然内坦亚胡已经下台，但分析员认为，其短期内坐牢的可能性不大， “ 经过协商的认罪协议 “ 才是贪腐案最可能的结果。
 
----
-## 妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产
+卡萨地带战事所造成的破坏，引发国际上对以色列种族灭绝指控。国际刑事法院则就战争罪对内坦亚胡发出逮捕令，他称这一逮捕令 “ 荒谬 “ 。
 
-*2026-12-11*
+据报道，逮捕令迄今尚未执行，而内坦亚胡此前也继续外访。国际刑事法院的成员国匈牙利也在他于 2025 年进行访问时，没有履行逮捕义务。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F04%2F20%2Fdivrose.png%3Fitok%3DQS5dgqzV&q=75)
+美国不承认该法院的管辖权，并在逮捕令发出后制裁 13 名国际刑事法院官员，其中包括法官。美国又在 10 月制裁法院本身，相关措施将在明年 4 月 7 日生效。
 
-本地一对结婚39年的夫妻，曾共同经营时装零售生意，累积近900万元婚姻资产。妻子却在2022年和2023年两度受骗，损失143万8000元，夫妻最终离婚争产。
+国际刑事法院成员国周一（ 7 日）通过决议，触减轻或延迟实施美国对该法院的制裁措施。
 
-丈夫指妻子爱上两名骗子，要求法官因她令资产缩水而减少分配给她的比例。不过，法官认为她只是轻信骗子的受害者，没有证据显示她蓄意损害丈夫利益，不应因此额外扣减她的分产比例。
+失去职位可能使内坦亚胡更易受国际法律行动影响，但不保证逮捕令会被执行。
 
-法官判丈夫获得61.9%、约554万4000元资产，妻子获得38.1%、约341万2000元，并驳回妻子的赡养费申请。
+路透社报道，艾森科特承诺在组阁后的 14 天，针对内设立国家调查委员会。
 
-根据高庭家事庭发布的判词，夫妻今年都是64岁，在1985年结婚，育有一对现年39岁的龙凤胎。两人共同经营时装零售公司，妻子负责账目，丈夫负责设计、采购和店面管理。
+委员会将审查哈马斯袭击事件发生前十年，以及随后卡萨战争期间，针对政治、安全与民事当局的行动和政策，调查期预计需要数年。
 
-丈夫在2023年3月申请离婚，法庭在2024年8月颁发临时离婚判决。法官认定可供分配的婚姻资产净值为895万6101元，包括价值320万元的联名公寓、公司股权、房地产、银行存款及公积金等。
+内坦亚胡在任时拒绝成立独立的国家调查委员会，并称这类调查会有政治偏见。他也拒绝为安全失误承担责任。
 
-妻子称，她在2022年5月到9月不断汇钱给一名骗子，协助对方在新加坡开设诊所。为了筹钱，她出售股票、提取公积金、动用储蓄和借贷，损失约122万元。
+若认定内坦亚胡负有个人责任，委员会可能建议禁止其在特定时期担任权力职位，虽然委员会的结论和证词不能直接作为刑事审判证据，但却能引发刑事调查。
 
-她说，同年11月向丈夫坦白受骗后，丈夫勃然大怒。岂料，她在2023年再次受骗，相信协助另一名骗子转移款项便能获得巨款，在4月到5月间多次通过中间人交出共21万8000元。当时丈夫已申请离婚。
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
-妻子称自己遭遇投资骗局，丈夫则指她爱上了两名骗子，才会不断给钱。
-
-为了筹钱，妻子声称向夫妻的公司借款逾52万9000元，但丈夫指她挪用公司资金。公司两次起诉妻子，涉及的判决债务合计超过57万元，其中约53万6000元被计入婚姻资产的计算。她也被撤除董事职务。
-
-妻子还声称向亲友借款逾26万5000元，但并没有提供充分证据，法官没有将这些债务计入婚姻资产。她目前以驾驶Grab私召车为生，自称每月收入约4000元，开销超过8100元，因此要求赡养费。
-
-丈夫要求分得67.5%的婚姻资产，妻子则要求75%。法官指出，无论是投资骗局还是爱情骗局，妻子损失143万8000元的事实不变。
-
-法官认为，没有证据显示妻子蓄意损害丈夫或婚姻关系，也没有证据证明她除了轻信骗子，还存在财务不负责任的行为。夫妻既然共享收益，也应共同承担损失。
-
-更重要的是，妻子的诈骗损失已在一定程度上反映在她较低的直接财务贡献比例中，包括她须偿还公司的债务，以及动用公积金和储蓄。因此，法官拒绝再因受骗而调低她的分产比例。
-
-根据裁决，丈夫须在三个月内转交妻子约198万元现金，两人的联名公寓须在六个月内出售，售屋所得扣除费用后按61.9%和38.1%的比例分配。
-
-法官也认为，妻子即使偿还声称欠亲友的债务，仍有超过300万元资产，只要审慎投资，就能获得可观的被动收入，足以帮助她适应离婚后的生活，因此不批准赡养费。
-
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
-
-> 原文出處：[妻子两度受骗损失逾143万元 夫妻离婚争近900万元资产](https://www.8world.com/singapore/man-seeks-bigger-divorce-share-after-wife-loses-1-4m-to-scammers-3366901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 科尼岛公园展开栖息地改善工程 将种植逾6300棵树木和灌木
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fconey-island-park-hero-beach.jpg%3Fitok%3DNqlsdojA&q=75)
-
-针对有网民早前在社交媒体平台发视频，指科尼岛有大片土地被铲平，植被也被清除，国家公园局受询时表示，正逐步在科尼岛公园展开栖息地改善工程，通过种植原生沿海树木和灌木、修复受风暴破坏的林地，提高岛上的生物多样性。现阶段工程预计明年6月完成。 国家公园局园林处高级署长谢承然今天（12日）答复《8视界新闻网》询问时表示，当局将种植约300棵原生沿海树木，以及超过6000株原生沿海灌木，并移除因风暴受损的木麻黄树。 公园局说，重新造林有助丰富岛上的生物多样性，并为金背啄木鸟、蝴蝶和长尾猕猴等本地野生动物提供更多样化的天然食物来源。 当局表示，栖息地改善工程主要在因风暴破坏而出现植被缺口的地方进行，尽量减少对岛上自然景观和访客的影响。 工程期间，当局也会移除耳叶相思树、大薯和银合欢等植物，因为这些植物会同原生植物争夺生长资源，构成威胁。 占地50公顷的科尼岛公园以环境可持续发展为建设原则，致力于改善和保护岛上多种自然栖息地，包括沿海森林、草地、红树林和木麻黄树林。 公园局过去采取多项措施改善岛上的生态环境，包括设置人工鸟巢箱，为蜂虎、翠鸟和啄木鸟等鸟类提供更多合适的筑巢地点，以及在不同栖息地展开补植工作。
-
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
-
-> 原文出處：[科尼岛公园展开栖息地改善工程 将种植逾6300棵树木和灌木](https://www.8world.com/singapore/nparks-habitat-enhancement-at-coney-island-park-3366891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？](https://www.8world.com/world/netanyahu-explainer-3367441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -405,8 +483,6 @@ According to Flightradar24, the aircraft transmitted emergency squawk code 7700,
 *2026-07-25*
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 网红日本猕猴 Punch。（图：路透社）
 
@@ -444,6 +520,8 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
 
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
+
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -468,7 +546,7 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 日本内阁秘书长木原稔（Minoru Kihara）驳斥俄方的指控，表示有关部署旨在加强日本的威慑能力，降低日本遭受武装攻击的风险。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[日本在靠近俄罗斯的北海道部署远程导弹](https://www.8world.com/world/japan-deploys-long-range-missiles-near-russia-3367371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -508,7 +586,9 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 高塔姆过后被送往医院后被证实死亡，受伤警员目前仍在接受治疗。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙](https://www.8world.com/world/8-year-old-raped-and-killed-3367331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -548,7 +628,7 @@ Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streetin
 
 他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -580,7 +660,9 @@ The protest is set to take place at a location that previously hosted large demo
 
 anti government protest
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -618,7 +700,7 @@ anti government protest
 
 ![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[英伟达宣布推出新措施 防止先进AI晶片流入中国](https://www.8world.com/world/s-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling-3367091)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -676,7 +758,9 @@ Chinese chef subway murder
 
 ![中国籍厨师纽约地铁站遇袭身亡 当局增派警力巡逻](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_6.png%3Fitok%3DwOgZ27XS&q=75)
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://www.8world.com/world/attorney-of-teen-suspect-in-brooklyn-chefs-death-blames-victim-during-3367076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -716,7 +800,7 @@ Chinese chef subway murder
 
 本地死刑案件须经过司法程序，被判死刑者有权上诉及向总统申请赦免。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩](https://www.8world.com/world/trump-seeks-adult-prosecution-of-minors-for-violent-crimes-3367031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -730,7 +814,9 @@ Chinese chef subway murder
 
 人工智能公司Anthropic的经济学家指出，人工智能的能力可能在2028年底前远远超越人类。 《法新社》报道，一份由Anthropic的五名经济学家和斯坦福大学一名研究员共同撰写的报告指出，如果不进一步采取措施，控制人工智能的发展速度，到了2028年底，人工智能在大多数认知任务上的表现，有超过五成的可能性远超最优秀的人类。 研究人员预测，人工智能可能在多个领域超越人类，包括电脑编程、数学、生物学、医学、物理学、材料科学、晶片设计、机器人技术、化学和经济学。 报告指出，到了2028年底，人工智能在创意活动、财务管理、心理健康辅导和课业辅导等方面的表现，也可能超越人类。 Anthropic在上个月底宣布，公司已经刻意放慢一个新模型的研发速度，以便有更多时间验证模型的安全性，以及是否符合相关安全规范。 美国加利福尼亚州议员正在考虑一项提案，限制人工智能用于自我改进的算力，迫使大型人工智能公司放慢研发步伐。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[Anthropic经济学家：AI能力或在2028年底前远超人类](https://www.8world.com/world/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists-3367016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -754,7 +840,7 @@ The International Monetary Fund has approved US$100.5 million in emergency aid f
 
 国际货币基金组织批准向尼泊尔提供1亿零500万美元的紧急援助，以协助当地应对三个多月前严重洪灾所造成的经济和财政压力。尼泊尔今年8月26日因中国和尼泊尔边境一处高山冰川崩塌，引发严重洪灾，造成超过4000人死亡，至今仍有数百人下落不明。当地的水力发电设施、交通网络和农地也遭到严重破坏。国际货币基金组织发表声明说，这笔通过快速信贷机制发放的紧急援助资金，预计将协助尼泊尔向其他机构争取更多优惠贷款和无偿援助。国际货币基金组织副总裁廖岷表示，这场洪灾导致尼泊尔陷入近代史上最严重的人道主义危机之一。关键基础设施大范围受损，加上旅游业受到冲击，预计将拖累当地经济表现。紧急救援和灾后重建工作也加剧了政府的财政压力。数据显示，尼泊尔明年须向国际货币基金组织偿还约6千万美元的贷款。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[IMF批准向尼泊尔提供逾亿美元洪灾紧急援助款项](https://www.8world.com/world/imf-nepal-floods-105-million-3366896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -780,25 +866,11 @@ The US House of Representatives rejected a key procedural motion, blocking progr
 
 National Defense Authorization Act
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[美国众议院否决关键动议 国防授权法案闯关受阻](https://www.8world.com/world/us-house-fails-to-advance-ndaa-3366866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美议员称黑客入侵FBI系统 窃逾10万人资料
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F04%2F832cae69-f3a0-494e-8331-4caeeaca51d8_0.jpg%3Fitok%3DzzOm54Aj&q=75)
-
-洛杉矶美国联邦调查局FBI标志。（图：法新社）
-
-美国一名议员透露，黑客组织ShinyHunters今年较早前入侵美国联邦调查局的系统，窃取超过10万人的资料，当中包括多个政府部门人员的敏感资料。 《路透社》报道，马里兰州的民主党籍众议员拉斯金（Jamie Raskin）在写给联邦调查局局长的信中写道，被窃取的资料包括白宫雇员、法官和国会工作人员的安全审查调查资料。他说，最终受影响的人数很可能超过10万。 拉斯金指出，在这起事件中，联邦调查局收集了美国一些最高级别政府官员的资料，却任由这些记录落入黑客手中。 针对拉斯金的信函，联邦调查局在社交媒体平台X发布声明回应，指当局一直主动向国会通报黑客入侵事件，当局没有隐瞒任何情况。 ShinyHunters今年9月声称入侵联邦调查局的系统，并窃取了数个太字节（TB）的数据，包括背景调查和求职者审查系统等。 此外，拉斯金也关注美国国家犯罪信息中心遭黑客入侵的事件。《纽约时报》早前报道，美国官员认为事件同中国有关，但中国否认有关指控。
-
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
-
-> 原文出處：[美议员称黑客入侵FBI系统 窃逾10万人资料](https://www.8world.com/world/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-3366831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -822,7 +894,7 @@ In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -852,7 +924,9 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -886,7 +960,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -902,7 +976,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -916,7 +992,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -954,7 +1032,9 @@ In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in st
 
 BWF World Tour Finals
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -992,7 +1072,7 @@ In the sixth round of the Champions League, leaders Barcelona beat Manchester Ci
 
 UEFA Champions League
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1018,7 +1098,9 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1034,7 +1116,9 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1048,7 +1132,9 @@ UEFA Champions League
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1082,7 +1168,9 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1100,9 +1188,57 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
+
+![陆路交通管理局将加大执法力度 取缔重型车辆超载](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DtjNETsG6&q=75)
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+*2026-12-11*
+
+（综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
+
+日本千叶县市川市动植物园今天（11日）通过官方社交媒体平台X证实，1岁的Punch于12.10pm在园内动物医院病逝，让一路关注它成长的粉丝悲痛不已。
+
+更令人鼻酸的是，园方工作人员特意将生前陪伴Punch的红毛猩猩玩偶轻轻放在它的遗体旁，让这位给予它安全感的“猩猩妈妈”，陪伴它走完最后一程。
+
+市川市长田中甲通过官方YouTube频道透露，Punch于9日出现精神不振、食欲下降等症状，经检查后确诊感染大肠纤毛虫病（Balantidiasis）。
+
+尽管兽医团队立即展开药物及静脉输液治疗，Punch的心脏功能仍突然减弱，最终抢救无效离世。目前确切死因仍有待厘清，园方也计划为它举行告别仪式。
+
+由于一出生就被母亲遗弃，Punch自幼与园方给它的猩猩布偶形影不离，可怜萌样风靡全球，就连美国白宫也在官方账号上分享， BLACKPINK Lisa也曾亲自到动物园探望 。
+
+就在本月6日，园方还分享了Punch主动为其他猴子梳理毛发的画面，让粉丝欣慰它逐渐融入猴群。没想到短短几天后，Punch便因病暂停与公众见面，相关帖文涌入超过2000则留言，网民纷纷为它加油打气。
+
+遗憾的是，大家最终没能等到它康复的好消息。
+
+再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
+
+![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
+
+![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+
+![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+
+![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1185,86 +1321,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲](https://www.8world.com/movies-shows/tr-tides-of-the-islands-theme-song-3366816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-今年刷社交媒体时，你是不是也被亲友登上迪士尼游轮的打卡照洗版？除了出海与最爱的迪士尼人物度假，你是否也加入抢购演唱会门票、打卡梦幻花市的行列？
-
-Google前天（9日）公布2026年Year in Search搜索排行榜，其中“生活热搜榜”（Local City Buzz）揭晓今年搜索热度最高的生活话题。
-
-迪士尼游轮力压一众国际巨星登顶，美国流行天王Bruno Mars的新加坡演唱会及CJ Hendry花市分别位居第2和第3。
-
-纵观十大榜单，本地演唱会独占4席，音乐剧也抢下2席，凸显新加坡作为亚洲娱乐重镇的魅力。从追星、追寻童年回忆的游轮到打卡网红热点，今年的榜单“体验感”十足，反映国人对精彩生活体验的热情！
-
-迪士尼的童话魔力果然势不可挡！亚洲首艘迪士尼游轮 Disney Adventure （迪士尼探险号）于3月10日从新加坡启航。
-
-这艘可容纳约6700名乘客的海上乐园，设有7大主题区域，从海上过山车、主题餐厅到精彩舞台表演，让大小朋友沉浸在迪士尼的奇幻世界里。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bruno-mars.jpeg%3Fitok%3DPMcnAW3x&q=75)
-
-人还没来，热度已经爆表！美国流行天王 Bruno Mars 今年8月宣布，将于2027年4月在 新加坡国家体育场举行4场“The Romantic Tour”巡回演唱会 ，并与音乐搭档Anderson .Paak以组合Silk Sonic的形式同台演出。明年才开唱，今年已冲上热搜亚军！
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_cj-henry-flower-market-singapore.jpg%3Fitok%3DB_HJAiR5&q=75)
-
-（图：CJ Hendry Flower Market）
-
-今年最夯的花市，卖的竟然不是真花！澳大利亚艺术家CJ Hendry打造的 沉浸式花市6月登陆滨海湾花园 ，展开东南亚首秀。色彩缤纷的毛绒花朵，加上以新加坡国花等本地植物为灵感的限定款，掀起另类“采花”打卡热潮。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
-
-韩国天团 BTS 将于12月17日、19日、20日和22日嗨翻国家体育场，演出门票全数售罄，配合演唱会推出的全岛主题活动，更让 狮城掀起紫色旋风 。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_theweeknd.jpg%3Fitok%3DHTwpww5d&q=75)
-
-加拿大流行巨星 The Weeknd 时隔8年在10月重返新加坡，以充满未来感的舞台设计，为歌迷献上视听盛宴。
-
-加拿大R&B歌手Daniel Caesar以新加坡作为今年巡演首站，并因门票需求踊跃，于5月连唱两场。
-
-政府请客看演出、买SingLit（新加坡文学作品），你花了吗？去年推出的$100 新加坡文化通行证 （SG Culture Pass），鼓励国人发掘本地艺术与文化之美。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_les-miserables-singapore-march-2026.jpg%3Fitok%3DgLj68bM6&q=75)
-
-（图：“Les Misérables”音乐剧）
-
-经典音乐剧 40周年大型音乐会版本“Les Misérables The Arena Spectacular” 于今年3月至5月在滨海湾金沙剧院上演，本地音乐剧演员王蔼卿（Nathania Ong）也参与其中，演出“Eponine”。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_beauty-and-the-beast.jpeg%3Fitok%3DZ7dZ--1d&q=75)
-
-（图：“Beauty and the Beast”音乐剧）
-
-演出热潮 从去年12月延续至今年，新加坡更是这次制作巡演的亚洲唯一一站。迪士尼两大娱乐体验双双上榜，足见童年情怀的魅力。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2F20250815_ls_yo-chi1.jpg%3Fitok%3DEswO2aeG&q=75)
-
-一杯froyo也能与国际巨星争热度！澳大利亚人气冰冻酸奶品牌 Yo-Chi 去年进军狮城，凭自助式甜品体验掀起排队热潮。今年，Yo-Chi加速拓展本地市场，5月进驻The Star Vista，11月更在i12 Katong开设第4家门店，成为唯一跻身10大的餐饮品牌。
-
-![2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=75)
-
-![2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-zhang-linghe_01.jpg%3Fitok%3DjXGkgm2H&q=75)
-
-![Duffy and Friends首次亮相迪士尼游轮！3大Disney Adventure限定体验来掌握](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F06%2F20260306_ls_disney_adventure_hero_img.jpeg%3Fitok%3D5DthTH9Y&q=75)
-
-![迪士尼最大游轮Disney Adventure驾到！滨海湾水礼、烟花震撼迎接](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_disney-adventure-arrives-in-singapore.jpg%3Fitok%3D1UDwu2r8&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸](https://www.8world.com/life/google-2026-top-10-searches-for-local-city-buzz-3366716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1494,37 +1550,41 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
-## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+## Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_selina-jen.jpg%3Fitok%3DH7TwA3yp&q=75)
 
-（综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
+（综合讯）女团S.H.E出道的 Selina（任家萱）日前带着3岁儿子“小腰果”及家人现身台北体育馆 ，为参加第2届“星动杯”明星匹克球公益赛的妹妹任容萱加油打气，没想到身材变化竟成为部分网民恶意嘲讽的对象。
 
-日本千叶县市川市动植物园今天（11日）通过官方社交媒体平台X证实，1岁的Punch于12.10pm在园内动物医院病逝，让一路关注它成长的粉丝悲痛不已。
+有网民自以为幽默，在社交媒体平台Threads上晒出Selina不同时期的照片，以手机型号“Selina”、“Selina Pro”、“Selina Pro Max”及“Selina Ultra”来嘲讽她的身材变化，最后还不忘写道：“我会下地狱吗？”
 
-更令人鼻酸的是，园方工作人员特意将生前陪伴Punch的红毛猩猩玩偶轻轻放在它的遗体旁，让这位给予它安全感的“猩猩妈妈”，陪伴它走完最后一程。
+这则帖文一出，立即引起大批网民不满，纷纷留言谴责，该名网民随后赶紧删除帖文。台湾男星兼主持人何戎昨天（10日）也在社媒发长文为Selina打抱不平，怒斥：“善良的人不应该被欺负！”
 
-市川市长田中甲通过官方YouTube频道透露，Punch于9日出现精神不振、食欲下降等症状，经检查后确诊感染大肠纤毛虫病（Balantidiasis）。
+何戎在长文中回忆过去与S.H.E及Selina父亲相处的点滴，大赞父女俩总是充满正能量，即使面对人生中的种种挫折，依然保持乐观积极的态度。
 
-尽管兽医团队立即展开药物及静脉输液治疗，Punch的心脏功能仍突然减弱，最终抢救无效离世。目前确切死因仍有待厘清，园方也计划为它举行告别仪式。
+他忆述， Selina 当年因拍戏意外受伤，在休养期间，任爸爸每每谈及女儿，都忍不住心疼落泪，让人既难过又佩服这一家人面对逆境时的坚强。
 
-由于一出生就被母亲遗弃，Punch自幼与园方给它的猩猩布偶形影不离，可怜萌样风靡全球，就连美国白宫也在官方账号上分享， BLACKPINK Lisa也曾亲自到动物园探望 。
+“而当年受伤的Selina，没有被意外打倒，反倒在伤后积极治疗复健，之后又重回舞台一段时间。虽然工作之外，Selina也曾在婚姻中受过伤，但她一样并未因此失去勇气，仍选择勇敢再走进第二次的幸福。”
 
-就在本月6日，园方还分享了Punch主动为其他猴子梳理毛发的画面，让粉丝欣慰它逐渐融入猴群。没想到短短几天后，Punch便因病暂停与公众见面，相关帖文涌入超过2000则留言，网民纷纷为它加油打气。
+何戎指出，Selina近年来已逐渐淡出演艺圈，将生活重心转向家庭，享受为人母的幸福。即使她不再频繁出现在舞台上，相信一路支持她的粉丝依然会为她送上祝福，只盼她健康、平安、快乐。
 
-遗憾的是，大家最终没能等到它康复的好消息。
+对于网民恶意嘲讽他人身材的行为，何戎也忍不住发声，呼吁大家在发表伤人的言论前，不妨先换位思考，试问自己是否愿意看到家人受到同样的对待？
 
-再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
+他最后不忘暖心喊话，为Selina送上祝福：“善良的人不应该被欺负！Selina加油！愿你每天都过得开心！”
 
-![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
+![Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selina-jen_01.jpg%3Fitok%3DmwPHSgBV&q=75)
 
-![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+![Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_selina_hebe_ella.jpg%3Fitok%3DcCgDZ1FH&q=75)
 
-![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+![Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ent_selina-jen_01.jpg%3Fitok%3DKmkE7iBe&q=75)
 
-![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+![Selina半年没更新，近况曝光！吃饭会友生活不无聊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F20260819_ent_selina-jen_01.png%3Fitok%3DWIk3W5I-&q=75)
+
+![Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ent_selina-jen-1.jpg%3Fitok%3D44wTlhl8&q=75)
+
+![Ella曝Selina容光焕发，还在拼二胎！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F03%2F20251203_ent_selina-hebe-ella_01.jpg%3Fitok%3DVstE_U-V&q=75)
 
 ---
 
@@ -1538,7 +1598,7 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负](https://www.8world.com/e-news/ho-rong-speaks-up-for-selina-3367461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1598,11 +1658,11 @@ Robert Pattinson在“Dune: Part Three”中饰演反派“Scytale”，是一�
 
 （综合讯）经典宫廷剧《后宫甄嬛传》播出至今即将迈入15周年，饰演“甄嬛”的孙俪日前登上一档纪实访谈节目时，罕见谈起当年拍摄该剧的心路历程，坦言过去一直觉得自己演得不够好。孙俪日前接受节目《谈论，大声点》访问时透露，每当有人当面称赞她在《后宫甄嬛传》中的演技出色，她总觉得对方只是在客套，始终不认为自己当年的表现有多好。直到去年，她看到有人针对剧中每位演员的表演进行分析，才重新审视自己的演出，笑言：“我突然‘哇，我演得挺好的呀！’”谈及私下性格，孙俪透露，虽然大家见到她时经常会喊她“娘娘”，但她认为自己其实更像剧中的“槿汐”。她笑称，自己平时就像家中的“生活小秘书”，擅长统筹与规划，家里大小事务都能安排妥当。孙俪也透露，曾担任导演的丈夫邓超还与她讨论过，未来或许可以让她担任制片人。不过，她笑言，若真的由自己当制片人，第一步就是先把预算降低，一切从简，展现务实的一面。
 
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
 
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
-
-新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sun-li.jpg%3Fitok%3DEWS9Y4PO&q=75)
 
@@ -1912,82 +1972,6 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 
 
 ---
-## IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-想感受白色圣诞的浪漫，不必特地飞往欧洲！今年圣诞佳节期间，IKEA将北欧佳节风情带到新加坡，推出圣诞主题活动Christmas Vinterland，不仅首次举办圣诞市集，还带来飘雪体验、圣诞电影放映、亲子手作活动及瑞典节庆美食，让大小朋友吃喝玩乐，感受浓浓的佳节气氛。
-
-还没准备好圣诞礼物？不妨到淡滨尼的IKEA逛逛！
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
-
-IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮商家，包括多个本土品牌。市集会在12月11日至13日及18日至20日举行，从童装、生活用品、玩具、花艺到个性化小物，应有尽有，为亲友挑选圣诞礼物之余，也能犒赏自己。
-
-参与品牌包括Sea Apple、Clean Folks Club、The Toy Folks、The Weekend Florist等。逛累了，还可品尝Le Matin Patisserie的烘焙甜点、老曾记小吃，或来杯咖啡及精酿啤酒，一边享用美食，一边感受圣诞市集的热闹氛围。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
-
-热带岛国也能体验飘雪的乐趣！12月11日至13日，每天6pm至8.45pm，IKEA淡滨尼底层户外入口处将迎来梦幻飘雪，不妨约上亲友，在巨型圣诞树前留下充满节庆气息的美照。
-
-家有小朋友的家长，也可带着5岁至12岁的孩子参与圣诞贴纸探索活动，在12月11日至13日及18日至20日期间，收集8款限定版贴纸。
-
-喜欢看电影的朋友，则可在12月12日、13日、19日及20日1pm至3.30pm到淡滨尼IKEA欣赏圣诞电影，度过温馨惬意的午后时光。
-
-除了淡滨尼，IKEA Alexandra及裕廊分店也有精彩的圣诞活动。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
-
-小朋友可到圣诞老人的小屋合照，还有机会获得美味小零食。深受欢迎的鲨鱼BLÅHAJ也将换上圣诞装扮，在店内与大家见面。
-
-想发挥创意，不妨参加圣诞手作工作坊，亲手制作雪花球、糖果罐或雪花装饰，也可参与姜饼装饰派对，用糖霜、糖果及果冻打造独一无二的圣诞姜饼。
-
-相关活动将在全岛3家分店的指定日期及时段举行，手作工作坊名额有限。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
-
-欢庆圣诞，当然少不了美食！即日起至2027年1月3日，IKEA瑞典餐厅推出圣诞特备餐点，包括迷迭香全鸡腿套餐及去骨猪肘套餐，两款套餐均搭配马铃薯泥、奶油酱汁、蘑菇汤及迷你圣诞树桐蛋糕，IKEA Family会员价分别为$15.90及$21.90。
-
-此外，还有圣诞冷盘（$7.90）及迷你圣诞树桐蛋糕（$4.90），为佳节增添美味。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
-
-想把北欧圣诞风情带回家？IKEA今年推出的VINTERFINT及STRÅLA圣诞系列，主打温馨怀旧的传统北欧风，以及色彩缤纷、充满童趣的欢乐嘉年华风格。从可爱的圣诞老人和驯鹿造型摆件、热狗造型圣诞树挂饰，到星星吊灯、节庆餐桌用品及礼品包装，轻松为居家空间增添佳节气息。
-
-添购圣诞装饰之余，还有机会赢取飞往瑞典的双人机票！即日起至12月20日，IKEA Family会员凡在实体店或网上单笔消费满$150购买家居用品，即可参加幸运抽奖，有机会飞往瑞典首都斯德哥尔摩，亲身感受北欧风情。活动须符合相关条款。
-
-IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
-
-![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
-
-![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
-
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
-
-![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
-
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
-
-![Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
 
 *2026-12-11*
@@ -2012,11 +1996,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
@@ -2086,7 +2070,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -2112,7 +2096,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
@@ -2138,7 +2122,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3DOM5U3ba2&q=75)
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
 
 ![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
 
@@ -2264,7 +2248,7 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DKRTB6q97&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DsVbRkoHQ&q=75)
 
 2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？
 
@@ -2654,11 +2638,11 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 材料：黑糯米/150g清水/1100ml斑斓叶（打结）/3片红枣/8颗龙眼干/30g椰糖/50g食盐/少许浓椰浆/100ml做法：1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
 
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
 
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
-
-新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
@@ -2869,6 +2853,82 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？](https://www.8world.com/life/year-end-parties-survival-guide-3358581)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+想感受白色圣诞的浪漫，不必特地飞往欧洲！今年圣诞佳节期间，IKEA将北欧佳节风情带到新加坡，推出圣诞主题活动Christmas Vinterland，不仅首次举办圣诞市集，还带来飘雪体验、圣诞电影放映、亲子手作活动及瑞典节庆美食，让大小朋友吃喝玩乐，感受浓浓的佳节气氛。
+
+还没准备好圣诞礼物？不妨到淡滨尼的IKEA逛逛！
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
+
+IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮商家，包括多个本土品牌。市集会在12月11日至13日及18日至20日举行，从童装、生活用品、玩具、花艺到个性化小物，应有尽有，为亲友挑选圣诞礼物之余，也能犒赏自己。
+
+参与品牌包括Sea Apple、Clean Folks Club、The Toy Folks、The Weekend Florist等。逛累了，还可品尝Le Matin Patisserie的烘焙甜点、老曾记小吃，或来杯咖啡及精酿啤酒，一边享用美食，一边感受圣诞市集的热闹氛围。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
+
+热带岛国也能体验飘雪的乐趣！12月11日至13日，每天6pm至8.45pm，IKEA淡滨尼底层户外入口处将迎来梦幻飘雪，不妨约上亲友，在巨型圣诞树前留下充满节庆气息的美照。
+
+家有小朋友的家长，也可带着5岁至12岁的孩子参与圣诞贴纸探索活动，在12月11日至13日及18日至20日期间，收集8款限定版贴纸。
+
+喜欢看电影的朋友，则可在12月12日、13日、19日及20日1pm至3.30pm到淡滨尼IKEA欣赏圣诞电影，度过温馨惬意的午后时光。
+
+除了淡滨尼，IKEA Alexandra及裕廊分店也有精彩的圣诞活动。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
+
+小朋友可到圣诞老人的小屋合照，还有机会获得美味小零食。深受欢迎的鲨鱼BLÅHAJ也将换上圣诞装扮，在店内与大家见面。
+
+想发挥创意，不妨参加圣诞手作工作坊，亲手制作雪花球、糖果罐或雪花装饰，也可参与姜饼装饰派对，用糖霜、糖果及果冻打造独一无二的圣诞姜饼。
+
+相关活动将在全岛3家分店的指定日期及时段举行，手作工作坊名额有限。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
+
+欢庆圣诞，当然少不了美食！即日起至2027年1月3日，IKEA瑞典餐厅推出圣诞特备餐点，包括迷迭香全鸡腿套餐及去骨猪肘套餐，两款套餐均搭配马铃薯泥、奶油酱汁、蘑菇汤及迷你圣诞树桐蛋糕，IKEA Family会员价分别为$15.90及$21.90。
+
+此外，还有圣诞冷盘（$7.90）及迷你圣诞树桐蛋糕（$4.90），为佳节增添美味。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
+
+想把北欧圣诞风情带回家？IKEA今年推出的VINTERFINT及STRÅLA圣诞系列，主打温馨怀旧的传统北欧风，以及色彩缤纷、充满童趣的欢乐嘉年华风格。从可爱的圣诞老人和驯鹿造型摆件、热狗造型圣诞树挂饰，到星星吊灯、节庆餐桌用品及礼品包装，轻松为居家空间增添佳节气息。
+
+添购圣诞装饰之余，还有机会赢取飞往瑞典的双人机票！即日起至12月20日，IKEA Family会员凡在实体店或网上单笔消费满$150购买家居用品，即可参加幸运抽奖，有机会飞往瑞典首都斯德哥尔摩，亲身感受北欧风情。活动须符合相关条款。
+
+IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
+
+![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+
+![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+
+![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+![Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3518,11 +3578,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
 
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
-
-新加坡人在2026年疯什么？Google生活热搜榜揭晓：迪士尼游轮称霸
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

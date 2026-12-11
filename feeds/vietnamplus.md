@@ -1,3 +1,19 @@
+## 越南积极发挥海外侨胞资源优势 助力提升国家综合实力
+
+*2026-12-11*
+
+第五届全球海外越南会议围绕科技创新、经济贸易、文化传承和社群建设等领域提出150多项意见、倡议和建议，进一步明确海外侨胞参与国家发展的方向。越南将加强政策完善和资源对接，推动侨胞智慧、技术、经验及市场资源转化为具体合作项目，助力提升国家综合实力。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[越南积极发挥海外侨胞资源优势 助力提升国家综合实力](https://zh.vietnamplus.vn/article-post272464.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## “500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 *2026-12-11*
@@ -30,19 +46,51 @@
 
 
 ---
-## 2026年越南国际防务展：传递一个现代、热爱和平的越南形象
+## 黎明兴总理：企业要真正成为创新发展的主力军
 
 *2026-12-11*
 
-12月10日下午，回国出席第五届全球海外越南人会议的海外越南人代表团参观了在河内市龙边坊嘉林机场举行的2026年越南国际防务展。
+2月11日下午，越南政府总理黎明兴出席以“突破行动 创造价值”为主题的2026年越南国家创新创业节（TECHFEST Vietnam 2026）开幕式。
 
-![越南2026年国际防务展首次公开展示多款新型武器装备](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJAPDe_St0Lp5INu-auMJXbnQuWzQbYaW8rZzEAdsXvgSG5kwURRaqjup1kdEp_yEYSerca-6e3nEwXQDUwsHOtthe8xXR77P9hD1sEwvHsuZjMA2xBuKpDQ_Pg9gGBWEIqs9Ct7AL88Q1Qbq2E10zyTl3aJb8Dab782lykS7OfxL%2Fvnanet_01-nhieu-loai-khi-tai-moi-lan-dau-duoc-cong-bo-tai-trien-lam-quoc-phong-quoc-te-viet-nam.jpg.avif&q=75)
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
-越南2026年国际防务展首次公开展示多款新型武器装备
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
 
-越南2026年国际防务展展出多款新型武器、技术装备，如越南军队电信集团（Viettel）改进升级的S-125-VT防空导弹系统、该集团生产的“长山”导弹系统、“古螺”导弹系统、越南生产的军用训练巡逻机、越南生产的反无人机自行防空系统样机、越南生产的6x6轮式14座装甲车等。
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
-> 原文出處：[2026年越南国际防务展：传递一个现代、热爱和平的越南形象](https://zh.vietnamplus.vn/article-post272450.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[黎明兴总理：企业要真正成为创新发展的主力军](https://zh.vietnamplus.vn/article-post272477.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年越南国家创新创业节：促进对接 实现技术商业化
+
+*2026-12-01*
+
+主题为“采取突破性行动，创造价值”的2026年越南国家创新创业节由越南科学与技术部和河内市人民委员会共同主办。今年越南国家创新创业节将于12月11日至13日在还剑湖步行街举行，共设400多个科技展位，展示创新创业产品和服务、战略技术及科研成果，预计将吸引参观者为5万至6万人次。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[2026年越南国家创新创业节：促进对接 实现技术商业化](https://zh.vietnamplus.vn/article-post271897.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2025年越南科技创新节：全民参与国家创新
+
+*2025-12-12*
+
+创业与科技企业局局长范鸿桔决强调了开放创新在应对中等收入陷阱、人口老龄化、环境污染等挑战中的作用。2025年科技创新节推出的社会开放创新社区，有望带来产生经济社会价值的技术解决方案。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[2025年越南科技创新节：全民参与国家创新](https://zh.vietnamplus.vn/article-post253606.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -62,38 +110,6 @@
 
 
 ---
-## 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-*2026-12-10*
-
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大](https://zh.vietnamplus.vn/article-post272418.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
-
-*2026-12-10*
-
-应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并开展双边活动。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作](https://zh.vietnamplus.vn/article-post272380.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南旅游业力争在2027年实现新突破
 
 *2026-12-11*
@@ -110,11 +126,27 @@
 
 
 ---
-## 越南积极发挥海外侨胞资源优势 助力提升国家综合实力
+## 2027年邦美蜀咖啡节预计吸引游客130万人次
 
 *2026-12-11*
 
-第五届全球海外越南会议围绕科技创新、经济贸易、文化传承和社群建设等领域提出150多项意见、倡议和建议，进一步明确海外侨胞参与国家发展的方向。越南将加强政策完善和资源对接，推动侨胞智慧、技术、经验及市场资源转化为具体合作项目，助力提升国家综合实力。
+为提升产品价值，得乐省明确将重点稳定种植面积、推进原料区标准化建设、加大深加工投资、确保原产地透明化以符合欧盟《零毁林法案》（EUDR）规定，同时加强高科技应用与产业链协同联动。
+
+![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+> 原文出處：[2027年邦美蜀咖啡节预计吸引游客130万人次](https://zh.vietnamplus.vn/article-post272478.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南公布19部新法律和法典涉及司法、经济和社会民生
+
+*2026-12-11*
+
+12月11日上午，越南国家主席办公室举行新闻发布会，公布国家主席关于越南第十六届国会第二次会议通过的19部法律和法典的主席令。
 
 ![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
 
@@ -122,7 +154,7 @@
 
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
-> 原文出處：[越南积极发挥海外侨胞资源优势 助力提升国家综合实力](https://zh.vietnamplus.vn/article-post272464.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南公布19部新法律和法典涉及司法、经济和社会民生](https://zh.vietnamplus.vn/article-post272476.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -162,7 +194,7 @@
 
 *2026-12-11*
 
-12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“无距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
 
 ![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
 
@@ -171,36 +203,6 @@
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
 > 原文出處：[越南启动“国家电子商务日”暨越南电子商务周活动](https://zh.vietnamplus.vn/article-post272472.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 泰国总理阿努廷在不信任投票中过关
-
-*2026-12-11*
-
-![越南领导人致电祝贺北马其顿国庆35周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75)
-
-印度尼西亚力争于2027年1月前完成与美国的关税协定
-
-越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
-
-> 原文出處：[泰国总理阿努廷在不信任投票中过关](https://zh.vietnamplus.vn/article-post272473.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南风味促进东盟文化交流
-
-*2026-12-11*
-
-12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南风味促进东盟文化交流](https://zh.vietnamplus.vn/article-post272471.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -282,6 +284,36 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 泰国总理阿努廷在不信任投票中过关
+
+*2026-12-11*
+
+![越南领导人致电祝贺北马其顿国庆35周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75)
+
+印度尼西亚力争于2027年1月前完成与美国的关税协定
+
+越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
+
+> 原文出處：[泰国总理阿努廷在不信任投票中过关](https://zh.vietnamplus.vn/article-post272473.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南风味促进东盟文化交流
+
+*2026-12-11*
+
+12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南风味促进东盟文化交流](https://zh.vietnamplus.vn/article-post272471.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南与韩国举行第13次防务政策对话
 
 *2026-12-11*
@@ -298,22 +330,6 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 金瓯机场预计于12月24日恢复运营
-
-*2026-12-11*
-
-金瓯机场扩建升级项目在一年多施工后已基本完工，预计将于2026年12月24日零时重新开放运营，及时迎接2027年元旦。
-
-![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
-
-越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-> 原文出處：[金瓯机场预计于12月24日恢复运营](https://zh.vietnamplus.vn/article-post272469.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
 *2026-12-11*
@@ -325,22 +341,6 @@ APEC 2027：越南提出三大重点优先事项
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 > 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://zh.vietnamplus.vn/article-post272467.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 韩国国防工业企业寻求拓展对越合作
-
-*2026-12-11*
-
-韩国国防工业企业正借助2026年越南国际防务展积极拓展越南市场，通过推介产品与技术、物色国防工业领域合作伙伴，在越南推进军队现代化建设并着力提升国内国防生产能力的背景下，为两国进一步拓展合作创造了机遇。
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[韩国国防工业企业寻求拓展对越合作](https://zh.vietnamplus.vn/article-post272463.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -373,22 +373,6 @@ APEC 2027：越南提出三大重点优先事项
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
 > 原文出處：[莱州参标准制定工作完成 将补充纳入《越南药典》](https://zh.vietnamplus.vn/article-post272459.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁
-
-*2026-12-11*
-
-越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁](https://zh.vietnamplus.vn/article-post272455.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -666,6 +650,22 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 2026年越南国际防务展：传递一个现代、热爱和平的越南形象
+
+*2026-12-11*
+
+12月10日下午，回国出席第五届全球海外越南人会议的海外越南人代表团参观了在河内市龙边坊嘉林机场举行的2026年越南国际防务展。
+
+![越南2026年国际防务展首次公开展示多款新型武器装备](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJAPDe_St0Lp5INu-auMJXbnQuWzQbYaW8rZzEAdsXvgSG5kwURRaqjup1kdEp_yEYSerca-6e3nEwXQDUwsHOtthe8xXR77P9hD1sEwvHsuZjMA2xBuKpDQ_Pg9gGBWEIqs9Ct7AL88Q1Qbq2E10zyTl3aJb8Dab782lykS7OfxL%2Fvnanet_01-nhieu-loai-khi-tai-moi-lan-dau-duoc-cong-bo-tai-trien-lam-quoc-phong-quoc-te-viet-nam.jpg.avif&q=75)
+
+越南2026年国际防务展首次公开展示多款新型武器装备
+
+越南2026年国际防务展展出多款新型武器、技术装备，如越南军队电信集团（Viettel）改进升级的S-125-VT防空导弹系统、该集团生产的“长山”导弹系统、“古螺”导弹系统、越南生产的军用训练巡逻机、越南生产的反无人机自行防空系统样机、越南生产的6x6轮式14座装甲车等。
+
+> 原文出處：[2026年越南国际防务展：传递一个现代、热爱和平的越南形象](https://zh.vietnamplus.vn/article-post272450.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题
 
 *2026-12-11*
@@ -753,6 +753,22 @@ APEC 2027：越南提出三大重点优先事项
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[让越南语在多元文化背景下薪火相传](https://zh.vietnamplus.vn/article-post272409.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席夫人访问哈萨克斯坦国家舞蹈学院
+
+*2026-12-10*
+
+在对哈萨克斯坦进行正式访问期间，越南国会主席夫人阮氏清娥于当地时间12月9日下午造访哈萨克斯坦国家舞蹈学院。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[越南国会主席夫人访问哈萨克斯坦国家舞蹈学院](https://zh.vietnamplus.vn/article-post272366.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

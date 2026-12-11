@@ -1,3 +1,13 @@
+## Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems
+
+*2026-12-11*
+
+Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.
+
+> 原文出處：[Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems](https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Worst A&Es for corridor care revealed - is your local hospital one of them?
 
 *2026-12-11*
@@ -78,23 +88,13 @@ The remains span 600 years, from when the Tower was built in the 11th Century to
 
 
 ---
-## GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance
-
-*2026-12-11*
-
-Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.
-
-> 原文出處：[GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance](https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: The woman erasing tattoos of her ex's name from her body
+## The woman erasing tattoos of her ex's name after saying he coerced her into them
 
 *2026-12-11*
 
 Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.
 
-> 原文出處：[Watch: The woman erasing tattoos of her ex's name from her body](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The woman erasing tattoos of her ex's name after saying he coerced her into them](https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -112,7 +112,7 @@ With a two weeks to go until Christmas Day, Simon King explains what the chances
 
 *2026-12-11*
 
-The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.
+The politics and money that surround the fight could be just as intriguing as the drama that unfolds inside the ring, says BBC sports editor Dan Roan.
 
 > 原文出處：[What Fury-AJ superfight tells us about future of boxing](https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -178,23 +178,33 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-## Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
-
-*2026-12-10*
-
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
-
-> 原文出處：[Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More than £9bn lost to Covid fraud still to be recovered, MPs warn
+## School spent £10k on mentors trained in Apprentice star's unproven technique
 
 *2026-12-11*
 
-MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
+Longridge High School in Preston paid "facilitators" linked to the Belief Coding wellness brand.
 
-> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[School spent £10k on mentors trained in Apprentice star's unproven technique](https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance
+
+*2026-12-11*
+
+Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.
+
+> 原文出處：[GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance](https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Eamonn Holmes death like losing a member of my family, says Hunniford
+
+*2026-12-11*
+
+The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.
+
+> 原文出處：[Eamonn Holmes death like losing a member of my family, says Hunniford](https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -205,6 +215,16 @@ MPs want a full investigation into claims of corruption and favouritism in procu
 Where can you watch the fight, will the bars be open, and will there be trains?
 
 > 原文出處：[Fury v Joshua superfight sees all-night trains and extra police as city prepares](https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More than £9bn lost to Covid fraud still to be recovered, MPs warn
+
+*2026-12-11*
+
+MPs want a full investigation into claims of corruption and favouritism in procurement contracts.
+
+> 原文出處：[More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,13 +268,43 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## 207, 77 or 42? Calculating how many points Man City could be deducted
+## Watch the 20-year-old festive classic on BBC iPlayer now
+
+*2026-11-23*
+
+Kate Winslet stars. Sometimes the heart needs a holiday to find where it truly belongs
+
+> 原文出處：[Watch the 20-year-old festive classic on BBC iPlayer now](https://www.bbc.co.uk/iplayer/episode/m002mdy1?at_mid=im8zSWI2AV&at_campaign=The_Holiday&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mdy1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Holiday&at_bbc_team=BBC&at_creation=Film)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Poppy Jay explores the appeal of being a tradwife
+
+*2026-11-16*
+
+Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
+
+> 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 207? 77? 42? Calculating how many points Man City could be deducted
 
 *2026-12-11*
 
 What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.
 
-> 原文出處：[207, 77 or 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[207? 77? 42? Calculating how many points Man City could be deducted](https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## When the world stopped for Cardiff's first Battle of Britain
+
+*2026-12-11*
+
+Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
+
+> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -275,16 +325,6 @@ As Newcastle struggle to convert chances into wins, Nick Woltemade is making an 
 Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?
 
 > 原文出處：[Why this year's World Darts Championship could be wide open](https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'Today might be the last day' - the bond between Bronze & Putellas
-
-*2026-12-11*
-
-Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.
-
-> 原文出處：['Today might be the last day' - the bond between Bronze & Putellas](https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

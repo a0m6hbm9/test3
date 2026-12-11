@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
+
+> 原文出處：[https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF](https://cofacts.tw/article/21b1dir87udyh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https:…
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2557,31 +2567,3 @@ $
 立即分享傳遞給身邊親友,提防受騙!
 
 > 原文出處：[CapCut Ai](https://cofacts.tw/article/XjnVXaIBEY7yIwhp9n_a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## CapCut Ai
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-CapCut Ai
-
-未接来电
-
-切勿回拨
-
-所有未接到的电话都不回拨
-
-若真要找你的人,他一定会再打来
-
-任何以下列形式开头的号码来电:
-
-+93、 +371、 +381
-
-只响一声就挂断 挂断
-
-回拨损失15-30美元
-
-+93来自阿富汗,+371是拉脱维亚国码,+381是塞尔维亚国码
-
-> 原文出處：[CapCut Ai](https://cofacts.tw/article/WjnVXaIBEY7yIwhp9n_I)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

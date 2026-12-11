@@ -1,3 +1,43 @@
+## New Zealand edges ahead in Perth with the energy and intent Australia lacks
+
+*2026-12-11｜Russell Jackson*
+
+New Zealand creeps ahead of Australia after three days of the Perth Test, as the home side cuts a frustrated and often ragged figure.
+
+> 原文出處：[New Zealand edges ahead in Perth with the energy and intent Australia lacks](https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Documents reveal 'workplace challenges' in Canberra cardiology department
+
+*2026-12-11｜Jade Toomey*
+
+Serious allegations against senior cardiologists at the Canberra Hospital have been investigated and found to be unsubstantiated, newly released documents reveal.
+
+> 原文出處：[Documents reveal 'workplace challenges' in Canberra cardiology department](https://www.abc.net.au/news/2026-12-11/canberra-hospital-cardiology-department-reports/107489936)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Punch the abandoned baby monkey dies, Japanese zoo says
+
+*2026-12-11*
+
+The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.
+
+> 原文出處：[Punch the abandoned baby monkey dies, Japanese zoo says](https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer
+
+*2026-12-11*
+
+Mitchell Starc fires shots before play even starts, and Pat Cummins takes a worldie before being denied a wicket by the barest of margins. Here are the quick hits from day three of the first Test between Australia and New Zealand in Perth.
+
+> 原文出處：[Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer](https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-quick-hits/107490740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Indonesia elects Andi Amran Sulaiman as new vice-president
 
 *2026-12-11*
@@ -205,43 +245,3 @@ A pregnant teenager has avoided jail over her role in the fatal bashing of a Sun
 Former Test captain Tim Paine says he plans to speak to Cricket Australia's forum on ball tampering after a series of public claims by past and present players.
 
 > 原文出處：[Paine keen for sandpaper forum after public slings get no closer to truth](https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What to know about the hacks on Australian businesses
-
-*2026-12-11｜Nelli Saarinen*
-
-An escalating number of cybersecurity breaches has seen the data of millions of Australians compromised in the past few weeks.
-
-> 原文出處：[What to know about the hacks on Australian businesses](https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ten years in jail for police officer whose then-wife 'feared for her life'
-
-*2026-12-11｜Chantelle Al-Khouri*
-
-The judge reads part of a victim impact statement where the woman says the abuse has fundamentally changed her sense of safety and the course of her life, as well as the lives of her children.
-
-> 原文出處：[Ten years in jail for police officer whose then-wife 'feared for her life'](https://www.abc.net.au/news/2026-12-11/nsw-police-prosecutor-sentenced-for-assaulting-then-wife/107489388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## SA government 'can't be naïve' to possibility of Port Pirie smelter closing
-
-*2026-12-11｜Thomas Kelsall, James Wakelin, and Jodie Hamilton*
-
-Premier Peter Malinauskas has foreshadowed that keeping the loss-making Port Pirie lead smelter alive is one of his government's biggest challenges in the new year.
-
-> 原文出處：[SA government 'can't be naïve' to possibility of Port Pirie smelter closing](https://www.abc.net.au/news/2026-12-11/sa-premier-on-pirie-smelter-future-and-whyalla-job-losses/107488218)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Jacinta Nampijinpa Price ordered to pay $500k in defamation costs
-
-*2026-12-11｜Olivana Lathouris*
-
-Northern Territory senator Jacinta Nampijinpa Price has been ordered to pay land council boss Lesley Turner's costs after he successfully sued her in the Federal Court for defamation.
-
-> 原文出處：[Jacinta Nampijinpa Price ordered to pay $500k in defamation costs](https://www.abc.net.au/news/2026-12-11/jacinta-nampijinpa-price-to-pay-500k-in-defamation-costs/107489922)｜授權：版權屬澳洲廣播公司（ABC）及公眾

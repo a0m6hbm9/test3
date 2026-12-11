@@ -34,8 +34,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
-
 > 原文出處：[Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管](https://www.trtzhongwen.com/article/0c364d4338c1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -248,8 +246,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
-
 > 原文出處：[太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -332,8 +328,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
 
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
-
 > 原文出處：[以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -369,8 +363,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 不过，他表示，日本的防卫政策“并非基于将特定国家或地区视为威胁并以军事手段应对的想法”。
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[日本在紧张局势升级之际于俄附近部署远程导弹](https://www.trtzhongwen.com/article/385cd34f179c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -802,8 +794,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
-
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -879,8 +869,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 普京表示，在第三国正在建设的33座核电机组中，有28座由俄罗斯国家原子能公司承建，俄罗斯海外核电站项目的资金主要来自俄罗斯贷款。
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -999,8 +987,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 奇夫特奇说：“在今天的会谈中，我们分别与阿塞拜疆和格鲁吉亚探讨了在更有效打击有组织犯罪集团、引渡犯罪嫌疑人、打击毒品犯罪以及应对非正常移民等方面的合作可能性。”
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://www.trtzhongwen.com/article/ee2a809beb4a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1136,6 +1122,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
@@ -1151,8 +1139,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://www.trtzhongwen.com/article/c55a6af4e78e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1326,6 +1312,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
@@ -1341,8 +1329,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[马德里教师罢工进入第二个月](https://www.trtzhongwen.com/article/eeb629728db6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1564,6 +1550,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 声明还强调，这款具备纵深打击能力的远程导弹将有助于增强法国军队的常规作战能力。
 
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
@@ -1579,8 +1567,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[法国将研发射程达2500公里的弹道导弹](https://www.trtzhongwen.com/article/536ddb8cbd8c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1744,6 +1730,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 韩国军方此前表示，朝鲜向朝鲜半岛东部海域发射了一枚型号不明的导弹。朝鲜则宣布，试验了一种新型防空系统，并使用远程战略巡航导弹进行了攻击演习。
 
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
@@ -1759,8 +1747,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[韩国在朝鲜向东海发射导弹后召开紧急会议](https://www.trtzhongwen.com/article/7225e2cbabd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1979,8 +1965,6 @@ CIA与美国领先的人工智能公司共享情报 / Reuters (Wire)
 该法案在批准特朗普为军舰项目申请的10亿美元预算的同时，也对向中国出口先进人工智能芯片施加了新的限制。
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
-
-![TRT合拍电影在金球奖中获得六项提名](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75)
 
 > 原文出處：[美国国会给以色列一记重击](https://www.trtzhongwen.com/article/1afe2c93ce9b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

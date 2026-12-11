@@ -1,3 +1,21 @@
+## QMH to move clinical service to new block starting Jan
+
+*2026-12-11*
+
+QMH to move clinical service to new block starting Jan
+
+2026-12-11 HKT 17:50
+
+![Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881190_1_20261211172302.jpg&q=75)
+
+Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK
+
+The Health Bureau announced that the Architectural Services Department plans to hand over Queen Mary Hospital's new clinical block by the end of this month following the completion of all remedial works and joint inspections. The bureau expects clinical services at the hospital's main block and some facilities at other blocks to be relocated to the new facility in phases starting next month. The entire relocation is expected to be completed after the Lunar New Year. During a steering committee meeting on Friday, the department said that rectification works, a pilot run and simulation tests for all 28 lifts at the 34-storey tower were completed earlier this month. The lifts – that were found to have defects – have been handed over to the Hospital Authority after an acceptance inspection. In a bid to step up oversight, the Electrical and Mechanical Services Department (EMSD) carried out 15 on-site safety re-inspections that covered critical elements, including safety devices and emergency braking functions, as well as spot checks to see if the bolts securing the lift's guide rails were tightened accordingly. It issued resumption permits after on-site re-inspection following an independent third-party check by the Guangdong Institute of Special Equipment Inspection and Research. The authority, for its part, also carried out two additional rounds of simulation tests to ensure the lifts have no operational issues. The lifts will gradually open for staff and public use, and its subcontractor will provide a round-the-clock, dedicated on-site maintenance team when clinical services begin. It will also be assigning personnel to operate the lifts, to ensure that technicians can promptly get to the site to provide support, checks and repair. The hospital, together with a team from EMSD stationed there, will monitor the maintenance team’s performance, and closely track the operations of the lifts via a centralised control and management system.
+
+> 原文出處：[QMH to move clinical service to new block starting Jan](https://news.rthk.hk/rthk/en/component/k2/1881190-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## HSI slips as US AI concerns fuel Asia selloff
 
 *2026-12-11*
@@ -2037,23 +2055,3 @@ US Defence Secretary Pete Hegseth has prepared a draft memo that would halt all 
 Edited by Edmond Fong
 
 > 原文出處：[Funding delay may affect US troop deployment](https://news.rthk.hk/rthk/en/component/k2/1880696-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Hang Seng Index up as mainland markets open flat
-
-*2026-12-08*
-
-Hang Seng Index up as mainland markets open flat
-
-2026-12-08 HKT 10:44
-
-![The Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 in Hong Kong on Tuesday. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880694_1_20261208103819.jpg&q=75)
-
-The Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 in Hong Kong on Tuesday. Photo: Reuters
-
-Asian shares continued a global slump while the US dollar traded lower on Tuesday as confidence in the AI sector remained shaky and focus centred on a slate of central bank meetings. In Hong Kong, the benchmark Hang Seng Index opened up 46 points, or 0.21 percent, at 22,398 and was 142 points up at one stage in early trading. The China enterprises index was 23 points, or 0.31 percent, higher at 7,518 while the tech index rose 12 points, or 0.36 percent, to 3,514. Up north, the Shanghai Composite Index inched down less than one point to 3,600. The movements in the other mainland market openings were also flat, with the Shenzhen Component Index down eight points, or 0.08 percent, at 10,590 and the ChiNext Index slipping two points, or 0.12 percent, to 2,298. In Tokyo, the Nikkei opened 542 points, or 0.91 percent, lower at 59,080 and was 304 points down at one stage before noon. In Seoul, the Kospi fell 110 points, or 2.11 percent, to open at 5,113 before returning to positive territory to be 34 points up at one stage before lunch. The mixed openings came after tech shares led a selloff on Wall Street overnight following the collapse of Tesla and SpaceX merger talks. AI bellwether Nvidia remains in focus after it delayed quarterly filings and its embattled chief executive faces more grilling in Washington on Thursday. "Investors are uncertain about the growth trajectory for AI from here, with downside risks to the earnings outlook fuelling bearish momentum," Kyle Rodda, a senior market analyst at Capital.com, said in a note. The dollar index, which measures the greenback against a basket of currencies, was flat after a 0.26 percent slide on Monday. The euro was little changed at US$1.0871 as was the yen, trading at 160.34 per dollar. The US dollar reached a 21-month high last week on expectations of rate hikes by the Federal Reserve and capital flows into AI stocks in the US. The Fed begins a two-day meeting on Tuesday, with the policy decision and a press conference by chairman Kevin Warsh scheduled for Wednesday. The Fed is widely expected to raise rates by 25 basis points despite Friday's disappointing jobs data. Warsh risks raising the ire of US President Donald Trump, who said he would be unhappy if the Fed hiked rates. Trump also addressed the threat of a US government shutdown, saying it would lead to no money going to Ukraine, Japan and South Korea. Central banks in Canada and New Zealand also meet on Wednesday and investors expect both to raise rates. The Bank of Japan is poised to raise rates at its December 17-18 meeting, according to four people familiar with its thinking. The Aussie dollar weakened 0.27 percent against the greenback to US$0.6562 ahead of the Reserve Bank of Australia's expected decision to hold rates. It is the outlier, expected to hold its key rate at 4.85 percent on Tuesday after taking rates to an 18-year high in November with its fifth hike of 2026. On the US economic front, the Census Bureau is expected to report on Tuesday that the US trade deficit widened to US$119.3 billion in October from US$105 billion the previous month. On Thursday, the US Labor Department will release its latest consumer price index report, which could be key for future Fed decisions. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[Hang Seng Index up as mainland markets open flat](https://news.rthk.hk/rthk/en/component/k2/1880694-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
