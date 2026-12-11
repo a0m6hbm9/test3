@@ -1,3 +1,87 @@
+## 宏茂桥发生持刀伤人案 男子涉割伤一人明天被控
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75)
+
+宏茂桥发生持刀伤人案，一名52岁男子涉嫌用美工刀割伤一名63岁男子后逃离现场。两人相信互相认识。
+
+伤者腹部和左前臂有割伤，清醒送院。警方当天逮捕嫌犯，并起获一把美工刀和疑似受管制毒品的物品。
+
+涉案男子明天（12日）将被控持危险武器蓄意伤人。警方仍在调查涉嫌毒品相关罪行。
+
+A 52-year-old man allegedly injured a 63-year-old man with a penknife in Ang Mo Kio before fleeing the scene. The two men are believed to know each other.
+
+The victim sustained cuts to his abdomen and left forearm and was taken to hospital conscious. Police arrested the suspect on the same day and seized a penknife and substances believed to be controlled drugs.
+
+The suspect will be charged tomorrow (Dec 12) with voluntarily causing hurt by dangerous weapon. Investigations into suspected drug-related offences are ongoing.
+
+一名52岁男子涉嫌今早（11日）在宏茂桥一带持美工刀割伤一名63岁男子，并在事后逃离现场。涉案男子同一天被警方逮捕，并将于明天（12日）被控上法庭。
+
+警方今天（11日）晚间发文告表示，今早8点10分左右接获通报，指宏茂桥4道第641座组屋有人需要协助。
+
+警员抵达现场后，发现一名男子腹部和左前臂有割伤。他在清醒状态下被送往医院。
+
+初步调查显示，一名52岁男子涉嫌用美工刀割伤63岁男子后逃离现场，两人相信互相认识。
+
+警方展开广泛实地调查，并借助警方电眼和闭路电视画面，确认嫌犯身份，在同一天将他逮捕。警方也起获一把美工刀和疑似受管制毒品的物品作为案件证据。
+
+男子因涉嫌持危险武器蓄意伤人，明天将被控上法庭。一旦罪成，可被判坐牢最长七年、罚款、鞭刑，或任何组合的刑罚。
+
+警方强调，对公然使用暴力和目无法纪的行为采取零容忍态度，并将竭尽全力逮捕涉案者，依法严办。
+
+> 原文出處：[宏茂桥发生持刀伤人案 男子涉割伤一人明天被控](https://www.8world.com/singapore/amk-blk631-stabbing-case-3367586)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 南大前高管滥用职权谋私利逾22万元 判监50个月又11周
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_230534.png%3Fitok%3DcQIKkjpK&q=75)
+
+南大前高管滥用职权涉案逾22万元，被判监50个月又11周。
+
+南洋理工大学一名前高管滥用职权，通过隐瞒利益关系、操纵报价和虚报项目费用等手段，促使南大及旗下机构支付至少22万3000元，在18个月内通过自己控制的第三方银行户头，将其中22万2300元转入自己的户头。他今天（11日）被判坐牢50个月又11个星期。
+
+据亚洲新闻台CNA的报道，63岁的被告Cheng Choong Hung（又名Viktor）曾在媒体创新研究院（Institute of Media Innovation，简称IMI），以及南大旗下的NTUitive和Techbiz Xccelerator（简称TBX）担任多个管理职位。
+
+被告在2014年至2016年间犯案，早前经审讯后被裁定43项罪名成立，包括21项与欺骗有关的罪名、19项洗钱罪、一项刑事失信罪，以及两项违反《防止贪污法令》、涉及串谋提交虚假报价的罪名。另有77项类似控状交由法官下判时一并考虑。
+
+被告促使南大及旗下机构支付至少22万3000元，最终将其中22万2300元转入自己的银行户头。涉案款项中，有13万6000元属于公共资金。所有涉案款项已全数归还。
+
+控方指出，被告利用自己在南大及旗下机构拥有审批权的职务之便，让一家名为i-KnowHow（简称IKH）的公司取得五个项目。
+
+这家公司是被告的前同事在他的建议下成立。被告从公司成立之初就与公司存在利益关系，却刻意隐瞒，以免影响自己审批项目和款项的权限，或使有关决定受到进一步审查。
+
+被告也安排IKH就四个项目提交发票索取款项，尽管公司并未实际开展有关工作。
+
+其中两个项目是在被告担任TBX总裁期间批出的。他指示下属向另一家公司Voidworks索取报价，并安排对方提出比IKH更高的报价，以便将项目交给IKH。
+
+然而，两个项目实际上是由南大媒体创新研究院的工程师完成。
+
+被告也利用一项政府研发资助计划谋取私利。有关计划由当时的媒体发展管理局（MDA）推出，并由南大旗下的NTUitive负责审核申请和发放资助款项。
+
+他指示一名顾问申请资助，并通过IKH的发票申领款项，但相关工作实际上由南大的工程师完成。
+
+部分资助款项最终流入被告的个人银行户头。
+
+他也曾以支付工程师薪金为由，要求一名顾问将部分薪金转入第三方银行户头，再将款项转入自己的户头。
+
+被告也说服一名已在其他公司全职工作的顾问续签合约，每月领取3500元薪金。被告以支付工程师薪金为由，要求她每月将其中3000元转入第三方银行户头。她后来将全数薪金转入有关户头，款项最终流入被告的个人户头。
+
+控方指出，被告利用自己在南大及相关机构的职权犯案，还拉拢其他人参与，要求法官判他坐牢62至73个月。
+
+控方也指出，被告是在罪名成立后才同意归还被扣押的款项，因此不应将归还款项视为减刑理由。
+
+辩方则以涉案款项已全数归还、被告配合警方调查，以及他过往对本地科技业的贡献等为由，要求法官判他坐牢44个月。
+
+辩方也指出，部分项目的工作确实已经完成，并获得南大职员认可，因此并非所有项目开支都是虚构的。
+
+> 原文出處：[南大前高管滥用职权谋私利逾22万元 判监50个月又11周](https://www.8world.com/singapore/ex-ntu-executive-who-cheated-university-3367646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 淡马锡携手环球音乐集团 拟投资8亿美元收购及开发音乐版权
 
 *2026-12-11*
@@ -60,10 +144,6 @@ Universal Music Group
 
 *2026-01-21*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_gan_ching_hwee_snoc.jpg%3Fitok%3D111gnHQl&q=75)
-
-泳将颜欣慧凭亚运会三面银牌，获得30万元奖金。（图：全国奥理会/Eng Chin An)
-
 新加坡全国奥理会进一步调整大赛奖金计划，我国运动员今后在亚运会和奥运会上，最多可凭三面个人金牌、三面银牌和三面铜牌获得奖金。这意味着，运动员在亚运会和奥运会的个人项目中，最高可分别获得105万元和525万元奖金。
 
 全国奥理会今天（11日）发文告说，这次调整是在今年1月宣布提高东运会、共和联邦运动会和亚运会多面金牌奖金的基础上，进一步肯定多次夺得奖牌的运动员的表现。
@@ -95,8 +175,6 @@ Universal Music Group
 ## 网络安全事故大增 网安局设沙盒环境借助AI加强防御
 
 *2026-12-11*
-
-示意图。（图：路透社/Dado Ruvic）
 
 网络安全局正在设立涵盖多个关键领域的沙盒环境，以分享有效运用人工智能加强网络防御的经验。
 
@@ -210,8 +288,6 @@ Communicable Diseases Agency
 
 加强版育儿假措施将在2028年1月1日全面落实。符合条件的每名在职父母，每年将享有8至12天的育儿假（Childcare Leave）。公共服务部门将在明年7月1日提前落实新措施。为减轻雇主负担，政府承担的育儿相关假期费上限，将从2028年1月1日起，提高20%到每四周1万2000元。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchild-related-leave.png%3Fitok%3Dx7jBSjRx&q=75)
-
 加强版育儿假措施将在2028年1月1日全面落实。符合条件的每名在职父母，每年将享有8至12天的育儿假（Childcare Leave）。公共服务部门将在明年7月1日提前落实新措施。为减轻雇主负担，政府承担的育儿相关假期费上限，将从2028年1月1日起，提高20%到每四周1万2000元。
 
 总理公署国家人口及人才署与社会及家庭发展部表示，新措施定在2028年生效，是考虑到政府需要时间完成必要的立法和系统调整，也让雇主有足够时间做好准备。不过，私人企业或公司可自愿在2028年前，提前落实新制度。
@@ -221,6 +297,8 @@ Communicable Diseases Agency
 黄循财总理在今年8月的 国庆群众大会 上公布加强版育儿假。在新制度下，育有一名12岁及以下新加坡公民子女的在职家长，会有八天的育儿假。如果有两名孩子可享有十天，育有三名或更多孩子的家庭则会有12天。这意味着，一个双薪家庭每年最多可享有24天的育儿假。
 
 目前，每名在职家长年龄最小的孩子若不超过6岁，每年可享有六天育儿假；年龄最小的孩子若介于7至12岁，每年可享有两天延长育儿假。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fchild-related-leave.png%3Fitok%3Dx7jBSjRx&q=75)
 
 考虑到一些雇主可能已做好准备，提前在2028年之前落实加强版育儿假措施，当局将从2027年1月1日起，支付雇主所提供的全部育儿假费用。金额顶限则维持在每四周1万元或每天500元。
 
@@ -292,81 +370,41 @@ Communicable Diseases Agency
 
 
 ---
-## 本地下午多处降大雨 部分路段或出现突发性淹水
+## 日本未来五年国防预算将大增54% 达逾5300亿新元
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fistock-691761614.jpg%3Fitok%3DdoARCBSN&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t102710z_1807120715_rc2m5papl2yp_rtrmadp_3_japan-economy-defence.jpg%3Fitok%3DyhhIMMWO&q=75)
 
-本地下午多处降大雨，公用事业局发布预警指部分路段可能出现突发性淹水。（图：iStock）
+日本首相高市早苗（左）接收安全保障专家小组的建议报告。（图：路透社）
 
-我国多处地区下午下起大雨，公用事业局呼吁公众在下午4点51分之前，避开卡尔道和卡尔圈的交界处。
+日本宣布未来五年国防预算将增加54%，达到66.3万亿日元（约5300多亿新元），但仍低于美国要求盟友达到国内生产总值3.5%的目标。
 
-靠近武吉知马路的麦肯西路也有突发性淹水风险，当局促公众在下午5点21分之前避开该处。
+日本计划增加弹药和远程导弹储备、采购军用无人机，并利用人工智能提升军事能力。
 
-国家环境局早前预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
+日本首相高市早苗表示，面对日益严峻的周边安全局势，日本将在通过外交维护和平与稳定的同时，加强国防能力。
 
-Heavy afternoon rain across parts of Singapore, flash floods possible on some roads
+Japan sets $530 billion defence plan as US presses allies for more
 
-Heavy rain fell across several parts of Singapore in the afternoon, and PUB urged the public to avoid the junction of Cairnhill Road and Cairnhill Circle until 4.51pm. Mackenzie Road near Bukit Timah Road was also at risk of flash floods, and the authorities urged the public to avoid the area until 5.21pm. Earlier, the National Environment Agency had forecast heavy rain in northern, western and central Singapore between 3.20pm and 4.10pm.
+Japan has announced a 54% increase in its defence budget over the next five years to 66.3 trillion yen (about S$530 billion). Average annual spending will reach around 13.3 trillion yen, equivalent to 1.9% of its current fiscal year's GDP.
 
-我国多处地区今天（11日）下午下起大雨，两处路段有突发性淹水风险，公用事业局呼吁民众暂时避开有关路段。
+Including defence industry and civilian infrastructure spending, total defence-related expenditure will reach around 90 trillion yen over five years, still below the US target of 3.5% of GDP.
 
-公用事业局（PUB）下午3点51分在社交媒体平台X预警，指卡尔道（Gul Avenue）和卡尔圈（Gul Circle）的交界处有突发性淹水风险，呼吁公众在下午4点51分之前避开该处。
+Japan plans to expand ammunition and long-range missile stockpiles, acquire military drones and use AI to strengthen its defence capabilities. Prime Minister Sanae Takaichi said the buildup aims to protect the country amid growing regional security challenges.
 
-当局随后在4点21分发布另一则预警，呼吁公众在下午5点21分之前，避开靠近武吉知马路的麦肯西路（Mackenzie Road）。
+日本政府宣布，未来五年的国防预算将大幅增加54%，达到66.3万亿日元，约相当于5300多亿新元。
 
-国家环境局（NEA） 较早前在下午2点46分发布大于预警，预计我国北部、西部及中部地区将在下午3点20分至4点10分之间下起大雨。
+不过，这仍低于美国要求盟友将国防开支提高到国内生产总值3.5%的目标。
 
-public utilities board
+《路透社》报道，日本未来五年的平均年度国防开支约为13.3万亿日元，相当于本财政年度国内生产总值的1.9%。
 
-> 原文出處：[本地下午多处降大雨 部分路段或出现突发性淹水](https://www.8world.com/singapore/heavy-rain-and-flash-flood-3367241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+如果加上国防工业和民用基础设施等支出，未来五年的整体防务开支将达到约90万亿日元。
 
+日本预计增加弹药和远程导弹储备，同时采购军用无人机，并利用人工智能提升军事能力。
 
----
-## 花上万元升级自动驾驶配套却无法使用 车商被令全额退款
+日本首相高市早苗表示，面对日益复杂和严峻的周边安全局势，日本政府将在继续通过外交努力维护和平与稳定的同时，加强国防能力，保护国民的生命财产安全。
 
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F09%2Fdriving.png%3Fitok%3Demj_aJnU&q=75)
-
-本地一名车主花费1万1500元，将汽车的基本辅助驾驶配套升级为自动驾驶配套（Full Self-Driving，简称FSD），但是苦等近五年仍迟迟无法使用这项功能。
-
-车主后来才得知汽车配备的电脑硬件，根本无法支持无须人为监督的自动驾驶系统，于是入禀小额索偿庭要求车商退款。
-
-车商拒绝退款，辩称合约没有注明交付期限，车主提出索偿为时过早，还援引汽车买卖合约的条款，指车主最多只能获退150元订购费。
-
-不过，小额索偿庭推事不接受车商的抗辩，裁定车商严重违反合约，须全额退还1万1500元，并另行支付115元相关开支。
-
-根据小额索偿庭的判词，这名车主2021年2月9日与车商签订汽车买卖合约，汽车的预估售价为11万2845元，不包括 拥车证 ，售价已包含基本辅助驾驶功能。
-
-同年8月16日，车主根据车商当时在官方网站介绍的功能，决定额外支付1万1500元购买升级配套。车商开出的发票注明，将基本辅助驾驶功能升级为自动驾驶。
-
-然而，车主购买配套近五年后，就连须人为监督的自动驾驶系统也未获交付。
-
-今年4月22日有媒体报道，车商公开表示，配备第三代电脑硬件（Hardware 3）的汽车，将无法使用公司即将推出的无须人为监督的自动驾驶系统。
-
-车主意识到自己的汽车无法实现自动驾驶后，要求车商退款，但在5月7日遭到拒绝。他随后在5月25日发电邮要求全额退款，指车商已不可能履行合约，并于6月8日向小额索偿庭提出索偿。
-
-车商代表在庭上承认有关报道准确，车主的汽车也确实配备第三代电脑硬件，但起初辩称车主当年购买的是须人为监督的自动驾驶配套，与无须人为监督的版本属于不同产品。
-
-不过，当庭上指出车商2021年的网站明确提及有关功能未来可在无须人为监督的情况下使用时，车商代表改变立场，承认车主购买的配套涵盖两个版本。
-
-推事指出，车主购买配套时，确实须承担系统可靠性及监管审批方面的风险，但车商当时的网站并没有注明，汽车可能因电脑硬件的限制而无法实现无人驾驶。
-
-车商辩称，升级合约没有注明交付期限，因此车主提出索偿为时过早，但车商也无法提供具体交付日期。
-
-车商承认，即使监管机构批准无人驾驶系统，车主的汽车也因电脑硬件的限制而无法使用有关功能。
-
-车商还援引汽车买卖合约的条款，指车主唯一可获得的补偿是退还150元订购费。
-
-虽然车商曾透露，公司计划为配备旧硬件的汽车提供折价换购安排，以及让顾客升级汽车电脑及摄像头，但没有证据显示车主可以免费获得这些服务。
-
-推事认为，要车主额外付费进行另一笔交易，并不等于履行原本已付费购买的合约。
-
-推事也指出，汽车买卖合约与后来签订的升级合约属于不同合约，因此有关限制赔偿金额的条款并不适用。 车商声称，已向车主提供自动变换车道、高速公路导航辅助驾驶、自动泊车等辅助驾驶功能。 推事在决定退款金额时，也考虑到车主过去近五年可能使用过这些功能。 不过，车主指出，这些功能在本地驾驶环境下表现欠佳，因此他鲜少使用。车商也没有提供证据证明这些功能的使用价值。 推事最终批准车主的全部索偿要求，下令车商全额退还1万1500元，另支付115元相关开支。 车商也可在法庭命令发出后的30天内，取消早先提供的四项辅助驾驶功能。 若通过软件更新取消有关功能，车主则须在接获通知后的14天内安装有关更新。汽车原本附带的基本辅助驾驶功能则不受影响。
-
-> 原文出處：[花上万元升级自动驾驶配套却无法使用 车商被令全额退款](https://www.8world.com/singapore/car-dealer-ordered-to-give-full-refund-after-customer-pays-over-s10000-3367111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[日本未来五年国防预算将大增54% 达逾5300亿新元](https://www.8world.com/world/japan-sets-530-billion-defence-plan-as-us-presses-allies-for-more-3367661)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -390,8 +428,6 @@ public utilities board
 
 根据报道，由于 2200 万日元（约 17 万新元）的款项已由保安公司的保险填补，末永拓需向保险公司每月支付 3 万日元（约 241 新元），但预计还清需要 50 年以上。
 
-![20261211_punggol digital_district](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796971216-image.jpg%3Fitok%3DDcJaYIYl&q=75)
-
 > 原文出處：[捡到17万新元当“神的礼物”花掉 日本癌末男吃牢饭](https://www.8world.com/world/japan-man-pocket-money-found-on-street-3367591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -399,8 +435,6 @@ public utilities board
 ## 澳多行业连遭网袭 阿尔巴尼斯将晤AI巨头讨论对策
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fweb_1.png%3Fitok%3D6rISx9W6&q=75)
 
 澳大利亚总理阿尔巴尼斯（ Anthony Albanese ）将与主要人工智能公司的领导人会面，讨论澳洲近期遭遇的一波大规模网络攻击。
 
@@ -529,6 +563,8 @@ no-confidence motion
 *2026-07-25*
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
 
 网红日本猕猴 Punch。（图：路透社）
 
@@ -792,44 +828,6 @@ Chinese chef subway murder
 
 
 ---
-## 特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t180323z_1194291623_rc245pa2mm6k_rtrmadp_3_usa-trump.jpg%3Fitok%3DwEpDgrJe&q=75)
-
-特朗普签署行政命令，推动各州打击暴力罪犯力度。（图：路透社）
-
-美国总统特朗普签署行政命令，推动联邦政府与各州州长及立法人员合作打击暴力犯罪，包括推动司法改革，让涉及严重暴力犯罪的未成年人按照成人刑事司法程序接受审判。
-
-路透社报道，特朗普星期四（10日）在弗吉尼亚州出席联邦调查局（FBI）国家学院毕业典礼时宣布这项行政命令，并提及多起暴力犯罪事件，包括中国籍厨师梁杰财在纽约地铁遇袭身亡的案件，目前已有三名青少年被提控。他认为，这起案件显示美国必须改革少年司法制度，让犯下恶劣罪行的青少年可被判处终身监禁。
-
-根据行政命令提出的改革措施，犯下严重暴力重罪或屡犯严重重罪的成年罪犯，将面临至少30年监禁至终身监禁，或不得假释的终身监禁。
-
-至于未成年罪犯，犯下严重暴力罪行者将以成人刑事司法程序接受审判，在校园内或学校主办的活动中犯下暴力罪行者，则将被开除学籍。
-
-特朗普也要求司法部拟定立法范本，对过度宽待惯犯或蓄意窝藏非法移民的州及地方民选官员和法官实施惩罚。
-
-为鼓励各州落实相关改革，联邦政府将优先向这些州提供援助，包括拨款、调派联邦执法人员及提供培训。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t153527z_527173153_rc235pa40ec3_rtrmadp_3_usa-trump.jpg%3Fitok%3DLAON4o2n&q=75)
-
-特朗普致词时赞扬新加坡严惩毒贩的手法，称新加坡“完全没有毒品”。（图：路透社）
-
-美国总统特朗普赞扬新加坡严厉打击毒品犯罪的手法，包括对毒贩处以死刑，并声称新加坡“完全没有毒品”。
-
-数字新闻平台Clash Report报道，根据美国有线卫星公共事务电视网（C-SPAN）发布的视频，特朗普在同一场合致词时声称，新加坡的毒品犯罪率为零，也完全没有毒品问题。
-
-但他也表示不确定美国是否已准备好效仿新加坡，指美国的司法程序可能长达20年，因此呼吁加快处理死刑案件。
-
-根据新加坡《滥用毒品法令》，贩运超过15克纯海洛因、超过250克冰毒或超过500克大麻，可被判处死刑。符合特定法定条件的运毒者则可能获判终身监禁。
-
-本地死刑案件须经过司法程序，被判死刑者有权上诉及向总统申请赦免。
-
-> 原文出處：[特朗普签行政命令打击暴力犯罪 赞扬新加坡严惩毒贩](https://www.8world.com/world/trump-seeks-adult-prosecution-of-minors-for-violent-crimes-3367031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四
 
 *2026-12-11*
@@ -1089,8 +1087,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 韩国组合金元浩与徐承宰连续2年摘下年度最佳男子双打，中国组合刘圣书与谭宁连续3年拿下最佳女双，最佳混双是中国组合冯彦哲与黄东萍。
 
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
-
-![20261211_punggol digital_district](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796971216-image.jpg%3Fitok%3DDcJaYIYl&q=75)
 
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1463,6 +1459,58 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 食谱：番薯姜糖水
+
+*2026-12-11*
+
+材料：橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮做法：1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
+
+时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮
+
+1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+
+![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+
+![食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+
+![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+
+![食谱：红枣龙眼黑糯米粥](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75)
+
+![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1840,54 +1888,6 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 
 
 ---
-## 当自己在家看电视？惠利AAA颁奖礼台下坐姿太随意挨轰
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_hyeri.jpg%3Fitok%3Dhgfcc_ph&q=75)
-
-（综合讯）韩国女星 惠利 日前赴台湾高雄出席2026亚洲明星盛典（Asia Artist Awards，简称AAA），没想到却因台下坐姿太过随意引发争议。她昨天（10日）通过社媒直播亲自道歉，并解释当时肩颈不适，但也直言：“这些都是借口，是我的错。”
-
-惠利在颁奖礼上被拍到观看演出时，身体往椅背靠，单手托着头，一副相当放松的模样，遭部分韩国网民炮轰态度不够庄重。
-
-面对争议，惠利昨天在直播中主动提起此事，坦言事后重看相关画面，自己也忍不住反省：“当时为什么会那样坐？”她表示能理解外界为何观感不佳，并向因此感到不舒服的人道歉。
-
-惠利解释，自己近期拍摄的角色需要大量肢体动作，导致肩颈不适，加上颁奖礼长达约7小时，长时间维持端正坐姿，让她更加难受。
-
-她当时不想让自己看起来一副身体不适的模样，于是尝试以较自然的方式调整坐姿，没想到反而引发争议。
-
-不过，惠利并未因此为自己开脱，强调：“这些都是借口，是我的错。”她也澄清，自己绝无不尊重表演者或颁奖礼的意思。
-
-惠利最后恳请大家不要因此太讨厌她，并承诺今后会更加注意自己的言行，以更谨慎的态度出席活动。
-
-![小腹微凸再爆身材争议，惠利高EQ回应！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_hyeri_01.jpg%3Fitok%3D9uoUXJft&q=75)
-
-![带员工游马尔代夫，惠利躺泳圈赏夜空险被海流冲走！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2F20260427_ent_hyeri.jpg%3Fitok%3D_yJ_QnI6&q=75)
-
-![首谈和柳俊烈、惠利三角恋风波，韩韶禧分享心境转变](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F17%2F20260117_ent_han_so-hee_01.jpg%3Fitok%3DspbawpSy&q=75)
-
-![荧幕前任大集合，朴宝剑“AAA”颁奖礼好忙！刚和IU拿“最佳情侣奖”，又和金裕贞、惠利放闪](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F07%2F20251207_ls_park-bo-gum-aaa.jpg%3Fitok%3DCDRVsuG_&q=75)
-
-![与柳俊烈分手2年，惠利爆出新恋情！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F01%2F20250701_ent_hyeri_01.jpg%3Fitok%3DT37t-5Rx&q=75)
-
-![惠利道歉了！认发言冲动造成伤害：以后会更慎重](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F18%2F20240318_ent_hyeri_01.jpg%3Fitok%3DW6vXWhMU&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[当自己在家看电视？惠利AAA颁奖礼台下坐姿太随意挨轰](https://www.8world.com/jk-zone/hyeri-criticised-for-overly-casual-posture-at-aaa-3367026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
 
 *2026-12-11*
@@ -1916,7 +1916,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
@@ -1986,7 +1986,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
 
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
 
 ![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
 
@@ -2597,72 +2597,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：红枣龙眼黑糯米粥](https://www.8world.com/food/black-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_hawkers-street-kallang-wave-mall-2.jpeg%3Fitok%3DeTHTO51m&q=75)
-
-想吃米其林必比登认可的小贩美食，不必再东奔西跑！ 街边小贩（Hawkers’ Street） 于Kallang Wave Mall的全新分店，将于明天（11日）正式开幕！这里一口气集结16个本地美食品牌，其中10个曾获米其林必比登认可，让你一次尝遍多道人气小贩美食。
-
-这也是街边小贩至今规模最大的分店，占地设有464个座位，包括348个室内座位及116个户外座位。新店位于加冷体育与娱乐区，毗邻体育场地铁站（Stadium MRT），无论是看演唱会、体育赛事，还是到附近运动后想填饱肚子，都多了一个用餐好去处。
-
-这次最令人期待的亮点之一，就是街边小贩首次与5个美食品牌合作，其中4个更获得米其林必比登指南认可。
-
-来自纽顿熟食中心的联合海鲜烧烤（Alliance Seafood），是 米其林必比登推介（Bib Gourmand） 得主，以新鲜海鲜煮炒闻名。招牌菜包括麦片奶油虾、叁峇魔鬼鱼及辣椒螃蟹，喜欢本地煮炒的话，不妨把它列入口袋名单。
-
-同样获得米其林必比登推介的 松记潮州鱼糜（Song Kee Teochew Fish Porridge） ，则以传统潮州鱼粥打响名堂。品牌历史可追溯至1950年代，汤底以鱼骨和江鱼仔熬煮数小时，再加入新鲜马鲛鱼片，撒上自家炸制的红葱头和姜丝，呈现熟悉的潮州风味。
-
-喜欢传统糕点的食客，则可以留意辉记嘟嘟糕（Hui Kee Kueh Du Du）。这个同样获得米其林必比登推介的品牌，主打现蒸嘟嘟糕（Tutu Kueh），松软米糕包裹着椰丝或花生馅料，蒸制时还会垫上香蕉叶，增添淡淡香气。
-
-另一家米其林必比登推介品牌勿洛水粿（Bedok Chwee Kueh），也把招牌水粿带到Kallang Wave Mall。软嫩细滑的米糕，配上经过慢火烹煮的香浓菜脯和自制辣椒酱，是不少新加坡人熟悉的早餐滋味。
-
-至于第5个合作品牌，则是由 炒饭王（King of Fried Rice） 推出的清真料理品牌Raja Wok。这次品牌重返街边小贩阵容，为你带来充满镬气的炒饭等料理。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_hawkers-street-kallang-wave-mall-1.jpeg%3Fitok%3DIF-b4OCX&q=75)
-
-除了新加入的品牌，街边小贩也集合了多家深受欢迎的本地老字号。
-
-其中包括由前Les Amis副主厨Xavier Neo创办、获米其林指南入选（Michelin Selected）的福建人福建面（Hokkien Man Hokkien Mee）。招牌福建炒虾面以浓郁虾头高汤为特色，口感偏湿润，带有鲜明的海鲜鲜味。
-
-同样获米其林指南入选的545黄埔虾面（545 Whampoa Prawn Noodle），则以虾壳和猪骨熬制汤底，搭配鲜虾、猪肉片、豆芽和炸葱头，喜欢重口味的食客也可以选择拌入叁峇辣椒的干捞版本。 其他米其林必比登推介品牌还包括主打炭火烧肉云吞面的肥肥烧腊·云吞面（Fei Roasted Noodle）、以手工鱼圆闻名的立兴潮州鱼圆面（Li Xin Teochew Fishball Noodl）e，以及充满镬气的镬气河粉–（Wok Hei Hor Fun）。
-
-想吃更多本地经典美食，也可以找到美芝律剪刀剪咖喱饭（Beach Road Scissors-Cut Curry Rice）的剪刀剪咖喱饭、小彭酿豆腐（Pang’s Hakka Yong Tau Foo）的客家酿豆腐，以及小坡咖啡店（Hill Street Coffee Shop）的咖椰吐司、半熟蛋和传统咖啡。
-
-新店也汇集4个halal认证品牌，包括Raja Wok、Monster Western、Cinta Hainanese Chicken Rice和Springleaf Prata Place，让不同饮食需求的食客都能找到适合自己的选择。
-
-配合新店开幕，街边小贩将在12月11日至16日，与可口可乐合作推出幸运转盘活动。只要在Kallang Wave Mall分店单张收据消费满$10，就有机会参加转盘游戏，赢取可口可乐周边商品，而且每转必中，送完为止。
-
-新店还特别设有以运动为主题的Huddle Zone聚会空间及拍照墙。到场的团体若在拍照墙被活动人员选中，全组成员便有机会赢取街边小贩回访餐券，同行人数越多，中奖机会也越高。
-
-此外，在加冷区工作的员工凭符合资格的企业员工证，以及新加坡体育理事会（SportsSG）运动员，可在新店所有摊位享有10%折扣优惠，详情可向Kallang Wave Mall查询。
-
-街边小贩自2021年在ION Orchard开设首家分店以来，持续扩展版图。Kallang Wave Mall将成为品牌在新加坡的第11家分店，也是规模最大、汇集最多米其林认可品牌的一家。
-
-地址：1 Stadium Place, Kallang Wave Mall, #02-16, Singapore 397628 时间：8.30am至9.30pm 网站： https://hawkersstreet.com.sg/
-
-![引进5家米其林必比登推介小贩美食，全岛最大“街边小贩”进驻金文泰广场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F30%2F20251030_ls_food_hawkersstreet.jpg%3Fitok%3DEOLD9SkC&q=75)
-
-![6家米其林必比登推介小贩美食，齐聚Tang Plaza！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2F20250818_ls_food_hawkersstreet_tangplaza.jpg%3Fitok%3DwHqO1b2c&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[街边小贩进驻Kallang Wave Mall！集结10家米其林必比登认可美食，12月11日开幕](https://www.8world.com/food/hawkers-street-opens-its-largest-outlet-yet-at-kallang-wave-mall-3365856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

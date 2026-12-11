@@ -110,6 +110,70 @@
 
 
 ---
+## 布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇
+
+*2026-12-11*
+
+随着贸易谈判基本完成，越南可利用二十国集团领导人峰会的契机，将讨论重点转向投资领域，特别是发电、输电和储能环节。美国在担任二十国集团轮值主席国期间高度重视能源安全为越南在峰会期与美国高级官员和投资者接触创造了良机。
+
+![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+
+越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+
+值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+
+> 原文出處：[布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇](https://zh.vietnamplus.vn/article-post272492.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南茶叶在世界茶业版图上再添新印记
+
+*2026-12-11*
+
+越南茶叶在国际市场上持续巩固自身地位。在由法国农产品价值提升署（AVPA）主办的第九届“世界茶叶大赛”（Thés du Monde）上，越南茶企再获殊荣，颁奖典礼于12月10日晚在巴黎举行。
+
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
+
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
+
+> 原文出處：[越南茶叶在世界茶业版图上再添新印记](https://zh.vietnamplus.vn/article-post272493.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 黎明兴总理：企业要真正成为创新发展的主力军
+
+*2026-12-11*
+
+12月11日下午，越南政府总理黎明兴出席以“突破行动 创造价值”为主题的2026年越南国家创新创业节开幕式。
+
+![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM2aO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
+
+APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
+
+越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
+
+> 原文出處：[黎明兴总理：企业要真正成为创新发展的主力军](https://zh.vietnamplus.vn/article-post272488.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南与哈萨克斯坦寻求科技合作方向
+
+*2026-12-11*
+
+日前，越南驻哈萨克斯坦大使馆在阿斯塔纳同纳扎尔巴耶夫大学、阿斯塔纳信息技术大学、阿斯塔纳国际金融中心（AIFC）、阿斯塔纳国际科技园（Astana Hub）、河内理工大学、VinUniversity和邮政电信技术学院等合作伙伴以线上线下相结合的方式联合举行越哈创新对接论坛。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[越南与哈萨克斯坦寻求科技合作方向](https://zh.vietnamplus.vn/article-post272490.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 关于19部法律的越南国家主席令发布：大力推进权力下放 疏通发展资源堵点
 
 *2026-12-11*
@@ -123,6 +187,52 @@
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[关于19部法律的越南国家主席令发布：大力推进权力下放 疏通发展资源堵点](https://zh.vietnamplus.vn/article-post272489.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
+
+*2026-10-14*
+
+人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
+
+*2026-12-11*
+
+本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
+
+![富国岛：从“玉岛”到国际盛会举办地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75)
+
+在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
+
+> 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
+
+*2026-12-04*
+
+本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
+
+![一周要闻：极端高温来袭 全国用电量连续刷新纪录](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75)
+
+一周要闻：极端高温来袭 全国用电量连续刷新纪录
+
+本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
+
+> 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -190,52 +300,6 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
-## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
-
-*2026-10-14*
-
-人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
-
-*2026-12-11*
-
-本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
-
-![富国岛：从“玉岛”到国际盛会举办地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75)
-
-在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
-
-> 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
-
-*2026-12-04*
-
-本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
-
-![一周要闻：极端高温来袭 全国用电量连续刷新纪录](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75)
-
-一周要闻：极端高温来袭 全国用电量连续刷新纪录
-
-本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
-
-> 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 2026年国际艺术展——ART HANOI精彩开幕
 
 *2026-12-11*
@@ -297,68 +361,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
 
 > 原文出處：[越南公布19部新法律和法典涉及司法、经济和社会民生](https://zh.vietnamplus.vn/article-post272476.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☕️ 越通社新闻下午茶（2026.12.11）
-
-*2026-12-11*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
-
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
-
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.11）](https://zh.vietnamplus.vn/article-post272474.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 建设学习型城市：从对话走向行动
-
-*2026-12-11*
-
-如何创建并保持学习型城市的活力；建设智慧、绿色、代际互联的学习型城市；通过学习合作建设具备气候变化适应能力的社区；评估《全球学习型城市建设指标体系》的成效及监督机制等是12月11日上午举行的四场平行互动研讨会重点讨论的内容。
-
-![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
-
-500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
-
-截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
-
-> 原文出處：[建设学习型城市：从对话走向行动](https://zh.vietnamplus.vn/article-post272475.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南启动“国家电子商务日”暨越南电子商务周活动
-
-*2026-12-11*
-
-12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
-
-![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
-
-越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-> 原文出處：[越南启动“国家电子商务日”暨越南电子商务周活动](https://zh.vietnamplus.vn/article-post272472.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 泰国总理阿努廷在不信任投票中过关
-
-*2026-12-11*
-
-![越南领导人致电祝贺北马其顿国庆35周年](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75)
-
-印度尼西亚力争于2027年1月前完成与美国的关税协定
-
-越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
-
-> 原文出處：[泰国总理阿努廷在不信任投票中过关](https://zh.vietnamplus.vn/article-post272473.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -444,11 +446,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 11日，越南国防部副部长阮长胜上将与韩国国防部次官(副部长)李斗熙在河内共同主持第13次越韩防务政策对话。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[越南与韩国举行第13次防务政策对话](https://zh.vietnamplus.vn/article-post272470.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -476,13 +478,29 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 12月10日下午，越共中央政治局委员、中央书记处书记、中央组织部部长阮维玉在河内会见新加坡国防部政务部长、国会议员、全国职工总会副秘书长朱倍庆（Desmond Choo）。
 
-![越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbG7idSC7H2EraVnYGgYikU2fXBPUc5G3T5R-GZy427qp%2Flogo.jpg.avif&q=75)
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
 
-越南领导人致电祝贺安哥拉人民解放运动第九次例行大会成功举行
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
 
-值安哥拉人民解放运动（MPLA）第九次例行代表大会于12月9日至10日在安哥拉罗安达成功举行，并再次选举总统若昂·曼努埃尔·贡萨尔维斯·洛伦索连任党主席之际，12月10日，越南共产党中央委员会向安哥拉人民解放运动中央委员会致贺电；越共中央总书记、国家主席苏林向若昂·曼努埃尔·贡萨尔维斯·洛伦索同志致贺信。
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[越共中央政治局委员阮维玉会见新加坡国防部政务部长朱倍庆](https://zh.vietnamplus.vn/article-post272443.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 建设学习型城市：从对话走向行动
+
+*2026-12-11*
+
+如何创建并保持学习型城市的活力；建设智慧、绿色、代际互联的学习型城市；通过学习合作建设具备气候变化适应能力的社区；评估《全球学习型城市建设指标体系》的成效及监督机制等是12月11日上午举行的四场平行互动研讨会重点讨论的内容。
+
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
+
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
+
+> 原文出處：[建设学习型城市：从对话走向行动](https://zh.vietnamplus.vn/article-post272475.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -513,6 +531,22 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 在美国举行的“璞跃硅谷十一月峰会”框架内，璞跃（Plug and Play）、胡志明市创新创业中心（SIHUB）与胡志明市经济大学（UEH）联合公布了关于在胡志明市筹建亚洲首个应用人工智能卓越中心（AI COE）的最新进展。在此次峰会上，胡志明市经济大学也正式加入璞跃的全球大学合作伙伴网络。
 
 > 原文出處：[胡志明市力争2027年地区生产总值增长10.4%以上](https://zh.vietnamplus.vn/article-post272315.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南启动“国家电子商务日”暨越南电子商务周活动
+
+*2026-12-11*
+
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
+
+![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+> 原文出處：[越南启动“国家电子商务日”暨越南电子商务周活动](https://zh.vietnamplus.vn/article-post272472.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -652,22 +686,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题
-
-*2026-12-11*
-
-在第5届全球海外越南人会议举行期间，12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行与侨胞见面交流活动，就与纳税义务相关的暂缓出境规定及支持解决困难、为海外越南人回国探亲并返回所在国创造便利的措施进行交流。
-
-![抵达胡志明市新山一国际机场T2航站楼的旅客。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkCwF_mafiRyzElzLKOD7j4Pe83YtN0f6NYkg9MQnv5KlN8_jni2F957Cj-PN4BDlK-e40iMNiTIo-pnC0Irm39cV2f147nnzKUFnjaxzzwp7JirPKui8PA2sllBrhpYY_FB4IYavIl1y0NpsQG4L9MwnEYqUhNQJJjQjYqRQlQiq%2Fvnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.avif&q=75)
-
-外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
-
-针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
-
-> 原文出處：[开通“绿色通道” 支持侨胞解决因纳税义务导致的暂缓出境问题](https://zh.vietnamplus.vn/article-post272451.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
 *2026-12-11*
@@ -788,22 +806,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 海外越南人会议：推动科技创新 保障数据安全
-
-*2026-12-11*
-
-在第五届全球海外越南人会议框架内，科学家、专家和企业代表在“海外越南人在发展数据经济和战略技术产业中发挥作用”专题讨论会上提出了多项建议，旨在动员海外越南人知识分子资源，提高技术自主掌控能力并发展数据经济，同时保障数字主权和网络安全。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[海外越南人会议：推动科技创新 保障数据安全](https://zh.vietnamplus.vn/article-post272442.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南将排放标准纳入规划 推动绿色建筑和交通转型
 
 *2026-12-10*
@@ -849,6 +851,20 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
 
 > 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://zh.vietnamplus.vn/article-post272256.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 泰国总理阿努廷在不信任投票中过关
+
+*2026-12-11*
+
+![越南领导人致电祝贺北马其顿国庆35周年](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75)
+
+印度尼西亚力争于2027年1月前完成与美国的关税协定
+
+越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
+
+> 原文出處：[泰国总理阿努廷在不信任投票中过关](https://zh.vietnamplus.vn/article-post272473.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -1142,7 +1142,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75)
 

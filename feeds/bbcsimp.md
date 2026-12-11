@@ -26,7 +26,7 @@
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -886,7 +886,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -1210,7 +1210,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 

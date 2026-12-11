@@ -1,3 +1,23 @@
+## Wai Yuen Tong database hit by unauthorised access
+
+*2026-12-11*
+
+Wai Yuen Tong database hit by unauthorised access
+
+2026-12-11 HKT 22:19
+
+![The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881217_1_20261211212019.jpg&q=75)
+
+The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook
+
+Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified unauthorised access by an external party to information in its membership database. Wai Yuen Tong Medicine Company (WYT) found out about the cyberattack on Wednesday through an internal security review. The database contained information relating to those belonging to the WYT membership programme, including names, gender, age, telephone numbers, email address and address. But the company said patient health records, credit card details or payment information were not compromised. “While the investigation remains ongoing, the extent of any unauthorised access to or extraction of such information remains subject to further verification,” a statement read. The parent company said it initiated the internal incident response right away following the incident, and took immediate steps to contain it and step up information security controls. It has reported the case to the police as well as the Office of the Privacy Commissioner for Personal Data, and is assessing the need to notify those who are potentially affected.
+
+Edited by Edmond Fong
+
+> 原文出處：[Wai Yuen Tong database hit by unauthorised access](https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Farm minister Amran chosen as Indonesia vice president
 
 *2026-12-11*
@@ -2023,23 +2043,3 @@ Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) 
 Edited by Edmond Fong
 
 > 原文出處：[Hong Kong hosts Olympic assembly for first time](https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## IOMed hailed for rapid progress in first year
-
-*2026-12-08*
-
-IOMed hailed for rapid progress in first year
-
-2026-12-08 HKT 13:01
-
-![Hua Chunying says Beijing will continue to support the development of IOMed. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880713_1_20261208124106.jpg&q=75)
-
-Hua Chunying says Beijing will continue to support the development of IOMed. Photo: RTHK
-
-Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the International Organization for Mediation (IOMed) had made remarkable achievements in just the one year since it started operating. In a video speech to the IOMed Forum, Hua said the organisation had grown stronger with increasing membership. “Its operations have expanded, with several international dispute cases successfully accepted and concluded, which has won wide acclaim,” she said. “Its influence has increased, with dozens of mediation-promotion and capacity-building activities held. “It is now an observer at the UN Commission on International Trade Law. All this fully demonstrates that IOMed meets the expectation of the international community.” Hua said mediation serves as an important means for peacefully settling international disputes in a changing and turbulent world. “Mediation advocates harmony. It seeks to resolve conflicts through dialogue and settle disputes through consultation,” she said. “It helps to prevent conflicts, end hostilities and build harmonious international relations.” Hua said the nation has always supported the development of IOMed, with 40 million yuan given to the organisation by the central government. China will continue to support the organisation, she stressed, expressing hope for more countries to join in the efforts to advance the development of global mediation.
-
-Edited by Edmond Fong
-
-> 原文出處：[IOMed hailed for rapid progress in first year](https://news.rthk.hk/rthk/en/component/k2/1880713-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

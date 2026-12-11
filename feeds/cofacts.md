@@ -1,3 +1,89 @@
+## 又逮到機會賺錢囉……
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+又逮到機會賺錢囉……
+
+> 原文出處：[又逮到機會賺錢囉……](https://cofacts.tw/article/1zn8q7pyh3r2k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 花蓮的朋友看這邊！ （幫朋友代轉發～）
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+花蓮的朋友看這邊！ （幫朋友代轉發～）
+
+下個週末花蓮有兩場婚禮車隊跟車需求，一場花蓮市、一場吉安，想找幾位有車的朋友一起幫忙！
+
+只要開自己的車跟著禮車車隊一起走，陪新人熱鬧一下，行程結束就能領紅包回家啦！
+
+🗓 12/19（六）下午 13:00｜花蓮市(場)
+
+花蓮市集合 ➜ 新城迎娶 ➜ 花蓮市婚宴會館（宴席晚上場）
+
+需要10台車
+
+🗓 12/20（日）上午 08:30｜吉安(場)
+
+吉安集合 ➜ 壽豐迎娶 ➜ 吉安婚宴會館（宴席中午場）
+
+需要11台車
+
+💰 跟一場 $5,000 現金紅包（方案參考）
+
+《工作內容》
+
+✅ 一場大約 4～5 小時
+
+✅ 轎車、休旅車、電動車都可以
+
+✅ 可以帶老婆、家人或朋友一起同行
+
+✅ 沒有跟過婚禮車隊也沒關係，現場會有人帶
+
+✅ 迎娶儀式不用下車參加，依照現場安排等候即可
+
+✅ 集合時間請提早 15 分鐘抵達，方便綁娃娃彩及安排車隊順序… 更多￼
+
+> 原文出處：[花蓮的朋友看這邊！ （幫朋友代轉發～）](https://cofacts.tw/article/1ado832q6nzwm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 【國泰航空｜訂位核對】
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+【國泰航空｜訂位核對】
+
+您今日有一筆高額機票訂購，請協助核對：
+
+航班：CX564 經濟艙 1 位成人
+
+航線：桃園國際機場 第1航廈 → 大阪關西國際機場 第2航廈
+
+起飛：2026-12-12 11:15｜抵達：2026-12-12 14:45
+
+總計：NT$10,860
+
+付款：網路刷卡
+
+狀態：待開票
+
+如為本人訂購，請忽略本通知，我們將為您完成開票。
+
+如非本人或需取消，請於 2026-12-11 23:59:59 前加官方 LINE 留言「我要取消今日新訂單」。
+
+LINE ID：@184zugos
+
+https://lin.ee/Xc1Ktrz
+
+【國泰航空】敬上
+
+> 原文出處：[【國泰航空｜訂位核對】](https://cofacts.tw/article/ni8dm84psd1t)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 耀人生九别
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2357,33 +2443,3 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/j790Z23?utm_source=lineshare
 外國護理師都在報導有更強的COVID變異株已經開始擴散了（現在進行式了）‼️‼️‼️￼
 
 > 原文出處：[口罩請戴好❗️酒精準備好❗️](https://cofacts.tw/article/1gqhiogu6liia)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://winterooodnxyu.com/#/
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-https://winterooodnxyu.com/#/
-
-> 原文出處：[https://winterooodnxyu.com/#/](https://cofacts.tw/article/1hz7uectb1d00)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/p/1HzC3ToZTi/
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1HzC3ToZTi/
-
-> 原文出處：[https://www.facebook.com/share/p/1HzC3ToZTi/](https://cofacts.tw/article/rpzei05i3mds)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://vt.tiktok.com/ZSG8wEHJ8/
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSG8wEHJ8/
-
-> 原文出處：[https://vt.tiktok.com/ZSG8wEHJ8/](https://cofacts.tw/article/22aexpnorw5ho)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

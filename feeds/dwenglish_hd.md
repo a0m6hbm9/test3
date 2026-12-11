@@ -1,3 +1,23 @@
+## Sindarov wins World Chess Championship
+
+*2026-12-11*
+
+A hard-fought draw in the 13th game was all it took to clinch the title for the Uzbek player. Now, Sindarov has his sights set on climbing the world chess rankings.
+
+> 原文出處：[Sindarov wins World Chess Championship](https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## How Indian migration patterns are shaped by gender
+
+*2026-12-11*
+
+Indian men tend to migrate to Gulf countries, while women tend to choose the West, data analyzed by DW shows. What explains the difference?
+
+> 原文出處：[How Indian migration patterns are shaped by gender](https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Nazis in video games: What they can teach us about history
 
 *2026-12-11*
@@ -112,7 +132,7 @@ Irregular border crossing attempts along the Atlantic migration route to Spain's
 
 *2026-12-11*
 
-Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutang went viral.
+Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutan went viral.
 
 > 原文出處：[Punch the monkey, dies at Japan's Ichikawa zoo](https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -175,26 +195,6 @@ Von der Leyen did not say what she plans to do when her current term ends in 202
 A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit "American Pie," has died at the age of 81.
 
 > 原文出處：['American Pie' singer-songwriter Don McLean dies at 81](https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu
-
-*2026-12-10*
-
-Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.
-
-> 原文出處：[Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu](https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gadi Eisenkot: A former IDF general and Israel's new prime minister
-
-*2026-12-10*
-
-Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
-
-> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's new prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

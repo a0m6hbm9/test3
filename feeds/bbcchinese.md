@@ -4,9 +4,7 @@
 
 案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。
 
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
-
-圖像來源， Andrew CABALLERO-REYNOLDS / AFP via Getty Images
+圖像來源， AFP via Getty Images
 
 加班到晚上9點後，花店早已關門，洸希只好轉到超市。他買了白菊花與雛菊相襯的花束，前往東京馬喰町站外獻花，悼念一名19歲的日本女大學生。
 
@@ -24,9 +22,11 @@
 
 ![洸希](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1f32%2Flive%2Fad73dd10-f526-11f1-a177-cdd300155b36.png.webp&q=75)
 
-圖像來源， BBC NEWS CHINESE
+圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
+
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -86,7 +86,7 @@
 
 ![UHoai Chhoa](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a12%2Flive%2F24df0000-f527-11f1-a11e-7d1d67700488.png.webp&q=75)
 
-圖像來源， BBC NEWS CHINESE
+圖像來源， BBC News Chinese
 
 看到新聞那天，當UHoai Chhoa看到嫌疑人為中國籍的身份時，她已經有預感在日本當地會引起話題及關注，「會擔心說這個事情會不會導致日本排外的事情比較嚴重」，也可能會導致日本政府進一步收緊外國人申請永久居留權的條件。
 
@@ -102,7 +102,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 日本東京都知事小池百合子在談及案件時稱，中國「從早到晚都在播放抗日電影」。對此，毛寧回應指中方對悲劇表示遺憾，並稱中國沒有所謂的「仇日教育」。
 
-![2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff2da%2Flive%2Fa7911970-f527-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+![2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c28%2Flive%2F044ee0a0-f56b-11f1-9d6e-911d62292df9.jpg.webp&q=75)
 
 圖像來源， AFP via Getty Images
 
@@ -141,8 +141,6 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 茲維爾在星期四（12月10日）發表的一篇網誌中表示，他發現六個不同國家，即尼日利亞、埃塞俄比亞、加納、贊比亞、斐濟和斯里蘭卡，「暴露了國家安全及邊境管制基礎設施」。
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
-
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -287,8 +285,6 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 他續說：「中國國家主席習近平非常好。要做到這件事並不容易。很多人都辦不到，但我們把他的全家從中國接了過來。」
 
 特朗普未有說明兩人是在何時就梁傑財一事通話，美國白宮與中國政府也未就此次通話發佈新聞稿。
-
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 中國外交部發言人毛寧週五被問及特朗普所述通話時說：「中國政府高度重視維護海外中國公民安全及合法權益，希望美方為中國公民在美生活提供安全、友善的環境。」
 
@@ -540,6 +536,8 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。
 
+![以色列前軍方首長、亞沙爾黨（Yashar黨）領袖加迪·艾森科特（Gadi Eisenkot）在2026年10月28日以色列全國大選當晚，於特拉維夫（Tel Aviv）黨部觀看出口民調後揮舞以色列國旗。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1b0c%2Flive%2Ff9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg.webp&q=75)
+
 慶祝活動甚至在投票結果出爐前，便已在特拉維夫展開。這是一個以色列部分民眾夢寐以求、另一部分民眾則深感憂慮的時刻。
 
 加迪·艾森科特（Gadi Eisenkot）僅以八票之差，將本雅明·內塔尼亞胡（Benjamin Netanyahu）趕下台。艾森科特在競選期間曾形容內塔尼亞胡是「反領袖」（anti-leader）。
@@ -555,8 +553,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 曾任以色列國防軍發言人、四年前艾森科特短暫出任議員期間曾與其共事的納達夫·肖沙尼（Nadav Shoshani）表示：「艾森科特外表看起來溫和，但事實證明他是個政治殺手。」
 
 他說：「他是一名務實主義者。當有需要時，他不害怕使用武力，但他認為軍事行動必須具有戰略層面和明確目標。」
-
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 支持內塔尼亞胡盟友之一的珍妮·賴希（Jenny Reich）則表示：「我認為（艾森科特）是一位軟弱的領導人。我也不確定他的政府能否維持超過兩、三個月，因為它並不擁有多數席位。」
 
@@ -685,8 +681,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 不過，若與2024年同期相比，2026年的重大犯罪案件數量反而減少了1.1%。
 
 事實上， 在2026年之前的三年間 ，紐約市公共交通系統內通報的重大犯罪案件數量，一直呈現逐年下降的趨勢。
-
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 罪案數量在2020年和2021年大幅下降，這主要是因為新冠疫情期間，使用公共運輸系統的人數大幅減少。
 
@@ -892,7 +886,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -1216,7 +1210,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
+![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
