@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
-          # PR 事件直接 checkout merge ref（object 已喺本地，避開 codeql-action fetch merge SHA 失敗）；
-          # push/schedule 就用所屬 branch 嘅 ref
+          # 本 repo 係 SHA-256 object format（codeql-action 實測 client sha1/server sha256 mismatch）；
+          # checkout@v5 先原生支援。PR 事件 checkout merge ref，push/schedule 用所屬 ref，full clone。
           ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.number) || github.ref }}
           fetch-depth: 0
       - uses: github/codeql-action/init@v4
