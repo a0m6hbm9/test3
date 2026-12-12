@@ -202,52 +202,24 @@ Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memast
 
 
 ---
-## Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS
+## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
 
-*2026-12-11 06:18*
+*2026-12-11 09:14*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T135748.400.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
 
-IGAN, 11 Dis: Kebijaksanaan mengurus kewangan dan meneroka sumber pendapatan baharu menjadi antara faktor kemampuan Sarawak membina 22 jambatan dalam tempoh enam tahun.
+SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
 
-Premier Sarawak, Tan Sri Abang Johari Tun Openg berkata, keupayaan itu turut mendapat perhatian pemimpin dari luar Sarawak yang ingin mengetahui bagaimana negeri ini mampu melaksanakan beberapa projek infrastruktur berskala besar dalam tempoh singkat.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
 
-“Mungkin ada seorang pemimpin di Semenanjung bertanya kepada saya, bagaimana kamu boleh membina 22 jambatan dalam tempoh enam tahun?
+Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
 
-“Saya jawab, ‘That’s my secret’. Itulah kebijaksanaan orang Sarawak,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
+“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
 
-Menurut beliau, kemampuan kerajaan negeri membiayai projek pembangunan turut didorong peningkatan hasil negeri menerusi pelbagai pendekatan baharu.
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
 
-Antaranya termasuk pengenalan cukai jualan negeri serta usaha mendapatkan hak hasil petroleum melalui saluran perundangan.
+Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
 
-“Alhamdulillah, saya bersyukur kerana dapat meningkatkan pendapatan Sarawak menerusi kaedah baharu dan penggunaan undang-undang sedia ada.
+Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
 
-“Kita membawa perkara ini ke mahkamah dan mencabar Petronas (royaliti minyak dan. gas). Akhirnya, kita menang dan memperoleh pampasan serta hasil lain.
-
-“Daripada sekitar RM7 bilion sebelum ini, pendapatan Sarawak dijangka meningkat kepada lebih RM15 bilion menjelang tahun hadapan,” ujarnya lagi.
-
-Abang Johari berkata, kerajaan negeri menganggarkan kos keseluruhan beberapa projek jambatan yang menghubungkan kawasan Rajang Delta sahaja mencecah sekurang-kurangnya RM2.5 bilion.
-
-Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak melaksanakan projek pembangunan menggunakan sumber kewangan negeri tanpa mengenakan tol kepada pengguna. -TVS
-
-> 原文出處：[Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS](https://www.tvsarawak.my/2026/12/11/abang-johari-dedah-rahsia-sarawak-bina-22-jambatan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
-
-*2026-12-11 06:00*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
-
-IGAN, 11 Dis: Sarawak menyasarkan pengeluaran 5,000 tan metrik metanol sehari bagi memenuhi permintaan industri perkapalan yang semakin menggunakan bahan itu sebagai bahan api alternatif.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata permintaan daripada sektor berkenaan membuka peluang kepada Sarawak untuk menjadikan pengeluaran metanol sebagai sumber ekonomi baharu.
-
-“Pendapatan daripada jualan ini akan menambah hasil negeri melalui cukai jualan dan kita akan mengembalikannya kepada rakyat menerusi pelbagai projek pembangunan,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
-
-Abang Johari berkata, penggunaan metanol sebagai bahan api alternatif oleh industri perkapalan memberi Sarawak peluang membekalkan bahan itu kepada sektor berkenaan.
-
-Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran metanol pada skala yang besar, berpotensi memberi pulangan ekonomi kepada Sarawak.
-
-> 原文出處：[Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS](https://www.tvsarawak.my/2026/12/11/sarawak-sasar-hasilkan-5000-tan-metrik-metanol-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

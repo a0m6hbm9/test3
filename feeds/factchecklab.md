@@ -1,3 +1,97 @@
+## 網傳「東京推人落軌案」韓文圖片實為AI生成
+
+*2026-12-12 05:25*
+
+2026年11月底，東京發生一宗推人落軌案，其後網上流傳一張AI生成圖片，源自一則韓語X帖文。
+
+2026年11月30日，日本發生一宗推人落軌致死案。事發於東京JR馬喰町站，當日下午6時40分左右，20歲中國留學生張雨軒涉嫌在月台上將19歲大學生簗瀨遙推落路軌，導致後者遭列車撞擊，當場死亡。 [1-4]
+
+事發後，有一些關於該案的社交媒體帖文配上一張圖片，顯示一名男子在鐵路月台上推一名女子落軌，而且列車正行駛至接近兩人位置。圖片左上方顯示日期和時間，與上述案件發生時間（2026年11月30日下午6時40分左右）吻合，另有白底黑字「Stroy」；圖片下方顯示韓文「🇨🇳중국인 남성 🇯🇵일본 여대생을 전철 선로로 밀어버려 사망」，Google翻譯成中文結果為「🇨🇳 一名中國男子將 🇯🇵 一名日本女大學生推入鐵軌，致其死亡」。其中兩名Threads用戶的帖文共獲得7,293個讚好、328個留言、3,762次分享及近161萬次瀏覽。 [5,6] Facebook用戶「Kanon Yip」的相關帖文則獲得817個表情反應、248個留言及177次分享（該帖文於12月8日更新並換上另一圖片）。 [7]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-numb1da.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-on99._.love123.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-Kanon-Yip.png&q=70)
+
+圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。
+
+上述帖文均沒有提及圖片出處。逆向搜尋網傳圖片，可見大量發佈同一圖片的社交媒體帖文，惟無法確定圖片源頭。仔細檢視有關圖片（包括上述帖文附圖），可發現網傳圖片右上角均有相同水印，顯示一隻戴太陽眼鏡的貓，下方文字為「SOONYANG」。
+
+在Google搜尋圖中下方韓文並加上「SOONYANG」再檢視圖片結果[8]，可發現X（前稱Twitter）用戶「プリプリ甘えびだよ」帖文[9]，該用戶引用了另一用戶「수냥」於2026年12月1日發佈的帖文，點擊可見帖文附圖為網傳圖片。 [10]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-------.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=75)
+
+圖4-5：X用戶「수냥」帖文及翻譯版本截圖。
+
+使用X內置的翻譯功能理解，帖文內容為描述同一宗推人落軌案件，未有說明圖片出處。檢視該帳戶主頁，可見「수냥」的頭像為一隻戴太陽眼鏡的白貓，下方為白色「SOONYANG」，而且與網傳圖片右上方的水印吻合（見圖6-7）。 [11] 而且「수냥」的羅馬拼音可寫為「SOO NYANG」。 [12]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------profile.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2Fi1753683481025880-crop.jpg&q=75)
+
+圖6-7：X用戶「수냥」帳戶主頁截圖、網傳圖片局部（經Factcheck Lab剪裁及放大）。
+
+在SynthID Detector上載網傳圖片分析，結果顯示圖片使用OpenAI的模型生成（見圖8）。 [13] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成，OpenAI亦有使用此技術。 [14,15] SynthID Detector為Google提供的服務，可偵測Google、OpenAI、NVIDIA、Kakao及蘋果的AI生成圖片中的SynthID水印。 [16]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FSynthID-Detector-Image.png&q=75)
+
+綜合以上資料判斷，網傳圖片為一名X用戶以AI生成，並非真實畫面。
+
+案件發生後，網上流傳類似的AI生成圖片，Factcheck Lab亦有查核相關圖片。[17]
+
+2026年11月30日，日本東京發生一宗推人落軌致死案。其後網上流傳一張圖片，顯示一名男子在鐵路月台上推一名女子落軌，而且列車正在前方行駛。
+
+經搜尋，圖片源自一則於12月1日發佈的X帖文，內容為講述該推人落軌案件。圖片中有SynthID水印，顯示為AI生成。
+
+> 原文出處：[網傳「東京推人落軌案」韓文圖片實為AI生成](https://www.factchecklab.org/20261212a/)｜授權：CC BY-ND 4.0
+
+
+---
+## 網傳「東京推人落軌案監視器畫面」實為AI生成圖片
+
+*2026-12-12 05:25*
+
+2026年11月底，東京發生一宗推人落軌案，其後網上流傳一張AI生成圖片，更被誤稱為「監視器畫面」，實際上源自一則日語Threads帖文。
+
+2026年11月30日，日本發生一宗推人落軌致死案。事發於東京JR馬喰町站，當日下午6時40分左右，20歲中國留學生張雨軒涉嫌在月台上將19歲大學生簗瀨遙推落路軌，導致後者遭列車撞擊，當場死亡。 [1-4]
+
+2026年12月1日，Threads用戶「Albert Chang」發佈一張圖片並表示「有病請待在自己國家」，附圖顯示一名女子站在月台上使用電話，身後有一名身穿黑色衣服、戴上黑帽及口罩的人正伸手推她。帖文獲得4.6萬個讚好、1,002個留言、4,153次分享及逾201萬次瀏覽。 [5]
+
+翌日，Threads用戶「游翔瑜」發佈同一圖片，並標記Meta的人工智能助手Meta AI問「真的嗎」，帖文獲得390個讚好、52個留言、424次分享及20萬次瀏覽。 [6] Meta AI留言宣稱圖片屬實，指那是「監視器畫面」，並提到馬喰町站的案件，其回應獲得100個讚好。 [7]
+
+另外，Instagram用戶「商祐嘉」亦於12月2日發佈同一圖片，並描述同一案件。帖文獲得525個讚好、78個留言及1次轉發。 [8]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-albert.chang.9233.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-Meta-AI.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FInstagram-yoag0937552488.png&q=75)
+
+圖1-3：Threads用戶「Albert Chang」、Meta AI回應Threads用戶「游翔瑜」及Instagram用戶「商祐嘉」帖文截圖。
+
+上述帖文均沒有提及圖片出處。在Google逆向搜尋網傳圖片，可找到之最早出處為Threads用戶「世の中の男性をイケメン・イケオジにできる人🥰」發佈於2026年12月1日的帖文。帖文獲得逾萬個讚好、338個留言、1,170次分享及超過138萬次瀏覽，惟未有提及圖片出處。 [9,10]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-yokohama_no_midacy.png&q=75)
+
+在SynthID Detector上載網傳圖片分析，結果顯示圖片使用OpenAI的模型生成（見圖5）。 [11] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成，OpenAI亦有使用此技術。 [12,13] SynthID Detector為Google提供的服務，可偵測Google、OpenAI、NVIDIA、Kakao及蘋果的AI生成圖片中的SynthID水印。 [14]
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FSynthID-Detector.png&q=75)
+
+綜合以上資料判斷，網傳圖片為一名X用戶以AI生成，並非真實畫面。
+
+案件發生後，網上流傳類似的AI生成圖片，Factcheck Lab亦有查核相關圖片。[15]
+
+2026年11月30日，日本東京發生一宗推人落軌致死案。其後網上流傳一張圖片，顯示一名女子站在月台上使用電話，身後有一名身穿黑色衣服、戴上黑帽及口罩的人正伸手推她。
+
+經搜尋，圖片最早可見於一則Threads帖文，並未提供出處。圖片中有SynthID水印，顯示為AI生成。
+
+> 原文出處：[網傳「東京推人落軌案監視器畫面」實為AI生成圖片](https://www.factchecklab.org/20261212b/)｜授權：CC BY-ND 4.0
+
+
+---
 ## 網傳「李雪主走紅地氈摔倒」影片經AI修改
 
 *2026-12-11 15:53*
@@ -5891,113 +5985,3 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 有關帖文指《CBC》描述馬杜羅為「民眾擁戴的人」，說法並不準確。
 
 > 原文出處：[帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符](https://www.factchecklab.org/20260130-2/)｜授權：CC BY-ND 4.0
-
-
----
-## 網傳碧瑤灣工人抗議追薪圖片經修改，橫額上文字與原照片不符
-
-*2026-01-29 15:53*
-
-網上流傳一張碧瑤灣工人抗議橫額寫上「有糧出無汗出」的圖片，惟該圖經過修改，原照片顯示「有汗出無糧出」。
-
-2026年1月28日上午，有工人到港島南區的碧瑤灣25至27座對開，拉橫額追討欠薪。另有兩名工人攀上大廈外牆棚架危坐，隨後被到場的警方及消防勸說回安全位置。在場工人控訴自去年9月份被欠薪至今，數十工友受到影響，涉款合共數百萬元。 [1] 碧瑤灣與早前發生火災的大埔宏福苑同由「宏業建築工程」承辦大維修。而自宏福苑發生五級大火後，該公司因相關「獲授權簽署人」（AS）辭任，不能再以註冊承建商身份進行《建築物條例》下的建築工程，多個承辦項目停工。 [2]
-
-同日，Threads用戶「khkhchui」發佈帖文「碧瑤灣有班曱甴搞事😱😱😱」並貼出一張圖片。圖片中多名工人拉起兩個橫額，橫額上文字為「有糧出無汗出」。該用戶另讚好用戶「w1n9h0n97am」的留言「已經都有糧出無汗出，仲想點呢？」。帖文獲得3,694個表情反應、315個留言、1462次轉發以及約26萬次瀏覽。 [3]
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-khkhchui.png&q=75)
-
-「khkhchui」並未提及圖片出處。在Google逆向搜尋該圖片，可發現《am730》及《點新聞》關於碧瑤灣工人追薪的報導引用類似圖片，畫面構圖接近相同，惟橫額上文字有別，為「有汗出無糧出」。而且兩間媒體報導中的圖片都較「khkhchui」的圖片更為清晰。 [4,5]
-
-《點新聞》標註圖片為讀者供稿，《am730》則標註圖片出自「香港建造業總工會」Facebook專頁。翻查「香港建造業總工會」Facebook專頁，可找到2026年1月28日日上午發佈的帖文，其中第一張配圖即為《am730》所引用圖片，圖片中橫額上的文字同樣為「有汗出無糧出」。 [6]
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-2-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-3-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-4-1.png&q=40)
-
-圖2-4：《am730》、《點新聞》報導及「香港建造業總工會」Facebook專頁帖文截圖。
-
-《點新聞》報導附有多張其他角度的橫額照片，同樣顯示橫額上文字為「有汗出無糧出」。報導附上的影片中，第16秒至20秒出現與報導圖片類似的畫面，當中顯示的橫額文字與圖片中寫法一致，背景的建築物與竹棚亦與圖片相同。影片中左邊橫額上雖有兩字被人遮擋，但最左邊第一個字同樣為「有」，後三個字同樣為「無糧出」，第三個字可見部分與圖片的「出」字相同（見圖5）。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2Fdotdotnews-video-00-18.jpg&q=75)
-
-綜合證據判斷，「khkhchui」發佈圖片橫額中的標語與現場有別，並非真實畫面。
-
-2026年1月，有工人到碧瑤灣拉橫額追討欠薪。隨後社交媒體流傳一張圖片，顯示工人橫額中的文字為「有糧出無汗出」。
-
-經查證，網傳圖片與現場橫額中的文字不同，多間本地媒體報導圖片及影片均顯示橫額上的文字為「有汗出無糧出」。
-
-綜合證據判斷，網傳橫額圖片經修改，並非真實畫面。
-
-> 原文出處：[網傳碧瑤灣工人抗議追薪圖片經修改，橫額上文字與原照片不符](https://www.factchecklab.org/20260129-2/)｜授權：CC BY-ND 4.0
-
-
----
-## 網傳「機場氣球人跳舞」影片為AI生成
-
-*2026-01-29 12:23*
-
-2026年1月，社交媒體流傳一段身穿機組人員制服的氣球人在機場跳舞的影片，惟影片屬AI生成，並非真實畫面。
-
-2026年1月14日，Facebook專頁「迷因先生Ledardar」發佈一段穿著機組人員制服的氣球人在機場跳舞的影片，表示「擅長跳舞的氣球人」。影片獲506個表情反應、13個回應、75次分享及超過4.1萬次觀看。 [1]
-
-（本篇查核報告發佈後，「迷因先生Ledardar」已更新帖文，加上「#AI藝術創作 #此影片由Sora模型生成 #非真實畫面」等標籤。 [a] ）
-
-Threads用戶「miomio6856」、「sobacx」和「衛斯理的奇聞異事錄」亦於2026年1月發佈相同片段。以上帖文共獲得逾14萬個讚好、3.2萬次分享、1254個留言及超過275萬次瀏覽。 [2-4] 有用戶於「miomio6856」帖文評論稱，「謝謝 第一次在現實中看到扭來扭去」、「不是AI，但是假的 裡面有個人」，認為片段為真實畫面。
-
-「Me-Anywhere.com」的Instagram和Threads於2026年1月17日發佈相同場景影片，聲稱片段攝於台北機場。 [5,6] Instagram帖文獲逾1.8萬個讚好、88個回應及超過1.1萬次分享。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F1-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F2-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F3-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F4-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F5-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F6-1.png&q=75)
-
-圖1-6：Facebook專頁「迷因先生Ledardar」帖文截圖，Threads用戶「miomio6856」、「sobacx」、「衛斯理的奇聞異事錄」和「Me-Anywhere.com」帖文截圖，Instagram用戶「Me-Anywhere.com」帖文截圖。
-
-上述帖文中，Threads用戶「衛斯理的奇聞異事錄」提及片段源自「Wedtdu一邊倒」，但搜索並未發現同名社交媒體用戶，僅發現名為「WESTDU一边倒」的小紅書用戶於2026年1月14日發佈的相同片段，惟該片段被小紅書標註「內容可能使用AI技術生成」。 [7] 此外，Facebook專頁「迷因先生Ledardar」主頁簡介自稱為「AI視覺藝術家」及「專注將AI創作故事影像化」。 [8]
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F7-1.png&q=75)
-
-觀察網傳影片可發現其中存在若干可疑細節，例如地上黃線和氣球人右手後方的建築物分別於第2秒和第4秒消失，之後重新出現（見圖8及圖9）。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F8-1.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F9-1.png&q=75)
-
-圖8-9：網傳影片第2秒和第4秒截圖中的可疑細節（紅框為Factcheck Lab所加）。
-
-使用Google逆向搜尋網傳片段截圖，可發現最早結果為TikTok用戶「aiflowa1」發佈於2026年1月12日的相同影片，影片其中一個標籤「Sora」與Open AI的影片生成模型名字相同。 [9]
-
-該用戶於TikTok簡介稱自己為「AI／視覺特效藝術家」（AI / VFX Artist），主頁曾發佈多個氣球人在不同場景跳舞的片段，且這些片段均有加上「Sora」標籤。 [10,11]
-
-「aiflowa1」的TikTok簡介下方附有同名的YouTube專頁連結，查看可發現該用戶於2026年1月12日發佈相同氣球人短片。該用戶於YouTube簡介聲明稱，所有影片均為使用電腦合成影像或AI製作的娛樂片段。 [12,13]
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F10.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F11-1.png&q=75)
-
-圖10-11：TikTok用戶「aiflowa1」影片和主頁截圖。
-
-根據台灣交通部民用航空局網站，機場四周禁止施放包括風箏、氣球等有礙飛行安全的物體，如施放必須填寫表格申請批准，違者處新臺幣30萬元以上、150萬元以下罰款。 [14,15]
-
-綜上所述，網傳影片為AI生成短片，並非真實畫面。
-
-2026年1月，社交媒體流傳一段身穿機組人員制服的氣球人在機場跳舞的影片。
-
-經搜尋，該影片由自稱「AI視覺特效藝術家」的用戶「aiflowa1」發佈，原始片段附上AI影片生成模型「Sora」的標籤。
-
-該用戶的YouTube頻道簡介提到，所有影片均為使用電腦合成影像或AI製作的娛樂片段。
-
-影片中存在若干可疑細節，例如地上黃線和背景建築物突然消失。
-
-a. 註明Facebook專頁「迷因先生Ledardar」已更新帖文。（更新時間：2026-01-31 13:56）
-
-> 原文出處：[網傳「機場氣球人跳舞」影片為AI生成](https://www.factchecklab.org/20260129/)｜授權：CC BY-ND 4.0

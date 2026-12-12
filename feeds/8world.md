@@ -2,12 +2,6 @@
 
 *2026-12-12 12:53*
 
-本摘要由AI辅助生成，仅供参考
-
-[x] 简体 繁体
-
----
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimg_7285.jpeg%3Fitok%3DIkrEIsJh&q=5)
 
 杜佛弯第28A座组屋的遮雨棚改善工程引发居民投诉。（图：受访者提供）
@@ -376,12 +370,6 @@ The Town Council said noise levels recorded during an NEA inspection were within
 
 *2026-12-12 12:53*
 
-本摘要由AI辅助生成，仅供参考
-
-[x] 简体 繁体
-
----
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fstaff_performance.jpg%3Fitok%3D8YAnCeTh&q=75)
 
 易塔通车长将从明年1月1日起穿上全新设计的制服。（图：Facebook/Tower Transit Singapore）
@@ -519,12 +507,6 @@ Made with soft, sweat-wicking recycled fabric, the uniforms help bus captains st
 ## 维文：新加坡与芬兰可发挥互补优势 深化双边合作
 
 *2026-12-12 12:53*
-
-本摘要由AI辅助生成，仅供参考
-
-[x] 简体 繁体
-
----
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fvivian_finland.jpg%3Fitok%3Dp_Dex7KH&q=75)
 
@@ -904,7 +886,7 @@ OpenAI也强调，安全仍是新模型的优先考量。与上一代模型相�
 
 
 ---
-## 美国伊斯兰中心外发生枪击案 造成1死1伤枪手被击毙
+## 美国伊斯兰中心外发生枪击案 造成一死一伤枪手被击毙
 
 *2026-12-12 12:53*
 
@@ -934,7 +916,7 @@ OpenAI也强调，安全仍是新模型的优先考量。与上一代模型相�
 
 事发的伊斯兰中心成立于上世纪90年代，除了为有需要的人提供食物，也推出计划，协助曾经服刑的穆斯林重新融入社会。
 
-> 原文出處：[美国伊斯兰中心外发生枪击案 造成1死1伤枪手被击毙](https://www.8world.com/world/us-milwaukee-islamic-center-shooting-3367711)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美国伊斯兰中心外发生枪击案 造成一死一伤枪手被击毙](https://www.8world.com/world/us-milwaukee-islamic-center-shooting-3367711)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1752,6 +1734,240 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## 陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+42岁华裔厨师梁杰财在纽约地铁遭3名青少年围殴致死，事件震动国际，也引发当地亚裔社群游行抗议。
+
+王力宏、周杰伦等艺人陆续发文声援；陈冠希因照常在IG晒收藏卡、未公开表态，遭网友批评冷漠。
+
+陈冠希回应称已私下捐助梁杰财家属，强调行善不必张扬，并反击只会在网上发言、缺乏实际行动的质疑者。
+
+面对“双重标准”指控，陈冠希解释去年为女儿学校募捐是因事件直接影响家人，重申自己一向低调支持公益。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_edison-chen_01.jpg%3Fitok%3DnQYlniSl&q=75)
+
+（综合讯）42岁华裔厨师梁杰财（Jacky Liang）在​​纽约地铁遭3名青少年围殴致死，引发全球关注与亚裔游行抗议。就在王力宏、 周杰伦 等众星纷纷发文声援之际，陈冠希因照常分享限量收藏卡遭网友灌爆批评冷血；向来率性的他随即在留言区火大反击。
+
+这起骇人命案发生于纽约地铁，42岁华裔移民厨师梁杰财惨遭3名未成年青少年暴力围殴身亡，不仅震撼国际，也点燃当地亚裔社群怒火并发起街头游行。包括王力宏、王嘉尔、刘亦菲、杨紫琼与周杰伦等艺人都陆续在社媒转发消息、公开声援；唯独陈冠希一如往常地在IG晒出限量版收藏卡，对悲剧只字未提，引来大批网友涌入留言区开骂，痛批他只顾炫耀收藏品，更要求身为具影响力的华人代表“应该要做点什么”。
+
+面对排山倒海的指责，陈冠希毫不客气地在留言区逐一回呛，直言自己早已经向梁杰财的遗属捐款：“我向他的家人捐款是为了慈善，而不是为了发文。你们其他大多数亚洲人只是在发表意见。我在没有公开赞赏的情况下付出实际行动，因为我不是一个喜欢引起注意的人。” 对于质疑他未替亚裔文化发声的网友，他更直接痛斥对方“非常愚蠢”，并反问只会在网上打嘴炮、却无实质贡献的酸民：“你是否更喜欢这种做法？”
+
+此外，还有网友翻出去年加州野火期间，陈冠希曾为女儿就读的学校公开募捐一事大做文章，嘲讽他双重标准。对此，陈冠希也在留言区亲自回应说明原委：“如果你曾经是或现在是为人父母，也许你就会明白其中的差别，那场大火直接影响了我，而我的女儿需要帮助……Jacky的捐款页面已经上线，并且由专业人士管理，所以我用我自己的方式支持了这项行动……不是每件事都必须公开……如果有人认为我是个爱博取关注的人，你们尽管这样想好了，我是这里作风最私密的人之一，而我过往的纪录就能证明这一点。”强调为善不欲人知，完全无惧外界误解。
+
+![《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DhUfxEfcS&q=75)
+
+![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[陈冠希“没声援华裔厨师”挨轰冷血！斥酸民：做慈善不是为了发文](https://www.8world.com/e-news/edison-chen-hits-back-against-netizens-who-slammed-him-for-not-speaking-up-3367866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 张萌连烧两周，检查才知感染寄生虫！曝1个月前吃过两种生食
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+张萌11日发文透露，自己连续发烧两周，原以为是急性肠胃炎，后来检查发现“华支睪吸虫（中华肝吸虫）”相关检验结果呈阳性。
+
+张萌回想1个月前曾吃过广东鱼生及生腌料理，提醒大众注意食品安全，食物应高温煮熟后再吃，并注意休息。
+
+针对网友关心孟子义健康，张萌表示已劝她去检查；至于孟子义情况及张萌后续治疗、是否康复，暂未进一步说明。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_zhang-meng_01.jpg%3Fitok%3DaVge8nQK&q=75)
+
+（综合讯）中国女星张萌昨天（11日）突然发文透露，自己近来连续发烧长达两周，起初以为是急性肠胃炎，直到接受寄生虫血液检查，才发现肝吸虫相关检验结果呈阳性。她回想起1个月前曾吃过广东知名的鱼生及生腌料理，为此特地发文提醒外界注意食品安全。另有网友关心同行女星孟子义的健康状况，她也坦言已经劝对方接受检查。
+
+张萌透过微博晒出部分检验报告，只见其中“华支睪吸虫（中华肝吸虫）”一栏显示阳性，旁边更以醒目的红字标示检验异常。她透露，自己1个月前曾吃过广东知名的鱼生及生腌料理，直言这类寄生虫相当隐蔽，且有较长的潜伏期，呼吁大众“大家一定要注意食品安全”、“任何食物一定要高温煮熟了再吃”。
+
+除了提醒饮食安全，张萌也有感而发，表示平时应多注意休息，生病时才能有抵抗力，还不忘自嘲：“姐承认睡眠进化者翻车了。”并附上多个流泪表情符号，最后祝福大家都能健康平安。
+
+帖文曝光后，有网友留言询问：“那孟子义有没有事呀？”对此，张萌亲自回复：“我跟她说过去检查一下，大家也替我劝劝她呀。”引发粉丝关注。不过，她并未进一步透露孟子义是否已经接受检查，或是有无出现身体不适的症状。
+
+留言区也涌入不少网友分享自身经验，有人透露曾在广东吃鱼生后感染肝吸虫，为此住院接受治疗；也有当地网友直言“广东人在线劝大家千万别尝试任何生淡水鱼”、“看过好几个吃鱼生得肝吸虫的了，反正我是不敢吃了”。此外，也有网友提醒，若为抗体检验呈阳性，仍可能存在交叉反应或伪阳性的情况，建议张萌接受进一步检查。
+
+许多粉丝则纷纷留言关心张萌目前的身体状况，询问她是否已经康复，叮咛她好好休息、注意饮食安全。至于后续治疗情况及是否已完全康复，张萌尚未进一步说明。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[张萌连烧两周，检查才知感染寄生虫！曝1个月前吃过两种生食](https://www.8world.com/e-news/zhang-meng-parasite-found-after-eating-raw-dishes-a-month-ago-3367861)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 光熙整形后遗症！每逢下雨“脸上哪里有矽胶都感觉得到”
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+光熙11日在KBS 2TV综艺“The Detox Project”亮相，和洪真庆、徐寅永、李先彬及李妍展开疗愈之旅，过程中继续以整形经历自嘲带动气氛。
+
+光熙罕见谈及整形后的生活不便，透露下雨时能感觉到脸上植入矽胶的位置，按摩时也因脸部难以支撑，常弄到脖子酸痛甚至落枕。
+
+面对洪真庆说“我很喜欢你以前的脸”，光熙直率回呛“因为是别人的人生”，以一贯幽默方式回应敏感话题，再度逗笑全场。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_hwang-gwanghee_01.jpg%3Fitok%3DwoSMsKJt&q=40)
+
+（综合讯）韩国男团ZE:A出身的男星光熙，向来不避讳谈论自己的整形经历，更经常以此自嘲逗乐观众。他近日在节目中罕见吐露整形后的生活困扰，坦言每逢下雨天，就能感觉到脸上哪些部位曾植入矽胶，就连平时外出按摩，也会因为难以放松地趴着，反而弄得自己脖子酸痛、落枕回家。
+
+光熙在11日播出的KBS 2TV综艺节目“The Detox Project”中担任嘉宾，与前往平昌展开疗愈之旅的洪真庆、徐寅永、李先彬及李妍相见。期间，他亲手削奇异果分给众人吃，李先彬见状称赞：“哥哥很会削耶！”没想到，他立刻拿自己的整形经历开玩笑，幽默回应：“削过的人才懂啊！”让现场笑声不断。
+
+一旁的洪真庆听完，好奇询问光熙：“下雨天的时候，脸也会隐隐作痛吗？”对此，他坦言：“老话果然没说错，只要一下雨，我就能感觉到自己脸上哪些地方有放矽胶。”
+
+不仅如此，光熙也透露，就连一般人用来舒缓身体疲劳的按摩，对他而言都有些困难，“去按摩的时候，不是会叫你趴着吗？因为脸没地方可以靠，结果每次都是脖子抽筋回来。” 他无奈表示，由于趴着时必须一直使力支撑，原本是为了放松才去按摩，最后反而落枕回家。
+
+洪真庆随后感性表示：“我很喜欢你以前的脸。”没想到，光熙一听立刻反击：“因为是别人的人生，你才能这么轻易地说出口。”一番直率又幽默的回应，再度逗笑众人。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[光熙整形后遗症！每逢下雨“脸上哪里有矽胶都感觉得到”](https://www.8world.com/jk-zone/kwanghee-gets-candid-on-plastic-surgery-after-effects-3367856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Energy停摆一年，牛奶“跨足AI科技”新身份曝光
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+Energy去年10月宣布休团至今年6月后，团体动向仍未明朗；成员牛奶则持续拓展事业，近年重心转向生医与科技领域。
+
+牛奶去年成立生医公司，投入保健食品研发；如今再打造健康选品平台，导购系统已获台湾新型专利核准，发明专利仍在审查中。
+
+因观察到保健食品资讯零散、消费者比对困难，牛奶亲自参与约7成平台规划设计，并通过LINE官方账号提供30秒筛选认证产品的AI推荐服务。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_nick-yeh_01_0.jpg%3Fitok%3DejnZroNe&q=75)
+
+（综合讯）Energy经历成员闪兵风暴，去年10月宣布休团至今年6月，但除了合体一次公益活动，目前团体动向仍不明。成员牛奶（叶乃文）近年积极拓展事业版图，去年成立生医公司，亲自投入保健食品研发，如今更跨足AI科技领域，打造健康选品平台，导购系统已取得台湾新型专利核准，发明专利也正在审查中。他透露，平台约7成的规划及设计都是由自己亲自参与，再交由工程团队执行。
+
+牛奶表示，自己向来相当重视身体保养，平时也会研究保健食品成分、比较不同品牌的产品，却发现市面上产品资讯过于分散，“有时候只是想买一款保健食品，却要花很多时间查资料比对成分，还不一定知道怎么选”，因此萌生创立平台的念头。
+
+从平台架构、商业逻辑、使用者介面到每一则AI咨询对话，牛奶都亲自参与设计，他笑说，过去大家熟悉的是在舞台上唱跳的自己，但近1年来，他私下每天都在研究程式架构、产品资料及AI推荐逻辑，也将自己对商业模式及科技产业的兴趣付诸实践。
+
+牛奶透露，消费者只要透过LINE官方账号选择需求，系统就能在30秒内从具官方认证的产品中筛选出几款选项。他也希望透过科技降低消费者选购保健食品时的资讯落差，从唱跳歌手、创业者到专利创作人，持续挑战不同领域。
+
+![ENERGY牛奶来新出状况，竟带错护照上机场！坤达、Toro、阿弟为何被“责怪”？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2F20250928_ent_energy-in-sg-cover.jpg%3Fitok%3DZHrtQJqr&q=75)
+
+![父母离异“搬家20次”成阴影，Energy牛奶决心当好爸爸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F09%2F20250809_ent_energy-milk_01.jpg%3Fitok%3D6hWcmRWd&q=75)
+
+![与郭采洁和平解约，Energy牛奶亲揭背后原因！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F30%2F20241230_ent_nickyeh.jpg%3Fitok%3D7OHbviUt&q=75)
+
+![五月天阿信曾被Energy牛奶关了3天3夜？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F17%2F20241117_ent_mayday-energy-1.jpg%3Fitok%3DAbmqIWtN&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Energy停摆一年，牛奶“跨足AI科技”新身份曝光](https://www.8world.com/e-news/energy-nick-yeh-unveils-new-identity-in-ai-tech-3367851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+华裔厨师梁杰财11月25日在纽约布鲁克林遭3名青少年围殴，昏迷多日后于12月4日身亡，事件持续引发关注。
+
+黄谷悦就案件拍片发声，批评社会回避相关问题，并谈及亚裔与非裔美国人文化差异；相关说法被部分网民质疑涉及种族歧视。
+
+“The Command Zone”8日宣布与黄谷悦终止合作，指其言论不符公司价值观；决定也引来大批网友不满，要求节目方撤回声明。
+
+黄谷悦随后发长文，承认自己在悲痛与愤怒下失言，向受影响者致歉，并强调不要让争议模糊梁杰财家属承受的伤痛。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DzBDMufkL&q=75)
+
+（图：互联网、Jimmy Wong IG）
+
+（综合讯） 曾参演迪士尼真人版电影《花木兰》的美籍华裔男星黄谷悦（Jimmy Wong），日前针对纽约华裔厨师梁杰财（Jacky Liang）遭围殴致死一事拍视频发声，却因涉及种族议题的言论引发争议。他参与创办、经营长达12年的节目“The Command Zone”随后宣布与他终止合作，引起大批网民不满，官方X账号的相关帖文涌入多达1万6000则留言。
+
+42岁华裔厨师梁杰财于11月25日在纽约布鲁克林遭3名年龄介于12岁至17岁的青少年围殴，重伤昏迷多日后，于12月4日不治身亡，事件引起广泛关注。黄谷悦随后发布一段长约5分钟的视频，直言自己“受够了，不想再顾忌”，批评美国社会在面对类似事件时，往往因种族议题敏感而回避问题。他也指出，部分青少年缺乏家庭管教及责任意识，呼吁家长正视问题。
+
+不过，他在视频中谈及亚裔与非裔美国人的文化差异，并呼吁相关社区加强对青少年的管教，其言论随即引发两极反应，也被部分网民质疑涉及种族歧视。
+
+随着争议持续发酵，黄谷悦参与创办及主持的节目“The Command Zone”于8日在官方X账号发表声明，表示不认同他近期在社交媒体发表的言论，认为有关内容不符合公司的原则与价值观。节目方宣布，黄谷悦即日起不再参与节目制作及演出，也不再与公司有任何关联。声明也指出，团队同样对梁杰财遇害感到愤怒与悲痛，但这并不能成为发表种族主义言论的正当理由。
+
+然而，节目方的决定也引发大批网友不满，不少人批评此举是在忽视亚裔群体面对的暴力问题，更有人扬言取消订阅，要求节目方撤回决定并向黄谷悦公开道歉。
+
+面对与自己投入12年心血的公司分道扬镳，黄谷悦随后发表长文回应，坦言自己在悲痛与愤怒之下发表的言论，让他失去了在公司的职位。不过他强调：“我所经历的一切，都远远无法与Jacky家人正在承受的痛苦相提并论。”
+
+他透露，视频发布后，自己收到支持、批评，甚至死亡威胁。对于有人利用他的言论为种族主义辩护，他明确表示拒绝与谴责，也对因其言论受到伤害的人表达歉意。黄谷悦也承认，自己先前的言论未能充分尊重非裔美国人的历史经历与坚韧精神，并强调亚裔与非裔群体并非敌人，双方仍可相互督促、共同承担责任。
+
+谈及与节目团队结束合作，他表示愿意放下失望，并祝福团队未来一切顺利。他最后呼吁外界不要让争议转移焦点：“最终，关于我的讨论将会结束，但Jacky的家人仍将处于悲痛之中，请不要忘记他们。”
+
+![美国歌手辱骂遇害华裔厨师梁杰财，涉种族歧视言论惹众怒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_chef_jackyliang_azealiabanks_2.jpg%3Fitok%3DLerUSFU3&q=75)
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！](https://www.8world.com/e-news/mulan-actor-jimmy-wong-dropped-from-show-after-speaking-up-for-jacky-liang-3367846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 天台花园变大型KTV 麦克疯和歌迷“唱在一起”为2026年收尾！
 
 *2026-12-12 08:00*
@@ -1937,182 +2153,6 @@ Gold Medalist表示，2亿5000万韩元（约24.3万新元）将提供给脚踝�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[金秀贤豪捐29.2万新元助韩国截肢伤兵 背后暖心原因曝光](https://www.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 食谱：番薯姜糖水
-
-*2026-12-12 08:00*
-
-材料：橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮做法：1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
-
-《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
-
-Nicky Hilton批保姆点龙虾没礼貌！遭网友骂爆终于低头道歉
-
-向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75)
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮
-
-1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
-
-![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
-
-![食谱：红薯甜汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
-
-![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
-
-![食谱：红枣龙眼黑糯米粥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75)
-
-![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
-
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
-
-佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
-
-意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负
-
-*2026-12-12 08:00*
-
-本摘要由AI辅助生成，仅供参考
-
-Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任容萱参加第2届“星动杯”明星匹克球公益赛打气，却因身材变化遭网民恶意调侃。
-
-有人以“Selina Pro Max”等字眼影射Selina体态，引来大批网民不满，相关Threads帖文随后删除。
-
-何戎10日发文力挺Selina，指善良的人不该被欺负，也呼吁外界发言前先换位思考。
-
-何戎并提到，Selina历经受伤、复健与婚姻波折后仍积极生活，近年已逐渐淡出演艺圈，把重心放在家庭。
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_selina-jen.jpg%3Fitok%3DH7TwA3yp&q=75)
-
-（综合讯）女团S.H.E出道的 Selina（任家萱）日前带着3岁儿子“小腰果”及家人现身台北体育馆 ，为参加第2届“星动杯”明星匹克球公益赛的妹妹任容萱加油打气，没想到身材变化竟成为部分网民恶意嘲讽的对象。
-
-有网民自以为幽默，在社交媒体平台Threads上晒出Selina不同时期的照片，以手机型号“Selina”、“Selina Pro”、“Selina Pro Max”及“Selina Ultra”来嘲讽她的身材变化，最后还不忘写道：“我会下地狱吗？”
-
-这则帖文一出，立即引起大批网民不满，纷纷留言谴责，该名网民随后赶紧删除帖文。台湾男星兼主持人何戎昨天（10日）也在社媒发长文为Selina打抱不平，怒斥：“善良的人不应该被欺负！”
-
-何戎在长文中回忆过去与S.H.E及Selina父亲相处的点滴，大赞父女俩总是充满正能量，即使面对人生中的种种挫折，依然保持乐观积极的态度。
-
-他忆述， Selina 当年因拍戏意外受伤，在休养期间，任爸爸每每谈及女儿，都忍不住心疼落泪，让人既难过又佩服这一家人面对逆境时的坚强。
-
-“而当年受伤的Selina，没有被意外打倒，反倒在伤后积极治疗复健，之后又重回舞台一段时间。虽然工作之外，Selina也曾在婚姻中受过伤，但她一样并未因此失去勇气，仍选择勇敢再走进第二次的幸福。”
-
-何戎指出，Selina近年来已逐渐淡出演艺圈，将生活重心转向家庭，享受为人母的幸福。即使她不再频繁出现在舞台上，相信一路支持她的粉丝依然会为她送上祝福，只盼她健康、平安、快乐。
-
-对于网民恶意嘲讽他人身材的行为，何戎也忍不住发声，呼吁大家在发表伤人的言论前，不妨先换位思考，试问自己是否愿意看到家人受到同样的对待？
-
-他最后不忘暖心喊话，为Selina送上祝福：“善良的人不应该被欺负！Selina加油！愿你每天都过得开心！”
-
-![Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selina-jen_01.jpg%3Fitok%3DmwPHSgBV&q=75)
-
-![Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_selina_hebe_ella.jpg%3Fitok%3DcCgDZ1FH&q=75)
-
-![Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ent_selina-jen_01.jpg%3Fitok%3DKmkE7iBe&q=75)
-
-![Selina半年没更新，近况曝光！吃饭会友生活不无聊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F20260819_ent_selina-jen_01.png%3Fitok%3DWIk3W5I-&q=75)
-
-![Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ent_selina-jen-1.jpg%3Fitok%3D44wTlhl8&q=75)
-
-![Ella曝Selina容光焕发，还在拼二胎！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F03%2F20251203_ent_selina-hebe-ella_01.jpg%3Fitok%3DVstE_U-V&q=60)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负](https://www.8world.com/e-news/ho-rong-speaks-up-for-selina-3367461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
-
-*2026-12-12 08:00*
-
-本摘要由AI辅助生成，仅供参考
-
-日本千叶县市川市动植物园证实，1岁的Punch于11日12.10pm在园内动物医院病逝，园方计划为它举行告别仪式。
-
-Punch于9日出现精神不振、食欲下降，确诊感染大肠纤毛虫病；尽管接受药物和静脉输液治疗，最终仍抢救无效，确切死因待厘清。
-
-Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美国白宫分享，BLACKPINK Lisa也到访探望。
-
-园方本月6日才分享Punch逐渐融入猴群的画面；它离世后，工作人员也把“猩猩妈妈”玩偶放在身旁送别。
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
-
-（综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
-
-日本千叶县市川市动植物园今天（11日）通过官方社交媒体平台X证实，1岁的Punch于12.10pm在园内动物医院病逝，让一路关注它成长的粉丝悲痛不已。
-
-更令人鼻酸的是，园方工作人员特意将生前陪伴Punch的红毛猩猩玩偶轻轻放在它的遗体旁，让这位给予它安全感的“猩猩妈妈”，陪伴它走完最后一程。
-
-市川市长田中甲通过官方YouTube频道透露，Punch于9日出现精神不振、食欲下降等症状，经检查后确诊感染大肠纤毛虫病（Balantidiasis）。
-
-尽管兽医团队立即展开药物及静脉输液治疗，Punch的心脏功能仍突然减弱，最终抢救无效离世。目前确切死因仍有待厘清，园方也计划为它举行告别仪式。
-
-由于一出生就被母亲遗弃，Punch自幼与园方给它的猩猩布偶形影不离，可怜萌样风靡全球，就连美国白宫也在官方账号上分享， BLACKPINK Lisa也曾亲自到动物园探望 。
-
-就在本月6日，园方还分享了Punch主动为其他猴子梳理毛发的画面，让粉丝欣慰它逐渐融入猴群。没想到短短几天后，Punch便因病暂停与公众见面，相关帖文涌入超过2000则留言，网民纷纷为它加油打气。
-
-遗憾的是，大家最终没能等到它康复的好消息。
-
-再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
-
-![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
-
-![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
-
-![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
-
-![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2587,6 +2627,58 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海外巡演首站！马思唯2027年2月来新开唱](https://www.8world.com/music/masiwei-the-lottery-tour-kicks-off-its-overseas-run-in-singapore-3366041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 食谱：番薯姜糖水
+
+*2026-12-12 08:00*
+
+材料：橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮做法：1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+
+《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
+
+Nicky Hilton批保姆点龙虾没礼貌！遭网友骂爆终于低头道歉
+
+向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮
+
+1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+
+![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+
+![食谱：红薯甜汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+
+![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+
+![食谱：红枣龙眼黑糯米粥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75)
+
+![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

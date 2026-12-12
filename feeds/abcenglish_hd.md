@@ -1,3 +1,23 @@
+## Lifeguard panicked when young boy drowned at local pool
+
+*2026-12-12 06:05｜Jackson Byrne*
+
+A coronial inquest hears life-saving equipment was not operational when a young boy drowned at a Riverland pool.
+
+> 原文出處：[Lifeguard panicked when young boy drowned at local pool](https://www.abc.net.au/news/2026-12-12/coronial-inquest-into-riverland-nine-year-old-drowning-cyrus/107484810)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## World's oldest person dies aged 117
+
+*2026-12-12 05:39｜Rex Siu*
+
+Ethel Caterham, the world’s oldest person and the longest-living Briton, has died peacefully in her sleep at a care home in Surrey, England, aged 117.
+
+> 原文出處：[World's oldest person dies aged 117](https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Perth Bears CEO says sacking coach Mal Meninga never considered
 
 *2026-12-12 05:14｜Blake Kagi*
@@ -88,13 +108,13 @@ Cardiologists at the centre of a years-long campaign at Canberra Hospital have s
 
 
 ---
-## Live: Black Caps finally bowled out after Blundell ton with Aussies well behind
+## Live: Head back in the sheds as Aussies face uphill battle in Perth
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
-Tom Blundell brings up a century as New Zealand takes a 101-run first-innings lead over Australia on day four in Perth. Follow live.
+Travis Head is dismissed early in Australia's second dig after New Zealand extracts a 101-run first-innings lead on day four in Perth. Follow live.
 
-> 原文出處：[Live: Black Caps finally bowled out after Blundell ton with Aussies well behind](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Head back in the sheds as Aussies face uphill battle in Perth](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ The Launceston City Council is facing growing community pressure to justify the 
 What began as an investigation into alleged thuggery has laid bare explosive claims of far-reaching political influence and deeply personal reprisals against the union's critics.
 
 > 原文出處：[The extraordinary allegations aired at Queensland's CFMEU inquiry to date](https://www.abc.net.au/news/2026-12-12/queensland-cfmeu-commission-of-inquiry-key-takeaways-2026/107441766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mixed response to Winter's 'principled' stand over Hobart stadium rising cost
-
-*2026-12-11 21:15｜Selina Bryan*
-
-Dean Winter is hoping he can "sleep better at night" after opposing a "blank cheque" for the Hobart stadium, but his split from Labor's official position has been met with a mixed response on the streets.
-
-> 原文出處：[Mixed response to Winter's 'principled' stand over Hobart stadium rising cost](https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australian teen makes history with figure skating gold in China
-
-*2026-12-11 21:13*
-
-Hana Bath, 16, becomes the first Australian individual figure skater to win a grand prix final.
-
-> 原文出處：[Australian teen makes history with figure skating gold in China](https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286)｜授權：版權屬澳洲廣播公司（ABC）及公眾

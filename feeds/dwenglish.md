@@ -1,3 +1,13 @@
+## El Niño has hit hard from California to the Amazon — and it's not over
+
+*2026-12-12 05:37*
+
+As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
+
+> 原文出處：[El Niño has hit hard from California to the Amazon — and it's not over](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## India news: Modi's Toronto rally draws thousands, also protesters
 
 *2026-12-12 05:29*
@@ -185,16 +195,6 @@ At the G20 summit in Miami next week, China will have a prominent stage to highl
 Pope Leo has called on ​Catholics to report suspicions of abuse by members of the clergy. He has also promised that those who make reports will not face retaliation.
 
 > 原文出處：[Pope urges church leaders to cooperate with authorities in abuse cases](https://www.dw.com/en/pope-urges-church-leaders-to-cooperate-with-authorities-in-abuse-cases/a-80200188?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukrainian general among those killed in car blast in Kyiv
-
-*2026-12-11 12:55*
-
-At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.
-
-> 原文出處：[Ukrainian general among those killed in car blast in Kyiv](https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
