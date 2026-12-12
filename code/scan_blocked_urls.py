@@ -53,7 +53,7 @@ ATTR_LINK_RE = re.compile(r"^> 原文出處：\[[^\]]*\]\(([^)]+)\)")
 BARE_URL_RE = re.compile(r"https?://[^\s()<>\"']+")
 IMG_TAG_RE = re.compile(r"<img\b[^>]*/?>", re.I)
 EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>", re.I)
-ITEM_BLOCK_RE = re.compile(r"<item>.*?</item>", re.S)
+ITEM_BLOCK_RE = re.compile(r"<(item|entry)\b[^>]*>.*?</\1>", re.S)
 A_TAG_RE = re.compile(r"(<a\b[^>]*>)(.*?)(</a\s*>)", re.I | re.S)
 AREA_TAG_RE = re.compile(r"<area\b[^>]*>", re.I)
 IFRAME_RE = re.compile(r"<iframe\b[^>]*>.*?</iframe\s*>", re.I | re.S)
@@ -188,7 +188,7 @@ def apply_md(engine, slug, path):
 
 
 def _item_source(block):
-    lm = re.search(r"<link>([^<]+)</link>", block)
+    lm = re.search(r"<link>([^<]+)</link>", block) or re.search(r"<link\s+href=\"([^\"]+)\"", block)
     return html_mod.unescape(lm.group(1)) if lm else ""
 
 

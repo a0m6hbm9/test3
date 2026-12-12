@@ -331,6 +331,12 @@ def candidate_wsrv_bases(wsrv_base, width=800):
     return bases
 
 
+def favicon_url(source_url):
+    """來源網站 favicon（DuckDuckGo ip3 CDN）"""
+    host = urllib.parse.urlsplit(source_url or "").netloc
+    return ("https://external-content.duckduckgo.com/ip3/" + host + ".ico") if host else ""
+
+
 def photon_direct_base(original_url, width=800):
     """Photon（i3.wp.com）直連 base：繞過 weserv 前端。
 

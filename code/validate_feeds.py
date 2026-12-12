@@ -50,14 +50,33 @@ def validate(feeds_dir):
         if "\ufffd" in text:
             print(f"FAIL {stem}: 有 U+FFFD 亂碼字元")
             bad.add(base)
-        items = root.iter("item")
+        # Atom（現行）同 RSS（過渡期舊檔）雙格式
+        entries = []
+        if root.tag.rsplit("}", 1)[-1] == "feed":
+            for entry in root:
+                if entry.tag.rsplit("}", 1)[-1] != "entry":
+                    continue
+                entry_link = ""
+                for child in entry:
+                    if child.tag.rsplit("}", 1)[-1] == "link" and child.get("rel") in (None, "alternate"):
+                        entry_link = child.get("href") or ""
+                        break
+                entries.append((
+                    (entry.findtext("{http://www.w3.org/2005/Atom}title") or "").strip(),
+                    entry_link.strip(),
+                    (entry.findtext("{http://www.w3.org/2005/Atom}published") or "").strip(),
+                ))
+        else:
+            for item in root.iter("item"):
+                entries.append((
+                    (item.findtext("title") or "").strip(),
+                    (item.findtext("link") or "").strip(),
+                    (item.findtext("pubDate") or "").strip(),
+                ))
         n_items = 0
-        for item in items:
+        for title, link, pub in entries:
             n_items += 1
             stats["items"] += 1
-            title = (item.findtext("title") or "").strip()
-            link = (item.findtext("link") or "").strip()
-            pub = (item.findtext("pubDate") or "").strip()
             if not title or not link:
                 print(f"FAIL {stem}: 有文章缺標題或連結")
                 bad.add(base)
@@ -66,7 +85,10 @@ def validate(feeds_dir):
                 bad.add(base)
             else:
                 try:
-                    dt = parsedate_to_datetime(pub)
+                    try:
+                        dt = parsedate_to_datetime(pub)
+                    except Exception:
+                        dt = datetime.fromisoformat(pub.replace("Z", "+00:00"))
                 except Exception:
                     print(f"FAIL {stem}: pubDate 無法解析：{pub!r}")
                     bad.add(base)

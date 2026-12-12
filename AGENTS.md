@@ -260,3 +260,26 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   改 `_engine.py`／`feed_clean.py`／`rss_imageopt.py`／`_httpclient.py`，
   唔使 regen 61 個腳本（運行時 import）；改 template 薄包裝／delegate 先要
   行 `_gen.py` regen。
+
+## Atom 化＋消毒＋favicon＋8world 摘要（2026-12-12）
+
+- Feed 格式由 RSS 2.0 轉 Atom（檔名維持 `<slug>.xml`，訂閱 URL 唔變）：
+  `build_feed` 用 `atom_str`，feed `<updated>` = 最新文章時間（`latest_pub`，
+  deterministic），entry `<updated>` 經 state DB 嘅 `entry_meta` hash 偵測：
+  內容冇變就用返記低時刻，變咗先 bump 做發現變更嗰刻。唔好用產生當下時間
+  做 feed updated（會破壞 deterministic 零 diff）。
+- Atom `<content type="html">` 由 feedgen 做 XML 轉義，唔好再行
+  `unescape_feed_xml` 後處理嗰套（嗰套係 RSS 時期嘅可讀性處理）。
+- 消毒：`feed_clean._sanitize_body`（ammonia 等價嘅 Python 版）喺
+  `clean_article_html` 入口剝走 script/iframe/object/form/style/svg 等標籤、
+  `<ins>` 廣告標籤、on* 事件屬性、style 屬性，`javascript:` 連結中和。
+  工具（validate/clean_feeds/scan/build_index）全部雙格式兼容 Atom＋RSS 過渡。
+- 廣告政策收窄：只顯示來源網站自家 house／self-promotion 廣告（分類 `ad` 搬文末保留）；
+  Google 等程式化廣告網絡內容唔入 feed（抽取跳過廣告位＋消毒層剝走）。
+- Favicon：Atom `<icon>` 用 `rss_imageopt.favicon_url`（DDG ip3 CDN：
+  `https://external-content.duckduckgo.com/ip3/{FQDN}.ico`），`feeds/README.md`
+  每個來源標題前亦有同一 favicon。MD 文章檔唔加 favicon（唔係 feed metadata）。
+- 8world AI 摘要：`_engine._extract_content_html` 喺 slug=8world 嗰陣先由
+  `summary-panel-native-language` 抽中文摘要（英文 In Brief 唔要），
+  前置「本摘要由AI辅助生成，仅供参考」段落＋摘要＋`<hr/>`（MD 顯示做 `---`）
+  先係正文。冇 widget 就唔加任何嘢。

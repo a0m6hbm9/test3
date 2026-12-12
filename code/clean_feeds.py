@@ -62,8 +62,10 @@ META_LINE_RE = re.compile(r"^\*([^*]+)\*$")
 IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\((.+)\)$")
 ATTR_LINE_RE = re.compile(r"^> 原文出處：")
 CONTENT_RE = re.compile(r"(<content:encoded>)(.*?)(</content:encoded>)", re.S)
-ITEM_BLOCK_RE = re.compile(r"<item>.*?</item>", re.S)
+ATOM_CONTENT_RE = re.compile(r"(<content type=\"html\">)(.*?)(</content>)", re.S)
+ITEM_BLOCK_RE = re.compile(r"<(item|entry)\b[^>]*>.*?</\1>", re.S)
 ITEM_LINK_RE = re.compile(r"<link>([^<]+)</link>")
+ATOM_LINK_RE = re.compile(r"<link\s+href=\"([^\"]+)\"")
 IMAGE_LINE_PREFIX = "!["
 
 
@@ -272,10 +274,14 @@ def _drop_bad_items(raw):
     dropped = 0
     for m in ITEM_BLOCK_RE.finditer(raw):
         block = m.group(0)
-        lm = ITEM_LINK_RE.search(block)
+        lm = ITEM_LINK_RE.search(block) or ATOM_LINK_RE.search(block)
         link = html_mod.unescape(lm.group(1).strip()) if lm else ""
         cm = CONTENT_RE.search(block)
-        content = cm.group(2) if cm else ""
+        if cm is None:
+            cm = ATOM_CONTENT_RE.search(block)
+            content = html_mod.unescape(cm.group(2)) if cm else ""
+        else:
+            content = cm.group(2)
         if not content:
             # 有啲源嘅 feedgen 冇寫 content:encoded（得 description），用 description 判 substance
             dm = re.search(r"<description>(.*?)</description>", block, re.S)
@@ -392,7 +398,7 @@ def _clean_rss(slug, path):
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
     raw = _clean_item_titles(_drop_bad_items(raw), slug)
-    raw = CONTENT_RE.sub(_grab, raw)
+    raw = (CONTENT_RE if "<content:encoded>" in raw else ATOM_CONTENT_RE).sub(_grab, raw)
     pseudo_items = [{"content_html": h} for h in items_html]
     drop_srcs = crossdup_srcs(slug, pseudo_items)
     drop_texts = crossdup_texts(slug, pseudo_items)
@@ -422,7 +428,8 @@ def _clean_rss(slug, path):
         return m.group(1) + cleaned + m.group(3)
 
     raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
-    raw = unescape_feed_xml(raw)
+    if "<content:encoded>" in raw:
+        raw = unescape_feed_xml(raw)
     raw = raw.replace("\ufffd", "")
     ET.fromstring(raw)
     atomic_write_text(path, raw)

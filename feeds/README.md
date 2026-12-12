@@ -1,11 +1,11 @@
 # 公共媒體轉載 Feeds 索引 · Public-media repost feeds index
 
 每個來源的資訊（官方網站、授權條款、轉載條件、公帑資助聲明、最新文章時間）集中在此；
-各 feed 的 Markdown 檔（`<slug>.md`）只收文章內容，RSS 訂閱使用 `<slug>.xml`。
+各 feed 的 Markdown 檔（`<slug>.md`）只收文章內容，Atom 訂閱使用 `<slug>.xml`。
 
 Per-source details (official site, license, reuse terms, public-funding statement, latest article time) are collected here; each Markdown digest (`<slug>.md`) contains articles only — subscribe via `<slug>.xml`.
 
-## Global Voices 全球之聲（繁體中文）
+## <img src="https://external-content.duckduckgo.com/ip3/zht.globalvoices.org.ico" width="20" height="20"> Global Voices 全球之聲（繁體中文）
 
 - 官方網站 Official site：https://zht.globalvoices.org/
 - 授權條款 License：CC BY 3.0
@@ -13,7 +13,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-11-06 15:50 UTC
 - 訂閱 Subscribe：[XML](globalvoices.xml)｜[MD](globalvoices.md)｜[XML 高清 HD](globalvoices_hd.xml)｜[MD 高清 HD](globalvoices_hd.md)
 
-## 法庭線 The Witness
+## <img src="https://external-content.duckduckgo.com/ip3/thewitnesshk.com.ico" width="20" height="20"> 法庭線 The Witness
 
 - 官方網站 Official site：https://thewitnesshk.com/
 - 授權條款 License：CC BY 4.0
@@ -21,7 +21,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 16:24 UTC
 - 訂閱 Subscribe：[XML](thewitness.xml)｜[MD](thewitness.md)｜[XML 高清 HD](thewitness_hd.xml)｜[MD 高清 HD](thewitness_hd.md)
 
-## 集誌社 The Collecture
+## <img src="https://external-content.duckduckgo.com/ip3/thecollectivehk.com.ico" width="20" height="20"> 集誌社 The Collecture
 
 - 官方網站 Official site：https://thecollectivehk.com/
 - 授權條款 License：CC BY（見官方版權聲明）
@@ -29,7 +29,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:39 UTC
 - 訂閱 Subscribe：[XML](thecollectivehk.xml)｜[MD](thecollectivehk.md)｜[XML 高清 HD](thecollectivehk_hd.xml)｜[MD 高清 HD](thecollectivehk_hd.md)
 
-## Factcheck Lab 事實查核實驗室
+## <img src="https://external-content.duckduckgo.com/ip3/www.factchecklab.org.ico" width="20" height="20"> Factcheck Lab 事實查核實驗室
 
 - 官方網站 Official site：https://www.factchecklab.org/
 - 授權條款 License：CC BY-ND 4.0
@@ -37,7 +37,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 15:53 UTC
 - 訂閱 Subscribe：[XML](factchecklab.xml)｜[MD](factchecklab.md)｜[XML 高清 HD](factchecklab_hd.xml)｜[MD 高清 HD](factchecklab_hd.md)
 
-## Annie Lab
+## <img src="https://external-content.duckduckgo.com/ip3/annielab.org.ico" width="20" height="20"> Annie Lab
 
 - 官方網站 Official site：https://annielab.org/
 - 授權條款 License：CC BY-ND 4.0
@@ -45,7 +45,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-03 05:43 UTC
 - 訂閱 Subscribe：[XML](annielab.xml)｜[MD](annielab.md)｜[XML 高清 HD](annielab_hd.xml)｜[MD 高清 HD](annielab_hd.md)
 
-## Cofacts 真的假的
+## <img src="https://external-content.duckduckgo.com/ip3/cofacts.tw.ico" width="20" height="20"> Cofacts 真的假的
 
 - 官方網站 Official site：https://cofacts.tw/
 - 授權條款 License：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
@@ -53,7 +53,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 15:26 UTC
 - 訂閱 Subscribe：[XML](cofacts.xml)｜[MD](cofacts.md)｜[XML 高清 HD](cofacts_hd.xml)｜[MD 高清 HD](cofacts_hd.md)
 
-## 大城誌
+## <img src="https://external-content.duckduckgo.com/ip3/hkcitycreation.com.ico" width="20" height="20"> 大城誌
 
 - 官方網站 Official site：https://hkcitycreation.com/
 - 授權條款 License：CC BY-NC 4.0
@@ -61,7 +61,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-11-29 13:45 UTC
 - 訂閱 Subscribe：[XML](hkcitycreation.xml)｜[MD](hkcitycreation.md)｜[XML 高清 HD](hkcitycreation_hd.xml)｜[MD 高清 HD](hkcitycreation_hd.md)
 
-## 報導者 The Reporter
+## <img src="https://external-content.duckduckgo.com/ip3/www.twreporter.org.ico" width="20" height="20"> 報導者 The Reporter
 
 - 官方網站 Official site：https://www.twreporter.org/
 - 授權條款 License：CC BY-NC-ND 3.0 TW
@@ -69,7 +69,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-10 16:00 UTC
 - 訂閱 Subscribe：[XML](twreporter.xml)｜[MD](twreporter.md)｜[XML 高清 HD](twreporter_hd.xml)｜[MD 高清 HD](twreporter_hd.md)
 
-## 莽莽 Mangmang
+## <img src="https://external-content.duckduckgo.com/ip3/mangmang.run.ico" width="20" height="20"> 莽莽 Mangmang
 
 - 官方網站 Official site：https://mangmang.run/
 - 授權條款 License：CC BY-NC-ND 2.0
@@ -77,7 +77,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-11-23 09:30 UTC
 - 訂閱 Subscribe：[XML](mangmang.xml)｜[MD](mangmang.md)｜[XML 高清 HD](mangmang_hd.xml)｜[MD 高清 HD](mangmang_hd.md)
 
-## MyGoPen 麥擱騙
+## <img src="https://external-content.duckduckgo.com/ip3/www.mygopen.com.ico" width="20" height="20"> MyGoPen 麥擱騙
 
 - 官方網站 Official site：https://www.mygopen.com/
 - 授權條款 License：公益目的無償授權（非標準 CC 條款）
@@ -85,7 +85,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
 - 訂閱 Subscribe：[XML](mygopen.xml)｜[MD](mygopen.md)｜[XML 高清 HD](mygopen_hd.xml)｜[MD 高清 HD](mygopen_hd.md)
 
-## 台灣事實查核中心 TFC
+## <img src="https://external-content.duckduckgo.com/ip3/tfc-taiwan.org.tw.ico" width="20" height="20"> 台灣事實查核中心 TFC
 
 - 官方網站 Official site：https://tfc-taiwan.org.tw/
 - 授權條款 License：非營利轉載授權（非標準 CC 條款）
@@ -93,7 +93,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 10:05 UTC
 - 訂閱 Subscribe：[XML](tfc.xml)｜[MD](tfc.md)｜[XML 高清 HD](tfc_hd.xml)｜[MD 高清 HD](tfc_hd.md)
 
-## 沃草 Watchout
+## <img src="https://external-content.duckduckgo.com/ip3/watchout.tw.ico" width="20" height="20"> 沃草 Watchout
 
 - 官方網站 Official site：https://watchout.tw/
 - 授權條款 License：CC BY-NC-SA 4.0
@@ -101,7 +101,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-02-26 00:00 UTC
 - 訂閱 Subscribe：[XML](watchout.xml)｜[MD](watchout.md)｜[XML 高清 HD](watchout_hd.xml)｜[MD 高清 HD](watchout_hd.md)
 
-## 美國之音中文網 VOA Chinese
+## <img src="https://external-content.duckduckgo.com/ip3/www.voachinese.com.ico" width="20" height="20"> 美國之音中文網 VOA Chinese
 
 - 官方網站 Official site：https://www.voachinese.com/
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
@@ -110,7 +110,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-10 00:12 UTC
 - 訂閱 Subscribe：[XML](voachinese.xml)｜[MD](voachinese.md)｜[XML 高清 HD](voachinese_hd.xml)｜[MD 高清 HD](voachinese_hd.md)
 
-## 美国之音粤语网 VOA Cantonese
+## <img src="https://external-content.duckduckgo.com/ip3/www.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese
 
 - 官方網站 Official site：https://www.voacantonese.com/
 - 授權條款 License：Public domain（仅限 VOA 原创内容）及公眾
@@ -119,7 +119,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2025-03-15 13:29 UTC
 - 訂閱 Subscribe：[XML](voacantonese.xml)｜[MD](voacantonese.md)｜[XML 高清 HD](voacantonese_hd.xml)｜[MD 高清 HD](voacantonese_hd.md)
 
-## 自由亞洲電台普通話 RFA Mandarin
+## <img src="https://external-content.duckduckgo.com/ip3/www.rfa.org.ico" width="20" height="20"> 自由亞洲電台普通話 RFA Mandarin
 
 - 官方網站 Official site：https://www.rfa.org/mandarin/
 - 授權條款 License：歡迎重用 RFA 原創文字內容及公眾
@@ -128,7 +128,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 10:28 UTC
 - 訂閱 Subscribe：[XML](rfamandarin.xml)｜[MD](rfamandarin.md)｜[XML 高清 HD](rfamandarin_hd.xml)｜[MD 高清 HD](rfamandarin_hd.md)
 
-## 聯合國新聞 UN News（中文）
+## <img src="https://external-content.duckduckgo.com/ip3/news.un.org.ico" width="20" height="20"> 聯合國新聞 UN News（中文）
 
 - 官方網站 Official site：https://news.un.org/zh/
 - 授權條款 License：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
@@ -137,7 +137,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
 - 訂閱 Subscribe：[XML](unnews.xml)｜[MD](unnews.md)｜[XML 高清 HD](unnews_hd.xml)｜[MD 高清 HD](unnews_hd.md)
 
-## 香港獨立媒體網 inmediahk.net
+## <img src="https://external-content.duckduckgo.com/ip3/www.inmediahk.net.ico" width="20" height="20"> 香港獨立媒體網 inmediahk.net
 
 - 官方網站 Official site：https://www.inmediahk.net/
 - 授權條款 License：未見公開授權條款（預設版權保留）
@@ -145,7 +145,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 08:21 UTC
 - 訂閱 Subscribe：[XML](inmediahk.xml)｜[MD](inmediahk.md)｜[XML 高清 HD](inmediahk_hd.xml)｜[MD 高清 HD](inmediahk_hd.md)
 
-## 香港電台 RTHK 中文新聞
+## <img src="https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico" width="20" height="20"> 香港電台 RTHK 中文新聞
 
 - 官方網站 Official site：https://news.rthk.hk/rthk/ch/
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
@@ -154,7 +154,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:16 UTC
 - 訂閱 Subscribe：[XML](rthkch.xml)｜[MD](rthkch.md)｜[XML 高清 HD](rthkch_hd.xml)｜[MD 高清 HD](rthkch_hd.md)
 
-## RTHK English News (Hong Kong public broadcaster)
+## <img src="https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico" width="20" height="20"> RTHK English News (Hong Kong public broadcaster)
 
 - 官方網站 Official site：https://news.rthk.hk/rthk/en/
 - 授權條款 License：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
@@ -163,7 +163,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 22:19 UTC
 - 訂閱 Subscribe：[XML](rthken.xml)｜[MD](rthken.md)｜[XML 高清 HD](rthken_hd.xml)｜[MD 高清 HD](rthken_hd.md)
 
-## 公視新聞網 PTS News
+## <img src="https://external-content.duckduckgo.com/ip3/news.pts.org.tw.ico" width="20" height="20"> 公視新聞網 PTS News
 
 - 官方網站 Official site：https://news.pts.org.tw/
 - 授權條款 License：版權屬公共電視文化事業基金會（公視）及公眾
@@ -172,7 +172,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 21:20 UTC
 - 訂閱 Subscribe：[XML](ptsnews.xml)｜[MD](ptsnews.md)｜[XML 高清 HD](ptsnews_hd.xml)｜[MD 高清 HD](ptsnews_hd.md)
 
-## NHK WORLD-JAPAN 中文新聞
+## <img src="https://external-content.duckduckgo.com/ip3/www3.nhk.or.jp.ico" width="20" height="20"> NHK WORLD-JAPAN 中文新聞
 
 - 官方網站 Official site：https://www3.nhk.or.jp/nhkworld/zh/
 - 授權條款 License：版權屬日本放送協會（NHK）及公眾
@@ -181,7 +181,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:04 UTC
 - 訂閱 Subscribe：[XML](nhkworldzh.xml)｜[MD](nhkworldzh.md)｜[XML 高清 HD](nhkworldzh_hd.xml)｜[MD 高清 HD](nhkworldzh_hd.md)
 
-## ABC 中文（澳洲廣播公司）
+## <img src="https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico" width="20" height="20"> ABC 中文（澳洲廣播公司）
 
 - 官方網站 Official site：https://www.abc.net.au/news/chinese
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
@@ -190,7 +190,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-09 02:54 UTC
 - 訂閱 Subscribe：[XML](abcchinese.xml)｜[MD](abcchinese.md)｜[XML 高清 HD](abcchinese_hd.xml)｜[MD 高清 HD](abcchinese_hd.md)
 
-## 中央社 CNA 全球書面語新聞
+## <img src="https://external-content.duckduckgo.com/ip3/www.cna.com.tw.ico" width="20" height="20"> 中央社 CNA 全球書面語新聞
 
 - 官方網站 Official site：https://www.cna.com.tw/
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
@@ -199,7 +199,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 23:13 UTC
 - 訂閱 Subscribe：[XML](cna.xml)｜[MD](cna.md)｜[XML 高清 HD](cna_hd.xml)｜[MD 高清 HD](cna_hd.md)
 
-## SBS 中文（澳洲特別廣播服務）
+## <img src="https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico" width="20" height="20"> SBS 中文（澳洲特別廣播服務）
 
 - 官方網站 Official site：https://www.sbs.com.au/language/chinese/zh-hant
 - 授權條款 License：版權屬澳洲特別廣播服務公司（SBS）及公眾
@@ -208,7 +208,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-10 04:07 UTC
 - 訂閱 Subscribe：[XML](sbschinese.xml)｜[MD](sbschinese.md)｜[XML 高清 HD](sbschinese_hd.xml)｜[MD 高清 HD](sbschinese_hd.md)
 
-## 德國之聲中文網 Deutsche Welle 中文
+## <img src="https://external-content.duckduckgo.com/ip3/www.dw.com.ico" width="20" height="20"> 德國之聲中文網 Deutsche Welle 中文
 
 - 官方網站 Official site：https://www.dw.com/zh-hant/
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
@@ -217,7 +217,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 13:53 UTC
 - 訂閱 Subscribe：[XML](dwchinese.xml)｜[MD](dwchinese.md)｜[XML 高清 HD](dwchinese_hd.xml)｜[MD 高清 HD](dwchinese_hd.md)
 
-## KBS World 韓國廣播公司中文新聞
+## <img src="https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico" width="20" height="20"> KBS World 韓國廣播公司中文新聞
 
 - 官方網站 Official site：https://world.kbs.co.kr/chinese/index.htm
 - 授權條款 License：版權屬韓國廣播公司（KBS）及公眾
@@ -226,7 +226,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 16:32 UTC
 - 訂閱 Subscribe：[XML](kbschinese.xml)｜[MD](kbschinese.md)｜[XML 高清 HD](kbschinese_hd.xml)｜[MD 高清 HD](kbschinese_hd.md)
 
-## 8world 新傳媒中文新聞
+## <img src="https://external-content.duckduckgo.com/ip3/www.8world.com.ico" width="20" height="20"> 8world 新傳媒中文新聞
 
 - 官方網站 Official site：https://www.8world.com/
 - 授權條款 License：版權屬新傳媒私人有限公司（Mediacorp）及公眾
@@ -235,7 +235,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 19:50 UTC
 - 訂閱 Subscribe：[XML](8world.xml)｜[MD](8world.md)｜[XML 高清 HD](8world_hd.xml)｜[MD 高清 HD](8world_hd.md)
 
-## BBC News 中文（繁體）
+## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News 中文（繁體）
 
 - 官方網站 Official site：https://www.bbc.com/zhongwen/trad
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
@@ -244,7 +244,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 15:35 UTC
 - 訂閱 Subscribe：[XML](bbcchinese.xml)｜[MD](bbcchinese.md)｜[XML 高清 HD](bbcchinese_hd.xml)｜[MD 高清 HD](bbcchinese_hd.md)
 
-## BBC News 中文（简体）
+## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News 中文（简体）
 
 - 官方網站 Official site：https://www.bbc.com/zhongwen/simp
 - 授權條款 License：版权属英国广播公司（BBC）及公眾
@@ -253,7 +253,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 15:35 UTC
 - 訂閱 Subscribe：[XML](bbcsimp.xml)｜[MD](bbcsimp.md)｜[XML 高清 HD](bbcsimp_hd.xml)｜[MD 高清 HD](bbcsimp_hd.md)
 
-## 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
+## <img src="https://external-content.duckduckgo.com/ip3/www.tdm.com.mo.ico" width="20" height="20"> 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
 
 - 官方網站 Official site：https://www.tdm.com.mo/zh-hant/news
 - 授權條款 License：版權屬澳門廣播電視股份有限公司（TDM）及公眾
@@ -262,7 +262,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:14 UTC
 - 訂閱 Subscribe：[XML](tdm.xml)｜[MD](tdm.md)｜[XML 高清 HD](tdm_hd.xml)｜[MD 高清 HD](tdm_hd.md)
 
-## 自由亞洲電台粵語 RFA Cantonese
+## <img src="https://external-content.duckduckgo.com/ip3/www.rfa.org.ico" width="20" height="20"> 自由亞洲電台粵語 RFA Cantonese
 
 - 官方網站 Official site：https://www.rfa.org/cantonese
 - 授權條款 License：歡迎重用 RFA 原創文字內容及公眾
@@ -271,7 +271,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2015-11-09 13:30 UTC
 - 訂閱 Subscribe：[XML](rfacantonese.xml)｜[MD](rfacantonese.md)｜[XML 高清 HD](rfacantonese_hd.xml)｜[MD 高清 HD](rfacantonese_hd.md)
 
-## SBS Cantonese（澳洲特別廣播服務粵語頻道）
+## <img src="https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico" width="20" height="20"> SBS Cantonese（澳洲特別廣播服務粵語頻道）
 
 - 官方網站 Official site：https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese
 - 授權條款 License：版權屬澳洲特別廣播服務公司（SBS）及公眾
@@ -280,7 +280,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 18:30 UTC
 - 訂閱 Subscribe：[XML](sbscantonese.xml)｜[MD](sbscantonese.md)｜[XML 高清 HD](sbscantonese_hd.xml)｜[MD 高清 HD](sbscantonese_hd.md)
 
-## NHK World Radio Japan News（English）
+## <img src="https://external-content.duckduckgo.com/ip3/www3.nhk.or.jp.ico" width="20" height="20"> NHK World Radio Japan News（English）
 
 - 官方網站 Official site：https://www3.nhk.or.jp/nhkworld/
 - 授權條款 License：版權屬日本放送協會（NHK）及公眾
@@ -289,7 +289,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 23:29 UTC
 - 訂閱 Subscribe：[XML](nhkenglish.xml)｜[MD](nhkenglish.md)｜[XML 高清 HD](nhkenglish_hd.xml)｜[MD 高清 HD](nhkenglish_hd.md)
 
-## Deutsche Welle English（德國之聲英文）
+## <img src="https://external-content.duckduckgo.com/ip3/www.dw.com.ico" width="20" height="20"> Deutsche Welle English（德國之聲英文）
 
 - 官方網站 Official site：https://www.dw.com/en/
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
@@ -298,7 +298,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 16:56 UTC
 - 訂閱 Subscribe：[XML](dwenglish.xml)｜[MD](dwenglish.md)｜[XML 高清 HD](dwenglish_hd.xml)｜[MD 高清 HD](dwenglish_hd.md)
 
-## BBC News English（英國廣播公司英文）
+## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News English（英國廣播公司英文）
 
 - 官方網站 Official site：https://www.bbc.com/news
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
@@ -307,7 +307,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 17:07 UTC
 - 訂閱 Subscribe：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)｜[XML 高清 HD](bbcenglish_hd.xml)｜[MD 高清 HD](bbcenglish_hd.md)
 
-## ABC News English（澳洲廣播公司英文）
+## <img src="https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico" width="20" height="20"> ABC News English（澳洲廣播公司英文）
 
 - 官方網站 Official site：https://www.abc.net.au/news
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
@@ -316,7 +316,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 13:25 UTC
 - 訂閱 Subscribe：[XML](abcenglish.xml)｜[MD](abcenglish.md)｜[XML 高清 HD](abcenglish_hd.xml)｜[MD 高清 HD](abcenglish_hd.md)
 
-## 韓聯社中文網 Yonhap News（韓國國家通訊社）
+## <img src="https://external-content.duckduckgo.com/ip3/cn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
 
 - 官方網站 Official site：https://cn.yna.co.kr/news
 - 授權條款 License：版權屬韓國聯合通訊社（Yonhap News Agency）所有
@@ -325,7 +325,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:00 UTC
 - 訂閱 Subscribe：[XML](yna.xml)｜[MD](yna.md)｜[XML 高清 HD](yna_hd.xml)｜[MD 高清 HD](yna_hd.md)
 
-## 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
+## <img src="https://external-content.duckduckgo.com/ip3/news.ipcf.org.tw.ico" width="20" height="20"> 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
 
 - 官方網站 Official site：https://news.ipcf.org.tw/
 - 授權條款 License：版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾
@@ -334,7 +334,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 11:44 UTC
 - 訂閱 Subscribe：[XML](titv.xml)｜[MD](titv.md)｜[XML 高清 HD](titv_hd.xml)｜[MD 高清 HD](titv_hd.md)
 
-## 客新聞 HakkaNews（客家公共傳播基金會）
+## <img src="https://external-content.duckduckgo.com/ip3/hakkanews.tw.ico" width="20" height="20"> 客新聞 HakkaNews（客家公共傳播基金會）
 
 - 官方網站 Official site：https://hakkanews.tw/
 - 授權條款 License：版權屬客家公共傳播基金會及公眾
@@ -343,7 +343,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 19:14 UTC
 - 訂閱 Subscribe：[XML](hakkanews.xml)｜[MD](hakkanews.md)｜[XML 高清 HD](hakkanews_hd.xml)｜[MD 高清 HD](hakkanews_hd.md)
 
-## 聯合早報（新報業媒體信託 SPH Media）
+## <img src="https://external-content.duckduckgo.com/ip3/www.zaobao.com.sg.ico" width="20" height="20"> 聯合早報（新報業媒體信託 SPH Media）
 
 - 官方網站 Official site：https://www.zaobao.com.sg/
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
@@ -352,7 +352,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-12 00:02 UTC
 - 訂閱 Subscribe：[XML](zaobao.xml)｜[MD](zaobao.md)｜[XML 高清 HD](zaobao_hd.xml)｜[MD 高清 HD](zaobao_hd.md)
 
-## 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
+## <img src="https://external-content.duckduckgo.com/ip3/www.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
 
 - 官方網站 Official site：https://www.redants.sg/
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
@@ -361,7 +361,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-03-27 12:07 UTC
 - 訂閱 Subscribe：[XML](redants.xml)｜[MD](redants.md)｜[XML 高清 HD](redants_hd.xml)｜[MD 高清 HD](redants_hd.md)
 
-## 馬新社中文網 BERNAMA（馬來西亞國家新聞社）
+## <img src="https://external-content.duckduckgo.com/ip3/bernama.com.ico" width="20" height="20"> 馬新社中文網 BERNAMA（馬來西亞國家新聞社）
 
 - 官方網站 Official site：https://bernama.com/man/
 - 授權條款 License：版權屬馬來西亞國家新聞社（BERNAMA）所有
@@ -370,7 +370,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 18:21 UTC
 - 訂閱 Subscribe：[XML](bernama.xml)｜[MD](bernama.md)｜[XML 高清 HD](bernama_hd.xml)｜[MD 高清 HD](bernama_hd.md)
 
-## 砂拉越電視台 TVS 華語（Sarawak Media Group）
+## <img src="https://external-content.duckduckgo.com/ip3/www.tvsarawak.my.ico" width="20" height="20"> 砂拉越電視台 TVS 華語（Sarawak Media Group）
 
 - 官方網站 Official site：https://www.tvsarawak.my/category/mandarin-2/
 - 授權條款 License：版權屬砂拉越州政府 Sarawak Media Group 及公眾
@@ -379,7 +379,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 10:59 UTC
 - 訂閱 Subscribe：[XML](tvsarawak.xml)｜[MD](tvsarawak.md)｜[XML 高清 HD](tvsarawak_hd.xml)｜[MD 高清 HD](tvsarawak_hd.md)
 
-## VietnamPlus 中文（越南通訊社 VNA）
+## <img src="https://external-content.duckduckgo.com/ip3/zh.vietnamplus.vn.ico" width="20" height="20"> VietnamPlus 中文（越南通訊社 VNA）
 
 - 官方網站 Official site：https://zh.vietnamplus.vn/
 - 授權條款 License：版權屬越南通訊社（Vietnam News Agency）所有
@@ -388,7 +388,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 23:52 UTC
 - 訂閱 Subscribe：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)｜[XML 高清 HD](vietnamplus_hd.xml)｜[MD 高清 HD](vietnamplus_hd.md)
 
-## 越南人民報網中文 Nhan Dan（越共中央機關報）
+## <img src="https://external-content.duckduckgo.com/ip3/cn.nhandan.vn.ico" width="20" height="20"> 越南人民報網中文 Nhan Dan（越共中央機關報）
 
 - 官方網站 Official site：https://cn.nhandan.vn/
 - 授權條款 License：版權屬越南人民報（Nhan Dan）所有
@@ -397,7 +397,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 23:45 UTC
 - 訂閱 Subscribe：[XML](nhandan.xml)｜[MD](nhandan.md)｜[XML 高清 HD](nhandan_hd.xml)｜[MD 高清 HD](nhandan_hd.md)
 
-## 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
+## <img src="https://external-content.duckduckgo.com/ip3/cn.sggp.org.vn.ico" width="20" height="20"> 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
 
 - 官方網站 Official site：https://cn.sggp.org.vn/
 - 授權條款 License：版權屬西貢解放日報（Sai Gon Giai Phong）所有
@@ -406,7 +406,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 23:00 UTC
 - 訂閱 Subscribe：[XML](sggp.xml)｜[MD](sggp.md)｜[XML 高清 HD](sggp_hd.xml)｜[MD 高清 HD](sggp_hd.md)
 
-## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
+## <img src="https://external-content.duckduckgo.com/ip3/cn.akp.gov.kh.ico" width="20" height="20"> 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
 
 - 官方網站 Official site：https://cn.akp.gov.kh/post/category/36
 - 授權條款 License：版權屬柬埔寨新聞社（AKP）所有
@@ -415,7 +415,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
 - 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)｜[XML 高清 HD](akp_hd.xml)｜[MD 高清 HD](akp_hd.md)
 
-## 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
+## <img src="https://external-content.duckduckgo.com/ip3/chinese.app.com.pk.ico" width="20" height="20"> 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
 
 - 官方網站 Official site：https://chinese.app.com.pk/
 - 授權條款 License：版權屬巴基斯坦聯合通訊社（APP）所有
@@ -424,7 +424,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
 - 訂閱 Subscribe：[XML](appchinese.xml)｜[MD](appchinese.md)｜[XML 高清 HD](appchinese_hd.xml)｜[MD 高清 HD](appchinese_hd.md)
 
-## RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）
+## <img src="https://external-content.duckduckgo.com/ip3/www.rnz.co.nz.ico" width="20" height="20"> RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）
 
 - 官方網站 Official site：https://www.rnz.co.nz/news/chinese
 - 授權條款 License：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
@@ -433,7 +433,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 16:54 UTC
 - 訂閱 Subscribe：[XML](rnzchinese.xml)｜[MD](rnzchinese.md)｜[XML 高清 HD](rnzchinese_hd.xml)｜[MD 高清 HD](rnzchinese_hd.md)
 
-## 蒙通社中文 MONTSAME（蒙古國家通訊社）
+## <img src="https://external-content.duckduckgo.com/ip3/montsame.mn.ico" width="20" height="20"> 蒙通社中文 MONTSAME（蒙古國家通訊社）
 
 - 官方網站 Official site：https://montsame.mn/cn
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
@@ -442,7 +442,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 10:53 UTC
 - 訂閱 Subscribe：[XML](montsame.xml)｜[MD](montsame.md)｜[XML 高清 HD](montsame_hd.xml)｜[MD 高清 HD](montsame_hd.md)
 
-## 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
+## <img src="https://external-content.duckduckgo.com/ip3/cn.kabar.kg.ico" width="20" height="20"> 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
 
 - 官方網站 Official site：https://cn.kabar.kg/
 - 授權條款 License：版權屬卡巴爾國家通訊社（Kabar）所有
@@ -451,7 +451,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 14:37 UTC
 - 訂閱 Subscribe：[XML](kabar.xml)｜[MD](kabar.md)｜[XML 高清 HD](kabar_hd.xml)｜[MD 高清 HD](kabar_hd.md)
 
-## 烏茲別克國家通訊社中文 UzA
+## <img src="https://external-content.duckduckgo.com/ip3/uza.uz.ico" width="20" height="20"> 烏茲別克國家通訊社中文 UzA
 
 - 官方網站 Official site：https://uza.uz/cn
 - 授權條款 License：版權屬烏茲別克國家通訊社（UzA）所有
@@ -460,7 +460,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 17:05 UTC
 - 訂閱 Subscribe：[XML](uza.xml)｜[MD](uza.md)｜[XML 高清 HD](uza_hd.xml)｜[MD 高清 HD](uza_hd.md)
 
-## 亞美尼亞通訊社中文 ARMENPRESS
+## <img src="https://external-content.duckduckgo.com/ip3/armenpress.am.ico" width="20" height="20"> 亞美尼亞通訊社中文 ARMENPRESS
 
 - 官方網站 Official site：https://armenpress.am/zh
 - 授權條款 License：版權屬亞美尼亞通訊社（ARMENPRESS）所有
@@ -469,7 +469,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 19:42 UTC
 - 訂閱 Subscribe：[XML](armenpress.xml)｜[MD](armenpress.md)｜[XML 高清 HD](armenpress_hd.xml)｜[MD 高清 HD](armenpress_hd.md)
 
-## 白通社中文 BelTA（白俄羅斯國家通訊社）
+## <img src="https://external-content.duckduckgo.com/ip3/chn.belta.by.ico" width="20" height="20"> 白通社中文 BelTA（白俄羅斯國家通訊社）
 
 - 官方網站 Official site：https://chn.belta.by/
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
@@ -478,7 +478,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 19:20 UTC
 - 訂閱 Subscribe：[XML](belta.xml)｜[MD](belta.md)｜[XML 高清 HD](belta_hd.xml)｜[MD 高清 HD](belta_hd.md)
 
-## TRT 中文（土耳其國家公共廣播電視公司）
+## <img src="https://external-content.duckduckgo.com/ip3/www.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
 
 - 官方網站 Official site：https://www.trtzhongwen.com/
 - 授權條款 License：版權屬土耳其廣播電視公司（TRT）所有
@@ -487,7 +487,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 12:05 UTC
 - 訂閱 Subscribe：[XML](trtchinese.xml)｜[MD](trtchinese.md)｜[XML 高清 HD](trtchinese_hd.xml)｜[MD 高清 HD](trtchinese_hd.md)
 
-## 阿爾及利亞新聞社中文 APS（Algérie Presse Service）
+## <img src="https://external-content.duckduckgo.com/ip3/www.aps.dz.ico" width="20" height="20"> 阿爾及利亞新聞社中文 APS（Algérie Presse Service）
 
 - 官方網站 Official site：https://www.aps.dz/cn
 - 授權條款 License：版權屬阿爾及利亞新聞社（APS）所有
@@ -496,7 +496,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-09 00:00 UTC
 - 訂閱 Subscribe：[XML](apsdz.xml)｜[MD](apsdz.md)｜[XML 高清 HD](apsdz_hd.xml)｜[MD 高清 HD](apsdz_hd.md)
 
-## 世界銀行中文 World Bank（國際復興開發銀行）
+## <img src="https://external-content.duckduckgo.com/ip3/www.shihang.org.ico" width="20" height="20"> 世界銀行中文 World Bank（國際復興開發銀行）
 
 - 官方網站 Official site：https://www.shihang.org/zh/news
 - 授權條款 License：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
@@ -505,7 +505,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-11-05 14:30 UTC
 - 訂閱 Subscribe：[XML](shihang.xml)｜[MD](shihang.md)｜[XML 高清 HD](shihang_hd.xml)｜[MD 高清 HD](shihang_hd.md)
 
-## 羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）
+## <img src="https://external-content.duckduckgo.com/ip3/www.rri.ro.ico" width="20" height="20"> 羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）
 
 - 官方網站 Official site：https://www.rri.ro/zh-hans
 - 授權條款 License：版權屬羅馬尼亞國際廣播電台（RRI）所有
@@ -514,7 +514,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 15:02 UTC
 - 訂閱 Subscribe：[XML](rri.xml)｜[MD](rri.md)｜[XML 高清 HD](rri_hd.xml)｜[MD 高清 HD](rri_hd.md)
 
-## 越南之聲 VOV5 中文（越南國家廣播電台對外部）
+## <img src="https://external-content.duckduckgo.com/ip3/vovworld.vn.ico" width="20" height="20"> 越南之聲 VOV5 中文（越南國家廣播電台對外部）
 
 - 官方網站 Official site：https://vovworld.vn/zh-CN
 - 授權條款 License：版權屬越南之聲（Voice of Vietnam）所有
@@ -523,7 +523,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
 - 訂閱 Subscribe：[XML](vovworld.xml)｜[MD](vovworld.md)｜[XML 高清 HD](vovworld_hd.xml)｜[MD 高清 HD](vovworld_hd.md)
 
-## 瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）
+## <img src="https://external-content.duckduckgo.com/ip3/www.swissinfo.ch.ico" width="20" height="20"> 瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）
 
 - 官方網站 Official site：https://www.swissinfo.ch/chi
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
@@ -532,7 +532,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 最新文章時間 Latest article：2026-12-11 14:35 UTC
 - 訂閱 Subscribe：[XML](swissinfo.xml)｜[MD](swissinfo.md)｜[XML 高清 HD](swissinfo_hd.xml)｜[MD 高清 HD](swissinfo_hd.md)
 
-## deutschland.de 中文版（德國聯邦外交部資助）
+## <img src="https://external-content.duckduckgo.com/ip3/www.deutschland.de.ico" width="20" height="20"> deutschland.de 中文版（德國聯邦外交部資助）
 
 - 官方網站 Official site：https://www.deutschland.de/zh-hans
 - 授權條款 License：版權屬德國聯邦政府（deutschland.de 編輯部）所有

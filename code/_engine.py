@@ -8,6 +8,7 @@
 同 engine 共享同一份狀態。
 """
 import asyncio
+import hashlib
 import html as html_mod
 import json as json_mod
 import os
@@ -26,7 +27,7 @@ from feed_clean import (absolutize_url, atomic_write_text, clean_article_html, c
                         clean_title, dedup_items, dedupe_by_link, filter_substance,
                         img_identity, md_url_encode, og_text, parse_date,
                         unescape_feed_xml, unescape_text_deep)
-from rss_imageopt import (normalize_original_url, optimize_image_quality,
+from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
                           strip_image_transforms, wsrv_base_url, wsrv_base_url_raw)
 from _concurrency import detect_cpu_cores, worker_count
 from _httpclient import fetch_with_retry as _http_fetch, jina_headers
@@ -207,11 +208,34 @@ def _pick_content_node(soup):
     return max(candidates, key=lambda el: len(el.get_text(" ", strip=True)))
 
 
+def _8world_summary_html(soup):
+    # 8world 頁面 AI 摘要 widget：中文 panel（native-language）先要，英文 In Brief 唔要；
+    # 標籤用來源本身嗰句。冇 widget 就回 ""（唔加任何字）
+    panel = soup.select_one("[id*='summary-panel-native-language']")
+    if not panel:
+        return ""
+    lis = [li.get_text(" ", strip=True) for li in panel.find_all("li")]
+    lis = [t for t in lis if t]
+    if not lis:
+        return ""
+    # 抽完就剝走兩個 panel，唔好俾後面通用抽取重複抽（中文驚重複、英文唔要）
+    for _sel in ("[id*='summary-panel-native-language']", "[id*='summary-panel-english']"):
+        _el = soup.select_one(_sel)
+        if _el:
+            _el.decompose()
+    parts = ["<p>本摘要由AI辅助生成，仅供参考</p>"]
+    parts += ["<p>" + html_mod.escape(t) + "</p>" for t in lis]
+    parts.append("<hr/>")
+    return "\n".join(parts)
+
+
 def _extract_content_html(ctx, soup):
     if ctx.no_images:
         for img_tag in soup.find_all("img"):
             img_tag.decompose()
     node = _pick_content_node(_clean_soup_for_content(soup))
+    # 8world AI 摘要要喺通用抽取之前抽走（helper 會剝走兩個 panel，英文版唔入正文）
+    summary_html = _8world_summary_html(soup) if ctx.slug == "8world" else ""
     paras = []
     seen_srcs = set()
     for el in node.find_all(["p", "img"]):
@@ -256,7 +280,10 @@ def _extract_content_html(ctx, soup):
             if len(direct) >= 20 and direct not in seen_texts and not is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
-    return "\n".join(paras)
+    result = "\n".join(paras)
+    if summary_html:
+        result = summary_html + ("\n" + result if result else "")
+    return result
 
 
 def extract_published(ctx, soup, url):
@@ -727,6 +754,7 @@ def latest_pub(items):
 
 
 def build_feed(ctx, items, hd=False):
+    # Atom feed：<icon> 用 DDG ip3 CDN，feed <updated> 用最新文章時間（deterministic，唔用產生當下時間）
     fg = FeedGenerator()
     fg.id(ctx.source_url)
     fg.title(ctx.source)
@@ -734,6 +762,12 @@ def build_feed(ctx, items, hd=False):
     fg.description(ctx.source + " 自動轉載 ─ 授權：" + ctx.license)
     fg.language("zh-Hant")
     fg.generator("rss_sources pipeline")
+    feed_updated = latest_pub(items)
+    fg.updated(feed_updated)
+    fg.author({"name": ctx.source})
+    _icon = favicon_url(ctx.source_url)
+    if _icon:
+        fg.icon(_icon)
     for it in items:
         fe = fg.add_entry()
         fe.id(it["link"])
@@ -741,7 +775,7 @@ def build_feed(ctx, items, hd=False):
         fe.link(href=it["link"])
         if it["published"] and it["published"].tzinfo is not None:
             fe.published(it["published"])
-            fe.updated(it["published"])
+        fe.updated(it.get("_updated_dt") or it["published"] or feed_updated)
         if it["author"]:
             fe.author({"name": it["author"]})
         body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
@@ -749,7 +783,7 @@ def build_feed(ctx, items, hd=False):
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
-        fe.content(body + attribution_footer(ctx, it["link"]), type="CDATA")
+        fe.content(body + attribution_footer(ctx, it["link"]), type="html")
         if it["summary"]:
             fe.summary(it["summary"])
     return fg
@@ -865,6 +899,69 @@ def _spawn_and_join(ctx, chunks):
         thread.join()
 
 
+def _entry_hash(item):
+    h = hashlib.sha256()
+    h.update((item.get("title") or "").encode("utf-8"))
+    h.update(b"\n")
+    h.update((item.get("content_html") or "").encode("utf-8"))
+    return h.hexdigest()
+
+
+def _load_entry_meta(ctx):
+    try:
+        os.makedirs(os.path.dirname(ctx.state_db), exist_ok=True)
+        conn = sqlite3.connect(ctx.state_db)
+        try:
+            conn.execute("CREATE TABLE IF NOT EXISTS entry_meta (url TEXT PRIMARY KEY, hash TEXT, updated TEXT)")
+            rows = conn.execute("SELECT url, hash, updated FROM entry_meta").fetchall()
+            return {u: (h, ts) for u, h, ts in rows}
+        finally:
+            conn.close()
+    except Exception:
+        return {}
+
+
+def _save_entry_meta(ctx, updates):
+    if not updates:
+        return
+    try:
+        conn = sqlite3.connect(ctx.state_db)
+        try:
+            with conn:
+                conn.execute("CREATE TABLE IF NOT EXISTS entry_meta (url TEXT PRIMARY KEY, hash TEXT, updated TEXT)")
+                conn.executemany(
+                    "INSERT OR REPLACE INTO entry_meta (url, hash, updated) VALUES (?, ?, ?)",
+                    [(u, h, ts) for u, (h, ts) in updates.items()],
+                )
+        finally:
+            conn.close()
+    except Exception as exc:
+        ctx.log("⚠️", f"entry_meta 寫入失敗（照樣繼續）：{type(exc).__name__}: {exc}")
+
+
+def compute_entry_updates(ctx, items, now=None):
+    # Atom entry <updated>：內容冇變用返記低嘅時刻（deterministic），變咗就用今次發現變更嘅時刻
+    meta = _load_entry_meta(ctx)
+    now = now or datetime.now(timezone.utc)
+    updates = {}
+    for it in items:
+        h = _entry_hash(it)
+        prev = meta.get(it["link"])
+        if prev and prev[0] == h:
+            try:
+                upd = datetime.fromisoformat(prev[1])
+            except Exception:
+                upd = it["published"]
+        elif prev:
+            upd = now
+        else:
+            upd = it["published"]
+        if upd is not None:
+            it["_updated_dt"] = upd
+            updates[it["link"]] = (h, upd.astimezone(timezone.utc).isoformat())
+    return updates
+
+
 def run(ctx, fetch_items_fn):
     started = datetime.now()
     ctx.log("🚀", f"{ctx.source} 轉載器啟動（最多 {ctx.max_items} 篇，逾時 {ctx.timeout:.0f} 秒）")
@@ -905,18 +1002,15 @@ def run(ctx, fetch_items_fn):
     items = dedup_items(ctx.slug, items)
     dateless = sum(1 for it in items if not it["published"])
     if dateless:
-        ctx.log("⚠️", f"{dateless} 篇文章冇可信發布日期，將無 pubDate 出 feed（來源頁缺日期資料）")
+        ctx.log("⚠️", f"{dateless} 篇文章冇可信發布日期，將無 published 出 feed（來源頁缺日期資料）")
+    entry_updates = compute_entry_updates(ctx, items)
     fg = build_feed(ctx, list(reversed(items)))
-    xml_text = fg.rss_str(pretty=True).decode("utf-8")
-    xml_text = unescape_feed_xml(xml_text)
-    xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
+    xml_text = fg.atom_str(pretty=True).decode("utf-8")
     atomic_write_text(ctx.output_file, xml_text)
     size = os.path.getsize(ctx.output_file)
     atomic_write_text(ctx.output_md, build_markdown(ctx, items))
     fg_hd = build_feed(ctx, list(reversed(items)), hd=True)
-    xml_hd = fg_hd.rss_str(pretty=True).decode("utf-8")
-    xml_hd = unescape_feed_xml(xml_hd)
-    xml_hd = chr(10).join(line for line in xml_hd.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
+    xml_hd = fg_hd.atom_str(pretty=True).decode("utf-8")
     atomic_write_text(ctx.output_hd_file, xml_hd)
     atomic_write_text(ctx.output_md_hd, build_markdown(ctx, items, hd=True))
     elapsed = (datetime.now() - started).total_seconds()
@@ -928,6 +1022,7 @@ def run(ctx, fetch_items_fn):
     failed_links = {f.get("url") for f in ctx.image_failures}
     done_items = [it for it in items if it["link"] not in failed_links]
     state_mark_processed(ctx, [(it["link"], it["title"]) for it in done_items])
+    _save_entry_meta(ctx, entry_updates)
     ctx.log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
     ctx.log("♻️", f"HTTP 快取：條件式 revalidate {ctx.counters['http_revalidated']} 次（304 用返快取 body），直接命中 {ctx.counters['http_from_cache']} 次")
     if ctx.counters["stale_served"]:

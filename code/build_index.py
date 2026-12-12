@@ -13,6 +13,7 @@ from email.utils import parsedate_to_datetime
 
 import _gen
 from feed_clean import atomic_write_text
+from rss_imageopt import favicon_url
 
 FEEDS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds")
 
@@ -26,7 +27,9 @@ def latest_pub(slug):
     except Exception:
         return None
     best = None
-    for node in root.iter("pubDate"):
+    for node in root.iter():
+        if node.tag.rsplit("}", 1)[-1] not in ("pubDate", "published"):
+            continue
         try:
             dt = parsedate_to_datetime((node.text or "").strip())
         except Exception:
@@ -43,14 +46,15 @@ def main():
         "# 公共媒體轉載 Feeds 索引 · Public-media repost feeds index",
         "",
         "每個來源的資訊（官方網站、授權條款、轉載條件、公帑資助聲明、最新文章時間）集中在此；",
-        "各 feed 的 Markdown 檔（`<slug>.md`）只收文章內容，RSS 訂閱使用 `<slug>.xml`。",
+        "各 feed 的 Markdown 檔（`<slug>.md`）只收文章內容，Atom 訂閱使用 `<slug>.xml`。",
         "",
         "Per-source details (official site, license, reuse terms, public-funding statement, latest article time) are collected here; each Markdown digest (`<slug>.md`) contains articles only — subscribe via `<slug>.xml`.",
         "",
     ]
     for cfg in _gen.CONFIGS:
         slug = cfg["slug"]
-        lines.append("## " + cfg["source"])
+        _icon = favicon_url(cfg["source_url"])
+        lines.append("## " + (('<img src="' + _icon + '" width="20" height="20"> ') if _icon else "") + cfg["source"])
         lines.append("")
         lines.append("- 官方網站 Official site：" + cfg["source_url"])
         lines.append("- 授權條款 License：" + cfg["license"])

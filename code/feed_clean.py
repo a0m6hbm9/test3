@@ -452,6 +452,25 @@ def _img_srcs(fragment):
     return _ATTR_RE.findall(fragment)
 
 
+_SANITIZE_PAIRED_RE = re.compile(r"<(script|iframe|object|form|style|noscript|template|svg|math|title)\b[^>]*>.*?</\1\s*>", re.I | re.S)
+_SANITIZE_INS_RE = re.compile(r"<ins\b[^>]*>.*?</ins\s*>", re.I | re.S)
+_SANITIZE_VOID_RE = re.compile(r"<(embed|base|link|meta|input)\b[^>]*>", re.I)
+_SANITIZE_EVENT_ATTR_RE = re.compile(r"""\s+on\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)""", re.I)
+_SANITIZE_STYLE_ATTR_RE = re.compile(r"""\s+style\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)""", re.I)
+_SANITIZE_JS_URL_RE = re.compile(r"\b(href|src)\s*=\s*([\"'])\s*(?:javascript|vbscript|data\s*:\s*text/html)[^\"']*\2", re.I)
+
+
+def _sanitize_body(body):
+    # ammonia 等價嘅基本消毒（Python 版）：剝走可執行/廣告嵌入標籤、事件屬性、style 屬性，javascript: 連結中和
+    body = _SANITIZE_PAIRED_RE.sub("", body)
+    body = _SANITIZE_INS_RE.sub("", body)
+    body = _SANITIZE_VOID_RE.sub("", body)
+    body = _SANITIZE_EVENT_ATTR_RE.sub("", body)
+    body = _SANITIZE_STYLE_ATTR_RE.sub("", body)
+    body = _SANITIZE_JS_URL_RE.sub(r'\1="#"', body)
+    return body
+
+
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
     if not html_text:
@@ -468,6 +487,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     prefix = suffix = ""
     if wrapper:
         prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
+    body = _sanitize_body(body)
     body = _SRC_ATTR_RE.sub(
         lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
     )

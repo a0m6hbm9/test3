@@ -1,14 +1,14 @@
-# 可轉載中文媒體 RSS 管線 · Reproducible Chinese Media RSS Pipeline
+# 可轉載中文媒體 Atom 管線 · Reproducible Chinese Media Atom Pipeline
 
-61 個 Python 腳本，抓取 13 個獨立／公民媒體與 48 個公帑資助公共媒體來源（繁體、簡體、粵語與英文版本）的可全文轉載中文文章，產生 RSS 2.0（`feeds/<slug>.xml`）與 Markdown 彙總（`feeds/<slug>.md`），每個 feed 上限 100 篇、含完整全文。圖片經 wsrv.nl 等比例壓縮（不裁剪，w=800、webp，每張 ≤100 KB），位置依原文排版。各來源資訊集中於 [`feeds/README.md`](feeds/README.md) 索引。
+61 個 Python 腳本，抓取 13 個獨立／公民媒體與 48 個公帑資助公共媒體來源（繁體、簡體、粵語與英文版本）的可全文轉載中文文章，產生 Atom（`feeds/<slug>.xml`）與 Markdown 彙總（`feeds/<slug>.md`），每個 feed 上限 100 篇、含完整全文。圖片經 wsrv.nl 等比例壓縮（不裁剪，w=800、webp，每張 ≤100 KB），位置依原文排版。各來源資訊集中於 [`feeds/README.md`](feeds/README.md) 索引。
 
-61 Python scripts that fetch fully-reproducible Chinese articles from 13 independent/citizen media outlets and 48 publicly funded public-media sources (Traditional, Simplified, Cantonese, and English editions), producing RSS 2.0 (`feeds/<slug>.xml`) plus Markdown digests (`feeds/<slug>.md`), at most 100 full-text items per feed. Images are proxied through wsrv.nl with proportional scaling only (no cropping, w=800, WebP, ≤100 KB each), placed as in the original pages. Per-source details are collected in the [`feeds/README.md`](feeds/README.md) index.
+61 Python scripts that fetch fully-reproducible Chinese articles from 13 independent/citizen media outlets and 48 publicly funded public-media sources (Traditional, Simplified, Cantonese, and English editions), producing Atom (`feeds/<slug>.xml`) plus Markdown digests (`feeds/<slug>.md`), at most 100 full-text items per feed. Images are proxied through wsrv.nl with proportional scaling only (no cropping, w=800, WebP, ≤100 KB each), placed as in the original pages. Per-source details are collected in the [`feeds/README.md`](feeds/README.md) index.
 
 ## Feeds 訂閱連結 · Feed subscriptions (auto-updated)
 
-Actions worker（每 5 分鐘觸發、單一 worker 接力）會將最新 feed XML 與 Markdown 檔案提交到本 repo。下方每個來源的 XML／MD 連結都是 **blob**（可在 GitHub 網頁直接瀏覽）；若要訂閱到 RSS 閱讀器，請使用下方範例的 **raw** 網址格式。
+Actions worker（每 5 分鐘觸發、單一 worker 接力）會將最新 feed XML 與 Markdown 檔案提交到本 repo。下方每個來源的 XML／MD 連結都是 **blob**（可在 GitHub 網頁直接瀏覽）；若要訂閱到 Atom／RSS 閱讀器，請使用下方範例的 **raw** 網址格式。
 
-The Actions worker (every 5 minutes, one worker at a time) commits the latest feed XML and Markdown files to this repo. The XML/MD links below are **blob** links (viewable on GitHub); to subscribe in an RSS reader, use the **raw** URL format shown below.
+The Actions worker (every 5 minutes, one worker at a time) commits the latest feed XML and Markdown files to this repo. The XML/MD links below are **blob** links (viewable on GitHub); to subscribe in an Atom/RSS reader, use the **raw** URL format shown below.
 
 | 源 | Feed XML (raw) | Markdown (raw) |
 |---|---|---|
@@ -74,9 +74,9 @@ The Actions worker (every 5 minutes, one worker at a time) commits the latest fe
 | 瑞士資訊 swissinfo.ch 中文（SRG SSR 公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/swissinfo.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/swissinfo.md) |
 | deutschland.de 中文版（德國聯邦外交部資助） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/deutschland.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/deutschland.md) |
 
-在 RSS 閱讀器中直接使用 raw XML 網址即可，例如：
+在 Atom／RSS 閱讀器中直接使用 raw XML 網址即可，例如：
 
-Use the raw XML URL directly in your RSS reader, for example:
+Use the raw XML URL directly in your Atom/RSS reader, for example:
 
 ```
 https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
@@ -230,8 +230,8 @@ Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio
 
 - 清理規則統一收在 [`code/feed_clean.py`](code/feed_clean.py)，三個地方共用同一套：抓取腳本抓完每篇文章後（`clean_article_html`）、組 feed 前跨文章剔除重複站飾（`dedup_items`）、以及一次性遷移工具 [`code/clean_feeds.py`](code/clean_feeds.py)（`python code/clean_feeds.py [slug ...]`，不帶參數即清理全部）。
 - Cleaning rules live in one place, [`code/feed_clean.py`](code/feed_clean.py), shared by scrapers (`clean_article_html`), feed assembly (`dedup_items`), and the one-off migration tool [`code/clean_feeds.py`](code/clean_feeds.py) (`python code/clean_feeds.py [slug ...]`, no arguments = all).
-- 分三級：**junk**（不屬於文章的樣板／系統雜訊，例如 CMS debug 文字、cookie consent、相關新聞縮圖、跨大量文章重複出現的站方圖片與標題）直接剔除；**ad**（贊助呼籲、APP 下載、宣傳橫幅）**保留但一律搬到文章末尾**（出處署名尾註之前）；其餘照留。
-- Three classes: **junk** (boilerplate/system noise that is not part of the article — CMS debug text, cookie consent, related-story thumbnails, site images/headlines repeated across articles) is dropped; **ad** (sponsorship appeals, app promos, ad banners) is **kept but always moved to the article end** (before the attribution footer); everything else stays.
+- 分三級：**junk**（不屬於文章的樣板／系統雜訊，例如 CMS debug 文字、cookie consent、相關新聞縮圖、跨大量文章重複出現的站方圖片與標題）直接剔除；**ad**（來源網站自家宣傳：贊助呼籲、APP 下載、宣傳橫幅等 house／self-promotion 廣告）**保留但一律搬到文章末尾**（出處署名尾註之前）；其餘照留。Google 廣告等程式化廣告網絡內容唔入 feed（抽取唔攞廣告位，`clean_article_html` 消毒亦會剝走 script／iframe／`<ins>` 廣告標籤同事件屬性）。
+- Three classes: **junk** (boilerplate/system noise that is not part of the article — CMS debug text, cookie consent, related-story thumbnails, site images/headlines repeated across articles) is dropped; **ad** (the source site's own house/self-promotion: sponsorship appeals, app promos, promo banners) is **kept but always moved to the article end** (before the attribution footer); everything else stays. Programmatic ad-network content (Google Ads etc.) never enters the feeds — extraction skips ad slots and `clean_article_html` sanitisation strips script/iframe/`<ins>` ad tags and event attributes.
 - 跨文章去重門檻可按來源調整（`CROSSDUP_THRESHOLDS`／`TEXT_CROSSDUP_THRESHOLDS`）；廣告圖片與廣告文字有豁免，不會被當成站飾誤殺。
 - Cross-article dedup thresholds are tunable per source (`CROSSDUP_THRESHOLDS` / `TEXT_CROSSDUP_THRESHOLDS`); ad images/text are exempt so they are never mistaken for site decoration.
 - XML 輸出不做實體轉義：`content:encoded` 由 feedgen 原生 `type="CDATA"`（`lxml.etree.CDATA`）直接輸出 `<![CDATA[...]]>`；`title`／`description` 由後處理 `unescape_feed_xml` 還原為可讀原文，需要的地方都包 CDATA，方便閱讀與索引；沒有實體的元素原封不動。

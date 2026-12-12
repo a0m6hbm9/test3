@@ -544,6 +544,96 @@ class EngineStateTests(unittest.TestCase):
             self.assertEqual(_engine.state_load_seen(ctx), {"https://e.com/1"})
 
 
+class SanitizerTests(unittest.TestCase):
+    def test_script_iframe_handlers_and_js_urls_removed(self):
+        html = ('<p>正文 <a href="javascript:alert(1)" onclick="x()">連結</a> 文字內容。</p>'
+                '<script>alert(1)</script>'
+                '<p><img src="https://e.com/a.jpg" onerror="alert(1)" style="width:1px"></p>'
+                '<iframe src="https://ads.example.com/f.html"></iframe>'
+                '<ins class="adsbygoogle">ad</ins>')
+        out = clean_article_html("yahoo", html)
+        self.assertNotIn("<script", out)
+        self.assertNotIn("<iframe", out)
+        self.assertNotIn("onerror", out)
+        self.assertNotIn("javascript:", out)
+        self.assertNotIn("adsbygoogle", out)
+        self.assertIn("https://e.com/a.jpg", out)  # 正常圖片內容保留
+
+
+class EngineAtomTests(unittest.TestCase):
+    def _ctx(self, **kw):
+        import _engine
+        base = dict(slug="demo", source="Test Source", site_name="e.com",
+                    source_url="https://e.com/", license="CC")
+        base.update(kw)
+        return _engine.Ctx(**base)
+
+    def test_build_feed_atom_icon_author_updated(self):
+        import _engine
+        from datetime import datetime, timezone
+
+        ctx = self._ctx()
+        pub = datetime(2026, 12, 9, 15, 3, 0, tzinfo=timezone.utc)
+        upd = datetime(2026, 12, 10, 1, 27, 40, tzinfo=timezone.utc)
+        item = _engine.make_item(ctx, "T", "https://e.com/1", pub, "", "<p>body</p>", "")
+        item["_updated_dt"] = upd
+        xml = _engine.build_feed(ctx, [item]).atom_str(pretty=True).decode("utf-8")
+        self.assertIn("<feed", xml)
+        self.assertIn("https://external-content.duckduckgo.com/ip3/e.com.ico", xml)
+        self.assertIn("<author>", xml)
+        self.assertIn("2026-12-10T01:27:40", xml)
+        self.assertIn('type="html"', xml)
+
+    def test_entry_updates_change_detection(self):
+        import _engine
+        import tempfile
+        from datetime import datetime, timezone
+
+        with tempfile.TemporaryDirectory() as d:
+            ctx = self._ctx(state_db=os.path.join(d, "s.sqlite3"))
+            pub = datetime(2026, 12, 9, 15, 3, 0, tzinfo=timezone.utc)
+            item = _engine.make_item(ctx, "T", "https://e.com/1", pub, "", "<p>v1</p>", "")
+            now1 = datetime(2026, 12, 10, 0, 0, 0, tzinfo=timezone.utc)
+            upd1 = _engine.compute_entry_updates(ctx, [item], now=now1)
+            self.assertEqual(item["_updated_dt"], pub)
+            _engine._save_entry_meta(ctx, upd1)
+            # 冇變：用返記低嘅 updated（deterministic）
+            item2 = _engine.make_item(ctx, "T", "https://e.com/1", pub, "", "<p>v1</p>", "")
+            _engine.compute_entry_updates(ctx, [item2], now=datetime(2026, 12, 11, tzinfo=timezone.utc))
+            self.assertEqual(item2["_updated_dt"], pub)
+            # 變咗：updated = 今次發現變更嘅時刻
+            item3 = _engine.make_item(ctx, "T", "https://e.com/1", pub, "", "<p>v2 changed</p>", "")
+            now2 = datetime(2026, 12, 12, 8, 0, 0, tzinfo=timezone.utc)
+            _engine.compute_entry_updates(ctx, [item3], now=now2)
+            self.assertEqual(item3["_updated_dt"], now2)
+
+    def test_8world_summary_extraction(self):
+        from bs4 import BeautifulSoup
+        import _engine
+
+        html = """<html><body><article>
+        <div class="english-summary">
+          <div id="english-summary-panel-native-language"><ul>
+            <li>中文摘要第一點，內容夠長。</li><li>中文摘要第二點，內容夠長。</li>
+          </ul></div>
+          <div id="english-summary-panel-english"><ul><li>English summary point one is here.</li></ul></div>
+          <span class="english-summary__ai-label-text">本摘要由AI辅助生成，仅供参考</span>
+        </div>
+        <p>正文第一段，內容夠長用來通過檢查和測試提取流程是否正常運作，繼續寫多啲字。</p>
+        </article></body></html>"""
+        ctx8 = self._ctx(slug="8world")
+        out = _engine._extract_content_html(ctx8, BeautifulSoup(html, "lxml"))
+        self.assertIn("本摘要由AI辅助生成，仅供参考", out)
+        self.assertIn("中文摘要第一點", out)
+        self.assertIn("<hr/>", out)
+        self.assertLess(out.index("本摘要由AI辅助生成，仅供参考"), out.index("中文摘要第一點"))
+        self.assertLess(out.index("中文摘要第二點"), out.index("正文第一段"))
+        self.assertNotIn("English summary point", out)
+        ctx_other = self._ctx(slug="demo")
+        out2 = _engine._extract_content_html(ctx_other, BeautifulSoup(html, "lxml"))
+        self.assertNotIn("本摘要由AI辅助生成，仅供参考", out2)
+
+
 class AltTextTests(unittest.TestCase):
     def test_clean_article_html_never_invents_alt(self):
         out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')
@@ -732,6 +822,31 @@ class ValidateFeedsTests(unittest.TestCase):
             self.assertEqual(bad, {"demo"})
         with tempfile.TemporaryDirectory() as d:
             _write_pair(d, pub="<pubDate>Wed, 09 Dec 2099 01:02:03 +0000</pubDate>")
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+
+    def test_atom_pair_passes_and_missing_published_flagged(self):
+        atom = ('<?xml version="1.0" encoding="UTF-8"?>'
+                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title>'
+                '<link href="https://e.com/"/><updated>2026-12-09T01:02:03+00:00</updated>'
+                '<entry><title>標題</title><link href="https://e.com/1"/>'
+                '<published>2026-12-09T01:02:03+00:00</published>'
+                '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry></feed>')
+
+        def write_atom(d, xml_text):
+            for stem in ("demo", "demo_hd"):
+                with open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8") as fh:
+                    fh.write(xml_text)
+                with open(os.path.join(d, stem + ".md"), "w", encoding="utf-8") as fh:
+                    fh.write("# demo\n")
+
+        with tempfile.TemporaryDirectory() as d:
+            write_atom(d, atom)
+            bad, stats = validate_feeds.validate(d)
+            self.assertEqual(bad, set())
+            self.assertEqual(stats["pubdates"], 2)
+        with tempfile.TemporaryDirectory() as d:
+            write_atom(d, atom.replace("<published>2026-12-09T01:02:03+00:00</published>", ""))
             bad, _ = validate_feeds.validate(d)
             self.assertEqual(bad, {"demo"})
 
