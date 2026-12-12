@@ -549,15 +549,21 @@ async def _8world_jina_summary_html(ctx, client, url):
     # Jina 匿名有速率限制（429 實證）：串行化＋間隔 0.4 秒，唔好幾條 worker 同時爆打
     if os.environ.get("JINA_FALLBACK", "1") == "0":
         return ""
-    with _JINA_SUMMARY_LOCK:
-        time.sleep(0.4)
-        try:
-            resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
-            resp.raise_for_status()
-            text = resp.text or ""
-        except Exception as exc:
-            ctx.log("⚠️", f"8world Jina 摘要後備失敗 {url}（{type(exc).__name__}: {exc}）")
-            return ""
+    # 同步 Lock.acquire 喺 async loop 入面會凍結成個 worker（2026-12-12 CI 實證 9 分鐘零 log）：
+    # 改非阻塞輪詢 acquire，fetch 再用 wait_for 硬上限 25 秒，唔俾單次 Jina 卡死成輪
+    while not _JINA_SUMMARY_LOCK.acquire(blocking=False):
+        await asyncio.sleep(0.25)
+    try:
+        await asyncio.sleep(0.4)
+        resp = await asyncio.wait_for(
+            _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers()), timeout=25)
+        resp.raise_for_status()
+        text = resp.text or ""
+    except Exception as exc:
+        ctx.log("⚠️", f"8world Jina 摘要後備失敗 {url}（{type(exc).__name__}: {exc}）")
+        return ""
+    finally:
+        _JINA_SUMMARY_LOCK.release()
     body_md = text.split("Markdown Content:", 1)[1] if "Markdown Content:" in text else text
     _rest, summary_html = _8world_jina_summary(body_md)
     return summary_html
