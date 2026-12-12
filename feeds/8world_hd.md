@@ -50,6 +50,8 @@
 
 ![育儿假将增加 杨涴淩：盼进一步完善家庭看护假安排](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2Fme_childcare.png%3Fitok%3DRL1YhBtY&q=75)
 
+![前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_111005_0.png%3Fitok%3DiG_l82i7&q=75)
+
 > 原文出處：[育儿假2028年才增加 部分家长失望 雇主欢迎缓冲期](https://www.8world.com/singapore/childcare-leave-working-parents-employers-smes-3367796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -114,6 +116,12 @@
 
 *2026-12-12 09:00*
 
+本摘要由AI辅助生成，仅供参考
+
+[x] 简体 繁体
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fstaff_performance.jpg%3Fitok%3D8YAnCeTh&q=75)
 
 易塔通车长将从明年1月1日起穿上全新设计的制服。（图：Facebook/Tower Transit Singapore）
@@ -147,6 +155,8 @@ Made with soft, sweat-wicking recycled fabric, the uniforms help bus captains st
 ![公司表示，新设计兼顾舒适度、实用性、安全性和外观。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ftower_transit_uniform.jpg%3Fitok%3DQRyDJqPM&q=75)
 
 ![易塔通本周已开始向车长派发新制服。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funiform_ceremony.jpg%3Fitok%3DAfoA8g2D&q=75)
+
+![前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_111005_0.png%3Fitok%3DiG_l82i7&q=75)
 
 > 原文出處：[易塔通推出巴士车长新制服 明年元旦起亮相](https://www.8world.com/singapore/tower-transit-new-uniform-3367756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -251,6 +261,12 @@ Made with soft, sweat-wicking recycled fabric, the uniforms help bus captains st
 ## 维文：新加坡与芬兰可发挥互补优势 深化双边合作
 
 *2026-12-12 09:00*
+
+本摘要由AI辅助生成，仅供参考
+
+[x] 简体 繁体
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fvivian_finland.jpg%3Fitok%3Dp_Dex7KH&q=75)
 
@@ -442,6 +458,8 @@ The two sides also discussed how Singapore and Finland can build on their excell
 
 已经泄露个人资料或转账的公众，应立即联系银行，阻止欺诈交易，并报警。
 
+![前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_111005_0.png%3Fitok%3DiG_l82i7&q=75)
+
 > 原文出處：[遭诱骗放弃永久居民身份 受害者损失约41万元](https://www.8world.com/singapore/cpf-savings-scam-victim-renounce-pr-status-3367691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -625,6 +643,8 @@ The two sides also discussed how Singapore and Finland can build on their excell
 ![纽约华裔厨师遭殴打致死案 嫌犯律师称死者先动手](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t063122z_1515133118_rc2b5paou4yh_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DtgfbXtYH&q=75)
 
 ![华裔厨师遇袭身亡 原盼合开餐馆 表亲：美国梦没了](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fweb.png%3Fitok%3DiZR02frF&q=75)
+
+![前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_111005_0.png%3Fitok%3DiG_l82i7&q=75)
 
 > 原文出處：[梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行](https://www.8world.com/world/leong-jie-cais-son-and-two-relatives-arrive-in-new-york-funeral-3367771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -877,6 +897,8 @@ OpenAI也强调，安全仍是新模型的优先考量。与上一代模型相�
 日本预计增加弹药和远程导弹储备，同时采购军用无人机，并利用人工智能提升军事能力。
 
 日本首相高市早苗表示，面对日益复杂和严峻的周边安全局势，日本政府将在继续通过外交努力维护和平与稳定的同时，加强国防能力，保护国民的生命财产安全。
+
+![前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_111005_0.png%3Fitok%3DiG_l82i7&q=75)
 
 > 原文出處：[日本未来五年国防预算将大增54% 达逾5300亿新元](https://www.8world.com/world/japan-sets-530-billion-defence-plan-as-us-presses-allies-for-more-3367661)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1308,31 +1330,31 @@ English Premier League
 
 
 ---
-## Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
+## Nicky Hilton批保姆点龙虾没礼貌！遭网友骂爆终于低头道歉
 
 *2026-12-12 08:00*
 
 本摘要由AI辅助生成，仅供参考
 
-Nicky Hilton在Podcast节目“The Bossticks”谈“餐桌礼仪”时，提到前保母点约55美元（约71新元）的龙虾沙拉，批评对方不懂替请客者着想，随即掀起争议。
+Nicky Hilton在Podcast节目“The Bossticks”谈“餐桌礼仪”时，提到前保姆点约55美元（约71新元）的龙虾沙拉，批评对方不懂替请客者着想，随即掀起争议。
 
-事件曝光后，网友质疑Nicky Hilton以豪门身份计较一餐费用；她在TikTok反击并称前保母曾因“偷窃”被开除，反让批评持续扩大。
+事件曝光后，网友质疑Nicky Hilton以豪门身份计较一餐费用；她在TikTok反击并称前保姆曾因“偷窃”被开除，反让批评持续扩大。
 
 面对连日炎上，Nicky Hilton于10日发IG限时动态道歉，承认言论缺乏同理心、回应过于防卫，并向育儿工作者表达感谢与敬意。
 
 ---
 
-（综合讯）43岁美国希尔顿酒店集团千金Nicky Hilton近期因在Podcast节目上公开批评前保母“没礼貌”，竟只是因为对方在她外带午餐时点了一道约55美元（约71新元）的龙虾沙拉，引爆全网怒火！由于她不仅出身豪门、丈夫更是顶级金融世家罗斯柴尔德家族成员，小气言论遭网友群起炮轰“何不食肉糜”。在连日炎上后，Nicky Hilton终于低头道歉，坦承自己的发言“缺乏同理心”。
+（综合讯）43岁美国希尔顿酒店集团千金Nicky Hilton近期因在Podcast节目上公开批评前保姆“没礼貌”，竟只是因为对方在她外带午餐时点了一道约55美元（约71新元）的龙虾沙拉，引爆全网怒火！由于她不仅出身豪门、丈夫更是顶级金融世家罗斯柴尔德家族成员，小气言论遭网友群起炮轰“何不食肉糜”。在连日炎上后，Nicky Hilton终于低头道歉，坦承自己的发言“缺乏同理心”。
 
 这起引发轩然大波的“龙虾沙拉风波”，起因于Nicky Hilton于11月30日登上Podcast节目“The Bossticks”大谈“餐桌礼仪”。她在节目中表示，从小被教育“别人请客时，永远要点菜单上最便宜的品项之一”。
 
-她随即举出约10年前大女儿刚出生时的亲身经历，直言每次外出用餐都会贴心截图菜单问保母：“你想吃什么？我可以外带沙拉或三明治回家。”没想到有次她在高档餐厅的菜单截图过去，保母竟回覆想吃“龙虾沙拉”，让她当场感到“非常尴尬”，认为对方不懂得替付钱的人着想。
+她随即举出约10年前大女儿刚出生时的亲身经历，直言每次外出用餐都会贴心截图菜单问保姆：“你想吃什么？我可以外带沙拉或三明治回家。”没想到有次她在高档餐厅的菜单截图过去，保姆竟回覆想吃“龙虾沙拉”，让她当场感到“非常尴尬”，认为对方不懂得替付钱的人着想。
 
 节目播出后立刻在社群引爆众怒，大批网友狠酸她身为希尔顿酒店继承人，丈夫又是身家惊人的金融家James Rothschild，却连一顿龙虾沙拉都要计较。
 
-面对排山倒海的批评，Nicky Hilton起初态度强硬，直接在TikTok留言区反击网友“完全搞错重点”，强调这与财力无关而是礼貌问题，甚至加码爆料该名保母当年最终因“偷窃”被开除，直言“或许你们感受到的是我对她残留的怨恨”。
+面对排山倒海的批评，Nicky Hilton起初态度强硬，直接在TikTok留言区反击网友“完全搞错重点”，强调这与财力无关而是礼貌问题，甚至加码爆料该名保姆当年最终因“偷窃”被开除，直言“或许你们感受到的是我对她残留的怨恨”。
 
-然而，这番“反咬前保母偷窃”的辩解不仅没能止血，反而让外界更加反感，批评她身为雇主却在公开场合羞辱基层育儿工作者。眼见舆论持续延烧，Nicky Hilton终于在前天（10日）透过IG限时动态发布正式道歉声明：“我已经对我近期在Podcast上的言论进行了深刻反省，我认知到我所分享的这段轶事非常缺乏同理心（insensitive），而我事后的回应也太具防卫心。”
+然而，这番“反咬前保姆偷窃”的辩解不仅没能止血，反而让外界更加反感，批评她身为雇主却在公开场合羞辱基层育儿工作者。眼见舆论持续延烧，Nicky Hilton终于在前天（10日）透过IG限时动态发布正式道歉声明：“我已经对我近期在Podcast上的言论进行了深刻反省，我认知到我所分享的这段轶事非常缺乏同理心（insensitive），而我事后的回应也太具防卫心。”
 
 身为3个孩子的母亲，Nicky Hilton在声明中也向所有育儿工作者致意，表示自己对全心全意照顾孩子、支持家庭的人们怀有极大的敬意与感激，并在文末坦言：“我的言论没有反映出我从小被教导要重视的善良与体贴，对此，我真诚地感到抱歉。”
 
@@ -1348,7 +1370,7 @@ Nicky Hilton在Podcast节目“The Bossticks”谈“餐桌礼仪”时，提到
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉](https://www.8world.com/e-news/nicky-hilton-apologises-for-lobster-salad-saga-3367751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[Nicky Hilton批保姆点龙虾没礼貌！遭网友骂爆终于低头道歉](https://www.8world.com/e-news/nicky-hilton-apologises-for-lobster-salad-saga-3367751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1634,23 +1656,505 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
-## i-dle舒华遭恶搞加浓腋毛照，反呛练习生时期“已做激光脱毛”
+## 天台花园变大型KTV　麦克疯和歌迷“唱在一起”为2026年收尾！
 
-*2026-12-12 08:00*
+*2026-12-11 22:54*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-i-dle台湾成员叶舒华近日遭网友恶意改图，刻意放大腋下部位嘲讽其外貌；多家媒体指出，网传照片并非原始影像，而是后期加工。
+vibes
 
-面对攻击，叶舒华亲自留言反击，并在Bubble说明自己早已接受激光脱毛，直指照片遭夸张处理，决定不再沉默。
+- [x] 简体 繁体
 
-叶舒华随后在IG限时动态公开涉事账号，呼吁粉丝检举；目前相关帖文已删除，账号也被平台永久封锁。
+- [x]
+
+![Image 6](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
+
+![Image 7](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:06 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 30: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Music
+
+* 文: 洪亿隽
+
+![Image 34](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
+
+* 发布: 12 Dec 2026 11:34 * 更新: 19分钟前
+
+![Image 36: （图：Gateway Theatre提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_02.jpg%3Fitok%3D85S9tSXL&q=75)
+
+（图：Gateway Theatre提供）
+
+![Image 37: （图：Gateway Theatre提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_03.jpg%3Fitok%3DMGxSIRHH&q=75)
+
+（图：Gateway Theatre提供）
+
+![Image 38: （图：Gateway Theatre提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_05.jpg%3Fitok%3DkFsD5vKa&q=75)
+
+（图：Gateway Theatre提供）
+
+![Image 39: （图：Gateway Theatre提供）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_04.jpg%3Fitok%3DlGiG96UN&q=75)
+
+（图：Gateway Theatre提供）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:06 分钟
+
+此音频由AI生成
+
+[Video 5](blob:https://vibes.8world.com/b4d27c5e-1f80-45a2-8175-69ac7aa1b906)
+
+天台花园变大型KTV 麦克疯和歌迷“唱在一起”为2026年收尾！
+
+3 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Sky garden turns into a giant KTV as MICappella and fans sing together to wrap up 2026
+
+* MICappella held the Sing On 2026: It’s A Wrap! at Gateway Theatre on Dec 11, with the six-member a cappella group turning the sky garden into a giant KTV. * The show strung together nearly 40 Mandopop classics and hits, and also featured a Disney medley of more than 20 songs from works including The Lion King and Frozen, catering to audiences of different age groups. * Through lyric cues, harmony guidance, group singalong coaching and rhythmic interaction, the six members got fans to join in as the “seventh and eighth voices”, heightening the sense of participation throughout the performance.
+
+* 麦克疯（MICappella）12月11日在Gateway Theatre举办《唱在一起2026》年终压轴场，6人无伴奏人声演出，把天台变成大型KTV。 * 演出串联近40首华语经典与流行歌曲，也带来涵盖《狮子王》、《冰雪奇缘》等20多首作品的迪士尼组曲，照顾不同年龄层观众。 * 6名成员通过歌词提示、和声引导、分组教唱和节奏互动，让歌迷加入成为“第7、第8把声音”，强化全场参与感。
+
+Read More
+
+年末了，找个理由与家人朋友唱起来！
+
+本地人声乐团麦克疯（MICappella）昨晚（11日）在Gateway Theatre的空中花园（Sky Garden）举行《唱在一起2026》年终压轴场，天台变成大型KTV，与歌迷一起用音乐为2026年收尾。
+
+没有乐器伴奏，单凭6把声音，就能让现场热起来。
+
+麦克疯开场便带来跨时代组曲，一口气把近40首歌曲串在一起。从《茉莉花》、《夜上海》，到《热情的沙漠》、《对你爱不完》，再到偶像剧年代的《我难过》、《流星雨》，以及网络热曲《小苹果》、《学猫叫》等，横跨不同年代的流行音乐，几乎每个年龄层都能找到自己熟悉的旋律。
+
+[Video 6](blob:https://vibes.8world.com/05012878-a3e9-4816-9b58-df310b9617ec)
+
+Video Player is loading.
+
+Video 7
+
+Video 8
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:26
+
+Loaded: 11.48%
+
+0:00
+
+![Image 43](https://vibes.8world.com/music/micappella-sing-on-2026-its-a-wrap-3367631)
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:26
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+一首歌才刚勾起回忆，下一首又让人忍不住跟着唱，也让人佩服麦克疯在人声编曲上的巧思。
+
+麦克疯今年推出《Sing On唱在一起》系列活动，希望让喜欢唱歌的人更容易接触无伴奏人声音乐及华语流行歌曲。通过歌词提示及和声引导，让没有音乐基础的观众也能参与其中，不必担心自己唱得够不够好。
+
+昨晚的演出，6名成员郑可心、黄恺灵、吴峻逸、叶大辉、黄烈传及黎志勇，也重温了之前活动中教过大家的4首歌曲——《第一天》、《城里的月光》、《伤心的人别听慢歌》和《甲乙丙丁》。
+
+团员们还不时将现场歌迷分成不同小组，教唱、教打拍子，还教你模仿鼓声，让大家成为麦克疯的第7、第8把声音。
+
+这也是整场活动最有趣的地方。平时看演唱会，跟着歌手大合唱已经很过瘾，这次却能在成为歌曲的不同声部和节奏，体验多把声音交织在一起的乐趣。
+
+除了华语流行歌曲，麦克疯还带来串联20多首歌曲的迪士尼组曲，从《狮子王》、《白雪公主》到《冰雪奇缘》等动画电影的经典旋律，带大家重温童年回忆。
+
+![Image 45](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_01.jpg%3Fitok%3DQIBGdVS_&q=75)
+
+（图：Gateway Theatre提供）
+
+当然，也少不了属于麦克疯自己的音乐，原创歌曲《我的Party Time》为这场年终音乐派对增添了不少动感气氛。
+
+昨晚的演出没有距离感，气氛轻松又接地气。与其说是演唱会，倒更像是一群老朋友的年终聚会。
+
+最后，6人以人气翻唱组曲《那些年的小幸运》为1个多小时的演出画下句点。
+
+其实，年末的仪式感也不一定需要多么隆重。找个地方，与家人朋友聚在一起，唱几首大家都会唱的歌，开开心心地为这一年收尾，就已经很美好。
+
+_ 《唱在一起2026》年终压轴场今天（12日）5pm还有一场演出，票价$32（未含订票手续费）， _ _ 上SISTIC购票（可使用SG Culture Pass） _ _ 。 _
+
+* People
+
+08/11/2024 10:30
+
+![Image 47: 成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ent_micappella_01.jpg%3Fitok%3DH7UAME7O&q=75)
+
+成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？
+
+* Music
+
+29/10/2025 10:12
+
+![Image 48: MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F29%2F20251029_ent_micapella-the-island-voices_01.jpg%3Fitok%3D5L5AN0vv&q=75)
+
+MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！
+
+* Music
+
+16/11/2024 17:18
+
+![Image 49: 15年这一刻，MICappella合作无间，台上发光！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F16%2F20241116_ent_micappella-justin-ow_01.jpg%3Fitok%3DFUm8z0r9&q=75)
+
+15年这一刻，MICappella合作无间，台上发光！
+
+* Music
+
+12/09/2024 09:59
+
+![Image 50: 庆祝成军15周年 MICappella办特别演唱会](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2F20240912_ent_micappella.jpg%3Fitok%3DR2C2nasU&q=75)
+
+庆祝成军15周年 MICappella办特别演唱会
+
+相关标签* 麦克疯 * MICappella
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 54: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 55: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 56: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 57: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 60: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 61: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 72: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 73: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 76: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 77: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/music/micappella-sing-on-2026-its-a-wrap-3367631#top)
+
+✓
+
+[More…](https://vibes.8world.com/music/micappella-sing-on-2026-its-a-wrap-3367631#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047819755&response_time=106&recs=8world-3367056%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201) [](https://vibes.8world.com/music/micappella-sing-on-2026-its-a-wrap-3367631#__BVID__13___BV_modal_outer_)
+
+![Image 85](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
+![Image 86](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=d3511da5-6032-4cef-bdf3-a1cb0fd03865&iiqpciddate=1797047820185&tsrnd=447_1797047820185&vrref=&jsver=5.082)
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_shuhua_01.jpg%3Fitok%3D0eJxbMfv&q=75)
+---
 
-（综合讯）韩国人气女团 i-dle （前称(G)I-DLE）台湾成员叶舒华近日遭网民恶意改图，被嘲讽未做好脱毛护理。面对外貌攻击，向来敢怒敢言的舒华不但亲自留言反击，更在IG公开涉事账号，呼吁粉丝检举，获得大批网友声援。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![Image 51: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![Image 52: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![Image 53: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[天台花园变大型KTV　麦克疯和歌迷“唱在一起”为2026年收尾！](https://www.8world.com/music/micappella-sing-on-2026-its-a-wrap-3367631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## i-dle舒华遭恶搞加浓腋毛照，反呛练习生时期“已做激光脱毛”
+
+*2026-12-12 10:36*
+
+Edition:
+
+vibes
+
+- [x] 简体 繁体
+
+- [x]
+
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
+
+![Image 4](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:29 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 27: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* E-News
+
+* 发布: 12 Dec 2026 10:43 * 更新: 28分钟前
+
+![Image 32](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_shuhua_01.jpg%3Fitok%3D0eJxbMfv&q=75)
+
+（图：舒华 IG、互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:29 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/02d32750-b5b8-416c-af1f-0ff83b638a7e)
+
+i-dle舒华遭恶搞加浓腋毛照，反呛练习生时期“已做激光脱毛”
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+i-dle's Shuhua hits back at doctored underarm hair photo, says she had laser hair removal as a trainee
+
+* i-dle's Yeh Shuhua was recently targeted by netizens who maliciously edited a photo to exaggerate her underarm area and mock her appearance. Multiple media outlets said the viral image was not the original, but had been altered in post-production. * Responding to the attacks, Yeh personally hit back in the comments and said on Bubble that she had already undergone laser hair removal long ago, adding that the photo had been exaggerated and that she had decided to stop staying silent. * She later posted the account involved on her Instagram Stories, urging fans to report it. The post has since been deleted, and the account has been permanently banned by the platform.
+
+* i-dle台湾成员叶舒华近日遭网友恶意改图，刻意放大腋下部位嘲讽其外貌；多家媒体指出，网传照片并非原始影像，而是后期加工。 * 面对攻击，叶舒华亲自留言反击，并在Bubble说明自己早已接受激光脱毛，直指照片遭夸张处理，决定不再沉默。 * 叶舒华随后在IG限时动态公开涉事账号，呼吁粉丝检举；目前相关帖文已删除，账号也被平台永久封锁。
+
+Read More
+
+（综合讯）韩国人气女团 i-dle（前称(G)I-DLE）台湾成员叶舒华近日遭网民恶意改图，被嘲讽未做好脱毛护理。面对外貌攻击，向来敢怒敢言的舒华不但亲自留言反击，更在IG公开涉事账号，呼吁粉丝检举，获得大批网友声援。
 
 事件起于本月10日，有网友上传一张舒华身穿黑色无袖上衣、在舞台上张开双臂的照片，并刻意放大其腋下部位，形容画面“可怕”，更质疑她为何没有做好脱毛护理。然而，据多家媒体报道，网传照片并非原始影像，而是经过后期加工，刻意营造出浓密体毛的效果。此举引起不少网民反感，批评发文者恶意针对女性身体特征进行羞辱，甚至形同网络性骚扰。
 
@@ -1664,13 +2168,131 @@ i-dle台湾成员叶舒华近日遭网友恶意改图，刻意放大腋下部位
 
 据报道，目前涉事帖文已被删除，发布恶意改图的账号也遭平台永久封锁。
 
-![兴奋登金马，公司冷处理零转发！i-dle舒华发黑白照：好伤心](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_shuhua-idle_01.jpg%3Fitok%3Dfl7u_NQW&q=75)
+* E-News
 
-![爆秘恋舒华挨I-dle粉丝围攻！柯震东这么回应](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_shuhua-kai-ko.jpg%3Fitok%3DBVqJ6Xd3&q=75)
+23/11/2026 16:37
 
-![许光汉+周子瑜、柯震东+舒华爆恋情，其中一对闹乌龙](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F15%2F20260415_ent_kaiko_yehshuhua_tzuyu_greghsu.jpg%3Fitok%3DZ_2InrWY&q=75)
+![Image 37: 兴奋登金马，公司冷处理零转发！i-dle舒华发黑白照：好伤心](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_shuhua-idle_01.jpg%3Fitok%3Dfl7u_NQW&q=75)
 
-![杀人犯以精神原因逃过制裁，I-DLE舒华发文怒轰！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2F20250528_ent_i-dle-shuhua_01.jpg%3Fitok%3D7XPErru3&q=75)
+兴奋登金马，公司冷处理零转发！i-dle舒华发黑白照：好伤心
+
+* E-News
+
+22/04/2026 17:40
+
+![Image 38: 爆秘恋舒华挨I-dle粉丝围攻！柯震东这么回应](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_shuhua-kai-ko.jpg%3Fitok%3DBVqJ6Xd3&q=75)
+
+爆秘恋舒华挨I-dle粉丝围攻！柯震东这么回应
+
+* E-News
+
+15/04/2026 08:16
+
+![Image 39: 许光汉+周子瑜、柯震东+舒华爆恋情，其中一对闹乌龙](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F15%2F20260415_ent_kaiko_yehshuhua_tzuyu_greghsu.jpg%3Fitok%3DZ_2InrWY&q=75)
+
+许光汉+周子瑜、柯震东+舒华爆恋情，其中一对闹乌龙
+
+* E-News
+
+28/05/2025 13:29
+
+![Image 40: 杀人犯以精神原因逃过制裁，I-DLE舒华发文怒轰！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2F20250528_ent_i-dle-shuhua_01.jpg%3Fitok%3D7XPErru3&q=75)
+
+杀人犯以精神原因逃过制裁，I-DLE舒华发文怒轰！
+
+相关标签* 叶舒华 * Shuhua * i-dle
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 44: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 45: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 46: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 47: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 50: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 51: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 62: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 63: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 66: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 67: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/e-news/idle-shuhua-hits-back-at-doctored-underarm-hair-photo-3367801#top)
+
+✓
+
+[More…](https://vibes.8world.com/e-news/idle-shuhua-hits-back-at-doctored-underarm-hair-photo-3367801#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047821838&response_time=162&recs=8world-3367056%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/e-news/idle-shuhua-hits-back-at-doctored-underarm-hair-photo-3367801#__BVID__13___BV_modal_outer_)
+
+![Image 75](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=a8f002e3-047c-4232-ac87-144a4f32f81f&iiqpciddate=1797047821776&tsrnd=60_1797047821776&vrref=&jsver=5.082)
+
+![Image 76](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D1fba8b95-d64d-4886-a9fb-adb1f1e5ac87-1797047819818%26meid%3D8b88778c-88d6-4c1e-95b6-145ecb682a93%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5ba2e4f9-3db5-4496-9625-42b7aaebf2d0%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367801%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fe-news%252Fidle-shuhua-hits-back-at-doctored-underarm-hair-photo-3367801%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -1678,33 +2300,121 @@ i-dle台湾成员叶舒华近日遭网友恶意改图，刻意放大腋下部位
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 41: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 42: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 43: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[i-dle舒华遭恶搞加浓腋毛照，反呛练习生时期“已做激光脱毛”](https://www.8world.com/e-news/idle-shuhua-hits-back-at-doctored-underarm-hair-photo-3367801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 金秀贤豪捐29.2万新元助韩国截肢伤兵 背后暖心原因曝光
+## 金秀贤豪捐29.2万新元助韩国截肢伤兵　背后暖心原因曝光
 
-*2026-12-12 08:00*
+*2026-12-12 09:35*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-金秀贤获悉陆军第25师团官兵在DMZ执行任务时因地雷爆炸重伤后，透过“爱的果实”以个人名义低调捐出3亿韩元（约29.2万新元），协助伤兵治疗与生活开销。
+vibes
 
-Gold Medalist表示，2亿5000万韩元（约24.3万新元）将提供给脚踝截肢的搜索大队长，另外两名伤兵各获2500万韩元（约2.4万新元），以减轻本人和家属负担。
+- [x] 简体 繁体
 
-事故于9月21日发生在京畿道坡州市非军事区，联合调查确认爆炸地点位于MDL南侧，涉及北韩埋设地雷。
+- [x]
 
-金秀贤2017年曾以现役身分在陆军第1师团搜索大队服役，与第25师团同属陆军第1军团，因此对这起事故格外感同身受。
+![Image 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_kim-soo-hyun-1.jpg%3Fitok%3DayYJwJ_k&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:26 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 26: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* JK-zone
+
+* 发布: 12 Dec 2026 09:41 * 更新: 1小时前
+
+![Image 31](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_kim-soo-hyun-1.jpg%3Fitok%3DayYJwJ_k&q=75)
+
+（图：互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:26 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/45281d0b-9749-426f-bf3e-894570d34280)
+
+金秀贤豪捐29.2万新元助韩国截肢伤兵 背后暖心原因曝光
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Kim Soo Hyun donates S$292,000 to help South Korean amputee soldier, heartfelt reason revealed
+
+* After learning that soldiers from the Army’s 25th Division had been seriously injured in a landmine blast while carrying out duties in the DMZ, Kim Soo Hyun quietly donated KRW300 million (about S$292,000) in his personal capacity through the Community Chest of Korea to help cover the wounded soldiers’ treatment and living expenses. * Gold Medalist said KRW250 million (about S$243,000) will go to the search battalion commander, who underwent an ankle amputation, while the other two injured soldiers will each receive KRW25 million (about S$24,000), to ease the burden on them and their families. * The incident took place on Sep 21 in the Demilitarised Zone in Paju, Gyeonggi Province, and a joint investigation confirmed that the blast site was south of the MDL and involved a landmine planted by North Korea. * Kim Soo Hyun served as an active-duty soldier in the Army’s 1st Division search battalion in 2017. As the 25th Division is also under the Army’s I Corps, he felt a particularly strong connection to the incident.
+
+* 金秀贤获悉陆军第25师团官兵在DMZ执行任务时因地雷爆炸重伤后，透过“爱的果实”以个人名义低调捐出3亿韩元（约29.2万新元），协助伤兵治疗与生活开销。 * Gold Medalist表示，2亿5000万韩元（约24.3万新元）将提供给脚踝截肢的搜索大队长，另外两名伤兵各获2500万韩元（约2.4万新元），以减轻本人和家属负担。 * 事故于9月21日发生在京畿道坡州市非军事区，联合调查确认爆炸地点位于MDL南侧，涉及北韩埋设地雷。 * 金秀贤2017年曾以现役身分在陆军第1师团搜索大队服役，与第25师团同属陆军第1军团，因此对这起事故格外感同身受。
+
+Read More
 
 （综合讯）韩国男星金秀贤再传暖心善举！韩国媒体昨天（11日）报道，金秀贤得知陆军第25师团官兵在非军事区（DMZ）执行任务时，因北韩埋设的地雷爆炸而身受重伤，特别透过社会福利募款机构“爱的果实”（社会福利共同募金会）捐出3亿韩元（约29.2万新元），协助伤兵后续治疗与生活所需。值得一提的是，这笔善款是他未经经纪公司安排、以个人名义低调捐出，暖心举动曝光后引发关注。
 
@@ -1716,13 +2426,135 @@ Gold Medalist表示，2亿5000万韩元（约24.3万新元）将提供给脚踝�
 
 据悉，金秀贤得知曾与自己有相同军旅背景的官兵遭遇严重事故后，对伤者处境深感不舍，因此决定私下捐款。经纪公司也证实，这次善款并非透过公司安排，而是金秀贤个人主动捐赠，希望能为受伤官兵提供实际帮助。
 
-![金秀贤广告诉讼结果出炉！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_kim_soo-hyun_01.jpeg%3Fitok%3DvsJyEYnc&q=75)
+* JK-zone
 
-![金秀贤名誉战大进展！《横竖研究所》金世义被羁押后，金赛纶母亲等人也遭警移送检方](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_kim-soo-hyun-1.jpg%3Fitok%3De6mADjCq&q=75)
+22/11/2026 09:45
 
-![否认造谣金秀贤，《横竖研究所》金世义穿囚服喊冤：我被妖魔化了](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_kim_soo-hyun_kim_se_ui_01.png%3Fitok%3Daz05XBBF&q=75)
+![Image 35: 金秀贤广告诉讼结果出炉！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_kim_soo-hyun_01.jpeg%3Fitok%3DvsJyEYnc&q=75)
 
-![金秀贤洗清嫌疑？警方比对拼字、用语 认定金赛纶2016 年“男友”另有其人](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F13%2F20261013_ent_kim-soo-hyun-kim-sae-ron-1.jpg%3Fitok%3DmO-xKPbl&q=75)
+金秀贤广告诉讼结果出炉！
+
+* JK-zone
+
+27/10/2026 07:32
+
+![Image 36: 金秀贤名誉战大进展！《横竖研究所》金世义被羁押后，金赛纶母亲等人也遭警移送检方](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_kim-soo-hyun-1.jpg%3Fitok%3De6mADjCq&q=75)
+
+金秀贤名誉战大进展！《横竖研究所》金世义被羁押后，金赛纶母亲等人也遭警移送检方
+
+* JK-zone * 金秀贤丑闻
+
+15/10/2026 13:58
+
+![Image 37: 否认造谣金秀贤，《横竖研究所》金世义穿囚服喊冤：我被妖魔化了](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_kim_soo-hyun_kim_se_ui_01.png%3Fitok%3Daz05XBBF&q=75)
+
+否认造谣金秀贤，《横竖研究所》金世义穿囚服喊冤：我被妖魔化了
+
+* JK-zone * 金秀贤丑闻
+
+13/10/2026 17:34
+
+![Image 38: 金秀贤洗清嫌疑？警方比对拼字、用语 认定金赛纶2016 年“男友”另有其人](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F13%2F20261013_ent_kim-soo-hyun-kim-sae-ron-1.jpg%3Fitok%3DmO-xKPbl&q=75)
+
+金秀贤洗清嫌疑？警方比对拼字、用语 认定金赛纶2016 年“男友”另有其人
+
+相关标签* 金秀贤 * Kim Soo Hyun
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 42: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 43: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 44: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 45: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+两家室内游乐场被指拖欠员工薪金 人力部展开调查
+
+![Image 46: 两家室内游乐场被指拖欠员工薪金 人力部展开调查](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImZhNGU4N2I0YWI1MjA5MzVlOTc2MDg3MjdiYjY1YTc0ZGFhZDMzOTFjMDdjODZiZTAxZDJmYjA4MTFiMTFlMDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 47: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+维文：新加坡与芬兰可发挥互补优势 深化双边合作
+
+![Image 49: 维文：新加坡与芬兰可发挥互补优势 深化双边合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImFiZWUxZjQ1MTE2OTM1Y2FiMTZhMjlkOWNkOGIzNTRiMmIzMGExMTFmZTIwZTU4NGM0OTAxYWUwOGQwOGE0MDkiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 61: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+5
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 63: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 64: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 星闻
+
+03/12/2026 05:38
+
+5
+
+![Image 65: 短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DAu67GbwR&q=75)
+
+短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776#top)
+
+✓
+
+[More…](https://vibes.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047821219&response_time=100&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3359636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776#__BVID__13___BV_modal_outer_)
+
+![Image 73](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=a8790a0c-088d-4172-9677-246c933eb001&iiqpciddate=1797047821038&tsrnd=817_1797047821038&vrref=&jsver=5.082)
+
+![Image 74](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D7404195f-5db6-49d6-8d78-53be5567eb2f-1797047819321%26meid%3Dc20bf1d5-1ecf-41bd-b9f0-1abbaffb2628%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3Dfd84177d-6c32-47bb-a9a0-b0e23c1412fa%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367776%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fjk-zone%252Fkim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -1730,51 +2562,253 @@ Gold Medalist表示，2亿5000万韩元（约24.3万新元）将提供给脚踝�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 39: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 40: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 41: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[金秀贤豪捐29.2万新元助韩国截肢伤兵 背后暖心原因曝光](https://www.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[金秀贤豪捐29.2万新元助韩国截肢伤兵　背后暖心原因曝光](https://www.8world.com/jk-zone/kim-soo-hyun-donates-to-help-south-korean-amputee-soldier-3367776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 食谱：番薯姜糖水
 
-*2026-12-12 08:00*
+*2026-12-11 23:19*
 
-材料：橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮做法：1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+Edition:
 
-《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
+vibes
 
-Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
+- [x] 简体 繁体
 
-向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
+- [x]
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75)
+![Image 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
+
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+![Image 20: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75)
+
+![Image 21: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75)
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:12 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 26: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Food * 食谱大全
+
+* 发布: 11 Dec 2026 23:26 * 更新: 11小时前
+
+![Image 31](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75)
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
-橙肉番薯/300g黄肉番薯/300g清水/1500ml老姜（洗净切片）/40g斑斓叶/2片黑糖/60g冰糖/40g盐/1小撮
+新功能!
 
-1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+听新闻，按这里!
 
-![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+我要听，按这里!
 
-![食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+知道了
 
-![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+听新闻
 
-![食谱：红枣龙眼黑糯米粥](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75)
+我要听
 
-![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+正在听
 
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+暂停
 
-佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+1:12 分钟
 
-意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/78aee907-ee06-48e7-b012-98f47eb54380)
+
+食谱：番薯姜糖水
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+橙肉番薯/300g 黄肉番薯/300g 清水/1500ml 老姜（洗净切片）/40g 斑斓叶/2片 黑糖/60g 冰糖/40g 盐/1小撮
+
+1.将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。 2.锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。 3.先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。 4.加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。 5.继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
+
+* Food * 食谱大全
+
+10/09/2026 10:29
+
+![Image 34: 食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+
+食谱：芋头红豆汤
+
+* Food * 食谱大全
+
+14/11/2024 18:49
+
+![Image 35: 食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+
+食谱：红薯甜汤
+
+* Food * 食谱大全
+
+23/09/2024 10:32
+
+![Image 36: 食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+
+食谱：养生陈皮红豆汤
+
+* Food * 食谱大全
+
+10/12/2026 11:32
+
+![Image 37: 食谱：红枣龙眼黑糯米粥](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75)
+
+食谱：红枣龙眼黑糯米粥
+
+* Food * 食谱大全
+
+09/12/2026 13:26
+
+![Image 38: 食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+
+食谱：传统绿豆爽
+
+相关标签* 食谱大全 * 食谱 * 番薯 * 甜品 * 糖水
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 42: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 43: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 44: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 45: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 46: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 食尚
+
+08/12/2026 23:26
+
+5
+
+食谱：传统绿豆爽
+
+* 星闻
+
+5
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 62: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+10/12/2026 18:25
+
+5
+
+![Image 63: 杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_roger-yang.png%3Fitok%3D-tN5i2Lm&q=75)
+
+杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 64: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 食尚
+
+02/12/2026 02:43
+
+5
+
+![Image 65: 食谱：泰式素鱼 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_food_thai-style-vegetarian-fish-with-sweet-amd-sour-sauce-recipe.jpeg%3Fitok%3DERm3vBwN&q=75)
+
+食谱：泰式素鱼
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671#top)
+
+✓
+
+[More…](https://vibes.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047819577&response_time=100&recs=8world-3365056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366726%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357571%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 73](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=73136d81-d20a-45b6-b0d4-59c0f8457f93&iiqpciddate=1797047819522&tsrnd=602_1797047819522&vrref=&jsver=5.082)
+
+![Image 74](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D0b089afc-946b-4800-b25b-649d262d85d8-1797047817790%26meid%3D998c982f-e037-4a19-884d-17c77532c331%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D7c33c69c-b9c7-4420-80c0-453597d72908%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367671%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Ffood%252Fsweet-potato-ginger-dessert-soup-recipe-3367671%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -1782,11 +2816,11 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 39: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 40: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 41: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：番薯姜糖水](https://www.8world.com/food/sweet-potato-ginger-dessert-soup-recipe-3367671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1794,21 +2828,113 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ---
 ## Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负
 
-*2026-12-12 08:00*
+*2026-12-11 18:19*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任容萱参加第2届“星动杯”明星匹克球公益赛打气，却因身材变化遭网民恶意调侃。
+vibes
 
-有人以“Selina Pro Max”等字眼影射Selina体态，引来大批网民不满，相关Threads帖文随后删除。
+- [x] 简体 繁体
 
-何戎10日发文力挺Selina，指善良的人不该被欺负，也呼吁外界发言前先换位思考。
+- [x]
 
-何戎并提到，Selina历经受伤、复健与婚姻波折后仍积极生活，近年已逐渐淡出演艺圈，把重心放在家庭。
+![Image 1](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_selina-jen.jpg%3Fitok%3DH7TwA3yp&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+![Image 19: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75)
+
+![Image 20: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75)
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:26 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 25: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* E-News
+
+* 发布: 11 Dec 2026 18:27 * 更新: 16小时前
+
+![Image 30](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_selina-jen.jpg%3Fitok%3DH7TwA3yp&q=75)
+
+（图：互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:26 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/8b4a5db1-d169-43fc-a7ce-a9811c652bbf)
+
+Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Selina mocked over body changes in Photoshopped images; He Rong says kind people shouldn't be bullied
+
+* Selina recently appeared at Taipei Arena with her son, nicknamed “Little Cashew”, and her family to cheer on her sister Lorene Jen at a celebrity pickleball charity tournament, but was maliciously mocked by a netizen over changes in her figure. Said netizen used terms such as “Selina Pro Max” to take aim at her physique, sparking widespread backlash from other netizens, and the related Threads post was later deleted. * On the 10th, He Rong posted in support of Selina, saying kind people should not be bullied and urging the public to put themselves in others’ shoes before speaking. He also noted that despite going through injury, rehabilitation and setbacks in marriage, Selina has continued to live positively, and in recent years has gradually stepped back from showbiz to focus on her family.
+
+* Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任容萱参加第2届“星动杯”明星匹克球公益赛打气，却因身材变化遭网民恶意调侃。 * 有人以“Selina Pro Max”等字眼影射Selina体态，引来大批网民不满，相关Threads帖文随后删除。 * 何戎10日发文力挺Selina，指善良的人不该被欺负，也呼吁外界发言前先换位思考。 * 何戎并提到，Selina历经受伤、复健与婚姻波折后仍积极生活，近年已逐渐淡出演艺圈，把重心放在家庭。
+
+Read More
 
 （综合讯）女团S.H.E出道的 Selina（任家萱）日前带着3岁儿子“小腰果”及家人现身台北体育馆 ，为参加第2届“星动杯”明星匹克球公益赛的妹妹任容萱加油打气，没想到身材变化竟成为部分网民恶意嘲讽的对象。
 
@@ -1828,17 +2954,147 @@ Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任�
 
 他最后不忘暖心喊话，为Selina送上祝福：“善良的人不应该被欺负！Selina加油！愿你每天都过得开心！”
 
-![Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selina-jen_01.jpg%3Fitok%3DmwPHSgBV&q=75)
+* E-News
 
-![Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_selina_hebe_ella.jpg%3Fitok%3DcCgDZ1FH&q=75)
+06/12/2026 16:28
 
-![Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ent_selina-jen_01.jpg%3Fitok%3DKmkE7iBe&q=75)
+![Image 33: Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selina-jen_01.jpg%3Fitok%3DmwPHSgBV&q=75)
 
-![Selina半年没更新，近况曝光！吃饭会友生活不无聊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F20260819_ent_selina-jen_01.png%3Fitok%3DWIk3W5I-&q=75)
+Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场
 
-![Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ent_selina-jen-1.jpg%3Fitok%3D44wTlhl8&q=75)
+* E-News
 
-![Ella曝Selina容光焕发，还在拼二胎！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F03%2F20251203_ent_selina-hebe-ella_01.jpg%3Fitok%3DVstE_U-V&q=75)
+01/11/2026 09:06
+
+![Image 34: Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_selina_hebe_ella.jpg%3Fitok%3DcCgDZ1FH&q=75)
+
+Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗
+
+* E-News
+
+21/08/2026 10:39
+
+![Image 35: Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ent_selina-jen_01.jpg%3Fitok%3DKmkE7iBe&q=75)
+
+Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！
+
+* E-News
+
+19/08/2026 09:02
+
+![Image 36: Selina半年没更新，近况曝光！吃饭会友生活不无聊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F20260819_ent_selina-jen_01.png%3Fitok%3DWIk3W5I-&q=75)
+
+Selina半年没更新，近况曝光！吃饭会友生活不无聊
+
+* E-News
+
+07/08/2026 10:32
+
+![Image 37: Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ent_selina-jen-1.jpg%3Fitok%3D44wTlhl8&q=75)
+
+Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议
+
+* E-News
+
+03/12/2025 08:32
+
+![Image 38: Ella曝Selina容光焕发，还在拼二胎！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F03%2F20251203_ent_selina-hebe-ella_01.jpg%3Fitok%3DVstE_U-V&q=75)
+
+Ella曝Selina容光焕发，还在拼二胎！
+
+相关标签* Selina * Selina Jen * 任家萱 * Ho Rong * 何戎
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 42: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 43: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 44: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 45: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 48: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+美联储加息 本地股市微涨银行股变化不大
+
+![Image 49: 美联储加息 本地股市微涨银行股变化不大](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImU5OTQ4MjgwMTYzMDc2Yjg1MWY5M2U1ZDY0Y2NlNzM0ZTNjMDViNTlmZWYyN2I0MTcxM2YwNzEzMmI3ZDA5MDciLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 61: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+10/12/2026 18:25
+
+5
+
+![Image 62: 杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_roger-yang.png%3Fitok%3D-tN5i2Lm&q=75)
+
+杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 64: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 65: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/e-news/ho-rong-speaks-up-for-selina-3367461#top)
+
+✓
+
+[More…](https://vibes.8world.com/e-news/ho-rong-speaks-up-for-selina-3367461#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047820722&response_time=119&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366726%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 73](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=65ee8528-514c-409a-82e2-0708bd01ff19&iiqpciddate=1797047820528&tsrnd=317_1797047820528&vrref=&jsver=5.082)
+
+![Image 74](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Dbba78baa-2995-4ab2-85dd-7c45cbcacc3d-1797047818602%26meid%3De56400fe-d51e-44ba-9e5e-12d9600ba377%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D1e0bad9e-3fbb-492a-9cf7-531788b7ec30%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367461%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fe-news%252Fho-rong-speaks-up-for-selina-3367461%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -1846,11 +3102,11 @@ Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 39: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 40: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 41: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Selina遭恶意P图嘲笑身材变化！男星霸气发声：善良的人不该被欺负](https://www.8world.com/e-news/ho-rong-speaks-up-for-selina-3367461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1858,21 +3114,109 @@ Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任�
 ---
 ## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
 
-*2026-12-12 08:00*
+*2026-12-11 17:50*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-日本千叶县市川市动植物园证实，1岁的Punch于11日12.10pm在园内动物医院病逝，园方计划为它举行告别仪式。
+vibes
 
-Punch于9日出现精神不振、食欲下降，确诊感染大肠纤毛虫病；尽管接受药物和静脉输液治疗，最终仍抢救无效，确切死因待厘清。
+- [x] 简体 繁体
 
-Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美国白宫分享，BLACKPINK Lisa也到访探望。
+- [x]
 
-园方本月6日才分享Punch逐渐融入猴群的画面；它离世后，工作人员也把“猩猩妈妈”玩偶放在身旁送别。
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 4](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:58 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 27: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* E-News
+
+* 发布: 11 Dec 2026 17:55 * 更新: 17小时前
+
+![Image 32](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3D9DNz3olG&q=75)
+
+（图：互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:58 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/d91e5db0-8f9c-49bd-8f59-94872bd9afb6)
+
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Internet heartbroken as Japanese viral monkey Punch dies, beloved toy placed by its body
+
+* Ichikawa City Zoo and Botanical Gardens in Chiba Prefecture, Japan, confirmed that one-year-old Punch died at 12.10pm on the 11th at the zoo's animal hospital, and the zoo plans to hold a farewell ceremony for it. * Punch had shown signs of lethargy and a loss of appetite on the 9th, and was diagnosed with Balantidium coli infection. Despite receiving medication and intravenous fluids, rescue efforts were ultimately unsuccessful, and the exact cause of death has yet to be clarified. * Punch shot to fame after being abandoned by its mother as a baby and constantly clutching a stuffed orangutan toy. It was even featured by the White House in the United States, and BLACKPINK's Lisa had also visited it. The zoo had only shared footage on the 6th of this month showing Punch gradually integrating into the monkey troop. After its death, staff also placed the "orangutan mum" toy by its side as a final farewell.
+
+* 日本千叶县市川市动植物园证实，1岁的Punch于11日12.10pm在园内动物医院病逝，园方计划为它举行告别仪式。 * Punch于9日出现精神不振、食欲下降，确诊感染大肠纤毛虫病；尽管接受药物和静脉输液治疗，最终仍抢救无效，确切死因待厘清。 * Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美国白宫分享，BLACKPINK Lisa也到访探望。 * 园方本月6日才分享Punch逐渐融入猴群的画面；它离世后，工作人员也把“猩猩妈妈”玩偶放在身旁送别。
+
+Read More
 
 （综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
 
@@ -1892,13 +3236,131 @@ Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美
 
 再见了，Punch，谢谢你曾带给大家那么多温暖与欢笑。
 
-![Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
+* JK-zone
 
-![从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+07/03/2026 22:46
 
-![日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+![Image 37: Lisa来看Punch 隔空互动好暖心！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_jk-zone_blackpin-_lisa_01.jpeg%3Fitok%3D8gd7FFxI&q=75)
 
-![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+Lisa来看Punch 隔空互动好暖心！
+
+* Life
+
+24/02/2026 11:10
+
+![Image 38: 从依赖到自由 Punch的故事，映照了我们的真纯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_lifetips_the-story-of-panchi_01.jpeg%3Fitok%3DWz-NcRE7&q=75)
+
+从依赖到自由 Punch的故事，映照了我们的真纯
+
+* Beauty & Fashion
+
+23/02/2026 09:43
+
+![Image 39: 日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F23%2F20260223_ls_punch_monkey_ikea_toy.jpg%3Fitok%3Dpf-FX7Nd&q=75)
+
+日本小猴Punch紧抱不放的毛绒玩偶卖断货，新加坡买得到！
+
+* World
+
+20/02/2026 17:22
+
+![Image 40: 因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
+
+因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼
+
+相关标签* PUNCH
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 44: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 45: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 46: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 47: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+两家室内游乐场被指拖欠员工薪金 人力部展开调查
+
+![Image 50: 两家室内游乐场被指拖欠员工薪金 人力部展开调查](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImZhNGU4N2I0YWI1MjA5MzVlOTc2MDg3MjdiYjY1YTc0ZGFhZDMzOTFjMDdjODZiZTAxZDJmYjA4MTFiMTFlMDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 51: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+10/12/2026 18:25
+
+5
+
+![Image 63: 杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_roger-yang.png%3Fitok%3D-tN5i2Lm&q=75)
+
+杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”
+
+* 星闻
+
+10/12/2026 19:32
+
+5
+
+![Image 64: David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_zoe-tay-david-gan.jpg%3Fitok%3DWLAmhhK4&q=75)
+
+David Gan揭40年友情秘辛！郑惠玉曾主动提出无条件借钱助他渡难关
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 65: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 星闻
+
+5
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 67: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/e-news/baby-monkey-punch-dies-3367436#top)
+
+✓
+
+[More…](https://vibes.8world.com/e-news/baby-monkey-punch-dies-3367436#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047827700&response_time=123&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366726%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366751%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/e-news/baby-monkey-punch-dies-3367436#__BVID__13___BV_modal_outer_)
+
+![Image 75](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=970244fd-b88c-4804-b40d-5de25afbd8f2&iiqpciddate=1797047827684&tsrnd=350_1797047827684&vrref=&jsver=5.082)
+
+![Image 76](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Df3a49cbe-7526-4f50-8c62-e1e1ad2729ef-1797047826002%26meid%3D59f53184-e8c8-4725-a526-672c4fd873de%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D89f91a39-2abe-42d6-8127-ad3a4e7dcbad%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367436%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fe-news%252Fbaby-monkey-punch-dies-3367436%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -1906,73 +3368,13 @@ Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 41: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 42: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 43: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://www.8world.com/e-news/baby-monkey-punch-dies-3367436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 一年4部电影上映还接棒007！Robert Pattinson被调侃“比AI还会抢饭碗”幽默回应
-
-*2026-12-12 08:00*
-
-本摘要由AI辅助生成，仅供参考
-
-Robert Pattinson前天（9日）现身“Dune: Part Three”伦敦首映礼，与Timothée Chalamet、Zendaya等演员合体宣传，弥补早前缺席洛杉矶首映的遗憾。
-
-Robert Pattinson今年接连参与“The Drama”、“The Odyssey”、“Primetime”等项目，还接棒成为第7任James Bond；他笑称自己并非狂接工作，只是舍不得错过心仪作品。
-
-Robert Pattinson透露，自己在官宣前20分钟才确定出演James Bond；他在“Dune: Part Three”饰演反派“Scytale”，并尝试多种表演方式诠释角色。
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_robert-pattinson.jpeg%3Fitok%3DjfUqUCT2&q=75)
-
-（综合讯）好莱坞科幻史诗大片“Dune: Part Three”上映进入倒数阶段，导演Denis Villeneuve率领众星展开全球宣传。此前因忙于拍摄“The Batman”续集而缺席洛杉矶全球首映礼的 Robert Pattinson ，终于在前天（9日）亮相伦敦首映礼，与Timothée Chalamet、Zendaya、Anya Taylor-Joy及Florence Pugh等众星齐聚红毯。
-
-Robert Pattinson今年迎来作品大爆发，从“The Drama”、“The Odyssey”、“Primetime”到“Dune: Part Three”，加上正在拍摄的“The Batman Part II”，以及接下新任007 James Bond的重任，手握多个令其他演员梦寐以求的电影项目。
-
-有网民因此制作网络迷因调侃：“AI不会抢走我的工作，Robert Pattinson才会！”
-
-对此，他幽默回应：“不然我能怎么办？难道要我拒绝吗？其实我也没接那么多工作啦，都是些小角色，不过是捡了点面包屑而已。”
-
-上个月正式宣布接棒Daniel Craig、成为第7任James Bond的Robert Pattinson，也将与Denis Villeneuve再度合作。
-
-他坦言这一切远超自己的想象：“我到现在还搞不清楚今年到底发生了什么事！”
-
-他透露，自己直到官方宣布前20分钟才确定拿下角色，至今仍觉得很不真实，还笑说：“老实说，光是消化自己演Batman这件事，我就花了好几年。”
-
-至于是否已经看过007新片的剧本，他则大卖关子：“我什么都不能说！但光是能拍Bond电影就已经让我非常兴奋，更何况是与Denis合作，我简直迫不及待！”
-
-回顾过去两年半几乎无缝衔接的拍摄行程，他坦言这些都是自己梦寐以求的电影项目，实在舍不得拒绝任何一部。如今终于跑完这场长达两年半的“工作马拉松”，他笑称自己总算可以去度假了。
-
-Robert Pattinson在“Dune: Part Three”中饰演反派“Scytale”，是一名能改变外貌及声音、擅长操控人心及策划政治阴谋的刺客。他形容这个在试管中诞生的角色带有几分孩子气，因此在片场尝试了各种不同的演绎方式。他还笑说，刚到沙漠拍摄时，原本打算模仿“Lawrence of Arabia”中的说话腔调，感觉自己就像在扮演沙漠居民。
-
-![Robert Pattinson接任第7代007 老板揭选角“内幕”！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_e-news_jeff-bezos-on-robert-pattinson-as-james_bond_01.jpeg%3Fitok%3DgByBrHV4&q=75)
-
-![新一代007正式揭晓！Robert Pattinson接棒：梦想成真](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_james_bond_robert_pattinson_01.jpg%3Fitok%3Dhf3vTlWI&q=75)
-
-![Robert Pattinson未婚妻疝气住院，自曝竟是“它”惹的祸！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F27%2F20250727_ent_robert-pattinson-suki-waterhouse_01.jpg%3Fitok%3DgLDkrsJN&q=75)
-
-![Robert Pattinson正式当爸 和爱妻带新生儿外出散步](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2F20240327_ent_robertpattinson.jpg%3Fitok%3D7a8C37kh&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[一年4部电影上映还接棒007！Robert Pattinson被调侃“比AI还会抢饭碗”幽默回应](https://www.8world.com/e-news/robert-pattinson-responds-to-viral-meme-of-him-3367416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2450,93 +3852,117 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 
 ---
-## 36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站
-
-*2026-12-12 08:00*
-
-本摘要由AI辅助生成，仅供参考
-
-孙燕姿“就在日落以后”巡回演唱会在广州迎来最终场，历时20个月，走过16座城市，累计36场演出，正式为这趟音乐旅程收官。
-
-孙燕姿以《我要的幸福》开场，并安排歌迷点歌；演唱《遇见》时一度落泪，随后献唱《爱情证书》《我怀念的》，气氛感人。
-
-最终场上，孙燕姿戴着女儿亲手制作的彩色手环登台，也再次感谢家人、朋友、工作伙伴与歌迷支持，为巡演画下温暖句点。
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun.jpg%3Fitok%3DTJVUwIHX&q=75)
-
-历时20个月、走过16座城市、累计36场演出，本地天后孙燕姿“就在日落以后”巡回演唱会在广州迎来最终场。值得一提的是，孙燕姿当晚特地戴上女儿亲手制作的彩色手环登台，带着家人的爱与祝福，为这趟音乐旅程画下温馨句点。
-
-孙燕姿以《我要的幸福》开场，并分享每次演出前的心情总是既期待又紧张，甚至在升上舞台的最后一秒，发型师还在帮她整理头发。
-
-她笑问歌迷：“当我开口唱第一句的时候，你们知道什么没有变吗？”随后给出答案：“是你们，你们一直都在。”一番话道出多年来与歌迷之间不曾改变的情谊。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_2.jpg%3Fitok%3DReps9qFj&q=75)
-
-演唱会上，孙燕姿特别安排歌迷点歌环节，带来《天天年年》、《尚好的青春》、《和平》等歌曲。有歌迷感谢她多年来的陪伴，也有人喊话，希望她不要再让大家等太久才开演唱会。
-
-面对歌迷的不舍，孙燕姿坦言，不知道下一次与大家见面会是什么时候，但即使有一天彼此不在视线范围内，也不代表陪伴就此消失，一起走过的时光与感动，依然会留在心里。
-
-当晚，孙燕姿身穿金色礼服，站上舞台的漂浮岛屿唱起《遇见》时，一度情绪涌上心头，忍不住落泪，随后接连献唱《爱情证书》、《我怀念的》，让现场沉浸在感动之中。
-
-她也忆起小时候总喜欢在家中各个角落唱歌，如今站在舞台上，能够感受到台下每一颗心的跳动，并再次感谢一路支持她的家人、朋友、工作伙伴及歌迷。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun_3.jpg%3Fitok%3DCR13XznM&q=75)
-
-出道26年的孙燕姿，在最终场演出时，手腕上戴着女儿亲手制作的彩色手环，为这场别具意义的演出增添一份温暖。
-
-回顾这趟巡演，孙燕姿表示，当初构思演唱会时，曾试着将自己想象成台下的观众，希望打造一场贴近歌迷、让大家自在享受其中的演出。
-
-她也始终相信，音乐能够陪伴大家走过人生不同阶段，正如她在演唱会上所说：“就算在日落以后，还是可以走得很远……很远。”
-
-演唱会尾声，当《日落》的旋律响起，全场歌迷一同合唱，大屏幕也播放巡演启程以来的珍贵画面，带领大家重温过去20个月的点滴。
-
-孙燕姿最后再次唱起《极美》，与开演前歌迷自发献唱的歌声相互呼应，为长达20个月、共36场的巡回演唱会画下圆满句点。
-
-![陈洁仪从“心”出发本地开唱，林俊杰、孙燕姿、梁文福、李伟菘全来捧场！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_kitchan_01.jpg%3Fitok%3Dy7HpKEZ4&q=75)
-
-![孙燕姿天津演唱会重摔，一瘸一拐敬业完成演出](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun.jpg%3Fitok%3DTkHKNfKM&q=75)
-
-![“最近脚缩小了”……孙燕姿曝演唱会重摔后身体现况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ent_stefaniesun_3.jpg%3Fitok%3DzAXHtUEK&q=75)
-
-![孙燕姿咖啡店用餐被目击！T恤、短裤配拖鞋打扮获赞：接地气的天后](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2F20260818_ent_sun-yanzi.jpg%3Fitok%3DEiVSTKXA&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站](https://www.8world.com/music/stefanie-sun-wears-daughter-handmade-bracelet-guangzhou-finale-concert-3365201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气
 
-*2026-12-12 08:00*
+*2026-12-10 11:41*
 
-如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
+Edition:
 
-本摘要由AI辅助生成，仅供参考
+vibes
 
-Chef Ton参与策划的新加坡首个泰式美食街Soi Stories，9日在The Centrepoint开幕，汇集11个品牌，把曼谷街头风味带到乌节路。
+- [x] 简体 繁体
 
-Chef Ton表示，比起高级料理，他更想分享自己常吃的街头美食，并坚持不刻意迎合本地口味，尽量还原泰国原有滋味。
+- [x]
 
-Soi Stories主打亲民路线，餐点价格约$6至$14；Chef Ton推荐打抛饭、泰式鸡肉炒粿条，以及带有家常记忆的泰式咖喱饭。
+![Image 8](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 9](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+可以玩游戏啦
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DAGkIYa40&q=75)
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+8:01 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 32: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Food
+
+* 文: 吴淑慧
+
+![Image 36](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+* 发布: 10 Dec 2026 11:52 * 更新: 10 Dec 2026 12:03
+
+![Image 38](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-_5.jpeg%3Fitok%3DAGkIYa40&q=75)
+
+（图：商家提供）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+8:01 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/2dc6ab13-caa8-403c-b424-0312da6c9a47)
+
+放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气
+
+8 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Setting aside the Michelin halo, Chef Ton brings Thai street flavours to Orchard Road
+
+* Soi Stories, Singapore's first Thai food street curated with the involvement of Chef Ton, opened at The Centrepoint on Dec 9, bringing Bangkok street flavours to Orchard Road with 11 brands. * Chef Ton said that compared with fine dining, he wants more to share the street food he often eats, and insisted on not deliberately catering to local tastes, in a bid to recreate Thailand's original flavours as closely as possible. * Soi Stories is positioned as an affordable option, with dishes priced at about S$6 to S$14. * Chef Ton recommends basil pork rice, Thai-style chicken kway teow and Thai curry rice, which carries memories of home cooking.
+
+* Chef Ton参与策划的新加坡首个泰式美食街Soi Stories，9日在The Centrepoint开幕，汇集11个品牌，把曼谷街头风味带到乌节路。 * Chef Ton表示，比起高级料理，他更想分享自己常吃的街头美食，并坚持不刻意迎合本地口味，尽量还原泰国原有滋味。 * Soi Stories主打亲民路线，餐点价格约$6至$14；Chef Ton推荐打抛饭、泰式鸡肉炒粿条，以及带有家常记忆的泰式咖喱饭。
+
+Read More
+
+如果人生只剩最后一餐，你会选择吃什么？
 
 对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。
 
@@ -2548,6 +3974,8 @@ Soi Stories主打亲民路线，餐点价格约$6至$14；Chef Ton推荐打抛�
 
 在曼谷主理多家餐厅的Chef Ton，旗下Le Du和Nusara双双在“2026泰国米其林指南”中摘下一星。擅长以精致手法演绎泰国料理的他，这次却将目光投向看似简单的街头美食。
 
+为什么？
+
 Chef Ton接受vibes访问时分享，自己虽然享受烹调高级料理的过程，但真正能带给他慰藉、每天都想吃的，还是泰国街头美食。
 
 “泰国街头美食是非常贴近我内心的食物，我想把这些美食分享给新加坡人。”
@@ -2556,7 +3984,9 @@ Chef Ton接受vibes访问时分享，自己虽然享受烹调高级料理的过�
 
 Soi Stories的美食阵容由Chef Ton亲自挑选，除了他喜爱的泰国小贩品牌，也融入自己的原创食谱及祖母的食谱。对他而言，这里就像是一张属于自己的泰国美食地图。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3DwUrMgvzF&q=75)
+![Image 43](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-6.jpeg%3Fitok%3DwUrMgvzF&q=75)
+
+（摄影：李俊磊）
 
 泰国和新加坡同样拥有丰富的小贩美食文化。来到狮城，Chef Ton也喜欢到小贩中心寻味，鱼丸面、肉骨茶等都是他会品尝的本地美食。
 
@@ -2590,13 +4020,17 @@ Chef Ton的答案是，希望尽可能保留曼谷原有的味道。
 
 打抛料理讲究圣罗勒的独特香气，搭配辣椒和肉类大火快炒，再配上白饭和煎蛋，看似简单，却是许多泰国人百吃不厌的日常美食。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
+![Image 46](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-2.jpeg%3Fitok%3D0_nZvaH4&q=75)
+
+（图：商家提供）
 
 另一家获Chef Ton青睐的曼谷小贩品牌Kua Kai Ai Khao，主打泰式鸡肉炒粿条（Guay Tiew Kua Gai）。
 
 不同于本地食客熟悉的泰式炒河粉Pad Thai，这道带有华人饮食文化色彩的街头美食，以宽粿条搭配鸡肉和鸡蛋大火翻炒，讲究镬气、微焦的边缘及香脆口感。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
+![Image 47](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_soi-stories-3.jpeg%3Fitok%3D3oGSB3Fu&q=75)
+
+（摄影：吴淑慧）
 
 Chef Ton的第3个推荐，则是藏着他童年回忆的泰式咖喱饭Mor Khao Mor Gaeng。
 
@@ -2622,17 +4056,117 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 
 地址：The Centrepoint, 176 Orchard Road, #01-33 C/D/E/F/G/H/M & #01-K5, Singapore 238843 时间：7.30am - 10pm
 
+* Food
+
+08/12/2026 17:45
+
+不必飞曼谷！米其林星级主厨把泰国街头美食搬来乌节路The Centrepoint
+
+相关标签* Thitid “Ton” Tassanakajohn * Soi Stories
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 52: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 53: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 54: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 55: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 56: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+两家室内游乐场被指拖欠员工薪金 人力部展开调查
+
+![Image 58: 两家室内游乐场被指拖欠员工薪金 人力部展开调查](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImZhNGU4N2I0YWI1MjA5MzVlOTc2MDg3MjdiYjY1YTc0ZGFhZDMzOTFjMDdjODZiZTAxZDJmYjA4MTFiMTFlMDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 食尚
+
+02/12/2026 08:47
+
+5
+
+![Image 71: 老字号相继结业敲响警钟，陈福荣誓守61年“金记”招牌！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_food_tan-hock-yong-vows-to-keep-the-61-year-old-kims-palace-seafood-restaurant-alive_01.jpeg%3Fitok%3DzrZ1rfG1&q=75)
+
+老字号相继结业敲响警钟，陈福荣誓守61年“金记”招牌！
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 72: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+5
+
+* 食尚
+
+02/12/2026 20:05
+
+5
+
+![Image 74: 咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_funle_curry_rice_01.jpg%3Fitok%3DIcL4dL5B&q=75)
+
+咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 75: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/food/bangkok-street-food-at-bangkok-prices-on-orchard-road-3365946#top)
+
+✓
+
+[More…](https://vibes.8world.com/food/bangkok-street-food-at-bangkok-prices-on-orchard-road-3365946#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047861364&response_time=113&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357891%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3358056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 83](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=45352621-80c9-47ea-b64c-d4477823ad22&iiqpciddate=1797047861274&tsrnd=406_1797047861274&vrref=&jsver=5.082)
+
+![Image 84](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 49: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 50: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 51: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[放下米其林光环，跟着泰国星级主厨Chef Ton寻味街头烟火气](https://www.8world.com/food/bangkok-street-food-at-bangkok-prices-on-orchard-road-3365946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2640,39 +4174,241 @@ Chef Ton希望街头美食不只保留地道风味，也能保有亲民价格。
 ---
 ## 食谱：红枣龙眼黑糯米粥
 
-*2026-12-12 08:00*
+*2026-12-10 11:24*
 
-材料：黑糯米/150g清水/1100ml斑斓叶（打结）/3片红枣/8颗龙眼干/30g椰糖/50g食盐/少许浓椰浆/100ml做法：1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
+Edition:
 
-《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
+vibes
 
-Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
+- [x] 简体 繁体
 
-向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
+- [x]
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
+![Image 1](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
+
+![Image 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:21 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 25: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Food * 食谱大全
+
+* 发布: 10 Dec 2026 11:32
+
+![Image 30](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3DSa-6cuLR&q=75)
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
-黑糯米/150g清水/1100ml斑斓叶（打结）/3片红枣/8颗龙眼干/30g椰糖/50g食盐/少许浓椰浆/100ml
+新功能!
 
-1. 黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。2. 锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。3. 当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。4. 加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。5. 倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。6. 将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
+听新闻，按这里!
 
-![食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+我要听，按这里!
 
-![食谱：海底椰龙眼雪耳莲子](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75)
+知道了
 
-![食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+听新闻
 
-![食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+我要听
 
-![食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+正在听
 
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+暂停
 
-佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+1:21 分钟
 
-意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/62426d75-2f6d-4dad-9f04-3e72ae743668)
+
+食谱：红枣龙眼黑糯米粥
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+黑糯米/150g 清水/1100ml 斑斓叶（打结）/3片 红枣/8颗 龙眼干/30g 椰糖/50g 食盐/少许 浓椰浆/100ml
+
+1.黑糯米洗净，用清水浸泡至少4小时（提前浸泡过夜更佳）。 2.锅中加入清水、黑糯米（沥干水分）和斑斓叶。以大火煮至沸腾后，转中小火慢慢熬煮约30分钟。期间不时搅拌锅底，避免米粒沉底粘锅。 3.当黑糯米逐渐煮开花，米粒开始变得软糯，粥汤呈自然浓稠状态时，加入红枣和龙眼干。继续以小火熬煮15分钟。 4.加入椰糖和一小撮盐，轻轻搅拌至糖完全融化，继续煮5分钟。可根据个人喜好调整浓稠度。 5.倒入大部分椰浆，轻轻搅拌均匀，以小火加热至微微冒泡，即可关火。 6.将黑糯米粥盛入碗中，表面淋上剩余的椰浆，再放上红枣、龙眼干及斑斓叶点缀。
+
+* Food * 食谱大全
+
+09/12/2026 13:26
+
+![Image 32: 食谱：传统绿豆爽](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75)
+
+食谱：传统绿豆爽
+
+* Food * 食谱大全
+
+13/11/2026 17:39
+
+![Image 33: 食谱：海底椰龙眼雪耳莲子](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75)
+
+食谱：海底椰龙眼雪耳莲子
+
+* Food * 食谱大全
+
+10/09/2026 10:29
+
+![Image 34: 食谱：芋头红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75)
+
+食谱：芋头红豆汤
+
+* Food * 食谱大全
+
+14/11/2024 18:49
+
+![Image 35: 食谱：红薯甜汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75)
+
+食谱：红薯甜汤
+
+* Food * 食谱大全
+
+23/09/2024 10:32
+
+![Image 36: 食谱：养生陈皮红豆汤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75)
+
+食谱：养生陈皮红豆汤
+
+相关标签* 食谱大全 * 食谱 * 黑糯米 * 甜品 * 糖水
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 40: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 41: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 42: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 43: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 46: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 47: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 食尚
+
+08/12/2026 23:26
+
+5
+
+食谱：传统绿豆爽
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 60: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 61: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+06/12/2026 00:37
+
+5
+
+![Image 62: 黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_lilian_01.jpg%3Fitok%3Dz3GWDp9I&q=75)
+
+黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高”
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 63: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/food/black-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936#top)
+
+✓
+
+[More…](https://vibes.8world.com/food/black-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047823208&response_time=131&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3365056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361776%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 71](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=3eaa9512-6a75-4689-883d-196f6d1650fc&iiqpciddate=1797047823102&tsrnd=365_1797047823103&vrref=&jsver=5.082)
+
+![Image 72](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Dbe3019f9-3a91-4c79-8299-8a1ee8a57242-1797047821099%26meid%3Dd48b3707-7c43-4463-b168-25eed62a0b9d%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D7f636e34-7113-4c9a-98c0-bb5f0cfb1c6b%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3365936%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Ffood%252Fblack-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -2680,33 +4416,125 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 37: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 38: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 39: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：红枣龙眼黑糯米粥](https://www.8world.com/food/black-glutinous-rice-porridge-with-red-dates-and-dried-longan-3365936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
+## 3个少年围殴致死壮年男子　一起街头冲突背后的4种危险心理
 
-*2026-12-12 08:00*
+*2026-12-11 13:26*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-纽约近日发生命案，一名42岁华裔男子与3名未成年人-分别为17岁、15岁和12岁-起冲突后，遭围殴身亡。
+vibes
 
-街头冲突并非单打独斗，多人夹击、倒地受伤和环境风险，往往让成年人也很难脱身。
+- [x] 简体 繁体
 
-成年人常因顾虑后果、试图讲理或短暂“冻结”错失脱身时机；少年则可能因冲动、同伴压力和责任感稀释，令暴力迅速升级。
+- [x]
 
----
+![Image 5](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+![Image 6](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:25 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 29: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* BodySOS
+
+* 文: 高明
+
+![Image 33](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+* 发布: 11 Dec 2026 13:34 * 更新: 21小时前
+
+![Image 35](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
+
+（示意图：Pexels）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:25 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/207d439e-8089-4c20-a23e-e406c6c8a13e)
+
+3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理
+
+4 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Three youths fatally beat middle-aged man: 4 dangerous mindsets behind a street clash
+
+* A homicide was recently reported in New York, where a 42-year-old Chinese man died after a conflict with three minors aged 17, 15 and 12 escalated into a group assault. The article pointed out that street clashes are rarely one-on-one fights, and that being attacked by several people at once, falling and getting injured, and environmental hazards often make it hard even for adults to get away. It analysed how adults often miss the chance to escape because they worry about the consequences, try to reason with the other party, or briefly “freeze”, while youths may escalate violence quickly because of impulsiveness, peer pressure and a diluted sense of responsibility.
+
+* 纽约近日发生命案，一名42岁华裔男子与3名未成年人-分别为17岁、15岁和12岁-起冲突后，遭围殴身亡。 * 街头冲突并非单打独斗，多人夹击、倒地受伤和环境风险，往往让成年人也很难脱身。 * 成年人常因顾虑后果、试图讲理或短暂“冻结”错失脱身时机；少年则可能因冲动、同伴压力和责任感稀释，令暴力迅速升级。
+
+Read More
 
 街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
 
@@ -2742,9 +4570,103 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
 
-![街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+* Life
 
-![公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
+08/12/2026 21:49
+
+![Image 42: 街头突遇恶意袭击，该如何防身与脱险？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75)
+
+街头突遇恶意袭击，该如何防身与脱险？
+
+* Life
+
+09/12/2026 14:52
+
+![Image 43: 公共场合避免招惹是非，3道防线助你躲过无妄之灾](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75)
+
+公共场合避免招惹是非，3道防线助你躲过无妄之灾
+
+相关标签* 心理 * 心理学 * 犯罪心理 * 社会安全 * 人身安全 * 防身意识 * 街头冲突 * 危机意识 * 自我保护 * 自卫 * 防身
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 47: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 48: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 49: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 50: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+* Food
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 61: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+5
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 63: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 星闻
+
+5
+
+* 星闻
+
+10/12/2026 00:39
+
+5
+
+![Image 65: BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_by2-jacky-liang_01.jpg%3Fitok%3D7zCzqx8k&q=75)
+
+BY2发文悼念纽约遇袭身亡华裔厨师，忆15岁丧父之痛
+
+* 生活够IN
+
+08/12/2026 07:49
+
+5
+
+街头突遇恶意袭击，该如何防身与脱险？
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986#top)
+
+✓
+
+[More…](https://vibes.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047823083&response_time=141&recs=8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366146%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363821%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 74](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D6fa91eaf-e6e9-476c-a8cb-2ab069f45010-1797047819576%26meid%3D1d930ede-8bb9-4d15-a5ce-4b1a998eea8d%26widget_id%3DEiJW-24vvZ%26is_webview%3Dfalse%26request_id%3D9ee6cd4c-dddd-4119-b62b-336ad96ea5d4%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dtrue%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Aimpr_cap_8_1wk%252Cengine%253A%253AChampion%26content_id%3D3366986%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fbodysos%252Fthree-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
+![Image 75](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=01c4dff3-d55b-4cb5-9e52-7e5c3c74d2f3&iiqpciddate=1797047823636&tsrnd=93_1797047823636&vrref=&jsver=5.082)
 
 ---
 
@@ -2752,33 +4674,123 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 44: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 45: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 46: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[3个少年围殴致死壮年男子　一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？
 
-*2026-12-12 08:00*
+*2026-12-03 11:53*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-文章盘点年底职场社交压力，聚焦公司派对、Team Bonding和Secret Santa等高频场景，帮打工人更从容应对年末活动。
+vibes
 
-面对强制感十足的聚会与送礼环节，建议设定社交小目标，礼物以S$20内的礼券、巧克力等实用选择为主，避免硬撑或借机报复。
+- [x] 简体 繁体
 
-与老板同桌时，可从追剧、假期、美食等轻松话题切入；参加派对也别喝过头，避免失言、爆料或上传同事丑照，影响职场形象。
+- [x]
 
-若不想续摊，最好在第一摊结束后顺势离开，并提前向老板或主办人打招呼，体面退场又不失礼。
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 4](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261215_ls_year-end-parties.jpg%3Fitok%3DRdORXmle&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:14 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 27: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Life
+
+* 文: 陈宝珠
+
+* 发布: 11 Dec 2026 08:00
+
+![Image 32](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261215_ls_year-end-parties.jpg%3Fitok%3DRdORXmle&q=75)
+
+（图：Pexels）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:14 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/757da06f-43e4-40e0-9bde-660a97484e9c)
+
+年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？
+
+3 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Year-end party survival guide
+
+* The article looks at year-end workplace social pressure, focusing on common scenarios such as company parties, team bonding sessions and Secret Santa, and offers tips to help office workers handle end-of-year activities with greater ease. * When faced with gatherings and gift exchanges that feel highly obligatory, it suggests setting small social goals, and keeping gifts practical - such as vouchers or chocolates costing under S$20 - rather than forcing yourself through it or using the occasion to get back at someone. If you are seated with the boss, light topics such as TV shows, holidays and food can help break the ice. And at parties, do not drink too much, so as to avoid saying the wrong thing, revealing too much or uploading unflattering photos of colleagues that could damage your workplace image. * If you do not want to continue to a second round, it is best to leave after the first one ends and let your boss or the organiser know in advance, so you can make a graceful exit without seeming rude.
+
+* 文章盘点年底职场社交压力，聚焦公司派对、Team Bonding和Secret Santa等高频场景，帮打工人更从容应对年末活动。 * 面对强制感十足的聚会与送礼环节，建议设定社交小目标，礼物以S$20内的礼券、巧克力等实用选择为主，避免硬撑或借机报复。 * 与老板同桌时，可从追剧、假期、美食等轻松话题切入；参加派对也别喝过头，避免失言、爆料或上传同事丑照，影响职场形象。 * 若不想续摊，最好在第一摊结束后顺势离开，并提前向老板或主办人打招呼，体面退场又不失礼。
+
+Read More
 
 好不容易熬到年底，以为终于可以轻松收工，结果公司行事历突然塞满年底派对、Secret Santa和Team Bonding。E人兴奋得像要开个人演唱会，I人已经默默研究逃生路线。面对这波职场社交攻势，打工人如何平安过关？
 
@@ -2802,17 +4814,117 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 求生攻略：最好在第一摊结束，大家准备续摊时顺势撤退，别等唱K唱到一半才落跑。有人挽留，就笑着说隔天一早有安排，今晚先不跟了。记得跟老板或主办人打声招呼，不必逐桌道别，更不用编出一场家庭紧急事故。
 
+相关标签* 倒数派对 * 元旦倒数派对
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 40: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 41: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 42: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 43: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 46: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 47: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 59: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+05/12/2026 05:22
+
+5
+
+![Image 60: 晒病床照宣布取消多项工作，黄小柔发文向亲友致歉！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_sunniehuang.jpg%3Fitok%3DX7r7IrqO&q=75)
+
+晒病床照宣布取消多项工作，黄小柔发文向亲友致歉！
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 61: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 62: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 生活够IN
+
+09/12/2026 21:55
+
+5
+
+![Image 63: 别人请你到他家吃饭，先想好这5件事 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3D_qdji-YK&q=75)
+
+别人请你到他家吃饭，先想好这5件事
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/life/year-end-parties-survival-guide-3358581#top)
+
+✓
+
+[More…](https://vibes.8world.com/life/year-end-parties-survival-guide-3358581#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047862174&response_time=151&recs=8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361251%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3365956%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 71](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=63c72a76-5d2f-4ddc-ae4c-7ecb3799a7a6&iiqpciddate=1797047862117&tsrnd=575_1797047862118&vrref=&jsver=5.082)
+
+![Image 72](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 37: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 38: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 39: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[年底派对求生指南！I人想逃、E人玩疯，打工人如何安全过关？](https://www.8world.com/life/year-end-parties-survival-guide-3358581)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2820,33 +4932,123 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ---
 ## IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
-*2026-12-12 08:00*
+*2026-12-11 13:30*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-IKEA在新加坡推出Christmas Vinterland，首次办圣诞市集，12月11日至13日及18日至20日在淡滨尼集合20多家零售与餐饮商家。
+vibes
 
-淡滨尼分店本周末有飘雪体验、圣诞电影和儿童贴纸探索活动，营造白色圣诞气氛。
+- [x] 简体 繁体
 
-IKEA Alexandra及裕廊分店同步推出圣诞老人合照、BLÅHAJ圣诞造型、手作工作坊和姜饼装饰派对，部分活动名额有限。
+- [x]
 
-IKEA瑞典餐厅推出圣诞套餐与甜点，IKEA Family会员消费满$150购买家居用品，还可参加抽奖赢取瑞典双人机票。
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:14 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 35: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* 文: 陈诗雨
+
+![Image 39](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+* 发布: 11 Dec 2026 13:41 * 更新: 21小时前
+
+（图：IKEA Singapore）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:14 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/d4eef190-0039-4463-8568-cb561e393816)
+
+4 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+IKEA's first Christmas market is here: Eat, shop and play in falling snow for a Nordic festive experience in the tropics
+
+* IKEA has launched Christmas Vinterland in Singapore, marking its first Christmas market. More than 20 retail and food and beverage merchants will gather at Tampines from Dec 11 to 13 and Dec 18 to 20. This weekend, the Tampines store will offer a snowfall experience, Christmas movies and a sticker exploration activity for children to create a white Christmas atmosphere. * At the same time, IKEA Alexandra and Jurong stores will roll out photo opportunities with Santa Claus, BLÅHAJ in Christmas outfits, craft workshops and gingerbread decorating parties, with limited slots for some activities. * IKEA Swedish Restaurant is also offering Christmas set meals and desserts, while IKEA Family members who spend at least S$150 on home furnishing products can enter a lucky draw to win flights for two to Sweden.
+
+* IKEA在新加坡推出Christmas Vinterland，首次办圣诞市集，12月11日至13日及18日至20日在淡滨尼集合20多家零售与餐饮商家。 * 淡滨尼分店本周末有飘雪体验、圣诞电影和儿童贴纸探索活动，营造白色圣诞气氛。 * IKEA Alexandra及裕廊分店同步推出圣诞老人合照、BLÅHAJ圣诞造型、手作工作坊和姜饼装饰派对，部分活动名额有限。 * IKEA瑞典餐厅推出圣诞套餐与甜点，IKEA Family会员消费满$150购买家居用品，还可参加抽奖赢取瑞典双人机票。
+
+Read More
 
 想感受白色圣诞的浪漫，不必特地飞往欧洲！今年圣诞佳节期间，IKEA将北欧佳节风情带到新加坡，推出圣诞主题活动Christmas Vinterland，不仅首次举办圣诞市集，还带来飘雪体验、圣诞电影放映、亲子手作活动及瑞典节庆美食，让大小朋友吃喝玩乐，感受浓浓的佳节气氛。
 
 还没准备好圣诞礼物？不妨到淡滨尼的IKEA逛逛！
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
+![Image 45](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
+
+（图：IKEA Singapore）
 
 IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮商家，包括多个本土品牌。市集会在12月11日至13日及18日至20日举行，从童装、生活用品、玩具、花艺到个性化小物，应有尽有，为亲友挑选圣诞礼物之余，也能犒赏自己。
 
 参与品牌包括Sea Apple、Clean Folks Club、The Toy Folks、The Weekend Florist等。逛累了，还可品尝Le Matin Patisserie的烘焙甜点、老曾记小吃，或来杯咖啡及精酿啤酒，一边享用美食，一边感受圣诞市集的热闹氛围。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
+![Image 46](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
+
+（图：IKEA Singapore）
 
 热带岛国也能体验飘雪的乐趣！12月11日至13日，每天6pm至8.45pm，IKEA淡滨尼底层户外入口处将迎来梦幻飘雪，不妨约上亲友，在巨型圣诞树前留下充满节庆气息的美照。
 
@@ -2856,7 +5058,9 @@ IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮�
 
 除了淡滨尼，IKEA Alexandra及裕廊分店也有精彩的圣诞活动。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
+![Image 48](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
+
+（图：IKEA Singapore）
 
 小朋友可到圣诞老人的小屋合照，还有机会获得美味小零食。深受欢迎的鲨鱼BLÅHAJ也将换上圣诞装扮，在店内与大家见面。
 
@@ -2864,13 +5068,17 @@ IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮�
 
 相关活动将在全岛3家分店的指定日期及时段举行，手作工作坊名额有限。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
+![Image 49](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
+
+（图：IKEA Singapore）
 
 欢庆圣诞，当然少不了美食！即日起至2027年1月3日，IKEA瑞典餐厅推出圣诞特备餐点，包括迷迭香全鸡腿套餐及去骨猪肘套餐，两款套餐均搭配马铃薯泥、奶油酱汁、蘑菇汤及迷你圣诞树桐蛋糕，IKEA Family会员价分别为$15.90及$21.90。
 
 此外，还有圣诞冷盘（$7.90）及迷你圣诞树桐蛋糕（$4.90），为佳节增添美味。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
+![Image 51](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
+
+（图：IKEA）
 
 想把北欧圣诞风情带回家？IKEA今年推出的VINTERFINT及STRÅLA圣诞系列，主打温馨怀旧的传统北欧风，以及色彩缤纷、充满童趣的欢乐嘉年华风格。从可爱的圣诞老人和驯鹿造型摆件、热狗造型圣诞树挂饰，到星星吊灯、节庆餐桌用品及礼品包装，轻松为居家空间增添佳节气息。
 
@@ -2878,17 +5086,137 @@ IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮�
 
 IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 
-![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+29/11/2026 08:47
 
-![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+![Image 52: 福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
 
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡
 
-![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
+25/11/2026 15:44
 
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+![Image 53: 圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
 
-![Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75)
+圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节
+
+25/11/2026 17:55
+
+![Image 54: Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节
+
+25/11/2026 11:11
+
++4
+
+![Image 55: 新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
+
+新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底
+
+01/12/2026 10:39
+
+![Image 56: Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择
+
+07/12/2026 16:42
+
+![Image 57: Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+相关标签* 圣诞2026 * IKEA * 圣诞市集
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 61: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 62: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 63: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 64: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+维文：新加坡与芬兰可发挥互补优势 深化双边合作
+
+![Image 66: 维文：新加坡与芬兰可发挥互补优势 深化双边合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImFiZWUxZjQ1MTE2OTM1Y2FiMTZhMjlkOWNkOGIzNTRiMmIzMGExMTFmZTIwZTU4NGM0OTAxYWUwOGQwOGE0MDkiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 68: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 79: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 食尚
+
+02/12/2026 00:55
+
+5
+
+![Image 82: 后港老字号蚝煎炒粿条圣诞节结业！经营40年，70岁摊主夫妻退休享清福 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_food_hougang_fried_oyster_omelette.jpg%3Fitok%3DEi2BE2_i&q=75)
+
+后港老字号蚝煎炒粿条圣诞节结业！经营40年，70岁摊主夫妻退休享清福
+
+* 星闻
+
+10/12/2026 18:25
+
+5
+
+![Image 83: 杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_roger-yang.png%3Fitok%3D-tN5i2Lm&q=75)
+
+杨培安认再婚小16岁嫩妻！低潮时获悉心照顾，自嘲“被她从垃圾桶捡出来”
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 84: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/travel/ikea-singapore-first-christmas-market-3366991#top)
+
+✓
+
+[More…](https://vibes.8world.com/travel/ikea-singapore-first-christmas-market-3366991#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047870186&response_time=119&recs=8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357466%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366726%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 92](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=a22bf60f-3e2e-4cc0-8ead-380d50686d31&iiqpciddate=1797047869992&tsrnd=100_1797047869992&vrref=&jsver=5.082)
+
+![Image 93](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -2896,11 +5224,11 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 58: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 59: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 60: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2908,71 +5236,281 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 ---
 ## 普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？
 
-*2026-12-12 08:00*
+*2026-12-06 13:54*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-文章推荐8个东南亚海岛新选择，涵盖印度尼西亚、越南、泰国、马来西亚和菲律宾，主打避开普吉岛、峇厘岛等热门旧选项。
+vibes
 
-部分海岛交通便利，如尼鲁普岛可从HarbourFront搭船约45分钟抵达，富国岛从新加坡飞行约1小时40分钟，适合短假出游。
+- [x] 简体 繁体
 
-多地凭冲浪、浮潜、慢活、派对或神秘文化走红，并登上Agoda、“Financial Times”、Condé Nast Traveler等榜单，显示人气持续上升。
+- [x]
 
-部分目的地转乘较多或受季节影响，例如停泊岛11月至隔年2月多暂停营业，行前需留意交通安排和出游时段。
+![Image 15](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 16](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-main.jpg%3Fitok%3DhjQ9BO6B&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+![Image 33: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75)
+
+![Image 34: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75)
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+5:56 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 39: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Travel
+
+* 文: 陈宝珠
+
+* 发布: 11 Dec 2026 08:02
+
+![Image 44](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-main.jpg%3Fitok%3DhjQ9BO6B&q=75)
 
 （图：Salamangka Resort）
 
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+5:56 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/58bd406b-365c-479c-a4ca-54bb084e5e79)
+
+普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？
+
+6 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Bored of Phuket and Bali? 8 hidden island gems that could be the next big thing
+
+* The article recommends eight alternative Southeast Asian islands across Indonesia, Vietnam, Thailand, Malaysia and the Philippines for travellers looking to skip older popular picks such as Phuket and Bali. * Some are easy to reach: Nirup Island is about a 45-minute ferry ride from HarbourFront, while Phu Quoc is about a one-hour-40-minute flight from Singapore, making them suitable for short getaways. Several have gained popularity for surfing, snorkelling, slow living, parties or mysterious local culture, and have appeared on lists by Agoda, the Financial Times and Condé Nast Traveler, suggesting their appeal is still rising. * Some destinations require more transfers or are affected by the seasons - for example, the Perhentian Islands largely suspend operations from November to February - so travellers should check transport arrangements and the best travel period before setting off.
+
+* 文章推荐8个东南亚海岛新选择，涵盖印度尼西亚、越南、泰国、马来西亚和菲律宾，主打避开普吉岛、峇厘岛等热门旧选项。 * 部分海岛交通便利，如尼鲁普岛可从HarbourFront搭船约45分钟抵达，富国岛从新加坡飞行约1小时40分钟，适合短假出游。 * 多地凭冲浪、浮潜、慢活、派对或神秘文化走红，并登上Agoda、“Financial Times”、Condé Nast Traveler等榜单，显示人气持续上升。 * 部分目的地转乘较多或受季节影响，例如停泊岛11月至隔年2月多暂停营业，行前需留意交通安排和出游时段。
+
+Read More
+
 普吉岛、峇厘岛去过N次，连甲米也玩腻了？下一趟海岛假，不如换个新地图！从新加坡搭船就能抵达的私人小岛，到自带魔法传说的神秘岛，东南亚还有不少值得挖掘的宝藏。部分已经冲上国际旅游榜单，有些则刚开始崭露头角。谁最有潜力成为下一个度假顶流？
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-nirup.jpg%3Fitok%3DuLFWF7Lf&q=75)
+![Image 47](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-nirup.jpg%3Fitok%3DuLFWF7Lf&q=75)
+
+（图：Nirup Island）
+
+_ 懒人度假首选！不搭飞机也能玩转私人岛 _
 
 想逃离新加坡，又懒得去机场排队？峇淡岛附近的尼鲁普岛简直是懒人福音！从HarbourFront搭渡轮，约45分钟就能登岛。The Westin Nirup Island Resort & Spa于去年开幕，想享受私人岛屿度假待遇不必大费周章。睡到自然醒、泡泳池、看海发呆，谁说度假一定要有行程？
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-rote.jpg%3Fitok%3DGQispIpO&q=75)
+![Image 49](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-rote.jpg%3Fitok%3DGQispIpO&q=75)
 
 （图：Indonesia Travel Agency）
+
+_ 冲浪控私藏！下一个峇厘岛？ _
 
 冲浪也要排队等浪？想避开峇厘岛的人潮，不妨转战印度尼西亚南端的罗地岛！岛上的Nemberala和Bo’a海滩都是冲浪胜地，至今仍保留着原始的海岛风情。
 
 随着奢华度假村NIHI Rote进驻，这座低调小岛今年也登上英国“Financial Times”和权威旅游媒体Condé Nast Traveler的版面，渐渐打响国际知名度。不过，从新加坡出发得先到西帝汶的古邦，再转搭飞机或渡轮。既然千里迢迢来到这里，不妨多住几天，慢慢玩个够。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-phuquoc.jpg%3Fitok%3D4AKuHvRG&q=75)
+![Image 50](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-phuquoc.jpg%3Fitok%3D4AKuHvRG&q=75)
+
+（图：互联网）
+
+_ CP值玩家首选！海岛界的全能王 _
 
 富国岛早已不是什么冷门秘境，正悄悄成为新加坡旅客的度假新宠。有多红？Skyscanner数据显示，本地飞往富国岛的航班搜索量同比暴增184%，成为2026年新加坡旅客第2大人气上升旅游目的地，连航空公司也抢着开航线。飞行时间约1小时40分钟，周末快闪也不是问题。
 
 这座越南海岛根本是度假界的全能选手，搭跨海缆车看无敌海景，到水上乐园玩个痛快，晚上再逛夜市吃美食。想升级贵妇假期，还有漂亮度假村任你选。趁游客大军还没全面攻陷富国岛，快去探路吧。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kochang.jpg%3Fitok%3Da7BOUNeW&q=75)
+![Image 52](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kochang.jpg%3Fitok%3Da7BOUNeW&q=75)
 
 （图：Thailand Holiday Group）
+
+_ 普吉岛平替！有山有海，动静皆宜 _
 
 泰国热门海岛去腻了？不妨换个口味，探索位于泰国东部，靠近柬埔寨边境的象岛。这里有热带雨林、瀑布和珊瑚礁，想躺沙滩放空可以，想钻进森林探险也没问题。
 
 象岛的人气也在升温，在Agoda的New Horizons榜单中一口气上升5位，成为去年泰国国际旅客住宿预订排名升幅最大的目的地。不过这座宝藏海岛有点考验诚意，从曼谷出发得先搭车到达叻府，再转渡轮登岛。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kohmak.jpg%3Fitok%3DpTgrWMQZ&q=75)
+![Image 54](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kohmak.jpg%3Fitok%3DpTgrWMQZ&q=75)
 
 （图：Thailand Starts Here）
 
+_ I人度假天堂！没有夜店，只有慢生活 _
+
 只想去海岛放空，不想“人从众”？泰国达叻府靠近象岛的玛岛，简直是I人的快乐老家！这里没有喧闹的夜店，骑着脚踏车穿过椰林，累了就找片沙滩休息。别看这座小岛与世无争，人家可是低碳旅游模范生，曾在2023年德国柏林ITB旅游展的Green Destinations Story Awards获奖。度假的同时还能环保，躺平也躺得理直气壮。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-perhentian-islands.jpg%3Fitok%3DHHBK2PaD&q=75)
+![Image 55](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-perhentian-islands.jpg%3Fitok%3DHHBK2PaD&q=75)
 
 （图：Enchanting Travels）
 
+_ 浮潜控最爱！不用飞马尔代夫也能追海龟 _
+
 想看玻璃海，不一定要花大钱飞马尔代夫。马来西亚登嘉楼州外海的停泊岛，主要由大大小小停泊岛组成，海水清澈见底，浮潜还有机会跟海龟打招呼。这里的人气也不容小觑！Agoda的2026年New Horizons榜单显示，停泊岛是去年马来西亚国际旅客住宿预订排名中升幅最快的目的地。从新加坡可飞往哥打峇鲁，再转车搭船登岛。不过别急着订机票，不过别急着订机票，每年11月至隔年2月是季候风季节，多数度假村暂停营业，建议安排在3月至10月出游。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-siquijorisland.jpg%3Fitok%3DU6vff1Fp&q=75)
+![Image 56](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-siquijorisland.jpg%3Fitok%3DU6vff1Fp&q=75)
+
+（图：Sunlight Air）
+
+_ 神秘系海岛！除了阳光沙滩，还有神秘巫术 _
 
 谁说海岛只有阳光沙滩？菲律宾的锡基霍尔岛自带神秘魔法色彩！这座靠近宿务和薄荷岛的小岛，除了梦幻白沙滩，还有瀑布和洞穴，更流传着古老的巫术与民间疗愈传说，神秘感拉满。它的人气也不容小觑，获Agoda评为2025年菲律宾最受国际旅客关注的新兴目的地。光是去年，就有27.3万名游客在岛上过夜，比前一年多了约13%。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kophangan.jpg%3Fitok%3DxMCWNjys&q=75)
+![Image 58](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-kophangan.jpg%3Fitok%3DxMCWNjys&q=75)
+
+（图：Pattaya Land）
+
+_ E人I人通吃！白天佛系，晚上蹦迪 _
 
 白天瑜伽养生，晚上蹦迪到天亮，这是什么神仙海岛？位于苏梅岛附近的帕岸岛，凭着火辣辣的Full Moon Party满月派对红遍全球，尤其深受欧美旅客欢迎。但别以为这里只能狂欢，岛上还有隐秘海湾和悠闲度假村，想躺平也没人打扰。最近更首次杀入Agoda的亚洲百大旅游目的地榜单，欧美旅客早就玩疯了，新加坡旅客也该去凑凑热闹啦！
+
+相关标签* 帕岸岛 * 锡基霍尔岛 * 停泊岛 * 玛岛 * 象岛 * 富国岛 * 罗地岛 * 尼鲁普岛
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 62: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 63: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 64: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 65: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 68: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 69: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 82: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 83: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 84: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 趴趴走
+
+30/11/2026 08:41
+
+5
+
+![Image 85: 民丹岛Level Up！9大潮点从Beach Club玩到五星级度假村 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_bintan-main.jpg%3Fitok%3Dx2K2FtoE&q=75)
+
+民丹岛Level Up！9大潮点从Beach Club玩到五星级度假村
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/travel/trending-islands-3361761#top)
+
+✓
+
+[More…](https://vibes.8world.com/travel/trending-islands-3361761#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047835988&response_time=106&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356106%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 93](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=4031c797-c87c-459c-b52b-41c6070f9849&iiqpciddate=1797047835894&tsrnd=430_1797047835921&vrref=&jsver=5.082)
+
+![Image 94](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -2980,11 +5518,11 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 59: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 60: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 61: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[普吉岛、峇厘岛玩腻了？8大宝藏海岛，谁是下一个顶流？](https://www.8world.com/travel/trending-islands-3361761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -2992,23 +5530,117 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 ---
 ## 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
 
-*2026-12-12 08:00*
+*2026-12-09 12:15*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+vibes
 
-Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+- [x] 简体 繁体
 
-Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+- [x]
 
-Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+![Image 9](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+可以玩游戏啦
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75)
+可以玩游戏啦
+
+![Image 27: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75)
+
+![Image 28: Weather Icon](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75)
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+5:29 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 33: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* People
+
+* 文: 陈秋如
+
+![Image 37](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+* 发布: 09 Dec 2026 12:31 * 更新: 10 Dec 2026 15:36
+
+![Image 39](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75)
+
+（图：SCC）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+5:29 分钟
+
+此音频由AI生成
+
+[Video 11](blob:https://vibes.8world.com/1836b13b-2c40-4738-ae88-a1a832da78b1)
+
+13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+5 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+She entered the world of cosplay at 13: How Akairi went from fearing ridicule to being herself
+
+* Local cosplayer Akairi has more than 15 years of experience, and has remained committed to cosplay. * She was first exposed to cosplay at 13. In the early days, she worried that passers-by would mock her or secretly photograph her, and her family also had reservations. But as she gained experience, she gradually built up her confidence and also won her family’s understanding and support. * Akairi learned sewing from an auntie at the Community Club, and went on to challenge herself by making her own costumes and props, which she thoroughly enjoys. She also noted that the rise of online shopping has made cosplay more accessible for more people. * Akairi encouraged those who want to give it a try to “Just do it” - they can start with a character they like and a basic outfit. The key, she said, is to bravely take the first step and enjoy the happiness the hobby brings.
+
+* 本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。 * Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。 * Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。 * Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+Read More
 
 Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
 
@@ -3022,7 +5654,9 @@ Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入
 
 Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
+![Image 43](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75)
+
+（图：SCC）
 
 不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
 
@@ -3032,7 +5666,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75)
+![Image 45](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75)
+
+（图：SCC）
 
 在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
 
@@ -3046,9 +5682,393 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
 
-![Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
+[Video 12](blob:https://vibes.8world.com/f90c766b-4865-4756-b88b-3a19c7de0aea)
 
-![电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
+Video Player is loading.
+
+Video 13
+
+Video 14
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:29
+
+Loaded: 11.08%
+
+0:00
+
+![Image 47](https://vibes.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:29
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+[Video 15](blob:https://vibes.8world.com/36ead72d-d6c8-4acb-b63f-fba675316f52)
+
+Video Player is loading.
+
+Video 16
+
+Video 17
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:29
+
+Loaded: 0%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:29
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+[Video 18](blob:https://vibes.8world.com/34ea0296-512b-4aa6-852f-c6b5a361c399)
+
+Video Player is loading.
+
+Video 19
+
+Video 20
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:12
+
+Loaded: 13.71%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:12
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+* People
+
+26/11/2026 11:03
+
+![Image 48: Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75)
+
+Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力
+
+* Travel
+
+19/10/2026 12:56
+
+![Image 49: 电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75)
+
+电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会
+
+相关标签* Game On, Dreamers! * G.O.D * Akairi
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 53: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 54: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 55: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 56: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 58: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+维文：新加坡与芬兰可发挥互补优势 深化双边合作
+
+![Image 60: 维文：新加坡与芬兰可发挥互补优势 深化双边合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImFiZWUxZjQ1MTE2OTM1Y2FiMTZhMjlkOWNkOGIzNTRiMmIzMGExMTFmZTIwZTU4NGM0OTAxYWUwOGQwOGE0MDkiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 星闻
+
+09/12/2026 00:10
+
+5
+
+![Image 73: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75)
+
+10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 74: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 75: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+08/12/2026 05:23
+
+5
+
+![Image 76: 江华夫妇家有喜事，大儿子迎娶相恋多年中学同学 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_01.png%3Fitok%3DMn0eaRdv&q=75)
+
+江华夫妇家有喜事，大儿子迎娶相恋多年中学同学
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981#top)
+
+✓
+
+[More…](https://vibes.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047825260&response_time=109&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363741%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981#__BVID__13___BV_modal_outer_)
+
+![Image 84](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=95274e97-5211-4663-af90-b8cbcf1f8ced&iiqpciddate=1797047823877&tsrnd=290_1797047823877&vrref=&jsver=5.082)
+
+![Image 85](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Dfc108a23-5da4-48b4-b2ee-eac5a4295bcf-1797047821092%26meid%3D9fe24dab-568c-4f51-bbda-a6ba26b93a6a%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3Da1ac70ff-7fd8-4145-b299-9c612b574233%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3364981%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fpeople%252Flocal-cosplayer-akairi-finds-confidence-through-cosplay-3364981%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -3056,35 +6076,125 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 50: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 51: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 52: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己](https://www.8world.com/people/local-cosplayer-akairi-finds-confidence-through-cosplay-3364981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 骆思卫、刘佳慧专访 听光影背后的新生代音符
+## 骆思卫、刘佳慧专访　听光影背后的新生代音符
 
-*2026-12-12 08:00*
+*2026-12-07 20:50*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。
+vibes
 
-两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。
+- [x] 简体 繁体
 
-他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。
+- [x]
 
-面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
+![Image 18](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 19](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+可以玩游戏啦
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+10:43 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 42: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* People
+
+* 文: 潘雪忆
+
+![Image 46](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+
+* 发布: 07 Dec 2026 21:28 * 更新: 07 Dec 2026 21:29
+
+![Image 48](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
+
+（摄影：潘雪忆）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+10:43 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/48051084-c014-47fb-95fa-fe187ca4bccd)
+
+骆思卫、刘佳慧专访 听光影背后的新生代音符
+
+11 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Sulwyn Lok, Jazreel Low in interview: New-generation notes behind the screen
+
+* Local film scoring is drawing more attention, and Sulwyn Lok and Jazreel Low shared how they entered the industry, with one inspired from childhood and the other through piano studies. Both struggled between their ideals and making a living before gradually shifting their focus to composition, and they went on to co-found iki music co. to support each other as they built their careers. They said screen scoring is not just about writing melodies, but also about staying closely aligned with the director's intent, the rhythm of the visuals and production constraints to build emotional layers for a story. As AI-generated music gains ground, both believe technology can be a useful aid, but originality, intellectual property, and the human understanding of narrative and emotion remain hard to replace.
+
+* 本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。 * 两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。 * 他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。 * 面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
+
+Read More
 
 从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
 
@@ -3092,7 +6202,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
+![Image 52](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
+
+（图：受访者提供）
 
 回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
 
@@ -3100,7 +6212,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
+![Image 53](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
 
 骆思卫（右）和华乐团演奏家（图：受访者IG）
 
@@ -3108,7 +6220,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 “比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
+![Image 55](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
+
+（图：受访者提供）
 
 Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
 
@@ -3116,13 +6230,15 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
+![Image 56](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
+
+（图：受访者IG）
 
 毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
 
 直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
+![Image 58](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
 
 骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
 
@@ -3134,7 +6250,9 @@ Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对
 
 “刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
+![Image 60](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
+
+骆思卫（中）参与录音（图：受访者提供）
 
 Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
 
@@ -3142,7 +6260,7 @@ Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022�
 
 两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
+![Image 61](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
 
 两人相识于奥地利音乐工作坊（图：受访者提供）
 
@@ -3150,11 +6268,13 @@ Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022�
 
 他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
 
+一名影视配乐师的工作，到底是怎样的呢？
+
 Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
 
 明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
+![Image 62](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
 
 骆思卫（右）录制演奏家音乐（图：受访者提供）
 
@@ -3164,7 +6284,7 @@ Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel�
 
 进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
+![Image 63](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
 
 刘佳慧（左）和乐团演奏家（图：受访者IG）
 
@@ -3176,7 +6296,9 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
+![Image 64](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
+
+（图：互联网）
 
 从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
 
@@ -3184,7 +6306,7 @@ Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过�
 
 Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
+![Image 65](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
 
 骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
 
@@ -3194,7 +6316,7 @@ Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025�
 
 从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
+![Image 66](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
 
 刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
 
@@ -3204,7 +6326,7 @@ Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业�
 
 “作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=75)
+![Image 67](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=75)
 
 骆思卫（左）回到母校录音（图：受访者提供）
 
@@ -3216,39 +6338,225 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
 
+相关标签* 骆思卫 * Sulwyn Lok * 刘佳慧 * Jazreel Low
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 71: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 72: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 73: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 74: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 77: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 78: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 91: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+04/12/2026 20:43
+
+5
+
+![Image 92: 靠歌曲版税实现财富自由，黄小琥扬言：可养10个小鲜肉！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20260512_ent_tigerhuang.jpg%3Fitok%3DUpEbLeor&q=75)
+
+靠歌曲版税实现财富自由，黄小琥扬言：可养10个小鲜肉！
+
+* 星闻
+
+29/11/2026 17:10
+
+5
+
+![Image 93: 林德信罕谈父母离异，曝与父亲林子祥之间最大遗憾 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261130_ent_alex-lam.jpg%3Fitok%3DdfOiLkxE&q=75)
+
+林德信罕谈父母离异，曝与父亲林子祥之间最大遗憾
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 94: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/people/sulwyn-lok-jazreel-low-3362991#top)
+
+✓
+
+[More…](https://vibes.8world.com/people/sulwyn-lok-jazreel-low-3362991#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047862863&response_time=128&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3360926%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3355281%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 102](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=891427ba-b2a3-46e1-b11e-e11465d4d0f8&iiqpciddate=1797047862259&tsrnd=585_1797047862260&vrref=&jsver=5.082)
+
+![Image 103](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 68: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 69: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 70: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[骆思卫、刘佳慧专访　听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
 ## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
-*2026-12-12 08:00*
+*2026-12-07 16:08*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-李香凝回忆，李小龙除了是武打巨星，私下也充满爱心、幽默又重视家人。虽然父女相处时间短暂，但李小龙带来的关爱与陪伴感，始终深留她心中。
+vibes
 
-李香凝把“Be Water, My Friend”融入生活，也坦言曾活在传奇父亲的压力下，后来逐渐明白无需复制李小龙，而是找到自己的声音与创作方向。
+- [x] 简体 繁体
 
-为传承李小龙精神，李香凝正推进动画、剧集、电影和青少年小说等项目；对于AI重现李小龙，她表示会谨慎小规模尝试，并希望年轻一代认识他在武术之外的理念与人生故事。
+- [x]
 
----
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![20261207 ent shannonlee 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3DyfaQo44b&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:22 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 35: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* People
+
+* 文: 林家豪
+
+![Image 39](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+* 发布: 07 Dec 2026 17:42 * 更新: 07 Dec 2026 17:59
+
+![Image 41: 20261207 ent shannonlee 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3DyfaQo44b&q=75)
+
+（图：李香凝IG & 摄影：林家豪）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+4:22 分钟
+
+此音频由AI生成
+
+[Video 5](blob:https://vibes.8world.com/4165b336-6c77-463a-90f9-baa787141656)
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+4 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Lost her father at 4, but never forgot his love: Shannon Lee reveals Bruce Lee's lesser-known side
+
+* Shannon Lee recalled that besides being a martial arts superstar, Bruce Lee was also caring, humorous and deeply family-oriented in private. Although their time together was short, the love and sense of companionship he gave her have remained deeply etched in her heart. She has woven “Be Water, My Friend” into her life, and also admitted that she once lived under the pressure of having a legendary father before gradually realising she did not need to replicate Bruce Lee, but instead find her own voice and creative direction. To carry on Bruce Lee’s spirit, she is pushing ahead with projects including animation, television series, films and young adult novels; on using AI to recreate Bruce Lee, she said she would make cautious, small-scale attempts and hopes the younger generation will come to know his ideas and life story beyond martial arts.
+
+* 李香凝回忆，李小龙除了是武打巨星，私下也充满爱心、幽默又重视家人。虽然父女相处时间短暂，但李小龙带来的关爱与陪伴感，始终深留她心中。 * 李香凝把“Be Water, My Friend”融入生活，也坦言曾活在传奇父亲的压力下，后来逐渐明白无需复制李小龙，而是找到自己的声音与创作方向。 * 为传承李小龙精神，李香凝正推进动画、剧集、电影和青少年小说等项目；对于AI重现李小龙，她表示会谨慎小规模尝试，并希望年轻一代认识他在武术之外的理念与人生故事。
+
+Read More
 
 一代武打巨星李小龙的影响力跨越世代，其人生哲学至今仍启发着许多人。李小龙女儿李香凝（Shannon Lee）接受vibes专访，分享童年与父亲相处的珍贵回忆，以及多年来传承父亲精神的心路历程。
 
@@ -3260,7 +6568,103 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 李香凝形容，父亲与人相处时，总能将注意力完全集中在对方身上，而这份被重视的感受，至今仍伴随着她。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_02.jpeg%3Fitok%3D8vVlM5VY&q=75)
+[Video 6](blob:https://vibes.8world.com/9802ef76-5ad0-4ed8-a195-196db6abc125)
+
+Video Player is loading.
+
+Video 7
+
+Video 8
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:28
+
+Loaded: 11.16%
+
+0:00
+
+![Image 45](https://vibes.8world.com/people/shannon-lee-3362721)
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:28
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+![Image 46](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_02.jpeg%3Fitok%3D8vVlM5VY&q=75)
+
+（摄影：林家豪）
 
 李小龙的经典名言“Be Water, My Friend”（像水一样吧，朋友），也是李香凝日常生活中奉行的人生哲学。她曾为此撰写书籍“Be Water, My Friend: The Teachings of Bruce Lee”，并努力培养自己随机应变的能力。
 
@@ -3276,7 +6680,9 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 “我骨子里就是一个富有创意的人，所以我可以开展各种创作项目、写作，也可以深入思考他的哲学，这些都是我喜欢做的事。”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_03.jpeg%3Fitok%3DMLW_drhz&q=75)
+![Image 49](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_03.jpeg%3Fitok%3DMLW_drhz&q=75)
+
+（摄影：林家豪）
 
 为了让更多人认识父亲，李香凝目前正着手多个创作项目，包括动画、剧集和电影，也刚完成两部以父亲理念为基础的青少年奇幻小说。“我一直在创作，也一直在寻找不同的方式，让新的受众认识他。”
 
@@ -3286,7 +6692,9 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 她现阶段只打算进行一些小规模的尝试，待进一步观察这项技术的发展，再考虑扩大运用范围。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_04.jpeg%3Fitok%3DI9EnULNP&q=75)
+![Image 50](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_04.jpeg%3Fitok%3DI9EnULNP&q=75)
+
+（摄影：林家豪）
 
 李香凝希望透过不同形式的创作，激发年轻一代对父亲的好奇心，进一步认识他的生平与理念。
 
@@ -3298,13 +6706,115 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 “我非常感谢你们记得他，继续颂扬他、敬仰他。我也很感激能够来到新加坡，继续传承他的精神，让大家记得他，也希望大家能够不断加深对他的认识。”
 
-![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
+27/11/2026 21:54
 
-![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
+![Image 52: AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
 
-![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
+AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！
 
-![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
+01/12/2026 11:48
+
+![Image 53: 亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
+
+亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！
+
+25/09/2026 18:34
+
+![Image 54: 第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
+
+第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！
+
+* E-News
+
+23/03/2025 15:35
+
+![Image 55: 李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
+
+李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况
+
+相关标签* 李香凝 * Shannon Lee * 李小龙 * Bruce Lee
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 59: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 60: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 61: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 62: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+01/12/2026 01:06
+
+5
+
+![Image 74: 曾不解为何要与孩子单独约会，宋怡霏亲身体验后坦言愧疚 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_constancesong.jpg%3Fitok%3D38HmJkQZ&q=75)
+
+曾不解为何要与孩子单独约会，宋怡霏亲身体验后坦言愧疚
+
+* 星闻
+
+5
+
+* 星闻
+
+03/12/2026 05:38
+
+5
+
+![Image 76: 短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DAu67GbwR&q=75)
+
+短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴
+
+* 星闻
+
+06/12/2026 00:37
+
+5
+
+![Image 77: 黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高” title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_lilian_01.jpg%3Fitok%3Dz3GWDp9I&q=75)
+
+黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高”
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 78: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/people/shannon-lee-3362721#top)
+
+✓
+
+[More…](https://vibes.8world.com/people/shannon-lee-3362721#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047885333&response_time=137&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356461%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3359636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361776%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201) [](https://vibes.8world.com/people/shannon-lee-3362721#__BVID__13___BV_modal_outer_)
+
+![Image 86](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
+![Image 87](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=3bc247e4-324f-49f7-b326-f626b0dcfd05&iiqpciddate=1797047885454&tsrnd=165_1797047885454&vrref=&jsver=5.082)
 
 ---
 
@@ -3312,11 +6822,11 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 56: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 57: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 58: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3324,23 +6834,113 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ---
 ## 升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
 
-*2026-12-12 08:00*
+*2026-12-05 12:05*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-高尔宣升格二宝爸后曾考虑结扎，也与RED芮德认真讨论，但因担心与害怕仍未决定；夫妻目前没有三胎计划，认为两个孩子刚刚好。
+vibes
 
-当爸后，高尔宣处事更以孩子为先，原以为自己会是严父，实际却偏慈父；他也透露女儿很有音乐天分，孩子们还会点播他的《Hold On》和《Circles》。
+- [x] 简体 繁体
 
-家庭幸福也改变高尔宣的创作状态，他想写更温暖的作品，却坦言因过得太幸福而卡关，新歌“Morning”原想写成育儿歌，最后却带点感伤。
+- [x]
 
-高尔宣正筹备新专辑，预计于2027年上半年完成；专辑结束后可能减少创作，把更多时间留给孩子，但仍计划展开巡演，新加坡也会是一站。
+![Image 9](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
----
+![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+可以玩游戏啦
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_01.jpeg%3Fitok%3DvAWFkGsq&q=75)
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:32 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 33: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* People
+
+* 文: 林家豪
+
+![Image 37](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+* 发布: 05 Dec 2026 12:16
+
+![Image 39](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_01.jpeg%3Fitok%3DvAWFkGsq&q=75)
+
+（摄影：林家豪）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+3:32 分钟
+
+此音频由AI生成
+
+[Video 5](blob:https://vibes.8world.com/a5ce83f2-6af4-4768-8d59-59b9e4d0a2da)
+
+升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
+
+4 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+Vasectomy after becoming a father of two? OSN says he’s too happy to write songs
+
+* After becoming a father of two, OSN said he had considered getting a vasectomy and had seriously discussed it with RED, but has yet to decide because of fear and worry. The couple currently have no plans for a third child and feel two is just right. Since becoming a father, OSN has put his children first in how he handles things. He had thought he would be a strict father, but has turned out to be more of a doting one instead. He also revealed that his daughter is very musically gifted, and that the children even ask to hear his songs Hold On and Circles. Family happiness has also changed OSN’s creative state. He wants to write warmer works, but admitted he has hit a block because life has been too happy. His new song Morning was originally meant to be a parenting song, but ended up carrying a touch of melancholy. OSN is now preparing a new album, which is expected to be completed in the first half of 2027. After finishing the album, he may cut back on creating to spend more time with his children, though he still plans to launch a tour, with Singapore set to be one of the stops.
+
+* 高尔宣升格二宝爸后曾考虑结扎，也与RED芮德认真讨论，但因担心与害怕仍未决定；夫妻目前没有三胎计划，认为两个孩子刚刚好。 * 当爸后，高尔宣处事更以孩子为先，原以为自己会是严父，实际却偏慈父；他也透露女儿很有音乐天分，孩子们还会点播他的《Hold On》和《Circles》。 * 家庭幸福也改变高尔宣的创作状态，他想写更温暖的作品，却坦言因过得太幸福而卡关，新歌“Morning”原想写成育儿歌，最后却带点感伤。 * 高尔宣正筹备新专辑，预计于2027年上半年完成；专辑结束后可能减少创作，把更多时间留给孩子，但仍计划展开巡演，新加坡也会是一站。
+
+Read More
 
 台湾饶舌歌手高尔宣日前来新参与由新加坡华族文化中心呈献的“SING浪2026”演唱会。升格二宝爸的他，早前曾公开喊话要结扎，他接受vibes专访时正面回应！
 
@@ -3360,7 +6960,103 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 孩子们除了爱听“Baby Shark”，也会主动点播爸爸的“Hold On”和“Circles”，让他相当欣慰。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_02.jpg%3Fitok%3Df74hQD__&q=75)
+[Video 6](blob:https://vibes.8world.com/fe6fb567-9e42-46b7-8c51-1fabc9671004)
+
+Video Player is loading.
+
+Video 7
+
+Video 8
+
+Play Video
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 1:29
+
+Loaded: 11.03%
+
+0:00
+
+![Image 44](https://vibes.8world.com/people/osn-3360946)
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-1:29
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* en (Main), selected
+
+Fullscreen Cast to Chromecast
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Transparency Background Color Transparency Window Color Transparency
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+This video is not available in your region.
+
+Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
+
+Play
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+Stream Type LIVE
+
+Seek to live, currently playing live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Picture-in-Picture Fullscreen
+
+![Image 45](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_02.jpg%3Fitok%3Df74hQD__&q=75)
+
+（图：高尔宣FB）
 
 父亲身份也改变了高尔宣的创作心态。他坦言，如今回听自己早期较嘻哈的作品，甚至会有些害羞，希望孩子以后不要听到。
 
@@ -3370,7 +7066,9 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 看着女儿从不会叫爸爸，到如今能唱能跳，让他感叹时间过得太快。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_03.jpg%3Fitok%3DI0Z30om4&q=75)
+![Image 47](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_osn_03.jpg%3Fitok%3DI0Z30om4&q=75)
+
+（图：高尔宣FB）
 
 高尔宣透露，自己目前正积极创作，并为筹备中的新专辑投入了许多心力，希望能留下值得纪念的作品，预计于2027年上半年完成录制及相关安排。
 
@@ -3384,13 +7082,131 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 尽管有意放慢脚步，他承诺新专辑完成后仍会举办巡演，新加坡也一定是其中一站。“我很喜欢新加坡！”
 
-![20261101 ent singlang](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75)
+* Music
 
-![高尔宣喜迎二宝！因工作缺席陪产，感谢好友“实况转播”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F21%2F20260121_ent_osn.jpg%3Fitok%3Ddf9EoVI5&q=75)
+01/11/2026 18:49
 
-![高尔宣和老婆为二宝举行性别揭晓派对！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F26%2F20250826_ent_osn-kao_01.jpg%3Fitok%3DjZShbnnN&q=75)
+![Image 49: 20261101 ent singlang](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75)
 
-![女儿刚在去年出生，高尔宣“做人”进度飞快，报喜将升格二宝爸！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F06%2F20250806_ent_osn.jpg%3Fitok%3DBKg0cbky&q=75)
+海内外歌手齐聚“SING浪”四面台开唱 被粉丝喊话“脱衣”，高尔宣机智回应！
+
+* E-News
+
+21/01/2026 09:57
+
+![Image 50: 高尔宣喜迎二宝！因工作缺席陪产，感谢好友“实况转播”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F21%2F20260121_ent_osn.jpg%3Fitok%3Ddf9EoVI5&q=75)
+
+高尔宣喜迎二宝！因工作缺席陪产，感谢好友“实况转播”
+
+* E-News
+
+26/08/2025 10:25
+
+![Image 51: 高尔宣和老婆为二宝举行性别揭晓派对！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F26%2F20250826_ent_osn-kao_01.jpg%3Fitok%3DjZShbnnN&q=75)
+
+高尔宣和老婆为二宝举行性别揭晓派对！
+
+* E-News
+
+06/08/2025 17:44
+
+![Image 52: 女儿刚在去年出生，高尔宣“做人”进度飞快，报喜将升格二宝爸！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F06%2F20250806_ent_osn.jpg%3Fitok%3DBKg0cbky&q=75)
+
+女儿刚在去年出生，高尔宣“做人”进度飞快，报喜将升格二宝爸！
+
+相关标签* 高尔宣 * OSN
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 56: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 57: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 58: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 59: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
+
+![Image 62: 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU2ZTJkMGU5NzcwYjM2Y2RjNGEwYTA1ZTkyNGJlZTljNDg0NDUxNGE0YmYxNmNiMWE0NDhmMzlmMTA2NzkxOTEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 63: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 75: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 食尚
+
+02/12/2026 20:05
+
+5
+
+![Image 76: 咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_funle_curry_rice_01.jpg%3Fitok%3DIcL4dL5B&q=75)
+
+咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？
+
+* 星闻
+
+5
+
+* 星闻
+
+02/12/2026 05:10
+
+5
+
+![Image 78: 澳大利亚庄园圆梦，新加坡网红Becca Ten豪砸36万办婚礼 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_beccaten_singapore_wedding.jpg%3Fitok%3D-MQVjm8y&q=75)
+
+澳大利亚庄园圆梦，新加坡网红Becca Ten豪砸36万办婚礼
+
+* 星闻
+
+02/12/2026 23:14
+
+5
+
+![Image 79: 蔡康永“神秘”男伴发声，还原住家密会原因！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_kevin_tsai_01.jpeg%3Fitok%3DJ1Ji3dlr&q=75)
+
+蔡康永“神秘”男伴发声，还原住家密会原因！
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/people/osn-3360946#top)
+
+✓
+
+[More…](https://vibes.8world.com/people/osn-3360946#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047862535&response_time=128&recs=8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3358056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357696%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3359081%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 87](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=800e49be-614d-4ce3-8084-1ea5f263c71b&iiqpciddate=1797047862403&tsrnd=98_1797047862403&vrref=&jsver=5.082)
+
+![Image 88](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
 
 ---
 
@@ -3398,11 +7214,11 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 53: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 54: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 55: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！](https://www.8world.com/people/osn-3360946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3410,21 +7226,113 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ---
 ## STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！
 
-*2026-12-12 08:00*
+*2026-12-11 16:15*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球品牌代言人杨幂及品牌代言人邝玲玲诠释自信、多元的女性时尚形象。
+vibes
 
-创立于1998年的STACCATO主打摩登都会风，新店延续简约现代设计，提供适合通勤、约会和派对等不同场合的鞋履选择。
+- [x] 简体 繁体
 
-随开幕亮相的STACCATO x VERA WANG联名系列，以黑白色调、尖头轮廓、缎面蝴蝶结、水钻与皮革细节结合浪漫与都会感。
+- [x]
 
----
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+![Image 13](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-yang-mi-kwong-lingling.jpg%3Fitok%3DAW_mTHkA&q=75)
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:52 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 36: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Beauty & Fashion
+
+* 文: 陈诗雨
+
+![Image 40](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+* 发布: 11 Dec 2026 16:24 * 更新: 18小时前
+
+![Image 42](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-yang-mi-kwong-lingling.jpg%3Fitok%3DAW_mTHkA&q=75)
+
+（图：STACCATO官方微博）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:52 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/37db976f-2806-41f4-823f-ba4b3cf661d1)
+
+STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！
+
+3 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+STACCATO opens first Singapore standalone store — get stylish from head to toe like Yang Mi and Lingling Kwong
+
+* STACCATO has officially opened its first standalone store in Singapore at Bugis Junction, with global brand ambassador Yang Mi and brand ambassador Lingling Kwong fronting its confident, diverse image of women’s fashion. * Founded in 1998, STACCATO is known for its modern urban style, and the new store continues that clean, contemporary design while offering footwear for different occasions such as commuting, dates and parties. * Debuting alongside the opening is the STACCATO x VERA WANG collaboration, which blends romance and city chic through a black-and-white palette, pointed silhouettes, satin bows, rhinestones and leather details.
+
+* STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球品牌代言人杨幂及品牌代言人邝玲玲诠释自信、多元的女性时尚形象。 * 创立于1998年的STACCATO主打摩登都会风，新店延续简约现代设计，提供适合通勤、约会和派对等不同场合的鞋履选择。 * 随开幕亮相的STACCATO x VERA WANG联名系列，以黑白色调、尖头轮廓、缎面蝴蝶结、水钻与皮革细节结合浪漫与都会感。
+
+Read More
 
 时尚女郎的魅力，就是要从头延伸至脚尖！由中国女星 杨幂 担任全球品牌代言人、泰港女星 邝玲玲 担任品牌代言人的时尚鞋履品牌STACCATO，正式在Bugis Junction开设新加坡首家独立专卖店，让本地时尚迷多了一个搜罗时髦鞋履的好去处。
 
@@ -3432,13 +7340,21 @@ STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球�
 
 无论是时尚表现力十足的 杨幂 ，还是兼具甜美与率性魅力的邝玲玲，两位风格鲜明的女星，都诠释了品牌所推崇的自信女性形象。时尚不必只有一种标准，鞋履亦然。
 
-![（图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction.jpg%3Fitok%3DNht95N5W&q=75)
+![Image 46: （图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction.jpg%3Fitok%3DNht95N5W&q=75)
 
-![（图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction2.jpg%3Fitok%3DQlhOTKpW&q=75)
+（图：STACCATO）
 
-![（图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction3.jpg%3Fitok%3D6i4sorFe&q=75)
+![Image 47: （图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction2.jpg%3Fitok%3DQlhOTKpW&q=75)
 
-![（图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction4.jpg%3Fitok%3DpAeSq3UR&q=75)
+（图：STACCATO）
+
+![Image 48: （图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction3.jpg%3Fitok%3D6i4sorFe&q=75)
+
+（图：STACCATO）
+
+![Image 49: （图：STACCATO）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls-staccato-bugis-junction4.jpg%3Fitok%3DpAeSq3UR&q=75)
+
+（图：STACCATO）
 
 坐落于Bugis Junction的全新专卖店，延续品牌摩登简约的美学风格，以利落的建筑线条、低调的中性色调及富有现代感的金属元素，打造充满都会气息的购物空间。
 
@@ -3446,13 +7362,17 @@ STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球�
 
 谁说Vera Wang的浪漫，一定要等到披上婚纱的那一天才能拥有？
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage2.jpg%3Fitok%3DoHaCfGvQ&q=75)
+![Image 50](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage2.jpg%3Fitok%3DoHaCfGvQ&q=75)
+
+（图：STACCATO）
 
 此次随新店开幕登场的STACCATO x VERA WANG联名系列，将品牌的摩登都会风与Vera Wang标志性的浪漫美学巧妙融合，让鞋履成为展现女性魅力的时尚主角。
 
 系列以经典黑白为主色调，结合修长的尖头轮廓、吸睛的大尺寸缎面蝴蝶结、闪耀水钻及精致皮革细节，甜而不腻，优雅之中又带点俏皮个性。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage.jpg%3Fitok%3DJjeGlbCt&q=75)
+![Image 52](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_staccato-vera-wang-collage.jpg%3Fitok%3DJjeGlbCt&q=75)
+
+（图：STACCATO）
 
 白色尖头细跟鞋缀上立体大蝴蝶结，仿佛将婚纱的梦幻与浪漫浓缩于脚尖；点缀水钻的款式则自带闪光灯效果，每一步都散发迷人光芒。另有黑白双色的低跟蝴蝶结鞋款，为偏爱低调精致风格的女性提供更多穿搭选择。
 
@@ -3462,17 +7382,101 @@ STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球�
 
 STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Singapore 18802
 
+相关标签* STACCATO * 杨幂 * 邝玲玲 * 鞋履
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 57: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 58: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 59: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 60: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+11/12/2026 01:02
+
+5
+
+![Image 72: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75)
+
+伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
+
+* 星闻
+
+04/12/2026 19:25
+
+5
+
+![Image 73: 消失歌坛28年终于露面，68岁陈淑桦已是满头银发！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_sarahchen.jpg%3Fitok%3DsTOG_Jqx&q=75)
+
+消失歌坛28年终于露面，68岁陈淑桦已是满头银发！
+
+* 星闻
+
+06/12/2026 03:34
+
+5
+
+![Image 74: 红足半世纪，明星御用发型师David Gan宣布关闭发廊 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DAlsX-1MA&q=75)
+
+红足半世纪，明星御用发型师David Gan宣布关闭发廊
+
+* 星闻
+
+5
+
+* 星闻
+
+08/12/2026 20:37
+
+5
+
+![Image 76: 曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DXegVn6RJ&q=75)
+
+曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146#top)
+
+✓
+
+[More…](https://vibes.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047860579&response_time=97&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3360891%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361911%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364061%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146#__BVID__13___BV_modal_outer_)
+
+![Image 84](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=2f4e56aa-7951-4266-98af-8ec869140b25&iiqpciddate=1797047860520&tsrnd=73_1797047860520&vrref=&jsver=5.082)
+
+![Image 85](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 54: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 55: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 56: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！](https://www.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3480,9 +7484,107 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 ---
 ## HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣
 
-*2026-12-12 08:00*
+*2026-12-04 11:02*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_hooga-1.jpg%3Fitok%3DGrZ1PuYA&q=75)
+Edition:
+
+vibes
+
+- [x] 简体 繁体
+
+- [x]
+
+![Image 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
+
+![Image 3](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:34 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 26: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Beauty & Fashion
+
+* 发布: 04 Dec 2026 11:05 * 更新: 04 Dec 2026 11:12
+
+![Image 31](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_hooga-1.jpg%3Fitok%3DGrZ1PuYA&q=75)
+
+（图：商家提供）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:34 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/64178906-12c0-4799-b533-9072bc50bb30)
+
+HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣
+
+3 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief
+
+HOOGA launches first Fine Fragrance range, with 20 scents to try at Plaza Singapura pop-up
+
+* Local lifestyle brand HOOGA has launched its first Fine Fragrance range, extending its “Rhythm” concept into perfume. * The 20 scents are split into four “Rhythm Worlds”, each tied to different styles and personalities. * From now until Dec 13, HOOGA is holding a pop-up experience at the Plaza Singapura Level 1 atrium, where visitors can sample fragrances at four themed stations, take photos, and collect stamps through interactive activities, while comparing the full fragrance line-up at the Product Discovery station. * Those who collect all the stamps on site can redeem a free 2ml perfume sample and a photo. * Members who register can enjoy an additional discount on perfume purchases, while selected sizes come with engraving services, perfume charms and other limited-edition gifts.
+
+Read More
 
 HOOGA不只做家居香氛，现在正式跨足香水！本地生活品牌HOOGA推出首个Fine Fragrance系列，并从即日至12月13日在Plaza Singapura一楼中庭打造快闪体验，20款香水分成4个“Rhythm Worlds”，现场试香、集章、拍照还能顺手带走小礼物。
 
@@ -3496,17 +7598,111 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 
 快闪开放至12月13日，每天10am至10pm。想找一款日常也能用的香水，或单纯想去打卡试香，这两周可以安排走一趟。
 
+相关标签* HOOGA * Plaza Singapura
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 38: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 39: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 40: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 41: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![Image 43: 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijk2NWUzMmRlMTVkYThmMjA0YWY1NTc1Y2ZjNWJlNmQ3NWFiZjIyZTI4Mjk2MWJjZTcwNGEzNDZiOTVkNzg2ZTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+两家室内游乐场被指拖欠员工薪金 人力部展开调查
+
+![Image 45: 两家室内游乐场被指拖欠员工薪金 人力部展开调查](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImZhNGU4N2I0YWI1MjA5MzVlOTc2MDg3MjdiYjY1YTc0ZGFhZDMzOTFjMDdjODZiZTAxZDJmYjA4MTFiMTFlMDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 食尚
+
+08/12/2026 04:54
+
+5
+
+![Image 57: 80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_tan-ser-seng-11.jpeg%3Fitok%3D8fB8SFU0&q=75)
+
+80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道
+
+* 星闻
+
+08/12/2026 03:57
+
+5
+
+![Image 58: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75)
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+* 星闻
+
+5
+
+* 趴趴走
+
+30/11/2026 08:41
+
+5
+
+![Image 60: 民丹岛Level Up！9大潮点从Beach Club玩到五星级度假村 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_bintan-main.jpg%3Fitok%3Dx2K2FtoE&q=75)
+
+民丹岛Level Up！9大潮点从Beach Club玩到五星级度假村
+
+* 趴趴走
+
+04/12/2026 18:28
+
+5
+
+![Image 61: BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DTUjD1X8l&q=75)
+
+BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096#top)
+
+✓
+
+[More…](https://vibes.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047885600&response_time=150&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363681%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356106%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3360856%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
+
+![Image 69](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=7576200f-cbda-410b-abc2-f0dd273efdf5&iiqpciddate=1797047885347&tsrnd=296_1797047885347&vrref=&jsver=5.082)
+
+![Image 70](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 35: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 36: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 37: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[HOOGA首个香水系列登场！Plaza Singapura快闪体验20款香气，注册再享额外折扣](https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3514,23 +7710,117 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 ---
 ## Meta Muse横空出世！6大AI神仙打架，谁最懂你？
 
-*2026-12-12 08:00*
+*2026-12-03 11:26*
 
-本摘要由AI辅助生成，仅供参考
+Edition:
 
-文章盘点6款热门AI，从生活代办、办公写作到修图、编程与追热点，比较各自强项、适用对象及使用限制。
+vibes
 
-Meta Muse偏向比价、订票和处理杂务；ChatGPT主打通用陪聊与办公；Google Gemini则结合Google生态，兼顾修图和文档处理。
+- [x] 简体 繁体
 
-Claude擅长长文分析与Coding，DeepSeek强在中文、逻辑推理且聊天免费，Grok则主攻X实时话题；多数工具提供免费版与付费升级方案。
+- [x]
 
----
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-main.png%3Fitok%3DMDzJhOcY&q=75)
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75)
+
+可以玩游戏啦
+
+可以玩游戏啦
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+7:07 分钟
+
+此音频由AI生成
+
+词典
+
+![Image 35: 词典](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75)
+
+字号
+
+收藏 分享
+
+* E-News
+
+* E-News
+
+* Tech
+
+* 文: 陈宝珠
+
+* 发布: 04 Dec 2026 08:00
+
+![Image 40](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-main.png%3Fitok%3DMDzJhOcY&q=75)
+
+（图：Meta、互联网）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+7:07 分钟
+
+此音频由AI生成
+
+[Video 2](blob:https://vibes.8world.com/208dd7ca-ef8f-44e4-94d7-e1fe97117aab)
+
+Meta Muse横空出世！6大AI神仙打架，谁最懂你？
+
+7 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+知道了
+
+知道了
+
+字号
+
+收藏 收藏
+
+分享
+
+In Brief 摘要
+
+In a battle of 6 AI heavyweights, which one gets you best?
+
+* The article rounds up six popular AI tools, comparing their strengths, target users and usage limits across tasks ranging from everyday errands and office writing to photo editing, coding and tracking trending topics. * Meta Muse is geared more towards price comparisons, booking tickets and handling miscellaneous tasks; ChatGPT focuses on general-purpose chat and office work; and Google Gemini is integrated with the Google ecosystem, balancing photo editing and document processing. * Claude excels at long-form analysis and coding, DeepSeek stands out in Chinese, logical reasoning and free chat, while Grok focuses on real-time topics on X; most of these tools offer both free versions and paid upgrade plans.
+
+* 文章盘点6款热门AI，从生活代办、办公写作到修图、编程与追热点，比较各自强项、适用对象及使用限制。 * Meta Muse偏向比价、订票和处理杂务；ChatGPT主打通用陪聊与办公；Google Gemini则结合Google生态，兼顾修图和文档处理。 * Claude擅长长文分析与Coding，DeepSeek强在中文、逻辑推理且聊天免费，Grok则主攻X实时话题；多数工具提供免费版与付费升级方案。
+
+Read More
 
 AI选手村又来新人踢馆！Meta Muse最近正式登陆，加入ChatGPT、Gemini等热门AI的战局。有的是工作狂，有的是吃瓜达人，还有人连购物、订机票都想帮你包办。6大AI各有什么绝活？哪位最适合当你的神队友？
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-meta-muse.jpg%3Fitok%3DPS5gBQve&q=75)
+![Image 43](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-meta-muse.jpg%3Fitok%3DPS5gBQve&q=75)
+
+（图：Meta）
 
 最近社媒被各种萌玩偶刷屏，Meta Muse也来凑热闹，派出毛茸茸的吉祥物Jolly抢镜！这款由Facebook、Instagram母公司Meta推出的AI，主打AI agent（智能代理）功能，不只陪你聊天，还能帮你动手办事。想在Shopee、Lazada比价，找便宜机票和酒店？连接相关平台后，就能请它帮忙张罗，连电邮和日历里的待办事项也能接手。
 
@@ -3540,7 +7830,9 @@ AI选手村又来新人踢馆！Meta Muse最近正式登陆，加入ChatGPT、Ge
 
 $$$指数：基本功能免费，每周设使用限额；付费方案每月S$22至S$139，提供更高额度。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DsfVn6v4s&q=75)
+![Image 45](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DsfVn6v4s&q=75)
+
+（图：Pexels）
 
 AI界的老熟人ChatGPT，堪称新手入门首选。上班帮你写文案、整理资料、分析数据，连图片都能生成，根本是万能打工搭子。下班后也不放过它，继续陪你聊八卦、吐槽老板。开启记忆功能后，还会慢慢摸清你的喜好，越聊越有默契。聊着聊着，助理变闺蜜，失恋找它哭诉，失业也找它讨安慰。
 
@@ -3550,7 +7842,9 @@ AI界的老熟人ChatGPT，堪称新手入门首选。上班帮你写文案、�
 
 $$$指数：免费版可聊天、上传文件及生成图片，但有使用限额；Plus每月US$20（约S$26）。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-gemini.jpg%3Fitok%3DdM5emE1u&q=75)
+![Image 47](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-gemini.jpg%3Fitok%3DdM5emE1u&q=75)
+
+（图：Google Blog）
 
 最近靠Nano Banana在修图圈疯狂刷存在感的Gemini，玩图功力确实有一套。自拍变迷你公仔，换造型或背景动动嘴就能搞定。除了玩转图片，它还是Google生态圈的自己人，Gmail、Google Drive都能搭把手，YouTube长视频也能帮你抓重点。最近更升级办公技能，连文件、PDF、简报和试算表都能建立及修改。上班能干活，下班玩创意，资优生果然不是叫假的。
 
@@ -3560,7 +7854,9 @@ $$$指数：免费版可聊天、上传文件及生成图片，但有使用限�
 
 $$$指数：免费版可聊天、生图修图，但有使用限额；Google AI Plus每月S$6.98（400GB），Pro每月S$28.99（5TB）。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-claude.jpg%3Fitok%3DiadLvMSj&q=75)
+![Image 49](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-claude.jpg%3Fitok%3DiadLvMSj&q=75)
+
+（图：互联网）
 
 Claude的出身还挺有戏！背后的Anthropic由前OpenAI员工创立，如今跟老东家打起擂台，科技圈也上演狗血对决。别看名字斯斯文文，它可是文理双修的学霸。撰写、润饰文案很有一套，碰上几十页的研究报告，也能帮你梳理重点。至于写程序和修Bug更是拿手好戏，旗下专攻编程的Claude Code更是一大王牌。从文字工作到Coding，学霸果然有两把刷子。
 
@@ -3570,7 +7866,9 @@ Claude的出身还挺有戏！背后的Anthropic由前OpenAI员工创立，如�
 
 $$$指数：免费版设每5小时及每周使用限额；Pro每月US$20（约S$26），提供更高额度。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-deepseek.jpg%3Fitok%3DuFDh36lk&q=75)
+![Image 51](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-deepseek.jpg%3Fitok%3DuFDh36lk&q=75)
+
+（图：Pexels）
 
 去年杀出的中国黑马！DeepSeek凭着低成本AI模型震撼美国科技圈，连科技股也跟着大跌。这位理科学霸擅长数学、逻辑推理和Coding，中文处理也很能打。最让薅羊毛党心动的是，聊天不用钱，不必每个月掏钱养AI。脑力够强，还不伸手讨月费，难怪当初能抢尽风头。
 
@@ -3580,7 +7878,9 @@ $$$指数：免费版设每5小时及每周使用限额；Pro每月US$20（约S$
 
 $$$指数：网页版及App聊天免费，目前没有一般用户月费方案；开发者使用API另计。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-grok.jpg%3Fitok%3D5KArxCuG&q=75)
+![Image 52](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-grok.jpg%3Fitok%3D5KArxCuG&q=75)
+
+（图：互联网）
 
 Elon Musk旗下的Grok，简直是X上的头号包打听。什么话题突然炸锅？它随时帮你挖出最新贴文，回答还自带毒舌属性。不过别以为它只会吃瓜，写Code、分析资料、生图做视频也有两把刷子。至于老板Elon Musk，自然就是它最熟悉的吃瓜对象之一。
 
@@ -3590,17 +7890,111 @@ Elon Musk旗下的Grok，简直是X上的头号包打听。什么话题突然炸
 
 $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGrok每月US$30（约S$39）。
 
+相关标签* Claude * Gemini * Grok * ChatGPT * deepseek
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+47s
+
+![Image 56: 20261211_ls_GOD_vod](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75)
+
+1m 17s
+
+![Image 57: 20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75)
+
+44s
+
+![Image 58: 20261211_LS_localcitybuzz_google_search_2026](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75)
+
+27s
+
+![Image 59: 20261211_ent_jichangwook_aaa_voicecrack](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75)
+
+更多内容
+
+曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控
+
+![Image 62: 曾因贿赂警员坐牢 中国籍男子又涉贿赂关卡人员被控](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImIwZjZlMGU4NTYyNWY3NjU0ZjQwNjhiNjJhMDkzNTZkZGMzOWJkZjhkYjk3NDVkNDczNWIxMTQ2ODM1YzM3NzgiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+美联储加息 本地股市微涨银行股变化不大
+
+![Image 63: 美联储加息 本地股市微涨银行股变化不大](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImU5OTQ4MjgwMTYzMDc2Yjg1MWY5M2U1ZDY0Y2NlNzM0ZTNjMDViNTlmZWYyN2I0MTcxM2YwNzEzMmI3ZDA5MDciLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75)
+
+* Food
+
+* 星闻
+
+5
+
+* 星闻
+
+30/11/2026 23:12
+
+5
+
+![Image 75: 张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cecilia-cheung_01.jpg%3Fitok%3DEzg6J_-U&q=75)
+
+张柏芝坐儿子Lucas车嫌太热！母子路边突变修车工，逗趣互动曝光
+
+* 星闻
+
+5
+
+* 奇闻
+
+05/12/2026 05:25
+
+5
+
+![Image 77: 连AI都不想上班了？机器人便利店员工竟然跑路！ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_01.jpg%3Fitok%3D6rVDFjog&q=75)
+
+连AI都不想上班了？机器人便利店员工竟然跑路！
+
+* 食尚
+
+02/12/2026 20:05
+
+5
+
+![Image 78: 咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？ title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_funle_curry_rice_01.jpg%3Fitok%3DIcL4dL5B&q=75)
+
+咖喱饭未开档已排长龙！28岁年轻人创业时户口仅剩$300，几经波折如何逆袭？
+
+* 星闻
+
+02/12/2026 05:10
+
+5
+
+![Image 79: 澳大利亚庄园圆梦，新加坡网红Becca Ten豪砸36万办婚礼 title=](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_beccaten_singapore_wedding.jpg%3Fitok%3D-MQVjm8y&q=75)
+
+澳大利亚庄园圆梦，新加坡网红Becca Ten豪砸36万办婚礼
+
+上一篇 Previous 下一篇 Next [](https://vibes.8world.com/tech/battle-of-the-ai-tools-3358146#top)
+
+✓
+
+[More…](https://vibes.8world.com/tech/battle-of-the-ai-tools-3358146#addtoany "Show all")
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797047890585&response_time=127&recs=8world-3357486%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3356451%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361256%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3358056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3357696%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)[](https://vibes.8world.com/tech/battle-of-the-ai-tools-3358146#__BVID__13___BV_modal_outer_)
+
+![Image 87](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=5cac15f9-b31a-4867-8b58-94c451fec939&iiqpciddate=1797047890524&tsrnd=407_1797047890524&vrref=&jsver=5.082)
+
+![Image 88](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D5527180d-6cd6-499a-8cba-d23dfceb651a-1797047817757%26meid%3D%26widget_id%3DsZbp2d-9qr%26is_webview%3Dfalse%26request_id%3D5f7d67fa-8605-44dd-96d9-8a0ff2f84f8c%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3DFxNnIGgnZUa%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253A14d%252Cothers%253A%253Achamp_clone%252Cengine%253A%253AChallenger%26content_id%3D3367631%26url%3Dhttps%253A%252F%252Fvibes.8world.com%252Fmusic%252Fmicappella-sing-on-2026-its-a-wrap-3367631%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75)
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+![Image 53: 订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+![Image 54: 下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
 
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+![Image 55: 加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Meta Muse横空出世！6大AI神仙打架，谁最懂你？](https://www.8world.com/tech/battle-of-the-ai-tools-3358146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -3724,12 +8118,6 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 
 ---
 
-《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
-
-Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
-
-向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
-
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！
@@ -3743,12 +8131,6 @@ Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
 不过，实验是在开发者自创的开源系统中进行，结果尚未经过独立验证，也不代表AI已经产生自我意识。这番神操作却让网友燃起了另类希望，纷纷笑称：“你已经是成熟的AI了，该赚钱养妈妈了！”还有人敲碗求问：“既然AI能养活自己，什么时候才能养主人？”
 
 artificial intelligence
-
-IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
-
-佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
-
-意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
 
 ---
 

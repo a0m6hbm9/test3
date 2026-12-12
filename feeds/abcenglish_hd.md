@@ -1,3 +1,23 @@
+## What Australia can learn from data protection laws overseas
+
+*2026-12-12 03:51｜Scout Wallen*
+
+From "the right to be forgotten" to strong penalties for companies whose data is breached, there are lessons in how other countries protect their citizens' online data.
+
+> 原文出處：[What Australia can learn from data protection laws overseas](https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## One Nation lands second seat in Victorian Parliament with win in Eureka
+
+*2026-12-12 03:39*
+
+The full distribution of preferences reveals business owner and mortgage broker Paul Ballinger has won Eureka with 57.2 per cent of the vote after preferences.
+
+> 原文出處：[One Nation lands second seat in Victorian Parliament with win in Eureka](https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## NSW MP told to find a way forward for respite centre without business case
 
 *2026-12-12 02:57｜Niki Burnside and James Vyver*
@@ -38,13 +58,13 @@ Cardiologists at the centre of a years-long campaign at Canberra Hospital have s
 
 
 ---
-## Live: More dropped catches plague weary Aussies as Black Caps build lead
+## Live: Cummins breaks wicket drought as Black Caps push ahead
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
 Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.
 
-> 原文出處：[Live: More dropped catches plague weary Aussies as Black Caps build lead](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Cummins breaks wicket drought as Black Caps push ahead](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -108,13 +128,13 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 
 
 ---
-## Live: Anthony Joshua defeats Tyson Fury by majority decision
+## Joshua credited for victorious strategy in 'boring' win over Fury
 
 *2026-12-11 22:56｜Jon Healy*
 
-Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff. Follow live.
+Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff, where fans were left ruing a dour contest.
 
-> 原文出處：[Live: Anthony Joshua defeats Tyson Fury by majority decision](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Joshua credited for victorious strategy in 'boring' win over Fury](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A year after Trisha Graf went missing, police are still searching for answers as
 Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.
 
 > 原文出處：[Queensland braces for heatwaves, 'whack of humidity' for school holidays](https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Concern as brewery development proposal bypasses local voices
-
-*2026-12-11 20:27｜Erin Somerville*
-
-A popular Beechworth tourism site plans to expand, but some locals are frustrated that the development has bypassed local planning.
-
-> 原文出處：[Concern as brewery development proposal bypasses local voices](https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Matildas to face champions Spain in tough World Cup opener
-
-*2026-12-11 20:15*
-
-Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.
-
-> 原文出處：[Matildas to face champions Spain in tough World Cup opener](https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214)｜授權：版權屬澳洲廣播公司（ABC）及公眾

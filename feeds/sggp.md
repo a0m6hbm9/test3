@@ -136,6 +136,34 @@
 
 
 ---
+## 日本一小型飞机坠毁 机上3人下落不明
+
+*2026-12-12 10:51*
+
+据新华社12月12日援引日本共同社报道，日本一架载有3人的小型飞机12月11日在爱媛县附近海域坠毁，机上3人下落不明。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[日本一小型飞机坠毁 机上3人下落不明](https://cn.sggp.org.vn/%E6%97%A5%E6%9C%AC%E4%B8%80%E5%B0%8F%E5%9E%8B%E9%A3%9E%E6%9C%BA%E5%9D%A0%E6%AF%81-%E6%9C%BA%E4%B8%8A3%E4%BA%BA%E4%B8%8B%E8%90%BD%E4%B8%8D%E6%98%8E-post147601.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 让传统艺术在校园中焕发魅力
+
+*2026-12-12 10:37*
+
+据越通社报道，为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
+
+![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+> 原文出處：[让传统艺术在校园中焕发魅力](https://cn.sggp.org.vn/%E8%AE%A9%E4%BC%A0%E7%BB%9F%E8%89%BA%E6%9C%AF%E5%9C%A8%E6%A0%A1%E5%9B%AD%E4%B8%AD%E7%84%95%E5%8F%91%E9%AD%85%E5%8A%9B-post147600.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 英国政府调查大批政要及知名人士护照数据泄露事件
 
 *2026-12-12 09:41*
@@ -220,31 +248,17 @@
 
 
 ---
-## 中部西原地区锚定2027年增长目标 聚力攻坚促提升
+## 警方救出被困电梯的14岁女孩
 
-*2026-12-12 03:35*
+*2026-12-11 17:17*
 
-据越通社报道，在中部西原地区八个省市中，2026年庆和省地区生产总值（GRDP）增长约11.30%、岘港市增长11.29%、顺化市增长10.02%。其次是广治省增长9.52%、林同省增长9.39%、嘉莱省增长9.30%、广义省增长9.18%、德乐省增长8.61%。其中，庆和省、岘港市、顺化市、嘉莱省和广义省预计实现或超额完成全年目标任务。8个省市之间最高增幅与最低增幅相差2.69个百分点。
+12月10日晚，胡志明市公安厅消防与救援警察力量成功救出一名被困在滨桔坊一户居民家电梯内的14岁女孩。
 
-![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
 
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
-> 原文出處：[中部西原地区锚定2027年增长目标 聚力攻坚促提升](https://cn.sggp.org.vn/%E4%B8%AD%E9%83%A8%E8%A5%BF%E5%8E%9F%E5%9C%B0%E5%8C%BA%E9%94%9A%E5%AE%9A2027%E5%B9%B4%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87-%E8%81%9A%E5%8A%9B%E6%94%BB%E5%9D%9A%E4%BF%83%E6%8F%90%E5%8D%87-post147565.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁
-
-*2026-12-12 01:34*
-
-据越通社报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
-
-![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
-
-贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
-
-> 原文出處：[文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁](https://cn.sggp.org.vn/%E6%96%87%E5%8C%96%E7%85%A7%E4%BA%AE%E5%9B%BD%E6%B0%91%E5%89%8D%E8%A1%8C%E4%B9%8B%E8%B7%AF%E8%B6%8A%E5%8D%97%E8%8C%B6unesco%E5%9B%BD%E9%99%85%E8%8C%B6%E6%97%A5%E4%B8%8A%E7%9A%84%E6%96%87%E5%8C%96%E6%A1%A5%E6%A2%81-post147566.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[警方救出被困电梯的14岁女孩](https://cn.sggp.org.vn/%E8%AD%A6%E6%96%B9%E6%95%91%E5%87%BA%E8%A2%AB%E5%9B%B0%E7%94%B5%E6%A2%AF%E7%9A%8414%E5%B2%81%E5%A5%B3%E5%AD%A9-post147574.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -346,6 +360,34 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 
 
 ---
+## 中部西原地区锚定2027年增长目标 聚力攻坚促提升
+
+*2026-12-12 03:35*
+
+据越通社报道，在中部西原地区八个省市中，2026年庆和省地区生产总值（GRDP）增长约11.30%、岘港市增长11.29%、顺化市增长10.02%。其次是广治省增长9.52%、林同省增长9.39%、嘉莱省增长9.30%、广义省增长9.18%、德乐省增长8.61%。其中，庆和省、岘港市、顺化市、嘉莱省和广义省预计实现或超额完成全年目标任务。8个省市之间最高增幅与最低增幅相差2.69个百分点。
+
+![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[中部西原地区锚定2027年增长目标 聚力攻坚促提升](https://cn.sggp.org.vn/%E4%B8%AD%E9%83%A8%E8%A5%BF%E5%8E%9F%E5%9C%B0%E5%8C%BA%E9%94%9A%E5%AE%9A2027%E5%B9%B4%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87-%E8%81%9A%E5%8A%9B%E6%94%BB%E5%9D%9A%E4%BF%83%E6%8F%90%E5%8D%87-post147565.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁
+
+*2026-12-12 01:34*
+
+据越通社报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
+
+![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+> 原文出處：[文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁](https://cn.sggp.org.vn/%E6%96%87%E5%8C%96%E7%85%A7%E4%BA%AE%E5%9B%BD%E6%B0%91%E5%89%8D%E8%A1%8C%E4%B9%8B%E8%B7%AF%E8%B6%8A%E5%8D%97%E8%8C%B6unesco%E5%9B%BD%E9%99%85%E8%8C%B6%E6%97%A5%E4%B8%8A%E7%9A%84%E6%96%87%E5%8C%96%E6%A1%A5%E6%A2%81-post147566.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
 
 *2026-12-11 23:00*
@@ -427,34 +469,6 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 “500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[越南外交部副部长吴黎文会见克罗地亚驻马来西亚兼驻越南大使](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%E5%90%B4%E9%BB%8E%E6%96%87%E4%BC%9A%E8%A7%81%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E9%A9%BB%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%85%BC%E9%A9%BB%E8%B6%8A%E5%8D%97%E5%A4%A7%E4%BD%BF-post147588.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南政府总理黎明兴参观2026年越南国际国防展
-
-*2026-12-11 20:20*
-
-据越通社报道，越南政府总理黎明兴12月11日下午前往首都河内嘉林机场，参观2026年越南国际国防展（Vietnam International Defence Expo 2026）。
-
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
-
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
-
-> 原文出處：[越南政府总理黎明兴参观2026年越南国际国防展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%8F%82%E8%A7%822026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E5%9B%BD%E9%98%B2%E5%B1%95-post147587.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市人委会主席黎国峰：将公共投资资金从拨付进度缓慢的地方调出，以优化资源配置
-
-*2026-12-11 20:00*
-
-在12月11日上午与第一区域31个坊举行工作会议后作总结讲话时，胡志明市人委会主席黎国峰肯定了各坊在落实2026年经济社会发展任务方面所作出的努力。各地方取得的成果为全市总体发展目标作出了重要贡献。
-
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
-
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
-
-> 原文出處：[胡志明市人委会主席黎国峰：将公共投资资金从拨付进度缓慢的地方调出，以优化资源配置](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E5%B0%86%E5%85%AC%E5%85%B1%E6%8A%95%E8%B5%84%E8%B5%84%E9%87%91%E4%BB%8E%E6%8B%A8%E4%BB%98%E8%BF%9B%E5%BA%A6%E7%BC%93%E6%85%A2%E7%9A%84%E5%9C%B0%E6%96%B9%E8%B0%83%E5%87%BA%E4%BB%A5%E4%BC%98%E5%8C%96%E8%B5%84%E6%BA%90%E9%85%8D%E7%BD%AE-post147584.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -789,20 +803,6 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 记西贡-嘉定市正式以胡志明主席名字命名50周年庆二首 （1976.7.2-2026.7.2）
 
 > 原文出處：[题海泛舟苦也甜​​](https://cn.sggp.org.vn/%E9%A2%98%E6%B5%B7%E6%B3%9B%E8%88%9F%E8%8B%A6%E4%B9%9F%E7%94%9C-post147513.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
-
-*2026-12-07 10:11*
-
-12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
-
-![Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75)
-
-《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
-
-> 原文出處：[党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E4%B9%A6%E8%AE%B0%E5%A4%84%E5%B8%B8%E5%8A%A1%E4%B9%A6%E8%AE%B0%E9%99%88%E9%94%A6%E7%A7%80%E5%87%BA%E5%B8%AD%E5%B9%BF%E5%B2%98%E4%B8%8D%E5%B1%88%E7%9A%84%E7%B2%BE%E7%A5%9E%E6%BA%90%E6%B5%81%E7%89%B9%E5%88%AB%E8%89%BA%E6%9C%AF%E6%99%9A%E4%BC%9A-post147344.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

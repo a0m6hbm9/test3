@@ -1,3 +1,57 @@
+## 基輔使館區汽車爆炸 烏軍准將等4人罹難 ｜ 公視新聞 PNN
+
+*2026-12-12 10:54*
+
+烏克蘭首都基輔市中心，11日發生一起汽車爆炸案，地點靠近使館區與餐廳，造成4人死亡；其中包括曾任烏克蘭北方作戰司令部副司令，准將希爾琴科在內的3名軍官，烏方定調這是一起俄羅斯主導的恐怖攻擊。同一天，東南部的札波羅熱也傳出2輛公車遭俄軍襲擊，造成25人罹難。此外，美國總統川普表示，俄羅斯總統蒲亭已同意，在新年與東正教聖誕節期間停火，雙方也敲定將進行開戰以來最大規模，共3404人的戰俘交換。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304705%2Fconversions%2F2XRLhObWDiuQoP6EOuNkLH23i0kIrjmAVpNwpQ2K-cover_lg.webp&q=75)
+
+汽車爆炸後燃起熊熊火光，濃煙直竄基輔天際，警消緊急拉起封鎖線灌救，並清理遺體。這起11日發生在基輔市中心的汽車爆炸案，地點鄰近各國使館區與餐廳地段，造成包括曾任烏克蘭北方作戰司令部副司令希爾琴科准將，以及另外2名軍官在內共4人死亡；也是開戰近5年來，俄國首次針對高階軍官的此類襲擊，烏克蘭當局直指幕後黑手就是俄羅斯。
+
+爆炸案目擊民眾加爾布扎表示，「因為我們這一區平常很平靜，發生這樣的恐怖攻擊完全出乎意料，這真的非常可怕，最主要是因為太突然了。」
+
+就在基輔傳出汽車爆炸的同一天，烏克蘭東南部札波羅熱，2輛載有乘客的公車，也遭到俄軍攻擊。公車車身嚴重毀損、玻璃碎裂，造成嚴重死傷，烏克蘭總統澤倫斯基痛批，俄軍行徑野蠻瘋狂。
+
+俄烏戰火不見降溫，但美國總統川普11日在社群媒體發文指出，與俄羅斯總統蒲亭進行富有成效的通話，蒲亭已同意從12月31日到1月2日的新年期間，以及1月6日到8日的東正教聖誕節期間停火；聖誕節前夕24日至26日的停火也正在研議中。
+
+澤倫斯基隨後也證實，與川普及美方團隊通話並表達支持。此外，俄烏雙方也敲定，在12月中進行總計3404人、開戰以來最大規模戰俘交換。
+
+俄羅斯總統外交顧問烏沙科夫表示，「大規模戰俘交換，將於12月15日至16日左右進行，也就是在天主教聖誕節之前，川普立即支持我們的提議，稱這正是新年和聖誕節假期前所需要的。」
+
+烏克蘭方面期盼，這場開戰以來最大規模的換俘，與難得的假期停火，能成為推動持久和平談判的契機，而非短暫休兵後再度重啟戰火。
+
+> 原文出處：[基輔使館區汽車爆炸 烏軍准將等4人罹難 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839743)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 休傑克曼有意投資英冠球隊 「諾維奇」股東證實洽談順利 ｜ 公視新聞 PNN
+
+*2026-12-12 11:13*
+
+好萊塢影星「金鋼狼」休傑克曼，將跨足英格蘭足球圈，投資英冠球隊諾維奇。巧合的是，另一位超級英雄「死侍」萊恩雷諾斯，也是英冠球隊雷克斯漢姆的共同持有人。休傑克曼與雷諾斯這兩位好萊塢好友，也因為足球投資，讓銀幕上的英雄對決延伸到球壇。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304706%2Fconversions%2F0lQ1DFzpmCwQLYTeHSoLZxhl99E2LsJyiKrfldkG-cover_lg.webp&q=75)
+
+好萊塢影星休傑克曼身穿死侍紅黑戰衣，胸前揹著「我輸了」的牌子。粉絲問他，「你覺得如何？」休傑克曼回應，「好糗。」
+
+休傑克曼身上的看板另外一面寫著的是「我不是最擅長自己所做之事的人」。他跟好友萊恩雷諾斯一起在街頭亮相，萊恩雷諾斯反過來打扮成金鋼狼。
+
+兩人今（2026）年9月在西班牙參加SailGP帆船對決，當時休傑克曼以澳洲隊BONDS Flying Roos共同持有人的身分登上帆船，雷諾斯則登上加拿大隊NorthStar的帆船。兩人約定，輸家必須穿上對方飾演的超級英雄服裝，到紐約時報廣場和粉絲合影。最後由雷諾斯勝出，休傑克曼甘拜下風。
+
+不過兩人的較勁，如今還延伸到英格蘭足壇。休傑克曼有意投資英冠球隊諾維奇，諾維奇大股東阿塔納西奧在球隊年度股東大會上證實，雙方洽談進展順利。
+
+有趣的是，飾演死侍的萊恩雷諾斯，也是英冠球隊雷克斯漢姆的共同持有人，他與共同投資人、美國演員、編劇及製作人勞勃麥克艾亨利入主後，雷克斯漢姆一路升級，如今已經和諾維奇在同一級聯賽競爭。
+
+萊恩雷諾斯2021年10月28日曾說，「運動就是說故事，我們希望讓雷克斯漢姆這個名字，更廣為全球所知，首要任務就是盡一切可能，擴大球隊的影響力。」
+
+雷克斯漢姆改善球場設施、強化球員陣容、投資青訓及女子足球，並透過紀錄片將球隊故事推向全球。
+
+英國廣播公司BBC Sport曾報導，雷諾斯與麥克艾亨利2021年收購雷克斯漢姆後，球隊已連續3季升級，球隊估值也從當初收購時的200萬英鎊，攀升至約3億5000萬英鎊。如今休傑克曼也有望加入英國足球的明星投資行列，反映足球俱樂部的商業價值與國際品牌效益，正吸引更多娛樂產業名人關注。
+
+> 原文出處：[休傑克曼有意投資英冠球隊 「諾維奇」股東證實洽談順利 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839733)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 日本79歲翁弒百歲母 自首稱照護疲憊、遭檢求刑5年 ｜ 公視新聞 PNN
 
 *2026-12-11 21:20*
@@ -2455,41 +2509,3 @@ Mengamati aula utama TMS, memang terlihat sejumlah warga menempatkan banyak bara
 Kebijakan baru ini dinilai sebagai upaya menertibkan para tunawisma di sekitar TMS menjelang dimulainya renovasi pusat perbelanjaan di dalam stasiun, namun TRC mengklaim bahwa ia tidak ditargetkan pada kelompok masyarakat tertentu. Terkait penanganan tunawisma, TRC akan terus bekerja sama dengan Departemen Kesejahteraan Sosial Taipei. Jika menemukan individu yang membutuhkan bantuan, akan segera dilaporkan kepada pekerja sosial untuk ditindaklanjuti melalui kunjungan dan penempatan di fasilitas penampungan.
 
 > 原文出處：[TMS larang warga duduk dan berbaring di seluruh stasiun kecuali area papan catur ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839465)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Persengketaan Masjid Agung Taipei berujung menjadi ajang perebutan hak kelola ｜ 公視新聞 PNN
-
-*2026-12-10 17:32*
-
-Masjid Agung Taipei adalah tempat ibadah rutin bagi banyak umat Muslim di Taiwan. Namun, kepemilikan bangunan masjid belakangan memicu perseteruan terkait hak pengelolaan. Kemarin, ratusan umat Muslim berkumpul di depan masjid untuk mengadakan aksi protes. Mereka menuding Asosiasi Muslim ROC tidak hanya mendaftarkan bangunan atas nama organisasi mereka, tetapi juga menuntut uang sewa dan meminta yayasan pengelelola untuk pindah keluar dari masjid.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304501%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Tanggal 9, sekelompok umat Muslim berkumpul di depan Masjid Agung Taipei. Mereka menuding Asosiasi Muslim R.O.C. (CMA) yang awalnya cuma menumpang predikat sebagai instansi yang mengajukan pendaftaran, kini malah meminta uang sewa dari pihak pengelola saat ini, bahkan mengajukan permohonan ke pengadilan untuk memaksa yayasan meninggalkan masjid.
-
-Masjid Agung Taipei merupakan tengara penting bagi umat Islam di Taiwan dan ditetapkan sebagai situs bersejarah oleh Pemkot Taipei. Namun, masjid ini telah lama menjadi objek sengketa hak kepemilikan. Pada 1960, CMA membentuk panitia persiapan konstruksi masjid, namun berhubung hak kepemilikannya tidak pernah didaftarkan secara resmi, lahan ini kemudian dijual kepada Perusahaan Semen Chia Hsin, yang akhirnya memicu kontroversi hingga saat ini. Yayasan Masjid Agung Taipei yang didirikan pada 2005 menyatakan, masjid ini sudah lama dikelola anggotanya, namun malah dimintai uang sewa dan bunga oleh CMA. CMA pun membalas, uang yang diklaim ini adalah keuntungan ilegal yang diraup pihak yayasan selama ini. Kedua pihak saling bersikeras atas pendirian masing-masing.
-
-Terkait konflik antara yayasan masjid dan CMA, pengadilan baru-baru ini memutuskan, kasus sengketa properti ini dimenangkan oleh CMA, yang berhak atas registrasi pembangunan gedung Masjid Agung Taipei. Namun pihak yayasan telah mengajukan permohonan kepada pengadilan untuk menunda eksekusi vonis.
-
-> 原文出處：[Persengketaan Masjid Agung Taipei berujung menjadi ajang perebutan hak kelola ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839464)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Kerusuhan di Papua menewaskan 64 korban jiwa, diduga disulut oleh berita hoaks ｜ 公視新聞 PNN
-
-*2026-12-10 17:32*
-
-Kerusuhan besar terjadi di wilayah Papua, Indonesia setelah digelarnya peringatan 65 tahun deklarasi kemerdekaan Papua, yang mengakibatkan meninggalnya seorang mahasiswa. Berita hoaks yang kemudian beredar di media sosial pada tanggal 1 tentang tewasnya 18 mahasiswa Papua, memicu amarah publik dan berujung pada aksi unjuk rasa yang kemudian berkembang menjadi kerusuhan dan konflik kekerasan yang menewaskan hingga 64 orang.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304500%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Osniati turun dari pesawat sambil tersedu. Setelah tinggal di Papua selama 13 tahun, ia dan keluarganya melarikan diri dari kerusuhan dan tiba di kampung halaman mereka di Padang tanggal 8. Tragedi traumatis ini masih membekas di benaknya.
-
-Bentrokan antara polisi dan warga sipil ini bermula tanggal 1 Desember saat mahasiswa di Kendari, Sulawesi menggelar peringatan 65 tahun deklarasi kemerdekaan Papua. Tak lama kemudian, sebuah bom molotov dilemparkan ke asrama siswa, mengakibatkan satu orang tewas dan beberapa korban cedera. Pihak kepolisian melaporkan, setelah kejadian, kabar burung mengenai kematian 18 warga Papua pun beredar di medsos, yang selanjutnya memicu amarah publik dan berujung pada aksi unjuk rasa di Papua di mana massa membakar toko, rumah, dan kendaraan. Bahkan ambulans dan warga sipil pun turut menjadi sasaran pelampiasan emosi.
-
-Kerusuhan selama beberapa hari di Papua telah menewaskan lebih dari 60 orang, terbanyak di Kota Wamena yang mencatat setidaknya 38 orang. Kendati demikian, musibah yang menimpa mahasiswa setempat telah menyulut amarah para demonstran yang melanjutkan aksi protes untuk menuntut pembebasan Papua dan meminta pertanggungjawaban aparat kepolisian.
-
-Warga Papua memproklamasikan kemerdekaan dari kolonial Belanda pada 1 Desember 1961. Namun, hal ini ditentang pemerintah Indonesia yang mengerahkan pasukan untuk mengambil alih kendali. Setelah sempat berada di bawah pemerintahan sementara PBB, lewat sebuah referendum, Papua secara resmi dimasukkan ke dalam kekuasaan adminitratif Indonesia pada 1969. Sejak saat itu, Papua terus diwarnai konflik berkepanjangan terkait tuntutan kemerdekaan. Pekan lalu, Papua dilanda kerusuhan terparah dalam satu dekade terakhir. Pemerintah mengerahkan pesawat militer untuk mengevakuasi 11.000 orang ke kota-kota lainnya. Polisi juga telah menangkap delapan oknum yang disinyalir menyebarkan berita hoaks, sementara kelompok hak asasi manusia menyerukan peluncuran investigasi tersendiri.
-
-> 原文出處：[Kerusuhan di Papua menewaskan 64 korban jiwa, diduga disulut oleh berita hoaks ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839463)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

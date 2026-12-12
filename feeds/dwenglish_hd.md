@@ -1,3 +1,23 @@
+## Ryanair data breach exposes personal details of 500,000 passengers
+
+*2026-12-12 03:45*
+
+A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.
+
+> 原文出處：[Ryanair data breach exposes personal details of 500,000 passengers](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Man held over suspected Cologne Christmas market attack plot
+
+*2026-12-12 03:30*
+
+The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said. Authorities also warned that the threat to Christmas markets across Germany remains "high."
+
+> 原文出處：[Man held over suspected Cologne Christmas market attack plot](https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Milwaukee shooting: Gunman kills 1, injures 1 outside mosque
 
 *2026-12-12 00:14*
@@ -175,26 +195,6 @@ At least three Ukrainian senior military officers were killed in a car explosion
 The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.
 
 > 原文出處：[DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: New H-1B visa salary requirements could hit Indian workers
-
-*2026-12-11 10:54*
-
-The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.
-
-> 原文出處：[India news: New H-1B visa salary requirements could hit Indian workers](https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Immigration systems breach exposes high-profile travel documents
-
-*2026-12-11 10:33*
-
-A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.
-
-> 原文出處：[Immigration systems breach exposes high-profile travel documents](https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

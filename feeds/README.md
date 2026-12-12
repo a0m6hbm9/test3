@@ -493,7 +493,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬阿爾及利亞新聞社（APS）所有
 - 轉載條件 Reuse terms：APS 為阿爾及利亞國家通訊社（公帑營運）；須註明出處 阿爾及利亞新聞社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：阿爾及利亞新聞社（APS）由阿爾及利亞政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-09 00:00 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](apsdz.xml)｜[MD](apsdz.md)｜[XML 高清 HD](apsdz_hd.xml)｜[MD 高清 HD](apsdz_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.shihang.org.ico" width="20" height="20"> 世界銀行中文 World Bank（國際復興開發銀行）

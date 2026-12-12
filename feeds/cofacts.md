@@ -1,3 +1,23 @@
+## https://www.threads.com/share/BAYs2IqZ9s
+
+*2026-12-12 03:36｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAYs2IqZ9s
+
+> 原文出處：[https://www.threads.com/share/BAYs2IqZ9s](https://cofacts.tw/article/s22o3zoec5qq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1KtmL1k6dR/?mibextid=wwXIfr
+
+*2026-12-12 03:34｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1KtmL1k6dR/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1KtmL1k6dR/?mibextid=wwXIfr](https://cofacts.tw/article/19frt2v6myfa2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 1927年深秋，维也纳正在举行一场轰动全城的贵族婚礼。新娘乘坐的金色马车，眼看就要经过市中心广场，对面却出现了一队衣着破旧的送葬人群。众人原以为他们会马上避开婚…
 
 *2026-12-12 02:38｜Cofacts 真的假的（社群查核資料）*
@@ -2821,23 +2841,3 @@ Apple 支援客服LINE ID：@788vukov
 Apple Store 感謝您的支持與選購。
 
 > 原文出處：[【Apple Store 購物商城｜訂單確認通知】](https://cofacts.tw/article/9i2i7f1nqwve)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu…
-
-*2026-12-10 11:06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_medium=paid_search&utm_campaign=24530727289&utm_content=833266432455&utm_term=&google_adgroup_id=205606816987&course=aip-workshop&gg_profile=tg_high_01&gad_source=2&gad_campaignid=24530727289&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_P1ZsGV3YRjpNSqSyuB8k0lHutxFKTTcBM7I88pBg86xkkkVsMMKgBoCyekQAvD_BwE
-
-> 原文出處：[https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu…](https://cofacts.tw/article/2f2xyh5d5qrfe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 請教最近傳或接收影片都有上行<解鎖功能..>可以接點它吗？😗會不會被盗用资料？😗
-
-*2026-12-10 10:51｜Cofacts 真的假的（社群查核資料）*
-
-請教最近傳或接收影片都有上行<解鎖功能..>可以接點它吗？😗會不會被盗用资料？😗
-
-> 原文出處：[請教最近傳或接收影片都有上行<解鎖功能..>可以接點它吗？😗會不會被盗用资料？😗](https://cofacts.tw/article/cnx9oobou32d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
