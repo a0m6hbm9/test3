@@ -1,3 +1,123 @@
+### Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on
+
+*2026-12-12 18:55｜Will Jackson*
+
+Amid growing resentment and hostility towards Malaysia's refugee population, "vigilante content" creators are posting videos of themselves confronting and scolding Rohingya.
+
+> 原文出處：[Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on](https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Hefty fines, CEOs accountable in tough data protection laws overseas
+
+*2026-12-12 18:53｜Doug Dingwall and Libby Hogan*
+
+Australia can learn from measures other countries are taking against weak data protection as it looks to strengthen its cybersecurity, analysts say.
+
+> 原文出處：[Hefty fines, CEOs accountable in tough data protection laws overseas](https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Western Sydney airport fire station understaffed during landing
+
+*2026-12-12 18:51｜Pat McGrath and Kirsten Robb*
+
+Australia's aviation safety authority is probing why staffing at Western Sydney airport's troubled fire station dropped below minimum standards during the arrival of a major passenger airliner last week.
+
+> 原文出處：[Western Sydney airport fire station understaffed during landing](https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Australia has reached a 'tipping point' of AI hacks
+
+*2026-12-12 18:34｜Cam Wilson*
+
+The flood of hacks sweeping across Australia and the rest of the world is being fuelled by AI, but political and business leaders say access to the most powerful AI models is needed as a defence.
+
+> 原文出處：[Australia has reached a 'tipping point' of AI hacks](https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### This award-winning Kiwi film gets the messiness of teenage love
+
+*2026-12-12 18:30｜Stephen A Russell*
+
+Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-winning debut feature, and so will millennials.
+
+> 原文出處：[This award-winning Kiwi film gets the messiness of teenage love](https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Twenty years later, we check in on the Choir of Hard Knocks
+
+*2026-12-12 18:30｜Anastasia Safioleas*
+
+Trauma, disadvantage and a love of music brought the Choir of Hard Knocks together when we first met them in 2006. The choir "family" remains as committed as ever to making sure every voice is heard.
+
+> 原文出處：[Twenty years later, we check in on the Choir of Hard Knocks](https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### ABC Wordage quiz: Scenes of summer
+
+*2026-12-12 18:30｜Lincoln Archer*
+
+Our last Wordage quiz of the year takes you from the beach to the barbecue to some backyard cricket.
+
+> 原文出處：[ABC Wordage quiz: Scenes of summer](https://www.abc.net.au/news/2026-12-13/abc-wordage-quiz-summer/107442804)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### AOC picks the Senate over the White House. What now for Democrats?
+
+*2026-12-12 18:00｜Lauren Day*
+
+The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
+
+> 原文出處：[AOC picks the Senate over the White House. What now for Democrats?](https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### A boy was left to die. His family is fighting a loophole for hit-and-run drivers
+
+*2026-12-12 18:00*
+
+When 14-year-old Bryson was killed in a hit and run the driver waited six hours to hand himself in. The boy's family believe the law gives drivers an incentive to flee. Now they are fighting for change.
+
+> 原文出處：[A boy was left to die. His family is fighting a loophole for hit-and-run drivers](https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Despite a sluggish first year, Australia’s social media ban is gaining fans
+
+*2026-12-12 18:00｜Clare Armstrong*
+
+Data from the first year of Australia’s landmark youth social media ban is not particularly exciting, but there are glimmers of change, and countries around the world are joining the experiment.
+
+> 原文出處：[Despite a sluggish first year, Australia’s social media ban is gaining fans](https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### The mystery couple at the centre of Nvidia's spy scandal
+
+*2026-12-12 18:00｜Lucia Stein and Phoebe Hosier*
+
+From a modest upbringing in a rural town, Alice Huang rose quickly to the top of the global tech world with help from her well-connected husband. Then, just as quickly, they vanished.
+
+> 原文出處：[The mystery couple at the centre of Nvidia's spy scandal](https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Fiji exports 'Earth's finest water' as almost 100 communities run dry
+
+*2026-12-12 18:00｜Nick Sas, Lice Movono, and Romy Stephens*
+
+Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Niño-induced drought — a system that climate scientists say is "extraordinary".
+
+> 原文出處：[Fiji exports 'Earth's finest water' as almost 100 communities run dry](https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Belgian government collapses as PM resigns over budget deadlock
 
 *2026-12-12 14:32*
@@ -125,123 +245,3 @@ At least 12 individuals who were victims or witnesses of crime have had confiden
 A coronial inquest hears life-saving equipment was not operational when a young boy drowned at a Riverland pool.
 
 > 原文出處：[Lifeguard panicked when young boy drowned at local pool](https://www.abc.net.au/news/2026-12-12/coronial-inquest-into-riverland-nine-year-old-drowning-cyrus/107484810)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### World's oldest person dies aged 117
-
-*2026-12-12 05:39｜Rex Siu*
-
-Ethel Caterham, the world’s oldest person and the longest-living Briton, has died peacefully in her sleep at a care home in Surrey, England, aged 117.
-
-> 原文出處：[World's oldest person dies aged 117](https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Perth Bears CEO says sacking coach Mal Meninga never considered
-
-*2026-12-12 05:14｜Blake Kagi*
-
-Perth Bears chief executive Tony Rea has insisted the new NRL club never considered sacking coach Mal Meninga over his drink-driving charge, as it faces a slew of turmoil ahead of its first NRL campaign in March next year.
-
-> 原文出處：[Perth Bears CEO says sacking coach Mal Meninga never considered](https://www.abc.net.au/news/2026-12-12/perth-bears-ceo-says-sacking-coach-mal-meninga-never-considered/107492814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Treaty body vows to celebrate every anniversary despite Jess Wilson plan
-
-*2026-12-12 04:21｜Melissa Brown*
-
-Thousands of people have attended a celebration in Melbourne to mark one year since Victoria signed a historic Treaty with its First Peoples, which is now under threat from the Coalition government.
-
-> 原文出處：[Treaty body vows to celebrate every anniversary despite Jess Wilson plan](https://www.abc.net.au/news/2026-12-12/victoria-treaty-anniversary-overshadowed-by-wilson-tear-up/107489196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Korean 'corpse skin' beauty controversy ill-informed, dermatologist says
-
-*2026-12-12 04:02｜Raffa Athallah*
-
-A South Korean beauty product made from material derived from donated human skin sparks debate on social media in Indonesia.
-
-> 原文出處：[Korean 'corpse skin' beauty controversy ill-informed, dermatologist says](https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Europe's rigorous data laws could prove inspirational for Australia
-
-*2026-12-12 03:51｜Scout Wallen*
-
-From "the right to be forgotten" to strong penalties for companies whose data is breached, there are lessons in how other countries protect their citizens' online data.
-
-> 原文出處：[Europe's rigorous data laws could prove inspirational for Australia](https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### One Nation lands second seat in Victorian Parliament with win in Eureka
-
-*2026-12-12 03:39｜Casey Briggs and Melissa Brown*
-
-The full distribution of preferences reveals business owner and mortgage broker Paul Ballinger has won Eureka with 57.2 per cent of the vote after preferences.
-
-> 原文出處：[One Nation lands second seat in Victorian Parliament with win in Eureka](https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### NSW MP told to find a way forward for respite centre without business case
-
-*2026-12-12 02:57｜Niki Burnside and James Vyver*
-
-Construction is now complete on a respite centre in Queanbeyan for people aged 18 to 60 with terminal or chronic illness, but it is unable to open.
-
-> 原文出處：[NSW MP told to find a way forward for respite centre without business case](https://www.abc.net.au/news/2026-12-12/queanbeyan-respite-centre-completed-but-unable-to-operate/107491650)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Queen Mary's details exposed in global passport data breach
-
-*2026-12-12 02:56*
-
-Not even royals are safe from hackers, with Australian-born Queen Mary among dozens of high-profile figures caught up in a potential global data breach.
-
-> 原文出處：[Queen Mary's details exposed in global passport data breach](https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Blak Powerhouse to kick off new Sydney museum's 2027 line-up
-
-*2026-12-12 02:55｜Nandini Dhir*
-
-An event on January 26 showcasing First nations artists will for the first time take place at Powerhouse Parramatta next year.
-
-> 原文出處：[Blak Powerhouse to kick off new Sydney museum's 2027 line-up](https://www.abc.net.au/news/2026-12-12/blak-powerhouse-heads-powerhouse-parramatta-2027-line-up/107489916)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Cardiologists speak out about false allegations made by 'old guard'
-
-*2026-12-12 02:22｜Jade Toomey*
-
-Cardiologists at the centre of a years-long campaign at Canberra Hospital have spoken publicly for the first time about the impact of unsubstantiated allegations against them.
-
-> 原文出處：[Cardiologists speak out about false allegations made by 'old guard'](https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Clayton helps Australia scrape lead over New Zealand after tense day four
-
-*2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
-
-Debutant Jack Clayton helps Australia edge into the lead, but two crucial wickets have put New Zealand into a strong position heading into the final day of the Perth Test.
-
-> 原文出處：[Clayton helps Australia scrape lead over New Zealand after tense day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Gotye sues Doechii for $15m over sample of hit song
-
-*2026-12-12 00:59｜Hanan Dervisevic*
-
-Australian singer Gotye has filed a federal copyright lawsuit against Doechii, alleging she used an uncleared sample of his 2011 track, Somebody That I Used to Know.
-
-> 原文出處：[Gotye sues Doechii for $15m over sample of hit song](https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388)｜授權：版權屬澳洲廣播公司（ABC）及公眾

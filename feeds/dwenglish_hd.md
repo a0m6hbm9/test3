@@ -1,3 +1,13 @@
+### Serbia: Is the Balkans' arms powerhouse in trouble?
+
+*2026-12-12 19:03*
+
+The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?
+
+> 原文出處：[Serbia: Is the Balkans' arms powerhouse in trouble?](https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Belgium: Prime Minister Bart de Wever resigns over budget impasse
 
 *2026-12-12 16:41*
@@ -58,23 +68,23 @@ Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset
 
 
 ---
-### Blast at Serbian explosives factory kills 11, injures 1,600
+### Blast at Serbian explosives factory kills 11, injures over 1,700
 
 *2026-12-12 12:41*
 
-An explosion at a Serbian explosives factory killed at least 11 people and injured more than 1,600, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
+An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
 
-> 原文出處：[Blast at Serbian explosives factory kills 11, injures 1,600](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Blast at Serbian explosives factory kills 11, injures over 1,700](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
-### Germany news: Anti-AfD protests expected nationwide
+### Germany news: Anti-AfD protests take place nationwide
 
 *2026-12-12 12:27*
 
-Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
+Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
 
-> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany news: Anti-AfD protests take place nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +195,6 @@ Winter is warming faster than any other season across much of the US. From snow 
 The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
 
 > 原文出處：[FIFA Women's World Cup draw: USA face Sweden rematch](https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### EU to raise minimum tobacco tax, extend levies to vapes
-
-*2026-12-11 18:15*
-
-The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes.
-
-> 原文出處：[EU to raise minimum tobacco tax, extend levies to vapes](https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

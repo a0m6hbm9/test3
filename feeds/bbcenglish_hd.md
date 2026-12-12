@@ -20,7 +20,7 @@ The prime minister released a list of 54 events and meetings involving figures f
 ---
 ### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
 
-*2026-12-12 16:06*
+*2026-12-12 18:40*
 
 Former director general Lord Hall backed proposals for a household levy to fund the corporation
 
@@ -30,7 +30,7 @@ Former director general Lord Hall backed proposals for a household levy to fund 
 ---
 ### Belgium's prime minister resigns after failed budget negotiations
 
-*2026-12-12 17:15*
+*2026-12-12 19:03*
 
 Bart De Wever quits after months of failed negotiations over the country's budget.
 
@@ -45,6 +45,16 @@ Bart De Wever quits after months of failed negotiations over the country's budge
 Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
 
 > 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Serbia explosion survivors describe waking to screams and blasts rocking homes
+
+*2026-12-12 18:04*
+
+The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+
+> 原文出處：[Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -75,16 +85,6 @@ Burnham's 10-year plan is due to be published next week - but will it be credibl
 Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.
 
 > 原文出處：[I tried to lower my biological age by 10 years in 10 weeks - here's how](https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### We said goodbye to our brothers and never saw them alive again
-
-*2026-12-12 00:11*
-
-Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.
-
-> 原文出處：[We said goodbye to our brothers and never saw them alive again](https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,6 +228,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+### Drayton enjoys dream debut after ditching golf for darts
+
+*2026-12-12 17:32*
+
+Scratch golfer Jack Drayton makes dream debut at the World Darts Championship with 3-0 win over Cameron Menzies as 16-year-old Kaya Baysal impresses in defeat
+
+> 原文出處：[Drayton enjoys dream debut after ditching golf for darts](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
 *2026-12-12 06:21*
@@ -235,3 +245,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
 > 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### 'That hurts a lot' - emotional Joshua reflects on beating Fury
+
+*2026-12-12 09:12*
+
+Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.
+
+> 原文出處：['That hurts a lot' - emotional Joshua reflects on beating Fury](https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -1,3 +1,23 @@
+### https://www.facebook.com/share/p/1DnKgJYRqJ/
+
+*2026-12-12 18:48｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1DnKgJYRqJ/
+
+> 原文出處：[https://www.facebook.com/share/p/1DnKgJYRqJ/](https://cofacts.tw/article/3rmvl03kl4w2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.threads.com/share/BBis0dzkRu
+
+*2026-12-12 18:32｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BBis0dzkRu
+
+> 原文出處：[https://www.threads.com/share/BBis0dzkRu](https://cofacts.tw/article/33y3272mbcucs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 您的 Apple ID 帳戶正處於異常狀態。
 
 *2026-12-12 16:27｜Cofacts 真的假的（社群查核資料）*
@@ -2415,23 +2435,3 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/ZajYJ8P?utm_source=lineshare
 https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 
 > 原文出處：[https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF](https://cofacts.tw/article/21b1dir87udyh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https:…
-
-*2026-12-11 09:17｜Cofacts 真的假的（社群查核資料）*
-
-【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https://tsbk.tw/43pmjn/ 購買，已購買者請忽略。謹慎理財信用至上循環利率6.75-15%
-
-> 原文出處：[【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https:…](https://cofacts.tw/article/1nhrqzgx5241c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
-
-*2026-12-11 08:29｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr](https://cofacts.tw/article/jpes7c4uwydv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

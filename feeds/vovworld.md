@@ -820,7 +820,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 据联合国开发计划署（UNDP）于2026年12月1日发布，主题为“携手共进：在人与自然的共同旅程中促进人类发展”的《人类发展报告》（HDR），越南的人类发展指数（HDI）在2025年达到0.769，较35年前增长55%，在193个国家和地区中排名第96位，。这一结果反映了越南在提高人民生活质量方面取得的进步，并肯定了越南坚持以人为本的发展方向。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/3.12-tsct_am.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F3.12-tsct_am.jpg&q=75)
 
 人类发展指数由联合国开发计划署根据健康、教育和收入三个维度构建。越南的人类发展指数为0.769，继续处在人类发展水平高的国家行列。同时，越南的指数在过去35年中增长了55%。
 
@@ -1010,7 +1010,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月3日晚，2026年会安国际灯笼节——文化遗产的色彩开幕式在岘港市会安古镇怀河广场举行。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_fms_4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_fms_4.jpg&q=75)
 
 驻岘港市的外交使团代表以及来自中国、日本、韩国、泰国、印度尼西亚、菲律宾、老挝和新加坡8个国家的12个代表团的近百名代表、艺人、艺术家和创作者参加活动。
 
@@ -1034,7 +1034,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - VOV加快数字化转型，提升多媒体新闻报道水平
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_am_23_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_am_23_anh_1.jpg&q=75)
 
 2026年，越南之声广播电台在履行政治使命、内容创新、组织架构重组以及推进数字化转型等方面取得了显著成就。2027年，本台确立多项发展目标，包括构建国家级数字广播平台，提升多媒体新闻报道质量，并在数字媒体领域实现全面发展。 12月4日上午，本台召开会议，总结2026年工作，部署2027年任务。
 
