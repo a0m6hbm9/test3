@@ -232,6 +232,11 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   （同之前 Belta 一次性遷移用嘅值一致，唔會 flip-flop）。
 - CI 出口匿名打 Jina 撞過 401（2026-12-10 實測）；有 Jina API key 嗰陣 set
   環境變數 `JINA_API_KEY` 就會帶 Authorization header，冇 key 行為不變。
+- `markitdown` 評估結論（2026-12-12）：**唔引入**。管線核心係 HTML
+  （Atom `content type="html"`、消毒層、圖片 CDN 優化逐張 log 全部行 HTML），
+  markitdown 係檔案（PDF/Office/HTML）轉 MD，會繞過圖片 src 改寫控制同空 alt 政策，
+  仲要加 pdfminer/mammoth 等重量級依賴；現有 `_jina_md_to_html`（MD→HTML）同
+  `build_markdown`（HTML→MD）已經雙向覆蓋同有測試。
 
 ## 圖片處理 log（2026-12-11 追加）
 
@@ -281,5 +286,18 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   每個來源標題前亦有同一 favicon。MD 文章檔唔加 favicon（唔係 feed metadata）。
 - 8world AI 摘要：`_engine._extract_content_html` 喺 slug=8world 嗰陣先由
   `summary-panel-native-language` 抽中文摘要（英文 In Brief 唔要），
-  前置「本摘要由AI辅助生成，仅供参考」段落＋摘要＋`<hr/>`（MD 顯示做 `---`）
-  先係正文。冇 widget 就唔加任何嘢。
+  格式（2026-12-12 用戶定版）：「摘要：」做前綴＋摘要內容＋
+  「本摘要由AI辅助生成，仅供参考」放摘要段尾＋`<hr/>`（MD 顯示做 `---`）先係正文。
+  冇 widget 就唔加任何嘢。直連同 Jina 兩條路共用 `_8world_summary_parts`。
+- 文章更新時間：`_engine.extract_updated` 由來源抽（meta `article:modified_time`／
+  `og:updated_time`、JSON-LD `dateModified`、`modified` time 元素），
+  存 `item["source_updated"]`；`compute_entry_updates` 以來源值做 Atom `updated`
+  基準，內容變先 bump 做發現時刻，永遠保障 `updated >= published`。
+  `extract_published` 嘅 JSON-LD `datePublished` 已提升到 `<time>` 之前
+  （`@graph` 遞迴揾，`_ldjson_values`）。
+- 全量審計修復（2026-12-12）：`clean_article_html` 剔同一文章入面逐字重複嘅段落
+  （≥30 字，留第一次）；MD 文章標題由 `##` 改用 `###`（`clean_feeds` 同步認舊 `##`
+  並遷移做 `###`，`feeds/README.md` 來源標題維持 `##`）；`_jina_md_to_html` 處理空文字／帶 title／非 http 連結、
+  剔單連結短段（導航殘留）同重複塊；`validate_feeds` 新增 `updated < published`
+  即 FAIL 閘門。正文有圖就唔加縮圖嗰條（video thumbnail／og:image 淨係
+  `"<img" not in body` 先入）維持不變，有回歸測試鎖實。

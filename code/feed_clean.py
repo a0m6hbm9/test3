@@ -495,6 +495,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     ads = []
     pos = 0
     seen_img_ids = set()
+    seen_texts = set()
     for m in _BLOCK_RE.finditer(body):
         out.append(body[pos:m.start()])
         block = m.group(0)
@@ -539,6 +540,13 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                     ads.append(block)
                 pos = m.end()
                 continue
+            # 同一篇文章入面逐字重複嘅段落只留第一次（頁眉頁腳導航／重複抽取實例，全量審計揪出）
+            _tkey = re.sub(r"\s+", " ", text).strip()
+            if len(_tkey) >= 30:
+                if _tkey in seen_texts:
+                    pos = m.end()
+                    continue
+                seen_texts.add(_tkey)
         else:
             src = _ATTR_RE.search(block)
             src = src.group(1) if src else ""
