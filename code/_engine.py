@@ -208,11 +208,12 @@ def _pick_content_node(soup):
     return max(candidates, key=lambda el: len(el.get_text(" ", strip=True)))
 
 
-def _8world_summary_html(soup):
+def _8world_summary_html(ctx, soup):
     # 8world 頁面 AI 摘要 widget：中文 panel（native-language）先要，英文 In Brief 唔要；
     # 標籤用來源本身嗰句。冇 widget 就回 ""（唔加任何字）
     panel = soup.select_one("[id*='summary-panel-native-language']")
     if not panel:
+        ctx.log("🔍", "8world 文章冇摘要 widget（該篇冇摘要或頁面變體唔同）")
         return ""
     lis = [li.get_text(" ", strip=True) for li in panel.find_all("li")]
     lis = [t for t in lis if t]
@@ -235,7 +236,7 @@ def _extract_content_html(ctx, soup):
             img_tag.decompose()
     node = _pick_content_node(_clean_soup_for_content(soup))
     # 8world AI 摘要要喺通用抽取之前抽走（helper 會剝走兩個 panel，英文版唔入正文）
-    summary_html = _8world_summary_html(soup) if ctx.slug == "8world" else ""
+    summary_html = _8world_summary_html(ctx, soup) if ctx.slug == "8world" else ""
     paras = []
     seen_srcs = set()
     for el in node.find_all(["p", "img"]):
@@ -472,6 +473,39 @@ def _jina_md_to_html(md_text):
     return "\n".join(blocks)
 
 
+def _8world_jina_summary(md_text):
+    # Jina markdown 版 8world 摘要：widget 段（tabs 行 → 中文 bullet → 英文 headline+bullet → 標籤行）
+    # 喺文首附近；抽中文 bullet 組做前綴，成個 widget 段剝走（英文版唔留）
+    lines = md_text.splitlines()
+    label_idx = next((i for i, l in enumerate(lines) if "本摘要由AI辅助生成，仅供参考" in l), None)
+    if label_idx is None:
+        return md_text, ""
+    groups = []
+    cur = []
+    for ln in lines[:label_idx]:
+        if re.match(r"\s*[*+-]\s+", ln):
+            cur.append(re.sub(r"^\s*[*+-]\s+", "", ln).strip())
+        elif cur:
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    zh = next((g for g in groups if any(re.search(r"[一-鿿]", t) for t in g)), [])
+    if not zh:
+        return md_text, ""
+    start = next((i for i, l in enumerate(lines[:label_idx]) if "摘要" in l and "In Brief" in l), None)
+    if start is None:
+        return md_text, ""
+    end = label_idx + 1
+    if end < len(lines) and lines[end].strip() == "Read More":
+        end += 1
+    rest = lines[:start] + lines[end:]
+    parts = ["<p>本摘要由AI辅助生成，仅供参考</p>"]
+    parts += ["<p>" + html_mod.escape(t) + "</p>" for t in zh]
+    parts.append("<hr/>")
+    return "\n".join(rest), "\n".join(parts)
+
+
 async def _fetch_article_via_jina(ctx, client, url):
     # 文章頁後備：來源封機房出口（Belta 503 實例）嗰陣經 Jina Reader 拎 markdown；
     # 標題／發布時間用 Jina 頭資訊（Title:/Published Time:），正文轉簡易 HTML 行返 pipeline
@@ -493,7 +527,12 @@ async def _fetch_article_via_jina(ctx, client, url):
     m_pub = re.search(r"^Published Time:\s*(.+)$", head, re.M)
     title = strip_title_suffix(ctx, m_title.group(1).strip()) if m_title else url
     published = parse_date(m_pub.group(1).strip()) if m_pub else None
+    summary_html = ""
+    if ctx.slug == "8world":
+        body_md, summary_html = _8world_jina_summary(body_md)
     body = _jina_md_to_html(body_md)
+    if summary_html:
+        body = summary_html + ("\n" + body if body else "")
     if not body:
         return None
     ctx.log("🔁", f"文章頁經 Jina 後備取得：{url}")
@@ -797,7 +836,11 @@ def build_markdown(ctx, items, hd=False):
             lines.append("---")
         meta = []
         if it["published"] and it["published"].tzinfo is not None:
-            meta.append(it["published"].strftime("%Y-%m-%d"))
+            _pub = it["published"]
+            if (_pub.hour, _pub.minute, _pub.second) != (0, 0, 0):
+                meta.append(_pub.strftime("%Y-%m-%d %H:%M"))
+            else:
+                meta.append(_pub.strftime("%Y-%m-%d"))
         if it["author"]:
             meta.append(it["author"])
         lines.append("## " + it["title"])

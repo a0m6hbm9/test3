@@ -634,6 +634,66 @@ class EngineAtomTests(unittest.TestCase):
         self.assertNotIn("本摘要由AI辅助生成，仅供参考", out2)
 
 
+class JinaSummaryAndMdTimeTests(unittest.TestCase):
+    def test_8world_jina_summary_path(self):
+        # slug 8world 數字開頭，import statement 唔得，用 importlib 字串名載入
+        import asyncio
+        import importlib
+        m8 = importlib.import_module("8world")
+
+        md = ("Title: 測試文章\n\nMarkdown Content:\n"
+              " 摘要  In Brief \n\n"
+              "*   中文摘要第一點，內容夠長。\n*   中文摘要第二點，內容夠長。\n\n"
+              "English headline here\n\n"
+              "*   English bullet one is here.\n\n"
+              "![Image 31: AI-generated summary icon](https://www.8world.com/icon.svg)本摘要由AI辅助生成，仅供参考\n\n"
+              "Read More\n\n"
+              "正文第一段，內容夠長用來測試後備路徑是否正常運作，寫多啲字。\n")
+
+        class Resp:
+            def __init__(self, text):
+                self.status_code = 200
+                self.text = text
+                self.content = text.encode()
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp(md)
+                raise RuntimeError("direct 503 simulated")
+
+        m8.CTX.max_retries, m8.CTX.retry_backoff = 1, 0.01
+        m8.CTX.direct_fail_counts.clear()
+        item = asyncio.run(m8.fetch_article_page(FakeC(), "https://www.8world.com/news/x-1"))
+        self.assertIsNotNone(item)
+        body = item["content_html"]
+        self.assertIn("本摘要由AI辅助生成，仅供参考", body)
+        self.assertIn("中文摘要第一點", body)
+        self.assertIn("<hr/>", body)
+        self.assertNotIn("English bullet", body)
+        self.assertNotIn("In Brief", body)
+        self.assertLess(body.index("中文摘要第一點"), body.index("正文第一段"))
+
+    def test_build_markdown_datetime_meta(self):
+        from datetime import datetime, timezone
+
+        def md_for(pub):
+            item = {"title": "T", "link": "https://e.com/1", "published": pub, "author": "",
+                    "content_html": "<p>正文內容文字，夠長用來測試。</p>", "summary": ""}
+            return generated.build_markdown([item])
+
+        with_time = md_for(datetime(2026, 12, 9, 15, 3, 0, tzinfo=timezone.utc))
+        self.assertIn("*2026-12-09 15:03*", with_time)
+        midnight = md_for(datetime(2026, 12, 9, 0, 0, 0, tzinfo=timezone.utc))
+        self.assertIn("*2026-12-09*", midnight)
+        self.assertNotIn("00:00", midnight)
+
+
 class AltTextTests(unittest.TestCase):
     def test_clean_article_html_never_invents_alt(self):
         out = clean_article_html("yahoo", '<p>x</p><img src="https://e.com/a.jpg">')
