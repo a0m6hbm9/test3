@@ -1,3 +1,13 @@
+### Blast at Serbian explosives factory kills 7, injures 1,300
+
+*2026-12-12 12:41*
+
+An explosion at a Serbian explosives factory killed at least seven people and injured more than 1,300, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
+
+> 原文出處：[Blast at Serbian explosives factory kills 7, injures 1,300](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Germany news: Anti-AfD protests expected nationwide
 
 *2026-12-12 12:27*
@@ -18,21 +28,11 @@ She lived through two world wars, traveled across continents and survived COVID-
 
 
 ---
-### Several killed, over 1,000 hurt by blast at Serbian explosives factory
-
-*2026-12-12 10:11*
-
-An explosion at a Serbian explosives factory killed several people and injured more than 1,000, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
-
-> 原文出處：[Several killed, over 1,000 hurt by blast at Serbian explosives factory](https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ### Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
 
 *2026-12-12 09:13*
 
-Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade after fleeing to Belgium to avoid prison for his role in the failed declaration of independence.
+Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
 
 > 原文出處：[Catalan separatist Puigdemont lands in Spain as power shifts in Madrid](https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

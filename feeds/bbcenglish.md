@@ -8,13 +8,13 @@ A number of people are dead and hundreds injured, local officials say.
 
 
 ---
-### Burnham insists 10-year-plan will show he can face up to decisions
+### Chris Mason: Burnham's Manchester City dealings are about much more than football
 
-*2026-12-12 06:00*
+*2026-12-12 12:37*
 
-The prime minister is due to set out his long-term vision for the country next week.
+The prime minister released a list of 54 events and meetings involving figures from the club on Friday
 
-> 原文出處：[Burnham insists 10-year-plan will show he can face up to decisions](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -30,7 +30,7 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 ---
 ### Gaza doctors save baby delivered from mother killed in Israeli air strike
 
-*2026-12-12 11:25*
+*2026-12-12 12:44*
 
 The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
 
@@ -108,6 +108,16 @@ The singer claims his song was never properly licensed for use in the rapper's h
 
 
 ---
+### Burnham insists 10-year-plan will show he can face up to decisions
+
+*2026-12-12 06:00*
+
+The prime minister is due to set out his long-term vision for the country next week.
+
+> 原文出處：[Burnham insists 10-year-plan will show he can face up to decisions](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Outdated 'no water' advice for surgery patients scrapped by NHS
 
 *2026-12-12 00:11*
@@ -118,23 +128,13 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
-### Ryanair and Jet2 hit by data breach on 575,000 passengers
+### Ex-Catalan separatist leader returns to Spain from self-imposed exile
 
-*2026-12-12 11:14*
+*2026-12-12 12:33*
 
-Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
+Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.
 
-> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-
-*2026-12-12 06:02*
-
-Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
-
-> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ex-Catalan separatist leader returns to Spain from self-imposed exile](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,13 +148,13 @@ Ethel Caterham's family say she "will be missed by all who had the good fortune 
 
 
 ---
-### MP Sultana quits Your Party she founded with Corbyn
+### Man arrested over Streatham attempted kidnapping
 
-*2026-12-11 23:31*
+*2026-12-12 12:29*
 
-Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
+A man, 24, is detained under the Mental Health Act following an attempted kidnapping in Streatham.
 
-> 原文出處：[MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man arrested over Streatham attempted kidnapping](https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,16 +238,6 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Joshua beats Fury as Cardiff superfight disappoints fans
-
-*2026-12-12 04:30*
-
-Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.
-
-> 原文出處：[Joshua beats Fury as Cardiff superfight disappoints fans](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Joshua outpoints Fury as anticlimactic showdown ends in jeers
 
 *2026-12-12 04:32*
@@ -255,6 +245,16 @@ Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweigh
 Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
 
 > 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Joshua beats Fury as Cardiff superfight disappoints fans
+
+*2026-12-12 04:30*
+
+Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.
+
+> 原文出處：[Joshua beats Fury as Cardiff superfight disappoints fans](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,10 +268,10 @@ Australia face a battle to save the first Test against New Zealand after slippin
 
 
 ---
-### FIA rejects McLaren bid to overturn Norris penalty
+### Busy schedule exposes Liverpool squad - will they act in January?
 
-*2026-12-12 11:27*
+*2026-12-12 07:33*
 
-F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.
+The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.
 
-> 原文出處：[FIA rejects McLaren bid to overturn Norris penalty](https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Busy schedule exposes Liverpool squad - will they act in January?](https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

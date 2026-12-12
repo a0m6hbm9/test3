@@ -86,6 +86,8 @@
 
 普伊格蒙特（Carles Puigdemont）2017年为避免被逮捕而逃往比利时，他今天上午约10时（台湾时间12日下午5时）抵达加泰隆尼亚首府巴塞隆纳，随后前往加泰隆尼亚自治区议会，预计在那里接受支持者的正式欢迎。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -193,6 +195,8 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 （法新社华盛顿11日电） 「纽约时报」与「大西洋月刊」（The Atlantic）今天分别报导，美国总统川普政府以军事干预为威胁，呼吁古巴领导阶层流亡海外；大西洋月刊更指出，美军可能在今年底前采取行动。
 
 川普政府过去曾暗示可能推翻古巴共产党政权，美国国务卿一度还呼吁古巴民众与美国情报机构合作。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 大西洋月刊引述「6名熟悉相关规画的人士」报导：「旨在更迭古巴高层领导人的军事行动计画，目前正等待国务卿卢比欧（Marco Rubio）与川普总统批准。」
 
@@ -418,6 +422,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 这架波音WC-135「凤凰」核辐射侦测机（Boeing WC-135 Constant Phoenix）是美国3架专门收集空气中放射性微粒与气体的飞机之一，已于12月5日降落在英格兰东部的麦登豪空军基地（Mildenhall Airbase）。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 此后，这架核辐射侦测机飞往俄罗斯北部的新地岛（Novaya Zemlya）方向，至少已执行两次飞行任务。这个地区属于军事管制区，与核武器试验活动有关。
 
 美国官方目前尚未对这次部署的原因发表任何声明。
@@ -448,6 +454,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 法新社报导，这起爆炸事件发生于上午接近中午时分，地点在基辅热门地段维利卡・日托米尔斯卡街（Velyka Zhytomyrska Street），附近有多间大使馆及餐厅。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 法新社记者在现场目击两具遗体，尸身旁边是一辆遭火烧得焦黑的汽车残骸。多名官员表示，这起爆炸夺走4条人命。
 
 乌克兰安全局（SBU）在社群平台Telegram指出：「乌克兰安全局已将今天基辅市中心爆炸事件定调为恐怖攻击，并认为这是俄罗斯联邦破坏乌克兰稳定的系统性政策之一环。」
@@ -471,6 +479,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 （法新社东京11日电） 日本首相高市早苗今天公布为期5年的国防支出计画，目标是在2032年3月前，将年度国家安全相关支出提高至国内生产毛额（GDP）的3%。
 
 法新社报导，在日本与中国、北韩及俄罗斯等邻国关系紧张之际，高市在办公室发表谈话时表示，她致力于增加国家安全投资，以确保日本防卫能力。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 高市指出，日本政府未来5年将投入66.3兆日圆（约4110亿美元）用于国防，较现行5年期计画编列的43兆日圆大幅增加。
 
@@ -497,6 +507,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 （法新社伦敦11日电） 住在美国的资安研究员兹维尔表示，他骇入6个国家的线上边境管理系统，并公布他指称属于多位知名人士的护照资料和签证申请文件，包括OpenAI执行长阿特曼、英国哈利王子夫妇及法国总统马克宏。
 
 兹维尔（Eaton Zveare）近日在伦敦一场网路安全会议上发表他的发现。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 他的说法促使英国政府展开调查。一名政府发言人告诉法新社，当局正「紧急调查英国公民的资料可能从国际资料库外泄」一事。
 
@@ -535,6 +547,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 （法新社巴黎11日电） 一名梦想在非洲兴建跨国铁路的铁路专家表示，他不后悔本周在巴黎一处法院外，出其不意地掴了法国亿万富豪波洛黑（Vincent Bollore）一巴掌。
 
 鲍希奥（Michel Bosio）告诉法新社：「这不是预谋的。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 这名80岁的工程师说：「但这是唯一能让这起陷入复杂司法程序的案件重新受到关注的方法，我毫不后悔。」
 
@@ -575,6 +589,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 （法新社华盛顿11日电） 随着美国总统川普下周在佛罗里达州主持20国集团（G20）领袖峰会，贸易紧张、能源安全，以及伊朗与乌克兰战争预料将成为峰会焦点。
 
 美国在担任G20轮值主席国期间，倡议「回归基本面」的作法，聚焦经济成长等议题，但这个平台迄今几未取得突破。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 除G20成员国外，川普还邀请包括越南与哈萨克在内的另外15个国家，并排除G20成员国南非，改邀波兰与会。以下是法新社检视这场峰会5大焦点。
 
@@ -630,6 +646,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 法新社报导，伊朗先前已宣布本周三（9日）全国放假一天，以节省资源，当天政府机关及公共机构均停止办公。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 根据官媒伊朗通讯社（IRNA），伊朗政府发言人莫哈杰拉尼（Fatemeh Mohajerani）今天指出：「我们今天通过将周六列为国定假日的决定，以减少燃料使用并减缓流感传播，就像周三放假那样。」
 
 伊朗虽然资源丰富，但天然气供应长期短缺，而天然气对该国供暖系统至关重要。伊朗先前几个冬季也曾实施类似的节能措施。
@@ -655,6 +673,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 （法新社华盛顿10日电） 美国司法部今天表示，前厄瓜多空军飞官库恩卡（Augusto Borys Reyes Cuenca）因未经授权，向中国军方飞行员提供战斗训练，已经遭到逮捕。
 
 法新社报导，库恩卡现年49岁，具有美国及厄瓜多双重国籍。美国司法部发表声明指出，基于美国提出的引渡要求，库恩卡已在厄瓜多遭到逮捕。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 库恩卡被控违反美国「武器出口管制法」（Arms Export Control Act，AECA），向中国提供国防相关服务。
 
@@ -688,6 +708,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 法新社报导，英国经济今年大致展现韧性，受惠于人工智慧（AI）热潮带动的支出，得以抵御能源价格上涨及美伊战争造成的其他干扰。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 但分析师警告，随着通膨及借贷成本上升冲击家庭，这股助力恐在年底前逐渐消退。
 
 在 Google 上优先显示 Swissinfo
@@ -715,6 +737,8 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 对于瑞士经济，瑞士央行预计今年经济增长率为1.7%，此前的预测区间为1.5%至2.0%。央行维持2027年的经济增长预期不变，预计国内生产总值(GDP)增长1.5%。
 
 瑞士央行此次决定维持利率不变并不令人意外。此前，接受瑞士AWP财经通讯社调查的绝大多数经济学家都预计央行会作出这一决定。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
@@ -750,6 +774,8 @@ HUGme旨在帮助遏制网络虚假信息以及社交媒体上色情内容的传
 
 HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健康问题等多个主题。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 ![符合JTI标准](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
@@ -772,6 +798,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 中国外交部宣布，习近平将于13至16日赴美国迈阿密出席G20峰会。这次G20峰会由美国主办，川普、习近平预计将于峰会期间进行今年第4次会晤，前三次会晤分别为5月北京、9月华盛顿、11月深圳。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 中国外交部发言人毛宁11日下午在例行记者会上表示，当前百年变局加速演进，国际形势变乱交织，世界经济成长乏力，国际社会普遍期待G20发挥国际经济合作主要论坛作用，为促进世界成长注入动力、为完善全球经济治理作出贡献。
 
 毛宁指出，习近平将出席峰会与发表讲话，将围绕促进经济成长和繁荣的主题阐述中方立场，「中方愿同各方一道努力合作应对挑战，共谋全球治理，共商全球发展，推动迈阿密峰会取得积极成果」。
@@ -791,6 +819,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 （法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
 
 现年66岁的艾森科特个性严谨寡言，军旅生涯一路低调晋升，而他的儿子加尔（Gal）与两名侄甥在加萨战争中相继阵亡，使他格外深得民心。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 艾森科特国际历练有限，说英语也带有口音，这与言词经常充满煽动性、总能在美国电视台上操着美式口音抛出吸睛金句的尼坦雅胡形成鲜明对比。
 
@@ -825,6 +855,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 （法新社耶路撒冷10日电） 以色列前参谋总长艾森科特（Gadi Eisenkot）今天推翻备受争议的总理尼坦雅胡（Benjamin Netanyahu），接任以色列总理，并矢言致力弥合国内分歧，同时修复因加萨战争及约旦河西岸屯垦者暴力事件而受损的国际形象。
 
 以色列国会今天晚间通过艾森科特组建的左右翼、各派混杂的执政联盟时，右翼议员高声喝倒采，嘲讽他必须仰赖以色列阿拉伯少数族裔议员的选票才能过关。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 面对现场叫嚣，艾森科特不予理会，冷静宣读演说，痛陈以色列在执政最久的总理尼坦雅胡治下紧张情势不断加剧。
 
@@ -862,6 +894,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 现年66岁的艾森科特个性严谨寡言，军旅生涯一路低调晋升，而他的儿子加尔（Gal）与两名侄甥在加萨战争中相继阵亡，使他格外深得民心。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 艾森科特国际历练有限，说英语也带有口音，这与言词经常充满煽动性、总能在美国电视台上操着美式口音抛出吸睛金句的尼坦雅胡形成鲜明对比。
 
 艾森科特在2015年至2019年担任以色列国防军参谋总长，直到近年才踏入政坛，矢言在造成社会分裂、把国家大幅推向右倾的尼坦雅胡卸任后，重新团结以色列人民。
@@ -896,6 +930,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 这项决议案以213票赞成、208票反对惊险过关，共有4名共和党籍议员倒戈加入民主党阵营，针对这场已迈入第10个月的战事挑战川普。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 这项由共和党籍众议员马西（Thomas Massie）与民主党籍众议员肯纳（Ro Khanna）共同推动的跨党派决议案，要求川普撤出美军，不得再参与对伊朗的敌对行动，除非国会明确授权军事行动。
 
 不过，这项决议案仍允许美军采取必要军事行动，以防卫美国或盟友免于遭受迫在眉睫的攻击。
@@ -928,6 +964,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 洛杉矶一名法官将82岁的马克尔还押，等待目前排定于明年2月2日举行的审判。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 检方表示，昨天自佛罗里达州引渡至加州的马克尔，曾持有显示儿童性虐待的35毫米底片，其中包括至少1张涉及青春期前未成年人的影像。
 
 法院文件指控，马克尔在先前居住的菲律宾，以及洛杉矶两处承租的仓储设施内，都藏有非法照片。
@@ -958,6 +996,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 2025年9月出任总理的阿努廷在众议院获得346张信任票，另有148票反对、5票弃权。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 据报导，阿努廷领导的泰自豪党（Bhumjaithai Party）执政联盟在国会499席中掌握293席，拥有相当稳固的多数优势，因此今天的结果如外界所料，阿努廷成功保住总理职位，也抵挡反对派提出的多项指控。
 
 在 Google 上优先显示 Swissinfo
@@ -979,6 +1019,8 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 （法新社匡提科10日电） 美国总统川普今天再添一项头衔，获授予联邦调查局（FBI）荣誉探员身分。
 
 现年80岁的川普向来热衷于各种头衔与奖项。上个月共和党在国会期中选举中惨败后，川普目前已进入总统任期的跛脚鸭阶段。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantico）FBI学院结业学员发表演说前，宣布授予川普「特别探员总统川普」头衔。
 
@@ -1020,6 +1062,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 （法新社耶路撒冷10日电） 以色列新任总理艾森科特今天将以色列在位最久的总理尼坦雅胡（Benjamin Netanyahu）拉下马，承诺弥合国内分歧，并为2023年10月7日哈玛斯发动的攻击「画下句点」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 美国国务卿卢比欧（Marco Rubio）在社群平台X发文表示：「美国对以色列的安全有着坚定不移的承诺。」 他向将出任艾森科特（Gadi Eisenkot）政府外交部长的拉皮德（Yair Lapid）表达祝贺，并表示期待「就共同优先事项加强美以合作」。
 
 美国驻以色列大使馆稍早也向艾森科特致贺，并鼓励推进加萨停火计画。
@@ -1058,6 +1102,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 艾森科特办公室在声明中表示，艾森科特和川普「在电话中强调以色列与美国战略同盟及深厚友谊重要性，并且承诺持续加强两国合作」。声明未提及两位领袖近期是否互相邀访或安排会面。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 这是艾森科特上任后已知首度与外国领袖通话，不过他曾表示上周已至少与川普通话一次。
 
 以色列新政府宣誓就职后不久，以色列新任外交部长拉皮德（Yair Lapid）便与美国国务卿卢比欧（Marco Rubio）通话。
@@ -1084,6 +1130,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 黄仁勋今天出席情报委员会闭门听证会，这是他在10天内，第3度前往国会说明辉达晶片流向、国安疑虑与内部管控等问题，两党议员继续提出尖锐质问。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 根据预先备妥的证词，黄仁勋向国会议员表示，他与中国女商人黄乐（Alice Huang）发生婚外情，在安全问题上判断失当。
 
 综合路透社与法新社报导，在这场历时近3小时的闭门听证会结束后，海姆斯（Jim Himes）不满地表示：「我们至今仍不清楚黄乐究竟是什么人。她被称为间谍，似乎曾与中国国家安全部接触。」
@@ -1107,6 +1155,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 （法新社华盛顿10日电） 美国联邦众议院今天否决一项总额达1.15兆美元的大规模军事政策法案。民主党议员要求对总统川普的伊朗战争设下限制，加上部分共和党议员倒戈加入反对行列，导致法案在关键程序性表决中遭到否决。
 
 众议院以224票反对、197票赞成，否决了允许就年度「国防授权法案」（National Defense Authorization Act，NDAA）展开辩论的程序性议案，其中有14名共和党议员与民主党联手，阻止法案进入审议程序。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 民主党表示反对，主要是因这项法案庞大的支出规模，以及未能限制将资金用于对伊朗发动进攻性军事行动。
 
@@ -1148,6 +1198,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 泽伦斯基（Volodymyr Zelenskyy）说：「俄罗斯人以弹道飞弹攻击基辅（Kyiv）与第聂伯罗（Dnipro），锁定这些城市的民用基础设施，根本就是冲着民众的性命而来。」
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 他还说，札波罗热（Zaporizhzhia）遭受「极其残暴的攻击」，另有4个州遇袭。
 
 基辅市政府稍早表示，俄罗斯发动弹道飞弹攻击，击中基辅一座主要桥梁南桥（Southern Bridge），并造成首都地铁设施受损。
@@ -1176,6 +1228,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 艾森科特领导的政府获得58名议员投票支持、50人反对，另有12人弃权或缺席。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 艾森科特承诺弭平以色列内部分歧，并重建国际形象。
 
 在 Google 上优先显示 Swissinfo
@@ -1195,6 +1249,8 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 （法新社华盛顿10日电） 国际货币基金（IMF）今天表示，美国与以色列对伊朗发动的战争，已对伊朗经济造成「沉重打击」。在美国海军封锁下，伊朗目前已无石油经海运出口。
 
 IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时表示：「据我们评估，已经归零，实际上已经停止。」她并指出，之前出口量已从战前每日约180万桶，降至5至8月间的每日约30万桶。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 科萨克表示，过去7个月，伊朗民众面临超过80%的「极高」通膨率，伊朗货币兑美元也在过去一年贬值60%。
 
@@ -1230,6 +1286,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 泽伦斯基（Volodymyr Zelenskyy）在社群平台X发文表示：「增兵行动已经展开，俄方计划近期内在这个地区组建一支超过4万人的新联合兵种军团。」
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 他并说：「目前这个地区约有3000名军事人员。」
 
 泽伦斯基指出，这项消息源自乌克兰军事情报单位，情报单位已「取得俄罗斯内部文件」，掌握相关计画。
@@ -1264,6 +1322,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 法新社报导，川普今天在白宫回答记者询问明年1月10日到期的贸易休兵安排时表示：「我们会延长，没错，我们会做得更好。中国将购买更多美国黄豆和其他商品。」
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -1283,6 +1343,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 （法新社平壤10日综合外电报导）北韩领导人金正恩的胞妹金与正今天指出，北韩永远不会放弃核武，此事不可逆转且永远不会改变。
 
 美国与韩国的国防部门近日在华盛顿举行核谘商小组第7次会议，重申实现北韩无核化为韩美两国坚定不移的共同目标。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 金与正在北韩中央通信社发布的声明中表示：「我受国家元首的委托，再次重申并确认，我们国家坚定的拥核意志在任何情况下、用任何东西都不可逆转并永远不会改变。」
 
@@ -1310,6 +1372,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 法新社报导，普丁于首都莫斯科召开年终记者会。他宣称，俄罗斯战略核武库具有高度现代化特点，战术核武库存规模则比北约所有国家的总和还要多，且能从多个方向摧毁潜在侵略者。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 普丁对法国的核武实力不以为然。他说：「法国根本无法和美国核武能力相提并论，只有外行人才会说，法国的核保护伞可以取代美国的核保护伞。
 
 在 Google 上优先显示 Swissinfo
@@ -1332,6 +1396,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 
 法新社报导，加里宁格勒是俄罗斯最西端领土，并不相连俄国本土，而是接壤着北大西洋公约组织（NATO）成员国波兰及立陶宛。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
+
 普丁今天在首都莫斯科召开年终记者会，他说：「我们将强化加里宁格勒军事防御。我们会在当地部署军力，希望藉此确保没有人萌生并吞加里宁格勒的念头。」
 
 在 Google 上优先显示 Swissinfo
@@ -1351,6 +1417,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 （法新社莫斯科10日电） 俄罗斯总统普丁（Vladimir Putin）今天在首都莫斯科召开年终记者会，期间他拒绝提出结束俄乌战争的时间表。
 
 法新社报导，普丁于年终记者会被问及，持续将近5年的俄乌战火何时结束，他详细谈到2022年谈判破裂，并声称俄罗斯会夺取乌克兰东部顿内茨克州（Donetsk）全境。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 普丁还说道：「当然，问题在于何时。之后我们会根据诸多因素来决定下一步行动。」
 
@@ -1373,6 +1441,8 @@ IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时�
 （法新社华盛顿9日电） 美国媒体今天报导，美国至少17州的失业救济系统遭到大规模网路攻击，其中约7个州被迫关闭相关网站。
 
 「华盛顿邮报」（The Washington Post）报导，包括德州、纽泽西州、堪萨斯州、密苏里州、威斯康辛州及马里兰州等，至少7州被迫暂停供劳工申请失业给付的线上平台服务。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75)
 
 马里兰州州长摩尔（Wes Moore）证实，美国多州失业救济系统大规模中断，但未使用「骇客入侵」或「网路攻击」等字眼。
 
