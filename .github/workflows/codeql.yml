@@ -21,8 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # fetch-depth 0：full clone 先有 PR merge commit 嘅 object，
-          # codeql-action 要 fetch 嗰個 SHA 做 base/head 對比（淺 clone 實測 fetch 失敗）
+          # PR 事件直接 checkout merge ref（object 已喺本地，避開 codeql-action fetch merge SHA 失敗）；
+          # push/schedule 就用所屬 branch 嘅 ref
+          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.number) || github.ref }}
           fetch-depth: 0
       - uses: github/codeql-action/init@v4
         with:
