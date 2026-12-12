@@ -1,3 +1,13 @@
+### Tears, prayers as fans gather to mourn Punch the monkey
+
+*2026-12-12 13:29*
+
+Dozens of people have brought bouquets of flowers, apples and other offerings to commemorate the beloved macaque.
+
+> 原文出處：[Tears, prayers as fans gather to mourn Punch the monkey](https://www.abc.net.au/news/2026-12-13/fans-mourn-punch-the-monkey/107493248)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Liberal candidate wins Sunbury in Victorian election
 
 *2026-12-12 11:35｜Casey Briggs*
@@ -235,13 +245,3 @@ Australian singer Gotye has filed a federal copyright lawsuit against Doechii, a
 A cursory look at the Matildas' group for next year's Women's World Cup may be terrifying to the uninitiated, but it presents a golden opportunity for a deep run.
 
 > 原文出處：[Matildas to face reigning champ, but it's no World Cup group of death](https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Cyclists turn out to honour man killed in 'tragic' Canberra crash
-
-*2026-12-12 00:39｜Peter Lusted*
-
-About 150 cyclists participate in a memorial ride around the Parliamentary Triangle on Saturday to honour Canberra man Eric Aichinger, who was killed while cycling.
-
-> 原文出處：[Cyclists turn out to honour man killed in 'tragic' Canberra crash](https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362)｜授權：版權屬澳洲廣播公司（ABC）及公眾

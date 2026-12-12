@@ -100,6 +100,22 @@
 
 
 ---
+### 2026年越南国际防务展首日向公众开放，数万民众涌向嘉林机场
+
+*2026-12-12 20:40*
+
+12月12日上午9时起，2026年越南国际防务展开始向民众开放参观各展区。河内清晨有雨且寒冷，但数千人早已抵达嘉林机场。
+
+![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
+
+越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
+
+12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
+
+> 原文出處：[2026年越南国际防务展首日向公众开放，数万民众涌向嘉林机场](https://zh.vietnamplus.vn/article-post272523.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ### 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
 *2026-12-12 20:09｜更新：2026-12-12 20:14*
@@ -153,22 +169,6 @@
 12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
 
 > 原文出處：[☕️ 越通社新闻下午茶（2026.12.12）](https://zh.vietnamplus.vn/article-post272517.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南河粉荟萃 南北风味开启香飘世界新征程
-
-*2026-12-12 17:51｜更新：2026-12-12 18:19*
-
-从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://zh.vietnamplus.vn/article-post272516.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -229,6 +229,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南河粉荟萃 南北风味开启香飘世界新征程
+
+*2026-12-12 17:51｜更新：2026-12-12 18:19*
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://zh.vietnamplus.vn/article-post272516.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -325,20 +341,6 @@
 面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
 > 原文出處：[科技赋能低碳水稻种植铺就绿色转型之路](https://zh.vietnamplus.vn/article-post272502.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南国会主席陈青敏会见俄罗斯总统普京
-
-*2026-12-12 11:49*
-
-当地时间12月11日下午，越南国会主席陈青敏在莫斯科克里姆林宫会见俄罗斯总统普京。
-
-![越南嘉莱省归仁探索体旅融合发展新路径](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHeEQLhMNktKcOlONQVnBb_VwMhtIPsEXTwrk6Zo7r37EQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_04-quy-nhon.jpg.avif&q=75)
-
-精彩的加速冲刺、娴熟的水上转弯，以及现场观众此起彼伏的欢呼声，为越南嘉莱省归仁这座海滨城市增添了别样的活力。尽管旅游旺季已过，首届Jetsurf水上动力冲浪板比赛的举办，依然让这座海滨城市热闹非凡，吸引数千名当地居民和游客前来观看。
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯总统普京](https://zh.vietnamplus.vn/article-post272507.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

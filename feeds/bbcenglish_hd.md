@@ -265,13 +265,3 @@ Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweigh
 Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.
 
 > 原文出處：[Australia face battle to save first Test against New Zealand](https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Busy schedule exposes Liverpool squad - will they act in January?
-
-*2026-12-12 07:33*
-
-The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.
-
-> 原文出處：[Busy schedule exposes Liverpool squad - will they act in January?](https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

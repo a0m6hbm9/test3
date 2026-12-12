@@ -124,6 +124,8 @@ browse-n-borrow kiosk
 
 招聘业者指出，除了累积经验，毕业生如何学以致用也同样重要。 招聘机构Michael Page Singapore董事经理阿努拉指出，单凭使用人工智能工具的经验，未必能让应届毕业生在求职时占据优势。 他说：“如果我是一名应届毕业生，即使花了不少时间使用人工智能工具，也未必具备优势。但如果我曾经参与实习或项目，了解如何运用不同的人工智能工具，为企业创造实际效益，那我就能具备明显的竞争优势，因为许多这类工具都是新兴的。” 他也指出，随着新兴职位陆续涌现，能够灵活应对变化、掌握所需技能的毕业生，有望在不断演变的就业市场中占据优势。
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[人工智能重塑就业市场 本地大学调整课程助学生提升竞争力](https://www.8world.com/singapore/workers-in-ai-era-students-3367956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -726,6 +728,8 @@ Megaspeed和英伟达都没有对报道做出回应。
 
 据当地电视台报道，由于担心发生进一步爆炸，市政当局呼吁巴里奇（Baric）地区的居民撤离，并要求其他地区的居民留在室内。
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[塞尔维亚化工园区爆炸事故 伤者人数增至至少700人](https://www.8world.com/world/powerful-explosion-at-factory-in-belgrade-3367986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -946,6 +950,8 @@ Megaspeed和英伟达都没有对报道做出回应。
 
 针对2028年总统选举，万斯表示，共和党总统初选应该是一场真正的竞争。他也不反对国务卿卢比奥参选，强调总统职位属于美国人民，任何有意参选的人都应该争取选民的支持。
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[万斯：若未解决民生问题 美国或爆革命走向社会主义](https://www.8world.com/world/vance-in-interview-warns-of-revolution-if-gop-doesnt-embrace-populism-3367921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -969,6 +975,8 @@ Megaspeed和英伟达都没有对报道做出回应。
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -997,6 +1005,8 @@ Megaspeed和英伟达都没有对报道做出回应。
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
+
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1044,6 +1054,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1055,6 +1067,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
+
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1087,6 +1101,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 BWF World Tour Finals
+
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
 
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1124,6 +1140,8 @@ BWF World Tour Finals
 
 UEFA Champions League
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1158,6 +1176,8 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
+
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1183,6 +1203,8 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+![hunantrain_121226](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1797080114-image.jpg%3Fitok%3DpHl_LpXJ&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
