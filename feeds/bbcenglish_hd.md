@@ -40,7 +40,7 @@ The latest attacks have shattered a sense of cautious optimism at the arrival of
 ---
 ### Sports presenter Mike Bushell leaving BBC after 37 years
 
-*2026-12-12 10:08*
+*2026-12-12 11:48*
 
 Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
 
@@ -275,23 +275,3 @@ Australia face a battle to save the first Test against New Zealand after slippin
 F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.
 
 > 原文出處：[FIA rejects McLaren bid to overturn Norris penalty](https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Busy schedule exposes Liverpool squad - will they act in January?
-
-*2026-12-12 07:33*
-
-The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.
-
-> 原文出處：[Busy schedule exposes Liverpool squad - will they act in January?](https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Is teenage superstar Lamine Yamal at risk of burnout?
-
-*2026-12-12 08:31*
-
-Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.
-
-> 原文出處：[Is teenage superstar Lamine Yamal at risk of burnout?](https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

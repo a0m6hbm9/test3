@@ -1,3 +1,237 @@
+### 公民記者報導自身申請居服經驗 獲PeoPo公民新聞獎【涉己新聞】 ｜ 公視新聞 PNN
+
+*2026-12-12 18:59｜更新：2026-12-12 19:30*
+
+愈來愈多關心環境及公共議題的民眾加入公民記者，拿起攝影機記錄他們關注的議題，並在網路發表。PeoPo公民新聞獎已經邁入第20年，今（2026）年參賽作品的議題多元，公民記者也嘗試運用新科技呈現報導，不過主辦單位強調，AI無法取代實地觀察，仍鼓勵記者走進社區、挖掘在地故事。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304733%2Fconversions%2F3NimoesG0M1cmdQOK5YKX5IaVofAURgOnNlndHE2-cover_lg.webp&q=75)
+
+居服員到府照顧傷者日常起居，這些畫面不是記者從旁拍攝，而是案主透過鏡頭、報導自己的故事。
+
+公民記者陳宜玲透過自己意外受傷的經歷，呈現出申請居家服務的流程，也反映出現今長照的困境。而她的報導，也在2026 PeoPo公民新聞獎榮獲社會組短片類獎肯定。
+
+陳宜玲表示，「在以前我覺得長照對我來講，是一件很遠的事情，沒想到它竟然就近在我的眼前，我這當中所碰到的一些狀況，我很希望說能夠把它記錄下來，如果我這一篇報導，能夠幫助一些未來使用長照的人，他們在申請長照的過程當中，有一點點幫助的話，那我覺得我這篇報導的價值就有了。」
+
+陳宜玲坦言，自己從學生時期就有「記者夢」，後來雖然沒有走入這個行業，但透過PeoPo公民新聞的平台，也能夠傳達自己的觀點。
+
+公視與卓越新聞基金會共同主辦PeoPo公民新聞獎，已經20年，持續鼓勵非新聞從業人員，發掘在地的故事，製作多元且多視角的報導。除了社會組，PeoPo公民新聞台平也激勵了青年學子跨域嘗試。
+
+世新大學廣電系學生林恬均指出，「我是一個非相關科系，我不是新聞系的學生，我是今年才雙主修新聞系的，所以這是我第一次做新聞，期許我自己可以在未來用更專業的新聞角度，然後透過我的視角，帶給這個社會上更多不同的樣貌。」
+
+本屆一共191件作品參賽，不只長照議題，包含生態永續、文化保存、職人故事通通都有。不過主辦單位坦言，參賽的專題作品相較往年有減少，說明在AI時代下，堅持走進社區、挖掘故事，確實不容易，鼓勵公民記者持續貼近土地、親身觀察，與社會互動。
+
+> 原文出處：[公民記者報導自身申請居服經驗 獲PeoPo公民新聞獎【涉己新聞】 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839769)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 高雄志工在柴山宣導不餵食觀念 盼從源頭減少人猴衝突 ｜ 公視新聞 PNN
+
+*2026-12-12 19:20*
+
+在高雄，獼猴出沒，對一些居民和學生而言，已經是習以為常。高雄農業局為此邀集社區擴大參與，讓里民接受專業訓練，除了口頭宣導，也結合科技監測，能確實掌握獼猴出沒的動向，建立更完善的生態保育，也維護當地居民的生活品質。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304732%2Fconversions%2FrBdYuOqv50tgKgK3WHUGJAYy1tSk5JtzUo5Pd85o-cover_lg.webp&q=75)
+
+用來威嚇獼猴的空氣槍全擺桌上，中山大學有戶外活動時，還得麻煩學生看守，預防獼猴來搶食搗亂。獼猴雖是野生動物，仍受《野生動物保護法》的規範，未經許可獵捕，可處6萬至30萬元的罰鍰。
+
+為了讓居民避免被猴群滋擾，「柴山獼猴教育宣導志工隊」從12日起，登山里和桃源里近30位居民志工利用假日在柴山各登山口，宣導不餵食等觀念，從源頭減少人猴衝突，維護社區生活品質與野生動物的自然習性。
+
+高雄市柴山獼猴教育宣導志工隊成員李慶賢表示，「衍生到現在，牠已經習慣人類的食物，也沒有辦法控管。」
+
+除了來自社區的志工隊，還有民間組織研發的「獼猴資訊共享平台」，結合GIS地理資訊和生態統計分析，讓志工上傳目擊獼猴活動紀錄，掌握鼓山區獼猴的空間分布，作為巡守人力配置、重點區域管理及防治策略的參考。
+
+獼猴資訊共享平台開發者林迪詒指出，「我們透過LINE的方式，只要選擇拍照模式，然後記錄牠的行為、數量，給我們地點，那我們就可以來掌握整個獼猴移動行為的資訊。」
+
+高雄市政府農業局植物防疫及生態保育科長陳秀芬說明，「將持續深化社區參與以及科技監測，打造人猴共好的生活環境。」
+
+高雄市農業局強調，將持續擴大社區參與，結合科技監測，建立更完善的生態保育及巡護網絡，也期盼更多高雄市民加入志工隊的行列。
+
+> 原文出處：[高雄志工在柴山宣導不餵食觀念 盼從源頭減少人猴衝突 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839768)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 南投新景點松嶺之星首度開放 塔身50公尺處設透明玻璃步道 ｜ 公視新聞 PNN
+
+*2026-12-12 19:17*
+
+位在南投名間的新景點松嶺之星，今（12）日首度對外開放，塔身50公尺處設有高空透明玻璃步道，讓搶先登塔的民眾直呼值得，站在塔頂更可遠眺彰化平原、濁水溪與玉山山脈。不過，園區目前仍在進行委外招商，尚未全面開放。觀光學者也指出，在國旅景氣與成本壓力下，政府必須整合周邊景點與交通配套，才能順利吸引投資者進駐。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304731%2Fconversions%2FPNolLVNAoerZvW1Rhww4MluLMi3phQbbPAuYZmCE-cover_lg.webp&q=75)
+
+遊客小心翼翼走上透明玻璃步道，腳下青翠的山景與茶園風光一覽無遺，但對膽量也是一大考驗；而一路登上塔頂的時候，不但能將彰化平原的景致盡收眼底，天氣好時更能遠眺玉山山脈，讓搶先體驗的民眾大呼值得。
+
+體驗遊客表示，「觀景台是很漂亮，就是一定要來這邊體驗。」「也是和一般步道一樣，你就看上面，前面這樣就好了，不要看下面，不然你越看越害怕。」
+
+南投縣府12日在名間鄉舉辦健行活動，也開放300個登塔體驗名額，讓民眾搶先體驗。這座松嶺之星觀光高塔，緊鄰信仰中心松柏嶺受天宮，總高度58公尺，廣達千坪的園區基地，希望成為新的觀光景點。
+
+南投縣府副秘書長簡育民說明，「目前縣府預計會委託民間單位來經營，目前在招標當中，在明年大概年中左右，看能不能順利招標出去。」
+
+而觀光學者分析，近年國旅大環境景氣波動，加上營運成本攀升，都讓民間企業在評估進駐時，更加謹慎觀望，也讓招商的考驗增加。
+
+靜宜大學觀光事業系副教授黃正聰指出，「物價跟人力成本上升，導致整個經營條件嚴苛，招標單位要跟潛在投資者保持密切聯繫，了解他們的需求。」
+
+學者建議，政府單位在招標前要充分掌握，業者的實際需求，同時也要創造更有利的經營條件，加上周邊景點的系統性整合，放大整體觀光效益，才能提升民間廠商進駐意願，與未來營運的順暢。
+
+> 原文出處：[南投新景點松嶺之星首度開放 塔身50公尺處設透明玻璃步道 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839767)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 高雄女子種睫毛後眼睛不適 持球棒進美睫店理論 ｜ 公視新聞 PNN
+
+*2026-12-12 19:15*
+
+高雄市左營區一家美睫店，在10日發生暴力消費糾紛，一位接受美睫服務後的女士，眼睛感到不舒服，於是拿著小型球棒進店理論，雙方經過拉扯互有擦傷。消費者保護協會呼籲，暴力不能解決問題，反而會增加其它問題。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304730%2Fconversions%2FJak8ETIsaoAGkSxGjm7BiNyQwDk3PEi8J7nGIEcs-cover_lg.webp&q=75)
+
+做個美睫，竟然遇到有消費者拿著小型球棒，怒氣沖沖進店理論，其中一位在躺椅上休息的消費者，神速起身，及時阻止暴力。警方到場後，現場當事者還是很激動。26歲的林女於12月10日到該店接受種睫毛服務後，感覺眼睛不適。
+
+消費者林小姐表示，「美睫師就跟我說一句，說還是妳要卸掉然後再重接，然後我就跟她說我都來這邊接睫毛了，怎麼可能還卸掉。」
+
+當店家詢問要如何做後續善後？林女一直沒有提出，雙方經過拉扯都有輕微受傷。林女表示，將於驗傷後，提出傷害告訴，店家負責人黃女和當時店中目擊者的鄧女和郭女，則要對林女提出恐嚇、傷害等告訴。
+
+美睫店負責人黃小姐表示，「我們家美睫師就說，我們先卸除先就醫，然後林小姐就生氣了，她就說她要去車上拿球棒，打我們家美睫師。」
+
+高雄市警局左營分局新莊派出所副所長邱毓淇表示，「消費糾紛應理性溝通，循合法管道解決，切勿發生肢體衝突。」
+
+消費者保護協會呼籲，暴力不能解決問題，反而會增加其它不必要的困擾。台灣消費者保護協會副秘書長黃琞傜表示，「我們還是說她不要使用暴力，才有辦法走正規的消費爭議的去解決。」
+
+消費糾紛演變成暴力衝突，雙方互控，理性維權才能避免爭議，衍生成另一場法律糾紛。
+
+> 原文出處：[高雄女子種睫毛後眼睛不適 持球棒進美睫店理論 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839766)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 調查：84%學童天天吃早餐 打瞌睡、心情差等風險降低 ｜ 公視新聞 PNN
+
+*2026-12-12 19:21*
+
+癌症關懷基金會連續12年關注學童飲食健康，今（2026）年聚焦學童早餐樣貌，84%受訪的小三到小六學童表示天天吃早餐；進一步分析，打瞌睡、心情不好、分心及排便不規律的風險都較低。但也有4成學童，早餐完全沒吃蔬菜，比對2016的調查，蔬菜仍是早餐桌上最易缺席的一項。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304729%2Fconversions%2FSm8seaKgeBB7chsYzfgVcE76NqsqJ65fJ7YU9RJ3-cover_lg.webp&q=75)
+
+大人趕上班、小孩趕上學，對部分家庭來說，平常日早上要好好吃早餐不容易。
+
+國小學童嚴同學表示，「不想吃。」學童家長呂小姐則說，「有幫他準備啦，讓他帶到學校去吃，然後有時候他就會說，學校時間太緊湊太忙了，然後沒有時間吃。」
+
+來不及或沒胃口，小學生嚴同學一週上學5天，有3天吃媽媽簡單準備的早餐。癌症關懷基金會根據2.2萬份、9個縣市小三到小六學童的問卷發現，8成4的受訪學童天天吃早餐。
+
+癌症關懷基金會營養師徐佩瑜指出，「有天天吃早餐的話，他在這4個負面狀態的風險是下降的。」
+
+和幾乎不吃早餐的學童相比，天天吃早餐的孩子，打瞌睡、心情不好、分心及排便不規律的風險都比較低，其中，打瞌睡和心情不好的風險，都少了近5成，但早餐吃什麼也是關鍵，約有4成的學童，一口菜也沒吃。
+
+學童家長吳先生指出，「搭配水果跟堅果，還有牛奶之類，蔬菜大部分比較沒有。」
+
+學童家長游先生則說，「早餐的蔬果的確比較少一點，只有午餐和晚餐會比較多。」
+
+比對2016的雙北學童早餐調查，當時是38%的學童完全沒吃蔬菜，基金會說，蔬菜仍是早餐桌上最易缺席的一項。
+
+徐佩瑜表示，「如果吃早餐店，其實可以選三明治，三明治裡面有起司又有蛋，還有一點點蔬菜，那這個時候，再從家裡切一點水果帶去學校。」
+
+不管在家做還是外買，營養師說，可在孩子常吃的早餐多加幾口菜，或請孩子挑一樣想配的菜，培養習慣。
+
+由於此次調查也發現，拖到上午9時後吃的學童，4項負面狀態風險都較高，其中打瞌睡風險更高出4成，建議8時前吃比較好。
+
+> 原文出處：[調查：84%學童天天吃早餐 打瞌睡、心情差等風險降低 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839765)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 男子擅喝冷藏架上飲料再放回 全聯：已留存事證交由法務處理 ｜ 公視新聞 PNN
+
+*2026-12-12 19:14*
+
+一名男子日前逛全聯時，拿起冷藏架上的飲料，直接喝一口後再放回架上。這段畫面在網路上掀起熱烈討論，儘管當事男子隨後刪除影片，但仍遭其他網友備份轉傳。男子道歉並且澄清，影片拍完就馬上拿走飲料並結帳，沒放留在架上或影響其他商品。全聯回應，已留存相關事證交由法務單位處理，將依法採取必要行動。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304728%2Fconversions%2Fuq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp&q=75)
+
+影片中的男子正在逛全聯門市，不過下一秒，卻直接拿起冷藏架上的飲料打開就喝，影片標題還寫下，當你逛賣場逛到一半口渴時，這段影片在網路曝光後，立刻掀起網友熱議。
+
+台北市民認為，「當然一定會擔心啊，因為如果這件事情屬實的話，其實消費者應該也可以對全聯提出求償吧。」
+
+黃小姐說，「這件事情我是覺得不太好啦，因為如果有人學的話，大家都這樣做的話就是會滿噁心的。」
+
+發布影片的男子，事後趕緊刪除影片，不過，影片已經被其他網友備份轉傳，對此，當事人急忙發文道歉，聲稱影片是2年多前拍的舊片，商品已經結帳完，拍完就馬上拿走，並沒有留在架上或影響其他商品。
+
+全聯回應，已留存相關事證，交由法務單位處理，將依法採取必要行動，維護消費者權益和賣場秩序，將要求門市同仁加強巡檢，留意商品包裝完整性及賣場異常情形。
+
+長庚醫院腎臟科系教授級主治醫師顏宗海指出，「很多種微生物，不管是病毒、細菌，都經過嘴巴來傳染，那飲料裡面你喝過的話，萬一你有一些傳染方面疾病，然後下個民眾又不小心誤喝，他可能就因為這樣子，感染到這種一些傳染疾病，會有食安上的問題。」
+
+中華品牌再造協會榮譽理事長王福闓則說，「當然他在這個所謂的店面管理，除非它店裡面，是所有的地方都有做監視器，而且要有人及時管理，不然的話，多數零售業確實很難去顧及到每個顧客，像惡搞。」
+
+專家建議，要避免類似情況再出現，業者可透過增加店員巡視，確認商品安全無虞，另外，當發生可疑的消費者行為時，也可透過通報機制進行處理。全聯呼籲，民眾切勿模仿，才能共同維護安心、安全的購物環境。
+
+> 原文出處：[男子擅喝冷藏架上飲料再放回 全聯：已留存事證交由法務處理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839764)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 美威州清真寺槍擊案釀1死1傷 19歲嫌犯受傷送醫不治 ｜ 公視新聞 PNN
+
+*2026-12-12 19:10*
+
+台灣時間12日凌晨3時許，美國威斯康辛州密爾瓦基市區一座清真寺兼伊斯蘭中心，發生蓄意攻擊穆斯林的槍擊事件。19歲白人男子凱登菲特勒，槍殺1人並擊傷另1人後，遭到附近警衛開槍打傷，送醫後宣告不治。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304727%2Fconversions%2FU807gbV4iQFYMimJeZEclddGUWOxi03GnzZ8ZLaq-cover_lg.webp&q=75)
+
+這起槍擊案發生於當地時間11日下午1時許，也就是台灣的12日凌晨3時許。警方趕到現場後除了封鎖現場，也到處搜索可能的物證。
+
+外電引述目擊者的話說，嫌犯以槍枝射擊造成1死1傷後，被附近一名可能是保全警衛的路人攔阻並開槍反擊，嫌犯本人因此而受到重傷。
+
+密爾瓦基警長諾曼指出，「嫌犯為1名19歲男子，送醫治療後傷重不治。包括步槍等多支槍械與彈夾，還有畫著納粹標誌的防彈背心，均為嫌犯所有且由警方在現場取得。」
+
+警方指認的19歲白人男性嫌犯，名叫凱登菲特勒，但沒有公布嫌犯的照片。而社群網路流傳的一張照片，據美國媒體報導，就是菲特勒本人。照片中被遮住的部份，是一個白色黑底的納粹標誌，這身打扮也和警方在案發現場找到的物證相符。
+
+美聯社掌握到疑似嫌犯親手寫的文件指出，菲特勒認為美國近年來的人口結構改變，對白人造成傷害。文件也說明，嫌犯計畫這場攻擊達幾個月之久，除了先辭掉工作，同時暗中準備各型武器。
+
+案發後，警方一面第一時間發布警告，呼籲民眾不要接近現場，也加強巡邏案發的清真寺附近。對於這起震驚地方的槍擊案，密爾瓦基市長強生對死傷者與家屬表達哀悼，也強調必須重視槍械氾濫的問題。
+
+> 原文出處：[美威州清真寺槍擊案釀1死1傷 19歲嫌犯受傷送醫不治 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839763)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 國防部：教召選員非隨機抽籤 依各部隊任務需求辦理 ｜ 公視新聞 PNN
+
+*2026-12-12 19:07｜更新：2026-12-12 19:07*
+
+國防部：教召選員非隨機抽籤 依各部隊任務需求辦理
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304726%2Fconversions%2FFav71h0fZByG916fpeTpuXB6UpFSqkFxhChMbwOe-cover_lg.webp&q=75)
+
+明（2027）年開始，後備軍人教育召集制度，將調整成連續4年、每年召訓1次，每次14天。國防部表示，新制是為了因應敵情威脅和強化戰力，依實戰化演訓經驗，逐年檢討精進。面對外界質疑「教召不公」，國防部今（12）日聲明表示，選員機制不是隨機抽籤，沒有重複動員或不公問題。
+
+國防部今日再說明，新制教召的選員機制，是依各部隊任務需求，並非隨機抽籤，並強調召訓次數累計達4次後，就會解除編管，次年由新員遞補，不存在重複動員。
+
+此外，也會透過提前公佈召集預告資訊等措施，方便後備軍人及早安排工作。對於各界提出的意見，國防部也將持續檢討精進。
+
+> 原文出處：[國防部：教召選員非隨機抽籤 依各部隊任務需求辦理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839762)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟 ｜ 公視新聞 PNN
+
+*2026-12-12 19:05*
+
+這次雲林縣長選舉，民進黨當選人劉建國以173票險勝，而國民黨對手張嘉郡，則是依法聲請驗票，重新計票作業在今（12）日下午結束。張嘉郡本人表示，坦然接受敗選結果，不會提出選舉無效訴訟。劉建國則強調，會承擔責任、全力以赴。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304725%2Fconversions%2F4s8W9OeKxZFCbRW4ljlTG6geVt79E9F7A9fj7vhI-cover_lg.webp&q=75)
+
+雲林縣選委會大樓外架設拒馬，12日下午2時左右，工作人員陸續步出，在完成最後74個投開票所的驗票作業，13組人員結束6天任務。雲林地方法院表示，縣長選票約36萬張，驗票結果預計下週一發函中選會。
+
+雲林地方法院庭長王子榮說明，「回去還要重新針對每一天的筆錄跟票數，細部去做相關的統計，那我們會在最快的時間裡面，至少在禮拜一就會通報中選會，那由中選會來公布，這個也是符合法定的程序。」
+
+此次雲林縣長選舉，民進黨的當選人劉建國以173票，險勝國民黨張嘉郡，張陣營依法聲請驗票，張嘉郡委任律師指出，過程發現77張溢領票，將近400張爭議票，建議提起選舉無效訴訟，但張嘉郡本人下午表示，坦然接受敗選結果。
+
+國民黨立法委員張嘉郡表示，「我也尊重這次選舉投票的結果，那我希望未來雲林能夠越來越好，也希望和我們劉建國縣長可以共同守護雲林。」
+
+張嘉郡表示，不會提選舉無效訴訟。而劉建國團隊在驗票完成後表示，結果與原本的差距不相上下，劉建國本人傍晚出面受訪，他說10天內被恭喜2次，覺得對大家不好意思，但會全力以赴承擔責任，並再度感謝對手。
+
+劉建國表示，「我也再度的感謝張委員，可以跟我們一起來平息所有縣民的這樣的一個心情，那我也希望可以跟張委員一起攜手，讓雲林大步向前。」
+
+驗票完成後，張嘉郡表態，未來會與新任縣長劉建國一起為雲林打拼，也希望選務爭議，成為民主進化的價值。而當選人劉建國強調，深知責任加重，但會不辜負鄉親期待。
+
+> 原文出處：[雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839761)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ### 三班護病比正式入法 醫學中心明年5月先實施 ｜ 公視新聞 PNN
 
 *2026-12-12 14:56｜更新：2026-12-12 15:02*
@@ -2299,237 +2533,3 @@ BBC報導 ，黃仁勳在會議中發表一份事先擬好的聲明，為自己�
 儘管新計畫並未點名中國，但歐盟對中國的貿易逆差每天超過10億歐元。中國外交部表示，將密切關注事態發展，捍衛自身合法權益，並呼籲歐盟維持市場開放及公平競爭。
 
 > 原文出處：[美眾院通過法案 擬禁中國聯網汽車在美銷售 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839515)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 日本單車竄出搶道事故頻傳 App設計實境問題盼增用路安全 ｜ 公視新聞 PNN
-
-*2026-12-10 20:56*
-
-日本東京街頭，近年腳踏車與汽車、公車事故頻傳，騎士突然竄出路口、違規搶道，甚至鑽車縫，讓公車駕駛頻頻緊急煞車，造成乘客受傷。為降低事故，日本4月起實施腳踏車違規「藍單」開罰，業者也推出交通安全知識App，盼從源頭提升用路安全。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304551%2Fconversions%2FnVjAf6pdj2nOULv7alslhR4xjarbSzwJOMr1X5uu-cover_lg.webp&q=75)
-
-街道上，腳踏車騎在公車外側車道，一下子又加速鑽到公車前，還有腳踏車在公車沒有完全離站時，就從車尾跟人行道的隙縫往前鑽。過去幾年來，因為腳踏車突然衝出來，橫越馬路、違規搶車道，或是在車陣中鑽車縫，讓公車被迫緊急煞車的情況不少，也常讓許多車輛駕駛，膽顫心驚。
-
-車輛駕駛說，「有些人騎著腳踏車晃來晃去的，我們避開時常覺得那樣很危險。」「我們要左轉時常覺得很危險，因為距離太近，離後照鏡太近了。」
-
-到今（2026）年2月為止的過去1年，東京都公車光是為了閃避腳踏車，而緊急煞車的案件就多達460件。今年9月，還曾發生公車因為閃腳踏車、緊急煞車，結果造成車內站立的乘客，因此重心不穩摔倒的意外。
-
-分析原因，是因為日本規定腳踏車只能行駛在車道左側，不能隨意騎上人行道，加上4月開始實施、腳踏車違規開罰「藍單」的制度，騎士一旦違反規定，可能會收到6000日圓罰單，讓越來越多腳踏車騎士，只能在車道上行駛。
-
-只是除了部分腳踏車騎士，不遵守交通規則外，道路環境也是一大問題。透過實際模擬路況，就能發現，許多路段的腳踏車專用道，經常遭到一般汽車違規停車佔用，導致騎士不得不繞道，騎上快車道，在現實路況下，往往陷入「很難不違規」的處境。
-
-自行車安全講座負責人彥坂誠指出，「妳現在在沒有確認後方情況下，就改變了行進的路線，如果發現到後面有車要靠近的話，就要放慢腳踏車，別勉強前進，讓車輛先行，讓自己安全上路才重要。」
-
-另外，在腳踏車走到十字路口，要繼續直走時，常常會遇到要左轉的車輛，因為內輪差而逼近腳踏車，這種交通死角，常常就是引發車禍的原因。目前已經有相關團體，為了讓騎士更熟悉正確的交通規則、並應對突發路況，正在積極研發「騎腳踏車知識App」，設計了多達650個實境問題，透過互動問答，讓騎士在日常中，學習正確的上路方式，減少引發各種交通意外。
-
-> 原文出處：[日本單車竄出搶道事故頻傳 App設計實境問題盼增用路安全 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839514)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 南韓都更區流浪貓多 動保團體抗議籲重視貓咪生存權 ｜ 公視新聞 PNN
-
-*2026-12-10 19:40｜更新：2026-12-10 20:30*
-
-今（10）日是「國際動物權利日」，在南韓，動保團體前往國會抗議，要求政界重視都更區內的貓咪生存問題。事實上，南韓各地有為數眾多的流浪貓，而首爾梨泰院一帶共有5個都更區，要興建大規模公寓。儘管已經人去樓空，並拉起封鎖線，卻有數百隻貓咪，還在裡面棲息。一旦都更區展開拆除作業，勢必會有貓咪傷亡，而處於危機。公視國際記者楊虔豪帶您一同目睹貓咪救援行動。
-
-寒風夜晚，首爾愛貓人士崔藝琳收到有人反映，郊外有被棄養已久的貓咪。貓咪救援者崔藝琳指出，「我們得到的情報，只有貓咪所在的位置，而貓咪目前看起來也未得到妥善照顧，我們也不知是否真的能找到這隻貓咪。」
-
-崔小姐和德國友人維拉，決定緊急前往距離首爾1個半小時車程的京畿道龍仁市，展開救援。來到郊區田野，所幸在當地居民帶領下，於工寮內發現病奄奄的貓咪，兩人將牠放進寵物籠內，帶回首爾。
-
-隔天，崔小姐帶著這隻取名為「貝拉」的貓咪，前往動物醫院檢查。醫師為貝拉除去身上累積多年已經發臭的厚毛，過程中發現，貝拉已骨瘦嶙峋。
-
-獸醫師說，「牠皮膚相當薄，這種狀況通常就是營養不良，或吃太多類固醇造成。」護理師說，「而牠看起來完全就是營養不良。」
-
-幸好，經過初步治療，貝拉逐漸恢復元氣，崔小姐也為貝拉找到暫時的寄宿家庭，但讓她掛心的，不只這一樁。崔小姐居住的首爾市龍山區，從舊美軍基地、地下鐵梨泰院站到漢江一帶，被劃作5個都更區。目前，第2都更區已被封鎖，人去樓空，卻有為數眾多的貓咪留在內部。
-
-崔藝琳表示，「她是隻幼貓，我若把貓食放在這裡，她就會過來。」一隻野生流浪貓，很快跑來舔食。每隔幾天，崔小姐都會前來查看狀況，並在這設置70多個簡易貓咪庇護帳篷，提供食物與水。
-
-除了流浪貓外，還有被棄養的家貓。兩年多來，崔小姐已經為300隻都更區內的貓咪，找到合適的寄養家庭或飼主。
-
-崔藝琳指出，「其實並不存在什麼完美方案，你得找尋求平衡，必須保有彈性，要和每個人合作，包括建設公司，本地的愛貓居民、志工與寄養家庭，每拯救一隻貓，都要跟他們合作協調才行。」
-
-最艱困的挑戰，莫過於尋找飼主。住在梨泰院30年的退休護理師金英淑，就收養了5隻貓咪，但費用相當可觀。
-
-貓咪救援飼主金英淑表示，「光是貓咪的腹膜炎注射劑，一瓶就是10萬韓元（新台幣2500元），施打3次就沒了，目前每隻都已施打了90次。」
-
-金太太認為，都更開始前，政府就該意識到區域內流浪貓問題。而動保團體也在12月10日，於南韓國會前抗議，要求重視都更區內貓咪的生存權。
-
-韓國動物保護聯盟代表李元福指出，「我們1個月內匯集到5.7萬份國民請願連署，呼籲將拯救都更區流浪貓，還有將安全遷移給義務化，要求國會立法。」
-
-學者則表示，都更往往以人類利益為優先，卻忽視其他生物權益，政府也無因應措施。
-
-韓國都市生態研究所長朴炳權表示，「我們應從事後發生問題才展開救援，轉向事前預防，換句話說，都更前就應充分展開現場調查，透過專家及志工確認當地究竟有多少貓咪及其他動物棲息，再依據調查結果制定相應的政策、指引，還有動物捕捉與安置計畫。」
-
-公視國際記者楊虔豪在現場指出，「從郊區的緊急救援到都更區的日常照護，崔小姐希望看到貓咪故事的海內外閱聽眾能一同思考生命多樣性，還有人類與動物共存的可能。」
-
-> 原文出處：[南韓都更區流浪貓多 動保團體抗議籲重視貓咪生存權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839513)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 鄭英耀盼校事會議回歸教評會 全教總籲提修法時程 ｜ 公視新聞 PNN
-
-*2026-12-10 20:58｜更新：2026-12-10 21:00*
-
-半年內有7名第一線老師輕生，教育部長鄭英耀今（10）日在立法院教委會承諾，2週內提出初步調查報告，並檢討校事會議制度，鄭英耀也表示，校事會議是階段性制度，最終仍應回歸學校教評會運作。全教總表示，部長此次表態，是校事會議改革重要進展，但仍須儘速提出修法時程，正式廢除，家長團體則認為，不管是不是回到教評會，不適任教師處理機制絕對不能廢除，堅持獨立外部調查。
-
-校事會議3.0於10月上旬上路，最大改變是合理管教可直接結案，一般懲處由校內人員調查，全教總指出，3.0版本的公文，12月初才發到各校，目前看不出有什麼影響，以1月公布的修法版本來看，表面減少案件，前端調查程序沒減少。
-
-全教總副理事長張瓊方表示，「他是把我們的日常的考核事件也放入到調查程序裡面去，教育部他在解聘辦法裡面，他放了一條就是必要時還是可以請外部的委員來調查，就算是再小的事件，只要是家長有投訴，很多學校為了避免麻煩，他就會直接全部都聘外聘的委員。」
-
-現行制度仍未能遏止家長濫訴，反而侵害教師專業與尊嚴，全教總說，副作用已明顯大於療效，依舊主張廢除。在立院教委會，立委持續關切近半年7位教師輕生，教育部長鄭英耀承諾2週內提出初步報告，檢討校事會議制度，也再次提及校事會議是階段性制度。
-
-鄭英耀表示，「1月19日我也特別提到，校事會議它是一個階段性制度，終究要回到學校的教評會，因為學校的教評會才是我們現在，這個母法 《教師法》裡面的一個精神。」
-
-仍應回到學校教評會運作，部長再次表態，全教總認為，是改革重要進展，廢除校事會議在望，呼籲儘速提出修法時程。但家長團體認為，不管是否回到教評會，絕對不能廢除不適任教師處理機制，且堅持獨立外部調查。
-
-國教盟理事長王瀚陽指出，「過去是老師自己調查自己，他也不找外部人員，那也不是獨立調查，這種情形之下就會有，一個不客觀的狀況出現，如果這兩個原則其實是守住的，不管你換到哪邊，基本上家長團體，我們都比較會接受說你的安排。」
-
-家長團體擔憂，一旦失去外部監督，又會「師師相護」；但教師團體認為，只要學校事證充足，多數都能通過解聘，尤其重大案件已納外部委員，制度完善。面對各團體的不同意見，教育部表示，近日持續討論，盼在兼顧教師權益、親師合作與學生更好學習環境的前提下，儘快提出方案。
-
-> 原文出處：[鄭英耀盼校事會議回歸教評會 全教總籲提修法時程 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839512)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 司改會請願特赦死囚邱和順 陸正家屬批忽視被害者權益 ｜ 公視新聞 PNN
-
-*2026-12-10 19:40｜更新：2026-12-11 11:19*
-
-今（10）日是國際人權日，司改會等人權團體，完成聲援陸正案死囚邱和順的5日徒步行動，向總統府陳情，建請總統賴清德特赦邱和順。不過，聲援陸正家屬的團體則向法務部陳情，批評人權團體不應只聲援死刑犯，卻忽視被害者家屬權益。
-
-人權團體在總統府前舉行聲援記者會，希望總統賴清德能夠特赦陸正案死囚邱和順。
-
-邱和順在2011年被判處死刑定讞，他從1988年9月遭羈押至今大約38年，成為台灣司法史上關押時間最長的死刑犯。
-
-人權團體認為，全案涉及刑求自白、證物遺失，以及證據矛盾，6日發起為期5日的徒步行動，10日到達總統府，請願特赦邱和順。
-
-司改會執行長、律師李明洳表示，「拿來當成犯罪的議題、政治的議題來炒作，可是冤案是什麼？冤案是人權議題。持續的忽略邱和順，他在人權上面，不管是受到酷刑，還是公平審判權上面的侵害，對於我們來說，是非常可悲的。」
-
-面對人權團體大動作聲援、請願，聲援陸正家屬的團體同時間則向法務部陳情，批評人權團體透過3次非常上訴、4次再審，為邱和順求生未果，現在又想特赦，卻忽視被害者家屬權益。法務部派員接下陳情書。
-
-陸正弟弟陸定指出，「陸正案並不是只有邱和順，今日的陸正案總共有十幾名被告。該做的，我們不要去害怕去做。不完美我們都知道，但我們希望這個該執行的部分，這個死刑應該就是要執行。」
-
-法務部檢察司科長周元華回應，「陳情書的部分，我們收到以後，就會依法做處理，謝謝。」
-
-事實上，因為2020年監察院的調查報告認為，邱和順的案子有通盤了解、調查的必要，目前正由台灣高檢署查辦中。至於再提非常上訴的可能性，法界人士分析，因為非常上訴是檢察總長的權責，目前來看，應該有相當難度。
-
-律師、前檢察官高宏銘分析，「現在檢察總長是暫時代理，因為還沒有正式說國會通過，有可能就是這一件很矚目的非常上訴案子，也許要交由正式上任的檢察總長再來處理。」
-
-4月間，人權團體已經向總統府遞交過特赦請求書，遲遲沒有收到回應，10日再大動作為邱和順請命，再度讓陸正案受到社會關注。
-
-> 原文出處：[司改會請願特赦死囚邱和順 陸正家屬批忽視被害者權益 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839511)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 「末日滾動」成韋氏字典年度代表字 意指長時間瀏覽網路負面資訊 ｜ 公視新聞 PNN
-
-*2026-12-10 18:11｜更新：2026-12-10 18:11*
-
-美國韋氏字典8日公布2026年度代表字為「末日滾動」（Doomscrolling），該單字是由末日（Doom）與滾動（Scroll）組合而成，意指長時間瀏覽網路內容，尤其是不斷閱讀令人感到悲傷、焦慮或憤怒等負面資訊，原本屬於網路俚語，但2026年起已逐漸成為日常用語。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304514%2Fconversions%2FQrxHe6zZn7nI4F1QXMpcF4mOTUP86nUdlPdcGKc4-cover_lg.webp&q=75)
-
-美國韋氏字典 公布2026年度代表字為「末日滾動」（Doomscrolling），是由末日（Doom）與滾動（Scroll）兩個單字組合而成，意指花費過多時間瀏覽網路內容，尤其是會讓人感到悲傷、焦慮或憤怒的負面新聞與資訊。韋氏字典指出，這個詞彙原本屬於網路俚語，但在2026年已逐漸成為日常用語。
-
-韋氏字典表示，末日滾動是一種循環現象，使用者不斷瀏覽社群動態，是因為每則內容似乎都能提供更多資訊，並帶來新的刺激；以Instagram為例，當短影音、新聞標題與下一則推薦影片接連出現時，讓原本只是想簡單查看資訊的使用者，卻在不知不覺中消耗整個晚上時間。
-
-今（2026）年牛津與劍橋字典挑選年度代表字時，也都有特別提及相關字詞，像是代表人類文明被AI瓦解機率的末日值「P（doom）」 ，以及體現出面對未知新科技，社會呈現出的焦慮不安的「末日悲觀主義」（doomerism）。
-
-除了末日滾動，韋氏字典也列出其他受到關注的詞彙，包括不公正劃分選區（Gerrymander），意指透過不公平的選區劃分，讓特定群體取得政治優勢，呼應先前美國選舉情勢；以及俚語「Touch grass」，指的是回歸日常生活、減少沉迷網路。
-
-此外，韋氏字典還提及形容詞「做樣子的」（Performative），用於形容為了展現形象或獲得他人認同而刻意做出的行為，在政治、社群發文及日常形象塑造等相關情境中，查詢量也居高不下。
-
-![《劍橋詞典》年度代表字「人」 反映AI時代危機感 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F302178%2FM6M5oxpKomvM2QY4fQ3ShJBxn6Sdh0Fbw6A96mVM.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
-
-![牛津年度代表字揭曉 「Slopaganda」反映AI時代 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303680%2FBVT8pNaPjRW8y7MWODKNMkvwIPXnhgLr6B55Gygk.jpg&q=75)
-
-> 原文出處：[「末日滾動」成韋氏字典年度代表字 意指長時間瀏覽網路負面資訊 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839477)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Ngày Nhân quyền Thế giới: Phản đối bôi nhọ lao động nước ngoài ｜ 公視新聞 PNN
-
-*2026-12-10 17:50｜更新：2026-12-11 09:43*
-
-Nhân Ngày Nhân quyền Thế giới, sáng ngày 10 tháng 12 nhiều tổ chức đoàn thể dân sự đã tập trung trước Viện Hành chính, hô vang khẩu hiệu phản đối; cho rằng nhận thức về nhân quyền trong xã hội Đài Loan đã suy giảm nghiêm trọng trong những năm gần đây; đồng thời chỉ trích một số đảng phái chính trị, các nhóm lợi ích và thế lực bảo thủ liên tục lan truyền thông tin sai lệch và kỳ thị đối với tầng lớp lao động di trú, qua đó đẩy người lao động và chủ sử dụng vào thế đối đầu.
-
-Bất chấp cơn mưa lớn đúng vào Ngày Nhân quyền Thế giới, đại diện các đoàn thể người lao động, lao động di trú, người khuyết tật cùng cộng đồng LGBT đã tập trung bên ngoài Viện Hành chính, kêu gọi chính phủ không nên để tình trạng nhân quyền tiếp tục thụt lùi. Đại diện cho nhóm những người mất khả năng tự chăm sóc chia sẻ, suốt thời gian dài, hệ thống an sinh thiếu vắng sự hỗ trợ ổn định về chăm sóc dài hạn và nhân lực, cộng thêm những phát ngôn mang tính kỳ thị nhắm vào lao động nước ngoài, thường xuyên đẩy người lao động và chủ sử dụng lao động rơi vào thế đối đầu căng thẳng.
-
-==Phó Tổng thư ký Lưu Vu Tế // Hiệp hội Thúc đẩy Quyền lợi Người khuyết tật Đài Loan== Trong tình trạng đối đầu như vậy thực sự chẳng mang lại lợi ích gì cho những gia đình có người mất năng lực hành vi.
-
-Đoàn thể lao động di trú chỉ ra rằng, lao động ngành chăm sóc bị đặt ngoài phạm vi điều chỉnh của Luật Lao động cơ bản, một khi mang thai, họ thường bị ép chấm dứt hợp đồng. Tuy nhiên, trên các nền tảng mạng xã hội lại xuất hiện nhiều thông tin sai sự thật cho rằng nhóm lao động này được hưởng nhiều phúc lợi khi mang thai, vô hình trung tạo ra sự đối đầu trong xã hội.
-
-==Chuyên viên Tiêu Dĩ Thái // Hiệp hội Phục vụ Quần chúng thành phố Đào Viên== Chúng tôi kêu gọi tất cả mọi người hãy cùng nhau chấm dứt việc bôi nhọ lao động nước ngoài từ chối hận thù và sự đối lập giữa các nhóm cộng đồng.
-
-Theo nhận định của liên minh lao động toàn quốc, dù tốc độ tăng trưởng kinh tế của Đài Loan đang ở mức cao, nhưng thành quả phát triển vẫn chưa thực sự chảy về túi người lao động, khi mức lương trung vị nhiều năm qua chỉ quanh quẩn ở ngưỡng 40.000 Đài tệ, trong khi chế độ hưu trí hơn 20 năm qua vẫn giậm chân tại chỗ. Điều này đã khiến thế hệ trẻ thiếu niềm tin vào tương lai trong khi nhóm lao động trung và cao tuổi luôn thường trực nỗi lo bị đào thải. Chính áp lực này, đã khiến một bộ phận người lao động nảy sinh tâm lý bất mãn khi cho rằng lao động nước ngoài đang nhận được những chế độ bảo đảm tốt hơn.
-
-==Ông Thi Dật Tường // Nghiên cứu viên cao cấp, Hiệp hội Thúc đẩy Nhân quyền Đài Loan== Hãy nhìn thẳng và đối diện với những phát ngôn thù địch này. Chúng ta đừng im lặng, bởi vì im lặng chính là đồng lõa.
-
-Nhân Ngày Nhân quyền Thế giới, các đoàn thể tham gia biểu tình kêu gọi xã hội xóa bỏ sự chia rẻ, đối đầu, đồng thời yêu cầu chính phủ, các chính đảng và giới chính trị gia chấm dứt hành vi kích động thù địch.
-
-> 原文出處：[Ngày Nhân quyền Thế giới: Phản đối bôi nhọ lao động nước ngoài ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839476)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Ga Đài Bắc cấm nằm, ngồi ngoài khu "ô bàn cờ" tại đại sảnh ｜ 公視新聞 PNN
-
-*2026-12-10 17:49*
-
-Ga Đài Bắc là một trong những địa điểm thường được nhiều lao động di trú lựa chọn làm nơi tụ tập vào những ngày nghỉ. Tuy nhiên, nhà ga vừa dán thông báo quy định chỉ cho phép tạm ngồi nghỉ tại khu vực triển lãm và biểu diễn đa năng, tức phạm vi "ô bàn cờ"; Các khu vực còn lại đều nghiêm cấm nằm, ngồi hoặc ngả lưng nghỉ ngơi. Nếu đã được nhắc nhở nhiều lần nhưng vẫn vi phạm, có thể bị xử phạt theo quy định, với mức tối đa lên tới 7.500 Đài tệ.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304512%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Khi tuần tra tại đại sảnh Ga Đài Bắc, phát hiện có người ngồi, nằm bên ngoài khu vực ô bàn cờ, cảnh sát liền tiến tới hỏi thăm, nhắc nhở và yêu cầu rời đi. Trước đó, Công ty Đường sắt Đài Loan (TRA) đã niêm yết thông báo tại đại sảnh, ngoại trừ khu vực triển lãm và biểu diễn đa năng, nghiêm cấm hành vi ngồi, nằm, ngả lưng trên sàn cũng như bày biện bàn ghế, đồ dùng cá nhân, nếu vi phạm có thể bị xử phạt lên tới 7.500 Đài tệ theo quy định của Luật Đường sắt.
-
-==Phó Tổng Giám đốc Lưu Song Hỏa // Công ty Đường sắt Đài Loan== Gần đây đã xảy ra tình trạng hành khách mang cả bàn và ghế bày ra ở khu vực đó, chúng tôi sẽ tiến hành khuyên nhủ, nhắc nhở.
-
-Ghi nhận thực tế tại đại sảnh Ga Đài Bắc cho thấy tình trạng người dân bày biện nhiều đồ đạc cá nhân trên sàn vẫn diễn ra khá phổ biến. Trước quy định siết chặt quản lý, Công ty Đường sắt Đài Loan (TRA) nhấn mạnh mục tiêu chính là giữ gìn mỹ quan, vệ sinh chung và đảm bảo thông thoáng luồng di chuyển cho hành khách, do đó sẽ tập trung xử lý các hành vi gây cản trở lối đi và ảnh hưởng vệ sinh chung. Riêng khu vực triển lãm và biểu diễn đa năng (tức phạm vi "ô bàn cờ"), hành khách vẫn có thể ngồi nghỉ ngơi bình thường khi không cho thuê để tổ chức sự kiện.
-
-==Hành khách== Tôi hy vọng có thể bố trí thêm một số ghế ngồi một cách hợp lý để mọi người có thể ngồi xuống nghỉ và đối với những người lớn tuổi thì có lẽ cũng phù hợp hơn.
-
-Quy định cấm ngồi, nằm, ngả lưng lần này được cho là nhắm vào người vô gia cư quanh Ga Đài Bắc, trước khi triển khai dự án cải tạo khu mua sắm và ẩm thực tại khu vực đại sảnh. Tuy nhiên, phía Đường sắt Đài Loan khẳng định quy định không nhằm vào bất kỳ nhóm đối tượng cụ thể nào. Về công tác hỗ trợ người vô gia cư, nhà ga vẫn phối hợp chặt chẽ với Cục Xã hội Thành phố Đài Bắc; khi có trường hợp cần giúp đỡ sẽ lập tức thông báo để nhân viên công tác xã hội đến thăm hỏi và bố trí nơi lưu trú.
-
-> 原文出處：[Ga Đài Bắc cấm nằm, ngồi ngoài khu "ô bàn cờ" tại đại sảnh ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839475)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Nhà xã hội thành ký túc xá lao động di trú, tranh cãi chưa dứt ｜ 公視新聞 PNN
-
-*2026-12-10 17:49*
-
-Tranh cãi quanh dự án nhà ở xã hội tại Qiaotou, Cao Hùng vẫn chưa hạ nhiệt, việc dự án này sử dụng ngân sách nhà nước, với mục đích ban đầu là phục vụ cho thanh niên địa phương, nhưng lại thành ký túc xá cho lao động di trú, dẫn đến ùn tắc giao thông và tiếng ồn ảnh hưởng đến sinh hoạt chung của người dân, nên đã vấp phải sự chỉ trích từ các ủy viên lập pháp. Bộ Kinh tế và Công ty Đường Đài Loan cam kết sẽ phối hợp xử lý, bố trí cho lao động di trú chuyển sang nơi khác.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304511%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Logo của Công ty Đường Đài Loan được gắn trên mặt tiền tòa nhà, dự án này đã sử dụng ngân sách 400 triệu Đài tệ được Viện Lập pháp phê duyệt, để Công ty Đường Đài Loan xây dựng nhà ở xã hội tại Qiaotou, Cao Hùng, nhằm phục vụ nhu cầu thuê nhà cho nhân viên khu công nghệ cao Qiaotou và thanh niên địa phương. Tuy nhiên, do hồ sơ đấu thầu không giới hạn đối tượng thuê, đến tháng 9, một công ty môi giới đã trúng thầu và khai thác làm ký túc xá cho lao động di trú, dẫn đến nhiều tranh cãi.
-
-==Người dân địa phương== Ban đầu nói vậy nhưng cuối cùng không làm được, sao lại trở thành ký túc xá của lao động nước ngoài như vậy được.
-
-==Người dân địa phương== Có tốt có xấu, như chuyện hút thuốc cũng vậy. Đôi khi họ hút thuốc ở trước các cửa hàng. Nhưng công dân Đài Loan cũng vậy, cũng hút thuốc ở trước cửa.
-
-Nằm ngay ngã tư đường Bai-shu và phố Zhu-lin, tòa nhà có quy mô 159 căn hộ, sau khi khoảng 200 lao động chuyển đến sinh sống, khu vực bắt đầu phát sinh một số vấn đề về giao thông và môi trường từ xe đưa đón đi làm, tan ca, cùng việc một số người tụ tập hút thuốc hoặc gây ồn ào.
-
-==Ủy viên Lập pháp Diệp Nguyên Chi // Đảng Quốc dân (9/12== Bất cập trong quản lý sau khi họ dọn vào ở đã gây bức xúc cho người dân xung quanh, qua đó vụ việc mới vỡ lở, nếu không thì dư luận khó nhận ra công trình trị giá 400 triệu Đài tệ do Công ty Đường Đài Loan xây dựng lại đang đi chệch mục đích ban đầu.
-
-Đại diện dân biểu chỉ trích Công ty Đường Đài Loan và Bộ Kinh tế đã làm trái mục tiêu ban đầu của chính sách, yêu cầu xử lý trong thời hạn quy định và truy cứu trách nhiệm. Trước sức ép từ dư luận, phía Công ty Đường Đài Loan cho biết đã điều phối với nhà thầu để hỗ trợ lao động di trú chuyển sang nơi ở phù hợp khác trong vòng 4 tháng; về lâu dài, doanh nghiệp sẽ thu hồi tòa nhà để tự quản lý và phục vụ cho thanh niên tại địa phương.
-
-> 原文出處：[Nhà xã hội thành ký túc xá lao động di trú, tranh cãi chưa dứt ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839474)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Giá dầu ăn tăng cao, Chính phủ thành lập đoàn kiểm tra liên ngành ｜ 公視新聞 PNN
-
-*2026-12-10 17:48*
-
-Gần đây, nhiều doanh nghiệp kinh doanh dịch vụ ăn uống và tiểu thương tại các chợ phản ánh tình trạng giá dầu ăn tăng cao, thậm chí nguồn cung không đáp ứng đủ nhu cầu. Trước tình hình này, Chính phủ đã thành lập tổ công tác liên ngành để kiểm tra, tìm hiểu biến động giá dầu ăn. Trong ngày hôm qua, đoàn đã kiểm tra 41 cơ sở kinh doanh và nhà phân phối nhằm nắm bắt tình hình xuất hàng cũng như diễn biến giá cả và luồng lưu thông của mặt hàng này.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304510%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Đoàn kiểm tra đã trực tiếp đến các khu chợ và cửa hàng tạp hoá để tìm hiểu tình hình biến động giá dầu ăn; trước phản ánh ngày càng nhiều từ các cơ sở kinh doanh về tình trạng khó mua dầu ăn và giá bán tăng liên tục, Chính phủ đã thành lập đoàn kiểm tra liên ngành với sự tham gia của nhiều cơ quan, từ Viện Kiểm sát, cơ quan bảo vệ người tiêu dùng đến Bộ Kinh tế để triển khai đồng loạt công tác kiểm tra trên phạm vi toàn quốc.
-
-Vào ngày 9, đoàn kiểm tra đã đến 5 khu chợ, tiến hành kiểm tra 41 cơ sở kinh doanh và nhà phân phối; ngoài việc khảo sát các khâu trung gian và hạ nguồn, đoàn còn làm rõ liệu giá bán lẻ các loại dầu ăn đóng can dung tích từ 18 lít trở lên mà tiểu thương sử dụng có hợp lý không, đồng thời kiểm tra dấu hiệu đầu cơ, tích trữ hàng hoá bất thường hoặc bắt tay nhau tăng giá từ phía các nhà phân phối; tính đến thời điểm hiện tại, cơ quan chức năng chưa phát hiện dấu hiệu nào bất thường.
-
-> 原文出處：[Giá dầu ăn tăng cao, Chính phủ thành lập đoàn kiểm tra liên ngành ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839473)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

@@ -1,3 +1,13 @@
+### https://www.youtube.com/watch?v=Ij3fEgWdRww
+
+*2026-12-12 11:45｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/watch?v=Ij3fEgWdRww
+
+> 原文出處：[https://www.youtube.com/watch?v=Ij3fEgWdRww](https://cofacts.tw/article/2im2a3tmaj71a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.facebook.com/share/v/1CeDrTsbap/
 
 *2026-12-12 11:34｜Cofacts 真的假的（社群查核資料）*
@@ -2577,13 +2587,3 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請
 
 > 原文出處：[二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請](https://cofacts.tw/article/2c5i3tdfr6cqq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
-
-*2026-12-11 00:46｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr](https://cofacts.tw/article/1fmf1dwgoirvm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

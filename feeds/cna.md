@@ -374,6 +374,128 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 三班護病比分階段上路　護理界嘆美中不足、醫界憂關床 | 生活
+
+*2026-12-12 19:49*
+
+（中央社記者 沈佩瑤 台北12日電）三班護病比116年起分階段上路，護理界嘆此次修法「美中不足」，原盼明年底前全面上路，卻要等到117年；社區醫院協會憂心，部分地區醫院原本就難招護理師，未達標恐影響就醫。
+
+衛生福利部昨天發布修正「醫療機構設置標準」部分條文，三班護病比正式入法，採分階段上路，醫學中心自2027年5月1日起實施；區域醫院自2028年1月1日起實行；地區醫院及花東、離島、原住民族地區，以及公告的醫療資源不足地區，2028年5月1日起實施。
+
+護理師公會全國聯合會理事長陳麗琴今天告訴媒體，感謝總統賴清德承諾提前啟動，但護理界始終主張2027年12月31日前全面實施，對於這項第一線護理人員的訴求最終未獲採納，她表示遺憾。
+
+除了上路日期，另一美中不足之處，是精神科醫院的急性一般病床仍採全日平均護病比。陳麗琴透露，全聯會曾進行調查，回收1300份問卷，發現護理師中高達55%有離職的念頭，其中「精神科」即為高離職風險的科別。
+
+台灣社區醫院協會理事長朱益宏表示，部分地區醫院原本就難招護理師，若屆時人力仍補不足，院方可能關床或停止收治病人，讓原本就醫不便的居民更難在當地住院。
+
+朱益宏指出，政府已推出護理人員留任及回聘措施，健保署也規劃4年投入100億元挹注護理人力及護理費，但前2年多數經費由大型醫院取得；2027年住院護理費加成經費估約30億元，盼政府從明年起就多挹注地區醫院，讓院方及早補人。
+
+台灣醫務管理學會理事長洪子仁直言，在嚴格法規下，各醫院面臨的最大挑戰是「如何避免病床降載（關床）」，他建議兩大因應策略，一是推動「精實住院」醫療轉型，縮短平均住院日數，並擴大門診手術與處置的項目與範圍，降低對病床的需求強度；二是縮短健保與商業保險的差距。
+
+此外，洪子仁說，目前台灣護理師平均留在職場時間僅6.5年，遠落後於日本的11至12年、美國的15年，而6.5年正是護理師面臨結婚、生育等人生轉折的高峰期，應打造友善育兒環境、彈性多元排班等，若能將平均留任年限拉長，不僅實質緩解人力缺口，也降低醫院關床危機。
+
+對於醫界憂心恐掀關床效應，陳麗琴表示，對在急診等住院的病人和家屬來說，最直接的問題是：「還要等多久，才有一張床？」把醫院關床歸因於三班護病比入法，認為保障護理人員會犧牲病人的就醫權益，這個說法應該用資料檢驗，「病床何時減少？是醫院主動調控，還是因為護理人力不足而無法開床？」不同原因，需要不同的政策處方，不能在缺乏完整數據的情況下，就把責任歸咎於護理人力規範。
+
+陳麗琴表示，醫療量能不能只計算有多少張床，更要看有多少張床真正能提供安全照護，三班護病比制度改革的目的，不只是訂定人力標準，更是確保醫院有足夠護理人力提供安全照護；政府應公開床位與人力數據、健全健保給付連動機制，並依區域醫療需求合理配置床位，讓每一張開放的病床都具備實際照護能力，這才是保障病人就醫權益應有的政策責任。（編輯：管中維）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[三班護病比分階段上路　護理界嘆美中不足、醫界憂關床 | 生活](https://www.cna.com.tw/news/ahel/202612120159.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 企業女子壘球聯賽頒獎典禮　福添福嘉南鷹喊拚3連霸 | 運動
+
+*2026-12-12 19:40*
+
+（中央社記者 謝靜雯 台北12日電）2026年企業女子壘球聯賽福添福嘉南鷹隊完成連霸、今天舉行頒獎典禮，林佩君拿下「最佳總教練」獎、喊話3連霸，李思詩達成百轟里程碑，也獲頒年度MVP。
+
+企業女子壘球聯賽（TPWSL）歷經一整季的激烈角逐後圓滿落幕，今天舉行年度頒獎典禮，包括企業女子壘球聯賽共同創辦人暨中華職棒大聯盟會長蔡其昌、企業女子壘球聯盟會長林昆漢、中華民國壘球協會理事長王則人等人，都到場見證女壘選手榮耀時刻。
+
+福添福嘉南鷹完成連霸，亞軍與季軍則分別由從晉級賽一路過關斬將闖入總冠軍賽的新世紀黃蜂，以及新北凱撒獲得。
+
+福添福嘉南鷹隊總教練林佩君憑藉出色的領軍表現獲頒「最佳總教練」，她不忘感謝球員的拚搏、信任，讓球隊拿下最終榮耀，也喊話接下來將率隊朝3連霸目標前進。
+
+在個人獎項方面，福添福嘉南鷹成為本屆典禮最大贏家。重砲手李思詩本季以13支全壘打、39分打點奪下「全壘打王」與「打點王」雙冠，並為企業女壘史上首人達成「生涯百轟」里程碑，另外拿下最佳9人捕手獎、並抱回年度MVP大獎。
+
+嘉南鷹隊王牌柯夏愛以14勝、防禦率1.23的優異數據包辦「勝投王」、「防禦率王」及「最佳9人投手獎」；台北台產熊讚洋將蘭姆（Kandar Lamd）以154次三振拿下「三振王」。嘉南鷹隊葉貴萍奪下「打擊王」，新軍總管家石虎的羅禹晴則以22次盜壘成功奪得「盜壘王」。
+
+表現搶眼的新北凱撒新秀許妍溱獲頒「新人王」肯定；新生代潛力股、台灣U18的曾楷華與田苡璿，則分別抱回內野與外野金手套獎。（編輯：龍柏安）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[企業女子壘球聯賽頒獎典禮　福添福嘉南鷹喊拚3連霸 | 運動](https://www.cna.com.tw/news/aspt/202612120158.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 亞運女壘5屆元老李思詩國家隊退役　回憶湧現情緒潰堤 | 運動
+
+*2026-12-12 19:30*
+
+（中央社記者 謝靜雯 台北12日電）亞運女壘5屆元老、捕手李思詩宣布卸下國家隊球員身分；她感謝啟蒙教練張振楠帶她走上這條路，回憶這一路情緒也忍不住潰堤，因身體狀況不得不做出決定，但對壘球感情不變。
+
+捕手李思詩從2010年廣州亞運是女壘代表隊中的年輕球員，先後經歷過仁川亞運、印尼雅加達亞運、杭州亞運，到2026年名古屋亞運已成為陣中的資深球員，今年台灣女壘代表隊也在亞運奪下銅牌。
+
+李思詩透露，在打完今年亞運時就有想從國家隊退役的想法，主要原因是身體，長期征戰大大小小傷勢累積、雙膝鈣化長年不舒服，其實都是靠著治療、忍耐、打針，不斷地撐下去，知道一旦做出國家隊退役的決定，就無法回頭，但很清楚自己的身體狀況，不得不做出這個決定。
+
+李思詩感謝國小啟蒙教練張振楠，因為張振楠看見她、發現她有打球的天賦，在與家人溝通後，才讓她開啟這條路，也謝謝一路以來指導、陪伴她的教練團、隊友，「沒有她們，就沒有今天的李思詩。」
+
+沒能站上奧運舞台的遺憾，李思詩表示，每次國家隊都有很多不同的回憶，把這些回憶放心中，該放下還是得放下，往下一個人生階段走，預計回到母校埔里高工任教，也可以繼續在企業女子壘球聯賽延續選手生涯。
+
+今天2026年企業女子壘球聯賽頒獎典禮，效力於福添福嘉南鷹隊的李思詩拿下全壘打王、打點王、最佳9人捕手獎，也抱回年度大獎MVP，看到媽媽、弟弟等家人錄製的影片，李思詩眼淚潰堤。
+
+李思詩表示，打球這麼多年，經歷很多不同階段，有歡笑、有挫折，也有很辛苦和不容易的時候，感謝自己一路堅持到現在，也感謝每次能站上場的機會。
+
+卸下國家隊球員身分這個決定想了很久，李思詩表示，每個階段有不同的選擇，沒有繼續代表國家出賽，但對於壘球的感情不會因此改變。（編輯：龍柏安）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[亞運女壘5屆元老李思詩國家隊退役　回憶湧現情緒潰堤 | 運動](https://www.cna.com.tw/news/aspt/202612120157.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 生物質零廢循環研發示範中心BOT招商　彭啓明：污染變綠能 | 生活
 
 *2026-12-12 19:24*
@@ -487,120 +609,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[馬來西亞再遣返近1500名緬甸移民　回國安危引關注 | 國際](https://www.cna.com.tw/news/aopl/202612120154.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 菲律賓逮簽證詐嫌自稱台灣籍　代表處查證中 | 國際
-
-*2026-12-12 18:28*
-
-（中央社記者 林行健 馬尼拉12日專電）菲律賓國家調查局（NBI）最近逮捕兩名涉嫌以協助辦理簽證為由從事詐騙及勒索行為的男子，其中1人自稱台灣人。由於此人未提供護照等身分證明，駐菲代表處正在確認他的身分。
-
-菲律賓媒體Bilyonaryo昨晚報導，NBI探員在大馬尼拉地區巴賽城（Pasay City）一家咖啡廳展開誘捕行動，當場逮捕兩名嫌犯，其中1人自稱中國籍，另1人自稱台灣籍，同時擁有菲律賓護照。
-
-報導引述NBI發言人馬亞里（Palmer Mallari）說，這兩人涉嫌以協助辦理簽證為由，向1名中國籍受害者詐取70萬披索（約新台幣36萬元），未能履行承諾後又以毀損或丟棄護照相威脅，企圖勒索120萬披索。
-
-兩嫌聲稱在菲律賓移民局有人脈及影響力，可以加速辦理簽證。
-
-駐菲代表處法務秘書與NBI官員聯繫後得知，自稱台灣人的嫌犯無法提供台灣護照及其他身分證明，目前只能依據其自報姓名對其身分作初步查核。
-
-NBI也在偵查釐清犯嫌真實身份，並表示若確認為外國人將即時通報駐外機構。
-
-菲律賓之前多次發生過被捕嫌犯冒稱台灣籍事件。
-
-今年2月，1名涉嫌殺人分屍的中國籍男子被捕，起初自稱台灣人，在刑事局駐菲聯絡官前往探視時，因談話腔調露餡，坦承來自新疆，所持護照是透過網路非法購得。
-
-去年1月，數名中國籍人士在靠近南海的巴拉旺省（Palawan）用手機拍攝菲律賓海岸防衛隊船艦自基地出入，因而被捕。根據菲律賓GMA電視台的報導，他們當時自稱是台灣遊客。（編輯：陳承功）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[菲律賓逮簽證詐嫌自稱台灣籍　代表處查證中 | 國際](https://www.cna.com.tw/news/aopl/202612120151.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 市調：NAND Flash明年供給增幅勝需求　預期價格修正 | 產經
-
-*2026-12-12 18:27*
-
-（中央社記者 張建中 新竹12日電）市調機構集邦科技預期，2027年全球儲存型快閃記憶體（NAND Flash）位元供給將成長25%至30%，高於位元需求增幅，2027年NAND Flash價格恐將開始出現修正。
-
-人工智慧（AI）快速發展，集邦科技估計，2026年伺服器占NAND Flash總需求比重將達44.9%，2027年可望進一步超過5成關卡，攀高至57.7%，伺服器將穩居NAND Flash最大應用市場。
-
-受記憶體供給吃緊及成本高漲影響，個人電腦和手機銷量面臨下滑壓力，集邦科技估計，2026年個人電腦和手機占NAND Flash總需求比重分別為13.9%及24.5%，2027年比重將分別進一步滑落至9.3%及19.2%。
-
-集邦科技分析師敖國鋒表示，2027年全球NAND Flash位元供給將成長約25%至30%。至於需求方面，個人電腦和智慧手機2027年出貨量將比2026年再下滑，加上中國雲端服務供應商（CSP）需求下調，2027年NAND Flash位元需求將增加約15%至20%，小於供給的增幅。
-
-敖國鋒預期，2026年第4季NAND Flash合約價將上揚約8%至13%，不過，2027年價格將會開始出現修正，2027年第1季合約價將持平至下滑5%。（編輯：楊蘭軒）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[市調：NAND Flash明年供給增幅勝需求　預期價格修正 | 產經](https://www.cna.com.tw/news/afe/202612120150.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 台灣虎航路跑吸引近7千人　抽百張機票 | 生活
-
-*2026-12-12 18:24｜更新：2026-12-12 18:36*
-
-![台灣虎航年度盛事2026 tigerrun於12日在台北大佳河濱公園登場，吸引近7000名跑者等人參與，由董事長黃世惠（中）等人共同鳴槍，為路跑熱鬧揭開序幕。（台灣虎航提供）中央社記者黃巧雯傳真 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1353x900_wmkn_0_C20261212000105.jpg&q=75)
-
-（中央社記者 黃巧雯 台北12日電）台灣虎航年度盛事2026 tigerrun今天在台北市大佳河濱公園登場，吸引近7000名跑者及親友參與，現場更祭出100張台灣虎航指定來回機票抽獎活動。
-
-台灣虎航發布新聞稿指出，繼去年睽違5年重啟路跑活動且獲得跑者熱烈迴響後，今年更擴大舉辦，以RUN TO JAPAN為主題，將日本各地特色祭典文化搬進活動現場，結合路跑運動、音樂演出、特色美食及旅遊體驗等多元元素，吸引近7000名跑者及親友熱情參與。
-
-台灣虎航董事長黃世惠表示，去年tigerrun吸引近3000人共襄盛舉，今年規模直接翻倍，不僅活動內容更加豐富精彩，更有眾多日本縣廳熱情參與這場盛事，「今天在現場看到這麼多虎迷以活力滿滿的身影出現，這股熱情與正面能量，正是台灣虎航最想傳遞的精神」。
-
-除了路跑活動外，台灣虎航現場更祭出100張指定來回機票抽獎活動，讓幸運跑者有機會從路跑祭典出發，親身飛往日本、韓國等亞洲各地探索獨特魅力，華信航空也加碼贊助國內不限航點雙人來回機票共5組。
-
-在賽事規劃方面，台灣虎航指出，這屆路跑活動不僅規模較去年翻倍，更將日本航點特色融入賽事規劃，推出「10K祭典本番組」、「3.5K太鼓同樂組」及「3.5K萌寵參道組」3大組別，滿足挑戰自我、親友同樂與毛小孩家庭等不同跑者的需求。
-
-賽道沿途布置日式燈籠、主題音樂與特色補給，讓跑者彷彿穿梭於日本各地祭典之中；會場內則打造集結日本風味美食與特色餐車的「日式特色市集」、毛小孩專屬的「萌寵樂園」，並提供「和服租借服務」，讓跑友完賽後能換上和服拍照留念。（編輯：管中維）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台灣虎航路跑吸引近7千人　抽百張機票 | 生活](https://www.cna.com.tw/news/ahel/202612120149.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -937,6 +945,48 @@ NBI也在偵查釐清犯嫌真實身份，並表示若確認為外國人將即�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[談議長選舉藍白合　黃國昌：未見國民黨中央參與 | 政治](https://www.cna.com.tw/news/aipl/202612120055.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 菲律賓逮簽證詐嫌自稱台灣籍　代表處查證中 | 國際
+
+*2026-12-12 18:28*
+
+（中央社記者 林行健 馬尼拉12日專電）菲律賓國家調查局（NBI）最近逮捕兩名涉嫌以協助辦理簽證為由從事詐騙及勒索行為的男子，其中1人自稱台灣人。由於此人未提供護照等身分證明，駐菲代表處正在確認他的身分。
+
+菲律賓媒體Bilyonaryo昨晚報導，NBI探員在大馬尼拉地區巴賽城（Pasay City）一家咖啡廳展開誘捕行動，當場逮捕兩名嫌犯，其中1人自稱中國籍，另1人自稱台灣籍，同時擁有菲律賓護照。
+
+報導引述NBI發言人馬亞里（Palmer Mallari）說，這兩人涉嫌以協助辦理簽證為由，向1名中國籍受害者詐取70萬披索（約新台幣36萬元），未能履行承諾後又以毀損或丟棄護照相威脅，企圖勒索120萬披索。
+
+兩嫌聲稱在菲律賓移民局有人脈及影響力，可以加速辦理簽證。
+
+駐菲代表處法務秘書與NBI官員聯繫後得知，自稱台灣人的嫌犯無法提供台灣護照及其他身分證明，目前只能依據其自報姓名對其身分作初步查核。
+
+NBI也在偵查釐清犯嫌真實身份，並表示若確認為外國人將即時通報駐外機構。
+
+菲律賓之前多次發生過被捕嫌犯冒稱台灣籍事件。
+
+今年2月，1名涉嫌殺人分屍的中國籍男子被捕，起初自稱台灣人，在刑事局駐菲聯絡官前往探視時，因談話腔調露餡，坦承來自新疆，所持護照是透過網路非法購得。
+
+去年1月，數名中國籍人士在靠近南海的巴拉旺省（Palawan）用手機拍攝菲律賓海岸防衛隊船艦自基地出入，因而被捕。根據菲律賓GMA電視台的報導，他們當時自稱是台灣遊客。（編輯：陳承功）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[菲律賓逮簽證詐嫌自稱台灣籍　代表處查證中 | 國際](https://www.cna.com.tw/news/aopl/202612120151.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1561,6 +1611,40 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[「造山者」立陶宛理工大學放映　激勵青年追逐科技夢 | 產經](https://www.cna.com.tw/news/afe/202612120119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 市調：NAND Flash明年供給增幅勝需求　預期價格修正 | 產經
+
+*2026-12-12 18:27*
+
+（中央社記者 張建中 新竹12日電）市調機構集邦科技預期，2027年全球儲存型快閃記憶體（NAND Flash）位元供給將成長25%至30%，高於位元需求增幅，2027年NAND Flash價格恐將開始出現修正。
+
+人工智慧（AI）快速發展，集邦科技估計，2026年伺服器占NAND Flash總需求比重將達44.9%，2027年可望進一步超過5成關卡，攀高至57.7%，伺服器將穩居NAND Flash最大應用市場。
+
+受記憶體供給吃緊及成本高漲影響，個人電腦和手機銷量面臨下滑壓力，集邦科技估計，2026年個人電腦和手機占NAND Flash總需求比重分別為13.9%及24.5%，2027年比重將分別進一步滑落至9.3%及19.2%。
+
+集邦科技分析師敖國鋒表示，2027年全球NAND Flash位元供給將成長約25%至30%。至於需求方面，個人電腦和智慧手機2027年出貨量將比2026年再下滑，加上中國雲端服務供應商（CSP）需求下調，2027年NAND Flash位元需求將增加約15%至20%，小於供給的增幅。
+
+敖國鋒預期，2026年第4季NAND Flash合約價將上揚約8%至13%，不過，2027年價格將會開始出現修正，2027年第1季合約價將持平至下滑5%。（編輯：楊蘭軒）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[市調：NAND Flash明年供給增幅勝需求　預期價格修正 | 產經](https://www.cna.com.tw/news/afe/202612120150.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2564,6 +2648,44 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 
 
 ---
+### 台灣虎航路跑吸引近7千人　抽百張機票 | 生活
+
+*2026-12-12 18:24｜更新：2026-12-12 18:36*
+
+![台灣虎航年度盛事2026 tigerrun於12日在台北大佳河濱公園登場，吸引近7000名跑者等人參與，由董事長黃世惠（中）等人共同鳴槍，為路跑熱鬧揭開序幕。（台灣虎航提供）中央社記者黃巧雯傳真 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1353x900_wmkn_0_C20261212000105.jpg&q=75)
+
+（中央社記者 黃巧雯 台北12日電）台灣虎航年度盛事2026 tigerrun今天在台北市大佳河濱公園登場，吸引近7000名跑者及親友參與，現場更祭出100張台灣虎航指定來回機票抽獎活動。
+
+台灣虎航發布新聞稿指出，繼去年睽違5年重啟路跑活動且獲得跑者熱烈迴響後，今年更擴大舉辦，以RUN TO JAPAN為主題，將日本各地特色祭典文化搬進活動現場，結合路跑運動、音樂演出、特色美食及旅遊體驗等多元元素，吸引近7000名跑者及親友熱情參與。
+
+台灣虎航董事長黃世惠表示，去年tigerrun吸引近3000人共襄盛舉，今年規模直接翻倍，不僅活動內容更加豐富精彩，更有眾多日本縣廳熱情參與這場盛事，「今天在現場看到這麼多虎迷以活力滿滿的身影出現，這股熱情與正面能量，正是台灣虎航最想傳遞的精神」。
+
+除了路跑活動外，台灣虎航現場更祭出100張指定來回機票抽獎活動，讓幸運跑者有機會從路跑祭典出發，親身飛往日本、韓國等亞洲各地探索獨特魅力，華信航空也加碼贊助國內不限航點雙人來回機票共5組。
+
+在賽事規劃方面，台灣虎航指出，這屆路跑活動不僅規模較去年翻倍，更將日本航點特色融入賽事規劃，推出「10K祭典本番組」、「3.5K太鼓同樂組」及「3.5K萌寵參道組」3大組別，滿足挑戰自我、親友同樂與毛小孩家庭等不同跑者的需求。
+
+賽道沿途布置日式燈籠、主題音樂與特色補給，讓跑者彷彿穿梭於日本各地祭典之中；會場內則打造集結日本風味美食與特色餐車的「日式特色市集」、毛小孩專屬的「萌寵樂園」，並提供「和服租借服務」，讓跑友完賽後能換上和服拍照留念。（編輯：管中維）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台灣虎航路跑吸引近7千人　抽百張機票 | 生活](https://www.cna.com.tw/news/ahel/202612120149.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 空審中心協調官勞保爭議　衛福部：已加保、新約說明勞動條件 | 生活
 
 *2026-12-12 18:19*
@@ -2747,48 +2869,6 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中油：14日起汽柴油價格不調整　累計吸收約378.3億元 | 生活](https://www.cna.com.tw/news/ahel/202612120127.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 台灣年吞11億顆安眠藥　醫籲睡不好逾3個月尋求專業診治 | 生活
-
-*2026-12-12 16:59｜更新：2026-12-12 17:11*
-
-![失眠不能只靠安眠藥，台灣精神醫學會12日在記者會指出，多項調查發現，台灣有40.9%民眾自評睡眠狀況不佳，成年人失眠盛行率也近2成。醫師提醒，約8成失眠是身心疾病警訊，睡不好逾3個月就應尋求專業診治找出病因。中央社記者沈佩瑤攝 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1626x900_wmky_0_C20261212000089.jpg&q=75)
-
-（中央社記者 沈佩瑤 台北12日電）台灣人一年吞掉逾11億顆安眠鎮靜類藥物，醫師提醒，約8成失眠是身心疾病警訊，睡不好超過3個月就應尋求專業診治找出病因，從認知行為治療到適當用藥，讓心情和睡眠都好。
-
-台灣精神醫學會今天舉行衛教記者會指出，多項調查發現，台灣有40.9%民眾自評睡眠狀況不佳，成年人失眠盛行率也接近2成。
-
-「很多失眠的人，其實是受到憂鬱、焦慮等身心疾病影響。」振興醫院精神醫學部主任毛衛中表示，約8成失眠是其他身心疾病警訊，不少憂鬱症患者一開始的症狀不是想哭，而是睡不好；根據健保署2023年鎮靜安眠藥物申報統計，當年逾450萬人領藥，開立總量約11.67億顆，這麼多人領這麼多藥，凸顯聰明用藥的重要性。
-
-所謂聰明用藥，台大精神科教授陳錫中解釋，「當用則用、能省則省」是基本原則，嚴重或難治型失眠，經醫師評估後使用藥物，是合理的治療選項，但部分傳統鎮靜安眠藥若長期使用，可能產生依賴，突然停藥也可能出現戒斷症狀或反彈性失眠，因此不能自行加量或突然停藥；若想減藥，應由醫師依個人狀況規劃，循序漸進調整。
-
-認知行為治療也是失眠的重要治療方式。心理治療精神醫學會理事唐子俊表示，治療會協助患者調整對睡眠的焦慮、建立規律作息，並改善躺在床上卻長時間清醒的習慣，讓身體重新建立睡眠節奏，呼籲睡不好超過3個月者，就應尋求專業診治。
-
-台北醫學大學精神科教授李信謙提醒，心血管疾病、關節疼痛及呼吸問題也可能與失眠互相影響，「不能只想著讓自己睡著，更要找出為什麼睡不著」。他建議，持續或反覆失眠應接受專業評估，從病因著手治療。
-
-衛福部健保署主任秘書劉林義致詞表示，2025年約有190萬人因失眠就醫，其中約4成是65歲以上長者；長者若同時使用多種鎮靜安眠藥，可能增加認知退化、跌倒及骨折風險，健保署將與精神醫學會合作，優先了解並輔導同時使用3種以上、且持續達6個月的長者用藥情形。
-
-衛福部心健司長陳柏熹強調，失眠治療不能只求「把人弄睡著」，應完整評估身心狀況，再搭配藥物及非藥物治療。（編輯：管中維）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台灣年吞11億顆安眠藥　醫籲睡不好逾3個月尋求專業診治 | 生活](https://www.cna.com.tw/news/ahel/202612120122.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -4013,87 +4093,3 @@ VBC這次演出以大型銅管與打擊編制為特色，演出曲目改編交�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[世界盃五人制棒球賽　台灣擊敗香港晉級8強 | 運動](https://www.cna.com.tw/news/aspt/202612120039.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動
-
-*2026-12-12 03:11*
-
-（中央社記者 黎建忠 台北12日電）在卡達杜哈舉行的洛杉磯奧運舉重資格賽，台灣好手郭婞淳今天在女子61公斤級A組，以抓舉105公斤、挺舉135公斤、總和240公斤作收，儘管沒能奪牌，仍對奧運積分排名有相當大幫助。
-
-2028洛杉磯奧運男、女舉重各只有6個量級，賽前郭婞淳在奧運積分榜高居第3，因此這場資格賽競爭相當激烈。女子61公斤級就分為4個組別，而郭婞淳所處的A組強敵環伺，要面對2名中國選手、2名北韓選手圍攻。
-
-郭婞淳在今年11月中的世界舉重錦標賽61公斤級（同屬奧運資格賽），繳出抓舉104公斤、挺舉137公斤、總和241公斤的成績，挺舉與總和皆排在第4名。
-
-相隔1個月再戰卡達奧運資格賽，抓舉開把重量100公斤，接著103公斤、105公斤共3次試舉都順利舉起，只不過這個成績，在A組的11人當中僅排在第8。
-
-接著輪到挺舉項目，郭婞淳開把130公斤順利舉起，第2次試舉135公斤同樣輕鬆過關，只可惜第3次試舉要挑戰138公斤不幸失敗排在第4，而最終總和就以240公斤排在第5。
-
-郭婞淳告訴中央社記者，從名古屋亞運、世錦賽、奧運資格賽，等於1個月1場大賽，「世錦賽的時候狀態已經拉起來，所以這次來到卡達想說可以舉超過235公斤就滿意了，沒想到還多了5公斤。」
-
-依照洛杉磯舉重的參賽資格，會從選手參加第1階段資格賽中3場最佳總和，第2階段資格賽中2場最佳總和的成績，以1公斤換算1積分的方式，積分排在前8名的選手就自動取得奧運席次。
-
-郭婞淳笑說：「這次再來拚，就是希望先多搶些積分，這樣明年賽程比較好安排，也可以輕鬆一點，就不會給自己太大的壓力。」
-
-除了郭婞淳以外，台灣另一女將陳冠伶也參加61公斤級B組，最終抓舉94公斤、挺舉127公斤、總和221公斤。（編輯：徐睿承）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動](https://www.cna.com.tw/news/aspt/202612120006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### BWF年終總決賽　周天成勝賴浩俊晉4強創賽史男單最年長 | 運動
-
-*2026-12-11 22:01｜更新：2026-12-11 22:10*
-
-![台灣羽球一哥周天成11日在BWF年終總決賽預賽擊敗加拿大華裔球員賴浩俊，成功晉級4強。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F2000x1333_wmky_41034875275663_202608010134000000.jpg&q=75)
-
-（中央社記者 黎建忠 台北11日電）台灣羽球一哥周天成今天在中國杭州舉行的BWF年終總決賽預賽最終戰對加拿大華裔球員賴浩俊，這場誰贏誰晉級的關鍵戰，周天成以21比14、21比14過關，成為賽史男單最年長的4強球員。
-
-世界羽球總會（BWF）年終總決賽，台灣男單周天成預賽與頭號種子法國的小波波夫（Christo Popov）、第3種子印尼新秀法漢（Alwi Farhan）、第5種子加拿大華裔球員賴浩俊同為A組。
-
-前2天預賽打完，A組4人皆為1勝1敗，因此周天成今天對賴浩俊就是晉級關鍵戰；賽前雙方生涯交手2次，各取1勝。
-
-賴浩俊在總決賽開打前，還特地到台灣高雄國訓中心和周天成、王子維一起進行移地訓練，看得出3人私交不錯。
-
-今天首局開打後，雙方就陷入拉鋸戰，經歷8度平手後，周天成才拉開些微優勢，並且在15比14領先時主動提速，抓準機會強勢殺球進攻，如願連得6分先收下首局。
-
-第2局前段戰況如出一轍，雙方依舊你來我往攻勢相當，不過周天成在雙方9比9平手時拉出一波8比1的攻勢奠定勝基，並且靠著一記殺球，取得20比14的6個賽末點。
-
-最後一球更是精彩，不放棄的賴浩俊，連續3次強勢殺球進攻，結果全都被周天成精彩的撲救防守成功，還將球回擊到賴浩俊的空檔處，他被動救球回球過短，讓周天成在網前以一記精彩的扣殺拿下最後1分，也讓現場觀眾激動吶喊。
-
-明年1月8日將滿37歲的周天成，已是生涯第3度闖進年終賽4強，也是賽史年紀最長的球員。（編輯：李亨山）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[BWF年終總決賽　周天成勝賴浩俊晉4強創賽史男單最年長 | 運動](https://www.cna.com.tw/news/aspt/202612110282.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

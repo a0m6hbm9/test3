@@ -1,3 +1,21 @@
+### Israel strikes in Gaza kill 4, including pregant woman
+
+*2026-12-12 19:42*
+
+Israel strikes in Gaza kill 4, including pregant woman
+
+2026-12-12 HKT 19:42
+
+![Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881294_1_20261212194218.jpg&q=75)
+
+Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters
+
+Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)
+
+> 原文出處：[Israel strikes in Gaza kill 4, including pregant woman](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Pricerite and AXA hit in latest data-breach attacks
 
 *2026-12-12 19:15*
@@ -2003,23 +2021,3 @@ Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrik
 Edited by Cecil Wong
 
 > 原文出處：[Afghan strikes target Pakistan intelligence site](https://news.rthk.hk/rthk/en/component/k2/1880824-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Iran's economy is collapsing: Scott Bessent
-
-*2026-12-09 07:35*
-
-Iran's economy is collapsing: Scott Bessent
-
-2026-12-09 HKT 07:35
-
-![New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880797_1_20261209002245.jpg&q=75)
-
-New sanctions announced by US Treasury Secretary Scott Bessent on Tuesday target a network of front companies linked to a Russian national. Photo: Reuters
-
-US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran. Bessent said Iran is no longer able to export its oil and its economy is collapsing at a quickening pace. "We observe that they are now in the acceleration phase," he told a news conference. "Iran has no oil on the water. Distress is coursing through the Iranian economy. We have proven to the world that it can live without Iranian oil." Any attack by Tehran would elicit a devastating response from the United States, he added. "A rabid, cornered, and badly wounded animal is dangerous. If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response," Bessent said. The US initiated new economic sanctions on Iran in February 2025, shortly after Donald Trump took office, and attacked Iran militarily on February 28 this year. Tehran has since struck vessels in the Strait of Hormuz to block Gulf oil and gas exports, while the US initiated a naval blockade of Iranian ports in April and intensified sanctions in what it called "Operation Economic Outcast" in August. Iran is facing one of its worst inflation surges in decades, with food prices rising sharply and its currency recently hitting record lows against the US dollar. Bessent said the Treasury estimates that Iran's economic output will decline 25 percent from March 2026 to March 2027 due to the economic pressure, and said an Iranian public holiday to conserve fuel was evidence of hardship. The International Monetary Fund in October forecast that Iran would see a real GDP contraction of 7.6 percent for all of 2026 from 2025 levels, followed by a rebound to growth of 3.6 percent in 2027. Iran’s Foreign Ministry has described the US measures as a "crime against humanity," putting the health and livelihood of millions of civilians at serious risk. It said all countries were obligated under international law to refrain from implementing the sanctions against Tehran. The US Treasury imposed sanctions on Tuesday targeting a network of front companies and shipping facilitators linked to Viktor Baranskyi, whom the US Treasury described as a former Ukrainian parliamentarian turned Russian national. Baranskyi arranged shipments involving vessels linked to Iran's Islamic Revolutionary Guard Corps and the IRGC-Quds Force, the department said. Earlier this year, Baranskyi and his associates sought to break the US blockade of the Strait of Hormuz through deceptive shipping practices, the statement said. He was tied to operations of the BELLA 1 tanker, which the US Coast Guard seized after a pursuit in the North Atlantic Ocean, as it carried Iranian oil bound for Venezuela, the statement added. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Iran's economy is collapsing: Scott Bessent](https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

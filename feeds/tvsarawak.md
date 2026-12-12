@@ -216,42 +216,6 @@ Operasi membabitkan lima anggota Balai Bomba dan Penyelamat (BBP) Saratok, empat
 
 
 ---
-### John Sikie sasar 75 peratus keluar mengundi di Kakus - TVS
-
-*2026-12-11 11:45｜更新：2026-12-11 15:06*
-
-TATAU, 11 Dis: Calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Kakus, Dato Sri John Sikie Tayai menyasarkan kadar keluar mengundi antara 70 hingga 75 peratus pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13 esok.
-
-Bagaimanapun beliau berkata, kehadiran pengundi muda berusia 18 hingga 22 tahun mungkin sedikit mempengaruhi peratusan berkenaan, memandangkan sebahagian mereka masih menuntut di institusi pendidikan atau baru memulakan pekerjaan.
-
-“Saya bimbang sebahagian pengundi muda mungkin tidak berkesempatan pulang mengundi kerana masih belajar di sekolah, universiti atau baru bekerja.
-
-“Tetapi saya menjangkakan kehadiran pengundi berusia 40 tahun ke atas lebih tinggi dan berharap sasaran 70 hingga 75 peratus dapat dicapai,” katanya.
-
-Beliau berkata demikian ketika ditemui TVS pada Majlis Penutupan Kempen Bersama Calon GPS di Rumah Dickson Pedas, Jalan Sangan, di sini hari ini.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T194252.766.jpg&q=75)
-
-Sementara itu, mengulas perancangan 100 hari pertama sekiranya diberikan mandat semula, John Sikie berkata, beliau akan mengutamakan sesi libat urus bersama ketua rumah panjang, pemimpin masyarakat serta agensi kerajaan bagi merangka hala tuju pembangunan DUN Kakus.
-
-Katanya, pendekatan itu penting untuk memastikan perancangan pembangunan mengambil kira keperluan sebenar penduduk, khususnya di kawasan pedalaman dan penempatan rumah panjang.
-
-“Kita perlu duduk bersama semua ketua masyarakat, ketua kaum dan agensi kerajaan, merancang apa yang perlu dilakukan untuk terus membangunkan DUN Kakus ini,” katanya lagi.
-
-Dengan keluasan melebihi 5,700 kilometer persegi serta menempatkan lebih 400 rumah panjang dan 24,308 pengundi, John Sikie berkata pembangunan menyeluruh di DUN Kakus memerlukan perancangan rapi dan pelaksanaan secara berperingkat.
-
-“Ketika mula-mula menjadi wakil rakyat, memang tiada jalan raya dan bekalan elektrik. Namun, kita laksanakan pembangunan sedikit demi sedikit sehingga banyak perubahan dapat dinikmati penduduk hari ini,” jelas beliau.
-
-Mengimbas rekod politiknya, John Sikie yang juga Menteri di Jabatan Premier Sarawak dan Presiden Parti Rakyat Sarawak (PRS) telah mempertahankan kerusi DUN Kakus sebanyak tujuh penggal berturut-turut sejak 1991.
-
-Pada PRN Sarawak Ke-12 tahun 2021, beliau sekali lagi mengekalkan kerusi berkenaan dengan memperoleh 5,307 undi, menewaskan calon Parti Sarawak Bersatu (PSB), Peter Tuan yang meraih 3,410 undi, sekali gus mencatat majoriti 1,897 undi.
-
-Rekod majoriti tertingginya pula dicatatkan pada PRN 2016 apabila beliau memperoleh 5,211 undi. -TVS
-
-> 原文出處：[John Sikie sasar 75 peratus keluar mengundi di Kakus - TVS](https://www.tvsarawak.my/2026/12/11/john-sikie-sasar-75-peratus-keluar-mengundi-di-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### Persiapan akhir menjelang Hari Mengundi bagi DUN Pelawan berjalan lancar - TVS
 
 *2026-12-11 12:15*
@@ -273,3 +237,33 @@ Ng berkata, pengiraan undi akan dijalankan di pusat mengundi masing-masing sebel
 Sebanyak 107 peti undi disediakan bagi DUN Pelawan, membabitkan 105 peti undi biasa, satu peti undi awal dan satu peti undi pos. – TVS
 
 > 原文出處：[Persiapan akhir menjelang Hari Mengundi bagi DUN Pelawan berjalan lancar - TVS](https://www.tvsarawak.my/2026/12/11/persiapan-akhir-menjelang-hari-mengundi-bagi-dun-pelawan-berjalan-lancar/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### Simon seru pengundi di DUN Tebedu keluar mengundi - TVS
+
+*2026-12-11 14:05｜更新：2026-12-11 14:58*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-21.45.13.jpeg&q=75)
+
+TEBEDU, 11 Dis: Seramai 21,296 pengundi berdaftar di Dewan Undangan Negeri (DUN) Tebedu diseru keluar mengundi esok bagi menunaikan tanggungjawab memilih kerajaan yang mampu meneruskan pentadbiran dan pembangunan Sarawak.
+
+Calon Gabungan Parti Sarawak (GPS) DUN Tebedu, Dr Simon Sinang Bada berkata pengundi dan penyokong GPS perlu mengambil peluang pada hari pengundian untuk memberikan mandat kepada gabungan itu meneruskan kepimpinan negeri.
+
+Beliau mengingatkan pengundi supaya membuat pilihan dengan teliti dan memberikan undi kepada GPS.
+
+“Marilah kita bersama-sama menunaikan tanggungjawab sebagai rakyat dalam memilih sebuah kerajaan yang mampu mengurus dan mentadbir Sarawak dengan baik.
+
+“Hal ini penting bagi memastikan ekonomi dan negeri Sarawak terus diurus serta ditadbir dengan berkesan demi kebaikan kita semua, anak-anak, cucu-cicit dan generasi akan datang,” katanya kepada TVS di Kampung Pichin, di sini hari ini.
+
+Beliau turut mengingatkan pengundi supaya membawa kad pengenalan dan hadir lebih awal ke pusat mengundi bagi memastikan proses pengundian berjalan lancar.
+
+Sebanyak 28 pusat mengundi dibuka melibatkan lima daerah mengundi iaitu Bentang (tiga), Lanchang (dua), Tebedu (lapan), Amo (11) dan Mengarat (empat), dari 7.30 pagi hingga 5.30 petang.
+
+Orang ramai dinasihatkan supaya menyemak daftar pemilih menerusi laman sesawang https://mysprsemak.spr.gov.my/semakan/daftarPemilih bagi mengetahui pusat mengundi, saluran, bilangan serta masa mengundi masing-masing.
+
+Simon berdepan pertandingan empat penjuru menentang Kembi Rigong daripada Parti Bansa Dayak Sarawak (PBDS), Dr. Anselm Diye daripada Parti Bumi Kenyalang (PBK) dan calon Bebas, Roland Bangu.
+
+Beliau pertama kali memenangi kerusi DUN Tebedu pada PRU DUN Sarawak Ke-12 pada 2021 dengan majoriti 3,273 undi selepas memperoleh 5,082 undi berbanding 1,809 undi yang diraih pencabar terdekatnya, Cheyne Kambeng@Raymond Achen daripada Parti Sarawak Bersatu (PSB). – TVS
+
+> 原文出處：[Simon seru pengundi di DUN Tebedu keluar mengundi - TVS](https://www.tvsarawak.my/2026/12/11/simon-seru-pengundi-di-dun-tebedu-keluar-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
