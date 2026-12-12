@@ -20,6 +20,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          # PR 嘅 merge commit 係 GitHub 臨時產生、fetch 唔返 remote ref（CodeQL 實測失敗）；
+          # 直接 checkout PR head sha（push 事件就用 github.sha）
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: github/codeql-action/init@v4
         with:
           languages: python
