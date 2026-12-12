@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-13T03:46:00+08:00</updated>
+  <updated>2026-12-13T05:13:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm</id>
+    <title>美軍航母喬治華盛頓號返回日本橫須賀基地</title>
+    <updated>2026-12-13T05:13:00+08:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;2026-12-13 HKT 05:13&lt;/p&gt;
+&lt;p&gt;&lt;img alt="有家屬到場迎接回來的親人。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881313_1_20261213051311.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;美國海軍核動力航母喬治華盛頓號，昨日返回作為母港的日本神奈川縣橫須賀基地。艦長德里奧表示，為船員的奉獻精神和堅韌感到無比自豪。 美國海軍表示，喬治華盛頓號將會停泊至明年春季前後，進行維護檢修，艦載機已返回駐日美軍位於山口縣和神奈川縣的基地。 喬治華盛頓號為執行對伊朗戰事的任務，在5月出港，先後在太平洋和南海活動後，8月開赴中東，一直執行海上封鎖等任務至11月。 喬治華盛頓號通常主要部署在第七艦隊管轄的西太平洋海域。被派往中東之後，外界曾經指出太平洋地區的美國海軍戰力因而削弱。 編輯：許敬軒&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881313-20261213.htm"/>
+    <summary>美國海軍核動力航母喬治華盛頓號，昨日返回作為母港的日本神奈川縣橫須賀基地。艦長德里奧表示，為船員的奉獻精神和堅韌感到無比自豪。 美國海軍表示，喬治華盛頓號將會停泊至明年春季前後，進行維護檢修，艦載機已返回駐日美軍位於山口縣和神奈川縣的基地。...</summary>
+    <published>2026-12-13T05:13:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881312-20261213.htm</id>
     <title>特朗普稱梁傑財家屬已抵美國　全美多處有活動促為梁傑財伸張正義</title>
-    <updated>2026-12-13T03:46:00+08:00</updated>
+    <updated>2026-12-12T19:46:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;特朗普稱梁傑財家屬已抵美國 全美多處有活動促為梁傑財伸張正義&lt;/p&gt;
 &lt;p&gt;2026-12-13 HKT 03:46&lt;/p&gt;
 &lt;p&gt;&lt;img alt="在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881312_1_20261213034632.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
@@ -27,7 +39,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881311-20261213.htm</id>
     <title>英超曼城迫和車路士3:3　利物浦與列斯聯互交白卷</title>
-    <updated>2026-12-13T03:43:00+08:00</updated>
+    <updated>2026-12-12T19:43:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;英超曼城迫和車路士3:3 利物浦與列斯聯互交白卷&lt;/p&gt;
 &lt;p&gt;2026-12-13 HKT 03:43&lt;/p&gt;
 &lt;p&gt;&lt;img alt="夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881311_1_20261213034349.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
@@ -41,7 +53,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881310-20261213.htm</id>
     <title>特朗普形容與澤連斯基通話氣氛良好　重申須達成協議結束俄烏戰事</title>
-    <updated>2026-12-13T03:09:00+08:00</updated>
+    <updated>2026-12-12T19:09:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;特朗普形容與澤連斯基通話氣氛良好 重申須達成協議結束俄烏戰事&lt;/p&gt;
 &lt;p&gt;2026-12-13 HKT 03:09&lt;/p&gt;
 &lt;p&gt;&lt;img alt="特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881310_1_20261213030935.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
@@ -1593,19 +1605,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881185-20261211.htm"/>
     <summary>財經事務及庫務局表示，港金結算公司與倫敦金銀市場協會（LBMA）簽訂協議，獲授權使用倫敦金銀市場協會的合格交割清單作參考，標誌雙方建立正式合作關係，將國際認可的黃金交割標準融入香港黃金市場基礎設施。 財庫局局長許正宇表示，與倫敦金銀市場協會...</summary>
     <published>2026-12-11T16:43:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881183-20261211.htm</id>
-    <title>機電署批出瑪麗新大樓升降機復用證　臨床服務料下月起分階段遷入</title>
-    <updated>2026-12-12T10:57:26.111048+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;機電署批出瑪麗新大樓升降機復用證 臨床服務料下月起分階段遷入&lt;/p&gt;
-&lt;p&gt;2026-12-11 HKT 16:26&lt;/p&gt;
-&lt;p&gt;&lt;img alt="機電署批出瑪麗新大樓升降機復用證　臨床服務料下月起分階段遷入（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881183_1_20261211165315.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;機電署批出瑪麗新大樓升降機復用證 臨床服務料下月起分階段遷入（港台圖片）&lt;/p&gt;
-&lt;p&gt;醫務衞生局常任秘書長主持醫院發展計劃督導委員會會議，建築署向委員會匯報，瑪麗醫院新臨床大樓所有28部升降機執修工程、試運行測試及模擬測試已於本月初完成，並已交付醫管局。醫管局額外安排兩輪模擬測試亦已順利完成，將逐步開放升降機予員工及公眾使用。 建築署計劃本月底前完成所有相關執修工程及聯合查驗、正式交付新大樓，而在院方確認所有設施及臨床服務已準備就緒後，醫管局預計明年1月起，分階段將臨床服務由瑪麗醫院正院及其他大樓部分設施遷入新大樓，整個搬遷過程預計於明年農曆新年後完成。 醫務衞生局表示，為加強對新大樓升降機的把關，機電工程署已在現場進行15項安全覆檢，涵蓋安全裝置及緊急制動功能等關鍵項目，並額外抽查固定導軌的螺栓是否按要求收緊。 為驗證升降機長時間運作的穩定性，每部升降機均已通過試運行測試，在空載、半載及滿載三種情況下，各連續運行8小時。測試期間機電署亦已邀請廣東省特種設備檢測研究院，為新大樓升降機進行獨立第三方詳細檢查，進一步確保升降機運作水平達到醫院運作的高度要求。機電署在完成實地覆檢，並確認升降機順利通過持續試運行測試後，已批出復用證，其後再由建築署驗收。 醫務衞生局表示，升降機分判商除於啓用初期派員操作外，亦會提供24小時專責駐院保養團隊，可迅速到場提供支援、檢查及維修。院方亦會聯同駐瑪麗醫院的機電工程署專業團隊，監察駐院升降機保養團隊的表現，並透過中央控制管理系統密切監測升降機的運作狀況，確保升降機有效運作，維持醫院正常服務。 編輯：鍾慧儀&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881183-20261211.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881183-20261211.htm"/>
-    <summary>醫務衞生局常任秘書長主持醫院發展計劃督導委員會會議，建築署向委員會匯報，瑪麗醫院新臨床大樓所有28部升降機執修工程、試運行測試及模擬測試已於本月初完成，並已交付醫管局。醫管局額外安排兩輪模擬測試亦已順利完成，將逐步開放升降機予員工及公眾使用...</summary>
-    <published>2026-12-11T16:26:00+08:00</published>
   </entry>
 </feed>

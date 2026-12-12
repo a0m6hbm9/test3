@@ -324,6 +324,54 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 中國移民廚師梁傑財紐約遇害　募款達3.9億元 | 國際
+
+*2026-12-13 05:06*
+
+（中央社紐約12日綜合外電報導）中國移民廚師梁傑財在美國紐約地鐵遭暴力殺害，引發抗議並激起國際社會憤慨。為梁傑財家屬發起的網路募款，金額今天達1220萬美元（約新台幣3.9億元）。
+
+法新社和美國有線電視新聞網（CNN）報導，42歲的梁傑財生前在紐約布魯克林（Brooklyn）一家粵菜餐廳工作，每班長達11小時，靠著寄錢回中國，支撐11歲兒子、75歲母親等家人的生計。
+
+11月25日晚間，梁傑財下班後搭乘地鐵返家，途中遭幾名青少年找上並痛毆。他頭部重傷，逾一週後於12月4日不治。施暴過程遭影片拍下。
+
+兩名分別為13歲及17歲的少年已被控謀殺，另有一名15歲少女面臨較輕罪名指控。
+
+一名自稱是梁傑財表親的男子在GoFundMe平台發起募款，希望支付梁傑財生前的醫療費用、協助照顧家人，並幫助他們從中國前往紐約參加喪禮。
+
+截至今天下午，這項募款已收到近16萬筆捐款，總額達1220萬美元，反映這起命案引發的廣泛震驚。
+
+已公開身分的捐款人包括滑雪選手谷愛凌（Eileen Gu）及加密貨幣企業家孫宇晨（Justin Sun）。
+
+GoFundMe告訴「華盛頓郵報」（The Washington Post），這項募款名列平台歷來金額前10大。
+
+自上週末以來，全美各地陸續舉行集會，要求為梁傑財伸張正義，並對針對亞裔美國人的暴力行為表達憤怒。
+
+發起全美串聯行動的美國華人聯盟（United Chinese Americans）表示，今天有超過80座城市舉行集會及守夜活動，範圍從美東的紐約、華府一路延伸至美西的加州矽谷。這個組織將這一天定為「全國梁傑財日」。
+
+被控謀殺梁傑財的兩名少年中，年紀較小者在案發時為12歲，已透過律師否認指控。若被判有罪，考量他的年齡，可能先被拘留18個月，但市府可申請延長拘留期限。
+
+美國總統川普（Donald Trump）曾多次猛烈抨擊相關量刑準則，今天再度呼籲修改，並重申他認為這名少年始終會危害大眾安全。他在社群平台「真實社群」（Truth Social）寫道：「無論如何處置他，他永遠都會是一顆『不定時炸彈』。」（編譯： 蔡佳敏 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師梁傑財紐約遇害　募款達3.9億元 | 國際](https://www.cna.com.tw/news/aopl/202612130007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 金融時報：川普施壓澤倫斯基　要求赴莫斯科談判 | 國際
 
 *2026-12-13 03:55*
@@ -581,42 +629,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[WTT年終賽林昀儒鄭怡靜攜手奪亞軍　看見打法突破 | 運動](https://www.cna.com.tw/news/aspt/202612120192.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 預算案談判破局　比利時總理向國王請辭獲准 | 國際
-
-*2026-12-12 23:33*
-
-（中央社布魯塞爾12日綜合外電報導）比利時王室表示，總理德威弗（Bart De Wever）推動政府削減開支的新預算案談判破局後，今天向國王菲力普（King Philippe）請辭獲准。
-
-法新社報導，比利時王室發表聲明說：「國王陛下在王宮接見德威弗。總理在預算談判告吹後遞出辭呈。國王已接受該辭呈，並指示政府繼續處理日常政務。」
-
-比利時執政聯盟針對一項撙節開支的預算案陷入長達數月的痛苦談判，目標是2029年底前省下100億歐元（約新台幣3577億元）支出。
-
-德威弗已因預算僵局在11月2日提出辭呈，但國王並未接受，並要求政府繼續努力達成協議。
-
-比利時為了降低財政預算赤字，曾研擬削減醫療保健領域的支出和提高增值稅（VAT）。
-
-然而，由5個黨組成的執政聯盟針對這項預算案未達共識，使比利時延續數月的政治危機進一步加深。（編譯： 洪啓原 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[預算案談判破局　比利時總理向國王請辭獲准 | 國際](https://www.cna.com.tw/news/aopl/202612120191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1006,6 +1018,42 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 預算案談判破局　比利時總理向國王請辭獲准 | 國際
+
+*2026-12-12 23:33*
+
+（中央社布魯塞爾12日綜合外電報導）比利時王室表示，總理德威弗（Bart De Wever）推動政府削減開支的新預算案談判破局後，今天向國王菲力普（King Philippe）請辭獲准。
+
+法新社報導，比利時王室發表聲明說：「國王陛下在王宮接見德威弗。總理在預算談判告吹後遞出辭呈。國王已接受該辭呈，並指示政府繼續處理日常政務。」
+
+比利時執政聯盟針對一項撙節開支的預算案陷入長達數月的痛苦談判，目標是2029年底前省下100億歐元（約新台幣3577億元）支出。
+
+德威弗已因預算僵局在11月2日提出辭呈，但國王並未接受，並要求政府繼續努力達成協議。
+
+比利時為了降低財政預算赤字，曾研擬削減醫療保健領域的支出和提高增值稅（VAT）。
+
+然而，由5個黨組成的執政聯盟針對這項預算案未達共識，使比利時延續數月的政治危機進一步加深。（編譯： 洪啓原 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[預算案談判破局　比利時總理向國王請辭獲准 | 國際](https://www.cna.com.tw/news/aopl/202612120191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 捷克內政部遭網攻全力搶修　身分證、護照及駕照系統已恢復 | 國際
 
 *2026-12-12 22:49*
@@ -1055,60 +1103,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[捷克內政部遭網攻全力搶修　身分證、護照及駕照系統已恢復 | 國際](https://www.cna.com.tw/news/aopl/202612120189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 印度總理訪捷克深化戰略合作　盼雙邊貿易5年增3倍 | 國際
-
-*2026-12-12 22:15｜更新：2026-12-12 22:26*
-
-![印度總理莫迪（Narendra Modi，右）10、11日訪問捷克，期間與捷克總理巴比斯（Andrej Babis，左）會談，雙方同意深化戰略夥伴關係，並將合作拓展至高科技、國防、製藥等領域。莫迪表示，印度與捷克雙邊貿易額可望在未來5年內成長至目前的3倍。（捷克總理府提供）中央社記者劉郁葶布拉格傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000132.jpg&q=75)
-
-（中央社記者 劉郁葶 布拉格12日專電）印度總理莫迪10、11日訪問捷克，期間先後與捷克總理巴比斯與總統帕維爾會談，雙方同意將雙邊關係提升為戰略夥伴關係，並將合作拓展至高科技、國防、製藥等領域。莫迪表示，印度與捷克雙邊貿易額可望在未來5年內成長至目前的3倍。
-
-根據捷克新聞通訊社（ČTK）報導，這是印度總理莫迪（Narendra Modi）首次訪問捷克。莫迪10日與巴比斯（Andrej Babis）會談後表示，過去5年印度與捷克雙邊貿易額已接近翻倍，考量雙方未來合作機會，兩國設定在接下來5年將貿易額提高至3倍的目標。
-
-莫迪指出，捷克機械製造業及相關產品在印度市場具有發展潛力，雙方也可在製藥、紡織、資訊科技及數位服務等領域拓展合作。他並強調，印度希望成為捷克及整個歐洲在國防領域值得信賴、能夠長期合作的夥伴。
-
-巴比斯表示，捷克期待與印度加強現代科技、數位化、製藥、國防工業，以及研究與創新等領域的合作。他指出，捷克企業愈來愈將印度視為重要出口市場及生產基地，印度則是捷克在印太地區的重要夥伴。
-
-巴比斯也肯定歐盟與印度達成自由貿易協定，認為這將為捷克企業及投資者帶來新的商機。他表示，中歐是歐洲最具發展潛力的區域之一，捷克則具備吸引投資與發展商業活動的優勢。
-
-根據歐盟執委會資料，捷克目前每年出口至印度的商品價值約12.5億歐元（約新台幣447億元），主要出口項目為機械設備。印度對部分機械產品課徵的關稅最高達44%，未來在歐盟與印度自由貿易協定生效後，多數相關關稅將逐步取消。不過，協定仍須完成雙方各自的國內程序。
-
-歐盟執委會預估，受惠於自由貿易協定，歐盟對印度的商品出口額到2032年可望增加一倍。目前約有1000家捷克企業出口商品至印度，另有約40家捷克企業直接在印度營運。
-
-除經貿合作外，莫迪11日前往布拉格城堡與帕維爾（Petr Pavel）會談，討論國際局勢、國際組織在處理全球共同挑戰時的角色，以及捷克與印度如何加強國際合作。
-
-莫迪形容與帕維爾的會談成果豐碩，表示雙方討論如何為新建立的戰略夥伴關係注入更多動力，重點包括貿易、投資、創新及人才流動。
-
-莫迪認為，捷克的工業實力與科技發展，結合印度龐大的市場及人才資源，將為兩國創造更多共同發展機會。
-
-訪問期間，捷克與印度代表也簽署多份合作文件，涉及環境保護、體育、安全交通、醫療衛生及核能等領域。巴比斯另表示，印度赴捷克旅遊人數持續增加，未來規劃中的直飛航線可望進一步促進雙邊觀光及人員交流。
-
-結束捷克行程後，莫迪前往加拿大，接著將再赴美國參加在邁阿密舉行的G20峰會，之後前往比利時，與當地政府及歐盟高層官員會面，包括歐盟執委會主席范德賴恩（Ursula von der Leyen）。
-
-分析指出，隨著歐盟與印度自由貿易協定帶來新的市場機會，加上捷克積極尋求拓展印太地區經貿及科技合作，印度與捷克的戰略夥伴關係可望從傳統貿易進一步延伸至高科技、國防及能源等產業。（編輯：陳承功）1151212
-
-![印度總理莫迪（Narendra Modi，左）11日前往布拉格城堡與捷克總統帕維爾（Petr Pavel，右）會談，討論國際局勢、國際組織在處理全球共同挑戰時的角色，以及捷克與印度如何加強國際合作。（捷克總統府提供）中央社記者劉郁葶布拉格傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1351x900_wmkn_0_C20261212000133.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[印度總理訪捷克深化戰略合作　盼雙邊貿易5年增3倍 | 國際](https://www.cna.com.tw/news/aopl/202612120182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

@@ -1,8 +1,8 @@
 ### Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
 
-*2026-12-12 18:15*
+*2026-12-12 21:08*
 
-Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
+The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
 
 > 原文出處：[Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -30,21 +30,11 @@ The prime minister released a list of 54 events and meetings involving figures f
 ---
 ### Lacey Turner forced to withdraw from Strictly after injury
 
-*2026-12-12 20:22*
+*2026-12-12 21:06*
 
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
-
-*2026-12-12 18:40*
-
-Former director general Lord Hall backed proposals for a household levy to fund the corporation
-
-> 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -55,6 +45,16 @@ Former director general Lord Hall backed proposals for a household levy to fund 
 Bart De Wever quits after months of failed negotiations over the country's budget.
 
 > 原文出處：[Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
+
+*2026-12-12 18:40*
+
+Former director general Lord Hall backed proposals for a household levy to fund the corporation
+
+> 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -72,7 +72,7 @@ Burnham's 10-year plan is due to be published next week - but will it be credibl
 
 *2026-12-12 19:36*
 
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
 
 > 原文出處：[Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -98,13 +98,13 @@ Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process
 
 
 ---
-### Sports presenter Mike Bushell leaving BBC after 37 years
+### Rare baby rhino makes first public appearance
 
-*2026-12-12 11:48*
+*2026-12-12 14:07*
 
-Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
+The one-month-old calf is exploring a bigger enclosure, and the public can help choose his name.
 
-> 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Rare baby rhino makes first public appearance](https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,16 +118,6 @@ Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arreste
 
 
 ---
-### Outdated 'no water' advice for surgery patients scrapped by NHS
-
-*2026-12-12 00:11*
-
-Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
-
-> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Ryanair and Jet2 hit by data breach on 575,000 passengers
 
 *2026-12-12 11:14*
@@ -135,6 +125,26 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
 
 > 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Sports presenter Mike Bushell leaving BBC after 37 years
+
+*2026-12-12 11:48*
+
+Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
+
+> 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Outdated 'no water' advice for surgery patients scrapped by NHS
+
+*2026-12-12 00:11*
+
+Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
+
+> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -155,16 +165,6 @@ The baby's father says doctors thought his son had flu and a heat rash and sent 
 The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.
 
 > 原文出處：[Gotye sues Doechii over sample from Somebody That I Used To Know](https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Rare baby rhino makes first public appearance
-
-*2026-12-12 14:07*
-
-The one-month-old calf is exploring a bigger enclosure, and the public can help choose his name.
-
-> 原文出處：[Rare baby rhino makes first public appearance](https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -235,6 +235,16 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
 
 > 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Drama, chaos and uncertainty - a game to sum up Man City's season
+
+*2026-12-12 21:19*
+
+Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.
+
+> 原文出處：[Drama, chaos and uncertainty - a game to sum up Man City's season](https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

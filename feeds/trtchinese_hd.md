@@ -2146,6 +2146,24 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
+![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75)
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75)
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+![土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F10%2F6b1a7baf13dfd59a645e80ad%2Foriginal%2F6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg&q=75)
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+![四位土耳其物理学家跻身全球百强榜单](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75)
+
+![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75)
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
@@ -2157,12 +2175,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
-
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-日本各机场发生的系统故障导致航班延误和取消
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

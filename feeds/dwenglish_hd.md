@@ -1,3 +1,13 @@
+### In Gaza, Morocco balances ties with Israel and aid for Palestinians
+
+*2026-12-12 20:46*
+
+Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?
+
+> 原文出處：[In Gaza, Morocco balances ties with Israel and aid for Palestinians](https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Serbia: Is the Balkans' arms powerhouse in trouble?
 
 *2026-12-12 19:03*
@@ -985,13 +995,3 @@ Amid debate on prostitution law reform, a poll shows most oppose the Nordic mode
 Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.
 
 > 原文出處：[Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Ulay: From art heist to performance art
-
-*2026-11-30 15:57*
-
-From painting theft to overt nudity with Marina Abramović, the late performance artist takes center stage at Berlin’s Neue Nationalgalerie. The exhibition explores how his work blurred boundaries.
-
-> 原文出處：[Ulay: From art heist to performance art](https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
