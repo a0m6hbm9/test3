@@ -316,6 +316,184 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+## 東北季風接力　吳德榮：近期維持1天回暖2天轉涼變化週期 | 生活
+
+*2026-12-12 08:39*
+
+![圖為台北市大安區民眾戴毛帽防寒。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1333_wmky_35225218760200_202512140134000000.jpg&q=75)
+
+（中央社記者 黃巧雯 台北12日電）氣象專家吳德榮表示，今天東北季風略減弱，氣溫略升，14、15日另一波東北季風南下，北部及東部轉雨，17、18日及20、21日各有一波東北季風，維持「1天回暖2天轉涼」 變化週期。
+
+中央氣象署發布大雨特報，東北季風影響，今天宜蘭地區有局部大雨發生的機會。
+
+中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲（ECMWF）模式模擬顯示，今天東北季風略減弱，大台北及東半部仍有局部短暫雨的機會，其他地區多雲時晴，各地氣溫略回升。
+
+氣溫部分，吳德榮表示，預測今天北部攝氏17至25度，中部16至32度，南部16至33度，東部17至29度。
+
+吳德榮指出，最新歐洲模式模擬顯示，明天轉偏東風，有短暫空檔，氣溫升，他提到，14、15日另一波東北季風南下，北部及東半部轉有雨、氣溫下降，北台轉涼，而冷空氣仍未符合首波「大陸冷氣團」的標準。
+
+吳德榮表示，16日東北季風減弱，氣溫回升，而17、18日再一波「弱東北季風」，北部及東半部轉有局部雨、氣溫略降，北台轉涼。
+
+吳德榮指出，最新模式模擬顯示，19日轉偏東風，短暫空檔，氣溫升，他說，20、21日又一波東北季風南下，維持「1天回暖2天轉涼」 的變化週期。
+
+至於冷空氣是否達到首波大陸冷氣團標準，吳德榮表示，這幾波都不是、還要再等。（編輯：李錫璋）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[東北季風接力　吳德榮：近期維持1天回暖2天轉涼變化週期 | 生活](https://www.cna.com.tw/news/ahel/202612120015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 國家檔案館明年上新菜　運動特展、半導體行動展接力登場 | 產經
+
+*2026-12-12 08:40*
+
+（中央社記者 潘姿羽 台北12日電）國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離；明年預計與運動部合作籌劃運動主題特展，也規劃推出半導體行動展，呈現台灣運動及科技產業發展的歷史軌跡。
+
+國家檔案館位於新北市林口區，不僅是台灣首座國家級檔案館，其獨特的建築景觀與公共藝術更成為北部知名打卡景點。
+
+莊明芬接受中央社專訪時表示，國家檔案館主打的理念是「每個人的檔案館」，她相期望不同背景、年齡的民眾，來到檔案館都能夠找到歸屬、有所共鳴；因此將透過多元主題策展，吸引更多族群來訪，甚至一來再來，每次都有不同的發現與體悟。
+
+國家檔案館目前有「島讀：我們的故事」常設展與「重返1987—解嚴檔案特展」特展等展覽，明年規劃由「璀璨時刻—運動的光影故事」、「為了愛—個人的時代抉擇」等2主題檔案特展接棒。
+
+莊明芬表示，內部研議新的策展主題時，除了考量題材的吸引力，也須確認相關史料及檔案是否足以支撐展覽內容，而「運動是大家普遍都有興趣」。後者則扣著國籍歸化主題，講述二戰結束後，台灣與日本之間的國籍轉換及歸化問題所衍生的故事，檔案局也將以女性國籍歸化檔案為題，委由漫畫家創作故事，後續授權出版社製作及發行。
+
+另外，莊明芬也說，她看了導演蕭菊貞製作的半導體產業紀錄片「造山者－世紀的賭注」，深受感動，體會到台灣半導體產業今日輝煌成就並非一蹴可幾，而是數十年來無數人的心血。當年一群深具遠見與勇氣的人，帶領台灣走出勞力密集的產業發展模式，既要勇於向前邁進，又須拿捏轉型步伐，避免「一次跨太大步」而跌倒，最終選定半導體作為產業發展方向。
+
+莊明芬表示，將配合財團法人潘文淵文教基金會捐贈私人文書，規劃以半導體產業崛起歷程為主題製作行動展；此外，檔案局也與陽明交大、工研院合作，豐富史料來源。
+
+莊明芬分享初步規劃，也許先從座談會開始，接著推出行動展，「這是明年的重頭戲之一」。她也期待隨著資料愈來愈豐富，或許有望擴大展區規模。
+
+國家檔案館成立屆滿一年，已經交出漂亮的成績單。回顧過去一年來的變化，莊明芬表示，國家檔案館將檔案結合公共藝術、建築美學，並以生動敘事與互動體驗，將檔案承載的歷史記憶自然與民眾鏈結，成功將觸角擴及更多族群，不再只侷限於檔案當事人、學研單位。
+
+攤開數據，91年至115年（統計截至115年11月30日）國家檔案申請人次共計1萬3996人次，其中政治檔案申請人次計7304人次。隨著國家檔案館開館、知名度大增，今年光是前11月，國家檔案申請人次便達1777人次，其中政治檔案申請人次為1048人次，雙雙占近25年累計申請人次逾1成。
+
+莊明芬表示，她相當看重「文化平權」，因此檔案局積極跨界合作，包含近期與故宮跨域合作，以及檔案教育向下扎根，讓學齡兒童也能親近檔案；未來檔案館更將強化多語言導覽服務，規劃英文、台語、客語等，真正落實「每個人的檔案館」的核心理念。（編輯：潘羿菁、翟思嘉）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[國家檔案館明年上新菜　運動特展、半導體行動展接力登場 | 產經](https://www.cna.com.tw/news/afe/202612120016.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 盧比歐：美中領袖對話無負面之處　不代表雙方沒有分歧 | 國際
+
+*2026-12-12 08:31*
+
+![美國國務卿盧比歐9日舉行年終記者會。（美聯社）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1024x682_wmkn_297214823260_0.jpg&q=75)
+
+（中央社記者 侯姿瑩 華盛頓11日專電）中國國家主席習近平將赴美出席美國總統川普在邁阿密主持的20國集團（G20）峰會，兩人預計在場邊舉行雙邊會。美國國務卿盧比歐本週稍早表示，兩國元首彼此對話，沒有負面之處，但不代表美中雙方沒有意見分歧。
+
+中國駐美大使謝鋒今天在X平台發文表示，習近平將於13日至16日出席在邁阿密舉行的G20峰會，並在峰會上發表演說。
+
+外界預期，貿易緊張、能源安全，以及伊朗戰爭、俄烏戰爭將成為G20峰會焦點。此外，川普和習近平也預計在峰會場邊舉行雙邊會。
+
+繼川習5月北京峰會、9月華府峰會，以及11月在中國深圳舉行的亞太經濟合作會議（APEC）峰會期間會晤後，這將是兩人今年第4度會晤。
+
+被問及川習即將再度會晤，盧比歐（Marco Rubio）9日在年終記者會上表示，這是正面的事，美中是全球最大的兩個經濟體，兩國元首建立關係並彼此對話，「沒有負面之處」。
+
+根據國務院公布的逐字稿，盧比歐也說，「這不代表（雙方）不會有意見分歧的領域，也不保證在存在強烈分歧的議題上會取得重大突破」。但這至少意味著，雙方或許能穩住這些分歧，使其不至於演變成軍事或經濟領域的衝突。
+
+盧比歐強調，如果全球最強大的兩支軍隊領導人之間缺乏直接接觸，「那是不負責任且魯莽的」，因為高層互動將為整個體系定下基調。
+
+他表示，「無論我們對中國構成的威脅有何感受」，至少在美國戰爭部和中國國防部之間保持一些溝通，以避免誤判和誤解，「這對全球和平與安全，以及我們的國家利益都是有益的」。
+
+中國官方今天稍早公布，第20次中美國防部工作會晤10日至11日在北京舉行，會中對於落實兩國元首重要共識、保持中美兩軍關係穩定發展等議題交換意見。
+
+對於下週川習會希望達成的目標，川普昨天向媒體表示，將延長美中預計明年1月到期的貿易休戰協議，並稱，中國將向美國採購更多黃豆等商品。（編輯：韋樞）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[盧比歐：美中領袖對話無負面之處　不代表雙方沒有分歧 | 國際](https://www.cna.com.tw/news/aopl/202612120014.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際
+
+*2026-12-12 08:05*
+
+![洛杉磯5個華人團體響應全美串聯行動，12日將在洛杉磯市政府前集會，悼念在紐約地鐵站遇害的中國移民廚師梁傑財。圖為活動宣傳海報。（主辦單位提供）中央社記者林宏翰洛杉磯傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F612x1200_wmkn_0_C20261212003001.jpg&q=75)
+
+（中央社記者 林宏翰 洛杉磯11日專電）中國移民廚師梁傑財在紐約地鐵站遇害，洛杉磯華人團體將於12日響應全美串聯的示威活動，預計有千人走上街頭。主辦單位要求參與者勿煽動族群對立，不要將個別犯罪歸咎於特定族裔。
+
+羅省中華會館、美國華人聯盟等5個華人團體10日在洛杉磯近郊柔似密市（Rosemead）舉行記者會，號召民眾參加12日的示威活動，響應全美60多座城市的串聯行動，要求司法公正、改善公共安全，呼籲各族裔團結反對暴力。
+
+42歲的梁傑財來自中國廣東恩平，2022年赴美，持有美國綠卡，即永久居留權。他11月25日在紐約一處地鐵站遭數名青少年攻擊，9天後傷重不治。
+
+警方逮捕3名青少年，年齡分別為12歲、15歲及17歲，3人均已遭起訴，其中2人被控謀殺罪。檢方表示，目前沒有證據顯示犯案動機涉及種族仇恨。
+
+5個發起集會的華人團體中，多個與中國大陸移民有較深連結。美國華人聯合總會、美國華人社團聯合會曾於今年9月共同舉辦中華人民共和國國慶晚宴，中國駐洛杉磯總領事郭少春出席致詞。
+
+發起全美串聯行動的美國華人聯盟（United Chinese Americans，UCA）成立於2016年，創辦人薛海培2019年接受中國媒體訪問時表示，早期美國華人組織以台灣、香港移民為主，他希望建立代表中國大陸移民政治利益的組織。
+
+美國華人政治聯盟的前身是1999年創立的越柬寮華人政治組織，後來擴大吸納來自台灣、中國、香港等地的移民，推動華人參政。
+
+5個團體當中，與台灣淵源較深的是羅省中華會館。這個傳統「老僑」組織在1889年由廣東移民創立，至今已有137年歷史。會館長年支持中華民國，館外懸掛中華民國國旗，館內懸掛中華民國總統照片，每年在洛杉磯華埠舉辦雙十國慶活動。
+
+根據美國人口普查局2023年統計，全美自我認同為中國裔（Chinese）的人口約550萬人，占全美總人口1.6%；台灣裔（Taiwanese）約33萬人，占0.1%。（編輯：韋樞）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際](https://www.cna.com.tw/news/aopl/202612120013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 密爾瓦基清真寺槍案19歲犯嫌身亡　警稱鎖定穆斯林攻擊 | 國際
 
 *2026-12-12 07:55*
@@ -355,48 +533,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[密爾瓦基清真寺槍案19歲犯嫌身亡　警稱鎖定穆斯林攻擊 | 國際](https://www.cna.com.tw/news/aopl/202612120012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際
-
-*2026-12-12 08:05*
-
-（中央社記者 林宏翰 洛杉磯11日專電）中國移民廚師梁傑財在紐約地鐵站遇害，洛杉磯華人團體將於12日響應全美串聯的示威活動，預計有千人走上街頭。主辦單位要求參與者勿煽動族群對立，不要將個別犯罪歸咎於特定族裔。
-
-羅省中華會館、美國華人聯盟等5個華人團體10日在洛杉磯近郊柔似密市（Rosemead）舉行記者會，號召民眾參加12日的示威活動，響應全美60多座城市的串聯行動，要求司法公正、改善公共安全，呼籲各族裔團結反對暴力。
-
-42歲的梁傑財來自中國廣東恩平，2022年赴美，持有美國綠卡，即永久居留權。他11月25日在紐約一處地鐵站遭數名青少年攻擊，9天後傷重不治。
-
-警方逮捕3名青少年，年齡分別為12歲、15歲及17歲，3人均已遭起訴，其中2人被控謀殺罪。檢方表示，目前沒有證據顯示犯案動機涉及種族仇恨。
-
-5個發起集會的華人團體中，多個與中國大陸移民有較深連結。美國華人聯合總會、美國華人社團聯合會曾於今年9月共同舉辦中華人民共和國國慶晚宴，中國駐洛杉磯總領事郭少春出席致詞。
-
-發起全美串聯行動的美國華人聯盟（United Chinese Americans，UCA）成立於2016年，創辦人薛海培2019年接受中國媒體訪問時表示，早期美國華人組織以台灣、香港移民為主，他希望建立代表中國大陸移民政治利益的組織。
-
-美國華人政治聯盟的前身是1999年創立的越柬寮華人政治組織，後來擴大吸納來自台灣、中國、香港等地的移民，推動華人參政。
-
-5個團體當中，與台灣淵源較深的是羅省中華會館。這個傳統「老僑」組織在1889年由廣東移民創立，至今已有137年歷史。會館長年支持中華民國，館外懸掛中華民國國旗，館內懸掛中華民國總統照片，每年在洛杉磯華埠舉辦雙十國慶活動。
-
-根據美國人口普查局2023年統計，全美自我認同為中國裔（Chinese）的人口約550萬人，占全美總人口1.6%；台灣裔（Taiwanese）約33萬人，占0.1%。（編輯：韋樞）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際](https://www.cna.com.tw/news/aopl/202612120013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -527,114 +663,6 @@ AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[科技股跌深反彈　美股多數收紅 | 證券](https://www.cna.com.tw/news/afe/202612120010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 市場交易清淡　油價跌至8月初以來最低 | 產經
-
-*2026-12-12 06:11*
-
-![石油生產示意圖。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260510%2F1280x720_wmkn_333021211421_0.jpg&q=75)
-
-石油生產示意圖。（圖取自Pixabay圖庫）
-
-（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。
-
-紐約市場西德州中級原油的1月期貨價格重挫5.8%，收在每桶77.20美元。
-
-倫敦市場北海布倫特原油的2月期貨價格大跌6%，收在每桶84.77美元。（編譯：）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[市場交易清淡　油價跌至8月初以來最低 | 產經](https://www.cna.com.tw/news/afe/202612120009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際
-
-*2026-12-12 05:28*
-
-（中央社華盛頓11日綜合外電報導）美國警方今天接獲通報，指威斯康辛州密爾瓦基市（Milwaukee）一處伊斯蘭中心發生槍擊事件，隨即派員前往處理。當地電視台WISN引述消息人士指出，有2人遭槍擊，目擊者表示，攻擊者已經死亡。
-
-密爾瓦基伊斯蘭協會（Islamic Society of Milwaukee）執行主任艾塔（Othman Atta）告訴WISN，他接獲中心內人士通知，1名身穿迷彩服的男子試圖闖入中心，但遭保全人員開槍擊中。
-
-美國廣播公司新聞網（ABC News）引述聽取簡報官員所提供的初步資訊報導，密爾瓦基市一處伊斯蘭中心發生槍擊案，造成1人死亡、1人受傷。
-
-ABC News報導，攻擊者據信已經死亡。（編譯： 徐睿承 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際](https://www.cna.com.tw/news/aopl/202612120008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技
-
-*2026-12-12 04:29*
-
-（中央社舊金山11日綜合外電報導）人工智慧（AI）模型自主作業能力持續提升，可能衝擊數位系統加密安全的疑慮也日益升高。ChatGPT開發商OpenAI今天推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能，並強調提升效率之餘，也將安全性列為優先考量。
-
-![ChatGPT開發商OpenAI推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmky_27338660334_202410100143000000.jpg&q=75)
-
-綜合法新社和路透社報導，OpenAI推出旗艦AI模型新版本，旨在追趕競爭對手Anthropic，但外界對這項技術恐破解保護電腦系統加密機制的憂慮也加深。
-
-這款GPT-6.3 Astra新模型問世之際，業界內外要求放緩先進AI研究的呼聲愈來愈高，擔心相關研究可能導致所謂的「遞迴式自我改進」（recursive self-improvement，RSI），也就是AI模型能在沒有人類監督下，自行創造出新的版本。
-
-OpenAI執行長阿特曼（Sam Altman）今天在媒體簡報會上說：「我不會以任何方式，將這款模型視為具備遞迴式自我改進能力的模型。」
-
-OpenAI表示，GPT-Astra 6.3新增「持續模式」（persistent mode），能針對單一問題持續運作超過一天。此外，新模型也能直接處理音訊與影片，不必依賴逐字稿或靜態畫面。
-
-OpenAI目前面臨愈來愈大的壓力，上週一份報告指出，由於GPT-6.2模型上市初期表現不如預期，OpenAI未能達成季度目標。
-
-由於外界憂慮AI可能揭露支撐數位經濟的加密技術漏洞，導致AI產業受到更嚴格的檢視。本月稍早，OpenAI與其他美國科技公司共同呼籲各機構「盡快」採用更強大的加密技術。
-
-OpenAI高層今天在一場記者簡報會上表示，AI模型數學能力提升，加密安全風險隨之增加。
-
-OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細節。（編譯： 徐睿承 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技](https://www.cna.com.tw/news/ait/202612120007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -964,6 +992,38 @@ OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細�
 
 
 ---
+## 美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際
+
+*2026-12-12 05:28*
+
+（中央社華盛頓11日綜合外電報導）美國警方今天接獲通報，指威斯康辛州密爾瓦基市（Milwaukee）一處伊斯蘭中心發生槍擊事件，隨即派員前往處理。當地電視台WISN引述消息人士指出，有2人遭槍擊，目擊者表示，攻擊者已經死亡。
+
+密爾瓦基伊斯蘭協會（Islamic Society of Milwaukee）執行主任艾塔（Othman Atta）告訴WISN，他接獲中心內人士通知，1名身穿迷彩服的男子試圖闖入中心，但遭保全人員開槍擊中。
+
+美國廣播公司新聞網（ABC News）引述聽取簡報官員所提供的初步資訊報導，密爾瓦基市一處伊斯蘭中心發生槍擊案，造成1人死亡、1人受傷。
+
+ABC News報導，攻擊者據信已經死亡。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際](https://www.cna.com.tw/news/aopl/202612120008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人 | 國際
 
 *2026-12-12 03:04*
@@ -1120,64 +1180,6 @@ OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細�
 
 
 ---
-## 金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承 | 國際
-
-*2026-12-11 21:42*
-
-![北韓領導人金正恩（前中）和女兒金朱愛（前右）共同出席平壤活動。（圖取自北韓中央通信社網頁kcna.kp）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F960x637_wmkn_990833955369_0.jpg&q=75)
-
-（中央社平壤11日綜合外電報導）北韓領導人金正恩近年來帶著女兒金主愛頻頻亮相之際，「華爾街日報」披露，金正恩迄未公開露面的男性子嗣可能才是北韓領導權繼承人。
-
-根據華爾街日報（The Wall Street Journal），金正恩近年來打破傳統，將年幼的金主愛塑造成北韓家喻戶曉的公眾人物，不僅帶她前往飛彈發射場出席閱兵儀式，父女兩人更穿同款皮夾克，還一同視察一座剛竣工的滑雪場。
-
-金主愛去年陪同金正恩到訪北京，引發外界揣測她可能是金正恩未來的接班人。
-
-目前可能對全球造成深遠影響的其中一個謎團，正好圍繞著金正恩未曾公開露面的子嗣。
-
-南韓情報機構上週承認，雖缺乏確鑿證據，但金正恩可能育有一名比金主愛更年長的兒子。金主愛據信現年約13歲。南韓情報機構提交給國會議員的一份報告說，金主愛還有一名年紀較小的手足，可能是弟弟或妹妹。
-
-南韓官員認為金正恩長子不太可能成為可行的接班人選，但未提出具體說明。
-
-基於北韓持續擴充核武庫、加深與俄羅斯的關係引發鄰國警戒，以及握有一支已竊取數十億美元資產的精英駭客部隊等因素，北韓接班人問題對其國家命運乃至地緣政治都有具有重大影響。
-
-外界對金正恩未來接班人所知甚少，西方情報官員一直將北韓政權視為「黑盒子」。南韓是能夠獲取北韓政權第一手情報的少數幾國之一。
-
-南韓情報機構過去對金正恩育有長子的說法較有把握，但最新公布的報告對此提出更多質疑。
-
-北韓向來嚴加保密金氏領導人的子嗣身分，不僅基於安全考慮，同時也保留充裕時間供準接班人培養執政能力、建立內部聯盟以及塑造官方形象。
-
-華府智庫史汀生中心（Stimson Center）北韓專家麥登（Michael Madden）認為：「一個不為外界所知的接班人就像白紙，北韓政權宣傳人員可以在上面描繪不同的特質、價值觀及立場。若繼任過程在公眾目光下進行，就不再具備這種優勢。」
-
-南韓情報機構長年以來認為金正恩的第一個孩子出生於2010年。這個評估部分奠基於透過北韓採購管道取得的情報，即有男嬰專用紙尿褲和高檔玩具直接送往金正恩住所。
-
-南韓情報機構稱，金主愛身為金氏政權的潛在第4代領導人，她已進入「接班人指定階段」，但不排除其他可能性。
-
-曾撰寫平壤接班政策書籍的南韓智庫韓國統一研究院（KINU）研究員吳慶燮（Oh Gyeong-seob，音譯）表示，基於北韓父權文化和幾乎完全由男性主導的整體權力結構，金主愛可能只有在沒有任何兄弟能擔此重任的情況下，才會名正言順成為接班人。
-
-吳慶燮還說，金主愛近年來頻頻在公開場合亮相，可能是為未來男性繼承人進行「預演」。金主愛受到的關注有助提升北韓在國內外的形象，也進一步將金氏政權繼承人接掌第4代領導權確立為既定事實。
-
-吳慶燮強調：「如果金正恩有一個兒子，這個兒子就極有可能繼承權力。畢竟能躋身北韓權力中樞的女性屈指可數。」（編輯： 洪啓原 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承 | 國際](https://www.cna.com.tw/news/aopl/202612110280.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 曾控中國AI公司搭便車　路透：OpenAI上海設子公司 | 兩岸
 
 *2026-12-11 22:18*
@@ -1231,6 +1233,8 @@ OpenAI今年還支持更嚴格的美國晶片出口管制，以及制裁非法�
 中國國防部官方微信公眾號公布，中共中央軍委國際軍事合作辦公室領導與美國國防部助理國防部長幫辦共同主持此次會晤。
 
 中國國防部表示，雙方就落實中美兩國元首重要共識、保持中美兩軍關係穩定發展、下階段兩軍交往及共同關心的問題深入交換意見。（編輯：/廖文綺）1151211
+
+盧比歐：美中領袖對話無負面之處 不代表雙方沒有分歧
 
 中國駐美大使謝鋒預告 川習四會G20期間有望登場
 
@@ -1560,6 +1564,38 @@ OpenAI今年還支持更嚴格的美國晶片出口管制，以及制裁非法�
 
 
 ---
+## 市場交易清淡　油價跌至8月初以來最低 | 產經
+
+*2026-12-12 06:11*
+
+![石油生產示意圖。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260510%2F1280x720_wmkn_333021211421_0.jpg&q=75)
+
+石油生產示意圖。（圖取自Pixabay圖庫）
+
+（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。
+
+紐約市場西德州中級原油的1月期貨價格重挫5.8%，收在每桶77.20美元。
+
+倫敦市場北海布倫特原油的2月期貨價格大跌6%，收在每桶84.77美元。（編譯：）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[市場交易清淡　油價跌至8月初以來最低 | 產經](https://www.cna.com.tw/news/afe/202612120009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 台積電明年初啟動巡迴招募　開放跨區職缺面談 | 產經
 
 *2026-12-11 20:41*
@@ -1846,42 +1882,6 @@ OpenAI今年還支持更嚴格的美國晶片出口管制，以及制裁非法�
 
 
 ---
-## 訊芯：明年高速光收發模組看佳　光學封裝產品拚下半年放量 | 產經
-
-*2026-12-11 18:13*
-
-（中央社記者鍾榮峰台北11日電）鴻海集團轉投資系統模組封裝廠訊芯-KY總經理徐文一表示，2027年人工智慧AI用800G和1.6T高速光收發模組產品成長可期，光學封裝NPO和CPO產品最快明年下半年開始放量。
-
-展望營運，徐文一預估，訊芯-KY明年業績目標較今年成長，高速光通訊產品成長幅度可優於系統級封裝（SiP），預期明年資本支出規模約新台幣20億元至25億元。
-
-訊芯-KY下午舉行線上法人說明會，有關800G和1.6T高速光纖收發模組進展，徐文一指出，市場需求持續強勁，同業積極擴充產能，訊芯-KY明年也繼續在越南廠擴產，相關產品明年放量成長可期。
-
-在共同封裝光學元件CPO（Co-Packaged Optics）和近封裝光學（NPO）產品進展，徐文一表示，目前處於小量階段，預計最快明年下半年開始放量，訊芯-KY長期目標是從光學封裝、模組組裝測試，進一步延伸至更完整的光通訊製造服務。
-
-在全光交換器（OCS）布局進展，徐文一表示，訊芯-KY主要採用微機電（MEMS）技術布局整機組裝測試，預計2027年推出樣品。
-
-根據資料，今年前3季高速光纖收發模組占訊芯-KY整體營收比重約59%，系統級封裝SiP與感測器產品占35%，電源管理模組占比6%。（編輯：楊蘭軒）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[訊芯：明年高速光收發模組看佳　光學封裝產品拚下半年放量 | 產經](https://www.cna.com.tw/news/afe/202612110228.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 英國經濟成長停滯　歐股承壓收黑 | 證券
 
 *2026-12-12 01:19*
@@ -2163,6 +2163,50 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[受惠AI需求　上市公司11月總營收6.35兆年增51% | 證券](https://www.cna.com.tw/news/afe/202612110205.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技
+
+*2026-12-12 04:29*
+
+（中央社舊金山11日綜合外電報導）人工智慧（AI）模型自主作業能力持續提升，可能衝擊數位系統加密安全的疑慮也日益升高。ChatGPT開發商OpenAI今天推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能，並強調提升效率之餘，也將安全性列為優先考量。
+
+![ChatGPT開發商OpenAI推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmky_27338660334_202410100143000000.jpg&q=75)
+
+綜合法新社和路透社報導，OpenAI推出旗艦AI模型新版本，旨在追趕競爭對手Anthropic，但外界對這項技術恐破解保護電腦系統加密機制的憂慮也加深。
+
+這款GPT-6.3 Astra新模型問世之際，業界內外要求放緩先進AI研究的呼聲愈來愈高，擔心相關研究可能導致所謂的「遞迴式自我改進」（recursive self-improvement，RSI），也就是AI模型能在沒有人類監督下，自行創造出新的版本。
+
+OpenAI執行長阿特曼（Sam Altman）今天在媒體簡報會上說：「我不會以任何方式，將這款模型視為具備遞迴式自我改進能力的模型。」
+
+OpenAI表示，GPT-Astra 6.3新增「持續模式」（persistent mode），能針對單一問題持續運作超過一天。此外，新模型也能直接處理音訊與影片，不必依賴逐字稿或靜態畫面。
+
+OpenAI目前面臨愈來愈大的壓力，上週一份報告指出，由於GPT-6.2模型上市初期表現不如預期，OpenAI未能達成季度目標。
+
+由於外界憂慮AI可能揭露支撐數位經濟的加密技術漏洞，導致AI產業受到更嚴格的檢視。本月稍早，OpenAI與其他美國科技公司共同呼籲各機構「盡快」採用更強大的加密技術。
+
+OpenAI高層今天在一場記者簡報會上表示，AI模型數學能力提升，加密安全風險隨之增加。
+
+OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細節。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技](https://www.cna.com.tw/news/ait/202612120007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2763,54 +2807,6 @@ Meta台灣暨香港總經理潘先國表示，Muse是Meta將個人化超級智�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[特教師遭攻擊請公傷假受阻　全教產籲重視身心壓力 | 生活](https://www.cna.com.tw/news/ahel/202612110239.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 2027台灣燈會在苗栗　主燈「昂首飛揚」祈福動土 | 生活
-
-*2026-12-11 18:44*
-
-![2027台灣燈會將在苗栗後龍高鐵特區登場，交通部觀光署長陳玉秀（右4）、苗栗縣副縣長邱俐俐（左4）11日率工作團隊在主燈設置預定地舉辦台灣燈會主燈基座動土儀式。中央社記者管瑞平攝 115年12月11日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1350x900_wmky_0_C20261211000144.jpg&q=75)
-
-（中央社記者 管瑞平 苗栗縣11日電）2027台灣燈會明年2月將在苗栗後龍高鐵特區登場，主燈設計「昂首飛揚」以台灣野山羊（長鬃山羊）為原型，打造高達23公尺的光影地標，今天舉行基座動土祈福儀式。
-
-交通部觀光署今天在2027台灣燈會主燈設置預定地舉辦主燈基座動土儀式，觀光署長陳玉秀、苗栗縣副縣長邱俐俐率工作團隊共同祈福，祈願燈會各項籌備及施工作業順利圓滿，象徵年度觀光盛事邁入實質籌備階段。
-
-陳玉秀表示，2027台灣燈會將於明年2月20日至3月7日在苗栗後龍高鐵特區登場，共為期16天，較今年嘉義燈會增加3天，這次也是繼2011年後，睽違16年，台灣燈會再次到苗栗舉辦。
-
-陳玉秀說，這次燈會場地鄰近高鐵站，占地約34.4公頃，其中，中央主展區約7公頃，以「山海之間，慢城光苗」為策展概念，規劃1座主燈、2座副燈及6大主題燈區；地方燈區27.4公頃，則由苗栗縣政府規劃13個特色燈區，總計參展作品約600件，精彩可期。
-
-邱俐俐表示，台灣燈會睽違16年重回苗栗，在地方燈區策展上，除盡力展現豐富在地人文特色，更有2大科學園區的科技產業，希望讓大家重新認識苗栗，也為新的一年祈福。
-
-2027台灣燈會主燈名為「昂首飛揚」，由當代設計藝術家呂秉承及燈藝師藍永旗共同設計。呂秉承指出，今年主燈設計首創現代藝術與花燈工藝結合，在造型上，將以長鬃山羊為原型，並以大霸尖山稜線為背景，透過公羊、母羊及小羊昂首向前的姿態，展現台灣山岳的壯闊與蓬勃生命力。
-
-呂秉承指出，主燈以「堅定、和諧、關愛、守護」為核心精神，3隻山羊彼此扶持、守望相伴，將家庭情感延伸至人與土地、自然與生命間的連結。作品以台灣原生物種、山林為藝術語彙，將土地認同、生態關懷與人文情感轉化為大型公共藝術，希望觀眾在光影流動之間，感受台灣自然之美、生命韌性與家園溫度，展現昂首迎向未來的希望。
-
-他說，主燈展演除夜間燈光，也將結合LED環景螢幕及多媒體技術，透過光影變化與動態視覺演出，讓山岳地景、生命意象與藝術創作交織成沉浸式展演體驗，並在主燈旁「跟自然借風」營造油桐花風動光環境，使花瓣葉片隨風擺動增加視覺動感。（編輯：龍柏安）1151211
-
-![2027台灣燈會在苗栗，主燈基座11日舉行動土儀式，並由法師現場灑淨祈福。中央社記者管瑞平攝 115年12月11日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1350x900_wmky_0_C20261211000141.jpg&q=75)
-
-![2027台灣燈會將在苗栗後龍高鐵特區登場，11日舉行主燈「昂首飛揚」基座動土典禮。主燈設計將融合現代藝術與傳統花燈工藝，由藝術家呂秉承（右）及燈藝師藍永旗（左）共同操刀。中央社記者管瑞平攝 115年12月11日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1350x900_wmky_0_C20261211000140.jpg&q=75)
-
-![交通部觀光署11日在苗栗後龍高鐵站區、2027台灣燈會主燈設置預定地舉辦主燈基座動土儀式，與會眾人現場持香祈福，祈願燈會各項籌備及施工作業順利圓滿。中央社記者管瑞平攝 115年12月11日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1350x900_wmky_0_C20261211000142.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[2027台灣燈會在苗栗　主燈「昂首飛揚」祈福動土 | 生活](https://www.cna.com.tw/news/ahel/202612110238.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

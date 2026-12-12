@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T00:28:04+00:00</updated>
+  <updated>2026-12-12T00:32:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -110,6 +110,15 @@
     <published>2026-12-12T00:28:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished</title>
+    <updated>2026-12-12T00:32:35+00:00</updated>
+    <content type="html">&lt;p&gt;Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.</summary>
+    <published>2026-12-12T00:32:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title>God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie</title>
     <updated>2026-12-11T14:55:06+00:00</updated>
@@ -126,15 +135,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.</summary>
     <published>2026-12-11T13:18:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Worst A&amp;Es for corridor care revealed - is your local hospital one of them?</title>
-    <updated>2026-12-11T01:04:29+00:00</updated>
-    <content type="html">&lt;p&gt;Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.</summary>
-    <published>2026-12-11T01:04:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss</id>

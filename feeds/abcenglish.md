@@ -18,13 +18,13 @@ Tensions have simmered for decades in the Indonesian territory of Papua, but a r
 
 
 ---
-## Fisherman recounts seeing crocodile 'eye to eye' after being bitten
+## Crocodile attack survivor calls for controlled culling as population 'explodes'
 
 *2026-12-11 23:43｜Rachel Jackson and Natasha Clark*
 
 A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.
 
-> 原文出處：[Fisherman recounts seeing crocodile 'eye to eye' after being bitten](https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Crocodile attack survivor calls for controlled culling as population 'explodes'](https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
