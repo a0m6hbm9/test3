@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-12T12:51:03+08:00</updated>
+  <updated>2026-12-12T14:56:30+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.pts.org.tw.ico</icon>
   <subtitle>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）及公眾</subtitle>
+  <entry>
+    <id>https://news.pts.org.tw/article/839760</id>
+    <title>三班護病比正式入法 醫學中心明年5月先實施 ｜ 公視新聞 PNN</title>
+    <updated>2026-12-12T14:56:30+08:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。&lt;/p&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。&lt;/p&gt;
+&lt;p&gt;根據衛福部規劃，各層級醫院三班護病比標準，分別為醫學中心白班1：6、小夜1：9、大夜1：11；區域醫院白班1：7、小夜1：11、大夜1：13；地區醫院為白班1：10、小夜1：13、大夜1：15。&lt;/p&gt;
+&lt;p&gt;衛福部指出，考量不同層級醫院及不同地理區域護理人力資源差異，「三班護病比」規範將採分階段方式實施。其中，醫學中心自明年5月1日起先上路，區域醫院自2028年1月1日起實施；地區醫院、花東、離島與原住民族地區，以及公告的醫療資源不足地區，則自2028年5月1日起實施。&lt;/p&gt;
+&lt;p&gt;護理全聯會對此表示 ，衛福部應說明，為何正式發布的時程與5月5日部長同意的期限有所落差，且訂出標準不代表問題就此解決，政府除了應要求醫院達標外，也應協助醫院補足人力，透過健保支付、合理薪資及留任等措施，改善護理人員工作環境。&lt;/p&gt;
+&lt;p&gt;此外，護理全聯會也提及，此次修法，精神科醫院的急性一般病床仍採全日平均護病比，無法真實反映各班人力缺口，呼籲儘速盤點人力配置與照護需求，讓精神科也有分班標準。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.pts.org.tw/article/839760"&gt;公視新聞網 PTS News&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾&lt;br/&gt;公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://news.pts.org.tw/article/839760"/>
+    <summary>衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。</summary>
+    <published>2026-12-12T14:56:30+08:00</published>
+  </entry>
   <entry>
     <id>https://news.pts.org.tw/article/839757</id>
     <title>雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票 ｜ 公視新聞 PNN</title>
@@ -30,8 +44,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839756</id>
     <title>台股本週累計重挫4149點 金管會：非單一市場異常波動 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T04:44:50+00:00</updated>
-    <content type="html">&lt;p&gt;因為美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創下單週第2大跌點，上市公司總市值較上週蒸發了超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。而有分析師表示，如果接下來外資期貨空單能減少，加上國安基金一旦確定擴大規模，則有助市場信心恢復，加權指數可望反攻，重返4萬點。&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;因美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創單週第2大跌點，上市公司總市值，較上週蒸發超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。另外，財政部週五公布11月稅收統計，其中，因台股走勢震盪，11月證交稅實徵淨額511億元，連續5個月下滑，但較上年同期增加181億元，寫下歷年同月新高。&lt;/p&gt;
 
 
 
@@ -43,14 +57,14 @@
 &lt;p&gt;台大財務金融學系教授張森林分析，「11月的這個證交稅，雖然跟上個月比減少2.2%，但是我們的市值可能下滑了20%，所以如果以這個成交的張數來講，量來講，其實不但沒有下降，還微幅的上升，投資人交易還是非常熱絡 。」&lt;/p&gt;
 &lt;p&gt;分析師表示，如果接下來外資期貨空單能減少，加上國安基金如果能確定擴大規模，有助市場信心恢復，加權指數可望反攻，重返4萬點。學者則提醒，投資人切勿以融資進場，避免股市波動，影響自身財務狀況。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.pts.org.tw/article/839756"&gt;公視新聞網 PTS News&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾&lt;br/&gt;公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://news.pts.org.tw/article/839756"/>
-    <summary>因為美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創下單週第2大跌點，上市公司總市值較上週蒸發了超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。而有分析師表示，如果接下來外資期貨空單能減少，加上國安基金一旦確定擴大規模，則有助市場信心恢復，加權指數可望反攻，重返4萬點。</summary>
+    <summary>因美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創單週第2大跌點，上市公司總市值，較上週蒸發超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。另外，財政部週五公布11月稅收統計，其中，因台股走勢震盪，11月證交稅實徵淨額511億元，連續5個月下滑，但較上年同期增加181億元，寫下歷年同月新高。</summary>
     <published>2026-12-12T12:44:50+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/839755</id>
     <title>男子闖國3反覆穿越雙向車道 自小客車閃避不及擦撞 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T04:46:46+00:00</updated>
-    <content type="html">&lt;p&gt;國道3號的南投路段，昨（11）日中午有行人直接穿越。一名33歲的男子，在車陣中跨越分隔島，反覆穿越南、北雙向車道好幾次，途中還遭自小客車擦撞。幸好有民眾見狀，趕緊將男子牽制在路肩，警方到場後也將人控制帶回，全案依法移送偵辦。&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;國道3號的南投路段，昨（11）日中午遭一名33歲的男子闖入，在車陣中跨越分隔島，反覆穿越南、北雙向車道好幾次，途中還遭自小客車擦撞。幸好有民眾見狀，趕緊將男子牽制在路肩，警方到場後也將人控制帶回。而今（11）日凌晨，在新北中和則發生死亡車禍，一名女子在車道攔車，隨後竟直接橫躺於車道上，多輛汽車閃避不及、接連輾過，女子也當場失去生命跡象。&lt;/p&gt;
 
 
 
@@ -59,9 +73,9 @@
 &lt;p&gt;國道公路警察局名間分隊小隊長劉明芳說明，「依《道路交通管理處罰條例》規定，製單舉發行走於國道行為，並依公共危險罪嫌移送偵辦。」&lt;/p&gt;
 &lt;p&gt;而國道頻傳有機車或行人闖入，隨時可能釀成重大車禍，交通團體指出，除了針對誤闖熱點強化警示與阻隔設施，行控中心更應該透過匝道口與沿線監視器加強監控，才能在第一時間及早發現並通報。&lt;/p&gt;
 &lt;p&gt;台灣交通安全協會副理事長林志學表示，「剖析它的成因，然後提出最有效的對策方法，我們看說到底是哪幾類的事情、哪幾類的狀況要先注意，然後我們再去佈相關設施，這個可以做檢討。」&lt;/p&gt;
-&lt;p&gt;交通團體也指出，駕駛人行駛在國道，平時一定要與前車保持足夠的安全車距，切勿為了防止他人切入，而刻意貼近前車，同時加強注意路況，用自身防禦駕駛的觀念，才能確保用路安全。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.pts.org.tw/article/839755"&gt;公視新聞網 PTS News&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾&lt;br/&gt;公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+&lt;p&gt;而在新北市中和區景平路與成功路口，12日凌晨有名女子，因不明原因在路中任意攔車，隨後橫躺在車道上，導致多輛汽車閃避不及接連輾過，女子當場失去生命跡象。警方目前已調閱沿線監視器，比對查明女子身分，並且通知相關肇事車輛駕駛到案說明。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.pts.org.tw/article/839755"&gt;公視新聞網 PTS News&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾&lt;br/&gt;公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://news.pts.org.tw/article/839755"/>
-    <summary>國道3號的南投路段，昨（11）日中午有行人直接穿越。一名33歲的男子，在車陣中跨越分隔島，反覆穿越南、北雙向車道好幾次，途中還遭自小客車擦撞。幸好有民眾見狀，趕緊將男子牽制在路肩，警方到場後也將人控制帶回，全案依法移送偵辦。</summary>
+    <summary>國道3號的南投路段，昨（11）日中午遭一名33歲的男子闖入，在車陣中跨越分隔島，反覆穿越南、北雙向車道好幾次，途中還遭自小客車擦撞。幸好有民眾見狀，趕緊將男子牽制在路肩，警方到場後也將人控制帶回。而今（11）日凌晨，在新北中和則發生死亡車禍，一名女子在車道攔車，隨後竟直接橫躺於車道上，多輛汽車閃避不及、接連輾過，女子也當場失去生命跡象。</summary>
     <published>2026-12-12T12:46:46+08:00</published>
   </entry>
   <entry>
@@ -216,9 +230,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839722</id>
     <title>中國浙江寧波工廠火災 已知釀3死33傷 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">
 
 
 
@@ -275,9 +288,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839718</id>
     <title>花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴&lt;/p&gt;
 &lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304667%2Fconversions%2FMAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;花蓮縣長選舉驗票今（11）日傍晚結束，344個票箱全數驗完，驗票結果待花蓮地方法院查核公布。張峻委任律師表示，因過程發現諸多選務違法疏失，將提出選舉無效之訴。花蓮縣長當選人游淑貞陣營則強調，驗票結果彰顯民意，也尊重司法救濟權利。&lt;/p&gt;
 &lt;p&gt;花蓮縣長候選人張峻委任律師魏辰州表示，「選舉人名冊遭拆開，選舉人名冊上面，以按指印的方式來領取選票，卻沒有蓋證明人章。這些情況所涵蓋的投開票所的選舉人數，已經遠遠超過本次縣長選舉的差距。議長已經請我就這個部分，在法定期間內提起選舉無效之訴。」&lt;/p&gt;
@@ -848,9 +860,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839645</id>
     <title>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告&lt;/p&gt;
 &lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304629%2Fconversions%2F56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal-cover_lg.webp&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;中天主播「馬德」林宸佑涉犯《國安法》，於12月3日獲50萬交保。（圖／資料照）&lt;/p&gt;
 &lt;p&gt;中天主播「馬德」林宸佑因涉嫌違反《國安法》，日前遭起訴求刑12年並裁定繼續羈押禁見。不過橋頭地檢署今（11）日表示，地院於3日裁定林宸佑以50萬元交保，檢方認為仍有羈押原因及必要，已向高雄高分院提出抗告，請求撤銷原裁定。&lt;/p&gt;
@@ -1017,9 +1028,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839595</id>
     <title>北、東地區受季風影響轉濕涼 週日深夜鋒面通過再變天 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;北、東地區受季風影響轉濕涼 週日深夜鋒面通過再變天&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;北、東地區受季風影響轉濕涼 週日深夜鋒面通過再變天&lt;/p&gt;
 
 
 
@@ -1163,9 +1173,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839585</id>
     <title>個人AI代理Muse在台上線 Meta：敏感操作仍須使用者同意 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;個人AI代理Muse在台上線 Meta：敏感操作仍須使用者同意&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;個人AI代理Muse在台上線 Meta：敏感操作仍須使用者同意&lt;/p&gt;
 
 
 
@@ -1215,9 +1224,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839582</id>
     <title>桃園男子掛假車牌上路拒攔檢 警破窗制伏驗出毒駕反應 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;桃園男子掛假車牌上路拒攔檢 警破窗制伏驗出毒駕反應&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;桃園男子掛假車牌上路拒攔檢 警破窗制伏驗出毒駕反應&lt;/p&gt;
 
 
 
@@ -1388,9 +1396,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839537</id>
     <title>日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡&lt;/p&gt;
 &lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304566%2F3QdVuF8aQfGElreNeFpRxRxo8jtV033DWjg1YdBR.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;日本廣島市一間牙科診所週三發生槍擊案，1名85歲韓國籍男性病患，疑似因為對治療方案不滿意，開槍射殺診所院長後自盡，2人都宣告不治。警方目前正在釐清槍枝來源，以及詳細作案過程。&lt;/p&gt;
 &lt;p&gt;驚傳槍擊案的牙科診所位於廣島市安佐南區，案發後警方和法醫人員正在現場採集相關證據。&lt;/p&gt;
@@ -1407,9 +1414,8 @@
   <entry>
     <id>https://news.pts.org.tw/article/839536</id>
     <title>南韓國會通過最高法院長彈劾案 追責2024戒嚴事件 ｜ 公視新聞 PNN</title>
-    <updated>2026-12-12T06:57:19.092586+00:00</updated>
-    <content type="html">&lt;p&gt;三班護病比正式入法 醫學中心明年5月先實施&lt;/p&gt;
-&lt;p&gt;南韓國會通過最高法院長彈劾案 追責2024戒嚴事件&lt;/p&gt;
+    <updated>2026-12-12T10:32:38.818653+00:00</updated>
+    <content type="html">&lt;p&gt;南韓國會通過最高法院長彈劾案 追責2024戒嚴事件&lt;/p&gt;
 
 
 
@@ -1864,15 +1870,5 @@
     <link href="https://news.pts.org.tw/article/839473"/>
     <summary>Gần đây, nhiều doanh nghiệp kinh doanh dịch vụ ăn uống và tiểu thương tại các chợ phản ánh tình trạng giá dầu ăn tăng cao, thậm chí nguồn cung không đáp ứng đủ nhu cầu. Trước tình hình này, Chính phủ đã thành lập tổ công tác liên ngành để kiểm tra, tìm hiểu biến động giá dầu ăn. Trong ngày hôm qua, đoàn đã kiểm tra 41 cơ sở kinh doanh và nhà phân phối nhằm nắm bắt tình hình xuất hàng cũng như diễn biến giá cả và luồng lưu thông của mặt hàng này.</summary>
     <published>2026-12-10T17:48:20+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/839472</id>
-    <title>"Ngó lơ" Tổng thống Donald Trump, Fed tiếp tục tăng lãi suất ｜ 公視新聞 PNN</title>
-    <updated>2026-12-10T09:48:06+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;Cục Dự trữ Liên bang Mỹ hôm qua đã tổ chức cuộc họp nhằm quyết định mức lãi suất cuối cùng trong năm nay; bất chấp những lời kêu gọi liên tiếp của Tổng thống Donald Trump về việc hạ lãi suất, Fed vẫn tăng lãi suất thêm 0,25 điểm phần trăm; đây là lần thứ hai tổ chức này tăng lãi suất trong vòng ba tháng qua.&lt;/p&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304509%2Fconversions%2Fcover-cover_lg.webp&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;Cục Dự trữ Liên bang Mỹ vừa công bố quyết định chính sách mới nhất. Theo đó, toàn bộ 12 quan chức có quyền biểu quyết đều nhất trí tăng lãi suất thêm 0,25 điểm phần trăm, đưa lãi suất cơ bản lên mức 4,00% đến 4,25%; đây là lần thứ hai Fed tăng lãi suất trong vòng ba tháng qua, thể hiện quyết tâm kiềm chế lạm phát. Mặc dù Tổng thống Donald Trump liên tục gây sức ép, yêu cầu hạ lãi suất trong thời gian gần đây, Fed vẫn quyết định tăng lãi suất. Ngay sau đó, ông Trump đã đăng tải bài viết chỉ trích, cho rằng Fed đang tìm cách bóp nghẹt nền kinh tế Mỹ, vốn có thể đang đứng trước cơ hội tăng trưởng mạnh mẽ nhất trong lịch sử. Ngoài ra, biểu đồ dự báo lãi suất mới nhất của Fed cũng cho thấy xu hướng chính sách ngày càng cứng rắn, với hàm ý lãi suất có thể tiếp tục tăng thêm 0,5 điểm phần trăm trước cuối năm 2027.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.pts.org.tw/article/839472"&gt;公視新聞網 PTS News&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬公共電視文化事業基金會（公視）及公眾&lt;br/&gt;公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://news.pts.org.tw/article/839472"/>
-    <summary>Cục Dự trữ Liên bang Mỹ hôm qua đã tổ chức cuộc họp nhằm quyết định mức lãi suất cuối cùng trong năm nay; bất chấp những lời kêu gọi liên tiếp của Tổng thống Donald Trump về việc hạ lãi suất, Fed vẫn tăng lãi suất thêm 0,25 điểm phần trăm; đây là lần thứ hai tổ chức này tăng lãi suất trong vòng ba tháng qua.</summary>
-    <published>2026-12-10T17:48:06+08:00</published>
   </entry>
 </feed>

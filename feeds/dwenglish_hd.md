@@ -1,10 +1,40 @@
-## Blast at Serbian explosives factory leaves many injured
+## Several killed, hundreds hurt by blast at Serbian explosives factory
 
-*2026-12-12 06:40*
+*2026-12-12 10:11*
 
-Emergency officials have said there were "many injured" and fears of fatalities after a blast at an explosives factory. Hundreds of people sought medical treatment, according to local media.
+An explosion at a Serbian explosives factory killed several people, including a firefighter, and injured hundreds more, authorities said. Residents were evacuated from the area as firefighters battled blazes.
 
-> 原文出處：[Blast at Serbian explosives factory leaves many injured](https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Several killed, hundreds hurt by blast at Serbian explosives factory](https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
+
+*2026-12-12 09:13*
+
+Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade after fleeing to Belgium to avoid prison for his role in the failed declaration of independence.
+
+> 原文出處：[Catalan separatist Puigdemont lands in Spain as power shifts in Madrid](https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany news: Anti-AfD protests expected nationwide
+
+*2026-12-12 08:34*
+
+Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
+
+> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Nationalist gains in Germany and Spain embolden France's Le Pen and RN
+
+*2026-12-12 08:17*
+
+Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?
+
+> 原文出處：[Nationalist gains in Germany and Spain embolden France's Le Pen and RN](https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -62,7 +92,7 @@ Police are treating the shooting as a "targeted attack on the Muslim community."
 
 *2026-12-11 21:22*
 
-Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.
+Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.
 
 > 原文出處：[Ukraine: Zelenskyy backs holiday ceasefires announced by Trump](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -165,36 +195,6 @@ Indian men tend to migrate to Gulf countries, while women often choose the West,
 Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
 
 > 原文出處：[Nazis in video games: What they can teach us about history](https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## How strong is Hamas in Gaza after years of war?
-
-*2026-12-11 13:57*
-
-More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.
-
-> 原文出處：[How strong is Hamas in Gaza after years of war?](https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Myanmar genocide ruling exposes limits of international law
-
-*2026-12-11 13:37*
-
-The UN's highest court has found Myanmar responsible for genocide against the Rohingya, but enforcing its landmark judgment will require a degree of international cooperation that remains elusive.
-
-> 原文出處：[Myanmar genocide ruling exposes limits of international law](https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## What does China want to achieve at Trump's G20 summit?
-
-*2026-12-11 13:29*
-
-At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.
-
-> 原文出處：[What does China want to achieve at Trump's G20 summit?](https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

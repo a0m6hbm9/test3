@@ -1,3 +1,37 @@
+## 法迪拉：冀砂选投票率突破60% - TVS
+
+*2026-12-12 09:02*
+
+（哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂拉越选举投票率能达到至少60%或以上，以确保选民全面参与砂拉越的民主进程。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg&q=75)
+
+（哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂选举投票率能达到至少60%或以上，以确保选民能参与砂民主进程。
+
+他表示，各投票中心目前的投票程序进展顺利，并希望更多选民尽早出来履行职责，以避免下午可能出现恶劣天气。
+
+“根据此前较高的提前投票率，或许能鼓励更多选民今天出来履行各自的职责。”
+
+“我希望重要的是至少达到60%，或者甚至可能超过这个数字。”
+
+法迪拉是今日在巡视实打干选区内，美当国小后投票中心后，向记者这么表示。
+
+较早前，法迪拉也走访了实打干选区，位于甘榜瓜布达雅礼堂的投票中心，以及哥打圣淘沙选区于三合兴小学的投票中心。
+
+本届砂选举中，实打干选区共有3万7044名注册选民，由砂盟首选人拿督韩查布拉欣，对垒肯雅兰全民党的候选人阿迪德戈。
+
+2021年第12届砂拉越选举的投票率为60.67%，而2016年第11届砂选举则达到70.01%。
+
+另一方面，法迪拉指出，根据巡视情况，各投票中心在警方、志愿警卫团及选举委员会的配合下，投票过程顺畅且有序。
+
+他也鼓励年轻选民，尤其是首投族，积极履行公民责任。
+
+此外，他也提到，为期14天的砂选举竞选活动整体上遵循法律程序，也展现良好的政治文化，让执政党与反对党领袖之间仍能保持交流和互动。
+
+> 原文出處：[法迪拉：冀砂选投票率突破60% - TVS](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
 
 *2026-12-11 10:59*
@@ -98,30 +132,6 @@
 
 
 ---
-## 砂职总促雇主灵活安排 便利员工履行投票责任 - TVS
-
-*2026-12-11 09:55*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T201524.909.jpg&q=75)
-
-（古晋11日讯）马来西亚职工总会砂分会呼吁全砂雇主给予充分配合，灵活安排雇员工作时间，让符合投票资格的员工能在明日（12日）投票日当天顺利履行选民责任。
-
-该会砂分会主席再迪纳沙指出，投票权是民主制度的重要组成部分，理应获得各方尊重，因此，雇主应在不影响员工收入情况下，给予员工合理时间外出投票。
-
-再迪今日透过文告，对愿意为员工提供便利，允许员工请假或暂时离开工作岗位投票的雇主表示感谢。
-
-“我们鼓励雇主提前规划工作时间表，并采取弹性排班或轮流放行等方式，让员工有充足时间投票，同时确保工作场所正常运作。”
-
-同时，他也呼吁员工主动与雇主沟通，提前告知外出投票需求及预计所需时间，以便双方妥善协调工作安排。
-
-再迪强调，每一名符合投票资格的员工都应享有平等投票机会，因为选举结果将影响砂未来发展方向。
-
-他相信，只要劳资双方秉持相互理解、保持良好沟通及紧密合作，便能在兼顾企业正常营运的同时，保障员工投票权益，让员工顺利履行民主责任。
-
-> 原文出處：[砂职总促雇主灵活安排 便利员工履行投票责任 - TVS](https://www.tvsarawak.my/2026/12/11/%e7%a0%82%e8%81%8c%e6%80%bb%e4%bf%83%e9%9b%87%e4%b8%bb%e7%81%b5%e6%b4%bb%e5%ae%89%e6%8e%92-%e4%be%bf%e5%88%a9%e5%91%98%e5%b7%a5%e5%b1%a5%e8%a1%8c%e6%8a%95%e7%a5%a8%e8%b4%a3%e4%bb%bb/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
 
 *2026-12-11 14:50*
@@ -178,48 +188,28 @@ Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memast
 
 
 ---
-## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
+## Warga emas hilang di Saratok belum ditemui, operasi SAR ditamatkan - TVS
 
-*2026-12-11 09:36*
+*2026-12-11 14:09*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-22.jpg&q=75)
 
-SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
+SARATOK, 11 Dis: Operasi mencari dan menyelamat (SAR) seorang lelaki berusia 75 tahun yang dilaporkan hilang selepas keluar ke kebun sawit di Nanga Puak, Krian, ditamatkan pada jam 3.15 petang hari ini selepas lima hari pencarian gagal menemui mangsa.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan, polis mengarahkan operasi ditamatkan selepas tiada petunjuk baharu mengenai keberadaan mangsa, Edward Dumbai Dagan.
 
-Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
+“Operasi yang bermula kira-kira 10.30 pagi itu turut melibatkan pencarian dari kawasan Sekolah Kebangsaan (SK) Nanga Budu ke arah hilir sungai,” menurut kenyataan itu.
 
-“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
+Pada hari kelima operasi, pasukan penyelamat menyusuri aliran sungai ke hilir dalam lingkungan lima kilometer.
 
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
+Pencarian ditangguhkan pada jam 3 petang berikutan hujan lebat sebelum polis mengarahkan operasi ditamatkan 15 minit kemudian.
 
-Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
+JBPM Sarawak memaklumkan polis akan menghubungi pihaknya jika ada petunjuk baharu yang memerlukan operasi disambung semula.
 
-Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
+Edward dilaporkan keluar ke kebun sawit kira-kira jam 6 pagi pada 6 Disember lalu dan tidak pulang ke rumah.
 
-> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Ahli keluarga bersama penduduk kampung mencari mangsa di sekitar kebun itu, namun gagal menemuinya. Laporan polis dibuat pada jam 12.29 tengah hari, 7 Disember lalu.
 
+Operasi membabitkan lima anggota Balai Bomba dan Penyelamat (BBP) Saratok, empat anggota Polis Diraja Malaysia (PDRM), enam anggota Angkatan Pertahanan Awam Malaysia (APM) dan 45 penduduk kampung. – TVS
 
----
-## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
-
-*2026-12-11 09:14*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
-
-SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
-
-Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
-
-“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
-
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
-
-Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
-
-Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
-
-> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Warga emas hilang di Saratok belum ditemui, operasi SAR ditamatkan - TVS](https://www.tvsarawak.my/2026/12/11/warga-emas-hilang-di-saratok-belum-ditemui-operasi-sar-ditamatkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

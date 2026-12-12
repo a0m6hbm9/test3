@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T07:25:47+00:00</updated>
+  <updated>2026-12-12T10:25:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,15 +11,63 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888</id>
+    <title>An easy-listening Perth Test looks set for a dramatic crescendo</title>
+    <updated>2026-12-12T10:25:50+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html">&lt;p&gt;The first Test in Perth has cruised rather than meandered through four days, with Australia and New Zealand now poised for a dramatic showdown on day five.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888"/>
+    <summary>The first Test in Perth has cruised rather than meandered through four days, with Australia and New Zealand now poised for a dramatic showdown on day five.</summary>
+    <published>2026-12-12T10:25:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/two-car-wrecker-fires-in-northern-suburbs/107493072</id>
+    <title>Two car wreckers ablaze in northern suburbs</title>
+    <updated>2026-12-12T08:09:13+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html">&lt;p&gt;Fires were reported at two separate wrecking yards in Adelaide's northern suburbs on Saturday, with at least $200,000 in damage estimated so far.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/two-car-wrecker-fires-in-northern-suburbs/107493072"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/two-car-wrecker-fires-in-northern-suburbs/107493072"/>
+    <summary>Fires were reported at two separate wrecking yards in Adelaide's northern suburbs on Saturday, with at least $200,000 in damage estimated so far.</summary>
+    <published>2026-12-12T08:09:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094</id>
+    <title>Commonwealth Bank says issue with app, internet banking is 'resolved'</title>
+    <updated>2026-12-12T07:52:58+00:00</updated>
+    <author>
+      <name>Scout Wallen</name>
+    </author>
+    <content type="html">&lt;p&gt;CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"/>
+    <summary>CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.</summary>
+    <published>2026-12-12T07:52:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074</id>
+    <title>'Personal data not compromised' in Tasmanian government cyber attack</title>
+    <updated>2026-12-12T07:29:24+00:00</updated>
+    <author>
+      <name>Josh Duggan</name>
+    </author>
+    <content type="html">&lt;p&gt;The Tasmanian government has been affected by a cybersecurity hack, but says no personal data has been compromised.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"/>
+    <summary>The Tasmanian government has been affected by a cybersecurity hack, but says no personal data has been compromised.</summary>
+    <published>2026-12-12T07:29:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070</id>
-    <title>Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory</title>
+    <title>Mass casualties feared as huge blast rips through Serbian explosives factory</title>
     <updated>2026-12-12T07:25:47+00:00</updated>
     <author>
       <name>Rex Siu</name>
     </author>
-    <content type="html">&lt;p&gt;A huge blast at an explosives factory about 80 kilometres from Serbia's capital has seen at least 300 people injured and forced the evacuation of residents with deaths feared.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;At least one person has been killed and 700 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"/>
-    <summary>A huge blast at an explosives factory about 80 kilometres from Serbia's capital has seen at least 300 people injured and forced the evacuation of residents with deaths feared.</summary>
+    <summary>At least one person has been killed and 700 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.</summary>
     <published>2026-12-12T07:25:47+00:00</published>
   </entry>
   <entry>
@@ -29,9 +77,9 @@
     <author>
       <name>Andrew Thorpe</name>
     </author>
-    <content type="html">&lt;p&gt;Customers looking for certain types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"/>
-    <summary>Customers looking for certain types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.</summary>
+    <summary>Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.</summary>
     <published>2026-12-12T07:09:26+00:00</published>
   </entry>
   <entry>
@@ -120,7 +168,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646</id>
-    <title>What Australia can learn from data protection laws overseas</title>
+    <title>Europe's rigorous data laws could prove inspirational for Australia</title>
     <updated>2026-12-12T03:51:47+00:00</updated>
     <author>
       <name>Scout Wallen</name>
@@ -189,14 +237,14 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508</id>
-    <title>Live: Head back in the sheds as Aussies face uphill battle in Perth</title>
+    <title>Clayton helps Australia scrape a lead over New Zealand after tense day four</title>
     <updated>2026-12-12T01:53:13+00:00</updated>
     <author>
       <name>Chris De Silva, Henry Hanson, and Dean Bilton</name>
     </author>
-    <content type="html">&lt;p&gt;Travis Head is dismissed early in Australia's second dig after New Zealand extracts a 101-run first-innings lead on day four in Perth. Follow live.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"/>
-    <summary>Travis Head is dismissed early in Australia's second dig after New Zealand extracts a 101-run first-innings lead on day four in Perth. Follow live.</summary>
+    <summary>Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.</summary>
     <published>2026-12-12T01:53:13+00:00</published>
   </entry>
   <entry>
@@ -237,7 +285,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492</id>
-    <title>The 'ticking time bomb' on Australia’s doorstep</title>
+    <title>The 'ticking time bomb' on Australia's doorstep</title>
     <updated>2026-12-12T00:13:02+00:00</updated>
     <content type="html">&lt;p&gt;Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"/>
@@ -255,50 +303,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"/>
     <summary>A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.</summary>
     <published>2026-12-11T23:43:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580</id>
-    <title>WA shire considers raising speed limits after road safety trial backlash</title>
-    <updated>2026-12-11T22:58:26+00:00</updated>
-    <author>
-      <name>Kirsty Lichtenstein and Stan Shaw</name>
-    </author>
-    <content type="html">&lt;p&gt;The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580"/>
-    <summary>The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.</summary>
-    <published>2026-12-11T22:58:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448</id>
-    <title>Joshua credited for victorious strategy in 'boring' win over Fury</title>
-    <updated>2026-12-11T22:56:01+00:00</updated>
-    <author>
-      <name>Jon Healy</name>
-    </author>
-    <content type="html">&lt;p&gt;Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff, where fans were left ruing a dour contest.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"/>
-    <summary>Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff, where fans were left ruing a dour contest.</summary>
-    <published>2026-12-11T22:56:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076</id>
-    <title>Ex-nun says she left cult-like monastery with no bank account or support</title>
-    <updated>2026-12-11T22:38:39+00:00</updated>
-    <author>
-      <name>Danielle Kutchel</name>
-    </author>
-    <content type="html">&lt;p&gt;Mary Hughes says there needs to be more financial and psychological support for those who leave cults, to help them integrate back into the world.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076"/>
-    <summary>Mary Hughes says there needs to be more financial and psychological support for those who leave cults, to help them integrate back into the world.</summary>
-    <published>2026-12-11T22:38:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334</id>
-    <title>Two rafters rescued from Mersey River in Tasmania's north</title>
-    <updated>2026-12-11T22:32:29+00:00</updated>
-    <content type="html">&lt;p&gt;The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334"/>
-    <summary>The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.</summary>
-    <published>2026-12-11T22:32:29+00:00</published>
   </entry>
 </feed>

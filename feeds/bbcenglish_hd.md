@@ -1,10 +1,10 @@
-## Burnham releases list of 54 events showing dealings with Manchester City
+## 'It's a catastrophe': Moment blast rips through Serbia explosives factory
 
-*2026-12-12 03:07*
+*2026-12-12 09:30*
 
-The prime minister has insisted details of his dealings with the club will show he "acted in the right way".
+A number of people are dead and hundreds injured, local officials say.
 
-> 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -18,13 +18,13 @@ The prime minister is due to set out his long-term vision for the country next w
 
 
 ---
-## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+## Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
-*2026-12-12 06:02*
+*2026-12-12 06:21*
 
-Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
-> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,33 +38,13 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
-## Joshua outpoints Fury as anticlimactic showdown ends in jeers
+## Sports presenter Mike Bushell leaving BBC after 37 years
 
-*2026-12-12 04:32*
+*2026-12-12 10:08*
 
-Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
+Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
 
-> 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who is 'ethical hacker' behind apparent passport details leak?
-
-*2026-12-11 18:21*
-
-Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.
-
-> 原文出處：[Who is 'ethical hacker' behind apparent passport details leak?](https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ryanair and Jet2 hit by data breach on 575,000 passengers
-
-*2026-12-12 07:26*
-
-UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
-
-> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,53 +58,13 @@ After the recent cold snap, temperatures are expected to rise over the weekend w
 
 
 ---
-## Blind BBC News correspondent has surgery to remove both eyes
-
-*2026-12-11 21:21*
-
-Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
-
-> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
-
-*2026-12-12 01:25*
-
-The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
-
-> 原文出處：[One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## MP Sultana quits Your Party she founded with Corbyn
-
-*2026-12-11 23:31*
-
-Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
-
-> 原文出處：[MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished
+## A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished
 
 *2026-12-12 00:32*
 
-Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.
+Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.
 
-> 原文出處：[This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished](https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Move over, James Bond: Canada finally gets its own real-life spies
-
-*2026-12-12 03:55*
-
-Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.
-
-> 原文出處：[Move over, James Bond: Canada finally gets its own real-life spies](https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished](https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +78,6 @@ Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process
 
 
 ---
-## The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
-
-*2026-12-12 05:51*
-
-Saturday's papers look at Andy Burnham and his connection to events with Man City, and the return of Princesses Beatrice and Euginie.
-
-> 原文出處：[The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'](https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## We said goodbye to our brothers and never saw them alive again
 
 *2026-12-12 00:11*
@@ -158,83 +88,123 @@ Seventeen people were abducted, murdered and secretly buried by the IRA but, dec
 
 
 ---
-## We feel really old after nine years in K-pop, say Stray Kids who are all under 30
+## Stray Kids say they feel really old after nine years in K-pop - despite all being under 30
 
 *2026-12-11 23:09*
 
 The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.
 
-> 原文出處：[We feel really old after nine years in K-pop, say Stray Kids who are all under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Stray Kids say they feel really old after nine years in K-pop - despite all being under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Eritrea threatens UK with 'reciprocal measures' over visa ban
+## Gotye sues Doechii over sample from Somebody That I Used To Know
 
-*2026-12-11 19:32*
+*2026-12-12 07:42*
 
-The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
+The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.
 
-> 原文出處：[Eritrea threatens UK with 'reciprocal measures' over visa ban](https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## World's oldest person dies aged 117
-
-*2026-12-11 20:27*
-
-Ethel Caterham, of Lightwater in Surrey, has died aged 117.
-
-> 原文出處：[World's oldest person dies aged 117](https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gotye sues Doechii over sample from Somebody That I Used To Know](https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Catherine hosts annual royal carol service at Westminster Abbey
+## Tributes to world's oldest person after death at 117
 
-*2026-12-11 19:35*
+*2026-12-12 09:34*
 
-The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert.
+Ethel Caterham's family say she "will be missed by all who had the good fortune to be part of her life."
 
-> 原文出處：[Catherine hosts annual royal carol service at Westminster Abbey](https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Driving tests facing disruption from strike action next week
-
-*2026-12-11 22:00*
-
-The action could affect a range of driving tests although theory tests will go ahead as normal.
-
-> 原文出處：[Driving tests facing disruption from strike action next week](https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Tributes to world's oldest person after death at 117](https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## No decision has been made on BBC funding yet, says Burnham
+## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 
-*2026-12-11 18:06*
+*2026-12-12 06:02*
 
-The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.
+Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
 
-> 原文出處：[No decision has been made on BBC funding yet, says Burnham](https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ministers urged to 'get a grip' on wellness industry
-
-*2026-12-12 01:24*
-
-Health committee chair Layla Moran says she "genuinely believes that lives are at risk".
-
-> 原文出處：[Ministers urged to 'get a grip' on wellness industry](https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
+## The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
 
-*2026-12-11 18:34*
+*2026-12-12 05:51*
 
-Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.
+Saturday's papers look at Andy Burnham and his connection to events with Man City, and the return of Princesses Beatrice and Euginie.
 
-> 原文出處：[Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas](https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'](https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ryanair and Jet2 hit by data breach on 575,000 passengers
+
+*2026-12-12 07:37*
+
+Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
+
+> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## MP Sultana quits Your Party she founded with Corbyn
+
+*2026-12-11 23:31*
+
+Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
+
+> 原文出處：[MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Blind BBC News correspondent has surgery to remove both eyes
+
+*2026-12-11 21:21*
+
+Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
+
+> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'Mega fan' buys Mr Blobby suit for £3.5k at auction
+
+*2026-12-08 10:25*
+
+The costume was one of three originals of the "iconic" 1990s TV character.
+
+> 原文出處：['Mega fan' buys Mr Blobby suit for £3.5k at auction](https://www.bbc.co.uk/news/articles/cm36gr2g6x6yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Are you already spending too much? Here's how to stop
+
+*2026-12-07 09:11*
+
+Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
+
+> 原文出處：[Are you already spending too much? Here's how to stop](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ferrari boss says controversial EV was launched in wrong colour
+
+*2026-12-09 09:57*
+
+The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.
+
+> 原文出處：[Ferrari boss says controversial EV was launched in wrong colour](https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Dog trapped on ledge for 30 hours found by thermal drone
+
+*2026-12-07 13:38*
+
+The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday evening.
+
+> 原文出處：[Dog trapped on ledge for 30 hours found by thermal drone](https://www.bbc.co.uk/news/articles/c6x294p4gr5yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,16 +238,6 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## Fury and Joshua - the end of an era, but not the farewell boxing wanted
-
-*2026-12-12 06:21*
-
-Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
-
-> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Joshua beats Fury as Cardiff superfight disappoints fans
 
 *2026-12-12 04:30*
@@ -288,13 +248,23 @@ Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweigh
 
 
 ---
-## Littler sweeps past Kist to start Worlds title defence
+## Joshua outpoints Fury as anticlimactic showdown ends in jeers
 
-*2026-12-11 22:52*
+*2026-12-12 04:32*
 
-Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.
+Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
 
-> 原文出處：[Littler sweeps past Kist to start Worlds title defence](https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Busy schedule exposes Liverpool squad - will they act in January?
+
+*2026-12-12 07:33*
+
+The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.
+
+> 原文出處：[Busy schedule exposes Liverpool squad - will they act in January?](https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,20 +278,20 @@ Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday 
 
 
 ---
-## Northampton seize victory at Stade in Champions Cup
+## Littler sweeps past Kist to start Worlds title defence
 
-*2026-12-11 22:01*
+*2026-12-11 22:52*
 
-Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.
+Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.
 
-> 原文出處：[Northampton seize victory at Stade in Champions Cup](https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Littler sweeps past Kist to start Worlds title defence](https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final
+## Is teenage superstar Lamine Yamal at risk of burnout?
 
-*2026-12-11 17:44*
+*2026-12-12 08:31*
 
-England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.
+Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.
 
-> 原文出處：[England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is teenage superstar Lamine Yamal at risk of burnout?](https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -1,10 +1,50 @@
-## Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory
+## An easy-listening Perth Test looks set for a dramatic crescendo
+
+*2026-12-12 10:25｜Dean Bilton*
+
+The first Test in Perth has cruised rather than meandered through four days, with Australia and New Zealand now poised for a dramatic showdown on day five.
+
+> 原文出處：[An easy-listening Perth Test looks set for a dramatic crescendo](https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Two car wreckers ablaze in northern suburbs
+
+*2026-12-12 08:09｜Matthew Ward Agius*
+
+Fires were reported at two separate wrecking yards in Adelaide's northern suburbs on Saturday, with at least $200,000 in damage estimated so far.
+
+> 原文出處：[Two car wreckers ablaze in northern suburbs](https://www.abc.net.au/news/2026-12-12/two-car-wrecker-fires-in-northern-suburbs/107493072)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Commonwealth Bank says issue with app, internet banking is 'resolved'
+
+*2026-12-12 07:52｜Scout Wallen*
+
+CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.
+
+> 原文出處：[Commonwealth Bank says issue with app, internet banking is 'resolved'](https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Personal data not compromised' in Tasmanian government cyber attack
+
+*2026-12-12 07:29｜Josh Duggan*
+
+The Tasmanian government has been affected by a cybersecurity hack, but says no personal data has been compromised.
+
+> 原文出處：['Personal data not compromised' in Tasmanian government cyber attack](https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mass casualties feared as huge blast rips through Serbian explosives factory
 
 *2026-12-12 07:25｜Rex Siu*
 
-A huge blast at an explosives factory about 80 kilometres from Serbia's capital has seen at least 300 people injured and forced the evacuation of residents with deaths feared.
+At least one person has been killed and 700 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
 
-> 原文出處：[Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -12,7 +52,7 @@ A huge blast at an explosives factory about 80 kilometres from Serbia's capital 
 
 *2026-12-12 07:09｜Andrew Thorpe*
 
-Customers looking for certain types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.
+Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.
 
 > 原文出處：[Woolworths hit by supply shortages as reward points return, pork deliveries slashed](https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -88,13 +128,13 @@ A South Korean beauty product made from material derived from donated human skin
 
 
 ---
-## What Australia can learn from data protection laws overseas
+## Europe's rigorous data laws could prove inspirational for Australia
 
 *2026-12-12 03:51｜Scout Wallen*
 
 From "the right to be forgotten" to strong penalties for companies whose data is breached, there are lessons in how other countries protect their citizens' online data.
 
-> 原文出處：[What Australia can learn from data protection laws overseas](https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Europe's rigorous data laws could prove inspirational for Australia](https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -148,13 +188,13 @@ Cardiologists at the centre of a years-long campaign at Canberra Hospital have s
 
 
 ---
-## Live: Head back in the sheds as Aussies face uphill battle in Perth
+## Clayton helps Australia scrape a lead over New Zealand after tense day four
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
-Travis Head is dismissed early in Australia's second dig after New Zealand extracts a 101-run first-innings lead on day four in Perth. Follow live.
+Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.
 
-> 原文出處：[Live: Head back in the sheds as Aussies face uphill battle in Perth](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Clayton helps Australia scrape a lead over New Zealand after tense day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -188,13 +228,13 @@ About 150 cyclists participate in a memorial ride around the Parliamentary Trian
 
 
 ---
-## The 'ticking time bomb' on Australia’s doorstep
+## The 'ticking time bomb' on Australia's doorstep
 
 *2026-12-12 00:13*
 
 Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.
 
-> 原文出處：[The 'ticking time bomb' on Australia’s doorstep](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The 'ticking time bomb' on Australia's doorstep](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Tensions have simmered for decades in the Indonesian territory of Papua, but a r
 A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.
 
 > 原文出處：[Crocodile attack survivor calls for controlled culling as population 'explodes'](https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## WA shire considers raising speed limits after road safety trial backlash
-
-*2026-12-11 22:58｜Kirsty Lichtenstein and Stan Shaw*
-
-The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.
-
-> 原文出處：[WA shire considers raising speed limits after road safety trial backlash](https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Joshua credited for victorious strategy in 'boring' win over Fury
-
-*2026-12-11 22:56｜Jon Healy*
-
-Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff, where fans were left ruing a dour contest.
-
-> 原文出處：[Joshua credited for victorious strategy in 'boring' win over Fury](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ex-nun says she left cult-like monastery with no bank account or support
-
-*2026-12-11 22:38｜Danielle Kutchel*
-
-Mary Hughes says there needs to be more financial and psychological support for those who leave cults, to help them integrate back into the world.
-
-> 原文出處：[Ex-nun says she left cult-like monastery with no bank account or support](https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Two rafters rescued from Mersey River in Tasmania's north
-
-*2026-12-11 22:32*
-
-The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.
-
-> 原文出處：[Two rafters rescued from Mersey River in Tasmania's north](https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
