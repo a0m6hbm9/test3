@@ -626,7 +626,10 @@ class EngineAtomTests(unittest.TestCase):
         self.assertIn("本摘要由AI辅助生成，仅供参考", out)
         self.assertIn("中文摘要第一點", out)
         self.assertIn("<hr/>", out)
-        self.assertLess(out.index("本摘要由AI辅助生成，仅供参考"), out.index("中文摘要第一點"))
+        # 定版格式：「摘要：」前綴 → 摘要內容 → 標籤喺摘要段尾 → <hr/>（MD ---）→ 正文
+        self.assertLess(out.index("摘要："), out.index("中文摘要第一點"))
+        self.assertLess(out.index("中文摘要第二點"), out.index("本摘要由AI辅助生成，仅供参考"))
+        self.assertLess(out.index("本摘要由AI辅助生成，仅供参考"), out.index("<hr/>"))
         self.assertLess(out.index("中文摘要第二點"), out.index("正文第一段"))
         self.assertNotIn("English summary point", out)
         ctx_other = self._ctx(slug="demo")
@@ -635,6 +638,13 @@ class EngineAtomTests(unittest.TestCase):
 
 
 class JinaSummaryAndMdTimeTests(unittest.TestCase):
+    def _ctx(self, **kw):
+        import _engine
+        base = dict(slug="demo", source="Test Source", site_name="e.com",
+                    source_url="https://e.com/", license="CC")
+        base.update(kw)
+        return _engine.Ctx(**base)
+
     def test_8world_jina_summary_path(self):
         # slug 8world 數字開頭，import statement 唔得，用 importlib 字串名載入
         import asyncio
@@ -677,6 +687,9 @@ class JinaSummaryAndMdTimeTests(unittest.TestCase):
         self.assertIn("<hr/>", body)
         self.assertNotIn("English bullet", body)
         self.assertNotIn("In Brief", body)
+        self.assertLess(body.index("摘要："), body.index("中文摘要第一點"))
+        self.assertLess(body.index("中文摘要第二點"), body.index("本摘要由AI辅助生成，仅供参考"))
+        self.assertLess(body.index("本摘要由AI辅助生成，仅供参考"), body.index("<hr/>"))
         self.assertLess(body.index("中文摘要第一點"), body.index("正文第一段"))
 
     def test_8world_jina_summary_supplement_when_direct_lacks_widget(self):
@@ -723,7 +736,157 @@ class JinaSummaryAndMdTimeTests(unittest.TestCase):
         self.assertIn("<hr/>", body)
         self.assertIn("直連正文第一段", body)
         self.assertNotIn("English bullet", body)
+        self.assertLess(body.index("摘要："), body.index("中文摘要第一點"))
+        self.assertLess(body.index("中文摘要第二點"), body.index("本摘要由AI辅助生成，仅供参考"))
         self.assertLess(body.index("本摘要由AI辅助生成，仅供参考"), body.index("直連正文第一段"))
+
+    def test_extract_updated_from_source_metas(self):
+        # 文章更新時間：來源有提供先用（meta modified_time 優先，次選 JSON-LD dateModified）
+        from bs4 import BeautifulSoup
+        import _engine
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="", license="")
+        html = ("<html><head>"
+                "<meta property='article:published_time' content='2026-12-01T08:00:00+08:00'>"
+                "<meta property='article:modified_time' content='2026-12-10T18:30:00+08:00'>"
+                "</head><body><p>正文內容夠長用來通過檢查和測試提取流程是否正常運作，繼續寫多啲字。</p></body></html>")
+        dt = _engine.extract_updated(ctx, BeautifulSoup(html, "lxml"), "https://e.com/a")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day, dt.hour, dt.minute), (2026, 12, 10, 18, 30))
+        html2 = ("<html><head><script type='application/ld+json'>"
+                 '{"@type":"NewsArticle","datePublished":"2026-12-01T08:00:00+08:00","dateModified":"2026-12-11T09:15:00+08:00"}'
+                 "</script></head><body><p>正文內容。</p></body></html>")
+        dt2 = _engine.extract_updated(ctx, BeautifulSoup(html2, "lxml"), "https://e.com/b")
+        self.assertIsNotNone(dt2)
+        self.assertEqual((dt2.day, dt2.hour, dt2.minute), (11, 9, 15))
+        html3 = "<html><body><p>冇任何更新時間元資料嘅文章正文內容，繼續寫多啲字湊夠長度。</p></body></html>"
+        self.assertIsNone(_engine.extract_updated(ctx, BeautifulSoup(html3, "lxml"), "https://e.com/c"))
+
+    def test_entry_updated_uses_source_updated(self):
+        # 新文章有來源更新時間 → Atom updated 用來源值；內容冇變 → 用返記低值（deterministic）
+        import _engine
+        from datetime import datetime, timezone
+
+        ctx = self._ctx(slug="demo-upd")
+        pub = datetime(2026, 12, 1, 8, 0, tzinfo=timezone.utc)
+        src_upd = datetime(2026, 12, 10, 18, 30, tzinfo=timezone.utc)
+        item = _engine.make_item(ctx, "T", "https://e.com/u1", pub, "", "<p>version one body text here</p>", "", src_upd)
+        _engine.compute_entry_updates(ctx, [item])
+        self.assertEqual(item["_updated_dt"], src_upd)
+        item2 = _engine.make_item(ctx, "T", "https://e.com/u1", pub, "", "<p>version one body text here</p>", "", src_upd)
+        _engine.compute_entry_updates(ctx, [item2])
+        self.assertEqual(item2["_updated_dt"], src_upd)
+        # 來源更新時間早過發布日期嗰陣唔採用（唔合理）
+        item3 = _engine.make_item(ctx, "T3", "https://e.com/u3", pub, "", "<p>body text three here ok</p>", "",
+                                  datetime(2026, 11, 1, tzinfo=timezone.utc))
+        _engine.compute_entry_updates(ctx, [item3])
+        self.assertEqual(item3["_updated_dt"], pub)
+
+    def test_thumbnail_not_used_when_body_has_images(self):
+        # 文章頁正文有圖嗰陣，唔好再用片縮圖／og:image 做文章圖；正文冇圖先用
+        import asyncio
+        import _engine
+        from bs4 import BeautifulSoup
+
+        ctx = self._ctx(slug="demo-thumb")
+        ctx.max_retries, ctx.retry_backoff = 1, 0.01
+
+        class Resp:
+            def __init__(self, content):
+                self.status_code = 200
+                self.content = content
+                self.text = content.decode("utf-8", "replace")
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        def run(html):
+            class FakeC:
+                async def get(self, url, headers=None, **kw):
+                    return Resp(html.encode())
+            return asyncio.run(_engine._fetch_article_page_direct(ctx, FakeC(), "https://e.com/thumb"))
+
+        with_img = ("<html><head><meta property='og:title' content='有圖文章'>"
+                    "<meta property='og:image' content='https://e.com/og-thumb.jpg'></head><body><article>"
+                    "<p>正文第一段，內容夠長用來通過抽取檢查，繼續寫多啲字湊長度。</p>"
+                    "<p><img src='https://e.com/body-photo.jpg'></p>"
+                    "<iframe src='https://www.youtube.com/embed/abcdef12345'></iframe>"
+                    "</article></body></html>")
+        item = run(with_img)
+        self.assertIsNotNone(item)
+        self.assertIn("body-photo.jpg", item["content_html"])
+        self.assertNotIn("og-thumb.jpg", item["content_html"])
+        self.assertNotIn("i.ytimg.com", item["content_html"])
+        no_img = ("<html><head><meta property='og:title' content='冇圖文章'>"
+                  "<meta property='og:image' content='https://e.com/og-thumb.jpg'></head><body><article>"
+                  "<p>正文第一段，內容夠長用來通過抽取檢查，繼續寫多啲字湊長度。</p>"
+                  "<iframe src='https://www.youtube.com/embed/abcdef12345'></iframe>"
+                  "</article></body></html>")
+        item2 = run(no_img)
+        self.assertIsNotNone(item2)
+        self.assertIn("i.ytimg.com", item2["content_html"])
+
+    def test_extract_published_prefers_jsonld_over_first_time(self):
+        # 文章本身嘅 JSON-LD datePublished 優先過頁面第一個 <time>（側欄相關文章都有 time，會抽錯）
+        from bs4 import BeautifulSoup
+        import _engine
+        from datetime import timezone
+
+        ctx = self._ctx(slug="demo-ld")
+        html = ("<html><head><script type='application/ld+json'>"
+                '{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","datePublished":"2026-12-12T15:16:35+08:00","dateModified":"2026-12-12T15:19:13+08:00"}]}'
+                "</script></head><body>"
+                "<aside><time datetime='12/12/2026 17:10'>12/12/2026 17:10</time></aside>"
+                "<article><p>正文第一段，內容夠長用來測試日期提取優先次序，寫多啲字。</p></article>"
+                "</body></html>")
+        soup = BeautifulSoup(html, "lxml")
+        dt = _engine.extract_published(ctx, soup, "https://e.com/ld")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.astimezone(timezone.utc).hour, dt.minute), (7, 16))  # +08:00 轉 UTC 後 07:16
+        upd = _engine.extract_updated(ctx, soup, "https://e.com/ld")
+        self.assertIsNotNone(upd)
+        self.assertEqual((upd.astimezone(timezone.utc).hour, upd.minute), (7, 19))
+
+    def test_entry_updated_never_before_published(self):
+        # published 提取升級做帶時間嗰陣，舊記低嘅 updated 唔准留低過 published
+        import _engine
+        from datetime import datetime, timezone
+
+        ctx = self._ctx(slug="demo-upd2")
+        pub1 = datetime(2026, 12, 1, tzinfo=timezone.utc)
+        item = _engine.make_item(ctx, "T", "https://e.com/u9", pub1, "", "<p>same body text stays identical here ok</p>", "")
+        _engine.compute_entry_updates(ctx, [item])
+        self.assertEqual(item["_updated_dt"], pub1)
+        pub2 = datetime(2026, 12, 1, 15, 16, tzinfo=timezone.utc)
+        item2 = _engine.make_item(ctx, "T", "https://e.com/u9", pub2, "", "<p>same body text stays identical here ok</p>", "")
+        _engine.compute_entry_updates(ctx, [item2])
+        self.assertEqual(item2["_updated_dt"], pub2)
+
+    def test_jina_md_link_conversion_and_block_dedupe(self):
+        # Jina markdown：空文字連結剔走、帶 title 嘅連結轉到、javascript: 淨返文字、重複段落去重
+        import _engine
+
+        md = ("[導航選單](https://e.com/nav-item)\n\n"
+              "正文有[連結](https://e.com/a)、帶標題嘅[專題](https://e.com/topic \"Topic\")同[壞連結](javascript:void(0))，內容繼續寫長啲。\n\n"
+              "正文有[連結](https://e.com/a)、帶標題嘅[專題](https://e.com/topic \"Topic\")同[壞連結](javascript:void(0))，內容繼續寫長啲。\n")
+        out = _engine._jina_md_to_html(md)
+        self.assertNotIn("javascript:", out)
+        self.assertNotIn("](https://", out)
+        self.assertNotIn("nav-item", out)
+        self.assertIn('href="https://e.com/topic"', out)
+        self.assertIn("壞連結", out)
+        self.assertEqual(out.count("正文有"), 1)
+
+    def test_clean_dedupes_repeated_paragraphs(self):
+        import _engine
+
+        ctx = self._ctx(slug="demo-dup")
+        para = "<p>呢段文字喺文章入面出現兩次，內容夠長超過三十個字元先計作重複段落。</p>"
+        item = _engine.make_item(ctx, "T", "https://e.com/d1", None, "",
+                                 para + "<p>中間第二段，內容都夠長超過三十個字元，唔同前一段。</p>" + para, "")
+        self.assertEqual(item["content_html"].count("出現兩次"), 1)
 
     def test_extract_published_aps_dateline_chinese_month(self):
         # APS 首段 dateline 用漢字月份（2026年十二月9日），唔好跌落去撞中內文 1960 歷史日期
@@ -754,6 +917,8 @@ class JinaSummaryAndMdTimeTests(unittest.TestCase):
             return generated.build_markdown([item])
 
         with_time = md_for(datetime(2026, 12, 9, 15, 3, 0, tzinfo=timezone.utc))
+        self.assertIn("### T", with_time)  # 文章標題用 ###（2026-12-12 定版，唔再用 ##）
+        self.assertNotIn("\n## T", with_time)
         self.assertIn("*2026-12-09 15:03*", with_time)
         midnight = md_for(datetime(2026, 12, 9, 0, 0, 0, tzinfo=timezone.utc))
         self.assertIn("*2026-12-09*", midnight)
@@ -776,6 +941,11 @@ class AltTextTests(unittest.TestCase):
         joined = "\n".join(out)
         self.assertIn("![](https://e.com/a.jpg)", joined)
         self.assertNotIn("![圖片](", joined)
+        self.assertIn("### T", joined)  # 舊 ## 標題遷移做 ###
+        lines2 = ["### T2", "", "![圖片](https://e.com/b.jpg)", "",
+                  "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out2 = clean_feeds._clean_article_lines("demo", lines2, frozenset())
+        self.assertIn("### T2", "\n".join(out2))
 
 
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")

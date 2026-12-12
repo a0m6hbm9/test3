@@ -1,0 +1,39 @@
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 5 * * 1'
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
+jobs:
+  analyze:
+    name: Analyze (python)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout (SHA-256 aware)
+        # 本 repo 係 SHA-256 object format：actions/checkout 預設 sha1 init 會同 server sha256 mismatch。
+        # 同 refresh.yml 一樣用 plain git clone（自動協商 object format，實證可行）。
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" .
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch --depth 1 origin "refs/pull/${{ github.event.number }}/merge"
+            git checkout FETCH_HEAD
+          fi
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: python
+          build-mode: none
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:python"

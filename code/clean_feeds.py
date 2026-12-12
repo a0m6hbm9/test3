@@ -67,6 +67,13 @@ ITEM_BLOCK_RE = re.compile(r"<(item|entry)\b[^>]*>.*?</\1>", re.S)
 ITEM_LINK_RE = re.compile(r"<link>([^<]+)</link>")
 ATOM_LINK_RE = re.compile(r"<link\s+href=\"([^\"]+)\"")
 IMAGE_LINE_PREFIX = "!["
+# 文章標題級別：2026-12-12 起用 ###（之前係 ##）；遷移工具同時認兩種，輸出統一 ###
+def _title_text(line):
+    if line.startswith("### "):
+        return line[4:]
+    if line.startswith("## "):
+        return line[3:]
+    return None
 
 
 def _fix_meta(line):
@@ -107,7 +114,7 @@ def _crossdup_texts(slug, articles):
     for art in articles:
         seen = set()
         for line in art["lines"]:
-            if line.startswith(IMAGE_LINE_PREFIX) or line.startswith("## "):
+            if line.startswith(IMAGE_LINE_PREFIX) or _title_text(line) is not None:
                 continue
             text = re.sub(r"\s+", " ", line.strip())
             if len(text) >= TEXT_CROSSDUP_MIN_LEN and text not in seen:
@@ -159,8 +166,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             out.append(line)
         else:
             stripped = line.strip()
-            if stripped.startswith("## "):
-                out.append("## " + _clean_t(slug, stripped[3:]))
+            _tt = _title_text(stripped)
+            if _tt is not None:
+                out.append("### " + _clean_t(slug, _tt))
                 continue
             if META_LINE_RE.match(stripped):
                 fixed = unescape_text_deep(stripped)
@@ -230,7 +238,7 @@ def _article_link(lines):
 
 def _article_has_substance(lines):
     # 同 template _has_substance 對齊：正文文字合共 >=20 字、或有圖片。
-    # lines[0] 係 ## 標題；跳過 meta 行（*...*）、空行、--- 分隔，原文出處尾註起唔計
+    # lines[0] 係標題（### 新制／## 舊制）；跳過 meta 行（*...*）、空行、--- 分隔，原文出處尾註起唔計
     texts = []
     has_img = False
     for line in lines[1:]:
@@ -331,13 +339,13 @@ def _clean_markdown(slug, path):
     lines = text.splitlines()
     header = []
     i = 0
-    while i < len(lines) and not lines[i].startswith("## "):
+    while i < len(lines) and _title_text(lines[i]) is None:
         header.append(lines[i])
         i += 1
     articles = []
     cur = None
     for line in lines[i:]:
-        if line.startswith("## "):
+        if _title_text(line) is not None:
             if cur is not None:
                 articles.append(cur)
             cur = {"head": [], "lines": [line]}

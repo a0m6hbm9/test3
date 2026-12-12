@@ -98,7 +98,7 @@ def is_junk_text(t):
     return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
-def make_item(ctx, title, link, published=None, author="", content_html="", summary=""):
+def make_item(ctx, title, link, published=None, author="", content_html="", summary="", source_updated=None):
     author = _CTRL_CHARS_RE.sub("", author).strip()
     if author.startswith("http"):
         author = ""
@@ -110,6 +110,8 @@ def make_item(ctx, title, link, published=None, author="", content_html="", summ
         "author": author,
         "content_html": content_html,
         "summary": unescape_text_deep(_CTRL_CHARS_RE.sub("", summary or "")),
+        # 來源提供嘅文章更新時間（有先有）；用嚟做 Atom entry <updated> 嘅來源值
+        "source_updated": source_updated,
     }
 
 
@@ -209,6 +211,16 @@ def _pick_content_node(soup):
     return max(candidates, key=lambda el: len(el.get_text(" ", strip=True)))
 
 
+def _8world_summary_parts(texts):
+    # 摘要段格式（用戶 2026-12-12 定版）：「摘要：」做前綴，摘要內容跟後，
+    # AI 標籤放摘要段尾，之後 <hr/>（MD 渲做 ---）先到正文；英文 In Brief 唔要
+    parts = ["<p>摘要：" + html_mod.escape(texts[0]) + "</p>"]
+    parts += ["<p>" + html_mod.escape(t) + "</p>" for t in texts[1:]]
+    parts.append("<p>本摘要由AI辅助生成，仅供参考</p>")
+    parts.append("<hr/>")
+    return "\n".join(parts)
+
+
 def _8world_summary_html(ctx, soup):
     # 8world 頁面 AI 摘要 widget：中文 panel（native-language）先要，英文 In Brief 唔要；
     # 標籤用來源本身嗰句。冇 widget 就回 ""（唔加任何字）
@@ -225,10 +237,7 @@ def _8world_summary_html(ctx, soup):
         _el = soup.select_one(_sel)
         if _el:
             _el.decompose()
-    parts = ["<p>本摘要由AI辅助生成，仅供参考</p>"]
-    parts += ["<p>" + html_mod.escape(t) + "</p>" for t in lis]
-    parts.append("<hr/>")
-    return "\n".join(parts)
+    return _8world_summary_parts(lis)
 
 
 def _extract_content_html(ctx, soup):
@@ -288,24 +297,38 @@ def _extract_content_html(ctx, soup):
     return result
 
 
+def _ldjson_values(obj, key):
+    # JSON-LD 可以係 dict、list 或者 {"@graph": [...]}（8world 實例），遞迴揾指定 key 嘅值
+    if isinstance(obj, dict):
+        if obj.get(key):
+            yield obj[key]
+        for v in obj.values():
+            yield from _ldjson_values(v, key)
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from _ldjson_values(v, key)
+
+
 def extract_published(ctx, soup, url):
     parsed = parse_date(og_text(soup, "article:published_time"))
     if parsed:
         return parsed
-    time_tag = soup.find("time")
-    if time_tag:
-        parsed = parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
-        if parsed:
-            return parsed
+    # JSON-LD datePublished 係文章本身嘅結構化資料，優先過第一個 <time>：
+    # 文章頁側欄/相關文章都有 <time>，抽第一個會攞錯人個日期（8world 實測多個 <time> 混雜）
     for script in soup.find_all("script", type="application/ld+json"):
         try:
             data = json_mod.loads(script.string or "")
         except Exception:
             continue
-        if isinstance(data, dict):
-            parsed = parse_date(data.get("datePublished") or "")
+        for _val in _ldjson_values(data, "datePublished"):
+            parsed = parse_date(str(_val))
             if parsed:
                 return parsed
+    time_tag = soup.find("time")
+    if time_tag:
+        parsed = parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
+        if parsed:
+            return parsed
     for script in soup.find_all("script"):
         text = script.string or ""
         if "datePublished" not in text:
@@ -375,6 +398,28 @@ def extract_published(ctx, soup, url):
             return datetime(int(url_date.group(1)), int(url_date.group(2)), 1, tzinfo=timezone.utc)
         except ValueError:
             pass
+    return None
+
+
+def extract_updated(ctx, soup, url):
+    # 文章更新時間（來源有提供先用）：meta article:modified_time / og:updated_time、
+    # JSON-LD dateModified、itemprop/class 標 modified 嘅 <time>；上面冇先逐個試，唔亂估
+    for prop in ("article:modified_time", "og:updated_time"):
+        parsed = parse_date(og_text(soup, prop))
+        if parsed:
+            return parsed
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
+        m = re.search(r'"dateModified"\s*:\s*"([^"]+)"', script.get_text() or "")
+        if m:
+            parsed = parse_date(m.group(1))
+            if parsed:
+                return parsed
+    for tag in soup.find_all("time"):
+        cls = tag.get("class") or []
+        if "modified" in (tag.get("itemprop") or "") or any("modified" in c for c in cls):
+            parsed = parse_date(tag.get("datetime") or tag.get_text(strip=True))
+            if parsed:
+                return parsed
     return None
 
 
@@ -456,12 +501,15 @@ async def _fetch_article_page_direct(ctx, client, url):
         summary_probe = re.sub(r"\s+", "", summary)[:40]
         if summary_probe and summary_probe not in re.sub(r"\s+", "", body):
             body = "<p>" + html_mod.escape(summary) + "</p>" + body
-    return make_item(ctx, title, url, published, author, body, description)
+    return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url))
 
 
 def _jina_md_to_html(md_text):
-    # Jina Reader markdown 轉簡易 HTML：段落／標題／圖片／連結／粗體；其餘當純文字
+    # Jina Reader markdown 轉簡易 HTML：段落／標題／圖片／連結／粗體；其餘當純文字。
+    # 連結要處理空文字 []()、帶 title 嘅 (url "title") 同非 http 目標（javascript: 嗰啲淨返文字）；
+    # 轉唔到會留低 raw markdown 喺正文（Belta/unnews 全量審計實例）
     blocks = []
+    seen_blocks = set()
     for para in re.split(r"\n\s*\n", md_text):
         para = para.strip()
         if not para:
@@ -470,7 +518,10 @@ def _jina_md_to_html(md_text):
         m_head = re.match(r"^(#{1,6})\s+(.*)$", esc)
         if m_head:
             level = min(len(m_head.group(1)) + 1, 4)
-            blocks.append("<h%d>%s</h%d>" % (level, m_head.group(2), level))
+            block = "<h%d>%s</h%d>" % (level, m_head.group(2), level)
+            if block not in seen_blocks:
+                seen_blocks.add(block)
+                blocks.append(block)
             continue
 
         def _img_repl(mm):
@@ -478,10 +529,24 @@ def _jina_md_to_html(md_text):
             alt_attr = (' alt="' + html_mod.escape(alt, quote=True) + '"') if alt else ""
             return '<img src="' + mm.group(2) + '"' + alt_attr + ">"
 
-        esc = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", _img_repl, esc)
-        esc = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', esc)
+        def _link_repl(mm):
+            text, url = mm.group(1), mm.group(2)
+            if url.startswith(("http://", "https://")):
+                return '<a href="' + url + '">' + text + "</a>" if text else ""
+            return text
+
+        esc = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _img_repl, esc)
+        esc = re.sub(r'\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)', _link_repl, esc)
         esc = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", esc)
-        blocks.append("<p>" + esc + "</p>")
+        if not re.sub(r"<[^>]+>", "", esc).strip() and "<img" not in esc:
+            continue
+        if re.fullmatch(r'<a href="[^"]+">[^<]{0,24}</a>', esc.strip()):
+            continue  # 淨一個短連結嘅段落多數係網站導航殘留（Jina 全頁 markdown 實例）
+        block = "<p>" + esc + "</p>"
+        if block in seen_blocks:
+            continue
+        seen_blocks.add(block)
+        blocks.append(block)
     return "\n".join(blocks)
 
 
@@ -512,10 +577,7 @@ def _8world_jina_summary(md_text):
     if end < len(lines) and lines[end].strip() == "Read More":
         end += 1
     rest = lines[:start] + lines[end:]
-    parts = ["<p>本摘要由AI辅助生成，仅供参考</p>"]
-    parts += ["<p>" + html_mod.escape(t) + "</p>" for t in zh]
-    parts.append("<hr/>")
-    return "\n".join(rest), "\n".join(parts)
+    return "\n".join(rest), _8world_summary_parts(zh)
 
 
 async def _fetch_article_via_jina(ctx, client, url):
@@ -537,8 +599,10 @@ async def _fetch_article_via_jina(ctx, client, url):
     body_md = re.sub(r"^((Title|URL Source|Final URL|Published Time):[^\n]*\n)+", "", body_md)
     m_title = re.search(r"^Title:\s*(.+)$", head, re.M)
     m_pub = re.search(r"^Published Time:\s*(.+)$", head, re.M)
+    m_mod = re.search(r"^(?:Modified Time|Last Modified|Updated Time):\s*(.+)$", head, re.M)
     title = strip_title_suffix(ctx, m_title.group(1).strip()) if m_title else url
     published = parse_date(m_pub.group(1).strip()) if m_pub else None
+    source_updated = parse_date(m_mod.group(1).strip()) if m_mod else None
     summary_html = ""
     if ctx.slug == "8world":
         body_md, summary_html = _8world_jina_summary(body_md)
@@ -548,7 +612,7 @@ async def _fetch_article_via_jina(ctx, client, url):
     if not body:
         return None
     ctx.log("🔁", f"文章頁經 Jina 後備取得：{url}")
-    return make_item(ctx, title, url, published, "", body, "")
+    return make_item(ctx, title, url, published, "", body, "", source_updated)
 
 
 _JINA_SUMMARY_LOCK = threading.Lock()
@@ -887,9 +951,16 @@ def build_markdown(ctx, items, hd=False):
                 meta.append(_pub.strftime("%Y-%m-%d %H:%M"))
             else:
                 meta.append(_pub.strftime("%Y-%m-%d"))
+        _src_upd = it.get("source_updated")
+        if _src_upd is not None and it["published"] is not None and _src_upd > it["published"]:
+            # 來源提供嘅文章更新時間（有日期同時間就兩個用）顯示喺 MD meta 行
+            if (_src_upd.hour, _src_upd.minute, _src_upd.second) != (0, 0, 0):
+                meta.append("更新：" + _src_upd.strftime("%Y-%m-%d %H:%M"))
+            else:
+                meta.append("更新：" + _src_upd.strftime("%Y-%m-%d"))
         if it["author"]:
             meta.append(it["author"])
-        lines.append("## " + it["title"])
+        lines.append("### " + it["title"])
         if meta:
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")
@@ -993,6 +1064,9 @@ def _entry_hash(item):
     h.update((item.get("title") or "").encode("utf-8"))
     h.update(b"\n")
     h.update((item.get("content_html") or "").encode("utf-8"))
+    _su = item.get("source_updated")
+    h.update(b"\n")
+    h.update((_su.astimezone(timezone.utc).isoformat() if _su is not None else "").encode("utf-8"))
     return h.hexdigest()
 
 
@@ -1029,21 +1103,32 @@ def _save_entry_meta(ctx, updates):
 
 
 def compute_entry_updates(ctx, items, now=None):
-    # Atom entry <updated>：內容冇變用返記低嘅時刻（deterministic），變咗就用今次發現變更嘅時刻
+    # Atom entry <updated>：內容冇變用返記低嘅時刻（deterministic），變咗就用今次發現變更嘅時刻；
+    # 來源有提供文章更新時間（source_updated >= published）嗰陣以來源值做基準，
+    # 內容有變而來源值唔更新就照舊 bump 做發現時刻
     meta = _load_entry_meta(ctx)
     now = now or datetime.now(timezone.utc)
     updates = {}
     for it in items:
         h = _entry_hash(it)
         prev = meta.get(it["link"])
+        _su = it.get("source_updated")
+        if _su is not None and it["published"] is not None and _su < it["published"]:
+            _su = None
         if prev and prev[0] == h:
             try:
                 upd = datetime.fromisoformat(prev[1])
             except Exception:
                 upd = it["published"]
+            if _su is not None and (upd is None or _su > upd):
+                upd = _su
         elif prev:
-            upd = now
+            upd = max(now, _su) if _su is not None else now
         else:
+            upd = _su if _su is not None else it["published"]
+        # updated 唔准早過 published：published 提取升級（由得日期變帶時間）嗰陣
+        # hash 冇變會用返舊記低時刻，出現 updated < published（8world 全量審計實例）
+        if upd is not None and it["published"] is not None and upd < it["published"]:
             upd = it["published"]
         if upd is not None:
             it["_updated_dt"] = upd
@@ -1454,7 +1539,7 @@ async def fetch_watchout(ctx, client, news_url):
                     if og_image:
                         body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
             published = extract_published(ctx, soup, url)
-            return make_item(ctx, title, url, published, "沃草 Watchout", body, description)
+            return make_item(ctx, title, url, published, "沃草 Watchout", body, description, extract_updated(ctx, soup, url))
 
     results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
     return [item for item in results if isinstance(item, dict)]

@@ -65,6 +65,7 @@ def validate(feeds_dir):
                     (entry.findtext("{http://www.w3.org/2005/Atom}title") or "").strip(),
                     entry_link.strip(),
                     (entry.findtext("{http://www.w3.org/2005/Atom}published") or "").strip(),
+                    (entry.findtext("{http://www.w3.org/2005/Atom}updated") or "").strip(),
                 ))
         else:
             for item in root.iter("item"):
@@ -72,9 +73,10 @@ def validate(feeds_dir):
                     (item.findtext("title") or "").strip(),
                     (item.findtext("link") or "").strip(),
                     (item.findtext("pubDate") or "").strip(),
+                    "",
                 ))
         n_items = 0
-        for title, link, pub in entries:
+        for title, link, pub, upd in entries:
             n_items += 1
             stats["items"] += 1
             if not title or not link:
@@ -102,6 +104,19 @@ def validate(feeds_dir):
                 elif dt_utc > datetime.now(timezone.utc) + timedelta(days=2):
                     print(f"FAIL {stem}: pubDate 係未來日期：{pub!r}（{link or title[:30]}）")
                     bad.add(base)
+                if upd:
+                    try:
+                        try:
+                            dt_upd = parsedate_to_datetime(upd)
+                        except Exception:
+                            dt_upd = datetime.fromisoformat(upd.replace("Z", "+00:00"))
+                        upd_utc = dt_upd.replace(tzinfo=timezone.utc) if dt_upd.tzinfo is None else dt_upd.astimezone(timezone.utc)
+                        if upd_utc < dt_utc:
+                            print(f"FAIL {stem}: updated 早過 published（upd={upd!r} pub={pub!r}）（{link or title[:30]}）")
+                            bad.add(base)
+                    except Exception:
+                        print(f"FAIL {stem}: updated 無法解析：{upd!r}")
+                        bad.add(base)
         if n_items == 0:
             print(f"FAIL {stem}: 冇任何 item")
             bad.add(base)
