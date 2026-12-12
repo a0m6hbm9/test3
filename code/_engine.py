@@ -15,6 +15,7 @@ import os
 import re
 import sqlite3
 import threading
+import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -539,18 +540,24 @@ async def _fetch_article_via_jina(ctx, client, url):
     return make_item(ctx, title, url, published, "", body, "")
 
 
+_JINA_SUMMARY_LOCK = threading.Lock()
+
+
 async def _8world_jina_summary_html(ctx, client, url):
     # CI 經 WARP 出口攞到嘅 8world 頁面冇 AI 摘要 widget（2026-12-12 log 實證）：
     # 專登經 Jina 拎 markdown 抽中文摘要補返；拎唔到就回 ""（唔加任何字）
+    # Jina 匿名有速率限制（429 實證）：串行化＋間隔 0.4 秒，唔好幾條 worker 同時爆打
     if os.environ.get("JINA_FALLBACK", "1") == "0":
         return ""
-    try:
-        resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
-        resp.raise_for_status()
-        text = resp.text or ""
-    except Exception as exc:
-        ctx.log("⚠️", f"8world Jina 摘要後備失敗 {url}（{type(exc).__name__}: {exc}）")
-        return ""
+    with _JINA_SUMMARY_LOCK:
+        time.sleep(0.4)
+        try:
+            resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
+            resp.raise_for_status()
+            text = resp.text or ""
+        except Exception as exc:
+            ctx.log("⚠️", f"8world Jina 摘要後備失敗 {url}（{type(exc).__name__}: {exc}）")
+            return ""
     body_md = text.split("Markdown Content:", 1)[1] if "Markdown Content:" in text else text
     _rest, summary_html = _8world_jina_summary(body_md)
     return summary_html
@@ -1068,6 +1075,8 @@ def run(ctx, fetch_items_fn):
     dateless = sum(1 for it in items if not it["published"])
     if dateless:
         ctx.log("⚠️", f"{dateless} 篇文章冇可信發布日期，將無 published 出 feed（來源頁缺日期資料）")
+    if ctx.slug == "8world":
+        ctx.log("🔍", f"8world build 前含摘要標籤：{sum(1 for it in items if '本摘要由AI辅助生成，仅供参考' in (it.get('content_html') or ''))} 篇")
     entry_updates = compute_entry_updates(ctx, items)
     fg = build_feed(ctx, list(reversed(items)))
     xml_text = fg.atom_str(pretty=True).decode("utf-8")

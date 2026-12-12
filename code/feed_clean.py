@@ -643,6 +643,7 @@ def crossdup_texts(slug, items):
     return frozenset(
         text for text, n in counts.items()
         if n >= threshold and classify(slug, "text", text) != "ad"
+        and text != "本摘要由AI辅助生成，仅供参考"  # 8world AI 摘要標籤係刻意顯示，唔當樣板剔
     )
 
 
