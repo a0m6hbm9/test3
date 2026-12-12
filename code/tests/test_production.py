@@ -1093,6 +1093,16 @@ class GeneratedTemplateTests(unittest.TestCase):
         self.assertEqual(item["title"], "直連標題")
         self.assertEqual(calls["jina"], 0)
 
+    def test_build_markdown_escapes_leading_hash_in_body(self):
+        # 正文段落開頭係 # 嗰陣要跳脫，唔好俾佢變咗做假標題（TITV 相關新聞行實例）
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": "<p>## 台南舉辦座談相關標題行，內容夠長用來測試跳脫。</p>",
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertIn("### T", md)
+        self.assertIn("\\## 台南舉辦座談", md)
+        self.assertNotIn("\n## 台南", md)
+
     def test_build_markdown_no_alt_no_invented_text(self):
         item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
                 "content_html": '<p>正文內容文字，夠長用來測試。</p><img src="https://e.com/a.jpg">',

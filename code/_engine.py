@@ -996,6 +996,8 @@ def build_markdown(ctx, items, hd=False):
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not is_junk_text(text):
+                        if text.startswith("#"):
+                            text = "\\" + text  # 正文行開頭 # 要跳脫，唔好變假標題（TITV 相關行實例）
                         lines.append("")
                         lines.append(text)
             if not emitted:
