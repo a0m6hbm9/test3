@@ -1,21 +1,3 @@
-### 7 dead, injuries top 1,300 after blast in Serbia
-
-*2026-12-12 21:14*
-
-7 dead, injuries top 1,300 after blast in Serbia
-
-2026-12-12 HKT 21:14
-
-![Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881301_1_20261212211426.jpg&q=75)
-
-Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
-
-A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing seven people and injuring around 1,300 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 km southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." (Reuters)
-
-> 原文出處：[7 dead, injuries top 1,300 after blast in Serbia](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
 ### Evening News on TV32 - Dec 12
 
 *2026-12-12 20:45*
@@ -34,11 +16,11 @@ Top stories for Saturday, Dec 12, 2026
 
 
 ---
-### Israel strikes in Gaza kill 4, including pregant woman
+### Israel strikes in Gaza kill pregnant woman, 3 others
 
 *2026-12-12 19:42*
 
-Israel strikes in Gaza kill 4, including pregant woman
+Israel strikes in Gaza kill pregnant woman, 3 others
 
 2026-12-12 HKT 19:42
 
@@ -48,7 +30,7 @@ Palestinian boys stand on a front-end loader as Palestinians search for missing 
 
 Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)
 
-> 原文出處：[Israel strikes in Gaza kill 4, including pregant woman](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Israel strikes in Gaza kill pregnant woman, 3 others](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -2011,3 +1993,27 @@ Alisson Becker insisted he is willing to extend his stay with Liverpool as specu
 Edited by Cecil Wong
 
 > 原文出處：[Alisson willing to extend Liverpool stay](https://news.rthk.hk/rthk/en/component/k2/1880822-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+### Bayern stunned in Champions League as Barca beat City
+
+*2026-12-09 07:54*
+
+Bayern stunned in Champions League as Barca beat City
+
+2026-12-09 HKT 07:54
+
+![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_20261209073503.jpg&q=75)
+
+A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters
+
+![Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_2_20261209073503.jpg&q=75)
+
+Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters
+
+Bayern Munich went down to a stunning 5-3 home defeat against Slavia Prague in the Champions League on Tuesday, as Raphinha fired Barcelona to victory against Manchester City and reigning champions Paris Saint-Germain drew 1-1 away to Aston Villa. Bayern had gone 40 home games in the old group stage or new league phase of the Champions League without losing, a run going back 13 years to a 3-2 loss at the hands of City in December 2013. Almost nobody could have imagined that run ending at the hands of Czech champions Slavia, who had gone 24 games without winning in Europe's elite club competition. Their only previous victory in the Champions League proper had come in their first ever game, at home to Steaua Bucharest in 2007. Bayern have a long injury list, with Harry Kane among those missing, but they looked on course for a routine victory when Hiroki Ito put them in front inside five minutes on a snowy night at the Allianz Arena. But David Jurasek equalised and Oskar Kubiak put the visitors in front before another Jurasek goal made it 3-1 at half-time. Lennart Karl reduced the deficit, only for another Kubiak goal to make it 4-2. A superb Michael Olise strike again brought Bayern back to within one goal, but Mubarak Suleiman replied moments later to seal an unforgettable victory for Slavia. The result boosts their outside chances of finishing in the top 24 and making the knockout phase play-offs. Bayern, who had never previously conceded five at home in a European game, are currently 16th in the 36-team standings with eight points. "It was a great victory and a beautiful night," Jurasek told broadcaster Amazon Prime. "We've got no excuses. We can speak about it honestly in the dressing room but we can use this as a moment from which we must show a reaction," Bayern coach Vincent Kompany said. Barcelona are the new leaders with 15 points, the same number as Real Madrid, after beating City 2-1 at the Camp Nou. Missing the injured Lamine Yamal, Barca went ahead through Fermin Lopez on 34 minutes, but Erling Haaland equalised for City on 73 minutes with his sixth goal in five Champions League appearances this season. However, Raphinha is perhaps the form player in Europe just now and he won the game for the Spanish champions with a fine strike from a Dani Olmo lay-off. It was his 26th goal this season in all competitions. City are still well-placed to advance with 10 points from six games, but they have now won just one of their last seven matches in all competitions. PSG also have key players sidelined and their unbeaten record in the Champions League this season was under threat as Leon Goretzka fired Villa into the lead late in the first half in Birmingham. Nevertheless, centre-back Willian Pacho headed in the leveller on 89 minutes as PSG snatched a point and moved onto 14 points, one point behind the leading duo. Elsewhere, Manchester United had to settle for a 1-1 draw with RB Leipzig at Old Trafford, despite leading at half-time through a Mason Mount strike. Leipzig hit back through Ridle Baku just after the hour, leaving United with just one win in six games since Mauricio Pochettino became coach. They are 17th in the Champions League standings with eight points, behind Bayern on goal difference. They next host Bayern in late January. "I think disappointed because we didn't win but overall the performance was good," Pochettino said. "We're going to improve. It's only a matter of time." Elsewhere, Roma and Sporting drew 0-0 in Italy, while AEK Athens and Galatasaray drew 3-3 in Greece. Baris Alper Yilmaz scored twice for the Turkish visitors, but Angolan substitute Zini did likewise for AEK, including a stoppage-time equaliser. Kevin De Bruyne's late penalty gave Napoli a 2-1 home victory over Club Brugge, while Viking Stavanger kept their hopes of progress alive with a 3-2 success against Feyenoord in Norway. Ayoze Perez's brace set Villarreal on the way to a 4-2 win at home to Sabah of Azerbaijan. Arsenal host Real Madrid in the pick of Wednesday's matches. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Bayern stunned in Champions League as Barca beat City](https://news.rthk.hk/rthk/en/component/k2/1880821-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

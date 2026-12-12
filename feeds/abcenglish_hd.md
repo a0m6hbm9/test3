@@ -1,3 +1,13 @@
+### Belgian government collapses as PM resigns over budget deadlock
+
+*2026-12-12 14:32*
+
+Belgium's royal palace has confirmed Bart De Wever tendered his resignation over budget negotiations.
+
+> 原文出處：[Belgian government collapses as PM resigns over budget deadlock](https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Tears, prayers as fans gather to mourn Punch the monkey
 
 *2026-12-12 13:29*
@@ -8,13 +18,13 @@ Dozens of people have brought bouquets of flowers, apples and other offerings to
 
 
 ---
-### Liberal candidate wins Sunbury in Victorian election
+### Two more wins for the Liberals in Victorian election
 
 *2026-12-12 11:35｜Casey Briggs*
 
-The Coalition now has a confirmed 72 seats in the 88 member Legislative Assembly, with 3 seats still in doubt.
+The Coalition now has a confirmed 73 seats in the 88 member Legislative Assembly, with 3 seats still in doubt.
 
-> 原文出處：[Liberal candidate wins Sunbury in Victorian election](https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Two more wins for the Liberals in Victorian election](https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -72,7 +82,7 @@ The Tasmanian government has been affected by a cybersecurity hack, but says no 
 
 *2026-12-12 07:25｜Rex Siu*
 
-At least seven people have been killed and 1,300 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
+At least 11 people have been killed and 1,600 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
 
 > 原文出處：[Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -235,13 +245,3 @@ Debutant Jack Clayton helps Australia edge into the lead, but two crucial wicket
 Australian singer Gotye has filed a federal copyright lawsuit against Doechii, alleging she used an uncleared sample of his 2011 track, Somebody That I Used to Know.
 
 > 原文出處：[Gotye sues Doechii for $15m over sample of hit song](https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Matildas to face reigning champ, but it's no World Cup group of death
-
-*2026-12-12 00:58｜Amanda Shalala*
-
-A cursory look at the Matildas' group for next year's Women's World Cup may be terrifying to the uninitiated, but it presents a golden opportunity for a deep run.
-
-> 原文出處：[Matildas to face reigning champ, but it's no World Cup group of death](https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262)｜授權：版權屬澳洲廣播公司（ABC）及公眾

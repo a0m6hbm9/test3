@@ -76,9 +76,11 @@
 
 在对俄罗斯联邦进行正式访问期间，莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。
 
-![越南嘉莱省归仁探索体旅融合发展新路径](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHeEQLhMNktKcOlONQVnBb_VwMhtIPsEXTwrk6Zo7r37EQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_04-quy-nhon.jpg.avif&q=75)
+![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
 
-精彩的加速冲刺、娴熟的水上转弯，以及现场观众此起彼伏的欢呼声，为越南嘉莱省归仁这座海滨城市增添了别样的活力。尽管旅游旺季已过，首届Jetsurf水上动力冲浪板比赛的举办，依然让这座海滨城市热闹非凡，吸引数千名当地居民和游客前来观看。
+越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
+
+12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
 
 > 原文出處：[国会主席陈青敏与俄罗斯联邦委员会主席马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272509.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -97,6 +99,22 @@
 面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://zh.vietnamplus.vn/article-post272515.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 国会主席陈青敏会见俄越友好组织代表
+
+*2026-12-12 21:12*
+
+当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
+
+![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
+
+越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
+
+12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
+
+> 原文出處：[国会主席陈青敏会见俄越友好组织代表](https://zh.vietnamplus.vn/article-post272524.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -136,9 +154,11 @@
 
 当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
 
-![越南嘉莱省归仁探索体旅融合发展新路径](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHeEQLhMNktKcOlONQVnBb_VwMhtIPsEXTwrk6Zo7r37EQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_04-quy-nhon.jpg.avif&q=75)
+![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
 
-精彩的加速冲刺、娴熟的水上转弯，以及现场观众此起彼伏的欢呼声，为越南嘉莱省归仁这座海滨城市增添了别样的活力。尽管旅游旺季已过，首届Jetsurf水上动力冲浪板比赛的举办，依然让这座海滨城市热闹非凡，吸引数千名当地居民和游客前来观看。
+越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
+
+12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272520.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -155,20 +175,6 @@
 响应越南红十字会中央委员会关于支援古巴人民的号召以及“越古友好年”和两国建交65周年，8月18日，越南通讯社党委和领导班子在国家通讯中心总部举行“越南－古巴65年情谊”支援古巴人民募捐活动启动仪式。该活动进一步彰显了越南对古巴的始终如一和深情厚谊，传播了“越古并肩携手，患难与共”和“越南永远在这儿”的精神。
 
 > 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272519.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.12）
-
-*2026-12-12 18:06｜更新：2026-12-12 18:21*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.12）](https://zh.vietnamplus.vn/article-post272517.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -229,6 +235,20 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### ☕️ 越通社新闻下午茶（2026.12.12）
+
+*2026-12-12 18:06｜更新：2026-12-12 18:21*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[☕️ 越通社新闻下午茶（2026.12.12）](https://zh.vietnamplus.vn/article-post272517.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -325,22 +345,6 @@
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[岘港市借鉴国际经验推进遗产保护工作](https://zh.vietnamplus.vn/article-post272503.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 科技赋能低碳水稻种植铺就绿色转型之路
-
-*2026-12-12 09:33｜更新：2026-12-12 12:33*
-
-科技进步、机械化与数字化转型的应用，正为推广高质量、低碳水稻生产模式注入动力，推动农业向绿色可持续发展迈进。
-
-![附图 图自越通社Vietnam+](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk9AkZpDDvUSEI7cCwgVlRGSsQHTTkWjAiS8zjEs4I8IsSV3GHBHeolrIznAaPAJVhA%2Fvnanet_thanh-pho-da-nang.jpg.avif&q=75)
-
-越南数字基础设施加快向现代化、一体化发展
-
-面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-> 原文出處：[科技赋能低碳水稻种植铺就绿色转型之路](https://zh.vietnamplus.vn/article-post272502.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -789,6 +793,22 @@
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://zh.vietnamplus.vn/article-post272506.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 科技赋能低碳水稻种植铺就绿色转型之路
+
+*2026-12-12 09:33｜更新：2026-12-12 12:33*
+
+科技进步、机械化与数字化转型的应用，正为推广高质量、低碳水稻生产模式注入动力，推动农业向绿色可持续发展迈进。
+
+![附图 图自越通社Vietnam+](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk9AkZpDDvUSEI7cCwgVlRGSsQHTTkWjAiS8zjEs4I8IsSV3GHBHeolrIznAaPAJVhA%2Fvnanet_thanh-pho-da-nang.jpg.avif&q=75)
+
+越南数字基础设施加快向现代化、一体化发展
+
+面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
+
+> 原文出處：[科技赋能低碳水稻种植铺就绿色转型之路](https://zh.vietnamplus.vn/article-post272502.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

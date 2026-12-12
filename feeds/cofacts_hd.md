@@ -1,3 +1,141 @@
+### 🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
+
+*2026-12-12 14:58｜Cofacts 真的假的（社群查核資料）*
+
+🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
+
+> 原文出處：[🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh](https://cofacts.tw/article/1a3ubsvco1z9w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的…
+
+*2026-12-12 14:52｜Cofacts 真的假的（社群查核資料）*
+
+您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的大降溫。這時候最容易出狀況，不管是感冒或是心血管、腦血管的疾病，劇烈的溫差變化很容易引發心肌梗塞跟腦中風。
+
+冬天的太陽都是借來的，別被眼前的假象騙了。記得下週三開始，頭頸手腳要包好，帽子、圍巾一定要戴。趕快提醒家裡的人。今年聖嬰現象發威，國內外的專家特別警告，這種忽冷忽熱的天氣比真正的嚴寒還要傷人，尤其家裡有高血壓、高血脂、心臟病、氣喘或是呼吸道慢性病的人，想要平安過冬，一定要記住這四個細節。尤其最後兩點，最重要。
+
+今年冬天不是一直冷，也不是一直暖，而是像坐雲霄飛車一樣，身體根本來不及適應這種劇烈的溫差。免疫力很容易亂掉，感冒跟呼吸道明顯變多，心血管疾病的突發的風險更是翻倍。慢性病友的長輩或是體質比較弱的人，很容易中招。所以想要平安過冬，不用亂吃補，記住這四個重點。
+
+第一，千萬別憑感覺穿衣服，每天出門先看天氣預報。氣溫變化太快，衣服一定要跟著天氣隨時調整，該穿就穿，別鐵齒。
+
+第二，記住萬能式的洋蔥式穿法，內層透氣吸汗，中層保暖，外層防風。出門一定要保護好頭跟脖子，圍巾、帽子戴好，溫差再大，身體的體溫也能穩穩守住。
+
+第三，重點提醒所有的慢性病友和長輩，今年冬天千萬別太早起晨運。清晨是一整天溫差最大，也是心血管風險最高的時候。寒流來的一早一晚，盡量少出門，等太陽出來了，氣溫穩定了之後再活動，就能避開絕大多數的突發狀況。
+
+第四，出門前先在家動一動，甩甩手、原地踏步幾分鐘。從溫暖的室內突然走進冷風，血壓容易一下子往上衝。身體先暖起來，動到微微發熱就好，別流汗，再把衣服穿好出門，心臟的負擔就會小很多。再次提醒大家，寒流說來就來，降溫就像是突襲一樣，趕快把這支影片轉發給全家人，提早做好防護，讓我們一起平安過冬。
+
+> 原文出處：[您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的…](https://cofacts.tw/article/jTm9aqIBEY7yIwhp6pfD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW
+
+*2026-12-12 14:43｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW
+
+> 原文出處：[https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW](https://cofacts.tw/article/3twf9uc19xnz2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF
+
+*2026-12-12 14:40｜Cofacts 真的假的（社群查核資料）*
+
+新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF
+
+> 原文出處：[新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF](https://cofacts.tw/article/12mrr4iqxqxwc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3
+
+*2026-12-12 14:33｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3
+
+> 原文出處：[https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3](https://cofacts.tw/article/2omk4rb9njbv5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了
+
+*2026-12-12 14:28｜Cofacts 真的假的（社群查核資料）*
+
+臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了
+
+/般若說bōrěshuō
+
+https://youtu.be/IYgavZYmnPM?si=mxFirifU3SFtdLhF
+
+> 原文出處：[臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了](https://cofacts.tw/article/2twvz7a5qlju9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/v/1A46heWmZX/
+
+*2026-12-12 14:18｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1A46heWmZX/
+
+> 原文出處：[https://www.facebook.com/share/v/1A46heWmZX/](https://cofacts.tw/article/af6cwsd2bv3h)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.tmall75288.vip
+
+*2026-12-12 14:07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.tmall75288.vip
+
+> 原文出處：[https://www.tmall75288.vip](https://cofacts.tw/article/2te6jdcoewj5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### ※人這一生
+
+*2026-12-12 13:47｜Cofacts 真的假的（社群查核資料）*
+
+※人這一生
+
+福報不是祈求而來的
+
+˙而是靠自己
+
+一點一滴修來的
+
+心存善念
+
+福氣自會相伴
+
+心懷慈悲
+
+好運自會隨行
+
+善良
+
+是一個人最好的福報
+
+也是一輩子
+
+最珍貴的護身符
+
+> 原文出處：[※人這一生](https://cofacts.tw/article/_zmCaqIBEY7yIwhpUZbh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK
+
+*2026-12-12 13:44｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK
+
+> 原文出處：[https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK](https://cofacts.tw/article/34bnqnv74ztnn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.facebook.com/share/r/1HNpu62PNF/
 
 *2026-12-12 13:36｜Cofacts 真的假的（社群查核資料）*
@@ -2227,299 +2365,3 @@ https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 https://muse.ai/join
 
 > 原文出處：[快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。](https://cofacts.tw/article/34v13xpqymu68)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### * 中華電信 4G
-
-*2026-12-11 05:36｜Cofacts 真的假的（社群查核資料）*
-
-* 中華電信 4G
-
-下午1:35
-
-48% |
-
-移工居留滿5年+乙級證照就能申辦永居?...
-
-https://www.tiktok.com
-
-TikTok
-
-開啟應用程式
-
-全球影片社群
-
-首批移工明年可申請
-
-移工變移民炸鍋!
-
-新聞追追追
-
-移工:2056人
-
-取得申請
-
-台灣永久居留資格
-
-新聞
-
-追追追
-
-當事移工
-
-移民大門了嗎?
-
-新聞追追追
-
-□移工居留滿5年+乙級證照就能申辦永居?明年四
-
-月首批估逾2000人,對比韓國15年門檻差. ... 展開
-
-原声- 新聞追追追
-
-yy25291 和你分享了影片。
-
-223
-
-431
-
-64
-
-19
-
-38
-
-關注中
-
-粉絲
-
-按讚
-
-在 TikTok 上觀看
-
-> 原文出處：[* 中華電信 4G](https://cofacts.tw/article/RDmaY6IBEY7yIwhpp4ot)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://vt.tiktok.com/ZSGYDoLgr/
-
-*2026-12-11 05:33｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGYDoLgr/
-
-> 原文出處：[https://vt.tiktok.com/ZSGYDoLgr/](https://cofacts.tw/article/ctbd01nn7hoq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
-
-*2026-12-11 05:32｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
-
-> 原文出處：[https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY](https://cofacts.tw/article/80jctc3glw2g)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
-
-*2026-12-11 05:15｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
-
-> 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc](https://cofacts.tw/article/f15fj5pv1m9k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 这里是离中国最远的国家，说出来你可能不信。
-
-*2026-12-11 05:00｜Cofacts 真的假的（社群查核資料）*
-
-这里是离中国最远的国家，说出来你可能不信。
-
-直线距离将近两万公里，坐飞机要飞30多个小时。
-
-我们这边是夏天，他们那边是冬天，我们穿棉袄的时候，他们那边还穿著比基尼，在沙滩暖暖的晒太阳。
-
-我们和他们的时差有11个小时。
-
-这里对足球的疯狂，简直走火入魔，这里还是一名球王的故乡。
-
-在这里足球不是运动，是信仰，也是著名舞蹈探戈的发源地。
-
-更离谱的是，这里请客不是问你吃不吃，是直接上来一整扇牛肋骨，撒点盐，炭火一烤，油脂滴在火上，滋滋响。
-
-吃完一块，人家又切一块堆在你的盘子里，你说饱了，人家觉得你客气，非得吃到扶墙才算完。
-
-这里的牛比人多，潘帕斯草原上的牛吃着天然草，喝着冰川水，肉质自带奶香味儿。
-
-这里就是阿根廷，堪称世界尽头的一个国家。
-
-关注我，带你了解更多国家。
-
-> 原文出處：[这里是离中国最远的国家，说出来你可能不信。](https://cofacts.tw/article/9jl5Y6IBEY7yIwhpC4nG)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 健康
-
-*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
-
-健康
-
-0 15
-
-健康養生小妙招·追蹤
-
-19小時 ·
-
-臺雙北敬老卡將迎來新變化!2027年起陸續換發
-
-第二代敬老卡,未來點數不只可以搭車,還能用於
-
-日常購物!
-
-敬老卡新政策規劃重點:
-
-① 2027年(民國116年)起,陸續換發第二代敬老
-
-卡。
-
-②2027年下半年,預計開放每月300點用於超
-
-商、農會、藥局等指定通路。
-
-③ 2029年(民國118年),預計實施點數累積制
-
-度。
-
-④換卡前,原有敬老卡的使用權益不受影響。
-
-! 特別提醒:這並非全台統一政策!
-
-各縣市敬老卡的補助點數、使用範圍及換卡規定皆
-
-有所不同,實際辦理時間與所需文件,請以戶籍所
-
-在地政府公告為準。
-
-家中有長輩的朋友,記得多留意相關福利資訊,
-
-別急著換卡,以免白跑一趟!
-
-茶业雙北敬老卡|
-
-換卡新知
-
-敬老卡
-
-長輩別急著換卡!
-
-2027年(民國116年)起
-
-2027年下半年
-
-預計每月
-
-預計分批換發
-
-二代卡
-
-300點
-
-可購物
-
-> 原文出處：[健康](https://cofacts.tw/article/zTllY6IBEY7yIwhpTYnD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### ♡ 雙北敬老卡
-
-*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
-
-♡ 雙北敬老卡|
-
-(換卡新知
-
-長輩別急著換卡!
-
-2027年(民國116年)起
-
-預計分批換發
-
-敬老卡
-
-2027年下半年
-
-預計每月
-
-300點
-
-可購物
-
-指定超商、農會等通路
-
-二代卡
-
-舊卡權益不受影響
-
-點數累積制度
-
-敬老卡
-
-< 不必急著
-
-換卡
-
-健康養生小妙招
-
-實施時間
-
-依各市公告
-
-僅適用臺北市、新北市
-
-換卡方式與詳細規定,以各市政府正式公告為準。
-
-> 原文出處：[♡ 雙北敬老卡](https://cofacts.tw/article/zjllY6IBEY7yIwhpTYnG)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
-
-*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
-
-> 原文出處：[https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD](https://cofacts.tw/article/2bdeo2j3tkk77)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
-
-*2026-12-11 04:29｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
-
-> 原文出處：[https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc](https://cofacts.tw/article/2o8d4kyygzrol)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8
-
-*2026-12-11 04:19｜Cofacts 真的假的（社群查核資料）*
-
-上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8
-
-> 原文出處：[上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8](https://cofacts.tw/article/1ys6ajgetrjzx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

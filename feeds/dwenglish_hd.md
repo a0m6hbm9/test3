@@ -1,3 +1,23 @@
+### Homeless EU citizens in Germany face deportation push
+
+*2026-12-12 14:56*
+
+The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from EU states are disproportionately represented among those living rough.
+
+> 原文出處：[Homeless EU citizens in Germany face deportation push](https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+### India, Canada seek to rebuild ties after 2023 killing, diplomatic spat
+
+*2026-12-12 14:06*
+
+Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.
+
+> 原文出處：[India, Canada seek to rebuild ties after 2023 killing, diplomatic spat](https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Blast at Serbian explosives factory kills 11, injures 1,600
 
 *2026-12-12 12:41*
@@ -185,16 +205,6 @@ The election of Ulrich Siegmund of the far-right AfD to head the state governmen
 A hard-fought draw in the 13th game was all it took to clinch the title for the Uzbek player. Now, Sindarov has his sights set on climbing the world chess rankings.
 
 > 原文出處：[Sindarov wins World Chess Championship](https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### How Indian migration patterns are shaped by gender
-
-*2026-12-11 14:26*
-
-Indian men tend to migrate to Gulf countries, while women often choose the West, data analyzed by DW shows. What explains the difference?
-
-> 原文出處：[How Indian migration patterns are shaped by gender](https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ From painting theft to overt nudity with Marina Abramović, the late performance
 Kabayel won his World Heavyweight Championship bout, following in the footsteps of German boxing legend Max Schmeling. Outside the ring, the 'Boy from Bochum' fights for recognition of Kurdish immigrants in Germany.
 
 > 原文出處：[Germany's new heavyweight boxing champion wants recognition at home](https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it
-
-*2026-11-30 14:40*
-
-Millions of baby boomers are retiring while fewer and fewer workers are replacing them. DW examines why Germany's pension system is under growing pressure and what can be done to fix it.
-
-> 原文出處：[Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it](https://www.dw.com/en/baby-boomers-hit-retirement-age-and-germany-s-pension-system-is-running-out-of-workers-to-fund-it/a-80096866?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

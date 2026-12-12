@@ -54,6 +54,20 @@
 
 
 ---
+### 越南国会主席陈青敏见证越俄油气合作协议签署
+
+*2026-12-12 21:20*
+
+据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
+
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E8%A7%81%E8%AF%81%E8%B6%8A%E4%BF%84%E6%B2%B9%E6%B0%94%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE%E7%AD%BE%E7%BD%B2-post147629.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南国会主席陈青敏会见俄越友好组织代表
 
 *2026-12-12 20:05*
@@ -98,7 +112,7 @@
 ---
 ### 左关坊与各华人会馆值建军节探访第四海军区
 
-*2026-12-12 19:47*
+*2026-12-12 19:47｜更新：2026-12-12 21:52*
 
 值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
 
@@ -107,20 +121,6 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
-
-*2026-12-12 19:17*
-
-12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
-
-![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -135,6 +135,20 @@
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%972026%E5%B9%B4%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B5%A2%E5%BE%97%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%A5%BD%E8%AF%84-post147625.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
+
+*2026-12-12 19:17*
+
+12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
+
+![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -219,20 +233,6 @@
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
 > 原文出處：[泽连斯基与特朗普通话 敦促美方持续援助](https://cn.sggp.org.vn/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D-%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E6%8C%81%E7%BB%AD%E6%8F%B4%E5%8A%A9-post147617.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 美国马里兰州因网络攻击进入紧急状态
-
-*2026-12-12 16:18*
-
-据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[美国马里兰州因网络攻击进入紧急状态](https://cn.sggp.org.vn/%E7%BE%8E%E5%9B%BD%E9%A9%AC%E9%87%8C%E5%85%B0%E5%B7%9E%E5%9B%A0%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-post147616.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -334,17 +334,17 @@
 
 
 ---
-### 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
+### 美国马里兰州因网络攻击进入紧急状态
 
-*2026-12-11 12:58｜更新：2026-12-11 14:54*
+*2026-12-12 16:18*
 
-据越通社报道，胡志明市司令部12月10日通报，胡志明市司令部烈士遗骸搜寻与归集队（K74队）在该市和兴坊黎氏莲公园新发现并归集5具烈士遗骸，在黎氏莲公园开展的第二阶段搜寻工作累计发现并归集的烈士遗骸总数增至501具。
+据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
 
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-> 原文出處：[500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸](https://cn.sggp.org.vn/500%E4%B8%AA%E6%98%BC%E5%A4%9C%E8%A1%8C%E5%8A%A8%E9%BB%8E%E6%B0%8F%E8%8E%B2%E5%85%AC%E5%9B%AD%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%B7%B2%E5%BD%92%E9%9B%86501%E5%85%B7%E7%83%88%E5%A3%AB%E9%81%97%E9%AA%B8-post147559.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[美国马里兰州因网络攻击进入紧急状态](https://cn.sggp.org.vn/%E7%BE%8E%E5%9B%BD%E9%A9%AC%E9%87%8C%E5%85%B0%E5%B7%9E%E5%9B%A0%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-post147616.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -401,20 +401,6 @@
 贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
 
 > 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E5%A5%96%E5%BC%98%E6%89%AC%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%90%91%E4%BB%B7%E5%80%BC-post147604.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 加强越俄两国友好议员小组合作
-
-*2026-12-12 13:54*
-
-据越通社报道，12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金（A.V. Yatskin）。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[加强越俄两国友好议员小组合作](https://cn.sggp.org.vn/%E5%8A%A0%E5%BC%BA%E8%B6%8A%E4%BF%84%E4%B8%A4%E5%9B%BD%E5%8F%8B%E5%A5%BD%E8%AE%AE%E5%91%98%E5%B0%8F%E7%BB%84%E5%90%88%E4%BD%9C-post147606.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
