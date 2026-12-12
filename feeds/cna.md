@@ -324,6 +324,44 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 北韓批日本擴大先制打擊能力　擬鎖定長程武器基地 | 國際
+
+*2026-12-13 01:01*
+
+（中央社首爾13日綜合外電報導）北韓12日表示，將把日本長程武器部署地點列為主要軍事目標，並指控日方尋求擴大先制打擊能力。
+
+法新社報導，日本11日無視俄方「反制」警告，在鄰近俄羅斯的北海道部署25式高速滑空彈（HVGP）；此外，日本當天也公布一項支出計畫，目標在5年內將年度國防預算提高至國內生產毛額（GDP）的3%。
+
+身為俄羅斯重要盟友的北韓隨後發聲，指控日本正「為隨時對鄰國發動先制攻擊做準備」。
+
+北韓執政黨高層官員金正植（Kim Jong Sik）表示，北韓「別無選擇，只能將日本自衛隊長程攻擊武器的部署地點列為我方主要目標」。
+
+北韓中央通信社（KCNA）刊登金正植的聲明指出：「這項措施將在今年內舉行的重要會議上通過。」
+
+金正植並表示，北韓將更新戰略武器系統的目標資訊，並賦予這些武器新的任務，以維護國家安全與區域和平。
+
+面對北韓核武計畫等日益升高的區域威脅，日本正逐步擺脫傳統的和平主義立場；自2023年以來，東京當局持續擴增軍費、加強亞洲安全合作、在外島部署飛彈發射器，並積極尋求取得「反擊能力」（counterstrike capabilities）。（編譯： 蔡佳敏 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[北韓批日本擴大先制打擊能力　擬鎖定長程武器基地 | 國際](https://www.cna.com.tw/news/aopl/202612130002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### WTT年終賽林昀儒鄭怡靜攜手奪亞軍　看見打法突破 | 運動
 
 *2026-12-12 23:54*
@@ -545,48 +583,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[謝佩芬接任駐WTO副代表　盧建中接任駐菲副代表 | 政治](https://www.cna.com.tw/news/aipl/202612120187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 滅火器解鎖「北高雙蛋」 喊台灣民主很多人辦不到 | 娛樂
-
-*2026-12-12 22:35｜更新：2026-12-12 22:51*
-
-![樂團滅火器（圖）12日晚間唱進高雄巨蛋，解鎖「北高雙蛋」紀錄。主唱楊大正一度激動高喊，「真的沒想過今年會完成北高雙蛋雙秒殺的里程碑，太離譜了！」（火氣音樂提供）中央社記者洪素津傳真 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000147.jpg&q=75)
-
-（中央社記者 洪素津 高雄12日電）樂團滅火器今晚唱進高雄巨蛋，解鎖「北高雙蛋」紀錄，高雄市長陳其邁和立委沈伯洋、蔡其昌現身台下，主唱楊大正說台灣擁有很多人辦不到的民主，感謝那些用生命衝撞出民主的前輩們。
-
-金曲最佳樂團滅火器一連2天在高雄巨蛋舉辦「ON FIRE DAY 2026滅火器」演唱會，今天演出首日家鄉萬名觀眾相挺，滅火器以經典歌曲「長途夜車」揭開序幕，楊大正激動表示，真沒想過今年會完成北高雙蛋雙秒殺的里程碑，「太離譜了！」他感謝歌迷力挺才能回鄉開唱，讓他們成軍26年後光榮返鄉。
-
-楊大正分享樂團從高雄三民家商發跡，沒想到26年後回到母校旁開唱，「當時這裡不是水泥地，是一片菱角田，我們也沒想到菱角田會長出一座巨蛋體育館，也沒想過有一天我們會在這體育館唱歌。」
-
-台下除有萬名歌迷，還有高雄市長陳其邁和立委沈伯洋一家3口、立委蔡其昌並肩觀賞，他們開心說笑觀賞演唱會。
-
-演唱會中段，楊大正感性地說：「台灣這塊土地，我們擁有很多人辦不到的民主，這樣的生活方式是我們引以為傲的，但這樣的自由不是天上掉下來的，現在我們引以為傲自由自在的生活方式是過往幾百年來，有很多前輩們用他們的生命去衝撞換來。」
-
-楊大正更提及上月28日剛結束的選舉，「選舉它是一時的，只是浩瀚宇宙洪流裡小小的一刻。」他並強調，台灣的民主就像一艘航向遠方的船，希望能一起往更好的地方前進。（編輯：龍柏安）1151212
-
-![樂團滅火器12日晚間在高雄巨蛋開唱，民進黨籍立委蔡其昌（左）、沈伯洋（右）和高雄市長陳其邁（前中）現身場邊，與歌迷粉絲一同觀賞演出。（火氣音樂提供）中央社記者洪素津傳真 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1351x900_wmkn_0_C20261212000140.jpg&q=75)
-
-![樂團滅火器12日晚間唱進高雄巨蛋，主唱楊大正（圖）分享樂團從高雄三民家商發跡，沒想到在26年後回到母校旁開唱，「當時這裡不是水泥地，是一片菱角田，我們也沒想到菱角田會長出一座巨蛋體育館，也沒想過有一天我們會在這體育館唱歌」。（火氣音樂提供）中央社記者洪素津傳真 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000144.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[滅火器解鎖「北高雙蛋」 喊台灣民主很多人辦不到 | 娛樂](https://www.cna.com.tw/news/amov/202612120186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1175,42 +1171,6 @@ SpaceXSI因噪音問題至少面臨兩起當地居民提起的訴訟，海利是
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[馬斯克資料中心太吵引民怨　擬建6層樓高牆阻隔噪音 | 國際](https://www.cna.com.tw/news/aopl/202612120169.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 塞爾維亞炸藥廠爆炸數死逾千傷　保加利亞擬協助收治 | 國際
-
-*2026-12-12 21:00｜更新：2026-12-12 22:37*
-
-![塞爾維亞首都貝爾格勒近郊一座炸藥廠12日凌晨發生爆炸，已知造成逾1000人受傷、數人喪生。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x800_wmkn_613653988996_0.jpg&q=75)
-
-（中央社巴黎12日綜合外電報導）塞爾維亞首都貝爾格勒近郊一座炸藥廠今天凌晨發生爆炸，迄今造成逾1000人受傷、數人喪生後，法國總統馬克宏表示準備好提供援助，保加利亞總理拉德夫則提議收治爆炸案傷患。
-
-法新社報導，馬克宏（Emmanuel Macron）在社群媒體X平台發文說：「塞爾維亞巴瑞克（Baric）一座彈藥廠發生連環爆炸，造成慘重傷亡，使我深感悲痛。若有必要，法國…已準備好提供援助。」
-
-保加利亞政府新聞辦公室發布聲明說，拉德夫（Rumen Radev）今天提議接收塞爾維亞工廠爆炸案的傷患前往保加利亞接受治療。
-
-聲明指出，拉德夫與國會議長兼代理總統丘皮奇（Aleksandar Cupic）通電話時提出這項提議，內容包含為傷患提供軍用航空醫療後送。（編譯： 洪啓原 ）1151212
-
-![（中央社製圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmkn_322936362923_0.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[塞爾維亞炸藥廠爆炸數死逾千傷　保加利亞擬協助收治 | 國際](https://www.cna.com.tw/news/aopl/202612120168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -4197,3 +4157,41 @@ VBC這次演出以大型銅管與打擊編制為特色，演出曲目改編交�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[亞運女壘5屆元老李思詩國家隊退役　回憶湧現情緒潰堤 | 運動](https://www.cna.com.tw/news/aspt/202612120157.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### TPBL阿巴西轟37分破本土紀錄　特攻宰雲豹止2連敗 | 運動
+
+*2026-12-12 17:50｜更新：2026-12-12 18:26*
+
+![台灣職業籃球大聯盟（TPBL）12日在新莊體育館進行新北中信特攻隊與桃園台啤永豐雲豹隊的賽事，特攻阿巴西（黃衣者）全場攻下37分，助隊獲勝，並刷新聯盟歷史例行賽本土球員單場得分紀錄。中央社記者張新偉攝 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F719x1200_wmky_0_C20261212000096.jpg&q=75)
+
+（中央社記者 陳容琛 新北12日電）台灣職業籃球大聯盟TPBL新北中信特攻球星阿巴西，今天狂轟全場最高37分，刷新聯盟本土球員單場得分紀錄，率領球隊以112比105擊敗台啤永豐雲豹，終止2連敗。
+
+攤開TPBL聯盟過往本土球員單場得分紀錄，由「林家兄弟」林書豪、林書緯共同保持的36分，如今被特攻球星阿巴西改寫，面對雲豹狂轟全場最高37分，率隊捍衛主場勝利，並讓勝率回到5成大關。
+
+此役首節開打後，阿巴西就繳出火燙得分表現，單節豪取14分，展現幫助球隊止敗的企圖心；不過，兩隊在上半場形成拉鋸戰，特攻僅以1分領先進入中場休息。易籃後，阿巴西同樣維持絕佳手感，單節飆進2記三分球、進帳12分，加上特攻在決勝節頂住壓力，最後以7分之差守住勝利。
+
+本場阿巴西出賽39分鐘，全場17投11中，尤其兩分球命中率高達88.9%，轟進破紀錄的37分，外帶4助攻、2抄截；洋將猛士（Clay Mounce）則挹注28分，另有6籃板、2助攻、3抄截、3阻攻。
+
+走出近兩戰得分僅有個位數的低潮，阿巴西賽後接受媒體聯訪時表示，今天最重要的是贏球；至於刷新聯盟紀錄的關鍵，是一開賽就盡量挑戰對手禁區，進而製造犯規，「希望保持這樣利用自己優勢幫助球隊。」（編輯：吳素柔）1151212
+
+![台灣職業籃球大聯盟（TPBL）新北中信特攻隊12日在主場新莊體育館與桃園台啤永豐雲豹隊交手，特攻謝亞軒（黃衣10號）貢獻10分5籃板4助攻3抄截，幫助球隊獲勝。中央社記者張新偉攝 115年12月12日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1285x900_wmky_0_C20261212000099.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[TPBL阿巴西轟37分破本土紀錄　特攻宰雲豹止2連敗 | 運動](https://www.cna.com.tw/news/aspt/202612120131.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

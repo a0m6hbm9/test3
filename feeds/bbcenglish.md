@@ -1,10 +1,10 @@
-### Moment blast rips through Serbia explosives factory
+### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
 
-*2026-12-12 11:33*
+*2026-12-12 17:03*
 
-A number of people are dead and hundreds injured, local officials say.
+A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
 
-> 原文出處：[Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -30,7 +30,7 @@ Former director general Lord Hall backed proposals for a household levy to fund 
 ---
 ### Belgium's prime minister resigns after failed budget negotiations
 
-*2026-12-12 15:57*
+*2026-12-12 17:15*
 
 Bart De Wever quits after months of failed negotiations over the country's budget.
 
@@ -38,13 +38,13 @@ Bart De Wever quits after months of failed negotiations over the country's budge
 
 
 ---
-### UK set for exceptionally mild week as temperatures could soar to 17C
+### Arrest made over Strictly Come Dancing lewd noises
 
-*2026-12-12 01:03*
+*2026-12-12 16:45*
 
-After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
+Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
 
-> 原文出處：[UK set for exceptionally mild week as temperatures could soar to 17C](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,16 +58,6 @@ Jessica Lancini, who was serving 30 years for the murder, has been on the run si
 
 
 ---
-### I tried to lower my biological age by 10 years in 10 weeks - here's how
-
-*2026-12-12 02:03*
-
-Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.
-
-> 原文出處：[I tried to lower my biological age by 10 years in 10 weeks - here's how](https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
 
 *2026-12-12 15:14*
@@ -75,6 +65,16 @@ Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process
 Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
 
 > 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### I tried to lower my biological age by 10 years in 10 weeks - here's how
+
+*2026-12-12 02:03*
+
+Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.
+
+> 原文出處：[I tried to lower my biological age by 10 years in 10 weeks - here's how](https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,16 +118,6 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 
 
 ---
-### Gaza doctors save baby delivered from mother killed in Israeli air strike
-
-*2026-12-12 12:44*
-
-The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
-
-> 原文出處：[Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Parents want answers over death of baby sent home from hospital twice
 
 *2026-12-12 14:05*
@@ -135,6 +125,16 @@ The latest attacks have shattered a sense of cautious optimism at the arrival of
 The baby's father says doctors thought his son had flu and a heat rash and sent him home.
 
 > 原文出處：[Parents want answers over death of baby sent home from hospital twice](https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### UK set for exceptionally mild week as temperatures could soar to 17C
+
+*2026-12-12 01:03*
+
+After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
+
+> 原文出處：[UK set for exceptionally mild week as temperatures could soar to 17C](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -235,13 +235,3 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
 > 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### 'That hurts a lot' - emotional Joshua reflects on beating Fury
-
-*2026-12-12 09:12*
-
-Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.
-
-> 原文出處：['That hurts a lot' - emotional Joshua reflects on beating Fury](https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

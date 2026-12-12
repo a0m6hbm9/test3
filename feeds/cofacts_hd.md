@@ -1,3 +1,27 @@
+### 您的 Apple ID 帳戶正處於異常狀態。
+
+*2026-12-12 16:27｜Cofacts 真的假的（社群查核資料）*
+
+您的 Apple ID 帳戶正處於異常狀態。
+
+【目前狀況】
+
+一筆於 2026/12/12 提交的 Apple Store 禮品卡 3000元 (30張) 訂單，總計金額 NT$ 90,000，目前狀態為等待付款。由於付款失敗且交易行為與過往習慣不符，加上登入裝置異常，您的 ID 面臨被鎖定的風險。
+
+【解決方案】
+
+如果您本人正常購買，請勿手動嘗試付款，系統將依綁定「信用卡 / 簽帳金融卡」自動扣款並寄出。
+
+若您並未授權此交易，代表 ID 帳號密碼可能外洩，請於 2026/12/12 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
+
+支援中心客服 Line：https://line.me/ti/p/~@281bqjhs
+
+支援中心 Line ID：@281bqjhs
+
+> 原文出處：[您的 Apple ID 帳戶正處於異常狀態。](https://cofacts.tw/article/1p006jdw89kxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 12:10
 
 *2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
@@ -2411,31 +2435,3 @@ https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr](https://cofacts.tw/article/jpes7c4uwydv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 【MIAU 法國皇家美妝/私密保養專家】
-
-*2026-12-11 07:05｜Cofacts 真的假的（社群查核資料）*
-
-【MIAU 法國皇家美妝/私密保養專家】
-
-感謝您選購 MIAU 法國皇家美妝/私密保養專家 商品；您於 2026-12-11 設定啟用客製化年度配送服務。
-
-商品明細：MIAU 精油香氛沐浴乳2000ml(買3瓶送3瓶/小蒼蘭2瓶+牡丹2瓶+玫瑰2瓶)共6瓶
-
-新訂單小計：NT$1892*10
-
-新訂單總計：NT$18920
-
-付款方式：線上支付/信用卡
-
-配送地址：花蓮縣玉里鎮中山路二段164號
-
-若為本人加購，請忽略本通知，我們將依約出貨；若非本人訂購或不慎重複下單，請透過官網所列的 LINE 官方客服查詢、修改或取消訂單；請提供【姓名、聯絡電話】進行查詢訂單。
-
-LINE 搜尋官方客服帳號：@831pvgfl
-
-本通知為系統自動發送；請勿回復。
-
-> 原文出處：[【MIAU 法國皇家美妝/私密保養專家】](https://cofacts.tw/article/1ezs7d8ntefzh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

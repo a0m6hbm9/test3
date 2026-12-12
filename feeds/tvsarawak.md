@@ -204,6 +204,42 @@ Ia juga mencerminkan kerjasama antara agensi penguatkuasaan Malaysia dan Indones
 
 
 ---
+### Anggota Angkatan Pertahanan Awam antara pengundi muda di Senadin - TVS
+
+*2026-12-12 04:18*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-24-1.png&q=75)
+
+MIRI, 12 Dis: Anggota Angkatan Pertahanan Awam Malaysia (APM) antara kumpulan pengundi muda yang menunaikan tanggungjawab mengundi sempena Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13 di Sekolah Menengah Kebangsaan (SMK) Merbau, hari ini.
+
+Bagi anggota MyASPA-Operasi APM, Azrul Atem, 24, pengalaman pertama menunaikan tanggungjawab sebagai pengundi pada pilihan raya kali ini disifatkan sebagai pengalaman yang cukup bermakna.
+
+Beliau mengakui berasa sedikit berdebar, namun pada masa sama teruja kerana berpeluang mengambil bahagian dalam proses demokrasi dan memilih wakil rakyat.
+
+“Ini merupakan kali pertama saya mengundi sebagai penjawat awam. Saya berasa sedikit berdebar, tetapi dalam masa yang sama gembira kerana dapat menunaikan tanggungjawab sebagai pengundi pada hari ini,” katanya ketika ditemui TVS.
+
+Sementara itu, anggota MyASPA-Pentadbiran (Unit Latihan) Angkatan Pertahanan Awam Daerah Miri, Che Aiman Faris Che Nadzari, 23, yang mengundi buat kali kedua berkata pengalaman pada pilihan raya terdahulu membantunya memahami dengan lebih baik proses pengundian.
+
+Menurutnya, berbanding pengalaman pertama, beliau kini lebih memahami proses politik serta kepentingan setiap undi dalam menentukan hala tuju negeri.
+
+“Ini merupakan kali kedua saya mengundi. Pada pertama kali saya mengundi, mungkin kita baru pertama kali mengundi, jadi ada sedikit kekeliruan.
+
+“Kali ini saya sudah mula faham apa itu politik,” katanya.
+
+Dalam pada itu, Pembantu Pertahanan Awam KP1 APM, Azfar Alif Amat, 28, berkata beliau tetap meluangkan masa untuk mengundi meskipun perlu bertugas pada hari pengundian.
+
+Menurutnya, sebagai penjawat awam, tanggungjawab mengundi perlu dilaksanakan bagi memastikan suara rakyat diwakili dalam menentukan kesejahteraan masyarakat.
+
+“Perasaan sangat gembira juga sebenarnya walaupun dalam keadaan bekerja, tetapi tanggungjawab kita sebagai seorang rakyat haruslah kita mengundi,” katanya.
+
+Untuk rekod, DUN Senadin merekodkan jumlah pengundi muda berusia 18 hingga 20 tahun tertinggi di Miri, iaitu seramai 6,119 orang.
+
+Daripada jumlah tersebut, seramai 698 pengundi muda dalam lingkungan usia berkenaan berdaftar di pusat mengundi SMK Merbau. – TVS
+
+> 原文出處：[Anggota Angkatan Pertahanan Awam antara pengundi muda di Senadin - TVS](https://www.tvsarawak.my/2026/12/12/anggota-angkatan-pertahanan-awam-antara-pengundi-muda-di-senadin/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
 
 *2026-12-12 08:58*
@@ -223,29 +259,3 @@ Ia juga mencerminkan kerjasama antara agensi penguatkuasaan Malaysia dan Indones
 峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
 
 > 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### Kadar keluar mengundi golongan muda masih rendah - Pengerusi SPR - TVS
-
-*2026-12-12 03:35*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-21-1.png&q=75)
-
-KUCHING, 12 Dis: Kadar keluar mengundi dalam kalangan golongan muda bagi Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13 masih rendah berbanding golongan warga emas setakat pemantauan Suruhanjaya Pilihan Raya (SPR) pada pagi ini.
-
-Pengerusi SPR, Datuk Seri Ramlan Harun berkata, trend berkenaan perlu diubah bagi menggalakkan lebih ramai pengundi berdaftar khususnya golongan muda keluar menunaikan tanggungjawab mereka.
-
-“Kita lihat bahawa golongan warga emas telah keluar agak ramai, lebih kurang 40 peratus tetapi golongan muda masih lagi rendah iaitu sekitar 20 peratus sahaja yang turun mengundi,” katanya.
-
-Beliau berkata demikian dalam sidang media selepas melakukan tinjauan di Pusat Mengundi Sekolah Menengah Kebangsaan (SMK) Batu Lintang di sini, hari ini.
-
-Dalam sidang media itu juga, beliau memaklumkan perkembangan pengundian selepas mengadakan lawatan ke tiga pusat mengundi pada pagi ini, dengan kadar keluar mengundi keseluruhan direkodkan sebanyak 28.45 peratus.
-
-Dalam pada itu, Ramlan turut menggesa pengundi supaya keluar mengundi lebih awal berikutan ramalan cuaca yang menjangkakan hujan di hampir semua bahagian di Sarawak pada sebelah petang.
-
-Mengulas sasaran kadar keluar mengundi, beliau kekal optimis angka sekurang-kurangnya 60 peratus dapat dicapai menjelang penutupan semua pusat mengundi hari ini.
-
-“Kita masih lagi optimis dengan sasaran kita. Kita menjangkakan kadar keluar mengundi pada hari ini boleh mencapai sekurang-kurangnya 60 peratus, Insya-Allah,” ujar beliau. -TVS
-
-> 原文出處：[Kadar keluar mengundi golongan muda masih rendah - Pengerusi SPR - TVS](https://www.tvsarawak.my/2026/12/12/kadar-keluar-mengundi-golongan-muda-masih-rendah-pengerusi-spr/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

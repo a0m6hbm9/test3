@@ -1,3 +1,23 @@
+### Belgium: Prime Minister Bart de Wever resigns over budget impasse
+
+*2026-12-12 16:41*
+
+PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.
+
+> 原文出處：[Belgium: Prime Minister Bart de Wever resigns over budget impasse](https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+### Why Indian men and women migrate to different places
+
+*2026-12-12 16:33*
+
+Indian men tend to migrate to Gulf countries, while women often choose the West, data analyzed by DW shows. What explains the difference?
+
+> 原文出處：[Why Indian men and women migrate to different places](https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Japan: Fans of Punch gather at zoo to mourn his death
 
 *2026-12-12 15:49*
@@ -185,16 +205,6 @@ The overhaul will more than double the bloc's minimum tax on cigarettes and expa
 EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.
 
 > 原文出處：[EU's delayed budget showdown puts Ukraine support in 'limbo'](https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### France: PM survives no-confidence votes to pass 2027 budget by decree
-
-*2026-12-11 16:52*
-
-French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.
-
-> 原文出處：[France: PM survives no-confidence votes to pass 2027 budget by decree](https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -945,16 +955,6 @@ Two small political parties, the BSW and the FDP, have decided to consider coope
 Germany's Federal Prosecutor's Office has announced a case against two people arrested earlier this year, accused of spying on a businessman and laying the groundwork for an assassination attempt by Russian intelligence.
 
 > 原文出處：[Germany charges 2 with spying on drone executive for Russia, preparing for assassination](https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Greece-Cyprus-Israel power cable faces political and financial hurdles
-
-*2026-12-01 12:46*
-
-An electricity interconnector between Greece, Cyprus and Israel promises greater energy security. But opposition from Turkey and doubts over the project's financial viability have delayed its implementation.
-
-> 原文出處：[Greece-Cyprus-Israel power cable faces political and financial hurdles](https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -1,16 +1,12 @@
-### 共和国总统纪念1960年12月11日示威游行66周年致辞
+### 共和国总统解除国家投资促进局局长的职务
 
-*2026-12-10*
+*2026-12-12*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75)
+2026年十二月12日 周六 18:09
 
-共和国总统纪念1960年12月11日示威游行66周年致辞
+阿尔及尔——根据共和国总统府发布的一份公报，共和国总统阿卜杜勒马吉德·特本先生于周六解除奥马尔·雷卡什先生（Omar Rekkache）国家投资促进局（AAPI）局长的职务，并责成总理任命一名临时局长，负责该机构的管理工作。
 
-2026年十二月10日 周四 15:49
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四发表了纪念1960年12月11日示威游行66周年的致辞，以下为阿尔及利亚新闻社（APS）译文：
-
-> 原文出處：[共和国总统纪念1960年12月11日示威游行66周年致辞](https://www.aps.dz/cn/presidence-news/mxho5kcu-%E5%85%B1%E5%92%8C%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%BA%AA%E5%BF%B51960%E5%B9%B412%E6%9C%8811%E6%97%A5%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C66%E5%91%A8%E5%B9%B4%E8%87%B4%E8%BE%9E)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[共和国总统解除国家投资促进局局长的职务](https://www.aps.dz/cn/presidence-news/mxko6pyd-%E5%85%B1%E5%92%8C%E5%9B%BD%E6%80%BB%E7%BB%9F%E8%A7%A3%E9%99%A4%E5%9B%BD%E5%AE%B6%E6%8A%95%E8%B5%84%E4%BF%83%E8%BF%9B%E5%B1%80%E5%B1%80%E9%95%BF%E7%9A%84%E8%81%8C%E5%8A%A1)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
@@ -30,17 +26,19 @@
 
 
 ---
-### 共和国总统会见美国“西方石油公司”首席执行官
+### 共和国总统纪念1960年12月11日示威游行66周年致辞
 
-*2026-12-09*
+*2026-12-10*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0de69fceeeb3d1c488f7efa38eb3b716.webp&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75)
 
-共和国总统会见美国“西方石油公司”首席执行官
+共和国总统纪念1960年12月11日示威游行66周年致辞
 
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生今日（周三）会见了美国“西方石油公司”（Oxy Petroleum）首席执行官理查德·杰克逊（Richard Jackson）及其随行代表团。
+2026年十二月10日 周四 15:49
 
-> 原文出處：[共和国总统会见美国“西方石油公司”首席执行官](https://www.aps.dz/cn/presidence-news/mxgcl2k8-%E5%85%B1%E5%92%8C%E5%9B%BD%E6%80%BB%E7%BB%9F%E4%BC%9A%E8%A7%81%E7%BE%8E%E5%9B%BD-%E8%A5%BF%E6%96%B9%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8-%E9%A6%96%E5%B8%AD%E6%89%A7%E8%A1%8C%E5%AE%98)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四发表了纪念1960年12月11日示威游行66周年的致辞，以下为阿尔及利亚新闻社（APS）译文：
+
+> 原文出處：[共和国总统纪念1960年12月11日示威游行66周年致辞](https://www.aps.dz/cn/presidence-news/mxho5kcu-%E5%85%B1%E5%92%8C%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%BA%AA%E5%BF%B51960%E5%B9%B412%E6%9C%8811%E6%97%A5%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C66%E5%91%A8%E5%B9%B4%E8%87%B4%E8%BE%9E)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
