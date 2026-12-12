@@ -48,16 +48,6 @@ Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight
 
 
 ---
-## Ryanair reports data breach, affecting half a million passengers
-
-*2026-12-12 00:28*
-
-UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
-
-> 原文出處：[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Who is 'ethical hacker' behind apparent passport details leak?
 
 *2026-12-11 18:21*
@@ -65,6 +55,16 @@ UK sales platform Gumtree also reported a "cyber-security incident" affecting pr
 Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.
 
 > 原文出處：[Who is 'ethical hacker' behind apparent passport details leak?](https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ryanair reports data breach affecting 500,000 passengers
+
+*2026-12-12 00:28*
+
+UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
+
+> 原文出處：[Ryanair reports data breach affecting 500,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,16 +108,6 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 
 
 ---
-## Eritrea threatens UK with 'reciprocal measures' over visa ban
-
-*2026-12-11 19:32*
-
-The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
-
-> 原文出處：[Eritrea threatens UK with 'reciprocal measures' over visa ban](https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished
 
 *2026-12-12 00:32*
@@ -128,13 +118,13 @@ Jessica Lancini, who was serving 30 years for murdering her husband, has been on
 
 
 ---
-## We said goodbye to our brothers and never saw them alive again
+## Move over, James Bond: Canada finally gets its own real-life spies
 
-*2026-12-12 00:11*
+*2026-12-12 03:55*
 
-Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.
+Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.
 
-> 原文出處：[We said goodbye to our brothers and never saw them alive again](https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Move over, James Bond: Canada finally gets its own real-life spies](https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,6 +148,16 @@ Saturday's papers look at Andy Burnham and his connection to events with Man Cit
 
 
 ---
+## We said goodbye to our brothers and never saw them alive again
+
+*2026-12-12 00:11*
+
+Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.
+
+> 原文出處：[We said goodbye to our brothers and never saw them alive again](https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## We feel really old after nine years in K-pop, say Stray Kids who are all under 30
 
 *2026-12-11 23:09*
@@ -168,13 +168,13 @@ The BBC sits down the eight-member group to talk all things from topping the cha
 
 
 ---
-## Move over, James Bond: Canada finally gets its own real-life spies
+## Eritrea threatens UK with 'reciprocal measures' over visa ban
 
-*2026-12-12 03:55*
+*2026-12-11 19:32*
 
-Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.
+The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
-> 原文出處：[Move over, James Bond: Canada finally gets its own real-life spies](https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Eritrea threatens UK with 'reciprocal measures' over visa ban](https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,16 +238,6 @@ Rory McColl is given a suspended jail sentence after claiming he mistakenly pick
 
 
 ---
-## Napoleon sword sells for €3.16m but must remain permanently in France
-
-*2026-12-11 17:48*
-
-The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.
-
-> 原文出處：[Napoleon sword sells for €3.16m but must remain permanently in France](https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30 14:04*
@@ -275,6 +265,16 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
 
 > 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fury and Joshua - the end of an era, but not the farewell boxing wanted
+
+*2026-12-12 06:21*
+
+Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
+
+> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

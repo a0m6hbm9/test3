@@ -708,7 +708,7 @@
 
 * [音频站](https://news.un.org/zh/audio-hub "音频站") * [订阅](https://news.un.org/zh/content/un-newsletter-subscribe "订阅")
 
-[Video 3](blob:https://news.un.org/f3e07217-d7bf-429f-a3b2-bea635925886)
+[Video 3](blob:https://news.un.org/61dc83e9-1d1c-4f04-99b8-39f8071174db)
 
 Play
 
@@ -750,7 +750,7 @@ Play video
 
 纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！
 
-[Video 4](blob:https://news.un.org/7df07f68-91f5-4e0c-9371-d89b8f9799c3)
+[Video 4](blob:https://news.un.org/ac147afd-5d02-45bb-a672-4ad7b36ad6d7)
 
 Play
 
@@ -1332,7 +1332,7 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 * [音频站](https://news.un.org/zh/audio-hub "音频站") * [订阅](https://news.un.org/zh/content/un-newsletter-subscribe "订阅")
 
-[Video 4](blob:https://news.un.org/294b947d-564d-486f-8731-88e47057f533)
+[Video 4](blob:https://news.un.org/bcdf847f-fa1d-4cf0-b27a-c59e2f449474)
 
 Play
 
@@ -1384,7 +1384,7 @@ Play video
 
 从BBC新闻编辑室里“哒哒哒”的打字声，到联合国花园里一座座为和平牺牲者立起的雕像，刘克凡经历的，是媒体从“独家”到“过载”的时代变迁。而他仍然相信，联合国的故事，是一座讲不完的富矿——“重要的是，我们到底要怎么把它们传播出去”。
 
-[Video 5](blob:https://news.un.org/61e7c1f4-b802-46fd-89a6-38b47ce86eb0)
+[Video 5](blob:https://news.un.org/c42761b4-7c9a-4c73-b630-fd18574bd9b1)
 
 Play
 
@@ -1542,9 +1542,11 @@ Copy debug info
 
 * [音频站](https://news.un.org/zh/audio-hub "音频站") * [订阅](https://news.un.org/zh/content/un-newsletter-subscribe "订阅")
 
-Play
+[Video 3](blob:https://news.un.org/ff5e89a3-4374-463e-97b2-2a83cffabd57)
 
-[](https://webtv.un.org/)
+Loading
+
+Play
 
 00:00
 
@@ -1561,6 +1563,8 @@ Mute
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 
@@ -1584,9 +1588,13 @@ Play video
 
 影片通过五位典型人物的故事，串联起难民救助、人道主义救援、气候变化、跨国犯罪打击和维和行动等多个领域。他们的面孔，成为今日联合国最鲜活的注脚。
 
+[Video 4](blob:https://news.un.org/b8f7e43c-f79a-4d46-8e5e-86c5e96977e0)
+
+Loading
+
 Play
 
-[](https://webtv.un.org/)
+Share
 
 00:00
 
@@ -1603,6 +1611,8 @@ Mute
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 

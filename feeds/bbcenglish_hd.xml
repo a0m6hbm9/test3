@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T06:02:14+00:00</updated>
+  <updated>2026-12-12T06:21:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -56,15 +56,6 @@
     <published>2026-12-12T04:32:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Ryanair reports data breach, affecting half a million passengers</title>
-    <updated>2026-12-12T00:28:04+00:00</updated>
-    <content type="html">&lt;p&gt;UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.</summary>
-    <published>2026-12-12T00:28:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&amp;at_campaign=rss</id>
     <title>Who is 'ethical hacker' behind apparent passport details leak?</title>
     <updated>2026-12-11T18:21:46+00:00</updated>
@@ -72,6 +63,15 @@
     <link href="https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.</summary>
     <published>2026-12-11T18:21:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Ryanair reports data breach affecting 500,000 passengers</title>
+    <updated>2026-12-12T00:28:04+00:00</updated>
+    <content type="html">&lt;p&gt;UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.</summary>
+    <published>2026-12-12T00:28:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -110,15 +110,6 @@
     <published>2026-12-11T23:31:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Eritrea threatens UK with 'reciprocal measures' over visa ban</title>
-    <updated>2026-12-11T19:32:10+00:00</updated>
-    <content type="html">&lt;p&gt;The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.</summary>
-    <published>2026-12-11T19:32:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&amp;at_campaign=rss</id>
     <title>This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished</title>
     <updated>2026-12-12T00:32:35+00:00</updated>
@@ -128,13 +119,13 @@
     <published>2026-12-12T00:32:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>We said goodbye to our brothers and never saw them alive again</title>
-    <updated>2026-12-12T00:11:54+00:00</updated>
-    <content type="html">&lt;p&gt;Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.</summary>
-    <published>2026-12-12T00:11:54+00:00</published>
+    <id>https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Move over, James Bond: Canada finally gets its own real-life spies</title>
+    <updated>2026-12-12T03:55:33+00:00</updated>
+    <content type="html">&lt;p&gt;Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.</summary>
+    <published>2026-12-12T03:55:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -155,6 +146,15 @@
     <published>2026-12-12T05:51:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>We said goodbye to our brothers and never saw them alive again</title>
+    <updated>2026-12-12T00:11:54+00:00</updated>
+    <content type="html">&lt;p&gt;Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.</summary>
+    <published>2026-12-12T00:11:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&amp;at_campaign=rss</id>
     <title>We feel really old after nine years in K-pop, say Stray Kids who are all under 30</title>
     <updated>2026-12-11T23:09:01+00:00</updated>
@@ -164,13 +164,13 @@
     <published>2026-12-11T23:09:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Move over, James Bond: Canada finally gets its own real-life spies</title>
-    <updated>2026-12-12T03:55:33+00:00</updated>
-    <content type="html">&lt;p&gt;Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.</summary>
-    <published>2026-12-12T03:55:33+00:00</published>
+    <id>https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Eritrea threatens UK with 'reciprocal measures' over visa ban</title>
+    <updated>2026-12-11T19:32:10+00:00</updated>
+    <content type="html">&lt;p&gt;The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.</summary>
+    <published>2026-12-11T19:32:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -227,15 +227,6 @@
     <published>2026-12-11T18:34:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Napoleon sword sells for €3.16m but must remain permanently in France</title>
-    <updated>2026-12-11T17:48:41+00:00</updated>
-    <content type="html">&lt;p&gt;The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.</summary>
-    <published>2026-12-11T17:48:41+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -261,6 +252,15 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&amp;at_campaign=Young_British_and_Tradwife&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0034fdk&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Young_British_and_Tradwife&amp;at_bbc_team=BBC"/>
     <summary>Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives</summary>
     <published>2026-11-16T06:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Fury and Joshua - the end of an era, but not the farewell boxing wanted</title>
+    <updated>2026-12-12T06:21:30+00:00</updated>
+    <content type="html">&lt;p&gt;Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.</summary>
+    <published>2026-12-12T06:21:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&amp;at_campaign=rss</id>

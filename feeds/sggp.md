@@ -18,9 +18,9 @@
 
 12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[胡志明市人委会主席黎国峰提出2027年实现突破的五项任务](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E6%8F%90%E5%87%BA2027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4%E7%9A%84%E4%BA%94%E9%A1%B9%E4%BB%BB%E5%8A%A1-post147464.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -32,9 +32,9 @@
 
 据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%8D%B7%E5%85%8B%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%85%A8%E6%96%87-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -46,9 +46,9 @@
 
 12月7日下午，越南政府总理黎明兴在河内会见正对越南进行正式访问的新加坡国会议长谢健平。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南政府总理黎明兴会见新加坡国会议长谢健平](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%BC%9A%E8%A7%81%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9B%BD%E4%BC%9A%E8%AE%AE%E9%95%BF%E8%B0%A2%E5%81%A5%E5%B9%B3-post147385.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -65,6 +65,20 @@
 “500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
 
 > 原文出處：[2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E5%A4%9A%E5%9B%BD%E7%9A%84%E5%85%88%E8%BF%9B%E6%AD%A6%E5%99%A8%E8%A3%85%E5%A4%87%E9%9B%86%E4%B8%AD%E4%BA%AE%E7%9B%B8%E4%BB%A4%E8%A7%82%E4%BC%97%E5%A4%A7%E9%A5%B1%E7%9C%BC%E7%A6%8F-post147602.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索
+
+*2026-12-12 13:48*
+
+12月12日上午，第七军区关于寻找、归集和确认烈士遗骸身份指委会（第七军区515号指委会）发出呼吁书，呼吁社会各界提供关于胡志明市鸣凤坊堤岸坛庙区域烈士陵墓的相关信息。
+
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
+
+《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+
+> 原文出處：[呼吁提供关于征集寻找堤岸坛庙区域的烈士遗骸相关线索](https://cn.sggp.org.vn/%E5%91%BC%E5%90%81%E6%8F%90%E4%BE%9B%E5%85%B3%E4%BA%8E%E5%BE%81%E9%9B%86%E5%AF%BB%E6%89%BE%E5%A0%A4%E5%B2%B8%E5%9D%9B%E5%BA%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E7%83%88%E5%A3%AB%E9%81%97%E9%AA%B8%E7%9B%B8%E5%85%B3%E7%BA%BF%E7%B4%A2-post147608.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -110,20 +124,6 @@
 
 
 ---
-## 越南国会主席陈青敏会见俄罗斯总统普京
-
-*2026-12-12 07:24*
-
-据越通社特派记者报道，当地时间12月11日下午，越南国会主席陈青敏在莫斯科克里姆林宫会见俄罗斯总统普京。陈青敏是应俄罗斯国家杜马主席沃洛金邀请对俄罗斯进行正式访问的，访问期间还将与沃洛金共同主持越南国会与俄罗斯国家杜马跨议会合作委员会第五次会议。
-
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
-
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯总统普京](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F%E6%99%AE%E4%BA%AC-post147591.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩
 
 *2026-12-10 10:44*
@@ -133,6 +133,34 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩](https://cn.sggp.org.vn/%E9%BE%99%E5%8D%8E%E5%AF%BA%E5%B8%B8%E5%85%89%E5%AF%BA%E5%89%8D%E5%BE%80%E8%A5%BF%E5%AE%81%E7%9C%81%E4%B8%BA%E7%8E%AF%E7%90%83%E6%A1%A5%E7%BE%8E%E9%80%9A%E6%A1%A5%E8%90%BD%E6%88%90%E5%89%AA%E5%BD%A9-post147498.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
+
+*2026-12-12 14:00*
+
+据越通社報道，12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
+
+![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E5%A5%96%E5%BC%98%E6%89%AC%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%90%91%E4%BB%B7%E5%80%BC-post147604.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 加强越俄两国友好议员小组合作
+
+*2026-12-12 13:54*
+
+据越通社报道，12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金（A.V. Yatskin）。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[加强越俄两国友好议员小组合作](https://cn.sggp.org.vn/%E5%8A%A0%E5%BC%BA%E8%B6%8A%E4%BF%84%E4%B8%A4%E5%9B%BD%E5%8F%8B%E5%A5%BD%E8%AE%AE%E5%91%98%E5%B0%8F%E7%BB%84%E5%90%88%E4%BD%9C-post147606.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -220,34 +248,6 @@
 
 
 ---
-## 越南国会主席陈青敏会见旅俄越南人代表
-
-*2026-12-12 08:31*
-
-据越通社报道，当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[越南国会主席陈青敏会见旅俄越南人代表](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E6%97%85%E4%BF%84%E8%B6%8A%E5%8D%97%E4%BA%BA%E4%BB%A3%E8%A1%A8-post147593.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行
-
-*2026-12-12 08:27*
-
-据越通社报道，当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E5%AE%B6%E6%9D%9C%E9%A9%AC%E8%AE%AE%E4%BC%9A%E5%90%88%E4%BD%9C%E5%A7%94%E5%91%98%E4%BC%9A%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%9C%A8%E8%8E%AB%E6%96%AF%E7%A7%91%E4%B8%BE%E8%A1%8C-post147594.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 警方救出被困电梯的14岁女孩
 
 *2026-12-11 17:17*
@@ -310,9 +310,9 @@ Online Friday 2026线上购物周：促进网络消费，推广越南国货
 
 T-1坦克充分展现了越南工程师和产业工人的自主研发、设计与制造能力，为建设自主、自强、现代化的国防工业体系作出积极贡献，满足新形势下牢固捍卫祖国的要求。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[T-1坦克：越南掌握装甲战车核心技术迈出新步伐](https://cn.sggp.org.vn/t-1%E5%9D%A6%E5%85%8B%E8%B6%8A%E5%8D%97%E6%8E%8C%E6%8F%A1%E8%A3%85%E7%94%B2%E6%88%98%E8%BD%A6%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E8%BF%88%E5%87%BA%E6%96%B0%E6%AD%A5%E4%BC%90-post147555.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -346,6 +346,34 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 
 
 ---
+## 越南国会主席陈青敏会见旅俄越南人代表
+
+*2026-12-12 08:31*
+
+据越通社报道，当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[越南国会主席陈青敏会见旅俄越南人代表](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E6%97%85%E4%BF%84%E8%B6%8A%E5%8D%97%E4%BA%BA%E4%BB%A3%E8%A1%A8-post147593.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行
+
+*2026-12-12 08:27*
+
+据越通社报道，当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E5%AE%B6%E6%9D%9C%E9%A9%AC%E8%AE%AE%E4%BC%9A%E5%90%88%E4%BD%9C%E5%A7%94%E5%91%98%E4%BC%9A%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%BC%9A%E8%AE%AE%E5%9C%A8%E8%8E%AB%E6%96%AF%E7%A7%91%E4%B8%BE%E8%A1%8C-post147594.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南数字基础设施加快向现代化、一体化发展
 
 *2026-12-12 07:46*
@@ -357,6 +385,20 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
 > 原文出處：[越南数字基础设施加快向现代化、一体化发展](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%8A%A0%E5%BF%AB%E5%90%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E4%B8%80%E4%BD%93%E5%8C%96%E5%8F%91%E5%B1%95-post147558.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南国会主席陈青敏会见俄罗斯总统普京
+
+*2026-12-12 07:24*
+
+据越通社特派记者报道，当地时间12月11日下午，越南国会主席陈青敏在莫斯科克里姆林宫会见俄罗斯总统普京。陈青敏是应俄罗斯国家杜马主席沃洛金邀请对俄罗斯进行正式访问的，访问期间还将与沃洛金共同主持越南国会与俄罗斯国家杜马跨议会合作委员会第五次会议。
+
+![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+
+“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+
+> 原文出處：[越南国会主席陈青敏会见俄罗斯总统普京](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F%E6%99%AE%E4%BA%AC-post147591.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -416,62 +458,6 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 
 
 ---
-## 越南公布19部新法律和法典涉及司法、经济和社会民生
-
-*2026-12-11 22:00*
-
-12月11日上午，越南国家主席办公厅举行新闻发布会，公布国家主席关于越南第十六届国会第二次会议通过的19部法律和法典的主席令。
-
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
-
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
-
-> 原文出處：[越南公布19部新法律和法典涉及司法、经济和社会民生](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%AC%E5%B8%8319%E9%83%A8%E6%96%B0%E6%B3%95%E5%BE%8B%E5%92%8C%E6%B3%95%E5%85%B8%E6%B6%89%E5%8F%8A%E5%8F%B8%E6%B3%95%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E6%B0%91%E7%94%9F-post147585.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 将越南北中南三地美食与OCOP产品推向国际友人
-
-*2026-12-11 21:40*
-
-据越通社报道，在河内嘉林机场举行的2026年越南国际国防展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
-
-![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[将越南北中南三地美食与OCOP产品推向国际友人](https://cn.sggp.org.vn/%E5%B0%86%E8%B6%8A%E5%8D%97%E5%8C%97%E4%B8%AD%E5%8D%97%E4%B8%89%E5%9C%B0%E7%BE%8E%E9%A3%9F%E4%B8%8Eocop%E4%BA%A7%E5%93%81%E6%8E%A8%E5%90%91%E5%9B%BD%E9%99%85%E5%8F%8B%E4%BA%BA-post147569.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
-
-*2026-12-11 21:42*
-
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
-
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
-
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
-
-> 原文出處：[越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E5%92%8C%E5%A4%AB%E4%BA%BA%E5%8F%82%E8%A7%82%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E7%AB%8B%E7%89%B9%E5%88%97%E5%AD%A3%E4%BA%9A%E7%A7%91%E5%A4%AB%E7%94%BB%E5%BB%8A-post147589.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市继续推动民众捐地拓路和拓宽巷道
-
-*2026-12-11 19:00*
-
-12月11日，胡志明市市委副书记邓明通主持会议，听取市委常务处第18号《指示》落实情况报告。该《指示》要求继续领导、指导开展动员民众积极捐地，以便在2026年新建、升级和拓宽胡志明市道路及巷道。
-
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
-
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
-
-> 原文出處：[胡志明市继续推动民众捐地拓路和拓宽巷道](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E7%BB%A7%E7%BB%AD%E6%8E%A8%E5%8A%A8%E6%B0%91%E4%BC%97%E6%8D%90%E5%9C%B0%E6%8B%93%E8%B7%AF%E5%92%8C%E6%8B%93%E5%AE%BD%E5%B7%B7%E9%81%93-post147575.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 非法携带逾3.5公斤金片经机场口岸入境遭起诉
 
 *2026-12-11 15:59*
@@ -511,6 +497,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[胡志明市公安机关通报关于社交网站上传“疑似绑架学生”事件调查结果](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E9%80%9A%E6%8A%A5%E5%85%B3%E4%BA%8E%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%AB%99%E4%B8%8A%E4%BC%A0%E7%96%91%E4%BC%BC%E7%BB%91%E6%9E%B6%E5%AD%A6%E7%94%9F%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C-post147544.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 将越南北中南三地美食与OCOP产品推向国际友人
+
+*2026-12-11 21:40*
+
+据越通社报道，在河内嘉林机场举行的2026年越南国际国防展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
+
+![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[将越南北中南三地美食与OCOP产品推向国际友人](https://cn.sggp.org.vn/%E5%B0%86%E8%B6%8A%E5%8D%97%E5%8C%97%E4%B8%AD%E5%8D%97%E4%B8%89%E5%9C%B0%E7%BE%8E%E9%A3%9F%E4%B8%8Eocop%E4%BA%A7%E5%93%81%E6%8E%A8%E5%90%91%E5%9B%BD%E9%99%85%E5%8F%8B%E4%BA%BA-post147569.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -562,9 +562,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月9日，堤岸坊举行多功能少儿文化宫动工仪式。党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，坊领导及各所学校，有关代表应邀出席。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[堤岸坊建设多功能少儿文化宫 为越华少儿提供多元学习与发展空间](https://cn.sggp.org.vn/%E5%A0%A4%E5%B2%B8%E5%9D%8A%E5%BB%BA%E8%AE%BE%E5%A4%9A%E5%8A%9F%E8%83%BD%E5%B0%91%E5%84%BF%E6%96%87%E5%8C%96%E5%AE%AB-%E4%B8%BA%E8%B6%8A%E5%8D%8E%E5%B0%91%E5%84%BF%E6%8F%90%E4%BE%9B%E5%A4%9A%E5%85%83%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-post147440.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -660,9 +660,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统](https://cn.sggp.org.vn/%E7%BA%AA%E5%BF%B5%E8%B6%8A%E5%8D%97%E8%8D%A3%E5%86%9B%E7%83%88%E5%A3%AB%E8%8A%82%E8%B5%93%E7%BB%AD%E6%B0%91%E6%97%8F%E9%A5%AE%E6%B0%B4%E6%80%9D%E6%BA%90%E6%8A%A5%E6%81%A9%E7%AD%94%E4%B9%89%E4%BC%98%E8%89%AF%E4%BC%A0%E7%BB%9F-post141258.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -763,18 +763,6 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 
 > 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%88%90%E4%B8%BA%E9%9F%A9%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BA%A7%E4%B8%9A%E6%B5%B7%E5%A4%96%E6%89%A9%E5%BC%A0%E7%9A%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E7%9B%AE%E7%9A%84%E5%9C%B0-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 题海泛舟苦也甜​​
-
-*2026-12-10 18:10*
-
-![《璀璨的胡志明市》曾原健/摄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_06_29%2Fimg-9565-1953-9928.jpeg&q=75)
-
-记西贡-嘉定市正式以胡志明主席名字命名50周年庆二首 （1976.7.2-2026.7.2）
-
-> 原文出處：[题海泛舟苦也甜​​](https://cn.sggp.org.vn/%E9%A2%98%E6%B5%B7%E6%B3%9B%E8%88%9F%E8%8B%A6%E4%B9%9F%E7%94%9C-post147513.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

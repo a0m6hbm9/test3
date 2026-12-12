@@ -150,30 +150,6 @@ Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi 
 
 
 ---
-## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
-
-*2026-12-11 09:36*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
-
-SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
-
-Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
-
-“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
-
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
-
-Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
-
-Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
-
-> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
 
 *2026-12-11 12:36*
@@ -199,6 +175,30 @@ Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen
 Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
 
 > 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
+
+*2026-12-11 09:36*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+
+SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
+
+Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
+
+“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
+
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
+
+Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
+
+Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
+
+> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

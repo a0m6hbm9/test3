@@ -316,6 +316,134 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+## 張惠妹出道30週年／演唱會成張惠妹逆境避風港　一句「我是唱歌的」抵擋尖銳眼光 | 娛樂
+
+*2026-12-12 14:30*
+
+![張惠妹出道30年以來經歷不少逆境，但她持續保有對唱歌的熱情、對舞台表演的重視，讓她總能克服逆境，再攀高峰。圖為2010年9月11日張惠妹在「阿密特暫別演唱會」深情演唱。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F2000x1333_wmky_86694348366408_201009110082000000.jpg&q=75)
+
+張惠妹1996年12月13日發行首張專輯「姊妹」一炮而紅，第2張專輯Bad Boy銷量再破百萬，一舉衝上台灣史上最暢銷專輯之列。暱稱「阿妹」、卑南族名「阿密特」的她，發行過19張個人專輯，拿過3座金曲獎歌后，樂壇之路不是一路順遂，曾經歷政治風波、銷量下滑、嗓音遭質疑等低潮，但她每次站上舞台用盡全力地演唱，呈現出的爆發力與感染力，讓她持續站在華語流行音樂頂尖地位。在張惠妹出道30週年之際，帶你回顧她的非凡演藝成就。
+
+（中央社網站）張惠妹演藝生涯遇過不少風波，2000年唱國歌事件，讓她被貼上政治標籤；嗓音改變、銷售量下滑，讓她被嘲諷倒嗓、過氣；媒體及酸民對她身材的檢視，讓她感嘆「名字在媒體上和音樂越離越遠」。近年她減少公開宣傳活動，不理會外界各種負面形容詞。2024年底台北大巨蛋演唱會及2026台東跨年演出，張惠妹再次以強大的舞台實力及歌聲「封神」，讓跨世代的觀眾都見證她的魅力。
+
+張惠妹1996年底一出道就爆紅，負面消息也來得快。1998年左右出現她有私生子的謠言，讓唱片公司「老闆娘」張小燕決定對媒體提告。2000年前後輿論開始出現張惠妹「倒嗓」說法，有評論指她的歌聲「讓人聽得冷汗直流」，也有人質疑唱片公司安排太密集的發片及演出，導致她的聲音過度耗損。
+
+2000年台灣第一次政黨輪替，民進黨的陳水扁當選總統，邀請張惠妹在就職典禮唱國歌，後續她被貼上「台獨」標籤，遭中國「封殺」，通告及演出喊卡，代言廣告與歌曲被下架。
+
+雖然隔年張惠妹就「解禁」在中國演出，相關爭議卻未因此平息。2004年6月她原定在杭州的一場演出，因遭抗議被迫取消。張惠妹後續澄清自己沒有政治意識，引起時任副總統呂秀蓮質疑，「一旦兩岸交火，阿妹是到北京演唱重要？還是捍衛2300萬同胞的安全重要？」
+
+![2000年5月20日第10任總統、副總統就職大典在總統府舉行，張惠妹與合唱團團員在交響樂團伴奏下，演唱中華民國國歌。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F902x600_wmkn_303031598402_0.jpg&q=75)
+
+![張惠妹2004年7月在中國北京首都體育館舉行演唱會，由於事前有中國網友放話要到現場抗議，北京相關單位如臨大敵，派出大批公安坐鎮。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F800x600_wmkn_287423603470_0.jpg&q=75)
+
+在2000年代初期，張惠妹經歷政治標籤與市場萎縮的雙重夾擊，專輯「也許明天」銷售量跌落谷底，有音樂人公開建議她「該休息了」。2005上半年張惠妹赴美國波士頓短期遊學，成為她事業的轉捩點，在休息與沉澱後，於2006年發行「我要快樂」專輯重振聲勢；2007年的Star Tour巡迴演唱會叫好又叫座；2009年的「阿密特」專輯更一舉奪下金曲獎歌后等6項大獎。
+
+音樂事業再攀高峰的張惠妹，已不再是剛出道時露小蠻腰熱舞的形象，身材隨著年齡增長有了變化，就跟當年嗓音被檢視一樣，酸言酸語隨之而來。2012年媒體對她的外貌大肆報導，讓她的表演失焦，她在演唱會說，「要我有如Model（模特兒）的身材，得看我心情好不好」、「張惠妹就是唱歌的，對不對？ 我現在很有自信的是，有多少人可以站在台上，有5萬人聽我唱歌啊」，引起歌迷熱烈歡呼。
+
+張惠妹並非不在意外界對她的看法，她曾撰文表示：「出道了那麼久，我還是會因為一則感性的讚美紅了眼睛，也會因為被誤解的謾罵覺得委屈。我知道除了把歌唱好之外，我還有很多責任，很多功課要做。」她說演唱會就像她的避風港，在團隊陪伴之下，「我要做的事，真的就只要把歌唱好就好，這對我來說是無比的幸福，因為一旦巡迴結束，就又是我孤軍奮戰了。」
+
+不過她也曾在演唱會展現脆弱一面。2015年「烏托邦」台北演唱會登場前夕，張惠妹二姊病逝，在感冒未癒情況下，她強忍悲痛與巨大壓力如期開唱，現場歌迷為她加油打氣，讓她當場痛哭失聲。2023年她在高雄舉辦10場ASMR演唱會，最終場在感冒喉嚨發炎情況下，她高呼「高雄最後一場，我聲音沒了，我跟你們拚了」，用吃力的嗓音唱滿全場，而歌迷也大聲合唱，讓她流著眼淚說：「如果有一天老天爺跟我說，張惠妹你這輩子只能再唱一首歌，那首歌我還是會留給你們。」
+
+張惠妹曾談到1998年自己首場大型演唱會時的心境，「這個舞台是我的，我永遠都不要下來。」無論外界投以何種眼光，她都能在舞台上找到熱情與能量。「我知道世界變得有多不一樣，所以我更專注的做新的音樂；然後讓自己唱得更用力，試圖掩蓋音樂之外的雜音，試圖延續大家的真心和感動。」
+
+出道30年來，張惠妹抱持著「我就是唱歌的」信念，克服種種嘲諷與挑戰；總是要唱到聲嘶力竭、氣力放盡才願意下台的精神，持續感動著千千萬萬歌迷。（編輯：林廷軍）1151212
+
+![張惠妹在2017年「烏托邦2.0」演唱會場刊中撰文，回憶1998年舉辦第一場大型演唱會的心境，她說：「那一刻我告訴自己，我再也不想離開這裡，我要拿生命好好地活在屬於我的舞台上。」（中央社）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1108x1148_wmkn_51349469890_0.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[張惠妹出道30週年／演唱會成張惠妹逆境避風港　一句「我是唱歌的」抵擋尖銳眼光 | 娛樂](https://www.cna.com.tw/news/amov/202612115004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 從緬甸街魚湯讀新北　跨世代詩作記錄城市故事 | 地方
+
+*2026-12-12 14:25*
+
+![新北市立圖書館與明志科技大學合辦2026「詩寫新北」，12日在五股守讓堂頒獎。一般組首獎以新北市中和區南勢角緬甸街的魚湯、米線與奶茶，表達思念家鄉。圖為展場意境場景布置。（新北市立圖書館提供）中央社記者黃旭昇傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000061.jpg&q=75)
+
+（中央社記者 黃旭昇 新北12日電）2026「詩寫新北」活動今天頒獎，一般組首獎「緬甸街」作者許經良幼時曾在緬甸生活，目前定居台灣，他以新北市中和區南勢角緬甸街的魚湯、米線與奶茶，表達對家鄉的思念。
+
+新北市立圖書館與明志科技大學合辦2026「詩寫新北」，市立圖書館發布新聞稿表示，今年徵得全台367件作品，選出41首得獎詩作，從中和區華新街（緬甸街）魚湯、坪林茶香到菁桐天燈，呈現城市風景與生活記憶。
+
+頒獎典禮今天在五股守讓堂舉行，得獎作品分為一般組11首、國中組及國小組各15首，涵蓋不同世代對新北的觀察與生活體驗。
+
+一般組首獎「緬甸街」作者許經良透過南勢角緬甸街的魚湯、米線及奶茶，書寫對小時候生活故鄉緬甸的思念；二獎「福隆淡季剩什麼」描寫海洋音樂祭落幕後的海岸景象；三獎「聽他們說菁桐」則以火車、老街及天燈，記錄山城鐵道與礦業記憶。
+
+此外，年輕世代也透過詩作記錄成長，國中組金獎「蟬聲最亮的那一天」由黃柏硯獲得，以畢業細節呈現青春離別心情；國小組金獎「第一個音」由陳樂霏獲得，描寫站上舞台、鼓起勇氣跨出第一步的心情。
+
+新北市立圖書館館長吳佳珊表示，「詩寫新北」透過不同組別徵選，鼓勵各世代以生活經驗書寫城市，讓文學走進日常，連結人與土地。得獎作品即日起至12月31日在五股守讓堂「秀水軒」展出，邀請民眾欣賞創作者筆下的新北風景。（編輯：吳素柔）1151212
+
+![新北市立圖書館與明志科技大學合辦2026「詩寫新北」，12日在五股守讓堂頒獎，國小組金獎作品「第一個音」由學生陳樂霏（圖）獲得，詩作透過舞台上的燈光、發抖的雙手表達勇氣。（新北市立圖書館提供）中央社記者黃旭昇傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1324x900_wmkn_0_C20261212000063.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[從緬甸街魚湯讀新北　跨世代詩作記錄城市故事 | 地方](https://www.cna.com.tw/news/aloc/202612120095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 那指100成分股調整　Anthropic等5公司21日入列 | 證券
+
+*2026-12-12 14:05*
+
+（中央社紐約11日綜合外電報導）美國證券交易所營運商那斯達克（Nasdaq）今天表示，美國人工智慧（AI）公司Anthropic將納入那斯達克100指數，本月21日開盤前生效。
+
+路透社報導，除了首次公開發行（IPO）後股價走勢震盪的Anthropic，另外4家將納入那斯達克100指數的公司為通用汽車（General Motors）、希爾頓全球控股（Hilton Worldwide Holdings）、金百利克拉克（Kimberly-Clark）以及Medline。
+
+為納入這些新成分股，CoreWeave、Alnylam Pharmaceuticals、DexCom、微晶科技公司（Microchip Technology）及Old Dominion Freight Line將遭剔除。
+
+Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波提振。成分股調整通常會帶動基金買盤。
+
+身為首家上市的純AI公司Anthropic正為投資人開創新局。投資人仍在摸索如何評估這家公司的價值及長期成長前景。（編譯： 盧映孜 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[那指100成分股調整　Anthropic等5公司21日入列 | 證券](https://www.cna.com.tw/news/afe/202612120094.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 竹市香山水鳥季　專業導覽帶民眾認識濕地生態 | 地方
 
 *2026-12-12 14:03*
@@ -351,40 +479,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[竹市香山水鳥季　專業導覽帶民眾認識濕地生態 | 地方](https://www.cna.com.tw/news/aloc/202612120093.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 那指100成分股調整　Anthropic等5公司21日入列 | 證券
-
-*2026-12-12 14:05*
-
-（中央社紐約11日綜合外電報導）美國證券交易所營運商那斯達克（Nasdaq）今天表示，美國人工智慧（AI）公司Anthropic將納入那斯達克100指數，本月21日開盤前生效。
-
-路透社報導，除了首次公開發行（IPO）後股價走勢震盪的Anthropic，另外4家將納入那斯達克100指數的公司為通用汽車（General Motors）、希爾頓全球控股（Hilton Worldwide Holdings）、金百利克拉克（Kimberly-Clark）以及Medline。
-
-為納入這些新成分股，CoreWeave、Alnylam Pharmaceuticals、DexCom、微晶科技公司（Microchip Technology）及Old Dominion Freight Line將遭剔除。
-
-Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波提振。成分股調整通常會帶動基金買盤。
-
-身為首家上市的純AI公司Anthropic正為投資人開創新局。投資人仍在摸索如何評估這家公司的價值及長期成長前景。（編譯： 盧映孜 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[那指100成分股調整　Anthropic等5公司21日入列 | 證券](https://www.cna.com.tw/news/afe/202612120094.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -549,90 +643,6 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台指期夜盤上揚　法人：台股關注美商務部長聽證會 | 證券](https://www.cna.com.tw/news/afe/202612120089.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 閉門聽證後批晶片管制漏洞　美眾議員指黃仁勳重利輕國 | 國際
-
-*2026-12-12 13:38*
-
-![輝達執行長黃仁勳（中）10日赴美國會大樓出席眾院情報委員會閉門聽證會。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F927x1289_wmky_122857147248_202612110002000000.jpg&q=75)
-
-（中央社華盛頓11日綜合外電報導）美國聯邦眾議員高特海默（Josh Gottheimer）今天表示，輝達（Nvidia）執行長黃仁勳在處理先進晶片及遵守美國出口管制規定的問題上，似乎將「金錢置於國家之上」。
-
-黃仁勳昨天才向高特海默與聯邦眾議院情報委員會其他成員作證，這是他10天內第3度在國會委員會作證。紐澤西州民主黨籍聯邦眾議員高特海默接受CNBC財經節目Squawk Box訪問時表示，黃仁勳的證詞「說得客氣一點，實在難以令人滿意」。
-
-高特海默提到黃仁勳最近一次在機密會議中的證詞時表示：「離開時我還是有許多疑問，而且我認為，我們的晶片安全政策仍存在很多漏洞。」
-
-黃仁勳近幾週來一直面臨外界批評，指他與輝達新加坡客戶Megaspeed前主管黃樂（Alice Huang）發生婚外情，導致美國禁止向中國出口先進晶片的規定遭到破壞。黃樂與黃仁勳並無親屬關係，她被懷疑是中國間諜，她的前公司因涉嫌將驅動人工智慧（AI）的輝達晶片運往中國而接受調查。
-
-高特海默說：「從國家優先於金錢的角度來看，我認為黃仁勳只專注於一件事上：金錢優先於國家。」
-
-高特海默表示，「當我們的國家安全或經濟安全在這場AI競賽中面臨威脅時…我們的晶片安全政策容不得任何漏洞，我們必須確保企業不只是關注獲利，當然也要保護我們的國家，更要維護國家安全與競爭力。」
-
-被問到是什麼原因讓他認為黃仁勳將金錢置於國家之上時，高特海默回答：「概括來說，在不談論會議室內發生什麼事的前提下，我只能說一些大家都知道的事，也就是輝達在這方面的漏洞，顯然有大量輝達晶片透過Megaspeed被轉運至中國。」
-
-高特海默說：「顯然，任何得以闖關的晶片都被轉運了。這兩點都讓人質疑我們的出口管制存在漏洞。」
-
-高特海默對黃仁勳的批評，與眾議院情報委員會數名同僚昨天發表的看法相呼應。
-
-民主黨籍康乃狄克州聯邦眾議員海姆斯（Jim Himes）昨天表示：「我們保護供應鏈的能力，尤其是在晶片這個關鍵領域，幾乎可說是漏洞百出。」委員會的共和黨籍成員也加入批評行列。
-
-黃仁勳的發言人拒絕對高特海默的受訪內容置評。（編譯： 張曉雯 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[閉門聽證後批晶片管制漏洞　美眾議員指黃仁勳重利輕國 | 國際](https://www.cna.com.tw/news/aopl/202612120088.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 機場公司空中地面雙軌減碳　獲ESG交通運輸永續獎金獎 | 地方
-
-*2026-12-12 13:37*
-
-（中央社記者 葉臻 桃園機場12日電）桃園國際機場公司以「2050淨零之路」為主軸推動低碳轉型與永續治理，獲得「第三屆ESG交通運輸永續獎」金獎；機場公司今天表示，運量持續成長，今年客運量可望突破5000萬人次。
-
-機場公司表示，桃園機場去年客運量達4780萬人次，貨運量名列全球第9大，今年客運量可望突破5000萬人次，將把減碳落實在每一個營運環節。
-
-機場公司表示，機場公司從航機起降、停靠到旅客地面接駁，建立空中與地面「雙軌淨零路徑」，並帶動機場大聯盟夥伴共同投入，此次獲獎代表推動淨零轉型的成果獲得肯定。
-
-機場公司說，在航機降落與滑行階段，機場公司運用自主研發並取得專利的「航務管理系統（FOS）」，以及「機場協同決策（A-CDM）」系統，整合航空公司、地勤與航管等單位的作業資訊，縮短航機空中盤旋、地面滑行與等候時間。
-
-機場公司表示，在加油作業上，配合交通部試行計畫，完成台灣首次永續航空燃油（SAF）添加作業，去年度供油總量達5868公噸；航機停靠後則以橋氣橋電取代航機輔助動力系統（APU），使用率已提升至48.01%。
-
-機場公司也說，正全力推進第三航廈及第三跑道建設，其中第三航廈已取得黃金級候選綠建築與候選智慧建築雙證書，將持續攜手機場大聯盟夥伴，兼顧營運成長與減碳目標，穩步邁向2050年淨零排放。（編輯：林恕暉）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[機場公司空中地面雙軌減碳　獲ESG交通運輸永續獎金獎 | 地方](https://www.cna.com.tw/news/aloc/202612120087.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1001,6 +1011,54 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台北松南營區地上權流標　學者籲保留歷經二戰軍事建築 | 政治](https://www.cna.com.tw/news/aipl/202612120025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 閉門聽證後批晶片管制漏洞　美眾議員指黃仁勳重利輕國 | 國際
+
+*2026-12-12 13:38*
+
+![輝達執行長黃仁勳（中）10日赴美國會大樓出席眾院情報委員會閉門聽證會。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F927x1289_wmky_122857147248_202612110002000000.jpg&q=75)
+
+（中央社華盛頓11日綜合外電報導）美國聯邦眾議員高特海默（Josh Gottheimer）今天表示，輝達（Nvidia）執行長黃仁勳在處理先進晶片及遵守美國出口管制規定的問題上，似乎將「金錢置於國家之上」。
+
+黃仁勳昨天才向高特海默與聯邦眾議院情報委員會其他成員作證，這是他10天內第3度在國會委員會作證。紐澤西州民主黨籍聯邦眾議員高特海默接受CNBC財經節目Squawk Box訪問時表示，黃仁勳的證詞「說得客氣一點，實在難以令人滿意」。
+
+高特海默提到黃仁勳最近一次在機密會議中的證詞時表示：「離開時我還是有許多疑問，而且我認為，我們的晶片安全政策仍存在很多漏洞。」
+
+黃仁勳近幾週來一直面臨外界批評，指他與輝達新加坡客戶Megaspeed前主管黃樂（Alice Huang）發生婚外情，導致美國禁止向中國出口先進晶片的規定遭到破壞。黃樂與黃仁勳並無親屬關係，她被懷疑是中國間諜，她的前公司因涉嫌將驅動人工智慧（AI）的輝達晶片運往中國而接受調查。
+
+高特海默說：「從國家優先於金錢的角度來看，我認為黃仁勳只專注於一件事上：金錢優先於國家。」
+
+高特海默表示，「當我們的國家安全或經濟安全在這場AI競賽中面臨威脅時…我們的晶片安全政策容不得任何漏洞，我們必須確保企業不只是關注獲利，當然也要保護我們的國家，更要維護國家安全與競爭力。」
+
+被問到是什麼原因讓他認為黃仁勳將金錢置於國家之上時，高特海默回答：「概括來說，在不談論會議室內發生什麼事的前提下，我只能說一些大家都知道的事，也就是輝達在這方面的漏洞，顯然有大量輝達晶片透過Megaspeed被轉運至中國。」
+
+高特海默說：「顯然，任何得以闖關的晶片都被轉運了。這兩點都讓人質疑我們的出口管制存在漏洞。」
+
+高特海默對黃仁勳的批評，與眾議院情報委員會數名同僚昨天發表的看法相呼應。
+
+民主黨籍康乃狄克州聯邦眾議員海姆斯（Jim Himes）昨天表示：「我們保護供應鏈的能力，尤其是在晶片這個關鍵領域，幾乎可說是漏洞百出。」委員會的共和黨籍成員也加入批評行列。
+
+黃仁勳的發言人拒絕對高特海默的受訪內容置評。（編譯： 張曉雯 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[閉門聽證後批晶片管制漏洞　美眾議員指黃仁勳重利輕國 | 國際](https://www.cna.com.tw/news/aopl/202612120088.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2808,6 +2866,10 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 
 *2026-12-12 13:12*
 
+![氣象署發布豪雨特報，北海岸有局部大雨。（中央社檔案照片）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x1080_wmky_956439040025_202505070004000000.jpg&q=75)
+
+氣象署發布豪雨特報，北海岸有局部大雨。（中央社檔案照片）
+
 （中央社台北12日電）中央氣象署發布豪雨特報，東北季風影響，易有短延時強降雨，今天宜蘭縣有局部大雨或豪雨，北海岸有局部大雨發生的機率，低窪地區請慎防積水，山區請慎防坍方及落石。（編輯：李錫璋）1151212
 
 東北季風接力 吳德榮：近期維持1天回暖2天轉涼變化週期
@@ -3492,6 +3554,42 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 
 
 ---
+## 機場公司空中地面雙軌減碳　獲ESG交通運輸永續獎金獎 | 地方
+
+*2026-12-12 13:37*
+
+（中央社記者 葉臻 桃園機場12日電）桃園國際機場公司以「2050淨零之路」為主軸推動低碳轉型與永續治理，獲得「第三屆ESG交通運輸永續獎」金獎；機場公司今天表示，運量持續成長，今年客運量可望突破5000萬人次。
+
+機場公司表示，桃園機場去年客運量達4780萬人次，貨運量名列全球第9大，今年客運量可望突破5000萬人次，將把減碳落實在每一個營運環節。
+
+機場公司表示，機場公司從航機起降、停靠到旅客地面接駁，建立空中與地面「雙軌淨零路徑」，並帶動機場大聯盟夥伴共同投入，此次獲獎代表推動淨零轉型的成果獲得肯定。
+
+機場公司說，在航機降落與滑行階段，機場公司運用自主研發並取得專利的「航務管理系統（FOS）」，以及「機場協同決策（A-CDM）」系統，整合航空公司、地勤與航管等單位的作業資訊，縮短航機空中盤旋、地面滑行與等候時間。
+
+機場公司表示，在加油作業上，配合交通部試行計畫，完成台灣首次永續航空燃油（SAF）添加作業，去年度供油總量達5868公噸；航機停靠後則以橋氣橋電取代航機輔助動力系統（APU），使用率已提升至48.01%。
+
+機場公司也說，正全力推進第三航廈及第三跑道建設，其中第三航廈已取得黃金級候選綠建築與候選智慧建築雙證書，將持續攜手機場大聯盟夥伴，兼顧營運成長與減碳目標，穩步邁向2050年淨零排放。（編輯：林恕暉）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[機場公司空中地面雙軌減碳　獲ESG交通運輸永續獎金獎 | 地方](https://www.cna.com.tw/news/aloc/202612120087.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 彰化新港國小創校109年　北棟教室拆除重建完工 | 地方
 
 *2026-12-12 13:23*
@@ -3691,42 +3789,6 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[高雄打通蓮池潭環潭動線　投入1.27億打造生態湖畔 | 地方](https://www.cna.com.tw/news/aloc/202612120058.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 屏東設計實力獲肯定　建築藝文音樂奪3獎 | 地方
-
-*2026-12-12 11:15*
-
-![屏東縣以恆春文化中心劇場館、屏東縣立美術館及恆春建城150週年紀念專輯「春城小唱」，奪2026「Shopping Design」Taiwan Design BEST100的3項設計大獎，呈現地方文化持續發展與當代設計交融的豐富面貌。（屏東縣政府提供）中央社記者李卉婷傳真 115年12月12日](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmkn_0_C20261212000018.jpg&q=75)
-
-（中央社記者 李卉婷 屏東縣12日電）屏東縣以恆春文化中心劇場館、屏東縣立美術館及恆春建城150週年紀念專輯「春城小唱」，奪Taiwan Design BEST100的3項設計大獎，展現融合文化底蘊與當代設計思維成果。
-
-屏東縣政府新聞稿表示，由「Shopping Design」於2012年創立的「Taiwan Design BEST100」，是台灣具指標性的年度設計獎項，每年選出100件具代表性的設計人事物。屏東此次橫跨建築、藝文與音樂領域獲獎，從文化場館空間營造、藝術平台經營到傳統民謠創新轉譯，呈現地方文化持續發展與當代設計交融的豐富面貌。
-
-縣府文化處指出，2025年底落成的恆春文化中心劇場館，以文化港灣為設計理念，融合當代木構美學與百年古城歷史，透過純白曲牆與鄰近民謠館的空間配置，勾勒停泊於古城旁的白色船隻意象。劇場館逐步成為國境之南重要藝文地標，讓文化與藝術走入地方生活。
-
-為紀念恆春建城150週年，屏東縣政府邀請金曲獎製作人李欣芸操刀「春城小唱」，集結不同世代民謠傳唱者及音樂人共同錄製，呈現恆春半島民謠跨越世代的生命力。繼榮獲第37屆傳藝金曲獎最佳編曲獎後，「春城小唱」再獲Taiwan Design BEST100肯定，讓地方民謠以更多元的形式走向大眾。
-
-文化處說，屏東縣立美術館自2026年3月開館以來，以「連結在地、對話國際」為核心理念，將歷史空間轉化為當代藝術交流平台。屏東從文化硬體建設到軟體創新推廣的多元成果屢獲肯定，也凸顯地方文化在保存傳承、當代轉譯與藝術創新上的豐厚能量，逐步形塑具有屏東特色的文化設計風貌。（編輯：李錫璋）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[屏東設計實力獲肯定　建築藝文音樂奪3獎 | 地方](https://www.cna.com.tw/news/aloc/202612120054.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -4193,41 +4255,3 @@ VBC這次演出以大型銅管與打擊編制為特色，演出曲目改編交�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[郭泰源獲宏道獎終生成就獎　賴總統細數生涯功績 | 運動](https://www.cna.com.tw/news/aspt/202612120079.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 塞爾蒂克拔馬刺奪NBA盃　溫班亞馬再度冠軍夢碎 | 運動
-
-*2026-12-12 12:50*
-
-（中央社印第安納波利斯11日綜合外電報導）美國職籃NBA波士頓塞爾蒂克今天在喬治22分帶領下以94比84擊敗聖安東尼奧馬刺，奪得NBA盃冠軍。馬刺球星溫班亞馬繳出30分、14籃板「雙十」成績仍無法力挽狂瀾，再度在冠軍賽敗北。
-
-綜合法新社和美聯社報導，喬治（Paul George）第4節獨拿15分，擋下馬刺反撲。隊友懷特（Derrick White）挹注19分。
-
-塔特姆（Jayson Tatum）為塞爾蒂克拿下14分、18籃板及7助攻，賽後獲選最有價值球員（MVP）。謝爾曼（Baylor Scheierman）也貢獻14分。
-
-塞爾蒂克成為NBA盃（NBA Cup，原名季中錦標賽）舉辦4年來第4支冠軍隊伍，先前3屆冠軍分別為2023年的洛杉磯湖人、2024年的密爾瓦基公鹿，以及去年的紐約尼克。
-
-塞爾蒂克和馬刺今天開賽前幾分鐘互有領先，但首節過半後塞爾蒂克取得領先並一路保持到最後。馬刺最多曾落後16分，每次試圖反撲，塞爾蒂克總能穩住局勢，最後一次是在終場前幾分鐘。
-
-法國球星溫班亞馬（Victor Wembanyama）在比賽剩下7分51秒時跳投得手，將差距縮小至3分，但馬刺之後未能再拉近比分，最後又屈居亞軍。這是溫班亞馬連續第3次在冠軍賽落敗。馬刺去年在NBA盃冠軍賽敗給尼克，上季NBA總冠軍賽也敗給尼克。
-
-溫班亞馬今天搶下30分、14籃板；隊友卡索（Stephon Castle）進帳15分；瓦塞爾（Devin Vassell）13分。（編譯： 盧映孜 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[塞爾蒂克拔馬刺奪NBA盃　溫班亞馬再度冠軍夢碎 | 運動](https://www.cna.com.tw/news/aspt/202612120077.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

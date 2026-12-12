@@ -3274,6 +3274,8 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
 
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
+
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
 這座新天文台於8月30日從地球發射升空，能夠拍攝廣闊的太空全景影像。
@@ -3507,6 +3509,8 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 「這意味著兩個人實際上可能在同一則貼文下方看到不同版本的對話，」社群媒體顧問、《Geekout Newsletter》作者馬特·納瓦拉（Matt Navarra）說。
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
+
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
 
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 

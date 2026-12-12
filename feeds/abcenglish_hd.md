@@ -1,3 +1,23 @@
+## Parkland trees gone but protesters vow to continue fight
+
+*2026-12-12 06:41｜Matthew Ward Agius*
+
+Nearly 300 trees marked for removal have now been taken out by contractors in Adelaide's east parklands ahead of new asphalt being placed for 2027's MotoGP debut in the city.
+
+> 原文出處：[Parkland trees gone but protesters vow to continue fight](https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Victims, witnesses confidential information accessed in Qld cyber incident
+
+*2026-12-12 06:20｜Liana Walker*
+
+At least 12 individuals who were victims or witnesses of crime have had confidential information accessed during a data breach at Queensland's Department of Justice.
+
+> 原文出處：[Victims, witnesses confidential information accessed in Qld cyber incident](https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Lifeguard panicked when young boy drowned at local pool
 
 *2026-12-12 06:05｜Jackson Byrne*
@@ -60,7 +80,7 @@ From "the right to be forgotten" to strong penalties for companies whose data is
 ---
 ## One Nation lands second seat in Victorian Parliament with win in Eureka
 
-*2026-12-12 03:39*
+*2026-12-12 03:39｜Casey Briggs and Melissa Brown*
 
 The full distribution of preferences reveals business owner and mortgage broker Paul Ballinger has won Eureka with 57.2 per cent of the vote after preferences.
 
@@ -225,23 +245,3 @@ The events of December 2019 left the town of Cobargo a smouldering shell, but a 
 Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
 
 > 原文出處：[Swastika-clad attacker kills one at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Jobs set to go at Launceston cultural asset dismays historians, artists
-
-*2026-12-11 21:33｜Hayden Smith*
-
-The Launceston City Council is facing growing community pressure to justify the timing and rationale of job losses at its flagship cultural asset, the 135-year-old Queen Victoria Museum and Art Gallery.
-
-> 原文出處：[Jobs set to go at Launceston cultural asset dismays historians, artists](https://www.abc.net.au/news/2026-12-12/tas-queen-victoria-museum-and-art-gallery-qvmag-cuts/107479696)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The extraordinary allegations aired at Queensland's CFMEU inquiry to date
-
-*2026-12-11 21:19｜Ciara Jones*
-
-What began as an investigation into alleged thuggery has laid bare explosive claims of far-reaching political influence and deeply personal reprisals against the union's critics.
-
-> 原文出處：[The extraordinary allegations aired at Queensland's CFMEU inquiry to date](https://www.abc.net.au/news/2026-12-12/queensland-cfmeu-commission-of-inquiry-key-takeaways-2026/107441766)｜授權：版權屬澳洲廣播公司（ABC）及公眾

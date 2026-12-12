@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2026-12-12T14:05:00+00:00</updated>
+  <updated>2026-12-12T14:40:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/bernama.com.ico</icon>
   <subtitle>馬新社中文網 BERNAMA（馬來西亞國家新聞社） 自動轉載 ─ 授權：版權屬馬來西亞國家新聞社（BERNAMA）所有</subtitle>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2647177</id>
+    <title>安华：政府乐于接受批评建议·拒被贴上不符伊斯兰教义标签</title>
+    <updated>2026-12-12T14:40:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F53645f3300bb7393ef8db5e3c4f8c2666b1cec3f13077&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;（吉隆坡12日马新社讯）首相拿督斯里安华强调，他不认同一些人将昌明政府标签为不符合伊斯兰教义，或指政府未能带来改，以提升伊斯兰在我国的地位。&lt;/p&gt;
+&lt;p&gt;他说，政府不断通过各项举措加深人民对伊斯兰教义的理解与实践，包括大马伊斯兰发展局（JAKIM）及大马伊斯兰宣教基金会（YADIM）推行的计划，以及推动清真寺的各项活动。&lt;/p&gt;
+&lt;p&gt;安华在2026年昌明伊斯兰宣教志愿者集会上说：“要批评我，我接受。要提出建议，说这个该做、那个也该做，我也接受。但要断定我们偏离正道、没有带来改变、不符合伊斯兰教义，我不认同。”&lt;/p&gt;
+&lt;p&gt;出席者包括首相署部长（宗教事务）祖基菲里哈山博士，以及大马伊斯兰宣教基金会主席拿督哈山巴隆博士。&lt;/p&gt;
+&lt;p&gt;安华说，政府乐于接受批评及改进建议，但各方也应公平评价政府已作出的努力。&lt;/p&gt;
+&lt;p&gt;他说，宣教须讲求智慧及分寸，以及避免采取加剧社会对立的方式。&lt;/p&gt;
+&lt;p&gt;他指出，政府也支持伊斯兰机构及团体推行各自的活动，并欢迎各方提出新建议，以提升伊斯兰在我国的地位。&lt;/p&gt;
+&lt;p&gt;“我们与大马伊斯兰宣教基金会、伊斯兰发展局及所有伊斯兰团体合作，因为我们不要我国像其他国家一样陷入纷争。”&lt;/p&gt;
+
+
+&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8e8c62a61a6e223d5ebaea7f4c41cc966b1cd2908946f-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647177"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://bernama.com/man/news.php?id=2647177"/>
+    <summary>安华：政府乐于接受批评建议·拒被贴</summary>
+    <published>2026-12-12T14:40:00+00:00</published>
+  </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647105</id>
     <title>雪苏丹华诞册封86人·沙林黄振威名列榜首</title>
@@ -90,44 +113,35 @@
     <published>2026-12-11T15:02:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2646776</id>
-    <title>4年拨逾1.7亿维修非伊宗教场所 · “我照亮你”新年大游行捉垃圾虫</title>
-    <updated>2026-12-12T03:28:19.966240+00:00</updated>
+    <id>https://bernama.com/man/news.php?id=2647173</id>
+    <title>打击政府机构贪污走私舞弊·安华：执法行动不得有偏袒</title>
+    <updated>2026-12-12T14:31:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;4年拨逾1.7亿维修非伊宗教场所 · “我&lt;/p&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e88a8e05c8ba1861f77a1947fe1daf06b1b99e2b8ab5&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;（吉隆坡11日马新社讯）非伊斯兰宗教场所（RIBI）维修倡议自2023年至今，总共惠及全国1437个非伊斯兰宗教场所，获批拨款总额达1亿7372万令吉。&lt;/p&gt;
-&lt;p&gt;房屋及地方政府部长倪可敏指出，其中389个非伊斯兰宗教场所获得的拨款源自本年度的维修拨款。&lt;/p&gt;
-&lt;p&gt;“通过2023年、2024年、2025年和2026年财政预算案倡议，政府每年拨款5000万令吉予房地部，4年拨款总额达2亿令吉。&lt;/p&gt;
-&lt;p&gt;“这笔拨款发放予符合该计划指南所规定受惠资格条件的非伊斯兰宗教场所组织，以承担修缮、翻新、维护、兴建新建筑物，以及紧急维修工程的费用。”&lt;/p&gt;
-&lt;p&gt;他今日在房地部关爱计划与吉隆坡联邦直辖区非伊斯兰宗教场所维修拨款移交仪式致词时，这么说。&lt;/p&gt;
-&lt;p&gt;倪可敏说，房地部今年通过e-RIBI系统接获1478份申请，申请拨款总额达2亿7900万令吉。&lt;/p&gt;
-&lt;p&gt;他指出，今年截至11月，房地部已批准166万令吉援助金予吉隆坡14所非伊斯兰宗教场所，以进行各自宗教场所的修缮和维护工程。&lt;/p&gt;
-&lt;p&gt;整体而言，从2023年至今年11月，房地部共批准598万令吉财务援助予吉隆坡49个非伊斯兰宗教场所。&lt;/p&gt;
-&lt;p&gt;“昌明政府将继续致力于确保各社群都能享有安全、管理完善且环境良好的宗教场所设施，这符合昌明大马强调多元社会福祉与和谐的理念。&lt;/p&gt;
-&lt;p&gt;“房地部将持续监督，确保这项计划以专业、高效和透明的方式落实，并将拨款公平、公正地分配予符合资格的非伊斯兰宗教场所组织。”&lt;/p&gt;
-&lt;p&gt;倪可敏也在同一场合宣布，批准10万令吉特别拨款予马来西亚五大宗教咨询理事会，以承担该理事会秘书处办公室的部分翻新和添购家具费用。&lt;/p&gt;
-&lt;p&gt;2027年度非伊斯兰宗教场所维修倡议的拨款将于明年1月5日至31日开放申请，相关组织可发电邮至eribi@kpkt.gov.my，向房地部的e-RIBI系统提出申请。&lt;/p&gt;
-&lt;p&gt;倪可敏在仪式过后对记者说，配合明年1月2日在吉隆坡武吉免登举行的“我照亮你2.0”（I Lite U 2.0）计划新年大游行，固体废料管理机构（SWCorp）将派遣500名执法人员，在现场取缔乱丢垃圾的行为。&lt;/p&gt;
-&lt;p&gt;他预计这场游行将吸引约10万名访客，并鼓励民众乘搭公共交通工具前往活动现场。&lt;/p&gt;
-&lt;p&gt;“我只有一个叮嘱，就是保持环境清洁，不要随地乱丢垃圾。”&lt;/p&gt;
-&lt;p&gt;他说，根据2007年固体废料管理及公共清洁法令，在公共场所乱丢垃圾者，一旦罪成，最高可被判处2000令吉罚款，并须履行最长12小时的社区服务令。&lt;/p&gt;
-&lt;p&gt;倪可敏指出，房地部与吉隆坡市政厅和联邦直辖区局是配合我国70周年国庆，合作举办这场游行。&lt;/p&gt;
-&lt;p&gt;游行将从杨忠礼大厦（Menara YTL）出发，终点为联邦酒店（Hotel Federal），参与队伍包括地方政府、消防队和其他制服团体，游行结束后还将举行演唱会。&lt;/p&gt;
-&lt;p&gt;较早前，倪可敏在仪式上致词时说，大马电台电视台（RTM）将现场直播这场游行。&lt;/p&gt;
-&lt;p&gt;主题为“马来西亚辉煌70年”为的I Lite U 2.0游行活动，将由首相拿督斯里安华在吉隆坡柏威年广场前主持开幕仪式。&lt;/p&gt;
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1a38973933ea853c86db7f8092164c056b1cea2dcb45a&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;（吉隆坡12日马新社讯）首相拿督斯里安华指示执法机构，针对政府机构内部发生的任何贪污、走私及舞弊行为，立即采取严厉行动，不得拖延。&lt;/p&gt;
+&lt;p&gt;他说，他已向警方、反贪污委员会、国家银行及所有相关机构发出指示，确保任何违法行为都能迅速受到对付。&lt;/p&gt;
+&lt;p&gt;他说，无论涉案者的地位或利益，执法行动都必须一视同仁。&lt;/p&gt;
+&lt;p&gt;他今日在2026年昌明伊斯兰宣教志愿者集会上，这么说。&lt;/p&gt;
+&lt;p&gt;安华指出，目前在巴生港口、吉隆坡国际机场（KLIA）、皇家空军及沙巴等地方仍存在纰漏问题。&lt;/p&gt;
+&lt;p&gt;他说，这些活动不仅导致国家收入流失，也可能危及人民的安全与福祉，尤其涉及毒品走私。&lt;/p&gt;
+&lt;p&gt;“试想，如果没有舞弊、贪污、欺诈或背叛，我们能为人民做更多的事。尽管这些情况仍在发生，但我绝不会妥协。&lt;/p&gt;
+&lt;p&gt;“我肩负使命为民服务。只要我仍肩负这项责任，我会继续做下去。如果出现问题，就采取行动。”&lt;/p&gt;
+&lt;p&gt;他补充，打击贪污及滥权行为至关重要，以确保国家资金能用于推动教育发展、建设宗教学校，以及提供更完善的基本设施。&lt;/p&gt;
+&lt;p&gt;另一方面，安华明日将到沙巴展开为期一天的工作访问，包括在吧巴为沙巴州昌明信心计划主持闭幕仪式，以及在必打丹出席活动。&lt;/p&gt;
+&lt;p&gt;他定于明日上午11时在吧巴民众会堂主持闭幕仪式，随后于下午1时在一家酒店出席首相与公正党基层交流会。&lt;/p&gt;
 
 
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646776"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://bernama.com/man/news.php?id=2646776"/>
-    <summary>4年拨逾1.7亿维修非伊宗教场所 · “我</summary>
-    <published>2026-12-11T16:17:00+00:00</published>
+&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8e8c62a61a6e223d5ebaea7f4c41cc966b1cd2908946f-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647173"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://bernama.com/man/news.php?id=2647173"/>
+    <summary>打击政府机构贪污走私舞弊·安华：执</summary>
+    <published>2026-12-12T14:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647133</id>
     <title>政府推动AI转型获国人信任·哥宾星：数码改革方向正确</title>
-    <updated>2026-12-12T13:00:00+00:00</updated>
+    <updated>2026-12-12T07:04:25.322980+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -146,7 +160,7 @@
 &lt;p&gt;其他成果包括创造高价值就业机会，2024年及2025年的数码投资分别达1636亿2000万令吉及664亿4000万令吉，成功为毕业生和本地人才创造2万4137个高价值就业机会，另通过2026年加速奖掖计划创造3085个高技能就业机会。&lt;/p&gt;
 
 
-&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647133"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8e8c62a61a6e223d5ebaea7f4c41cc966b1cd2908946f-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647133"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://bernama.com/man/news.php?id=2647133"/>
     <summary>政府推动AI转型获国人信任·哥宾星：</summary>
     <published>2026-12-12T13:00:00+00:00</published>
@@ -154,7 +168,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2647128</id>
     <title>砂警方选举期间接获71宗投报 选委会：乐观投票率可达60%</title>
-    <updated>2026-12-12T12:50:00+00:00</updated>
+    <updated>2026-12-12T07:04:25.322980+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -170,7 +184,7 @@
 &lt;p&gt;针对选委会仪表板显示有3名选民在投票开始前投票的记录，他说，经过核查，3人确实是在各自投票站登记的合格选民，只是系统在7时27分提早记录了他们的投票时间，选委会将确保类似情况不再发生。&lt;/p&gt;
 
 
-&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647128"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647128"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://bernama.com/man/news.php?id=2647128"/>
     <summary>砂警方选举期间接获71宗投报 选委会</summary>
     <published>2026-12-12T12:50:00+00:00</published>
@@ -266,6 +280,29 @@
     <published>2026-12-11T18:21:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2647123</id>
+    <title>房地部获部门成果评估第一·倪可敏：达标率增至93.1%</title>
+    <updated>2026-12-12T07:04:25.322980+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9921635c6d892c5d5ee670e8cc542f8b69c9e66bda6dd&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;（布城12日马新社讯）房屋及地方政府部在首相署执行协调单位（ICU）展开的2026年成果评估中荣获第一名，这是该部自2023年以来连续4年保持卓越表现。&lt;/p&gt;
+&lt;p&gt;房地部长倪可敏指出，这项成绩是在执行协调单位于10月29日召开的成果执行工作委员会会议上公布。&lt;/p&gt;
+&lt;p&gt;“继荣获2024年国家发展奖及首相创新奖后，这是另一项重大成就。”&lt;/p&gt;
+&lt;p&gt;倪可敏指出，这项成就源自国家房屋局、国家景观局、规划组、地方政府局和大马消拯局在5个类别的建设项目和计划成果评估方面的提呈与实施。&lt;/p&gt;
+&lt;p&gt;“房地部的表现也有所提升，其成果评估研究的达标率从2024年的92.2%，提高至2025年的93.1%。&lt;/p&gt;
+&lt;p&gt;“这是令人引以为豪的成就，也反映部门全体人员的承诺、努力及团队精神，确保所推行的每项发展项目及计划都能直接惠及人民。&lt;/p&gt;
+&lt;p&gt;他说，截至今年11月，该部已成功落实1万8015项公共基础设施项目，包括兴建325座昌明公园。&lt;/p&gt;
+&lt;p&gt;至于今年成果评估研究，目前已有5项研究正在进行，预计于2027年1月19日提呈评审小组，涉及规划组、国家景观局、地方政府局、消拯局及城市与乡村规划局（PlanMalaysia）旗下的项目及计划。&lt;/p&gt;
+
+
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647123"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://bernama.com/man/news.php?id=2647123"/>
+    <summary>房地部获部门成果评估第一·倪可敏：</summary>
+    <published>2026-12-12T12:23:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2646871</id>
     <title>扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动</title>
     <updated>2026-12-12T03:28:19.966240+00:00</updated>
@@ -290,32 +327,9 @@
     <published>2026-12-11T17:54:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2647123</id>
-    <title>房地部获部门成果评估第一·倪可敏：达标率增至93.1%</title>
-    <updated>2026-12-12T12:23:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9921635c6d892c5d5ee670e8cc542f8b69c9e66bda6dd&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;（布城12日马新社讯）房屋及地方政府部在首相署执行协调单位（ICU）展开的2026年成果评估中荣获第一名，这是该部自2023年以来连续4年保持卓越表现。&lt;/p&gt;
-&lt;p&gt;房地部长倪可敏指出，这项成绩是在执行协调单位于10月29日召开的成果执行工作委员会会议上公布。&lt;/p&gt;
-&lt;p&gt;“继荣获2024年国家发展奖及首相创新奖后，这是另一项重大成就。”&lt;/p&gt;
-&lt;p&gt;倪可敏指出，这项成就源自国家房屋局、国家景观局、规划组、地方政府局和大马消拯局在5个类别的建设项目和计划成果评估方面的提呈与实施。&lt;/p&gt;
-&lt;p&gt;“房地部的表现也有所提升，其成果评估研究的达标率从2024年的92.2%，提高至2025年的93.1%。&lt;/p&gt;
-&lt;p&gt;“这是令人引以为豪的成就，也反映部门全体人员的承诺、努力及团队精神，确保所推行的每项发展项目及计划都能直接惠及人民。&lt;/p&gt;
-&lt;p&gt;他说，截至今年11月，该部已成功落实1万8015项公共基础设施项目，包括兴建325座昌明公园。&lt;/p&gt;
-&lt;p&gt;至于今年成果评估研究，目前已有5项研究正在进行，预计于2027年1月19日提呈评审小组，涉及规划组、国家景观局、地方政府局、消拯局及城市与乡村规划局（PlanMalaysia）旗下的项目及计划。&lt;/p&gt;
-
-
-&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3-medium&amp;amp;q=75"/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2647123"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://bernama.com/man/news.php?id=2647123"/>
-    <summary>房地部获部门成果评估第一·倪可敏：</summary>
-    <published>2026-12-12T12:23:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2646855</id>
     <title>马中旗舰合作项目东铁明通车 · 肖捷今抵隆展开4天工作访问</title>
-    <updated>2026-12-12T05:37:17.019276+00:00</updated>
+    <updated>2026-12-12T07:04:25.322980+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -330,38 +344,14 @@
 &lt;p&gt;肖捷此行的其他行程还包括参观位于莎阿南的奇瑞汽车制造厂、厦门大学马来西亚分校，以及华为人工智能（AI）实验室和创新中心。&lt;/p&gt;
 &lt;p&gt;RelatedNews Recommended&lt;/p&gt;
 
-&lt;p&gt;政府推动AI转型获国人信任·哥宾星：数码改革方向正确&lt;/p&gt;
+&lt;p&gt;安华：政府乐于接受批评建议·拒被贴上不符伊斯兰教义标签&lt;/p&gt;
 
-&lt;p&gt;砂警方选举期间接获71宗投报 选委会：乐观投票率可达60%&lt;/p&gt;
+&lt;p&gt;打击政府机构贪污走私舞弊·安华：执法行动不得有偏袒&lt;/p&gt;
 
-&lt;p&gt;房地部获部门成果评估第一·倪可敏：达标率增至93.1%&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646855"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+&lt;p&gt;政府推动AI转型获国人信任·哥宾星：数码改革方向正确&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646855"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://bernama.com/man/news.php?id=2646855"/>
     <summary>马中旗舰合作项目东铁明通车 · 肖捷</summary>
     <published>2026-12-11T17:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2646819</id>
-    <title>促执法机构向罪犯毒贩宣战 · 安华疾呼努力挽回国家形象</title>
-    <updated>2026-12-12T03:28:19.966240+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;&lt;img loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffa322295cc8144ee15086c2d5ec2a5956b1bb47bb1dcb&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;（吉隆坡11日马新社讯）首相拿督斯里安华今日号召所有执法机构，向危害国家的罪犯、盗匪和毒贩全面宣战，并敦促加强执法力度，努力挽回国家因过去连串纰漏和走私案而受损的形象。&lt;/p&gt;
-&lt;p&gt;“我要向各执法机构、警方、肃毒部门、负责反洗黑钱、反恐怖主义融资及非法活动收益法令（AMLA）执法的单位、反贪污委员会，以及在发生这么多宗纰漏和走私事件后，致力于挽回国家形象的所有机关喊话，我要求大家不要止步于现状。&lt;/p&gt;
-&lt;p&gt;“让我们向这些危害国家的罪犯、盗匪和毒贩全面宣战。”&lt;/p&gt;
-&lt;p&gt;他为苏丹阿都沙末占美清真寺展览馆主持重开仪式后，对记者这么说。&lt;/p&gt;
-&lt;p&gt;较早前，安华在此进行周五聚礼，并抽空参观该清真寺的展览馆。&lt;/p&gt;
-&lt;p&gt;首相也向所有不遗余力打击不法活动的执法机关表达谢意。&lt;/p&gt;
-&lt;p&gt;此外，询及有关成立皇家调查委员会，调查空军设施遭利用运毒案的建议，安华表明已收到这项建议，不过，他仅简短提醒各相关人士，继续尽力履行各自的职责。&lt;/p&gt;
-&lt;p&gt;苏丹阿都沙末占美清真寺展览馆重新开放，是“占美清真寺故事”（Kisah MJSAS）倡议之一，内容包括设有8个站点的文化遗产导览路线，以及为访客提供全新的文化服饰系列展览。&lt;/p&gt;
-&lt;p&gt;该展馆将从明日起免费对外开放，开放时间为每周六至周四，上午10时至中午12时30分，以及下午2时30分至4时两个时段。&lt;/p&gt;
-
-
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646819"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://bernama.com/man/news.php?id=2646819"/>
-    <summary>促执法机构向罪犯毒贩宣战 · 安华疾</summary>
-    <published>2026-12-11T16:37:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647118</id>
@@ -494,7 +484,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2646874</id>
     <title>Space42 与 Viasat 携手成立 Equatys</title>
-    <updated>2026-12-12T05:37:17.019276+00:00</updated>
+    <updated>2026-12-12T07:04:25.322980+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -513,11 +503,11 @@
 &lt;p&gt;SOURCE: Space42 PLC --BERNAMA&lt;/p&gt;
 &lt;p&gt;RelatedNews Recommended&lt;/p&gt;
 
-&lt;p&gt;政府推动AI转型获国人信任·哥宾星：数码改革方向正确&lt;/p&gt;
+&lt;p&gt;安华：政府乐于接受批评建议·拒被贴上不符伊斯兰教义标签&lt;/p&gt;
 
-&lt;p&gt;砂警方选举期间接获71宗投报 选委会：乐观投票率可达60%&lt;/p&gt;
+&lt;p&gt;打击政府机构贪污走私舞弊·安华：执法行动不得有偏袒&lt;/p&gt;
 
-&lt;p&gt;房地部获部门成果评估第一·倪可敏：达标率增至93.1%&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646874"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+&lt;p&gt;政府推动AI转型获国人信任·哥宾星：数码改革方向正确&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://bernama.com/man/news.php?id=2646874"&gt;馬新社中文網 BERNAMA（馬來西亞國家新聞社）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有&lt;br/&gt;馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://bernama.com/man/news.php?id=2646874"/>
     <summary>Space42 与 Viasat 携手成立 Equatys</summary>
     <published>2026-12-11T18:00:00+00:00</published>

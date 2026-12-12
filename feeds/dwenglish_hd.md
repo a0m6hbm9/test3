@@ -1,3 +1,13 @@
+## Blast at Serbian explosives factory leaves many injured
+
+*2026-12-12 06:40*
+
+Emergency officials have said there were "many injured" after a blast at an explosives factory. Local media reported that hundreds of people sought medical treatment, and residents have been evacuated from the area.
+
+> 原文出處：[Blast at Serbian explosives factory leaves many injured](https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## El Niño has hit hard from California to the Amazon — and it's not over
 
 *2026-12-12 05:37*
@@ -185,16 +195,6 @@ The UN's highest court has found Myanmar responsible for genocide against the Ro
 At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.
 
 > 原文出處：[What does China want to achieve at Trump's G20 summit?](https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Pope urges church leaders to cooperate with authorities in abuse cases
-
-*2026-12-11 13:07*
-
-Pope Leo has called on ​Catholics to report suspicions of abuse by members of the clergy. He has also promised that those who make reports will not face retaliation.
-
-> 原文出處：[Pope urges church leaders to cooperate with authorities in abuse cases](https://www.dw.com/en/pope-urges-church-leaders-to-cooperate-with-authorities-in-abuse-cases/a-80200188?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

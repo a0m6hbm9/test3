@@ -1,6 +1,48 @@
+## 西南社区佳节送暖礼包增值逾35% 约7000户家庭受惠
+
+*2026-12-12 12:53*
+
+本摘要由AI辅助生成，仅供参考
+
+西南社区发展理事会今年将每份佳节礼包的价值从88元提高到120元，增幅超过35%。活动预计派发总值84万元的礼包，让约7000户弱势家庭受惠。
+
+西南区佳节送暖活动12月12日在裕华民众俱乐部推介，并持续到明年3月。今年的礼包新增抗菌湿纸巾和止痛贴等用品，帮助弱势家庭减轻日常生活开销。
+
+今年约有600名来自大学、企业和制服团体的义工参与活动。宝洁新加坡也通过实现心愿计划，为250名弱势家庭孩童准备礼物，其中60人将在推介仪式上领取。
+
+---
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F10%2F27%2Fsouth_west_cdc.jpeg%3Fitok%3Dip-xhwLX&q=75)
+
+西南社区发展理事会。（图：Facebook/South West CDC）
+
+西南社区发展理事会今年加大对弱势家庭的援助力度，将每份佳节礼包的价值从去年的88元提高到120元，增幅超过35%。活动预计派发总值84万元的礼包，让约7000户弱势家庭受惠。
+
+永续发展与环境部长傅海燕，以及西南区市长、能源、贸易及工业部兼文化、社区及青年部高级政务部长刘燕玲，今天（12日）在裕华民众俱乐部为西南区佳节送暖活动（Festive Cheers @ South West）主持推介仪式。活动将从今年12月持续到明年3月。
+
+今年的礼包新增抗菌湿纸巾和止痛贴等用品，其他物品包括糙米、即食米粉、奶油饼干和消毒喷雾等，以减轻弱势家庭的日常生活开销。
+
+活动获得企业伙伴Koh Kock Leong Enterprise和宝洁新加坡（P&G Singapore）的支持。宝洁也提供牙膏、洗发水等家庭用品。
+
+今年约有600名义工参与活动，其中约100人来自新加坡国立大学协会和新加坡国立大学，包括校友、家属和在籍大学生。他们将携手包装和派发佳节礼包。 另外约500名企业义工和制服团体青少年也会参与活动。 刘燕玲表示，很欣慰看到不同世代的义工携手服务社区，体现居民互相关怀的精神，并在西南区发扬“我们优先”（We-First）的精神。
+
+此外，西南社理会也在宝洁的支持下，通过实现心愿计划（Grant-A-Wish），为250名弱势家庭孩童准备符合他们心愿和需求的礼物，其中60人将在推介仪式上领取礼物。
+
+这是宝洁连续第八年同西南社理会合作，为有需要的家庭送上佳节关怀。
+
+> 原文出處：[西南社区佳节送暖礼包增值逾35% 约7000户家庭受惠](https://www.8world.com/singapore/south-west-cdc-boosts-festive-support-by-over-35-3367836)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 杜佛弯组屋施工噪音引居民投诉 市镇会将开工时间推迟半小时
 
 *2026-12-12 12:53*
+
+本摘要由AI辅助生成，仅供参考
+
+[x] 简体 繁体
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimg_7285.jpeg%3Fitok%3DIkrEIsJh&q=75)
 
@@ -370,6 +412,12 @@ The Town Council said noise levels recorded during an NEA inspection were within
 
 *2026-12-12 12:53*
 
+本摘要由AI辅助生成，仅供参考
+
+[x] 简体 繁体
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fstaff_performance.jpg%3Fitok%3D8YAnCeTh&q=75)
 
 易塔通车长将从明年1月1日起穿上全新设计的制服。（图：Facebook/Tower Transit Singapore）
@@ -508,6 +556,12 @@ Made with soft, sweat-wicking recycled fabric, the uniforms help bus captains st
 
 *2026-12-12 12:53*
 
+本摘要由AI辅助生成，仅供参考
+
+[x] 简体 繁体
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fvivian_finland.jpg%3Fitok%3Dp_Dex7KH&q=75)
 
 我国外交部长维文访问芬兰期间，会见芬兰总统斯图布（Alexander Stubb）。（图：Facebook/Vivian Balakrishnan）
@@ -577,40 +631,6 @@ The two sides also discussed how Singapore and Finland can build on their excell
 女子也已报警。警方答复《8视界新闻网》询问时证实接获报案，正在调查事件。
 
 > 原文出處：[网购数码相机疑遇骗局 女子付款后被要求再付90元](https://www.8world.com/singapore/suspected-digicam-scam-online-3367651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 育儿假将增加 杨涴淩：盼进一步完善家庭看护假安排
-
-*2026-12-11 18:08*
-
-本摘要由AI辅助生成，仅供参考
-
-全国职工总会助理秘书长杨涴淩欢迎政府加强育儿假安排，并鼓励更多雇主提前落实新措施。
-
-杨涴淩呼吁雇主营造良好的职场文化，让父母安心请假，同时公平分配工作量，肯定承担额外工作的员工。
-
-杨涴淩也希望各方继续探讨如何加强家庭看护假安排，照顾单身或没有子女、但同样肩负看护责任的员工。
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2Fme_childcare.png%3Fitok%3DHhmE1PH9&q=75)
-
-政府加强育儿假安排，全国职工总会助理秘书长杨涴淩对此表示欢迎。除了呼吁雇主考虑提前落实新措施之外，杨涴淩也希望亲家庭职场能兼顾所有员工的需求，各方能继续探讨如何加强家庭看护假的安排。
-
-杨涴淩今天（11日）傍晚在社交媒体Facebook贴文说，父母看护责任会随着子女增加而加重，这些责任也不会在孩子升上小学后结束。育儿假的调整是对这些看护责任的肯定。
-
-对于公共服务部门和部分私人企业将率先从2027年7月起落实加强版育儿假安排，杨涴淩表示欣慰。不过她同时也强调，除了增加假期天数，雇主也必须营造良好的职场文化，让父母能够安心请假，不必担心影响职业发展。
-
-杨涴淩还说，雇主必须公平分配工作量，妥善安排人手，并肯定在同事请假期间承担额外工作的员工所作出的贡献。
-
-亲家庭的职场应该兼顾所有员工的需求。杨涴淩认为，不少单身或没有子女的员工，同样肩负照顾年迈父母或有特殊照护需求的亲人的责任，希望各方能继续探讨如何加强这些员工的家庭看护假安排。 她说职总妇女与家庭事务处（NTUC Women and Family）将继续与工会和雇主合作，推动灵活工作安排、妥善重新设计工作岗位，并制定切实可行的人力调配方案。
-
-加强版育儿假 安排将从2028年1月1日起全面落实，符合条件的在职父母每人每年可根据子女人数享有八天至12天育儿假。
-
-![育儿假新制后年生效 政府明年起承担全部育儿假费用](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F09%2Fistock-993354548.jpg%3Fitok%3DkUdD1KIV&q=75)
-
-> 原文出處：[育儿假将增加 杨涴淩：盼进一步完善家庭看护假安排](https://www.8world.com/singapore/ntuc-ywl-enhanced-childcare-leave-3367701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1731,6 +1751,72 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[同乐雅苑入驻Tanglin Mall 14年卖出百万只鸭，新菜单道道有惊喜](https://www.8world.com/food/tunglok-peking-duck-celebrates-milestones-with-the-opening-of-new-3365886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 杨谨华爆怀孕后首露面！3箱礼物疑“遮身材”掀猜测
+
+*2026-12-12 08:00*
+
+本摘要由AI辅助生成，仅供参考
+
+杨谨华在疑似怀孕消息传出后，首度更新IG限时动态，晒出台湾寄来的生日礼物，穿红衣开心比YA，气色与状态看来不错。
+
+她目前人在美国，先前于9月向公司请假半年，暂停演艺工作，并与老公赴美休息沉淀。
+
+杨谨华11月因被发现小腹隆起，引发外界猜测怀孕，甚至传出可能在美国生产；不过她与经纪人至今未证实，也未否认，仅盼外界保留私人空间。
+
+---
+
+《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
+
+Nicky Hilton批保姆点龙虾没礼貌！遭网友骂爆终于低头道歉
+
+向太自爆25年前拒签刘亦菲！公开内幕：怕多一个小魔鬼
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_cheryl-yang_01.jpg%3Fitok%3DPmBOOE_x&q=75)
+
+（综合讯）台湾女星杨谨华日前传出疑似怀孕的喜讯，人在美国的她也被猜测要在当地生产，而引发外界高度关注，近日她在IG发文，为怀孕消息曝光后首次更新动态，不仅晒出从台湾收到的礼物，开心又俏皮的模样，气色显见不错。
+
+杨谨华昨天（11日）在IG限时动态发文，当中可见今天生日的她，穿着红色上衣，收到台湾寄来的礼物，不仅感谢品牌“太有心了”，整个人也隐身箱子后方，开心比YA，模样相当俏皮又可爱。
+
+不过先前传出疑似怀孕的喜讯，杨谨华在照片中刻意以3大箱的寝具遮住身材，连脸蛋也只露出上半部，也让外界更加好奇消息的真实性。
+
+事实上，杨谨华在今年9月向公司请假半年，暂停演艺工作并和老公前往美国沉淀，没想到11月便被人发现小腹隆起而传出怀孕的消息，不过杨谨华和经纪人并未证实，但也未否认，仅表示和家人享受假期，希望外界给予私人空间。
+
+砸500多万打造南洋年代剧《芳四娘》，杨谨华、杨雁雁首度合作“火花四溅”！
+
+![砸500多万打造南洋年代剧《芳四娘》，杨谨华、杨雁雁首度合作“火花四溅”！](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_themidwifefongsineong_01.jpg%3Fitok%3DS4O2HrUc&q=75)
+
+杨谨华48岁终于当妈！赴美半年孕肚藏不住 ，经纪人回应曝光
+
+![杨谨华48岁终于当妈！赴美半年孕肚藏不住 ，经纪人回应曝光](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_cheryl-yang_02.jpg%3Fitok%3DxFPcAXdt&q=75)
+
+![林心如50岁生日，杨谨华嘴对嘴献祝福](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2F20260128_ent_rubylin_cherylyang.jpg%3Fitok%3DY6qNCTBe&q=75)
+
+杨谨华揭与亲爸破冰和解内幕：杨祐宁父亲是贵人
+
+![杨谨华揭与亲爸破冰和解内幕：杨祐宁父亲是贵人](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F20251027_ent_cheryl-yang_01.jpg%3Fitok%3DjXypHw9g&q=75)
+
+IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
+
+佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！
+
+意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[杨谨华爆怀孕后首露面！3箱礼物疑“遮身材”掀猜测](https://www.8world.com/e-news/cheryl-yang-makes-first-appearance-after-pregnancy-buzz-3367876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
