@@ -19,12 +19,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v5
-        with:
-          # 本 repo 係 SHA-256 object format（codeql-action 實測 client sha1/server sha256 mismatch）；
-          # checkout@v5 先原生支援。PR 事件 checkout merge ref，push/schedule 用所屬 ref，full clone。
-          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.number) || github.ref }}
-          fetch-depth: 0
+      - name: Checkout (SHA-256 aware)
+        # 本 repo 係 SHA-256 object format：actions/checkout 預設 sha1 init 會同 server sha256 mismatch。
+        # 同 refresh.yml 一樣用 plain git clone（自動協商 object format，實證可行）。
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" .
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch --depth 1 origin "refs/pull/${{ github.event.number }}/merge"
+            git checkout FETCH_HEAD
+          fi
       - uses: github/codeql-action/init@v4
         with:
           languages: python
